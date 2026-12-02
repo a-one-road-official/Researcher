@@ -1,0 +1,513 @@
+{
+ "name": "BANK PRECISION Co., Ltd.",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T23:41:33.320029+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.hitachi-systems.com/case/finance/2508/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://maymobility.com/ja/news/mufg-bank-invests-in-and-partners-with-may-mobility-to-develop-new-fleet-ownership-models",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/webfolder/s/delivery_production/docs/FY16h1/doc35/JapanregionalbanksMulticurrency.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.hitachi.com/ja-jp/products/digital/finance/insights/2109-corebanking_02/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=6971",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.airprecision.co.jp/informations/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boj.or.jp/note_tfjgs/kokko/dairi/touyo04.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nnlife.co.jp/agencies/about/corporate_agencies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boj.or.jp/en/statistics/index.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dbj.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.britannica.com/money/Industrial-Bank-of-Japan",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://personetics.com/going-big-in-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.capstonepartners.com/wp-content/uploads/2022/09/Capstone-Partners-Precision-Manufacturing-MA-Coverage-Report_September-2022.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sightwardadvisory.com/work/precision-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nolteprecise.com/precision-manufacturing-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marblebridge.com/success-stories/marble-bridge-success-story-no-57-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://brandablebank.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyriba.com/solutions/white-label/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://connectpay.com/blog/fintech-white-label-software/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mckinsey.com/industries/financial-services/our-insights/global-banking-annual-review",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fiserv.com/en/solutions/core-platforms-for-banks/precision-bank-platform.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bizminer.com/revenue-per-employee-benchmarks/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/precision-technologies-corp",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BANK PRECISION",
+   "results": [
+    "https://www.fiserv.com/en/about-fiserv/resource-center/brochures/precision.html",
+    "https://internationalbanker.com/banking/precision-banking-key-to-financial-services-success/",
+    "https://www.nabankco.com/oakdale-precision",
+    "https://www.thoughtworks.com/en-us/insights/blog/precision-banking-segment-one",
+    "https://www.moodys.com/web/en/us/insights/banking/precision-prospecting-know-who-to-call-and-why.html",
+    "https://www.credly.com/org/fiserv/badge/precision-deposits-essentials",
+    "https://www.fiserv.com/content/dam/fiserv-com/resources/precision-bank-platform-brochure.pdf",
+    "https://www.globalbankingandfinance.com/the-new-logic-of-banking-why-precision-is-quietly-replacing-scale-as-the-industry-s-true-advantage/",
+    "https://www.linkedin.com/company/precisionlender"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "株式会社BANK PRECISION",
+   "results": [
+    "https://www.fiserv.com/en/about-fiserv/resource-center/brochures/precision.html",
+    "https://business.bofa.com/content/boaml/ja_jp/home.html",
+    "https://www.lbm.co.jp/company/",
+    "https://www.wantedly.com/companies/company_1813170",
+    "https://national-precision.com/",
+    "https://bmprecision.com/",
+    "https://www.jbic.go.jp/ja/information/press/press-2016/1215-52157.html",
+    "https://www.fsa.go.jp/sesc/news/c_2026/2026/20260710-1.html",
+    "https://www.nsk.com/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BANK PRECISION 株式会社",
+   "results": [
+    "https://www.fiserv.com/en/about-fiserv/resource-center/brochures/precision.html",
+    "https://www.lbm.co.jp/company/",
+    "https://www.bkprecision.com/",
+    "https://www.usbank.com/about-us-bank/company-blog/article-library/minnesotan-builds-legacy-of-craftsmanship-with-support-from-us-bank.html",
+    "https://www.wantedly.com/companies/company_1813170",
+    "https://www.pss.co.jp/ir/stocks.html",
+    "https://ramp.com/customers/precision-neuroscience",
+    "https://www.screen.co.jp/spe/sepl/about/index.html",
+    "https://www.dbj.jp/news/20210226_203126.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ＢＡＮＫ　ＰＲＥＣＩＳＩＯＮ",
+   "results": [
+    "https://www.fiserv.com/en/solutions/core-platforms-for-banks/precision-bank-platform.html",
+    "https://www.bkprecision.com/products/dc-electronic-loads",
+    "https://www.fiserv.com/en/about-fiserv/resource-center/brochures/precision.html",
+    "https://www.moodys.com/web/en/us/insights/banking/precision-prospecting-know-who-to-call-and-why.html",
+    "https://bankingjournal.aba.com/2024/08/precision-banking-the-digital-twin-advantage/",
+    "https://www.mckinsey.com/~/media/mckinsey/industries/financial%20services/our%20insights/global%20banking%20annual%20review%202025/why-precision-not-heft-defines-the-future-of-banking.pdf",
+    "https://www.sciencedirect.com/science/article/pii/S016517652400185X",
+    "https://www.thoughtworks.com/en-us/insights/blog/precision-banking-segment-one",
+    "https://www.appsruntheworld.com/customers-database/products/view/fiserv-precision-bank-platform"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BANKPRECISION",
+   "results": [
+    "https://www.bkprecision.com/",
+    "https://www.trollingmotors.net/products/10-amp-triple-bank-precision-charger-mk-330pcl?srsltid=AY6E960y0DhN1JBTLxe1uwgZgeEK5zJ5sPiaWkE2rweQVrXDmeFMzUDC",
+    "https://www.totalwine.com/special-event/right-bank-purity-meets-left-bank-precision-canon-and-rauzan-s-gla/boca-raton/florida/e/ec727238?srsltid=AY6E9615YRxTcsfeAYtulJvVoq-vaoO1QcstvuH5dG8pPPLpVHBW2XlN",
+    "https://www.stuvia.com/en-us/doc/12174999/test-bank-precision-machining-technology-4th-edition-by-peter-j.-hoffman",
+    "https://www.youtube.com/watch?v=nY5xu3JBRA4",
+    "https://www.trollingmotors.net/products/6-amp-triple-bank-precision-charger-mk-318pcl?srsltid=AY6E961CHj4sE1vrTIdIJAbYGC1ntpOMnDVU34qNwVdT5VHqGZh8xJfC",
+    "https://precisionwalls.com/project/agfirst-farm-credit-bank/",
+    "https://www.scribd.com/document/947953266/Ai3021-It-in-Agricultural-System-1"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "BANK PRECISION Japan",
+   "results": [
+    "https://www.boj.or.jp/en/about/activities/act/ar2020.htm",
+    "https://www.mckinsey.com/industries/financial-services/our-insights/global-banking-annual-review",
+    "https://www.bny.com/corporate/jp/en.html",
+    "https://www.brookings.edu/articles/capital-idea-open-japans-banking-industry/",
+    "https://www.jbic.go.jp/en/",
+    "https://www.smbcmanubank.com/industries-we-serve/industries/japanese-business-banking",
+    "https://en.wikipedia.org/wiki/Bank_of_Japan",
+    "https://www.youtube.com/watch?v=uuvSRKuF7dw",
+    "https://personetics.com/personetics-provide-personalized-insights-regional-bank-customers-partners-japans-leading-innovator-digital-banking-ibank/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BANK PRECISION 日本",
+   "results": [
+    "https://www.mckinsey.com/industries/financial-services/our-insights/global-banking-annual-review",
+    "https://www.boj.or.jp/en/statistics/index.htm",
+    "https://www.bny.com/corporate/jp/en.html",
+    "https://www.dbj.jp/en/",
+    "https://fred.stlouisfed.org/series/DDSI01JPA645NWDB",
+    "https://business.bofa.com/content/boaml/ja_jp/home.html",
+    "https://www.lbm.co.jp/en/company/profile/",
+    "https://www.youtube.com/watch?v=fppMEiRXLiw",
+    "https://www.mizuhogroup.com/bank"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BANK PRECISION K.K.",
+   "results": [
+    "https://www.richter.ca/insolvencycase/kk-precision-inc/",
+    "https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/en/ccaa-records-list/ccaa-records-kk-precision-inc",
+    "https://www.yasda.co.jp/en/corporate/profile/",
+    "https://www.preqin.com/data/profile/asset/k-k--precision-components-/311324",
+    "https://www.bkprecision.com/",
+    "https://ca.linkedin.com/company/kk-precision-inc-",
+    "http://www.kkprec.com/",
+    "https://www.nsk.com/",
+    "https://tspcu.org/contact-us/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BANK PRECISION 日本 導入",
+   "results": [
+    "https://www.hitachi-systems.com/case/finance/2508/",
+    "https://maymobility.com/ja/news/mufg-bank-invests-in-and-partners-with-may-mobility-to-develop-new-fleet-ownership-models",
+    "https://www.oracle.com/webfolder/s/delivery_production/docs/FY16h1/doc35/JapanregionalbanksMulticurrency.pdf",
+    "https://www.hitachi.com/ja-jp/products/digital/finance/insights/2109-corebanking_02/",
+    "https://www.fivetran.com/ja/case-studies/raiffeisen-bank-international-uses-real-time-data-to-win-more-customers",
+    "https://onecapital.jp/perspectives/bank-of-america-dx",
+    "https://aisaas.pkshatech.com/solutions/bank/",
+    "https://assured.jp/case",
+    "https://bankwarejapan.com/aboutus/milestones.php"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BANK PRECISION 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=6971",
+    "https://www.airprecision.co.jp/informations/",
+    "https://www.boj.or.jp/note_tfjgs/kokko/dairi/touyo04.htm",
+    "https://www.nnlife.co.jp/agencies/about/corporate_agencies",
+    "https://www.yuseimineika.go.jp/system/dai5/5siryou1.pdf",
+    "https://www.robotbank.jp/2091.html",
+    "https://www.nomura.co.jp/terms/japan/ki/ginkodairiten.html",
+    "https://www.lbm.co.jp/company/",
+    "https://findex.co.jp/agency/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BANK PRECISION Japan",
+   "results": [
+    "https://www.boj.or.jp/en/statistics/index.htm",
+    "https://www.dbj.jp/en/",
+    "https://www.britannica.com/money/Industrial-Bank-of-Japan",
+    "https://personetics.com/going-big-in-japan/",
+    "https://www.theworldfolio.com/interviews/japans-banking-shift-how-bank-of-nagoya-is-supporting-growth-digitalization-and-regional-industry/7210/",
+    "https://www.smbcmanubank.com/industries-we-serve/industries/japanese-business-banking",
+    "https://fred.stlouisfed.org/series/DDSI01JPA645NWDB",
+    "https://www.bny.com/corporate/jp/en.html",
+    "https://www.mckinsey.com/industries/financial-services/our-insights/global-banking-annual-review"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BANK PRECISION manufacturing customer case study",
+   "results": [
+    "https://www.capstonepartners.com/wp-content/uploads/2022/09/Capstone-Partners-Precision-Manufacturing-MA-Coverage-Report_September-2022.pdf",
+    "https://www.sightwardadvisory.com/work/precision-manufacturing",
+    "https://www.nolteprecise.com/precision-manufacturing-case-studies",
+    "https://marblebridge.com/success-stories/marble-bridge-success-story-no-57-2/",
+    "https://grata.com/case-studies/manufacturing-success-with-ai-infused-precision-at-lfm-capital",
+    "https://sympulse.cz/case-studies",
+    "https://www.curinos.com/insights/curinos-review-q126-problem-bank-acquisition-case-study",
+    "https://www.blusapphire.com/resources/case-studies",
+    "https://www.studocu.com/ph/document/san-beda-university/financial-markets/operation-management-case-study-quality-efficiency-at-abc-manufacturing/145675174"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BANK PRECISION white label OR reseller OR partner program",
+   "results": [
+    "https://brandablebank.com/reseller",
+    "https://www.kyriba.com/solutions/white-label/",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://connectpay.com/blog/fintech-white-label-software/",
+    "https://crassula.io/solutions/digital-banking/guides/white-label-banking/",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://4irelabs.com/articles/top-10-white-label-solutions-for-neobanks/",
+    "https://www.regions.com/small-business/contractor-financing/private-label",
+    "https://zift.io/white-label-payment-gateway-reseller/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BANK PRECISION founded funding employees revenue",
+   "results": [
+    "https://www.mckinsey.com/industries/financial-services/our-insights/global-banking-annual-review",
+    "https://www.fiserv.com/en/solutions/core-platforms-for-banks/precision-bank-platform.html",
+    "https://bizminer.com/revenue-per-employee-benchmarks/",
+    "https://getlatka.com/companies/precision-technologies-corp",
+    "https://growjo.com/company/Precision_Group_of_Companies",
+    "https://www.linkedin.com/company/precision-financials-llc",
+    "https://www.capstonepartners.com/wp-content/uploads/2022/09/Capstone-Partners-Precision-Manufacturing-MA-Coverage-Report_September-2022.pdf",
+    "https://discovery.hginsights.com/product/precisionlender",
+    "https://www.thoughtworks.com/en-us/insights/blog/precision-banking-segment-one"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com BANK PRECISION",
+   "results": [
+    "https://note.com/144292/n/nec9dc45d0467?hl=en",
+    "https://note.com/mizuho_rbc_hr/n/nd720ac52ebcb?hl=en",
+    "https://note.com/manav_/n/nbd322fe9eb89?hl=en",
+    "https://note.com/144292/n/ne7f195219454?hl=en",
+    "https://note.com/aicu/n/n9426cd3355f6?hl=en",
+    "https://note.com/natty_toucan386/n/na220d3735fcd?hl=en",
+    "https://note.com/tafm/n/n0fab3bcbb5f8?hl=en",
+    "https://note.com/noted_jacana411/n/ne9edc35539e7?hl=en",
+    "https://note.com/lain2772/n/n86515ad6426b?hl=en",
+    "https://note.com/nho_kyumed/n/n934b21ebf705?hl=en"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com BANK PRECISION",
+   "results": [
+    "https://x.com/UgEquityBank/status/2127732523526468076",
+    "https://x.com/AMD/status/2101718065645793644",
+    "https://x.com/BankofIndia_IN/status/2106743897921638806",
+    "https://x.com/GCBBankPLC/status/2126417136469803334",
+    "https://x.com/marketsday/status/2119272699310551441",
+    "https://x.com/Stock_Precision/status/2098473122865479747",
+    "https://x.com/NewsHawksLive/status/2045185873730208235?lang=ar-x-fm",
+    "https://x.com/imbankug/status/2075129937757966768",
+    "https://x.com/BytePlusGlobal/status/2127358731004551368"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com BANK PRECISION",
+   "results": [
+    "https://www.linkedin.com/posts/alli-nilsen-1554a4116_ive-been-at-lead-for-a-while-now-and-the-activity-7440159125822631936-IE4S",
+    "https://www.linkedin.com/pulse/from-branches-precision-how-banking-quietly-changed-its-maurice-lisi-mcz4f",
+    "https://www.linkedin.com/posts/bank-windhoek_thoughtleadership-bankwindhoek-innovation-activity-7445057276349984768-6PXk",
+    "https://www.linkedin.com/in/daniel-jack-banks-567574385",
+    "https://www.linkedin.com/in/matthew-borman-b6297717",
+    "https://www.linkedin.com/posts/riley-walsh-ab6670a4_great-perspective-from-kelly-macconnell-on-activity-7426665875707039746-YRCD",
+    "https://www.linkedin.com/pulse/numerical-precision-financial-systems-nauman-noor-jjvle",
+    "https://www.linkedin.com/in/kayla-pederson-74340b139",
+    "https://www.linkedin.com/in/grant-martin-7805b99a",
+    "https://ng.linkedin.com/in/gloria-michael-13585b108"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com BANK PRECISION",
+   "results": [
+    "https://www.facebook.com/groups/161435340546025/posts/26366773412918860/",
+    "https://www.facebook.com/groups/1018146891628200/posts/1945735528869327/",
+    "https://www.facebook.com/MinnKota/videos/how-to-install-and-program-a-minn-kota-precision-battery-charger/10155224714602547/",
+    "https://www.facebook.com/PennTool/videos/get-the-precision-you-need-without-breaking-the-bank-the-fowler-xtravalue-electr/2017880878935935/",
+    "https://www.facebook.com/unlimitedmarine/posts/new-take-off-minn-kota-precision-3-bank-charger-only-24000/1587048353421931/",
+    "https://www.facebook.com/groups/161435340546025/posts/25816317371297803/",
+    "https://www.facebook.com/AMD/posts/banking-runs-on-trust-precision-and-uptime-amd-enables-all-three-at-a-global-sca/1638838587606878/",
+    "https://www.facebook.com/officialbankwindhoek/videos/what-do-formula-1-aviation-and-banking-have-in-commonprecision-process-continuou/1488589736308751/",
+    "https://www.facebook.com/groups/499910830530/posts/10163953986985531/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BANK PRECISION note 社長",
+   "results": [
+    "https://thefinancialbrand.com/news/banking-trends-strategies/why-precision-and-execution-not-scale-drive-high-growth-banks-193266",
+    "https://www.mckinsey.com/industries/financial-services/our-insights/global-banking-annual-review",
+    "https://www.fiserv.com/en/solutions/core-platforms-for-banks/precision-bank-platform.html",
+    "https://www.federalreserve.gov/econres/notes/feds-notes/default.htm",
+    "https://openknowledge.worldbank.org/entities/publication/fa6cb453-05d8-52e1-9482-76fa82c069a4",
+    "https://www.facebook.com/IndiaBookofRecords/videos/27-seconds-100-notes-one-incredible-record-speed-met-precision-as-bhavesh-bhanus/1936135990345359/",
+    "https://www.q2.com/products/relationship-insights",
+    "https://support.precisionlender.com/hc/en-us/articles/206935067-Logging-into-PrecisionLender",
+    "https://www.ssctech.com/solutions/precision-lm"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BANK PRECISION X 投稿",
+   "results": [
+    "https://x.com/bankpolicy",
+    "https://www.philadelphiafed.org/-/media/frbp/assets/working-papers/2025/wp25-25.pdf",
+    "https://www.banking.senate.gov/newsroom/minority/warren-presses-musk-ahead-of-x-money-launch-warns-of-consumer-national-security-and-financial-stability-risks-a-year-after-trump-dismantling-of-cfpb",
+    "https://bpi.com/5-takeaways-from-paige-pidano-paridons-testimony-on-payments/",
+    "https://www.youtube.com/watch?v=kBOvjrVXcgU",
+    "https://x.com/BofAPrivateBank",
+    "https://www.wsj.com/finance/banking/wall-street-banks-prepare-to-sell-billions-of-dollars-of-x-loans-c609beb1",
+    "https://www.citigroup.com/global/insights/bank-x-new-new-banks",
+    "https://orbograph.com/twitter-bank-or-x-bank-becoming-a-reality/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

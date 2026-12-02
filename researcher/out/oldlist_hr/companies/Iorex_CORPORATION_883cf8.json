@@ -1,0 +1,495 @@
+{
+ "name": "Iorex CORPORATION",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T23:58:21.949038+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "Industrial Facilities",
+    "url": "http://en.iorex.co.kr/sub.php?menu=38",
+    "pass": 3
+   },
+   {
+    "quote": "Factory & Research Institute : 51 Biseongnal-ro, Deokjin-gu, Jeonju-si, Republic of Korea",
+    "url": "http://en.iorex.co.kr/sub.php?menu=38",
+    "pass": 3
+   },
+   {
+    "quote": "Factory & Research Institute",
+    "url": "http://en.iorex.co.kr/sub.php?menu=38",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Email : iorex@iorex.co.kr",
+    "url": "http://en.iorex.co.kr/sub.php?menu=38",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://en.iorex.co.kr/sub.php?menu=9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://en.iorex.co.kr/sub.php?menu=13",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://en.iorex.co.kr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://en.iorex.co.kr/sub.php?menu=17",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://en.iorex.co.kr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.erex.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://orexsai.com/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rex-inc.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://en.iorex.co.kr/sub.php?menu=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://en.iorex.co.kr/sub.php?menu=38",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://en.iorex.co.kr/sub.php?menu=9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://en.iorex.co.kr/sub.php?menu=17",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.totalpipesolution.com/iorex-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/beyond-designs/case-study/irex-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/complete-chain/case-study/irex-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://irexmfg.com/news/case-study/irex-case-study-customized-potting-solution/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.arista.com/en/partner/partner-program",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/irex-corporation",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/iorex-usa",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/irex-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Irex_Corporation",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Iorex CORPORATION",
+   "results": [
+    "http://en.iorex.co.kr/",
+    "https://www.iorexglobal.com/iorex-for-home",
+    "https://iorex.eu/en/about-us",
+    "https://www.iorexglobal.com/",
+    "https://idexcorp.com/",
+    "https://www.iorex.co.kr/",
+    "https://iorex.eu/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Iorex CORPORATION",
+   "results": [
+    "https://www.iorexglobal.com/",
+    "https://iorex.eu/en",
+    "http://en.iorex.co.kr/",
+    "https://www.erex.co.jp/",
+    "https://www.erex.co.jp/en/",
+    "https://irex.com/",
+    "https://www.eole.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Iorex CORPORATION 株式会社",
+   "results": [
+    "http://en.iorex.co.kr/",
+    "http://ch.iorex.co.kr/",
+    "http://en.iorex.co.kr/sub.php?menu=11",
+    "http://en.iorex.co.kr/sub.php?menu=13",
+    "https://www.iorexglobal.com/",
+    "https://idexcorp.com/",
+    "https://iorex.eu/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｉｏｒｅｘ　ＣＯＲＰＯＲＡＴＩＯＮ",
+   "results": [
+    "https://www.iorexglobal.com/",
+    "https://irex.com/",
+    "http://en.iorex.co.kr/",
+    "https://iorex.eu/en",
+    "https://irexmfg.com/",
+    "https://www.iorexglobal.com/contact",
+    "https://iorex.eu/en/about-us"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IorexCORPORATION",
+   "results": [
+    "https://irex.com/",
+    "https://irex.com/contact-us/",
+    "https://irexmfg.com/",
+    "https://www.linkedin.com/company/irexcorporation",
+    "https://www.irex.org/",
+    "https://www.irex.org/about-irex",
+    "https://www.bizapedia.com/ne/lorex-corporation.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Iorex CORPORATION Japan",
+   "results": [
+    "http://en.iorex.co.kr/sub.php?menu=1",
+    "http://en.iorex.co.kr/sub.php?menu=38",
+    "http://en.iorex.co.kr/sub.php?menu=9",
+    "http://en.iorex.co.kr/sub.php?menu=17",
+    "https://www.iorexglobal.com/",
+    "https://ifr.org/event/irex-2027",
+    "https://robottoday.com/article/irex-2027"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Iorex CORPORATION 日本",
+   "results": [
+    "http://en.iorex.co.kr/sub.php?menu=9",
+    "http://en.iorex.co.kr/sub.php?menu=1",
+    "https://www.iorexglobal.com/",
+    "http://irex.co.jp/en/company/",
+    "http://irex.co.jp/en/",
+    "https://www.eole.co.jp/",
+    "https://www.orix.co.jp/grp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Iorex CORPORATION K.K.",
+   "results": [
+    "http://en.iorex.co.kr/",
+    "http://en.iorex.co.kr/sub.php?menu=11",
+    "http://en.iorex.co.kr/sub.php?menu=17",
+    "http://en.iorex.co.kr/sub.php?menu=9",
+    "https://www.iorexglobal.com/",
+    "https://www.iorex.co.kr/",
+    "https://iorex.eu/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Iorex CORPORATION 日本 導入",
+   "results": [
+    "http://en.iorex.co.kr/sub.php?menu=9",
+    "http://en.iorex.co.kr/sub.php?menu=13",
+    "http://en.iorex.co.kr/",
+    "http://en.iorex.co.kr/sub.php?menu=17",
+    "https://www.iorexglobal.com/",
+    "https://www.erex.co.jp/",
+    "https://orexsai.com/jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Iorex CORPORATION 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "http://en.iorex.co.kr/",
+    "https://www.erex.co.jp/en/",
+    "https://orexsai.com/jp/",
+    "https://www.rex-inc.co.jp/",
+    "https://www.orix.co.jp/grp/en/",
+    "https://www.irie.co.jp/",
+    "https://www.tcx.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Iorex CORPORATION Japan",
+   "results": [
+    "http://en.iorex.co.kr/sub.php?menu=1",
+    "http://en.iorex.co.kr/sub.php?menu=38",
+    "http://en.iorex.co.kr/sub.php?menu=9",
+    "http://en.iorex.co.kr/sub.php?menu=17",
+    "https://www.iorexglobal.com/",
+    "https://ifr.org/event/irex-2027",
+    "https://robottoday.com/article/irex-2027"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Iorex CORPORATION manufacturing customer case study",
+   "results": [
+    "https://www.totalpipesolution.com/iorex-case-studies",
+    "https://www.casestudies.com/company/beyond-designs/case-study/irex-customer-case-study",
+    "https://www.casestudies.com/company/complete-chain/case-study/irex-customer-case-study",
+    "https://irexmfg.com/news/case-study/irex-case-study-customized-potting-solution/",
+    "http://en.iorex.co.kr/sub.php?menu=19",
+    "https://www.iorexglobal.com/",
+    "https://irex.ai/case-studies/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Iorex CORPORATION white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/partner",
+    "https://www.arista.com/en/partner/partner-program",
+    "https://www.seoreseller.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://portal.reseller.flixbus.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Iorex CORPORATION founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/irex-corporation",
+    "https://www.crunchbase.com/organization/iorex-usa",
+    "https://prospeo.io/c/irex-revenue",
+    "https://growjo.com/company/Irex_Corporation",
+    "https://www.zippia.com/irex-careers-27692/revenue/",
+    "https://prospeo.io/c/irex-services-revenue",
+    "https://www.irex.org/financials"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Iorex CORPORATION",
+   "results": [
+    "https://note.com/pocoa_420/n/nca9a471b9f21",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/dashboard",
+    "https://note.com/aiminowa/n/n6365e247bdf4?hl=en",
+    "https://note.com/r_i1356/n/n412430c9f60b",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/shinsuke510/n/n383a2d993990"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Iorex CORPORATION",
+   "results": [
+    "https://x.com/iorexg",
+    "https://x.com/IOREXGlobal",
+    "https://x.com/irexmfg",
+    "https://x.com/IOREXGlobal/status/1935698467365777610",
+    "https://x.com/IorexG/status/1192089412647211052",
+    "https://x.com/IorexG/status/1188021561825083393",
+    "https://x.com/IREXUSA"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Iorex CORPORATION",
+   "results": [
+    "https://www.linkedin.com/company/iorexglobal",
+    "https://www.linkedin.com/company/irexcontractinggroup",
+    "https://pe.linkedin.com/posts/iorexglobal_waterconservation-sustainableliving-watermanagement-activity-7236702337098989569-TZaC",
+    "https://ca.linkedin.com/company/lorex-technology-inc-",
+    "https://www.linkedin.com/company/irexcorporation",
+    "https://www.linkedin.com/company/irex",
+    "https://www.linkedin.com/in/iorex-global-083293187"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Iorex CORPORATION",
+   "results": [
+    "https://www.facebook.com/IorexGlobal/",
+    "https://www.facebook.com/irexmfg/",
+    "https://www.facebook.com/irex.platform/",
+    "https://www.facebook.com/IorexGlobal/posts/-iorex-is-back-on-facebook-were-excited-to-announce-that-iorex-is-back-and-bette/1170980677733741/",
+    "https://www.facebook.com/irexinternational/",
+    "https://www.facebook.com/iorex.ab/",
+    "https://www.facebook.com/iorex.lorex/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Iorex CORPORATION note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "http://en.iorex.co.kr/",
+    "http://en.iorex.co.kr/sub.php?menu=11",
+    "http://ch.iorex.co.kr/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.iorexglobal.com/",
+    "https://www.iorex.co.kr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Iorex CORPORATION X 投稿",
+   "results": [
+    "https://x.com/iorexg",
+    "https://x.com/IOREXGlobal",
+    "http://en.iorex.co.kr/",
+    "https://www.iorexglobal.com/",
+    "https://x.com/IRex024/status/2102507551393026519",
+    "https://x.com/irex_wtg",
+    "https://x.com/IRex024/status/2118628251820331490"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

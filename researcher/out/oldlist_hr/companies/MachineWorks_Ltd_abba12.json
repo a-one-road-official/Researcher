@@ -1,0 +1,1256 @@
+{
+ "name": "MachineWorks Ltd.",
+ "aliases": [],
+ "context": "旧営業リスト｜CAM/inspection software｜未接触",
+ "researched_at": "2026-12-02T00:08:47.861657+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by Dassault Systèmes, Hexagon, Autodesk, 3D Systems, DMG MORI, Goodway, OKUMA, Doosan, Fidia and HEIDENHAIN and many more companies across the world.",
+    "url": "https://www.machineworks.com/",
+    "pass": 3
+   },
+   {
+    "quote": "CAD/CAM MANUFACTURERS",
+    "url": "https://www.machineworks.com/",
+    "pass": 3
+   },
+   {
+    "quote": "CNC CONTROL MANUFACTURERS",
+    "url": "https://www.machineworks.com/",
+    "pass": 3
+   },
+   {
+    "quote": "MACHINE TOOL MANUFACTURERS",
+    "url": "https://www.machineworks.com/",
+    "pass": 3
+   },
+   {
+    "quote": "POST-PROCESSING MANUFACTURERS",
+    "url": "https://www.machineworks.com/",
+    "pass": 3
+   },
+   {
+    "quote": "At the end of the 2010s there was a lot of activity in the controller market, as controller manufacturers investigated Collision Avoidance and similar technologies. At the time, the CPU demands of the polygonal simulation engine in MachineWorks wasn’t ideal for low-end controllers, and so a new engine, based on the tri-dexel data structure, was developed.",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Polygonica is a software library containing a wide variety of algorithms for working on polygon meshes, as well as point clouds, 2D profiles and 3D polycurves. It is widely used in the Additive Manufacturing, CAE, dental and medical markets, amongst others.",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "In the early twenty tens, leading CNC controller manufacturer",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "This extensive benchmark was won by MachineWorks which offered both polygonal and sampled technology. In early 2014 Heidenhain was the first of the major controller manufacturers to provide polygonal based material removal simulation as standard across their range of controllers.",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": ". Since then MachineWorks Ltd has been a wholly owned subsidiary of Heidenhain, but continues to operate as an independent British limited company, providing advanced 3D software libraries to a wide range of customers in the manufacturing, construction, dental and medical markets.",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "It’s reasonable to say that, even with the huge interest in Digital Twins, the MachineWorks customer base wasn’t clamoring for CNC simulation on the cloud. In fact, what exactly are the benefits for machinists of CAM on the cloud?",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Well, there are some, but perhaps the more tangible benefits come for to other stakeholders, such as managers and owners, who can more easily inspect and examine the live status of a particular job on a particular machine in a particular factory, all whilst sipping cocktails on a distant beach somewhere.",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "We are a technology-driven manufacturer",
+    "url": "https://www.sanyo-machine.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "from automotive and consumer electronics, to housing, railways, and",
+    "url": "https://www.sanyo-machine.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "by Sanyo Machine Works have made industrial history.",
+    "url": "https://www.sanyo-machine.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our track record for production systems in the automotive",
+    "url": "https://www.sanyo-machine.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "computer control, lasers, IT, and VF(Virtual Factories),",
+    "url": "https://www.sanyo-machine.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Students from Shiraki Junior High School in Kitanagoya City visited our factory for a field trip.",
+    "url": "https://www.sanyo-machine.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "CAD/CAM Manufacturers",
+    "url": "https://www.machineworks.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks functionality gives CAM software manufacturers the ability to simulate and verify their toolpaths. Our true-solid engine allows collisions to be detected and simulated with high quality animations that are built on OpenGL or DirectX graphics.",
+    "url": "https://www.machineworks.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "CNC Control Manufacturers",
+    "url": "https://www.machineworks.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "The increasing power of CNC controllers creates opportunities for machining hardware manufacturers to add value to their products by using",
+    "url": "https://www.machineworks.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "derives from the increasing complexity of machines. By having MachineWorks simulation integrated with the controller, operators on the shop floor are reassured that their programming is error-free and collision avoidance before running the machine.",
+    "url": "https://www.machineworks.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "CNC machine and controller manufacturer FIDIA, has embedded MachineWorks' libraries in Vi-Mill to create an anti-crash system with a look-ahead function. It allows a visual check of any possible collisions between tool, machine and stock in both manual and automatic modes of operation.",
+    "url": "https://www.machineworks.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Machine Tool Manufacturers",
+    "url": "https://www.machineworks.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "inside a machine is often obscured by coolant but MachineWorks’ simulation allows operators to monitor progress of the machining cycle with the added benefits of dynamic rotation and zooming.",
+    "url": "https://www.machineworks.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "GOODWAY, Taiwanese machine tool manufacturer of multi-tasking machines uses MachineWorks full machine simulation and collision checking on their G-Linc 350 controllers.",
+    "url": "https://www.machineworks.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Post-Processing Manufacturers",
+    "url": "https://www.machineworks.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks provides software for post-processor manufacturers wanting to simulate post-processed code that will run on the machine.",
+    "url": "https://www.machineworks.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks software includes additive APIs providing functionality for accurately simulating additive manufacturing processes such as Fused Deposition Modelling (FDM) or Laser Sintering checking for collisions in the full machine environment amongst all the parts involved.",
+    "url": "https://www.machineworks.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks Manufacturing - Machine Shop, CNC Machining",
+    "url": "https://machineworksmfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Welcome to MachineWorks Manufacturing",
+    "url": "https://machineworksmfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks Manufacturing is ideal choice for those needing small-volume, high-quality, high-precision complex machined metal, sheet metal and plastic components for aerospace, space, defense, medical, green technology, and commercial industries while providing competitive pricing, adhering to a strict quality system.",
+    "url": "https://machineworksmfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks Manufacturing is an AS 9100 Certified Machine Shop offering High-Quality, High Precision CNC Machining including CNC Lathe Machining and CNC 5-Axis Milling and Sheet Metal for Aerospace, Space, Defense, Medical, Clean Energy and Commercial Industries. All components can be provided with full turn-key approach utilizing customer provided or our own approved suppliers.",
+    "url": "https://machineworksmfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "With a strong emphasis on quality, MachineWorks Manufacturing has adopted and follows the AS9100D standardized quality management system for the aerospace industry. As part of this, MachineWorks Manufacturing is audited annually and must re-certify every four years.",
+    "url": "https://machineworksmfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks Manufacturing is certified as a HUBZone small business by the U.S. Small Business Administration (SBA).",
+    "url": "https://machineworksmfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "This excellence demonstrates our commitment in manufacturing while operating in a Historically Underutilized Business Zone and employing at least 35% of our workforce from these communities. It opens new doors for us to deliver even greater value to our trusted partners.",
+    "url": "https://machineworksmfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Proud to have a woman founder and at the helm of the company, MachineWorks Manufacturing is certified as a woman-owned small business. A member owner is a US Veteran and everyone on our management team is a minority.",
+    "url": "https://machineworksmfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks Manufacturing is certified by the Small Business Administration (SBA) as an Economically-Disadvantaged Woman-Owned Small Business.",
+    "url": "https://machineworksmfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Taking on great lengths to ensure good cyber hygiene and protect the safety of their digital assets, MachineWorks Manufacturing has partnered with Security Priority to ensure compliance to the US Department of Defense's Cybersecurity Measures including network system framework and monitoring.",
+    "url": "https://machineworksmfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks Manufacturing is registered with the United States Department of State and ensures that the International Traffic In Arms Regulations (ITAR) that govern the export and re-export of certain controlled commodities, services and technologies are protected, controlled and in compliance.",
+    "url": "https://machineworksmfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks Manufacturing",
+    "url": "https://machineworksmfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "quotes@machineworksmanufacturing.com",
+    "url": "https://machineworksmfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "customerservice@machineworksmanufacturing.com",
+    "url": "https://machineworksmfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Machinery Manufacturing",
+    "url": "https://prospeo.io/c/machineworks-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturer of material removal, collision detection and machine simulation toolkits intended for CNC simulation and verification.",
+    "url": "https://pitchbook.com/profiles/company/55010-44",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturer of material removal, collision detection and machine simulation toolkits intended for CNC simulation and verification. The company develops a software toolkit for carrying out a range of geometrical operations on 3D polygonal solid geometry and 2D profile geometry and simulates various CNC machining and checks for clashes and gouges in the full machining environment.",
+    "url": "https://pitchbook.com/profiles/company/55010-44",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "The first part of the project was to make MachineWorks reliably thread-safe, which in itself took more than a year. Following that, different multi-threading was introduced into different parts of the product over time.",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "started to investigate providing more advanced CNC simulation on their controllers. As part of this process they evaluated many different possible solutions for material removal and collision detection.",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Heidenhain acquired MachineWorks Ltd",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": ". Since then MachineWorks Ltd has been a wholly owned subsidiary of Heidenhain, but continues to operate as an independent British limited company, providing advanced 3D software libraries to a wide range of customers in the manufacturing, construction, dental and medical markets.",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Our goal, as a company which grows in-step with society, is to help bring about a society that allows people to prosper. We will do so through mutual assistance and cooperation with various stakeholders which include customers, suppliers, employees and their families, and local communities.",
+    "url": "https://www.sanyo-machine.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "With a strong emphasis on quality, MachineWorks Manufacturing has adopted and follows the AS9100D standardized quality management system for the aerospace industry. As part of this, MachineWorks Manufacturing is audited annually and must re-certify every four years.",
+    "url": "https://machineworksmfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/machineworks-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At MachineWorks",
+    "url": "https://prospeo.io/c/machineworks-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/machineworks-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/machineworks-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/machineworks-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of MachineWorks?",
+    "url": "https://prospeo.io/c/machineworks-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/machineworks-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/machineworks-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/machineworks-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does MachineWorks have?",
+    "url": "https://prospeo.io/c/machineworks-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/machineworks-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks 2026 Company Profile: Valuation, Investors, Acquisition | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/55010-44",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturer of material removal, collision detection and machine simulation toolkits intended for CNC simulation and verification. The company develops a software toolkit for carrying out a range of geometrical operations on 3D polygonal solid geometry and 2D profile geometry and simulates various CNC machining and checks for clashes and gouges in the full machining environment.",
+    "url": "https://pitchbook.com/profiles/company/55010-44",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks has 29 total employees.",
+    "url": "https://pitchbook.com/profiles/company/55010-44",
+    "pass": 3
+   },
+   {
+    "quote": "What is MachineWorks’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/55010-44",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for MachineWorks is",
+    "url": "https://pitchbook.com/profiles/company/55010-44",
+    "pass": 3
+   },
+   {
+    "quote": "When was MachineWorks acquired?",
+    "url": "https://pitchbook.com/profiles/company/55010-44",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks was acquired on 15-Apr-2014.",
+    "url": "https://pitchbook.com/profiles/company/55010-44",
+    "pass": 3
+   },
+   {
+    "quote": "Who acquired MachineWorks?",
+    "url": "https://pitchbook.com/profiles/company/55010-44",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks was acquired by Westec Holding Company.",
+    "url": "https://pitchbook.com/profiles/company/55010-44",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Many leading players from a number of market sectors have chosen MachineWorks as their preferred simulation solution.",
+    "url": "https://www.machineworks.com/",
+    "pass": 3
+   },
+   {
+    "quote": "POST-PROCESSING MANUFACTURERS",
+    "url": "https://www.machineworks.com/",
+    "pass": 3
+   },
+   {
+    "quote": "3D PRINTING",
+    "url": "https://www.machineworks.com/",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks 8.9 Preview: GPU-powered machine simulation and a new reference app for offline recordings",
+    "url": "https://www.machineworks.com/",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks’ GPU technology supports Hexagon’s NCSIMUL’s new Rest Stock Previews",
+    "url": "https://www.machineworks.com/",
+    "pass": 3
+   },
+   {
+    "quote": "We will always respect your privacy. Please view our",
+    "url": "https://www.machineworks.com/",
+    "pass": 3
+   },
+   {
+    "quote": "In the CAS, the machine simulation - in this case MachineWorks - runs on the controller, providing a look-ahead function such that if the machine tool is going to crash, the simulation software detects the crash and tells the controller to stop the machine.",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "This process was an important one for MachineWorks, as both stability and performance improved greatly in order to meet the stringent requirements of collision avoidance running on a controller.",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Okuma launched their new product at IMTS in 2004",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Up until this point MachineWorks was single-threaded. Looking back that may seem surprising, but it is less so if you consider the rate at which CPU threading became useful, combined with the technical debt associated with managing, maintaining and updating a commercial software library in use in tens of CAM systems by hundreds of thousands of end-users every day.",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "The first part of the project was to make MachineWorks reliably thread-safe, which in itself took more than a year. Following that, different multi-threading was introduced into different parts of the product over time.",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "The first release to support multi-threading was MachineWorks 7.0, in 2010. Now, in 2025, pretty much all MachineWorks’ algorithms are multi-threaded.",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Interestingly, threading became a key enabler for the use of the Visicut polygonal engine across a wider range of machining jobs and operations. As chip makers struggled to keep up with the predictions of Moore’s law on a single core, so the performance benefits enjoyed by MachineWorks’ polygonal Boolean due to hardware improvement also slowed.",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "A Product Manager working for one of MachineWorks customers once gave some valuable feedback:",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Polygonica is a software library containing a wide variety of algorithms for working on polygon meshes, as well as point clouds, 2D profiles and 3D polycurves. It is widely used in the Additive Manufacturing, CAE, dental and medical markets, amongst others.",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "started to investigate providing more advanced CNC simulation on their controllers. As part of this process they evaluated many different possible solutions for material removal and collision detection.",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "This extensive benchmark was won by MachineWorks which offered both polygonal and sampled technology. In early 2014 Heidenhain was the first of the major controller manufacturers to provide polygonal based material removal simulation as standard across their range of controllers.",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": ". Since then MachineWorks Ltd has been a wholly owned subsidiary of Heidenhain, but continues to operate as an independent British limited company, providing advanced 3D software libraries to a wide range of customers in the manufacturing, construction, dental and medical markets.",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "and programming stations.",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "a simple proof of concept of hybrid part repair using Polygonica and MachineWorks together",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "or this great video of",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Sheet-metal bending had been prototyped by MachineWorks in the early 2000s. It was the inspiration of some Product Managers at Hexagon who wondered if MachineWorks, which was in-use in their CAM systems, could be used also for sheet-metal bending in their Radan application.",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "At its root, ignoring some fairly complex physics, sheet-metal bending is basically another type of collision detection. The difference is that you need to be able to detect collisions of a part with itself, as well as with other parts such as the press machine.",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "So it was relatively quick process to create a proof-of-concept of MachineWorks running on the cloud to test if the performance would be acceptable. It’s fair to say, given the amount of geometric heavy lifting that occurs during a material removal simulation, that everyone was a little surprised to find that performance was really good.",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "So, after Visicut, Rapidcut, PixelCut, Multicut and Samplecut, the next engine should probably have been GPUCut, but instead we’ll refer to MachineWorks GPU.",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "But take care: MachineWorks GPU can be used interchangeably, to refer both to a product and to an engine. So, for example, with MachineWorks GPU you can import a polygon model of the in-process stock into your host application, or export to an STL, but this is not supported directly by the engine that sits on the GPU. The model must first be copied back to the CPU.",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Look out for more on GPU raytracing in future updates, along with the other new and exciting improvements coming in the next release of MachineWorks.",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "We will always respect your privacy. Please view our",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "The era of mass production and",
+    "url": "https://www.sanyo-machine.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "engaged in comprehensive",
+    "url": "https://www.sanyo-machine.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "development of both hardware and software for production systems.",
+    "url": "https://www.sanyo-machine.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "eager to take on themes like, \"automation of processes that had",
+    "url": "https://www.sanyo-machine.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "previously been considered difficult to automate\", \"participating in",
+    "url": "https://www.sanyo-machine.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "the design of production systems from the user\", and \"creating",
+    "url": "https://www.sanyo-machine.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "comprehensive systems for management of the entire production",
+    "url": "https://www.sanyo-machine.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "This is because they are proud of the fact that systems developed",
+    "url": "https://www.sanyo-machine.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our track record for production systems in the automotive",
+    "url": "https://www.sanyo-machine.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Products & Technologies",
+    "url": "https://www.sanyo-machine.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Laser Processing Systems",
+    "url": "https://www.sanyo-machine.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our goal, as a company which grows in-step with society, is to help bring about a society that allows people to prosper. We will do so through mutual assistance and cooperation with various stakeholders which include customers, suppliers, employees and their families, and local communities.",
+    "url": "https://www.sanyo-machine.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "We will engage in environmental activities, help revitalize local communities, and promote health and safety. In so doing, we will contribute not only to industry, but to the development of sustainable society as a whole.",
+    "url": "https://www.sanyo-machine.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "The headquarters of Sanyo Machine Works are in Kitanagoya, Aichi Prefecture.",
+    "url": "https://www.sanyo-machine.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "new graduate (student) recruitment",
+    "url": "https://www.sanyo-machine.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks has been developing and marketing component technology since 1994 and nowadays",
+    "url": "https://www.machineworks.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "We’re very happy with the MachineWorks software toolkit because of its ability to support multi-core processors, it is a driving force within the TopSolid product line. For more than a decade, we’ve been working alongside the MachineWorks team, they have been helping us to enhance our products over the years and we expect a long future relationship.",
+    "url": "https://www.machineworks.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "The increasing power of CNC controllers creates opportunities for machining hardware manufacturers to add value to their products by using",
+    "url": "https://www.machineworks.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": ". MachineWorks software provides the necessary memory optimisation to achieve true real-time performance.",
+    "url": "https://www.machineworks.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "The demand for simulation and verification of programs created on",
+    "url": "https://www.machineworks.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "derives from the increasing complexity of machines. By having MachineWorks simulation integrated with the controller, operators on the shop floor are reassured that their programming is error-free and collision avoidance before running the machine.",
+    "url": "https://www.machineworks.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "FIDIA has got a tight collaboration with the MachineWorks team. MachineWorks' powerful engine help support the operator of the machine tool to avoid and prevent collisions on the machine itself.",
+    "url": "https://www.machineworks.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "inside a machine is often obscured by coolant but MachineWorks’ simulation allows operators to monitor progress of the machining cycle with the added benefits of dynamic rotation and zooming.",
+    "url": "https://www.machineworks.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "is a quick start-up tool that helps construct the kinematics tree structure representing a CNC machine, whereas the",
+    "url": "https://www.machineworks.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "provides a ready-to-use interface to help develop full machine simulation.",
+    "url": "https://www.machineworks.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Post-Processing Manufacturers",
+    "url": "https://www.machineworks.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Post-processor manufactures write the software responsible for translating neutral instructions from a CAM system such as CLDATA or APT Language into the specific instructions required by the NC machine in G-CODE.",
+    "url": "https://www.machineworks.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks provides software for post-processor manufacturers wanting to simulate post-processed code that will run on the machine.",
+    "url": "https://www.machineworks.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing",
+    "url": "https://www.machineworks.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks software includes additive APIs providing functionality for accurately simulating additive manufacturing processes such as Fused Deposition Modelling (FDM) or Laser Sintering checking for collisions in the full machine environment amongst all the parts involved.",
+    "url": "https://www.machineworks.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks software offers analysis of the finished part and a quality check of both processes. It can also offered the pre-printing preparation of the 3D model and manipulation, it will ensure watertight STL files with no holes, self-intersecting triangles or noise.",
+    "url": "https://www.machineworks.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "We will always respect your privacy. Please view our",
+    "url": "https://www.machineworks.com/customers",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "started working with Japanese machine tool OEM",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "started working with Japanese machine tool OEM",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks社のGPU技術が、Hexagonの最新NC加工（CNC）シミュレーションソフトNCSIMULに採用 | CAD Japan.com（大塚商会）",
+    "url": "https://www.cadjapan.com/news/2026/d20260609_01.html",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks社がCNCシミュレーションソフトウェア「MachineWorks v8.6」をリリース | CAD Japan.com（大塚商会）",
+    "url": "https://www.cadjapan.com/news/2024/d20240830_01.html",
+    "pass": 3
+   },
+   {
+    "quote": "It has been said that the keywords which set the course for Japanese",
+    "url": "https://www.sanyo-machine.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "industry—a key industry in Japan that has been a driving force for",
+    "url": "https://www.sanyo-machine.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "the Japanese economy—is undisputed.",
+    "url": "https://www.sanyo-machine.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Sales Department (Tokyo Office)",
+    "url": "https://www.sanyo-machine.co.jp/en/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "MachineWorks - MachineWorks Software Develoment Toolkit for ... — Gain instant access to market with MachineWorks’ libraries for CNC Simulation/Verification and Polygonica’s libraries for 3D Modeling.",
+    "url": "https://www.machineworks.com/",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks - A Short History of MachineWorks - Part 2 — Feb 3, 2026 · The first release to support multi-threading was MachineWorks 7.0, in 2010. Now, in 2025, pretty much all MachineWorks’ algorithms are multi-threaded. Interestingly, threading became a key enabler for the use of the Visicut polygonal engine across a wider range of machining jobs and operations.",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks社のGPU技術が、Hexagonの最新NC加工（CNC）シミュレーシ... — Jun 8, 2026 · MachineWorks社は2026年6月8日、MachineWorks GPUテクノロジーを搭載した特許出願中の新しい選択的シミュレーション機能が、Hexagon社の最新NC加工（CNC）シミュレーションソフトNCSIMULに導入されることを発表した。",
+    "url": "https://www.cadjapan.com/news/2026/d20260609_01.html",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks社がCNCシミュレーションソフトウェア「MachineWorks v8.... — Aug 28, 2024 · MachineWorks v8.6では、ツールパスの工具の掃引体積を表すツールパスソリッドや、切削力解析のための終端位置エンゲージメントサーフェス計算機能が導入された。",
+    "url": "https://www.cadjapan.com/news/2024/d20240830_01.html",
+    "pass": 3
+   },
+   {
+    "quote": "Machineworks — ハロプロ情報サイト - スケジュール / リリース予定",
+    "url": "http://www.machineworks.co.uk/",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks - A Short History of MachineWorks - Part 2 — Feb 3, 2026 · In 2003, MachineWorks customer and 5-axis machining specialists Aikoku Alpha started working with Japanese machine tool OEM Okuma to develop Okuma’s collision avoidance system – which was the first such system on the market.",
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks Ltd | LinkedIn — MachineWorks Ltd | LinkedInのフォロワー数842人。Software Development Toolkits for 3D Engineering Applications | Established in 1994, MACHINEWORKS LTD offers Software Development Toolkits for 3D applications. MACHINEWORKS LIBRARIES provide simulation and verification for any type of CNC machining. Leading CAM software suppliers, CNC Controller and CNC Machine Tool manufacturers",
+    "url": "https://jp.linkedin.com/company/machineworks-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "SANYO MACHINE WORKS, LTD. — by Sanyo Machine Works have made industrial history. Our track record for production systems in the automotive industry—a key industry in Japan that has been a driving force for the Japanese economy—is undisputed. We have built this reputation by being one of the first to work on mechatronics and to adopt cutting-edge technologies like ...",
+    "url": "https://www.sanyo-machine.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks - Customers — Leading software and hardware manufacturers in the CNC industry have chosen MachineWorks as their preferred simulation solution because they gain access to the fastest, most accurate and robust component software available and second-to-none technical support.",
+    "url": "https://www.machineworks.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks Manufacturing - Machine Shop, CNC Machining — MachineWorks Manufacturing is an AS 9100 Certified Machine Shop offering High-Quality, High Precision CNC Machining including CNC Lathe Machining and CNC 5-Axis Milling and Sheet Metal for Aerospace, Space, Defense, Medical, Clean Energy and Commercial Industries. All components can be provided with full turn-key approach utilizing custome",
+    "url": "https://machineworksmfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks - MachineWorks Software Develoment Toolkit for ... — MACHINEWORKS unique Boolean engine provides fast and accurate Material Removal, Collision Detection and Machine Simulation for Machine Tools, CNC Controllers, Desktop and Cloud-based CAM, CMM, Optical Inspection, Additive Manufacturing and Robotics software.",
+    "url": "https://www.machineworks.com/",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks – Overview – Funding, Revenue & Growth – 2026 — MachineWorks holds position through estimated revenue of $8.1M, team of around 50+ employees, in Sheffield, and continues to evolve steadily.",
+    "url": "https://compworth.com/company/machineworks",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks Revenue, Funding & Valuation - prospeo.io — MachineWorks has revenue of $1,967,765, estimated valuation of $6,300,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/machineworks-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks - $22 M Revenue, Employees & Growth | Kona Equity — MachineWorks has an estimated annual revenue of $22 M, 18 employees, headquartered in Sheffield, South Yorkshire, founded in 1994. Explore MachineWorks revenue history, growth rate, competitors, and more in the Software company industry.",
+    "url": "https://www.konaequity.com/company/machineworks-10400914005/",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks 2026 Company Profile: Valuation, Investors ...MachineWorks - 2025 Company Profile & Team - TracxnMachineWorks - Overview, News & Similar companies | ZoomInfo.comMachineWorks - Crunchbase Company Profile & Funding — Information on acquisition, funding, investors, and executives for MachineWorks. Use the PitchBook Platform to explore the full profile. Dec 16, 2025 · MachineWorks - About",
+    "url": "https://pitchbook.com/profiles/company/55010-44",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks - 2025 Company Profile & Team - Tracxn — Dec 16, 2025 · MachineWorks - About the company MachineWorks is an acquired company based in Sheffield (United Kingdom), founded in 1994. It operates as a Developer of software toolkits for CNC simulation and 3D modeling. The company has 3 active competitors, including 1 that has exited. Its top competitor s are Mmg and PolyMagical.",
+    "url": "https://tracxn.com/d/companies/machineworks/__oemtfO-mHol-Za82igdbEjFlOwwOvdAYetoVfzDNB4c",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/machineworks-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/55010-44",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "MachineWorks Ltd - LinkedIn MachineWorks Ltd | 845 followers on LinkedIn. Software Development Toolkits for 3D Engineering Applications | Established in 1994, MACHINEWORKS LTD offers Software Development Toolkits for 3D applications. MACHINEWORKS LIBRARIES provide simulation and verification for any type of CNC machining. Leading CAM software suppliers, CNC Controller and CNC Machine Tool manufact",
+    "url": "https://uk.linkedin.com/company/machineworks-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks - LinkedIn MachineWorks | 274 followers on LinkedIn. MACHINEWORKS LIBRARIES provide simulation and verification for any type of CNC machining. Leading CAM software suppliers, CNC Controller and CNC Machine ...",
+    "url": "https://www.linkedin.com/showcase/machineworks-sdk",
+    "pass": 3
+   },
+   {
+    "quote": "MachineWorks - LinkedIn MachineWorks | 64 followers on LinkedIn. Intelligent automation apps for high growth companies. | Operating a high growth company isn't easy. We believe there is a formula for how successful ...",
+    "url": "https://www.linkedin.com/company/machine-intelligent-works",
+    "pass": 3
+   },
+   {
+    "quote": "Fenqiang Lin - Managing Director at MachineWorks Ltd | LinkedInCaprice MachineWorks Ltd. - LinkedInImpact Machineworks Ltd - LinkedInAstro Machine Works | LinkedIn Managing Director at MachineWorks Ltd · Experience: MachineWorks Ltd · Location: Sheffield · 218 connections on LinkedIn. View Fenqiang Lin’s profile on LinkedIn, a professional community of 1 billion members. Caprice MachineWorks is yo",
+    "url": "https://uk.linkedin.com/in/fenqiang-lin-799b1a3",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Machine Works Mechanical Services - Facebook Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/profile.php/?id=104991199566736",
+    "pass": 3
+   },
+   {
+    "quote": "Catalyst Machineworks - FacebookMachine Worx, Inc. | Blair NE - FacebookCramer Machine Works LLC | Kansas City MO - FacebookCaprice MachineWorks | Parkland AB - FacebookFouch Machineworks | Arcadia IN - Facebook Aug 2, 2021 · Catalyst Machineworks. 3,098 likes. Professional-grade multirotor parts, camera stabilization systems, and accessories. Designed and manufactured in the USA. www.catalystmach",
+    "url": "https://www.facebook.com/catalystmachineworks/",
+    "pass": 3
+   },
+   {
+    "quote": "Machine Worx, Inc. | Blair NE - FacebookCramer Machine Works LLC | Kansas City MO - FacebookCaprice MachineWorks | Parkland AB - FacebookFouch Machineworks | Arcadia IN - Facebook Dec 24, 2024 · Machine Worx, Inc., Blair. 130 followers · 1 was here. Machine Shop Cramer Machine Works LLC, Kansas City. 773 followers · 36 talking about this · 2 were here. Machining • Welding • Fabrication. 5 Generati",
+    "url": "https://www.facebook.com/machineworx/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "MachineWorks Ltd. (@MachineWorksLtd) / Posts / X MachineWorks Ltd. (@MachineWorksLtd) - Posts - #MachineWorks is a #Software Development Toolkit for #CNCSimulation and Verification integrated... | X (formerly Twitter)",
+    "url": "https://x.com/machineworksltd",
+    "pass": 3
+   },
+   {
+    "quote": "machineworks (@machineworx1) / Posts / X 💬0 🔄0 🤍0 0 📎 machineworksmachineworx1 Jul 12 machineworx1 @machineworx1 AutoML extension now available for download @github bit.ly/2XZ4U6h or @qlikbranch bit.ly/2JsJXsC 💬0 🔄0 🤍0 0 📎 machineworksmachineworx1 Jul 11 1/4 #PredictiveAnalytics in @Qlik using @machineworx1 Step 1: Pull data from the Qlik data model directly or upload an external dataset 0 💬1 🔄0 🤍",
+    "url": "https://x.com/machineworx1",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.machineworks.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cadjapan.com/news/2026/d20260609_01.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cadjapan.com/news/2024/d20240830_01.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mechworks.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sim-works.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://store.sim-works.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mcworks.jp/direct_dealer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machineworks.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/machineworks-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.sanyo-machine.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machineworks.com/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://machineworksmfg.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machineworks.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mathworks.com/company/customer-stories.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/global/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/machineworks",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/machineworks-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.konaequity.com/company/machineworks-10400914005/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/55010-44",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://uk.linkedin.com/company/machineworks-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/showcase/machineworks-sdk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/machine-intelligent-works",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/fenqiang-lin-799b1a3",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/profile.php/?id=104991199566736",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/catalystmachineworks/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/machineworx/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/machineworksltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/machineworx1",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "MachineWorks 日本 導入",
+   "results": [
+    "https://www.machineworks.com/",
+    "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "https://www.cadjapan.com/news/2026/d20260609_01.html",
+    "https://www.cadjapan.com/news/2024/d20240830_01.html",
+    "http://www.machineworks.co.uk/",
+    "https://machine-works.jp/",
+    "https://mworks70.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MachineWorks 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.mechworks.com/",
+    "https://sim-works.com/",
+    "https://store.sim-works.com/",
+    "https://www.mcworks.jp/direct_dealer",
+    "https://www.zenkiren.org/",
+    "https://www.skyworksinc.com/ja-jp/",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MachineWorks Japan",
+   "results": [
+    "https://www.machineworks.com/",
+    "https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/",
+    "https://jp.linkedin.com/company/machineworks-ltd",
+    "https://www.sanyo-machine.co.jp/en/",
+    "https://machine-works.jp/",
+    "https://machineworks.io/",
+    "https://machineheadworks.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MachineWorks manufacturing customer case study",
+   "results": [
+    "https://www.machineworks.com/customers",
+    "https://machineworksmfg.com/",
+    "https://www.machineworks.com/",
+    "https://www.mathworks.com/company/customer-stories.html",
+    "https://www.mckinsey.com/about-us/case-studies",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MachineWorks white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://openai.com/openworks/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MachineWorks founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/machineworks",
+    "https://prospeo.io/c/machineworks-revenue",
+    "https://www.konaequity.com/company/machineworks-10400914005/",
+    "https://pitchbook.com/profiles/company/55010-44",
+    "https://tracxn.com/d/companies/machineworks/__oemtfO-mHol-Za82igdbEjFlOwwOvdAYetoVfzDNB4c",
+    "https://www.zoominfo.com/c/machineworks-ltd/31032149",
+    "https://www.crunchbase.com/organization/machineworks-ltd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com MachineWorks",
+   "results": [
+    "https://note.com/deal/n/n507e8a07a4fd?hl=en",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/motokubo/n/n06fc2b078fe7?hl=en",
+    "https://note.com/datavare/n/nee7acace0565?hl=en",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com MachineWorks",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com MachineWorks",
+   "results": [
+    "https://uk.linkedin.com/company/machineworks-ltd",
+    "https://www.linkedin.com/showcase/machineworks-sdk",
+    "https://www.linkedin.com/company/machine-intelligent-works",
+    "https://uk.linkedin.com/in/fenqiang-lin-799b1a3",
+    "https://ca.linkedin.com/company/caprice-machineworks",
+    "https://ca.linkedin.com/company/impact-machineworks",
+    "https://na.linkedin.com/company/astro-machine-works"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com MachineWorks",
+   "results": [
+    "https://www.facebook.com/p/MachineWerks-100057312585375/",
+    "https://www.facebook.com/profile.php/?id=104991199566736",
+    "https://www.facebook.com/catalystmachineworks/",
+    "https://www.facebook.com/machineworx/",
+    "https://www.facebook.com/cramermachineworks/",
+    "https://www.facebook.com/capricemachineworks/",
+    "https://www.facebook.com/FouchMachineworks/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MachineWorks note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/牧野正幸",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/apt_fish9240/n/n0fad9ae2183a",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/agent_works_jp",
+    "https://note.makers-corp.jp/m/m00baf4fad167"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MachineWorks X 投稿",
+   "results": [
+    "https://x.com/machineworksltd",
+    "https://x.com/machineworx1",
+    "https://www.machineworks.com/",
+    "https://support.machineworks.com/en/announcements",
+    "https://support.machineworks.com/en/announcements/category/patches",
+    "https://www.machineworks.com/news/machineworks-8.9-preview/",
+    "http://www.machineworks.co.uk/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部33頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部33頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部33頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部33頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部33頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部33頁・検索12回）"
+ }
+}

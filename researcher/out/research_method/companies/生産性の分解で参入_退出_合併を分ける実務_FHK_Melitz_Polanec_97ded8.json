@@ -8,71 +8,41 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-11-11T00:21:37.763594+00:00",
+ "researched_at": "2026-12-01T23:49:50.575671+00:00",
  "evidence": {
-  "手順・やり方": [
+  "実例": [
    {
-    "quote": ": The Foster, Haltiwanger, and Krizan (2001, FHK) decomposition method is employed.",
-    "url": "https://cepr.org/voxeu/columns/japans-productivity-transformation-within-firm-stagnation-market-driven-reallocation",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "about how to correct material in RePEc.",
-    "url": "https://ideas.repec.org/p/ime/imedps/22-e-07.html",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "method developed by Foster et al. (2001) to Japanese micro data and have",
+    "quote": "For example, a series of studies like Fukao and Kwon (2006) hav e applied the",
     "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "productivity dynamics. Section 3 presents the standard method o f decomposing",
+    "quote": "Many other studies have confirmed this “positive” exit effect. For example, Alon",
     "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Foster et al. (2001) have developed a standard method (FHK deco mposition) to",
+    "quote": "effect will be higher, for example, when firms with a larger share as of period ݐെ1",
     "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "3 As a brief history of the methods for decomposing aggregate productivity, the first method was",
+    "quote": "previous period, this share effect will be higher, for example, when firms with",
     "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "“cleansing effects” proposed by Foster et al. (2014). Although the method is not",
+    "quote": "effect will be high, for example , when firms with relatively hi gher productivity",
     "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "apply the method proposed in Foster et al. (2001) to data from Japanese",
-    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "This section first presents the standard method in Foster et al . (2001) (FHK) that",
-    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "associated with various dimensions of firm dynamics. Then, we e xplain how to",
-    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "the benchmark. As demonstrated above, the FHK method used in th is study",
+    "quote": "productivity as of period ݐെ1 . Thus, this exit effect will be high, for example,",
     "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
@@ -84,31 +54,49 @@
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "12 For the calculation of the TFP, we estimate the production fun ction using the method of",
+    "quote": "5 As discussed, Crane et al. (2020), for example, it is not necessarily clear how we should define",
     "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Ackerberg et al. (2016), which is currently considered the stan dard method, and measure it as the",
+    "quote": "case contains a typical merger as well as some sort of reorganization of companies",
     "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "14 See Appendix for details on how to estimate the merging effect.",
+    "quote": "decompose it into two subcomponents, that is, ݄ݏ݈ܾ݅ܽݐݏ݁ and ݊݅݀݊݅ .The first case",
     "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "we use the IPW method to estimate the ATT for the merger events. Given it might",
+    "quote": "accounts for pure entry into the economy, while the second case accounts for the",
     "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "with the bootstrap method.",
+    "quote": "For example, the number of digits in sales for a limited number of firms",
+    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "end of March, the file labeled ݐ ൌ 2012 , for example, consists of a large amount of",
+    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "A part of the KJ FLG file is accompanied by the list of merging firm(s) in the case",
+    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "dynamics of Japanese firms suffer from data truncation. For example, studies using",
     "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
@@ -214,39 +202,69 @@
     "first_seen": "2026-11-08"
    }
   ],
-  "実例": [
+  "手順・やり方": [
    {
-    "quote": "For example, a series of studies like Fukao and Kwon (2006) hav e applied the",
+    "quote": ": The Foster, Haltiwanger, and Krizan (2001, FHK) decomposition method is employed.",
+    "url": "https://cepr.org/voxeu/columns/japans-productivity-transformation-within-firm-stagnation-market-driven-reallocation",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "about how to correct material in RePEc.",
+    "url": "https://ideas.repec.org/p/ime/imedps/22-e-07.html",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "method developed by Foster et al. (2001) to Japanese micro data and have",
     "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Many other studies have confirmed this “positive” exit effect. For example, Alon",
+    "quote": "productivity dynamics. Section 3 presents the standard method o f decomposing",
     "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "effect will be higher, for example, when firms with a larger share as of period ݐെ1",
+    "quote": "Foster et al. (2001) have developed a standard method (FHK deco mposition) to",
     "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "previous period, this share effect will be higher, for example, when firms with",
+    "quote": "3 As a brief history of the methods for decomposing aggregate productivity, the first method was",
     "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "effect will be high, for example , when firms with relatively hi gher productivity",
+    "quote": "“cleansing effects” proposed by Foster et al. (2014). Although the method is not",
     "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "productivity as of period ݐെ1 . Thus, this exit effect will be high, for example,",
+    "quote": "apply the method proposed in Foster et al. (2001) to data from Japanese",
+    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "This section first presents the standard method in Foster et al . (2001) (FHK) that",
+    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "associated with various dimensions of firm dynamics. Then, we e xplain how to",
+    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "the benchmark. As demonstrated above, the FHK method used in th is study",
     "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
@@ -258,49 +276,31 @@
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "5 As discussed, Crane et al. (2020), for example, it is not necessarily clear how we should define",
+    "quote": "12 For the calculation of the TFP, we estimate the production fun ction using the method of",
     "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "case contains a typical merger as well as some sort of reorganization of companies",
+    "quote": "Ackerberg et al. (2016), which is currently considered the stan dard method, and measure it as the",
     "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "decompose it into two subcomponents, that is, ݄ݏ݈ܾ݅ܽݐݏ݁ and ݊݅݀݊݅ .The first case",
+    "quote": "14 See Appendix for details on how to estimate the merging effect.",
     "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "accounts for pure entry into the economy, while the second case accounts for the",
+    "quote": "we use the IPW method to estimate the ATT for the merger events. Given it might",
     "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "For example, the number of digits in sales for a limited number of firms",
-    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "end of March, the file labeled ݐ ൌ 2012 , for example, consists of a large amount of",
-    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "A part of the KJ FLG file is accompanied by the list of merging firm(s) in the case",
-    "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "dynamics of Japanese firms suffer from data truncation. For example, studies using",
+    "quote": "with the bootstrap method.",
     "url": "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
@@ -326,6 +326,11 @@
     "method": "http"
    },
    {
+    "url": "https://note.com/kokubu/n/n8d1747898973",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/rikei_okka/n/ncdfcef1fdfda",
     "status": "ok",
     "method": "http"
@@ -336,77 +341,12 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/kens_reading1/n/ne40253169710",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.chusho.meti.go.jp/pamflet/hakusyo/H29/h29/html/b5_1_2_1.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.takipro.com/1jishikenknow-how/finance-accounting/118190/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://rmc-oden.com/blog/archives/93188",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://mmcea.com/business-analysis/productivity-analysis/va1/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://qiita.com/yoohsk147/items/2d1438eb887d4b9c425e",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.freee.co.jp/kb/kb-business-administration/productivity_analysis/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://jp.pactera.com/seminar/1606",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://keiriplus.jp/tips/seisanseibunseki/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://shikakutorunara.tokyo/2023/08/31/post-1076/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://studying.jp/shindanshi/studyqa/id/19872.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://cepr.org/voxeu/columns/japans-productivity-transformation-within-firm-stagnation-market-driven-reallocation",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
     "url": "https://academic.oup.com/icc/article/35/3/543/8257621",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://ideas.repec.org/p/ime/imedps/22-e-07.html",
+    "url": "https://www.rieti.go.jp/en/publications/summary/26010011.html",
     "status": "ok",
     "method": "http"
    },
@@ -416,14 +356,19 @@
     "method": "pdf"
    },
    {
-    "url": "https://waseda.elsevierpure.com/en/publications/the-impact-of-mergers-on-aggregate-productivity-an-empirical-anal/",
+    "url": "https://www.rieti.go.jp/jp/publications/summary/26010011.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.rieti.go.jp/en/columns/a01_0189.html",
-    "status": "ok",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0377221719307180",
+    "status": "http_403",
     "method": "http"
+   },
+   {
+    "url": "https://scispace.com/papers/the-impact-of-mergers-on-aggregate-productivity-an-empirical-9srzvapej6xa",
+    "status": "ok",
+    "method": "browser"
    }
   ]
  },
@@ -434,87 +379,48 @@
     "https://note.com/syousuukabu_koho/n/n5a165b8cc748",
     "https://note.com/m_y_edo/n/n2cc6d3217c98",
     "https://note.com/naoki0921/n/ne96d462af680",
+    "https://note.com/kokubu/n/n8d1747898973",
     "https://note.com/rikei_okka/n/ncdfcef1fdfda",
-    "https://note.com/syousuukabu_koho/n/n40551dbbfba1",
-    "https://note.com/kens_reading1/n/ne40253169710",
-    "https://note.com/chic_deer1160/n/na955cf3457e1"
+    "https://note.com/syousuukabu_koho/n/n40551dbbfba1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "生産性の分解で参入・退出・合併を分ける実務（FHK・Melitz-Polanec・退出の効きの符号・合併の効きの時間） note",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "生産性の分解で参入・退出・合併を分ける実務（FHK・Melitz-Polanec・退出の効きの符号・合併の効きの時間） やり方",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "生産性の分解で参入・退出・合併を分ける実務（FHK・Melitz-Polanec・退出の効きの符号・合併の効きの時間） 事例",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "productivity decomposition entry exit merger effects firm level Japan",
+   "results": [
+    "https://academic.oup.com/icc/article/35/3/543/8257621",
+    "https://www.rieti.go.jp/en/publications/summary/26010011.html",
+    "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
+    "https://www.rieti.go.jp/jp/publications/summary/26010011.html",
+    "https://www.sciencedirect.com/science/article/pii/S0377221719307180",
+    "https://scispace.com/papers/the-impact-of-mergers-on-aggregate-productivity-an-empirical-9srzvapej6xa",
+    "https://www.ivysci.com/en/articles/11963371__The_impact_of_mergers_on_aggregate_productivity_an_empirical_analysis_using_productivity_decompositi"
    ],
    "engines": [
     "ddgs:google"
    ],
    "n_hits": 7
-  },
-  {
-   "query": "生産性の分解で参入・退出・合併を分ける実務（FHK・Melitz-Polanec・退出の効きの符号・合併の効きの時間） note",
-   "results": [
-    "https://www.chusho.meti.go.jp/pamflet/hakusyo/H29/h29/html/b5_1_2_1.html",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://www.takipro.com/1jishikenknow-how/finance-accounting/118190/",
-    "https://rmc-oden.com/blog/archives/93188",
-    "https://www.youtube.com/watch?v=BPelOtM9zok",
-    "https://mmcea.com/business-analysis/productivity-analysis/va1/",
-    "https://qiita.com/yoohsk147/items/2d1438eb887d4b9c425e",
-    "https://shikakutorunara.tokyo/2023/08/18/post-1063/",
-    "https://studying.jp/shindanshi/studyqa/id/19872.html"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "生産性の分解で参入・退出・合併を分ける実務（FHK・Melitz-Polanec・退出の効きの符号・合併の効きの時間） やり方",
-   "results": [
-    "https://www.chusho.meti.go.jp/pamflet/hakusyo/H29/h29/html/b5_1_2_1.html",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://www.takipro.com/1jishikenknow-how/finance-accounting/118190/",
-    "https://www.youtube.com/watch?v=REfl7jgnQjM&vl=ja",
-    "https://rmc-oden.com/blog/archives/93188",
-    "https://www.freee.co.jp/kb/kb-business-administration/productivity_analysis/",
-    "https://jp.pactera.com/seminar/1606",
-    "https://mmcea.com/business-analysis/productivity-analysis/va1/",
-    "https://keiriplus.jp/tips/seisanseibunseki/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "生産性の分解で参入・退出・合併を分ける実務（FHK・Melitz-Polanec・退出の効きの符号・合併の効きの時間） 事例",
-   "results": [
-    "https://www.chusho.meti.go.jp/pamflet/hakusyo/H29/h29/html/b5_1_2_1.html",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://www.takipro.com/1jishikenknow-how/finance-accounting/118190/",
-    "https://rmc-oden.com/blog/archives/93188",
-    "https://www.youtube.com/watch?v=aKdj9nbmk4s",
-    "https://shikakutorunara.tokyo/2023/08/31/post-1076/",
-    "https://jp.pactera.com/seminar/1606",
-    "https://studying.jp/shindanshi/studyqa/id/19872.html",
-    "https://qiita.com/yoohsk147/items/2d1438eb887d4b9c425e"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "productivity decomposition entry exit merger effects firm level Japan",
-   "results": [
-    "https://cepr.org/voxeu/columns/japans-productivity-transformation-within-firm-stagnation-market-driven-reallocation",
-    "https://academic.oup.com/icc/article/35/3/543/8257621",
-    "https://ideas.repec.org/p/ime/imedps/22-e-07.html",
-    "https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf",
-    "https://waseda.elsevierpure.com/en/publications/the-impact-of-mergers-on-aggregate-productivity-an-empirical-anal/",
-    "https://www.rieti.go.jp/en/columns/a01_0189.html",
-    "https://www.iwh-halle.de/fileadmin/_compnet/user_upload/Session_2_-_Presentation_2_-_Yojiro_Ito_new.pdf",
-    "https://www.nber.org/system/files/working_papers/w23202/w23202.pdf",
-    "https://spfusa.org/wp-content/uploads/2015/01/World-KLEMS-Conference-Fukao-et-al-20140519-final-pdf.pdf"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
   },
   {
    "query": "site:note.com 生産性の分解で参入・退出・合併を分ける実務（FHK・Melitz-Polanec・退出の効きの符号・合併の効きの時間）",
@@ -522,48 +428,25 @@
     "https://note.com/syousuukabu_koho/n/n5a165b8cc748",
     "https://note.com/naoki0921/n/ne96d462af680",
     "https://note.com/rikei_okka/n/ncdfcef1fdfda",
-    "https://note.com/kens_reading1/n/ne40253169710",
-    "https://note.com/syousuukabu_koho/n/n40551dbbfba1",
+    "https://note.com/kokubu/n/n8d1747898973",
     "https://note.com/m_y_edo/n/n2cc6d3217c98",
-    "https://note.com/chic_deer1160/n/na955cf3457e1"
+    "https://note.com/syousuukabu_koho/n/n40551dbbfba1"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
-   "n_hits": 7
+   "n_hits": 6
   },
   {
    "query": "site:x.com 生産性の分解で参入・退出・合併を分ける実務（FHK・Melitz-Polanec・退出の効きの符号・合併の効きの時間）",
    "results": [
     "https://x.com/keizaireport/status/2104777532168110480",
     "https://x.com/nwakamo",
-    "https://x.com/grok/status/2065796287157371212",
     "https://x.com/cao_keizai/status/2021825724433543433",
-    "https://x.com/shinshu_makers/status/2112692717960732700",
-    "https://x.com/hhayashiss/status/2036807633424838784",
-    "https://x.com/tokuyobi/status/2084202621397557673"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:linkedin.com 生産性の分解で参入・退出・合併を分ける実務（FHK・Melitz-Polanec・退出の効きの符号・合併の効きの時間）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
-   "query": "site:facebook.com 生産性の分解で参入・退出・合併を分ける実務（FHK・Melitz-Polanec・退出の効きの符号・合併の効きの時間）",
-   "results": [
-    "https://www.facebook.com/jpc0301/",
-    "https://www.facebook.com/BankofJapan/photos/2915738498726157/",
-    "https://www.facebook.com/MAfolova/photos/-ma買収後売上規模5倍に成長した好事例-合併後譲り受けた会社をどのように運営していくのか将来の投資の成否を分ける重要な意思決定ポイントです-自社のno1no2/1047929588689598/",
-    "https://www.facebook.com/FPhime/posts/Ⅴ企業の参入退出の円滑化とスタートアップ育成五ヶ年計画の推進httpswwwfphimecomposte4bc81e6a5ade381aee58f82e585a/645055384327113/",
-    "https://www.facebook.com/Japan.RIETI/posts/865192006905992/",
-    "https://www.facebook.com/nikkeibusiness/posts/1349490128432598/",
-    "https://www.facebook.com/worksinstitute/posts/統計をとると1年でフリーランスの4割が他の就業状態へと移動しています参入退出が激しいなかでフリーランスに定着する要因とは定着した人の収入は増えるのかについて分析/4735229279917652/"
+    "https://x.com/masaru_growth/status/2079746790879068594",
+    "https://x.com/tokuyobi/status/2025495782682431903",
+    "https://x.com/takasaburo3/status/2112740154779861246",
+    "https://x.com/araroux/status/2092468536560234647"
    ],
    "engines": [
     "ddgs:google"
@@ -571,85 +454,70 @@
    "n_hits": 7
   },
   {
-   "query": "生産性の分解で参入・退出・合併を分ける実務（FHK・Melitz-Polanec・退出の効きの符号・合併の効きの時間） note 社長",
+   "query": "site:linkedin.com 生産性の分解で参入・退出・合併を分ける実務（FHK・Melitz-Polanec・退出の効きの符号・合併の効きの時間）",
    "results": [
-    "https://www.chusho.meti.go.jp/pamflet/hakusyo/H29/h29/html/b5_1_2_1.html",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
-    "https://www.rieti.go.jp/jp/publications/dp/08j050.pdf",
-    "https://www.takipro.com/1jishikenknow-how/finance-accounting/118190/",
-    "https://www.youtube.com/watch?v=SP-2WCVBwIo",
-    "https://rmc-oden.com/blog/archives/93188",
-    "https://www.jpc-net.jp/column/detail/004388.html",
-    "https://slack.com/intl/ja-jp/blog/productivity/how-to-analyze-productivity",
-    "https://ayumu-tanaka.github.io/TradeLecture/Melitz2003.pdf"
+    "https://www.linkedin.com/pub/dir/igor/polanec",
+    "https://si.linkedin.com/in/rok-polanec-664bb218b",
+    "https://in.linkedin.com/in/fhk-industrial-96039755",
+    "https://uk.linkedin.com/in/sebastijanpolanec",
+    "https://jp.linkedin.com/pulse/horizontal-vertical-mergers-which-strategy-drives-vinit-dedhia-csm-wqzge?tl=ja",
+    "https://jp.linkedin.com/posts/秀一-新田-9b6b19324_ai時代の企業経営では人間の労働とaiを含むデジタル資本を組み合わせて生産性-activity-7504695335890350081-skEe",
+    "https://www.linkedin.com/feed/update/urn:li:share:7119445505113214976/"
    ],
    "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 生産性の分解で参入・退出・合併を分ける実務（FHK・Melitz-Polanec・退出の効きの符号・合併の効きの時間）",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "生産性の分解で参入・退出・合併を分ける実務（FHK・Melitz-Polanec・退出の効きの符号・合併の効きの時間） note 社長",
+   "results": [
+    "https://www.scribd.com/document/720128217/Melitz-y-Polanee-2015-Dynamic-Olley-Pakes-productivity-decomposition-with-entry-and-exit",
+    "https://www.jstor.org/stable/43895595",
+    "https://melitz.scholars.harvard.edu/sites/g/files/omnuum5906/files/melitz/files/melitz_et_al-2015-the_rand_journal_of_economics.pdf",
+    "https://onlinelibrary.wiley.com/doi/10.1111/1756-2171.12088",
+    "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "https://melitz.scholars.harvard.edu/publications/dynamic-olley-pakes-productivity-decomposition-entry-and-exit",
+    "https://www.nber.org/papers/w18182"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
   },
   {
    "query": "生産性の分解で参入・退出・合併を分ける実務（FHK・Melitz-Polanec・退出の効きの符号・合併の効きの時間） X 投稿",
-   "results": [
-    "https://www.rieti.go.jp/jp/columns/a01_0820.html",
-    "https://www.chusho.meti.go.jp/pamflet/hakusyo/H29/h29/html/b5_1_2_1.html",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://www.youtube.com/watch?v=SP-2WCVBwIo",
-    "https://www.takipro.com/1jishikenknow-how/finance-accounting/118190/",
-    "https://rmc-oden.com/blog/archives/93188",
-    "https://qiita.com/yoohsk147/items/2d1438eb887d4b9c425e",
-    "https://mmcea.com/business-analysis/productivity-analysis/va1/",
-    "https://shikakutorunara.tokyo/2023/08/18/post-1063/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "productivity decomposition entry exit merger effects firm level Japan site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/in/filipjolevski",
-    "https://cn.linkedin.com/in/rodrigo-zeidan-a6b2958",
-    "https://www.linkedin.com/in/dingding-lucas-li",
-    "https://www.linkedin.com/in/andrewmclennan",
-    "https://in.linkedin.com/in/nkumar5",
-    "https://www.linkedin.com/in/magnus-sigurdsson",
-    "https://www.linkedin.com/pulse/brave-new-world-why-ai-job-apocalypse-keeps-arriving-bernard-leong-8vkbf",
-    "https://uk.linkedin.com/in/robert--mitchell",
-    "https://ca.linkedin.com/in/lawingabriel",
-    "https://uk.linkedin.com/in/aalhya-sabharwal-268558222"
+    "https://www.linkedin.com/pulse/japan-ma-policy-part-1-japans-startup-exit-problem-structural-ovwzc",
+    "https://www.linkedin.com/pulse/japans-productivity-paradox-why-long-hours-persist-what-mari-ono-mba-1wosc",
+    "https://ie.linkedin.com/in/iulia-siedschlag-722227231",
+    "https://id.linkedin.com/in/gregorius-henry-cfa-65b5b5111",
+    "https://pe.linkedin.com/pulse/horizontal-merger-effects-sainsburysasda-akos-reger/",
+    "https://de.linkedin.com/company/japan-productivity-center",
+    "https://hk.linkedin.com/jobs/view/japan-event-merger-arbitrage-analyst-at-selby-jennings-4156788852"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 17
+   "n_hits": 7
   }
  ],
  "missing": {
-  "一次情報の探し方": "記載なし（読んだ23頁・検索12回）"
+  "一次情報の探し方": "記載なし（読んだ12頁・検索12回）"
  },
- "new_this_run": {
-  "手順・やり方": [
-   {
-    "quote": ": The Foster, Haltiwanger, and Krizan (2001, FHK) decomposition method is employed.",
-    "url": "https://cepr.org/voxeu/columns/japans-productivity-transformation-within-firm-stagnation-market-driven-reallocation",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": ": Coefficient estimates and 95% confidence intervals. The horizontal axis indicates the number of years since the first merger.",
-    "url": "https://cepr.org/voxeu/columns/japans-productivity-transformation-within-firm-stagnation-market-driven-reallocation",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   }
-  ]
- },
- "runs": 6,
+ "new_this_run": {},
+ "runs": 7,
  "first_researched_at": "2026-11-08T00:52:26.821694+00:00"
 }

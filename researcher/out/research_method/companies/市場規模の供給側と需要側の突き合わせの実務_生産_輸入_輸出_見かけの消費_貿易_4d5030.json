@@ -9,115 +9,99 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-11-10T23:09:35.644049+00:00",
+ "researched_at": "2026-12-01T23:41:28.544357+00:00",
  "evidence": {
-  "検索結果の抜粋": [
-   {
-    "quote": "Market Sizing for Remote Entry: TAM, SAM and SOM GuideHow to Calculate Apparent Consumption from Production ...Apparent Consumption Methodology - furnilytics.comMethodology for estimating market size and market forecastImport Share and Export Exposure Methodology - furnilytics.comWhat Is TAM SAM SOM: Methods & Data 2026 | VantaInsightsHow to Calculate Market Size: Step-by-Step (2026) — Nov 2, 2026",
-    "url": "https://www.efinancialmodels.com/market-sizing-for-remote-entry-tam-sam-and-som-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "Market Sizing for Remote Entry: TAM, SAM and SOM GuideHow to Calculate Apparent Consumption from Production ...Methodology for estimating market size and market forecastApparent Consumption Methodology - furnilytics.comImport Share and Export Exposure Methodology - furnilytics.comDescription of the International Trade Statistical Programest-consumption – ARTIS Manual - GitHub Pages — Nov 2, 2026 ·",
-    "url": "https://www.efinancialmodels.com/market-sizing-for-remote-entry-tam-sam-and-som-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "相関係数とは？求め方や意味、見方、注意点などについて解説",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "まず「市場規模」に関わる基本的な部分から、ご自身で推計する際の具体的なアプローチである「トップダウン」「ボトムアップ」「フェルミ推定」などの算出方法、消費者調査を専門とする調査会社に依頼する推計方法、市場規模を調査する上での注意点などについて解説",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "実際にデータを利用する際は、調査対象が全数か抽出か、特定の規模制限があるかといった点に注意が必要です",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ただし、これらのデータは基本的に会員企業の数値に基づいている点に注意が必要です",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "この手法で最も注意すべきは、",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "もう一つの落とし穴は、",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "乖離が大きい場合は、定義のズレや前提の誤りを点検する重要な手がかりになります",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "● 設問設計による回答バイアスを最小限に抑えたい",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "「フェルミ推定」という言葉は聞いたことがあっても、具体的に何を問われ、面接官は何を見ているのかがわかっていない状態では、対策の方向を誤りがちです",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3502/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "市場規模のフェルミ推定では、同じような失敗パターンが繰り返し見られます",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3502/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "代表的な失敗を型として押さえておくと、本番での減点を避けやすくなります",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3502/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "まず押さえておきたいのは、「市場規模」というお題を受け取った直後、対象範囲を面接官とすり合わせないまま計算に入ってしまう失敗です",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3502/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "需要側と供給側のどちらか一方だけで計算し、突き合わせをせずに結論としてしまう失敗もあります",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3502/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "仮定の数値に根拠を示さず、勢いだけで数字を当てはめてしまう失敗も見られます",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3502/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "これら4つの失敗に共通するのは、分解の根拠を面接官に説明できていない点です",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3502/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
   "実例": [
+   {
+    "quote": "世界SMT・基板実装設備市場 2027–2032｜AIサーバー・車載・産業機器の需要予測・工場別設備投資・160機種比較｜本編PDF358ページ＋Excel32シート＋PowerPoint【市場調査レポート】2032年の世界SMT・基板実装設備市場は、主要5分類の基準ケースで約101.6億米ドル",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "■ 基準ケース2027年：76.71億米ドル2028年：82.48億米ドル2029年：87.79億米ドル2030年：92.64億米ドル2031年：97.13億米ドル2032年：101.61億米ドル年平均成長率：5.8％■ 下振れケース2027年：71.84億米ドル2032年：77.78億米ドル年平均成長率：1.6％■ 上振れケース2027年：84.68億米ドル2032年：138.74億米ドル年平均成長率：10.4％AIサーバー関連の設備投資、既存ラインの更新、検査工程の高度化、設備発注の前倒しと反動などを考慮し、異なる条件下で市場規模がどのように変化するのかを分析しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・部品装着設備・検査設備・接合設備・印刷設備・その他の工程自動化設備基準ケースでは、2027年から2032年にかけて、部品装着設備市場が約7.62億米ドル、検査設備市場が約6.39億米ドル増加すると試算しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・品種切替時間の短縮・フィーダー交換・治具の共通化・段取り工数の削減・少量生産ラインの自動化・既存設備の延命・設備保守と更新・生産性改善2027年を100とした2032年の基板処理負荷指数は、基準ケースで以下のとおりです",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "主な調査事例・富士プリント工業・東北タツミ・大日工業・デンソー・Wiwynn・Wistron・Hon Hai（鴻海精密工業）工場の設備投資情報を一覧化するだけではなく、営業活動に結び付けるための確認事項を整理しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "1．範囲と使い方2．企業・組織データ3．製品・機種データ4．装置仕様・性能条件5．過去実績原表6．年次予測7．予測明細8．市場起点9．世界市場金額の予測仮定10．日本の輸出実績11．日本の第4四半期試算・為替12．日本の輸出予測仮定13．用途別負荷予測仮定14．用途・顧客区分15．地域別分析16．企業間の公表関係17．設備投資案件18．投資採算入力19．投資採算結果20．採算比較事例21．規格・制度22．競合比較23．提案条件24．提案先候補25．営業・事業機会の判断26．予測モデルの感度分析27．市場監視指標28．独自見解対応表29．独自見解・分析データ30．出典台帳31．追加確認事項32．データ辞書と更新方法企業・機種・案件などを識別するIDや出典IDを利用することで、関連情報を参照できます",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "また、市場予測の入力条件を変更し、異なる成長率や投資条件による予測結果を検討できます",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "調査結果の根拠を確認したい場合や、自社で追加調査を行う場合にも活用できます",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【事業部向け要約PDF・9ページ】358ページの本編をすべて読む時間がない方に向けて、主要な調査結果をまとめた要約資料を収録しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【PowerPoint説明資料・18枚】市場調査の結果を社内で共有するためのPowerPoint資料を収録しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "第3章 公開実績・過去比較と2027年の基準AIサーバーの出荷動向、公開市場指標、企業開示、設備稼働事例などから、将来需要を予測するための基準を整理しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "第13章 公表事例の比較と商流AIサーバー、クラウドサービス、データセンター、電源関連技術の公表事例を分析しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・NVIDIA・AMD・Microsoft・Amazon Web Services（AWS）・Meta・TDK・Coilcraft・Texas Instruments・Analog Devices・Monolithic Power Systems（MPS）・Rittal・さくらインターネット・Open Compute Project（OCP）AIサーバー関連企業の技術発表、製品仕様、電源構成、稼働事例などを確認し、磁性部品の需要や設計採用機会との関係を分析しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば、以下のような条件変更による市場予測を検討できます",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【会議・社内共有に活用できる付属資料】1．事業部門向け調査要約PDF（全10ページ）市場予測、電源方式、磁性材料、設計採用、需要動向、シナリオ分析など、調査結果の主要なポイントをまとめています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "これらの前提を事前に整理しておくことで、調査結果の説得力は格段に向上します",
     "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
@@ -293,165 +277,269 @@
     "first_seen": "2026-11-08"
    }
   ],
-  "一次情報の探し方": [
+  "失敗・落とし穴": [
    {
-    "quote": "しかし、参照する統計やレポートによって対象範囲や集計方法が異なる場合があるため、数値を扱う際は",
+    "quote": "・搭載速度・搭載精度・対応基板寸法・対応部品・基板搬送条件・検査対象・測定条件・適用用途・実機評価時の確認事項・公称性能を比較する際の注意点単純なカタログスペックの比較だけではなく、実際の量産条件で装置を評価する際の論点を整理しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "企業の売上や受注の公表値を利用する際には、半導体関連事業、装置事業、サービス事業などの集計範囲の違いにも注意しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "サーバー売上高、出荷台数、GPU搭載数、ラック数の違いにも注意して分析しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "公開されている販売価格と実際のメーカー出荷単価を区別し、事業採算を検討する際の注意点を収録しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "3．購入者向け利用ガイドPDF（全3ページ）目的別の資料の利用方法、予測Excelの再計算手順、出典との照合方法、データ定義、利用時の注意事項を整理しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "■ 製品方式別の調査内容【積層セラミックコンデンサ（MLCC）】AIサーバー、車載電子機器、通信機器、産業機器などで使用されるMLCCについて、世界需要数量のシナリオ、実効容量、DCバイアス特性、温度特性、周波数特性、基板応力などを整理しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・静電容量・実効容量・定格電圧・DCバイアス特性・周波数特性・ESR・リプル電流・耐熱性・耐湿性・絶縁特性・機械的応力・基板実装後の特性・充放電サイクル・製品寿命・材料適合性・品質承認・供給継続性・代替品評価・製造拠点・変更通知（PCN）製品開発部門、品質保証部門、調達部門が、代替製品や新規供給先を評価する際の確認項目として活用できます",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "━━━━━━━━━━━━━━━━━━■ ご購入にあたっての注意事項━━━━━━━━━━━━━━━━━━本資料は、調査基準日時点の公開情報、企業公式発表、市場調査資料などを基に、製造業サプライチェーン研究所が独自に整理・分析したものです",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "失敗した試作の原線、端末部品、再評価工数を誰が負担するかも発注書で定める",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "容量、電圧、ケース、温度特性、DCバイアスなどを比較し、対象品番の評価・承認と供給を確認",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "アンケートを作るにあたり、よくある失敗例と失敗しないための……",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "相関係数とは？求め方や意味、見方、注意点などについて解説",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "まず「市場規模」に関わる基本的な部分から、ご自身で推計する際の具体的なアプローチである「トップダウン」「ボトムアップ」「フェルミ推定」などの算出方法、消費者調査を専門とする調査会社に依頼する推計方法、市場規模を調査する上での注意点などについて解説",
     "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "一次情報に近いデータから順にアプローチし、整理済みのレポートで補完する",
+    "quote": "実際にデータを利用する際は、調査対象が全数か抽出か、特定の規模制限があるかといった点に注意が必要です",
     "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "具体的には、官公庁の公的統計や業界団体のデータで市場の「全体像（総量）」を把握します",
+    "quote": "ただし、これらのデータは基本的に会員企業の数値に基づいている点に注意が必要です",
     "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "官公庁が公表する統計や行政資料には、調査目的や対象、抽出・集計方法といった調査設計が詳細に明記されており、",
+    "quote": "この手法で最も注意すべきは、",
     "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "各府省等が公表する統計データ、公表予定、新着情報、調査票項目情報などの各種統計情報を閲覧することが可能です",
+    "quote": "もう一つの落とし穴は、",
     "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "総務省統計局、統計研究研修所の共同運営",
+    "quote": "乖離が大きい場合は、定義のズレや前提の誤りを点検する重要な手がかりになります",
     "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "対象とする市場がBtoB分野なのか、モノ（製造業）中心なのか、あるいはサービス産業なのかによって最適な統計は異なります",
+    "quote": "● 設問設計による回答バイアスを最小限に抑えたい",
     "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "自社の調査目的に合致した統計を選択すること",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "たとえ統計データそのものが正確であっても、解釈や読み替えを誤ると、全く別の市場を測定してしまうことになりかねません",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "業界団体や協会が発行する調査データやレポートには、会員企業へのアンケート結果や出荷・販売実績、需給見通しなどが掲載されています",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "これらは官公庁の統計とは異なる独自の製品カテゴリや用途区分で集計されていることが多いため、",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "代表的な業界団体・協会の調査データを下表にまとめました",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "業況調査集計結果では、有料職業紹介事業の常用求人数、新規求職申込件数、常用就職件数、手数料額について、会員企業の実績を集計したデータが確認できます",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "生産統計（数字でわかる！見て学ぶ！2026",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "既存の統計データや業界レポートが存在しない新しい市場やニッチなカテゴリ、あるいは自社独自のターゲット定義で市場規模を把握したい場合は、",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "この記事では、需要側・供給側アプローチの使い分け、商材タイプ別の分解パターン、市場の定義と粒度の考え方を軸に、実際の統計値と照合する例題まで交えて解説します",
+    "quote": "「フェルミ推定」という言葉は聞いたことがあっても、具体的に何を問われ、面接官は何を見ているのかがわかっていない状態では、対策の方向を誤りがちです",
     "url": "https://akagiconsulting.com/blog/fermi-estimate/3502/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "例題で見る解答プロセス｜推定値と実際の統計を照合する",
+    "quote": "市場規模のフェルミ推定では、同じような失敗パターンが繰り返し見られます",
     "url": "https://akagiconsulting.com/blog/fermi-estimate/3502/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "人口統計を起点にできるため、国内市場全体のようなマクロな対象を推定するときに使いやすいアプローチです",
+    "quote": "代表的な失敗を型として押さえておくと、本番での減点を避けやすくなります",
     "url": "https://akagiconsulting.com/blog/fermi-estimate/3502/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "人口や世帯数といった統計は公的機関の数値を引用しやすく、仮定の根拠を面接官に説明しやすい点も需要側アプローチのメリットです",
+    "quote": "まず押さえておきたいのは、「市場規模」というお題を受け取った直後、対象範囲を面接官とすり合わせないまま計算に入ってしまう失敗です",
     "url": "https://akagiconsulting.com/blog/fermi-estimate/3502/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "店舗数や事業者数といった供給側の統計が手に入りやすい、ミクロな対象を推定するときに向いています",
+    "quote": "需要側と供給側のどちらか一方だけで計算し、突き合わせをせずに結論としてしまう失敗もあります",
     "url": "https://akagiconsulting.com/blog/fermi-estimate/3502/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "人口や世帯数など公的統計で裏付けられる数値は積極的に使い、感覚に頼る部分は「〇〇程度と仮定します」と明示すると、",
+    "quote": "仮定の数値に根拠を示さず、勢いだけで数字を当てはめてしまう失敗も見られます",
     "url": "https://akagiconsulting.com/blog/fermi-estimate/3502/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "既知の統計値や身近な感覚と照らし合わせる検証の一手間が、フェルミ推定の説得力を大きく左右します",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3502/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "需要側アプローチを使った2つの例題を通じて、推定値と実際の統計値を照合するプロセスを確認しましょう",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3502/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "日本自動車販売協会連合会 新車販売台数統計",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3502/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "人口や世帯数のように公的統計で裏付けられる数値を使わずに、感覚だけで仮置きしてしまうと、面接官から「その数字はどこから来たのか」と問われたときに答えに窮してしまいます",
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3502/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "既知の統計値や身近な感覚と照らし合わせる検証の一手間を省くと、桁違いの数値であっても気づけないまま面接官に伝えてしまいます",
+    "quote": "これら4つの失敗に共通するのは、分解の根拠を面接官に説明できていない点です",
     "url": "https://akagiconsulting.com/blog/fermi-estimate/3502/",
     "pass": 3,
     "first_seen": "2026-11-08"
    }
   ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Market Sizing for Remote Entry: TAM, SAM and SOM GuideHow to Calculate Apparent Consumption from Production ...Apparent Consumption Methodology - furnilytics.comMethodology for estimating market size and market forecastImport Share and Export Exposure Methodology - furnilytics.comWhat Is TAM SAM SOM: Methods & Data 2026 | VantaInsightsHow to Calculate Market Size: Step-by-Step (2026) — Nov 2, 2026",
+    "url": "https://www.efinancialmodels.com/market-sizing-for-remote-entry-tam-sam-and-som-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "Market Sizing for Remote Entry: TAM, SAM and SOM GuideHow to Calculate Apparent Consumption from Production ...Methodology for estimating market size and market forecastApparent Consumption Methodology - furnilytics.comImport Share and Export Exposure Methodology - furnilytics.comDescription of the International Trade Statistical Programest-consumption – ARTIS Manual - GitHub Pages — Nov 2, 2026 ·",
+    "url": "https://www.efinancialmodels.com/market-sizing-for-remote-entry-tam-sam-and-som-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
   "突き合わせ・推定": [
+   {
+    "quote": "https://the-supplier-jp.com/estimate/?utm_source=stores&utm_medium=referral&utm_campaign=corporate_quote&utm_content=store_guideストアでご注文いただいたダウンロード商品は、購入後の案内から取得できます",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "出典や調査時点を示し、公開情報と分析・推計を区別しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・企業名・工場・拠点名・所在国・地域・製造用途・公表された設備投資内容・新設・増設・稼働などの案件段階・対象工程・設備・部材の提案仮説・次に確認すべき項目・参照元情報すでに設備が導入されている工場に対しても、保守、交換部品、消耗品、治具、フィーダー、検査工程の改善など、新たな営業機会を検討するための視点を収録しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "なお、地域別分析は公開された工場情報、関連指標、事業環境を対象としており、地域別の市場金額を一律に推計したものではありません",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・市場予測が成立する条件・設備投資の先行指標・成長分野と設備需要の関係・受注と売上の時間差・設備価格と製品構成の変化・技術的な参入障壁・既存設備との競合・新規設備と部分更新の比較・工場別の営業仮説・採用条件と評価方法・事業化を進める条件・事業化を保留する条件・市場予測を見直す条件独自見解については、その根拠、成立条件、別の解釈が成立する可能性、今後の確認事項を整理しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "公開情報と研究所による推計・分析を区別することで、購入企業が自社の調査や事業計画に活用しやすい構成としています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "技術発表、ラボ検証、商用サービス提供、設備稼働、部品採用を区別し、実際の商談や設計提案につなげるための確認事項を整理しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "本編の分析内容と調査根拠を照合しながら、競合製品の比較、提案先候補の選定、製品開発テーマの検討、調達先の調査に活用できます",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "3．購入者向け利用ガイドPDF（全3ページ）目的別の資料の利用方法、予測Excelの再計算手順、出典との照合方法、データ定義、利用時の注意事項を整理しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "また、公開情報、第三者予測、独自推計、分析上の見解、未確認事項を区別し、調査結果を社内で検証・再利用できる構成としています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【ご購入前にご確認ください】本レポートの市場予測は、調査基準日時点の公開情報、第三者推計、独自の分析および設定した前提条件に基づく試算です",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "見積書の発行https://the-supplier-jp.com/estimate/法人購入のお問い合わせinfo@the-supplier-jp.com【市場予測で確認できること】世界の液対液CDU完成機の年間調達評価額は、基準ケースで2027年13.69億米ドル、2030年20.40億米ドル、2032年20.94億米ドル",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "部材ごとの集計単位を確認して、自社の見積単位と照合できます",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "https://the-supplier-jp.com/estimate/請求書払い・銀行振込をご希望の場合は、ページ下部の「このアイテムについて問い合わせる」からご相談ください",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "■ 主な調査対象・参照資料・経済産業省 生産動態統計・電子情報技術産業協会（JEITA）・財務省 貿易統計・国際貿易統計・中国電子元件行業協会の市場推計を引用した公開資料・国際エネルギー機関（IEA）・村田製作所・ニチコン・NVIDIA・Open Compute Project（OCP）・Texas Instruments・NASA・国際電気標準会議（IEC）・EU関連規制資料・米連邦準備制度の為替統計公的統計、企業公表資料、技術資料、第三者推計、独自試算を区別し、数値の対象範囲や前提条件を確認できるようにしています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "ご自身で算出可能な方法は、既存データで調査する（購入が必要な場合もある）手法とご自身で推計する方法の2つです",
     "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
@@ -665,6 +753,96 @@
   ],
   "手順・やり方": [
    {
+    "quote": "■ AIサーバー・データセンター向けAIサーバーの大型基板、高多層基板、重量部品への対応に必要となる実装技術を分析しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・大型基板の搬送・支持・重量部品の装着・基板反りへの対応・隠れたはんだ接合部の検査・高密度実装への対応・電源基板の製造・ネットワーク関連基板・X線検査の適用・機能試験工程・新規ラインと既存設備の活用AIサーバーの完成品需要を、そのまま基板実装設備の需要とみなすのではなく、実際にどの企業がどの基板を製造し、どの工程を担当するのかという視点から分析しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・市場予測が成立する条件・設備投資の先行指標・成長分野と設備需要の関係・受注と売上の時間差・設備価格と製品構成の変化・技術的な参入障壁・既存設備との競合・新規設備と部分更新の比較・工場別の営業仮説・採用条件と評価方法・事業化を進める条件・事業化を保留する条件・市場予測を見直す条件独自見解については、その根拠、成立条件、別の解釈が成立する可能性、今後の確認事項を整理しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "1．範囲と使い方2．企業・組織データ3．製品・機種データ4．装置仕様・性能条件5．過去実績原表6．年次予測7．予測明細8．市場起点9．世界市場金額の予測仮定10．日本の輸出実績11．日本の第4四半期試算・為替12．日本の輸出予測仮定13．用途別負荷予測仮定14．用途・顧客区分15．地域別分析16．企業間の公表関係17．設備投資案件18．投資採算入力19．投資採算結果20．採算比較事例21．規格・制度22．競合比較23．提案条件24．提案先候補25．営業・事業機会の判断26．予測モデルの感度分析27．市場監視指標28．独自見解対応表29．独自見解・分析データ30．出典台帳31．追加確認事項32．データ辞書と更新方法企業・機種・案件などを識別するIDや出典IDを利用することで、関連情報を参照できます",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【商品仕様】発行者：製造業サプライチェーン研究所商品名：世界SMT・基板実装設備市場 2027–2032調査基準日：2026年11月29日市場予測対象期間：2027～2032年対象地域：世界言語：日本語市場予測通貨：名目米ドル（USD）提供形式：ZIPファイルファイル容量：約3.34MB収録ファイル数：4ファイル・市場調査レポート本編PDF・事業部向け要約PDF・Excelデータモデル・PowerPoint説明資料提供方法：デジタルダウンロード販売形式：買い切り【ご購入前にご確認ください】本レポートは、公開資料、業界統計、企業の公式発表および製造業サプライチェーン研究所による条件付き試算・独自分析に基づいて制作しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "1．PoL（負荷点）向け磁性部品2032年基準市場規模：約2億7,710万米ドルGPU・ASIC向け多相電源、パワーインダクタ、結合型インダクタ、TLVR用磁性部品、補償インダクタなどを対象とします",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "第6章 製品仕様・電源方式・代替技術パワーインダクタ、結合型インダクタ、TLVR、補償インダクタ、トランス、チョークなどの製品技術を分析しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "また、メーカーが公開するインダクタについて、型番、電気特性、測定条件、温度特性などの比較データを収録しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2．企業・製品・調査根拠データベースExcel（全18シート）・調査範囲・企業・組織・製品・対象・仕様・条件・メーカー仕様補足・仕様型番索引・過去開示・指標・採用・供給関係・地域・役割・案件・稼働・価格原表・採算計算・規格・知財・提案先・参入判断・分析論点と参照・未確認・反証・出典・辞書・更新履歴企業情報、製品情報、技術仕様、公開価格、採用・供給関係、需要指標、案件情報、調査出典などを整理しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "3．購入者向け利用ガイドPDF（全3ページ）目的別の資料の利用方法、予測Excelの再計算手順、出典との照合方法、データ定義、利用時の注意事項を整理しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【このような企業におすすめします】・インダクタ、チョークコイル、トランスメーカー・フェライトコアメーカー・金属磁性粉末メーカー・軟磁性材料メーカー・磁性部品用材料メーカー・銅線、平角線、巻線材料メーカー・絶縁材料、封止樹脂メーカー・電源装置、DC/DCコンバータメーカー・パワーモジュールメーカー・パワー半導体メーカー・電子部品メーカー・プリント基板メーカー・EMS企業・磁性部品製造装置メーカー・成形機、巻線機、接合装置メーカー・電子部品検査・測定機器メーカー・電子部品・工業材料専門商社・AIサーバー関連市場への新規参入を検討している企業【部門別の活用方法】研究開発部門次世代AIサーバー向けインダクタ、高電流対応磁性部品、高周波対応磁性材料、低損失材料、高電圧対応トランスなどの研究開発テーマを検討するための参考資料として活用できます",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "市場が拡大していても、部品点数の削減、電源モジュールへの内蔵化、電源方式の変更によって、従来型製品の需要が伸びない可能性があります",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "一方で、新たな電源構造への対応によって、高電流、低損失、高耐熱、高絶縁、小型化に対応する部品や材料に事業機会が生まれる可能性もあります",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【商品仕様】商品名：世界AIサーバー用インダクタ・磁性部品市場 2027–2032発行者：製造業サプライチェーン研究所調査基準日：2026年11月28日市場予測期間：2027～2032年調査対象：世界市場収録言語：日本語市場予測通貨：米ドル（USD）販売価格：660,000円（税込）提供方法：デジタルダウンロード提供形式：ZIPファイル1点（約6.4MB）収録ファイル数：全6ファイル・本編市場調査レポートPDF：361ページ・調査要約PDF：10ページ・購入者向け利用ガイドPDF：3ページ・市場予測Excel：9シート・調査根拠データベースExcel：18シート・PowerPoint説明資料：18枚PDF合計：374ページExcel合計：27シート買い切り型のデジタル商品です",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ラックから出る熱のうち液冷で処理する分と、空調側に残る分を分けて考える手順も収録しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
     "quote": "市場規模の調べ方・算出方法は？具体例および情報ソースなどを紹介 - 【公式】| 市場調査・マーケティングリサーチ会社のアスマーク",
     "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
     "pass": 3,
@@ -850,43 +1028,316 @@
     "pass": 3,
     "first_seen": "2026-11-08"
    }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "■ 法人購入・無料PDF見積書社内稟議や購買申請用の見積書は、対象商品を選び、会社名・担当者名を入力して発行できます",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "https://seizougyousapuraiche.stores.jp/inquiry■ 調査方針企業の公式発表、IR資料、公的統計、業界団体資料などの公開情報を中心に収集・整理しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "設備投資計画や企業情報は更新されるため、重要な取引・投資判断の前には最新の一次情報をご確認ください",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "世界SMT・基板実装設備市場 2027–2032｜本編PDF358ページ＋Excel32シート＋PowerPoint【市場調査レポート】",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "世界SMT・基板実装設備市場 2027–2032｜AIサーバー・車載・産業機器の需要予測・工場別設備投資・160機種比較｜本編PDF358ページ＋Excel32シート＋PowerPoint【市場調査レポート】2032年の世界SMT・基板実装設備市場は、主要5分類の基準ケースで約101.6億米ドル",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "本レポートは、これらの疑問に対して、世界市場の予測、設備メーカーの製品比較、工場別設備投資案件、技術的な採用条件、調達構造、設備投資採算を一体化して分析した、製造業の事業部門向け市場調査資料です",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "本編PDF358ページに加え、32シートで構成されるExcelデータモデル、事業部向け要約PDF、PowerPoint説明資料を収録しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・市場予測が成立する条件・設備投資の先行指標・成長分野と設備需要の関係・受注と売上の時間差・設備価格と製品構成の変化・技術的な参入障壁・既存設備との競合・新規設備と部分更新の比較・工場別の営業仮説・採用条件と評価方法・事業化を進める条件・事業化を保留する条件・市場予測を見直す条件独自見解については、その根拠、成立条件、別の解釈が成立する可能性、今後の確認事項を整理しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【本編PDF358ページの目次】事業部向け要約第1章 対象・定義・エビデンス第2章 供給統計と市場基準値第3章 用途別需要と先行指標第4章 基板実装工程・技術と検収第5章 装置選定・機種別比較第6章 競争と企業別比較第7章 工場投資と営業機会第8章 2027～2032年の条件別予測第9章 価格形成・商流・TCO第10章 地域別営業・参入条件第11章 規格・規制と採用プロセス第12章 事業部の判断・観測・再評価出典台帳【付属Excelデータモデル・全32シート】PDFの閲覧に加え、調査データを自社の分析や営業戦略の検討に活用できるExcelファイルを付属しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "PDFだけでは難しいデータの抽出、比較、並べ替え、自社資料への整理などにも活用できます",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【571件の出典台帳を収録】政府機関、業界団体、企業の公式発表、決算資料、統合報告書、製品仕様資料、工場関連情報、規格発行主体などの公開資料を調査しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【事業部向け要約PDF・9ページ】358ページの本編をすべて読む時間がない方に向けて、主要な調査結果をまとめた要約資料を収録しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【商品仕様】発行者：製造業サプライチェーン研究所商品名：世界SMT・基板実装設備市場 2027–2032調査基準日：2026年11月29日市場予測対象期間：2027～2032年対象地域：世界言語：日本語市場予測通貨：名目米ドル（USD）提供形式：ZIPファイルファイル容量：約3.34MB収録ファイル数：4ファイル・市場調査レポート本編PDF・事業部向け要約PDF・Excelデータモデル・PowerPoint説明資料提供方法：デジタルダウンロード販売形式：買い切り【ご購入前にご確認ください】本レポートは、公開資料、業界統計、企業の公式発表および製造業サプライチェーン研究所による条件付き試算・独自分析に基づいて制作しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "世界AIサーバー用インダクタ・磁性部品市場 2027–2032｜本編PDF361ページ＋Excel2冊＋PowerPoint【市場調査レポート】",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "世界AIサーバー用インダクタ・磁性部品市場 2027–2032｜電源方式別需要予測・磁性材料・製造工程・主要企業・設計採用先｜本編PDF361ページ＋Excel2冊＋PowerPoint【市場調査レポート】2032年、世界のAIサーバー用インダクタ・磁性部品市場は、基準シナリオで約5億3,190万米ドルに達すると試算されます",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "しかし、参照する統計やレポートによって対象範囲や集計方法が異なる場合があるため、数値を扱う際は",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "一次情報に近いデータから順にアプローチし、整理済みのレポートで補完する",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "具体的には、官公庁の公的統計や業界団体のデータで市場の「全体像（総量）」を把握します",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "官公庁が公表する統計や行政資料には、調査目的や対象、抽出・集計方法といった調査設計が詳細に明記されており、",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "各府省等が公表する統計データ、公表予定、新着情報、調査票項目情報などの各種統計情報を閲覧することが可能です",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "総務省統計局、統計研究研修所の共同運営",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "対象とする市場がBtoB分野なのか、モノ（製造業）中心なのか、あるいはサービス産業なのかによって最適な統計は異なります",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "自社の調査目的に合致した統計を選択すること",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "たとえ統計データそのものが正確であっても、解釈や読み替えを誤ると、全く別の市場を測定してしまうことになりかねません",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "業界団体や協会が発行する調査データやレポートには、会員企業へのアンケート結果や出荷・販売実績、需給見通しなどが掲載されています",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "これらは官公庁の統計とは異なる独自の製品カテゴリや用途区分で集計されていることが多いため、",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "代表的な業界団体・協会の調査データを下表にまとめました",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "業況調査集計結果では、有料職業紹介事業の常用求人数、新規求職申込件数、常用就職件数、手数料額について、会員企業の実績を集計したデータが確認できます",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "生産統計（数字でわかる！見て学ぶ！2026",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "既存の統計データや業界レポートが存在しない新しい市場やニッチなカテゴリ、あるいは自社独自のターゲット定義で市場規模を把握したい場合は、",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "この記事では、需要側・供給側アプローチの使い分け、商材タイプ別の分解パターン、市場の定義と粒度の考え方を軸に、実際の統計値と照合する例題まで交えて解説します",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3502/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "例題で見る解答プロセス｜推定値と実際の統計を照合する",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3502/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "人口統計を起点にできるため、国内市場全体のようなマクロな対象を推定するときに使いやすいアプローチです",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3502/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "人口や世帯数といった統計は公的機関の数値を引用しやすく、仮定の根拠を面接官に説明しやすい点も需要側アプローチのメリットです",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3502/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "店舗数や事業者数といった供給側の統計が手に入りやすい、ミクロな対象を推定するときに向いています",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3502/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "人口や世帯数など公的統計で裏付けられる数値は積極的に使い、感覚に頼る部分は「〇〇程度と仮定します」と明示すると、",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3502/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "既知の統計値や身近な感覚と照らし合わせる検証の一手間が、フェルミ推定の説得力を大きく左右します",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3502/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "需要側アプローチを使った2つの例題を通じて、推定値と実際の統計値を照合するプロセスを確認しましょう",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3502/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "日本自動車販売協会連合会 新車販売台数統計",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3502/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "人口や世帯数のように公的統計で裏付けられる数値を使わずに、感覚だけで仮置きしてしまうと、面接官から「その数字はどこから来たのか」と問われたときに答えに窮してしまいます",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3502/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "既知の統計値や身近な感覚と照らし合わせる検証の一手間を省くと、桁違いの数値であっても気づけないまま面接官に伝えてしまいます",
+    "url": "https://akagiconsulting.com/blog/fermi-estimate/3502/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/ote_walk/n/n84135dbb9b34",
+    "url": "https://note.com/wish11_11/store",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/clean_bee375/n/n1cb7aee576eb",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://note.com/_shiripa/n/n1d8773cec829",
+    "url": "https://note.com/eartis_lab/n/n7d6cc33d7c8d",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/sho_mktg/n/n9730324ee96d",
+    "url": "https://note.com/osuosu1123/n/nc88e8cd0192e",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/quirky_frog4014/n/nb6fadc0b2508",
+    "url": "https://note.com/yukunews/n/nbc3224b6ef0a",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/ote_walk/n/n6b8e3e787839",
+    "url": "https://note.com/rditikuden2026/n/n7accd1456fba",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3502/",
+    "url": "https://note.com/juicy_nerine8400/n/n22d7b0b08dfb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.consulnote.com/articles/strategy/demand-side-strategy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/minerva_growth/n/nd064bb2d899a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/majgdtg/n/n4f1e72470f35",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hori_newh/n/n531bd4a0754c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/221",
     "status": "ok",
     "method": "http"
    },
@@ -896,47 +1347,57 @@
     "method": "http"
    },
    {
-    "url": "https://timewell.jp/columns/market-sizing-tam-sam-som",
+    "url": "https://prtimes.com/magazine/market-size/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/1202/",
+    "url": "https://proxia-hd.com/dictionary/supply-market-analysis/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://dataimpulse.com/ja-jp/blog/market-research-data-sources/",
+    "url": "https://www.rjc.co.jp/column/262",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.growthbrief.jp/insights/market-analysis",
+    "url": "https://jp.ub-speeda.com/document/column_17/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.efinancialmodels.com/market-sizing-for-remote-entry-tam-sam-and-som-guide/",
+    "url": "https://glginsights.com/ja/articles/how-to-conduct-a-market-assessment/",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://sellersgpt.com/knowledge/how-to-calculate-apparent-consumption-from-production-imports-and-exports/",
+    "url": "https://www.atpress.ne.jp/news/7934763",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.furnilytics.com/about/methodology/apparent-consumption/",
+    "url": "https://www.pwc.com/jp/ja/knowledge/thoughtleadership/energy-demand-opportunity-actions.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.issoh.co.jp/column/details/6755/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.provej.jp/column/na/overseas-business-market-sizing/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://commodityinside.com/research-and-consulting/market-size-market-forecast/",
+    "url": "https://www.mintel.com/jp/solutions/consulting/demand-and-supply/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corp.neo-m.jp/column/marketing-research_099_ppm-analysis",
     "status": "ok",
     "method": "http"
    },
@@ -946,7 +1407,27 @@
     "method": "http"
    },
    {
-    "url": "https://vantainsights.com/insights/what-is-tam-sam-som",
+    "url": "https://www.census.gov/foreign-trade/guide/sec2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://timbermarketdata.com/insights/timber-market-size-apparent-consumption/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://research.upjohn.org/cgi/viewcontent.cgi?filename=15&article=1250&context=up_press&type=additional",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.usitc.gov/special_topic_value_added_measurement_trade.htm",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nature.com/articles/s41599-024-02731-0",
     "status": "ok",
     "method": "http"
    }
@@ -956,215 +1437,681 @@
   {
    "query": "市場規模の供給側と需要側の突き合わせの実務（生産＋輸入−輸出・見かけの消費・貿易統計の品目番号・在庫の扱い・4-115） site:note.com",
    "results": [
-    "https://note.com/ote_walk/n/n84135dbb9b34",
-    "https://note.com/clean_bee375/n/n1cb7aee576eb",
-    "https://note.com/_shiripa/n/n1d8773cec829",
-    "https://note.com/sho_mktg/n/n9730324ee96d",
-    "https://note.com/quirky_frog4014/n/nb6fadc0b2508",
-    "https://note.com/ote_walk/n/n6b8e3e787839",
-    "https://note.com/djirono_ittoku/n/n87c7ef80b416"
+    "https://note.com/wish11_11/store",
+    "https://note.com/eartis_lab/n/n7d6cc33d7c8d",
+    "https://note.com/osuosu1123/n/nc88e8cd0192e",
+    "https://note.com/yukunews/n/nbc3224b6ef0a",
+    "https://note.com/rditikuden2026/n/n7accd1456fba",
+    "https://note.com/juicy_nerine8400/n/n22d7b0b08dfb",
+    "https://note.com/hirokimiyano/n/nfe47827fa9eb",
+    "https://note.com/frameworkstudy/n/n473465429069",
+    "https://note.com/lagless/n/n3b67005c5497",
+    "https://note.com/naohisas/n/n4dbb8aeda1bc"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "市場規模の供給側と需要側の突き合わせの実務（生産＋輸入−輸出・見かけの消費・貿易統計の品目番号・在庫の扱い・4-115） note",
    "results": [
-    "https://akagiconsulting.com/blog/fermi-estimate/3502/",
-    "https://note.com/clean_bee375/n/n1cb7aee576eb",
-    "https://note.com/ote_walk/n/n84135dbb9b34",
-    "https://kuroma-akuto.com/?p=9994",
-    "https://timewell.jp/columns/market-sizing-tam-sam-som",
-    "https://akagiconsulting.com/blog/fermi-estimate/1202/",
-    "https://dataimpulse.com/ja-jp/blog/market-research-data-sources/"
+    "https://www.consulnote.com/articles/strategy/demand-side-strategy/",
+    "https://note.com/minerva_growth/n/nd064bb2d899a",
+    "https://note.com/majgdtg/n/n4f1e72470f35",
+    "https://note.com/hori_newh/n/n531bd4a0754c",
+    "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "https://nano.globis.ac.jp/r/digital-glossary/article/221",
+    "https://note.com/tafm/n/n7d083a77c42d",
+    "https://note.com/toku32_spm/n/n4bd67c374d00",
+    "https://note.com/wish11_11/store",
+    "https://akagiconsulting.com/blog/fermi-estimate/3502/"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "市場規模の供給側と需要側の突き合わせの実務（生産＋輸入−輸出・見かけの消費・貿易統計の品目番号・在庫の扱い・4-115） やり方",
    "results": [
-    "https://www.growthbrief.jp/insights/market-analysis",
+    "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
     "https://kuroma-akuto.com/?p=9994",
-    "https://akagiconsulting.com/blog/fermi-estimate/3502/",
-    "https://timewell.jp/columns/market-sizing-tam-sam-som",
-    "https://note.com/ote_walk/n/n84135dbb9b34",
-    "https://akagiconsulting.com/blog/fermi-estimate/1202/",
-    "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/"
+    "https://www.consulnote.com/articles/strategy/demand-side-strategy/",
+    "https://prtimes.com/magazine/market-size/",
+    "https://proxia-hd.com/dictionary/supply-market-analysis/",
+    "https://www.rjc.co.jp/column/262",
+    "https://jp.ub-speeda.com/document/column_17/",
+    "https://nano.globis.ac.jp/r/digital-glossary/article/221",
+    "https://glginsights.com/ja/articles/how-to-conduct-a-market-assessment/",
+    "https://www.growthbrief.jp/insights/market-analysis"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "市場規模の供給側と需要側の突き合わせの実務（生産＋輸入−輸出・見かけの消費・貿易統計の品目番号・在庫の扱い・4-115） 事例",
    "results": [
-    "https://akagiconsulting.com/blog/fermi-estimate/3502/",
-    "https://kuroma-akuto.com/?p=9994",
-    "https://timewell.jp/columns/market-sizing-tam-sam-som",
-    "https://note.com/clean_bee375/n/n1cb7aee576eb",
     "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
-    "https://note.com/ote_walk/n/n84135dbb9b34",
-    "https://akagiconsulting.com/blog/fermi-estimate/1202/"
+    "https://www.consulnote.com/articles/strategy/demand-side-strategy/",
+    "https://www.atpress.ne.jp/news/7934763",
+    "https://www.pwc.com/jp/ja/knowledge/thoughtleadership/energy-demand-opportunity-actions.html",
+    "https://www.issoh.co.jp/column/details/6755/",
+    "https://www.provej.jp/column/na/overseas-business-market-sizing/",
+    "https://www.mintel.com/jp/solutions/consulting/demand-and-supply/",
+    "https://corp.neo-m.jp/column/marketing-research_099_ppm-analysis",
+    "https://www.cirje.e.u-tokyo.ac.jp/research/dp/2022/2022cj303.pdf",
+    "https://akagiconsulting.com/blog/fermi-estimate/3502/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "apparent consumption production plus imports minus exports market sizing method trade statistics",
    "results": [
-    "https://www.efinancialmodels.com/market-sizing-for-remote-entry-tam-sam-and-som-guide/",
-    "https://sellersgpt.com/knowledge/how-to-calculate-apparent-consumption-from-production-imports-and-exports/",
-    "https://www.furnilytics.com/about/methodology/apparent-consumption/",
-    "https://commodityinside.com/research-and-consulting/market-size-market-forecast/",
     "https://www.furnilytics.com/about/methodology/import-share-export-exposure/",
-    "https://vantainsights.com/insights/what-is-tam-sam-som",
-    "https://vantainsights.com/insights/how-to-calculate-market-size"
+    "https://www.census.gov/foreign-trade/guide/sec2.html",
+    "https://timbermarketdata.com/insights/timber-market-size-apparent-consumption/",
+    "https://research.upjohn.org/cgi/viewcontent.cgi?filename=15&article=1250&context=up_press&type=additional",
+    "https://www.usitc.gov/special_topic_value_added_measurement_trade.htm",
+    "https://www.nature.com/articles/s41599-024-02731-0",
+    "https://www.ecb.europa.eu/home/pdf/research/compnet/DEVEC_1670.pdf?57a5265fab96f74f6f7a2ab0464575d3",
+    "https://www.unescwa.org/sd-glossary/apparent-consumption",
+    "https://www.gov.uk/government/statistics/trade-and-investment-core-statistics-book/trade-and-investment-core-statistics-book",
+    "https://www.furnilytics.com/about/methodology/apparent-consumption/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "site:note.com 市場規模の供給側と需要側の突き合わせの実務（生産＋輸入−輸出・見かけの消費・貿易統計の品目番号・在庫の扱い・4-115）",
    "results": [
-    "https://note.com/ote_walk/n/n84135dbb9b34",
-    "https://note.com/clean_bee375/n/n1cb7aee576eb",
-    "https://note.com/sho_mktg/n/n9730324ee96d",
-    "https://note.com/_shiripa/n/n1d8773cec829",
-    "https://note.com/quirky_frog4014/n/nb6fadc0b2508",
-    "https://note.com/ote_walk/n/n6b8e3e787839",
-    "https://note.com/djirono_ittoku/n/n87c7ef80b416"
+    "https://note.com/wish11_11/store",
+    "https://note.com/eartis_lab/n/n7d6cc33d7c8d",
+    "https://note.com/osuosu1123/n/nc88e8cd0192e",
+    "https://note.com/rditikuden2026/n/n7accd1456fba",
+    "https://note.com/yukunews/n/nbc3224b6ef0a",
+    "https://note.com/hirokimiyano/n/nfe47827fa9eb",
+    "https://note.com/lagless/n/n423d6452650f",
+    "https://note.com/hideo_valk/n/nac23ddec1d7a",
+    "https://note.com/frameworkstudy/n/n473465429069",
+    "https://note.com/hirokimiyano/n/nae48635ef543"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:x.com 市場規模の供給側と需要側の突き合わせの実務（生産＋輸入−輸出・見かけの消費・貿易統計の品目番号・在庫の扱い・4-115）",
    "results": [
-    "https://x.com/giraffe2304/status/2044742262824030237",
-    "https://x.com/matsuken_eco/status/2087674087196004666",
-    "https://x.com/yusaku_0426/status/2049786029918548253",
-    "https://x.com/esd_center/status/2074661599290569161",
-    "https://x.com/horinouchiyuma/status/2050177837127307648",
-    "https://x.com/KONPOxTSUKAN/status/2117821637370212496",
-    "https://x.com/arimama_ai/status/2054211367297831345"
+    "https://x.com/KagawaTomo/article/2080578592044724258",
+    "https://x.com/KagawaTomo/article/2084485783516332520",
+    "https://x.com/FormX_PR",
+    "https://x.com/fujikawa/status/2123540827976970455",
+    "https://x.com/KagawaTomo/status/2124290986109284489",
+    "https://x.com/KagawaTomo/article/2079337659743563951",
+    "https://x.com/KagawaTomo/article/2077860581412114800",
+    "https://x.com/fujikawa/status/2117026246253232428",
+    "https://x.com/KagawaTomo/status/2110692193677787567",
+    "https://x.com/client2728770/article/2102749395813126482"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:linkedin.com 市場規模の供給側と需要側の突き合わせの実務（生産＋輸入−輸出・見かけの消費・貿易統計の品目番号・在庫の扱い・4-115）",
    "results": [
-    "https://jp.linkedin.com/pulse/from-supply-side-gtm-demand-side-marcus-cauchi-yj5kf?tl=ja",
-    "https://jp.linkedin.com/pulse/how-do-you-segment-supply-side-marketplace-mckenna-sweazey-vycxc?tl=ja",
-    "https://www.linkedin.com/pulse/装置case市場の動向と市場展望用途別分析競争環境注目課題-global-market-development-and-comp-02d2f/",
-    "https://www.linkedin.com/pulse/lifescienceanalyticalinstrumentsconsumptio-7516389558620557313-ziv9f/",
-    "https://www.linkedin.com/pulse/higher教育catalogcurriculum管理ソリューション市場の動向と市場展望用途別分-7516365716401475585-bozaf/",
-    "https://jp.linkedin.com/pulse/disintegrationtimelimittester市場の動向と市場展望-7516345814131269632-5fkhf",
-    "https://et.linkedin.com/company/e-learning-for-strengthening-higher-education"
+    "https://www.linkedin.com/pulse/%E9%A3%9F%E5%93%81drink%E5%B8%82%E5%A0%B4%E3%81%AE%E5%8B%95%E5%90%91%E3%81%A8%E5%B8%82%E5%A0%B4%E5%B1%95%E6%9C%9B%E7%94%A8%E9%80%94%E5%88%A5%E5%88%86%E6%9E%90%E7%AB%B6%E4%BA%89%E7%92%B0%E5%A2%83%E6%B3%A8%E7%9B%AE%E8%AA%B2%E9%A1%8C-mastering-markets-one-insight-at-a-t2e6f/",
+    "https://jp.linkedin.com/pulse/audienceresponsekeypad%E5%B8%82%E5%A0%B4%E3%81%AE%E5%8B%95%E5%90%91%E3%81%A8%E5%B8%82%E5%A0%B4%E5%B1%95%E6%9C%9B%E7%94%A8%E9%80%94%E5%88%A5%E5%88%86%E6%9E%90%E7%AB%B6%E4%BA%89%E7%92%B0%E5%A2%83%E6%B3%A8%E7%9B%AE%E8%AA%B2%E9%A1%8C-7516798028977074176-rth9f",
+    "https://jp.linkedin.com/pulse/mitersawblades%E5%B8%82%E5%A0%B4%E3%81%AE%E5%8B%95%E5%90%91%E3%81%A8%E5%B8%82%E5%A0%B4%E5%B1%95%E6%9C%9B%E7%94%A8%E9%80%94%E5%88%A5%E5%88%86%E6%9E%90%E7%AB%B6%E4%BA%89%E7%92%B0%E5%A2%83%E6%B3%A8-7516382530476978177-bsqmf",
+    "https://jp.linkedin.com/pulse/propertycasualty%E4%BF%9D%E9%99%BA%E5%B8%82%E5%A0%B4%E3%81%AE%E5%8B%95%E5%90%91%E3%81%A8%E5%B8%82%E5%A0%B4%E5%B1%95%E6%9C%9B%E7%94%A8%E9%80%94%E5%88%A5%E5%88%86%E6%9E%90%E7%AB%B6-7516382381419802624-d0l6f",
+    "https://jp.linkedin.com/pulse/crude%E7%9F%B3%E6%B2%B9assay%E6%A4%9C%E6%9F%BB%E5%B8%82%E5%A0%B4%E3%81%AE%E5%8B%95%E5%90%91%E3%81%A8%E5%B8%82%E5%A0%B4%E5%B1%95%E6%9C%9B%E7%94%A8%E9%80%94%E5%88%A5%E5%88%86%E6%9E%90%E7%AB%B6%E4%BA%89%E7%92%B0%E5%A2%83%E6%B3%A8%E7%9B%AE%E8%AA%B2%E9%A1%8C-redefining-market-research-8mnhf",
+    "https://jp.linkedin.com/pulse/electromedical%E6%A9%9F%E5%99%A8%E5%B8%82%E5%A0%B4%E3%81%AE%E5%8B%95%E5%90%91%E3%81%A8%E5%B8%82%E5%A0%B4%E5%B1%95%E6%9C%9B%E7%94%A8%E9%80%94%E5%88%A5%E5%88%86%E6%9E%90%E7%AB%B6%E4%BA%89%E7%92%B0%E5%A2%83%E6%B3%A8%E7%9B%AE%E8%AA%B2%E9%A1%8C-brightedgex-mri-cwjtf",
+    "https://jp.linkedin.com/pulse/radiationdetection%E7%9B%A3%E8%A6%96safety%E5%B8%82%E5%A0%B4%E3%81%AE%E5%8B%95%E5%90%91%E3%81%A8%E5%B8%82%E5%A0%B4%E5%B1%95%E6%9C%9B%E7%94%A8%E9%80%94%E5%88%A5%E5%88%86%E6%9E%90%E7%AB%B6%E4%BA%89%E7%92%B0%E5%A2%83%E6%B3%A8%E7%9B%AE%E8%AA%B2%E9%A1%8C-horizon-data-labs-3yf1f",
+    "https://jp.linkedin.com/pulse/ma%E3%83%97%E3%83%A9%E3%83%83%E3%83%88%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E5%B8%82%E5%A0%B4%E3%81%AE%E5%8B%95%E5%90%91%E3%81%A8%E5%B8%82%E5%A0%B4%E5%B1%95%E6%9C%9B%E7%94%A8%E9%80%94%E5%88%A5%E5%88%86%E6%9E%90%E7%AB%B6%E4%BA%89%E7%92%B0%E5%A2%83%E6%B3%A8%E7%9B%AE%E8%AA%B2%E9%A1%8C-mr-pro-universe-hub-ruqjf",
+    "https://jp.linkedin.com/pulse/membrane%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E3%83%BC%E3%81%AEhighlypurified%E6%B0%B4%E5%B8%82%E5%A0%B4%E3%81%AE%E5%8B%95%E5%90%91%E3%81%A8%E5%B8%82%E5%A0%B4%E5%B1%95%E6%9C%9B%E7%94%A8%E9%80%94%E5%88%A5%E5%88%86-7516346518358994944-di7mf",
+    "https://jp.linkedin.com/pulse/%E5%8D%8A%E5%B0%8E%E4%BD%93%E8%87%AA%E5%8B%95%E5%8C%96%E8%A9%A6%E9%A8%93%E8%A3%85%E7%BD%AEate%E5%B8%82%E5%A0%B4%E3%81%AE%E5%8B%95%E5%90%91%E3%81%A8%E5%B8%82%E5%A0%B4%E5%B1%95%E6%9C%9B%E7%94%A8%E9%80%94%E5%88%A5%E5%88%86%E6%9E%90%E7%AB%B6%E4%BA%89%E7%92%B0%E5%A2%83%E6%B3%A8%E7%9B%AE%E8%AA%B2%E9%A1%8C-primesight-intelligence-pulse-tv3hf"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:facebook.com 市場規模の供給側と需要側の突き合わせの実務（生産＋輸入−輸出・見かけの消費・貿易統計の品目番号・在庫の扱い・4-115）",
    "results": [
+    "https://www.facebook.com/kaoru.morishita.1291/",
+    "https://www.facebook.com/occto.jp/posts/お知らせ容量市場業務マニュアル-実需給前に実施すべき業務全般編対象実需給年度2025年度-の第2版を更新しました詳しくはこちらhttpswwwocctoorjp/408340055074729/",
     "https://www.facebook.com/occto.jp/posts/お知らせ以下の容量市場業務マニュアル対象実需給2026年度の意見募集を開始しましたリクワイアメントペナルティ容量確保契約金額容量拠出金関係詳しくはこちら-htt/808219338420130/",
     "https://www.facebook.com/occto.jp/posts/お知らせ-容量市場の実需給2024年度に係る以下の実務に関する説明会を開催します容量拠出金対応開催日-829831参加申込締切823-15時-詳しくはこちらht/301179895790746/",
-    "https://www.facebook.com/Officebeplus/posts/当オフィスではデマンドサイド需要側とサプライサイド供給側のニーズとシーズに合わせてマッチングしサービス販売取引等が円滑に進む様コーディネートします又必要に応じて/491643540848364/",
     "https://www.facebook.com/occto.jp/posts/お知らせ容量市場の実需給2024年度に係る以下の実務に関する説明会を開催しますリクワイアメントペナルティ容量確保契約金額対応第2回目開催日-118119参加申込/368867469021988/",
     "https://www.facebook.com/occto.jp/posts/お知らせ-容量市場-実務説明会容量停止計画の調整業務対象実需給年度2026年度を開催します是非ご参加ください2024624月-14001530-詳しくはこちら-/468851075690293/",
     "https://www.facebook.com/occto.jp/posts/288754417033294/",
     "https://www.facebook.com/reel/1210113553796178/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "市場規模の供給側と需要側の突き合わせの実務（生産＋輸入−輸出・見かけの消費・貿易統計の品目番号・在庫の扱い・4-115） note 社長",
    "results": [
-    "https://akagiconsulting.com/blog/fermi-estimate/3502/",
-    "https://note.com/clean_bee375/n/n1cb7aee576eb",
-    "https://note.com/ote_walk/n/n84135dbb9b34",
-    "https://kuroma-akuto.com/?p=9994",
-    "https://timewell.jp/columns/market-sizing-tam-sam-som",
-    "https://teikoku-no1.jp/industry-research",
-    "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/"
+    "https://note.com/minerva_growth/n/nd064bb2d899a",
+    "https://note.com/hori_newh/n/n531bd4a0754c",
+    "https://note.com/tafm/n/n7d083a77c42d",
+    "https://note.com/ikemori/n/n56d0e99e999f",
+    "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
+    "https://note.com/bespokepartner/n/n3b0e4b414ebc",
+    "https://nano.globis.ac.jp/r/digital-glossary/article/221",
+    "https://agenda-note.com/customer/detail/id=8724",
+    "https://bizzine.jp/article/detail/1373?p=3",
+    "https://akagiconsulting.com/blog/fermi-estimate/3502/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "市場規模の供給側と需要側の突き合わせの実務（生産＋輸入−輸出・見かけの消費・貿易統計の品目番号・在庫の扱い・4-115） X 投稿",
    "results": [
-    "https://akagiconsulting.com/blog/fermi-estimate/3502/",
-    "https://kuroma-akuto.com/?p=9994",
-    "https://timewell.jp/columns/market-sizing-tam-sam-som",
-    "https://www.crex-data.com/industry/media-it/telecom-infra/market-size",
-    "https://note.com/clean_bee375/n/n1cb7aee576eb",
-    "https://akagiconsulting.com/blog/fermi-estimate/1202/",
-    "https://dataimpulse.com/ja-jp/blog/market-research-data-sources/"
+    "https://www.consulnote.com/articles/strategy/demand-side-strategy/",
+    "https://www.meti.go.jp/shingikai/energy_environment/doji_shijo_kento/pdf/025_04_00.pdf",
+    "https://stripe.com/jp/resources/more/two-sided-marketplace-strategy",
+    "https://note.com/hori_newh/n/n531bd4a0754c",
+    "https://www.molex.com/ja-jp/blog/mitigating-supply-chain-disruptions-through-demand-planning",
+    "https://tatap.jp/knowledge/x-strategy-tatap/",
+    "https://s--line.co.jp/x-twitter-business-2026/",
+    "https://www.anahd.co.jp/group/ari/human/report/pdf/report-2026-07-17_1.pdf",
+    "https://prx.dentsuprc.co.jp/blog/c111",
+    "https://akagiconsulting.com/blog/fermi-estimate/3502/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "apparent consumption production plus imports minus exports market sizing method trade statistics site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/market-sizing-strategic-approach-understanding-tam-sam-sajal-roy-t7adf?tl=en",
-    "https://www.linkedin.com/pulse/macroeconomics-international-trade-demandsupply-ashish-agarwal",
-    "https://uk.linkedin.com/company/container-trades-statistics-limited",
-    "https://www.linkedin.com/advice/0/how-can-you-calculate-balance-trade-skills-economics-mytse",
-    "https://www.linkedin.com/pulse/what-2024-weakening-real-steel-consumption-trend-some-arellano-cfa-9rbsc",
-    "https://www.linkedin.com/pulse/tam-sam-som-comprehensive-guide-strategic-market-sizing-mohidul-alam-cjefc",
-    "https://www.linkedin.com/pulse/market-sizing-techniques-accurate-business-forecasting-munish-syal-cqgpf"
+    "https://www.linkedin.com/pulse/economics-everyone-gauging-new-gdp-guruprasad-muthuseshan",
+    "https://www.linkedin.com/pulse/behind-numbers-how-pakistan-compiles-its-national-accounts-junaid-qqivf",
+    "https://www.linkedin.com/pulse/eu-ban-destroying-unsold-textiles-how-dpps-agentic-commerce-st%C3%B6cker-hwxte",
+    "https://www.linkedin.com/in/altmandaniel",
+    "https://www.linkedin.com/pulse/economics-how-measure-countrys-economy-wealth-nataliya-kholod-pkrpe",
+    "https://www.linkedin.com/in/upreti-shubham",
+    "https://www.linkedin.com/posts/nicolascolin_earlier-this-year-paul-krugman-activity-7504498957419663360-rLtt",
+    "https://ca.linkedin.com/in/jake-rukholm-cfa-99619838",
+    "https://www.linkedin.com/in/bob-mcnab-1b149a75",
+    "https://dk.linkedin.com/in/jimmy-wang8645"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   }
  ],
  "missing": {},
  "new_this_run": {
-  "検索結果の抜粋": [
+  "実例": [
    {
-    "quote": "Market Sizing for Remote Entry: TAM, SAM and SOM GuideHow to Calculate Apparent Consumption from Production ...Apparent Consumption Methodology - furnilytics.comMethodology for estimating market size and market forecastImport Share and Export Exposure Methodology - furnilytics.comWhat Is TAM SAM SOM: Methods & Data 2026 | VantaInsightsHow to Calculate Market Size: Step-by-Step (2026) — Nov 2, 2026",
-    "url": "https://www.efinancialmodels.com/market-sizing-for-remote-entry-tam-sam-and-som-guide/",
+    "quote": "世界SMT・基板実装設備市場 2027–2032｜AIサーバー・車載・産業機器の需要予測・工場別設備投資・160機種比較｜本編PDF358ページ＋Excel32シート＋PowerPoint【市場調査レポート】2032年の世界SMT・基板実装設備市場は、主要5分類の基準ケースで約101.6億米ドル",
+    "url": "https://note.com/wish11_11/store",
     "pass": 3,
-    "first_seen": "2026-11-10"
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "■ 基準ケース2027年：76.71億米ドル2028年：82.48億米ドル2029年：87.79億米ドル2030年：92.64億米ドル2031年：97.13億米ドル2032年：101.61億米ドル年平均成長率：5.8％■ 下振れケース2027年：71.84億米ドル2032年：77.78億米ドル年平均成長率：1.6％■ 上振れケース2027年：84.68億米ドル2032年：138.74億米ドル年平均成長率：10.4％AIサーバー関連の設備投資、既存ラインの更新、検査工程の高度化、設備発注の前倒しと反動などを考慮し、異なる条件下で市場規模がどのように変化するのかを分析しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・部品装着設備・検査設備・接合設備・印刷設備・その他の工程自動化設備基準ケースでは、2027年から2032年にかけて、部品装着設備市場が約7.62億米ドル、検査設備市場が約6.39億米ドル増加すると試算しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・品種切替時間の短縮・フィーダー交換・治具の共通化・段取り工数の削減・少量生産ラインの自動化・既存設備の延命・設備保守と更新・生産性改善2027年を100とした2032年の基板処理負荷指数は、基準ケースで以下のとおりです",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "主な調査事例・富士プリント工業・東北タツミ・大日工業・デンソー・Wiwynn・Wistron・Hon Hai（鴻海精密工業）工場の設備投資情報を一覧化するだけではなく、営業活動に結び付けるための確認事項を整理しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "1．範囲と使い方2．企業・組織データ3．製品・機種データ4．装置仕様・性能条件5．過去実績原表6．年次予測7．予測明細8．市場起点9．世界市場金額の予測仮定10．日本の輸出実績11．日本の第4四半期試算・為替12．日本の輸出予測仮定13．用途別負荷予測仮定14．用途・顧客区分15．地域別分析16．企業間の公表関係17．設備投資案件18．投資採算入力19．投資採算結果20．採算比較事例21．規格・制度22．競合比較23．提案条件24．提案先候補25．営業・事業機会の判断26．予測モデルの感度分析27．市場監視指標28．独自見解対応表29．独自見解・分析データ30．出典台帳31．追加確認事項32．データ辞書と更新方法企業・機種・案件などを識別するIDや出典IDを利用することで、関連情報を参照できます",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "また、市場予測の入力条件を変更し、異なる成長率や投資条件による予測結果を検討できます",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "調査結果の根拠を確認したい場合や、自社で追加調査を行う場合にも活用できます",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【事業部向け要約PDF・9ページ】358ページの本編をすべて読む時間がない方に向けて、主要な調査結果をまとめた要約資料を収録しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【PowerPoint説明資料・18枚】市場調査の結果を社内で共有するためのPowerPoint資料を収録しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "第3章 公開実績・過去比較と2027年の基準AIサーバーの出荷動向、公開市場指標、企業開示、設備稼働事例などから、将来需要を予測するための基準を整理しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "第13章 公表事例の比較と商流AIサーバー、クラウドサービス、データセンター、電源関連技術の公表事例を分析しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・NVIDIA・AMD・Microsoft・Amazon Web Services（AWS）・Meta・TDK・Coilcraft・Texas Instruments・Analog Devices・Monolithic Power Systems（MPS）・Rittal・さくらインターネット・Open Compute Project（OCP）AIサーバー関連企業の技術発表、製品仕様、電源構成、稼働事例などを確認し、磁性部品の需要や設計採用機会との関係を分析しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば、以下のような条件変更による市場予測を検討できます",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【会議・社内共有に活用できる付属資料】1．事業部門向け調査要約PDF（全10ページ）市場予測、電源方式、磁性材料、設計採用、需要動向、シナリオ分析など、調査結果の主要なポイントをまとめています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
    }
   ],
   "失敗・落とし穴": [
    {
-    "quote": "相関係数とは？求め方や意味、見方、注意点などについて解説",
+    "quote": "・搭載速度・搭載精度・対応基板寸法・対応部品・基板搬送条件・検査対象・測定条件・適用用途・実機評価時の確認事項・公称性能を比較する際の注意点単純なカタログスペックの比較だけではなく、実際の量産条件で装置を評価する際の論点を整理しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "企業の売上や受注の公表値を利用する際には、半導体関連事業、装置事業、サービス事業などの集計範囲の違いにも注意しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "サーバー売上高、出荷台数、GPU搭載数、ラック数の違いにも注意して分析しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "公開されている販売価格と実際のメーカー出荷単価を区別し、事業採算を検討する際の注意点を収録しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "3．購入者向け利用ガイドPDF（全3ページ）目的別の資料の利用方法、予測Excelの再計算手順、出典との照合方法、データ定義、利用時の注意事項を整理しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "■ 製品方式別の調査内容【積層セラミックコンデンサ（MLCC）】AIサーバー、車載電子機器、通信機器、産業機器などで使用されるMLCCについて、世界需要数量のシナリオ、実効容量、DCバイアス特性、温度特性、周波数特性、基板応力などを整理しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・静電容量・実効容量・定格電圧・DCバイアス特性・周波数特性・ESR・リプル電流・耐熱性・耐湿性・絶縁特性・機械的応力・基板実装後の特性・充放電サイクル・製品寿命・材料適合性・品質承認・供給継続性・代替品評価・製造拠点・変更通知（PCN）製品開発部門、品質保証部門、調達部門が、代替製品や新規供給先を評価する際の確認項目として活用できます",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "━━━━━━━━━━━━━━━━━━■ ご購入にあたっての注意事項━━━━━━━━━━━━━━━━━━本資料は、調査基準日時点の公開情報、企業公式発表、市場調査資料などを基に、製造業サプライチェーン研究所が独自に整理・分析したものです",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "失敗した試作の原線、端末部品、再評価工数を誰が負担するかも発注書で定める",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "容量、電圧、ケース、温度特性、DCバイアスなどを比較し、対象品番の評価・承認と供給を確認",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "アンケートを作るにあたり、よくある失敗例と失敗しないための……",
     "url": "https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/",
     "pass": 3,
-    "first_seen": "2026-11-10"
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "https://the-supplier-jp.com/estimate/?utm_source=stores&utm_medium=referral&utm_campaign=corporate_quote&utm_content=store_guideストアでご注文いただいたダウンロード商品は、購入後の案内から取得できます",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "出典や調査時点を示し、公開情報と分析・推計を区別しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・企業名・工場・拠点名・所在国・地域・製造用途・公表された設備投資内容・新設・増設・稼働などの案件段階・対象工程・設備・部材の提案仮説・次に確認すべき項目・参照元情報すでに設備が導入されている工場に対しても、保守、交換部品、消耗品、治具、フィーダー、検査工程の改善など、新たな営業機会を検討するための視点を収録しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "なお、地域別分析は公開された工場情報、関連指標、事業環境を対象としており、地域別の市場金額を一律に推計したものではありません",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・市場予測が成立する条件・設備投資の先行指標・成長分野と設備需要の関係・受注と売上の時間差・設備価格と製品構成の変化・技術的な参入障壁・既存設備との競合・新規設備と部分更新の比較・工場別の営業仮説・採用条件と評価方法・事業化を進める条件・事業化を保留する条件・市場予測を見直す条件独自見解については、その根拠、成立条件、別の解釈が成立する可能性、今後の確認事項を整理しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "公開情報と研究所による推計・分析を区別することで、購入企業が自社の調査や事業計画に活用しやすい構成としています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "技術発表、ラボ検証、商用サービス提供、設備稼働、部品採用を区別し、実際の商談や設計提案につなげるための確認事項を整理しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "本編の分析内容と調査根拠を照合しながら、競合製品の比較、提案先候補の選定、製品開発テーマの検討、調達先の調査に活用できます",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "3．購入者向け利用ガイドPDF（全3ページ）目的別の資料の利用方法、予測Excelの再計算手順、出典との照合方法、データ定義、利用時の注意事項を整理しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "また、公開情報、第三者予測、独自推計、分析上の見解、未確認事項を区別し、調査結果を社内で検証・再利用できる構成としています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【ご購入前にご確認ください】本レポートの市場予測は、調査基準日時点の公開情報、第三者推計、独自の分析および設定した前提条件に基づく試算です",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "見積書の発行https://the-supplier-jp.com/estimate/法人購入のお問い合わせinfo@the-supplier-jp.com【市場予測で確認できること】世界の液対液CDU完成機の年間調達評価額は、基準ケースで2027年13.69億米ドル、2030年20.40億米ドル、2032年20.94億米ドル",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "部材ごとの集計単位を確認して、自社の見積単位と照合できます",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "https://the-supplier-jp.com/estimate/請求書払い・銀行振込をご希望の場合は、ページ下部の「このアイテムについて問い合わせる」からご相談ください",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "■ 主な調査対象・参照資料・経済産業省 生産動態統計・電子情報技術産業協会（JEITA）・財務省 貿易統計・国際貿易統計・中国電子元件行業協会の市場推計を引用した公開資料・国際エネルギー機関（IEA）・村田製作所・ニチコン・NVIDIA・Open Compute Project（OCP）・Texas Instruments・NASA・国際電気標準会議（IEC）・EU関連規制資料・米連邦準備制度の為替統計公的統計、企業公表資料、技術資料、第三者推計、独自試算を区別し、数値の対象範囲や前提条件を確認できるようにしています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "■ AIサーバー・データセンター向けAIサーバーの大型基板、高多層基板、重量部品への対応に必要となる実装技術を分析しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・大型基板の搬送・支持・重量部品の装着・基板反りへの対応・隠れたはんだ接合部の検査・高密度実装への対応・電源基板の製造・ネットワーク関連基板・X線検査の適用・機能試験工程・新規ラインと既存設備の活用AIサーバーの完成品需要を、そのまま基板実装設備の需要とみなすのではなく、実際にどの企業がどの基板を製造し、どの工程を担当するのかという視点から分析しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・市場予測が成立する条件・設備投資の先行指標・成長分野と設備需要の関係・受注と売上の時間差・設備価格と製品構成の変化・技術的な参入障壁・既存設備との競合・新規設備と部分更新の比較・工場別の営業仮説・採用条件と評価方法・事業化を進める条件・事業化を保留する条件・市場予測を見直す条件独自見解については、その根拠、成立条件、別の解釈が成立する可能性、今後の確認事項を整理しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "1．範囲と使い方2．企業・組織データ3．製品・機種データ4．装置仕様・性能条件5．過去実績原表6．年次予測7．予測明細8．市場起点9．世界市場金額の予測仮定10．日本の輸出実績11．日本の第4四半期試算・為替12．日本の輸出予測仮定13．用途別負荷予測仮定14．用途・顧客区分15．地域別分析16．企業間の公表関係17．設備投資案件18．投資採算入力19．投資採算結果20．採算比較事例21．規格・制度22．競合比較23．提案条件24．提案先候補25．営業・事業機会の判断26．予測モデルの感度分析27．市場監視指標28．独自見解対応表29．独自見解・分析データ30．出典台帳31．追加確認事項32．データ辞書と更新方法企業・機種・案件などを識別するIDや出典IDを利用することで、関連情報を参照できます",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【商品仕様】発行者：製造業サプライチェーン研究所商品名：世界SMT・基板実装設備市場 2027–2032調査基準日：2026年11月29日市場予測対象期間：2027～2032年対象地域：世界言語：日本語市場予測通貨：名目米ドル（USD）提供形式：ZIPファイルファイル容量：約3.34MB収録ファイル数：4ファイル・市場調査レポート本編PDF・事業部向け要約PDF・Excelデータモデル・PowerPoint説明資料提供方法：デジタルダウンロード販売形式：買い切り【ご購入前にご確認ください】本レポートは、公開資料、業界統計、企業の公式発表および製造業サプライチェーン研究所による条件付き試算・独自分析に基づいて制作しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "1．PoL（負荷点）向け磁性部品2032年基準市場規模：約2億7,710万米ドルGPU・ASIC向け多相電源、パワーインダクタ、結合型インダクタ、TLVR用磁性部品、補償インダクタなどを対象とします",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "第6章 製品仕様・電源方式・代替技術パワーインダクタ、結合型インダクタ、TLVR、補償インダクタ、トランス、チョークなどの製品技術を分析しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "また、メーカーが公開するインダクタについて、型番、電気特性、測定条件、温度特性などの比較データを収録しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2．企業・製品・調査根拠データベースExcel（全18シート）・調査範囲・企業・組織・製品・対象・仕様・条件・メーカー仕様補足・仕様型番索引・過去開示・指標・採用・供給関係・地域・役割・案件・稼働・価格原表・採算計算・規格・知財・提案先・参入判断・分析論点と参照・未確認・反証・出典・辞書・更新履歴企業情報、製品情報、技術仕様、公開価格、採用・供給関係、需要指標、案件情報、調査出典などを整理しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "3．購入者向け利用ガイドPDF（全3ページ）目的別の資料の利用方法、予測Excelの再計算手順、出典との照合方法、データ定義、利用時の注意事項を整理しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【このような企業におすすめします】・インダクタ、チョークコイル、トランスメーカー・フェライトコアメーカー・金属磁性粉末メーカー・軟磁性材料メーカー・磁性部品用材料メーカー・銅線、平角線、巻線材料メーカー・絶縁材料、封止樹脂メーカー・電源装置、DC/DCコンバータメーカー・パワーモジュールメーカー・パワー半導体メーカー・電子部品メーカー・プリント基板メーカー・EMS企業・磁性部品製造装置メーカー・成形機、巻線機、接合装置メーカー・電子部品検査・測定機器メーカー・電子部品・工業材料専門商社・AIサーバー関連市場への新規参入を検討している企業【部門別の活用方法】研究開発部門次世代AIサーバー向けインダクタ、高電流対応磁性部品、高周波対応磁性材料、低損失材料、高電圧対応トランスなどの研究開発テーマを検討するための参考資料として活用できます",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "市場が拡大していても、部品点数の削減、電源モジュールへの内蔵化、電源方式の変更によって、従来型製品の需要が伸びない可能性があります",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "一方で、新たな電源構造への対応によって、高電流、低損失、高耐熱、高絶縁、小型化に対応する部品や材料に事業機会が生まれる可能性もあります",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【商品仕様】商品名：世界AIサーバー用インダクタ・磁性部品市場 2027–2032発行者：製造業サプライチェーン研究所調査基準日：2026年11月28日市場予測期間：2027～2032年調査対象：世界市場収録言語：日本語市場予測通貨：米ドル（USD）販売価格：660,000円（税込）提供方法：デジタルダウンロード提供形式：ZIPファイル1点（約6.4MB）収録ファイル数：全6ファイル・本編市場調査レポートPDF：361ページ・調査要約PDF：10ページ・購入者向け利用ガイドPDF：3ページ・市場予測Excel：9シート・調査根拠データベースExcel：18シート・PowerPoint説明資料：18枚PDF合計：374ページExcel合計：27シート買い切り型のデジタル商品です",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ラックから出る熱のうち液冷で処理する分と、空調側に残る分を分けて考える手順も収録しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "■ 法人購入・無料PDF見積書社内稟議や購買申請用の見積書は、対象商品を選び、会社名・担当者名を入力して発行できます",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "https://seizougyousapuraiche.stores.jp/inquiry■ 調査方針企業の公式発表、IR資料、公的統計、業界団体資料などの公開情報を中心に収集・整理しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "設備投資計画や企業情報は更新されるため、重要な取引・投資判断の前には最新の一次情報をご確認ください",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "世界SMT・基板実装設備市場 2027–2032｜本編PDF358ページ＋Excel32シート＋PowerPoint【市場調査レポート】",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "世界SMT・基板実装設備市場 2027–2032｜AIサーバー・車載・産業機器の需要予測・工場別設備投資・160機種比較｜本編PDF358ページ＋Excel32シート＋PowerPoint【市場調査レポート】2032年の世界SMT・基板実装設備市場は、主要5分類の基準ケースで約101.6億米ドル",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "本レポートは、これらの疑問に対して、世界市場の予測、設備メーカーの製品比較、工場別設備投資案件、技術的な採用条件、調達構造、設備投資採算を一体化して分析した、製造業の事業部門向け市場調査資料です",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "本編PDF358ページに加え、32シートで構成されるExcelデータモデル、事業部向け要約PDF、PowerPoint説明資料を収録しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "・市場予測が成立する条件・設備投資の先行指標・成長分野と設備需要の関係・受注と売上の時間差・設備価格と製品構成の変化・技術的な参入障壁・既存設備との競合・新規設備と部分更新の比較・工場別の営業仮説・採用条件と評価方法・事業化を進める条件・事業化を保留する条件・市場予測を見直す条件独自見解については、その根拠、成立条件、別の解釈が成立する可能性、今後の確認事項を整理しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【本編PDF358ページの目次】事業部向け要約第1章 対象・定義・エビデンス第2章 供給統計と市場基準値第3章 用途別需要と先行指標第4章 基板実装工程・技術と検収第5章 装置選定・機種別比較第6章 競争と企業別比較第7章 工場投資と営業機会第8章 2027～2032年の条件別予測第9章 価格形成・商流・TCO第10章 地域別営業・参入条件第11章 規格・規制と採用プロセス第12章 事業部の判断・観測・再評価出典台帳【付属Excelデータモデル・全32シート】PDFの閲覧に加え、調査データを自社の分析や営業戦略の検討に活用できるExcelファイルを付属しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "PDFだけでは難しいデータの抽出、比較、並べ替え、自社資料への整理などにも活用できます",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【571件の出典台帳を収録】政府機関、業界団体、企業の公式発表、決算資料、統合報告書、製品仕様資料、工場関連情報、規格発行主体などの公開資料を調査しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【事業部向け要約PDF・9ページ】358ページの本編をすべて読む時間がない方に向けて、主要な調査結果をまとめた要約資料を収録しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【商品仕様】発行者：製造業サプライチェーン研究所商品名：世界SMT・基板実装設備市場 2027–2032調査基準日：2026年11月29日市場予測対象期間：2027～2032年対象地域：世界言語：日本語市場予測通貨：名目米ドル（USD）提供形式：ZIPファイルファイル容量：約3.34MB収録ファイル数：4ファイル・市場調査レポート本編PDF・事業部向け要約PDF・Excelデータモデル・PowerPoint説明資料提供方法：デジタルダウンロード販売形式：買い切り【ご購入前にご確認ください】本レポートは、公開資料、業界統計、企業の公式発表および製造業サプライチェーン研究所による条件付き試算・独自分析に基づいて制作しています",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "世界AIサーバー用インダクタ・磁性部品市場 2027–2032｜本編PDF361ページ＋Excel2冊＋PowerPoint【市場調査レポート】",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "世界AIサーバー用インダクタ・磁性部品市場 2027–2032｜電源方式別需要予測・磁性材料・製造工程・主要企業・設計採用先｜本編PDF361ページ＋Excel2冊＋PowerPoint【市場調査レポート】2032年、世界のAIサーバー用インダクタ・磁性部品市場は、基準シナリオで約5億3,190万米ドルに達すると試算されます",
+    "url": "https://note.com/wish11_11/store",
+    "pass": 3,
+    "first_seen": "2026-12-01"
    }
   ]
  },
- "runs": 3,
+ "runs": 4,
  "first_researched_at": "2026-11-08T22:46:43.607936+00:00"
 }

@@ -783,54 +783,56 @@
 ## コンサル・アナリストのリサーチの型（consultant research methodology）
 - 文脈：型
 - 手順・やり方：
+  - 「つまり「若手のうちはコツコツ、マネージャー到達で一気に跳ねる」というのが、この会社の給与カーブの実態に近い」（https://note.com/consulting_lab15/n/n08265e3c8f88）
+  - 「まずはマネジャーを目指すのがファーストステップ」（https://career-incubation.co.jp/consulting/research/forefront/post-28.html）
+  - 「成果に自信が持てないコンサルタントへ：不安と向き合いパフォーマンスを上げる方法」（https://career-incubation.co.jp/consulting/research/forefront/post-28.html）
+  - 「仮説構築、分析フレームの設計」（https://consulgo.jp/article/consulting-analyst/）
+  - 「外資系・戦略型コンサルタント職の年収水準を把握するうえで、参考になるのがコンサル専門の転職サイト「」（https://consulgo.jp/article/consulting-analyst/）
+  - 「大手通信グループのユーザー系SIerにて、業務フローの標準化や提案型のコンサルティング業務を担うポジションです」（https://consulgo.jp/article/consulting-analyst/）
+  - 「将来的にはコンサルタントやマネージャーへとステップアップできる将来性の高い職種」（https://consulgo.jp/article/consulting-analyst/）
+  - 「中でも、戦略系コンサルティングファームでは、業界内のトッププレイヤーでも解決できない抽象的な課題に取り組むため、業界内外の知見を集約・転用して課題解決に臨む、という仕事の進め方を知り、知的好奇心を満たせるのではないか？と思いました」（https://my-vision.co.jp/success-stories/case216）
+  - 「具体的な転職活動の手順や準備すべきことも詳細に教えていただき、今後のイメージが明確になったため、このままこの方にお任せしたいと感じました」（https://my-vision.co.jp/success-stories/case216）
+  - 「戦略系コンサルティングファームでのキャリアアップを実現、次のステップを見据えて転職」（https://my-vision.co.jp/success-stories/case216）
+  - 「新卒で入った総合系コンサルティングファームで3年経ち、ステップアップのタイミングだと思ったからです」（https://my-vision.co.jp/success-stories/case216）
+  - 「将来的に事業会社に行くつもりでしたが、もう少しコンサルティングファームでステップアップしたいと思ったからです」（https://my-vision.co.jp/success-stories/case216）
+  - 「いきなり転職先のリストを紹介されるのではなく、私の理想のキャリアを実現するために、どういったキャリアステップで進んでいくのが良いのかについて親身に考えていただきました」（https://my-vision.co.jp/success-stories/case216）
   - 「知っているだけでコンサル未経験者であっても誰もが真似できる「コツ」」（https://note.com/taticodesportivo/n/nf0af68bfab8c）
   - 「キックオフのゴールは、現状仮説として考えている結論の初期共有とプロジェクトの進め方の合意」（https://note.com/taticodesportivo/n/nf0af68bfab8c）
-  - 「これは好き勝手な発言を繰り返す非論理的自由奔放型の人が会議で暴れだすのを防ぐのにも役立ちます」（https://note.com/taticodesportivo/n/nf0af68bfab8c）
-  - 「コンサルティング業界では、このピラミッド型の論点構造は「イシューツリー」や「イシューアナリシス」などと呼ばれますが、専門用語を覚えずとも「常にピラミッドを意識したコミュニケーションを取る」ことは、誰もが明日から取り入れられる簡単なコツです」（https://note.com/taticodesportivo/n/nf0af68bfab8c）
-  - 「その際、MECE（漏れなく、ダブりなく）のフレームワークを活用して情報を網羅的に分解することで、論理的な抜け漏れを防ぎ、調査対象を明確に特定できます」（https://note.kotora.jp/n/nc550a05c2c32?gs=3ec88e0a01f91a5df5b1f67b5a88a41f）
-  - 「「戦略コンサルタント」の仕事や採用動向、転職方法をご紹介していきます」（https://www.movin.co.jp/consul/career_works/analyst.html）
-  - 「未経験からコンサル転職を目指している方へ、その転職方法と積極採用＆未経験歓迎のコンサル求人情報をご紹介致します」（https://www.movin.co.jp/consul/career_works/analyst.html）
-  - 「Cursor /Claude Codeでコンサルプロジェクトを型化してみた｜河野将希 | Masaki Kono」（https://note.com/masakikono/n/n0f7faa03a113）
-  - 「Cursor /Claude Codeでコンサルプロジェクトを型化してみた」（https://note.com/masakikono/n/n0f7faa03a113）
-  - 「CursorとClaude Codeで使えるAgent Skillsを組み合わせて、コンサルティングプロジェクト全体のワークフローを型化してみました」（https://note.com/masakikono/n/n0f7faa03a113）
-  - 「本記事は、コンサルティングに従事している方や、プロジェクト型の仕事をしているビジネスパーソン向けの内容です」（https://note.com/masakikono/n/n0f7faa03a113）
-  - 「クライアントからテーマを受け取り、デスクリサーチとインタビューで示唆を出して報告書にまとめるリサーチ型のコンサルティング案件で、プロセスが明確に分かれるのでワークフローの型化に向いています」（https://note.com/masakikono/n/n0f7faa03a113）
-  - 「はAnthropic社が提供するコマンドライン型のAIエージェントツールです」（https://note.com/masakikono/n/n0f7faa03a113）
-  - 「」と呼ばれる拡張機能に対応しており、業務プロセスごとのルールや手順をスキルとして定義すれば、AIにドメイン固有のタスクを任せられるようになります」（https://note.com/masakikono/n/n0f7faa03a113）
-  - 「提案書から報告書まで13ステップを順に進め、各ステップ完了後に人間のレビューを挟みます」（https://note.com/masakikono/n/n0f7faa03a113）
 - 突き合わせ・推定：
+  - 「つまり「どの業界の、どんな課題を、どんな専門性で解くか」という掛け算が、入社した瞬間からキャリアの個性を作り始める設計になっている」（https://note.com/consulting_lab15/n/n08265e3c8f88）
+  - 「一般的には、初期段階で課題の整理と目標設定を行い、情報収集や仮説検証を経て解決策を提示」（https://consulgo.jp/article/consulting-project/）
+  - 「「目指す姿から逆算した計画」と「現場に寄り添う支援」の両面から、継続的な変革」（https://consulgo.jp/article/consulting-project/）
+  - 「とくに実績データとの比較検証で他社を上回る精度を示したことにより、調達・製造・出荷といった業務全体の再構築が進んでいます」（https://consulgo.jp/article/consulting-project/）
+  - 「仮説構築や改善策の精度に直結する重要な工程」（https://consulgo.jp/article/consulting-project/）
+  - 「5.仮説構築・検証」（https://consulgo.jp/article/consulting-project/）
+  - 「情報が一通り揃った段階で、課題の原因や改善の方向性について仮説を立てます」（https://consulgo.jp/article/consulting-project/）
+  - 「仮説を立てたあとは、追加のデータ分析や関係者へのヒアリングを通じて検証作業を進めていきます」（https://consulgo.jp/article/consulting-project/）
+  - 「検証の精度を高めるため、定量的なシミュレーションやパターン別のシナリオを設計することも」（https://consulgo.jp/article/consulting-project/）
+  - 「検証結果をもとに、現実的な改善策と実行計画を整理していきます」（https://consulgo.jp/article/consulting-project/）
+  - 「緊急性の高い調査や仮説検証を迅速に実現するセルフ型アンケートツール「QiQUMO」」（https://www.cross-m.co.jp/industries/consulting）
+  - 「緊急性の高い調査や初期段階での仮説検証に最適なサービスです」（https://www.cross-m.co.jp/industries/consulting）
+  - 「このレポートは、野村総合研究所と英オックスフォード大学の共同研究によるもので、10～20年後の姿として、タイトルの推計結果が示されました」（https://www.tiglon-partners.com/knowledge/a10bb00000055sdyaa/21457/）
   - 「健康リスクAI予測から効果シミュレーション、人的資本経営指標策定への試み — AIで健康投資の効果検証を支える経営へ —」（https://www.dir.co.jp/business/case/index.html）
   - 「キックオフのゴールは、現状仮説として考えている結論の初期共有とプロジェクトの進め方の合意」（https://note.com/taticodesportivo/n/nf0af68bfab8c）
-  - 「マネジャー「まだ仮説ベースですが、」（https://note.com/taticodesportivo/n/nf0af68bfab8c）
-  - 「市場は今後2週間で調査・深堀をしていきますが、概ね現状の仮説とズレない想定です」（https://note.com/taticodesportivo/n/nf0af68bfab8c）
-  - 「監査と保証業務の基礎知識 監査の定義と目的 監査は、企業等が作成する財務諸表の適正性や信頼性を検証するために、公認会計士や監査法人が実施する業務です」（https://www.kotora.jp/c/50381/）
-  - 「まずは効率的に全体像を把握し、仮説を立てた上でより深い分析へと進むのがプロフェッショナルの標準的なアプローチです」（https://note.kotora.jp/n/nc550a05c2c32?gs=3ec88e0a01f91a5df5b1f67b5a88a41f）
-  - 「リサーチの精度を高める鍵は、早い段階で仮説を立てることにあります」（https://note.kotora.jp/n/nc550a05c2c32?gs=3ec88e0a01f91a5df5b1f67b5a88a41f）
-  - 「このアプローチにより、初期の仮説の妥当性を検証し、不足している情報をピンポイントで特定できるようになります」（https://note.kotora.jp/n/nc550a05c2c32?gs=3ec88e0a01f91a5df5b1f67b5a88a41f）
-  - 「`interview-research-proposal`スキルが論点構造と初期仮説を生成する」（https://note.com/masakikono/n/n0f7faa03a113）
-  - 「生成された提案書には、調査の論点構造と各論点に対する初期仮説がセットで含まれています」（https://note.com/masakikono/n/n0f7faa03a113）
-  - 「この初期仮説をそのまま使うわけではなく、AIと何往復かやり取りしながら磨いていきます」（https://note.com/masakikono/n/n0f7faa03a113）
-  - 「「この論点は粒度が粗すぎる」「この仮説は前提が違う」「こっちの切り口のほうがクライアントの意思決定に直結する」そうしたフィードバックを重ねて、提案書として通用する水準まで引き上げます」（https://note.com/masakikono/n/n0f7faa03a113）
-  - 「デスクリサーチとインタビューで検証していく」（https://note.com/masakikono/n/n0f7faa03a113）
-  - 「生成AIの台頭により、データ分析や仮説構築の一部がAIに代替されつつあり、純粋な戦略ファームにとっての差別化がより問われる時代になっている」（https://note.com/domonjo01/n/nb4e1275569ed）
-  - 「生成AIによって「データ分析・仮説構築」の部分がAIに代替されつつある中で、純粋な戦略ファームの差別化が問われている」（https://note.com/domonjo01/n/nb4e1275569ed）
 - 一次情報の探し方：
-  - 「ニュースリリース、会社情報、採用、パブリシティ（書籍・刊行物）など」（https://www.dir.co.jp/business/case/index.html）
-  - 「情報の収集には、既存の資料や統計データを活用する【デスクリサーチ】と、実地訪問やインタビューを通じて一次情報を取得する【フィールドリサーチ】の2種類があります」（https://note.kotora.jp/n/nc550a05c2c32?gs=3ec88e0a01f91a5df5b1f67b5a88a41f）
-  - 「特定のサイト内を検索する「site:」や、ファイル形式を指定する「filetype:pdf」などのテクニックは、必要な情報へ最短距離でアクセスするために極めて有効です」（https://note.kotora.jp/n/nc550a05c2c32?gs=3ec88e0a01f91a5df5b1f67b5a88a41f）
-  - 「資料作成においては、結論を最初に提示し、それを裏付ける根拠を配置する「ピラミッド構造」の採用が基本となります」（https://note.kotora.jp/n/nc550a05c2c32?gs=3ec88e0a01f91a5df5b1f67b5a88a41f）
-  - 「公的機関・官公庁との仕事が多く、民間コンサルとは異なる社会的意義の仕事が多い」（https://note.com/domonjo01/n/nb4e1275569ed）
-  - 「情報の収集には、既存の資料や統計データを活用する【デスクリサーチ】と、実地訪問やインタビューを通じて一次情報を取得する【フィールドリサーチ】の2種類があります」（https://note.kotora.jp/n/nc550a05c2c32?gs=b4c6deab703e4e858260c1de0a2992be）
-  - 「特定のサイト内を検索する「site:」や、ファイル形式を指定する「filetype:pdf」などのテクニックは、必要な情報へ最短距離でアクセスするために極めて有効です」（https://note.kotora.jp/n/nc550a05c2c32?gs=b4c6deab703e4e858260c1de0a2992be）
-  - 「資料作成においては、結論を最初に提示し、それを裏付ける根拠を配置する「ピラミッド構造」の採用が基本となります」（https://note.kotora.jp/n/nc550a05c2c32?gs=b4c6deab703e4e858260c1de0a2992be）
-  - 「情報の収集には、既存の資料や統計データを活用する【デスクリサーチ】と、実地訪問やインタビューを通じて一次情報を取得する【フィールドリサーチ】の2種類があります」（https://note.kotora.jp/n/nc550a05c2c32?gs=6485e273784a2f0508874cc3eee3c51c）
-  - 「特定のサイト内を検索する「site:」や、ファイル形式を指定する「filetype:pdf」などのテクニックは、必要な情報へ最短距離でアクセスするために極めて有効です」（https://note.kotora.jp/n/nc550a05c2c32?gs=6485e273784a2f0508874cc3eee3c51c）
-  - 「資料作成においては、結論を最初に提示し、それを裏付ける根拠を配置する「ピラミッド構造」の採用が基本となります」（https://note.kotora.jp/n/nc550a05c2c32?gs=6485e273784a2f0508874cc3eee3c51c）
-  - 「決算説明会動画配信サービス（IR動画制作・ライブ配信）」（https://investmentbridge.co.jp/business/ir-consulting/column/analyst-report/）
-  - 「決算発表のタイミングに合わせてレポートが更新され、投資判断や目標株価の見直しが行われます」（https://investmentbridge.co.jp/business/ir-consulting/column/analyst-report/）
-  - 「情報の収集には、既存の資料や統計データを活用する【デスクリサーチ】と、実地訪問やインタビューを通じて一次情報を取得する【フィールドリサーチ】の2種類があります」（https://note.kotora.jp/n/nc550a05c2c32?gs=1d365b6097dc345200562619c5414e2d）
-  - 「特定のサイト内を検索する「site:」や、ファイル形式を指定する「filetype:pdf」などのテクニックは、必要な情報へ最短距離でアクセスするために極めて有効です」（https://note.kotora.jp/n/nc550a05c2c32?gs=1d365b6097dc345200562619c5414e2d）
+  - 「そして採用面で特徴的なのが「セクター（業界別）×ユニット（専門性別）」というマトリクス編成だ」（https://note.com/consulting_lab15/n/n08265e3c8f88）
+  - 「EYSCの採用広報を見ると、繰り返し強調されているのが「キャリアパスの広さ」だ」（https://note.com/consulting_lab15/n/n08265e3c8f88）
+  - 「当社では本投稿でご案内したリサーチ・トラックを含む三つのトラックのプロフェッショナルの採用を原則として常に実施しています」（https://note.com/logospartners/n/nf52c62f3e65d）
+  - 「事業会社での経験が長い方や、海外MBAを取得済みの方は、中途採用の場合、このコンサルタントから始まる方もいらっしゃいます」（https://career-incubation.co.jp/consulting/research/forefront/post-28.html）
+  - 「中途採用でコンサルティングファームへの転職をされる方の場合、まずはマネジャーのポジションを目指すことが最初のマイルストーンかと思います」（https://career-incubation.co.jp/consulting/research/forefront/post-28.html）
+  - 「担当をしてくれた町田さんが、コンサルティングファームや各ファームの求人に関して、表面的な内容だけでなく、所属しているコンサルタントの人柄や、実際のプロジェクト事例などの知識を多く有していたため、各ファームの特徴・傾向について確信を持ちながら面接を進めることが出来ました」（https://my-vision.co.jp/success-stories/case216）
+  - 「町田さんは戦略系コンサルティングファームの業界動向や採用のトレンドを熟知しており、私の経験であればどのファームに内定の可能性があるか？各ファームを目指す場合にはどんな対策がどの程度必要か？を忖度なく教えていただきました」（https://my-vision.co.jp/success-stories/case216）
+  - 「きっかけは、以前に転職活動をしていた知人が、人気企業にことごとく不採用になったという話を聞いたことでした」（https://my-vision.co.jp/success-stories/case216）
+  - 「しかし、営業職出身でも採用しているファームがあると山中 さんから伺い、コンサル業界を目指そうと思いました」（https://my-vision.co.jp/success-stories/case216）
+  - 「そこには第二新卒向けの求人も含まれていて、自分のキャリアでも幅広い選択肢があることが分かり、とても感動したことを覚えています」（https://my-vision.co.jp/success-stories/case216）
+  - 「24歳という年齢で転職できたことで、ポテンシャル枠としてこれまでの業務経験をあまり重視されずに採用されましたし、仮に5年後とかであれば取れる選択肢も一気に減っていたと思います」（https://my-vision.co.jp/success-stories/case216）
+  - 「実際に私が行きたいと思っていたファームは、既にITやDXなどの経験がある方でも採用されにくいぐらい難関のファームで、当然私の今の業務経験では難しいポジションでした」（https://my-vision.co.jp/success-stories/case216）
+  - 「自分に合った求人紹介だけでも本当に助かったのですが、選考対策も非常に手厚く、感謝しています」（https://my-vision.co.jp/success-stories/case216）
+  - 「横浜国立大学を卒業後、飲料メーカーに入社し、マーケティング職を経験し、その次に企画職として新規事業の立ち上げ、他に採用人事を経験しました」（https://my-vision.co.jp/success-stories/case216）
+  - 「過去の採用実績を元に、看護師からの挑戦であっても採用実績・内定可能性があるファームを探し出しご提案いただけ、大変助かりました」（https://my-vision.co.jp/success-stories/case216）
 - 失敗・落とし穴：
+  - 「※本サイトに掲載されている記事の内容は、正しく客観的な情報を提供するように務めていますが、情報に誤りがあったり、古くなっていることがあることをご了承願います」（https://consulgo.jp/article/consulting-project/）
+  - 「ただし、事業会社の選考と同じ感覚で臨むと、書類でも面接でも落ちやすくなるので注意が必要です」（https://www.tiglon-partners.com/knowledge/a10bb00000055sdyaa/21457/）
   - 「市場調査コンサルティング企業に依頼した際によく起きる失敗として、「調査してみたが、結局わかりきった事実しか得られなかった」というケースがあります」（https://www.macromill.com/service/column/entry-112/）
   - 「人間が調べると、知っている領域や過去の経験に引っ張られがちですが、AIにはそのバイアスがないぶん、情報収集がフラットです」（https://note.com/masakikono/n/n0f7faa03a113）
   - 「【心理学×社会心理学的バイアス】人はなぜ不合理な行動をとるのか？」（https://biz-con.plus/skillup-researchprocess/）
@@ -844,24 +846,22 @@
   - 「いかなる文献にも作者のバイアスが少なからずかかっているので何が事実で、どういった文脈で使われている言葉、数字なのかを見極めることを怠ってはならないのです」（https://note.com/lpkojitaku/n/n34c9eadcab84）
   - 「確かに、経験上アンケートにかいてある内容を鵜呑みにするのは危険であります」（https://note.com/lpkojitaku/n/n34c9eadcab84）
   - 「また、性別やライフスタイルの異なる消費者を同一グループに混ぜないように注意しよう」（https://note.com/lpkojitaku/n/n34c9eadcab84）
-  - 「今後、企業支援をする際にもＷｅｂ広告だけでなく経営全体を改善できるコンサルタントでない限り、仕事がＡｉに持っていかれるのは間違いないと思います」（https://note.com/lpkojitaku/n/n34c9eadcab84）
-  - 「入社後すぐにアナリストとして任されることが多い「デスクリサーチ」を例に方法と注意すべきポイントを解説」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
 - 実例：
+  - 「EYSCの職位は、下から順にコンサルタント（新卒はアナリストからのケースもあり）→シニアコンサルタント→マネージャー→シニアマネージャー→ディレクター→パートナーという6段階に分かれている」（https://note.com/consulting_lab15/n/n08265e3c8f88）
+  - 「新卒入社者でも20代でマネージャーに昇格するケースは珍しくなく、これがコンサル業界特有の「若くして責任を持つ」文化の象徴になっている」（https://note.com/consulting_lab15/n/n08265e3c8f88）
+  - 「例えばビジネスDDにおいては、コンサルティング・トラックと同様に消費者調査、有識者ヒアリング、デスクトップリサーチ、内部データ分析などをリードすることになります」（https://note.com/logospartners/n/nf52c62f3e65d）
+  - 「例えばリサーチアナリストの基本給は1,200万円であり、これはジュニアアソシエイトの基本給である1,750万円の約70%に相当しており、シニアリサーチアナリストの基本給は1,400万円でこれは対応するアソシエイトの2,000万円の70%となっています」（https://note.com/logospartners/n/nf52c62f3e65d）
+  - 「例えばある年度のコンサルティング・トラックの基本給に対する業績連動賞与の比率が30%であれば、リサーチ・トラックの比率は15%となります」（https://note.com/logospartners/n/nf52c62f3e65d）
+  - 「例えば、消費者調査などの調査技法の知見、特定業界の知見、ファームの分析手法の知見、などの分野でコンサルティング・トラックの対応する職位よりも深い知見を活用しながらプロジェクト（あるいはそれを超えてファーム）に貢献することが一例として挙げられます」（https://note.com/logospartners/n/nf52c62f3e65d）
+  - 「このアナリストのフェーズでは、「他社事例の調査」「アンケート等の分析」「インタビューの実施」「スライド単位での資料作成」などの業務を担うことが多いです」（https://career-incubation.co.jp/consulting/research/forefront/post-28.html）
+  - 「その後、ExcelやBIツールを使ってデータを加工・視覚化し、PowerPointで分析結果や提案資料を作成」（https://consulgo.jp/article/consulting-analyst/）
+  - 「分析結果をわかりやすく説明し、意思決定を支援できる力」（https://consulgo.jp/article/consulting-analyst/）
+  - 「実際の現場では、リサーチや分析を重ねた結果が、プロジェクトの意思決定や施策に活かされる場面が多く、」（https://consulgo.jp/article/consulting-analyst/）
+  - 「論理的思考力は先天的な資質だけでなく、日々の業務や読書、ケーススタディを通じて伸ばせるスキルであり、継続的なトレーニングが大きな武器になります」（https://consulgo.jp/article/consulting-analyst/）
+  - 「試験は一次・二次に分かれ、知識だけでなくケースに基づく実践的な課題解決能力も問われるため、アナリストとしての思考力を鍛えるには最適な資格といえます」（https://consulgo.jp/article/consulting-analyst/）
   - 「具体的にイメージを持っていただけるよう、ケーススタディのような形でご説明します」（https://note.com/taticodesportivo/n/nf0af68bfab8c）
   - 「先ほど台湾かタイがいいとおっしゃっていたけど、例えば、台湾なんてうちは全く手を出したことがないんだよなあ」（https://note.com/taticodesportivo/n/nf0af68bfab8c）
   - 「ケーススタディのため、トピックは限りなくシンプルな例にしていますし、マネジャーとアナリストの発言も意図的に落差の大きい内容にしています」（https://note.com/taticodesportivo/n/nf0af68bfab8c）
-  - 「今回のケーススタディのポイントは、以下の3点です」（https://note.com/taticodesportivo/n/nf0af68bfab8c）
-  - 「先のケーススタディで、マネジャーは初めに、結論とその根拠として論点が3つあることを述べた上で、各論点の詳細説明に入りました」（https://note.com/taticodesportivo/n/nf0af68bfab8c）
-  - 「結果として「分かりにくい人」という残念な烙印を押されてしまうのです」（https://note.com/taticodesportivo/n/nf0af68bfab8c）
-  - 「経営戦略室長の発言で「台湾かタイがいいとおっしゃっていたけど、例えば、台湾なんてうちは全く手を出したことがないんだよなあ」（https://note.com/taticodesportivo/n/nf0af68bfab8c）
-  - 「以上、ケーススタディから体感していただいた通り、外資系コンサルタントのように分かりやすいプレゼンをし、クライアントミーティングを的確にファシリテートして結論に導き、チームメンバーをリードしてプロジェクトを成功させるには、頭の片隅にピラミッドを置いておくことが欠かせません」（https://note.com/taticodesportivo/n/nf0af68bfab8c）
-  - 「例えば、新市場の可能性を探る際には「需要側」と「供給側」に分けて整理するなど、全体を構造的に捉えることが重要です」（https://note.kotora.jp/n/nc550a05c2c32?gs=3ec88e0a01f91a5df5b1f67b5a88a41f）
-  - 「結果として、アウトプットの説得力は格段に高まります」（https://note.kotora.jp/n/nc550a05c2c32?gs=3ec88e0a01f91a5df5b1f67b5a88a41f）
-  - 「【診断士2次試験・事例Ⅲ】営業面と生産面QCD改善で生産管理攻略」（https://biz-con.plus/skillup-researchprocess/）
-  - 「診断士2次試験の事例Ⅲは生産・技術戦略を問われる事例です」（https://biz-con.plus/skillup-researchprocess/）
-  - 「事例Ⅲは他事例と比較するとイメージがつきにくい方が多いため取り組みにくいイメージがありますが、試験で特定の生産・技術知識を問われることはありません」（https://biz-con.plus/skillup-researchprocess/）
-  - 「下記の表には該当しない例外的な給与や役職の事例も存在し、一概にこの給与というわけではありません」（https://www.movin.co.jp/consul/career_works/analyst.html）
-  - 「国内戦略コンサルティングファームのドリームインキュベータ（DI） でケース面接対策＋キャリアセミナーが開催されます」（https://www.movin.co.jp/consul/career_works/analyst.html）
 - 検索結果の抜粋：
   - 「【コンサル流】リサーチにおける考え方 - アーツアンドクラフツ株式会... — Sep 30, 2022 · 目次 [ ] リサーチの重要性 リサーチ方法（デスクリサーチ）の紹介 ①リサーチ目的の確認 ②リサーチプランの設計 ③リサーチの実施 ④アウトプットの作成 実例の紹介 ①リサーチの目的（実例） ②リサーチプランの設計（実例） ③リサーチの実施（実例）」（https://www.arts-crafts.co.jp/post-16243/）
   - 「【コンサル流】リサーチにおける考え方 - アーツアンドクラフツ株式会... — Sep 30, 2022 · 外資就活（2022）「調査・リサーチの成果を最大化する方法｜現役コンサルタントが語るプロフェッショナルの極意 (2)」 みずほ銀行（2022）「コンテンツ産業の展望 2022 ～日本企業の勝ち筋～」」（https://www.arts-crafts.co.jp/post-16243/）
@@ -882,6 +882,7 @@
 ## OSINT 企業調査の手法（調査報道・OSINTアナリスト）（OSINT company investigation methodology analyst）
 - 文脈：凄腕・OSINT
 - 手順・やり方：
+  - 「AIペネトレーションテストフレームワークがサイバー犯罪者のツールに」（https://codebook.machinarecord.com/cyber-intelligence/osint/15117/）
   - 「Magnet Forensics / FTKの使い方、応用方法」（https://yasashii-cybersecurity.com/osint-professional-techniques/）
   - 「AWS CloudTrail・Azure Monitor・GCP Audit Logsを使ったインシデント調査の手順と課題を初心者にも分かるよう完全解説」（https://yasashii-cybersecurity.com/osint-professional-techniques/）
   - 「本記事では、ITの知識がゼロでも理解できるよう、しくみから実際の操作手順・応用事例・そして「自分を守る対策」まで、一気通貫で解説します」（https://yasashii-cybersecurity.com/osint-professional-techniques/）
@@ -896,7 +897,6 @@
   - 「OSINTフレームワークは次の目的に使用できます」（https://www.crowdstrike.com/ja-jp/cybersecurity-101/threat-intelligence/open-source-intelligence-osint/）
   - 「ソース、ツール、方法、または目標でデータを分類する」（https://www.crowdstrike.com/ja-jp/cybersecurity-101/threat-intelligence/open-source-intelligence-osint/）
   - 「さらに、OSINTは近年、パブリックドメイン内の情報を安全かつ確実に使用する方法について議論を巻き起こしています」（https://www.crowdstrike.com/ja-jp/cybersecurity-101/threat-intelligence/open-source-intelligence-osint/）
-  - 「OSINTとは？意味・手法・ツールと、公開情報を効率的に集める方法【2026年】 | Octoparse」（https://www.octoparse.jp/blog/what-is-osint）
 - 突き合わせ・推定：
   - 「いずれも共通するのは、「公開情報を広く集め、突き合わせて意味を読む」という流れです」（https://www.octoparse.jp/blog/what-is-osint）
   - 「OSINTの精度は「どれだけ公開情報を集め、突き合わせられるか」で決まりますが、」（https://www.octoparse.jp/blog/what-is-osint）
@@ -6064,8 +6064,8 @@
   - 「AI SPREADSHEET AND SCRAPING TOOLS | PDF CHAT」（https://journaliststoolbox.ai/ai-driven-data-tools/）
 - 実例：
   - 「Examples of AI use with charts.」（https://journaliststoolbox.ai/ai-driven-data-tools/）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ20頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ20頁・検索12回）
 
 ## 名寄せの精度の測り方（正解の組・精度・再現率・F1・混入と落としの重み）（entity resolution evaluation precision recall F1 ground truth pairs）
 - 文脈：同一性
@@ -10980,11 +10980,11 @@
 
 ## 相手国の言語と政府ドメイン・ファイル形式で一次文書を探す逆方向の検索と、専門の書き手を推薦リストでたどる方法（調査報道・OSINT・GIJN）-求人 -就活（find hidden documents foreign language government domain filetype reverse search find experts newsletter recommendations OSINT）
 - 文脈：一次情報の探し方
-- 手順・やり方：記載なし（読んだ17頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ17頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ17頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ17頁・検索12回）
-- 実例：記載なし（読んだ17頁・検索12回）
+- 手順・やり方：記載なし（読んだ21頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ21頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ21頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ21頁・検索12回）
+- 実例：記載なし（読んだ21頁・検索12回）
 
 ## 要約・翻訳の段で1件の事例が「複数」「相次ぐ」に広がる誇張と日付の混同を原文照合で見つける手順（別のモデル・人での照合）-求人 -就活（detect overgeneralization single case to multiple in summaries date confusion verify against original text）
 - 文脈：検証
@@ -11066,18 +11066,28 @@
 ## 表のPDF・HTMLを文に平たくしたときの列ずれを見つけて直す方法（表の抜き出しの検証・列と見出しの対応・RAGの表の扱い）-求人 -就活（detect column misalignment when flattening tables from PDF HTML table extraction validation）
 - 文脈：method
 - 手順・やり方：
-  - 「Most published accuracy numbers exclude the hard tables. Read the methodology before you trust the percentage.」（https://parseur.com/blog/vision-ai-table-extraction）
-  - 「The last step has no OCR equivalent at all. The extraction checks its own arithmetic. Do the line totals sum to the subtotal? Does quantity times unit price equal the line total? Does previous balance plus credits minus debits equal the closing balance? Where the numbers disagree, the row gets flagged instead of shipped.」（https://parseur.com/blog/vision-ai-table-extraction）
-  - 「That last step is the difference between a tool that reads a table and a tool you can leave running while you do something else.」（https://parseur.com/blog/vision-ai-table-extraction）
-  - 「How to Evaluate Table Extraction on Your Own Documents」（https://parseur.com/blog/vision-ai-table-extraction）
-  - 「Optical character recognition turns images and scanned PDFs into machine-readable text. How OCR works step by step, where it is used, and how to pick software.」（https://parseur.com/blog/vision-ai-table-extraction）
-  - 「Invoice processing runs from receipt to payment. The AP workflow step by step, where manual entry costs you, and what AI automation changes for teams in 2026.」（https://parseur.com/blog/vision-ai-table-extraction）
-  - 「The questions teams actually ask once their extraction tool has mangled a table, from what breaks and why to how to test a replacement on your own documents.」（https://parseur.com/blog/vision-ai-table-extraction）
-  - 「No. Template-based extraction asks you to draw zones for every layout you receive, then redraw them whenever a format changes. AI extraction identifies fields by what they mean, so a new vendor with a new table layout needs no setup. Parseur's Vision AI engine extracts table fields automatically with no template step.」（https://parseur.com/blog/vision-ai-table-extraction）
-  - 「How to Extract Tables from PDF: Scale Structured Data Extraction」（https://www.llamaindex.ai/blog/how-to-extract-tables-from-pdf）
-  - 「rather than an isolated conversion step.」（https://www.llamaindex.ai/blog/how-to-extract-tables-from-pdf）
-  - 「Income Verification API: How to Automate Document-Based Income Checks at Scale」（https://www.llamaindex.ai/blog/how-to-extract-tables-from-pdf）
+  - 「Schema Drift: What It Is, Why It Breaks Pipelines, and How to Stop It」（https://www.llamaindex.ai/blog/how-to-extract-tables-from-pdf）
+  - 「How to Extract Data From PDFs Programmatically, Starting With What the File Actually Contains」（https://www.llamaindex.ai/blog/how-to-extract-tables-from-pdf）
+  - 「Heuristic methods and traditional models often rely on pre-defined rules or basic algorithms to detect and extract tables [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/）
+  - 「. The methodology is covered in」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/）
+  - 「The recent studies have extensively explored how to identify and extract tables from documents. Researchers have focused on detecting table structures using heuristic-based methods and deep learning techniques. For instance, Kieninger et al. [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/）
+  - 「], marking the initial use of machine learning methods in this area. Additionally, T. Kasar et al. [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/）
+  - 「Table detection methods have also incorporated probabilistic graphical models. In a study by Silva et al. [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/）
+  - 「3. Methodology」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/）
+  - 「The method employed in our model is analogous to that of the encoder/decoder network observed in the FCN [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/）
+  - 「Deep learning methodologies are strongly dependent on data and often need substantial quantities of training data in order to acquire proficient representations. Nevertheless, there is a dearth of datasets that are explicitly tailored for the purpose of table identification, such as the Marmot dataset [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/）
+  - 「Our study compared various methods for image and PDF processing in terms of accuracy.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/）
+  - 「summarizes the results, showcasing the performance of different methods, including Hsu et al. [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/）
+  - 「], and our proposed method TEM. Our approach demonstrated superior accuracy compared to existing methods, particularly in handling image inputs, achieving an accuracy of 0.876.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/）
+  - 「The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/）
+  - 「Silva A. Ph.D. Dissertation. University of Edinburgh; Edinburgh, UK: 2010. Parts That Add Up to a Whole: A Framework for the Analysis of Tables.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/）
 - 一次情報の探し方：
+  - 「How to Extract Data From PDFs Programmatically, Starting With What the File Actually Contains」（https://www.llamaindex.ai/blog/how-to-extract-tables-from-pdf）
+  - 「Our study compared various methods for image and PDF processing in terms of accuracy.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/）
+  - 「Extract table information from PDF files」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/）
+  - 「Shigarov A., Mikhailov A., Altaev A. Configurable table structure recognition in untagged pdf documents; Proceedings of the ACM Symposium on Document Engineering; San Jose, CA, USA. 20–23 August 2024.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/）
+  - 「Yildiz B., Kaiser K., Miksch S. pdf2table: A Method to Extract Table Information from PDF Files. In: Prasad B., editor. Proceedings of the 2nd Indian International Conference on Artificial Intelligence (IICAI); Pune, India. 20–22 December 2005; pp. 1773–1785.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/）
+  - 「PDF (1.3 MB)」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/）
   - 「best document processing tools for PDFs with tables」（https://parseur.com/blog/vision-ai-table-extraction）
   - 「Yours are worse than anyone's test set, and that is not a criticism of your filing.」（https://parseur.com/blog/vision-ai-table-extraction）
   - 「extracting tables from PDFs」（https://parseur.com/blog/vision-ai-table-extraction）
@@ -11087,18 +11097,15 @@
   - 「How do I extract tables from PDFs that have no gridlines?」（https://parseur.com/blog/vision-ai-table-extraction）
   - 「Footnote markers are the classic silent failure: a superscript reference gets read as a digit, or the footnote text becomes an extra data row. A tool that handles this keeps the marker as an attribute of the cell rather than part of its value, and keeps footnote text outside the table body. Check this on one real filing before you trust a quarter of them.」（https://parseur.com/blog/vision-ai-table-extraction）
   - 「How to Extract Tables from PDF: Scale Structured Data Extraction」（https://www.llamaindex.ai/blog/how-to-extract-tables-from-pdf）
-  - 「Why Extracting Tables from PDF Is Difficult」（https://www.llamaindex.ai/blog/how-to-extract-tables-from-pdf）
-  - 「Extracting Tables from PDF with LlamaParse」（https://www.llamaindex.ai/blog/how-to-extract-tables-from-pdf）
-  - 「file = client.files.create(file="./bank_statement.pdf", purpose="parse")」（https://www.llamaindex.ai/blog/how-to-extract-tables-from-pdf）
-  - 「file_obj = client.files.create(file="./bank_statement.pdf", purpose="extract")」（https://www.llamaindex.ai/blog/how-to-extract-tables-from-pdf）
-  - 「The same extraction, shown in the platform's results view below, makes the transformation explicit: a table locked inside a PDF becomes a set of typed records that a ledger, an ERP system, or an analytics environment can consume without further parsing.」（https://www.llamaindex.ai/blog/how-to-extract-tables-from-pdf）
 - 実例：
+  - 「Prior to the deep learning popularity, table detection primarily relied on heuristics or metadata. For example, TINTIN [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/）
+  - 「Tengli A., Yang Y., Ma N.L. Learning table extraction from examples; Proceedings of the 20th international conference on Computational Linguistics. Association for Computational Linguistics; Geneva, Switzerland. 23–27 August 2004; p. 987.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/）
   - 「Benchmarks built for the hard cases do exist.」（https://parseur.com/blog/vision-ai-table-extraction）
   - 「is the volume case: 5 to 50 line items per document, merged header cells, subtotals, taxes and discounts, and a different layout per supplier. A company handling 500 invoices a month at an average of 15 line items is rebuilding roughly 7,500 rows a month by hand every time the extraction misses. Automating document work of this kind has been shown to」（https://parseur.com/blog/vision-ai-table-extraction）
   - 「put GPT-4o at 89.6% and a specialized computer-vision pipeline at 87.8% on table similarity, then noted it had deliberately excluded tables with spanning cells and projected rows. The hard cases were not in the test. Treat vendor accuracy claims as a starting point and measure on your own documents.」（https://parseur.com/blog/vision-ai-table-extraction）
   - 「To demonstrate the workflow on a genuinely table-centric document, consider the bank statement shown below. Its core is a transaction register with dated rows, separate withdrawal and deposit columns, and a running balance, along with a summary block of period totals. This is a representative example of the tabular structure that automation depends on and that flat extraction handles poorly.」（https://www.llamaindex.ai/blog/how-to-extract-tables-from-pdf）
-- 突き合わせ・推定：記載なし（読んだ16頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ16頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ19頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ19頁・検索12回）
 
 ## 複数の観測（出典・AI）を合わせても同じ偏りは消えない：役割の入れ替え検査と、検出はOR・採用は多数決の使い分け（multi-source cross-check shared bias role swap majority voting vs any-alarm rule）
 - 文脈：突き合わせ
@@ -13452,7 +13459,7 @@
   - 「end of March, the file labeled ݐ ൌ 2012 , for example, consists of a large amount of」（https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf）
   - 「A part of the KJ FLG file is accompanied by the list of merging firm(s) in the case」（https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf）
   - 「dynamics of Japanese firms suffer from data truncation. For example, studies using」（https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf）
-- 一次情報の探し方：記載なし（読んだ23頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ12頁・検索12回）
 
 ## 速報の推計の片寄りと効率の検定（地域・項目ごと・基準改定を分ける）の解説と実例（testing unbiasedness and efficiency of first release estimates regional accounts revisions）
 - 文脈：突き合わせ
@@ -15582,85 +15589,85 @@
 ## 市場規模の供給側と需要側の突き合わせの実務（生産＋輸入−輸出・見かけの消費・貿易統計の品目番号・在庫の扱い・4-115）（apparent consumption production plus imports minus exports market sizing method trade statistics）
 - 文脈：推定
 - 手順・やり方：
-  - 「市場規模の調べ方・算出方法は？具体例および情報ソースなどを紹介 - 【公式】| 市場調査・マーケティングリサーチ会社のアスマーク」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「市場規模の調べ方・算出方法は？具体例および情報ソースなどを紹介」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「3つの算出方法」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「ご自身で算出可能な方法は、既存データで調査する（購入が必要な場合もある）手法とご自身で推計する方法の2つです」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「もう1つの方法は、消費者調査を専門とする調査会社に依頼する方法です」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「まず「市場規模」に関わる基本的な部分から、ご自身で推計する際の具体的なアプローチである「トップダウン」「ボトムアップ」「フェルミ推定」などの算出方法、消費者調査を専門とする調査会社に依頼する推計方法、市場規模を調査する上での注意点などについて解説」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「この数値は、対象とする製品や地域といった「市場の範囲」のほか、「集計方法（出荷ベースか販売ベースか、あるいはメーカー売上か小売売上か）」や「期間の設定」によって大きく変動します」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「この記事では、マーケティングにおける商品開発とは何かについて、その進め方や活用できるフレームワーク、さらには成功に導くための重要ポイントなどを解説します」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「＜関連コラム＞ 商品開発のフェーズとは？事例と各フェーズの進め方を解説」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「この記事では、商品開発における主要なフェーズの進め方について、具体的な事例を交えながら解説します」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「短期間で実施しやすく、同じ方法で再検証しやすい」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「しかし、参照する統計やレポートによって対象範囲や集計方法が異なる場合があるため、数値を扱う際は」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「官公庁が公表する統計や行政資料には、調査目的や対象、抽出・集計方法といった調査設計が詳細に明記されており、」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「調査データやレポートを活用する際は、製品範囲や地域などの定義、回答の集計方法、輸出入の扱いを必ずチェックしましょう」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「＜関連コラム＞ 市場調査の依頼方法は？相場（費用感）や成功させるためのポイントなど紹介」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
+  - 「■ AIサーバー・データセンター向けAIサーバーの大型基板、高多層基板、重量部品への対応に必要となる実装技術を分析しています」（https://note.com/wish11_11/store）
+  - 「・大型基板の搬送・支持・重量部品の装着・基板反りへの対応・隠れたはんだ接合部の検査・高密度実装への対応・電源基板の製造・ネットワーク関連基板・X線検査の適用・機能試験工程・新規ラインと既存設備の活用AIサーバーの完成品需要を、そのまま基板実装設備の需要とみなすのではなく、実際にどの企業がどの基板を製造し、どの工程を担当するのかという視点から分析しています」（https://note.com/wish11_11/store）
+  - 「・市場予測が成立する条件・設備投資の先行指標・成長分野と設備需要の関係・受注と売上の時間差・設備価格と製品構成の変化・技術的な参入障壁・既存設備との競合・新規設備と部分更新の比較・工場別の営業仮説・採用条件と評価方法・事業化を進める条件・事業化を保留する条件・市場予測を見直す条件独自見解については、その根拠、成立条件、別の解釈が成立する可能性、今後の確認事項を整理しています」（https://note.com/wish11_11/store）
+  - 「1．範囲と使い方2．企業・組織データ3．製品・機種データ4．装置仕様・性能条件5．過去実績原表6．年次予測7．予測明細8．市場起点9．世界市場金額の予測仮定10．日本の輸出実績11．日本の第4四半期試算・為替12．日本の輸出予測仮定13．用途別負荷予測仮定14．用途・顧客区分15．地域別分析16．企業間の公表関係17．設備投資案件18．投資採算入力19．投資採算結果20．採算比較事例21．規格・制度22．競合比較23．提案条件24．提案先候補25．営業・事業機会の判断26．予測モデルの感度分析27．市場監視指標28．独自見解対応表29．独自見解・分析データ30．出典台帳31．追加確認事項32．データ辞書と更新方法企業・機種・案件などを識別するIDや出典IDを利用することで、関連情報を参照できます」（https://note.com/wish11_11/store）
+  - 「【商品仕様】発行者：製造業サプライチェーン研究所商品名：世界SMT・基板実装設備市場 2027–2032調査基準日：2026年11月29日市場予測対象期間：2027～2032年対象地域：世界言語：日本語市場予測通貨：名目米ドル（USD）提供形式：ZIPファイルファイル容量：約3.34MB収録ファイル数：4ファイル・市場調査レポート本編PDF・事業部向け要約PDF・Excelデータモデル・PowerPoint説明資料提供方法：デジタルダウンロード販売形式：買い切り【ご購入前にご確認ください】本レポートは、公開資料、業界統計、企業の公式発表および製造業サプライチェーン研究所による条件付き試算・独自分析に基づいて制作しています」（https://note.com/wish11_11/store）
+  - 「1．PoL（負荷点）向け磁性部品2032年基準市場規模：約2億7,710万米ドルGPU・ASIC向け多相電源、パワーインダクタ、結合型インダクタ、TLVR用磁性部品、補償インダクタなどを対象とします」（https://note.com/wish11_11/store）
+  - 「第6章 製品仕様・電源方式・代替技術パワーインダクタ、結合型インダクタ、TLVR、補償インダクタ、トランス、チョークなどの製品技術を分析しています」（https://note.com/wish11_11/store）
+  - 「また、メーカーが公開するインダクタについて、型番、電気特性、測定条件、温度特性などの比較データを収録しています」（https://note.com/wish11_11/store）
+  - 「2．企業・製品・調査根拠データベースExcel（全18シート）・調査範囲・企業・組織・製品・対象・仕様・条件・メーカー仕様補足・仕様型番索引・過去開示・指標・採用・供給関係・地域・役割・案件・稼働・価格原表・採算計算・規格・知財・提案先・参入判断・分析論点と参照・未確認・反証・出典・辞書・更新履歴企業情報、製品情報、技術仕様、公開価格、採用・供給関係、需要指標、案件情報、調査出典などを整理しています」（https://note.com/wish11_11/store）
+  - 「3．購入者向け利用ガイドPDF（全3ページ）目的別の資料の利用方法、予測Excelの再計算手順、出典との照合方法、データ定義、利用時の注意事項を整理しています」（https://note.com/wish11_11/store）
+  - 「【このような企業におすすめします】・インダクタ、チョークコイル、トランスメーカー・フェライトコアメーカー・金属磁性粉末メーカー・軟磁性材料メーカー・磁性部品用材料メーカー・銅線、平角線、巻線材料メーカー・絶縁材料、封止樹脂メーカー・電源装置、DC/DCコンバータメーカー・パワーモジュールメーカー・パワー半導体メーカー・電子部品メーカー・プリント基板メーカー・EMS企業・磁性部品製造装置メーカー・成形機、巻線機、接合装置メーカー・電子部品検査・測定機器メーカー・電子部品・工業材料専門商社・AIサーバー関連市場への新規参入を検討している企業【部門別の活用方法】研究開発部門次世代AIサーバー向けインダクタ、高電流対応磁性部品、高周波対応磁性材料、低損失材料、高電圧対応トランスなどの研究開発テーマを検討するための参考資料として活用できます」（https://note.com/wish11_11/store）
+  - 「市場が拡大していても、部品点数の削減、電源モジュールへの内蔵化、電源方式の変更によって、従来型製品の需要が伸びない可能性があります」（https://note.com/wish11_11/store）
+  - 「一方で、新たな電源構造への対応によって、高電流、低損失、高耐熱、高絶縁、小型化に対応する部品や材料に事業機会が生まれる可能性もあります」（https://note.com/wish11_11/store）
+  - 「【商品仕様】商品名：世界AIサーバー用インダクタ・磁性部品市場 2027–2032発行者：製造業サプライチェーン研究所調査基準日：2026年11月28日市場予測期間：2027～2032年調査対象：世界市場収録言語：日本語市場予測通貨：米ドル（USD）販売価格：660,000円（税込）提供方法：デジタルダウンロード提供形式：ZIPファイル1点（約6.4MB）収録ファイル数：全6ファイル・本編市場調査レポートPDF：361ページ・調査要約PDF：10ページ・購入者向け利用ガイドPDF：3ページ・市場予測Excel：9シート・調査根拠データベースExcel：18シート・PowerPoint説明資料：18枚PDF合計：374ページExcel合計：27シート買い切り型のデジタル商品です」（https://note.com/wish11_11/store）
+  - 「ラックから出る熱のうち液冷で処理する分と、空調側に残る分を分けて考える手順も収録しています」（https://note.com/wish11_11/store）
 - 突き合わせ・推定：
-  - 「ご自身で算出可能な方法は、既存データで調査する（購入が必要な場合もある）手法とご自身で推計する方法の2つです」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「ネットリサーチ（Webアンケート）を実施し、そのデータを必要に応じて拡大推計する形で推計します」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「まず「市場規模」に関わる基本的な部分から、ご自身で推計する際の具体的なアプローチである「トップダウン」「ボトムアップ」「フェルミ推定」などの算出方法、消費者調査を専門とする調査会社に依頼する推計方法、市場規模を調査する上での注意点などについて解説」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「市場規模を把握することは、市場の成長性や参入余地の見極め、売上目標や投資額の妥当性の検証など、」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「短期間で実施しやすく、同じ方法で再検証しやすい」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「まずは信頼できるデータを集め、定義や対象範囲を整理しながら、複数の情報源を突き合わせて検証するのが基本です」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「資料内には出荷量や生産量、事業所数、売上高など、市場規模の推計に直結する指標が数多く掲載されています」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「これらの公開データを土台にして前提条件を整理すれば、推計の客観的な根拠を明確に示せるようになります」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「し、他の情報源と突き合わせることでデータの信頼性をさらに高めることができます」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「産業調査を専門とする調査会社の調査データや民間データベースの強みは、市場規模の推計だけでなく、」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「どの企業やチャネルを対象にしているのか、どのような推計ロジックを用いているのか、単なる二次引用が重なったデータではないか、といった点を確認しなければ、見た目は精密でも「根拠の薄い引用」になってしまいます」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「市場規模の算出方法（専門調査会社に依頼して推計する）」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「自社の課題や目的に合わせた「オーダーメイドの市場規模推計」が可能」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「ネットリサーチ（Webアンケート）を用いた市場規模の推計」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「この調査手法を用いた市場規模の推計では、主に需要側（消費者・ユーザー起点）のアプローチを活用し、以下のような計算式で市場規模を拡大推計」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
+  - 「https://the-supplier-jp.com/estimate/?utm_source=stores&utm_medium=referral&utm_campaign=corporate_quote&utm_content=store_guideストアでご注文いただいたダウンロード商品は、購入後の案内から取得できます」（https://note.com/wish11_11/store）
+  - 「出典や調査時点を示し、公開情報と分析・推計を区別しています」（https://note.com/wish11_11/store）
+  - 「・企業名・工場・拠点名・所在国・地域・製造用途・公表された設備投資内容・新設・増設・稼働などの案件段階・対象工程・設備・部材の提案仮説・次に確認すべき項目・参照元情報すでに設備が導入されている工場に対しても、保守、交換部品、消耗品、治具、フィーダー、検査工程の改善など、新たな営業機会を検討するための視点を収録しています」（https://note.com/wish11_11/store）
+  - 「なお、地域別分析は公開された工場情報、関連指標、事業環境を対象としており、地域別の市場金額を一律に推計したものではありません」（https://note.com/wish11_11/store）
+  - 「・市場予測が成立する条件・設備投資の先行指標・成長分野と設備需要の関係・受注と売上の時間差・設備価格と製品構成の変化・技術的な参入障壁・既存設備との競合・新規設備と部分更新の比較・工場別の営業仮説・採用条件と評価方法・事業化を進める条件・事業化を保留する条件・市場予測を見直す条件独自見解については、その根拠、成立条件、別の解釈が成立する可能性、今後の確認事項を整理しています」（https://note.com/wish11_11/store）
+  - 「公開情報と研究所による推計・分析を区別することで、購入企業が自社の調査や事業計画に活用しやすい構成としています」（https://note.com/wish11_11/store）
+  - 「技術発表、ラボ検証、商用サービス提供、設備稼働、部品採用を区別し、実際の商談や設計提案につなげるための確認事項を整理しています」（https://note.com/wish11_11/store）
+  - 「本編の分析内容と調査根拠を照合しながら、競合製品の比較、提案先候補の選定、製品開発テーマの検討、調達先の調査に活用できます」（https://note.com/wish11_11/store）
+  - 「3．購入者向け利用ガイドPDF（全3ページ）目的別の資料の利用方法、予測Excelの再計算手順、出典との照合方法、データ定義、利用時の注意事項を整理しています」（https://note.com/wish11_11/store）
+  - 「また、公開情報、第三者予測、独自推計、分析上の見解、未確認事項を区別し、調査結果を社内で検証・再利用できる構成としています」（https://note.com/wish11_11/store）
+  - 「【ご購入前にご確認ください】本レポートの市場予測は、調査基準日時点の公開情報、第三者推計、独自の分析および設定した前提条件に基づく試算です」（https://note.com/wish11_11/store）
+  - 「見積書の発行https://the-supplier-jp.com/estimate/法人購入のお問い合わせinfo@the-supplier-jp.com【市場予測で確認できること】世界の液対液CDU完成機の年間調達評価額は、基準ケースで2027年13.69億米ドル、2030年20.40億米ドル、2032年20.94億米ドル」（https://note.com/wish11_11/store）
+  - 「部材ごとの集計単位を確認して、自社の見積単位と照合できます」（https://note.com/wish11_11/store）
+  - 「https://the-supplier-jp.com/estimate/請求書払い・銀行振込をご希望の場合は、ページ下部の「このアイテムについて問い合わせる」からご相談ください」（https://note.com/wish11_11/store）
+  - 「■ 主な調査対象・参照資料・経済産業省 生産動態統計・電子情報技術産業協会（JEITA）・財務省 貿易統計・国際貿易統計・中国電子元件行業協会の市場推計を引用した公開資料・国際エネルギー機関（IEA）・村田製作所・ニチコン・NVIDIA・Open Compute Project（OCP）・Texas Instruments・NASA・国際電気標準会議（IEC）・EU関連規制資料・米連邦準備制度の為替統計公的統計、企業公表資料、技術資料、第三者推計、独自試算を区別し、数値の対象範囲や前提条件を確認できるようにしています」（https://note.com/wish11_11/store）
 - 一次情報の探し方：
-  - 「しかし、参照する統計やレポートによって対象範囲や集計方法が異なる場合があるため、数値を扱う際は」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「一次情報に近いデータから順にアプローチし、整理済みのレポートで補完する」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「具体的には、官公庁の公的統計や業界団体のデータで市場の「全体像（総量）」を把握します」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「官公庁が公表する統計や行政資料には、調査目的や対象、抽出・集計方法といった調査設計が詳細に明記されており、」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「各府省等が公表する統計データ、公表予定、新着情報、調査票項目情報などの各種統計情報を閲覧することが可能です」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「総務省統計局、統計研究研修所の共同運営」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「対象とする市場がBtoB分野なのか、モノ（製造業）中心なのか、あるいはサービス産業なのかによって最適な統計は異なります」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「自社の調査目的に合致した統計を選択すること」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「たとえ統計データそのものが正確であっても、解釈や読み替えを誤ると、全く別の市場を測定してしまうことになりかねません」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「業界団体や協会が発行する調査データやレポートには、会員企業へのアンケート結果や出荷・販売実績、需給見通しなどが掲載されています」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「これらは官公庁の統計とは異なる独自の製品カテゴリや用途区分で集計されていることが多いため、」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「代表的な業界団体・協会の調査データを下表にまとめました」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「業況調査集計結果では、有料職業紹介事業の常用求人数、新規求職申込件数、常用就職件数、手数料額について、会員企業の実績を集計したデータが確認できます」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「生産統計（数字でわかる！見て学ぶ！2026」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「既存の統計データや業界レポートが存在しない新しい市場やニッチなカテゴリ、あるいは自社独自のターゲット定義で市場規模を把握したい場合は、」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
+  - 「■ 法人購入・無料PDF見積書社内稟議や購買申請用の見積書は、対象商品を選び、会社名・担当者名を入力して発行できます」（https://note.com/wish11_11/store）
+  - 「https://seizougyousapuraiche.stores.jp/inquiry■ 調査方針企業の公式発表、IR資料、公的統計、業界団体資料などの公開情報を中心に収集・整理しています」（https://note.com/wish11_11/store）
+  - 「設備投資計画や企業情報は更新されるため、重要な取引・投資判断の前には最新の一次情報をご確認ください」（https://note.com/wish11_11/store）
+  - 「世界SMT・基板実装設備市場 2027–2032｜本編PDF358ページ＋Excel32シート＋PowerPoint【市場調査レポート】」（https://note.com/wish11_11/store）
+  - 「世界SMT・基板実装設備市場 2027–2032｜AIサーバー・車載・産業機器の需要予測・工場別設備投資・160機種比較｜本編PDF358ページ＋Excel32シート＋PowerPoint【市場調査レポート】2032年の世界SMT・基板実装設備市場は、主要5分類の基準ケースで約101.6億米ドル」（https://note.com/wish11_11/store）
+  - 「本レポートは、これらの疑問に対して、世界市場の予測、設備メーカーの製品比較、工場別設備投資案件、技術的な採用条件、調達構造、設備投資採算を一体化して分析した、製造業の事業部門向け市場調査資料です」（https://note.com/wish11_11/store）
+  - 「本編PDF358ページに加え、32シートで構成されるExcelデータモデル、事業部向け要約PDF、PowerPoint説明資料を収録しています」（https://note.com/wish11_11/store）
+  - 「・市場予測が成立する条件・設備投資の先行指標・成長分野と設備需要の関係・受注と売上の時間差・設備価格と製品構成の変化・技術的な参入障壁・既存設備との競合・新規設備と部分更新の比較・工場別の営業仮説・採用条件と評価方法・事業化を進める条件・事業化を保留する条件・市場予測を見直す条件独自見解については、その根拠、成立条件、別の解釈が成立する可能性、今後の確認事項を整理しています」（https://note.com/wish11_11/store）
+  - 「【本編PDF358ページの目次】事業部向け要約第1章 対象・定義・エビデンス第2章 供給統計と市場基準値第3章 用途別需要と先行指標第4章 基板実装工程・技術と検収第5章 装置選定・機種別比較第6章 競争と企業別比較第7章 工場投資と営業機会第8章 2027～2032年の条件別予測第9章 価格形成・商流・TCO第10章 地域別営業・参入条件第11章 規格・規制と採用プロセス第12章 事業部の判断・観測・再評価出典台帳【付属Excelデータモデル・全32シート】PDFの閲覧に加え、調査データを自社の分析や営業戦略の検討に活用できるExcelファイルを付属しています」（https://note.com/wish11_11/store）
+  - 「PDFだけでは難しいデータの抽出、比較、並べ替え、自社資料への整理などにも活用できます」（https://note.com/wish11_11/store）
+  - 「【571件の出典台帳を収録】政府機関、業界団体、企業の公式発表、決算資料、統合報告書、製品仕様資料、工場関連情報、規格発行主体などの公開資料を調査しています」（https://note.com/wish11_11/store）
+  - 「【事業部向け要約PDF・9ページ】358ページの本編をすべて読む時間がない方に向けて、主要な調査結果をまとめた要約資料を収録しています」（https://note.com/wish11_11/store）
+  - 「【商品仕様】発行者：製造業サプライチェーン研究所商品名：世界SMT・基板実装設備市場 2027–2032調査基準日：2026年11月29日市場予測対象期間：2027～2032年対象地域：世界言語：日本語市場予測通貨：名目米ドル（USD）提供形式：ZIPファイルファイル容量：約3.34MB収録ファイル数：4ファイル・市場調査レポート本編PDF・事業部向け要約PDF・Excelデータモデル・PowerPoint説明資料提供方法：デジタルダウンロード販売形式：買い切り【ご購入前にご確認ください】本レポートは、公開資料、業界統計、企業の公式発表および製造業サプライチェーン研究所による条件付き試算・独自分析に基づいて制作しています」（https://note.com/wish11_11/store）
+  - 「世界AIサーバー用インダクタ・磁性部品市場 2027–2032｜本編PDF361ページ＋Excel2冊＋PowerPoint【市場調査レポート】」（https://note.com/wish11_11/store）
+  - 「世界AIサーバー用インダクタ・磁性部品市場 2027–2032｜電源方式別需要予測・磁性材料・製造工程・主要企業・設計採用先｜本編PDF361ページ＋Excel2冊＋PowerPoint【市場調査レポート】2032年、世界のAIサーバー用インダクタ・磁性部品市場は、基準シナリオで約5億3,190万米ドルに達すると試算されます」（https://note.com/wish11_11/store）
 - 失敗・落とし穴：
+  - 「・搭載速度・搭載精度・対応基板寸法・対応部品・基板搬送条件・検査対象・測定条件・適用用途・実機評価時の確認事項・公称性能を比較する際の注意点単純なカタログスペックの比較だけではなく、実際の量産条件で装置を評価する際の論点を整理しています」（https://note.com/wish11_11/store）
+  - 「企業の売上や受注の公表値を利用する際には、半導体関連事業、装置事業、サービス事業などの集計範囲の違いにも注意しています」（https://note.com/wish11_11/store）
+  - 「サーバー売上高、出荷台数、GPU搭載数、ラック数の違いにも注意して分析しています」（https://note.com/wish11_11/store）
+  - 「公開されている販売価格と実際のメーカー出荷単価を区別し、事業採算を検討する際の注意点を収録しています」（https://note.com/wish11_11/store）
+  - 「3．購入者向け利用ガイドPDF（全3ページ）目的別の資料の利用方法、予測Excelの再計算手順、出典との照合方法、データ定義、利用時の注意事項を整理しています」（https://note.com/wish11_11/store）
+  - 「■ 製品方式別の調査内容【積層セラミックコンデンサ（MLCC）】AIサーバー、車載電子機器、通信機器、産業機器などで使用されるMLCCについて、世界需要数量のシナリオ、実効容量、DCバイアス特性、温度特性、周波数特性、基板応力などを整理しています」（https://note.com/wish11_11/store）
+  - 「・静電容量・実効容量・定格電圧・DCバイアス特性・周波数特性・ESR・リプル電流・耐熱性・耐湿性・絶縁特性・機械的応力・基板実装後の特性・充放電サイクル・製品寿命・材料適合性・品質承認・供給継続性・代替品評価・製造拠点・変更通知（PCN）製品開発部門、品質保証部門、調達部門が、代替製品や新規供給先を評価する際の確認項目として活用できます」（https://note.com/wish11_11/store）
+  - 「━━━━━━━━━━━━━━━━━━■ ご購入にあたっての注意事項━━━━━━━━━━━━━━━━━━本資料は、調査基準日時点の公開情報、企業公式発表、市場調査資料などを基に、製造業サプライチェーン研究所が独自に整理・分析したものです」（https://note.com/wish11_11/store）
+  - 「失敗した試作の原線、端末部品、再評価工数を誰が負担するかも発注書で定める」（https://note.com/wish11_11/store）
+  - 「容量、電圧、ケース、温度特性、DCバイアスなどを比較し、対象品番の評価・承認と供給を確認」（https://note.com/wish11_11/store）
+  - 「アンケートを作るにあたり、よくある失敗例と失敗しないための……」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
   - 「相関係数とは？求め方や意味、見方、注意点などについて解説」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
   - 「まず「市場規模」に関わる基本的な部分から、ご自身で推計する際の具体的なアプローチである「トップダウン」「ボトムアップ」「フェルミ推定」などの算出方法、消費者調査を専門とする調査会社に依頼する推計方法、市場規模を調査する上での注意点などについて解説」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
   - 「実際にデータを利用する際は、調査対象が全数か抽出か、特定の規模制限があるかといった点に注意が必要です」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
   - 「ただし、これらのデータは基本的に会員企業の数値に基づいている点に注意が必要です」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「この手法で最も注意すべきは、」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「もう一つの落とし穴は、」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「乖離が大きい場合は、定義のズレや前提の誤りを点検する重要な手がかりになります」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「● 設問設計による回答バイアスを最小限に抑えたい」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「「フェルミ推定」という言葉は聞いたことがあっても、具体的に何を問われ、面接官は何を見ているのかがわかっていない状態では、対策の方向を誤りがちです」（https://akagiconsulting.com/blog/fermi-estimate/3502/）
-  - 「市場規模のフェルミ推定では、同じような失敗パターンが繰り返し見られます」（https://akagiconsulting.com/blog/fermi-estimate/3502/）
-  - 「代表的な失敗を型として押さえておくと、本番での減点を避けやすくなります」（https://akagiconsulting.com/blog/fermi-estimate/3502/）
-  - 「まず押さえておきたいのは、「市場規模」というお題を受け取った直後、対象範囲を面接官とすり合わせないまま計算に入ってしまう失敗です」（https://akagiconsulting.com/blog/fermi-estimate/3502/）
-  - 「需要側と供給側のどちらか一方だけで計算し、突き合わせをせずに結論としてしまう失敗もあります」（https://akagiconsulting.com/blog/fermi-estimate/3502/）
-  - 「仮定の数値に根拠を示さず、勢いだけで数字を当てはめてしまう失敗も見られます」（https://akagiconsulting.com/blog/fermi-estimate/3502/）
-  - 「これら4つの失敗に共通するのは、分解の根拠を面接官に説明できていない点です」（https://akagiconsulting.com/blog/fermi-estimate/3502/）
 - 実例：
-  - 「これらの前提を事前に整理しておくことで、調査結果の説得力は格段に向上します」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「＜関連コラム＞ 商品開発のフェーズとは？事例と各フェーズの進め方を解説」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「この記事では、商品開発における主要なフェーズの進め方について、具体的な事例を交えながら解説します」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「業界団体や協会が発行する調査データやレポートには、会員企業へのアンケート結果や出荷・販売実績、需給見通しなどが掲載されています」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「人材紹介大手3社転職実績集計結果」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「業況調査集計結果では、有料職業紹介事業の常用求人数、新規求職申込件数、常用就職件数、手数料額について、会員企業の実績を集計したデータが確認できます」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「また、人材紹介大手3社転職実績集計結果では、転職紹介実績の推移や転職紹介人数推移などが確認できます」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「たとえば、新規参入の判断においては、市場全体の把握よりも、価格帯別・顧客業種別の構成や、勝ち筋に直結する「顧客の購買プロセス」といった具体的なデータの方が、価値が高いケースも多々あります」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「既存のレポートが存在していても、地域や用途、販売チャネルなどの切り口が自社の想定と異なれば、そのまま実務に活用できないケースが多いためです」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「前提条件の置き方によって結果が大きく変動します」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「その反面、元データの定義が自社の狙いと少しでもズレていると、最終的な算出結果に大きな誤差が生じるリスクも含んでいます」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「東京都内の小売店舗数 × 1店舗あたりの平均冷凍ショーケース（扉）数 × 1扉あたりの平均陳列パック数 × 1日の棚回転率（％） × 1パックあたりの平均単価 × 1年の営業日」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「結果を左右する重要なパラメータを見極めること」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「※ 感度分析とは、前提条件や入力変数（パラメータ）を変化させた際に、それが最終的な出力結果（利益、解析の結論など）にどの程度の影響を与えるかを定量的に確認・評価する手法です」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「複数社で同様の逆算を行い、結果が近いレンジに収束するかを確認する」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
+  - 「世界SMT・基板実装設備市場 2027–2032｜AIサーバー・車載・産業機器の需要予測・工場別設備投資・160機種比較｜本編PDF358ページ＋Excel32シート＋PowerPoint【市場調査レポート】2032年の世界SMT・基板実装設備市場は、主要5分類の基準ケースで約101.6億米ドル」（https://note.com/wish11_11/store）
+  - 「■ 基準ケース2027年：76.71億米ドル2028年：82.48億米ドル2029年：87.79億米ドル2030年：92.64億米ドル2031年：97.13億米ドル2032年：101.61億米ドル年平均成長率：5.8％■ 下振れケース2027年：71.84億米ドル2032年：77.78億米ドル年平均成長率：1.6％■ 上振れケース2027年：84.68億米ドル2032年：138.74億米ドル年平均成長率：10.4％AIサーバー関連の設備投資、既存ラインの更新、検査工程の高度化、設備発注の前倒しと反動などを考慮し、異なる条件下で市場規模がどのように変化するのかを分析しています」（https://note.com/wish11_11/store）
+  - 「・部品装着設備・検査設備・接合設備・印刷設備・その他の工程自動化設備基準ケースでは、2027年から2032年にかけて、部品装着設備市場が約7.62億米ドル、検査設備市場が約6.39億米ドル増加すると試算しています」（https://note.com/wish11_11/store）
+  - 「・品種切替時間の短縮・フィーダー交換・治具の共通化・段取り工数の削減・少量生産ラインの自動化・既存設備の延命・設備保守と更新・生産性改善2027年を100とした2032年の基板処理負荷指数は、基準ケースで以下のとおりです」（https://note.com/wish11_11/store）
+  - 「主な調査事例・富士プリント工業・東北タツミ・大日工業・デンソー・Wiwynn・Wistron・Hon Hai（鴻海精密工業）工場の設備投資情報を一覧化するだけではなく、営業活動に結び付けるための確認事項を整理しています」（https://note.com/wish11_11/store）
+  - 「1．範囲と使い方2．企業・組織データ3．製品・機種データ4．装置仕様・性能条件5．過去実績原表6．年次予測7．予測明細8．市場起点9．世界市場金額の予測仮定10．日本の輸出実績11．日本の第4四半期試算・為替12．日本の輸出予測仮定13．用途別負荷予測仮定14．用途・顧客区分15．地域別分析16．企業間の公表関係17．設備投資案件18．投資採算入力19．投資採算結果20．採算比較事例21．規格・制度22．競合比較23．提案条件24．提案先候補25．営業・事業機会の判断26．予測モデルの感度分析27．市場監視指標28．独自見解対応表29．独自見解・分析データ30．出典台帳31．追加確認事項32．データ辞書と更新方法企業・機種・案件などを識別するIDや出典IDを利用することで、関連情報を参照できます」（https://note.com/wish11_11/store）
+  - 「また、市場予測の入力条件を変更し、異なる成長率や投資条件による予測結果を検討できます」（https://note.com/wish11_11/store）
+  - 「調査結果の根拠を確認したい場合や、自社で追加調査を行う場合にも活用できます」（https://note.com/wish11_11/store）
+  - 「【事業部向け要約PDF・9ページ】358ページの本編をすべて読む時間がない方に向けて、主要な調査結果をまとめた要約資料を収録しています」（https://note.com/wish11_11/store）
+  - 「【PowerPoint説明資料・18枚】市場調査の結果を社内で共有するためのPowerPoint資料を収録しています」（https://note.com/wish11_11/store）
+  - 「第3章 公開実績・過去比較と2027年の基準AIサーバーの出荷動向、公開市場指標、企業開示、設備稼働事例などから、将来需要を予測するための基準を整理しています」（https://note.com/wish11_11/store）
+  - 「第13章 公表事例の比較と商流AIサーバー、クラウドサービス、データセンター、電源関連技術の公表事例を分析しています」（https://note.com/wish11_11/store）
+  - 「・NVIDIA・AMD・Microsoft・Amazon Web Services（AWS）・Meta・TDK・Coilcraft・Texas Instruments・Analog Devices・Monolithic Power Systems（MPS）・Rittal・さくらインターネット・Open Compute Project（OCP）AIサーバー関連企業の技術発表、製品仕様、電源構成、稼働事例などを確認し、磁性部品の需要や設計採用機会との関係を分析しています」（https://note.com/wish11_11/store）
+  - 「例えば、以下のような条件変更による市場予測を検討できます」（https://note.com/wish11_11/store）
+  - 「【会議・社内共有に活用できる付属資料】1．事業部門向け調査要約PDF（全10ページ）市場予測、電源方式、磁性材料、設計採用、需要動向、シナリオ分析など、調査結果の主要なポイントをまとめています」（https://note.com/wish11_11/store）
 - 検索結果の抜粋：
   - 「Market Sizing for Remote Entry: TAM, SAM and SOM GuideHow to Calculate Apparent Consumption from Production ...Apparent Consumption Methodology - furnilytics.comMethodology for estimating market size and market forecastImport Share and Export Exposure Methodology - furnilytics.comWhat Is TAM SAM SOM: Methods & Data 2026 | VantaInsightsHow to Calculate Market Size: Step-by-Step (2026) — Nov 2, 2026」（https://www.efinancialmodels.com/market-sizing-for-remote-entry-tam-sam-and-som-guide/）
   - 「Market Sizing for Remote Entry: TAM, SAM and SOM GuideHow to Calculate Apparent Consumption from Production ...Methodology for estimating market size and market forecastApparent Consumption Methodology - furnilytics.comImport Share and Export Exposure Methodology - furnilytics.comDescription of the International Trade Statistical Programest-consumption – ARTIS Manual - GitHub Pages — Nov 2, 2026 ·」（https://www.efinancialmodels.com/market-sizing-for-remote-entry-tam-sam-and-som-guide/）

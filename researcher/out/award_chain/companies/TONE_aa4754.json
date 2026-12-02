@@ -1,0 +1,1672 @@
+{
+ "name": "TONE",
+ "aliases": [],
+ "context": "東京都・資本金60500万円・東京都 ものづくり企業データベース",
+ "researched_at": "2026-12-01T23:41:17.564983+00:00",
+ "official_url": "https://www.tonetool.co.jp/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "〒116-0014 東京都荒川区東日暮里4丁目7番5号 代表番号 TEL： 03-4235-5967 FAX：03-4212-3424",
+    "url": "https://www.tonetool.co.jp/company/profile.php",
+    "pass": 1
+   },
+   {
+    "label": "本店所在地",
+    "value": "〒586-0026 大阪府河内長野市寿町6番25号 製品お問い合わせ TEL： 0721-56-1850 FAX：0721-56-1851 代表番号 TEL： 0721-51-1386 FAX：0721-51-1086",
+    "url": "https://www.tonetool.co.jp/company/profile.php",
+    "pass": 1
+   },
+   {
+    "label": "本社・工場",
+    "value": "ベトナム　ドンナイ省",
+    "url": "https://www.tonetool.co.jp/company/overseas.php",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "アメリカ合衆国　ケンタッキー州",
+    "url": "https://www.tonetool.co.jp/company/overseas.php",
+    "pass": 1
+   },
+   {
+    "label": "本社住所",
+    "value": "〒116-0014 東京都荒川区東日暮里４－７－５ 地図",
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=5967",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：1938年8月6日",
+    "url": "https://www.tonetool.co.jp/company/profile.php",
+    "pass": 1
+   },
+   {
+    "label": "設立年月日",
+    "value": "設立年月日：1949年7月27日",
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=5967",
+    "pass": 3
+   }
+  ],
+  "資本金": [
+   {
+    "label": "資本金",
+    "value": "6億500万円",
+    "url": "https://www.tonetool.co.jp/company/profile.php",
+    "pass": 1
+   },
+   {
+    "label": "資本金",
+    "value": "605(百万円) \n                                            (2026/5現在) \n                                            日本基準",
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=5967",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "作業工具、トルク管理機器、ボルト締結機器の開発・製造・販売",
+    "url": "https://www.tonetool.co.jp/company/profile.php",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "トルク管理機器及び動力工具の製造 プロ用作業工具、動力工具及びトルク管理機器の販売",
+    "url": "https://www.tonetool.co.jp/company/overseas.php",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "プロ用作業工具、動力工具及びトルク管理機器の販売",
+    "url": "https://www.tonetool.co.jp/company/overseas.php",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "149名[連結]（2026年5月31日現在）",
+    "url": "https://www.tonetool.co.jp/company/profile.php",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "102 人",
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=5967",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役 社長執行役員",
+    "value": "矢野 大司郎",
+    "url": "https://www.tonetool.co.jp/company/profile.php",
+    "pass": 1
+   },
+   {
+    "label": "代表者氏名",
+    "value": "矢野　大司郎",
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=5967",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "売上の柱（何で稼ぐか）": [
+   {
+    "quote": "今回は、お出かけ前に家族の安心を守る、水回りの点検に最適な工具をご紹介いたします！",
+    "url": "https://www.tonetool.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "【コンテンツ追加】先輩社員紹介を更新しました",
+    "url": "https://www.tonetool.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "新人社員Tが工具メーカー社員のおススメするTONE工具をご紹介!!",
+    "url": "https://www.tonetool.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "第8回は「ソケットの違いと特長紹介！」",
+    "url": "https://www.tonetool.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "力が入りやすいパワーグリップを採用したドライバーたちをご紹介！",
+    "url": "https://www.tonetool.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "TONE社員が動画で解説シリーズ【エアコン用トルクレンチ紹介！配管系作業に最適】",
+    "url": "https://www.tonetool.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "暑い夏に欠かせないエアコンなどの配管作業に最適なトルクレンチを動画で紹介！",
+    "url": "https://www.tonetool.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "TONEのちょっと変わったソケットたちを動画で紹介！",
+    "url": "https://www.tonetool.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "作業工具、トルク管理機器、ボルト締結機器の開発・製造・販売",
+    "url": "https://www.tonetool.co.jp/company/profile.php",
+    "pass": 1
+   },
+   {
+    "quote": "「トネ/TONE」ブランドの工具として販売を開始（商標登録）",
+    "url": "https://www.tonetool.co.jp/company/history.php",
+    "pass": 1
+   },
+   {
+    "quote": "ISO9001認証を取得（本社工場、富田林工場、開発センターで設計、製造するソケットレンチおよびシヤーレンチに関する品質マネジメントシステム）",
+    "url": "https://www.tonetool.co.jp/company/history.php",
+    "pass": 1
+   },
+   {
+    "quote": "事業計画名 ： 加工・組立一貫の省力化新工場設立により、高付加価値電動工具の世界への販売拡大",
+    "url": "https://www.tonetool.co.jp/topics/detail_company.php?s=1377",
+    "pass": 1
+   },
+   {
+    "quote": "海外拠点紹介 ｜ 総合工具メーカー、TONE株式会社",
+    "url": "https://www.tonetool.co.jp/company/overseas.php",
+    "pass": 1
+   },
+   {
+    "quote": "プロ用作業工具、動力工具及びトルク管理機器の販売",
+    "url": "https://www.tonetool.co.jp/company/overseas.php",
+    "pass": 1
+   },
+   {
+    "quote": "鉄道や船舶の製造から線路の敷設まで、国内だけでなく世界の輸送現場をTONEが支えています",
+    "url": "https://www.tonetool.co.jp/company/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "事業活動を通じて、豊かな社会と環境保全の両立に寄与していくため、環境にやさしい優れた性能の商品の開発・製造･サービスに努めます",
+    "url": "https://www.tonetool.co.jp/company/kihan.php",
+    "pass": 1
+   },
+   {
+    "quote": "世界中の「ものづくり現場」で使用されるボルト・ナットの締結作業に欠かせない「工具」を幅広く開発・製造・販売している、世界でも数少ない総合工具メーカーです",
+    "url": "https://job.mynavi.jp/28/pc/search/corp233156/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "作業工具、トルク管理機器、ボルト締結機器の開発・製造・販売",
+    "url": "https://job.mynavi.jp/28/pc/search/corp233156/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "TONE株式会社 会社紹介【TONE公式】 - YouTube",
+    "url": "https://www.youtube.com/watch?v=VB17LTUK1aE",
+    "pass": 3
+   },
+   {
+    "quote": "TONE株式会社 会社紹介【TONE公式】",
+    "url": "https://www.youtube.com/watch?v=VB17LTUK1aE",
+    "pass": 3
+   },
+   {
+    "quote": "【DIYSHOW2026】サンフラッグの出展ブース紹介【サンフラッグ株式会社】",
+    "url": "https://www.youtube.com/watch?v=VB17LTUK1aE",
+    "pass": 3
+   },
+   {
+    "quote": "2,701回視聴 • 2024/09/05 • #会社紹介 #モータースポーツ #tools",
+    "url": "https://www.youtube.com/watch?v=VB17LTUK1aE",
+    "pass": 3
+   },
+   {
+    "quote": "TONE【5967】の事業内容 - キタイシホン",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "※セグメントの売上や利益は、企業毎にその定義が異なる場合があります",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "単一セグメントの企業の場合は、連結（あるいは単体）の売上と営業利益を反映しています",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "当社グループは、当社と子会社３社で構成されており、その主な事業内容は、作業工具類及び機器類の製造並びに販売であります",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "当社グループは、販売体制を基礎とした地域別のセグメントから構成されており、「第５ 経理の状況 １連結財務諸表等 (1）連結財務諸表 注記事項 （セグメント情報等）」に掲げるセグメント情報と同一区分であります",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "当連結会計年度におけるわが国経済は、人工知能（AI）関連の需要拡大にけん引されて米国経済をはじめとする外部環境が底堅さを維持したこと、物価上昇に伴い企業の売上高や利益が伸長傾向にあったことから、緩やかな回復基調となりました",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "その結果、当連結会計年度の経営成績につきましては、売上高は78億５千９百万円（前年同期比3.5％増）となりました",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "③ 生産、受注及び販売の実績",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "２ 当連結会計年度より、生産実績の算定方法を、従来の販売価格に基づく方法から原価に基づく方法へ変更しております",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "当連結会計年度の販売実績をセグメントごとに示すと、次の通りであります",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "２ 主な相手先別の販売実績及び総販売実績に対する割合は次の通りであります",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "作業工具類の売上高に関しましては、お客様要望を捉えた製品およびセール企画、ユーザー需要発掘のための販売チャネルの拡大や展示会出展などの提案販売活動を行うとともに、モータースポーツ業界への広告宣伝活動に代表される継続的なブランディング活動による「ＴＯＮＥブランド」の浸透を図った結果、売上高は前年同期を上回りました",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "機器類の売上高に関しましては、建築・橋梁市場は資材高騰や人材不足を要因とした需要低迷はありましたが、製造業向け製品の販売活動を強化したことで、売上高は前年同期を上回りました",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "その結果、売上高は62億７千１百万円（前年同期比3.4％増）となり、セグメント利益は７億３千３百万円（前年同期比37.7％増）となりました",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "作業工具類の売上高に関しましては、トルクレンチや新製品を中心に行った提案販売活動により、アジアやアメリカでの新規需要を獲得したことで、売上高は前年同期を上回りました",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "機器類の売上高に関しましては、主力製品「シヤーレンチ」、「ナットランナー」を中心に提案活動を行い、主に北米における需要を堅調に獲得したことにより、売上高は前年同期を上回りました",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "その結果、売上高は15億８千８百万円（前年同期比4.0％増）となり、セグメント利益は６億３千万円（前年同期比34.3％増）となりました",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "当社グループは売上高、売上高営業利益率を目標とする経営指標としております",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "売上高は前連結会計年度より3.5％増加の78億５千９百万円となり、また、売上高営業利益率は前連結会計年度比4.2ポイント増加の17.4％となりました",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "その要因は当連結会計年度において、製造工程の見直しにより原価率が下降したこと等によるものです",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、作業工具及びトルク管理機器・ボルト締結機器の製造を行い、それらを国内及び海外に販売することを事業としております",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "２ 報告セグメントごとの売上高、利益又は損失、資産、負債その他の項目の金額の算定方法",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "３ 報告セグメントごとの売上高、利益又は損失、資産、負債その他の項目の金額に関する情報",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "(1）売上高",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "（注） 売上高は顧客の所在地を基礎とし、国又は地域に分類しております",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "従業員数が50名未満の企業を中心に、士業、不動産業、建設業、製造業、小売業など幅広い業界のお客様にご評価をいただいています",
+    "url": "https://www.opro.net/service/docutone/case/",
+    "pass": 3
+   },
+   {
+    "quote": "クラウドで管理する売上データからの帳票印刷を簡単にOPROARTSの活用で拡大するビジネスの業務効率化をサポート",
+    "url": "https://www.opro.net/service/docutone/case/",
+    "pass": 3
+   },
+   {
+    "quote": "機械・自動車向けプロ用作業工具、建築・土木・産業用動力工具及びトルク管理機器の開発・製造・販売",
+    "url": "https://www.siscloud.jp/introduction/tone.html",
+    "pass": 3
+   },
+   {
+    "quote": "同社は近年、販売店も多くの在庫を持たなくなってきたことから、「今、必要な分だけ欲しい」という注文が来ていました",
+    "url": "https://www.siscloud.jp/introduction/tone.html",
+    "pass": 3
+   },
+   {
+    "quote": "・受注から配送までのリードタイム減少により、販売機会ロスを防止",
+    "url": "https://www.siscloud.jp/introduction/tone.html",
+    "pass": 3
+   },
+   {
+    "quote": "WMS×ASRSで進化する物流基盤 ～3PL事業拡大による外部収益の獲得～",
+    "url": "https://www.siscloud.jp/introduction/tone.html",
+    "pass": 3
+   }
+  ],
+  "客の産業（導入事例・取引先）": [
+   {
+    "quote": "総合工具メーカー、ＴＯＮＥ株式会社",
+    "url": "https://www.tonetool.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "TONE株式会社の河内長野工場で「トライ!!トヨタRCスクール」を開催",
+    "url": "https://www.tonetool.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "新人社員Tが工具メーカー社員のおススメするTONE工具をご紹介!!",
+    "url": "https://www.tonetool.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "企業情報 ｜ 総合工具メーカー、TONE株式会社",
+    "url": "https://www.tonetool.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 ｜ 総合工具メーカー、TONE株式会社",
+    "url": "https://www.tonetool.co.jp/company/profile.php",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は1938年（昭和13年）にプロ向け高級作業工具メーカーとして設立し、創業者の前田軍治は「利根川」の「TONE」を自社製品の商標としました",
+    "url": "https://www.tonetool.co.jp/company/profile.php",
+    "pass": 1
+   },
+   {
+    "quote": "沿革 ｜ 総合工具メーカー、TONE株式会社",
+    "url": "https://www.tonetool.co.jp/company/history.php",
+    "pass": 1
+   },
+   {
+    "quote": "工具メーカーとして国内初の設備機械（1000t高速精密鍛造プレス）を輸入および導入",
+    "url": "https://www.tonetool.co.jp/company/history.php",
+    "pass": 1
+   },
+   {
+    "quote": "手動式シヤーレンチをTCボルトメーカーとの共同開発で製品化、新規発売",
+    "url": "https://www.tonetool.co.jp/company/history.php",
+    "pass": 1
+   },
+   {
+    "quote": "空動式シヤーレンチを製鋼メーカーとの共同開発で製品化、新規発売",
+    "url": "https://www.tonetool.co.jp/company/history.php",
+    "pass": 1
+   },
+   {
+    "quote": "ISO9001認証を取得（本社工場、富田林工場、開発センターで設計、製造するソケットレンチおよびシヤーレンチに関する品質マネジメントシステム）",
+    "url": "https://www.tonetool.co.jp/company/history.php",
+    "pass": 1
+   },
+   {
+    "quote": "ISO14001認証を取得（本社工場、富田林工場、開発センターにおける環境マネジメントシステム）",
+    "url": "https://www.tonetool.co.jp/company/history.php",
+    "pass": 1
+   },
+   {
+    "quote": "反力座金専用レンチをボルトメーカーとの共同開発で製品化、新規発売",
+    "url": "https://www.tonetool.co.jp/company/history.php",
+    "pass": 1
+   },
+   {
+    "quote": "（本社工場、富田林工場の一部、品質保証部、営業企画部、開発センターを移転）",
+    "url": "https://www.tonetool.co.jp/company/history.php",
+    "pass": 1
+   },
+   {
+    "quote": "学研の学習教材『工具のひみつ』を発刊、全国の小学校と公立図書館に寄贈",
+    "url": "https://www.tonetool.co.jp/company/history.php",
+    "pass": 1
+   },
+   {
+    "quote": "本社を大阪府河内長野市に移転（河内長野工場と統合）",
+    "url": "https://www.tonetool.co.jp/company/history.php",
+    "pass": 1
+   },
+   {
+    "quote": "大阪府富田林市にTONE SQUARE（物流倉庫、社員寮も併設）を建設",
+    "url": "https://www.tonetool.co.jp/company/history.php",
+    "pass": 1
+   },
+   {
+    "quote": "大規模成長投資補助金5次公募の採択について | トピックス ｜ 総合工具メーカー、TONE株式会社",
+    "url": "https://www.tonetool.co.jp/topics/detail_company.php?s=1377",
+    "pass": 1
+   },
+   {
+    "quote": "事業計画名 ： 加工・組立一貫の省力化新工場設立により、高付加価値電動工具の世界への販売拡大",
+    "url": "https://www.tonetool.co.jp/topics/detail_company.php?s=1377",
+    "pass": 1
+   },
+   {
+    "quote": "設備投資の内容： 新工場の建設および生産設備の導入",
+    "url": "https://www.tonetool.co.jp/topics/detail_company.php?s=1377",
+    "pass": 1
+   },
+   {
+    "quote": "新潟営業所移転のお知らせ | トピックス ｜ 総合工具メーカー、TONE株式会社",
+    "url": "https://www.tonetool.co.jp/topics/detail_company.php?s=1319",
+    "pass": 1
+   },
+   {
+    "quote": "トップメッセージ ｜ 総合工具メーカー、TONE株式会社",
+    "url": "https://www.tonetool.co.jp/company/greeting.php",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は、日本を代表する総合工具メーカーとして、数多くの「ものづくり」現場に接し、お客様のご要望にお応えしてまいりました",
+    "url": "https://www.tonetool.co.jp/company/greeting.php",
+    "pass": 1
+   },
+   {
+    "quote": "海外拠点紹介 ｜ 総合工具メーカー、TONE株式会社",
+    "url": "https://www.tonetool.co.jp/company/overseas.php",
+    "pass": 1
+   },
+   {
+    "quote": "事業領域 ｜ 総合工具メーカー、TONE株式会社",
+    "url": "https://www.tonetool.co.jp/company/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "その活躍の場は一般産業・自動車・建築をはじめ、橋梁・プラント・輸送・新エネルギー分野など、",
+    "url": "https://www.tonetool.co.jp/company/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "世界中のあらゆる業種の工場で、組立から検査、設備保全まで、あらゆるシーンでTONE製品が活躍しています",
+    "url": "https://www.tonetool.co.jp/company/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "自動車整備工場やモータースポーツ現場など、プロからホビーまで幅広い自動車ユーザーにTONE製品を愛用して頂いています",
+    "url": "https://www.tonetool.co.jp/company/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "交通インフラの建設・整備にも様々なTONE製品が使われています",
+    "url": "https://www.tonetool.co.jp/company/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "大型風車建設、ソーラーパネル設置など、様々な新工法にも高い開発力と幅広い製品ラインナップで対応しています",
+    "url": "https://www.tonetool.co.jp/company/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "ふるさと納税 ｜ 総合工具メーカー、TONE株式会社",
+    "url": "https://www.tonetool.co.jp/company/furusato-tax.php",
+    "pass": 1
+   },
+   {
+    "quote": "生産工場を置く大阪府河内長野市および富田林市において、ＴＯＮＥの製品がふるさと納税の返礼品として採用されました",
+    "url": "https://www.tonetool.co.jp/company/furusato-tax.php",
+    "pass": 1
+   },
+   {
+    "quote": "全国の応援したい自治体に寄附を行い、「ふるさと納税ワンストップ特例制度」や確定申告による手続きを行うと、",
+    "url": "https://www.tonetool.co.jp/company/furusato-tax.php",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、自治体から寄附に対する返礼品として地域の特産物などがもらえます",
+    "url": "https://www.tonetool.co.jp/company/furusato-tax.php",
+    "pass": 1
+   },
+   {
+    "quote": "寄付のお申し込み方法など、詳細は下記の自治体サイトよりご確認ください",
+    "url": "https://www.tonetool.co.jp/company/furusato-tax.php",
+    "pass": 1
+   },
+   {
+    "quote": "福利厚生 ｜ 総合工具メーカー、TONE株式会社",
+    "url": "https://www.tonetool.co.jp/company/welfare.php",
+    "pass": 1
+   },
+   {
+    "quote": "河内長野工場と富田林工場には社員食堂があり、定食をリーズナブルな価格で提供しています",
+    "url": "https://www.tonetool.co.jp/company/welfare.php",
+    "pass": 1
+   },
+   {
+    "quote": "通勤手当、家族手当、住宅手当、お子さん向け教育手当、健康保険料補助手当など、各種手当の支給があります",
+    "url": "https://www.tonetool.co.jp/company/welfare.php",
+    "pass": 1
+   },
+   {
+    "quote": "（健康保険・厚生年金保険・雇用保険・労災保険）",
+    "url": "https://www.tonetool.co.jp/company/welfare.php",
+    "pass": 1
+   },
+   {
+    "quote": "小学校3年生修了前の子供の看護等のために、休暇を取得できます",
+    "url": "https://www.tonetool.co.jp/company/welfare.php",
+    "pass": 1
+   },
+   {
+    "quote": "子供が小学校に入学するまで、勤務時間を1日最大3時間まで短縮できます",
+    "url": "https://www.tonetool.co.jp/company/welfare.php",
+    "pass": 1
+   },
+   {
+    "quote": "3歳から小学校就学前の子供の養育のために、年間10日(80時間)まで休暇を取得できます",
+    "url": "https://www.tonetool.co.jp/company/welfare.php",
+    "pass": 1
+   },
+   {
+    "quote": "要介護状態の家族の介護のために、対象家族1人につき通算93日間まで介護休業を取得できます",
+    "url": "https://www.tonetool.co.jp/company/welfare.php",
+    "pass": 1
+   },
+   {
+    "quote": "要介護状態の家族の介護のために、休暇を取得できます(対象家族が1人の場合は年に5日、2人以上の場合は年に10日)",
+    "url": "https://www.tonetool.co.jp/company/welfare.php",
+    "pass": 1
+   },
+   {
+    "quote": "要介護状態の家族の介護のために、9:00～15:45までの短時間勤務に変更できます(介護休業の日数とあわせて通算93日間まで)",
+    "url": "https://www.tonetool.co.jp/company/welfare.php",
+    "pass": 1
+   },
+   {
+    "quote": "服喪休暇、特別休暇（本人および家族結婚、妻出産）、転勤休暇、教育休暇などがあります",
+    "url": "https://www.tonetool.co.jp/company/welfare.php",
+    "pass": 1
+   },
+   {
+    "quote": "日商簿記（１～３級）および社会保険労務士の資格を取得した方には、",
+    "url": "https://www.tonetool.co.jp/company/welfare.php",
+    "pass": 1
+   },
+   {
+    "quote": "企業理念・経営理念・企業行動規範・事業主行動計画 ｜ 総合工具メーカー、TONE株式会社",
+    "url": "https://www.tonetool.co.jp/company/kihan.php",
+    "pass": 1
+   },
+   {
+    "quote": "「開かれた企業」として適時・適切に企業情報の提供を行うとともに、顧客、取引先をはじめとする社会からの声に十分に耳を傾け、事業活動に反映させるよう努めます",
+    "url": "https://www.tonetool.co.jp/company/kihan.php",
+    "pass": 1
+   },
+   {
+    "quote": "トピックス ｜ 総合工具メーカー、TONE株式会社",
+    "url": "https://www.tonetool.co.jp/topics/index_company.php",
+    "pass": 1
+   },
+   {
+    "quote": "TONE株式会社の河内長野工場で「トライ!!トヨタRCスクール」を開催",
+    "url": "https://www.tonetool.co.jp/topics/index_company.php",
+    "pass": 1
+   },
+   {
+    "quote": "【工場見学】TONEのモノづくりを動画で公開",
+    "url": "https://www.tonetool.co.jp/topics/index_company.php",
+    "pass": 1
+   },
+   {
+    "quote": "TONE河内長野工場にあるショールームをVRにて公開いたしました",
+    "url": "https://www.tonetool.co.jp/topics/index_company.php",
+    "pass": 1
+   },
+   {
+    "quote": "ユーチューバー RED Memory TONEの工場に潜入！！",
+    "url": "https://www.tonetool.co.jp/topics/index_company.php",
+    "pass": 1
+   },
+   {
+    "quote": "学習教材の『工具のひみつ』全国の小学校と公立図書館に寄贈",
+    "url": "https://www.tonetool.co.jp/topics/index_company.php",
+    "pass": 1
+   },
+   {
+    "quote": "【設立85年/上場企業/総合工具メーカー】日本のみならず、世界中のものづくりを支えています！",
+    "url": "https://job.mynavi.jp/28/pc/search/corp233156/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "生産工場・自動車・建築をはじめ、交通インフラ・プラント・輸送・新エネルギー分野など、あらゆる場面で活躍しています",
+    "url": "https://job.mynavi.jp/28/pc/search/corp233156/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本を代表する川である「利根川」にちなんで、日本を代表する総合工具メーカーを目指したいと考え、名づけました",
+    "url": "https://job.mynavi.jp/28/pc/search/corp233156/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "世界中の「ものづくり現場」で使用されるボルト・ナットの締結作業に欠かせない「工具」を幅広く開発・製造・販売している、世界でも数少ない総合工具メーカーです",
+    "url": "https://job.mynavi.jp/28/pc/search/corp233156/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "ボルト締結を担うTONE製品は、生産工場・自動車・建築をはじめ、交通インフラ・プラント・輸送・新エネルギー分野など、あらゆる現場で活躍しています",
+    "url": "https://job.mynavi.jp/28/pc/search/corp233156/outline.html",
+    "pass": 3
+   }
+  ],
+  "資本金・株主": [
+   {
+    "quote": "プレミアム株主優待 【2026年6月】対象品目追加ご案内",
+    "url": "https://www.tonetool.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株主様向けの特別価格で、さまざまなアイテムをご用意しています！",
+    "url": "https://www.tonetool.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "大阪証券取引所第二部（ 現、東京証券取引所スタンダード市場）に上場",
+    "url": "https://www.tonetool.co.jp/company/history.php",
+    "pass": 1
+   },
+   {
+    "quote": "設立75周年、株式上場50周年",
+    "url": "https://www.tonetool.co.jp/company/history.php",
+    "pass": 1
+   },
+   {
+    "quote": "2026 年８月 28 日に開催いたしました第 91 回定時株主総会終了後の取締役会におきまし",
+    "url": "https://www.tonetool.co.jp/topics/file.php?type=pdf&s=1362",
+    "pass": 1
+   },
+   {
+    "quote": "適切かつ正確な情報開示を行うことで説明責任を果たし、出資者・資金提供者等からの信頼と支持を得られるよう努めます",
+    "url": "https://www.tonetool.co.jp/company/kihan.php",
+    "pass": 1
+   },
+   {
+    "quote": "TONE(株)【東証スタンダード上場】の会社概要 | マイナビ2028",
+    "url": "https://job.mynavi.jp/28/pc/search/corp233156/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "【設立85年/上場企業/総合工具メーカー】日本のみならず、世界中のものづくりを支えています！",
+    "url": "https://job.mynavi.jp/28/pc/search/corp233156/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "TONE(株)【東証スタンダード上場】の画像と似た雰囲気の画像から企業をおすすめしています",
+    "url": "https://job.mynavi.jp/28/pc/search/corp233156/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "TONE(株)【東証スタンダード上場】の会社概要",
+    "url": "https://job.mynavi.jp/28/pc/search/corp233156/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社グループは、当社と子会社３社で構成されており、その主な事業内容は、作業工具類及び機器類の製造並びに販売であります",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "当連結会計年度における当社グループ（当社、連結子会社）の財政状態、経営成績及びキャッシュ・フロー（以下「経営成績等」という",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "また、利益面では営業利益は13億６千４百万円（前年同期比36.1％増）、経常利益は14億７千３百万円（前年同期比35.0％増）となり、親会社株主に帰属する当期純利益は10億８千９百万円（前年同期比38.5％増）となりました",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "この主な要因は、親会社株主に帰属する当期純利益の計上10億８千９百万円、その他有価証券評価差額金の増加６億１千３百万円等によるものです",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "当社グループは営業活動によるキャッシュ・フローから安定して資金を獲得し、その獲得した資金を事業資金に充当しており、不足した場合は取引銀行より資金調達を行っております",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "なお、取引銀行とは当座貸越契約を締結し、運転資金調達に必要な十分な枠を設定して急な資金需要にも対応できるよう備えております",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "【TONE】[5967]企業概要 社員数や役員報酬・資本金 | 日経電子版",
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=5967",
+    "pass": 3
+   },
+   {
+    "quote": "上場企業の決算発表日程や株主総会の日程を事前に確認することができます",
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=5967",
+    "pass": 3
+   },
+   {
+    "quote": "小池酸素工業(株)【東証スタンダード上場】",
+    "url": "https://job.mynavi.jp/28/pc/search/corp233156/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "ステラケミファ(株)【東証プライム市場上場】",
+    "url": "https://job.mynavi.jp/28/pc/search/corp233156/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "(株)イボキン【東証スタンダード市場上場】",
+    "url": "https://job.mynavi.jp/28/pc/search/corp233156/outline.html",
+    "pass": 3
+   }
+  ],
+  "表彰・認定の記録": [
+   {
+    "quote": "レイクハバス・ワールドカップ 世界の舞台で表彰台！！",
+    "url": "https://www.tonetool.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "シヤーレンチGH241ATがグッドデザイン賞を受賞",
+    "url": "https://www.tonetool.co.jp/company/history.php",
+    "pass": 1
+   },
+   {
+    "quote": "平成20年度知財功労賞「特許庁長官表彰」を受賞",
+    "url": "https://www.tonetool.co.jp/company/history.php",
+    "pass": 1
+   },
+   {
+    "quote": "「次世代工具シリーズ」がグッドデザイン賞を受賞",
+    "url": "https://www.tonetool.co.jp/company/history.php",
+    "pass": 1
+   },
+   {
+    "quote": "て、下記のとおり選定され、それぞれ就任いたしました",
+    "url": "https://www.tonetool.co.jp/topics/file.php?type=pdf&s=1362",
+    "pass": 1
+   },
+   {
+    "quote": "提案者に対しては、提案内容に応じた表彰が行われます",
+    "url": "https://www.tonetool.co.jp/company/welfare.php",
+    "pass": 1
+   },
+   {
+    "quote": "長年勤務してくれた従業員の功労を称える「永年勤続表彰」を実施しています",
+    "url": "https://www.tonetool.co.jp/company/welfare.php",
+    "pass": 1
+   },
+   {
+    "quote": "なお通勤手当は、会社が認定した通勤経路に対する実費全額が支給されます",
+    "url": "https://www.tonetool.co.jp/company/welfare.php",
+    "pass": 1
+   },
+   {
+    "quote": "セパン８時間耐久レース ポールポジション獲得！決勝レースは３位表彰台!",
+    "url": "https://www.tonetool.co.jp/topics/index_company.php",
+    "pass": 1
+   },
+   {
+    "quote": "『ＴＯＮＥ次世代工具シリーズ』がグッドデザイン賞を受賞",
+    "url": "https://www.tonetool.co.jp/topics/index_company.php",
+    "pass": 1
+   },
+   {
+    "quote": "創作大賞2026",
+    "url": "https://note.com/voice_journal/n/n13c6d8be1512?hl=en",
+    "pass": 3
+   }
+  ],
+  "客は誰か": [
+   {
+    "quote": "「中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金（以下、大規模成長投資補助金という） 」の",
+    "url": "https://www.tonetool.co.jp/topics/detail_company.php?s=1377",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 ｜ 総合工具メーカー - TONE — 会社概要 ｜ 総合工具メーカー - TONE ＴＯＮＥ株式会社 https://www.tonetool.co.jp > company > profile",
+    "url": "https://www.tonetool.co.jp/company/profile.php",
+    "pass": 3
+   },
+   {
+    "quote": "TONE (株)【東証スタンダード上場】の 会社概要 | マイナビ2028 — TONE (株)【東証スタンダード上場】の 会社概要 | マイナビ2028 マイナビ https://job.mynavi.jp > search > corp233156 > outline",
+    "url": "https://job.mynavi.jp/28/pc/search/corp233156/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "TONE 株式 会社 会社 紹介【 TONE 公式】 - YouTube — TONE 株式 会社 会社 紹介【 TONE 公式】 - YouTube YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=VB17LTUK1aE",
+    "pass": 3
+   },
+   {
+    "quote": "TONE 株式 会社 - 東証スタンダード - Compalyze — TONE 株式 会社 - 東証スタンダード - Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 機械・設備",
+    "url": "https://compalyze.co.jp/company/9120001013625",
+    "pass": 3
+   },
+   {
+    "quote": "TONE | 企業 情報 | イプロスものづくり — TONE | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 産業用機械",
+    "url": "https://mono.ipros.com/company/detail/2001423/",
+    "pass": 3
+   },
+   {
+    "quote": "業績ハイライト ｜ 総合工具メーカー、 TONE 株式会社 — 業績ハイライト ｜ 総合工具メーカー、 TONE 株式会社 ＴＯＮＥ株式会社 https://www.tonetool.co.jp > highlight",
+    "url": "https://www.tonetool.co.jp/ir/highlight.php",
+    "pass": 3
+   },
+   {
+    "quote": "TONE 【5967】の 事業内容 - キタイシホン — TONE 【5967】の 事業内容 - キタイシホン キタイシホン https://kitaishihon.com > company > business",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "TONE (5967) の企業概要・業績・財務・IR資料 — TONE (5967) の企業概要・業績・財務・IR資料 crex-data.com https://www.crex-data.com > 企業",
+    "url": "https://www.crex-data.com/company/5967",
+    "pass": 3
+   },
+   {
+    "quote": "TONE 株式会社 - 東証スタンダード - Compalyze — TONE 株式会社 - 東証スタンダード - Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 機械・設備",
+    "url": "https://compalyze.co.jp/company/9120001013625",
+    "pass": 3
+   },
+   {
+    "quote": "データとキーワードで見る TONE ｜ 総合工具メーカー — データとキーワードで見る TONE ｜ 総合工具メーカー ＴＯＮＥ株式会社 https://www.tonetool.co.jp > recruit > data-keyword",
+    "url": "https://www.tonetool.co.jp/recruit/data-keyword.php",
+    "pass": 3
+   },
+   {
+    "quote": "株主 総会 ｜ 総合工具メーカー、 TONE 株式会社 — 株主 総会 ｜ 総合工具メーカー、 TONE 株式会社 ＴＯＮＥ株式会社 https://www.tonetool.co.jp > stockholders",
+    "url": "https://www.tonetool.co.jp/ir/stockholders.php",
+    "pass": 3
+   },
+   {
+    "quote": "TONE 【5967】の事業内容 - キタイシホン — TONE 【5967】の事業内容 - キタイシホン キタイシホン https://kitaishihon.com > company > business",
+    "url": "https://kitaishihon.com/company/5967/business",
+    "pass": 3
+   },
+   {
+    "quote": "TONE 【5967】の大 株主 情報 - 株探 — TONE 【5967】の大 株主 情報 - 株探 株探 https://kabutan.jp > stock > holder",
+    "url": "https://kabutan.jp/stock/holder?code=5967",
+    "pass": 3
+   },
+   {
+    "quote": "【 TONE 】[5967] 株主 情報 株主 構成や所有株式の分布状況 — 【 TONE 】[5967] 株主 情報 株主 構成や所有株式の分布状況 日本経済新聞 https://www.nikkei.com > nkd > company > stockholder",
+    "url": "https://www.nikkei.com/nkd/company/stockholder/?scode=5967",
+    "pass": 3
+   },
+   {
+    "quote": "WMS 導入 で業務プロセス改善製品の即納体制を確立，誤出荷 ... — WMS 導入 で業務プロセス改善製品の即納体制を確立，誤出荷 ... セイノー情報サービス https://www.siscloud.jp > introduction > tone",
+    "url": "https://www.siscloud.jp/introduction/tone.html",
+    "pass": 3
+   },
+   {
+    "quote": "キン トーン アプリ開発サービス 導入事例 | 株式会社Too — キン トーン アプリ開発サービス 導入事例 | 株式会社Too 株式会社Too https://www.too.com > fun > case > kintone-app",
+    "url": "https://www.too.com/fun/case/kintone-app/",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDIES 導入事例 - 東亜利根ボーリング — CASE STUDIES 導入事例 - 東亜利根ボーリング 東亜利根ボーリング https://tone-boring.co.jp > case-studies",
+    "url": "https://tone-boring.co.jp/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "株式情報 ｜ 総合工具メーカー、 TONE 株式会社 — 株式情報 ｜ 総合工具メーカー、 TONE 株式会社 ＴＯＮＥ株式会社 https://www.tonetool.co.jp > stocks_information",
+    "url": "https://www.tonetool.co.jp/ir/stocks_information.php",
+    "pass": 3
+   },
+   {
+    "quote": "【 TONE 】[5967]企業概要 社員数や役員報酬・資本金 | 日経 ... — 【 TONE 】[5967]企業概要 社員数や役員報酬・資本金 | 日経 ... 日本経済新聞 https://www.nikkei.com > nkd > company > gaiyo",
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=5967",
+    "pass": 3
+   },
+   {
+    "quote": "TONE (株)【東証スタンダード上場】の会社概要 | マイナビ2028 — TONE (株)【東証スタンダード上場】の会社概要 | マイナビ2028 マイナビ https://job.mynavi.jp > search > corp233156 > outline",
+    "url": "https://job.mynavi.jp/28/pc/search/corp233156/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "TONE 令和会（ 取引先 持株会）のご入会のおすすめ — TONE 令和会（ 取引先 持株会）のご入会のおすすめ ＴＯＮＥ株式会社 https://www.tonetool.co.jp > topics > detail_company",
+    "url": "https://www.tonetool.co.jp/topics/detail_company.php?s=27&bk=tl",
+    "pass": 3
+   },
+   {
+    "quote": "TONE 【5967】の大株主情報 - 株探 — TONE 【5967】の大株主情報 - 株探 株探 https://kabutan.jp > stock > holder",
+    "url": "https://kabutan.jp/stock/holder?code=5967",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "[Clip Studio] Let's add shading using Tone Curves｜一色ハルキ [Clip Studio] Let's add shading using Tone Curves｜一色ハルキ note https://note.com > ... > 創作ノウハウ",
+    "url": "https://note.com/tpii/n/nd8ac155f6ae2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On the Concept of Being ' Tone -Deaf'｜りん - note On the Concept of Being ' Tone -Deaf'｜りん - note note https://note.com > 音楽 > 音楽全般",
+    "url": "https://note.com/voice_journal/n/n13c6d8be1512?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A Guide to Improving Tone for Trombone Beginners A Guide to Improving Tone for Trombone Beginners note https://note.com > 音楽 > 管楽器",
+    "url": "https://note.com/trombone_info/n/n9cbf94b85b62?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Ave Mujica \"Crucifix X\" Guitar Tone Guide - note Ave Mujica \"Crucifix X\" Guitar Tone Guide - note note https://note.com > real_donkey5051",
+    "url": "https://note.com/real_donkey5051/n/ne7fe71c23375?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "[Clip Studio] Let's add shading using Tone Curves｜一色ハルキ",
+    "url": "https://note.com/tpii/n/nd8ac155f6ae2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Clip Studio] Let's add shading using Tone Curves",
+    "url": "https://note.com/tpii/n/nd8ac155f6ae2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "As the title suggests.",
+    "url": "https://note.com/tpii/n/nd8ac155f6ae2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I'm always struggling with shadow colors and it's depressing.",
+    "url": "https://note.com/tpii/n/nd8ac155f6ae2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In the first place, doesn't the color get dull if you apply it all at once using Multiply?",
+    "url": "https://note.com/tpii/n/nd8ac155f6ae2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This is recommended for gentlemen, ladies, gals, and boys and girls. While these are tips for finishing your work simply, they may hold the potential to increase the level of polish by adding further edits and corrections here.",
+    "url": "https://note.com/tpii/n/nd8ac155f6ae2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This was drawn using two shadow layers using the method introduced. If you keep the line art and base color on one layer each, you can effectively create this illustration with just four layers.",
+    "url": "https://note.com/tpii/n/nd8ac155f6ae2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The software used this time is Clip Studio. However, since Tone Curve correction and layer masks themselves are not features unique to Clip Studio, this should be applicable to other software with similar functions.",
+    "url": "https://note.com/tpii/n/nd8ac155f6ae2?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On the Concept of Being 'Tone-Deaf'｜りん:声と言葉の探究日誌",
+    "url": "https://note.com/voice_journal/n/n13c6d8be1512?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On the Concept of Being 'Tone-Deaf'",
+    "url": "https://note.com/voice_journal/n/n13c6d8be1512?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I usually post articles that geeks enjoy analyzing, so...",
+    "url": "https://note.com/voice_journal/n/n13c6d8be1512?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I thought I'd write something like a vocal trainer for a change. (It's not really like me, though... haha)",
+    "url": "https://note.com/voice_journal/n/n13c6d8be1512?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "If you're interested,",
+    "url": "https://note.com/voice_journal/n/n13c6d8be1512?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I would be happy if you could spare a little time.",
+    "url": "https://note.com/voice_journal/n/n13c6d8be1512?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What is being tone-deaf?",
+    "url": "https://note.com/voice_journal/n/n13c6d8be1512?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"Tone-deaf\" (onchi) is a term that refers to a state where one's pitch is off when singing.",
+    "url": "https://note.com/voice_journal/n/n13c6d8be1512?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A Guide to Improving Tone for Trombone Beginners: How Resonance Works and Training Methods｜トロンボーン情報局",
+    "url": "https://note.com/trombone_info/n/n9cbf94b85b62?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A Guide to Improving Tone for Trombone Beginners: How Resonance Works and Training Methods",
+    "url": "https://note.com/trombone_info/n/n9cbf94b85b62?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When you first start playing the trombone, everyone encounters the frustration of tone quality, such as \"my sound feels muffled\" or \"I can't produce a rich sound like my seniors or professionals.\"",
+    "url": "https://note.com/trombone_info/n/n9cbf94b85b62?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In this article, we have summarized in an easy-to-understand way why tone quality is important, the mechanics of what happens in your body and instrument when the sound is good versus bad, how to properly position the mouthpiece, and tone improvement training for beginners that you can try starting today.",
+    "url": "https://note.com/trombone_info/n/n9cbf94b85b62?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What happens when your tone quality is poor? The impact on ensembles and harmony",
+    "url": "https://note.com/trombone_info/n/n9cbf94b85b62?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When you first start playing, you might think, \"It's fine as long as I play the right notes and follow the sheet music,\" but in reality, the quality of your tone has a significant impact on the entire performance.",
+    "url": "https://note.com/trombone_info/n/n9cbf94b85b62?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Chords stop sounding beautiful",
+    "url": "https://note.com/trombone_info/n/n9cbf94b85b62?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "One of the important roles the trombone plays in wind bands, orchestras, and jazz is harmony. The sound of a performer with good tone contains rich overtones. Overtones are high-frequency components that sound quietly behind the fundamental note you are playing.",
+    "url": "https://note.com/trombone_info/n/n9cbf94b85b62?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Ave Mujica \"Crucifix X\" Guitar Tone Guide | Recreating the Mortis Sound with QUAD CORTEX｜くろはこマン",
+    "url": "https://note.com/real_donkey5051/n/ne7fe71c23375?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Ave Mujica \"Crucifix X\" Guitar Tone Guide | Recreating the Mortis Sound with QUAD CORTEX",
+    "url": "https://note.com/real_donkey5051/n/ne7fe71c23375?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I have recreated the Mortis part of Ave Mujica's \"Crucifix X\" using a 6-string guitar and QUAD CORTEX.",
+    "url": "https://note.com/real_donkey5051/n/ne7fe71c23375?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Referencing live recordings, I based the tone on the 4th LIVE sound while adjusting it toward the texture of the 5th.",
+    "url": "https://note.com/real_donkey5051/n/ne7fe71c23375?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In this article, I will explain",
+    "url": "https://note.com/real_donkey5051/n/ne7fe71c23375?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "how to recreate the guitar sound for the Mortis part of Ave Mujica's \"Crucifix X\"",
+    "url": "https://note.com/real_donkey5051/n/ne7fe71c23375?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The actual song uses a 7-string guitar, but this time I am recreating it using a",
+    "url": "https://note.com/real_donkey5051/n/ne7fe71c23375?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "6-string guitar + Transpose",
+    "url": "https://note.com/real_donkey5051/n/ne7fe71c23375?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "TONE BY AMP (@TONEexclusive) / X TONE BY AMP (@TONEexclusive) / X X https://x.com > TONEexclusive",
+    "url": "https://x.com/TONEexclusive",
+    "pass": 3
+   },
+   {
+    "quote": "Tone Glow (@toneglow) / X Tone Glow (@toneglow) / X X https://x.com > toneglow",
+    "url": "https://x.com/toneglow",
+    "pass": 3
+   },
+   {
+    "quote": "Yung Tone (@ToneTheGOAT) / X Yung Tone (@ToneTheGOAT) / X X https://x.com > ToneTheGOAT",
+    "url": "https://x.com/ToneTheGOAT",
+    "pass": 3
+   },
+   {
+    "quote": "Tone Vays (@ToneVays) / X Tone Vays (@ToneVays) / X X https://x.com > ToneVays",
+    "url": "https://x.com/ToneVays",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "TONE Exclusive - LinkedIn TONE Exclusive - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/tone-exclusive",
+    "pass": 3
+   },
+   {
+    "quote": "Tone - LinkedIn Tone - LinkedIn LinkedIn https://www.linkedin.com > usetone",
+    "url": "https://www.linkedin.com/company/usetone",
+    "pass": 3
+   },
+   {
+    "quote": "Tone Products Inc | LinkedIn Tone Products Inc | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/tone-products-inc",
+    "pass": 3
+   },
+   {
+    "quote": "' Tone of voice' is jargon and we should drop it. | Harry Ashbridge ' Tone of voice' is jargon and we should drop it. | Harry Ashbridge LinkedIn https://www.linkedin.com > posts > h...",
+    "url": "https://www.linkedin.com/posts/harryashbridge_tone-of-voice-is-jargon-and-we-should-drop-activity-7297943717619912704-s5Af",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Tone Levels (@ToneLevels) - Facebook Tone Levels (@ToneLevels) - Facebook Facebook https://www.facebook.com > Pages > Public figure > Artist",
+    "url": "https://www.facebook.com/ToneLevels/",
+    "pass": 3
+   },
+   {
+    "quote": "Tone Tailors | Lancaster PA - Facebook Tone Tailors | Lancaster PA - Facebook Facebook https://www.facebook.com > ... > Musical Instrument Store",
+    "url": "https://www.facebook.com/tonetailors/",
+    "pass": 3
+   },
+   {
+    "quote": "Does anyone know what they mean when they say tone on ... Does anyone know what they mean when they say tone on ... Facebook https://www.facebook.com > ScrappyGirlsClub > posts",
+    "url": "https://www.facebook.com/groups/ScrappyGirlsClub/posts/2746038002334309/",
+    "pass": 3
+   },
+   {
+    "quote": "Tone Bell (@OfficialToneBell) - Facebook Tone Bell (@OfficialToneBell) - Facebook Facebook https://www.facebook.com > ... > Public figure > Comedian",
+    "url": "https://www.facebook.com/OfficialToneBell/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.tonetool.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tonetool.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tonetool.co.jp/company/profile.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tonetool.co.jp/company/history.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tonetool.co.jp/topics/detail_company.php?s=1377",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tonetool.co.jp/topics/file.php?type=pdf&s=1362",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tonetool.co.jp/topics/detail_company.php?s=1319",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tonetool.co.jp/company/greeting.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tonetool.co.jp/company/overseas.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tonetool.co.jp/company/business.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tonetool.co.jp/company/furusato-tax.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tonetool.co.jp/company/welfare.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tonetool.co.jp/company/kihan.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tonetool.co.jp/topics/index_company.php",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.tonetool.co.jp/assets/pdf/company/calendar.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tonetool.co.jp/assets/img/company/panel_02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://job.mynavi.jp/28/pc/search/corp233156/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=VB17LTUK1aE",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://kitaishihon.com/company/5967/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crex-data.com/company/5967",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://kitaishihon.com/company/5967/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kabutan.jp/stock/holder?code=5967",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.opro.net/service/docutone/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siscloud.jp/introduction/tone.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.too.com/fun/case/kintone-app/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikkei.com/nkd/company/gaiyo/?scode=5967",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/28/pc/search/corp233156/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tpii/n/nd8ac155f6ae2?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/voice_journal/n/n13c6d8be1512?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/trombone_info/n/n9cbf94b85b62?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/real_donkey5051/n/ne7fe71c23375?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/TONEexclusive",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/toneglow",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ToneTheGOAT",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ToneVays",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/tone-exclusive",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/usetone",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/tone-products-inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/harryashbridge_tone-of-voice-is-jargon-and-we-should-drop-activity-7297943717619912704-s5Af",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ToneLevels/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/tonetailors/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/ScrappyGirlsClub/posts/2746038002334309/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/OfficialToneBell/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "TONE 会社概要 資本金 設立",
+   "results": [
+    "https://www.tonetool.co.jp/company/profile.php",
+    "https://job.mynavi.jp/28/pc/search/corp233156/outline.html",
+    "https://www.youtube.com/watch?v=VB17LTUK1aE",
+    "https://compalyze.co.jp/company/9120001013625",
+    "https://mono.ipros.com/company/detail/2001423/",
+    "https://ja.wikipedia.org/wiki/TONE_(%E4%BC%81%E6%A5%AD)",
+    "https://shisaly.com/recipients/400",
+    "https://fact-board.co.jp/company/d-tonetool/",
+    "https://www.nikkei.com/nkd/company/gaiyo/?scode=5967",
+    "https://ja.wikipedia.org/wiki/TONE_(企業)"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "TONE 事業内容 売上",
+   "results": [
+    "https://www.tonetool.co.jp/ir/highlight.php",
+    "https://kitaishihon.com/company/5967/business",
+    "https://www.crex-data.com/company/5967",
+    "https://compalyze.co.jp/company/9120001013625",
+    "https://www.tonetool.co.jp/recruit/data-keyword.php",
+    "https://chukentou-seichotoushi-hojo.jp/assets/documents/koufu/outline_025.pdf",
+    "https://monoque.jp/columns/tone164p/",
+    "https://www.nikkei.com/nkd/company/kessan/?scode=5967",
+    "https://kabutan.jp/news/marketnews/?b=n202511110527",
+    "https://zukaikeizai.com/kaisha/5967/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "TONE 資金調達 株主",
+   "results": [
+    "https://www.tonetool.co.jp/ir/stockholders.php",
+    "https://kitaishihon.com/company/5967/business",
+    "https://kabutan.jp/stock/holder?code=5967",
+    "https://tur.ing/news/20251117/",
+    "https://www.nikkei.com/nkd/company/stockholder/?scode=5967",
+    "https://www.zene.co.jp/news/1uap0yk4dyh3",
+    "https://investalk.jp/5967/tone-2026-05-earnings/",
+    "https://t2.auto/news/2025/0818.pdf",
+    "https://www.gate.com/ja/news/detail/jordan-belfort-launches-ai-voice-startup-tone-with-10m-funding-25665872",
+    "https://kabutan.jp/stock/holder/?code=5967"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "TONE 導入事例",
+   "results": [
+    "https://www.opro.net/service/docutone/case/",
+    "https://www.siscloud.jp/introduction/tone.html",
+    "https://www.too.com/fun/case/kintone-app/",
+    "https://www.otsuka-shokai.co.jp/products/case/fairtone-dx.html",
+    "https://tone-boring.co.jp/case-studies/",
+    "https://baremetal.jp/case/case02.html",
+    "https://yrglm.co.jp/release/5882/",
+    "https://www.kintoneapp.com/case",
+    "https://kintone-sol.cybozu.co.jp/cases/",
+    "https://jireia.jp/company/tone/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "TONE 主要取引先",
+   "results": [
+    "https://www.tonetool.co.jp/ir/stocks_information.php",
+    "https://www.nikkei.com/nkd/company/gaiyo/?scode=5967",
+    "https://job.mynavi.jp/28/pc/search/corp233156/outline.html",
+    "https://www.tonetool.co.jp/topics/detail_company.php?s=27&bk=tl",
+    "https://kabutan.jp/stock/holder?code=5967",
+    "https://www.youtube.com/watch?v=VB17LTUK1aE",
+    "https://shisaly.com/recipients/400",
+    "https://jp.investing.com/equities/tone-co-ltd-company-profile",
+    "https://www.tonetool.co.jp/support/dealers.php",
+    "https://irbank.net/client/TONE株式会社"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com TONE",
+   "results": [
+    "https://note.com/tpii/n/nd8ac155f6ae2?hl=en",
+    "https://note.com/voice_journal/n/n13c6d8be1512?hl=en",
+    "https://note.com/trombone_info/n/n9cbf94b85b62?hl=en",
+    "https://note.com/real_donkey5051/n/ne7fe71c23375?hl=en",
+    "https://note.com/stratakk/n/n5d69aa15b479?hl=en",
+    "https://note.com/ussy_guitar/n/nf8d72b015394?hl=en",
+    "https://note.com/oishii_gakko/n/ndcfb4a3b092c?hl=en",
+    "https://note.com/nuarl_official/n/nbb5a3eb97ea3?hl=en",
+    "https://note.com/npaka/n/n703107f1009a?hl=en",
+    "https://note.com/mike_osugi/n/n622024421488?hl=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com TONE",
+   "results": [
+    "https://x.com/TONEexclusive",
+    "https://x.com/toneglow",
+    "https://x.com/ToneTheGOAT",
+    "https://x.com/ToneVays",
+    "https://x.com/ToneDigz",
+    "https://x.com/hidetone",
+    "https://x.com/toneBell",
+    "https://x.com/RapperToneLoc",
+    "https://x.com/tonesandimusic",
+    "https://x.com/thoeft"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com TONE",
+   "results": [
+    "https://www.linkedin.com/company/tone-exclusive",
+    "https://www.linkedin.com/company/usetone",
+    "https://www.linkedin.com/company/tone-products-inc",
+    "https://www.linkedin.com/posts/harryashbridge_tone-of-voice-is-jargon-and-we-should-drop-activity-7297943717619912704-s5Af",
+    "https://www.linkedin.com/in/thoeft",
+    "https://www.linkedin.com/company/savemysales",
+    "https://www.linkedin.com/company/try-tone",
+    "https://www.linkedin.com/in/andreitone",
+    "https://www.linkedin.com/pulse/advice-setting-tone-radical-candor-new-team-kim-malone-scott",
+    "https://www.linkedin.com/company/tonehhs"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com TONE",
+   "results": [
+    "https://www.facebook.com/ToneLevels/",
+    "https://www.facebook.com/tonetailors/",
+    "https://www.facebook.com/groups/ScrappyGirlsClub/posts/2746038002334309/",
+    "https://www.facebook.com/OfficialToneBell/",
+    "https://www.facebook.com/groups/fluteforum/posts/4173407009578475/",
+    "https://www.facebook.com/groups/603378918183728/posts/1436327894888822/",
+    "https://www.facebook.com/TonezIsHipHop/",
+    "https://www.facebook.com/too.tone.379817/",
+    "https://www.facebook.com/groups/877492422277356/posts/26540133248919921/",
+    "https://www.facebook.com/tonedepthofficial/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "TONE note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%97%A4%E8%B2%9E%E9%A1%95",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/sadaaki",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "TONE X 投稿",
+   "results": [
+    "https://www.youtube.com/watch?v=-nJeYutUSbY",
+    "https://hookup.co.jp/products/ik-multimedia/tonex-board",
+    "https://www.reddit.com/r/tonex/",
+    "https://www.youtube.com/watch?v=68GRsTIQ-Ek",
+    "https://ikmultimedia.com/en-us/products/tonexboard?srsltid=AY6E963vQUoljMv_NrRNzXrFNrzFusuNxWDgCFC1eA_RqX7F9ttiQeqx",
+    "https://www.facebook.com/ikmultimedia/videos/-create-it-share-it-play-itwith-tonex-preset-sharing-you-can-easily-save-and-sha/946258267784679/",
+    "https://www.reddit.com/r/AmpliTube/comments/1w655gm/tonex_board_is_here_ik_multimedias_new_tonex/?tl=ja",
+    "https://note.com/shira0223/n/n5f25d803d38f",
+    "https://x.com/tonecomics",
+    "https://www.facebook.com/anthonytonexb/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式14頁／PDF・画像2件／外部27頁・検索11回）",
+  "株主": "記載なし（3回確認済み：公式14頁／PDF・画像2件／外部27頁・検索11回）",
+  "主要取引先": "記載なし（3回確認済み：公式14頁／PDF・画像2件／外部27頁・検索11回）"
+ }
+}

@@ -1,4 +1,4 @@
-# 一都三県 表彰・認定リスト起点の芋づる式リスト（資本金1億円以上・自動車除く）— 事業内容・資本金・設立・株主・取引先（事実のみ・80社）
+# 一都三県 表彰・認定リスト起点の芋づる式リスト（資本金1億円以上・自動車除く）— 事業内容・資本金・設立・株主・取引先（事実のみ・81社）
 
 ## Ashirase
 - 公式URL：https://www.ashirase.com/（given）
@@ -1281,6 +1281,94 @@ X-PRESS有楽町9F（https://prtimes.jp/main/html/rd/p/000000006.000039944.html�
   - 「株式会社 TAPP の全ての求人一覧 - HERP Career — 株式会社 TAPP の全ての求人一覧 - HERP Career herp.careers https://herp.careers > tappinc」（https://herp.careers/v1/tappinc・3回目）
 - 株主：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部32頁・検索11回）
 - 主要取引先：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部32頁・検索11回）
+
+## TONE
+- 公式URL：https://www.tonetool.co.jp/（given）
+- 事業内容：作業工具、トルク管理機器、ボルト締結機器の開発・製造・販売（https://www.tonetool.co.jp/company/profile.php・1回目）
+- 事業内容：トルク管理機器及び動力工具の製造 プロ用作業工具、動力工具及びトルク管理機器の販売（https://www.tonetool.co.jp/company/overseas.php・1回目）
+- 事業内容：プロ用作業工具、動力工具及びトルク管理機器の販売（https://www.tonetool.co.jp/company/overseas.php・1回目）
+- 資本金：6億500万円（https://www.tonetool.co.jp/company/profile.php・1回目）
+- 資本金：605(百万円) 
+                                            (2026/5現在) 
+                                            日本基準（https://www.nikkei.com/nkd/company/gaiyo/?scode=5967・3回目）
+- 創業年度：設立：1938年8月6日（https://www.tonetool.co.jp/company/profile.php・1回目）
+- 創業年度：設立年月日：1949年7月27日（https://www.nikkei.com/nkd/company/gaiyo/?scode=5967・3回目）
+- 従業員数：149名[連結]（2026年5月31日現在）（https://www.tonetool.co.jp/company/profile.php・1回目）
+- 従業員数：102 人（https://www.nikkei.com/nkd/company/gaiyo/?scode=5967・3回目）
+- 所在地：〒116-0014 東京都荒川区東日暮里4丁目7番5号 代表番号 TEL： 03-4235-5967 FAX：03-4212-3424（https://www.tonetool.co.jp/company/profile.php・1回目）
+- 所在地：〒586-0026 大阪府河内長野市寿町6番25号 製品お問い合わせ TEL： 0721-56-1850 FAX：0721-56-1851 代表番号 TEL： 0721-51-1386 FAX：0721-51-1086（https://www.tonetool.co.jp/company/profile.php・1回目）
+- 所在地：ベトナム　ドンナイ省（https://www.tonetool.co.jp/company/overseas.php・1回目）
+- 代表者：矢野 大司郎（https://www.tonetool.co.jp/company/profile.php・1回目）
+- 代表者：矢野　大司郎（https://www.nikkei.com/nkd/company/gaiyo/?scode=5967・3回目）
+- 売上の柱（何で稼ぐか）：
+  - 「今回は、お出かけ前に家族の安心を守る、水回りの点検に最適な工具をご紹介いたします！」（https://www.tonetool.co.jp/・1回目）
+  - 「【コンテンツ追加】先輩社員紹介を更新しました」（https://www.tonetool.co.jp/・1回目）
+  - 「新人社員Tが工具メーカー社員のおススメするTONE工具をご紹介!!」（https://www.tonetool.co.jp/・1回目）
+  - 「第8回は「ソケットの違いと特長紹介！」」（https://www.tonetool.co.jp/・1回目）
+  - 「力が入りやすいパワーグリップを採用したドライバーたちをご紹介！」（https://www.tonetool.co.jp/・1回目）
+  - 「TONE社員が動画で解説シリーズ【エアコン用トルクレンチ紹介！配管系作業に最適】」（https://www.tonetool.co.jp/・1回目）
+  - 「暑い夏に欠かせないエアコンなどの配管作業に最適なトルクレンチを動画で紹介！」（https://www.tonetool.co.jp/・1回目）
+  - 「TONEのちょっと変わったソケットたちを動画で紹介！」（https://www.tonetool.co.jp/・1回目）
+  - 「作業工具、トルク管理機器、ボルト締結機器の開発・製造・販売」（https://www.tonetool.co.jp/company/profile.php・1回目）
+  - 「「トネ/TONE」ブランドの工具として販売を開始（商標登録）」（https://www.tonetool.co.jp/company/history.php・1回目）
+  - 「ISO9001認証を取得（本社工場、富田林工場、開発センターで設計、製造するソケットレンチおよびシヤーレンチに関する品質マネジメントシステム）」（https://www.tonetool.co.jp/company/history.php・1回目）
+  - 「事業計画名 ： 加工・組立一貫の省力化新工場設立により、高付加価値電動工具の世界への販売拡大」（https://www.tonetool.co.jp/topics/detail_company.php?s=1377・1回目）
+- 客は誰か：
+  - 「「中堅・中小企業の賃上げに向けた省力化等の大規模成長投資補助金（以下、大規模成長投資補助金という） 」の」（https://www.tonetool.co.jp/topics/detail_company.php?s=1377・1回目）
+- 客の産業（導入事例・取引先）：
+  - 「総合工具メーカー、ＴＯＮＥ株式会社」（https://www.tonetool.co.jp/・1回目）
+  - 「TONE株式会社の河内長野工場で「トライ!!トヨタRCスクール」を開催」（https://www.tonetool.co.jp/・1回目）
+  - 「新人社員Tが工具メーカー社員のおススメするTONE工具をご紹介!!」（https://www.tonetool.co.jp/・1回目）
+  - 「企業情報 ｜ 総合工具メーカー、TONE株式会社」（https://www.tonetool.co.jp/company/・1回目）
+  - 「会社概要 ｜ 総合工具メーカー、TONE株式会社」（https://www.tonetool.co.jp/company/profile.php・1回目）
+  - 「弊社は1938年（昭和13年）にプロ向け高級作業工具メーカーとして設立し、創業者の前田軍治は「利根川」の「TONE」を自社製品の商標としました」（https://www.tonetool.co.jp/company/profile.php・1回目）
+  - 「沿革 ｜ 総合工具メーカー、TONE株式会社」（https://www.tonetool.co.jp/company/history.php・1回目）
+  - 「工具メーカーとして国内初の設備機械（1000t高速精密鍛造プレス）を輸入および導入」（https://www.tonetool.co.jp/company/history.php・1回目）
+  - 「手動式シヤーレンチをTCボルトメーカーとの共同開発で製品化、新規発売」（https://www.tonetool.co.jp/company/history.php・1回目）
+  - 「空動式シヤーレンチを製鋼メーカーとの共同開発で製品化、新規発売」（https://www.tonetool.co.jp/company/history.php・1回目）
+  - 「ISO9001認証を取得（本社工場、富田林工場、開発センターで設計、製造するソケットレンチおよびシヤーレンチに関する品質マネジメントシステム）」（https://www.tonetool.co.jp/company/history.php・1回目）
+  - 「ISO14001認証を取得（本社工場、富田林工場、開発センターにおける環境マネジメントシステム）」（https://www.tonetool.co.jp/company/history.php・1回目）
+- 資本金・株主：
+  - 「プレミアム株主優待 【2026年6月】対象品目追加ご案内」（https://www.tonetool.co.jp/・1回目）
+  - 「株主様向けの特別価格で、さまざまなアイテムをご用意しています！」（https://www.tonetool.co.jp/・1回目）
+  - 「大阪証券取引所第二部（ 現、東京証券取引所スタンダード市場）に上場」（https://www.tonetool.co.jp/company/history.php・1回目）
+  - 「設立75周年、株式上場50周年」（https://www.tonetool.co.jp/company/history.php・1回目）
+  - 「2026 年８月 28 日に開催いたしました第 91 回定時株主総会終了後の取締役会におきまし」（https://www.tonetool.co.jp/topics/file.php?type=pdf&s=1362・1回目）
+  - 「適切かつ正確な情報開示を行うことで説明責任を果たし、出資者・資金提供者等からの信頼と支持を得られるよう努めます」（https://www.tonetool.co.jp/company/kihan.php・1回目）
+  - 「TONE(株)【東証スタンダード上場】の会社概要 | マイナビ2028」（https://job.mynavi.jp/28/pc/search/corp233156/outline.html・3回目）
+  - 「【設立85年/上場企業/総合工具メーカー】日本のみならず、世界中のものづくりを支えています！」（https://job.mynavi.jp/28/pc/search/corp233156/outline.html・3回目）
+  - 「TONE(株)【東証スタンダード上場】の画像と似た雰囲気の画像から企業をおすすめしています」（https://job.mynavi.jp/28/pc/search/corp233156/outline.html・3回目）
+  - 「TONE(株)【東証スタンダード上場】の会社概要」（https://job.mynavi.jp/28/pc/search/corp233156/outline.html・3回目）
+  - 「当社グループは、当社と子会社３社で構成されており、その主な事業内容は、作業工具類及び機器類の製造並びに販売であります」（https://kitaishihon.com/company/5967/business・3回目）
+  - 「当連結会計年度における当社グループ（当社、連結子会社）の財政状態、経営成績及びキャッシュ・フロー（以下「経営成績等」という」（https://kitaishihon.com/company/5967/business・3回目）
+- 表彰・認定の記録：
+  - 「レイクハバス・ワールドカップ 世界の舞台で表彰台！！」（https://www.tonetool.co.jp/・1回目）
+  - 「シヤーレンチGH241ATがグッドデザイン賞を受賞」（https://www.tonetool.co.jp/company/history.php・1回目）
+  - 「平成20年度知財功労賞「特許庁長官表彰」を受賞」（https://www.tonetool.co.jp/company/history.php・1回目）
+  - 「「次世代工具シリーズ」がグッドデザイン賞を受賞」（https://www.tonetool.co.jp/company/history.php・1回目）
+  - 「て、下記のとおり選定され、それぞれ就任いたしました」（https://www.tonetool.co.jp/topics/file.php?type=pdf&s=1362・1回目）
+  - 「提案者に対しては、提案内容に応じた表彰が行われます」（https://www.tonetool.co.jp/company/welfare.php・1回目）
+  - 「長年勤務してくれた従業員の功労を称える「永年勤続表彰」を実施しています」（https://www.tonetool.co.jp/company/welfare.php・1回目）
+  - 「なお通勤手当は、会社が認定した通勤経路に対する実費全額が支給されます」（https://www.tonetool.co.jp/company/welfare.php・1回目）
+  - 「セパン８時間耐久レース ポールポジション獲得！決勝レースは３位表彰台!」（https://www.tonetool.co.jp/topics/index_company.php・1回目）
+  - 「『ＴＯＮＥ次世代工具シリーズ』がグッドデザイン賞を受賞」（https://www.tonetool.co.jp/topics/index_company.php・1回目）
+  - 「創作大賞2026」（https://note.com/voice_journal/n/n13c6d8be1512?hl=en・3回目）
+- 検索結果の抜粋：
+  - 「会社概要 ｜ 総合工具メーカー - TONE — 会社概要 ｜ 総合工具メーカー - TONE ＴＯＮＥ株式会社 https://www.tonetool.co.jp > company > profile」（https://www.tonetool.co.jp/company/profile.php・3回目）
+  - 「TONE (株)【東証スタンダード上場】の 会社概要 | マイナビ2028 — TONE (株)【東証スタンダード上場】の 会社概要 | マイナビ2028 マイナビ https://job.mynavi.jp > search > corp233156 > outline」（https://job.mynavi.jp/28/pc/search/corp233156/outline.html・3回目）
+  - 「TONE 株式 会社 会社 紹介【 TONE 公式】 - YouTube — TONE 株式 会社 会社 紹介【 TONE 公式】 - YouTube YouTube https://www.youtube.com > watch」（https://www.youtube.com/watch?v=VB17LTUK1aE・3回目）
+  - 「TONE 株式 会社 - 東証スタンダード - Compalyze — TONE 株式 会社 - 東証スタンダード - Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 機械・設備」（https://compalyze.co.jp/company/9120001013625・3回目）
+  - 「TONE | 企業 情報 | イプロスものづくり — TONE | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 産業用機械」（https://mono.ipros.com/company/detail/2001423/・3回目）
+  - 「業績ハイライト ｜ 総合工具メーカー、 TONE 株式会社 — 業績ハイライト ｜ 総合工具メーカー、 TONE 株式会社 ＴＯＮＥ株式会社 https://www.tonetool.co.jp > highlight」（https://www.tonetool.co.jp/ir/highlight.php・3回目）
+  - 「TONE 【5967】の 事業内容 - キタイシホン — TONE 【5967】の 事業内容 - キタイシホン キタイシホン https://kitaishihon.com > company > business」（https://kitaishihon.com/company/5967/business・3回目）
+  - 「TONE (5967) の企業概要・業績・財務・IR資料 — TONE (5967) の企業概要・業績・財務・IR資料 crex-data.com https://www.crex-data.com > 企業」（https://www.crex-data.com/company/5967・3回目）
+  - 「TONE 株式会社 - 東証スタンダード - Compalyze — TONE 株式会社 - 東証スタンダード - Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 機械・設備」（https://compalyze.co.jp/company/9120001013625・3回目）
+  - 「データとキーワードで見る TONE ｜ 総合工具メーカー — データとキーワードで見る TONE ｜ 総合工具メーカー ＴＯＮＥ株式会社 https://www.tonetool.co.jp > recruit > data-keyword」（https://www.tonetool.co.jp/recruit/data-keyword.php・3回目）
+  - 「株主 総会 ｜ 総合工具メーカー、 TONE 株式会社 — 株主 総会 ｜ 総合工具メーカー、 TONE 株式会社 ＴＯＮＥ株式会社 https://www.tonetool.co.jp > stockholders」（https://www.tonetool.co.jp/ir/stockholders.php・3回目）
+  - 「TONE 【5967】の事業内容 - キタイシホン — TONE 【5967】の事業内容 - キタイシホン キタイシホン https://kitaishihon.com > company > business」（https://kitaishihon.com/company/5967/business・3回目）
+- 売上高：記載なし（3回確認済み：公式14頁／PDF・画像2件／外部27頁・検索11回）
+- 株主：記載なし（3回確認済み：公式14頁／PDF・画像2件／外部27頁・検索11回）
+- 主要取引先：記載なし（3回確認済み：公式14頁／PDF・画像2件／外部27頁・検索11回）
 
 ## TOWAレーザーフロント
 - 公式URL：https://www.towajapan.co.jp/（given）

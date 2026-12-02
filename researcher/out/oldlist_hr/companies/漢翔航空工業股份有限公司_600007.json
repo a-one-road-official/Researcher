@@ -1,0 +1,879 @@
+{
+ "name": "漢翔航空工業股份有限公司",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon Composite/CFRP｜未接触",
+ "researched_at": "2026-12-02T00:37:35.198207+00:00",
+ "official_url": "https://www.aidc.com.tw/",
+ "identified_by": "search:ddgs:google:漢翔航空工業股份有限公司",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1 March 1969 (Aero Industry Development Center)",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Taichung , Taiwan",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue",
+    "value": "NTD$35,452,130,000 (2025) NTD$39,338,315,000 (2024) [ 1 ]",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "漢翔航空工業 - Wikipedia — 漢翔航空工業 （中国語：漢翔航空工業股份有限公司 、 ピンイン：Hànxiáng Hángkōng Gōngyè Gǔfèn Yǒuxiàn Gōngsī、AIDC：Aerospace Industrial Development Corporation）は、 台湾 の企業。軍用機の開発・製造に加え、民間機の製造分担請負、機体及びエンジンの整備等を業務としている [2]。",
+    "url": "https://ja.wikipedia.org/wiki/漢翔航空工業",
+    "pass": 3
+   },
+   {
+    "quote": "漢翔航空工業 - 维基百科，自由的百科全书 — F-CK-1 經國號戰鬥機 T-BE5A 勇鷹高級教練機 AT-3 自強號高級攻擊教練機 T-CH-1 中興號中級教練機 PL-1B 介壽號初級教練機 漢翔航空工業股份有限公司 （簡稱 漢翔航空 、 漢翔公司）是 中華民國 航空器 製造商暨 國防承包商，近年多角化經營投入機電系統整合、 電動巴士 等業務。前身為1946年成立的 ...",
+    "url": "https://zh.wikipedia.org/zh/漢翔航空工業",
+    "pass": 3
+   },
+   {
+    "quote": "漢翔航空工業股份有限公司 — 漢翔(AIDC)為台灣航太產業領導者。擁有軍用飛機之研發製造、全機系統整合、民用飛機之區段研發、零組件製造與組裝、後勤支援與飛航服務等能量，為亞太地區少數兼具研發、系統整合、測試及製造能量之航空工業供應商，受到國際間航太產業的重視與讚許，並對國家航太工業具重大貢獻。願景係 ...",
+    "url": "https://www.aidc.com.tw/tw/",
+    "pass": 3
+   },
+   {
+    "quote": "漢翔航空工業 - 维基百科，自由的百科全书 — F-CK-1 經國號戰鬥機 T-BE5A 勇鷹高級教練機 AT-3 自強號高級攻擊教練機 T-CH-1 中興號中級教練機 PL-1B 介壽號初級教練機 漢翔航空工業股份有限公司 （簡稱 漢翔航空 、 漢翔公司）是 中華民國 航空器 製造商暨 國防承包商，近年多角化經營投入機電系統整合、 電動巴士 等業務。前身為1946年成立的 ...",
+    "url": "https://zh.wikipedia.org/wiki/漢翔航空工業",
+    "pass": 3
+   },
+   {
+    "quote": "漢翔航空工業股份有限公司｜徵才中－104人力銀行 — 漢翔航空工業股份有限公司-機械技術員、漢翔航空工業公司-物料、採購管理師(岡山廠)… 64個工作職缺。公司以市場為導向，朝企業化、民營化及國際...。位於台中市的航空器及其零件製造修配業。應徵漢翔航空工業股份有限公司工作，請上104。",
+    "url": "https://www.104.com.tw/company/18muvnk0",
+    "pass": 3
+   },
+   {
+    "quote": "漢翔航空工業股份有限公司 — 漢翔 (AIDC)為台灣航太產業領導者。擁有軍用飛機之研發製造、全機系統整合、民用飛機之區段研發、零組件製造與組裝、後勤支援與飛航服務等能量，為亞太地區少數兼具研發、系統整合、測試及製造能量之航空工業供應商，受到國際間航太產業的重視與讚許，並對國家航太工業具重大貢獻。願景 ...",
+    "url": "https://www.aidc.com.tw/tw/",
+    "pass": 3
+   },
+   {
+    "quote": "漢翔航空工業股份有限公司 - AIDC — 漢翔航空工業股份有限公司致力於資訊安全管理、風險管理及健康促進政策，並運用核心技術進行災害觀測與減災救災。",
+    "url": "https://www.aidc.com.tw/tw/tw_sc_jm.asp",
+    "pass": 3
+   },
+   {
+    "quote": "漢翔航空工業股份有限公司分析及說明漢翔航空工業股份有限公司-軍用飛機之研發製造,飛機全機系統整合,民用...漢翔（2634）做什麼？20年長約背後的業務、營收與護城河 — 分析及說明︰ 壹、事業概況︰漢翔航空工業股份有限公司係為配合政府以國防科技支持航空工業發展之政策，有效利用既有生產能量及技術資源，促進我國航空工業國際化，並推動產業升級，依據「漢翔航空工業股份有限公司設置條例」之規定，由原隸屬於國防部中山科學研究院之航空工業發展 ... 工廠地址｜ 台中市沙鹿區中清路六段366號 漢翔取得龐巴迪20年長約，民用業務為主要收入來源，2026年上半年占營收54%。公司上半年營收約167.8億元，受高教機罰款調整影響，每股盈餘升至1.30元。護城河源自技術累積與長期客戶合作關係。",
+    "url": "https://ws.dgbas.gov.tw/win/dgbas02/seg2/102/BAA261021211.doc",
+    "pass": 3
+   },
+   {
+    "quote": "AIDC - 漢翔航空工業股份有限公司 — 漢翔(AIDC)為台灣航太產業領導者。擁有軍用飛機之研發製造、全機系統整合、民用飛機之區段研發、零組件製造與組裝、後勤支援與飛航服務等能量，為亞太地區少數兼具研發、系統整合、測試及製造能量之航空工業供應商，受到國際間航太產業的重視與讚許，並對國家航太工業具重大貢獻。願景係 ...",
+    "url": "https://www.aidc.com.tw/",
+    "pass": 3
+   },
+   {
+    "quote": "漢翔航空工業股份有限公司-軍用飛機之研發製造,飛機全機系統整合,民用... — 工廠地址｜ 台中市沙鹿區中清路六段366號",
+    "url": "https://www.arch-world.com.tw/Company/95680.html",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace Industrial Development Corporation - Wikipedia — Aerospace Industrial Development Corporation (AIDC; Chinese: 漢翔航空工業股份有限公司; pinyin: Hànxiáng Hángkōng Gōngyè Gǔfèn Yǒuxiàn Gōngsī 漢翔航空工業 or 漢翔航空) is a Taiwanese aerospace company based in Taichung.",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "漢翔航空工業股份有限公司漢翔航空工業 - 维基百科，自由的百科全书目錄 - aidc.com.twAerospace Industrial Development Corporation - Wikipedia — 漢翔航空工業股份有限公司 AIDC/AEROSPACE INDUSTRIAL DEVELOPMENT CORP. 統編:97160544,地址:臺中市西屯區西平里24鄰漢翔路1號 F-CK-1 經國號戰鬥機 T-BE5A 勇鷹高級教練機 AT-3 自強號高級攻擊教練機 T-CH-1 中興號中級教練機 PL-1B 介壽號初級教練機 漢翔航空工業股份有限公司 （簡稱 漢翔航空 、 漢翔公司）是 中華民國 航空器 製造商暨 國防承包商，近年多角化經營投入機電系統整合、 電動巴士 等業務。前身為1946年成立的 ... 展望114年,在軍用業務方面,本公司將全力以赴執行新式高教機量產及",
+    "url": "https://www.findcompany.com.tw/漢翔航空工業股份有限公司",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Toggle Products subsection",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Toggle the table of contents",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "From 1969 to 1976 AIDC co-produced 118",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "In 2000, AIDC was divided into four units: the Aerostructures Division, the Engine Division, the Technology Division, and the Administration Division. In the early 2000s AIDC was contracted by Bell to produce the tailbooms for the",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "T-5 prototype at rollout",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "In 2016 AIDC launched a project with international partner",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "The project is to be completed by 2023.",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "In October 2019 it was announced that the program had been delayed by a manpower shortage at AIDC and a delay with the US based software testing program,",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "AIDC hired 200 additional employees in Taichung to bring production back to schedule.",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "for the production of 17 parts for the",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Industria de Turbo Propulsores",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "program as monthly production figures were decreased.",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "In 2019 AIDC was reported to have 2,137 employees involved in confidential projects.",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Responding to the ban, AIDC said the ban would only affect its civilian product offerings and that it was seeking \"appropriate alternative sources.\"",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": ", has 5,500 square meters of floorspace and primarily produces components for the",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Republic of China Air Force PL-1B primary trainer",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Indigenous Defence Fighter - began as XF-6 indigenous fighter project",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "variant XA-3 Lei Ming (single seat attack aircraft prototype)",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "(Primary Trainer and licensed version of",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "(Civil transport, prototype only)",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Both designed and produces five composite components for the",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "produced in partnership with Honeywell.",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "\"RoCAF's F-16 upgrade programme is 'back on track', says Taiwanese defence minister\"",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": ". SIPRI. Archived from",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "on 14 April 2010",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Aerospace Industrial Development Corporation - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace Industrial Development Corporation",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace components, avionics, fighter aircraft",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "漢翔航空工業 or 漢翔航空) is a Taiwanese aerospace company based in",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "In 2016 AIDC completed a NTD 1.5b composite materials manufacturing plant in",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "List of aircraft manufacturers",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Taiwan Aerospace Industry Association",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Israel Aerospace Industries",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Philippine Aerospace Development Corporation",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "\"Taiwan's military-industrial complex dominates at arms show\"",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "\"Taiwan's Aerospace Industrial Development Corp. (AIDC)\"",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "\"AIDC Builds the 4th and 5th Engine Case Manufacturing Centers\"",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "\"New AIDC factory expected to bring in NT$1bn annually\"",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Official Aerospace Industrial Development Corporation website",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Development Administration",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Bureau of Industrial Parks",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Technology Research Institute",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive Research & Testing Center",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "https://en.wikipedia.org/w/index.php?title=Aerospace_Industrial_Development_Corporation&oldid=1382364716",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace companies of Taiwan",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing companies established in 1969",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Administrative agencies of",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Later in July AIDC announced that it would be cooperating with Japanese firms on building complete drone supply chains free of Chinese components.",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "\"Taiwan's AIDC, Japanese firms partner on China-free drone supply chain\"",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "\"Taiwanese supplier for Japan's new regional passenger jet plans to deliver essential parts in second quarter\"",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "The Japan Times Online",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "to develop an upgraded version of the F-16 called the F-16V. AIDC will share revenue from all future international sales and upgrades.",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "had arrived to begin their testing and certification.",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "AIDC hired 200 additional employees in Taichung to bring production back to schedule.",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "of Spain, a subsidiary of",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": "In 2019 AIDC was reported to have 2,137 employees involved in confidential projects.",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   },
+   {
+    "quote": ". The campus features historical aircraft, a restaurant, and a swimming pool for the more than 3,000 onsite employees.",
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "漢翔開發成功！ 軍民通用無人機抗干擾視覺導航技術 - 漢翔航空工業股... 漢翔航空工業股份有限公司 漢翔 (AIDC)為台灣航太產業領導者。擁有軍用飛機之研發製造、全機系統整合、民用飛機之區段研發、零組件製造與組裝、後勤支援與飛航服務等能量，為亞太地區少數兼具研發、系統整合、測試及製造能量之航空工業供應商，受到國際間航太產業的重視與讚許，並對國家 ...",
+    "url": "https://x.com/yesonline/status/2061633190935351372",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "漢翔航空工業股份有限公司 - Facebook漢翔公司 AIDC | Taichung - Facebook漢翔航空工業股份有限公司 - Facebook漢翔航空工業 | Facebook漢翔航空工業 - Facebook漢翔航空工業股份有限公司 (沙鹿廠區) - Facebook漢翔航空工業股份有限公司 - AIDC - Facebook Dec 31, 2023 · 漢翔航空工業股份有限公司. 499 followers. 漢翔航空工業股份有限公司（俗稱漢翔公司、漢翔航太）是中華民國的航空 漢翔公司 AIDC, Taichung. 14,434 followers · 280 talking about this · 73 were here. 【衛我國防，引領航空關聯產業技術升級】 Defend our nation while leading the way for the dom",
+    "url": "https://www.facebook.com/HanXiangHangKongGongYeGuFenYouXianGongSi/",
+    "pass": 3
+   },
+   {
+    "quote": "漢翔公司 AIDC | Taichung - Facebook漢翔航空工業股份有限公司 - Facebook漢翔航空工業 | Facebook漢翔航空工業 - Facebook漢翔航空工業股份有限公司 (沙鹿廠區) - Facebook漢翔航空工業股份有限公司 - AIDC - Facebook 漢翔公司 AIDC, Taichung. 14,434 followers · 280 talking about this · 73 were here. 【衛我國防，引領航空關聯產業技術升級】 Defend our nation while leading the way for the domestic aerospace industrial upgrade. Posts about 漢翔航空工業股份有限公司 魏業豪 is at 漢翔航空工業股份有限公司. 4d · Taichung, T",
+    "url": "https://www.facebook.com/twaidc/",
+    "pass": 3
+   },
+   {
+    "quote": "漢翔航空工業股份有限公司 - Facebook Posts about 漢翔航空工業股份有限公司 魏業豪 is at 漢翔航空工業股份有限公司. 4d · Taichung, Taiwan · 感謝 詹小姐再次預約黑皮到府清洗洗衣機，清洗完乾淨衛生又安心",
+    "url": "https://www.facebook.com/pages/漢翔航空工業股份有限公司/131090270293025/",
+    "pass": 3
+   },
+   {
+    "quote": "漢翔航空工業 - Facebook 漢翔航空工業股份有限公司（簡稱漢翔公司、漢翔航空）是中華民國的航空器製造商。前身為1946年成立的空軍航空工業局，1996年7月1日改組成漢翔公司，2014年8月後改為國有民營企業。歷史1946年9月，「空軍航空工業局」在南京成立。1949年3月17日，與空軍航空研究院（1939年成都成立）一起遷至 …",
+    "url": "https://www.facebook.com/pages/漢翔航空工業/114993135179468/",
+    "pass": 3
+   },
+   {
+    "quote": "漢翔航空工業股份有限公司 - Facebook漢翔航空工業股份有限公司 - AIDC漢翔航空工業股份有限公司｜徵才中－104人力銀行漢翔航空工業 - 维基百科，自由的百科全书漢翔航空工業股份有限公司 - secure.ezteamwork.com漢翔公司 AIDC | Taichung - Facebook Dec 31, 2023 · 👉活動詳情傳送門：空軍司令部臉書專頁 👉別說了投稿去：https://goo. gl/forms/PgmI6LawSH5L7Eiw1 #第一名獎金新臺幣5萬元整 #第二名獎金新臺幣3萬元整 #第三名獎金新臺幣2萬元整 #入選者新臺幣2千元整 祝大家新年快樂，如鷹展翅高飛！ 本問卷僅作為漢翔分析利害關係人所關注議題之用，您無須填具任何個人資料，請您表達最真實之想法，深致感謝。 若您有相關問題，也歡迎與我們聯繫，我們將竭誠為您說明。 郵件信箱：csr@ms.a",
+    "url": "https://www.facebook.com/HanXiangHangKongGongYeGuFenYouXianGongSi/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.aidc.com.tw/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aidc.com.tw/tw/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aidc.com.tw/tw/about/history",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aidc.com.tw/tw/about/management",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aidc.com.tw/tw/about/organize",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aidc.com.tw/tw/about/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aidc.com.tw/tw/about/concept",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aidc.com.tw/tw/about/ethical",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aidc.com.tw/tw/about/location",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aidc.com.tw/tw/about/quality",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aidc.com.tw/tw/about/health",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aidc.com.tw/tw/about/safety",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aidc.com.tw/tw/about/awards",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aidc.com.tw/tw/about/infosecurity",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aidc.com.tw/Content/Image/maptwtc.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.aidc.com.tw/Content/Image/maptwsl.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.aidc.com.tw/Content/Image/maptwks.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.aidc.com.tw/awardpic/2026-2029%E9%81%8B%E5%8B%95%E4%BC%81%E6%A5%ADISPORT.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.aidc.com.tw/awardpic/2026%E9%81%8B%E5%8B%95%E4%BC%81%E6%A5%ADISPORT%E9%87%91%E8%B3%AA%E7%8D%8E.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.aidc.com.tw/awardpic/11508%E5%81%A5%E5%BA%B7%E8%81%B7%E5%A0%B4%E4%BF%83%E9%80%B2%E8%87%AA%E4%B8%BB%E8%A9%95%E6%A0%B8%E5%90%88%E6%A0%BC%E8%AD%89%E6%98%8E_%E5%8F%B0%E4%B8%AD%E5%BB%A0.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%BC%A2%E7%BF%94%E8%88%AA%E7%A9%BA%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://zh.wikipedia.org/zh/%E6%BC%A2%E7%BF%94%E8%88%AA%E7%A9%BA%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thenewslens.com/article/190932",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://zh.wikipedia.org/wiki/%E6%BC%A2%E7%BF%94%E8%88%AA%E7%A9%BA%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%BC%A2%E7%BF%94%E8%88%AA%E7%A9%BA%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%BC%E3%83%A0_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%BC%A2%E7%BF%94%E8%88%AA%E7%A9%BA%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://zh.wikipedia.org/zh/%E6%BC%A2%E7%BF%94%E8%88%AA%E7%A9%BA%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://zh.wikipedia.org/wiki/%E6%BC%A2%E7%BF%94%E8%88%AA%E7%A9%BA%E5%B7%A5%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.104.com.tw/company/18muvnk0",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.researchgate.net/publication/245024211_A_case-study_of_the_three_largest_aerospace_manufacturing_organizations_An_exploration_of_organizational_strategy_innovation_and_evolution",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ws.dgbas.gov.tw/win/dgbas02/seg2/102/BAA261021211.doc",
+    "status": "ok",
+    "method": "table"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://zh.wikipedia.org/zh-hans/%E6%BC%A2%E7%BF%94%E8%88%AA%E7%A9%BA%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://zh.wikipedia.org/wiki/%E6%BC%A2%E7%BF%94%E8%88%AA%E7%A9%BA%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.findcompany.com.tw/%E6%BC%A2%E7%BF%94%E8%88%AA%E7%A9%BA%E5%B7%A5%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/yesonline/status/2061633190935351372",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HanXiangHangKongGongYeGuFenYouXianGongSi/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/twaidc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/漢翔航空工業股份有限公司/131090270293025/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/漢翔航空工業/114993135179468/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HanXiangHangKongGongYeGuFenYouXianGongSi/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "漢翔航空工業股份有限公司",
+   "results": [
+    "https://zh.wikipedia.org/zh-tw/漢翔航空工業",
+    "https://zh.wikipedia.org/zh-cn/漢翔航空工業",
+    "https://www.findcompany.com.tw/漢翔航空工業股份有限公司",
+    "https://www.104.com.tw/company/18muvnk0",
+    "https://www.aidc.com.tw/tw/",
+    "https://www.aidc.com.tw/tw/tw_sc_jm.asp",
+    "https://tw.stock.yahoo.com/quote/2634.TW"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "漢翔航空工業股份有限公司 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/漢翔航空工業",
+    "https://zh.wikipedia.org/zh/漢翔航空工業",
+    "https://www.aidc.com.tw/tw/",
+    "https://www.thenewslens.com/article/190932",
+    "https://www.ctee.com.tw/news/20230827700459-430503",
+    "https://www.facebook.com/twaidc/photos/漢翔再獲日本航太大廠發動機零組件長期合約漢翔公司繼東京航展後再獲日本航太大廠合約與三菱重工發動機公司mhiael-mitsubishi-heavy-indust/747524255403261/",
+    "https://www.cna.com.tw/news/afe/202308270036.aspx"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "漢翔航空工業股份有限公司 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://zh.wikipedia.org/wiki/漢翔航空工業",
+    "https://ja.wikipedia.org/wiki/漢翔航空工業",
+    "https://ja.wikipedia.org/wiki/ドーム_(企業)",
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://prtimes.jp/main/html/rd/p/000000687.000032317.html",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://ja.wikipedia.org/wiki/ニューバーガー・バーマン",
+    "https://ejje.weblio.jp/content/日本法人"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "漢翔航空工業股份有限公司 Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/漢翔航空工業",
+    "https://zh.wikipedia.org/zh/漢翔航空工業",
+    "https://zh.wikipedia.org/wiki/漢翔航空工業股份有限公司",
+    "https://www.104.com.tw/company/18muvnk0",
+    "https://www.aidc.com.tw/tw/",
+    "https://www.aidc.com.tw/tw/tw_sc_jm.asp",
+    "https://www.wikiwand.com/ja/漢翔航空工業"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "漢翔航空工業股份有限公司 manufacturing customer case study",
+   "results": [
+    "https://www.aidc.com.tw/tw/tw_sc_jm.asp",
+    "https://www.researchgate.net/publication/245024211_A_case-study_of_the_three_largest_aerospace_manufacturing_organizations_An_exploration_of_organizational_strategy_innovation_and_evolution",
+    "https://ws.dgbas.gov.tw/win/dgbas02/seg2/102/BAA261021211.doc",
+    "https://www.aidc.com.tw/",
+    "https://www.arch-world.com.tw/Company/95680.html",
+    "https://tlife.thsrc.com.tw/tw/article/6166",
+    "https://www.pocket.tw/school/articles/6232/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "漢翔航空工業股份有限公司 white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://portal.reseller.flixbus.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "漢翔航空工業股份有限公司 founded funding employees revenue",
+   "results": [
+    "https://zh.wikipedia.org/zh-hans/漢翔航空工業",
+    "https://zh.wikipedia.org/wiki/漢翔航空工業",
+    "https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation",
+    "https://www.findcompany.com.tw/漢翔航空工業股份有限公司",
+    "https://www.aidc.com.tw/",
+    "https://tw.stock.yahoo.com/quote/2634.TW/revenue",
+    "https://www.aidc.com.tw/Content/File/漢翔公司113年中文年報.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 漢翔航空工業股份有限公司",
+   "results": [
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/akiman/n/n71cff9589662",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/taka1174/n/n373a48807e0f",
+    "https://note.com/kiharanoriaki/n/n23005c878f2c",
+    "https://note.com/nashinokiyuu/n/n0a96e17802dc",
+    "https://note.com/hiroki143/n/nca4eb5bf4680"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 漢翔航空工業股份有限公司",
+   "results": [
+    "https://x.com/",
+    "https://x.com/yesonline/status/2061633190935351372",
+    "https://x.com/pirrer/status/2094814673086697957",
+    "https://x.com/BlueJay87476298/status/2064848964600603081",
+    "https://x.com/new27brigade/status/2073076438350389290",
+    "https://x.com/Zayeefffly/status/2071033207500484842",
+    "https://x.com/AndreJanonesMG/status/2109792246476444117"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 漢翔航空工業股份有限公司",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 漢翔航空工業股份有限公司",
+   "results": [
+    "https://www.facebook.com/HanXiangHangKongGongYeGuFenYouXianGongSi/",
+    "https://www.facebook.com/twaidc/",
+    "https://www.facebook.com/pages/漢翔航空工業股份有限公司/131090270293025/",
+    "https://www.facebook.com/pages/漢翔航空工業/114993135179468/",
+    "https://www.facebook.com/漢翔航空工業股份有限公司沙鹿廠區-278861712183736/",
+    "https://www.facebook.com/漢翔航空工業股份有限公司-AIDC-188478724623278/",
+    "https://www.facebook.com/pages/漢翔航空工業/206034449412135/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "漢翔航空工業股份有限公司 note 社長",
+   "results": [
+    "https://zh.wikipedia.org/zh/漢翔航空工業",
+    "https://zh.wikipedia.org/wiki/漢翔航空工業股份有限公司",
+    "https://www.comptw.com/item/97160544",
+    "https://www.findcompany.com.tw/漢翔航空工業股份有限公司",
+    "https://lawplayer.com/company/97160544",
+    "https://www.aidc.com.tw/tw/",
+    "https://www.aidc.com.tw/Content/File/董事成員_114-1.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "漢翔航空工業股份有限公司 X 投稿",
+   "results": [
+    "https://zh.wikipedia.org/zh/漢翔航空工業",
+    "https://www.facebook.com/HanXiangHangKongGongYeGuFenYouXianGongSi/",
+    "https://www.104.com.tw/company/18muvnk0",
+    "https://www.aidc.com.tw/tw/",
+    "https://www.aidc.com.tw/tw/tw_sc_jm.asp",
+    "https://secure.ezteamwork.com/aidc",
+    "https://www.facebook.com/twaidc/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部27頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部27頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部27頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部27頁・検索13回）"
+ }
+}

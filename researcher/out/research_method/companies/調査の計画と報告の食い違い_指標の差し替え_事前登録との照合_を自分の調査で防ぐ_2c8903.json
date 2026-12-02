@@ -8,11 +8,29 @@
  ],
  "context": "失敗",
  "kind": "market",
- "researched_at": "2026-11-11T00:19:05.742623+00:00",
+ "researched_at": "2026-12-01T23:44:25.498958+00:00",
  "evidence": {
-  "実例": [
+  "突き合わせ・推定": [
    {
-    "quote": "Previous meta-research involving observational studies has been limited to specific specialty areas, outcome types, or high impact journals, and often included retrospectively registered studies. For example, Baudart and colleagues found 114 (85.7%) of 133 observational studies adequately reported the registered outcomes; however, their analysis focused exclusively on harms.",
+    "quote": "We estimated that 60 events (ie, studies with outcome switching) were required for the logistic regression analysis to achieve 10 events per covariate. We conservatively assumed a 50% prevalence of outcome switching that produces the widest possible confidence interval and is close to the reported median prevalence of 54% observed in clinical trials,",
+    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "and therefore targeted a sample of 120 registered studies with published results. Under this assumption, the sample size provides an upper bound of ±9% for the 95% confidence interval width for the estimated prevalence. We started with a convenience sample of studies with start dates in 2014-15 to allow sufficient time for publication, and expanded to 2016 to reach the target sample size.",
+    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "We found a higher prevalence of outcome switching (48%) than reported in previous reviews of observational studies, and our estimate falls within the range reported for randomised controlled trials (10-68%).",
+    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "Nonetheless, caution is warranted when comparing estimates across studies using different criteria.",
     "url": "https://www.bmj.com/content/393/bmj-2025-087975",
     "pass": 3,
     "first_seen": "2026-11-11"
@@ -24,37 +42,37 @@
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "Outcome pre-specification requires sufficient detail to guard against outcome switching in clinical trials: a case study",
+    "quote": "Four high impact medical journal groups in 2024 published 63 systematic reviews of interventions that included observational studies, 33 of which relied exclusively on observational evidence. Of the remaining 30 reviews that included both observational studies and randomised controlled trials, 19 meta-analyses synthesised crude estimates from across designs.",
     "url": "https://www.bmj.com/content/393/bmj-2025-087975",
     "pass": 3,
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "Advertising presented to you on this service can be based on limited data, such as the website or app you are using, your non-precise location, your device type or which content you are (or have been) interacting with (for example, to limit the number of times an ad is presented to you).",
+    "quote": "Among the 64 studies classified as having consistent outcome reporting, 10 (16%) may have undetected discrepancies because of inadequately prespecified outcomes. We retained these studies to generate a conservative estimate of outcome switching. Similar challenges were also noted in studies of outcome switching in trials.",
     "url": "https://www.bmj.com/content/393/bmj-2025-087975",
     "pass": 3,
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "Content presented to you on this service can be based on limited data, such as the website or app you are using, your non-precise location, your device type, or which content you are (or have been) interacting with (for example, to limit the number of times a video or an article is presented to you).",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Your data can be used to monitor for and prevent unusual and possibly fraudulent activity (for example, regarding advertising, ad clicks by bots), and ensure systems and processes work properly and securely. It can also be used to correct any problems you, the publisher or the advertiser may encounter in the delivery of content and ads and in your interaction with them.",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Examples in publication",
+    "quote": "We estimated that 60 events (ie, studies with outcome switching) were required for the logistic regression analysis to achieve 10 events per covariate. We conservatively assumed a 50% prevalence of outcome switching that produces the widest possible confidence interval and is close to the reported median prevalence of 54% observed in clinical trials,",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "Previous meta-research involving observational studies has been limited to specific specialty areas, outcome types, or high impact journals, and often included retrospectively registered studies. For example, Baudart and colleagues found 114 (85.7%) of 133 observational studies adequately reported the registered outcomes; however, their analysis focused exclusively on harms.",
+    "quote": "and therefore targeted a sample of 120 registered studies with published results. Under this assumption, the sample size provides an upper bound of ±9% for the 95% confidence interval width for the estimated prevalence. We started with a convenience sample of studies with start dates in 2014-15 to allow sufficient time for publication, and expanded to 2016 to reach the target sample size.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "We found a higher prevalence of outcome switching (48%) than reported in previous reviews of observational studies, and our estimate falls within the range reported for randomised controlled trials (10-68%).",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Nonetheless, caution is warranted when comparing estimates across studies using different criteria.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/",
     "pass": 3,
     "first_seen": "2026-11-07"
@@ -66,43 +84,37 @@
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "Kahan BC, Jairath V. Outcome pre-specification requires sufficient detail to guard against outcome switching in clinical trials: a case study. Trials",
+    "quote": "Four high impact medical journal groups in 2024 published 63 systematic reviews of interventions that included observational studies, 33 of which relied exclusively on observational evidence. Of the remaining 30 reviews that included both observational studies and randomised controlled trials, 19 meta-analyses synthesised crude estimates from across designs.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "]. For example, registration can mitigate or disclose activities that increase risk of bias, including selective reporting, outcome switching and data dredging.",
+    "quote": "Among the 64 studies classified as having consistent outcome reporting, 10 (16%) may have undetected discrepancies because of inadequately prespecified outcomes. We retained these studies to generate a conservative estimate of outcome switching. Similar challenges were also noted in studies of outcome switching in trials.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Both power and precision analyses require assumptions about the proportion of manuscripts with discrepancies in both the control and experimental group. For the control group, we assume a base-rate of 33% of manuscripts with at least one primary outcome discrepancy, which is the point estimate from a relevant meta-analysis [",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9326291/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "matched in five cases were off by one category in seven cases, and off by two categories in one case for submitted manuscripts (Cohen's",
+    "quote": "= 0.05, power = 0.80). Alternatively, to estimate the difference between the two groups within a range of 20% (e.g. to show the experimental group has between 10% and 30% fewer manuscripts with primary outcome discrepancies), would require 120 manuscripts per group (95% confidence interval).",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9326291/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "= 0.05). For published manuscripts, they matched in four cases and were off by one category in one case, and off by two categories in two cases (Cohen's",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9326291/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "when the published report and the trial’s own registry entry disagree on what was measured as primary or secondary, and the disagreement isn’t explained. Three patterns cover most real cases:",
+    "quote": "State the amendment explicitly in the published paper, per CONSORT item 6b, rather than leaving a reader to discover it by cross-checking the registry independently.",
     "url": "https://casrai.org/guides/outcome-switching-and-selective-outcome-reporting",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "= 0.06). Twenty studies with major switching and 19 studies with minor switching were observed. Examples of major switches according to Chan",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5569019/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "was the presence of a new primary outcome or an initially secondary outcome listed as a primary outcome in the published manuscript. Examples of minor switches were related to reformulated primary outcomes or rearrangements in pre-specified lists of several primary outcomes.",
+    "quote": ". Outcome switching towards positive results might overestimate treatment effects for published data.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5569019/",
     "pass": 3,
     "first_seen": "2026-11-06"
@@ -346,6 +358,104 @@
     "first_seen": "2026-11-06"
    }
   ],
+  "実例": [
+   {
+    "quote": "Previous meta-research involving observational studies has been limited to specific specialty areas, outcome types, or high impact journals, and often included retrospectively registered studies. For example, Baudart and colleagues found 114 (85.7%) of 133 observational studies adequately reported the registered outcomes; however, their analysis focused exclusively on harms.",
+    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "For example, a study by Kirkham and colleagues found that among 81 systematic reviews with a single meta-analysis of randomised controlled trials, outcome reporting bias may have inflated treatment effect estimates by 20% or more in 19 reviews (23%).",
+    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "Outcome pre-specification requires sufficient detail to guard against outcome switching in clinical trials: a case study",
+    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "Advertising presented to you on this service can be based on limited data, such as the website or app you are using, your non-precise location, your device type or which content you are (or have been) interacting with (for example, to limit the number of times an ad is presented to you).",
+    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "Content presented to you on this service can be based on limited data, such as the website or app you are using, your non-precise location, your device type, or which content you are (or have been) interacting with (for example, to limit the number of times a video or an article is presented to you).",
+    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "Your data can be used to monitor for and prevent unusual and possibly fraudulent activity (for example, regarding advertising, ad clicks by bots), and ensure systems and processes work properly and securely. It can also be used to correct any problems you, the publisher or the advertiser may encounter in the delivery of content and ads and in your interaction with them.",
+    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "Examples in publication",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Previous meta-research involving observational studies has been limited to specific specialty areas, outcome types, or high impact journals, and often included retrospectively registered studies. For example, Baudart and colleagues found 114 (85.7%) of 133 observational studies adequately reported the registered outcomes; however, their analysis focused exclusively on harms.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "For example, a study by Kirkham and colleagues found that among 81 systematic reviews with a single meta-analysis of randomised controlled trials, outcome reporting bias may have inflated treatment effect estimates by 20% or more in 19 reviews (23%).",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Kahan BC, Jairath V. Outcome pre-specification requires sufficient detail to guard against outcome switching in clinical trials: a case study. Trials",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "]. For example, registration can mitigate or disclose activities that increase risk of bias, including selective reporting, outcome switching and data dredging.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9326291/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "matched in five cases were off by one category in seven cases, and off by two categories in one case for submitted manuscripts (Cohen's",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9326291/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "= 0.05). For published manuscripts, they matched in four cases and were off by one category in one case, and off by two categories in two cases (Cohen's",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9326291/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "when the published report and the trial’s own registry entry disagree on what was measured as primary or secondary, and the disagreement isn’t explained. Three patterns cover most real cases:",
+    "url": "https://casrai.org/guides/outcome-switching-and-selective-outcome-reporting",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "= 0.06). Twenty studies with major switching and 19 studies with minor switching were observed. Examples of major switches according to Chan",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5569019/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "was the presence of a new primary outcome or an initially secondary outcome listed as a primary outcome in the published manuscript. Examples of minor switches were related to reformulated primary outcomes or rearrangements in pre-specified lists of several primary outcomes.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5569019/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
   "失敗・落とし穴": [
    {
     "quote": "Like randomised controlled trials, cohort studies of interventions should be guided by a protocol that prespecifies the main study outcomes. Changing these outcomes in the final publication, known as outcome switching, can reflect legitimate refinement; however, switching based on the direction or statistical significance of the findings introduces selective outcome reporting bias.",
@@ -551,190 +661,130 @@
     "pass": 3,
     "first_seen": "2026-11-06"
    }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "We estimated that 60 events (ie, studies with outcome switching) were required for the logistic regression analysis to achieve 10 events per covariate. We conservatively assumed a 50% prevalence of outcome switching that produces the widest possible confidence interval and is close to the reported median prevalence of 54% observed in clinical trials,",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "and therefore targeted a sample of 120 registered studies with published results. Under this assumption, the sample size provides an upper bound of ±9% for the 95% confidence interval width for the estimated prevalence. We started with a convenience sample of studies with start dates in 2014-15 to allow sufficient time for publication, and expanded to 2016 to reach the target sample size.",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "We found a higher prevalence of outcome switching (48%) than reported in previous reviews of observational studies, and our estimate falls within the range reported for randomised controlled trials (10-68%).",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Nonetheless, caution is warranted when comparing estimates across studies using different criteria.",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "For example, a study by Kirkham and colleagues found that among 81 systematic reviews with a single meta-analysis of randomised controlled trials, outcome reporting bias may have inflated treatment effect estimates by 20% or more in 19 reviews (23%).",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Four high impact medical journal groups in 2024 published 63 systematic reviews of interventions that included observational studies, 33 of which relied exclusively on observational evidence. Of the remaining 30 reviews that included both observational studies and randomised controlled trials, 19 meta-analyses synthesised crude estimates from across designs.",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Among the 64 studies classified as having consistent outcome reporting, 10 (16%) may have undetected discrepancies because of inadequately prespecified outcomes. We retained these studies to generate a conservative estimate of outcome switching. Similar challenges were also noted in studies of outcome switching in trials.",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "We estimated that 60 events (ie, studies with outcome switching) were required for the logistic regression analysis to achieve 10 events per covariate. We conservatively assumed a 50% prevalence of outcome switching that produces the widest possible confidence interval and is close to the reported median prevalence of 54% observed in clinical trials,",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "and therefore targeted a sample of 120 registered studies with published results. Under this assumption, the sample size provides an upper bound of ±9% for the 95% confidence interval width for the estimated prevalence. We started with a convenience sample of studies with start dates in 2014-15 to allow sufficient time for publication, and expanded to 2016 to reach the target sample size.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "We found a higher prevalence of outcome switching (48%) than reported in previous reviews of observational studies, and our estimate falls within the range reported for randomised controlled trials (10-68%).",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Nonetheless, caution is warranted when comparing estimates across studies using different criteria.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "For example, a study by Kirkham and colleagues found that among 81 systematic reviews with a single meta-analysis of randomised controlled trials, outcome reporting bias may have inflated treatment effect estimates by 20% or more in 19 reviews (23%).",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Four high impact medical journal groups in 2024 published 63 systematic reviews of interventions that included observational studies, 33 of which relied exclusively on observational evidence. Of the remaining 30 reviews that included both observational studies and randomised controlled trials, 19 meta-analyses synthesised crude estimates from across designs.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Among the 64 studies classified as having consistent outcome reporting, 10 (16%) may have undetected discrepancies because of inadequately prespecified outcomes. We retained these studies to generate a conservative estimate of outcome switching. Similar challenges were also noted in studies of outcome switching in trials.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Both power and precision analyses require assumptions about the proportion of manuscripts with discrepancies in both the control and experimental group. For the control group, we assume a base-rate of 33% of manuscripts with at least one primary outcome discrepancy, which is the point estimate from a relevant meta-analysis [",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9326291/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "= 0.05, power = 0.80). Alternatively, to estimate the difference between the two groups within a range of 20% (e.g. to show the experimental group has between 10% and 30% fewer manuscripts with primary outcome discrepancies), would require 120 manuscripts per group (95% confidence interval).",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9326291/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "State the amendment explicitly in the published paper, per CONSORT item 6b, rather than leaving a reader to discover it by cross-checking the registry independently.",
-    "url": "https://casrai.org/guides/outcome-switching-and-selective-outcome-reporting",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": ". Outcome switching towards positive results might overestimate treatment effects for published data.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5569019/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/limber_tucan9226/n/nfda40c16afb5",
+    "url": "https://note.com/reading_monkey/n/n49ee2b5c5d34",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/m31_l204/n/n10c569b51025",
+    "url": "https://note.com/sai_ai_master/n/n0046ea3da781",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/ogata_legal/n/n98da1a8ab2f8",
+    "url": "https://note.com/gtminami/n/ndbb3ffda04a1",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/rakka3070/n/n77ddd12d450d",
+    "url": "https://note.com/gtminami/n/n9fbf5cf450c5",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/goldmist1959/n/nbf8f332ed70d",
+    "url": "https://note.com/kagawatomo/n/n0881a758d4a5",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kaizenlab/n/na68123c3898e",
+    "url": "https://note.com/reading_monkey/n/nd296c3a4db64",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://gaah.co.jp/en/blogs/column/clinical-trials-registration-selective-reporting-evidence",
+    "url": "https://note.com/studymemot/n/n81a41357b8c2",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://shinji.design/preregistration-deviation-reporting/",
+    "url": "https://note.com/tsunobuchi/n/n14a67db1074a",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.nier.go.jp/jissen/chosa/h23_handbook03_02.pdf",
+    "url": "https://note.com/macromill/n/nbf9e14608d06",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/shintaku0707/n/ne0d4b9206189",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.piano.io/ja/resources/why-personalization-can-backfire",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blog.marvelsupply.jp/way-of-smart-survey",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://catalog.monex.co.jp/article/?p=66450",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://debono.co.jp/media/ai-usecase/claude-academic-peer-review-check/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jmfrri.gr.jp/wp-content/uploads/RRI_WG3_AI_.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.soumu.go.jp/main_content/000728342.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://daigakukan-renkei.jp/lab/research-proposal-guide",
+    "url": "https://www.musasinokobetu.com/88083/qt20-23-sensitivity-check/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.nier.go.jp/jissen/chosa/h23_handbook03_05.pdf",
+    "url": "https://www.mhlw.go.jp/content/001104966.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.pmda.go.jp/files/000198053.pdf",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1525",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mext.go.jp/content/2020330-mxt_kanseisk01-100000155_1.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.pmda.go.jp/files/000156923.pdf",
+    "url": "https://mmdlabo.jp/column/detail_2153.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/dstart/point/seminar/02/1-exercise.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jica.go.jp/Resource/jica-ri/IFIC_and_JBICI-Studies/jica-ri/publication/archives/jica/kyakuin/pdf/200502_01_06.pdf",
     "status": "ok",
     "method": "pdf"
+   },
+   {
+    "url": "https://dprofessions.co.jp/%E4%BC%81%E6%A5%AD%E6%B3%95%E5%8B%99/%E4%B8%8B%E8%AB%8B%E6%B3%95%E7%8B%AC%E5%8D%A0%E7%A6%81%E6%AD%A2%E6%B3%95%E5%84%AA%E8%B6%8A%E7%9A%84%E5%9C%B0%E4%BD%8D/%E5%85%AC%E5%8F%96%E5%A7%94%E4%B8%AD%E4%BC%81%E5%BA%81%E3%81%AE%E8%AA%BF%E6%9F%BB%E5%AF%BE%E5%BF%9C/%E8%AA%BF%E6%9F%BB%E3%81%A7%E6%8C%87%E6%91%98%E3%81%95%E3%82%8C%E3%81%9F%E5%A0%B4%E5%90%88%E3%81%AE%E6%94%B9%E5%96%84%E8%A8%88%E7%94%BB%E6%9B%B8%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.business-research-lab.com/230228-3/",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://casrai.org/guides/outcome-switching-and-selective-outcome-reporting",
@@ -742,7 +792,12 @@
     "method": "http"
    },
    {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5569019/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://peerreviewcongress.org/abstract/outcome-switching-in-observational-studies-of-interventions-comparison-of-registration-records-and-published-articles",
     "status": "ok",
     "method": "http"
    },
@@ -752,18 +807,13 @@
     "method": "browser"
    },
    {
-    "url": "https://zenodo.org/records/23965233",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9326291/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.sciencedirect.com/science/article/pii/S0895435625002914",
+    "url": "https://beyondtheabstract.substack.com/p/swing-miss-rewrite-the-story-of-outcome",
     "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Outcome_switching",
+    "status": "http_429",
     "method": "http"
    }
   ]
@@ -772,109 +822,133 @@
   {
    "query": "調査の計画と報告の食い違い（指標の差し替え・事前登録との照合）を自分の調査で防ぐ方法 site:note.com",
    "results": [
-    "https://note.com/limber_tucan9226/n/nfda40c16afb5",
-    "https://note.com/m31_l204/n/n10c569b51025",
-    "https://note.com/ogata_legal/n/n98da1a8ab2f8",
-    "https://note.com/rakka3070/n/n77ddd12d450d",
-    "https://note.com/goldmist1959/n/nbf8f332ed70d",
-    "https://note.com/kaizenlab/n/na68123c3898e",
-    "https://note.com/radyuki_research/n/nc03dc3ade77f"
+    "https://note.com/reading_monkey/n/n49ee2b5c5d34",
+    "https://note.com/sai_ai_master/n/n0046ea3da781",
+    "https://note.com/gtminami/n/ndbb3ffda04a1",
+    "https://note.com/gtminami/n/n9fbf5cf450c5",
+    "https://note.com/kagawatomo/n/n0881a758d4a5",
+    "https://note.com/reading_monkey/n/nd296c3a4db64",
+    "https://note.com/gtminami/n/n0dfbb05b8f06",
+    "https://note.com/kagawatomo/n/n42d0b810bb1b",
+    "https://note.com/betaitohuman/n/n0be97ba6a5a6",
+    "https://note.com/comix_ceo162230/n/n6d056c7b9122"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "調査の計画と報告の食い違い（指標の差し替え・事前登録との照合）を自分の調査で防ぐ方法 note",
    "results": [
-    "https://gaah.co.jp/en/blogs/column/clinical-trials-registration-selective-reporting-evidence",
-    "https://shinji.design/preregistration-deviation-reporting/",
-    "https://www.nier.go.jp/jissen/chosa/h23_handbook03_02.pdf",
-    "https://www.soumu.go.jp/main_content/000728342.pdf",
-    "https://daigakukan-renkei.jp/lab/research-proposal-guide",
-    "https://www.nier.go.jp/jissen/chosa/h23_handbook03_05.pdf",
-    "https://www.pmda.go.jp/files/000156923.pdf"
+    "https://note.com/studymemot/n/n81a41357b8c2",
+    "https://note.com/tsunobuchi/n/n14a67db1074a",
+    "https://note.com/macromill/n/nbf9e14608d06",
+    "https://note.com/shintaku0707/n/ne0d4b9206189",
+    "https://www.piano.io/ja/resources/why-personalization-can-backfire",
+    "https://blog.marvelsupply.jp/way-of-smart-survey",
+    "https://u-site.jp/alertbox/better-diary-studies",
+    "https://note.com/dmi_note/n/ncb37a5237993",
+    "https://www.mext.go.jp/content/20240830-mext_jidou01-000037829_3.pdf",
+    "https://gaah.co.jp/blogs/column/clinical-trials-registration-selective-reporting-evidence"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "調査の計画と報告の食い違い（指標の差し替え・事前登録との照合）を自分の調査で防ぐ方法 やり方",
    "results": [
-    "https://gaah.co.jp/en/blogs/column/clinical-trials-registration-selective-reporting-evidence",
-    "https://www.soumu.go.jp/main_content/000728342.pdf",
-    "https://shinji.design/preregistration-deviation-reporting/",
-    "https://www.nier.go.jp/jissen/chosa/h23_handbook03_02.pdf",
-    "https://www.nier.go.jp/jissen/chosa/h23_handbook03_05.pdf",
-    "https://daigakukan-renkei.jp/lab/research-proposal-guide",
-    "https://www.pmda.go.jp/files/000198053.pdf"
+    "https://catalog.monex.co.jp/article/?p=66450",
+    "https://debono.co.jp/media/ai-usecase/claude-academic-peer-review-check/",
+    "https://www.jmfrri.gr.jp/wp-content/uploads/RRI_WG3_AI_.pdf",
+    "https://www.musasinokobetu.com/88083/qt20-23-sensitivity-check/",
+    "https://www.mhlw.go.jp/content/001104966.pdf",
+    "https://nano.globis.ac.jp/r/digital-glossary/article/1525",
+    "https://flwprotocol.org/wp-content/uploads/2018/02/FLW-Standard-full-report-JAPANESE.pdf",
+    "https://www.mext.go.jp/content/20260701-mxt_syogai01-000046146_11.pdf",
+    "https://askdona.com/ja/ai/",
+    "https://gaah.co.jp/blogs/column/clinical-trials-registration-selective-reporting-evidence"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "調査の計画と報告の食い違い（指標の差し替え・事前登録との照合）を自分の調査で防ぐ方法 事例",
    "results": [
-    "https://gaah.co.jp/en/blogs/column/clinical-trials-registration-selective-reporting-evidence",
-    "https://shinji.design/preregistration-deviation-reporting/",
-    "https://www.nier.go.jp/jissen/chosa/h23_handbook03_02.pdf",
-    "https://www.soumu.go.jp/main_content/000728342.pdf",
-    "https://www.nier.go.jp/jissen/chosa/h23_handbook03_05.pdf",
-    "https://daigakukan-renkei.jp/lab/research-proposal-guide",
-    "https://www.pmda.go.jp/files/000156923.pdf"
+    "https://www.mext.go.jp/content/2020330-mxt_kanseisk01-100000155_1.pdf",
+    "https://mmdlabo.jp/column/detail_2153.html",
+    "https://www.stat.go.jp/dstart/point/seminar/02/1-exercise.html",
+    "https://www.jica.go.jp/jica-ri/IFIC_and_JBICI-Studies/jica-ri/publication/archives/jica/kyakuin/pdf/200502_01_06.pdf",
+    "https://www.mhlw.go.jp/content/001104966.pdf",
+    "https://dprofessions.co.jp/%E4%BC%81%E6%A5%AD%E6%B3%95%E5%8B%99/%E4%B8%8B%E8%AB%8B%E6%B3%95%E7%8B%AC%E5%8D%A0%E7%A6%81%E6%AD%A2%E6%B3%95%E5%84%AA%E8%B6%8A%E7%9A%84%E5%9C%B0%E4%BD%8D/%E5%85%AC%E5%8F%96%E5%A7%94%E4%B8%AD%E4%BC%81%E5%BA%81%E3%81%AE%E8%AA%BF%E6%9F%BB%E5%AF%BE%E5%BF%9C/%E8%AA%BF%E6%9F%BB%E3%81%A7%E6%8C%87%E6%91%98%E3%81%95%E3%82%8C%E3%81%9F%E5%A0%B4%E5%90%88%E3%81%AE%E6%94%B9%E5%96%84%E8%A8%88%E7%94%BB%E6%9B%B8%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9/",
+    "https://www.business-research-lab.com/230228-3/",
+    "https://writers-hub.co.jp/blog/survey-report-writing",
+    "https://proffit.jp/column/1/1jdMa6mA",
+    "https://gaah.co.jp/blogs/column/clinical-trials-registration-selective-reporting-evidence"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "outcome switching pre-registration discrepancy detection research",
    "results": [
     "https://casrai.org/guides/outcome-switching-and-selective-outcome-reporting",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5569019/",
+    "https://peerreviewcongress.org/abstract/outcome-switching-in-observational-studies-of-interventions-comparison-of-registration-records-and-published-articles/",
     "https://www.bmj.com/content/393/bmj-2025-087975",
-    "https://zenodo.org/records/23965233",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9326291/",
-    "https://www.sciencedirect.com/science/article/pii/S0895435625002914",
-    "https://www.serumresearch.com/research-library/trial-registration-outcome-switching/"
+    "https://beyondtheabstract.substack.com/p/swing-miss-rewrite-the-story-of-outcome",
+    "https://en.wikipedia.org/wiki/Outcome_switching",
+    "https://www.clinicalleader.com/doc/is-outcome-switching-still-a-problem-in-clinical-trials-0001",
+    "https://www.cureus.com/articles/546646-outcome-reporting-bias-in-randomized-clinical-trials-a-literature-review",
+    "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2738347",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 14
   },
   {
    "query": "site:note.com 調査の計画と報告の食い違い（指標の差し替え・事前登録との照合）を自分の調査で防ぐ方法",
    "results": [
-    "https://note.com/limber_tucan9226/n/nfda40c16afb5",
-    "https://note.com/m31_l204/n/n10c569b51025",
-    "https://note.com/rakka3070/n/n77ddd12d450d",
-    "https://note.com/ogata_legal/n/n98da1a8ab2f8",
-    "https://note.com/kaizenlab/n/na68123c3898e",
-    "https://note.com/goldmist1959/n/nbf8f332ed70d",
-    "https://note.com/apotheke_umschau/n/n2fafe85986cf"
+    "https://note.com/sai_ai_master/n/n0046ea3da781",
+    "https://note.com/hidetoshi_h_/n/n11c759a9ea2b",
+    "https://note.com/gtminami/n/n0dfbb05b8f06",
+    "https://note.com/fujikawa/n/ne1288cc456e7",
+    "https://note.com/ichi_twnovel/n/n882ed4255064",
+    "https://note.com/sansan2/n/nc64a95e04616",
+    "https://note.com/zenkok/n/n66d2723d1c03",
+    "https://note.com/aymix117/n/n45ece81fcb94",
+    "https://note.com/loyal_condor224/n/nae321f95f5ca",
+    "https://note.com/ichi_twnovel/n/n40d2bf551f0f"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:x.com 調査の計画と報告の食い違い（指標の差し替え・事前登録との照合）を自分の調査で防ぐ方法",
    "results": [
-    "https://x.com/ai_hacks_akira/status/2114369650003956015",
     "https://x.com/ai_hacks_akira/status/2115353193681236215",
-    "https://x.com/kiriwake_ai/status/2110494856913309920",
-    "https://x.com/aidatapartner/status/2112777792299352550",
-    "https://x.com/kakinotane_life/status/2102140836805022033",
-    "https://x.com/isobeatsuhiko/status/2060223975809307127",
-    "https://x.com/tsukiokabunko/status/1774434473880515046"
+    "https://x.com/norimasu_lab/status/2126512307689975976",
+    "https://help.x.com/ja/rules-and-policies/x-report-violation",
+    "https://x.com/ai_hacks_akira/status/2114369650003956015",
+    "https://x.com/HiWind_Kamakura/status/2103488276107813285",
+    "https://x.com/copilot_otaku/status/2125742431627067849",
+    "https://x.com/isobeatsuhiko/status/2060223975809307127"
    ],
    "engines": [
     "ddgs:google"
@@ -884,291 +958,88 @@
   {
    "query": "site:linkedin.com 調査の計画と報告の食い違い（指標の差し替え・事前登録との照合）を自分の調査で防ぐ方法",
    "results": [
-    "https://az.linkedin.com/company/queensite?trk=ppro_cprof",
-    "https://il.linkedin.com/company/shiloh-cyber",
-    "https://www.linkedin.com/in/takis-georgakopoulos-bb97b48",
+    "https://jp.linkedin.com/pulse/how-find-lead-indicators-stacey-barr?tl=ja",
     "https://jp.linkedin.com/pulse/提案書の数字どれが最新か迷わないために食い違いを溜めないai活用4つのコツ-hiroaki-mori-vlj2c",
     "https://jp.linkedin.com/pulse/品質管理の指標を単なる報告で終わらせないためのデータ活用-美徳-鈴木-pibkc",
     "https://jp.linkedin.com/pulse/metrics-reporting-strategic-foundation-assurance-patrick-m-hayes-9xg1c?tl=ja",
+    "https://jp.linkedin.com/posts/digital-labors_就業規則は改定したのに雇用契約書のひな形や社内の申請ルールには以前の運用が書かれたまま-activity-7516371058535432192-pjpF",
+    "https://jp.linkedin.com/pulse/how-deal-disagreements-work-fairislechange-7mlpe?tl=ja",
     "https://www.linkedin.com/pulse/話の食い違いがなくなりウィンウィンを生み出すコミュニケーションの習慣-junsuke-iida"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
    "query": "site:facebook.com 調査の計画と報告の食い違い（指標の差し替え・事前登録との照合）を自分の調査で防ぐ方法",
-   "results": [
-    "https://www.facebook.com/risktaisaku/posts/779988767500207/",
-    "https://www.facebook.com/kanazawa.nikken/photos/自社で石綿調査を実施している企業様へ朗報石綿調査でこんな経験ありませんか社内で正しい情報共有がない抜けモレ食い違いが発生調査報告の入力に四苦八苦するこのような悩/972873094542017/",
-    "https://www.facebook.com/horei.gis/posts/中小受託事業者との取引に関する調査令和8年度中小受託事業者との取引に関する調査を実施しています-中小企業庁-特設サイト-中小企業庁は取適法の規定に基づき受託取引/1653107256686060/",
-    "https://www.facebook.com/ryukyushimpo/posts/浦添市の元部長市長に報告した-建設費増めぐり食い違い-百条委-沖縄/1751901616942506/",
-    "https://www.facebook.com/groups/627324771859424/permalink/1466822431242983/",
-    "https://www.facebook.com/kyugi.mlit.go.jp/videos/新技術活用計画書実施報告書活用効果調査表web作業に変更/1305445412987570/",
-    "https://www.facebook.com/ngoyui/videos/毎日報告熊本色んなカタチ色んなカタチがありますが活動をする前に依頼があってから事前調査や現調などがあって活動をすることができます今回は以前別で活動してた時にうち/931439513041778/"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "調査の計画と報告の食い違い（指標の差し替え・事前登録との照合）を自分の調査で防ぐ方法 note 社長",
    "results": [
-    "https://gaah.co.jp/en/blogs/column/clinical-trials-registration-selective-reporting-evidence",
-    "https://shinji.design/preregistration-deviation-reporting/",
-    "https://www.soumu.go.jp/main_content/000728342.pdf",
-    "https://www.nier.go.jp/jissen/chosa/h23_handbook03_02.pdf",
-    "https://www.nier.go.jp/jissen/chosa/h23_handbook03_05.pdf",
-    "https://www.pmda.go.jp/review-services/trials/0005.html",
-    "https://daigakukan-renkei.jp/lab/research-proposal-guide",
-    "https://www.mhlw.go.jp/content/12400000/001709927.pdf"
+    "https://note.com/yuro1969/n/nce8ce3b091b8",
+    "https://note.com/macromill/n/nbf9e14608d06",
+    "https://note.com/tsubasatada/n/n096791a89158",
+    "https://doi.org/10.15017/4476054",
+    "https://note.com/ruok/n/n4b6a193da6b0",
+    "https://researchmap.jp/nakashimay/presentations/55368050",
+    "https://www.sbbit.jp/article/cont1/19006",
+    "https://note.com/shintaku0707/n/ne0d4b9206189",
+    "https://www.nivr.jeed.go.jp/center/report/dv669v00000011rx-att/Report43_shiryou.pdf",
+    "https://gaah.co.jp/blogs/column/clinical-trials-registration-selective-reporting-evidence"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 8
+   "n_hits": 16
   },
   {
    "query": "調査の計画と報告の食い違い（指標の差し替え・事前登録との照合）を自分の調査で防ぐ方法 X 投稿",
    "results": [
-    "https://gaah.co.jp/en/blogs/column/clinical-trials-registration-selective-reporting-evidence",
-    "https://www.soumu.go.jp/main_content/000728342.pdf",
-    "https://shinji.design/preregistration-deviation-reporting/",
-    "https://www.nier.go.jp/jissen/chosa/h23_handbook03_02.pdf",
-    "https://www.nier.go.jp/jissen/chosa/h23_handbook03_05.pdf",
-    "https://daigakukan-renkei.jp/lab/research-proposal-guide",
-    "https://www.mhlw.go.jp/content/12400000/001709927.pdf"
+    "https://help.x.com/ja/rules-and-policies/x-report-violation",
+    "https://ha-lu.jp/column/x-operation-getting-started",
+    "https://www.koukoku.jp/service/suketto/marketer/sns/x%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E5%88%86%E6%9E%90%E3%81%AE%E5%AE%9F%E8%B7%B5%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E6%8C%87%E6%A8%99%E3%81%AE%E8%AA%AD%E3%81%BF%E6%96%B9%E3%81%A8%E6%8A%95/",
+    "https://s--line.co.jp/x-twitter-business-2026/",
+    "https://jp.weforum.org/stories/leadership/people-who-think-further-into-the-future-less-likely-to-take-risks",
+    "https://digital.siance.co.jp/column/2023/08/twitter-x/",
+    "https://prtimes.com/magazine/twitter-operation/",
+    "https://www.jst.go.jp/kisoken/boshuu/teian/koubo/2026youkou.pdf",
+    "https://xn--q6vw15bczbg0p.com/knowhow/u4_x/",
+    "https://gaah.co.jp/blogs/column/clinical-trials-registration-selective-reporting-evidence"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "outcome switching pre-registration discrepancy detection research site:linkedin.com",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.linkedin.com/top-content/healthcare/clinical-trial-management/blinding-and-randomization-techniques/",
+    "https://www.linkedin.com/posts/michael-frank-0b634b73_openscience-researchmethods-psychology-activity-7462159485856522240-s1yX",
+    "https://www.linkedin.com/top-content/workplace-trends/trends-in-healthcare-innovation/trends-in-clinical-research-technology/",
+    "https://www.linkedin.com/posts/jehirsch_ai-could-bring-clinical-trials-to-rural-america-activity-7519086174129266688-mNTs",
+    "https://www.linkedin.com/posts/markdavidhensley_one-of-my-clients-sent-me-a-competitors-activity-7495527789010329601-6LYF",
+    "https://www.linkedin.com/posts/peter-munene-9ab033b8_a-systematic-review-of-literature-activity-7428334946789933056-Tt_A",
+    "https://www.linkedin.com/top-content/science/ethical-considerations-in-scientific-research/addressing-bias-in-scientific-research-methodologies/",
+    "https://ca.linkedin.com/in/nicholas-herten-greaven-5a10061b8",
+    "https://www.linkedin.com/posts/birgit-lissenberg_bayes2026-bayesianstatistics-statistics-activity-7519079093091540992-s5ek",
+    "https://gh.linkedin.com/in/perfect-amegah"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
   }
  ],
  "missing": {},
- "new_this_run": {
-  "実例": [
-   {
-    "quote": "Previous meta-research involving observational studies has been limited to specific specialty areas, outcome types, or high impact journals, and often included retrospectively registered studies. For example, Baudart and colleagues found 114 (85.7%) of 133 observational studies adequately reported the registered outcomes; however, their analysis focused exclusively on harms.",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "For example, a study by Kirkham and colleagues found that among 81 systematic reviews with a single meta-analysis of randomised controlled trials, outcome reporting bias may have inflated treatment effect estimates by 20% or more in 19 reviews (23%).",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Outcome pre-specification requires sufficient detail to guard against outcome switching in clinical trials: a case study",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Advertising presented to you on this service can be based on limited data, such as the website or app you are using, your non-precise location, your device type or which content you are (or have been) interacting with (for example, to limit the number of times an ad is presented to you).",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Content presented to you on this service can be based on limited data, such as the website or app you are using, your non-precise location, your device type, or which content you are (or have been) interacting with (for example, to limit the number of times a video or an article is presented to you).",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Your data can be used to monitor for and prevent unusual and possibly fraudulent activity (for example, regarding advertising, ad clicks by bots), and ensure systems and processes work properly and securely. It can also be used to correct any problems you, the publisher or the advertiser may encounter in the delivery of content and ads and in your interaction with them.",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "Open Science Framework (",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "The study sample was created, and analytical methods were prespecified in a registered protocol (",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "We retrieved the corresponding publications through a stepwise search (figure S1), starting with the registration number. If no match was found, additional searches used combinations of intervention terms, health conditions, and the principal investigator’s name.",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "This meta-epidemiological study analysed methodological rather than clinical data (ie, outcome reporting practices). No patients or members of the public were involved in setting the research question, selecting outcome measures, developing plans, analysing or interpreting the findings, or writing up the results.",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Additionally, 25 (20%) studies introduced a total of 35 new primary outcomes that had not been registered as primary or secondary. These new outcomes differed from the registered ones mainly in the measurement variable (28/35, 80%), followed by the time point (21/35, 60%), analysis metric (4/35, 11%), and method of aggregation (2/35, 6%).",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Additionally, protocols should be made publicly available. Beyond promoting transparency, access to protocols that clearly outline the predefined methods facilitates study replication, informed risk of bias assessment, and evaluation of the external applicability of study findings in practice.",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Lastly, editors and reviewers should not only evaluate the methods prespecified in the protocol, but also compare them to the submitted reports of results. Authors should be required to explain any major discrepancies.",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Out of sight but not out of mind: how to search for unpublished clinical trial evidence",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Outcome reporting bias in trials: a methodological approach for assessment and adjustment in systematic reviews",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "Like randomised controlled trials, cohort studies of interventions should be guided by a protocol that prespecifies the main study outcomes. Changing these outcomes in the final publication, known as outcome switching, can reflect legitimate refinement; however, switching based on the direction or statistical significance of the findings introduces selective outcome reporting bias.",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "If performed to highlight favourable results, outcome switching can introduce reporting bias that leads to research waste, a distorted evidence base, and misguided clinical decision making.",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "For example, a study by Kirkham and colleagues found that among 81 systematic reviews with a single meta-analysis of randomised controlled trials, outcome reporting bias may have inflated treatment effect estimates by 20% or more in 19 reviews (23%).",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Additionally, protocols should be made publicly available. Beyond promoting transparency, access to protocols that clearly outline the predefined methods facilitates study replication, informed risk of bias assessment, and evaluation of the external applicability of study findings in practice.",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Outcome reporting bias should be evaluated using risk-of-bias assessment tools.",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "When reporting bias is suspected, sensitivity analyses can be conducted for key outcomes to assess the robustness of conclusions to outcome reporting bias.",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Outcome switching is a potential source of bias whereby prespecified primary outcomes differ from those reported in publications of results, but its prevalence is unclear for cohort studies",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Catalogue of bias: selective outcome reporting bias",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Systematic reviews of observational studies frequently conclude based on meta-analyses of biased results: standards must be improved",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "The impact of outcome reporting bias in randomised controlled trials on a cohort of systematic reviews",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "ROBINS-I: a tool for assessing risk of bias in non-randomised studies of interventions",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Outcome reporting bias in trials: a methodological approach for assessment and adjustment in systematic reviews",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "We estimated that 60 events (ie, studies with outcome switching) were required for the logistic regression analysis to achieve 10 events per covariate. We conservatively assumed a 50% prevalence of outcome switching that produces the widest possible confidence interval and is close to the reported median prevalence of 54% observed in clinical trials,",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "and therefore targeted a sample of 120 registered studies with published results. Under this assumption, the sample size provides an upper bound of ±9% for the 95% confidence interval width for the estimated prevalence. We started with a convenience sample of studies with start dates in 2014-15 to allow sufficient time for publication, and expanded to 2016 to reach the target sample size.",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "We found a higher prevalence of outcome switching (48%) than reported in previous reviews of observational studies, and our estimate falls within the range reported for randomised controlled trials (10-68%).",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Nonetheless, caution is warranted when comparing estimates across studies using different criteria.",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "For example, a study by Kirkham and colleagues found that among 81 systematic reviews with a single meta-analysis of randomised controlled trials, outcome reporting bias may have inflated treatment effect estimates by 20% or more in 19 reviews (23%).",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Four high impact medical journal groups in 2024 published 63 systematic reviews of interventions that included observational studies, 33 of which relied exclusively on observational evidence. Of the remaining 30 reviews that included both observational studies and randomised controlled trials, 19 meta-analyses synthesised crude estimates from across designs.",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Among the 64 studies classified as having consistent outcome reporting, 10 (16%) may have undetected discrepancies because of inadequately prespecified outcomes. We retained these studies to generate a conservative estimate of outcome switching. Similar challenges were also noted in studies of outcome switching in trials.",
-    "url": "https://www.bmj.com/content/393/bmj-2025-087975",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   }
-  ]
- },
- "runs": 15,
+ "new_this_run": {},
+ "runs": 16,
  "first_researched_at": "2026-11-06T05:56:44.683092+00:00"
 }

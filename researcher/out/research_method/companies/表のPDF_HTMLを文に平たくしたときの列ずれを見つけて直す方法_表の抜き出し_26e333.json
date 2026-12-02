@@ -8,77 +8,83 @@
  ],
  "context": "method",
  "kind": "market",
- "researched_at": "2026-11-11T02:02:38.325565+00:00",
+ "researched_at": "2026-12-01T23:46:43.961291+00:00",
  "evidence": {
-  "手順・やり方": [
+  "実例": [
    {
-    "quote": "Most published accuracy numbers exclude the hard tables. Read the methodology before you trust the percentage.",
+    "quote": "Prior to the deep learning popularity, table detection primarily relied on heuristics or metadata. For example, TINTIN [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Tengli A., Yang Y., Ma N.L. Learning table extraction from examples; Proceedings of the 20th international conference on Computational Linguistics. Association for Computational Linguistics; Geneva, Switzerland. 23–27 August 2004; p. 987.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Benchmarks built for the hard cases do exist.",
     "url": "https://parseur.com/blog/vision-ai-table-extraction",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "The last step has no OCR equivalent at all. The extraction checks its own arithmetic. Do the line totals sum to the subtotal? Does quantity times unit price equal the line total? Does previous balance plus credits minus debits equal the closing balance? Where the numbers disagree, the row gets flagged instead of shipped.",
+    "quote": "is the volume case: 5 to 50 line items per document, merged header cells, subtotals, taxes and discounts, and a different layout per supplier. A company handling 500 invoices a month at an average of 15 line items is rebuilding roughly 7,500 rows a month by hand every time the extraction misses. Automating document work of this kind has been shown to",
     "url": "https://parseur.com/blog/vision-ai-table-extraction",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "That last step is the difference between a tool that reads a table and a tool you can leave running while you do something else.",
+    "quote": "put GPT-4o at 89.6% and a specialized computer-vision pipeline at 87.8% on table similarity, then noted it had deliberately excluded tables with spanning cells and projected rows. The hard cases were not in the test. Treat vendor accuracy claims as a starting point and measure on your own documents.",
     "url": "https://parseur.com/blog/vision-ai-table-extraction",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "How to Evaluate Table Extraction on Your Own Documents",
-    "url": "https://parseur.com/blog/vision-ai-table-extraction",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Optical character recognition turns images and scanned PDFs into machine-readable text. How OCR works step by step, where it is used, and how to pick software.",
-    "url": "https://parseur.com/blog/vision-ai-table-extraction",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Invoice processing runs from receipt to payment. The AP workflow step by step, where manual entry costs you, and what AI automation changes for teams in 2026.",
-    "url": "https://parseur.com/blog/vision-ai-table-extraction",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "The questions teams actually ask once their extraction tool has mangled a table, from what breaks and why to how to test a replacement on your own documents.",
-    "url": "https://parseur.com/blog/vision-ai-table-extraction",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "No. Template-based extraction asks you to draw zones for every layout you receive, then redraw them whenever a format changes. AI extraction identifies fields by what they mean, so a new vendor with a new table layout needs no setup. Parseur's Vision AI engine extracts table fields automatically with no template step.",
-    "url": "https://parseur.com/blog/vision-ai-table-extraction",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "How to Extract Tables from PDF: Scale Structured Data Extraction",
-    "url": "https://www.llamaindex.ai/blog/how-to-extract-tables-from-pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "rather than an isolated conversion step.",
-    "url": "https://www.llamaindex.ai/blog/how-to-extract-tables-from-pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Income Verification API: How to Automate Document-Based Income Checks at Scale",
+    "quote": "To demonstrate the workflow on a genuinely table-centric document, consider the bank statement shown below. Its core is a transaction register with dated rows, separate withdrawal and deposit columns, and a running balance, along with a summary block of period totals. This is a representative example of the tabular structure that automation depends on and that flat extraction handles poorly.",
     "url": "https://www.llamaindex.ai/blog/how-to-extract-tables-from-pdf",
     "pass": 3,
     "first_seen": "2026-11-07"
    }
   ],
   "一次情報の探し方": [
+   {
+    "quote": "How to Extract Data From PDFs Programmatically, Starting With What the File Actually Contains",
+    "url": "https://www.llamaindex.ai/blog/how-to-extract-tables-from-pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Our study compared various methods for image and PDF processing in terms of accuracy.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Extract table information from PDF files",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Shigarov A., Mikhailov A., Altaev A. Configurable table structure recognition in untagged pdf documents; Proceedings of the ACM Symposium on Document Engineering; San Jose, CA, USA. 20–23 August 2024.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Yildiz B., Kaiser K., Miksch S. pdf2table: A Method to Extract Table Information from PDF Files. In: Prasad B., editor. Proceedings of the 2nd Indian International Conference on Artificial Intelligence (IICAI); Pune, India. 20–22 December 2005; pp. 1773–1785.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "PDF (1.3 MB)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "best document processing tools for PDFs with tables",
     "url": "https://parseur.com/blog/vision-ai-table-extraction",
@@ -164,27 +170,165 @@
     "first_seen": "2026-11-07"
    }
   ],
-  "実例": [
+  "手順・やり方": [
    {
-    "quote": "Benchmarks built for the hard cases do exist.",
+    "quote": "Schema Drift: What It Is, Why It Breaks Pipelines, and How to Stop It",
+    "url": "https://www.llamaindex.ai/blog/how-to-extract-tables-from-pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "How to Extract Data From PDFs Programmatically, Starting With What the File Actually Contains",
+    "url": "https://www.llamaindex.ai/blog/how-to-extract-tables-from-pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Heuristic methods and traditional models often rely on pre-defined rules or basic algorithms to detect and extract tables [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": ". The methodology is covered in",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The recent studies have extensively explored how to identify and extract tables from documents. Researchers have focused on detecting table structures using heuristic-based methods and deep learning techniques. For instance, Kieninger et al. [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "], marking the initial use of machine learning methods in this area. Additionally, T. Kasar et al. [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Table detection methods have also incorporated probabilistic graphical models. In a study by Silva et al. [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "3. Methodology",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The method employed in our model is analogous to that of the encoder/decoder network observed in the FCN [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Deep learning methodologies are strongly dependent on data and often need substantial quantities of training data in order to acquire proficient representations. Nevertheless, there is a dearth of datasets that are explicitly tailored for the purpose of table identification, such as the Marmot dataset [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Our study compared various methods for image and PDF processing in terms of accuracy.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "summarizes the results, showcasing the performance of different methods, including Hsu et al. [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "], and our proposed method TEM. Our approach demonstrated superior accuracy compared to existing methods, particularly in handling image inputs, achieving an accuracy of 0.876.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Silva A. Ph.D. Dissertation. University of Edinburgh; Edinburgh, UK: 2010. Parts That Add Up to a Whole: A Framework for the Analysis of Tables.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Yildiz B., Kaiser K., Miksch S. pdf2table: A Method to Extract Table Information from PDF Files. In: Prasad B., editor. Proceedings of the 2nd Indian International Conference on Artificial Intelligence (IICAI); Pune, India. 20–22 December 2005; pp. 1773–1785.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Most published accuracy numbers exclude the hard tables. Read the methodology before you trust the percentage.",
     "url": "https://parseur.com/blog/vision-ai-table-extraction",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "is the volume case: 5 to 50 line items per document, merged header cells, subtotals, taxes and discounts, and a different layout per supplier. A company handling 500 invoices a month at an average of 15 line items is rebuilding roughly 7,500 rows a month by hand every time the extraction misses. Automating document work of this kind has been shown to",
+    "quote": "The last step has no OCR equivalent at all. The extraction checks its own arithmetic. Do the line totals sum to the subtotal? Does quantity times unit price equal the line total? Does previous balance plus credits minus debits equal the closing balance? Where the numbers disagree, the row gets flagged instead of shipped.",
     "url": "https://parseur.com/blog/vision-ai-table-extraction",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "put GPT-4o at 89.6% and a specialized computer-vision pipeline at 87.8% on table similarity, then noted it had deliberately excluded tables with spanning cells and projected rows. The hard cases were not in the test. Treat vendor accuracy claims as a starting point and measure on your own documents.",
+    "quote": "That last step is the difference between a tool that reads a table and a tool you can leave running while you do something else.",
     "url": "https://parseur.com/blog/vision-ai-table-extraction",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "To demonstrate the workflow on a genuinely table-centric document, consider the bank statement shown below. Its core is a transaction register with dated rows, separate withdrawal and deposit columns, and a running balance, along with a summary block of period totals. This is a representative example of the tabular structure that automation depends on and that flat extraction handles poorly.",
+    "quote": "How to Evaluate Table Extraction on Your Own Documents",
+    "url": "https://parseur.com/blog/vision-ai-table-extraction",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Optical character recognition turns images and scanned PDFs into machine-readable text. How OCR works step by step, where it is used, and how to pick software.",
+    "url": "https://parseur.com/blog/vision-ai-table-extraction",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Invoice processing runs from receipt to payment. The AP workflow step by step, where manual entry costs you, and what AI automation changes for teams in 2026.",
+    "url": "https://parseur.com/blog/vision-ai-table-extraction",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "The questions teams actually ask once their extraction tool has mangled a table, from what breaks and why to how to test a replacement on your own documents.",
+    "url": "https://parseur.com/blog/vision-ai-table-extraction",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "No. Template-based extraction asks you to draw zones for every layout you receive, then redraw them whenever a format changes. AI extraction identifies fields by what they mean, so a new vendor with a new table layout needs no setup. Parseur's Vision AI engine extracts table fields automatically with no template step.",
+    "url": "https://parseur.com/blog/vision-ai-table-extraction",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "How to Extract Tables from PDF: Scale Structured Data Extraction",
+    "url": "https://www.llamaindex.ai/blog/how-to-extract-tables-from-pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "rather than an isolated conversion step.",
+    "url": "https://www.llamaindex.ai/blog/how-to-extract-tables-from-pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Income Verification API: How to Automate Document-Based Income Checks at Scale",
     "url": "https://www.llamaindex.ai/blog/how-to-extract-tables-from-pdf",
     "pass": 3,
     "first_seen": "2026-11-07"
@@ -195,7 +339,7 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://www.reddit.com/r/LangChain/comments/1cn0z11/extract_tables_from_pdf_for_rag/?tl=ja",
+    "url": "https://www.reddit.com/r/Rag/comments/1ti6zw8/how_to_parse_tables_from_pdfs_with_100_accuracy/?tl=ja",
     "status": "robots_disallowed",
     "method": ""
    },
@@ -205,7 +349,17 @@
     "method": ""
    },
    {
+    "url": "https://github.com/engchina/no.1-production-ready-suite/issues/3429",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/fond_ivy2679/n/naa8dcc5aec41",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://qiita.com/sukimaengineer/items/f00aaafc1b3dbd5486a0",
     "status": "ok",
     "method": "http"
    },
@@ -215,7 +369,17 @@
     "method": "http"
    },
    {
-    "url": "https://qiita.com/yuji-arakawa/items/6d0299c505315bc3cdb0",
+    "url": "https://www.reddit.com/r/LangChain/comments/1cn0z11/extract_tables_from_pdf_for_rag/?tl=ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://recruit.group.gmo/engineer/jisedai/blog/docling-pdf-table-image-extraction/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cloud.ibm.com/docs/discovery-data?topic=discovery-data-understanding_tables&locale=ja",
     "status": "ok",
     "method": "http"
    },
@@ -225,12 +389,7 @@
     "method": "pdf"
    },
    {
-    "url": "https://support.quest.com/ja-jp/migrator-for-notes-to-sharepoint/kb/4379285/pdf-%E5%87%BA%E5%8A%9B%E6%99%82%E3%81%AB%E8%A1%A8%E3%81%AE%E6%9E%A0%E7%B5%84%E3%81%BF%E3%82%84%E3%83%AC%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88%E3%81%8C%E5%B4%A9%E3%82%8C%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8C%E3%81%82%E3%82%8B",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://linnk.ai/ja/tools/extract-table-from-pdf/",
+    "url": "https://www.elastic.co/search-labs/blog/alternative-approach-for-parsing-pdfs-in-rag",
     "status": "ok",
     "method": "http"
    },
@@ -240,7 +399,12 @@
     "method": "http"
    },
    {
-    "url": "https://www.docswell.com/s/7728748047/K4432Q-2025-07-31-120558",
+    "url": "https://support.quest.com/de-de/kb/4379285/pdf-%E5%87%BA%E5%8A%9B%E6%99%82%E3%81%AB%E8%A1%A8%E3%81%AE%E6%9E%A0%E7%B5%84%E3%81%BF%E3%82%84%E3%83%AC%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88%E3%81%8C%E5%B4%A9%E3%82%8C%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8C%E3%81%82%E3%82%8B?kblang=ja-JP",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://reducto.ai/guides/multi-page-table-extraction",
     "status": "ok",
     "method": "http"
    },
@@ -250,27 +414,22 @@
     "method": "http"
    },
    {
-    "url": "https://github.com/docling-project/docling/issues/2756",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.reddit.com/r/Rag/comments/1sk0reu/highprecision_table_extraction_from_complex_pdfs/",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
     "url": "https://www.stackai.com/insights/how-to-extract-tables-from-pdfs-best-strategies-for-accurate-pdf-table-parsing",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://stackoverflow.com/questions/17591426/how-can-i-extract-tables-as-structured-data-from-pdf-documents",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
     "status": "ok",
-    "method": "browser"
+    "method": "http"
    },
    {
-    "url": "https://www.olostep.com/blog/how-to-extract-tables-from-pdf",
+    "url": "https://github.com/docling-project/docling/issues/2756",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://openteams.com/engineering-blog/docling-vs-marker-vs-llamaparse/",
     "status": "ok",
     "method": "http"
    }
@@ -280,15 +439,15 @@
   {
    "query": "表のPDF・HTMLを文に平たくしたときの列ずれを見つけて直す方法（表の抜き出しの検証・列と見出しの対応・RAGの表の扱い）-求人 -就活 site:note.com",
    "results": [
-    "https://www.reddit.com/r/LangChain/comments/1cn0z11/extract_tables_from_pdf_for_rag/?tl=ja",
+    "https://www.reddit.com/r/Rag/comments/1ti6zw8/how_to_parse_tables_from_pdfs_with_100_accuracy/?tl=ja",
     "https://www.reddit.com/r/Rag/comments/1kn4nrk/google_gemini_pdf_to_table_extraction_in_html/?tl=ja",
+    "https://github.com/engchina/no.1-production-ready-suite/issues/3429",
     "https://note.com/fond_ivy2679/n/naa8dcc5aec41",
+    "https://qiita.com/sukimaengineer/items/f00aaafc1b3dbd5486a0",
     "https://www.exa-corp.co.jp/column/generative-ai_column-8.html",
-    "https://qiita.com/yuji-arakawa/items/6d0299c505315bc3cdb0",
+    "https://support.quest.com/de-de/kb/4379285/pdf-%E5%87%BA%E5%8A%9B%E6%99%82%E3%81%AB%E8%A1%A8%E3%81%AE%E6%9E%A0%E7%B5%84%E3%81%BF%E3%82%84%E3%83%AC%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88%E3%81%8C%E5%B4%A9%E3%82%8C%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8C%E3%81%82%E3%82%8B?kblang=ja-JP",
     "https://www.anlp.jp/proceedings/annual_meeting/2025/pdf_dir/Q7-7.pdf",
-    "https://support.quest.com/ja-jp/migrator-for-notes-to-sharepoint/kb/4379285/pdf-%E5%87%BA%E5%8A%9B%E6%99%82%E3%81%AB%E8%A1%A8%E3%81%AE%E6%9E%A0%E7%B5%84%E3%81%BF%E3%82%84%E3%83%AC%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88%E3%81%8C%E5%B4%A9%E3%82%8C%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8C%E3%81%82%E3%82%8B",
-    "https://linnk.ai/ja/tools/extract-table-from-pdf/",
-    "https://waic.jp/translations/WCAG-TECHS/PDF20"
+    "https://www.youtube.com/watch?v=7zJ-QOyc3tM"
    ],
    "engines": [
     "yahoo_jp"
@@ -299,13 +458,13 @@
    "query": "表のPDF・HTMLを文に平たくしたときの列ずれを見つけて直す方法（表の抜き出しの検証・列と見出しの対応・RAGの表の扱い）-求人 -就活 note",
    "results": [
     "https://www.reddit.com/r/LangChain/comments/1cn0z11/extract_tables_from_pdf_for_rag/?tl=ja",
-    "https://www.reddit.com/r/Rag/comments/1kn4nrk/google_gemini_pdf_to_table_extraction_in_html/?tl=ja",
-    "https://note.com/fond_ivy2679/n/naa8dcc5aec41",
+    "https://qiita.com/sukimaengineer/items/f00aaafc1b3dbd5486a0",
     "https://www.exa-corp.co.jp/column/generative-ai_column-8.html",
-    "https://qiita.com/yuji-arakawa/items/6d0299c505315bc3cdb0",
+    "https://note.com/fond_ivy2679/n/naa8dcc5aec41",
+    "https://recruit.group.gmo/engineer/jisedai/blog/docling-pdf-table-image-extraction/",
+    "https://cloud.ibm.com/docs/discovery-data?topic=discovery-data-understanding_tables&locale=ja",
     "https://www.anlp.jp/proceedings/annual_meeting/2025/pdf_dir/Q7-7.pdf",
-    "https://support.quest.com/ja-jp/migrator-for-notes-to-sharepoint/kb/4379285/pdf-%E5%87%BA%E5%8A%9B%E6%99%82%E3%81%AB%E8%A1%A8%E3%81%AE%E6%9E%A0%E7%B5%84%E3%81%BF%E3%82%84%E3%83%AC%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88%E3%81%8C%E5%B4%A9%E3%82%8C%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8C%E3%81%82%E3%82%8B",
-    "https://linnk.ai/ja/tools/extract-table-from-pdf/",
+    "https://www.elastic.co/search-labs/blog/alternative-approach-for-parsing-pdfs-in-rag",
     "https://waic.jp/translations/WCAG-TECHS/PDF20"
    ],
    "engines": [
@@ -316,15 +475,15 @@
   {
    "query": "表のPDF・HTMLを文に平たくしたときの列ずれを見つけて直す方法（表の抜き出しの検証・列と見出しの対応・RAGの表の扱い）-求人 -就活 やり方",
    "results": [
-    "https://www.reddit.com/r/LangChain/comments/1cn0z11/extract_tables_from_pdf_for_rag/?tl=ja",
+    "https://www.reddit.com/r/Rag/comments/1ti6zw8/how_to_parse_tables_from_pdfs_with_100_accuracy/?tl=ja",
     "https://www.reddit.com/r/Rag/comments/1kn4nrk/google_gemini_pdf_to_table_extraction_in_html/?tl=ja",
+    "https://github.com/engchina/no.1-production-ready-suite/issues/3429",
     "https://note.com/fond_ivy2679/n/naa8dcc5aec41",
+    "https://qiita.com/sukimaengineer/items/f00aaafc1b3dbd5486a0",
     "https://www.exa-corp.co.jp/column/generative-ai_column-8.html",
-    "https://qiita.com/yuji-arakawa/items/6d0299c505315bc3cdb0",
+    "https://support.quest.com/de-de/kb/4379285/pdf-%E5%87%BA%E5%8A%9B%E6%99%82%E3%81%AB%E8%A1%A8%E3%81%AE%E6%9E%A0%E7%B5%84%E3%81%BF%E3%82%84%E3%83%AC%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88%E3%81%8C%E5%B4%A9%E3%82%8C%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8C%E3%81%82%E3%82%8B?kblang=ja-JP",
     "https://www.anlp.jp/proceedings/annual_meeting/2025/pdf_dir/Q7-7.pdf",
-    "https://support.quest.com/ja-jp/migrator-for-notes-to-sharepoint/kb/4379285/pdf-%E5%87%BA%E5%8A%9B%E6%99%82%E3%81%AB%E8%A1%A8%E3%81%AE%E6%9E%A0%E7%B5%84%E3%81%BF%E3%82%84%E3%83%AC%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88%E3%81%8C%E5%B4%A9%E3%82%8C%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8C%E3%81%82%E3%82%8B",
-    "https://waic.jp/translations/WCAG-TECHS/PDF20",
-    "https://www.docswell.com/s/7728748047/K4432Q-2025-07-31-120558"
+    "https://www.youtube.com/watch?v=7zJ-QOyc3tM"
    ],
    "engines": [
     "yahoo_jp"
@@ -334,15 +493,15 @@
   {
    "query": "表のPDF・HTMLを文に平たくしたときの列ずれを見つけて直す方法（表の抜き出しの検証・列と見出しの対応・RAGの表の扱い）-求人 -就活 事例",
    "results": [
-    "https://www.reddit.com/r/LangChain/comments/1cn0z11/extract_tables_from_pdf_for_rag/?tl=ja",
+    "https://www.reddit.com/r/Rag/comments/1ti6zw8/how_to_parse_tables_from_pdfs_with_100_accuracy/?tl=ja",
     "https://www.reddit.com/r/Rag/comments/1kn4nrk/google_gemini_pdf_to_table_extraction_in_html/?tl=ja",
+    "https://github.com/engchina/no.1-production-ready-suite/issues/3429",
     "https://note.com/fond_ivy2679/n/naa8dcc5aec41",
+    "https://qiita.com/sukimaengineer/items/f00aaafc1b3dbd5486a0",
     "https://www.exa-corp.co.jp/column/generative-ai_column-8.html",
-    "https://qiita.com/yuji-arakawa/items/6d0299c505315bc3cdb0",
+    "https://support.quest.com/de-de/kb/4379285/pdf-%E5%87%BA%E5%8A%9B%E6%99%82%E3%81%AB%E8%A1%A8%E3%81%AE%E6%9E%A0%E7%B5%84%E3%81%BF%E3%82%84%E3%83%AC%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88%E3%81%8C%E5%B4%A9%E3%82%8C%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8C%E3%81%82%E3%82%8B?kblang=ja-JP",
     "https://www.anlp.jp/proceedings/annual_meeting/2025/pdf_dir/Q7-7.pdf",
-    "https://support.quest.com/ja-jp/migrator-for-notes-to-sharepoint/kb/4379285/pdf-%E5%87%BA%E5%8A%9B%E6%99%82%E3%81%AB%E8%A1%A8%E3%81%AE%E6%9E%A0%E7%B5%84%E3%81%BF%E3%82%84%E3%83%AC%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88%E3%81%8C%E5%B4%A9%E3%82%8C%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8C%E3%81%82%E3%82%8B",
-    "https://linnk.ai/ja/tools/extract-table-from-pdf/",
-    "https://waic.jp/translations/WCAG-TECHS/PDF20"
+    "https://www.youtube.com/watch?v=7zJ-QOyc3tM"
    ],
    "engines": [
     "yahoo_jp"
@@ -352,36 +511,36 @@
   {
    "query": "detect column misalignment when flattening tables from PDF HTML table extraction validation",
    "results": [
+    "https://reducto.ai/guides/multi-page-table-extraction",
     "https://www.llamaindex.ai/blog/how-to-extract-tables-from-pdf",
-    "https://github.com/docling-project/docling/issues/2756",
-    "https://www.reddit.com/r/Rag/comments/1sk0reu/highprecision_table_extraction_from_complex_pdfs/",
     "https://www.stackai.com/insights/how-to-extract-tables-from-pdfs-best-strategies-for-accurate-pdf-table-parsing",
-    "https://stackoverflow.com/questions/17591426/how-can-i-extract-tables-as-structured-data-from-pdf-documents",
-    "https://www.olostep.com/blog/how-to-extract-tables-from-pdf",
-    "https://medium.com/@kramermark/i-tested-12-best-in-class-pdf-table-extraction-tools-and-the-results-were-appalling-f8a9991d972e",
-    "https://www.youtube.com/watch?v=enfc8J2azn4",
-    "https://parseur.com/blog/vision-ai-table-extraction",
-    "https://arxiv.org/html/2603.18652v2"
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "https://github.com/docling-project/docling/issues/2756",
+    "https://openteams.com/engineering-blog/docling-vs-marker-vs-llamaparse/",
+    "https://www.infoq.com/articles/redesign-pdf-table-extraction/",
+    "https://pdfix.net/how-to-make-pdf-tables-accessible/",
+    "https://arxiv.org/html/2603.18652v2",
+    "https://www.nutrient.io/blog/extract-tables-from-complex-pdfs/"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 16
   },
   {
    "query": "site:note.com 表のPDF・HTMLを文に平たくしたときの列ずれを見つけて直す方法（表の抜き出しの検証・列と見出しの対応・RAGの表の扱い）-求人 -就活",
    "results": [
-    "https://note.com/honda_crosscom/n/n65f076b18e76",
     "https://note.com/itso_/n/n020a3413f04c",
+    "https://note.com/honda_crosscom/n/n65f076b18e76",
     "https://note.com/snake_dragon/n/n5229c48e9a57",
-    "https://note.com/selvanakayama/n/nb98248d3483a",
     "https://note.com/furucrm/n/nb1cc6c2f1e64",
-    "https://note.com/ennodes/n/n60450941902d",
+    "https://note.com/selvanakayama/n/nb98248d3483a",
     "https://note.com/ilujapan/n/nabff7a5a4710",
-    "https://note.com/ryosi_sec_dog/n/n5906d6929908",
-    "https://note.com/snake_dragon/n/n526b5557773f",
-    "https://note.com/snake_dragon/n/n592bbaffb0d5"
+    "https://note.com/snake_dragon/n/n592bbaffb0d5",
+    "https://note.com/snake_dragon/n/n112e6654e554",
+    "https://note.com/gtminami/n/nac7ff90798ca",
+    "https://note.com/snake_dragon/n/n1dcaba37c1b9"
    ],
    "engines": [
     "yahoo_jp"
@@ -393,14 +552,14 @@
    "results": [
     "https://x.com/hiro_gamo/status/1860376810384687617",
     "https://x.com/akshay_pachaar/status/2068317780064276917",
-    "https://x.com/karpathy/status/2039805659525644595",
-    "https://x.com/mikuhirano/status/1775055130188288125",
     "https://x.com/karpathy",
-    "https://x.com/cv_usk/status/2116714085886878125",
+    "https://x.com/karpathy/status/2039805659525644595",
+    "https://x.com/karpathy/status/2105819303471976479",
+    "https://x.com/mvanhorn/status/2061877533885473181",
+    "https://x.com/undefinedKi",
     "https://x.com/bcherny/status/2007179832300581177",
-    "https://x.com/sniffout_inc",
-    "https://x.com/CherryStudioHQ",
-    "https://x.com/samuraijuku_biz"
+    "https://x.com/samuraijuku_biz",
+    "https://x.com/sniffout_inc"
    ],
    "engines": [
     "yahoo_jp"
@@ -411,15 +570,15 @@
    "query": "site:linkedin.com 表のPDF・HTMLを文に平たくしたときの列ずれを見つけて直す方法（表の抜き出しの検証・列と見出しの対応・RAGの表の扱い）-求人 -就活",
    "results": [
     "https://jp.linkedin.com/pulse/text-document-splitting-rag-why-matters-when-you-need-rajveer-gangwar-qrylc?tl=ja",
-    "https://jp.linkedin.com/pulse/unlocking-future-intelligent-search-comprehensive-guide-rao-vrhdf?tl=ja",
-    "https://www.linkedin.com/in/aravind-srinivas-16051987",
-    "https://tw.linkedin.com/in/yefthajoshua",
     "https://jp.linkedin.com/pulse/beyond-tokens-choosing-right-chunking-strategy-llm-success-agarwal-ou0fc?tl=ja",
-    "https://jp.linkedin.com/pulse/from-raw-data-ai-ready-why-rag-ingestion-pipelines-matter-la-vigne-4cnte?tl=ja",
+    "https://jp.linkedin.com/pulse/unlocking-secrets-pdf-parsing-comparative-analysis-python-tarnaras-gvmjf?tl=ja",
     "https://jp.linkedin.com/pulse/rag-concepts-form-basis-intelligent-enterprise-satya-krishna-v3qvc?tl=ja",
-    "https://www.linkedin.com/in/wei-quan-lai-46b0781b9",
-    "https://www.linkedin.com/in/buffaloo37",
-    "https://www.linkedin.com/in/-danieltseng"
+    "https://uk.linkedin.com/in/ibrar-yunus",
+    "https://jp.linkedin.com/pulse/exhaustive-guide-chunking-mastering-core-rag-rohan-dua-fzvpf?tl=ja",
+    "https://tw.linkedin.com/in/sleepinghailey/en",
+    "https://www.linkedin.com/in/quandong-qian-156563191",
+    "https://jp.linkedin.com/pulse/graphify-business-2026-guide-code-knowledge-graphs-ai-riedl--ytpkf?tl=ja",
+    "https://vn.linkedin.com/in/ngo-thanh-huong-7b626b88"
    ],
    "engines": [
     "yahoo_jp"
@@ -429,16 +588,16 @@
   {
    "query": "site:facebook.com 表のPDF・HTMLを文に平たくしたときの列ずれを見つけて直す方法（表の抜き出しの検証・列と見出しの対応・RAGの表の扱い）-求人 -就活",
    "results": [
-    "https://www.facebook.com/DollShowUSA/posts/jackson-mi-doll-show-sale-jackson-mi-saturday-october-9th-2027-1000-am-300-pm-am/1772260874906051/",
-    "https://www.facebook.com/thenewstack/posts/icymi-discover-how-inception-labs-diffusion-model-mercury-makes-llms-faster-and-/1770860084346178/",
-    "https://www.facebook.com/groups/hacking101/posts/2690278371372064/",
-    "https://www.facebook.com/thanhhm/videos/introducing-context7-skills-search-across-24k-skills-install-skills-with-single-/737973489090387/",
-    "https://www.facebook.com/pythonclcoding/posts/50-ml-projects-to-understand-llms-investigate-transformer-mechanisms-through-dat/1391301589690722/",
-    "https://m.facebook.com/DoctorMixDotCom/videos/7-most-famous-piano-riffs-in-the-world/365276847563903/?locale=zh_CN&_rdr",
-    "https://www.facebook.com/DataScienceTh/posts/%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%87%E0%B8%AA%E0%B8%B7%E0%B8%ADhand-on-large-languge-models%E0%B9%81%E0%B8%88%E0%B8%81-source-code-%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%87%E0%B8%AA%E0%B8%B7%E0%B8%AD-oreilly-book-hands/1157420669761746/",
-    "https://www.facebook.com/kake.yang/",
-    "https://www.facebook.com/groups/aixedu/posts/968274196168301/",
-    "https://www.facebook.com/groups/1085571392718504/posts/1784534826155487/"
+    "https://www.facebook.com/pitoyo.hartono/posts/new-paper-the-final-version-of-our-paper-is-finally-out-in-int-journal-of-affect/10238519321216693/",
+    "https://www.facebook.com/groups/aigctw/posts/3257157387801484/",
+    "https://www.facebook.com/groups/1895839270947969/posts/2125682661296961/",
+    "https://www.facebook.com/61588107756334/posts/-pdf-%E4%B8%9F%E7%B5%A6-ai%E5%8D%81%E6%AC%A1%E6%9C%89%E5%85%AB%E6%AC%A1%E8%AE%80%E6%88%90%E4%B8%80%E5%9C%98%E4%BA%82%E9%80%99%E5%80%8B%E9%96%8B%E6%BA%90%E5%B7%A5%E5%85%B7%E5%9C%A8%E8%A7%A3%E6%9E%90%E5%9F%BA%E6%BA%96%E6%B8%AC%E8%A9%A6%E6%8B%BF%E4%BA%86%E7%AC%AC%E4%B8%80%E5%90%8D%E5%81%9A-rag%E5%81%9A-ai-%E5%AE%A2%E6%9C%8D%E5%81%9A%E7%9F%A5%E8%AD%98%E5%BA%AB%E7%9A%84%E4%BA%BA%E9%83%BD%E6%87%82%E9%80%99%E5%80%8B%E7%97%9Bpdf-%E7%9C%8B%E8%B5%B7%E4%BE%86%E5%A5%BD%E5%A5%BD%E7%9A%84%E4%B8%80%E9%A4%B5%E7%B5%A6-ai-%E5%B0%B1%E5%AE%8C/122124675339270258/",
+    "https://www.facebook.com/realtime.crm/",
+    "https://www.facebook.com/arthurtaoyutsun/posts/chatgpt-for-word-%E5%AF%A6%E6%B8%AC%E5%BE%9E%E7%A9%BA%E7%99%BD%E4%BC%81%E5%8A%83%E6%9B%B8%E5%88%B0%E5%B1%80%E9%83%A8%E6%94%B9%E5%AF%AB%E8%A1%A8%E6%A0%BC%E8%88%87%E8%A8%BB%E8%85%B3%E4%B9%8B%E5%89%8D%E6%88%91%E5%9C%A8%E7%94%A8-codex-gpt-55-%E8%88%87%E7%AC%AC%E4%B8%89%E6%96%B9-llm-%E6%89%93%E9%80%9A-claude-in-offi/122197940702925531/",
+    "https://www.facebook.com/aiondaily/posts/-mineru%E6%8A%8A%E4%BB%BB%E4%BD%95-pdf-%E8%AE%8A%E6%88%90-ai-%E5%8F%AF%E8%AE%80%E6%A0%BC%E5%BC%8F%E7%9A%84%E9%96%8B%E6%BA%90%E6%A0%BC%E5%BC%8F-pdf-%E6%A0%BC%E5%BC%8F%E6%9C%80%E5%B8%B8%E8%A6%8B%E7%9A%84%E5%B9%BE%E5%80%8B%E7%B5%90%E6%A7%8B%E4%B8%8D%E5%AE%B9%E6%98%93%E8%A2%AB%E8%99%95%E7%90%86%E5%8C%85%E6%B6%B5-%E5%9C%96%E7%89%87-%E8%A1%A8%E6%A0%BC-%E5%85%AC%E5%BC%8F%E8%80%8C%E5%9C%A8-agent-%E7%AB%AF%E7%82%BA%E4%BA%86%E8%AE%93%E5%93%A1%E5%B7%A5%E5%80%91%E8%83%BD%E5%A6%A5/122133146847115163/",
+    "https://www.facebook.com/BeeTheFirstOfficial/posts/ai-%E6%8A%80%E5%B7%A7%E6%9C%80%E8%BF%91%E7%9A%84ai%E5%90%8D%E8%AF%8D%E6%90%9E%E4%B8%8D%E6%87%82llmragagentmcp%E6%98%AF%E4%B8%8D%E6%98%AF%E5%B8%B8%E5%B8%B8%E5%88%B7%E5%88%B0%E8%BF%99%E5%87%A0%E4%B8%AA%E5%AD%97%E7%84%B6%E5%90%8E%E8%87%AA%E5%B7%B1assume%E5%90%AC%E5%BE%97%E6%87%82%E5%85%B6%E5%AE%9E%E5%BF%83%E9%87%8C%E6%AF%AB%E6%97%A0%E5%A4%B4%E7%BB%AA%E7%AE%80%E5%8D%95%E8%AE%B2%E6%B8%85%E6%A5%9Allm%E5%B0%B1%E6%98%AF%E4%B8%AA%E5%A4%A7%E8%84%91%E8%B4%9F%E8%B4%A3%E7%90%86%E8%A7%A3%E8%AF%AD%E8%A8%80/1330648889185889/",
+    "https://www.facebook.com/groups/565378679753294/posts/958550700436088/",
+    "https://www.facebook.com/groups/3636001276437792/posts/27263642886580299/"
    ],
    "engines": [
     "yahoo_jp"
@@ -448,15 +607,15 @@
   {
    "query": "表のPDF・HTMLを文に平たくしたときの列ずれを見つけて直す方法（表の抜き出しの検証・列と見出しの対応・RAGの表の扱い）-求人 -就活 note 社長",
    "results": [
-    "https://www.reddit.com/r/LangChain/comments/1cn0z11/extract_tables_from_pdf_for_rag/?tl=ja",
+    "https://www.reddit.com/r/Rag/comments/1ti6zw8/how_to_parse_tables_from_pdfs_with_100_accuracy/?tl=ja",
     "https://www.reddit.com/r/Rag/comments/1kn4nrk/google_gemini_pdf_to_table_extraction_in_html/?tl=ja",
+    "https://github.com/engchina/no.1-production-ready-suite/issues/3429",
     "https://note.com/fond_ivy2679/n/naa8dcc5aec41",
+    "https://qiita.com/sukimaengineer/items/f00aaafc1b3dbd5486a0",
     "https://www.exa-corp.co.jp/column/generative-ai_column-8.html",
-    "https://qiita.com/yuji-arakawa/items/6d0299c505315bc3cdb0",
+    "https://support.quest.com/de-de/kb/4379285/pdf-%E5%87%BA%E5%8A%9B%E6%99%82%E3%81%AB%E8%A1%A8%E3%81%AE%E6%9E%A0%E7%B5%84%E3%81%BF%E3%82%84%E3%83%AC%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88%E3%81%8C%E5%B4%A9%E3%82%8C%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8C%E3%81%82%E3%82%8B?kblang=ja-JP",
     "https://www.anlp.jp/proceedings/annual_meeting/2025/pdf_dir/Q7-7.pdf",
-    "https://support.quest.com/ja-jp/migrator-for-notes-to-sharepoint/kb/4379285/pdf-%E5%87%BA%E5%8A%9B%E6%99%82%E3%81%AB%E8%A1%A8%E3%81%AE%E6%9E%A0%E7%B5%84%E3%81%BF%E3%82%84%E3%83%AC%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88%E3%81%8C%E5%B4%A9%E3%82%8C%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8C%E3%81%82%E3%82%8B",
-    "https://linnk.ai/ja/tools/extract-table-from-pdf/",
-    "https://waic.jp/translations/WCAG-TECHS/PDF20"
+    "https://www.youtube.com/watch?v=7zJ-QOyc3tM"
    ],
    "engines": [
     "yahoo_jp"
@@ -467,14 +626,14 @@
    "query": "表のPDF・HTMLを文に平たくしたときの列ずれを見つけて直す方法（表の抜き出しの検証・列と見出しの対応・RAGの表の扱い）-求人 -就活 X 投稿",
    "results": [
     "https://www.reddit.com/r/LangChain/comments/1cn0z11/extract_tables_from_pdf_for_rag/?tl=ja",
-    "https://www.reddit.com/r/Rag/comments/1kn4nrk/google_gemini_pdf_to_table_extraction_in_html/?tl=ja",
-    "https://note.com/fond_ivy2679/n/naa8dcc5aec41",
     "https://www.exa-corp.co.jp/column/generative-ai_column-8.html",
-    "https://qiita.com/yuji-arakawa/items/6d0299c505315bc3cdb0",
+    "https://qiita.com/sukimaengineer/items/f00aaafc1b3dbd5486a0",
+    "https://note.com/fond_ivy2679/n/naa8dcc5aec41",
+    "https://cloud.ibm.com/docs/discovery-data?topic=discovery-data-understanding_tables&locale=ja",
+    "https://recruit.group.gmo/engineer/jisedai/blog/docling-pdf-table-image-extraction/",
     "https://www.anlp.jp/proceedings/annual_meeting/2025/pdf_dir/Q7-7.pdf",
-    "https://support.quest.com/ja-jp/migrator-for-notes-to-sharepoint/kb/4379285/pdf-%E5%87%BA%E5%8A%9B%E6%99%82%E3%81%AB%E8%A1%A8%E3%81%AE%E6%9E%A0%E7%B5%84%E3%81%BF%E3%82%84%E3%83%AC%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88%E3%81%8C%E5%B4%A9%E3%82%8C%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8C%E3%81%82%E3%82%8B",
-    "https://waic.jp/translations/WCAG-TECHS/PDF20",
-    "https://www.docswell.com/s/7728748047/K4432Q-2025-07-31-120558"
+    "https://www.elastic.co/search-labs/blog/alternative-approach-for-parsing-pdfs-in-rag",
+    "https://rooter.jp/web-crawling/parse_table_from_pdf/"
    ],
    "engines": [
     "yahoo_jp"
@@ -484,29 +643,180 @@
   {
    "query": "detect column misalignment when flattening tables from PDF HTML table extraction validation site:linkedin.com",
    "results": [
-    "https://in.linkedin.com/in/palak-goel-47b170191",
-    "https://in.linkedin.com/in/pradeepkumartyagi",
+    "https://www.linkedin.com/in/aarush-aitha",
     "https://my.linkedin.com/in/ts-siti-nur-nazhifah-jais-meah-860984135",
     "https://id.linkedin.com/in/ebbryl",
-    "https://www.linkedin.com/posts/pdftopia_finance-audit-compliance-activity-7465364976195694592-3ZbO",
     "https://www.linkedin.com/posts/landing-ai_parsing-complex-tables-in-messy-pdfs-has-activity-7379952982731382784-hO7u",
-    "https://pe.linkedin.com/pulse/challenge-6-post-extraction-validation-muhammad-azeem-rosli-3m8vc",
-    "https://www.linkedin.com/pulse/automate-table-data-extraction-from-pdf-reports-2026-guide-lidoapp-htdhc/",
     "https://www.linkedin.com/pulse/extract-pdf-tables-perfect-spreadsheets-ai-3-proven-prompts-sareen-d2jrc",
-    "https://www.linkedin.com/pulse/pdf-table-extraction-comprehensive-guide-2026-lidoapp-wbvmc/"
+    "https://de.linkedin.com/pulse/building-high-accuracy-rag-chatbot-5000-complex-pdfs-text-akash-singh-e08ic?tl=de",
+    "https://pe.linkedin.com/pulse/challenge-6-post-extraction-validation-muhammad-azeem-rosli-3m8vc",
+    "https://www.linkedin.com/posts/bhavneetsingh025_documentai-pdfextraction-tableextraction-activity-7456048780023427072-qJsb",
+    "https://www.linkedin.com/pulse/table-extraction-production-what-nobody-tells-you-sáez-ibáñez-e0gne",
+    "https://www.linkedin.com/pulse/automate-table-data-extraction-from-pdf-reports-2026-guide-lidoapp-htdhc/"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 11
+   "n_hits": 10
   }
  ],
  "missing": {
-  "突き合わせ・推定": "記載なし（読んだ16頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ16頁・検索12回）"
+  "突き合わせ・推定": "記載なし（読んだ19頁・検索12回）",
+  "失敗・落とし穴": "記載なし（読んだ19頁・検索12回）"
  },
- "new_this_run": {},
- "runs": 9,
+ "new_this_run": {
+  "実例": [
+   {
+    "quote": "Prior to the deep learning popularity, table detection primarily relied on heuristics or metadata. For example, TINTIN [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Tengli A., Yang Y., Ma N.L. Learning table extraction from examples; Proceedings of the 20th international conference on Computational Linguistics. Association for Computational Linguistics; Geneva, Switzerland. 23–27 August 2004; p. 987.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "How to Extract Data From PDFs Programmatically, Starting With What the File Actually Contains",
+    "url": "https://www.llamaindex.ai/blog/how-to-extract-tables-from-pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Our study compared various methods for image and PDF processing in terms of accuracy.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Extract table information from PDF files",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Shigarov A., Mikhailov A., Altaev A. Configurable table structure recognition in untagged pdf documents; Proceedings of the ACM Symposium on Document Engineering; San Jose, CA, USA. 20–23 August 2024.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Yildiz B., Kaiser K., Miksch S. pdf2table: A Method to Extract Table Information from PDF Files. In: Prasad B., editor. Proceedings of the 2nd Indian International Conference on Artificial Intelligence (IICAI); Pune, India. 20–22 December 2005; pp. 1773–1785.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "PDF (1.3 MB)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "Schema Drift: What It Is, Why It Breaks Pipelines, and How to Stop It",
+    "url": "https://www.llamaindex.ai/blog/how-to-extract-tables-from-pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "How to Extract Data From PDFs Programmatically, Starting With What the File Actually Contains",
+    "url": "https://www.llamaindex.ai/blog/how-to-extract-tables-from-pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Heuristic methods and traditional models often rely on pre-defined rules or basic algorithms to detect and extract tables [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": ". The methodology is covered in",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The recent studies have extensively explored how to identify and extract tables from documents. Researchers have focused on detecting table structures using heuristic-based methods and deep learning techniques. For instance, Kieninger et al. [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "], marking the initial use of machine learning methods in this area. Additionally, T. Kasar et al. [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Table detection methods have also incorporated probabilistic graphical models. In a study by Silva et al. [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "3. Methodology",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The method employed in our model is analogous to that of the encoder/decoder network observed in the FCN [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Deep learning methodologies are strongly dependent on data and often need substantial quantities of training data in order to acquire proficient representations. Nevertheless, there is a dearth of datasets that are explicitly tailored for the purpose of table identification, such as the Marmot dataset [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Our study compared various methods for image and PDF processing in terms of accuracy.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "summarizes the results, showcasing the performance of different methods, including Hsu et al. [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "], and our proposed method TEM. Our approach demonstrated superior accuracy compared to existing methods, particularly in handling image inputs, achieving an accuracy of 0.876.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Silva A. Ph.D. Dissertation. University of Edinburgh; Edinburgh, UK: 2010. Parts That Add Up to a Whole: A Framework for the Analysis of Tables.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Yildiz B., Kaiser K., Miksch S. pdf2table: A Method to Extract Table Information from PDF Files. In: Prasad B., editor. Proceedings of the 2nd Indian International Conference on Artificial Intelligence (IICAI); Pune, India. 20–22 December 2005; pp. 1773–1785.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723269/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ]
+ },
+ "runs": 10,
  "first_researched_at": "2026-11-07T07:59:38.807295+00:00"
 }

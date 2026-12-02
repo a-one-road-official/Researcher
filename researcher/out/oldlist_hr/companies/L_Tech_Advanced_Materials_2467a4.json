@@ -1,0 +1,464 @@
+{
+ "name": "L Tech Advanced Materials",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T23:53:27.108333+00:00",
+ "official_url": "https://www.altechadvancedmaterials.com/",
+ "identified_by": "search:ddgs:yahoo:株式会社L Tech Advanced Materials",
+ "profile": {},
+ "evidence": {
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Airtech Advanced Materials Group | LinkedIn Family-owned and trusted since 1973, Airtech Advanced Materials Group is a global supplier of composite tooling, vacuum bagging, lightweight architectural, and additive manufacturing materials. For over 50 years, Airtech has advanced materials innovation across industries—from aerospace and automotive to marine, wind energy, architecture, and beyond. Wit",
+    "url": "https://gc.linkedin.com/company/airtech-advanced-materials-group",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced Materials Technology - LinkedIn About us Advanced Materials Technology is an innovative product development and manufacturing company in the separation sciences focused on groundbreaking technology to solve the unsolvable!",
+    "url": "https://www.linkedin.com/company/advanced-materials-technology",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced Materials Technology - LinkedIn Advanced Materials Technology provides mineral management economics consulting expertise. We have over 35 experience in the mineral processing and recycling industries. We also produce milling and classification equipment. Expertise in the plastics and coatings industry with additives. Work with key people on the issue of sustainability.",
+    "url": "https://ca.linkedin.com/company/advanced-materials-technology_2",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "L Tech Industries - FacebookAdvanced Materials Technology | Wilmington DE - FacebookAdvanced Materials - FacebookReade Advanced Materials | East Providence RI - FacebookL- Tech Machine Shop - FacebookAdvanced Tech - FacebookL-Tech Training Institute - Facebook Nov 5, 2018 · L Tech Industries. 380 followers. Cosplay armor , primarily halo . We also do commissions Advanced Materials Technology provi",
+    "url": "https://www.facebook.com/LTechIndustries/",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced Materials Technology | Wilmington DE - FacebookAdvanced Materials - FacebookReade Advanced Materials | East Providence RI - FacebookL- Tech Machine Shop - FacebookAdvanced Tech - FacebookL-Tech Training Institute - Facebook Advanced Materials Technology provides specialized HALO® column chemistries engineered to withstand demanding operating conditions while delivering high-throughput sep",
+    "url": "https://www.facebook.com/advancedmaterialstechnology/",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced Materials - FacebookReade Advanced Materials | East Providence RI - FacebookL- Tech Machine Shop - FacebookAdvanced Tech - FacebookL-Tech Training Institute - Facebook Aug 21, 2014 · Advanced Materials. 3,157 followers · 1 talking about this. Advanced Materials is a weekly peer-reviewed scientific journal covering materials science. It includes Communications, Reviews, and... Aug 10, 2026",
+    "url": "https://www.facebook.com/AdvancedMaterials/",
+    "pass": 3
+   },
+   {
+    "quote": "Reade Advanced Materials | East Providence RI - FacebookL- Tech Machine Shop - FacebookAdvanced Tech - FacebookL-Tech Training Institute - Facebook Aug 10, 2026 · Reade Advanced Materials: Global distributor & custom processor of specialty chemical solids. Innovating with metals, ceramics, nanomaterials & more for a sustainable future. Explore our solutions! Sep 1, 2023 · Facebook is showing infor",
+    "url": "https://www.facebook.com/ReadeAdvancedMaterials/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.altechadvancedmaterials.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.altechadvancedmaterials.com/vorstand/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.linde-amt.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.appliedmaterials.com/us/en.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.energy.gov/cmei/ammto/advanced-materials-and-manufacturing-technologies-office",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mcam.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ltechnet.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.admatechs.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://agmaterial.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ftech.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%89%E3%83%90%E3%83%B3%E3%82%B9%E3%83%88%E3%83%9E%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amti.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amti.co.jp/en/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amjc.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tth.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.osti.gov/servlets/purl/1828245",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/l-tech-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/advanced-materials-manufacturing-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/1459091-08",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/l-tech",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://gc.linkedin.com/company/airtech-advanced-materials-group",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/advanced-materials-technology",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/advanced-materials-technology_2",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/LTechIndustries/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/advancedmaterialstechnology/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AdvancedMaterials/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ReadeAdvancedMaterials/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "L Tech Advanced Materials",
+   "results": [
+    "https://advanced.onlinelibrary.wiley.com/toc/15214095/0/0",
+    "https://www.leti-cea.com/cea-tech/leti/english/Pages/Applied-Research/Strategic-Axes/advanced-materials.aspx",
+    "https://advancedmaterialsshowusa.com/",
+    "https://www.linkedin.com/company/advanced-materials-technology",
+    "https://shop.nanografi.com/blog/what-are-advanced-materials-and-why-they-matter-for-hightech-industries/",
+    "https://www.techconnectworld.com/World2027/industry/AdvancedMaterials_Industry.html",
+    "https://www.energy.gov/cmei/ammto/advanced-materials-and-manufacturing-technologies-office",
+    "https://www.tandfonline.com/toc/tsta20/current",
+    "https://www.morganadvancedmaterials.com/en-gb/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "株式会社L Tech Advanced Materials",
+   "results": [
+    "https://www.linde-amt.com/",
+    "https://www.appliedmaterials.com/jp/ja.html",
+    "https://tlo.mit.edu/impact/advanced-materials",
+    "https://www.mcam.com/en",
+    "https://www.materion.com/ja",
+    "https://www.amteglobal.cn/en.html",
+    "https://www.lg.com/global/business/advanced-materials/",
+    "https://www.elantechnology.com/advanced-materials-revolutionizing-medical-technology/",
+    "http://www.lgchem.com/",
+    "https://ja.wikipedia.org/wiki/アドバンストマテリアルジャパン"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "L Tech Advanced Materials 日本 導入",
+   "results": [
+    "https://www.linde-amt.com/",
+    "https://www.appliedmaterials.com/us/en.html",
+    "https://www.energy.gov/cmei/ammto/advanced-materials-and-manufacturing-technologies-office",
+    "https://www.mcam.com/en",
+    "https://research-and-innovation.ec.europa.eu/research-area/industrial-research-and-innovation/advanced-materials-europe_en",
+    "https://advancedmaterialsshowusa.com/",
+    "https://advanced.onlinelibrary.wiley.com/toc/15214095/0/0",
+    "https://www.morganadvancedmaterials.com/en-gb/",
+    "https://www.linkedin.com/company/linde-advanced-material-technologies",
+    "https://www.li-tech.co.jp/en/home/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "L Tech Advanced Materials 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ltechnet.com/",
+    "https://www.admatechs.co.jp/en/",
+    "https://agmaterial.com/",
+    "https://www.ftech.co.jp/en/",
+    "https://www.catl.com/jp/about/profile/",
+    "https://www.amjc.co.jp/en/",
+    "https://www.yepc.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "L Tech Advanced Materials Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/アドバンストマテリアルジャパン",
+    "https://amti.co.jp/en/",
+    "https://amti.co.jp/en/company/",
+    "https://www.amjc.co.jp/en/",
+    "https://www.appliedmaterials.com/jp/ja/about/japan-overview.html",
+    "https://www.kanematsu-am.com/english/",
+    "https://www.amjc.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "L Tech Advanced Materials manufacturing customer case study",
+   "results": [
+    "https://www.tth.com/resources/case-studies",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452",
+    "https://www.osti.gov/servlets/purl/1828245",
+    "https://www.rit.edu/advancedmanufacturing/case-studies",
+    "https://www.techinsights.com/case-studies",
+    "https://www.autodesk.com/customer-stories/case-studies"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "L Tech Advanced Materials white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partner.vw.com/partner",
+    "https://partner.microsoft.com/en-US/partnership/partner-benefits-guide",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.sap.com/partners/partner-program.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "L Tech Advanced Materials founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/l-tech-revenue",
+    "https://prospeo.io/c/advanced-materials-manufacturing-revenue",
+    "https://pitchbook.com/profiles/company/1459091-08",
+    "https://www.crunchbase.com/organization/l-tech",
+    "https://pitchbook.com/profiles/company/328051-45",
+    "https://tracxn.com/d/companies/lanzatech/__cNp0161j1BSYY5VANiQiiEpIApKxm5G2XyTVZCfFxL0",
+    "https://www.cbinsights.com/company/l-tech/financials"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com L Tech Advanced Materials",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com L Tech Advanced Materials",
+   "results": [
+    "https://x.com/RTech_Materials",
+    "https://help.x.com/en/rules-and-policies/recommendations",
+    "https://jf.x.com/images/media-preview/2121848515911413821",
+    "https://x.com/latech_org",
+    "https://x.com/financialjuice/status/2112847300800487436",
+    "https://help.x.com/en/business-and-advertising/brand-safety",
+    "https://business.x.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com L Tech Advanced Materials",
+   "results": [
+    "https://gc.linkedin.com/company/airtech-advanced-materials-group",
+    "https://www.linkedin.com/company/advanced-materials-technology",
+    "https://www.linkedin.com/company/ltech-technology",
+    "https://ca.linkedin.com/company/advanced-materials-technology_2",
+    "https://sk.linkedin.com/company/l-tech-slovakia/",
+    "https://uk.linkedin.com/company/airtech-advanced-materials-uk",
+    "https://ca.linkedin.com/company/advanced-engineered-materials"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com L Tech Advanced Materials",
+   "results": [
+    "https://www.facebook.com/LTechIndustries/",
+    "https://www.facebook.com/advancedmaterialstechnology/",
+    "https://www.facebook.com/AdvancedMaterials/",
+    "https://www.facebook.com/ReadeAdvancedMaterials/",
+    "https://www.facebook.com/L-Tech-Machine-Shop-125981940592024/",
+    "https://www.facebook.com/myadvancedtech/",
+    "https://www.facebook.com/ltechinstitute/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "L Tech Advanced Materials note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.bloomberg.com/profile/person/25791332",
+    "https://origin.letech-corp.net/corporate/officer/",
+    "https://global.l-materials.com/about",
+    "https://www.lintec-global.com/ir/management/brief/",
+    "https://www.nikkan.co.jp/articles/view/00746640"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "L Tech Advanced Materials X 投稿",
+   "results": [
+    "https://advanced.onlinelibrary.wiley.com/hub/journal/2365709x/author-guidelines",
+    "https://advanced.onlinelibrary.wiley.com/journal/2365709X",
+    "https://manusights.com/zh/journals/advanced-materials",
+    "https://muchong.com/html/201709/2812662.html",
+    "https://zhuanlan.zhihu.com/p/2067022544905958481",
+    "https://www.letpub.jp/journal-selector/journal/10367",
+    "https://onlinelibrary.wiley.com/page/journal/2365709x/homepage/2767_latex.html",
+    "https://advanced.onlinelibrary.wiley.com/hub/journal/15214095/author-guidelines"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索14回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索14回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索14回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索14回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索14回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索14回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索14回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索14回）",
+  "製造業の実績": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索14回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索14回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索14回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索14回）"
+ }
+}

@@ -1,0 +1,514 @@
+{
+ "name": "BBGFecomaterials",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T23:41:19.489930+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.basf.com/jp/ja/media/news-releases/asia-pacific/2019/05/p-19-197/titleArea",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://about.ebsco.com/ja-jp/resources?f%5B0%5D=res_type%3AProduct%20guide",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://plasticsfinder.envalior.com/ja/application/Current%20distribution%20ring/aZWRx",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://nippon-itf.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bgent.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://egg-to-communication.co.jp/agent/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/bgent.net/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://experts.style/bbfry-agency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bgfecomaterials.com/en/index",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/bgfecoamerica",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kedglobal.com/chemical-industry/newsView/ked202212090001",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bgfecomaterials.com/en/company/overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bgfecomaterials.com/en/index",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.athenaswc.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.goengineer.com/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bgfecomaterials.com/en/library/pr-center/case-study/list",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bgfecomaterials.com/en/index",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bgfecomaterials.com/en/company/global-network",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bgfecomaterials.com/en/product/specialty/overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/legal-entities/india/bgfecomaterials-india-private-limited/__L2G3Tu0ZyObt7NCtfnJhl0gcdNi0NymSGm7KVkCZzpY",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.bgfecomaterials.com/resources/cn/file/BGF_ecomaterials_Company_Profile_2023.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.investing.com/equities/kopla-co-ltd-company-profile",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/legal-entities/india/bgfecomaterials-india-private-limited/__L2G3Tu0ZyObt7NCtfnJhl0gcdNi0NymSGm7KVkCZzpY",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.zoominfo.com/c/bgf-industries-inc/4588084",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BBGFecomaterials",
+   "results": [
+    "https://www.bgfecomaterials.com/",
+    "https://www.linkedin.com/company/bgfecoamerica",
+    "https://bgf.co.kr/eng/company/hist/current/",
+    "https://www.kedglobal.com/chemical-industry/newsView/ked202212090001",
+    "https://ecomaterial.com/",
+    "https://ko.wikipedia.org/wiki/BGF%EC%97%90%EC%BD%94%EB%A8%B8%ED%8B%B0%EB%A6%AC%EC%96%BC%EC%A6%88",
+    "https://www.bgfecomaterials.com/en/index",
+    "https://www.bgfecomaterials.com/en/company/overview",
+    "https://bgf.com/",
+    "https://www.emis.com/php/company-profile/KR/BGFecomaterials_Co_Ltd_en_3306194.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "株式会社BBGFecomaterials",
+   "results": [
+    "https://www.bgfecomaterials.com/",
+    "https://www.kedglobal.com/chemical-industry/newsView/ked202212090001",
+    "https://www.bgf.co.kr/eng/company/group/bgfecospecialty/",
+    "https://www.bgfecomaterials.com/en/company/overview",
+    "https://www.asiae.co.kr/en/article/2022110107530177645",
+    "https://ko.wikipedia.org/wiki/BGF%EC%97%90%EC%BD%94%EB%A8%B8%ED%8B%B0%EB%A6%AC%EC%96%BC%EC%A6%88",
+    "https://www.youtube.com/watch?v=tbKcTGJhGDw",
+    "https://bgfecospecialty.com/en/history.php",
+    "https://www.bgfecomaterials.com/resources/kr/file/BGFecomaterials_Company_Profile_2025_EN.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BBGFecomaterials 株式会社",
+   "results": [
+    "https://www.bgfecomaterials.com/",
+    "https://www.linkedin.com/company/bgfecoamerica",
+    "https://www.bgf.co.kr/eng/company/group/bgfecospecialty/",
+    "https://www.bgfecomaterials.com/en/company/overview",
+    "https://bgfecospecialty.com/en/history.php",
+    "https://www.bgf.co.kr/eng/company/group/ecocycle/",
+    "https://www.moneydj.com/kmdj/wiki/wikiviewer.aspx?keyid=4fc077e9-f6f7-460a-b273-24d6e6118ef4",
+    "https://www.bgfecomaterials.com/resources/kr/file/BGFecomaterials_Company_Profile_2025_EN.pdf",
+    "https://jp.investing.com/equities/kopla-co-ltd-company-profile"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ＢＢＧＦｅｃｏｍａｔｅｒｉａｌｓ",
+   "results": [
+    "https://www.bgfecomaterials.com/",
+    "https://www.linkedin.com/company/bgfecoamerica",
+    "https://bgf.co.kr/eng/company/hist/current/",
+    "https://www.kedglobal.com/chemical-industry/newsView/ked202212090001",
+    "https://ko.wikipedia.org/wiki/BGF%EC%97%90%EC%BD%94%EB%A8%B8%ED%8B%B0%EB%A6%AC%EC%96%BC%EC%A6%88",
+    "https://ecomaterial.com/",
+    "https://www.bgfecomaterials.com/en/company/overview",
+    "https://bgf.com/",
+    "https://www.bfginternational.com/",
+    "https://heyholder.com/en/disclosure/20261007900549"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "BBGFecomaterials Japan",
+   "results": [
+    "https://www.bgfecomaterials.com/",
+    "https://www.linkedin.com/company/bgfecoamerica",
+    "https://www.kedglobal.com/chemical-industry/newsView/ked202212090001",
+    "https://www.bgfecomaterials.com/en/company/overview",
+    "https://www.bgf.co.kr/eng/company/group/bgfecospecialty/",
+    "https://www.ulprospector.com/plastics/en/datasheet/134078/bgfecomaterials-kng1050",
+    "https://www.asiae.co.kr/en/article/2022110107530177645",
+    "https://bgfecospecialty.com/en/history.php",
+    "https://ko.wikipedia.org/wiki/BGF%EC%97%90%EC%BD%94%EB%A8%B8%ED%8B%B0%EB%A6%AC%EC%96%BC%EC%A6%88",
+    "https://stockanalysis.com/quote/kosdaq/126600/company/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "BBGFecomaterials 日本",
+   "results": [
+    "https://www.linkedin.com/company/bgfecoamerica",
+    "https://www.bgfecomaterials.com/en/company/global-network",
+    "https://www.ulprospector.com/plastics/en/datasheet/134078/bgfecomaterials-kng1050",
+    "https://www.bgf.co.kr/assets/file/bgf/BGF%20Sustainability%20Report(2023-2024).pdf",
+    "https://www.youtube.com/watch?v=tbKcTGJhGDw",
+    "https://www.bgfecomaterials.com/en/product/materials/pa6",
+    "https://www.moneydj.com/kmdj/wiki/wikiviewer.aspx?keyid=4fc077e9-f6f7-460a-b273-24d6e6118ef4",
+    "https://www.kedglobal.com/retail/newsView/ked202407150001",
+    "https://jp.investing.com/equities/kopla-co-ltd-company-profile"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BBGFecomaterials K.K.",
+   "results": [
+    "https://www.bgfecomaterials.com/",
+    "https://www.kedglobal.com/chemical-industry/newsView/ked202212090001",
+    "https://www.bgfecomaterials.com/en/company/overview",
+    "https://www.ulprospector.com/plastics/en/datasheet/134078/bgfecomaterials-kng1050",
+    "https://www.bgf.co.kr/eng/company/group/bgfecospecialty/",
+    "https://www.asiae.co.kr/en/article/2022110107530177645",
+    "https://ecomaterial.com/",
+    "https://www.bgfecomaterials.com/en/product/materials/overview",
+    "https://warburgpincus.com/2025/07/29/one-equity-partners-warburg-pincus-and-green-cement-investments-to-sell-eco-material-technologies-to-crh/",
+    "https://www.bgfecomaterials.com/en/index"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "BBGFecomaterials 日本 導入",
+   "results": [
+    "https://www.basf.com/jp/ja/media/news-releases/asia-pacific/2019/05/p-19-197/titleArea",
+    "https://about.ebsco.com/ja-jp/taxonomy/term/2981",
+    "https://plasticsfinder.envalior.com/ja/application/Current%20distribution%20ring/aZWRx",
+    "https://nippon-itf.co.jp/",
+    "https://www.jcc-coating.co.jp/%E3%80%8C%E9%AB%98%E6%A9%9F%E8%83%BD%E3%82%BB%E3%83%A9%E3%83%9F%E3%83%83%E3%82%AF%E3%82%B9%E5%B1%95%E3%80%8D%E3%81%AB%E8%A6%AA%E4%BC%9A%E7%A4%BE%E3%83%88%E3%83%BC%E3%82%AB%E3%83%AD%E3%81%A8%E5%85%B1/",
+    "https://www.nttoryo.co.jp/company/world.html",
+    "https://www.youtube.com/watch?v=8ZLo58Db96w",
+    "https://asahi-kasei-mobility.com/",
+    "https://www.ametek-land.jp/pressreleases/specialapplications",
+    "https://www.bgfecomaterials.com/en/index"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BBGFecomaterials 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.bgent.net/",
+    "https://egg-to-communication.co.jp/agent/",
+    "https://www.facebook.com/bgent.net/?locale=ja_JP",
+    "https://experts.style/bbfry-agency/",
+    "https://www.bdotjapan.com/bdot%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B7%E3%83%A3%E3%83%AB%E3%82%B5%E3%83%AD%E3%83%B3-%E4%BB%A3%E7%90%86%E5%BA%97/",
+    "https://www.byk.com/ja/company-news/locations-distributors",
+    "https://www.bg-japan.com/contact/index.html",
+    "https://fjtex.co.jp/news-releases/press/253/",
+    "https://careerforum.net/ja/company_list/3933/company_detail/",
+    "https://dairitenboshu.com/column/detail/soudairiten"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BBGFecomaterials Japan",
+   "results": [
+    "https://www.bgfecomaterials.com/",
+    "https://www.linkedin.com/company/bgfecoamerica",
+    "https://www.kedglobal.com/chemical-industry/newsView/ked202212090001",
+    "https://www.bgfecomaterials.com/en/company/overview",
+    "https://www.bgf.co.kr/eng/company/group/bgfecospecialty/",
+    "https://www.ulprospector.com/plastics/en/datasheet/134078/bgfecomaterials-kng1050",
+    "https://www.asiae.co.kr/en/article/2022110107530177645",
+    "https://bgfecospecialty.com/en/history.php",
+    "https://ko.wikipedia.org/wiki/BGF%EC%97%90%EC%BD%94%EB%A8%B8%ED%8B%B0%EB%A6%AC%EC%96%BC%EC%A6%88",
+    "https://stockanalysis.com/quote/kosdaq/126600/company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "BBGFecomaterials manufacturing customer case study",
+   "results": [
+    "https://www.bgfecomaterials.com/",
+    "https://www.athenaswc.com/case-studies/",
+    "https://www.goengineer.com/customer-stories",
+    "https://www.bgfecomaterials.com/en/library/pr-center/case-study/list",
+    "https://rubberfab.com/resources/case-studies/",
+    "https://markforged.com/resources/case-studies",
+    "https://www.ceg.org/manufacturing-solutions/client-impacts-success-stories/",
+    "https://www.gilcrestmanufacturing.com/case-studies/",
+    "https://www.metalfabgroup.com/workedwith/customer-success-case-studies",
+    "https://www.gbg.com/en-us/our-customers/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BBGFecomaterials white label OR reseller OR partner program",
+   "results": [
+    "https://www.bgfecomaterials.com/",
+    "https://www.bgfecomaterials.com/en/company/global-network",
+    "https://www.bgfecomaterials.com/en/product/specialty/overview",
+    "https://tracxn.com/d/legal-entities/india/bgfecomaterials-india-private-limited/__L2G3Tu0ZyObt7NCtfnJhl0gcdNi0NymSGm7KVkCZzpY",
+    "https://pitchbook.com/profiles/company/165880-99",
+    "https://www.aozora-im.co.jp/cms-data/pdf/fund/detail/scsno2y7byqdaaedpj5erbtbh5jfpm.pdf",
+    "https://translinkcf.com/wp-content/uploads/2024/09/Translink-CF-MA-Report-Industrials-Insights-FY23_FINAL.pdf",
+    "https://blog.naver.com/retech2010/224269304485",
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "BBGFecomaterials founded funding employees revenue",
+   "results": [
+    "https://www.bgfecomaterials.com/resources/cn/file/BGF_ecomaterials_Company_Profile_2023.pdf",
+    "https://www.investing.com/equities/kopla-co-ltd-company-profile",
+    "https://tracxn.com/d/legal-entities/india/bgfecomaterials-india-private-limited/__L2G3Tu0ZyObt7NCtfnJhl0gcdNi0NymSGm7KVkCZzpY",
+    "https://www.zoominfo.com/c/bgf-industries-inc/4588084",
+    "https://en.sedaily.com/atlas/investor?c=126600&b=own",
+    "https://www.investing.com/equities/kopla-co-ltd",
+    "https://www.bgfecomaterials.com/resources/kr/file/BGFecomaterials_Company_Profile_2025_EN.pdf",
+    "https://www.bgf.co.kr/assets/file/bgf/BGF%20Sustainability%20Report(2023-2024).pdf",
+    "https://www.stockopedia.com/share-prices/bgf-ecomaterials-KOSDAQ:126600/news/brief-bgfecomaterials-q4-operating-profit-5-billion-won-up-34-from-year-earlier-019e6d74-a636-763b-b5f1-4fc1dc042580/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com BBGFecomaterials",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/office_365/n/n76de0dbf79f0",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/haruhi_tool/n/neb91c5c1feb5",
+    "https://note.com/suits_ceo/n/nfb903842f3be",
+    "https://note.com/witty_ixora1236/n/n1cd8f2bfe754"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com BBGFecomaterials",
+   "results": [
+    "https://x.com/EcoMaterialsUK",
+    "https://x.com/",
+    "https://x.com/hashtag/WeAreBFC",
+    "https://x.com/BradBiggs/status/2123471890907881507",
+    "https://x.com/AaronGleeman/status/2126765139332415872",
+    "https://x.com/bigmonkeong/status/2125283574727282817",
+    "https://x.com/CLPRESSFR/status/2111845999077630420"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com BBGFecomaterials",
+   "results": [
+    "https://www.linkedin.com/company/bgfecoamerica",
+    "https://pk.linkedin.com/in/abid-mehmood-a904a9121",
+    "https://www.linkedin.com/company/bgf-ecobio",
+    "https://www.linkedin.com/company/bizlinkweb",
+    "https://jp.linkedin.com/in/jongkoo-jeong-42b82810b",
+    "https://www.linkedin.com/pub/dir/Daekeun/Park",
+    "https://www.linkedin.com/pub/dir/Jongkoo/+",
+    "https://pk.linkedin.com/in/mohammad-rafi-iqbal-a6a07582",
+    "https://www.linkedin.com/pub/dir/Yujin/Ahn",
+    "https://kr.linkedin.com/in/heeseob-shin-b8410144"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:facebook.com BBGFecomaterials",
+   "results": [
+    "https://www.facebook.com/JCAGroup/",
+    "https://www.facebook.com/p/BGF-Industries-Inc-61558972719488/",
+    "https://www.facebook.com/OMGBBG/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/",
+    "https://business.facebook.com/latest/home/",
+    "https://www.facebook.com/BGF-Building-Materials-Salvage-104599687891316/",
+    "https://www.facebook.com/BGFinvestments/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "BBGFecomaterials note 社長",
+   "results": [
+    "https://www.bgfecomaterials.com/",
+    "https://www.asiae.co.kr/en/article/2022110107530177645",
+    "https://bgf.co.kr/eng/company/hist/current/",
+    "https://www.bgfecomaterials.com/resources/kr/file/BGFecomaterials_Company_Profile_2025_EN.pdf",
+    "https://bgfecospecialty.com/en/history.php",
+    "https://www.youtube.com/watch?v=tbKcTGJhGDw",
+    "https://ko.wikipedia.org/wiki/BGF%EC%97%90%EC%BD%94%EB%A8%B8%ED%8B%B0%EB%A6%AC%EC%96%BC%EC%A6%88",
+    "https://note.com/behomal",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://stockanalysis.com/quote/kosdaq/126600/company/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "BBGFecomaterials X 投稿",
+   "results": [
+    "https://www.bgfecomaterials.com/",
+    "https://www.bgfecomaterials.com/en/product/production-process",
+    "https://www.bgfecomaterials.com/en/product/materials/overview",
+    "https://www.bgfecomaterials.com/en/company/overview",
+    "https://www.bgfecomaterials.com/en/company/global-network",
+    "https://www.bgfecomaterials.com/en/product/solution/overview",
+    "https://www.bgfecomaterials.com/en/inquiry/product",
+    "https://www.bgfecomaterials.com/en/product/solution/industrial",
+    "https://www.bgfecomaterials.com/en/product/specialty/overview",
+    "https://x.com/i/trending/2127011665333850219"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）"
+ }
+}

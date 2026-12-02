@@ -1,0 +1,1743 @@
+{
+ "name": "FILL",
+ "aliases": [],
+ "context": "旧営業リスト｜Composite manufacturing equipment｜未接触",
+ "researched_at": "2026-12-02T00:07:06.762488+00:00",
+ "official_url": "https://fill.jp/",
+ "identified_by": "search:ddgs:google:株式会社FILL",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "株式会社Fill｜UXデザイン・サービスデザインによる新規事業伴走支援",
+    "url": "https://fill.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちについて｜UXデザインで伴走する株式会社Fill",
+    "url": "https://fill.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "日本語WordNet(英和)での「fill」の意味",
+    "url": "https://ejje.weblio.jp/content/fill",
+    "pass": 3
+   },
+   {
+    "quote": "Creative Commons 表示 2.1 日本 License",
+    "url": "https://ejje.weblio.jp/content/fill",
+    "pass": 3
+   },
+   {
+    "quote": "How to Fill Visit Japan Web: Field-by-Field Guide (2026)",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Visit Japan Web · field guide · ~10 minutes",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "How to fill in Visit Japan Web: the fields people get wrong, in form order.",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "Visit Japan Web page's local validator",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "Use the Latin passport name in capitals. VJW has a family-name box and a given-name box, up to 39 characters each, A–Z, digits, spaces and - . , only. Japanese characters belong in address/contact fields only when the form asks.",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "Use the date you land in Japan, in Japan local time, as YYYY/MM/DD. VJW takes today through 31 December of next year.",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "Use the email you can access for Visit Japan Web login and confirmation (up to 128 characters).",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "Airport fallback. Fill the paper form; it does not mean Visit Japan Web was fake.",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "Show the Visit Japan Web QR codes for immigration/customs if you created them. Paper forms remain the fallback when the airport flow asks for them.",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "services.digital.go.jp/en/visit-japan-web/",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "Digital Agency of Japan",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "Use the email tied to your Visit Japan Web account (up to 128 characters).",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "How do I prepare the Visit Japan Web QR codes?",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "Is Visit Japan Web free, and where is the official site?",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "Can I add family members on Visit Japan Web?",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "How does the Visit Japan Web tax-free QR code work?",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "How far in advance can I register on Visit Japan Web?",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "Visit Japan Web Guide 2026: Family Setup & QR Codes | A Little Japan",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "A little Japan for your life.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Visit Japan Web Guide 2026: Step-by-Step for Families",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan’s immigration and customs forms can now be completed online through the government’s Visit Japan Web service. It’s free, it takes about fifteen minutes, and each traveler receives one QR code that covers both procedures.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "What Is Visit Japan Web — And Is It Mandatory?",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Visit Japan Web FAQ: The Questions Travelers Actually Ask",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Picture the arrivals hall at Narita after a twelve-hour flight. Half the plane is huddled around a pillar, squinting at their phones, trying to create an account on something called Visit Japan Web — on airport Wi-Fi, with a tired toddler tugging at someone’s sleeve.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan packing guide for October and autumn",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Visit Japan Web Official Guide",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": ", Digital Agency, Government of Japan, used under",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": ". Cropped and resized by A Little Japan. This guide is not affiliated with or endorsed by the Digital Agency.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Visit Japan Web is the Japanese government’s free web service for submitting your arrival information — the immigration card and the customs declaration — before you fly. Each traveler gets one QR code covering both. And it really is",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "The Digital Agency (the government office behind the service) has issued an official warning about copycat sites that charge an “application fee.” There is no fee — not for registering, not for the QR code, not for anything. Visit Japan Web never asks for payment or credit card details. The only address you need is the official one: vjw.digital.go.jp.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Visit Japan Web is a browser-based service — Safari or Chrome — not a native app from the App Store or Google Play. Apps with names like “Visit Japan Web Info” have appeared in app stores before, and the government has flagged them as suspicious. Don’t download anything. Just bookmark the official site.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "This is where your flight number and hotel go. Two small tips the form doesn’t make obvious: for a codeshare flight, enter the operating carrier’s flight number — check the “operated by” line on your booking or boarding pass rather than the number you booked under. And for the address in Japan, you only need your",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "These are the same questions as the paper forms — have you been to Japan before, are you carrying anything restricted, how much cash. Many travelers will answer “No” to most of them, but read each one properly rather than tapping through on autopilot. You can edit your answers later if something changes.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Airalo vs Ubigi for Japan",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "getting sick in Japan",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Visit Japan Web does have an official offline mode, but it needs setting up in advance: you install the offline service on your device (adding it to your home screen) and log in while you still have a connection. Leaving a browser tab open isn’t the same thing. Worth knowing either way — because registering a",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "guide to the best eSIMs for Japan",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "JESTA — Japan’s version of the American ESTA — is not here yet.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan aims to introduce an electronic travel authorization system for visa-free travelers, currently planned for fiscal year 2028. You may see headlines that make it sound imminent. As of August 2026, there is nothing to apply for and nothing to pay — anyone asking you for a “Japan travel authorization fee” today is running a scam.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Right now the tax comes off at the register. From November, you’ll pay the full tax-inclusive price, and customs at the airport will confirm that you’re taking the goods out of Japan — before you check your bags. The refund itself then comes from the shop, or from a refund company working on its behalf, and each retailer sets its own method and timing. Ask at the register when you buy.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Visit Japan Web also has a separate tax-free QR code that can be shown instead of your passport at participating stores. Not every tax-free shop accepts it, and it doesn’t replace the customs confirmation on your way out.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Tax-Free Shopping Guide",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "A. Yes, you can. Drafting the Japanese abstract first and then translating it into English is faster and results in fewer errors.",
+    "url": "https://note.com/fdmrsk/n/n77122256249b?hl=en",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Prudential Hong Kongの顧客は、PRUSubmit内で身分証をタップして本人情報を確認します",
+    "url": "https://www.fill-easy.com/ja/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Oxford University Press",
+    "url": "https://ejje.weblio.jp/content/fill",
+    "pass": 3
+   },
+   {
+    "quote": "With the exact regex the official site enforces, the error message it returns, and what you probably did wrong. Pre-check your values in the",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "If you still need these for the trip, the links below support entrycardguide without changing the price you pay.",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "A pre-booked ride from the arrival hall. Check the pickup point and cancellation terms before booking.",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "Tool · Pre-check your fields",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "How do I prepare the Visit Japan Web QR codes?",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "Yes, after you register your own details. You can add up to 10 family members who go through immigration at the same time as you. Each person's details are registered separately, and the entry procedures are done one person at a time.",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan’s immigration and customs forms can now be completed online through the government’s Visit Japan Web service. It’s free, it takes about fifteen minutes, and each traveler receives one QR code that covers both procedures.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Grab your passport, your flight number, and the address of your first hotel. That’s everything the whole process needs.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "These are the same questions as the paper forms — have you been to Japan before, are you carrying anything restricted, how much cash. Many travelers will answer “No” to most of them, but read each one properly rather than tapping through on autopilot. You can edit your answers later if something changes.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "— at the airport, each traveler still has an individual QR code and procedures are generally done one person at a time.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "— Narita Terminal 3, Haneda Terminals 2 and 3, Kansai Terminals 1 and 2, and Fukuoka — you’ll find the machines inside the immigration area. You scan your passport and your QR code, it photographs you, and for foreign nationals it takes fingerprints too. When it finishes, the screen shows a letter: a, b, c or d.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Haneda · Narita · Kansai · fixed price, paid before you fly",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Right now the tax comes off at the register. From November, you’ll pay the full tax-inclusive price, and customs at the airport will confirm that you’re taking the goods out of Japan — before you check your bags. The refund itself then comes from the shop, or from a refund company working on its behalf, and each retailer sets its own method and timing. Ask at the register when you buy.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "That’s everything — one account, one QR code per person, and fifteen minutes of preparation that makes your first hour in Japan a lot calmer, especially if you’re arriving with tired children and too many bags. Save each family member’s QR code, keep your passports within reach, and you’ll be ready for whichever route the airport staff point you toward.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "— my top pick. Sweat-proof, no white cast.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Landing at Haneda late at night? Plan by the time you exit arrivals: last trains, late-night buses, flat-rate taxis, pre-booked transfers and airport hotels.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Narita Airport to Tokyo: Is the Narita Express Worth It? (2026 Fare Guide)",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Which Universal Studios Japan Express Pass Is Best? Express 4 vs 7 Comparison Chart (2026)",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Often a bottleneck in the workflow, aseptic fill-finish is a critical step in drug product",
+    "url": "https://documents.thermofisher.com/TFS-Assets/BPD/Reference-Materials/fill-finish-constraints-jeopardize-commercialization-case-study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "need fill-finish assemblies that fit their process design needs and provide the best",
+    "url": "https://documents.thermofisher.com/TFS-Assets/BPD/Reference-Materials/fill-finish-constraints-jeopardize-commercialization-case-study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "product recovery, while maintaining the quality of the drug product. Long lead times or",
+    "url": "https://documents.thermofisher.com/TFS-Assets/BPD/Reference-Materials/fill-finish-constraints-jeopardize-commercialization-case-study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "distribute important drug products to consumers.",
+    "url": "https://documents.thermofisher.com/TFS-Assets/BPD/Reference-Materials/fill-finish-constraints-jeopardize-commercialization-case-study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• The CDMO was deeply concerned about product delays that would impact",
+    "url": "https://documents.thermofisher.com/TFS-Assets/BPD/Reference-Materials/fill-finish-constraints-jeopardize-commercialization-case-study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• The CDMO partnered with Thermo Fisher Scientific on an engineered-to-order project",
+    "url": "https://documents.thermofisher.com/TFS-Assets/BPD/Reference-Materials/fill-finish-constraints-jeopardize-commercialization-case-study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "provided excellent product recovery",
+    "url": "https://documents.thermofisher.com/TFS-Assets/BPD/Reference-Materials/fill-finish-constraints-jeopardize-commercialization-case-study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• Ten weeks following, Thermo Fisher delivered a GMP product that passed the",
+    "url": "https://documents.thermofisher.com/TFS-Assets/BPD/Reference-Materials/fill-finish-constraints-jeopardize-commercialization-case-study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• Through collaboration and a fast design process, Thermo Fisher was able to",
+    "url": "https://documents.thermofisher.com/TFS-Assets/BPD/Reference-Materials/fill-finish-constraints-jeopardize-commercialization-case-study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• The customer was pleased with their drug product recovery and Thermo Fisher was",
+    "url": "https://documents.thermofisher.com/TFS-Assets/BPD/Reference-Materials/fill-finish-constraints-jeopardize-commercialization-case-study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "able to partner as the primary supplier moving forward for the CDMO’s mRNA vaccine",
+    "url": "https://documents.thermofisher.com/TFS-Assets/BPD/Reference-Materials/fill-finish-constraints-jeopardize-commercialization-case-study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "BioTitan™ Retention Device, which",
+    "url": "https://documents.thermofisher.com/TFS-Assets/BPD/Reference-Materials/fill-finish-constraints-jeopardize-commercialization-case-study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "In aseptic manufacturing, product loss is inevitable. But when you’re working with high-value or small-batch therapies, every lost milliliter means fewer doses and higher per-unit costs that can stifle a clinical trial or cause issues with drug supply.",
+    "url": "https://argonautms.com/case-study/every-millimeter-matters/",
+    "pass": 3
+   },
+   {
+    "quote": "This whitepaper breaks down where product loss occurs throughout formulation, filtration, filling, and testing. We then offer practical strategies and highlight specialized equipment to optimize yield",
+    "url": "https://argonautms.com/case-study/every-millimeter-matters/",
+    "pass": 3
+   },
+   {
+    "quote": "A stage-by-stage breakdown of where and why product is lost",
+    "url": "https://argonautms.com/case-study/every-millimeter-matters/",
+    "pass": 3
+   },
+   {
+    "quote": "How much can be saved, with a side-by-side comparison of baseline vs. optimized process yield",
+    "url": "https://argonautms.com/case-study/every-millimeter-matters/",
+    "pass": 3
+   },
+   {
+    "quote": "This whitepaper was written for sponsors working with limited or high-value drug substance, teams preparing for clinical or commercial fill-finish, and anyone evaluating CDMOs on true yield performance.",
+    "url": "https://argonautms.com/case-study/every-millimeter-matters/",
+    "pass": 3
+   },
+   {
+    "quote": "wordpress_logged_in_*",
+    "url": "https://argonautms.com/case-study/every-millimeter-matters/",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing services are used by third-party advertisers or publishers to display personalized ads. They do this by tracking visitors across websites.",
+    "url": "https://argonautms.com/case-study/every-millimeter-matters/",
+    "pass": 3
+   },
+   {
+    "quote": "Some required resources have been blocked, which can affect third-party services and may cause the site to not function properly.",
+    "url": "https://argonautms.com/case-study/every-millimeter-matters/",
+    "pass": 3
+   },
+   {
+    "quote": "market launch. The setup needed to support frequent product changes and a wide",
+    "url": "https://www.sartorius.com/download/1742194/boehringer-ingelheim-syntego-case-study-en-b-pdf-data.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "[…] Due to the potential additional risks of a sterile filtration process, as",
+    "url": "https://www.sartorius.com/download/1742194/boehringer-ingelheim-syntego-case-study-en-b-pdf-data.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "comparedwith other sterilization processes, an additional filtration through",
+    "url": "https://www.sartorius.com/download/1742194/boehringer-ingelheim-syntego-case-study-en-b-pdf-data.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "pressure to find a technically sound and compliant solution. Boehringer Ingelheim",
+    "url": "https://www.sartorius.com/download/1742194/boehringer-ingelheim-syntego-case-study-en-b-pdf-data.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "needed partners capable of interpreting regulatory language, proposing alternatives,",
+    "url": "https://www.sartorius.com/download/1742194/boehringer-ingelheim-syntego-case-study-en-b-pdf-data.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the handling of highly potent products. The isolator-based architecture aligned",
+    "url": "https://www.sartorius.com/download/1742194/boehringer-ingelheim-syntego-case-study-en-b-pdf-data.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "with Boehringer Ingelheim’s operator protection strategy and included provisions",
+    "url": "https://www.sartorius.com/download/1742194/boehringer-ingelheim-syntego-case-study-en-b-pdf-data.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "for in-isolator pre-use post-sterilization integrity testing (PUPSIT), in line with their",
+    "url": "https://www.sartorius.com/download/1742194/boehringer-ingelheim-syntego-case-study-en-b-pdf-data.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "initial interpretation of Annex 1. At that stage, however, the single-use assembly —",
+    "url": "https://www.sartorius.com/download/1742194/boehringer-ingelheim-syntego-case-study-en-b-pdf-data.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "given the facility’s use of highly potent compounds. However, the project team",
+    "url": "https://www.sartorius.com/download/1742194/boehringer-ingelheim-syntego-case-study-en-b-pdf-data.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "front of the isolator, could offer equivalent protection while simplifying handling",
+    "url": "https://www.sartorius.com/download/1742194/boehringer-ingelheim-syntego-case-study-en-b-pdf-data.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "configuration that preserved both compliance and process efficiency.",
+    "url": "https://www.sartorius.com/download/1742194/boehringer-ingelheim-syntego-case-study-en-b-pdf-data.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "informed by practical risk assessment, equipment usability, and alignment with",
+    "url": "https://www.sartorius.com/download/1742194/boehringer-ingelheim-syntego-case-study-en-b-pdf-data.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "optimization in a way that supported the reliable production, sterilization, and",
+    "url": "https://www.sartorius.com/download/1742194/boehringer-ingelheim-syntego-case-study-en-b-pdf-data.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "If the primary filter, located nearest to the filling needle, fails the post-use",
+    "url": "https://www.sartorius.com/download/1742194/boehringer-ingelheim-syntego-case-study-en-b-pdf-data.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Both sterilizing-grade filters (primary and secondary) must undergo PUPSIT.",
+    "url": "https://www.sartorius.com/download/1742194/boehringer-ingelheim-syntego-case-study-en-b-pdf-data.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Project Key Indicators",
+    "url": "https://www.sartorius.com/download/1742194/boehringer-ingelheim-syntego-case-study-en-b-pdf-data.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "during the testing process",
+    "url": "https://www.sartorius.com/download/1742194/boehringer-ingelheim-syntego-case-study-en-b-pdf-data.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• Through sustained collaboration, the project team identified a more practical",
+    "url": "https://www.sartorius.com/download/1742194/boehringer-ingelheim-syntego-case-study-en-b-pdf-data.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "closed RABS connected to the isolator. This compromise — reached through technical",
+    "url": "https://www.sartorius.com/download/1742194/boehringer-ingelheim-syntego-case-study-en-b-pdf-data.pdf",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "contact@fill-easy.com",
+    "url": "https://www.fill-easy.com/ja/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Use the email you can access for Visit Japan Web login and confirmation (up to 128 characters).",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "Wrong account email or password. Use the official Digital Agency page, not a copied login page.",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "Screenshot is fine. PDF is fine. Even the email app open on your phone is fine.",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "Use the official Digital Agency source. Keep your account email, passport data, and arrival flight consistent.",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "Use the email tied to your Visit Japan Web account (up to 128 characters).",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "Go to vjw.digital.go.jp, tap “Create an account,” and agree to the terms. You’ll enter an email address and create a password (10+ characters with uppercase, lowercase, a number, and a symbol — the strict kind). A confirmation code arrives by email; type it in and your account is ready.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "QR code by email, online from the moment you land",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Your email address will not be published.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Save my name, email, and website in this browser for the next time I comment.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "“I hope this email finds its way into your inbox because I wanted to personally thank each member who has helped with our SEO! We’re seeing the results since SEOReseller has been involved and we’re finally making some great progress with our online presence! Thanks to everyone who’s helped us get this way!”",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/full-fill-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Fillとは？ | 機能や料金、導入事例をご紹介【キャプテラ】 — Fillを実際に使用したユーザーのレビューから、製品の機能や価格、メリットデメリットをご覧いただけます。類似製品との比較も簡単、ぴったりのSaaSが見つかるはず！",
+    "url": "https://www.capterra.jp/software/1024085/fill",
+    "pass": 3
+   },
+   {
+    "quote": "導入事例 | Fill Easy — China CITIC Bank International、Prudential Hong Kong、Syfe、Chocolate Finance、Nouvelle Biotech、スイスの銀行によるFill Easyデータの活用事例。",
+    "url": "https://www.fill-easy.com/ja/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "fillの意味・使い方・読み方・覚え方 | Weblio英和辞書 — 研究社 新英和中辞典での「fill」の意味 fill 音節 fill 発音記号・読み方 / fíl / 発音を聞く 動詞 他動詞 1 a 〈容器 ・ 場所 などを〉 いっぱい にする， 満たす. fill one's pipe パイプ に たばこ を 詰める.",
+    "url": "https://ejje.weblio.jp/content/fill",
+    "pass": 3
+   },
+   {
+    "quote": "How to Fill Visit Japan Web: Field-by-Field Guide (2026) — 2 days ago · Step-by-step guide to Visit Japan Web fields and QR fallback handling.",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "Visit Japan Web 2026: How to Fill It Out Before You Land — Aug 16, 2026 · Visit Japan Web lets you pre-register immigration and customs online, skip the paper forms and use the airport's fast-track QR gates. How to fill it out.",
+    "url": "https://thestandardjapan.com/howto/visit-japan-web-guide",
+    "pass": 3
+   },
+   {
+    "quote": "Aseptic fill-finish constraints jeopardize commercialization — Aseptic fill-finish constraints jeopardize commercialization Overcoming scale-up challenges with a custom fill-finish solution Often a bottleneck in the workflow, aseptic fill-finish is a critical step in drug product manufacturing. Supply assurance and assembly integrity are essential. Contract development manufacturing organizations ",
+    "url": "https://documents.thermofisher.com/TFS-Assets/BPD/Reference-Materials/fill-finish-constraints-jeopardize-commercialization-case-study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Every Milliliter Matters: Maximizing yield in fill-finish — A real-world case study from Argonaut Manufacturing Services achieving 99% theoretical yield in a 500-vial fill Who Should Read This This whitepaper was written for sponsors working with limited or high-value drug substance, teams preparing for clinical or commercial fill-finish, and anyone evaluating CDMOs on true yield performance.",
+    "url": "https://argonautms.com/case-study/every-millimeter-matters/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: AGCO improves dealer fill rate with ClearOps — AGCO (Machinery Manufacturing) partnered with ClearOps (Software Development) to solve key challenges. \"AGCO improves customer fill rate by 20% with ClearOps\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/clearops/case-study/agco-improves-customer-fill-rate-by-20-with-clearops",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Case Study — Customer Challenge Boehringer Ingelheim set out to install its first single-use final filling system at its Ingelheim site, where it would be largely used for handling clinical trial materials, and market launch. The setup needed to support frequent product changes and a wide range of fill volumes, requiring both high flexibility and regulatory robustness. A key challenge was",
+    "url": "https://www.sartorius.com/download/1742194/boehringer-ingelheim-syntego-case-study-en-b-pdf-data.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Case_Study_Final_Fill_PTD0000EN_2024-02 — Designing a Multi- Purpose Filling Line for Biopharmaceutical Products Flexibility, safety, and efficiency are key factors for success in biopharmaceuti-cal manufacturing. A pharmaceutical customer was facing the challenge of establishing a flexible, multipurpose filling line.",
+    "url": "https://www.parker.com/content/dam/Parker-com/Literature/Praedifa/Case-Studies/CaseStudy_LS-B_Final-Fill_PTD-CS001-EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Fill – Financials, Industry Trends & Funding Info – 2026 — Discover Fill's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/fill",
+    "pass": 3
+   },
+   {
+    "quote": "Fill Refill Co 2026 Company Profile: Valuation, Funding ... — Information on valuation, funding, cap tables, investors, and executives for Fill Refill Co. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/896896-36",
+    "pass": 3
+   },
+   {
+    "quote": "FULL/FILL Revenue, Funding & Valuation - prospeo.io — FULL/FILL has revenue of $85,555, estimated valuation of $273,776. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/full-fill-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "FILL Productions Revenue, Funding & Valuation — FILL Productions has revenue of $85,555, estimated valuation of $273,776. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/fill-productions-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Use the operating flight code: capital letters and digits only, no space, up to 20 (JL5, not JL 5). For codeshare tickets, use the operating carrier.",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "A pre-booked ride from the arrival hall. Check the pickup point and cancellation terms before booking.",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "Use the official Digital Agency source. Keep your account email, passport data, and arrival flight consistent.",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "The official guide sets no number of days before arrival. It says to register the information in advance and show the QR code at immigration. Planned trips can be registered up to 31 December of the following year, with up to 100 plans.",
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "pass": 3
+   },
+   {
+    "quote": "Picture the arrivals hall at Narita after a twelve-hour flight. Half the plane is huddled around a pillar, squinting at their phones, trying to create an account on something called Visit Japan Web — on airport Wi-Fi, with a tired toddler tugging at someone’s sleeve.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Visit Japan Web is the Japanese government’s free web service for submitting your arrival information — the immigration card and the customs declaration — before you fly. Each traveler gets one QR code covering both. And it really is",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Can you still do everything on paper? Yes. Paper forms haven’t disappeared, and nobody will turn you away at the border for using them. But depending on your airline, forms may not be handed out during the flight anymore — which means filling them out in the arrivals hall, at those little standing counters.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Go to vjw.digital.go.jp, tap “Create an account,” and agree to the terms. You’ll enter an email address and create a password (10+ characters with uppercase, lowercase, a number, and a symbol — the strict kind). A confirmation code arrives by email; type it in and your account is ready.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Next, the app asks for your passport information. You can scan your passport with your phone’s camera instead of typing everything out — let it do the work. It also asks for your home country and occupation; this replaces the fields you’d normally scribble on the paper arrival card.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "This is where your flight number and hotel go. Two small tips the form doesn’t make obvious: for a codeshare flight, enter the operating carrier’s flight number — check the “operated by” line on your booking or boarding pass rather than the number you booked under. And for the address in Japan, you only need your",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "These are the same questions as the paper forms — have you been to Japan before, are you carrying anything restricted, how much cash. Many travelers will answer “No” to most of them, but read each one properly rather than tapping through on autopilot. You can edit your answers later if something changes.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "When you fill out your own customs declaration, the app offers to cover your accompanying family members at the same time, so you’re not answering “are you carrying explosives” four separate times. Just know that this is about the",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Your QR code gets you through the airport. These three get you from the arrivals hall to your bed without hunting for Wi-Fi or a taxi line on the first night.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Not at all. There’s no published deadline, so you can register on the airport Wi-Fi when you land — or skip it entirely this trip and use the paper forms in the arrival hall. Nobody gets turned away for arriving analog.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "That’s everything — one account, one QR code per person, and fifteen minutes of preparation that makes your first hour in Japan a lot calmer, especially if you’re arriving with tired children and too many bags. Save each family member’s QR code, keep your passports within reach, and you’ll be ready for whichever route the airport staff point you toward.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Now I’m curious about your side of the world — does your country have an arrival app like this, or are you still filling out paper cards with a borrowed pen? Tell me in the comments below. I read every single one!",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Arriving at Haneda Late at Night: Where to Stay and How to Reach Your Hotel",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "Landing at Haneda late at night? Plan by the time you exit arrivals: last trains, late-night buses, flat-rate taxis, pre-booked transfers and airport hotels.",
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "pass": 3
+   },
+   {
+    "quote": "be considered as part of an overall contamination control strategy.",
+    "url": "https://www.sartorius.com/download/1742194/boehringer-ingelheim-syntego-case-study-en-b-pdf-data.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "recognized that a closed restricted access barrier system (RABS), positioned in",
+    "url": "https://www.sartorius.com/download/1742194/boehringer-ingelheim-syntego-case-study-en-b-pdf-data.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Our link acquisition team leverages our relationships with publishers to earn high DR backlinks while creating content customers love.",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "How we grew a partner agency with $1.2M/yr worth of New Recurring SEO Revenue",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "With the right business model and our experts working as their backend support, the agency was able to transition from being a business consultancy to a full-service digital provider, achieving record-breaking revenue and profitability. Find out how we provided them with the arsenal to grow their business.",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "The perks of hiring a professional SEO firm are abundant. One, it’ll help you reach a wider audience via numerous SEO marketing strategies. Two, you’ll be able to establish and retain a long-term relationship with your customers for higher revenue. Three, the optimization is trackable, meaning the firm will make changes in response to major search engine updates.",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "FULL/FILL Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/full-fill-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At FULL/FILL",
+    "url": "https://prospeo.io/c/full-fill-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/full-fill-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/full-fill-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/full-fill-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of FULL/FILL?",
+    "url": "https://prospeo.io/c/full-fill-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "FULL/FILL generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/full-fill-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/full-fill-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/full-fill-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does FULL/FILL have?",
+    "url": "https://prospeo.io/c/full-fill-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/full-fill-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Simply arranging these four elements in this order creates the skeleton of your abstract.",
+    "url": "https://note.com/fdmrsk/n/n77122256249b?hl=en",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "manufacturing. Supply assurance and assembly integrity are essential. Contract",
+    "url": "https://documents.thermofisher.com/TFS-Assets/BPD/Reference-Materials/fill-finish-constraints-jeopardize-commercialization-case-study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "development manufacturing organizations (CDMOs) and biopharmaceutical companies",
+    "url": "https://documents.thermofisher.com/TFS-Assets/BPD/Reference-Materials/fill-finish-constraints-jeopardize-commercialization-case-study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "delays in consumables delivery jeopardize a manufacturer’s ability to meet deadlines and",
+    "url": "https://documents.thermofisher.com/TFS-Assets/BPD/Reference-Materials/fill-finish-constraints-jeopardize-commercialization-case-study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "For Research Use or Further Manufacturing. Not for diagnostic use or direct administration into humans or animals.",
+    "url": "https://documents.thermofisher.com/TFS-Assets/BPD/Reference-Materials/fill-finish-constraints-jeopardize-commercialization-case-study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Every Milliliter Matters: Maximizing yield in fill-finish - Argonaut Manufacturing Services",
+    "url": "https://argonautms.com/case-study/every-millimeter-matters/",
+    "pass": 3
+   },
+   {
+    "quote": "In aseptic manufacturing, product loss is inevitable. But when you’re working with high-value or small-batch therapies, every lost milliliter means fewer doses and higher per-unit costs that can stifle a clinical trial or cause issues with drug supply.",
+    "url": "https://argonautms.com/case-study/every-millimeter-matters/",
+    "pass": 3
+   },
+   {
+    "quote": "A real-world case study from Argonaut Manufacturing Services achieving 99% theoretical yield in a 500-vial fill",
+    "url": "https://argonautms.com/case-study/every-millimeter-matters/",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing services are used by third-party advertisers or publishers to display personalized ads. They do this by tracking visitors across websites.",
+    "url": "https://argonautms.com/case-study/every-millimeter-matters/",
+    "pass": 3
+   },
+   {
+    "quote": "configuration for operators with disconnectable small sets for flexibility and optimized",
+    "url": "https://www.sartorius.com/download/1742194/boehringer-ingelheim-syntego-case-study-en-b-pdf-data.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "product manufacturing.",
+    "url": "https://www.sartorius.com/download/1742194/boehringer-ingelheim-syntego-case-study-en-b-pdf-data.pdf",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "White Label SEO Agency for Resellers and Agencies | SEOReseller",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Facebook Ads",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Link Building",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "SEO & PPC Reseller Program",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "We staked our results in the SEO industry with unparalleled campaigns for our agency and reseller partners and now also offer PPC and Paid Social options so that we can continue generating amazing results for all of our campaigns.",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Our white label SEO packages are designed from the ground up to generate results for all of your client campaigns. We’re ready to help your clients!",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Our white label PPC reseller services will help your clients achieve positive ROI by leveraging our weekly optimizations and industry expertise.",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Facebook ads",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Facebook Ads and Instagram Ads have risen in popularity and as a result we built a custom program for our resellers that will get results.",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "White label Tiktok ads",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Do you have clients asking you to run TikTok Ad campaigns? We have you covered with our white label TikTok Ads services that gets results!",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Content is king in this modern age of SEO and our white label content creation services will make sure your clients have the edge in the market.",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "White label link building",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Looking to learn more about our white label services that can help your agency grow and scale faster? Just click below to view our pricing and packages and get in touch with us to start handling your fulfillment to free you up!",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Solutions",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "for Agencies & Freelances",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Local SEO",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "SEOReseller’s white label SEO programs and offerings are designed for optimal results for your clients. Our extensive years of experience in SEO and specifically white label will be sure to elevate the client results you see in your agency so you can be free to focus on growing and scaling.",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label TikTok Ads",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Clients asking for white label TikTok Ads campaigns but unsure what to do next? Our experienced team has a lot of experience and expertise with TikTok Ads and can help get your campaigns better results on one of the fastest growing social platforms.",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Our white label Facebook Ads services are second to none in the industry. Our team of white label Facebook Ads experts will make sure your client campaigns are being optimized weekly and within the industry best practices.",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Our white label PPC services offer some of the highest quality leads you can get in the paid ads spectrum. Because Google Ads is keyword based our team of experts can help craft the best strategy to achieve a positive ROI for your clients using paid search on Google.",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "“We are so impressed with SEOReseller! Your team really captured the essence of our company and what we do best! The way you executed our campaign exceeded all expectations, especially for an SEO agency – thank goodness there’s finally some good ones out there :)”",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "“With the help of SEOReseller, our team is able to provide better service and higher quality products for clients. They have allowed us to grow our business as it takes care of all aspects of SEO services!”",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   },
+   {
+    "quote": "“I hope this email finds its way into your inbox because I wanted to personally thank each member who has helped with our SEO! We’re seeing the results since SEOReseller has been involved and we’re finally making some great progress with our online presence! Thanks to everyone who’s helped us get this way!”",
+    "url": "https://www.seoreseller.com/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【マイクラ】fillコマンドの使い方｜範囲を一気に埋める・壁や床・整... Jun 30, 2026 · 目次 対応バージョン（ここ大事） この記事でできること fillコマンドの基本（コピペ） 座標範囲の考え方（2つの角） 【便利技】座標を調べずにfillする（私の定番ワザ） Java版（Tabキー＋履歴） 統合版/BE（座標のコピーUI） ひと手間①：中が空洞の箱を作る（hollow） ひと手間②：枠だけ作る ...",
+    "url": "https://note.com/yuzukoma_mc/n/n08fab7f69c7d",
+    "pass": 3
+   },
+   {
+    "quote": "[Minecraft] How to Use the Fill Command: Filling Large Areas ... Jun 30, 2026 · The essential command in Minecraft for filling or clearing large areas with blocks all at once is `/fill`. Tasks that would take hours by hand—laying a 10×10 floor in an instant, raising house walls in one go, carving out mountains for land clearing—can be finished in seconds. In this article, I",
+    "url": "https://note.com/yuzukoma_mc/n/n08fab7f69c7d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "【マイクラでプログラミング】fillコマンドの使い方と活用術を解説 Feb 15, 2026 · マインクラフトでプログラミングの考え方・基礎が、遊びながら学べるように、コマンドの使い方を紹介しています。 Minecraftの「fill」コマンドは、整地や装飾にとっても便利な機能です。 fillコマンドは、コマンドの勉強の序盤で出てきて、とても良く使うので、コマンド初心者の方にも ...",
+    "url": "https://note.com/a_bros/n/nee30baa7ae77",
+    "pass": 3
+   },
+   {
+    "quote": "[Graduation Thesis / Master's Thesis] Fill-in-the-Blank ... Available for Free: Fill-in-the-Blank Format for 200 Characters The objective of this study is (objective). Targeting (subjects and sample size), we conducted (method) to examine (what was investigated).",
+    "url": "https://note.com/fdmrsk/n/n77122256249b?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【マイクラ】fillコマンドの使い方｜範囲を一気に埋める・壁や床・整地【コピペOK・統合版/BE・Java版対応】｜ゆずコマ｜マイクラのコマンド解説",
+    "url": "https://note.com/yuzukoma_mc/n/n08fab7f69c7d",
+    "pass": 3
+   },
+   {
+    "quote": "【マイクラ】fillコマンドの使い方｜範囲を一気に埋める・壁や床・整地【コピペOK・統合版/BE・Java版対応】",
+    "url": "https://note.com/yuzukoma_mc/n/n08fab7f69c7d",
+    "pass": 3
+   },
+   {
+    "quote": "」ための基本コマンド、それが `/fill` です。10×10の床を一瞬で敷いたり、家の壁を一気に立てたり、山を削って整地したり……と、手作業なら何時間もかかる作業が秒で終わります。この記事では、基本のコピペから、私がよく使う「ひと手間」までを、統合版/BE・Java版の両方で解説します。",
+    "url": "https://note.com/yuzukoma_mc/n/n08fab7f69c7d",
+    "pass": 3
+   },
+   {
+    "quote": "コマンドだけサッと見たい人はこっち。コピペ用のfillとモード早見をまとめてます。",
+    "url": "https://note.com/yuzukoma_mc/n/n08fab7f69c7d",
+    "pass": 3
+   },
+   {
+    "quote": "コマンド（チート）」をオンにしておく必要があります",
+    "url": "https://note.com/yuzukoma_mc/n/n08fab7f69c7d",
+    "pass": 3
+   },
+   {
+    "quote": "この記事のコピペ用コマンドは、コマンドブロックにそのまま貼れるよう、文頭の `/` を省いています。チャット欄に直接入力するときは、最初に `/` を付けてください（チャットでは `/` がコマンドの合図になります）。",
+    "url": "https://note.com/yuzukoma_mc/n/n08fab7f69c7d",
+    "pass": 3
+   },
+   {
+    "quote": "」が動くバージョンを書きます。モードなど「ひと手間」の対応バージョンは、それぞれの見出しのところに書きます。",
+    "url": "https://note.com/yuzukoma_mc/n/n08fab7f69c7d",
+    "pass": 3
+   },
+   {
+    "quote": "：`fill <開始座標> <終了座標> <ブロック> [モード]` の形です。基本はここからずっと共通です。",
+    "url": "https://note.com/yuzukoma_mc/n/n08fab7f69c7d",
+    "pass": 3
+   },
+   {
+    "quote": "[Minecraft] How to Use the Fill Command: Filling Large Areas at Once, Walls, Floors, and Land Clearing (Copy-Paste Ready / Bedrock & Java Compatible)｜ゆずコマ｜マイクラのコマンド解説",
+    "url": "https://note.com/yuzukoma_mc/n/n08fab7f69c7d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Minecraft] How to Use the Fill Command: Filling Large Areas at Once, Walls, Floors, and Land Clearing (Copy-Paste Ready / Bedrock & Java Compatible)",
+    "url": "https://note.com/yuzukoma_mc/n/n08fab7f69c7d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The essential command in Minecraft for",
+    "url": "https://note.com/yuzukoma_mc/n/n08fab7f69c7d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "filling or clearing large areas with blocks all at once",
+    "url": "https://note.com/yuzukoma_mc/n/n08fab7f69c7d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "is `/fill`. Tasks that would take hours by hand—laying a 10×10 floor in an instant, raising house walls in one go, carving out mountains for land clearing—can be finished in seconds. In this article, I'll explain everything from basic copy-paste commands to my favorite handy tricks for both Bedrock (BE) and Java Editions.",
+    "url": "https://note.com/yuzukoma_mc/n/n08fab7f69c7d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "If you just want to see the commands quickly, look here. Ready-to-copy fill commands and mode quick-reference guides are compiled below.",
+    "url": "https://note.com/yuzukoma_mc/n/n08fab7f69c7d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "To use commands, you need to",
+    "url": "https://note.com/yuzukoma_mc/n/n08fab7f69c7d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "turn on Commands (Cheats) in your world",
+    "url": "https://note.com/yuzukoma_mc/n/n08fab7f69c7d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "【マイクラでプログラミング】fillコマンドの使い方と活用術を解説｜A-bros.",
+    "url": "https://note.com/a_bros/n/nee30baa7ae77",
+    "pass": 3
+   },
+   {
+    "quote": "【マイクラでプログラミング】fillコマンドの使い方と活用術を解説",
+    "url": "https://note.com/a_bros/n/nee30baa7ae77",
+    "pass": 3
+   },
+   {
+    "quote": "マインクラフトでプログラミングの考え方・基礎が、遊びながら学べるように、コマンドの使い方を紹介しています。",
+    "url": "https://note.com/a_bros/n/nee30baa7ae77",
+    "pass": 3
+   },
+   {
+    "quote": "Minecraftの「fill」コマンドは、整地や装飾にとっても便利な機能です。",
+    "url": "https://note.com/a_bros/n/nee30baa7ae77",
+    "pass": 3
+   },
+   {
+    "quote": "fillコマンドは、コマンドの勉強の序盤で出てきて、とても良く使うので、コマンド初心者の方にもおすすめです。",
+    "url": "https://note.com/a_bros/n/nee30baa7ae77",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、マイクラ統合版/Java版で、「fillコマンドの使い方と活用方法」をまとめて解説しています。",
+    "url": "https://note.com/a_bros/n/nee30baa7ae77",
+    "pass": 3
+   },
+   {
+    "quote": "小学生の子供と一緒にやっている簡単な方法で、ゲーム初心者の方や、そうでない方にもわかりやすく紹介しています。",
+    "url": "https://note.com/a_bros/n/nee30baa7ae77",
+    "pass": 3
+   },
+   {
+    "quote": "※switch, ps4, win11統合版に対応したものです",
+    "url": "https://note.com/a_bros/n/nee30baa7ae77",
+    "pass": 3
+   },
+   {
+    "quote": "[Graduation Thesis / Master's Thesis] Fill-in-the-Blank Templates to Create an Abstract in 30 Minutes: 5 Formats (200 Characters, 400 Characters, 800 Characters, English, and Presentation Abstract)｜卒論・修論の道具箱",
+    "url": "https://note.com/fdmrsk/n/n77122256249b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Graduation Thesis / Master's Thesis] Fill-in-the-Blank Templates to Create an Abstract in 30 Minutes: 5 Formats (200 Characters, 400 Characters, 800 Characters, English, and Presentation Abstract)",
+    "url": "https://note.com/fdmrsk/n/n77122256249b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I finished writing the main text. But I don't know how to write the abstract.",
+    "url": "https://note.com/fdmrsk/n/n77122256249b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Fill-in-the-Blank Templates to Create an Abstract in 30 Minutes: 200 Characters, 400 Characters, 800 Characters, English, and Presentation Abstract",
+    "url": "https://note.com/fdmrsk/n/n77122256249b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Price: 680 yen (Full 12-page PDF guide + Word fill-in-the-blank template)",
+    "url": "https://note.com/fdmrsk/n/n77122256249b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "People who have completed their main text but don't know how to write an abstract",
+    "url": "https://note.com/fdmrsk/n/n77122256249b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "People whose abstracts exceed or fall short of the required character count",
+    "url": "https://note.com/fdmrsk/n/n77122256249b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "People who need to write an English abstract",
+    "url": "https://note.com/fdmrsk/n/n77122256249b?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "大昌 FiLL (@horomasa) / X こんにちは！ 新橋でダイニングゲイバーをしています。インスタhttps://t.co/EVEG52jzxy「FiLL 」 東京都港区新橋2-9-17新光ビル2階 ...",
+    "url": "https://x.com/horomasa",
+    "pass": 3
+   },
+   {
+    "quote": "Rust9K on X: \"Me when the Monika random duos fill starts ... Me when the Monika random duos fill starts saying \"I'm glad I found you again.\" and cmd.exe flashes on my screen.",
+    "url": "https://x.com/Rust9K/status/2125232349482819667",
+    "pass": 3
+   },
+   {
+    "quote": "LasVegasFill (@LasVegasFill) / X Ganjang gejang at Dodam Ganjang Gejang in Gangnam, South Korea was SO GOOD! Raw female Korean blue crabs cured in a seasoned soy sauce brine until the flesh turns sweet, silky, with zero fishiness. Because they’re female, every shell is packed with rich, bright orange roe. You Show more",
+    "url": "https://x.com/LasVegasFill",
+    "pass": 3
+   },
+   {
+    "quote": "Fillx.io (@Fillx_official) / X SPRINT 1, Great work to everyone! The top 3 in ROI and the top 3 in Volume for Sprint 1 have kicked off the competition incredibly strong, setting a fantastic example for the rest of the players to follow. Well done to all six of you! The full Top 10 is live on fillx.io/competition, go check it out!",
+    "url": "https://x.com/Fillx_official",
+    "pass": 3
+   },
+   {
+    "quote": "fill on X: \"再度発信。ここをフォローしても何も徳はないです。ハッ... 再度発信。ここをフォローしても何も徳はないです。ハッピーになるような投稿は少ない。",
+    "url": "https://x.com/fill1236749/status/2108379522022449629",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Fill - LinkedIn Fill | 12,837 followers on LinkedIn. If you are seeking the best solution, shape your future with Fill. | Fill ist ein international führendes Maschinen- und Anlagebau-Unternehmen für ...",
+    "url": "https://www.linkedin.com/company/fill",
+    "pass": 3
+   },
+   {
+    "quote": "Fill USA, Inc. - LinkedIn Fill USA, Inc. | 1,047 followers on LinkedIn. If you are seeking the best solution, shape your future with Fill. | Fill, founded in 1966, is a leading international machine and plant engineering ...",
+    "url": "https://www.linkedin.com/showcase/fillusa",
+    "pass": 3
+   },
+   {
+    "quote": "Fill | LinkedIn Fill | 12.844 Follower:innen auf LinkedIn. If you are seeking the best solution, shape your future with Fill. | FILL is a leading international machine engineering company based in Gurten, Upper Austria. With sophisticated high-tech systems and custom manufacturing solutions for metal, plastics and wood, Fill makes its customers the best in their fields. The automotive, aviation, s",
+    "url": "https://at.linkedin.com/company/fill",
+    "pass": 3
+   },
+   {
+    "quote": "Fill The Blank | LinkedIn Fill The Blank | 608 seguidores en LinkedIn. Venture builder que transforma descubrimientos tecnológicos en negocios innovadores con impacto en la vida de millones | 🚀 Venture Builder de transferencia tecnológica 🚀 En Fill the Blank, somos especialistas en convertir descubrimientos tecnológicos en negocios disruptivos que mejoran la vida de millones. Nos dedicamos en desc",
+    "url": "https://mx.linkedin.com/company/fill-the-blank",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "FILL - FacebookFill - producent rolet i żaluzji - FacebookFacebook - log in or sign upTest Your Implementation on the Platform - Meta for DevelopersFacebookLog Into FacebookFill's Lawn Care - Facebook FILL. 2,539 likes · 2 talking about this. Refillable eco cleaning products in glass bottles that look cool, work great & reduce waste. #fillc Oct 22, 2026 · Fill - producent rolet i żaluzji, Zator. 5",
+    "url": "https://www.facebook.com/FILLCLEANREPEAT/",
+    "pass": 3
+   },
+   {
+    "quote": "Fill - producent rolet i żaluzji - FacebookFacebook - log in or sign upTest Your Implementation on the Platform - Meta for DevelopersFacebookLog Into FacebookFill's Lawn Care - Facebook Oct 22, 2026 · Fill - producent rolet i żaluzji, Zator. 5,808 followers · 165 talking about this. Systemy osłonowe wewnętrzne oraz zewnętrze. Bramy segmentowe, pergole, markizy, screeny i żaluzje. Connect with frie",
+    "url": "https://www.facebook.com/roletyfill/",
+    "pass": 3
+   },
+   {
+    "quote": "Facebook “Word Pizza: Crossword Games” is a relaxing word puzzle for players who enjoy calm brain challenges. Connect letters, discover words, and gradually fill the crossword grid. Each level helps train...",
+    "url": "https://apps.facebook.com/gaming/play/1402032815446223/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://fill.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fill.jp/about/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.capterra.jp/software/1024085/fill",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fill-easy.com/ja/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/fill",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.webcartop.jp/2026/09/1873659/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/FEEL_JAPAN",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vjw.digital.go.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://entrycardguide.com/japan/how-to-fill/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alittlejapan.com/visit-japan-web-guide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://documents.thermofisher.com/TFS-Assets/BPD/Reference-Materials/fill-finish-constraints-jeopardize-commercialization-case-study.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://argonautms.com/case-study/every-millimeter-matters/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/clearops/case-study/agco-improves-customer-fill-rate-by-20-with-clearops",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sartorius.com/download/1742194/boehringer-ingelheim-syntego-case-study-en-b-pdf-data.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.canva.com/partners/reseller/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/fill",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/replika.ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/896896-36",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/full-fill-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yuzukoma_mc/n/n08fab7f69c7d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yuzukoma_mc/n/n08fab7f69c7d?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/a_bros/n/nee30baa7ae77",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/fdmrsk/n/n77122256249b?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/horomasa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Rust9K/status/2125232349482819667",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/LasVegasFill",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/fill",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/showcase/fillusa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://at.linkedin.com/company/fill",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mx.linkedin.com/company/fill-the-blank",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/FILLCLEANREPEAT/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/roletyfill/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://apps.facebook.com/gaming/play/1402032815446223/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Fillx_official",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/fill1236749/status/2108379522022449629",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "FILL",
+   "results": [
+    "https://ja.wikipedia.org/wiki/FILL",
+    "https://grokipedia.com/page/fill_dirt"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 2
+  },
+  {
+   "query": "株式会社FILL",
+   "results": [
+    "https://ja.wikipedia.org/wiki/株式会社FiT",
+    "https://fill.jp/",
+    "http://www.fillcompany.jp/",
+    "https://www.sankyou.server-shared.com/",
+    "https://fill.jp/about/",
+    "https://fill.co.jp/",
+    "https://q-mate.jp/fill/index.html",
+    "http://fill.company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "FILL 日本 導入",
+   "results": [
+    "https://www.capterra.jp/software/1024085/fill",
+    "https://www.fill-easy.com/ja/case-studies",
+    "https://ejje.weblio.jp/content/fill",
+    "https://www.webcartop.jp/2026/09/1873659/",
+    "https://car.watch.impress.co.jp/docs/news/impression/2159046.html",
+    "https://news.yahoo.co.jp/articles/d864662b7028d07831ff2b1e7a8355d3c4f7ae06",
+    "https://global.honda/jp/news/2026/4260305b.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FILL 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.kroll.com/ja-jp"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FILL Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/FEEL_JAPAN",
+    "https://www.vjw.digital.go.jp/",
+    "https://entrycardguide.com/japan/how-to-fill/",
+    "https://alittlejapan.com/visit-japan-web-guide/",
+    "https://thestandardjapan.com/howto/visit-japan-web-guide",
+    "https://japan-japan.com/visit-japan-web-qr-code/",
+    "https://traveljapan-together.com/blog/planning-your-trip/navigating-visit-japan-web-fast-track-immigration-and-digital-customs-declarations/",
+    "https://www.japan-guide.com/e/e2221.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "FILL manufacturing customer case study",
+   "results": [
+    "https://documents.thermofisher.com/TFS-Assets/BPD/Reference-Materials/fill-finish-constraints-jeopardize-commercialization-case-study.pdf",
+    "https://argonautms.com/case-study/every-millimeter-matters/",
+    "https://www.casestudies.com/company/clearops/case-study/agco-improves-customer-fill-rate-by-20-with-clearops",
+    "https://www.sartorius.com/download/1742194/boehringer-ingelheim-syntego-case-study-en-b-pdf-data.pdf",
+    "https://www.parker.com/content/dam/Parker-com/Literature/Praedifa/Case-Studies/CaseStudy_LS-B_Final-Fill_PTD-CS001-EN.pdf",
+    "https://argonautms.com/blog/how-to-minimize-api-loss-a-case-study-in-aseptic-fill-finish/",
+    "https://www.3pinnovation.com/custom-automation/customer-case-studies/developing-manufacturing-and-delivering-a-fill-finish-pilot-line-for-tub-based-pre-filled-syringes"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FILL white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.seoreseller.com/",
+    "https://partner.vw.com/",
+    "https://www.canva.com/partners/reseller/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.huntress.com/partners/resellers"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FILL founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/fill",
+    "https://getlatka.com/companies/replika.ai",
+    "https://pitchbook.com/profiles/company/896896-36",
+    "https://prospeo.io/c/full-fill-revenue",
+    "https://prospeo.io/c/fill-productions-revenue",
+    "https://pitchbook.com/profiles/company/1459543-24",
+    "https://www.medicare.gov/about-us/how-is-medicare-funded"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com FILL",
+   "results": [
+    "https://note.com/yuzukoma_mc/n/n08fab7f69c7d",
+    "https://note.com/yuzukoma_mc/n/n08fab7f69c7d?hl=en",
+    "https://note.com/a_bros/n/nee30baa7ae77",
+    "https://note.com/fdmrsk/n/n77122256249b?hl=en",
+    "https://note.com/takaki029/n/n3383a5760943?hl=en",
+    "https://note.com/modern_daisy847/n/n38181cf41676?hl=en",
+    "https://note.com/koreanlife_2025/n/nfb68a72212d9?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com FILL",
+   "results": [
+    "https://x.com/horomasa",
+    "https://help.x.com/en/forms/authenticity/impersonation/my-company-brand-or-org",
+    "https://x.com/Rust9K/status/2125232349482819667",
+    "https://x.com/LasVegasFill",
+    "https://x.com/glass_fill16/status/2124751642029662383",
+    "https://help.x.com/en/forms/account-access/deactivate-or-close-account/deactivate-account-for-deceased",
+    "https://business.x.com/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com FILL",
+   "results": [
+    "https://www.linkedin.com/company/fill",
+    "https://www.linkedin.com/showcase/fillusa",
+    "https://at.linkedin.com/company/fill",
+    "https://mx.linkedin.com/company/fill-the-blank",
+    "https://ca.linkedin.com/in/dan-fill-321287",
+    "https://gp.linkedin.com/company/will-fill",
+    "https://uk.linkedin.com/company/all-fill-international-limited"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com FILL",
+   "results": [
+    "https://www.facebook.com/FILLCLEANREPEAT/",
+    "https://www.facebook.com/roletyfill/",
+    "https://secure.facebook.com/",
+    "https://apps.facebook.com/gaming/play/1402032815446223/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/fillslc/",
+    "https://developers.facebook.com/documentation/audience-network/setting-up/testing/platform/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FILL note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/sadaaki",
+    "https://note.com/mega_syobo2",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FILL X 投稿",
+   "results": [
+    "https://x.com/Fillx_official",
+    "https://www.youtube.com/@FILL_X",
+    "https://www.youtube.com/watch?v=R-a0xl7f8wY",
+    "https://x.com/fill1236749/status/2108379522022449629",
+    "https://fillx.io/",
+    "https://note.com/texture_lora_lab/n/ndb6699fb9c5c",
+    "https://help.x.com/ja/using-x/how-to-post-a-link"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部40頁・検索14回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部40頁・検索14回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部40頁・検索14回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部40頁・検索14回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部40頁・検索14回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部40頁・検索14回）"
+ }
+}

@@ -8,8 +8,42 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-11-11T02:04:19.875122+00:00",
+ "researched_at": "2026-12-01T23:49:57.786243+00:00",
  "evidence": {
+  "手順・やり方": [
+   {
+    "quote": "A one-hour, basic video tutorial on how to use the ChatGPT Data Analysis tool",
+    "url": "https://journaliststoolbox.ai/ai-driven-data-tools/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "A step-by-step guide to analyzing data with Python and the Jupyter Notebook.",
+    "url": "https://journaliststoolbox.ai/ai-driven-data-tools/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "An AI tool that helps you extract valuable information from any document and organizes with just a few steps.",
+    "url": "https://journaliststoolbox.ai/ai-driven-data-tools/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "How to use GPT for Sheets and Docs add-ons",
+    "url": "https://journaliststoolbox.ai/ai-driven-data-tools/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "Examples of AI use with charts.",
+    "url": "https://journaliststoolbox.ai/ai-driven-data-tools/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
   "一次情報の探し方": [
    {
     "quote": "Turns text, images and PDFs into editable flowcharts and system architecture diagrams. Users can refine diagrams through chat, compare saved versions and export PNG, SVG or PDF for documentation and visual explanations. One guest diagram is free without registration, and further AI usage consumes credits; generated relationships and labels should be checked before publication.",
@@ -101,194 +135,110 @@
     "pass": 3,
     "first_seen": "2026-11-08"
    }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "A one-hour, basic video tutorial on how to use the ChatGPT Data Analysis tool",
-    "url": "https://journaliststoolbox.ai/ai-driven-data-tools/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "A step-by-step guide to analyzing data with Python and the Jupyter Notebook.",
-    "url": "https://journaliststoolbox.ai/ai-driven-data-tools/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "An AI tool that helps you extract valuable information from any document and organizes with just a few steps.",
-    "url": "https://journaliststoolbox.ai/ai-driven-data-tools/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "How to use GPT for Sheets and Docs add-ons",
-    "url": "https://journaliststoolbox.ai/ai-driven-data-tools/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "Examples of AI use with charts.",
-    "url": "https://journaliststoolbox.ai/ai-driven-data-tools/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/fujikawa/n/n536ef386c8ca",
+    "url": "https://note.com/loots/n/nff7881f6734b",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/jack4manastalk/n/n1bdb80a03e67",
+    "url": "https://note.com/pagoromo/n/ncc80225e1a5d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tourin_lab/n/n3f59032b4a8b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/zono_data/n/n78b18fd55a27",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/terashim/n/n04de16c6fdff",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tagami_5787/n/n98f46b5516c3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://decisionflowing.com/blog/data-catalog-glossary-dictionary",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://data.bfts.co.jp/blog/data-dictionary-for-bi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://presenti.ai/jp/blog/data-dictionary-presentation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sento.group/concepts/data-teigisho",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://odigo.jp/data-dictionary-how-to-make/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://saireco.jp/hr-system-nav/1762/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://itpfdoc.hitachi.co.jp/manuals/3020/30203b8200/EB820016.HTM",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://note.com/loyal_condor224/n/n9d37cc6cd2b6",
+    "url": "https://dsb-consulting.co.jp/column/data-management/20231226.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/jack4manastalk/n/n0901b43af62b",
-    "status": "ok",
-    "method": "browser"
+    "url": "https://en.wikipedia.org/wiki/Data_journalism",
+    "status": "http_429",
+    "method": "http"
    },
    {
-    "url": "https://note.com/fujikawa/n/n49993009914a",
+    "url": "https://datajournalism.com/read/handbook/verification-1/additional-materials/creating-a-verification-workflow",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/syfan/n/n170a192530ef",
+    "url": "https://datajournalism.com/read/handbook/verification-1",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kazukio/n/nedb9fb057839",
+    "url": "https://verificationhandbook.com/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://login.microsoftonline.com/b3865172-9887-4b3a-89ff-95a35b92f4c3/saml2?SAMLRequest=hVLLbtswEPwVgneJIiVZMmE5cGMUNZA2RqT00EtBylTMgiJVLpW0f1%2FGjyK9pABP3NnZnZld3fwaDXpWHrSzDaZphpGyvTto%2B9Tgx%2B5jUuOb9QrEaNjEN3M42gf1c1YQUGy0wM%2BVBs%2FecidAA7diVMBDz9vN5zvO0oxP3gXXO4PRBkD5EEfdOgvzqHyr%2FLPu1ePDXYOPIUzACdFCH6ZUi%2FRFgDqI9MdE4geJLIM2ipyWIK%2FkjOzv24607T1G27iStiKcZFyZjHvSNh117x24IThrtFVp70Yi83pR0ooly7qukkLmIqmXw5AsS5GXcsmGos%2FJSRtGu22Dv4uKDodClLFIS6qElKxcsCIrZEVpkdcRBjCrnYUgbGgwy9gioTS%2BLmM8K3hRpYsy%2B4bR%2FuLGB23PLr9nnTyDgH%2Fqun3yKhejr9e0IgBfsuGn6f5tKO8Ti2sSeP0f3%2BGopXRGheOKvJ319yq%2BRPLddu%2BM7n%2BjjTHu5dYrEVSDg58VJutL37%2F3s%2F4D&RelayState=e1s1",
+    "url": "http://verificationhandbook.com/downloads/verification.handbook.2.pdf",
     "status": "ok",
-    "method": "browser"
+    "method": "pdf"
    },
    {
-    "url": "https://formative.jmir.org/2021/11/e24332",
-    "status": "http_202",
+    "url": "https://data.journalism.columbia.edu/content/verification-handbook-investigating-reporting",
+    "status": "http_403",
     "method": "http"
-   },
-   {
-    "url": "https://note.com/tag/%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%8A%E3%83%AA%E3%82%BA%E3%83%A0",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://github.com/arcatdmz/blog/blob/main/src/ja/2022-07-27-data-journalism.md",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.asahi.com/articles/ASQ713W6YQ6ZUPQJ01W.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://data-viz-lab.com/text-data-cleansing",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.asahishimbun-saiyou.com/company/datajournalism",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.atled.jp/wfl/article/73568/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://jp.linkedin.com/pulse/beginners-guide-using-data-dictionary-vinita-silaparasetty-m9uvc?tl=ja",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://data.wingarc.com/data-journalism-new-york-times-11402",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.splunk.com/ja_jp/blog/platform/data-dictionary.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://business.nikkei.com/atcl/seminar/19/00067/122300019/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://asahi.gakujo.ne.jp/common_sense/morning_paper/detail/id=702",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://kyodonewsprwire.jp/corp/glossary/7035/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.nhk.or.jp/bunken/d/research/oversea/BUNA0000010650020003/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://tsukuba.repo.nii.ac.jp/records/2021236",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://researchmap.jp/read0133965/others/29600988",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.ap.org/insights/ai-and-data-journalism-why-verification-matters-more-than-ever/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://datajournalism.com/read/handbook/verification-1/additional-materials/verification-and-fact-checking",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://viewjournal.eu/articles/10.18146/view.332",
-    "status": "network_error:ConnectTimeout",
-    "method": "http"
-   },
-   {
-    "url": "https://simonrogers.net/2013/01/27/a-data-journalism-workflow/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://gijn.org/resource/introduction-investigative-journalism-data-journalism/",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://medium.com/@kacawi/quick-guide-to-data-journalism-8abcf900eec2",
-    "status": "ok",
-    "method": "browser"
    }
   ]
  },
@@ -296,234 +246,201 @@
   {
    "query": "データ報道の手順（データ辞書・元データを上書きしない・現実との照合・論理の点検） site:note.com",
    "results": [
-    "https://note.com/fujikawa/n/n536ef386c8ca",
-    "https://note.com/jack4manastalk/n/n1bdb80a03e67",
-    "https://note.com/loyal_condor224/n/n9d37cc6cd2b6",
-    "https://note.com/jack4manastalk/n/n0901b43af62b",
-    "https://note.com/fujikawa/n/n49993009914a",
-    "https://note.com/syfan/n/n170a192530ef",
-    "https://note.com/jack4manastalk/n/n8bdaa740d64c",
-    "https://note.com/ymukudai/n/n4fe343ab302d",
-    "https://note.com/otankonash/n/n1bbf1ae204a5",
-    "https://note.com/terashim/n/n04de16c6fdff"
+    "https://note.com/loots/n/nff7881f6734b",
+    "https://note.com/pagoromo/n/ncc80225e1a5d",
+    "https://note.com/tourin_lab/n/n3f59032b4a8b",
+    "https://note.com/zono_data/n/n78b18fd55a27",
+    "https://note.com/terashim/n/n04de16c6fdff",
+    "https://note.com/tagami_5787/n/n98f46b5516c3",
+    "https://note.com/kazukio/n/n2a704557e23c"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "データ報道の手順（データ辞書・元データを上書きしない・現実との照合・論理の点検） note",
    "results": [
-    "https://note.com/kazukio/n/nedb9fb057839",
-    "https://waseda-jp.libguides.com/47316761",
-    "https://formative.jmir.org/2021/11/e24332",
-    "https://note.com/tag/%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%8A%E3%83%AA%E3%82%BA%E3%83%A0",
-    "https://github.com/arcatdmz/blog/blob/main/src/ja/2022-07-27-data-journalism.md",
-    "https://www.asahi.com/articles/ASQ713W6YQ6ZUPQJ01W.html",
-    "https://www.nikkei.com/article/DGXNASFK0400F_U3A101C1000000/",
-    "https://note.com/asahi_ictrad/n/n21e94fff2691",
-    "https://data.wingarc.com/data-journalism-new-york-times-11402",
-    "https://dsb-consulting.co.jp/column/data-management/20231226.html"
+    "https://decisionflowing.com/blog/data-catalog-glossary-dictionary",
+    "https://data.bfts.co.jp/blog/data-dictionary-for-bi",
+    "https://presenti.ai/jp/blog/data-dictionary-presentation/",
+    "https://note.com/zono_data/n/n78b18fd55a27",
+    "https://www.sento.group/concepts/data-teigisho",
+    "https://odigo.jp/data-dictionary-how-to-make/",
+    "https://note.com/terashim/n/n04de16c6fdff"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "データ報道の手順（データ辞書・元データを上書きしない・現実との照合・論理の点検） やり方",
    "results": [
-    "https://data-viz-lab.com/text-data-cleansing",
-    "https://www.asahishimbun-saiyou.com/company/datajournalism",
-    "https://waseda-jp.libguides.com/47316761",
-    "https://www.atled.jp/wfl/article/73568/",
-    "https://jp.linkedin.com/pulse/beginners-guide-using-data-dictionary-vinita-silaparasetty-m9uvc?tl=ja",
-    "https://data.wingarc.com/data-journalism-new-york-times-11402",
-    "https://www.splunk.com/ja_jp/blog/platform/data-dictionary.html",
-    "https://www.ipa.go.jp/digital/data/tbl5kb0000009rf0-att/data_literacy_guidebook_lesson_2-2.pdf",
-    "https://www.asahi.com/articles/ASQ713W6YQ6ZUPQJ01W.html",
-    "https://data.bfts.co.jp/blog/data-dictionary-for-bi"
+    "https://data.bfts.co.jp/blog/data-dictionary-for-bi",
+    "https://decisionflowing.com/blog/data-catalog-glossary-dictionary",
+    "https://presenti.ai/jp/blog/data-dictionary-presentation/",
+    "https://saireco.jp/hr-system-nav/1762/",
+    "https://odigo.jp/data-dictionary-how-to-make/",
+    "https://www.sento.group/concepts/data-teigisho",
+    "https://itpfdoc.hitachi.co.jp/manuals/3020/30203b8200/EB820016.HTM"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "データ報道の手順（データ辞書・元データを上書きしない・現実との照合・論理の点検） 事例",
    "results": [
-    "https://www.asahishimbun-saiyou.com/company/datajournalism",
-    "https://note.com/kazukio/n/nedb9fb057839",
-    "https://business.nikkei.com/atcl/seminar/19/00067/122300019/",
-    "https://asahi.gakujo.ne.jp/common_sense/morning_paper/detail/id=702",
-    "https://www.asahi.com/articles/ASQ713W6YQ6ZUPQJ01W.html",
-    "https://kyodonewsprwire.jp/corp/glossary/7035/",
-    "https://www.nhk.or.jp/bunken/d/research/oversea/BUNA0000010650020003/",
-    "https://tsukuba.repo.nii.ac.jp/records/2021236",
-    "https://researchmap.jp/read0133965/others/29600988",
-    "https://data.bfts.co.jp/blog/data-dictionary-for-bi"
+    "https://data.bfts.co.jp/blog/data-dictionary-for-bi",
+    "https://dsb-consulting.co.jp/column/data-management/20231226.html",
+    "https://saireco.jp/hr-system-nav/1762/",
+    "https://decisionflowing.com/blog/data-catalog-glossary-dictionary",
+    "https://presenti.ai/jp/blog/data-dictionary-presentation/",
+    "https://www.sento.group/concepts/data-teigisho",
+    "https://odigo.jp/data-dictionary-how-to-make/"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "data journalism data dictionary verification workflow",
    "results": [
-    "https://www.ap.org/insights/ai-and-data-journalism-why-verification-matters-more-than-ever/",
-    "https://datajournalism.com/read/handbook/verification-1/additional-materials/verification-and-fact-checking",
-    "https://viewjournal.eu/articles/10.18146/view.332",
-    "https://simonrogers.net/2013/01/27/a-data-journalism-workflow/",
-    "https://gijn.org/resource/introduction-investigative-journalism-data-journalism/",
-    "https://medium.com/@kacawi/quick-guide-to-data-journalism-8abcf900eec2",
     "https://en.wikipedia.org/wiki/Data_journalism",
-    "https://dds.rodrigozamith.com/data-in-journalism/the-data-driven-storytelling-process/",
-    "https://www.w3.org/2013/04/odw/odw13_submission_46.pdf",
-    "https://datajournalism.com/read/handbook/verification-1/additional-materials/creating-a-verification-workflow"
+    "https://datajournalism.com/read/handbook/verification-1/additional-materials/creating-a-verification-workflow",
+    "https://datajournalism.com/read/handbook/verification-1",
+    "https://verificationhandbook.com/",
+    "http://verificationhandbook.com/downloads/verification.handbook.2.pdf",
+    "https://data.journalism.columbia.edu/content/verification-handbook-investigating-reporting",
+    "https://ejc.net/resources/verificiation-handbook-2-for-investigative-reporting"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "site:note.com データ報道の手順（データ辞書・元データを上書きしない・現実との照合・論理の点検）",
    "results": [
-    "https://note.com/fujikawa/n/n536ef386c8ca",
-    "https://note.com/jack4manastalk/n/n1bdb80a03e67",
-    "https://note.com/loyal_condor224/n/n9d37cc6cd2b6",
-    "https://note.com/fujikawa/n/n49993009914a",
-    "https://note.com/jack4manastalk/n/n8bdaa740d64c",
-    "https://note.com/ymukudai/n/n4fe343ab302d",
-    "https://note.com/otankonash/n/n1bbf1ae204a5",
+    "https://note.com/loots/n/nff7881f6734b",
     "https://note.com/terashim/n/n04de16c6fdff",
     "https://note.com/pagoromo/n/ncc80225e1a5d",
-    "https://note.com/loots/n/nff7881f6734b"
+    "https://note.com/tourin_lab/n/n3f59032b4a8b",
+    "https://note.com/zono_data/n/n78b18fd55a27",
+    "https://note.com/tagami_5787/n/n98f46b5516c3",
+    "https://note.com/kazukio/n/n2a704557e23c"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 15
+   "n_hits": 7
   },
   {
    "query": "site:x.com データ報道の手順（データ辞書・元データを上書きしない・現実との照合・論理の点検）",
    "results": [
-    "https://x.com/fujikawa/status/2115207077073449077"
+    "https://x.com/saito_kentaro_/status/2120151733682749780",
+    "https://x.com/saito_kentaro_/status/2036827288227217737",
+    "https://help.x.com/ja/using-x/x-search",
+    "https://x.com/nkinvestigation",
+    "https://x.com/saito_kentaro_/status/2071954607501349192",
+    "https://x.com/tomo_sumi_tetsu/status/1338323218264850432",
+    "https://x.com/t_nihonmatsu/status/2067409649377349852"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 1
+   "n_hits": 7
   },
   {
    "query": "site:linkedin.com データ報道の手順（データ辞書・元データを上書きしない・現実との照合・論理の点検）",
    "results": [
     "https://jp.linkedin.com/pulse/building-revops-data-dictionary-48-hours-step-by-step-brett-hovanec-abl5e?tl=ja",
     "https://www.linkedin.com/posts/tadashiman_データ辞書と相互運用性データモデルデータ連携-activity-7215656872937234432-5WRD",
+    "https://jp.linkedin.com/pulse/data-dictionary-task-based-application-specific-msc-cdmp-dama-uk-uwg4c?tl=ja",
     "https://jp.linkedin.com/pulse/we-have-data-strategy-dont-dictionary-aarti-nagpal-pcxqc?tl=ja",
-    "https://jp.linkedin.com/pulse/business-glossary-vs-data-dictionary-catalog-metadata-jhdae?tl=ja",
-    "https://jp.linkedin.com/pulse/understand-data-catalogs-dictionaries-laura-bunzl-1lhje?tl=ja",
     "https://jp.linkedin.com/pulse/how-organize-data-reporting-establish-sources-truth-fred-krimmelbein-qzyje?tl=ja",
-    "https://www.linkedin.com/pulse/失敗しないデータカタログとメタデータ管理定義種類リネージから導入ロードマップまでわかりやすく解説-hide-fukano-9d9hc/"
+    "https://www.linkedin.com/pulse/失敗しないデータカタログとメタデータ管理定義種類リネージから導入ロードマップまでわかりやすく解説-hide-fukano-9d9hc/",
+    "https://jp.linkedin.com/pulse/data-analyst-playbook-3-understanding-your-part-1-why-varun-jain-hmugc?tl=ja"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
    "query": "site:facebook.com データ報道の手順（データ辞書・元データを上書きしない・現実との照合・論理の点検）",
    "results": [
-    "https://www.facebook.com/people/報道できない真実/100064570154340/",
-    "https://www.facebook.com/SlowNewsJP/posts/新シリーズスタート荻原和樹のビジュアルデータウォッチhttpsslownewscomnn52a5db64aaf7データ可視化やデータ報道のスペシャリスト荻原和樹/657284697055520/",
-    "https://www.facebook.com/SlowNewsJP/posts/1121694458479710/",
+    "https://www.facebook.com/SlowNewsJP/posts/トランプ関税相次ぐ山火事ハリケーンの命名法を可視化したコンテンツと性犯罪マップの問題点slownewscomnnb8eec0dd6e76データ可視化やデータ報道/668473825936607/",
+    "https://www.facebook.com/SlowNewsJP/posts/新シリーズスタート荻原和樹のビジュアルデータウォッチ-データ可視化やデータ報道のスペシャリスト荻原和樹さんdata-graphics-inc-がデータの分析や可/657284697055520/",
+    "https://www.facebook.com/SlowNewsJP/posts/データ可視化の歴史的な傑作とはあのナイチンゲールが軍部を説得するために制作したインフォグラフィックをはじめ数々の実例を紹介そしてデータ報道の進化とその意義につい/1121694458479710/",
     "https://www.facebook.com/NewsweekJAPAN/posts/現代的なデータ報道のニュース体験は読むから体験するに変わっていく-by-荻原和樹google-news-lab-ティーチングフェロー-新型コロナ禍で普及したデー/930843602377647/",
-    "https://www.facebook.com/jima.media/posts/ona-japan主催によるコロナとデータ報道ニュースメディアは何を伝えられなかったかと題したウェビナーが99水1800に開催されます詳細は以下のリンクからご覧/1646209885537645/",
     "https://www.facebook.com/note.poc/posts/データ報道で広く使われるscrollytellingとは2010年代中盤から広まりもっとも使われている表現手段のひとつだというscrollytellingユーザ/3850676905009138/",
+    "https://www.facebook.com/cgtnjapanese/videos/中国外交部日本の右翼勢力によるデータポイズニングを批判外交部の毛寧報道官は10月9日の定例記者会見で日本の右翼勢力が七七事変盧溝橋事変を日中間の軍事衝突南京大虐/1417971783053495/",
     "https://www.facebook.com/hironobu.fukaura/posts/データセンター建設についてデイワン様と伊万里市との協定締結がnhk等で報道されています/2311395896326773/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
    "query": "データ報道の手順（データ辞書・元データを上書きしない・現実との照合・論理の点検） note 社長",
    "results": [
-    "https://note.com/asahi_ictrad/n/n47f391a81015",
-    "https://note.com/kazukio/n/nedb9fb057839",
-    "https://www.asahishimbun-saiyou.com/company/datajournalism",
-    "https://www.asahi.com/articles/ASQ713W6YQ6ZUPQJ01W.html",
-    "https://waseda-jp.libguides.com/47316761",
-    "https://note.com/tag/%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%8A%E3%83%AA%E3%82%BA%E3%83%A0",
-    "https://www.nikkei.com/article/DGXNASFK0400F_U3A101C1000000/",
-    "https://data.wingarc.com/data-journalism-new-york-times-11402",
-    "https://asahi.gakujo.ne.jp/common_sense/morning_paper/detail/id=702",
-    "https://data.bfts.co.jp/blog/data-dictionary-for-bi"
+    "https://decisionflowing.com/blog/data-catalog-glossary-dictionary",
+    "https://saireco.jp/hr-system-nav/1762/",
+    "https://dsb-consulting.co.jp/column/data-management/20231226.html",
+    "https://data.bfts.co.jp/blog/data-dictionary-for-bi",
+    "https://presenti.ai/jp/blog/data-dictionary-presentation/",
+    "https://www.sento.group/concepts/data-teigisho",
+    "https://note.com/terashim/n/n04de16c6fdff"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "データ報道の手順（データ辞書・元データを上書きしない・現実との照合・論理の点検） X 投稿",
    "results": [
-    "https://kaztaira.wordpress.com/2013/10/07/what-not-to-do-in-data-journalism/",
-    "https://www.asahishimbun-saiyou.com/company/datajournalism",
-    "https://github.com/arcatdmz/blog/blob/main/src/ja/2022-07-27-data-journalism.md",
-    "https://asahi.gakujo.ne.jp/common_sense/morning_paper/detail/id=702",
-    "https://www.asahi.com/articles/ASQ713W6YQ6ZUPQJ01W.html",
-    "https://waseda-jp.libguides.com/47316761",
-    "https://datajournalismjp.github.io/handbook/",
-    "https://www.cyber.go.jp/pdf/policy/general/guider7_9.pdf",
-    "https://kyodonewsprwire.jp/corp/glossary/7035/",
-    "https://data.bfts.co.jp/blog/data-dictionary-for-bi"
+    "https://decisionflowing.com/blog/data-catalog-glossary-dictionary",
+    "https://data.bfts.co.jp/blog/data-dictionary-for-bi",
+    "https://dsb-consulting.co.jp/column/data-management/20231226.html",
+    "https://presenti.ai/jp/blog/data-dictionary-presentation/",
+    "https://www.sento.group/concepts/data-teigisho",
+    "https://odigo.jp/data-dictionary-how-to-make/",
+    "https://itpfdoc.hitachi.co.jp/manuals/3020/30203b8200/EB820016.HTM"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "data journalism data dictionary verification workflow site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/in/awalmer",
-    "https://www.linkedin.com/posts/dw-akademie_the-hardest-part-isnt-using-an-ai-tool-activity-7387110736747012096-xjAq",
-    "https://uk.linkedin.com/in/johnguinn",
-    "https://www.linkedin.com/in/tumininu-onabanjo-22a784279",
-    "https://www.linkedin.com/pulse/learning-analytics-series-glossary-terms-beginning-data-mark-derosa",
-    "https://www.linkedin.com/in/libbyheeren",
-    "https://www.linkedin.com/in/qi-huang-441192185",
-    "https://www.linkedin.com/in/taylorswaak",
-    "https://ca.linkedin.com/in/wael-alalwani",
-    "https://www.linkedin.com/in/aboutaaron"
+    "https://www.linkedin.com/advice/0/what-best-practices-designing-maintaining-data",
+    "https://www.linkedin.com/advice/1/what-key-steps-criteria-data-validation",
+    "https://uk.linkedin.com/jobs/data-journalism-jobs",
+    "https://uk.linkedin.com/in/amanda-farnsworth-33555018",
+    "https://ca.linkedin.com/in/taojin19",
+    "https://kr.linkedin.com/in/sunju1209",
+    "https://in.linkedin.com/in/mrkaran"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 17
+   "n_hits": 7
   }
  ],
  "missing": {
-  "突き合わせ・推定": "記載なし（読んだ30頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ30頁・検索12回）"
+  "突き合わせ・推定": "記載なし（読んだ20頁・検索12回）",
+  "失敗・落とし穴": "記載なし（読んだ20頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 15,
+ "runs": 16,
  "first_researched_at": "2026-11-06T04:38:15.892094+00:00"
 }

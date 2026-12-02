@@ -2984,6 +2984,12 @@
 ## JUSUNG（https://www.jusung.com/）
 - 「SEMICON Japan 2026 広告募集」（https://semirai.com/companies/jusung-engineering）
 
+## GSM（https://www.gsmarena.com/）
+- 「日本のキャリアでは、」（https://ja.wikipedia.org/wiki/GSM）
+- 「なお、日本で発売される対応機種の殆どはGSMネットワークで使用される事の多い周波数（900MHzと1800MHz）へ対応しているため、北米以外の多くの国と地域で国際ローミングが可能な場合がある」（https://ja.wikipedia.org/wiki/GSM）
+- 「日本、韓国、ツバル以外の世界中で最低一つ以上の周波数帯域が割り当てられている」（https://ja.wikipedia.org/wiki/GSM）
+- 「vivo X500 E listed online, complete specs and design revealed」（https://www.gsmarena.com/）
+
 ## Carbon Design（https://www.carbondesignsystem.com/）
 - 「翻訳記事を除くと、英語圏に比べ日本語での「デザインシステム」の記事はまだ多くないですね」（https://qiita.com/nikosun/items/50d73e4439f6492b5f5c）
 - 「GitHubでの会話を見ていたら、いわゆる1バイト系のフォントだけでなく、ユニバーサルな CJK (Chinese, Japanese, Korean) の開発を進めている事も知り、日本語フォントがリリースされるのを心待ちにしていました」（https://qiita.com/nikosun/items/50d73e4439f6492b5f5c）
@@ -2996,6 +3002,12 @@
 - 「Wei Dahai(魏 大海) | NIMOU - Japanese Studies」（https://sekai.nichibun.ac.jp/researcher/edit/23650）
 - 「日本和中国的“我的小说”绪论论, 日本当代文学考察」（https://sekai.nichibun.ac.jp/researcher/edit/23650）
 - 「日中“私小説”に関する前書き、現代日本文学調査」（https://sekai.nichibun.ac.jp/researcher/edit/23650）
+
+## 漢翔航空工業股份有限公司（https://www.aidc.com.tw/）
+- 「Later in July AIDC announced that it would be cooperating with Japanese firms on building complete drone supply chains free of Chinese components.」（https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation）
+- 「"Taiwan's AIDC, Japanese firms partner on China-free drone supply chain"」（https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation）
+- 「"Taiwanese supplier for Japan's new regional passenger jet plans to deliver essential parts in second quarter"」（https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation）
+- 「of Spain, a subsidiary of」（https://en.wikipedia.org/wiki/Aerospace_Industrial_Development_Corporation）
 
 ## 先進複材科技股份有限公司（）
 - 「產品外銷歐美、日本等市場，廣泛應用於交通運輸、能源及高端製造產業」（https://www.518.com.tw/company-Q1w5Y6.html）
@@ -3029,12 +3041,27 @@
 - 「system into operation in Japan.」（https://www.exentis-group.com/app/uploads/2026/11/Exentis-Investor-Information-22.04.2026-Another-large-Exentis-production-system-launched-in-Japan_1.pdf）
 - 「on the occasion of the successful launch of another large Exentis production system in Japan」（https://www.exentis-group.com/app/uploads/2026/11/Exentis-Investor-Information-22.04.2026-Another-large-Exentis-production-system-launched-in-Japan_1.pdf）
 
+## LÖMI GmbH（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
+- 「Neue Handels­vertretung für Japan, Korea und Taiwan | LÖMI」（https://www.loemi.com/neue-handelsvertretung-fuer-japan-korea-und-taiwan/）
+- 「Neue Handels­vertretung für Japan, Korea und Taiwan」（https://www.loemi.com/neue-handelsvertretung-fuer-japan-korea-und-taiwan/）
+- 「Wir freuen uns, unseren neuen Handelsvertreter für die Länder Japan, Korea und Taiwan vorzustellen.」（https://www.loemi.com/neue-handelsvertretung-fuer-japan-korea-und-taiwan/）
+- 「wholly owned subsidiary of the GAW Group, Graz, Austria」（https://www.loemi.com/en/）
+
 ## LTG Aktiengesellschaft（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「Japan Archives - LTG AG」（https://ltg.de/standort/japan/）
+
+## MachineWorks Ltd.（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
+- 「started working with Japanese machine tool OEM」（https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/）
+- 「MachineWorks社のGPU技術が、Hexagonの最新NC加工（CNC）シミュレーションソフトNCSIMULに採用 | CAD Japan.com（大塚商会）」（https://www.cadjapan.com/news/2026/d20260609_01.html）
+- 「MachineWorks社がCNCシミュレーションソフトウェア「MachineWorks v8.6」をリリース | CAD Japan.com（大塚商会）」（https://www.cadjapan.com/news/2024/d20240830_01.html）
+- 「. Since then MachineWorks Ltd has been a wholly owned subsidiary of Heidenhain, but continues to operate as an independent British limited company, providing advanced 3D software libraries to a wide range of customers in the manufacturing, construction, dental and medical markets.」（https://www.machineworks.com/blog/a-short-history-of-machineworks-part-2/）
 
 ## Metalpine GmbH（https://www.metalpine.at）
 - 「METALPINE is part of the internationally represented htm Group (hightech metal invest) with locations in Germany, Austria, Bahrain and Japan.」（https://metalpine.at/）
 - 「METALPINE is part of the internationally represented htm Group (hightech metal invest) with locations in Germany, Austria, Bahrain and Japan.」（https://metalpine.at/）
+
+## MR Chemie GmbH（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
+- 「Bangladesh, Bhutan, Brunei Darussalam, Cambodia, Taiwan, Indonesia, Japan, Korea, Laos, Mongolia, Myanmar, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Vietnam, India, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan」（https://www.mr-chemie.de/en/mr-chemie-international/asia-mr/）
 
 ## Tethon Corporation（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「Japanese Chemical Giant Teams with Tethon for Ceramic 3D Printing Resin | Tethon 3D」（https://tethon3d.com/news_stories/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/）
@@ -3057,7 +3084,22 @@
 - 「: 11/24 (Tue) 09:30 JST — Japan's November Purchasing Managers' Index preliminary report (au Jibun Bank)[*3]. 11/25 (Wed) 14:00 JST — Bank of Japan's underlying consumer price index[*4]. 11/25 (Wed) 22:30 JST — US October Personal Consumption Expenditures[*3]. 11/26 (Thu) — US markets closed for Tha」（https://note.com/tokyotickertape/n/n57a8e14c93fa?hl=en）
 - 「[*4] Bank of Japan (Source)」（https://note.com/tokyotickertape/n/n57a8e14c93fa?hl=en）
 
+## CARBOSCREEN（https://www.carboscreen.com/）
+- 「Zeon starts building bio-butadiene demo plant in Japan」（https://www.yushengmax.com/carboscreen-sensor-monitoring-for-complex-carbon-fibre-production.html）
+- 「Expanded collaboration establishes Mitsubishi Chemical as a primary U.S. supplier of specialty carbon fiber materials, with technical and R&D support from its Japanese operations.」（https://www.compositesworld.com/news/carboscreen-project-to-develop-multimodal-sensor-based-monitoring-of-carbon-fiber-production-process）
+
+## DIAB（https://www.diabgroup.com/）
+- 「The Japan Diabetes Society | The Japan Diabetes Society」（https://www.jds.or.jp/modules/en/index.php?content_id=1）
+- 「The Japan Diabetes Society」（https://www.jds.or.jp/modules/en/index.php?content_id=1）
+- 「Diab is since 2009 owned by Ratos, a Swedish publicly listed long-term investment company owning both majority and minority holdings in Nordic companies. Ratos’ mission is long-term active ownership for value creation. Ratos has approximately 9,100 employees and is headquartered in Stockholm, Sweden」（https://www.diabgroup.com/about/）
+
 ## Fortify（https://www.3dfortify.com）
 - 「24時間365日の日本語サポートは、リアルタイム性が求められる金融機関にとって生命線です」（https://www.fortify.jp/）
 - 「FORTIFY in Japanese - Cambridge Dictionary」（https://dictionary.cambridge.org/dictionary/english-japanese/fortify）
 - 「– English–Japanese dictionary」（https://dictionary.cambridge.org/dictionary/english-japanese/fortify）
+
+## LÖMI GmbH（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
+- 「Neue Handels­vertretung für Japan, Korea und Taiwan | LÖMI」（https://www.loemi.com/neue-handelsvertretung-fuer-japan-korea-und-taiwan/）
+- 「Neue Handels­vertretung für Japan, Korea und Taiwan」（https://www.loemi.com/neue-handelsvertretung-fuer-japan-korea-und-taiwan/）
+- 「Wir freuen uns, unseren neuen Handelsvertreter für die Länder Japan, Korea und Taiwan vorzustellen.」（https://www.loemi.com/neue-handelsvertretung-fuer-japan-korea-und-taiwan/）
+- 「wholly owned subsidiary of the GAW Group, Graz, Austria」（https://www.loemi.com/en/）

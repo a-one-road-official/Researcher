@@ -1,0 +1,244 @@
+{
+ "name": "三井金属計測機工株式会社 FAソリューション関連事業",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T23:41:21.992462+00:00",
+ "official_url": "http://www.mitsui-kinzoku.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.mitsui-kinzoku.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mkit.mitsui-kinzoku.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/product/detail/2001134408/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sato-global.com/ja/news/release/2022/20221011/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mkit.mitsui-kinzoku.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/company/detail/2044040/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mkit.mitsui-kinzoku.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mkit.mitsui-kinzoku.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mitsui-kinzoku.com/contact/maintenance.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mkit.mitsui-kinzoku.com/contact/other",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "三井金属計測機工 FAソリューション関連事業 取扱製品 試作 小ロット",
+   "results": [
+    "https://mkit.mitsui-kinzoku.com/company",
+    "https://www.ipros.com/product/detail/2001134408/",
+    "https://www.sato-global.com/ja/news/release/2022/20221011/",
+    "https://mkit.mitsui-kinzoku.com/",
+    "https://metoree.com/companies/8814/",
+    "https://www.mitsui-kinzoku.com/seihin/affiliates_coordination/",
+    "https://www.youtube.com/@KyushuKikou/videos",
+    "https://cocomite.konicaminolta.jp/voice/mitsui-kinzoku/",
+    "https://mkit.mitsui-kinzoku.com/contact/other",
+    "https://mkit.mitsui-kinzoku.com/catalog"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "三井金属計測機工 FAソリューション関連事業 会社概要 事業内容",
+   "results": [
+    "https://mkit.mitsui-kinzoku.com/company",
+    "https://www.ipros.com/company/detail/2044040/",
+    "https://mkit.mitsui-kinzoku.com/",
+    "https://www.sato-global.com/ja/news/release/2022/20221011/",
+    "https://metoree.com/companies/8814/",
+    "https://www.mitsui-kinzoku.com/seihin/affiliates_coordination/",
+    "https://www.zoho.com/jp/crm/crmplus/customers/mitsui-kinzoku.html",
+    "https://cocomite.konicaminolta.jp/voice/mitsui-kinzoku/",
+    "https://www.youtube.com/@KyushuKikou",
+    "https://catr.jp/companies/bb3ee/20213"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "三井金属計測機工 FAソリューション関連事業 お問い合わせ メール",
+   "results": [
+    "https://mkit.mitsui-kinzoku.com/company",
+    "https://www.mitsui-kinzoku.com/contact/form/",
+    "https://mkit.mitsui-kinzoku.com/contact/other",
+    "https://www.mitsui-kinzoku.co.jp/group/yoursoft/contact/",
+    "https://mkit.mitsui-kinzoku.com/",
+    "https://www.mitsui-kinzoku.com/contact/?error=2",
+    "https://www.zoho.com/jp/crm/crmplus/customers/mitsui-kinzoku.html",
+    "https://mkit.mitsui-kinzoku.com/company/pp",
+    "https://www.mitsuikinzoku-t.co.jp/inquiries/",
+    "https://mkit.mitsui-kinzoku.com/contact"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 三井金属計測機工 FAソリューション関連事業",
+   "results": [
+    "https://note.com/happy_hebe580/n/n5353e3bbb7e1",
+    "https://note.com/happy_hebe580/n/n8b8943f5ffe5",
+    "https://note.com/1p_semicon/n/n39c5b5d6ba11",
+    "https://note.com/tech_nomad/n/n5eefb5eda986",
+    "https://note.com/happy_hebe580/n/n3939dfa2629e",
+    "https://note.com/happy_murre7793/n/n5b10813eafe1",
+    "https://note.com/kabu_suki_/n/naa2735c9d947",
+    "https://note.com/saakuru_ir/n/n2c0b6977ad59",
+    "https://note.com/clipcorporation/n/na89263303839",
+    "https://note.com/hirokimiyano/n/necd972b240cc"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com 三井金属計測機工 FAソリューション関連事業",
+   "results": [
+    "https://x.com/nb_shinbun",
+    "https://x.com/kessan_db/status/2074330406879727676",
+    "https://x.com/mitsuiandco",
+    "https://x.com/chemicaldailyad/status/2081868104779567390",
+    "https://x.com/shiho_investor/status/2008886479628664991",
+    "https://x.com/JOJO31966986/status/2119966017426489747",
+    "https://x.com/gaasych/status/2075882833663459568",
+    "https://x.com/romanh__koomote/status/2022566463186596310"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com 三井金属計測機工 FAソリューション関連事業",
+   "results": [
+    "https://jp.linkedin.com/company/三井金属計測機工（株）",
+    "https://www.linkedin.com/company/-mitsui-kinzoku",
+    "https://jp.linkedin.com/in/jun-ishiki-258081222",
+    "https://jp.linkedin.com/company/-mitsui-kinzoku",
+    "https://in.linkedin.com/in/dr-jun-sato-445476146/ja",
+    "https://in.linkedin.com/company/千住金属工業（株）",
+    "https://www.linkedin.com/in/rikoseki/ja"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 三井金属計測機工 FAソリューション関連事業",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "三井金属計測機工 FAソリューション関連事業 note 社長",
+   "results": [
+    "https://mkit.mitsui-kinzoku.com/company/hoshin",
+    "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=5omRnRj5AVI%3D&tabid=100&mid=826",
+    "https://note.com/mobio_osaka/n/n4bd4b2b558fd",
+    "https://www.pfu.ricoh.com/fi/digitarakuru/casestudy-0024.html",
+    "https://www.projectdesign.jp/articles/4ad182a3-e555-4ec5-abb6-c30572d7c9d1",
+    "https://note.com/sanki_service/n/ne501e9801429",
+    "https://www.facebook.com/MitsubishiElectricFA.JP/posts/%E3%83%97%E3%83%A9%E3%82%A4%E3%83%99%E3%83%BC%E3%83%88%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88fa-serendie-days%E3%81%AB%E3%81%A6fa%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E4%BA%8B%E6%A5%AD%E6%9C%AC%E9%83%A8%E9%95%B7%E3%81%AE%E9%83%BD%E7%AF%89%E3%81%8C%E3%82%AD%E3%83%BC%E3%83%8E%E3%83%BC%E3%83%88%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E7%8F%BE%E5%A0%B4%E3%81%A8%E4%BA%BA%E3%81%A8ai%E3%81%8C%E5%85%B1%E3%81%AB%E9%80%B2%E5%8C%96%E3%81%99%E3%82%8B-serend/1446942517591614/",
+    "https://note.com/fuchifriend/n/n78084b60fa47",
+    "https://www.green-japan.com/company/9364/interview",
+    "https://mkit.mitsui-kinzoku.com/company"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "三井金属計測機工 FAソリューション関連事業 X 投稿",
+   "results": [
+    "https://em.mitsui-kinzoku.com/news-events/",
+    "https://em.mitsui-kinzoku.com/",
+    "https://x.com/MitsubishiFA_JP",
+    "https://www.mitsui-kinzoku.com/news_a/?itemid=1808&dispmid=1073&TabModule950=0",
+    "https://www.mitsui-kinzoku.co.jp/mlab/news/",
+    "https://www.mitsui-kinzoku.com/news_a/",
+    "https://www.claris.com/ja/blog/2026/mitsui-kinzoku",
+    "https://www.jac-recruitment.jp/search/NJB2240566/",
+    "https://gms.shinfdn.org/tour/GntQTyrE/",
+    "https://x.com/kessan_db/status/2074330406879727676"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

@@ -8,54 +8,8 @@
  ],
  "context": "偏り",
  "kind": "market",
- "researched_at": "2026-11-11T00:19:23.193668+00:00",
+ "researched_at": "2026-12-01T23:41:34.138714+00:00",
  "evidence": {
-  "実例": [
-   {
-    "quote": "The availability heuristic leads people to judge how likely something is by how easily examples come to mind. If you recently worked a case involving romance fraud, the next suspicious money transfer looks like romance fraud. Recent, vivid or well-publicized patterns crowd out duller but more common explanations.",
-    "url": "https://www.osintblog.com/blog/cognitive-biases-investigations",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "The intelligence community developed a family of structured analytic techniques to counter these problems. Several are simple enough to use on small commercial cases.",
-    "url": "https://www.osintblog.com/blog/cognitive-biases-investigations",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "The value is in writing them down. Assumptions that seem obvious in your head often look thin on paper. Typical examples in OSINT work include \"this account is controlled by the person named in its profile\", \"the photo was taken where the caption says\" and \"the company's registered address is where it operates\".",
-    "url": "https://www.osintblog.com/blog/cognitive-biases-investigations",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Devil's advocacy assigns someone to argue against the prevailing view as strongly as possible. The role works best when it is formal and rotated, so arguing the other side is a job rather than a personal challenge. If you work alone, write the opposing case yourself in a separate note, and try to make it convincing.",
-    "url": "https://www.osintblog.com/blog/cognitive-biases-investigations",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "On a small case these steps might add an hour. On a case where a wrong answer could damage a person's reputation or a client's decision, that hour is cheap.",
-    "url": "https://www.osintblog.com/blog/cognitive-biases-investigations",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Assign devil's advocacy, or write the opposing case yourself.",
-    "url": "https://www.osintblog.com/blog/cognitive-biases-investigations",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "You then look for disconfirming evidence. The company filing gives a director's month and year of birth that does not match what the client knows. The congratulations post links to a business in a different sector. Your competing hypotheses matrix shows that most of your evidence fits all three hypotheses, and the only diagnostic item, the birth date, points away from the client's theory.",
-    "url": "https://www.osintblog.com/blog/cognitive-biases-investigations",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
   "失敗・落とし穴": [
    {
     "quote": "Cognitive Biases That Derail Investigations | OSINT Blog",
@@ -132,6 +86,52 @@
     "first_seen": "2026-11-07"
    }
   ],
+  "実例": [
+   {
+    "quote": "The availability heuristic leads people to judge how likely something is by how easily examples come to mind. If you recently worked a case involving romance fraud, the next suspicious money transfer looks like romance fraud. Recent, vivid or well-publicized patterns crowd out duller but more common explanations.",
+    "url": "https://www.osintblog.com/blog/cognitive-biases-investigations",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "The intelligence community developed a family of structured analytic techniques to counter these problems. Several are simple enough to use on small commercial cases.",
+    "url": "https://www.osintblog.com/blog/cognitive-biases-investigations",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "The value is in writing them down. Assumptions that seem obvious in your head often look thin on paper. Typical examples in OSINT work include \"this account is controlled by the person named in its profile\", \"the photo was taken where the caption says\" and \"the company's registered address is where it operates\".",
+    "url": "https://www.osintblog.com/blog/cognitive-biases-investigations",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Devil's advocacy assigns someone to argue against the prevailing view as strongly as possible. The role works best when it is formal and rotated, so arguing the other side is a job rather than a personal challenge. If you work alone, write the opposing case yourself in a separate note, and try to make it convincing.",
+    "url": "https://www.osintblog.com/blog/cognitive-biases-investigations",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "On a small case these steps might add an hour. On a case where a wrong answer could damage a person's reputation or a client's decision, that hour is cheap.",
+    "url": "https://www.osintblog.com/blog/cognitive-biases-investigations",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Assign devil's advocacy, or write the opposing case yourself.",
+    "url": "https://www.osintblog.com/blog/cognitive-biases-investigations",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "You then look for disconfirming evidence. The company filing gives a director's month and year of birth that does not match what the client knows. The congratulations post links to a business in a different sector. Your competing hypotheses matrix shows that most of your evidence fits all three hypotheses, and the only diagnostic item, the birth date, points away from the client's theory.",
+    "url": "https://www.osintblog.com/blog/cognitive-biases-investigations",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
   "手順・やり方": [
    {
     "quote": "This guide covers six biases that cause the most trouble in open-source investigations, the structured techniques that counter them, and how to fold those techniques into an ordinary workflow without slowing it to a crawl.",
@@ -169,32 +169,47 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/takatoshi_tokuo/n/n1734c50b3f6a",
+    "url": "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r05/html/nd123120.html",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://staff.persol-xtech.co.jp/hatalabo/it_engineer/586.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://slownews.com/n/n52a7d3744744?gs=ecf89bae24a0f01033c302782263460c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.onainaika-clinic.jp/blog/434/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://chuo-u.repo.nii.ac.jp/records/2002358",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.yomiuri.co.jp/national/20240325-OYT1T50187/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://researchmap.jp/read0055759/misc/27161956",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://zendy.io/title/10.5005/jp-journals-10082-02248",
+    "status": "ok",
+    "method": "browser"
    },
    {
     "url": "https://note.com/iid_hirakawa/n/n9e4144aba441",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/kensho_note/n/n80379e531cfb",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/mip_takapon/n/nfc1a1983ec22",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/startday0/n/n0f0f98e158e4",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/brisk_hosta7969/n/n43af06092a68",
     "status": "ok",
     "method": "http"
    },
@@ -214,48 +229,48 @@
     "method": "http"
    },
    {
+    "url": "https://ones.com/ja/blog/avoid-biased-user-research-results-neutral-recruitment-moderation-analysis/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://qiqumo.jp/contents/knowhow/7500",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.interviewz.io/blog/bias-questionnaire/",
+    "url": "https://www.dm-insight.jp/column/response-bias/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://magazine.fancrew.jp/what-is-survey-bias",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.osintblog.com/blog/cognitive-biases-investigations",
+    "url": "https://fs.blog/confirmation-bias/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://theosintvault.io/blog/confirmation-bias-osint",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10319185/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://cognitivebiasindex.com/tools/disconfirming-evidence-prompt/",
+    "url": "https://journalofethics.ama-assn.org/article/believing-overcoming-cognitive-biases/2020-09",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://christianbaghai.medium.com/investigating-investigation-bias-navigating-cognitive-biases-in-osint-27879085f3a0",
+    "url": "https://www.minncle.org/eaccess/1016841701/404_Sepler.pdf",
     "status": "ok",
-    "method": "browser"
+    "method": "pdf"
    },
    {
-    "url": "https://liferaftlabs.com/blog/5-cognitive-biases-that-could-affect-your-osint-investigations",
+    "url": "https://thedecisionlab.com/biases/confirmation-bias",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://theosintvault.io/osint-handbook",
-    "status": "ok",
+    "url": "https://blog.ansi.org/anab/eight-sources-bias-forensic-decision-making/",
+    "status": "http_403",
     "method": "http"
    }
   ]
@@ -264,77 +279,53 @@
   {
    "query": "調査を狂わせる認知の偏りを手順で防ぐ（偏った検索語・反証を先に探す・前提の書き出し・悪魔の代弁者）OSINT Blog・イノベーション総合研究所のナレッジ site:note.com",
    "results": [
-    "https://note.com/takatoshi_tokuo/n/n1734c50b3f6a",
+    "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r05/html/nd123120.html",
+    "https://staff.persol-xtech.co.jp/hatalabo/it_engineer/586.html",
+    "https://slownews.com/n/n52a7d3744744",
+    "https://www.onainaika-clinic.jp/blog/434/",
+    "https://chuo-u.repo.nii.ac.jp/records/2002358",
+    "https://www.yomiuri.co.jp/national/20240325-OYT1T50187/",
+    "https://researchmap.jp/read0055759/misc/27161956",
+    "https://zendy.io/title/10.5005/jp-journals-10082-02248",
     "https://note.com/iid_hirakawa/n/n9e4144aba441",
-    "https://note.com/kensho_note/n/n80379e531cfb",
-    "https://note.com/mip_takapon/n/nfc1a1983ec22",
-    "https://note.com/startday0/n/n0f0f98e158e4",
-    "https://note.com/brisk_hosta7969/n/n43af06092a68",
-    "https://note.com/kenji_brainhack/n/n4e153d4fed4f"
+    "https://note.com/mip_takapon/n/nfc1a1983ec22"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "調査を狂わせる認知の偏りを手順で防ぐ（偏った検索語・反証を先に探す・前提の書き出し・悪魔の代弁者）OSINT Blog・イノベーション総合研究所のナレッジ note",
    "results": [
-    "https://note.com/takatoshi_tokuo/n/n1734c50b3f6a",
+    "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r05/html/nd123120.html",
+    "https://staff.persol-xtech.co.jp/hatalabo/it_engineer/586.html",
+    "https://slownews.com/n/n52a7d3744744",
+    "https://www.onainaika-clinic.jp/blog/434/",
+    "https://chuo-u.repo.nii.ac.jp/records/2002358",
+    "https://www.yomiuri.co.jp/national/20240325-OYT1T50187/",
+    "https://researchmap.jp/read0055759/misc/27161956",
+    "https://zendy.io/title/10.5005/jp-journals-10082-02248",
     "https://note.com/iid_hirakawa/n/n9e4144aba441",
-    "https://researto.com/column/market-research-bias/",
-    "https://www.jstage.jst.go.jp/article/arepj/63/0/63_322/_pdf",
-    "https://blog.adobe.com/jp/publish/2023/06/05/cc-web-how-to-overcome-cognitive-bias-in-ux-research",
-    "https://qiqumo.jp/contents/knowhow/7500",
-    "https://www.interviewz.io/blog/bias-questionnaire/"
+    "https://researto.com/column/market-research-bias/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "調査を狂わせる認知の偏りを手順で防ぐ（偏った検索語・反証を先に探す・前提の書き出し・悪魔の代弁者）OSINT Blog・イノベーション総合研究所のナレッジ やり方",
    "results": [
     "https://note.com/iid_hirakawa/n/n9e4144aba441",
     "https://researto.com/column/market-research-bias/",
-    "https://blog.adobe.com/jp/publish/2023/06/05/cc-web-how-to-overcome-cognitive-bias-in-ux-research",
-    "https://qiqumo.jp/contents/knowhow/7500",
     "https://www.jstage.jst.go.jp/article/arepj/63/0/63_322/_pdf",
-    "https://www.interviewz.io/blog/bias-questionnaire/",
-    "https://magazine.fancrew.jp/what-is-survey-bias"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "調査を狂わせる認知の偏りを手順で防ぐ（偏った検索語・反証を先に探す・前提の書き出し・悪魔の代弁者）OSINT Blog・イノベーション総合研究所のナレッジ 事例",
-   "results": [
-    "https://note.com/iid_hirakawa/n/n9e4144aba441",
     "https://blog.adobe.com/jp/publish/2023/06/05/cc-web-how-to-overcome-cognitive-bias-in-ux-research",
-    "https://researto.com/column/market-research-bias/",
+    "https://ones.com/ja/blog/avoid-biased-user-research-results-neutral-recruitment-moderation-analysis/",
     "https://qiqumo.jp/contents/knowhow/7500",
-    "https://www.jstage.jst.go.jp/article/arepj/63/0/63_322/_pdf",
-    "https://www.interviewz.io/blog/bias-questionnaire/",
-    "https://magazine.fancrew.jp/what-is-survey-bias"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "cognitive bias investigation workflow disconfirming evidence osintblog",
-   "results": [
-    "https://www.osintblog.com/blog/cognitive-biases-investigations",
-    "https://theosintvault.io/blog/confirmation-bias-osint",
-    "https://cognitivebiasindex.com/tools/disconfirming-evidence-prompt/",
-    "https://christianbaghai.medium.com/investigating-investigation-bias-navigating-cognitive-biases-in-osint-27879085f3a0",
-    "https://liferaftlabs.com/blog/5-cognitive-biases-that-could-affect-your-osint-investigations",
-    "https://theosintvault.io/osint-handbook",
-    "https://osintblog.com/blog/how-to-build-test-competing-hypotheses-osint"
+    "https://www.dm-insight.jp/column/response-bias/"
    ],
    "engines": [
     "ddgs:google"
@@ -342,21 +333,71 @@
    "n_hits": 7
   },
   {
+   "query": "調査を狂わせる認知の偏りを手順で防ぐ（偏った検索語・反証を先に探す・前提の書き出し・悪魔の代弁者）OSINT Blog・イノベーション総合研究所のナレッジ 事例",
+   "results": [
+    "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r05/html/nd123120.html",
+    "https://staff.persol-xtech.co.jp/hatalabo/it_engineer/586.html",
+    "https://slownews.com/n/n52a7d3744744",
+    "https://www.onainaika-clinic.jp/blog/434/",
+    "https://chuo-u.repo.nii.ac.jp/records/2002358",
+    "https://www.yomiuri.co.jp/national/20240325-OYT1T50187/",
+    "https://researchmap.jp/read0055759/misc/27161956",
+    "https://zendy.io/title/10.5005/jp-journals-10082-02248",
+    "https://note.com/iid_hirakawa/n/n9e4144aba441",
+    "https://researto.com/column/market-research-bias/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "cognitive bias investigation workflow disconfirming evidence osintblog",
+   "results": [
+    "https://fs.blog/confirmation-bias/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10319185/",
+    "https://journalofethics.ama-assn.org/article/believing-overcoming-cognitive-biases/2020-09",
+    "https://www.minncle.org/eaccess/1016841701/404_Sepler.pdf",
+    "https://thedecisionlab.com/biases/confirmation-bias",
+    "https://blog.ansi.org/anab/eight-sources-bias-forensic-decision-making/",
+    "https://lpsonline.sas.upenn.edu/features/cognitive-bias-and-data-how-human-psychology-impacts-data-interpretation",
+    "https://oiglaw.com/publication/understanding-and-mitigating-the-role-of-unconscious-biases-in-workplace-investigations/",
+    "https://taproot.com/strategies-for-unbiased-incident-investigations/",
+    "https://en.wikipedia.org/wiki/Confirmation_bias"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
    "query": "site:note.com 調査を狂わせる認知の偏りを手順で防ぐ（偏った検索語・反証を先に探す・前提の書き出し・悪魔の代弁者）OSINT Blog・イノベーション総合研究所のナレッジ",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://note.com/takatoshi_tokuo/n/n1734c50b3f6a",
+    "https://note.com/iid_hirakawa/n/n9e4144aba441",
+    "https://note.com/mip_takapon/n/nfc1a1983ec22",
+    "https://note.com/madoka_mikami/n/nd341cf7006e6",
+    "https://note.com/medigence_ito/n/nbba24f289ba6",
+    "https://note.com/startday0/n/n0f0f98e158e4",
+    "https://note.com/brisk_hosta7969/n/n43af06092a68"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "site:x.com 調査を狂わせる認知の偏りを手順で防ぐ（偏った検索語・反証を先に探す・前提の書き出し・悪魔の代弁者）OSINT Blog・イノベーション総合研究所のナレッジ",
    "results": [
     "https://x.com/kuchiki_g/status/2044146208525168963",
     "https://x.com/pongpong2225/status/2089461162534641737",
-    "https://x.com/i/status/1765567325712101877",
-    "https://x.com/kogagami17/status/2032311336907260093",
-    "https://x.com/Danbo_kun123/status/2103397109869527293",
+    "https://x.com/Noa_AI88/status/2120264233288126642",
     "https://x.com/akadama_akdm/status/2096070818556256647",
-    "https://x.com/psychologylabo/status/2115805862774067320"
+    "https://x.com/tasklabbiz/status/2119385190870978634",
+    "https://x.com/Toyokeizai/status/1765567325712101877",
+    "https://x.com/kyo_toxiclab/status/2120645747821482316"
    ],
    "engines": [
     "ddgs:google"
@@ -367,12 +408,12 @@
    "query": "site:linkedin.com 調査を狂わせる認知の偏りを手順で防ぐ（偏った検索語・反証を先に探す・前提の書き出し・悪魔の代弁者）OSINT Blog・イノベーション総合研究所のナレッジ",
    "results": [
     "https://jp.linkedin.com/learning/unconscious-bias-3",
+    "https://jp.linkedin.com/pulse/unveiling-bias-signs-youre-making-biased-decisions-outme?tl=ja",
     "https://jp.linkedin.com/learning/strengthen-your-decision-making-with-generative-ai-25330590/4082036",
-    "https://jp.linkedin.com/pulse/cognitive-human-factors-expert-decision-making-six-eight-hutchinson?tl=ja",
     "https://www.linkedin.com/posts/均-上野-a60318267_メタ認知カウンセリングで思考の偏りを修正-経営判断の精度を高める客観視-activity-7310103141855764481-lSHt",
     "https://www.linkedin.com/pulse/人事の目線偏ってませんか-生存者バイアス克服のススメ-昌吾-柿沼-jubye",
-    "https://jp.linkedin.com/pulse/unveiling-bias-signs-youre-making-biased-decisions-outme?tl=ja",
-    "https://jp.linkedin.com/pulse/seven-cognitive-biases-making-you-less-effectiveand-how-soumitri-das?tl=ja"
+    "https://jp.linkedin.com/pulse/seven-cognitive-biases-making-you-less-effectiveand-how-soumitri-das?tl=ja",
+    "https://jp.linkedin.com/pulse/cognitive-human-factors-expert-decision-making-six-eight-hutchinson?tl=ja"
    ],
    "engines": [
     "ddgs:google"
@@ -381,61 +422,79 @@
   },
   {
    "query": "site:facebook.com 調査を狂わせる認知の偏りを手順で防ぐ（偏った検索語・反証を先に探す・前提の書き出し・悪魔の代弁者）OSINT Blog・イノベーション総合研究所のナレッジ",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.facebook.com/saisonkurashidaikenkyu/posts/人の認知を歪ませるバイアスとは何か情報収集の偏りの原因にもなるセゾンのくらし大研究は今あなたにお届けしたい旬な情報を発信しています執筆者正木-伸城-バイアスht/183777957510077/",
+    "https://www.facebook.com/tottori.pref.kouhou/videos/好きな情報ばかりに触れて脳が胃もたれしていませんか/27244284555269711/",
+    "https://www.facebook.com/danjokyodosankaku/photos/性別による無意識の思い込みアンコンシャスバイアスの解消等に向けた普及啓発用動画を掲載しました令和３年度に実施した調査研究に基づいて作成した事例集の中で紹介してい/453630866948261/",
+    "https://www.facebook.com/horitsubunkasha/posts/新刊-1月17日発売偏りのない情報収集の方法と分析を解説無作為抽出ウェブ調査の挑戦杉野勇お茶の水女子大学教授平沢和司北海道大学教授-編a5判210頁定価3600/781531084015965/",
+    "https://www.facebook.com/NewtonScience/posts/ニュートン超図解新書最強に面白い-認知バイアス発売シリーズ第62弾は認知バイアスです認知とは知覚記憶判断といった人間の思考全般にかかわる心のはたらきのことでバイ/1743744340889059/",
+    "https://www.facebook.com/Ridilover/posts/-1分スタディ偏向する高齢者-5偏った情報を信じる心理的要因とは何か不安定な社会への不安優越感に使命感孤独感偽誤情報などを信じてしまう際心の中ではさまざまな感情/652966503531797/",
+    "https://www.facebook.com/NewtonScience/photos/超絵解本だれもがもつ考え方のくせ-バイアスの心理学発売中-認知バイアスということばを聞いたことはないでしょうか記憶や判断の偏りのようないわば考え方のくせともいえ/956243446305823/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "調査を狂わせる認知の偏りを手順で防ぐ（偏った検索語・反証を先に探す・前提の書き出し・悪魔の代弁者）OSINT Blog・イノベーション総合研究所のナレッジ note 社長",
    "results": [
+    "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r05/html/nd123120.html",
+    "https://staff.persol-xtech.co.jp/hatalabo/it_engineer/586.html",
+    "https://slownews.com/n/n52a7d3744744",
+    "https://www.onainaika-clinic.jp/blog/434/",
+    "https://chuo-u.repo.nii.ac.jp/records/2002358",
+    "https://www.yomiuri.co.jp/national/20240325-OYT1T50187/",
+    "https://researchmap.jp/read0055759/misc/27161956",
+    "https://zendy.io/title/10.5005/jp-journals-10082-02248",
     "https://note.com/iid_hirakawa/n/n9e4144aba441",
-    "https://researto.com/column/market-research-bias/",
-    "https://qiqumo.jp/contents/knowhow/7500",
-    "https://blog.adobe.com/jp/publish/2023/06/05/cc-web-how-to-overcome-cognitive-bias-in-ux-research",
-    "https://www.jstage.jst.go.jp/article/arepj/63/0/63_322/_pdf",
-    "https://www.interviewz.io/blog/bias-questionnaire/",
-    "https://magazine.fancrew.jp/what-is-survey-bias"
+    "https://www.jstage.jst.go.jp/article/arepj/63/0/63_322/_pdf"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "調査を狂わせる認知の偏りを手順で防ぐ（偏った検索語・反証を先に探す・前提の書き出し・悪魔の代弁者）OSINT Blog・イノベーション総合研究所のナレッジ X 投稿",
    "results": [
+    "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r05/html/nd123120.html",
+    "https://staff.persol-xtech.co.jp/hatalabo/it_engineer/586.html",
+    "https://slownews.com/n/n52a7d3744744",
+    "https://www.onainaika-clinic.jp/blog/434/",
+    "https://chuo-u.repo.nii.ac.jp/records/2002358",
+    "https://www.yomiuri.co.jp/national/20240325-OYT1T50187/",
+    "https://researchmap.jp/read0055759/misc/27161956",
+    "https://zendy.io/title/10.5005/jp-journals-10082-02248",
     "https://note.com/iid_hirakawa/n/n9e4144aba441",
-    "https://researto.com/column/market-research-bias/",
-    "https://blog.adobe.com/jp/publish/2023/06/05/cc-web-how-to-overcome-cognitive-bias-in-ux-research",
-    "https://www.jstage.jst.go.jp/article/arepj/63/0/63_322/_pdf",
-    "https://qiqumo.jp/contents/knowhow/7500",
-    "https://www.interviewz.io/blog/bias-questionnaire/",
-    "https://jp.surveymonkey.com/learn/survey-best-practices/how-to-avoid-common-types-survey-bias/"
+    "https://www.jstage.jst.go.jp/article/arepj/63/0/63_322/_pdf"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "cognitive bias investigation workflow disconfirming evidence osintblog site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/veritrace-intelligence_ethics-osint-compliance-activity-7491018289293320192-odjW",
-    "https://www.linkedin.com/pulse/cognitive-bias-silent-risk-investigations-avinash-tomer-yk28c/",
+    "https://www.linkedin.com/pulse/5-cognitive-biases-could-affect-your-osint-investigations-",
+    "https://www.linkedin.com/pulse/cognitive-bias-workplace-investigation-problems-ben-hutchinson",
+    "https://mx.linkedin.com/posts/maltego_avoiding-cognitive-bias-in-your-investigations-activity-7001197951020589057-FDZa",
     "https://pe.linkedin.com/posts/maltego_3-most-common-cognitive-biases-investigators-activity-7023364104828461056-oIcY",
-    "https://pr.linkedin.com/posts/alessandro-panettieri_avoiding-cognitive-bias-in-your-investigations-activity-7001281860999753728-VC-c",
-    "https://cf.linkedin.com/posts/teresatorres_confirmation-bias-and-the-power-of-disconfirming-activity-6976589019136626689-Kh9f",
-    "https://fr.linkedin.com/pulse/fraud-tip-fridaynavigating-cognitive-bias-forensic-marks-cpa-mba-rr4xe?tl=fr",
-    "https://de.linkedin.com/pulse/thinking-just-tooling-multi-disciplinary-approach-osint-patibandha-pb3rf?tl=de"
+    "https://www.linkedin.com/posts/veritrace-intelligence_ethics-osint-compliance-activity-7491018289293320192-odjW",
+    "https://www.linkedin.com/posts/forensicosint_in-her-latest-blog-post-jessica-s-tackles-activity-7332467346319589376-1r8v",
+    "https://www.linkedin.com/pulse/quiet-collapse-how-subtle-interview-errors-biases-undermine-kaur-njoce"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 13,
+ "runs": 14,
  "first_researched_at": "2026-11-06T13:20:55.228704+00:00"
 }
