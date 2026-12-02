@@ -9,46 +9,176 @@
  ],
  "context": "突き合わせ・推定",
  "kind": "market",
- "researched_at": "2026-11-11T13:02:51.584627+00:00",
+ "researched_at": "2026-12-02T14:49:27.700963+00:00",
  "evidence": {
-  "失敗・落とし穴": [
+  "突き合わせ・推定": [
    {
-    "quote": "特に、予測時点では利用できない情報を誤って利用する「データリーク」について、実務上の注意点を整理します",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "公的統計で交絡をそろえた効果の検証もしています",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "係数1-β/2によりCroston法の正のバイアス",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "因果フォレスト・効果の異質性の検証（BLP・GATES）・プラセボ",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "同じ誤りをするモデルを増やしても改善しない",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "小地域推定（Fay–Herriot モデル・経験ベイズ）",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "後の推移にダイレクトな変化を及ぼすような場合、例えば、出国日本人の年次別推移に基",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "これらの事例をみると、いずれも人為的な要因により大きく変",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "F45 将来人口の推計は、自分で再現できるか？",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "リックな動向を加味した推移予測をどう行えばよいのか、事例を用いながら、数量化理論",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "シフトシェア（バーティク）操作変数・Rotemberg 重み・事前トレンドの検証",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "F66 統計の推計方法が変わると、数字はどれだけ動くのか？",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "系列の段差の推定・接続の方法（平行移動・比率・三角修正）の比較",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "F89 最低賃金の効果、これまでの推定をまとめると？",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "メタ分析（固定効果・ランダム効果・フォレストプロット）・推定値の選び方の感度・検出力",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "区間打ち切りの生存分析（Turnbull 推定・区間尤度のパラメトリック・比例ハザード）",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "階級別の度数からの分布の推定（区間の最尤推定・単調スプライン＋パレート、公表値との答え合わせ、階級の粗さとシミュレーション）",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "推定のまとめ直し（6本の記事の23の推定を共通の単位に換算、都道府県パネルの再推定、比べ方ごとの整理）",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "手法のまとめ直し（差の差・県境のペア比較・因果フォレスト・メタ分析の17の推定を共通の単位に換算し、使えた変動と検出力を比較）",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "空間ブロック交差検証の見直し（地価・出生率・気温で4つのモデルをランダム・ブロック・都道府県ごと・緩衝帯で比較、これまでの記事の数字を横並び）",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "規模の遷移行列（マルコフ連鎖）と2025年センサスでの予測検証、シフトシェア（農林業センサス 構造動態の相関表、2005〜2020年）",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "とし、対抗仮説",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "検定量は、回帰式から推定された",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "値であり、推定値を",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "時系列中の単一のバブルの発生を検出する手法のSADF検定では、帰無仮説 (",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ")（単位根あり、非定常）と対立仮説 (",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "時系列データでは，パラメータに構造変化すなわちパラメータ値の変化が生じる可能性がある．たとえばオイルショックやバブル崩壊は変数間の相互関係を変えるため，パラメータ値の変化を引き起こしうる．仮に構造変化があったならば，こうしたパラメータ値のヘカを考慮したうえでモデルを推定しないと，誤ったモデルを推定していることになり，推定結果に歪みが生じる．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "前半期間と後半期間のパラメータ値が構造変化によって異なっていれば，構造変化があるといえる．したがって，仮説を次のように設定する．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "帰無仮説はパラメータには構造変化ない事を示し，対立仮説は少なくとも1つのパラメータに構造変化がある事を示す．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "式(3)は対立仮説が正しい．つまり構造変化があるとした制約のないモデルである．この式を推定することで，対立仮説が正しいもとでの残差2乗和",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "帰無仮説が正しい．つまり構造変化がないとした制約のあるモデルは式(1)である．この式を推定することで，残差2乗和",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "なので，5%の有意水準で帰無仮説",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "を棄却し，対立仮説",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "構造変化点を1991Q1としてOLS推定",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
    },
    {
     "quote": "以上の結果から、2050年における65歳以上の人口割合を推定すると、y＝ａｘ＋ｂ",
@@ -57,74 +187,62 @@
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "例えば、メーカーなどは需要予測に",
+    "quote": "国立社会保障・人口問題研究所による推定は、単なるトレンド予測手法ではなく、",
     "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
     "pass": 3,
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "例えば、スーパーなど",
+    "quote": "口を推計するためには、①基準人口、②将来生残率、③将来の出生率、④将来の出生",
     "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
     "pass": 3,
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "ばよいのか、具体的な事例を用いながら、以下に紹介する",
+    "quote": "次に、指数回帰モデルによる推定を行ってみた",
     "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
     "pass": 3,
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "すると、以下のような回帰分析結果が得られる",
+    "quote": "推定式は、ｙ＝ｂｅax すなわち、",
     "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
     "pass": 3,
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "表2.1.4 回帰分析結果",
+    "quote": "表1.2.1 65歳以上の人口割合の年次推移（推定）",
     "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
     "pass": 3,
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "表2.1.5 年次別の回帰分析実行結果",
+    "quote": "日本の将来人口推計については、コーホート要因法という精緻な要因データに基づき",
     "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
     "pass": 3,
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "表2.2.3 回帰分析結果",
+    "quote": "どうであっただろうかを推定するため、以下に回帰分析による推定を行ってみることと",
     "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
     "pass": 3,
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "表2.2.4 年次別の回帰分析実行結果",
+    "quote": "上記の推定式に基づき、出国日本人の月別推移を推定したのが、図2.1.3である",
     "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
     "pass": 3,
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "本論文では、具体的な事例を用いて、数量化理論Ⅰ類と呼ばれる多変量解析手法を用",
+    "quote": "表2.2.4に基づき、交通事故死者数の月別推移を推定したのが、図2.2.3である",
     "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
     "pass": 3,
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "それらの手法のさらにきめ細かい活用事例等については、別の機会",
+    "quote": "1)国立社会保障・人口問題研究所：日本の将来推計人口",
     "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "予測結果を業務上の意思決定や計画立案につなげたい方",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "グループの定義、系列の並び、バッチ構成が結果に影響し得るため、再現可能な規則を固定する",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
     "pass": 3,
     "first_seen": "2026-11-11"
    },
@@ -135,31 +253,345 @@
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "例えば「当日の売上」から作った特徴量を予測に使ってしまうなど、時間の矢印を逆流させるミスが起きやすいです",
+    "quote": "外れ値の影響は二乗誤差より小さく、中央値の推定に対応する",
+    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "「Auto」は候補構造やパラメータを探索することであり、適切な検証分割・周期・評価指標まで自動的に保証するもの",
+    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "検証窓数 rolling-originの起点数",
+    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "モデル間で日付範囲、対象系列、ホライズン、検証窓、指標、特徴量、探索予算を固定しなければ、リ",
+    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "統計特徴量やD TW からクラスタID を作る 各学習窓内で再推定する",
+    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "特徴抽出、標準化、次元圧縮、クラスタ中心は検証窓ごとに学習し直す",
+    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "Wの推定が不安定な場合は対角近似や縮小推定を使う",
+    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "具体的には、ローリング検証やウォークフォワード検証と呼ばれる方法で、学習期間を少しずつ進めながら未来を複数回予測し、実運用に近い形で性能を見ます",
     "url": "https://www.cio.com/article/4106194/%E6%99%82%E7%B3%BB%E5%88%97%E4%BA%88%E6%B8%AC%E3%82%92%E3%80%8C%E5%BD%93%E3%81%A6%E3%82%8B%E3%80%8D%E3%82%88%E3%82%8A%E3%80%8C%E4%BD%BF%E3%81%88%E3%82%8B%E3%80%8D%E5%BD%A2%E3%81%AB%E3%81%99%E3%82%8B.html",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "例えば広告費を増やした場合のシナリオ、価格を変えた場合のシナリオなど、予測を“もしも”の計画に変換できると、単なる数当てから一段上がります",
+    "quote": "堅牢なベースライン、時間に忠実な検証、ドリフトを前提にした監視、説明可能性、更新ルール",
     "url": "https://www.cio.com/article/4106194/%E6%99%82%E7%B3%BB%E5%88%97%E4%BA%88%E6%B8%AC%E3%82%92%E3%80%8C%E5%BD%93%E3%81%A6%E3%82%8B%E3%80%8D%E3%82%88%E3%82%8A%E3%80%8C%E4%BD%BF%E3%81%88%E3%82%8B%E3%80%8D%E5%BD%A2%E3%81%AB%E3%81%99%E3%82%8B.html",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "AI利用を昇進条件に据えるのはアリ？アクセンチュアの事例から考える",
-    "url": "https://www.cio.com/article/4106194/%E6%99%82%E7%B3%BB%E5%88%97%E4%BA%88%E6%B8%AC%E3%82%92%E3%80%8C%E5%BD%93%E3%81%A6%E3%82%8B%E3%80%8D%E3%82%88%E3%82%8A%E3%80%8C%E4%BD%BF%E3%81%88%E3%82%8B%E3%80%8D%E5%BD%A2%E3%81%AB%E3%81%99%E3%82%8B.html",
+    "quote": "帰無仮説 γ = 𝜃 = 0が 採択 され たら 、 構 造 変 化 な しと判断されます",
+    "url": "https://www.fbc.keio.ac.jp/~tyabu/keiryo/trend.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "移動平均法、回帰分析、指数平滑法などの手法を目的に応じて使い分け、季節変動を適切に分離することで、信頼性の高い分析結果が得られます",
+    "quote": "回帰分析は、時間を説明変数として最小二乗法でトレンドラインを推定します",
+    "url": "https://www.consulnote.com/articles/data-analysis/trend-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ステップ3: トレンドモデルの推定",
+    "url": "https://www.consulnote.com/articles/data-analysis/trend-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "推定したトレンドモデルをもとに将来の値を予測します",
+    "url": "https://www.consulnote.com/articles/data-analysis/trend-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "市場規模の推定: 業界データのトレンドから、ターゲット市場の将来規模を予測します",
     "url": "https://www.consulnote.com/articles/data-analysis/trend-analysis/",
     "pass": 3,
     "first_seen": "2026-11-09"
    }
   ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "市場パターンの構造変化：リスクとチャンス｜Dean4rmEdinburgh",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "市場には、価格が元の水準に戻ろうとする動きが認められる平均回帰的なパターンと、価格が同じ方向へ動き続けるモーメンタム的なパターンの2つが存在する。これらのパターンが切り替わることを「構造変化」と呼び、市場の状態（レジーム）が変化していることを示している。",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この構造変化は、投資戦略において大きなチャンスを生む一方で、重大なリスクを伴う可能性を伴う。そのため、市場で構造変化が起きる可能性を予測する方法や、それを測定するための適切なデータ（特徴量）を選ぶことは、非常に重要な課題である。",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "市場の構造変化を測定する方法は数多く提案されており、ここでは特にADF検定を応用したSADF検定について説明する。",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ADF検定とは、時系列データに単位根が存在するかどうかを調べる方法で、単位根がある場合、そのデータは非定常（時間によって平均や分散が変化する性質）であり、単位根がない場合は定常（平均や分散が一定の性質）と判定される。ただし、ADF検定はデータ全体を対象にするため、バブルのような局所的な変化には対応しづらい。",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "このADF検定の欠点を克服するために登場したのがSADF検定であり、ADF検定を可変ウィンドウ幅で繰り返し実施し、それぞれのウィンドウで得られるt値の最大値を採用する。この方法により、局所的な単位根（急激な価格の上昇や下落）を検出することが可能になる。",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "SADF検定は、通常のADF検定では見逃されがちな局所的な変動を捉えるための強力なツールである。",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ADF検定:Augmented Dickey-Fuller Test",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Pythonで挑む時系列分析：supF検定で見抜く経済構造変化｜穐谷 慶成",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Pythonで挑む時系列分析：supF検定で見抜く経済構造変化",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "経済や金融の世界では，時として劇的な変化が起こる．オイルショックやバブル崩壊，金融危機など，これらの出来事は経済構造を根本から変えてしまうことがある．しかし，そのような変化点を特定することは非常に難しい課題である．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ここで登場するのがsupF検定という強力な統計的手法だ．この検定は時系列データの中に潜む構造変化を科学的に検出する方法として評価されている．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "本記事では，このsupF検定をPythonで実装する方法を，ステップバイステップで解説する．単なる理論の説明にとどまらず，実際の日本のGDPデータを用いて，バブル崩壊後の経済構造の変化を検出する実践的な例も紹介する．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "私の名は穐谷といい，現在，慶應義塾大学商学部で計量経済学を専攻している．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "興味のある方はこちらを読んでもらえると嬉しい．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "時系列データを扱う上で，｢構造変化｣という概念は非常に重要である．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
   "手順・やり方": [
+   {
+    "quote": "F66 統計の推計方法が変わると、数字はどれだけ動くのか？",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "系列の段差の推定・接続の方法（平行移動・比率・三角修正）の比較",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "地域の購買力（所得を消費者物価地域差指数で割る、世帯の型の重み、住居の重みの掃引）",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "要因分解（住宅ストック・人口・世帯の小型化、LMDI）と都道府県パネル回帰（住宅・土地統計調査 2003〜2023年）",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "集計データの要因分解（対称型シフト・シェアで都道府県の差を産業構成と産業内に分け、分散の説明割合と東京圏への集中を比較",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "時系列クラスタリングと変化点（42魚種・65年の漁獲量の形を k-means で4つの型に分け、log 漁獲量の区分線形で変化点を BIC で推定、型別の減少の分解、漁業種類でも確認）",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "階層型の動的因子モデル（一般職業紹介状況の都道府県別の月次〈1990〜2026年〉を全国＋7地方の因子に分解",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "F155 分析の手順を変えると、答えはどこまで変わるか？",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "初期3本の作り直し（回帰・クラスタリング・時系列予測を今の手順でやり直すと、9つの点のうち変わったのは3つ",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "F171 人口ピラミッドの「形」は、いくつの型に分かれるか？",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "前年比どうしのずれ相関（ブロック並べ替え）・Newey–West 回帰・グレンジャー因果・Bai–Perron 型の構造変化（日銀 API のマネタリーベース・M2・銀行の貸出、月次1998〜2026年",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "F199 季節調整のやり方で、「景気の山」の時期は変わるのか？",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "全国の影響率の20年の推移と、同じ県×年のパネルに差の差・県別トレンド・隣り合う県の比較・合成コントロールを当てた比較と検出力（影響率は1.6%→23.2%、雇用への効果はどの方法でもはっきりせず、見つけられる最小の差は通常の効果の7〜14倍）",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "比べる群を作れない施策（大阪・関西万博と大阪府の日本人延べ宿泊者数）の効果を、前年比・中断時系列・合成対照・ベイズ構造時系列（CausalImpact 型）で比較、場所と時期のプラセボで方法を点検、周りの府県への波及、SQL Server 互換 SQL の DuckDB 照合、施策効果の報告ダッシュボード（架空の宿泊チェーン）",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "売上の変化を KPI ツリーで分けるときの落とし穴（ツリーの切り方・分ける順番・構成）を、架空の書店のシミュレーション（シンプソンのパラドックス、シャープレイ値・LMDI）、家計調査の値段と量・構成と率の分解（4つの方法）、商業動態統計の全店と既存店で確認、SQL Server 互換 SQL の DuckDB 照合、KPI ツリーのダッシュボード（架空の書店）",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "そのため、市場で構造変化が起きる可能性を予測する方法や、それを測定するための適切なデータ（特徴量）を選ぶことは、非常に重要な課題である",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "市場の構造変化を測定する方法は数多く提案されており、ここでは特にADF検定を応用したSADF検定について説明する",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ADF検定とは、時系列データに単位根が存在するかどうかを調べる方法で、単位根がある場合、そのデータは非定常（時間によって平均や分散が変化する性質）であり、単位根がない場合は定常（平均や分散が一定の性質）と判定される",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この方法により、局所的な単位根（急激な価格の上昇や下落）を検出することが可能になる",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ここで登場するのがsupF検定という強力な統計的手法だ．この検定は時系列データの中に潜む構造変化を科学的に検出する方法として評価されている．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "本記事では，このsupF検定をPythonで実装する方法を，ステップバイステップで解説する．単なる理論の説明にとどまらず，実際の日本のGDPデータを用いて，バブル崩壊後の経済構造の変化を検出する実践的な例も紹介する．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Method: Least Squares F-statistic: 234.5",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "# F統計量を格納するデータフレームを作成",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "# 構造変化点の候補点と得られたF統計量をデータフレームに格納する",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Method: Least Squares F-statistic: 96.64",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "本記事では，時系列データにおける構造変化を検出するための強力なツールであるsupF検定について，その理論的背景から実践的な実装方法まで詳しく解説した．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "ポリマス型人材は、AI成功のカギを握るのか",
     "url": "https://www.cio.com/article/4106194/%E6%99%82%E7%B3%BB%E5%88%97%E4%BA%88%E6%B8%AC%E3%82%92%E3%80%8C%E5%BD%93%E3%81%A6%E3%82%8B%E3%80%8D%E3%82%88%E3%82%8A%E3%80%8C%E4%BD%BF%E3%81%88%E3%82%8B%E3%80%8D%E5%BD%A2%E3%81%AB%E3%81%99%E3%82%8B.html",
@@ -347,15 +779,173 @@
     "first_seen": "2026-11-09"
    }
   ],
-  "SNS・note（X・検索結果の抜粋）": [
+  "SNS・note（note・検索結果の抜粋）": [
    {
-    "quote": "「何を調べたいか」を明確にすること。 業界トレンド先読み調査（1/4... 「何を調べたいか」を明確にすること。 業界トレンド先読み調査（1/4） ディープリサーチの真価は「知らなかった情報を掘ってくること」じゃない。 「構造変化・失敗事例・海外の先行事例」を一気に束ねて、打ち手まで出してくることにある。",
-    "url": "https://x.com/daifukujinji/status/2046333092584153597",
+    "quote": "市場パターンの構造変化：リスクとチャンス｜Dean4rmEdinburgh Dec 23, 2024 · 市場には、価格が元の水準に戻ろうとする動きが認められる平均回帰的なパターンと、価格が同じ方向へ動き続けるモーメンタム的なパターンの2つが存在する。これらのパターンが切り替わることを「構造変化」と呼び、市場の状態（レジーム）が変化していることを示している。 この構造 ...",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Pythonで挑む時系列分析：supF検定で見抜く経済構造変化 Aug 11, 2024 · 経済や金融の世界では，時として劇的な変化が起こる．オイルショックやバブル崩壊，金融危機など，これらの出来事は経済構造を根本から変えてしまうことがある．しかし，そのような変化点を特定することは非常に難しい課題である． ここで登場するのがsupF検定という強力な統計的手法だ ...",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
    }
   ],
-  "突き合わせ・推定": [
+  "失敗・落とし穴": [
+   {
+    "quote": "選択バイアスの補正（Heckman の2段階、集計データ版）",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "PDF の表の抽出（13通り）の精度評価・検算の自動化・読み間違いの検出率",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "指数の式の比較（ラスパイレス・パーシェ・フィッシャーなど8つの式、固定基準と連鎖、代替バイアスのブートストラップ）",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "テストの前の期間の値で調整する CUPED を差の差・回帰調整・層別と比較（SSDSE 1,729市区町村の模擬テストと架空サービスのシミュレーション）、前の期間の長さ・新規の割合・ウィンザー化、テスト中の値で調整する落とし穴、SQL Server 互換 SQL の照合と必要日数の計算ツール",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "売上の変化を KPI ツリーで分けるときの落とし穴（ツリーの切り方・分ける順番・構成）を、架空の書店のシミュレーション（シンプソンのパラドックス、シャープレイ値・LMDI）、家計調査の値段と量・構成と率の分解（4つの方法）、商業動態統計の全店と既存店で確認、SQL Server 互換 SQL の DuckDB 照合、KPI ツリーのダッシュボード（架空の書店）",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "集計の SQL でよくある誤り21個（JOIN の行の増え方・NULL・COUNT DISTINCT・日付と時間帯・ウィンドウ関数の範囲・整数の割り算）をわざと書き、商業動態統計と架空のネット書店の注文データ（シミュレーション）を DuckDB・SQLite に入れて、合計のずれと7つのテスト（照合・粒度・NULL・期間の網羅・小さなデータでの答え合わせ・値の範囲・エンジン間の一致）で見つかるかを確認、SQL Server 互換 SQL、集計チェック画面（架空の書店）",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "共通ビューの書き間違いは照合では見つからない",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "大きな誤りはすべて見つかり、+15%は消費者物価で9割・家計調査で2割（ふだんの揺れの差）",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "特に、予測時点では利用できない情報を誤って利用する「データリーク」について、実務上の注意点を整理します",
+    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "係数1-β/2によりCroston法の正のバイアス",
+    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "同じ誤りをするモデルを増やしても改善しない",
+    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "繰り返し売買法（Case–Shiller）・ヘドニック指数との比較・築年の補正",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "新旧の市町村の対応表（廃置分合の記録からのレコードリンケージ）・按分・扱い方による結果の違い",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "複数の事例をそろえたイベントスタディ・プラセボの帯・回復の基準の比較",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "F117 調査の回答率が下がると、結果はどれだけずれるか？",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "架空のスーパーで作った9本（KPI〜引き継ぎ）を、各回の結果ファイルから集めた63個の数字とコードの点検で振り返り、素朴なやり方と採用したやり方を同じものさしで比較、1枚の振り返りの報告を自動で作成（架空の会社）",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "日本損害保険協会の上位10事故と事故ごとの調査結果（2012〜2025年度、35事故）を、建設工事費デフレーターと住宅数で割り引き、事前に書いた計画（PLAN.md）に沿って比較",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "1つだけ直し忘れると照合で見つかるのは8割で、合計を変えない定義の直し忘れはすり抜け、境目のケースを入れた答え合わせは95%を見つけた",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "2001・2004年の高いケースは実績の扱いで+0〜+9%と幅があった",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "各フォルダにデータ・コード・図・結果と「このデータで言えないこと」まで",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Playground S6E10（航空会社の満足度予測、2026年10月）：結果は締め切り（10/31）後に記載",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "時系列データでは，パラメータに構造変化すなわちパラメータ値の変化が生じる可能性がある．たとえばオイルショックやバブル崩壊は変数間の相互関係を変えるため，パラメータ値の変化を引き起こしうる．仮に構造変化があったならば，こうしたパラメータ値のヘカを考慮したうえでモデルを推定しないと，誤ったモデルを推定していることになり，推定結果に歪みが生じる．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "後の推移にダイレクトな変化を及ぼすような場合、例えば、出国日本人の年次別推移に基",
+    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "これらの事例をみると、いずれも人為的な要因により大きく変",
+    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "リックな動向を加味した推移予測をどう行えばよいのか、事例を用いながら、数量化理論",
+    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
    {
     "quote": "以上の結果から、2050年における65歳以上の人口割合を推定すると、y＝ａｘ＋ｂ",
     "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
@@ -363,62 +953,74 @@
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "国立社会保障・人口問題研究所による推定は、単なるトレンド予測手法ではなく、",
+    "quote": "例えば、メーカーなどは需要予測に",
     "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
     "pass": 3,
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "口を推計するためには、①基準人口、②将来生残率、③将来の出生率、④将来の出生",
+    "quote": "例えば、スーパーなど",
     "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
     "pass": 3,
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "次に、指数回帰モデルによる推定を行ってみた",
+    "quote": "ばよいのか、具体的な事例を用いながら、以下に紹介する",
     "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
     "pass": 3,
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "推定式は、ｙ＝ｂｅax すなわち、",
+    "quote": "すると、以下のような回帰分析結果が得られる",
     "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
     "pass": 3,
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "表1.2.1 65歳以上の人口割合の年次推移（推定）",
+    "quote": "表2.1.4 回帰分析結果",
     "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
     "pass": 3,
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "日本の将来人口推計については、コーホート要因法という精緻な要因データに基づき",
+    "quote": "表2.1.5 年次別の回帰分析実行結果",
     "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
     "pass": 3,
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "どうであっただろうかを推定するため、以下に回帰分析による推定を行ってみることと",
+    "quote": "表2.2.3 回帰分析結果",
     "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
     "pass": 3,
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "上記の推定式に基づき、出国日本人の月別推移を推定したのが、図2.1.3である",
+    "quote": "表2.2.4 年次別の回帰分析実行結果",
     "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
     "pass": 3,
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "表2.2.4に基づき、交通事故死者数の月別推移を推定したのが、図2.2.3である",
+    "quote": "本論文では、具体的な事例を用いて、数量化理論Ⅰ類と呼ばれる多変量解析手法を用",
     "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
     "pass": 3,
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "1)国立社会保障・人口問題研究所：日本の将来推計人口",
+    "quote": "それらの手法のさらにきめ細かい活用事例等については、別の機会",
     "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "予測結果を業務上の意思決定や計画立案につなげたい方",
+    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "グループの定義、系列の並び、バッチ構成が結果に影響し得るため、再現可能な規則を固定する",
+    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
     "pass": 3,
     "first_seen": "2026-11-11"
    },
@@ -429,91 +1031,229 @@
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "外れ値の影響は二乗誤差より小さく、中央値の推定に対応する",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "「Auto」は候補構造やパラメータを探索することであり、適切な検証分割・周期・評価指標まで自動的に保証するもの",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "検証窓数 rolling-originの起点数",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "モデル間で日付範囲、対象系列、ホライズン、検証窓、指標、特徴量、探索予算を固定しなければ、リ",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "統計特徴量やD TW からクラスタID を作る 各学習窓内で再推定する",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "特徴抽出、標準化、次元圧縮、クラスタ中心は検証窓ごとに学習し直す",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Wの推定が不安定な場合は対角近似や縮小推定を使う",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "具体的には、ローリング検証やウォークフォワード検証と呼ばれる方法で、学習期間を少しずつ進めながら未来を複数回予測し、実運用に近い形で性能を見ます",
+    "quote": "例えば「当日の売上」から作った特徴量を予測に使ってしまうなど、時間の矢印を逆流させるミスが起きやすいです",
     "url": "https://www.cio.com/article/4106194/%E6%99%82%E7%B3%BB%E5%88%97%E4%BA%88%E6%B8%AC%E3%82%92%E3%80%8C%E5%BD%93%E3%81%A6%E3%82%8B%E3%80%8D%E3%82%88%E3%82%8A%E3%80%8C%E4%BD%BF%E3%81%88%E3%82%8B%E3%80%8D%E5%BD%A2%E3%81%AB%E3%81%99%E3%82%8B.html",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "堅牢なベースライン、時間に忠実な検証、ドリフトを前提にした監視、説明可能性、更新ルール",
+    "quote": "例えば広告費を増やした場合のシナリオ、価格を変えた場合のシナリオなど、予測を“もしも”の計画に変換できると、単なる数当てから一段上がります",
     "url": "https://www.cio.com/article/4106194/%E6%99%82%E7%B3%BB%E5%88%97%E4%BA%88%E6%B8%AC%E3%82%92%E3%80%8C%E5%BD%93%E3%81%A6%E3%82%8B%E3%80%8D%E3%82%88%E3%82%8A%E3%80%8C%E4%BD%BF%E3%81%88%E3%82%8B%E3%80%8D%E5%BD%A2%E3%81%AB%E3%81%99%E3%82%8B.html",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "帰無仮説 γ = 𝜃 = 0が 採択 され たら 、 構 造 変 化 な しと判断されます",
-    "url": "https://www.fbc.keio.ac.jp/~tyabu/keiryo/trend.pdf",
+    "quote": "AI利用を昇進条件に据えるのはアリ？アクセンチュアの事例から考える",
+    "url": "https://www.cio.com/article/4106194/%E6%99%82%E7%B3%BB%E5%88%97%E4%BA%88%E6%B8%AC%E3%82%92%E3%80%8C%E5%BD%93%E3%81%A6%E3%82%8B%E3%80%8D%E3%82%88%E3%82%8A%E3%80%8C%E4%BD%BF%E3%81%88%E3%82%8B%E3%80%8D%E5%BD%A2%E3%81%AB%E3%81%99%E3%82%8B.html",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "回帰分析は、時間を説明変数として最小二乗法でトレンドラインを推定します",
-    "url": "https://www.consulnote.com/articles/data-analysis/trend-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ステップ3: トレンドモデルの推定",
-    "url": "https://www.consulnote.com/articles/data-analysis/trend-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "推定したトレンドモデルをもとに将来の値を予測します",
-    "url": "https://www.consulnote.com/articles/data-analysis/trend-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "市場規模の推定: 業界データのトレンドから、ターゲット市場の将来規模を予測します",
+    "quote": "移動平均法、回帰分析、指数平滑法などの手法を目的に応じて使い分け、季節変動を適切に分離することで、信頼性の高い分析結果が得られます",
     "url": "https://www.consulnote.com/articles/data-analysis/trend-analysis/",
     "pass": 3,
     "first_seen": "2026-11-09"
    }
   ],
   "一次情報の探し方": [
+   {
+    "quote": "公的統計で交絡をそろえた効果の検証もしています",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "その前は損害保険会社の保険数理グループで、統計を使って保険引受のリスクを分析していました",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "統計検定2級・基本情報技術者",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "看板記事（公的データ × 手法をくわしく）",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "F21 公的統計の「いつもと違う動き」を自動で見つける",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "F66 統計の推計方法が変わると、数字はどれだけ動くのか？",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "F69 統計表の「-」は0なのか、欠測なのか？",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "F93 PDF の統計表を機械で読むと、どれくらい間違えるか？",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "PDF の表の抽出（13通り）の精度評価・検算の自動化・読み間違いの検出率",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "F115 統計の公表値から、元のばらつきをどこまで復元できるか？",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "要因分解（住宅ストック・人口・世帯の小型化、LMDI）と都道府県パネル回帰（住宅・土地統計調査 2003〜2023年）",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "GAM と折れ線回帰（民営借家の家賃と都心・駅からの距離、住宅・土地統計調査 2018・2023年）",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "財務省 貿易統計〈UN Comtrade 経由〉・IMF WEO・世界銀行、194か国×2000〜2024年）",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "天候ショックの回帰（前年同月差、Newey–West）と業態・品目・曜日の比較、月の固定効果つき地域パネル（商業動態統計×気象庁 日別値、2014〜2026年）",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "鉄道輸送統計調査 月次、2014〜2026年）",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "このADF検定の欠点を克服するために登場したのがSADF検定であり、ADF検定を可変ウィンドウ幅で繰り返し実施し、それぞれのウィンドウで得られるt値の最大値を採用する",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ") をスライドさせながら ADF 検定を繰り返し、各ウィンドウにおける検定統計量",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "その中で最大の統計量をSADF統計量として定義する：",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "このように、SADF検定では局所的なバブル（指数的価格上昇）の兆候を捕捉するため、スライディングウィンドウ上で繰り返しADF検定を実施し、その中で最も強い証拠（最大ADF統計量）を用いてバブルの発生を判定する",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "SADF検定に価格の時系列をそのまま適用した場合、価格が非常に大きな値や小さな値になった時に、その急激な変動が統計的に過大評価されることがある",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "また市場価格データは通常、非正規分布（偏りがある場合や長い尾を持つ）を示すことが多いが、対数価格に変換することで、データが正規分布に近い形になれば、統計的な検定や回帰分析を行う際に、標準的な正規分布を前提とした統計手法を適用しやすい",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ここで登場するのがsupF検定という強力な統計的手法だ．この検定は時系列データの中に潜む構造変化を科学的に検出する方法として評価されている．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "これらの情報を用いてF統計量を求めることが出来る．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "構造変化点は未知である場合が殆どであり，どの時点で生じても不思議ではない．したがって全ての構造変化点の候補でF検定を行ない，得られたF値の中で最大値を取るものをsupF統計量として用いる．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "得られたF値の中で最大のものをsupF統計量とする．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "# F統計量を格納するデータフレームを作成",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "f_stat = (ssr_0 - ssr_1) / (K + 1) / ssr_1 * (T - 2 * (K + 1)) # F統計量を計算する．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "# 構造変化点の候補点と得られたF統計量をデータフレームに格納する",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "print(f'sup F 統計量: {sup_f_stat:.02f}')",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "sup F 統計量: 9.25",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "sup F 統計量は9.25となり，構造変化点は1991年第1四半期と判明した．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "統計量が最も大きい値を取っていることがわかる．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "d_1991_growthは構造変化後，前期の成長率が今季の成長率に与える影響が約0.17%に変化したことを示している．ただし，統計的に有意ではない．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "不規則変動の4つの要素から組み立てられた決定論的因果関係モデルが採用されている",
     "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
@@ -664,15 +1404,103 @@
     "pass": 3,
     "first_seen": "2026-11-09"
    }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "「何を調べたいか」を明確にすること。 業界トレンド先読み調査（1/4... 「何を調べたいか」を明確にすること。 業界トレンド先読み調査（1/4） ディープリサーチの真価は「知らなかった情報を掘ってくること」じゃない。 「構造変化・失敗事例・海外の先行事例」を一気に束ねて、打ち手まで出してくることにある。",
+    "url": "https://x.com/daifukujinji/status/2046333092584153597",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://www.cio.com/article/4106194/%E6%99%82%E7%B3%BB%E5%88%97%E4%BA%88%E6%B8%AC%E3%82%92%E3%80%8C%E5%BD%93%E3%81%A6%E3%82%8B%E3%80%8D%E3%82%88%E3%82%8A%E3%80%8C%E4%BD%BF%E3%81%88%E3%82%8B%E3%80%8D%E5%BD%A2%E3%81%AB%E3%81%99%E3%82%8B.html",
+    "url": "https://github.com/takayuki-0127",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://www.nistep.go.jp/wp/wp-content/uploads/NISTEP-RM280-FullJ.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jil.go.jp/institute/siryo/2026/documents/0306.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://documents1.worldbank.org/curated/en/444931468332986409/pdf/578600JAPANESE067926B09784903532745.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://global.honda/jp/technical-review/PDF/022-1/Vol.22-1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nra.go.jp/data/000420108.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://exploratory.io/note/exploratory/Prophet-FAQ-3433248588798649/note_content/note.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bond.hexun.com/2013/shiborreversal/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.boj.or.jp/finsys/c_aft/basic_seminar/data/fsc1012b3.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.josteo.com/data/publications/guideline/2025_01.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://otexts.com/fppjp/toolbox.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oaktreecapital.com/docs/default-source/memos/translated-memos/is-it-a-bubble_jpn.pdf?sfvrsn=5f372866_1",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://postd.cc/branch-prediction-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mhlw.go.jp/content/10904750/001158816.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.dbj.jp/ricf/pdf/research/DBJ_EconomicsToday_47_03.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://otexts.com/fppjp/advanced.html#sec-VAR",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rde.ac/journal/view.php?doi=10.5395/rde.202",
+    "status": "ok",
+    "method": "browser"
    },
    {
     "url": "https://www.fbc.keio.ac.jp/~tyabu/keiryo/trend.pdf",
@@ -680,22 +1508,7 @@
     "method": "pdf"
    },
    {
-    "url": "https://support.minitab.com/ja-jp/minitab/help-and-how-to/statistical-modeling/time-series/how-to/trend-analysis/interpret-the-results/all-statistics-and-graphs/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.consulnote.com/articles/data-analysis/trend-analysis/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://otexts.com/fppjp/toolbox.html",
+    "url": "https://otexts.com/fppjp/decomposition.html",
     "status": "ok",
     "method": "http"
    },
@@ -705,34 +1518,19 @@
     "method": "http"
    },
    {
-    "url": "https://www.mi.u-tokyo.ac.jp/consortium2/pdf/4-4_literacy_level_note.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "url": "https://www.consulnote.com/articles/data-analysis/trend-analysis/",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://japan.eb.com/rg/article-03089500",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
     "url": "https://ntanet.org/wp-content/uploads/proceedings/2007/015-lee-forecasting-structural-breaks-2007-nta-proceedings.pdf",
     "status": "ok",
     "method": "pdf"
-   },
-   {
-    "url": "https://www.mdpi.com/2571-9394/8/5/86",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://rady.ucsd.edu/_files/faculty-research/timmermann/time-series.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://metricgate.com/blogs/workflow-for-detecting-structural-breaks/",
-    "status": "ok",
-    "method": "http"
    },
    {
     "url": "https://link.springer.com/article/10.1007/s00181-021-02137-w",
@@ -745,9 +1543,29 @@
     "method": "http"
    },
    {
-    "url": "https://x.com/daifukujinji/status/2046333092584153597",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://www.aptech.com/structural-breaks/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stata.com/features/overview/structural-breaks/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rady.ucsd.edu/_files/faculty-research/timmermann/time-series.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "status": "ok",
+    "method": "http"
    }
   ]
  },
@@ -755,19 +1573,19 @@
   {
    "query": "トレンドの折れ目（構造変化）の判定を少ない年数で決めない方法（折れ目の後の年数・2通りの推計を並べる・予測の当たりで比べる） site:note.com",
    "results": [
-    "https://www.cio.com/article/4106194/%E6%99%82%E7%B3%BB%E5%88%97%E4%BA%88%E6%B8%AC%E3%82%92%E3%80%8C%E5%BD%93%E3%81%A6%E3%82%8B%E3%80%8D%E3%82%88%E3%82%8A%E3%80%8C%E4%BD%BF%E3%81%88%E3%82%8B%E3%80%8D%E5%BD%A2%E3%81%AB%E3%81%99%E3%82%8B.html",
-    "https://www.fbc.keio.ac.jp/~tyabu/keiryo/trend.pdf",
-    "https://support.minitab.com/ja-jp/minitab/help-and-how-to/statistical-modeling/time-series/how-to/trend-analysis/interpret-the-results/all-statistics-and-graphs/",
-    "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
-    "https://www.consulnote.com/articles/data-analysis/trend-analysis/",
-    "https://otexts.com/fppjp/toolbox.html",
-    "https://wandb.ai/site/ja/articles/a-gentle-introduction-to-time-series-analysis-forecasting-ja/",
-    "https://www.mi.u-tokyo.ac.jp/consortium2/pdf/4-4_literacy_level_note.pdf",
-    "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
-    "https://note.com/keisei_akiya/n/nbc9d5a5cc487"
+    "https://github.com/takayuki-0127",
+    "https://www.nistep.go.jp/wp/wp-content/uploads/NISTEP-RM280-FullJ.pdf",
+    "https://www.jil.go.jp/institute/siryo/2026/documents/0306.pdf",
+    "https://documents1.worldbank.org/curated/en/444931468332986409/pdf/578600JAPANESE067926B09784903532745.pdf",
+    "https://global.honda/jp/technical-review/PDF/022-1/Vol.22-1.pdf",
+    "https://www.nra.go.jp/data/000420108.pdf",
+    "https://www.nedo.go.jp/content/100964138.pdf",
+    "https://www.mlit.go.jp/river/shishin_guideline/kankyo/tashizen/pdf/01_R04daikasenQA.pdf",
+    "https://minato.sip21c.org/ebhc-text.pdf",
+    "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -775,15 +1593,15 @@
   {
    "query": "トレンドの折れ目（構造変化）の判定を少ない年数で決めない方法（折れ目の後の年数・2通りの推計を並べる・予測の当たりで比べる） note",
    "results": [
-    "https://www.cio.com/article/4106194/%E6%99%82%E7%B3%BB%E5%88%97%E4%BA%88%E6%B8%AC%E3%82%92%E3%80%8C%E5%BD%93%E3%81%A6%E3%82%8B%E3%80%8D%E3%82%88%E3%82%8A%E3%80%8C%E4%BD%BF%E3%81%88%E3%82%8B%E3%80%8D%E5%BD%A2%E3%81%AB%E3%81%99%E3%82%8B.html",
-    "https://www.fbc.keio.ac.jp/~tyabu/keiryo/trend.pdf",
-    "https://support.minitab.com/ja-jp/minitab/help-and-how-to/statistical-modeling/time-series/how-to/trend-analysis/interpret-the-results/all-statistics-and-graphs/",
-    "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
-    "https://www.consulnote.com/articles/data-analysis/trend-analysis/",
+    "https://exploratory.io/note/exploratory/Prophet-FAQ-3433248588798649/note_content/note.html",
+    "https://bond.hexun.com/2013/shiborreversal/",
+    "https://www.boj.or.jp/finsys/c_aft/basic_seminar/data/fsc1012b3.pdf",
+    "https://www.josteo.com/data/publications/guideline/2025_01.pdf",
     "https://otexts.com/fppjp/toolbox.html",
-    "https://wandb.ai/site/ja/articles/a-gentle-introduction-to-time-series-analysis-forecasting-ja/",
-    "https://www.mi.u-tokyo.ac.jp/consortium2/pdf/4-4_literacy_level_note.pdf",
-    "https://www.docswell.com/s/mikiokubo/5X23G4-forecast"
+    "https://www.oaktreecapital.com/docs/default-source/memos/translated-memos/is-it-a-bubble_jpn.pdf?sfvrsn=5f372866_1",
+    "https://postd.cc/branch-prediction-2/",
+    "https://www.mhlw.go.jp/content/10904750/001158816.pdf",
+    "https://www.dbj.jp/ricf/pdf/research/DBJ_EconomicsToday_47_03.pdf"
    ],
    "engines": [
     "yahoo_jp"
@@ -793,15 +1611,15 @@
   {
    "query": "トレンドの折れ目（構造変化）の判定を少ない年数で決めない方法（折れ目の後の年数・2通りの推計を並べる・予測の当たりで比べる） やり方",
    "results": [
-    "https://www.cio.com/article/4106194/%E6%99%82%E7%B3%BB%E5%88%97%E4%BA%88%E6%B8%AC%E3%82%92%E3%80%8C%E5%BD%93%E3%81%A6%E3%82%8B%E3%80%8D%E3%82%88%E3%82%8A%E3%80%8C%E4%BD%BF%E3%81%88%E3%82%8B%E3%80%8D%E5%BD%A2%E3%81%AB%E3%81%99%E3%82%8B.html",
-    "https://www.fbc.keio.ac.jp/~tyabu/keiryo/trend.pdf",
-    "https://support.minitab.com/ja-jp/minitab/help-and-how-to/statistical-modeling/time-series/how-to/trend-analysis/interpret-the-results/all-statistics-and-graphs/",
-    "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
-    "https://www.consulnote.com/articles/data-analysis/trend-analysis/",
-    "https://otexts.com/fppjp/toolbox.html",
-    "https://wandb.ai/site/ja/articles/a-gentle-introduction-to-time-series-analysis-forecasting-ja/",
-    "https://www.mi.u-tokyo.ac.jp/consortium2/pdf/4-4_literacy_level_note.pdf",
-    "https://www.docswell.com/s/mikiokubo/5X23G4-forecast"
+    "https://exploratory.io/note/exploratory/Prophet-FAQ-3433248588798649/note_content/note.html",
+    "https://bond.hexun.com/2013/shiborreversal/",
+    "https://www.boj.or.jp/finsys/c_aft/basic_seminar/data/fsc1012b3.pdf",
+    "https://www.josteo.com/data/publications/guideline/2025_01.pdf",
+    "https://www.oaktreecapital.com/docs/default-source/memos/translated-memos/is-it-a-bubble_jpn.pdf?sfvrsn=5f372866_1",
+    "https://postd.cc/branch-prediction-2/",
+    "https://www.mhlw.go.jp/content/10904750/001158816.pdf",
+    "https://www.dbj.jp/ricf/pdf/research/DBJ_EconomicsToday_47_03.pdf",
+    "https://otexts.com/fppjp/VAR.html"
    ],
    "engines": [
     "yahoo_jp"
@@ -811,15 +1629,15 @@
   {
    "query": "トレンドの折れ目（構造変化）の判定を少ない年数で決めない方法（折れ目の後の年数・2通りの推計を並べる・予測の当たりで比べる） 事例",
    "results": [
-    "https://www.cio.com/article/4106194/%E6%99%82%E7%B3%BB%E5%88%97%E4%BA%88%E6%B8%AC%E3%82%92%E3%80%8C%E5%BD%93%E3%81%A6%E3%82%8B%E3%80%8D%E3%82%88%E3%82%8A%E3%80%8C%E4%BD%BF%E3%81%88%E3%82%8B%E3%80%8D%E5%BD%A2%E3%81%AB%E3%81%99%E3%82%8B.html",
+    "https://rde.ac/DOIx.php?id=10.5395/rde.202",
     "https://www.fbc.keio.ac.jp/~tyabu/keiryo/trend.pdf",
-    "https://support.minitab.com/ja-jp/minitab/help-and-how-to/statistical-modeling/time-series/how-to/trend-analysis/interpret-the-results/all-statistics-and-graphs/",
-    "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
-    "https://www.consulnote.com/articles/data-analysis/trend-analysis/",
-    "https://otexts.com/fppjp/toolbox.html",
+    "https://www.youtube.com/watch?v=5dPO_Xhvfqw",
+    "https://otexts.com/fppjp/decomposition.html",
     "https://wandb.ai/site/ja/articles/a-gentle-introduction-to-time-series-analysis-forecasting-ja/",
-    "https://www.mi.u-tokyo.ac.jp/consortium2/pdf/4-4_literacy_level_note.pdf",
-    "https://www.docswell.com/s/mikiokubo/5X23G4-forecast"
+    "https://www.consulnote.com/articles/data-analysis/trend-analysis/",
+    "https://japan.eb.com/rg/article-03089500",
+    "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "https://cdp.com/ja/glossary/predictive-analytics/"
    ],
    "engines": [
     "yahoo_jp"
@@ -830,70 +1648,67 @@
    "query": "structural break detection short sample after break trend specification comparison forecast performance",
    "results": [
     "https://ntanet.org/wp-content/uploads/proceedings/2007/015-lee-forecasting-structural-breaks-2007-nta-proceedings.pdf",
-    "https://www.mdpi.com/2571-9394/8/5/86",
-    "https://rady.ucsd.edu/_files/faculty-research/timmermann/time-series.pdf",
-    "https://metricgate.com/blogs/workflow-for-detecting-structural-breaks/",
     "https://link.springer.com/article/10.1007/s00181-021-02137-w",
     "https://r-statistics.co/Forecasting-Structural-Breaks-in-R.html",
-    "https://en.wikipedia.org/wiki/Structural_break",
     "https://www.aptech.com/structural-breaks/",
-    "https://medium.com/@simomenaldo/structural-break-and-change-point-detection-in-financial-time-series-584172ffa805",
-    "https://journals.sagepub.com/doi/10.1177/1536867X251365449"
+    "https://www.stata.com/features/overview/structural-breaks/",
+    "https://rady.ucsd.edu/_files/faculty-research/timmermann/time-series.pdf",
+    "https://faculty.washington.edu/ezivot/research/paper_rvrs4.pdf",
+    "https://en.wikipedia.org/wiki/Structural_break",
+    "https://docs.iza.org/dp1196.pdf",
+    "https://www.mdpi.com/2571-9394/8/5/86"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 13
+   "n_hits": 14
   },
   {
    "query": "site:note.com トレンドの折れ目（構造変化）の判定を少ない年数で決めない方法（折れ目の後の年数・2通りの推計を並べる・予測の当たりで比べる）",
    "results": [
-    "https://note.com/hirokimiyano/n/n95e830c836a2",
-    "https://note.com/shijo_rashinban/n/nc86ff10906f3",
-    "https://note.com/plusaplusq/n/nd349d229da1d",
-    "https://note.com/tata_15/n/n11ebe7d5b8be",
-    "https://note.com/tatsuya_sabato/n/na37816fa37c3",
-    "https://note.com/willplion/n/n18d804d15cf0",
-    "https://note.com/bunkichi_kujo/n/ne0256ee523b7",
-    "https://note.com/lucid_lotus6287/n/n2f925545ae6d",
-    "https://note.com/game_system_alex/n/n6eee876abb51",
-    "https://note.com/fumi_shingai/n/n72b979dab5f4"
+    "https://note.com/fair_godwit545/n/n9302047d2880",
+    "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "https://note.com/miiichii/n/nb7f715f4d180",
+    "https://note.com/baron717/n/n8627b111af72",
+    "https://note.com/ai_business_riko/n/n3a61933c172c",
+    "https://note.com/hiroshi_gomi/n/n244c6a44f6b4",
+    "https://note.com/1pips_1pips_/n/na3dff1b17e6d"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 8
   },
   {
    "query": "site:x.com トレンドの折れ目（構造変化）の判定を少ない年数で決めない方法（折れ目の後の年数・2通りの推計を並べる・予測の当たりで比べる）",
    "results": [
-    "https://x.com/demio_se",
     "https://x.com/S_to_the_Second",
-    "https://x.com/daifukujinji/status/2046333092584153597",
-    "https://help.x.com/ja/using-x/x-trending-faqs",
-    "https://x.com/SokendaiU/status/2094592164395352413",
     "https://x.com/FOTHERS97/status/2072152590217834539",
-    "https://x.com/naokinish/status/2047070131931820309",
-    "https://x.com/higeprin9/status/2103300654727057424",
-    "https://x.com/saitamaestate/status/2047097954465722428"
+    "https://x.com/FOREXEXCHANGE1/status/2104843622822629668",
+    "https://help.x.com/ja/using-x/x-trending-faqs",
+    "https://x.com/NAOYA_Nfx/status/2055253502985642489",
+    "https://x.com/shindesu7/status/2123015085056835590",
+    "https://x.com/fx_RTZ/status/2088922569961505156",
+    "https://x.com/hiro_fx1218/status/2016632378488226085"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 8
   },
   {
    "query": "site:linkedin.com トレンドの折れ目（構造変化）の判定を少ない年数で決めない方法（折れ目の後の年数・2通りの推計を並べる・予測の当たりで比べる）",
    "results": [
-    "https://jp.linkedin.com/pulse/trends-changes-prediction-fabio-alexandre-vieira?tl=ja",
     "https://jp.linkedin.com/pulse/google-analytics-introduces-trend-change-hog6c?tl=ja",
-    "https://jp.linkedin.com/pulse/google-analytics-february-13-update-trend-change-detection-koli-ij0xc?tl=ja",
+    "https://jp.linkedin.com/pulse/successful-innovation-trend-forecasting-defying-making-gerondeau?tl=ja",
     "https://www.linkedin.com/posts/activity-7505514369603018752-FsPz",
     "https://www.linkedin.com/posts/章秀-新家-83aa1533b_1343-売上とライフサイクル-トレンドと利益の構造を読み解く戦略-1-18-activity-7447919107145961472--jum",
-    "https://jp.linkedin.com/pulse/successful-innovation-trend-forecasting-defying-making-gerondeau?tl=ja",
+    "https://jp.linkedin.com/pulse/google-analytics-february-13-update-trend-change-detection-koli-ij0xc?tl=ja",
+    "https://jp.linkedin.com/pulse/data-lineage-challenges-trends-2025-part-1-why-how-steenbeek-kskae?tl=ja",
     "https://jp.linkedin.com/pulse/impact-technology-structural-due-diligence-zyobc?tl=ja"
    ],
    "engines": [
@@ -904,12 +1719,12 @@
   {
    "query": "site:facebook.com トレンドの折れ目（構造変化）の判定を少ない年数で決めない方法（折れ目の後の年数・2通りの推計を並べる・予測の当たりで比べる）",
    "results": [
+    "https://www.facebook.com/groups/740906468011602/",
     "https://www.facebook.com/groups/332629670201418/posts/3533083813489305/",
-    "https://www.facebook.com/ActivePropertyManagement/posts/アーキトレンドの耐震診断使ってみたいつもはホームズ君を使うのだけれど今回はアーキトレンドの耐震診断を使ってみた操作に慣れないせいかちょっとぎこちないが業務支援し/1323095072141340/",
-    "https://www.facebook.com/gbrc.or/posts/耐震耐久性調査室では2022年7月より鉄筋コンクリート造建築物の構造体の耐用年数評価業務を開始いたしました詳しくはこちらhttpswwwgbrcorjpbuil/579478033561028/",
     "https://www.facebook.com/tochitatebuilding/photos/この度貸し倉庫貸し工場caseの新着記事倉庫と工場の耐用年数の知識構造別の寿命や修繕の違いをアップ致しました今回の記事では倉庫工場の耐用年数各構造による耐用年数/2347256515570315/",
-    "https://www.facebook.com/mikagecpa/photos/フローチャート付固定資産を修繕した場合の税務上の判定基準資本的支出収益的支出会計処理勘定所有する固定資産に修繕や改修を行った場合の会計処理のお話ですこの場合支出/2352506561550345/",
-    "https://www.facebook.com/shinkenh/posts/6月25日水よりスタートする-耐震等級3-短期集中実践塾architrend-zero版第4期講師ms構造設計-土居-守-氏全12回約5カ月にわたり建築cadソ/1143077757835477/",
+    "https://www.facebook.com/gbrc.or/posts/耐震耐久性調査室では2022年7月より鉄筋コンクリート造建築物の構造体の耐用年数評価業務を開始いたしました詳しくはこちらhttpswwwgbrcorjpbuil/579478033561028/",
+    "https://www.facebook.com/ActivePropertyManagement/posts/アーキトレンドの耐震診断使ってみたいつもはホームズ君を使うのだけれど今回はアーキトレンドの耐震診断を使ってみた操作に慣れないせいかちょっとぎこちないが業務支援し/1323095072141340/",
+    "https://www.facebook.com/reel/930332869402002/",
     "https://www.facebook.com/creacross.fudousan/videos/同じ価格同じ利回りでも残るお金は同じとは限りません収益物件で見落とされやすいのが物件そのものではなく融資条件です築年数や構造によって借入年数や必要な頭金が変わり/1045843821659613/"
    ],
    "engines": [
@@ -920,15 +1735,15 @@
   {
    "query": "トレンドの折れ目（構造変化）の判定を少ない年数で決めない方法（折れ目の後の年数・2通りの推計を並べる・予測の当たりで比べる） note 社長",
    "results": [
-    "https://www.cio.com/article/4106194/%E6%99%82%E7%B3%BB%E5%88%97%E4%BA%88%E6%B8%AC%E3%82%92%E3%80%8C%E5%BD%93%E3%81%A6%E3%82%8B%E3%80%8D%E3%82%88%E3%82%8A%E3%80%8C%E4%BD%BF%E3%81%88%E3%82%8B%E3%80%8D%E5%BD%A2%E3%81%AB%E3%81%99%E3%82%8B.html",
+    "https://rde.ac/DOIx.php?id=10.5395/rde.202",
     "https://www.fbc.keio.ac.jp/~tyabu/keiryo/trend.pdf",
-    "https://support.minitab.com/ja-jp/minitab/help-and-how-to/statistical-modeling/time-series/how-to/trend-analysis/interpret-the-results/all-statistics-and-graphs/",
-    "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
-    "https://www.consulnote.com/articles/data-analysis/trend-analysis/",
-    "https://otexts.com/fppjp/toolbox.html",
+    "https://www.youtube.com/watch?v=5dPO_Xhvfqw",
+    "https://otexts.com/fppjp/decomposition.html",
     "https://wandb.ai/site/ja/articles/a-gentle-introduction-to-time-series-analysis-forecasting-ja/",
-    "https://www.mi.u-tokyo.ac.jp/consortium2/pdf/4-4_literacy_level_note.pdf",
-    "https://www.docswell.com/s/mikiokubo/5X23G4-forecast"
+    "https://www.consulnote.com/articles/data-analysis/trend-analysis/",
+    "https://japan.eb.com/rg/article-03089500",
+    "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "https://cdp.com/ja/glossary/predictive-analytics/"
    ],
    "engines": [
     "yahoo_jp"
@@ -938,15 +1753,15 @@
   {
    "query": "トレンドの折れ目（構造変化）の判定を少ない年数で決めない方法（折れ目の後の年数・2通りの推計を並べる・予測の当たりで比べる） X 投稿",
    "results": [
-    "https://www.cio.com/article/4106194/%E6%99%82%E7%B3%BB%E5%88%97%E4%BA%88%E6%B8%AC%E3%82%92%E3%80%8C%E5%BD%93%E3%81%A6%E3%82%8B%E3%80%8D%E3%82%88%E3%82%8A%E3%80%8C%E4%BD%BF%E3%81%88%E3%82%8B%E3%80%8D%E5%BD%A2%E3%81%AB%E3%81%99%E3%82%8B.html",
-    "https://www.fbc.keio.ac.jp/~tyabu/keiryo/trend.pdf",
-    "https://support.minitab.com/ja-jp/minitab/help-and-how-to/statistical-modeling/time-series/how-to/trend-analysis/interpret-the-results/all-statistics-and-graphs/",
-    "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
-    "https://www.consulnote.com/articles/data-analysis/trend-analysis/",
-    "https://otexts.com/fppjp/toolbox.html",
-    "https://wandb.ai/site/ja/articles/a-gentle-introduction-to-time-series-analysis-forecasting-ja/",
-    "https://www.mi.u-tokyo.ac.jp/consortium2/pdf/4-4_literacy_level_note.pdf",
-    "https://www.docswell.com/s/mikiokubo/5X23G4-forecast"
+    "https://exploratory.io/note/exploratory/Prophet-FAQ-3433248588798649/note_content/note.html",
+    "https://bond.hexun.com/2013/shiborreversal/",
+    "https://www.boj.or.jp/finsys/c_aft/basic_seminar/data/fsc1012b3.pdf",
+    "https://www.josteo.com/data/publications/guideline/2025_01.pdf",
+    "https://www.oaktreecapital.com/docs/default-source/memos/translated-memos/is-it-a-bubble_jpn.pdf?sfvrsn=5f372866_1",
+    "https://postd.cc/branch-prediction-2/",
+    "https://www.mhlw.go.jp/content/10904750/001158816.pdf",
+    "https://www.dbj.jp/ricf/pdf/research/DBJ_EconomicsToday_47_03.pdf",
+    "https://otexts.com/fppjp/VAR.html"
    ],
    "engines": [
     "yahoo_jp"
@@ -956,16 +1771,16 @@
   {
    "query": "structural break detection short sample after break trend specification comparison forecast performance site:linkedin.com",
    "results": [
+    "https://www.linkedin.com/top-content/project-management/data-analysis-for-project-managers/anomaly-detection-in-project-data-sets/",
+    "https://www.linkedin.com/pulse/temporal-convolutional-networks-tcn-return-prediction-adam-darmanin-icmae",
     "https://www.linkedin.com/posts/joshuachan-econ_econometrics-bayesianstatistics-macroeconomics-activity-7513210350742200320-F0KX",
-    "https://www.linkedin.com/posts/akhil-sharma-datasmartness_ewma-timeseriesanalysis-forecasting-activity-7379452864986931200-Ktbz",
-    "https://de.linkedin.com/company/3d-statistical-learning",
-    "https://www.linkedin.com/in/gabriel-deo",
-    "https://www.linkedin.com/in/nathanielassayag/en",
-    "https://www.linkedin.com/in/amir-hermidas",
-    "https://www.linkedin.com/in/maiydat",
-    "https://www.linkedin.com/posts/quantitative-finance-institute_quantfinance-timeseries-machinelearning-activity-7481961752578904064-b7Db",
-    "https://www.linkedin.com/in/msaedi",
-    "https://www.linkedin.com/in/fred-viole-9481278"
+    "https://www.linkedin.com/top-content/marketing/analyzing-consumer-insights/behavioral-trend-identification/",
+    "https://www.linkedin.com/posts/navnoorbawa_polymarket-prediction-system-v2-from-100-activity-7409996175313137664-hHEF",
+    "https://www.linkedin.com/posts/christoffer-thimsen_machinelearning-timeseries-quantfinance-activity-7520514328026963968-eOq3",
+    "https://www.linkedin.com/top-content/training-development/data-analysis-skills-training/identifying-trends-and-patterns-in-data/",
+    "https://www.linkedin.com/posts/pydataamsterdam_pydata-bayesianinference-timeseries-activity-7459535279868166145-hkIa",
+    "https://ca.linkedin.com/in/zhongfang-he-phd-frm-401b6513",
+    "https://de.linkedin.com/in/mvoassis"
    ],
    "engines": [
     "ddgs:google",
@@ -976,497 +1791,765 @@
  ],
  "missing": {},
  "new_this_run": {
-  "失敗・落とし穴": [
+  "突き合わせ・推定": [
    {
-    "quote": "特に、予測時点では利用できない情報を誤って利用する「データリーク」について、実務上の注意点を整理します",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "公的統計で交絡をそろえた効果の検証もしています",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "係数1-β/2によりCroston法の正のバイアス",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "因果フォレスト・効果の異質性の検証（BLP・GATES）・プラセボ",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "同じ誤りをするモデルを増やしても改善しない",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "小地域推定（Fay–Herriot モデル・経験ベイズ）",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "F45 将来人口の推計は、自分で再現できるか？",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "シフトシェア（バーティク）操作変数・Rotemberg 重み・事前トレンドの検証",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "F66 統計の推計方法が変わると、数字はどれだけ動くのか？",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "系列の段差の推定・接続の方法（平行移動・比率・三角修正）の比較",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "F89 最低賃金の効果、これまでの推定をまとめると？",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "メタ分析（固定効果・ランダム効果・フォレストプロット）・推定値の選び方の感度・検出力",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "区間打ち切りの生存分析（Turnbull 推定・区間尤度のパラメトリック・比例ハザード）",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "階級別の度数からの分布の推定（区間の最尤推定・単調スプライン＋パレート、公表値との答え合わせ、階級の粗さとシミュレーション）",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "推定のまとめ直し（6本の記事の23の推定を共通の単位に換算、都道府県パネルの再推定、比べ方ごとの整理）",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "手法のまとめ直し（差の差・県境のペア比較・因果フォレスト・メタ分析の17の推定を共通の単位に換算し、使えた変動と検出力を比較）",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "空間ブロック交差検証の見直し（地価・出生率・気温で4つのモデルをランダム・ブロック・都道府県ごと・緩衝帯で比較、これまでの記事の数字を横並び）",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "規模の遷移行列（マルコフ連鎖）と2025年センサスでの予測検証、シフトシェア（農林業センサス 構造動態の相関表、2005〜2020年）",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "とし、対抗仮説",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "検定量は、回帰式から推定された",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "値であり、推定値を",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "時系列中の単一のバブルの発生を検出する手法のSADF検定では、帰無仮説 (",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ")（単位根あり、非定常）と対立仮説 (",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "時系列データでは，パラメータに構造変化すなわちパラメータ値の変化が生じる可能性がある．たとえばオイルショックやバブル崩壊は変数間の相互関係を変えるため，パラメータ値の変化を引き起こしうる．仮に構造変化があったならば，こうしたパラメータ値のヘカを考慮したうえでモデルを推定しないと，誤ったモデルを推定していることになり，推定結果に歪みが生じる．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "前半期間と後半期間のパラメータ値が構造変化によって異なっていれば，構造変化があるといえる．したがって，仮説を次のように設定する．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "帰無仮説はパラメータには構造変化ない事を示し，対立仮説は少なくとも1つのパラメータに構造変化がある事を示す．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "式(3)は対立仮説が正しい．つまり構造変化があるとした制約のないモデルである．この式を推定することで，対立仮説が正しいもとでの残差2乗和",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "帰無仮説が正しい．つまり構造変化がないとした制約のあるモデルは式(1)である．この式を推定することで，残差2乗和",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "なので，5%の有意水準で帰無仮説",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "を棄却し，対立仮説",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "構造変化点を1991Q1としてOLS推定",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
    }
   ],
-  "実例": [
+  "SNS・note（note・本文）": [
    {
-    "quote": "後の推移にダイレクトな変化を及ぼすような場合、例えば、出国日本人の年次別推移に基",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "市場パターンの構造変化：リスクとチャンス｜Dean4rmEdinburgh",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "これらの事例をみると、いずれも人為的な要因により大きく変",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "市場には、価格が元の水準に戻ろうとする動きが認められる平均回帰的なパターンと、価格が同じ方向へ動き続けるモーメンタム的なパターンの2つが存在する。これらのパターンが切り替わることを「構造変化」と呼び、市場の状態（レジーム）が変化していることを示している。",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "リックな動向を加味した推移予測をどう行えばよいのか、事例を用いながら、数量化理論",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "この構造変化は、投資戦略において大きなチャンスを生む一方で、重大なリスクを伴う可能性を伴う。そのため、市場で構造変化が起きる可能性を予測する方法や、それを測定するための適切なデータ（特徴量）を選ぶことは、非常に重要な課題である。",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "以上の結果から、2050年における65歳以上の人口割合を推定すると、y＝ａｘ＋ｂ",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "市場の構造変化を測定する方法は数多く提案されており、ここでは特にADF検定を応用したSADF検定について説明する。",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "例えば、メーカーなどは需要予測に",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "ADF検定とは、時系列データに単位根が存在するかどうかを調べる方法で、単位根がある場合、そのデータは非定常（時間によって平均や分散が変化する性質）であり、単位根がない場合は定常（平均や分散が一定の性質）と判定される。ただし、ADF検定はデータ全体を対象にするため、バブルのような局所的な変化には対応しづらい。",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "例えば、スーパーなど",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "このADF検定の欠点を克服するために登場したのがSADF検定であり、ADF検定を可変ウィンドウ幅で繰り返し実施し、それぞれのウィンドウで得られるt値の最大値を採用する。この方法により、局所的な単位根（急激な価格の上昇や下落）を検出することが可能になる。",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "ばよいのか、具体的な事例を用いながら、以下に紹介する",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "SADF検定は、通常のADF検定では見逃されがちな局所的な変動を捉えるための強力なツールである。",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "すると、以下のような回帰分析結果が得られる",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "ADF検定:Augmented Dickey-Fuller Test",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "表2.1.4 回帰分析結果",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "Pythonで挑む時系列分析：supF検定で見抜く経済構造変化｜穐谷 慶成",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "表2.1.5 年次別の回帰分析実行結果",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "Pythonで挑む時系列分析：supF検定で見抜く経済構造変化",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "表2.2.3 回帰分析結果",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "経済や金融の世界では，時として劇的な変化が起こる．オイルショックやバブル崩壊，金融危機など，これらの出来事は経済構造を根本から変えてしまうことがある．しかし，そのような変化点を特定することは非常に難しい課題である．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "表2.2.4 年次別の回帰分析実行結果",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "ここで登場するのがsupF検定という強力な統計的手法だ．この検定は時系列データの中に潜む構造変化を科学的に検出する方法として評価されている．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "本論文では、具体的な事例を用いて、数量化理論Ⅰ類と呼ばれる多変量解析手法を用",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "本記事では，このsupF検定をPythonで実装する方法を，ステップバイステップで解説する．単なる理論の説明にとどまらず，実際の日本のGDPデータを用いて，バブル崩壊後の経済構造の変化を検出する実践的な例も紹介する．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "それらの手法のさらにきめ細かい活用事例等については、別の機会",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "私の名は穐谷といい，現在，慶應義塾大学商学部で計量経済学を専攻している．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "予測結果を業務上の意思決定や計画立案につなげたい方",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "興味のある方はこちらを読んでもらえると嬉しい．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "グループの定義、系列の並び、バッチ構成が結果に影響し得るため、再現可能な規則を固定する",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "時系列データを扱う上で，｢構造変化｣という概念は非常に重要である．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
     "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "検証データ上で、例えば二乗誤差を最小にする重みを求める",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
-    "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    }
   ],
   "手順・やり方": [
    {
-    "quote": "ポリマス型人材は、AI成功のカギを握るのか",
-    "url": "https://www.cio.com/article/4106194/%E6%99%82%E7%B3%BB%E5%88%97%E4%BA%88%E6%B8%AC%E3%82%92%E3%80%8C%E5%BD%93%E3%81%A6%E3%82%8B%E3%80%8D%E3%82%88%E3%82%8A%E3%80%8C%E4%BD%BF%E3%81%88%E3%82%8B%E3%80%8D%E5%BD%A2%E3%81%AB%E3%81%99%E3%82%8B.html",
+    "quote": "F66 統計の推計方法が変わると、数字はどれだけ動くのか？",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "しかし、これらの方法は、保険業界",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "系列の段差の推定・接続の方法（平行移動・比率・三角修正）の比較",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "１．年次データを使用した時系列回帰による予測方法",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "地域の購買力（所得を消費者物価地域差指数で割る、世帯の型の重み、住居の重みの掃引）",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "しかしながら、これらのマクロ的な予測方法は、企業が行う日々の生産活動やサービ",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "要因分解（住宅ストック・人口・世帯の小型化、LMDI）と都道府県パネル回帰（住宅・土地統計調査 2003〜2023年）",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "２．月次データを使用した時系列回帰による予測方法",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "集計データの要因分解（対称型シフト・シェアで都道府県の差を産業構成と産業内に分け、分散の説明割合と東京圏への集中を比較",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "「2.1 出国日本人の予測手法」と同様な方法によって、以下に交通事故死者数の",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "時系列クラスタリングと変化点（42魚種・65年の漁獲量の形を k-means で4つの型に分け、log 漁獲量の区分線形で変化点を BIC で推定、型別の減少の分解、漁業種類でも確認）",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "た重回帰分析手法も行ってみるというように、双方からアプローチするという方法がと",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "階層型の動的因子モデル（一般職業紹介状況の都道府県別の月次〈1990〜2026年〉を全国＋7地方の因子に分解",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "エージェントスキル：自律型 AI が変える最適化とサプライチェーンの未来",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "F155 分析の手順を変えると、答えはどこまで変わるか？",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "季節振幅が水準によらずほぼ一定なら加法型を用いる",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "初期3本の作り直し（回帰・クラスタリング・時系列予測を今の手順でやり直すと、9つの点のうち変わったのは3つ",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "月次データの年周期ならL=12、日次データの週周期ならL=7が典型である",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "F171 人口ピラミッドの「形」は、いくつの型に分かれるか？",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "加法型との優劣はrolling-originで決める",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "前年比どうしのずれ相関（ブロック並べ替え）・Newey–West 回帰・グレンジャー因果・Bai–Perron 型の構造変化（日銀 API のマネタリーベース・M2・銀行の貸出、月次1998〜2026年",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "DeepAR：多数系列を共有する自己回帰型確率予測",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "F199 季節調整のやり方で、「景気の山」の時期は変わるのか？",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "T5型モデルは過去トークンから次トークンの分布を学習する",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "全国の影響率の20年の推移と、同じ県×年のパネルに差の差・県別トレンド・隣り合う県の比較・合成コントロールを当てた比較と検出力（影響率は1.6%→23.2%、雇用への効果はどの方法でもはっきりせず、見つけられる最小の差は通常の効果の7〜14倍）",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "Transform er（T5）型",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "比べる群を作れない施策（大阪・関西万博と大阪府の日本人延べ宿泊者数）の効果を、前年比・中断時系列・合成対照・ベイズ構造時系列（CausalImpact 型）で比較、場所と時期のプラセボで方法を点検、周りの府県への波及、SQL Server 互換 SQL の DuckDB 照合、施策効果の報告ダッシュボード（架空の宿泊チェーン）",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "自動選択型の統計モデル：AutoETS・AutoCES・AutoTBATS・AutoMFLES",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "売上の変化を KPI ツリーで分けるときの落とし穴（ツリーの切り方・分ける順番・構成）を、架空の書店のシミュレーション（シンプソンのパラドックス、シャープレイ値・LMDI）、家計調査の値段と量・構成と率の分解（4つの方法）、商業動態統計の全店と既存店で確認、SQL Server 互換 SQL の DuckDB 照合、KPI ツリーのダッシュボード（架空の書店）",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "D irectTab ular、PerStep Tab u lar、RecursiveTab ular",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "そのため、市場で構造変化が起きる可能性を予測する方法や、それを測定するための適切なデータ（特徴量）を選ぶことは、非常に重要な課題である",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "全将来行で一つの表形式回帰器を共有する直接型",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "市場の構造変化を測定する方法は数多く提案されており、ここでは特にADF検定を応用したSADF検定について説明する",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "ホライズンの各ステップに専用回帰器を学習する",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "ADF検定とは、時系列データに単位根が存在するかどうかを調べる方法で、単位根がある場合、そのデータは非定常（時間によって平均や分散が変化する性質）であり、単位根がない場合は定常（平均や分散が一定の性質）と判定される",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "R N N によるグローバル自己回帰型確率予測",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "この方法により、局所的な単位根（急激な価格の上昇や下落）を検出することが可能になる",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "トークン型、共変量対応パッチ型、可観測性向け確率Transform erの事前学習モデル",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "ここで登場するのがsupF検定という強力な統計的手法だ．この検定は時系列データの中に潜む構造変化を科学的に検出する方法として評価されている．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "静的、未来既知、過去観測を分け、予測時に同じ方法で入手できることを確認する",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "本記事では，このsupF検定をPythonで実装する方法を，ステップバイステップで解説する．単なる理論の説明にとどまらず，実際の日本のGDPデータを用いて，バブル崩壊後の経済構造の変化を検出する実践的な例も紹介する．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "同じ「共変量対応」でも、モデル内部への統合方法は異なる",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "Method: Least Squares F-statistic: 234.5",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "# F統計量を格納するデータフレームを作成",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "# 構造変化点の候補点と得られたF統計量をデータフレームに格納する",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Method: Least Squares F-statistic: 96.64",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "本記事では，時系列データにおける構造変化を検出するための強力なツールであるsupF検定について，その理論的背景から実践的な実装方法まで詳しく解説した．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
    }
   ],
-  "突き合わせ・推定": [
+  "SNS・note（note・検索結果の抜粋）": [
    {
-    "quote": "以上の結果から、2050年における65歳以上の人口割合を推定すると、y＝ａｘ＋ｂ",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "市場パターンの構造変化：リスクとチャンス｜Dean4rmEdinburgh Dec 23, 2024 · 市場には、価格が元の水準に戻ろうとする動きが認められる平均回帰的なパターンと、価格が同じ方向へ動き続けるモーメンタム的なパターンの2つが存在する。これらのパターンが切り替わることを「構造変化」と呼び、市場の状態（レジーム）が変化していることを示している。 この構造 ...",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "国立社会保障・人口問題研究所による推定は、単なるトレンド予測手法ではなく、",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "Pythonで挑む時系列分析：supF検定で見抜く経済構造変化 Aug 11, 2024 · 経済や金融の世界では，時として劇的な変化が起こる．オイルショックやバブル崩壊，金融危機など，これらの出来事は経済構造を根本から変えてしまうことがある．しかし，そのような変化点を特定することは非常に難しい課題である． ここで登場するのがsupF検定という強力な統計的手法だ ...",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "選択バイアスの補正（Heckman の2段階、集計データ版）",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "口を推計するためには、①基準人口、②将来生残率、③将来の出生率、④将来の出生",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "PDF の表の抽出（13通り）の精度評価・検算の自動化・読み間違いの検出率",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "次に、指数回帰モデルによる推定を行ってみた",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "指数の式の比較（ラスパイレス・パーシェ・フィッシャーなど8つの式、固定基準と連鎖、代替バイアスのブートストラップ）",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "推定式は、ｙ＝ｂｅax すなわち、",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "テストの前の期間の値で調整する CUPED を差の差・回帰調整・層別と比較（SSDSE 1,729市区町村の模擬テストと架空サービスのシミュレーション）、前の期間の長さ・新規の割合・ウィンザー化、テスト中の値で調整する落とし穴、SQL Server 互換 SQL の照合と必要日数の計算ツール",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "表1.2.1 65歳以上の人口割合の年次推移（推定）",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "売上の変化を KPI ツリーで分けるときの落とし穴（ツリーの切り方・分ける順番・構成）を、架空の書店のシミュレーション（シンプソンのパラドックス、シャープレイ値・LMDI）、家計調査の値段と量・構成と率の分解（4つの方法）、商業動態統計の全店と既存店で確認、SQL Server 互換 SQL の DuckDB 照合、KPI ツリーのダッシュボード（架空の書店）",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "日本の将来人口推計については、コーホート要因法という精緻な要因データに基づき",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "集計の SQL でよくある誤り21個（JOIN の行の増え方・NULL・COUNT DISTINCT・日付と時間帯・ウィンドウ関数の範囲・整数の割り算）をわざと書き、商業動態統計と架空のネット書店の注文データ（シミュレーション）を DuckDB・SQLite に入れて、合計のずれと7つのテスト（照合・粒度・NULL・期間の網羅・小さなデータでの答え合わせ・値の範囲・エンジン間の一致）で見つかるかを確認、SQL Server 互換 SQL、集計チェック画面（架空の書店）",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "どうであっただろうかを推定するため、以下に回帰分析による推定を行ってみることと",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "共通ビューの書き間違いは照合では見つからない",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "上記の推定式に基づき、出国日本人の月別推移を推定したのが、図2.1.3である",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "大きな誤りはすべて見つかり、+15%は消費者物価で9割・家計調査で2割（ふだんの揺れの差）",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "繰り返し売買法（Case–Shiller）・ヘドニック指数との比較・築年の補正",
+    "url": "https://github.com/takayuki-0127",
+    "pass": 3,
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "表2.2.4に基づき、交通事故死者数の月別推移を推定したのが、図2.2.3である",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "新旧の市町村の対応表（廃置分合の記録からのレコードリンケージ）・按分・扱い方による結果の違い",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "1)国立社会保障・人口問題研究所：日本の将来推計人口",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "複数の事例をそろえたイベントスタディ・プラセボの帯・回復の基準の比較",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "検証データ上で、例えば二乗誤差を最小にする重みを求める",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "F117 調査の回答率が下がると、結果はどれだけずれるか？",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "外れ値の影響は二乗誤差より小さく、中央値の推定に対応する",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "架空のスーパーで作った9本（KPI〜引き継ぎ）を、各回の結果ファイルから集めた63個の数字とコードの点検で振り返り、素朴なやり方と採用したやり方を同じものさしで比較、1枚の振り返りの報告を自動で作成（架空の会社）",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "「Auto」は候補構造やパラメータを探索することであり、適切な検証分割・周期・評価指標まで自動的に保証するもの",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "日本損害保険協会の上位10事故と事故ごとの調査結果（2012〜2025年度、35事故）を、建設工事費デフレーターと住宅数で割り引き、事前に書いた計画（PLAN.md）に沿って比較",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "検証窓数 rolling-originの起点数",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "1つだけ直し忘れると照合で見つかるのは8割で、合計を変えない定義の直し忘れはすり抜け、境目のケースを入れた答え合わせは95%を見つけた",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "モデル間で日付範囲、対象系列、ホライズン、検証窓、指標、特徴量、探索予算を固定しなければ、リ",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "2001・2004年の高いケースは実績の扱いで+0〜+9%と幅があった",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "統計特徴量やD TW からクラスタID を作る 各学習窓内で再推定する",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "各フォルダにデータ・コード・図・結果と「このデータで言えないこと」まで",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "特徴抽出、標準化、次元圧縮、クラスタ中心は検証窓ごとに学習し直す",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "Playground S6E10（航空会社の満足度予測、2026年10月）：結果は締め切り（10/31）後に記載",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "Wの推定が不安定な場合は対角近似や縮小推定を使う",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "時系列データでは，パラメータに構造変化すなわちパラメータ値の変化が生じる可能性がある．たとえばオイルショックやバブル崩壊は変数間の相互関係を変えるため，パラメータ値の変化を引き起こしうる．仮に構造変化があったならば，こうしたパラメータ値のヘカを考慮したうえでモデルを推定しないと，誤ったモデルを推定していることになり，推定結果に歪みが生じる．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    }
   ],
   "一次情報の探し方": [
    {
-    "quote": "不規則変動の4つの要素から組み立てられた決定論的因果関係モデルが採用されている",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "公的統計で交絡をそろえた効果の検証もしています",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "政府や民間調査機関等が公表している各種統計データの中には、年次別データの他に、",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "その前は損害保険会社の保険数理グループで、統計を使って保険引受のリスクを分析していました",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "法務省出入国管理統計によると、出国日本人数の年次別推移は、表2.1.1のとおりで",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "統計検定2級・基本情報技術者",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "してきた安全対策の効果等が指摘されているが、一方で、警察庁統計では、発生から24",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "看板記事（公的データ × 手法をくわしく）",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "2)法務省：出入国管理統計 2001.",
-    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "quote": "F21 公的統計の「いつもと違う動き」を自動で見つける",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "古典的な統計モデルから最新のAIモデルまで",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "F66 統計の推計方法が変わると、数字はどれだけ動くのか？",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "季節ナイーブ法、指数平滑法、ARIMA、Theta法、Prophet、Croston法などの統計モデルから、LightGBM、XGBoost、CatBoostなどの機械学習モデル、DeepAR、Temporal Fusion Transformer、PatchTST、DLinearなどの深層学習モデル、Chronos、Chronos-Bolt、Chronos-2、Totoなどの時系列基盤モデルまで幅広く紹介します",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "F69 統計表の「-」は0なのか、欠測なのか？",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "CatBoost：順序付きターゲット統計により、カテゴリ変数のリークを抑えて処理する",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "F93 PDF の統計表を機械で読むと、どれくらい間違えるか？",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "自動選択型の統計モデル：AutoETS・AutoCES・AutoTBATS・AutoMFLES",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "PDF の表の抽出（13通り）の精度評価・検算の自動化・読み間違いの検出率",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "AutoML実装名：ベースライン・統計・間欠需要",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "F115 統計の公表値から、元のばらつきをどこまで復元できるか？",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "CatBoost：順序付きターゲット統計でリークを抑える",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "要因分解（住宅ストック・人口・世帯の小型化、LMDI）と都道府県パネル回帰（住宅・土地統計調査 2003〜2023年）",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "カテゴリ変数の符号化：リークを避けて統計量を作る",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "GAM と折れ線回帰（民営借家の家賃と都心・駅からの距離、住宅・土地統計調査 2018・2023年）",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "CatBoostのordered statisticsは、ランダム順序で当該行より前のデータだけからカテゴリ統計を作る",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "財務省 貿易統計〈UN Comtrade 経由〉・IMF WEO・世界銀行、194か国×2000〜2024年）",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "時系列では、未来時点のターゲットをカテゴリ統計へ混ぜないよう、時間順序をさらに守る必要がある",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "天候ショックの回帰（前年同月差、Newey–West）と業態・品目・曜日の比較、月の固定効果つき地域パネル（商業動態統計×気象庁 日別値、2014〜2026年）",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "統計特徴量やD TW からクラスタID を作る 各学習窓内で再推定する",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "鉄道輸送統計調査 月次、2014〜2026年）",
+    "url": "https://github.com/takayuki-0127",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "系列iから統計特徴量ベクトルuiを抽出し、距離に基づいてクラスタziを割り当てる",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "このADF検定の欠点を克服するために登場したのがSADF検定であり、ADF検定を可変ウィンドウ幅で繰り返し実施し、それぞれのウィンドウで得られるt値の最大値を採用する",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "Bottom-upは最下層予測だけを採用してSで合計する",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": ") をスライドさせながら ADF 検定を繰り返し、各ウィンドウにおける検定統計量",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "候補を広げる：統計、表形式、深層、基盤モデル",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "その中で最大の統計量をSADF統計量として定義する：",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "精度・計算量・説明性・保守性を合わせて採用する",
-    "url": "https://www.docswell.com/s/mikiokubo/5X23G4-forecast",
+    "quote": "このように、SADF検定では局所的なバブル（指数的価格上昇）の兆候を捕捉するため、スライディングウィンドウ上で繰り返しADF検定を実施し、その中で最も強い証拠（最大ADF統計量）を用いてバブルの発生を判定する",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "SADF検定に価格の時系列をそのまま適用した場合、価格が非常に大きな値や小さな値になった時に、その急激な変動が統計的に過大評価されることがある",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "また市場価格データは通常、非正規分布（偏りがある場合や長い尾を持つ）を示すことが多いが、対数価格に変換することで、データが正規分布に近い形になれば、統計的な検定や回帰分析を行う際に、標準的な正規分布を前提とした統計手法を適用しやすい",
+    "url": "https://note.com/dean_ediburgh/n/n0d8d8bd8bb6b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ここで登場するのがsupF検定という強力な統計的手法だ．この検定は時系列データの中に潜む構造変化を科学的に検出する方法として評価されている．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "これらの情報を用いてF統計量を求めることが出来る．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "構造変化点は未知である場合が殆どであり，どの時点で生じても不思議ではない．したがって全ての構造変化点の候補でF検定を行ない，得られたF値の中で最大値を取るものをsupF統計量として用いる．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "得られたF値の中で最大のものをsupF統計量とする．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "# F統計量を格納するデータフレームを作成",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "f_stat = (ssr_0 - ssr_1) / (K + 1) / ssr_1 * (T - 2 * (K + 1)) # F統計量を計算する．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "# 構造変化点の候補点と得られたF統計量をデータフレームに格納する",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "print(f'sup F 統計量: {sup_f_stat:.02f}')",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "sup F 統計量: 9.25",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "sup F 統計量は9.25となり，構造変化点は1991年第1四半期と判明した．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "統計量が最も大きい値を取っていることがわかる．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "d_1991_growthは構造変化後，前期の成長率が今季の成長率に与える影響が約0.17%に変化したことを示している．ただし，統計的に有意ではない．",
+    "url": "https://note.com/keisei_akiya/n/nbc9d5a5cc487",
+    "pass": 3,
+    "first_seen": "2026-12-02"
    }
   ]
  },
- "runs": 2,
+ "runs": 3,
  "first_researched_at": "2026-11-09T12:55:56.867391+00:00"
 }

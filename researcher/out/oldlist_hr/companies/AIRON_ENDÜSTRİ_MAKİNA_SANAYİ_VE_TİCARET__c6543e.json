@@ -1,0 +1,395 @@
+{
+ "name": "AIRON ENDÜSTRİ MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-02T14:53:22.234331+00:00",
+ "official_url": "https://aironindustry.com/iletisim",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Bizimle iletişime geçerek ürünlerimiz, projelerimiz ve size özel çözümlerimiz hakkında detaylı bilgi alabilir, ihtiyaçlarınıza uygun teklif talebinde bulunabilirsiniz.",
+    "url": "https://aironindustry.com/iletisim",
+    "pass": 1
+   },
+   {
+    "quote": "Sitemizde bulunan görseller ve teknik bilgiler yalnızca bilgilendirme amaçlıdır. Nihai teknik şartlar proje özelinde farklılık gösterebilir.",
+    "url": "https://aironindustry.com/iletisim",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@aironindustry.com",
+    "url": "https://aironindustry.com/iletisim",
+    "pass": 1
+   },
+   {
+    "quote": "Lütfen e-mail adresinizi giriniz",
+    "url": "https://aironindustry.com/iletisim",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://aironindustry.com/iletisim",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://tr.linkedin.com/in/airon-industry-b683722a5",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://aironcompressors.en.made-in-china.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://2021-2025.state.gov/office-of-the-spokesperson/releases/2025/01/sanctions-to-disrupt-russias-military-industrial-base-and-sanctions-evasion/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.yolo-japan.com/en/login?callbackUrl=%2Fwork%2Fcompany%2F5143",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.aistubemill.com/ja/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.akashi.co.jp/company/index.php?company_category_no=435&changeview=pc",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/ext_images/_Reports/01/c21d997307cfe9e1/20210018.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://tr.linkedin.com/in/airon-industry-b683722a5",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/airon-endustri-makina-sanayi-ve-ticaret-limited-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.airon-pneumatic.com/en/%26",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://caddi.com/en-us/case-studies/amerequip/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://industrialrobotics.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thed2mco.com/case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.athenaswc.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/in/airon-industry-b683722a5",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://2021-2025.state.gov/office-of-the-spokesperson/releases/2025/01/sanctions-to-disrupt-russias-military-industrial-base-and-sanctions-evasion/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/airon-endustri-makina-sanayi-ve-ticaret-limited-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enr.com/ext/resources/Issues/National_Issues/2024/16-Sept/ENR09162024_T250_combined_compressed.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.doktas.com/en/wp-content/uploads/2024/05/2023-4.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://2021-2025.state.gov/office-of-the-spokesperson/releases/2025/01/sanctions-to-disrupt-russias-military-industrial-base-and-sanctions-evasion/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.fundslibrary.co.uk/FundsLibrary.DataRetrieval/Documents.aspx/?type=packet_fund_doc_reports_and_accounts&docid=70e26c85-4b25-480d-a0b4-bbbfce3bcf59&user=%2f%2bvpdLQFbQYvRtkA%2bKfspG%2bjmMH%2bGNUfqsR4KkNyLiw%3d&language=en-GB&track1=Rlnlcn9zWUM4CNtAuhNdhXRtXGtGhDwlKAZdVwwmfIwN%2bz%2byz7%2b3NufGNcMoTQmKiJGrFtQrYjfWz19333%2fHEg%3d%3d&track2=w2AmCYhTNWx3xCOLK9v7EHy0UkEdatyUTYEbVqyCxso%3d&r=1",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "AIRON ENDÜSTRİ MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ 日本 導入",
+   "results": [
+    "https://tr.linkedin.com/in/airon-industry-b683722a5",
+    "https://aironindustry.com/iletisim",
+    "https://aironcompressors.en.made-in-china.com/",
+    "https://2021-2025.state.gov/office-of-the-spokesperson/releases/2025/01/sanctions-to-disrupt-russias-military-industrial-base-and-sanctions-evasion/",
+    "https://airon-it.com/foreign",
+    "https://www.facebook.com/aironmachinery/",
+    "https://www.aironindustry.com/",
+    "https://a-c-j.co.jp/en/?page_id=246",
+    "https://www.worldbank.org/en/projects-operations/procurement/debarred-firms",
+    "https://www.maktekfuari.com/en/product-detail/brand/airon-endustri-makina-sanayi-ve-ticaret-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "AIRON ENDÜSTRİ MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.yolo-japan.com/en/work/company/5143",
+    "https://www.aistubemill.com/ja/",
+    "https://www.akashi.co.jp/company/index.php?company_category_no=435&changeview=pc",
+    "https://www.jetro.go.jp/ext_images/_Reports/01/c21d997307cfe9e1/20210018.pdf",
+    "https://asiro-ssi.viewer.kintoneapp.com/public/agpage-index",
+    "https://asahikouki.com/home",
+    "https://compalyze.co.jp/api/company/9010001197652/export",
+    "https://www.kurumaerabi.com/kaitori/company/detail/8/?p=7",
+    "https://axel-search.as-1.co.jp/asone/maker/MH03826/DG0040000/",
+    "https://ja.wikipedia.org/wiki/ダナハー"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "AIRON ENDÜSTRİ MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ Japan",
+   "results": [
+    "https://tr.linkedin.com/in/airon-industry-b683722a5",
+    "https://www.maktekfuari.com/brand/airon-endustri-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://aironindustry.com/en-us/",
+    "https://www.airon-pneumatic.com/en/%26",
+    "https://airon.com.tr/eng/sektorler",
+    "https://www.aerzen.com/",
+    "https://aironcompressors.en.made-in-china.com/",
+    "https://a-c-j.co.jp/en/?page_id=246",
+    "https://airon-it.com/foreign",
+    "https://aironindustry.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "AIRON ENDÜSTRİ MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ manufacturing customer case study",
+   "results": [
+    "https://caddi.com/en-us/case-studies/amerequip/",
+    "https://industrialrobotics.com/case-studies/",
+    "https://thed2mco.com/case-study",
+    "https://www.athenaswc.com/case-studies/",
+    "https://www.diva-portal.org/smash/get/diva2:1779357/FULLTEXT01.pdf",
+    "https://www.mdpi.com/2076-3417/14/20/9417",
+    "https://www.iiot-world.com/industrial-iot/connected-industry/digital-transformation-case-studies/",
+    "https://www.airmatic.com/case-studies",
+    "https://www.leandna.com/resource-type/case-study/",
+    "https://www.maktekfuari.com/en/product-detail/brand/airon-endustri-makina-sanayi-ve-ticaret-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "AIRON ENDÜSTRİ MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ white label OR reseller OR partner program",
+   "results": [
+    "https://tr.linkedin.com/in/airon-industry-b683722a5",
+    "https://2021-2025.state.gov/office-of-the-spokesperson/releases/2025/01/sanctions-to-disrupt-russias-military-industrial-base-and-sanctions-evasion/",
+    "https://www.maktekfuari.com/brand/airon-endustri-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://aironindustry.com/iletisim",
+    "https://www.xcdsystem.com/IFPAC/exhibitor/index.cfm?ID=xyXaFYs",
+    "https://www.airstride.ai/platform/whitelabelling",
+    "https://product.costar.com/suiteapps/professionals/companies/detail/pw2127t/summary",
+    "https://es.panjiva.com/sitemap/supplier_country_detail/turkey/221/14",
+    "https://revagency.net/apx/resources/supplier-resources/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "AIRON ENDÜSTRİ MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ founded funding employees revenue",
+   "results": [
+    "https://www.enr.com/ext/resources/Issues/National_Issues/2024/16-Sept/ENR09162024_T250_combined_compressed.pdf",
+    "https://www.doktas.com/en/wp-content/uploads/2024/05/2023-4.pdf",
+    "https://2021-2025.state.gov/office-of-the-spokesperson/releases/2025/01/sanctions-to-disrupt-russias-military-industrial-base-and-sanctions-evasion/",
+    "https://www.fundslibrary.co.uk/FundsLibrary.DataRetrieval/Documents.aspx?type=packet_fund_doc_reports_and_accounts&docid=70e26c85-4b25-480d-a0b4-bbbfce3bcf59&user=flweb&language=en-GB&track1=68896048-52f1-40eb-a86c-3e1d119e18a3&track2=JamesHay",
+    "https://tr.linkedin.com/in/tibet-arbak",
+    "https://www.ssb.gov.tr/storage/img/turk-savunma-sanayii-test.pdf",
+    "https://www.fccco.com/documents/13942889/13961898/ENR08252025_Top250_compressed_r1.pdf/f0e1e835-e4a6-398b-1ddb-50bcc26d4c79?t=1756279355989",
+    "https://www.aluminium-exhibition.com/germany/en-gb/exhibitor-directory.html?page=2",
+    "https://tmb.org.tr/files/doc/TMB_katalog2024.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com AIRON ENDÜSTRİ MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://note.com/searin/n/n0460119cce10",
+    "https://note.com/tag/モチタン",
+    "https://note.com/tag/きのこ書店",
+    "https://note.com/srt_taka/n/nff6c2d40c11b",
+    "https://note.com/am_l/n/n424e2e322b21",
+    "https://note.com/46kyouko/n/n429c31a15ead",
+    "https://note.com/enjoy_invest01/n/n5d607225d1b7",
+    "https://note.com/shuma_sajimoto/n/n3824385dbdf2"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com AIRON ENDÜSTRİ MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://jf.x.com/images/media-preview/2090876740247707662",
+    "https://x.com/SavunmaSanayiST/status/2044499226130792701",
+    "https://x.com/iTankid",
+    "https://x.com/sivasbtu/status/2125985807840194590",
+    "https://x.com/oyilmaz/status/2126978153365069860",
+    "https://x.com/savunmasanayix/status/2112530486316724610",
+    "https://x.com/ketulbaradas"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com AIRON ENDÜSTRİ MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://tr.linkedin.com/in/airon-industry-b683722a5",
+    "https://tr.linkedin.com/directory/companies/a-5",
+    "https://tr.linkedin.com/company/aironnturkey",
+    "https://tr.linkedin.com/directory/people/a-6",
+    "https://tr.linkedin.com/jobs/view/sat%C4%B1%C5%9F-destek-uzman%C4%B1-at-anka-elektri%CC%87k-elektroni%CC%87k-m%C3%BChendi%CC%87sli%CC%87k-san-ti%CC%87c-ltd-%C5%9Fti%CC%87-4475210050",
+    "https://tr.linkedin.com/jobs/view/muhasebe-personeli-at-bbs-metal-montaj-san-ve-ti%CC%87c-ltd-xn-ti-eta21o-4214706018",
+    "https://tr.linkedin.com/jobs/view/%C3%B6n-muhasebe-uzman%C4%B1-at-ma%C3%A7a-spirits-4468538310",
+    "https://tr.linkedin.com/jobs/view/%C3%B6n-muhasebe-uzman%C4%B1-at-db-group-i%C3%A7-ve-d%C4%B1%C5%9F-ticaret-limited-%C5%9Firketi-4348923244",
+    "https://tr.linkedin.com/in/agah-arik-73b3155b",
+    "https://www.linkedin.com/company/airon-industry"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com AIRON ENDÜSTRİ MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://www.facebook.com/netmakcomtr/",
+    "https://www.facebook.com/ekotreyler/",
+    "https://www.facebook.com/aydinlarmakmet/",
+    "https://www.facebook.com/35kocmakine/",
+    "https://www.facebook.com/mnramakina/",
+    "https://www.facebook.com/DsMakina/",
+    "https://www.facebook.com/ircauto/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AIRON ENDÜSTRİ MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ note 社長",
+   "results": [
+    "https://tr.linkedin.com/in/airon-industry-b683722a5",
+    "https://www.maktekfuari.com/brand/airon-endustri-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.facebook.com/aironmachinery/",
+    "https://www.doktas.com/en/wp-content/uploads/2024/05/2023-4.pdf",
+    "https://buscenter.nationalboard.org/MfgRepDir.aspx",
+    "https://www.accessdata.fda.gov/cms_ia/importalert_263.html",
+    "https://www.worldbank.org/en/projects-operations/procurement/debarred-firms",
+    "https://patents.google.com/patent/JP2001235070A5/enk",
+    "https://aironindustry.com/",
+    "https://www.maktekfuari.com/en/product-detail/brand/airon-endustri-makina-sanayi-ve-ticaret-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "AIRON ENDÜSTRİ MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ X 投稿",
+   "results": [
+    "https://tr.linkedin.com/in/airon-industry-b683722a5",
+    "https://www.maktekfuari.com/brand/airon-endustri-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://x.com/astorglobal",
+    "https://www.airon.ai/legal/terms-and-conditions",
+    "https://www.airon-pneumatic.com/en/%26",
+    "https://www.facebook.com/aironmachinery/",
+    "https://enairon.com/project-airon/",
+    "https://aironlogistic.com.kg/en/",
+    "https://www.instagram.com/airon_corporation/",
+    "https://www.maktekfuari.com/en/product-detail/brand/airon-endustri-makina-sanayi-ve-ticaret-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）"
+ }
+}

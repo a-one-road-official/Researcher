@@ -1,0 +1,362 @@
+{
+ "name": "Sympatec GmbH System- Partikel-Technik",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜FORMNEXT案件",
+ "researched_at": "2026-12-02T15:24:47.091393+00:00",
+ "official_url": "https://www.sympatec.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Find the best system configuration for particle size distribution and particle shape analysis according to your laboratory or process application.",
+    "url": "https://www.sympatec.com/en/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "+49 5323 717 0 | info@sympatec.com",
+    "url": "https://www.sympatec.com/en/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Sympatec GmbH System-Partikel-Technik - Company Profile and ...Sympatec GmbH System | Partikel | Technik | CompanySYMPATEC GmbH System-Partikel-Technik — GmbH (Limited ...Sympatec GmbH - System | Partikel | Technik - LinkedInSympatec GmbH System | Partikel | Technik — Jan 21, 2015 · SYMPATEC GmbH System-Partikel-Technik designs and manufactures analytical equipment. The Company offers laboratory, ",
+    "url": "https://www.bloomberg.com/profile/company/7054837Z:GR",
+    "pass": 3
+   },
+   {
+    "quote": "SYMPATEC GmbH System-Partikel-Technik — GmbH (Limited ... — Oct 3, 2025 · Die SYMPATEC GmbH ist auf die wirtschaftliche Verwertung von Entwicklungen im Bereich der System-Partikel-Technik und Oberflächemeßtechnik spezialisiert.",
+    "url": "https://app.implisense.com/en/companies/sympatec-gmbh-system-partikel-technik-clausthal-zellerfeld--DEQ1Y39ZSF35",
+    "pass": 3
+   },
+   {
+    "quote": "Patents Assigned to Sympatec GmbH System-Partikel-Technik — Type: Grant Filed: August 26, 1993 Date of Patent: October 3, 1995 Assignee: Sympatec GmbH System-Partikel-Technik Inventors: Wolfgang Witt, Wolfgang Maus-Friedrichs, Stephan Rothele",
+    "url": "https://patents.justia.com/assignee/sympatec-gmbh-system-partikel-technik",
+    "pass": 3
+   },
+   {
+    "quote": "Sympatec GmbH - System | Partikel | Technik InformationSympatec | Analysers for Particle Size and ShapeWhat is the annual revenue of Sympatec GmbH - System ...CompanySympatec - Overview, News & Similar companies | ZoomInfo.comSympatec - 2025 Company Profile, Team, Funding & Competitors ...Sympatec GmbH System-Partikel-Technik - Company Profile and ... — Sympatec GmbH - System | Partikel | Technik ",
+    "url": "https://rocketreach.co/sympatec-gmbh-system-partikel-technik-profile_b5fca6d7f8261e9d",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Sympatec GmbH System-Partikel-Technik - Facebook Sympatec GmbH System-Partikel-Technik",
+    "url": "https://www.facebook.com/Sympatec-GmbH-System-Partikel-Technik-281363262308788/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.sympatec.com/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jlc-sympatec.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://jlc-sympatec.jp/contact-us/sympatec/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thermofisher.com/us/en/home/about-us/profile.html",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chemipaz.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.solventum.com/ja-jp/home/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/7054837Z:GR",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.powtech-technopharm.com/en/exhibitors/sympatec-gmbh-system-partikel-technik-2554182",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://patents.justia.com/assignee/sympatec-gmbh-system-partikel-technik",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://exhibitors.analytica.de/exhibitor-portal/2026/list-of-exhibitors/exhibitordetails/sympatec-gmbh-system--partikel--technik/?elb=279.1100.1597.1.111",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.milestonesys.com/partners/distributor-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.st.com/content/st_com/en/partner/partner-program.html",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://buildfire.com/white-label-software-services-resell-make-money/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/sympatec-gmbh-system-partikel-technik-profile_b5fca6d7f8261e9d",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/answers/what-is-the-annual-revenue-of-sympatec-gmbh-system-partikel-technik_b5fca6d7f8261e9d",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/sympatec-gmbh/116474120",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/Sympatec-GmbH-System-Partikel-Technik-281363262308788/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Sympatec GmbH System- Partikel-Technik 日本 導入",
+   "results": [
+    "https://www.sympatec.com/",
+    "https://jlc-sympatec.jp/",
+    "http://jlc-sympatec.jp/contact-us/sympatec/",
+    "https://www.sympatec.com/en/sympatec/",
+    "https://www.japanlaser.co.jp/maker/sympatec/",
+    "https://www.japanlaser.co.jp/20220405_sympatec/",
+    "https://patents.justia.com/assignee/sympatec-gmbh-system-partikel-technik"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sympatec GmbH System- Partikel-Technik 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.thermofisher.com/jp/ja/home/about-us/profile.html",
+    "https://www.chemipaz.com/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.solventum.com/ja-jp/home/",
+    "https://www.convatec.com/ja-jp/about-us/",
+    "https://www.umc.com/ja/",
+    "https://www.genetec.com/ja/about-us"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sympatec GmbH System- Partikel-Technik Japan",
+   "results": [
+    "https://www.sympatec.com/",
+    "https://www.sympatec.com/en/sympatec/",
+    "https://www.bloomberg.com/profile/company/7054837Z:GR",
+    "https://www.powtech-technopharm.com/en/exhibitors/sympatec-gmbh-system-partikel-technik-2554182",
+    "https://app.implisense.com/en/companies/sympatec-gmbh-system-partikel-technik-clausthal-zellerfeld--DEQ1Y39ZSF35",
+    "https://www.linkedin.com/company/sympatec-gmbh/",
+    "https://www.solids-recycling-technik.de/en/exhibitors/sympatec-gmbh-system-partikel-technik-242812/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sympatec GmbH System- Partikel-Technik manufacturing customer case study",
+   "results": [
+    "https://www.sympatec.com/",
+    "https://www.sympatec.com/en/sympatec/",
+    "https://patents.justia.com/assignee/sympatec-gmbh-system-partikel-technik",
+    "https://exhibitors.analytica.de/exhibitor-portal/2026/list-of-exhibitors/exhibitordetails/sympatec-gmbh-system--partikel--technik/?elb=279.1100.1597.1.111",
+    "https://www.linkedin.com/company/sympatec-gmbh/",
+    "https://www.solids-recycling-technik.de/en/exhibitors/sympatec-gmbh-system-partikel-technik-242812/",
+    "https://www.bulksolids-portal.com/company/7961/sympatec-gmbh-clausthal-zellerfeld.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sympatec GmbH System- Partikel-Technik white label OR reseller OR partner program",
+   "results": [
+    "https://www.milestonesys.com/partners/become-a-partner/distributor",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://www.st.com/content/st_com/en/partner/partner-program.html",
+    "https://buildfire.com/white-label-software-services-resell-make-money/",
+    "https://www.google.com/",
+    "https://maps.google.com/",
+    "https://www.usncc.edu/s/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sympatec GmbH System- Partikel-Technik founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/sympatec-gmbh-system-partikel-technik-profile_b5fca6d7f8261e9d",
+    "https://www.sympatec.com/",
+    "https://rocketreach.co/answers/what-is-the-annual-revenue-of-sympatec-gmbh-system-partikel-technik_b5fca6d7f8261e9d",
+    "https://www.zoominfo.com/c/sympatec-gmbh/116474120",
+    "https://tracxn.com/d/companies/sympatec/__ZTyuQAZbuKPMPurkwL1vQmGCJkQw0-00LtcMOe4nxYE",
+    "https://www.bloomberg.com/profile/company/7054837Z:GR",
+    "https://www.sympatec.com/en/sympatec/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Sympatec GmbH System- Partikel-Technik",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/seigo77",
+    "https://note.com/tag/ポリティカルパン",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/hearty_flax1707/n/n50664402f94d",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Sympatec GmbH System- Partikel-Technik",
+   "results": [
+    "https://x.com/hashtag/Sympatec",
+    "https://x.com/Sympatec_GmbH/status/1741742342694965674",
+    "https://x.com/Sympatec_GmbH",
+    "https://x.com/",
+    "https://x.com/Sympatec_GmbH/status/1641358108780797954",
+    "https://x.com/Sympatec_GmbH/status/1473227338682884096",
+    "https://x.com/NickiJhabvala/status/2127129414702190677"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Sympatec GmbH System- Partikel-Technik",
+   "results": [
+    "https://in.linkedin.com/company/sympatec-gmbh",
+    "https://de.linkedin.com/company/sympatec-gmbh",
+    "https://www.linkedin.com/company/sympatec-gmbh/",
+    "https://ch.linkedin.com/company/sympatec-gmbh",
+    "https://cn.linkedin.com/company/sympatec-gmbh",
+    "https://fr.linkedin.com/company/sympatec-gmbh",
+    "https://www.linkedin.com/company/sysmexpartecfcm"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Sympatec GmbH System- Partikel-Technik",
+   "results": [
+    "https://www.facebook.com/Sympatec-GmbH-System-Partikel-Technik-281363262308788/",
+    "https://www.facebook.com/p/Sympatec-100063594415339/",
+    "https://www.facebook.com/Sympatec-GmbH-175675352619569/",
+    "https://www.facebook.com/labsciencesolution/posts/unlock-precision-with-qicpicrodosl-vibri-discover-the-cutting-edge-technology-of/1154781593315037/",
+    "https://www.facebook.com/hesse.engineering.art.design/photos/nassdosierer-liqxi-von-sympatec-gmbh-system-partikel-technik-erstmalige-öffentli/865505023524027/",
+    "https://www.facebook.com/pages/Sympatec+Inc/377590292115242/",
+    "https://www.facebook.com/hesse.engineering.art.design/photos/nanopoxg-photonenkreuzkorrelationssensor-von-sympatec-gmbh-system-partikel-techn/865505236857339/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sympatec GmbH System- Partikel-Technik note 社長",
+   "results": [
+    "https://www.sympatec.com/",
+    "https://www.sympatec.com/en/contact-us/",
+    "https://openregister.de/company/DE-HRB-P1103-110809-P1104",
+    "https://www.registercheck.de/companies/sympatec-gmbh-system-partikel-technik",
+    "https://www.bloomberg.com/profile/company/7054837Z:GR",
+    "https://business-monitor.ch/de/p/sympatec-gmbh-system-partikel-technik-4642332",
+    "https://www.companyhouse.de/en/p/Thomas-Hubertus-Reck-uUDtbYPW8nembGCQnvfsZkhzTH8"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sympatec GmbH System- Partikel-Technik X 投稿",
+   "results": [
+    "https://www.sympatec.com/",
+    "https://www.gmp-x.com/sites/38028",
+    "https://www.sympatec.com/en/sympatec/",
+    "https://www.pressebox.de/newsroom/sympatec-gmbh-system-partikel-technik/pressemitteilungen",
+    "https://www.pressebox.de/newsroom/sympatec-gmbh-system-partikel-technik",
+    "https://www.pressebox.com/newsroom/sympatec-gmbh-system-partikel-technik",
+    "https://patents.justia.com/assignee/sympatec-gmbh-system-partikel-technik"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）"
+ }
+}

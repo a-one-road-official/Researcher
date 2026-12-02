@@ -1,0 +1,364 @@
+{
+ "name": "Boomerang Carbide Australia",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-02T15:03:02.644436+00:00",
+ "official_url": "https://www.boomerangcarbide.com.au/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Precision in Every Cut | Boomerang Carbide",
+    "url": "https://www.boomerangcarbide.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Add your production or cutting tool photograph",
+    "url": "https://www.boomerangcarbide.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "From carbide end mills to drilling and specialist tools, explore product families and the series behind them.",
+    "url": "https://www.boomerangcarbide.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore the product range",
+    "url": "https://www.boomerangcarbide.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "01 / PRODUCTS",
+    "url": "https://www.boomerangcarbide.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Product families and series",
+    "url": "https://www.boomerangcarbide.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Our approach to tooling",
+    "url": "https://www.boomerangcarbide.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn what drives Boomerang Carbide and how we approach cutting tool solutions.",
+    "url": "https://www.boomerangcarbide.com.au/about",
+    "pass": 1
+   },
+   {
+    "quote": "We bring together engineering knowledge, product development and experienced manufacturing partners to offer tools made with quality, consistency and performance in mind.",
+    "url": "https://www.boomerangcarbide.com.au/about",
+    "pass": 1
+   },
+   {
+    "quote": "Keeping quality and performance in view across the product range.",
+    "url": "https://www.boomerangcarbide.com.au/about",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Carbide tooling designed around the demands of modern manufacturing. Explore the range and find a better fit for your application.",
+    "url": "https://www.boomerangcarbide.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "We bring together engineering knowledge, product development and experienced manufacturing partners to offer tools made with quality, consistency and performance in mind.",
+    "url": "https://www.boomerangcarbide.com.au/about",
+    "pass": 1
+   },
+   {
+    "quote": "Working with experienced manufacturing partners and suppliers.",
+    "url": "https://www.boomerangcarbide.com.au/about",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@boomerangcarbide.com.au",
+    "url": "https://www.boomerangcarbide.com.au/",
+    "pass": 1
+   },
+   {
+    "quote": "info@boomerangcarbide.com.au",
+    "url": "https://www.boomerangcarbide.com.au/about",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.boomerangcarbide.com.au/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boomerangcarbide.com.au/about",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Boomerang",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Boomerang_(Australian_TV_channel)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Boomerang",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Boomerang",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/CAC_Boomerang",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/boomerang-carbide",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/thinkmojo/case-study/boomerang-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/arience-design/case-study/boomerang-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://incfact.com/company/boomerangrubber-mentor-oh/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/boomerang",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/boomerang/__anNFkWiFurJ-gqlXr6pssy2r57CEG-RanziZLohvQQs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/boomerang-620b",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Boomerang Carbide Australia 日本 導入",
+   "results": [
+    "https://en.wikipedia.org/wiki/Boomerang",
+    "https://en.wikipedia.org/wiki/Boomerang_(Australian_TV_channel)",
+    "https://www.boomerangcarbide.com.au/",
+    "https://www.boomerangcarbide.com.au/about",
+    "https://www.newworldencyclopedia.org/entry/Boomerang",
+    "https://digital-classroom.nma.gov.au/defining-moments/earliest-evidence-boomerang",
+    "https://www.wolframcarbide.com/ja/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Boomerang Carbide Australia 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Boomerang",
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://www.boomerangcarbide.com.au/",
+    "https://www.boomerangcarbide.com.au/about",
+    "https://www.carbidetool.com.au/",
+    "https://www.maktekfuari.com/en/brand/boomerang-carbide",
+    "https://www.anthropic.com/news/opening-our-tokyo-office"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Boomerang Carbide Australia Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Boomerang",
+    "https://en.wikipedia.org/wiki/CAC_Boomerang",
+    "https://www.boomerangcarbide.com.au/",
+    "https://www.maktekfuari.com/en/brand/boomerang-carbide",
+    "https://www.maktekfuari.com/en/brand/boomerang-carbide-turkey-metal-ve-ticaret-limited-sirketi",
+    "https://boomerangtcr.com.au/",
+    "https://www.boomerangcarbide.com.au/about"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Boomerang Carbide Australia manufacturing customer case study",
+   "results": [
+    "https://www.boomerangcarbide.com.au/about",
+    "https://www.casestudies.com/company/thinkmojo/case-study/boomerang-customer-case-study",
+    "https://www.casestudies.com/company/arience-design/case-study/boomerang-customer-case-study",
+    "https://www.boomerangcarbide.com.au/",
+    "https://www.featuredcustomers.com/vendor/boomerangai/case-studies",
+    "https://www.capral.com.au/applications/project-case-studies/boomerang-keeps-coming-back-to-capral/",
+    "https://www.boomerangmanufacturing.com.au/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Boomerang Carbide Australia white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.boomerangcarbide.com.au/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.youtube.com/shorts/mfASoocezg8",
+    "https://www.sap.com/partners/partner-program",
+    "https://play.google.com/store/apps/details?id=com.selfshop.reseller&hl=en-US"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Boomerang Carbide Australia founded funding employees revenue",
+   "results": [
+    "https://incfact.com/company/boomerangrubber-mentor-oh/",
+    "https://getlatka.com/companies/boomerang",
+    "https://tracxn.com/d/companies/boomerang/__anNFkWiFurJ-gqlXr6pssy2r57CEG-RanziZLohvQQs",
+    "https://www.crunchbase.com/organization/boomerang-620b",
+    "https://incfact.com/company/boomerangdesignpa-shelby-nc/",
+    "https://tracxn.com/d/companies/boomerang/__56UHLAYs7BGitjwtZyEdJq0vlE45LNJzQpdYG8DSSfY",
+    "https://craft.co/boomerang-e69a968071"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Boomerang Carbide Australia",
+   "results": [
+    "https://note.com/prime_curlew5406/n/n4d57976eaa86?hl=en",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/rapid_phlox5979/n/n88c4d6b678a4",
+    "https://note.com/suzukan01/n/n03dd42e7794c",
+    "https://note.com/nabenoko/n/naa8b2d6f2248",
+    "https://note.com/adobe_design/n/n9becbd5d70d7",
+    "https://note.com/bold_python7608/n/na72dfe2e1491"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Boomerang Carbide Australia",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Boomerang Carbide Australia",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Boomerang Carbide Australia",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Boomerang Carbide Australia note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/Boomerang_(Australian_TV_channel)",
+    "https://en.wikipedia.org/wiki/Boomerang",
+    "https://www.boomerangcarbide.com.au/about",
+    "https://www.boomerangcarbide.com.au/",
+    "https://www.australiangeographic.com.au/news/2022/08/mysterious-marks-reveal-forgotten-use-of-multi-tool-boomerang/",
+    "https://manofmany.com/culture/highest-paid-ceos-australia",
+    "https://au.linkedin.com/in/gokberk-gunaydin-b0a94b444"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Boomerang Carbide Australia X 投稿",
+   "results": [
+    "https://en.wikipedia.org/wiki/Boomerang",
+    "https://en.wikipedia.org/wiki/Instagram",
+    "https://www.instagram.com/boomerangcarbide/",
+    "https://www.boomerangcarbide.com.au/about.html",
+    "https://www.boomerangcarbide.com.au/",
+    "https://x.com/BoomerangsLlc",
+    "https://www.instagram.com/australianboomerangs/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）"
+ }
+}

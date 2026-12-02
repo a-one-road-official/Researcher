@@ -1,0 +1,898 @@
+{
+ "name": "FLXR Engineering Co., Ltd.",
+ "aliases": [],
+ "context": "旧営業リスト｜AM_MATERIALS｜未接触",
+ "researched_at": "2026-12-02T15:16:06.594042+00:00",
+ "official_url": "https://www.flxr.engineering/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/flxr-engineering-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/flxr-engineering-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "1F & 2F, 11 Wuquan 1st Rd., Xinzhuang Dist.,, New Taipei City, 242, TW",
+    "url": "https://prospeo.io/c/flxr-engineering-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2023",
+    "url": "https://prospeo.io/c/flxr-engineering-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "High-Purity 3D Printing Filaments | Biologically Safe & Food Grade | Cleanroom 3D Printing Services",
+    "url": "https://www.flxr.engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Print",
+    "url": "https://www.flxr.engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "Until now, 3D printed parts couldn't be trusted near sensitive materials.",
+    "url": "https://www.flxr.engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "run on desktop 3D printers, making",
+    "url": "https://www.flxr.engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "3D printed specimens passed USP Class VI & ISO 10993 testing",
+    "url": "https://www.flxr.engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "As-printed PEN surface, layer height: 0.12 mm",
+    "url": "https://www.flxr.engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "As-printed PEN surface, layer height: 0.12 mm, magnification: 50X",
+    "url": "https://www.flxr.engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "Talk with a 3D printing expert",
+    "url": "https://www.flxr.engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "without failed prints, toxic residues, or six-week lead times.",
+    "url": "https://www.flxr.engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "3D print your parts with FLXR filaments,",
+    "url": "https://www.flxr.engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "dialed-in print profiles help you",
+    "url": "https://www.flxr.engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "01 Print",
+    "url": "https://www.flxr.engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printed",
+    "url": "https://www.flxr.engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "Substances released from a printed part",
+    "url": "https://www.flxr.engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "Substances retained on the printed surface",
+    "url": "https://www.flxr.engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "hrough low extractables, low adsorption, and strong chemical resistance.",
+    "url": "https://www.flxr.engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "3D-printed PEN",
+    "url": "https://www.flxr.engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "3D-printed PEN microfluidic chip",
+    "url": "https://www.flxr.engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "1 Controlled Cleanroom Process",
+    "url": "https://www.flxr.engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "3D printing and packaging,",
+    "url": "https://www.flxr.engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "Scale Through a Validated Process",
+    "url": "https://www.flxr.engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "Move from first samples to repeat orders through a cleanroom production process shown to maintain biological safety",
+    "url": "https://www.flxr.engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "From development to repeatable supply, we help you build 3D printed parts and devices that can be",
+    "url": "https://www.flxr.engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "tested, validated, and produced through a controlled process.",
+    "url": "https://www.flxr.engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "You Provide Part Specs",
+    "url": "https://www.flxr.engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "FLXR Engineering develops high-purity 3D printing materials",
+    "url": "https://www.flxr.engineering/about-flxr",
+    "pass": 1
+   },
+   {
+    "quote": "and helps teams produce functional components through OEM services.",
+    "url": "https://www.flxr.engineering/about-flxr",
+    "pass": 1
+   },
+   {
+    "quote": "Representative : Kurt Chiang, PhD",
+    "url": "https://www.flxr.engineering/about-flxr",
+    "pass": 1
+   },
+   {
+    "quote": "3D printing",
+    "url": "https://www.flxr.engineering/about-flxr",
+    "pass": 1
+   },
+   {
+    "quote": "You need high-purity parts you can trust. Failed prints cost you time. And you still need to validate your parts.",
+    "url": "https://www.flxr.engineering/about-flxr",
+    "pass": 1
+   },
+   {
+    "quote": "high-purity filaments that are easy-to-print",
+    "url": "https://www.flxr.engineering/about-flxr",
+    "pass": 1
+   },
+   {
+    "quote": ". We also test 3D-printed specimens to",
+    "url": "https://www.flxr.engineering/about-flxr",
+    "pass": 1
+   },
+   {
+    "quote": "So you can spend less time troubleshooting and move toward production with greater confidence.",
+    "url": "https://www.flxr.engineering/about-flxr",
+    "pass": 1
+   },
+   {
+    "quote": "To our customers and business partners: thank you for trusting us with your projects.",
+    "url": "https://www.flxr.engineering/about-flxr",
+    "pass": 1
+   },
+   {
+    "quote": "Pro3 HSシリーズ",
+    "url": "https://www.raise3d.jp/ofp/pennat",
+    "pass": 3
+   },
+   {
+    "quote": "Pro3シリーズ（販売終了）",
+    "url": "https://www.raise3d.jp/ofp/pennat",
+    "pass": 3
+   },
+   {
+    "quote": "Pro2シリーズ（販売終了）",
+    "url": "https://www.raise3d.jp/ofp/pennat",
+    "pass": 3
+   },
+   {
+    "quote": "Raise3D E2、Pro2シリーズ、Pro3シリーズ、Pro3 HSシリーズ、E3",
+    "url": "https://prtimes.jp/main/html/rd/p/000000030.000139187.html",
+    "pass": 3
+   },
+   {
+    "quote": "https://3dprinter.co.jp/",
+    "url": "https://prtimes.jp/main/html/rd/p/000000030.000139187.html",
+    "pass": 3
+   },
+   {
+    "quote": "Xinzhuang District, New Taipei City, Taiwan, Province of China",
+    "url": "https://prospeo.io/c/flxr-engineering-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Engineering, 3D Printing, Labware, 3D Printing Materials, Material Science, Polymer Science",
+    "url": "https://prospeo.io/c/flxr-engineering-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "FLXR Engineering develops advanced 3D printing materials and devices for the pharma, biotech, chemical, and medical sectors. We believe 3D printing should be as simple as clicking a button—without complex SOPs, frequent print failures, or extensive post-processing.",
+    "url": "https://prospeo.io/c/flxr-engineering-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Our specialized PEN filaments are engineered for scientific applications, while our patented MIXR labware delivers breakthrough magnetic stirring technology optimized through CFD. We also produce 3D printed reactors for automated synthesis.",
+    "url": "https://prospeo.io/c/flxr-engineering-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Every product is rigorously tested in our lab and validated by a trusted beta network, ensuring reliable, real-world performance. Plus, our eco-friendly labware and reactors use non-fluoropolymer materials to reduce reliance on PTFE and PFAS.",
+    "url": "https://prospeo.io/c/flxr-engineering-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Partner with us to bring innovative, high-performance, and sustainable solutions to your lab practices.",
+    "url": "https://prospeo.io/c/flxr-engineering-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/flxr-engineering-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "FLXR Engineering has approximately",
+    "url": "https://prospeo.io/c/flxr-engineering-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/flxr-engineering-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/flxr-engineering-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/flxr-engineering-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Cleanroom Manufacturing",
+    "url": "https://www.flxr.engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "From filament manufacturing to",
+    "url": "https://www.flxr.engineering/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us for recommended settings",
+    "url": "https://www.flxr.engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/flxr-engineering-revenue",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "and helps teams produce functional components through OEM services.",
+    "url": "https://www.flxr.engineering/about-flxr",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "FLXR Engineering ｜ PEN Natural フィラメント | OFP | Raise3D国内総代理店 | 日本3Dプリンター株式会社",
+    "url": "https://www.raise3d.jp/ofp/pennat",
+    "pass": 3
+   },
+   {
+    "quote": "医療・食品・化学分野の規制をクリアする高性能3Dプリンター用フィラメント「PEN Natural」を販売開始 | 日本3Dプリンター株式会社のプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000030.000139187.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本3Dプリンター株式会社は、Raise3DのFFF方式3Dプリンター対応材料として、FLXR Engineering社製のPEN Naturalを発売いたします",
+    "url": "https://prtimes.jp/main/html/rd/p/000000030.000139187.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本3Dプリンター株式会社",
+    "url": "https://prtimes.jp/main/html/rd/p/000000030.000139187.html",
+    "pass": 3
+   },
+   {
+    "quote": "企業・教育機関向けに3Dデジタルソリューションを提供する日本3Dプリンター株式会社（本社：東京都中央区、代表取締役：北川 士博）は、FLXR Engineering社製の高性能フィラメント「PEN Natural（ペン ナチュラル）」の販売を開始いたしました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000030.000139187.html",
+    "pass": 3
+   },
+   {
+    "quote": "【日本3Dプリンター株式会社について】",
+    "url": "https://prtimes.jp/main/html/rd/p/000000030.000139187.html",
+    "pass": 3
+   },
+   {
+    "quote": "本社：〒104-0053 東京都中央区晴海4丁目7-4 CROSS DOCK HARUMI 1F",
+    "url": "https://prtimes.jp/main/html/rd/p/000000030.000139187.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京都中央区晴海4丁目7-4",
+    "url": "https://prtimes.jp/main/html/rd/p/000000030.000139187.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "High-Purity, Biologically Safe 3D Filaments - FLXREngineering — FLXR Eng develops high-purity 3D printing filaments for pharmaceutical, biotech, food, chemical, and electronics applications. Our filaments are made in an ISO Class 8 cleanroom with HEPA-filtered air, without added antioxidants or modifiers. They are designed to print reliably on desktop FDM printers, helping engineers make the funct",
+    "url": "https://www.flxr.engineering/application",
+    "pass": 3
+   },
+   {
+    "quote": "FLXR Engineering ｜ PEN Natural フィラメント | OFP | Raise3D国内... — KN-R16-1K PEN Natural 1kg 耐薬品性や耐熱性に優れたポリエチレンナフタレートを素材としています。 ISO規格における生体適合性や食品接触安全性などが確認された、バイオメディカルに最適なフィラメントです。",
+    "url": "https://www.raise3d.jp/ofp/pennat",
+    "pass": 3
+   },
+   {
+    "quote": "【新製品】「材料」だけでなく「造形物」としての安全性も証明。医療... — Jan 20, 2026 · 日本3Dプリンター株式会社は、Raise3DのFFF方式3Dプリンター対応材料として、FLXR Engineering社製のPEN Naturalを発売いたします。 日本3Dプリンター株式会社",
+    "url": "https://prtimes.jp/main/html/rd/p/000000030.000139187.html",
+    "pass": 3
+   },
+   {
+    "quote": "【新商品情報】優れた耐薬品性と耐熱性を持ち、生体接触や食品接触に... — 日頃より弊社製品をご愛顧いただきありがとうございます。本日1月19日(月)より、FLXR Engineering社製の高性能フィラメント、PEN Naturalを発売開始いたしました。PEN Naturalは、バイオテクノロジー、医療、化学工業、食品加工等の分野に最適な高性能フィ",
+    "url": "https://www.raise3d.jp/news/pennat",
+    "pass": 3
+   },
+   {
+    "quote": "Filament - FLXR Engineering — FLXR Engineering develops high-purity filaments for FDM 3D printing, helping engineers produce clean, functional components for pharmaceutical, biotech, food, chemical, and electronics applications. Our materials deliver smooth, reliable printing on standard desktop FDM printers and are manufactured in an ISO Class 8 cleanroom for regulated environments. Start with ad",
+    "url": "https://www.flxr.engineering/filament",
+    "pass": 3
+   },
+   {
+    "quote": "FLXR Engineering Co., Ltd. | LinkedIn — Making high-purity parts should be simple. FLXR Engineering helps you make functional parts for medtech, biotech, and pharmaceutical applications. Print in-house with our high-purity filaments for ...",
+    "url": "https://www.linkedin.com/company/flxr-engineering",
+    "pass": 3
+   },
+   {
+    "quote": "FLXR Engineering - YouTube — FLXR Engineering develops high-purity 3D printing materials and provides CM, OEM, and ODM manufacturing solutions.",
+    "url": "https://www.youtube.com/@FLXREngineering",
+    "pass": 3
+   },
+   {
+    "quote": "About FLXR - FLXR Engineering — FLXR Engineering develops high-purity 3D printing materials and helps teams produce functional components through OEM services.",
+    "url": "https://www.flxr.engineering/about-flxr",
+    "pass": 3
+   },
+   {
+    "quote": "FLXR Engineering Co., Ltd. - LinkedIn — Making high-purity parts should be simple. FLXR Engineering helps you make functional parts for medtech, biotech, and pharmaceutical applications. Print in-house with our high-purity filaments for ...",
+    "url": "https://www.linkedin.com/company/flxr-engineering",
+    "pass": 3
+   },
+   {
+    "quote": "Downloads - FLXREngineering — Download engineering-grade materials, data, and resources for 3D printing applications from FLXR Engineering to enhance your projects with innovative solutions.",
+    "url": "https://www.flxr.engineering/about-1",
+    "pass": 3
+   },
+   {
+    "quote": "Labware | FLXR Engineering — The patented 'Daruma' (precession) motion brings tilted-axis mixing commonly used in industrial mixers to magnetic stirring. By reducing vortex formation and increasing turbulence, it greatly improves mass and heat transfer. The stir bar spins around a tilted axis (P), while remaining centered on the magnetic axis (S). Expand what magnetic stirring can do — handle high",
+    "url": "https://www.flxr.engineering/collection",
+    "pass": 3
+   },
+   {
+    "quote": "Recommended Printing Profiles | FLXREngineering — Profile PEN for Bambu Printers Profile PEN HF for Bambu Printers FLXR Engineering Co., Ltd. 盈豐材料股份有限公司 T +886-2-2290-1122 F +886-2-2299-5222 @ hello@flxr.engineering A 1F & 2F, #11-1, Wuquan 1 Road, st",
+    "url": "https://www.flxr.engineering/recommended-printing-profiles",
+    "pass": 3
+   },
+   {
+    "quote": "Filament | FLXR Engineering — FLXR Engineering develops high-purity filaments for FDM 3D printing, helping engineers produce clean, functional components for pharmaceutical, biotech, food, chemical, and electronics applications. Our materials deliver smooth, reliable printing on standard desktop FDM printers and are manufactured in an ISO Class 8 cleanroom for regulated environments. Start with ad",
+    "url": "https://www.flxr.engineering/filament",
+    "pass": 3
+   },
+   {
+    "quote": "FLXR Engineering Revenue, Funding & Valuation - prospeo.io — FLXR Engineering has revenue of $171,110, estimated valuation of $547,552. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/flxr-engineering-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "FLXREngineering - Crunchbase Company Profile & Funding — FLXR Engineering develops 3D printing filaments for biocompatible, food-contact, electronic, pharmaceutical, biotechnology, chemical, and food-processing applications.",
+    "url": "https://www.crunchbase.com/organization/flxrengineering",
+    "pass": 3
+   },
+   {
+    "quote": "FLXR Engineering Co., Ltd. - Overview, Employees & Contact ... — Get all information about FLXR Engineering Co., Ltd. including their revenue, certificates, employees, contact details and much more.",
+    "url": "https://ensun.io/company/flxr-engineering-co-ltd-67e3ac5c8f64ea1d5534bfd2-managed",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "FLXR Engineering Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/flxr-engineering-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "FLXR Engineering Revenue",
+    "url": "https://prospeo.io/c/flxr-engineering-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At FLXR Engineering",
+    "url": "https://prospeo.io/c/flxr-engineering-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/flxr-engineering-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/flxr-engineering-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/flxr-engineering-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of FLXR Engineering?",
+    "url": "https://prospeo.io/c/flxr-engineering-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "FLXR Engineering generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/flxr-engineering-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/flxr-engineering-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/flxr-engineering-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does FLXR Engineering have?",
+    "url": "https://prospeo.io/c/flxr-engineering-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/flxr-engineering-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "FLXR Engineering Co., Ltd. - LinkedIn Making high-purity parts should be simple. FLXR Engineering helps you make functional parts for medtech, biotech, and pharmaceutical applications. Print in-house with our high-purity filaments for ...",
+    "url": "https://www.linkedin.com/company/flxr-engineering",
+    "pass": 3
+   },
+   {
+    "quote": "FLXR Engineering on LinkedIn: #engineering #3dprinting # ... FLXR Engineering is developing materials for engineers with real industrial engineering problems. Gone are the days of 3D printing being limited to creating small trinkets.",
+    "url": "https://www.linkedin.com/feed/update/urn:li:share:7069864748925784064/",
+    "pass": 3
+   },
+   {
+    "quote": "Kurt Chiang, PhD - High-Purity 3D Filaments for Medtech ...FLXR Engineering正在New Taipei City招募設計工程師 | LinkedInFLXR Engineering Co., Ltd. hiring Mechanical Engineer in New ...FLXR Engineering Co., Ltd. hiring Design Engineer in New ...How FLXR Eng is revolutionizing magnetic mixing | FLXR ... FLXR Engineering develops high-purity 3D printing materials for regulated applications. We develop the fila",
+    "url": "https://tw.linkedin.com/in/chengchingkurtchiang",
+    "pass": 3
+   },
+   {
+    "quote": "FLXR Engineering正在New Taipei City招募設計工程師 | LinkedIn 發表於 07:14:29。職位說明負責 OEM 與 ODM 專案的產品設計，應用範圍包含醫療器材零組件、實驗室耗材、流體元件與其他 3D 列印產品。需要使用 CAD…在 LinkedIn 查看此職缺與類似職缺。",
+    "url": "https://tw.linkedin.com/jobs/view/設計工程師-at-flxr-engineering-co-ltd-4427409785",
+    "pass": 3
+   },
+   {
+    "quote": "Kurt Chiang, PhD - High-Purity 3D Filaments for Medtech ...FLXR Engineering Co., Ltd. - LinkedIn加藤貞顕 - Wikipedia FLXR Engineering develops high-purity 3D printing materials for regulated applications. We develop the filament, and validate the print workflow so customers can produce functional parts with confidence. Making high-purity parts should be simple. FLXR Engineering helps you make function",
+    "url": "https://tw.linkedin.com/in/chengchingkurtchiang",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "FLXR Engineering | Xinbei - Facebook May 27, 2024 · FLXR Engineering, Xinbei. 35 followers. 我們致力於開發提升效率、增加安全性、使用環保永續材的產品，來優化科學家的工作流程。 We are developing products to optimize laboratory workflow by creating solutions that enhance efficiency and safety...",
+    "url": "https://www.facebook.com/p/FLXR-Engineering-61554508550517/",
+    "pass": 3
+   },
+   {
+    "quote": "FLXR Engineering | Xinbei - Facebook May 27, 2024 · FLXR Engineering, Xinbei. 36 likes. 我們致力於開發提升效率、增加安全性、使用環保永續材的產品，來優化科學家的工作流程。 We are developing products to optimize laboratory workflow by creating solutions that enhance efficiency and safety while...",
+    "url": "https://www.facebook.com/profile.php/?id=61554508550517",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "ZEN Global Co., Ltd on X: \" PPの反りや定着でお困りですか？ FLXR .... Oct 19, 2026 · 🔧 PPの反りや定着でお困りですか？ FLXR Engineeringの「CBC Flex」に注目👀 動画では、柔軟性を活かしたヒンジやスナップフィット、グリッパーをご紹介！ メーカーによると、専用接着剤なしでPEIプレートに造形可能です。 📩 材料選びのご相談はZEN Globalへ。 #3Dプリンター #FLXREngineering",
+    "url": "https://x.com/ZenGlobal/status/2112042005656453184",
+    "pass": 3
+   },
+   {
+    "quote": "A.??????????????? on X: \"????????????? FLXR Engineering PEN ... A.??????????????? on X: \"????????????? FLXR Engineering PEN Filament https://t.co/ZFhDgTImjg\" / X FLXR Engineering PEN Filament https://t.co/ZFhDgTImjg",
+    "url": "https://x.com/a_shiomaneki/status/2104890578614026343",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.flxr.engineering/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flxr.engineering/about-flxr",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.raise3d.jp/ofp/pennat",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000030.000139187.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/flxr-engineering",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/@FLXREngineering",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.fluor.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/flxr-engineering",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/flxr-engineering",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/flxr-engineering-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/flxrengineering",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/flxr",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ensun.io/company/flxr-engineering-co-ltd-67e3ac5c8f64ea1d5534bfd2-managed",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/company/flxr-engineering",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/feed/update/urn:li:share:7069864748925784064/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tw.linkedin.com/in/chengchingkurtchiang",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tw.linkedin.com/jobs/view/設計工程師-at-flxr-engineering-co-ltd-4427409785",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/FLXR-Engineering-61554508550517/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/profile.php/?id=61554508550517",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tw.linkedin.com/in/chengchingkurtchiang",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ZenGlobal/status/2112042005656453184",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/a_shiomaneki/status/2104890578614026343",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "FLXR Engineering 日本 導入",
+   "results": [
+    "https://www.flxr.engineering/application",
+    "https://www.raise3d.jp/ofp/pennat",
+    "https://www.flxr.engineering/",
+    "https://prtimes.jp/main/html/rd/p/000000030.000139187.html",
+    "https://www.raise3d.jp/news/pennat",
+    "https://filament3d.jp/blogs/topics/pen-filament-guide",
+    "https://news.sharelab.jp/3dp-news/plastic-materials/pen-natural-filament-launch-260203/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FLXR Engineering 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.flxr.engineering/filament",
+    "https://www.linkedin.com/company/flxr-engineering",
+    "https://www.youtube.com/@FLXREngineering",
+    "https://www.fluor.com/",
+    "https://www.raise3d.jp/ofp/pennat",
+    "https://www.flxr.engineering/",
+    "https://www.flir.com/ja-jp/home/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FLXR Engineering Japan",
+   "results": [
+    "https://www.flxr.engineering/filament",
+    "https://www.flxr.engineering/about-flxr",
+    "https://www.linkedin.com/company/flxr-engineering",
+    "https://www.flxr.engineering/about-1",
+    "https://www.flxr.engineering/collection",
+    "https://www.flxr.engineering/",
+    "https://www.flxr.engineering/cbc-flex"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FLXR Engineering manufacturing customer case study",
+   "results": [
+    "https://www.flxr.engineering/application",
+    "https://www.flxr.engineering/recommended-printing-profiles",
+    "https://www.flxr.engineering/filament",
+    "https://www.linkedin.com/company/flxr-engineering",
+    "https://www.flxr.engineering/about-flxr",
+    "https://www.flxr.engineering/collection",
+    "https://www.flxr.engineering/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FLXR Engineering white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.arista.com/en/partner/partner-program",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FLXR Engineering founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/flxr-engineering-revenue",
+    "https://www.crunchbase.com/organization/flxrengineering",
+    "https://www.crunchbase.com/organization/flxr",
+    "https://ensun.io/company/flxr-engineering-co-ltd-67e3ac5c8f64ea1d5534bfd2-managed",
+    "https://www.flxr.engineering/about-flxr",
+    "https://www.linkedin.com/company/flxr-engineering",
+    "https://www.flxr.engineering/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com FLXR Engineering",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/shida_huit/n/n351e0b61240e",
+    "https://note.com/kentabright/n/nb116f899a6ac"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com FLXR Engineering",
+   "results": [
+    "https://x.com/flxrnyc",
+    "https://x.com/flxr_o",
+    "https://x.com/flxrism",
+    "https://x.com/AsFlxr",
+    "https://x.com/FlxrOnTop",
+    "https://x.com/str8flexinnn"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "site:linkedin.com FLXR Engineering",
+   "results": [
+    "https://www.linkedin.com/company/flxr-engineering",
+    "https://www.linkedin.com/feed/update/urn:li:share:7069864748925784064/",
+    "https://tw.linkedin.com/in/chengchingkurtchiang",
+    "https://tw.linkedin.com/jobs/view/設計工程師-at-flxr-engineering-co-ltd-4427409785",
+    "https://www.linkedin.com/jobs/view/mechanical-engineer-at-flxr-engineering-co-ltd-3576476266",
+    "https://www.linkedin.com/jobs/view/4047457647/",
+    "https://www.linkedin.com/posts/flxr-engineering_precession-of-mag-stir-bars-activity-7343232184465375232-jomW"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com FLXR Engineering",
+   "results": [
+    "https://www.facebook.com/p/FLXR-Engineering-61554508550517/",
+    "https://www.facebook.com/profile.php/?id=61554508550517",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/officialflxr/",
+    "https://www.facebook.com/liao.pei.zhu.335045/",
+    "https://www.facebook.com/CrossFitFLxR/videos/meet-the-newest-addition-to-the-flxr-floor-the-concept2-bikeerg-️we-dont-just-bu/1488999422650156/",
+    "https://www.facebook.com/CrossFitFLxR/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FLXR Engineering note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.flxr.engineering/about-flxr",
+    "https://www.twincn.com/item.aspx?no=53469123",
+    "https://tw.linkedin.com/in/chengchingkurtchiang",
+    "https://www.linkedin.com/company/flxr-engineering",
+    "https://www.flxr.engineering/",
+    "https://www.findcompany.com.tw/Flxr+Engineering+Co.,+Ltd."
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FLXR Engineering X 投稿",
+   "results": [
+    "https://x.com/ZenGlobal/status/2112042005656453184",
+    "https://x.com/a_shiomaneki/status/2104890578614026343",
+    "https://www.flxr.engineering/forum",
+    "https://www.flxr.engineering/filament",
+    "https://www.youtube.com/@FLXREngineering",
+    "https://www.flxr.engineering/collection",
+    "https://www.flxr.engineering/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

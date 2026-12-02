@@ -1,0 +1,779 @@
+{
+ "name": "Ann Way Machine Tools Co., Ltd.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-02T15:05:40.256648+00:00",
+ "official_url": "https://www.annwaytools.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Professional Solutions",
+    "url": "https://www.annwaytools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Specialized in Tool Holders for Precision Machining",
+    "url": "https://www.annwaytools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Offering a complete range of tool holders engineered for precision, stability, and performance.",
+    "url": "https://www.annwaytools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover our full range of tool holders engineered for precision, speed, and performance in every machining application.",
+    "url": "https://www.annwaytools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Processing Capabilities",
+    "url": "https://www.annwaytools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our tool holders ensure excellent rigidity and vibration resistance, enabling smooth and stable high-speed milling. Perfect for precision machining of flat surfaces, contours, and complex geometries.",
+    "url": "https://www.annwaytools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Designed for accurate hole-making, our holders provide secure clamping for drills, reducing runout and improving efficiency in general-purpose and deep-depth drilling applications.",
+    "url": "https://www.annwaytools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ideal for finishing operations that demand fine surface quality and tight tolerances. Our tool holders support high concentricity for smooth and precise hole expansion.",
+    "url": "https://www.annwaytools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ensures stable and precise clamping for face milling operations, minimizing vibration and deflection. Ideal for achieving smooth, flat surfaces and consistent finishes on large workpieces.",
+    "url": "https://www.annwaytools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Provides secure and rigid support for boring operations, enhancing accuracy and surface quality. Suitable for both fine and deep boring, ensuring minimal tool runout.",
+    "url": "https://www.annwaytools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Designed for versatility in multitasking turning centers, our holders maintain high rigidity and precision. Enables efficient turning, milling, and drilling operations within a single setup.",
+    "url": "https://www.annwaytools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Since 1979, Ann Way has been a trusted manufacturer of precision tool holders for CNC and conventional machines. We focus on innovation, quality, and global service to support high-performance machining across industries.",
+    "url": "https://www.annwaytools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "High-precision Tooling Solutions by Ann Way - ISO9001 Certified Innovators",
+    "url": "https://www.annwaytools.com/company-profile",
+    "pass": 1
+   },
+   {
+    "quote": "We specialize in manufacturing high-precision",
+    "url": "https://www.annwaytools.com/company-profile",
+    "pass": 1
+   },
+   {
+    "quote": "Over the years, we have invested heavily in our own manufacturing facilities and proudly hold the",
+    "url": "https://www.annwaytools.com/company-profile",
+    "pass": 1
+   },
+   {
+    "quote": ". Our active R & D department is dedicated to delivering innovative, high-quality products to stay ahead of market demands.",
+    "url": "https://www.annwaytools.com/company-profile",
+    "pass": 1
+   },
+   {
+    "quote": "Today, Ann Way’s presence is felt globally—from the USA, UK, Germany, and France to Southeast Asia. We continue to innovate and serve our worldwide customers with superior quality.",
+    "url": "https://www.annwaytools.com/company-profile",
+    "pass": 1
+   },
+   {
+    "quote": "Boring and milling cutting tools, and specialized Boring chucks designed for extreme precision.",
+    "url": "https://www.annwaytools.com/company-profile",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive collet systems covering versatile clamping, heavy-duty routing, and high-power milling with precision balancing.",
+    "url": "https://www.annwaytools.com/company-profile",
+    "pass": 1
+   },
+   {
+    "quote": "Spindle Powerful Check and Test Bar ensure machine precision and reliability by verifying spindle alignment and clamping stability.",
+    "url": "https://www.annwaytools.com/company-profile",
+    "pass": 1
+   },
+   {
+    "quote": "Precision Tool Holding Solutions for Modern Machining",
+    "url": "https://smp.annwaytools.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Ann Way Machine Tools Co., Ltd. specializes in the design and manufacture of high-quality tool holders for precision machining. With a focus on innovation, reliability, and global service, we support a wide range of industries seeking advanced solutions for CNC and conventional machines.",
+    "url": "https://smp.annwaytools.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Certified to ISO 9001 international standards, ensuring consistent product quality.",
+    "url": "https://smp.annwaytools.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "All products are engineered for high-speed CNC machining, delivering accuracy and stability.",
+    "url": "https://smp.annwaytools.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Discover our full range of tool holders, each engineered for specific machining applications to deliver optimal performance, speed, and precision.",
+    "url": "https://smp.annwaytools.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our tool holders are designed to meet the demands of various machining processes, ensuring optimal rigidity, vibration resistance, and accuracy.",
+    "url": "https://smp.annwaytools.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Provides secure clamping for drills, reducing runout and enhancing efficiency in both general-purpose and deep drilling.",
+    "url": "https://smp.annwaytools.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Ensures stable and precise clamping for face milling, minimizing vibration and deflection for smooth, consistent finishes.",
+    "url": "https://smp.annwaytools.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Maintains high rigidity and precision for multitasking turning centers, enabling efficient turning, milling, and drilling in a single setup.",
+    "url": "https://smp.annwaytools.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Since 1979, Ann Way has been a trusted partner for manufacturers seeking reliable tool holding solutions. Our dedication to innovation and quality has enabled us to serve customers in over 0 countries, with a diverse product line and a commitment to supporting high-performance machining worldwide.",
+    "url": "https://smp.annwaytools.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Company Profile of ANN WAY MACHINE TOOLS | Cutting Tool Holders Manufacturer - YouTube",
+    "url": "https://www.youtube.com/watch?v=JhDjpYNEyuA",
+    "pass": 3
+   },
+   {
+    "quote": "Company Profile of ANN WAY MACHINE TOOLS | Cutting Tool Holders Manufacturer",
+    "url": "https://www.youtube.com/watch?v=JhDjpYNEyuA",
+    "pass": 3
+   },
+   {
+    "quote": "Deep Work Music ~ Ambient Focus Beats For Hyper Productivity And Intense Concentration",
+    "url": "https://www.youtube.com/watch?v=JhDjpYNEyuA",
+    "pass": 3
+   },
+   {
+    "quote": "Our New President 2 C",
+    "url": "https://www.youtube.com/watch?v=JhDjpYNEyuA",
+    "pass": 3
+   },
+   {
+    "quote": "Precision machining is essential, and in recent years, Ann Way has developed several new tool holder series aimed at meeting the increasing demands of high speed CNC machining. We also provide high quality tool chucks, suitable for 5 axis high precision machines. Some of our most popular tool holder product lines are:",
+    "url": "https://www.youtube.com/watch?v=JhDjpYNEyuA",
+    "pass": 3
+   },
+   {
+    "quote": "• ADS/ASK High Speed Collet Chucks",
+    "url": "https://www.youtube.com/watch?v=JhDjpYNEyuA",
+    "pass": 3
+   },
+   {
+    "quote": "Precision Tooling Expertise and Global Reach Since 1979 · Ann Way Machine Tools",
+    "url": "https://smp.annwaytools.com/en/company-profile/",
+    "pass": 3
+   },
+   {
+    "quote": "Precision Tooling Expertise and Global Reach Since 1979",
+    "url": "https://smp.annwaytools.com/en/company-profile/",
+    "pass": 3
+   },
+   {
+    "quote": "Ann Way Machine Tools Co., Ltd. has been dedicated to the manufacturing of high-precision",
+    "url": "https://smp.annwaytools.com/en/company-profile/",
+    "pass": 3
+   },
+   {
+    "quote": "Our active research and development department is committed to delivering innovative, high-quality products that meet evolving market demands. Today, Ann Way serves customers worldwide, with a presence spanning the USA, UK, Germany, France, and Southeast Asia.",
+    "url": "https://smp.annwaytools.com/en/company-profile/",
+    "pass": 3
+   },
+   {
+    "quote": "Precision boring and milling tools, including specialized boring chucks for high-accuracy applications.",
+    "url": "https://smp.annwaytools.com/en/company-profile/",
+    "pass": 3
+   },
+   {
+    "quote": "Engineered for rigidity, these chucks offer superior clamping force and anti-vibration properties, ideal for heavy-duty milling and high-speed metal removal.",
+    "url": "https://smp.annwaytools.com/en/company-profile/",
+    "pass": 3
+   },
+   {
+    "quote": "A comprehensive selection of BT, HSK, DIN, and ANSI standard keyless drill chucks, supporting precise machining requirements.",
+    "url": "https://smp.annwaytools.com/en/company-profile/",
+    "pass": 3
+   },
+   {
+    "quote": "Versatile collet systems for a range of clamping needs, from heavy-duty routing to high-power milling, all with precision balancing.",
+    "url": "https://smp.annwaytools.com/en/company-profile/",
+    "pass": 3
+   },
+   {
+    "quote": "Check and test bars designed to verify spindle alignment and clamping stability, supporting machine precision and reliability.",
+    "url": "https://smp.annwaytools.com/en/company-profile/",
+    "pass": 3
+   },
+   {
+    "quote": "Ann Way Machine Tools Co., Ltd. is committed to continuous innovation and development, striving to deliver superior quality products and reliable solutions to customers worldwide.",
+    "url": "https://smp.annwaytools.com/en/company-profile/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "years of manufacturing expertise.",
+    "url": "https://www.annwaytools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Since 1979, Ann Way has been a trusted manufacturer of precision tool holders for CNC and conventional machines. We focus on innovation, quality, and global service to support high-performance machining across industries.",
+    "url": "https://www.annwaytools.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We specialize in manufacturing high-precision",
+    "url": "https://www.annwaytools.com/company-profile",
+    "pass": 1
+   },
+   {
+    "quote": "Over the years, we have invested heavily in our own manufacturing facilities and proudly hold the",
+    "url": "https://www.annwaytools.com/company-profile",
+    "pass": 1
+   },
+   {
+    "quote": "High-performance ER, OZ, SC collet chucks and powerful Milling chucks for industrial use.",
+    "url": "https://www.annwaytools.com/company-profile",
+    "pass": 1
+   },
+   {
+    "quote": "Over 45 years of manufacturing expertise in the tool holder industry.",
+    "url": "https://smp.annwaytools.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Since 1979, Ann Way has been a trusted partner for manufacturers seeking reliable tool holding solutions. Our dedication to innovation and quality has enabled us to serve customers in over 0 countries, with a diverse product line and a commitment to supporting high-performance machining worldwide.",
+    "url": "https://smp.annwaytools.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Company Profile of ANN WAY MACHINE TOOLS | Cutting Tool Holders Manufacturer - YouTube",
+    "url": "https://www.youtube.com/watch?v=JhDjpYNEyuA",
+    "pass": 3
+   },
+   {
+    "quote": "Company Profile of ANN WAY MACHINE TOOLS | Cutting Tool Holders Manufacturer",
+    "url": "https://www.youtube.com/watch?v=JhDjpYNEyuA",
+    "pass": 3
+   },
+   {
+    "quote": "【工場見学】振れ精度0.001mmのスピンドルができるまで /Factory Tour How spindles with a runout accuracy of 0.001 mm are made",
+    "url": "https://www.youtube.com/watch?v=JhDjpYNEyuA",
+    "pass": 3
+   },
+   {
+    "quote": "Modern Machine Shop、Manufacturing Connected",
+    "url": "https://www.youtube.com/watch?v=JhDjpYNEyuA",
+    "pass": 3
+   },
+   {
+    "quote": "Ann Way Machine Tools Co., Ltd. has been dedicated to the manufacturing of high-precision",
+    "url": "https://smp.annwaytools.com/en/company-profile/",
+    "pass": 3
+   },
+   {
+    "quote": "for both conventional and CNC machine tools since 1979. With a strong focus on quality and innovation, the company has continually invested in its own manufacturing facilities and holds the ISO9001 certification, ensuring consistent standards across all operations.",
+    "url": "https://smp.annwaytools.com/en/company-profile/",
+    "pass": 3
+   },
+   {
+    "quote": "High-performance ER, OZ, and SC collet chucks, as well as robust milling chucks designed for industrial use.",
+    "url": "https://smp.annwaytools.com/en/company-profile/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Equipment",
+    "url": "https://smp.annwaytools.com/en/company-profile/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "1979年からの精密工具の専門知識とグローバルな展開 · Ann Way Machin... — Ann Way Machine Tools Co., Ltd.の概要。 CNCおよび従来型機械用の高精度切削工具および工具ホルダーの製造メーカーとしての歴史、認証、製品ライン、グローバル展開、革新への取り組みを紹介します。",
+    "url": "https://smp.annwaytools.com/ja/company-profile/",
+    "pass": 3
+   },
+   {
+    "quote": "Ann Way Machine Tools — 安定性、精度、性能を追求した精密ツールホルダーと加工ソリューションの幅広いラインナップをご紹介します。 Ann Way Machine Tools Co., Ltd.は45年以上の専門知識を活かし、高性能CNCおよび従来の加工を世界中でサポートしています。",
+    "url": "https://smp.annwaytools.com/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Home | Ann Way Machine Tools Co., Ltd. — Since 1979, Ann Way has been a trusted manufacturer of precision tool holders for CNC and conventional machines. We focus on innovation, quality, and global service to support high-performance machining across industries.",
+    "url": "https://www.annwaytools.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Ann Way Machine Tools: Your Global Partner in Precision ... — Global Network Rooted in Taiwan, Serving the World With exceptional technical expertise and service support, Ann Way is the most reliable partner for the global manufacturing industry.",
+    "url": "https://www.annwaytools.com/global-network",
+    "pass": 3
+   },
+   {
+    "quote": "Ann Way Machine Tools: Your Global Partner in Precision ... — Discover Ann Way's extensive global network and exceptional service support, providing high-precision tooling solutions to the manufacturing industry worldwide.....",
+    "url": "https://www.annwaytools.com/global-network",
+    "pass": 3
+   },
+   {
+    "quote": "Ann Way Machine Tools — Explore a comprehensive range of precision tool holders and machining solutions engineered for stability, accuracy, and performance. Ann Way Machine Tools Co., Ltd. brings over 45 years of expertise to support high-performance CNC and conventional machining worldwide.",
+    "url": "https://smp.annwaytools.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Company Profile of ANN WAY MACHINE TOOLS | Cutting Tool ...Ann Way Machine ToolsHome - MCT株式会社エスアンドエフ — Sep 18, 2019 · ANN WAY Machine Tools is a 40-years company specialized in the cutting tools and cutting tool holders for conventional and CNC machine tools.Precision machin... 안정성, 정밀도 및 성능을 위해 설계된 정밀 공구 홀더 및 가공 솔루션의 종합적인 라인을 탐색하세요. Ann Way Machine Tools Co., Ltd.는 45년 이상의 전문 지식을 바탕으로 전 세계 고성능 C",
+    "url": "https://www.youtube.com/watch?v=JhDjpYNEyuA",
+    "pass": 3
+   },
+   {
+    "quote": "Ann Way Machine Tools — 안정성, 정밀도 및 성능을 위해 설계된 정밀 공구 홀더 및 가공 솔루션의 종합적인 라인을 탐색하세요. Ann Way Machine Tools Co., Ltd.는 45년 이상의 전문 지식을 바탕으로 전 세계 고성능 CNC 및 일반 가공을 지원합니다.",
+    "url": "https://smp.annwaytools.com/ko/",
+    "pass": 3
+   },
+   {
+    "quote": "Home | Ann Way Machine Tools Co., Ltd. — Precision Holders Professional Solutions Specialized in Tool Holders for Precision Machining",
+    "url": "https://www.annwaytools.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Ann Way Machine Tools — Ann Way Machine Tools Co., Ltd.は、精密加工用の高品質ツールホルダーの設計と製造を専門としています。 革新性、信頼性、グローバルサービスに重点を置き、CNCおよび従来の機械向けの先進的なソリューションを求める幅広い産業をサポートしています。",
+    "url": "https://smp.annwaytools.com/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Ann Way Machine Tools — Ann Way Machine Tools Co., Ltd. specializes in the design and manufacture of high-quality tool holders for precision machining. With a focus on innovation, reliability, and global service, we support a wide range of industries seeking advanced solutions for CNC and conventional machines.",
+    "url": "https://smp.annwaytools.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Ann Way Machine Tools Co., Ltd. - maktekfuari.com — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/brand/ann-way-machine-tools-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Precision Tooling Expertise and Global Reach Since 1979 · Ann ... — Overview of Ann Way Machine Tools Co., Ltd., a manufacturer of high-precision cutting tools and tool holders for CNC and conventional machines, highlighting its history, certifications, product lines, global presence, and commitment to innovation.",
+    "url": "https://smp.annwaytools.com/en/company-profile/",
+    "pass": 3
+   },
+   {
+    "quote": "Ann Way Machine Tools — Since 1979, Ann Way has been a trusted partner for manufacturers seeking reliable tool holding solutions. Our dedication to innovation and quality has enabled us to serve customers in over 0 countries, with a diverse product line and a commitment to supporting high-performance machining worldwide.",
+    "url": "https://smp.annwaytools.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Ann Way Machine Tools - Overview, News & Competitors ... — View Ann Way Machine Tools (www.annwaytools.com) location in T'ai-wan, Taiwan , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/ann-way-machine-tools-co-ltd/346498343",
+    "pass": 3
+   },
+   {
+    "quote": "ANN WAY MACHINE TOOLS CO., LTD. - Dun & Bradstreet — Find company research, competitor information, contact details & financial data for ANN WAY MACHINE TOOLS CO., LTD. of Taichung City, Taichung. Get the latest business insights from Dun & Bradstreet.",
+    "url": "https://www.dnb.com/business-directory/company-profiles.ann_way_machine_tools_co_ltd.db3913edcc0ad43ec7a79a577addfdd6.html",
+    "pass": 3
+   },
+   {
+    "quote": "Ann Way Machine Tools Co., Ltd. - CrunchbaseAnn Way Machine Tools Co., Ltd. - Tool Holder, ER Chuck ...Ann Way Machine Tools Co., Ltd. (Taiwan, China) - EMIS臺中市政府經濟發展局-特定工廠英文版產業故事-ANN WAY MACHINE TOOLS... — Ann Way Machine Tools Co., Ltd. was established in 1979, located in Taiwan. Nearly 40 years of experience in cutting tools, Ann Way has invested heavily in R&D and our own manufacturing facilit",
+    "url": "https://www.crunchbase.com/organization/ann-way-machine-tools-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Ann Way Machine Tools Co., Ltd. - Tool Holder, ER Chuck ... — Ann Way Machine Tools Co., Ltd. - Taiwan supplier of Tool Holder, ER Chuck, Collet Chuck, Milling Chuck, Slim Chuck",
+    "url": "https://annway.en.ec21.com/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ANN WAY Machine Tools Co., Ltd. | Mexico Industry - LinkedIn ANN WAY Machine Tools Co., Ltd. fabrica herramientas de corte y portaherramientas para máquinas CNC y convencionales desde 1979. Conoce sus productos destacados: herramientas de perforación...",
+    "url": "https://es.linkedin.com/posts/mexico-ind-®_manufactura-cnc-innovación-activity-7246685343406596097-sNXp",
+    "pass": 3
+   },
+   {
+    "quote": "Sendoh Huang - Internatioal Sales（Ann Way Machine Tools Co ... Internatioal Sales（Ann Way Machine Tools Co., Ltd.） · 工作經歷：Ann Way Machine Tools Co., Ltd. · 地點：台灣 · 27 位 LinkedIn 聯絡人。 上 LinkedIn 查看Sendoh Huang的個人檔案，LinkedIn 是擁有 10 億會員的專業社群。",
+    "url": "https://tw.linkedin.com/in/sendoh-huang-3141b011a",
+    "pass": 3
+   },
+   {
+    "quote": "#manufactura #cnc #innovación | Mexico Industry - LinkedIn ANN WAY Machine Tools Co., Ltd. fabrica herramientas de corte y portaherramientas para máquinas CNC y convencionales desde 1979.",
+    "url": "https://www.linkedin.com/posts/mexico-ind-®_manufactura-cnc-innovación-activity-7233132251897569280-Lu4m",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Metalnewsasia - ANN WAY Machine Tools Co., Ltd –Holding... You can find Ann Way cutting holders and cutting tools in the U.S., Canada, UK, Germany, France, Switzerland, Italy, Australia, Turkey and Southeast Asia. ANN WAY is actively innovating, developing, and enterprising to offer good quality products to serve all customers.",
+    "url": "https://www.facebook.com/MetalNewsAsia/posts/4949382535166722/",
+    "pass": 3
+   },
+   {
+    "quote": "Mexico Industry - ANN WAY Machine Tools Co., Ltd. fabrica... ANN WAY Machine Tools Co., Ltd. fabrica herramientas de corte y portaherramientas para máquinas CNC y convencionales desde 1979. Conoce sus productos destacados: herramientas de perforación y fresado, mandriles de contracción ER, mandriles de fresado, y más.",
+    "url": "https://www.facebook.com/mexicoindustry/posts/923395166474812/",
+    "pass": 3
+   },
+   {
+    "quote": "Mexico Industry - ANN WAY Machine Tools Co., Ltd. fabrica ... ANN WAY Machine Tools Co., Ltd. fabrica herramientas de corte y portaherramientas para máquinas CNC y convencionales desde 1979. Conoce sus productos...",
+    "url": "https://www.facebook.com/mexicoindustry/photos/ann-way-machine-tools-co-ltd-fabrica-herramientas-de-corte-y-portaherramientas-p/923395146474814/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.annwaytools.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.annwaytools.com/company-profile",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://smp.annwaytools.com/ja/company-profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smp.annwaytools.com/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smp.annwaytools.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=JhDjpYNEyuA",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://smp.annwaytools.com/ko/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smp.annwaytools.com/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smp.annwaytools.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.newayprecision.com/study-cases",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smp.annwaytools.com/en/company-profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/ann-way-machine-tools-co-ltd/346498343",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.ann_way_machine_tools_co_ltd.db3913edcc0ad43ec7a79a577addfdd6.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/ann-way-machine-tools-co-ltd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://es.linkedin.com/posts/mexico-ind-®_manufactura-cnc-innovación-activity-7246685343406596097-sNXp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tw.linkedin.com/in/sendoh-huang-3141b011a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/mexico-ind-®_manufactura-cnc-innovación-activity-7233132251897569280-Lu4m",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MetalNewsAsia/posts/4949382535166722/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/mexicoindustry/posts/923395166474812/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/mexicoindustry/photos/ann-way-machine-tools-co-ltd-fabrica-herramientas-de-corte-y-portaherramientas-p/923395146474814/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Ann Way Machine Tools 日本 導入",
+   "results": [
+    "https://smp.annwaytools.com/ja/company-profile/",
+    "https://smp.annwaytools.com/ja/",
+    "https://www.annwaytools.com/",
+    "https://www.annwaytools.com/global-network",
+    "https://shop.annway.co.jp/shopbrand/ct8/",
+    "https://www.machinetools.com/en/companies/78248-ann-way-machine-tools-co-dot-ltd",
+    "https://www.annway.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ann Way Machine Tools 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.annwaytools.com/global-network",
+    "https://smp.annwaytools.com/en/",
+    "https://www.youtube.com/watch?v=JhDjpYNEyuA",
+    "https://smp.annwaytools.com/ko/",
+    "https://www.annwaytools.com/",
+    "https://mct-pl.com.au/",
+    "https://www.sandfinc.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ann Way Machine Tools Japan",
+   "results": [
+    "https://www.annwaytools.com/",
+    "https://smp.annwaytools.com/ja/",
+    "https://smp.annwaytools.com/en/",
+    "https://www.annwaytools.com/company-profile",
+    "https://www.maktekfuari.com/en/brand/ann-way-machine-tools-co-ltd",
+    "https://www.cens.com/cens/html/en/supplier/supplier_home_4897.html",
+    "https://www.annway.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ann Way Machine Tools manufacturing customer case study",
+   "results": [
+    "https://www.annwaytools.com/",
+    "https://www.newayprecision.com/study-cases",
+    "https://www.annwaytools.com/tapping-holder",
+    "https://smp.annwaytools.com/en/company-profile/",
+    "https://smp.annwaytools.com/en/",
+    "https://www.youtube.com/watch?v=JhDjpYNEyuA",
+    "https://aws.amazon.com/solutions/case-studies/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ann Way Machine Tools white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.unifyr.com/blog/the-reseller-channel-how-and-why-to-use-it",
+    "https://www.reseller.co.nz/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ann Way Machine Tools founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/ann-way-machine-tools-co-ltd/346498343",
+    "https://www.annwaytools.com/",
+    "https://www.dnb.com/business-directory/company-profiles.ann_way_machine_tools_co_ltd.db3913edcc0ad43ec7a79a577addfdd6.html",
+    "https://www.crunchbase.com/organization/ann-way-machine-tools-co-ltd",
+    "https://annway.en.ec21.com/",
+    "https://www.emis.com/php/company-profile/TW/Ann_Way_Machine_Tools_Co_Ltd__Ann_Way_Machine_Tools_Co_Ltd__en_7261522.html",
+    "https://www.economic.taichung.gov.tw/16103/1729911/1492480/2905997/3012529"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Ann Way Machine Tools",
+   "results": [
+    "https://note.com/amatsuka65homare",
+    "https://note.com/mu_ossann1118/n/n043dceeb9a7d?hl=en",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/draft_candidate/m/mc6ed818cf2b4",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Ann Way Machine Tools",
+   "results": [
+    "https://x.com/machinesrces",
+    "https://x.com/westwaymachines",
+    "https://jf.x.com/images/media-preview/2118673582188540292",
+    "https://x.com/goodwaymachines",
+    "https://help.x.com/en/using-x",
+    "https://x.com/hashtag/CNC_tezgahlar",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Ann Way Machine Tools",
+   "results": [
+    "https://es.linkedin.com/posts/mexico-ind-®_manufactura-cnc-innovación-activity-7246685343406596097-sNXp",
+    "https://tw.linkedin.com/in/sendoh-huang-3141b011a",
+    "https://www.linkedin.com/company/3-way-machine-and-tool-co",
+    "https://www.linkedin.com/posts/mexico-ind-®_manufactura-cnc-innovación-activity-7233132251897569280-Lu4m",
+    "https://th.linkedin.com/jobs/ann+way+machine+tools+co.+ltd-jobs",
+    "https://ca.linkedin.com/company/westway-machinery-ltd-",
+    "https://tw.linkedin.com/in/annmliao"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Ann Way Machine Tools",
+   "results": [
+    "https://www.facebook.com/MetalNewsAsia/posts/4949382535166722/",
+    "https://www.facebook.com/mexicoindustry/posts/923395166474812/",
+    "https://www.facebook.com/mexicoindustry/photos/ann-way-machine-tools-co-ltd-fabrica-herramientas-de-corte-y-portaherramientas-p/923395146474814/",
+    "https://www.facebook.com/mexicoindustry/posts/precisión-para-tu-futuro-ann-way-machine-tools-co-ltdfundada-en-1979-ann-way-mac/1442960034518320/",
+    "https://www.facebook.com/MetalNewsAsia/posts/sometimes-what-you-need-is-a-little-flexibility-introducing-ann-way-machine-tool/2775170035921327/",
+    "https://www.facebook.com/MetalNewsAsia/posts/ann-way-machine-tools-has-been-producing-cnc-machine-tool-holders-and-cutting-to/2007845482653790/",
+    "https://www.facebook.com/MetalNewsAsia/posts/sometimes-what-you-need-is-a-little-flexibilityann-way-machine-tools-co-ltd-offe/3625853777519611/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ann Way Machine Tools note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.annwaytools.com/",
+    "https://www.annwaytools.com/company-profile",
+    "https://www.economic.taichung.gov.tw/16103/1729911/1492480/2905997/3012529",
+    "https://smp.annwaytools.com/en/company-profile/",
+    "https://www.dnb.com/business-directory/company-profiles.ann_way_machine_tools_co_ltd.db3913edcc0ad43ec7a79a577addfdd6.html",
+    "https://business.com.tw/cop/com.php?id=gbdjuioedc9ila2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ann Way Machine Tools X 投稿",
+   "results": [
+    "https://www.annwaytools.com/",
+    "https://smp.annwaytools.com/en/",
+    "https://smp.annwaytools.com/ja/",
+    "https://www.machinetools.com/en/companies/78248-ann-way-machine-tools-co-dot-ltd",
+    "https://www.instagram.com/annwaytools/",
+    "https://www.annwaytools.com/web/login",
+    "https://x.com/machine_yuna/status/2127870879338234111"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）"
+ }
+}

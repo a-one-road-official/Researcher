@@ -1,0 +1,537 @@
+{
+ "name": "C.E.I.A. S.p.A.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-02T15:12:07.948611+00:00",
+ "official_url": "https://induction.ceia.net/en",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Induction heating is an exceptionally efficient thermal process widely applied across diverse industrial sectors.",
+    "url": "https://induction.ceia.net/en",
+    "pass": 1
+   },
+   {
+    "quote": "This methodology precisely controls and localizes temperature, thereby significantly enhancing process quality and repeatability. By leveraging electromagnetic fields, induction heating generates heat directly within conductive materials.",
+    "url": "https://induction.ceia.net/en",
+    "pass": 1
+   },
+   {
+    "quote": "This direct energy transfer makes it an optimal solution for applications such as tool brazing, heat treatment, and soldering. Furthermore, its utility extends to forging operations, metal forming, and the manufacturing of machine components, where precise thermal management is critical.",
+    "url": "https://induction.ceia.net/en",
+    "pass": 1
+   },
+   {
+    "quote": "Characterized by rapid heating cycles, superior energy efficiency, and inherently clean operation, induction heating stands as a preferred process in contemporary production environments.",
+    "url": "https://induction.ceia.net/en",
+    "pass": 1
+   },
+   {
+    "quote": "Our objective is to provide comprehensive guidance to clients on the effective implementation of induction heating systems, ensuring superior operational outcomes.",
+    "url": "https://induction.ceia.net/en",
+    "pass": 1
+   },
+   {
+    "quote": "R&D, Engineering and Production activities are performed entirely in-house.",
+    "url": "https://www.ceia.net/",
+    "pass": 3
+   },
+   {
+    "quote": "CEIA provides a worldwide assistance network as well as training programs for certification in the use and maintenance of its equipment.",
+    "url": "https://www.ceia.net/",
+    "pass": 3
+   },
+   {
+    "quote": "The preference given to CEIA Metal Detectors by top public and private bodies confirms its position as the market leader in security.",
+    "url": "https://www.ceia.net/",
+    "pass": 3
+   },
+   {
+    "quote": "CEIA THS Metal Detectors detect metal contaminants accidentally present in industrial products with levels of sensitivity, immunity to interference and response speeds exceeding the strictest Quality Control Standards.",
+    "url": "https://www.ceia.net/",
+    "pass": 3
+   },
+   {
+    "quote": "Extremely high detection sensitivity towards contaminating metals, whether ferrous, non-ferrous or stainless steel, even when present in tiny quantities.",
+    "url": "https://www.ceia.net/",
+    "pass": 3
+   },
+   {
+    "quote": "Thanks to many years of in-depth research in the field of Metal Detection, CEIA has established itself as a primary manufacturer of high-performance Ground Search Metal Detectors.",
+    "url": "https://www.ceia.net/",
+    "pass": 3
+   },
+   {
+    "quote": "CEIA combines the benefits of both cutting-edge metal detection and ferromagnetic detection functionality that automatically filters and suppresses alarms for non-threat items without compromising the required threat detection capabilities, ending false alarm fatigue and guesswork.",
+    "url": "https://www.ceia.net/",
+    "pass": 3
+   },
+   {
+    "quote": "Thanks to application of the FM-CW Radar principle, the CEIA Anticollision Telemeter provides precise, repetitive measurements, even under the most difficult environmental conditions, and operates in Fail-safe mode, thus affording maximum protection for the operators and structures.",
+    "url": "https://www.ceia.net/",
+    "pass": 3
+   },
+   {
+    "quote": "Disclaimer, Privacy, Whistleblowing",
+    "url": "https://www.ceia.net/",
+    "pass": 3
+   },
+   {
+    "quote": "Unit 7 Springfield Business Park",
+    "url": "https://www.ceia.net/d3//index.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "Carretera les Pruelles Nave 14",
+    "url": "https://www.ceia.net/d3//index.aspx",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "For over four decades, CEIA has specialized in the design and fabrication of non-contact induction heating systems. CEIA's technology, characterized by its innovative architecture, optimized energy efficiency, and demonstrated long-term operational reliability, is extensively deployed across diverse global industrial sectors.",
+    "url": "https://induction.ceia.net/en",
+    "pass": 1
+   },
+   {
+    "quote": "Induction heating is an exceptionally efficient thermal process widely applied across diverse industrial sectors.",
+    "url": "https://induction.ceia.net/en",
+    "pass": 1
+   },
+   {
+    "quote": "This direct energy transfer makes it an optimal solution for applications such as tool brazing, heat treatment, and soldering. Furthermore, its utility extends to forging operations, metal forming, and the manufacturing of machine components, where precise thermal management is critical.",
+    "url": "https://induction.ceia.net/en",
+    "pass": 1
+   },
+   {
+    "quote": "CEIA is an Industrial Company focused on the design and manufacturing of Electromagnetic Inspection Systems and Induction Heating Systems.",
+    "url": "https://www.ceia.net/",
+    "pass": 3
+   },
+   {
+    "quote": "INDUSTRIAL Metal Detectors",
+    "url": "https://www.ceia.net/",
+    "pass": 3
+   },
+   {
+    "quote": "CEIA THS Metal Detectors detect metal contaminants accidentally present in industrial products with levels of sensitivity, immunity to interference and response speeds exceeding the strictest Quality Control Standards.",
+    "url": "https://www.ceia.net/",
+    "pass": 3
+   },
+   {
+    "quote": "CEIA's unique technological solutions allow the manufacturing of power equipment with compact size, extremely high-energy efficiency and long-term reliability.",
+    "url": "https://www.ceia.net/",
+    "pass": 3
+   },
+   {
+    "quote": "Thanks to many years of in-depth research in the field of Metal Detection, CEIA has established itself as a primary manufacturer of high-performance Ground Search Metal Detectors.",
+    "url": "https://www.ceia.net/",
+    "pass": 3
+   },
+   {
+    "quote": "Thanks to application of the FM-CW Radar principle, the CEIA Anticollision Telemeter provides precise, repetitive measurements, even under the most difficult environmental conditions, and operates in Fail-safe mode, thus affording maximum protection for the operators and structures.",
+    "url": "https://www.ceia.net/",
+    "pass": 3
+   },
+   {
+    "quote": "Costruzioni Elettroniche Industriali Automatismi S.p.A.",
+    "url": "https://www.ceia.net/",
+    "pass": 3
+   },
+   {
+    "quote": "Zona Industriale 54",
+    "url": "https://www.ceia.net/",
+    "pass": 3
+   },
+   {
+    "quote": "Metal Detector Manufacturer | Security Equipment and Supplies | CEIA",
+    "url": "https://www.ceia.net/d3//index.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "Costruzioni Elettroniche Industriali Automatismi S.p.A.",
+    "url": "https://www.ceia.net/d3//index.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "Zona Industriale 54",
+    "url": "https://www.ceia.net/d3//index.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "Company for Electronic Industrial Automation (CEIA) Limited",
+    "url": "https://www.ceia.net/d3//index.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "CONSTRUCCIONES ELECTRÓNICAS INDUSTRIALES Y AUTOMATISMOS IBÉRICA S.L.",
+    "url": "https://www.ceia.net/d3//index.aspx",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Carretera les Pruelles Nave 14",
+    "url": "https://www.ceia.net/d3//index.aspx",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@ceia-pacific.com",
+    "url": "https://www.ceia.net/d3//index.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "info@ceia-induktion.de",
+    "url": "https://www.ceia.net/d3//index.aspx",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Metal Detector Manufacturer | Security Equipment and Supplies ... — Costruzioni Elettroniche Industriali Automatismi S.p.A. C.E.I.A. S.p.A. Zona Industriale 54 52041 Viciomaggio, Arezzo - Italy VAT number: IT00308150515 Codice SDI: OIP3X40 Tel: +39 0575 4181 Fax: +39 0575 418290 Email: info@ceia-spa.com CEIA INTERNATIONAL S.A.S. Paris Nord II 372, Rue de la Belle Etoile BP 47034 95912 Roissy C.D.G",
+    "url": "https://www.ceia.net/d3//index.aspx",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://induction.ceia.net/en",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.ceia.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/ceia-s-p-a-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.ceia-net.com/CEIA/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ceia.net/d3//index.aspx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E5%A4%96%E8%B3%87%E7%B3%BB%E4%BC%81%E6%A5%AD%E3%81%AE%E4%B8%80%E8%A6%A7",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%98%E3%82%AD%E3%82%B5%E3%82%B4%E3%83%B3_(%E3%82%B9%E3%82%A6%E3%82%A7%E3%83%BC%E3%83%87%E3%83%B3%E3%81%AE%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aon.com/japan/company-overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ceia.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ceia.net/d3//index.aspx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/ceia-s-p-a-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.brevetti-cea.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/solutions/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ceia.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.securityinformed.com/companies/c-e-i-a-spa.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cei.it/contacts/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.certum.eu/en/certum-reseller-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airesellerprogram.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ciena",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Competitive_Enterprise_Institute",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/crewai/__5sItJve5QhflF2dH7U1TN7h20PJauFNCVGN8ZUg5wrM",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://discovery.patsnap.com/company/ceia-spa/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "C.E.I.A. S.p.A. 日本 導入",
+   "results": [
+    "https://www.ceia.net/",
+    "https://jp.linkedin.com/company/ceia-s-p-a-",
+    "https://www.ceia-net.com/CEIA/",
+    "https://www.ceia.net/d3//index.aspx",
+    "https://ebistrade.com/solution/security/metal-detectors",
+    "https://www.ceia-anjian.com/",
+    "https://ceia-net.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "C.E.I.A. S.p.A. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本の外資系企業の一覧",
+    "https://ja.wikipedia.org/wiki/ヘキサゴン_(スウェーデンの企業)",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.aon.com/japan/company-overview",
+    "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "https://www.siemens.com/ja-jp/",
+    "https://www.galderma.com/jp-jp/japan"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "C.E.I.A. S.p.A. Japan",
+   "results": [
+    "https://www.ceia.net/",
+    "https://www.ceia.net/d3//index.aspx",
+    "https://jp.linkedin.com/company/ceia-s-p-a-",
+    "https://www.brevetti-cea.com/",
+    "https://www.securityinformed.com/companies/c-e-i-a-spa.html",
+    "https://www.seica.com/",
+    "https://www.cphi-online.com/company/c-e-i-a-s-p-a/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "C.E.I.A. S.p.A. manufacturing customer case study",
+   "results": [
+    "https://aws.amazon.com/solutions/case-studies/",
+    "https://www.ceia.net/",
+    "https://www.securityinformed.com/companies/c-e-i-a-spa.html",
+    "https://www.cei.it/contacts/",
+    "https://it.linkedin.com/company/ceia-s-p-a-",
+    "https://www.ceia.net/industrial/test_samples_certificates.aspx",
+    "https://www.cei.it/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "C.E.I.A. S.p.A. white label OR reseller OR partner program",
+   "results": [
+    "https://www.certum.eu/en/certum-reseller-program/",
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "https://airesellerprogram.com/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.webdesign.org/9-best-seo-reseller-programs-white-label-services-agencies-trust-in-2026.24119.html",
+    "https://www.google.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "C.E.I.A. S.p.A. founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Ciena",
+    "https://en.wikipedia.org/wiki/Competitive_Enterprise_Institute",
+    "https://tracxn.com/d/companies/crewai/__5sItJve5QhflF2dH7U1TN7h20PJauFNCVGN8ZUg5wrM",
+    "https://discovery.patsnap.com/company/ceia-spa/",
+    "https://www.linkedin.com/company/cei-costruzione-emiliana-ingranaggi-spa",
+    "https://www.ceia.net/",
+    "https://it.linkedin.com/company/ceia-s-p-a-"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com C.E.I.A. S.p.A.",
+   "results": [
+    "https://note.com/llyl_llyl/n/ne3e5c83f4fc9?hl=en",
+    "https://note.com/dragoneburneo/n/n8d5e0321ff7c?hl=en",
+    "https://note.com/suddenly_isee/n/n9e3508b08f4c?hl=en",
+    "https://note.com/kzr_deer1486/n/n628e8f718c73?hl=en",
+    "https://note.com/lotta2818/n/n3e14225a80c9?hl=en",
+    "https://note.com/vast_coot4210/n/nf7c903d8996e",
+    "https://note.com/ilovelock/n/n99e96d35d2f1?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com C.E.I.A. S.p.A.",
+   "results": [
+    "https://jf.x.com/images/media-preview/2099099523159323112",
+    "https://x.com/i/spaces/1braZngeRMvJqa",
+    "https://x.com/ceia_gui",
+    "https://x.com/latiejones1111/status/2127865465900790187",
+    "https://x.com/Kn0wID/status/2121821335076896832",
+    "https://x.com/Eros_SpaGdl/status/2127780925278716402",
+    "https://x.com/theinfernalden/status/2119647508158722385"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com C.E.I.A. S.p.A.",
+   "results": [
+    "https://it.linkedin.com/company/ceia-s-p-a-",
+    "https://www.linkedin.com/company/cei-costruzione-emiliana-ingranaggi-spa",
+    "https://it.linkedin.com/company/ceigroup-spa-calore-energia-impianti",
+    "https://www.linkedin.com/company/acea-spa",
+    "https://es.linkedin.com/company/ceiaiberica-esp",
+    "https://cl.linkedin.com/company/ceia-spa",
+    "https://ar.linkedin.com/in/c-e-i-a-cursos-16789265"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com C.E.I.A. S.p.A.",
+   "results": [
+    "https://www.facebook.com/CEI.SPARE.PARTS.Costruzione.Emiliana.Ingranaggi/",
+    "https://www.facebook.com/people/Hera-Spa-Tôn-Thất-Tùng/100092839353245/",
+    "https://www.facebook.com/TonyaAtSignatureDaySpa/posts/i-love-my-sons-beautiful-fiancée-and-im-so-thankful-for-my-family-happy-thanksgi/1803655014896085/",
+    "https://www.facebook.com/p/Hibiscus-Garden-Spa-Labella-Spa-按摩-Mabini-Malate-Branch-61585238384194/",
+    "https://www.facebook.com/nataliespa.vn/videos/rất-hot-rồi-đây-ạ/1452979183674801/",
+    "https://www.facebook.com/marcopoloignacio18/videos/oooh-lala-baby-baby-dollsffhnas-spa-rondalla-arranged-by-marco-polo-c-ignacio-fo/1477880700938920/",
+    "https://www.facebook.com/tran.hien.05101992/videos/lông-thì-cứ-mọc-còn-hiền-an-spa-thì-cứ-triệt/1674768644088073/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "C.E.I.A. S.p.A. note 社長",
+   "results": [
+    "https://www.ceia.net/",
+    "https://it.linkedin.com/company/ceia-s-p-a-",
+    "https://www.securityinformed.com/companies/c-e-i-a-spa.html",
+    "https://www.ceia.net/d3//index.aspx",
+    "https://www.c-i-a.it/",
+    "https://rocketreach.co/ceia-spa-management_b5450c8ff67c2e4b",
+    "https://www.cphi-online.com/company/c-e-i-a-s-p-a/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "C.E.I.A. S.p.A. X 投稿",
+   "results": [
+    "https://www.ceia.net/",
+    "https://www.securityinformed.com/companies/c-e-i-a-spa.html",
+    "https://www.ceia.net/d3//index.aspx",
+    "https://www.cphi-online.com/company/c-e-i-a-s-p-a/",
+    "https://www.instagram.com/",
+    "https://it.linkedin.com/company/ceia-s-p-a-",
+    "https://www.brevetti-cea.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

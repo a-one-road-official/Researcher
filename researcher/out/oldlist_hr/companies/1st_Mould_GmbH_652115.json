@@ -1,0 +1,658 @@
+{
+ "name": "1st Mould GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜Tooling/AM｜未接触",
+ "researched_at": "2026-12-02T15:10:21.592030+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "Two more automatic high-bay warehouses and pallet racks create more storage capacity for moulds and plastic.",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Additional automatic high-bay warehouses create even more space for our customers' moulds since September.",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "In August, the purchase of land heralds the construction of the new production site in the industrial estate 'An der Elbe'.",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "1st-Mould has been manufacturing high-quality plastic parts quickly and efficiently for 20 years. With the latest rapid tooling technology and an experienced team, we guarantee precise production with short delivery times.",
+    "url": "https://www.medteclive.com/en/p/1st-mould-gmbh.143046",
+    "pass": 3
+   },
+   {
+    "quote": "Contract manufacturing",
+    "url": "https://www.medteclive.com/en/p/1st-mould-gmbh.143046",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "Acquisition of another automatic injection moulding machine for particularly small plastic injection moulded parts from 0.1 to 6 g",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Another e-bike takes our employees from A to B.",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Our team grows by 11 employees.",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "The steadily increasing orders require the creation of new workplaces. The team now includes 28 employees.",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Acquisition of two new CNC machining centres",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "The establishment of additional workplaces for project managers and toolmakers allows the team to grow to twelve employees.",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "With nine employees, 1st Mould now also supplies customers from abroad.",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Four more employees are hired and the company moves into the workshop rooms at the new location in Heidenau.",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Arrival & Orientation",
+    "url": "https://www.medteclive.com/en/p/1st-mould-gmbh.143046",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Through our Instagram channel, we’re continuing to expand our social media presence and giving our community a behind-the-scenes look at 1st Mould.",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "1st Mould “Precision in Form” – A special day in April filled with personal encounters and in-depth technical discussions. The direct exchange with our customers, partners, and prospective clients made our third in-house trade show a successful platform for networking, innovation and collaboration.",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "With the launch of our LinkedIn page, we regularly share insights into our day-to-day work, showcase exciting projects, and provide updates on what’s new at our company.",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "ISO 9001 - We are now certified and can officially demonstrate that we stand for consistent quality. The focus is on optimizing processes to improve performance within the company and meet customer requirements in the best possible way.",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "On June 12, we will be holding our 2nd in-house exhibition for customers and business partners under the motto “We shape your ideas” and look back on two decades of expertise and experience in the field of plastics and prototype construction.",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "In spring, 1st Mould was once again represented at several important trade fairs - the supplier fair Z in Leipzig, rapid.tech 3D in Erfurt and SENSOR+TEST in Nürnberg.",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "In November, 1st Mould presented itself at the formnext trade fair in Frankfurt am Main.",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "1st Mould under new management... in July 2023, Managing Director Bärbel Wünsche takes the helm with the support of the two authorized signatories Christian Sperling (Technical Manager) and Sebastian Giebisch and leads the team to new shores.",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "In June, an additional PV system is connected to the grid, so that production and the company fleet are supplied with green solar power.",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Rapid.Tech in Erfurt opened its doors again from 17 to 19 May 2022. Live on site 1st Mould met regular customers, welcomed new customers and informed about current news from our production.",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "At the end of June, we go to the Canoe Park Markleeberg for team training.",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "This year it's going to be sporty. On 12 April we will be getting professional support. Adi - known from \"Mach mit, mach's nach, mach's besser\" - will get us going at the first 1st Mould Sportfest.",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Occupational health management is important to us. That's why a health and prevention coach has been strengthening our team since October.",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "1st Mould receives the second prize at the 2018 business award ceremony - donated by the DNN and the Ostsächsische Sparkasse Dresden.",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Three days on land, on water and in the air. Through efficient and goal-oriented cooperation at our team training in June, we once again master the most diverse challenges. This year in the F60 visitor mine in Lichterfeld.",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "With our first appearance at the International Subcontracting Fair in Leipzig from 7 to 10 March, we are starting our presentation at this year's fair.",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "A day of German-Soviet friendship - a special kind of further training on 26 August in Königsbrücker Heide.",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Three days of Rapid.Tech trade fair in Erfurt. From 14 to 16 June we are again successfully present.",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "In August, the purchase of land heralds the construction of the new production site in the industrial estate 'An der Elbe'.",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "On 5 May the Moulding Expo (International Trade Fair for Tool, Model and Mould Making) celebrates its premiere in Stuttgart. 1st Mould is there from the beginning.",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Press article in the business magazine \"WIRTSCHAFT heute\" March/April 2012 issue: \"Customer wishes in focus\".",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Nomination of our managing director for the \"Entrepreneur of the Year\" award",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Also this year we successfully present ourselves at the Euromold in Frankfurt/Main, the industry meeting place for mould and tool makers",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "New business fields are opened up. Injection moulds for prototypes made of silicone enable an expansion of the customer base (with special injection moulding machines).",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "The establishment of additional workplaces for project managers and toolmakers allows the team to grow to twelve employees.",
+    "url": "https://www.1st-mould.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "All Exhibitors and Providers",
+    "url": "https://www.medteclive.com/en/p/1st-mould-gmbh.143046",
+    "pass": 3
+   },
+   {
+    "quote": "For Exhibitors and Providers",
+    "url": "https://www.medteclive.com/en/p/1st-mould-gmbh.143046",
+    "pass": 3
+   },
+   {
+    "quote": "1st-Mould has been manufacturing high-quality plastic parts quickly and efficiently for 20 years. With the latest rapid tooling technology and an experienced team, we guarantee precise production with short delivery times.",
+    "url": "https://www.medteclive.com/en/p/1st-mould-gmbh.143046",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "1st Mould GmbH - LinkedIn — 1st Mould GmbH - LinkedIn LinkedIn https://de.linkedin.com > company",
+    "url": "https://de.linkedin.com/company/1st-mould-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "1st Mould GmbH | MedtecLIVE — 1st Mould GmbH | MedtecLIVE MedtecLIVE https://www.medteclive.com > 1st-mo...",
+    "url": "https://www.medteclive.com/en/p/1st-mould-gmbh.143046",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "1st Mould GmbH | LinkedIn 1st Mould GmbH | 368 Follower:innen auf LinkedIn. Spritzguss & Prototypen im Originalwerkstoff | Vom exklusiven Prototypen über Vorserie bis zur Kleinserie sind wir Ihr Partner! Von der...",
+    "url": "https://de.linkedin.com/company/1st-mould-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "1st Mould Gmbh Jobs in Worldwide (25,000+ Open Roles) | LinkedIn Today’s top 25,000+ 1st Mould Gmbh jobs in Worldwide. Leverage your professional network, and get hired. New 1st Mould Gmbh jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/1st-mould-gmbh-jobs-worldwide",
+    "pass": 3
+   },
+   {
+    "quote": "Beitrag von 1st Mould GmbH Platz beim Sächsischen Wirtschaftspreis ausgezeichnet. 🚀 Dieses Jahr feiern wir 20 Jahre 1st Mould. 🎉 Ganz nebenbei, doch mit Herz und Verstand, unterstützen wir soziale Projekte, wobei ...",
+    "url": "https://www.linkedin.com/posts/1st-mould-gmbh_1stmould-prototypen-kunststoff-activity-7302632668968484865-sIqz",
+    "pass": 3
+   },
+   {
+    "quote": "Beitrag von 1st Mould GmbH - LinkedIn Deutschland 🎉 21 Jahre 1st Mould – heute feiern wir Geburtstag! Seit dem 09.06.2005 stehen wir für eines: Ideen in funktionierende Bauteile zu verwandeln.",
+    "url": "https://de.linkedin.com/posts/1st-mould-gmbh_1stmould-prototypenbau-spritzguss-activity-7470069580183330817-R258",
+    "pass": 3
+   },
+   {
+    "quote": "1st Mould GmbH - LinkedIn 1st Mould GmbH | 328 followers on LinkedIn. Injection moulding & prototypes in the original material | From exclusive prototypes to pre-series up to small series we are your service partner!",
+    "url": "https://www.linkedin.com/company/1st-mould-gmbh",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.1st-mould.de/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://firstmold.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.1st-mould.de/en/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/company/1st-mould-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.1st-mould.de/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://firstmold.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.1st-mould.de/en/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moldmasters.com/node/172",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.1st-mould.de/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.medteclive.com/en/p/1st-mould-gmbh.143046",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Rf-xDL2gvNs",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://firstmold.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://firstmold.com/case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.1st-mould.de/en/prototypes",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.medteclive.com/en/p/1st-mould-gmbh.143046",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.1st-mould.de/en/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifyr.com/atlas/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Lidl",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://app.implisense.com/en/companies/1st-mould-gmbh-pirna--DE8ESUEQSA59",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/1st-mould",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/1st-mould-gmbh/551606004",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/company/1st-mould-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/1st-mould-gmbh-jobs-worldwide",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/1st-mould-gmbh_1stmould-prototypen-kunststoff-activity-7302632668968484865-sIqz",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/posts/1st-mould-gmbh_1stmould-prototypenbau-spritzguss-activity-7470069580183330817-R258",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/1st-mould-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "1st Mould GmbH 日本 導入",
+   "results": [
+    "https://www.1st-mould.de/en",
+    "https://firstmold.com/",
+    "https://www.1st-mould.de/en/about-us",
+    "https://de.linkedin.com/company/1st-mould-gmbh",
+    "https://www.youtube.com/watch?v=nWUOHHjAPRQ",
+    "https://www.jdmia.or.jp/japanbrand/companylist.php",
+    "https://www.mermecgroup.com/japan/pageview2.php?i=1033&amp;sl=1",
+    "https://firstmold.com/about-us/",
+    "https://www.1st-mould.de/en/commitment",
+    "https://en.wikipedia.org/wiki/Injection_moulding"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "1st Mould GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.1st-mould.de/en",
+    "https://firstmold.com/",
+    "https://www.1st-mould.de/en/about-us",
+    "https://www.moldmasters.com/node/172",
+    "https://www.makino.eu/",
+    "https://mold-star.co.jp/access/",
+    "https://www.protolabs.com/",
+    "https://www.molex.com/",
+    "https://www.fried.de/?lang=en"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "1st Mould GmbH Japan",
+   "results": [
+    "https://www.1st-mould.de/en",
+    "https://www.medteclive.com/en/p/1st-mould-gmbh.143046",
+    "https://www.youtube.com/watch?v=Rf-xDL2gvNs",
+    "https://firstmold.com/",
+    "https://www.alpine-mold.com/top-10-injection-mold-manufacturers-in-japan.html",
+    "https://www.linkedin.com/company/zhongshan-first-mold-manufacturing-limited/",
+    "https://www.youtube.com/watch?v=DnKfCPwwWj0",
+    "https://www.acomold.com/germany-vs-japanese-injection-molding-machines.html",
+    "https://www.seikoh-giken.co.jp/en/products/molded_index.html",
+    "https://firstmold.com/ja/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "1st Mould GmbH manufacturing customer case study",
+   "results": [
+    "https://firstmold.com/case-study/",
+    "https://www.1st-mould.de/en/prototypes",
+    "https://www.medteclive.com/en/p/1st-mould-gmbh.143046",
+    "https://www.1st-mould.de/en/about-us",
+    "https://simpatec.com/en/case-studies",
+    "https://www.renishaw.com/en/precision-manufacturing-case-studies--39176?srsltid=AY6E962V8TNYGHXX5wlax8HjoBElbDir_MRtcwqfywMOv76haLysgptU",
+    "https://www.automate.org/robotics/case-studies/toolcraft-case-study-the-first-production-line-for",
+    "https://www.protolabs.com/en-gb/resources/case-studies/",
+    "https://firstmold.com/blog/",
+    "https://firstmold.com/case-study-category/injection-molding-cases/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "1st Mould GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.unifyr.com/atlas/reseller",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://dor.wa.gov/taxes-rates/retail-sales-tax/reseller-permits/how-verify-reseller-permits",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "1st Mould GmbH founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Lidl",
+    "https://app.implisense.com/en/companies/1st-mould-gmbh-pirna--DE8ESUEQSA59",
+    "https://www.crunchbase.com/organization/1st-mould",
+    "https://www.zoominfo.com/c/1st-mould-gmbh/551606004",
+    "https://www.cbinsights.com/company/1st-mould",
+    "https://www.1st-mould.de/en/about-us",
+    "https://compworth.com/company/mold-rite"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 1st Mould GmbH",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/seigo77",
+    "https://note.com/kang",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 1st Mould GmbH",
+   "results": [
+    "https://x.com/",
+    "https://jf.x.com/images/media-preview/2122842468819542135",
+    "https://x.com/firstmold2011",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x/about-grok",
+    "https://x.com/ChrisBrownBills/status/2121348764166398186",
+    "https://x.com/FirstSquawk/status/2125212418305560836"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 1st Mould GmbH",
+   "results": [
+    "https://de.linkedin.com/company/1st-mould-gmbh",
+    "https://www.linkedin.com/jobs/1st-mould-gmbh-jobs-worldwide",
+    "https://www.linkedin.com/posts/1st-mould-gmbh_1stmould-prototypen-kunststoff-activity-7302632668968484865-sIqz",
+    "https://de.linkedin.com/posts/1st-mould-gmbh_1stmould-prototypenbau-spritzguss-activity-7470069580183330817-R258",
+    "https://www.linkedin.com/posts/1st-mould-gmbh_1stmould-prototyping-spritzguss-activity-7320752556056485888-_V6H",
+    "https://de.linkedin.com/posts/1st-mould-gmbh_prototypenbau-spritzguss-kunststofftechnik-activity-7533538313434173441-viJq",
+    "https://www.linkedin.com/posts/activity-7490655425445662720-lFmY"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 1st Mould GmbH",
+   "results": [
+    "https://www.facebook.com/firstmold/",
+    "https://www.facebook.com/1St-Mould-Heidenau-114517478676910/",
+    "https://www.facebook.com/firstmold/posts/-check-out-this-automotive-engine-dc-conversion-copper-busbar-functionality-plug/461519253288808/",
+    "https://www.facebook.com/firstmold/videos/untitled-video/1939866800308907/",
+    "https://www.facebook.com/firstmold/videos/untitled-video/1692013971871634/",
+    "https://www.facebook.com/firstmold/videos/precision-meets-perfection-️see-our-mold-fitting-process-in-action-at-first-mold/2056349245295075/",
+    "https://www.facebook.com/firstmold/videos/untitled-video/4573250599614285/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "1st Mould GmbH note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/FC_Red_Bull_Salzburg",
+    "https://www.1st-mould.de/de/ueber-uns",
+    "https://www.1st-mould.de/de",
+    "https://www.linkedin.com/company/1st-mould-gmbh",
+    "https://app.implisense.com/en/companies/1st-mould-gmbh-pirna--DE8ESUEQSA59",
+    "https://firstmold.com/",
+    "https://www.mdpi.com/2076-3417/11/3/1213"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "1st Mould GmbH X 投稿",
+   "results": [
+    "https://en.wikipedia.org/wiki/Injection_moulding",
+    "https://www.instagram.com/1st_mould/",
+    "https://www.1st-mould.de/de",
+    "https://firstmold.com/",
+    "https://salestaxguide.org/washington/moses-lake-wa-sales-tax-rates",
+    "https://forecast.weather.gov/MapClick.php?lat=47.1301417&lon=-119.27807710000002&site=all",
+    "https://firstmold.com/de/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）"
+ }
+}

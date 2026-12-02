@@ -1,0 +1,809 @@
+{
+ "name": "TrimTabs",
+ "aliases": [],
+ "context": "旧営業リスト｜CNT / SWCNT / MWCNT / CNT Manufacturing System / Licensing｜未接触",
+ "researched_at": "2026-12-02T14:50:36.449176+00:00",
+ "official_url": "https://www.trimtabs.co/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "TrimTabs produces carbon nanotubes, reduces residual metal and unwanted carbon with Iron Out, and develops lightweight conductors for electrical applications.",
+    "url": "https://www.trimtabs.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Produce · CNT materials",
+    "url": "https://www.trimtabs.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Carbon nanotubes can retain metal catalyst residues and unwanted carbon after production. These impurities can affect the material’s properties and its suitability for different applications.",
+    "url": "https://www.trimtabs.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Iron Out uses a high-temperature, gas-phase process to remove iron residues and unwanted carbon while preserving the nanotube structure. It offers an alternative to conventional liquid-acid washing.",
+    "url": "https://www.trimtabs.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us about your material and the problem you need to solve.",
+    "url": "https://www.trimtabs.co/",
+    "pass": 1
+   },
+   {
+    "quote": "TrimTabs develops manufacturing technologies that close the gap between carbon nanotube science and industrial production.",
+    "url": "https://www.trimtabs.co/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced materials manufacturing and environmental stewardship reinforce one another. Our technology demonstrates that industrial processes can be economically viable while contributing to a circular economy.",
+    "url": "https://www.trimtabs.co/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Our name is inspired by the concept of a trim tab — a small rudder that controls a larger rudder on a ship, enabling precise steering with minimal effort. This principle embodies our approach to creating transformative change through focused innovation.",
+    "url": "https://www.trimtabs.co/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "\"Something hit me very hard once, thinking about what one little man could do. Think of the Queen Mary—the whole ship goes by and then comes the rudder. And there's a tiny thing at the edge of the rudder called a trim tab. It's a miniature rudder. Just moving the little trim tab builds a low pressure that pulls the rudder around. Takes almost no effort at all.\"",
+    "url": "https://www.trimtabs.co/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Like the trim tab, we focus our efforts on strategic innovations that can redirect entire industries toward sustainability. Our proprietary manufacturing technology converts waste plastic into advanced carbon nanotubes, creating industrial value from an environmental liability.",
+    "url": "https://www.trimtabs.co/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "We take a holistic approach to nanotechnology development, integrating rigorous scientific research with practical industrial applications. Our work is grounded in fundamental materials science, validated through independent testing and peer-reviewed publications, and refined through close collaboration with industry partners.",
+    "url": "https://www.trimtabs.co/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Explore the groundbreaking research by our founder, Professor Alvin Orbaek White, and discover the scientific foundation of our technology.",
+    "url": "https://www.trimtabs.co/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "A trim tab is a small surface that shifts pressure and turns something vastly larger than itself. At TrimTabs, that metaphor reflects how change happens: small, precise, consistent actions move the whole.",
+    "url": "https://www.trimtabs.co/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "At our core, we operate on the principles of trust, discipline and amplify.",
+    "url": "https://www.trimtabs.co/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Discipline is how TrimTabs turns intent into reliable action. It means taking shared responsibility for outcomes, doing what is said, and grounding decisions in evidence, truth, and high standards even under pressure.",
+    "url": "https://www.trimtabs.co/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Amplify is how TrimTabs creates effect beyond its size. It means using small, well-judged actions to influence larger systems, solve meaningful problems, and make progress that extends beyond the immediate task in front of us.",
+    "url": "https://www.trimtabs.co/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "TrimTabs aims not only to strengthen its own team and business, but to model how an entire global industry could operate: responsibly, profitably, and with real-world impact.",
+    "url": "https://www.trimtabs.co/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Which of our operating principles resonates most strongly with you.",
+    "url": "https://www.trimtabs.co/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We've designed our hiring process to be thorough yet respectful of your time.",
+    "url": "https://www.trimtabs.co/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Technical and cultural fit interviews",
+    "url": "https://www.trimtabs.co/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "For more than thirty years, carbon nanotubes have shown extraordinary promise. Dr. Alvin Orbaek White (Dr. Orb) believes the defining challenge is no longer proving the technology, but building the manufacturing systems that allow the technology to scale. He founded TrimTabs to bridge that gap.",
+    "url": "https://www.trimtabs.co/company/team",
+    "pass": 1
+   },
+   {
+    "quote": "Swansea University: Associate Professor",
+    "url": "https://www.trimtabs.co/company/team",
+    "pass": 1
+   },
+   {
+    "quote": "Senior Engineering Project Manager",
+    "url": "https://www.trimtabs.co/company/team",
+    "pass": 1
+   },
+   {
+    "quote": "Process Development Engineer",
+    "url": "https://www.trimtabs.co/company/team",
+    "pass": 1
+   },
+   {
+    "quote": "Lead Process Engineer",
+    "url": "https://www.trimtabs.co/company/team",
+    "pass": 1
+   },
+   {
+    "quote": "Associate Process Scientist",
+    "url": "https://www.trimtabs.co/company/team",
+    "pass": 1
+   },
+   {
+    "quote": "We work with research, technology and industry collaborators. If you’re interested in working together, tell us about your project.",
+    "url": "https://www.trimtabs.co/company/team",
+    "pass": 1
+   },
+   {
+    "quote": "Our experienced board of advisors provides strategic guidance and industry expertise",
+    "url": "https://www.trimtabs.co/company/team",
+    "pass": 1
+   },
+   {
+    "quote": "All product specifications, technical data, and research information provided on this website are for informational purposes. Actual product specifications may vary and should be confirmed directly with TrimTabs.",
+    "url": "https://www.trimtabs.co/company/terms",
+    "pass": 1
+   },
+   {
+    "quote": "Intellectual Property",
+    "url": "https://www.trimtabs.co/company/terms",
+    "pass": 1
+   },
+   {
+    "quote": "All content, trademarks, and data on this website, including but not limited to software, databases, text, graphics, icons, and hyperlinks, are the property of or licensed to TrimTabs Ltd.",
+    "url": "https://www.trimtabs.co/company/terms",
+    "pass": 1
+   },
+   {
+    "quote": "If you have any questions about this Privacy Policy, please contact us at:",
+    "url": "https://www.trimtabs.co/company/terms",
+    "pass": 1
+   },
+   {
+    "quote": "TrimTabs Investment Research - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "url": "https://www.cbinsights.com/company/trimtabs-investment-research",
+    "pass": 3
+   },
+   {
+    "quote": "Apr 16, 2019",
+    "url": "https://www.cbinsights.com/company/trimtabs-investment-research",
+    "pass": 3
+   },
+   {
+    "quote": "permits us to improve and customize your experience. You can read more about your",
+    "url": "https://www.cbinsights.com/company/trimtabs-investment-research",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Advancing Carbon Nanotube Manufacturing and Research",
+    "url": "https://www.trimtabs.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Seeking early industrial partners.",
+    "url": "https://www.trimtabs.co/",
+    "pass": 1
+   },
+   {
+    "quote": "Developing the manufacturing technologies that will define the next generation of advanced conductors.",
+    "url": "https://www.trimtabs.co/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "TrimTabs develops manufacturing technologies that close the gap between carbon nanotube science and industrial production.",
+    "url": "https://www.trimtabs.co/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced materials manufacturing and environmental stewardship reinforce one another. Our technology demonstrates that industrial processes can be economically viable while contributing to a circular economy.",
+    "url": "https://www.trimtabs.co/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Like the trim tab, we focus our efforts on strategic innovations that can redirect entire industries toward sustainability. Our proprietary manufacturing technology converts waste plastic into advanced carbon nanotubes, creating industrial value from an environmental liability.",
+    "url": "https://www.trimtabs.co/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "We take a holistic approach to nanotechnology development, integrating rigorous scientific research with practical industrial applications. Our work is grounded in fundamental materials science, validated through independent testing and peer-reviewed publications, and refined through close collaboration with industry partners.",
+    "url": "https://www.trimtabs.co/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "By maintaining strong connections with academic institutions, manufacturing partners, and environmental organisations, we ensure that our technology addresses real-world needs while advancing the frontiers of nanomaterials research. This collaborative ecosystem enables us to accelerate innovation and bring sustainable solutions to market more effectively.",
+    "url": "https://www.trimtabs.co/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "TrimTabs exists to close the gap between carbon nanotube science and industrial manufacturing.",
+    "url": "https://www.trimtabs.co/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We're not just building a company — we're pioneering a revolution in sustainable nanomaterial manufacturing technologies.",
+    "url": "https://www.trimtabs.co/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "World-class scientists, engineers, and innovators advancing nanomaterials manufacturing",
+    "url": "https://www.trimtabs.co/company/team",
+    "pass": 1
+   },
+   {
+    "quote": "For more than thirty years, carbon nanotubes have shown extraordinary promise. Dr. Alvin Orbaek White (Dr. Orb) believes the defining challenge is no longer proving the technology, but building the manufacturing systems that allow the technology to scale. He founded TrimTabs to bridge that gap.",
+    "url": "https://www.trimtabs.co/company/team",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us about partnering",
+    "url": "https://www.trimtabs.co/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "If you have any questions about this Privacy Policy, please contact us at:",
+    "url": "https://www.trimtabs.co/company/terms",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "TrimTabs : Carbon Nanotube Technology — TrimTabs : Carbon Nanotube Technology TrimTabs https://www.trimtabs.co",
+    "url": "https://www.trimtabs.co/",
+    "pass": 3
+   },
+   {
+    "quote": "TrimTabs - LinkedIn — TrimTabs - LinkedIn LinkedIn https://uk.linkedin.com > trimtabs",
+    "url": "https://uk.linkedin.com/company/trimtabs",
+    "pass": 3
+   },
+   {
+    "quote": "TrimTabs (@ trimtabs .ltd) - Facebook — TrimTabs (@ trimtabs .ltd) - Facebook Facebook https://www.facebook.com > ... > Engineering Service",
+    "url": "https://www.facebook.com/trimtabs.ltd/",
+    "pass": 3
+   },
+   {
+    "quote": "Lectrotab: Electric & Automatic Trim Tabs for Boats — Lectrotab: Electric & Automatic Trim Tabs for Boats Lectrotab Trim Tabs https://lectrotab.com",
+    "url": "https://lectrotab.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Understanding Trim Tabs - Pacific Yachting — Understanding Trim Tabs - Pacific Yachting Pacific Yachting https://www.pacificyachting.com > tri...",
+    "url": "https://www.pacificyachting.com/trim-tab-technologies-from-traditional-to-tomorrow/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies | TrimTabs — Case Studies | TrimTabs TrimTabs https://www.trimtabs.co > case-studies",
+    "url": "https://www.trimtabs.co/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "TrimTabs Investment Research - Wikipedia — TrimTabs Investment Research - Wikipedia Wikipedia https://en.wikipedia.org > wiki > Trim...",
+    "url": "https://en.wikipedia.org/wiki/TrimTabs_Investment_Research",
+    "pass": 3
+   },
+   {
+    "quote": "TrimTabs Investment Research - CB Insights — TrimTabs Investment Research - CB Insights CB Insights https://www.cbinsights.com > company",
+    "url": "https://www.cbinsights.com/company/trimtabs-investment-research",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "TrimTabs Investment Research - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "url": "https://www.cbinsights.com/company/trimtabs-investment-research",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "TrimTabs - LinkedIn TrimTabs - LinkedIn LinkedIn https://uk.linkedin.com > trimtabs",
+    "url": "https://uk.linkedin.com/company/trimtabs",
+    "pass": 3
+   },
+   {
+    "quote": "TrimTabs : Culture | LinkedIn TrimTabs : Culture | LinkedIn LinkedIn https://uk.linkedin.com > trimtabs > life",
+    "url": "https://uk.linkedin.com/company/trimtabs/life",
+    "pass": 3
+   },
+   {
+    "quote": "TrimTabs Asset Management is now FCF Advisors - LinkedIn TrimTabs Asset Management is now FCF Advisors - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/trimtabs-asset-management",
+    "pass": 3
+   },
+   {
+    "quote": "TrimTabs Consulting Inc. - LinkedIn TrimTabs Consulting Inc. - LinkedIn LinkedIn https://ca.linkedin.com > company > t...",
+    "url": "https://ca.linkedin.com/company/trimtabs-consulting",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "TrimTabs (@ trimtabs .ltd) - Facebook TrimTabs (@ trimtabs .ltd) - Facebook Facebook https://www.facebook.com > ... > Engineering Service",
+    "url": "https://www.facebook.com/trimtabs.ltd/",
+    "pass": 3
+   },
+   {
+    "quote": "What is the purpose of trim tabs on a boat? - Facebook What is the purpose of trim tabs on a boat? - Facebook Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/161435340546025/posts/2867181656638033/",
+    "pass": 3
+   },
+   {
+    "quote": "How to use trim tabs on a boat? - Facebook How to use trim tabs on a boat? - Facebook Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/1762574153915144/posts/2512599585579260/",
+    "pass": 3
+   },
+   {
+    "quote": "New trim tabs going on—enhancing performance and control ... New trim tabs going on—enhancing performance and control ... Facebook https://www.facebook.com > Fort Rachel Marina > Videos",
+    "url": "https://www.facebook.com/fortrachel/videos/new-trim-tabs-going-onenhancing-performance-and-control-on-the-water-boatupgrade/1538137177308362/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.trimtabs.co/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trimtabs.co/company/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trimtabs.co/company/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trimtabs.co/company/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trimtabs.co/company/team",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trimtabs.co/company/terms",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://project.nikkeibp.co.jp/err/l1/ndi_viewer/?lMMKiRHJdFG59XfVFyynDOt26%2Bt24k0N1D6pj2SmGCygZ8Xu9%2FKbD9g75K9hu%2F5Wo%2B%2B4fO35qRfL%0D%0Agz6CYeewhdsTiBt59zuw",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dmg.priconne-redive.jp/en/news/8100/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/07890/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/NewsLink/11976",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.trimtabco.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=9209",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.triterasu.co.jp/company/reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://simuarts.co.jp/news/941",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://uk.linkedin.com/company/trimtabs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/trimtabs.ltd/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://lectrotab.com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961itZaNnDS9mcY50pXBpM2lpg6Bi1F0FLdW5BZ1gA00CVOjnSoJ",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.com/en/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tulip.co/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thetrimtab.org/partner-with-trim-tab",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marketplace.trimble.com/en/marketplace-partnership",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://whitelabelpartner.com/white-label-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/TrimTabs_Investment_Research",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trimtabimpact.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.primary.vc/articles/the-ai-native-revenue-platform-for-modern-finance",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/trimtabs-investment-research",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://uk.linkedin.com/company/trimtabs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/trimtabs/life",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/trimtabs-asset-management",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/trimtabs-consulting",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/trimtabs.ltd/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/161435340546025/posts/2867181656638033/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/1762574153915144/posts/2512599585579260/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fortrachel/videos/new-trim-tabs-going-onenhancing-performance-and-control-on-the-water-boatupgrade/1538137177308362/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/trimtabs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/trimtabs/life",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/trimtabs.ltd/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "TrimTabs 日本 導入",
+   "results": [
+    "https://project.nikkeibp.co.jp/NDIdigital/atcl/112700091/",
+    "https://dmg.priconne-redive.jp/en/news/8100",
+    "https://xtech.nikkei.com/atcl/nxt/column/18/00001/07890/",
+    "https://www.indexpro.co.jp/NewsLink/11976",
+    "https://www.cdata.com/jp/news/20200521-apiprofile.rst",
+    "https://www.medxml.net/?p=182351",
+    "https://medical-tribune.co.jp/rensai/articles?blogid=11&entryid=571953",
+    "http://www.opentext.jp/press-release-details.html?id=2512",
+    "https://apl.wealthadvisor.jp/webasp/yahoo-fund/fund/news_article.aspx?id=1163414",
+    "https://www.trimtabs.co/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "TrimTabs 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.trimtabco.com/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=9209",
+    "https://www.triterasu.co.jp/company/reseller/",
+    "https://simuarts.co.jp/news/941",
+    "https://www.moriroku.co.jp/business/chemicals/business_field/Japan_exclusive_distributor.html",
+    "https://rtpatch.asia/partner/",
+    "https://www.tamuracorp.com/products/agency/",
+    "https://www.moldrybulk.co.jp/linerservice/agency/",
+    "https://b-seeds.com/business/target/individual/affluent",
+    "https://www.trimtabs.co/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "TrimTabs Japan",
+   "results": [
+    "https://www.trimtabs.co/",
+    "https://uk.linkedin.com/company/trimtabs",
+    "https://www.facebook.com/trimtabs.ltd/",
+    "https://lectrotab.com/",
+    "https://www.pacificyachting.com/trim-tab-technologies-from-traditional-to-tomorrow/",
+    "https://powerboatmagazine.co.nz/trim-tabs-and-interceptors/",
+    "https://www.trimtabs.co/company/about",
+    "https://quickusa.com/en/products/anti-roll-stabilizers-mc2/intercepta-trim-tabs/",
+    "https://www.youtube.com/watch?v=OVXp3I5h32c",
+    "https://je.linkedin.com/company/trimtabs"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "TrimTabs manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961itZaNnDS9mcY50pXBpM2lpg6Bi1F0FLdW5BZ1gA00CVOjnSoJ",
+    "https://www.trimtabs.co/case-studies",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://tulip.co/case-studies/",
+    "https://prototypingsolutions.com/case-studies/",
+    "https://business.bt.com/insights/case-studies/manufacturing/",
+    "https://www.intechopen.com/chapters/87328",
+    "https://www.l2l.com/case-studies",
+    "https://cxtoday.com/insightful-manufacturing-cx-case-studies",
+    "https://www.trimtabs.co/preview/research-v2"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "TrimTabs white label OR reseller OR partner program",
+   "results": [
+    "https://www.thetrimtab.org/partner-with-trim-tab",
+    "https://marketplace.trimble.com/en/marketplace-partnership",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://whitelabelpartner.com/white-label-reseller-programs/",
+    "https://www.trimtabimpact.com/",
+    "https://naxonify.com/become-a-partner/",
+    "https://www.10comwebdevelopment.com/whitelabel-reseller-program",
+    "https://impactalpha.com/trimtabs-unapologetic-pitch-to-wealthy-families-seeking-outperformance-on-impact/",
+    "https://www.trimble.com/en/partners/types-of-partners",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "TrimTabs founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/TrimTabs_Investment_Research",
+    "https://www.trimtabimpact.com/",
+    "https://www.primary.vc/articles/the-ai-native-revenue-platform-for-modern-finance",
+    "https://www.cbinsights.com/company/trimtabs-investment-research",
+    "https://www.linkedin.com/company/trimtab-impact",
+    "https://www.crunchbase.com/organization/trimtab-impact",
+    "https://www.businesswire.com/news/home/20220309005858/en/TrimTabs-Asset-Management-Relaunches-Itself-as-FCF-Advisors",
+    "https://pulse2.com/tabs-55-million-series-b-secured-for-ai-based-revenue-platform/",
+    "https://bullfincher.io/",
+    "https://www.cience.com/company/trimtabs-investment-research/3926969983601674272"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com TrimTabs",
+   "results": [
+    "https://note.com/komushi737/n/n0055624aa6d0",
+    "https://note.com/onemore1152/n/n449e541b9c07?hl=en",
+    "https://note.com/bright_zinnia890/n/n0d8eed89e38f",
+    "https://note.com/spiritofsailors/n/n13b58bda5b20",
+    "https://note.com/nimbus/m/m8df45e25b8f3/hashtag/3339209",
+    "https://note.com/real_heron483/n/na3e7be380105",
+    "https://note.com/mame_travel/n/nc8a9c6e5f529",
+    "https://note.com/hirokimiyano",
+    "https://note.com/dashboard",
+    "https://note.com/tag/デュエマ"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com TrimTabs",
+   "results": [
+    "https://x.com/discoverboating/status/2126468619320086843",
+    "https://x.com/Jimmyfish2019/status/1092132374484340738",
+    "https://x.com/discoverboating",
+    "https://x.com/vluxeinvests/status/2123425319684370510",
+    "https://x.com/Habubrats71/status/1765844088358645952",
+    "https://x.com/writetake/status/1738437061433319488",
+    "https://x.com/airmainengineer/status/2084746897386832020",
+    "https://x.com/TheJeffBridges/reposts",
+    "https://x.com/WBOPteLtd"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com TrimTabs",
+   "results": [
+    "https://uk.linkedin.com/company/trimtabs",
+    "https://uk.linkedin.com/company/trimtabs/life",
+    "https://www.linkedin.com/company/trimtabs-asset-management",
+    "https://ca.linkedin.com/company/trimtabs-consulting",
+    "https://uk.linkedin.com/company/trimtabs/jobs",
+    "https://rs.linkedin.com/company/trimtab-consulting",
+    "https://uk.linkedin.com/in/thilanka-andersson",
+    "https://www.linkedin.com/pulse/find-trim-tabs-them-amy-edmondson",
+    "https://uk.linkedin.com/in/james-schofield-90486a140",
+    "https://www.linkedin.com/company/trimtabs/jobs/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:facebook.com TrimTabs",
+   "results": [
+    "https://www.facebook.com/trimtabs.ltd/",
+    "https://www.facebook.com/groups/161435340546025/posts/2867181656638033/",
+    "https://www.facebook.com/groups/1762574153915144/posts/2512599585579260/",
+    "https://www.facebook.com/fortrachel/videos/new-trim-tabs-going-onenhancing-performance-and-control-on-the-water-boatupgrade/1538137177308362/",
+    "https://www.facebook.com/groups/504627303229659/posts/2540263616332674/",
+    "https://www.facebook.com/groups/1393048501072885/posts/2884754175235636/",
+    "https://www.facebook.com/groups/2697985929/posts/10162976069660930/",
+    "https://www.facebook.com/groups/589073478462766/posts/1657085648328205/",
+    "https://www.facebook.com/AutoTrimTabs/",
+    "https://www.facebook.com/TrimTabBrewing/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "TrimTabs note 社長",
+   "results": [
+    "https://www.trimtabs.co/",
+    "https://uk.linkedin.com/company/trimtabs",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://note.com/searchfield/m/md777a13925e9",
+    "https://www.trimtabimpact.com/",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://note.com/trim_ceo/n/nd0da7313b068",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "TrimTabs X 投稿",
+   "results": [
+    "https://www.trimtabs.co/",
+    "https://en.wikipedia.org/wiki/TrimTabs_Investment_Research",
+    "https://uk.linkedin.com/company/trimtabs/life",
+    "https://www.facebook.com/trimtabs.ltd/",
+    "https://www.daring.works/trimtabs",
+    "https://find-and-update.company-information.service.gov.uk/company/11989732",
+    "https://www.letsrecycle.com/news/trimtabs-awarded-grant-from-welsh-government-for-nanotube-tech/",
+    "https://bennetttrimtabs.com/installManuals/Classic-Trim-Tab-Install-WEB.pdf",
+    "https://x.com/TrimTabs_co",
+    "https://x.com/hashtag/TrimTabs?f=user"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部33頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部33頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部33頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部33頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部33頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部33頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部33頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部33頁・検索12回）"
+ }
+}

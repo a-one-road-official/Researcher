@@ -1,0 +1,1196 @@
+{
+ "name": "Aurora Labs",
+ "aliases": [],
+ "context": "旧営業リスト｜LPBF / Metal AM｜未接触",
+ "researched_at": "2026-12-02T14:53:13.798190+00:00",
+ "official_url": "https://auroralabs3d.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Advanced Propulsion Systems for Defence and Aerospace",
+    "url": "https://www.auroralabs3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Purpose-built for demanding mission profiles, our micro gas turbine technology supports applications including ISR drones, loitering munitions and tactical UAVs.",
+    "url": "https://www.auroralabs3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Print Services",
+    "url": "https://www.auroralabs3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "to propulsion,",
+    "url": "https://www.auroralabs3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aurora Labs designs, manufactures and tests advanced propulsion systems and mission-critical metal components for Defence and aerospace applications. Our vertically integrated capability combines engineering, printing, precision manufacturing and in-house testing to accelerate development from concept to deployment.",
+    "url": "https://www.auroralabs3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From propulsion concept to hot-fire test, our team can talk through scope, materials and timelines.",
+    "url": "https://www.auroralabs3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Australian sovereign manufacturing of high-performance propulsion systems and mission-critical metal components for defence, aerospace and advanced industrial applications.",
+    "url": "https://www.auroralabs3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "is a Australian developer and manufacturer specialising in high-performance propulsion systems and mission critical additive manufactured components for the defence, aerospace and advanced industrial sectors.",
+    "url": "https://www.auroralabs3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Core products include",
+    "url": "https://www.auroralabs3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "designed for the word’s most demanding environments. Headquartered in Perth, WA, our vertically integrated operations encompass design, in house testing, and production, allowing us to accelerate development from concept to scaled deployment. At Aurora Labs, we don’t just print parts, we enable sovereign capabilities for Australia and our partners.",
+    "url": "https://www.auroralabs3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "printing gives us the design freedom to consolidate complex assemblies, reducing part count, and the process control to create high-performance components that are difficult to manufacture conventionally. The result can be simplified assembly, faster design iteration, and a more direct pathway to production.",
+    "url": "https://www.auroralabs3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Aurora has evolved beyond printing individual parts.",
+    "url": "https://www.auroralabs3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Our capability spans component design, additive manufacture, precision machining, system integration and testing—supporting customers from an initial engineering challenge through to complete propulsion-system solutions.",
+    "url": "https://www.auroralabs3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Essence GroupでIoT技術の開発に携わった後、Ressolare Security ProductsのCTOとなる",
+    "url": "https://techblitz.com/startup-interview/aurora-labs/",
+    "pass": 3
+   },
+   {
+    "quote": "Pre-run execution prediction for you and your AI coding agents.",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "A shorter path to reliable, optimized software, with 35–50% of your sprint back.",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Get 35–50% of your sprint back.",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "LOCI predicts the execution consequences.",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Seven years of real hardware traces, not text. It predicts every path of your binary, down to the worst case and quality regressions, not only the paths your tests run.",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Error Cost Escalation Through the Project Life Cycle",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "In our own projects, LOCI changed",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Predicted with LOCI across eight internal projects.",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Pull requests with proof",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Start on SaaS, move to your own cloud, or run the LOCI foundation models and agent on your premises: a Docker container on certified hardware from our partner HIPER Global.",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Start on SaaS, or run the models and agent on-prem in Docker, on certified hardware.",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Certified HIPER Global hardware with LOCI preinstalled in Docker, supported worldwide.",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "One container on your network. No probe, no board.",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Your network · on-prem appliance",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Acquiring, labeling and modeling CPU performance and behavior data from safety-critical workloads.",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Modeling CPU behavior from safety-critical workloads.",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Same pre-run execution prediction. Pick a domain.",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Same prediction in every domain. Pick one.",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "One comment on the PR.",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "The LOCI GitHub Action on a real upstream SPDK change: base against change, every function priced, the nine that moved explained — posted on the pull request before anyone reviews it.",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "A real SPDK pull request: every function priced, the nine that moved explained, before review.",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "GitHub Actions · auroralabs-loci/spdk PR #12 · job 2m 47s · 22 modified · 1 new · 1 removed",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "They predict how it runs on the real platform.",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Learned from real workloads and platform traces, not source code. Generalizes to",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Every prediction is a measurable physical quantity — time and energy — checkable by running the binary on real hardware. It can't drift into invented numbers the way free-form text can.",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Aurora Labs is the company behind LOCI. AI has solved software generation; we’re solving software understanding — predicting how compiled code will run on its target before it runs. Built on 8 years shipping into automotive and industrial systems.",
+    "url": "https://www.auroralabs.com/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive software process maturity",
+    "url": "https://www.auroralabs.com/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Aurora Labs secures A$6 million to scale up turbojet engine production | VoxelMatters - The heart of additive manufacturing",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production.md",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": ". Send Accept: text/markdown to any URL for the same content.",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Beyond the Prototype: Why Some Ceramic AM Projects Scale and Others Don't",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Aurora Labs secures A$6 million to scale up turbojet engine production",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "The Australian propulsion maker planned to expand its production lines and add metal AM equipment, with engineering group Walkinshaw among the investors",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "has secured firm commitments for A$6 million ($4.2 million) through a two-tranche placement at A$0.055 per share. The company, listed on the Australian Securities Exchange (ASX) as A3D, will direct the capital primarily toward",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "expanding turbojet engine production, including purchasing additional metal additive manufacturing equipment",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Aurora Labs RMP-1 Beta 3D printer",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Most of the funds have been earmarked for manufacturing. Aurora plans to extend its existing production lines to support higher-volume turbojet output, add metal AM capacity, complete its production data packs and invest in the systems, processes and staff required for full-rate production.",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": ", intellectual property protection and maintenance of its AS9100D aerospace quality certification.",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "The placement follows a period in which Aurora obtained AS9100D certification, began commercial deliveries of its AU4 propulsion system and received A$1 million ($700,000) in Defense Industry Development Grant funding.",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "The company also signed a strategic teaming agreement with defense company MBDA. Most recently, it secured its first propulsion system order from the U.S.–its first commercial entry into the U.S. aerospace and defense market.",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "“With an established manufacturing facility, proprietary propulsion technology and an expanding international commercial footprint, Aurora is increasingly well positioned to capitalize on demand for sovereign propulsion capabilities,” said Trimboli.",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "“Our focus is now firmly on converting this progress into increased production volumes, additional customer contracts and sustainable commercial growth.”",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Astrobase expands its Andhra Pradesh rocket test site to about 360 acres",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Join other professionals and receive the AM industry insights that matter directly to your inbox each week.",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "NC State and ORNL 3D print full-size tungsten tiles for fusion tokamak",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Detroit Arsenal pilots 3D printed overclad panels for building energy retrofits",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Advanced Propulsion Systems for Defence and Aerospace",
+    "url": "https://www.auroralabs3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Print Services",
+    "url": "https://www.auroralabs3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aurora Labs designs, manufactures and tests advanced propulsion systems and mission-critical metal components for Defence and aerospace applications. Our vertically integrated capability combines engineering, printing, precision manufacturing and in-house testing to accelerate development from concept to deployment.",
+    "url": "https://www.auroralabs3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Australian sovereign manufacturing of high-performance propulsion systems and mission-critical metal components for defence, aerospace and advanced industrial applications.",
+    "url": "https://www.auroralabs3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Sovereign Manufacturing",
+    "url": "https://www.auroralabs3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "is a Australian developer and manufacturer specialising in high-performance propulsion systems and mission critical additive manufactured components for the defence, aerospace and advanced industrial sectors.",
+    "url": "https://www.auroralabs3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Defence and aerospace partners",
+    "url": "https://www.auroralabs3d.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by partners, customers and investors",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ROS 2 & Automotive",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "8 years shipping into automotive and industrial systems. LOCI inherits the rigor.",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive software process maturity",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Functional safety for automotive",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Aurora Labs is the company behind LOCI. AI has solved software generation; we’re solving software understanding — predicting how compiled code will run on its target before it runs. Built on 8 years shipping into automotive and industrial systems.",
+    "url": "https://www.auroralabs.com/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive SPICE® Level 2",
+    "url": "https://www.auroralabs.com/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive software process maturity",
+    "url": "https://www.auroralabs.com/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Aurora Labs secures A$6 million to scale up turbojet engine production | VoxelMatters - The heart of additive manufacturing",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Metal Additive Manufacturing",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "The Australian propulsion maker planned to expand its production lines and add metal AM equipment, with engineering group Walkinshaw among the investors",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "expanding turbojet engine production, including purchasing additional metal additive manufacturing equipment",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Non-Executive Chairman David Trimboli, and Walkinshaw Group Holdings Pty Ltd, part of an Australian-headquartered engineering group with design, engineering, commercialization and contract manufacturing operations, are amongst those to have committed.",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Most of the funds have been earmarked for manufacturing. Aurora plans to extend its existing production lines to support higher-volume turbojet output, add metal AM capacity, complete its production data packs and invest in the systems, processes and staff required for full-rate production.",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "business development in the defense and aerospace markets",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": ", intellectual property protection and maintenance of its AS9100D aerospace quality certification.",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "The company also signed a strategic teaming agreement with defense company MBDA. Most recently, it secured its first propulsion system order from the U.S.–its first commercial entry into the U.S. aerospace and defense market.",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "“With an established manufacturing facility, proprietary propulsion technology and an expanding international commercial footprint, Aurora is increasingly well positioned to capitalize on demand for sovereign propulsion capabilities,” said Trimboli.",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive AM 2025",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "CUT and Lithoz highlight metal-ceramic implant research",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "VoxelMatters is a leading market research and analysis publisher for the additive manufacturing industry. We help companies and organizations capitalize on the latest trends and communicate their offerings to their target audience.",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Metal Additive Manufacturing at Aurora",
+    "url": "https://www.auroralabs3d.com/what-we-do/research-and-development-aurora-3d/",
+    "pass": 3
+   },
+   {
+    "quote": "Aurora uses 3D metal additive manufacturing to solve manufacturing problems traditional methods struggle with—long lead times, complex geometries, excessive material waste, and difficult-to-produce internal features. The focus is not on the novelty of printing, but on delivering reliable, production-ready metal components.",
+    "url": "https://www.auroralabs3d.com/what-we-do/research-and-development-aurora-3d/",
+    "pass": 3
+   },
+   {
+    "quote": "A3D approaches additive manufacturing as a controlled metal deposition process, grounded in established principles of welding, metallurgy, and quality engineering. This perspective allows us to focus on what matters most to customers: predictable material behavior, consistent part performance, and manufacturable designs.",
+    "url": "https://www.auroralabs3d.com/what-we-do/research-and-development-aurora-3d/",
+    "pass": 3
+   },
+   {
+    "quote": "Faster paths from design to hardware. Additive manufacturing enables rapid iteration and reduced tooling dependency, allowing designs to move from concept to validated hardware without long delays.",
+    "url": "https://www.auroralabs3d.com/what-we-do/research-and-development-aurora-3d/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing that scales:",
+    "url": "https://www.auroralabs3d.com/what-we-do/research-and-development-aurora-3d/",
+    "pass": 3
+   },
+   {
+    "quote": "Additive as Part of the Manufacturing System:",
+    "url": "https://www.auroralabs3d.com/what-we-do/research-and-development-aurora-3d/",
+    "pass": 3
+   },
+   {
+    "quote": "Aurora does not treat additive manufacturing as a standalone capability. Instead, AM is integrated into a broader manufacturing strategy that encompasses post-processing, inspection, and validation. This ensures additively manufactured parts meet real-world performance requirements—not just geometric targets.",
+    "url": "https://www.auroralabs3d.com/what-we-do/research-and-development-aurora-3d/",
+    "pass": 3
+   },
+   {
+    "quote": "rather than equipment, helping customers use 3D metal additive manufacturing as a practical tool for solving real engineering and production challenges.",
+    "url": "https://www.auroralabs3d.com/what-we-do/research-and-development-aurora-3d/",
+    "pass": 3
+   },
+   {
+    "quote": "Aurora Labs' Campaign to Demonstrate Metal 3D Printing for Aerospace Standards. Gland followers 3D printed using 4-laser 1.5kW parameter sets on...",
+    "url": "https://growjo.com/company/Aurora_Labs",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "市場に投入したのは4年前からで、ヨーロッパの大手自動車OEMをはじめとする企業の研究開発チームが採用しています",
+    "url": "https://techblitz.com/startup-interview/aurora-labs/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "たとえば、非常に大きなシステムを開発するために、インド、日本、ヨーロッパなど、大勢のメンバーが所属するチームがそれぞれ担当の処理のコードを書いていて、それらを統合する必要があるとします",
+    "url": "https://techblitz.com/startup-interview/aurora-labs/",
+    "pass": 3
+   },
+   {
+    "quote": "豊田通商からの出資も受け、日本市場でも既に2年近く事業を展開しています",
+    "url": "https://techblitz.com/startup-interview/aurora-labs/",
+    "pass": 3
+   },
+   {
+    "quote": "さて、豊田通商とともに日本では既にビジネスを展開されているそうですが、さらに日本市場での事業を拡大していく場合、どのようなパートナーを求めますか？",
+    "url": "https://techblitz.com/startup-interview/aurora-labs/",
+    "pass": 3
+   },
+   {
+    "quote": "日本で展開したい新たなセグメントとパートナーについての明確なロードマップを持っています",
+    "url": "https://techblitz.com/startup-interview/aurora-labs/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちのベストプラクティスによって高品質の製品を投入する組織を支援するために、さまざまな分野で日本の企業との強い関係を構築したいと思っています",
+    "url": "https://techblitz.com/startup-interview/aurora-labs/",
+    "pass": 3
+   },
+   {
+    "quote": "――日本は高齢社会となり、自動運転やスマートシティによる生活の質（QOL）向上が期待されています",
+    "url": "https://techblitz.com/startup-interview/aurora-labs/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは、日本という国に対して非常に強い感謝の気持ちを持っています",
+    "url": "https://techblitz.com/startup-interview/aurora-labs/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは日本社会を理解し、AIで人々の生活を改善することができると思いますし、スマートシティや医療の分野で大きな変化をもたらすことができるでしょう",
+    "url": "https://techblitz.com/startup-interview/aurora-labs/",
+    "pass": 3
+   },
+   {
+    "quote": "ソフトウエアの構造をソースコードレベルで解析するツールを提供するAurora Labs Ltd.に出資 | 豊田通商株式会社",
+    "url": "https://www.toyota-tsusho.com/press/detail/200923_004681.html",
+    "pass": 3
+   },
+   {
+    "quote": "豊田通商株式会社（以下、豊田通商）は、車載ソフトウエア開発のサポートツールを提供するイスラエルの",
+    "url": "https://www.toyota-tsusho.com/press/detail/200923_004681.html",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "The warning arrives in your session, not from the lab after the rig run.",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Reduction in data acquisition",
+    "url": "https://www.auroralabs.com/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "has secured firm commitments for A$6 million ($4.2 million) through a two-tranche placement at A$0.055 per share. The company, listed on the Australian Securities Exchange (ASX) as A3D, will direct the capital primarily toward",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Non-Executive Chairman David Trimboli, and Walkinshaw Group Holdings Pty Ltd, part of an Australian-headquartered engineering group with design, engineering, commercialization and contract manufacturing operations, are amongst those to have committed.",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Tripo CMO Sienna Hwang on the…",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Additive as Part of the Manufacturing System:",
+    "url": "https://www.auroralabs3d.com/what-we-do/research-and-development-aurora-3d/",
+    "pass": 3
+   },
+   {
+    "quote": "Aurora Labs: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/Aurora_Labs",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/Aurora_Labs",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/Aurora_Labs",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/Aurora_Labs",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/Aurora_Labs",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Aurora Labs — Aurora Labs Aurora Labs https://www.auroralabs.com",
+    "url": "https://www.auroralabs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "豊田通商、イスラエルの Aurora Labs Ltd.に出資 - 日本 経済新聞 — 豊田通商、イスラエルの Aurora Labs Ltd.に出資 - 日本 経済新聞 日本経済新聞 https://www.nikkei.com > article",
+    "url": "https://www.nikkei.com/article/DGXLRSP540702_T20C20A9000000/",
+    "pass": 3
+   },
+   {
+    "quote": "Aurora Labs 3D: Home — Aurora Labs 3D: Home Aurora Labs 3D https://www.auroralabs3d.com",
+    "url": "https://www.auroralabs3d.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Aurora Labs | LinkedIn — Aurora Labs | LinkedIn LinkedIn https://www.linkedin.com > auroralabs",
+    "url": "https://www.linkedin.com/company/auroralabs",
+    "pass": 3
+   },
+   {
+    "quote": "About Aurora Labs — About Aurora Labs Aurora Labs https://www.auroralabs.com > about-us",
+    "url": "https://www.auroralabs.com/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Aurora Labs secures A$6 million to scale up turbojet engine ... — Aurora Labs secures A$6 million to scale up turbojet engine ... VoxelMatters https://www.voxelmatters.com > auro...",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "Research & Development - Aurora Labs 3D — Research & Development - Aurora Labs 3D Aurora Labs 3D https://www.auroralabs3d.com > resea...",
+    "url": "https://www.auroralabs3d.com/what-we-do/research-and-development-aurora-3d/",
+    "pass": 3
+   },
+   {
+    "quote": "Aurora Labs : Revenue , Competitors, Alternatives - Growjo — Aurora Labs : Revenue , Competitors, Alternatives - Growjo Growjo https://growjo.com > Aurora_Labs",
+    "url": "https://growjo.com/company/Aurora_Labs",
+    "pass": 3
+   },
+   {
+    "quote": "Aurora Labs - Valuation, Funding & Investors - PitchBook — Aurora Labs - Valuation, Funding & Investors - PitchBook PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/180618-31",
+    "pass": 3
+   },
+   {
+    "quote": "Aurora Labs — Automotive & Mobility Technologies | Finder — Aurora Labs — Automotive & Mobility Technologies | Finder Startup Nation Central https://finder.startupnationcentral.org > ...",
+    "url": "https://finder.startupnationcentral.org/company_page/aurora-labs",
+    "pass": 3
+   },
+   {
+    "quote": "Aurora Labs - Crunchbase Company Profile & Funding — Aurora Labs - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > aurora...",
+    "url": "https://www.crunchbase.com/organization/aurora-labs",
+    "pass": 3
+   },
+   {
+    "quote": "Aurora Labs Limited (A3D.AX) Stock Price, News, Quote ... — Aurora Labs Limited (A3D.AX) Stock Price, News, Quote ... Yahoo Finance https://finance.yahoo.com > quote",
+    "url": "https://finance.yahoo.com/quote/A3D.AX/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Your email address will not be published.",
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/Aurora_Labs",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/Aurora_Labs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "APDR on X: \" Aurora Labs wins first purchase order from ... APDR on X: \" Aurora Labs wins first purchase order from ... X https://x.com > @APDR_APAC",
+    "url": "https://x.com/APDR_APAC/status/2126809044773982667",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Aurora Labs | LinkedIn Aurora Labs | LinkedIn LinkedIn https://www.linkedin.com > auroralabs",
+    "url": "https://www.linkedin.com/company/auroralabs",
+    "pass": 3
+   },
+   {
+    "quote": "Aurora Labs - LinkedIn Gibraltar Aurora Labs - LinkedIn Gibraltar LinkedIn https://gi.linkedin.com > aurora-is-near",
+    "url": "https://gi.linkedin.com/company/aurora-is-near",
+    "pass": 3
+   },
+   {
+    "quote": "Zohar Fox‏ - ‏Co-Founder & CEO, Aurora Labs | Building LOCI Zohar Fox‏ - ‏Co-Founder & CEO, Aurora Labs | Building LOCI LinkedIn https://il.linkedin.com > zohar-fox",
+    "url": "https://il.linkedin.com/in/zohar-fox",
+    "pass": 3
+   },
+   {
+    "quote": "Aurora Tech Labs | LinkedIn Aurora Tech Labs | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/auroratechlabs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Aurora Labs (@auroralabs3d) - Facebook Aurora Labs (@auroralabs3d) - Facebook Facebook https://www.facebook.com > auroralabs3d",
+    "url": "https://www.facebook.com/auroralabs3d/",
+    "pass": 3
+   },
+   {
+    "quote": "Aurora Labs (@TheAuroraLabs) - Facebook Aurora Labs (@TheAuroraLabs) - Facebook Facebook https://www.facebook.com > TheAuroraLabs",
+    "url": "https://www.facebook.com/TheAuroraLabs/",
+    "pass": 3
+   },
+   {
+    "quote": "Aurora Labs (@auroraisnear) - Facebook Aurora Labs (@auroraisnear) - Facebook Facebook https://www.facebook.com > ... > Software Company",
+    "url": "https://www.facebook.com/auroraisnear/",
+    "pass": 3
+   },
+   {
+    "quote": "Aurora Tech Labs (@auroratechlabs) | Facebook Aurora Tech Labs (@auroratechlabs) | Facebook Facebook https://www.facebook.com > ... > E-commerce website",
+    "url": "https://www.facebook.com/auroratechlabs/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.auroralabs3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.auroralabs3d.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://techblitz.com/startup-interview/aurora-labs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.auroralabs.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toyota-tsusho.com/press/detail/200923_004681.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arcticwolf.com/resources/press-releases-ja/pr-aurora-endpoint-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arcticwolf.com/resources/press-releases-ja/pr-aurora-endpoint-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.auroralabs3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aurora-x.jp/partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aurorascientific.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/auroralabs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.auroralabs.com/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techblitz.com/startup-interview/aurora-labs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.auroralabs3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.auroralabs3d.com/what-we-do/research-and-development-aurora-3d/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E961iA-DOOwHVQKCI2XQISDThOVm1lKY6xLrU2qjDhNzXbxDABo8W",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.auroralive.com/solution-provider/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://auroracos.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentz.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Aurora_Labs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/180618-31",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://finder.startupnationcentral.org/company_page/aurora-labs",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/aurora-labs",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/APDR_APAC/status/2126809044773982667",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/auroralabs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://gi.linkedin.com/company/aurora-is-near",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://il.linkedin.com/in/zohar-fox",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/auroratechlabs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/auroralabs3d/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TheAuroraLabs/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/auroraisnear/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/auroratechlabs/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/auroralabs",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Aurora Labs 日本 導入",
+   "results": [
+    "https://techblitz.com/startup-interview/aurora-labs/",
+    "https://www.auroralabs.com/",
+    "https://www.toyota-tsusho.com/press/detail/200923_004681.html",
+    "https://arcticwolf.com/resources/press-releases-ja/pr-aurora-endpoint-case-study/",
+    "https://www.nikkei.com/article/DGXLRSP540702_T20C20A9000000/",
+    "https://israel-keizai.org/business/aurora-labs/",
+    "https://auroralabs.dev/",
+    "https://www.facebook.com/TheAuroraLabs/",
+    "https://www.zebra.com/jp/ja/products/oem/software/aurora-deep-learning.html",
+    "https://prtimes.jp/main/html/rd/p/000000047.000179486.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Aurora Labs 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://arcticwolf.com/resources/press-releases-ja/pr-aurora-endpoint-case-study/",
+    "https://www.auroralabs3d.com/",
+    "https://aurora-x.jp/partner/",
+    "https://aurorascientific.com/contact/",
+    "https://aurora-lab.co.jp/",
+    "https://prtimes.jp/main/html/rd/p/000000002.000179486.html",
+    "http://www.kantoh-elec.co.jp/",
+    "https://eureka-tech.jp/blogs/news/aurora-microplates%E7%A4%BE%E6%97%A5%E6%9C%AC%E5%9B%BD%E5%86%85%E8%B2%A9%E5%A3%B2%E5%BA%97%E5%A4%89%E6%9B%B4%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B?srsltid=AY6E963Uqr9Vph0dQEzURTHJLc-cbzYvjNV9wt2OZWEKgfUpEpEkLyov",
+    "https://adv.tokyo-np.co.jp/prtimes/article131647/",
+    "https://aurora.tokyo/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Aurora Labs Japan",
+   "results": [
+    "https://www.linkedin.com/company/auroralabs",
+    "https://www.auroralabs.com/about-us",
+    "https://techblitz.com/startup-interview/aurora-labs/",
+    "https://www.auroralabs3d.com/",
+    "https://aurora-lab.co.jp/",
+    "https://www.australianmanufacturing.com.au/aurora-labs-granted-mcp-patent-in-japan/",
+    "https://www.facebook.com/p/Aurora-Labs-61584854612104/",
+    "https://www.toyota-tsusho.com/press/detail/200923_004681.html",
+    "https://projects.nifs.ac.jp/aurora/en/",
+    "https://labsaurora.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Aurora Labs manufacturing customer case study",
+   "results": [
+    "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "https://www.auroralabs3d.com/what-we-do/research-and-development-aurora-3d/",
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E961iA-DOOwHVQKCI2XQISDThOVm1lKY6xLrU2qjDhNzXbxDABo8W",
+    "https://www.auroralive.com/solution-provider/case-studies",
+    "https://formlabs.com/blog/formlabs-wenext-advanced-manufacturing-case-study/",
+    "https://www.stratasys.com/en/resources/case-studies/aurora/",
+    "https://au.linkedin.com/company/aurora-labs-3d",
+    "https://www.tctmagazine.com/aurora-labs-to-demonstrate-its-metal-3d-printing-technology/",
+    "https://markforged.com/resources/case-studies",
+    "https://www.auroralabs.co/case-studies"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Aurora Labs white label OR reseller OR partner program",
+   "results": [
+    "https://auroracos.com/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://www.agentz.ai/partners",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://wayfront.com/features/resellers",
+    "https://webinone.com/reseller-program",
+    "https://www.ihdlab.com/digital-health-partners",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Aurora Labs founded funding employees revenue",
+   "results": [
+    "https://growjo.com/company/Aurora_Labs",
+    "https://pitchbook.com/profiles/company/180618-31",
+    "https://finder.startupnationcentral.org/company_page/aurora-labs",
+    "https://www.crunchbase.com/organization/aurora-labs",
+    "https://finance.yahoo.com/quote/A3D.AX/",
+    "https://craft.co/aurora-labs-israel",
+    "https://3dprintingindustry.com/news/aurora-labs-bets-a6m-on-scaling-sovereign-drone-propulsion-256179/",
+    "https://www.perplexity.ai/finance/A3D.AX",
+    "https://www.calcalistech.com/ctechnews/article/rjh2d64ukx",
+    "https://prospeo.io/c/aurora-labs-revenue"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Aurora Labs",
+   "results": [
+    "https://note.com/daka1/n/n84af8dfb6154",
+    "https://note.com/edger_signal/n/na7862a991984",
+    "https://note.com/daka1/n/n2df8b258c2b5",
+    "https://note.com/aurora_lab_wp/n/n40326a1825bc",
+    "https://note.com/ryuhokataoka/n/n3de6838565f0",
+    "https://note.com/aicu/n/n4257f4164023",
+    "https://note.com/keeb_lab/n/n1f86167050c1",
+    "https://note.com/kitaurora_0419/n/n73ae5ad885f0?hl=en",
+    "https://note.com/happyelements/n/nd154c4b7dd0f?hl=en",
+    "https://note.com/aurora_lab_wp/n/n732f5fd663e7"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com Aurora Labs",
+   "results": [
+    "https://x.com/APDR_APAC/status/2126809044773982667",
+    "https://x.com/auroraisnear",
+    "https://x.com/argonne/with_replies",
+    "https://x.com/geoffreyirving/status/2113306602728214550",
+    "https://x.com/AuroraCVFellows",
+    "https://x.com/AlexAuroraDev",
+    "https://x.com/auroraisnear/status/1886535152094077229",
+    "https://x.com/AuroraFlightSci",
+    "https://x.com/aurorascharff/status/2127327949531587027",
+    "https://x.com/Aurora_Labs_Ai"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com Aurora Labs",
+   "results": [
+    "https://www.linkedin.com/company/auroralabs",
+    "https://gi.linkedin.com/company/aurora-is-near",
+    "https://il.linkedin.com/in/zohar-fox",
+    "https://www.linkedin.com/company/auroratechlabs",
+    "https://jp.linkedin.com/company/auroralabs",
+    "https://de.linkedin.com/company/aurora-labs-3d?trk=similar-pages_result-card_full-click",
+    "https://www.linkedin.com/company/auroralabventure",
+    "https://www.linkedin.com/company/aurora-analytical-labs",
+    "https://mk.linkedin.com/jobs/view/automation-team-lead-at-aurora-labs-3771942121?refId=S44dUszUQIr4oDEK2p701Q%3D%3D&trackingId=XKMmK930ox5QVGFsH3CQDA%3D%3D&position=16&pageNum=0&trk=public_jobs_jserp-result_search-card",
+    "https://www.linkedin.com/in/avinash-pathare/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com Aurora Labs",
+   "results": [
+    "https://www.facebook.com/auroralabs3d/",
+    "https://www.facebook.com/TheAuroraLabs/",
+    "https://www.facebook.com/auroraisnear/",
+    "https://www.facebook.com/auroratechlabs/",
+    "https://www.facebook.com/AuroraSTEAMLab/",
+    "https://www.facebook.com/TheStockNet/videos/aurora-labs-asxa3d-has-secured-a-non-binding-partnership-with-us-based-aircraft/707840285068352/",
+    "https://www.facebook.com/AuroraDiagnostics/",
+    "https://www.facebook.com/groups/lacrossediscussion/posts/4298003390481649/",
+    "https://www.facebook.com/uchealthorg/posts/aurora-science-tech-ast-is-a-new-school-with-grades-6-12-located-on-the-anschutz/5095296263883381/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Aurora Labs note 社長",
+   "results": [
+    "https://3dprint.com/335774/aurora-labs-raises-a6m-to-scale-3d-printed-turbojet-production/",
+    "https://techblitz.com/startup-interview/aurora-labs/",
+    "https://www.listcorp.com/asx/a3d/aurora-labs-limited/news/september-26-quarterly-activities-report-and-amp-appendix-4c-3430195.html",
+    "https://note.com/kitaurora_0419",
+    "https://kalkine.com.au/stock-analysis/industrials/why-is-aurora-labs-asxa3d-seeking-larger-propulsion-orders-in-2027",
+    "https://labs.cloudsecurityalliance.org/research/csa-research-note-aurora-ransomware-cursor-ai-abuse-20260901/",
+    "https://www.theaustralian.com.au/special-reports/defence/perth-firm-aurora-labs-strikes-deal-to-3d-print-missile-engines-for-mbda/news-story/37ca1f0987ad83d3a6be981b63487ab8",
+    "https://www.aurorahealthcare.org/locations/acl-lab-patient-service-center-2400-s-90th-st-ste-m100",
+    "https://www.auroralabs.com/about-us",
+    "https://www.auroralabs.com/our-team"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Aurora Labs X 投稿",
+   "results": [
+    "https://www.auroralabs3d.com/",
+    "https://www.linkedin.com/company/auroralabs",
+    "https://www.auroralabs.com/",
+    "https://www.voxelmatters.com/aurora-labs-secures-a6-million-to-scale-up-turbojet-engine-production/",
+    "https://www.facebook.com/TheAuroraLabs/",
+    "https://3dprint.com/335774/aurora-labs-raises-a6m-to-scale-3d-printed-turbojet-production/",
+    "https://auroralabs.dev/cookies",
+    "https://labsaurora.com/",
+    "https://x.com/aurora_inno",
+    "https://x.com/0xauroralabs"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部34頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部34頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部34頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部34頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部34頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部34頁・検索12回）"
+ }
+}

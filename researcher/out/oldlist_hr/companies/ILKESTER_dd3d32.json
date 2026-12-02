@@ -1,0 +1,514 @@
+{
+ "name": "ILKESTER",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced materials / Composite ecosystem｜未接触",
+ "researched_at": "2026-12-02T14:58:06.457750+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "First-Time Buyers Program",
+    "url": "https://www.jec-world.events/exhibitors/ilkester",
+    "pass": 3
+   },
+   {
+    "quote": "Research & Innovation Projects",
+    "url": "https://www.jec-world.events/exhibitors/ilkester",
+    "pass": 3
+   },
+   {
+    "quote": "2026 Proceedings",
+    "url": "https://www.jec-world.events/exhibitors/ilkester",
+    "pass": 3
+   },
+   {
+    "quote": "Show submenu for: Program",
+    "url": "https://www.jec-world.events/exhibitors/ilkester",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ILKESTER - JEC World - English — Home Exhibitors ILKESTER Exhibitors ILKESTER",
+    "url": "https://www.jec-world.events/exhibitors/ilkester",
+    "pass": 3
+   },
+   {
+    "quote": "Ilkester Polyester Products | Aspolsan Polyester — Copyright © 2021 www.aspolsan.com | All Rights Reserved.",
+    "url": "https://www.aspolsan.com/en/ilkester-polyester-urunleri",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Murat Ataoğlan - İLKALEM POLYESTER | LinkedInGökçen Derecik - kimyager - ilkester | LinkedIn#jecworld2025 #thankyou #i̇lkalem #i̇lkester #jecworld2025 # ...Mahmoud Aziz - Director of Al-Aziz Company for Import and ...LinkedIn | LinkedIn Be the someone who makes a difference.. · Deneyim: İLKALEM POLYESTER · Eğitim: Beykent Üniversitesi · Konum: İstanbul · 267 bağlantı LinkedIn‘de. Murat Ataoğlan ad",
+    "url": "https://tr.linkedin.com/in/murat-ataoğlan-b9755a19a",
+    "pass": 3
+   },
+   {
+    "quote": "Gökçen Derecik - kimyager - ilkester | LinkedIn#jecworld2025 #thankyou #i̇lkalem #i̇lkester #jecworld2025 # ...Mahmoud Aziz - Director of Al-Aziz Company for Import and ...LinkedIn | LinkedIn kimyager - ilkester · Öğrenmeye ve kendini geliştirmeye,araştırmaya ve araştırma yapmaya bunun üzerinde çalışmalar yapmaya açık biriyim. Insan ilişkilerim ve iletişimim kuvvetlidir. We have successfully compl",
+    "url": "https://tr.linkedin.com/in/gökçen-derecik-50ab871b4",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Chicago Estonian House Chicago Eesti Maja | Riverwoods ILFacebook - log in or sign upPolyesterciler - FacebookMeta for Business (formerly Facebook for Business)Tarsa - İLKESTER P-192 ÜMUMİ MƏQSƏDLİ/LİF TİPİ POLYESTER ...SAITEM - Ekibimize olan desteklerinden ötürü İLKESTER... Chicago Estonian House Chicago Eesti Maja, Riverwoods. 2,241 followers · 132 talking about this · 2,536 were here. Estonian",
+    "url": "https://www.facebook.com/chicagoeestimaja/",
+    "pass": 3
+   },
+   {
+    "quote": "Polyesterciler - Facebook Admin6d İlkester marka 5005 mavi püskürtme jelkot 20 teneke ve ilkester marka 5015 mavi püskürtme 43 teneke uygun fiyata satılıktır ihtiyacı olan tunay usta ile iletişime gece bilir 0535 721 75 93 not:",
+    "url": "https://business.facebook.com/groups/936279189812310/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jbpress.ismedia.jp/articles/-/94896",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ilkalem.com.tr/en/Urunler/polyester-resins",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kuruma-news.jp/post/1037169",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://ilkalem.com.tr/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ilkeston",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jec-world.events/exhibitors/ilkester",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aspolsan.com/en/ilkester-polyester-urunleri",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ilkalem.com.tr/en/Urunler/polyester-resins",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mckinsey.com/about-us/case-studies",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ilkeston",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/lightmatter.co",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/founded",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/ibusiness-funding-llc/403643044",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/in/murat-ataoğlan-b9755a19a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tr.linkedin.com/in/gökçen-derecik-50ab871b4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/chicagoeestimaja/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://business.facebook.com/groups/936279189812310/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ILKESTER",
+   "results": [
+    "https://en.wikipedia.org/wiki/Ilkeston",
+    "https://www.aspolsan.com/en/ilkester-polyester-urunleri",
+    "https://www.ilkalem.com.tr/en/Urunler/polyester-resins",
+    "http://ilkalem.com.tr/en",
+    "https://omniskompozit.com/en/brands/ilkester-en/",
+    "https://shop.kompozitatolyesi.com/pages/i̇lkester",
+    "https://www.akzonobelgeo.ge/en/brands/ilkester"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社ILKESTER",
+   "results": [
+    "http://ilkalem.com.tr/en",
+    "https://www.ilkalem.com.tr/en/Urunler/polyester-resins",
+    "https://www.akzonobelgeo.ge/en/brands/ilkester",
+    "https://omniskompozit.com/en/brands/ilkester-en/",
+    "https://www.aspolsan.com/en/ilkester-polyester-urunleri",
+    "https://www.jec-world.events/exhibitors/ilkester",
+    "https://www.linkedin.com/company/ilkalem-polyester"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ILKESTER 株式会社",
+   "results": [
+    "https://www.i-star.co.jp/",
+    "https://www.aspolsan.com/en/ilkester-polyester-urunleri",
+    "https://chelest.co.jp/",
+    "http://ilkalem.com.tr/en",
+    "https://www.ilkalem.com.tr/en/Urunler/polyester-resins",
+    "https://omniskompozit.com/en/brands/ilkester-en/",
+    "https://www.akzonobelgeo.ge/en/brands/ilkester"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＩＬＫＥＳＴＥＲ",
+   "results": [
+    "https://en.wikipedia.org/wiki/Ilkeston",
+    "http://ilkalem.com.tr/en",
+    "https://www.ilkalem.com.tr/",
+    "https://omniskompozit.com/en/brands/ilkester-en/",
+    "https://shop.kompozitatolyesi.com/pages/i̇lkester",
+    "https://kompozitpazari.com/marka/ilkester/",
+    "https://www.aspolsan.com/en/ilkester-polyester-urunleri"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ILKESTER Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Ilkeston",
+    "https://www.jec-world.events/exhibitors/ilkester",
+    "https://www.aspolsan.com/en/ilkester-polyester-urunleri",
+    "https://www.ilkalem.com.tr/en/Urunler/polyester-resins",
+    "http://ilkalem.com.tr/en",
+    "https://www.akzonobelgeo.ge/en/brands/ilkester",
+    "https://omniskompozit.com/en/brands/ilkester-en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ILKESTER 日本",
+   "results": [
+    "https://www.ilkalem.com.tr/en/Urunler/polyester-resins",
+    "http://ilkalem.com.tr/en",
+    "https://omniskompozit.com/en/brands/ilkester-en/",
+    "https://www.ilkalem.com.tr/",
+    "https://www.akzonobelgeo.ge/en/brands/ilkester",
+    "https://ilkalem.com.tr/en/Urunler/110/opac-pigment-pastes",
+    "https://www.eaglestar.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ILKESTER K.K.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ILKESTER 日本 導入",
+   "results": [
+    "https://jbpress.ismedia.jp/articles/-/94896",
+    "https://www.ilkalem.com.tr/en/Urunler/polyester-resins",
+    "https://kuruma-news.jp/post/1037169",
+    "http://ilkalem.com.tr/en",
+    "https://response.jp/article/2026/03/05/408261.html",
+    "https://motor-fan.jp/article/1420059/",
+    "https://response.jp/article/2026/03/08/408351.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ILKESTER 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://www.sidebizz.net/blog/agent/general-agency/",
+    "https://intertekjp.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ILKESTER Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Ilkeston",
+    "https://www.jec-world.events/exhibitors/ilkester",
+    "https://www.aspolsan.com/en/ilkester-polyester-urunleri",
+    "https://www.ilkalem.com.tr/en/Urunler/polyester-resins",
+    "http://ilkalem.com.tr/en",
+    "https://www.akzonobelgeo.ge/en/brands/ilkester",
+    "https://omniskompozit.com/en/brands/ilkester-en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ILKESTER manufacturing customer case study",
+   "results": [
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.mckinsey.com/about-us/case-studies",
+    "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "https://www.casestudies.com/",
+    "https://www.ilkalem.com.tr/en/Urunler/polyester-resins",
+    "https://www.ilkalem.com.tr/",
+    "https://www.linkedin.com/company/ilkalem-polyester"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ILKESTER white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.logicmonitor.com/partners",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ILKESTER founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Ilkeston",
+    "https://getlatka.com/companies/lightmatter.co",
+    "https://compworth.com/company/founded",
+    "https://www.zoominfo.com/c/ibusiness-funding-llc/403643044",
+    "https://compworth.com/company/gilster-mary-lee-corporation",
+    "http://ilkalem.com.tr/en",
+    "https://techcrunch.com/2026/10/19/ai-assistant-startup-town-nabs-unicorn-valuation-four-months-after-launch/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ILKESTER",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/quirky_hosta1908/n/nd6d649b7840e",
+    "https://note.com/gusaoyukkuri/n/na20719adee3f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ILKESTER",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com ILKESTER",
+   "results": [
+    "https://www.linkedin.com/company/ilkalem-polyester",
+    "https://www.linkedin.com/posts/ilkalem-polyester_turkcomposite-ilkester-ilkalem-activity-7477445522526724096-6DMh",
+    "https://tr.linkedin.com/in/murat-ataoğlan-b9755a19a",
+    "https://tr.linkedin.com/in/gökçen-derecik-50ab871b4",
+    "https://eg.linkedin.com/in/‏mahmoud-‏aziz-7ba154294",
+    "https://in.linkedin.com/company/linkedin",
+    "https://pe.linkedin.com/posts/ilkalem-polyester_jecworld2025-thankyou-ilkalem-activity-7303744287316312064-GqHT"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ILKESTER",
+   "results": [
+    "https://www.facebook.com/chicagoeestimaja/",
+    "https://secure.facebook.com/",
+    "https://business.facebook.com/groups/936279189812310/",
+    "https://www.facebook.com/İlkester-A-Ş-101853428169911/",
+    "https://business.facebook.com/",
+    "https://www.facebook.com/tarsa.az/photos/ilkester-p-192-ümumi-məqsədlilif-tipi-polyester-qətran-18-kg-kobalt-əlavəsi-sərt/1124408358843008/",
+    "https://www.facebook.com/saitem/posts/ekibimize-olan-desteklerinden-ötürü-ilkester-polyester-ailesine-teşekkür-ederizi/10164986128485105/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ILKESTER note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/藤原岳史",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/sadaaki",
+    "http://ilkalem.com.tr/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ILKESTER X 投稿",
+   "results": [
+    "https://x.com/aleisterai",
+    "https://x.com/Stirrup_/status/2127978389470666859",
+    "https://www.ilkalem.com.tr/en/Urunler/polyester-resins",
+    "https://www.youtube.com/aleisteruk",
+    "https://www.ilkalem.com.tr/",
+    "https://x.com/ikechan0920",
+    "http://ilkalem.com.tr/en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索19回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索19回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索19回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索19回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索19回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索19回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索19回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索19回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索19回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索19回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索19回）"
+ }
+}

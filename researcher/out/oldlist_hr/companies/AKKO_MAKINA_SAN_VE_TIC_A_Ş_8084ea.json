@@ -1,0 +1,297 @@
+{
+ "name": "AKKO MAKINA SAN. VE TIC. A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜商談化",
+ "researched_at": "2026-12-02T14:55:41.290617+00:00",
+ "official_url": "https://www.akko.com.tr/tr",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Videomuzu izlemek için tıklayın... Detaylı bilgi için bizi arayın.",
+    "url": "https://www.akko.com.tr/tr",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.akko.com.tr/tr",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://3amakina.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kansanmak.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Asteknik_Makina_AS_en_9468473.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Haus_Makina_Sanayi_Ticaret_AS_en_3325495.html",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://idealmakina.com/en/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://kansanmak.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/autopilot/partner-registration",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.livechat.com/blog/best-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.microsoft.com/en-us/surface",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Ak_Makina_San_Ve_Tic_Ltd_Sti_en_9524088.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://companydata.com/company-revenue-lookup/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/akmakina-san-tic-ltd-sti-profile_b5d84493f42e539c",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Osa_Makina_San_Ve_Tic_Ltd_Sti_en_13944245.html",
+    "status": "http_410",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "A O MAKINA SAN. VE TIC. A.Ş. 日本 導入",
+   "results": [
+    "https://3amakina.com/",
+    "https://kansanmak.com/",
+    "https://www.emis.com/php/company-profile/TR/Asteknik_Makina_AS_en_9468473.html",
+    "https://www.emis.com/php/company-profile/TR/Haus_Makina_Sanayi_Ticaret_AS_en_3325495.html",
+    "https://www.safak.com/en/",
+    "https://www.akarmakina.com/en/",
+    "https://www.okuma.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "A O MAKINA SAN. VE TIC. A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "A O MAKINA SAN. VE TIC. A.Ş. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "A O MAKINA SAN. VE TIC. A.Ş. manufacturing customer case study",
+   "results": [
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.casestudies.com/",
+    "https://idealmakina.com/en/",
+    "https://kansanmak.com/",
+    "https://www.linkedin.com/company/ornekmakine",
+    "https://www.linkedin.com/company/inpak-thermoforming",
+    "https://www.google.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "A O MAKINA SAN. VE TIC. A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://learn.microsoft.com/en-us/autopilot/partner-registration",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://partner.microsoft.com/en-us/surface",
+    "https://devicepartner.microsoft.com/en-us/support",
+    "https://www.godaddy.com/become-a-partner",
+    "https://www.aohostels.com/en/reseller/login/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "A O MAKINA SAN. VE TIC. A.Ş. founded funding employees revenue",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Ak_Makina_San_Ve_Tic_Ltd_Sti_en_9524088.html",
+    "https://companydata.com/company-revenue-lookup/",
+    "https://rocketreach.co/akmakina-san-tic-ltd-sti-profile_b5d84493f42e539c",
+    "https://www.emis.com/php/company-profile/TR/Osa_Makina_San_Ve_Tic_Ltd_Sti_en_13944245.html",
+    "https://prospeo.io/c/makina-revenue",
+    "https://stockanalysis.com/quote/ist/MAKIM/employees/",
+    "https://www.makim.com.tr/en/aboutus"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com A O MAKINA SAN. VE TIC. A.Ş.",
+   "results": [
+    "https://note.com/soundwitches/n/n6ec23df11a63?hl=en",
+    "https://note.com/login",
+    "https://note.com/osirius3150/n/n164c9a6f7cf8",
+    "https://note.com/sikakusiken/n/n5a35f88034a3",
+    "https://note.com/taida_reizi/n/ncf7255a9db72",
+    "https://note.com/yatagarasu2026/n/n5795217bc9bc",
+    "https://note.com/fufufufujitani/n/n0553abef8044"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com A O MAKINA SAN. VE TIC. A.Ş.",
+   "results": [
+    "https://x.com/yilmak_makina",
+    "https://x.com/MakinaNilufer",
+    "https://about.x.com/en",
+    "https://x.com/ozka_makina",
+    "https://x.com/makinafi",
+    "https://x.com/makina_a",
+    "https://x.com/kalemakinacom"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com A O MAKINA SAN. VE TIC. A.Ş.",
+   "results": [
+    "https://tr.linkedin.com/company/set-maki̇na",
+    "https://www.linkedin.com/company/akar-makina-a-ş-",
+    "https://www.linkedin.com/company/ornekmakine",
+    "https://www.linkedin.com/company/çemtaş-çelik-makine-san--ve-tic--a-ş-",
+    "https://www.linkedin.com/company/vatan-makina-san-ve-tic-a-s",
+    "https://www.linkedin.com/company/inpak-thermoforming",
+    "https://tr.linkedin.com/company/makim-makina-teknoloji̇leri̇-san-ve-ti̇c-a-ş"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com A O MAKINA SAN. VE TIC. A.Ş.",
+   "results": [
+    "https://www.facebook.com/malkanmakina/",
+    "https://www.facebook.com/mastasmakina/",
+    "https://www.facebook.com/dehatech/",
+    "https://www.facebook.com/TezmaksanAS/",
+    "https://www.facebook.com/emaenerjiendustrimakina/",
+    "https://www.facebook.com/ArsanMakina/",
+    "https://www.facebook.com/vegamakkaynak/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "A O MAKINA SAN. VE TIC. A.Ş. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://kansanmak.com/",
+    "https://idealmakina.com/en/",
+    "https://www.emis.com/php/company-profile/TR/Osa_Makina_San_Ve_Tic_Ltd_Sti_en_13944245.html",
+    "https://www.emis.com/php/company-profile/TR/Mehmet_Ozen_Makina_AS_en_3518166.html",
+    "https://www.linkedin.com/company/ornekmakine",
+    "https://www.ozcelik.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "A O MAKINA SAN. VE TIC. A.Ş. X 投稿",
+   "results": [
+    "https://x.com/AKMAKINA",
+    "https://x.com/O1Makina",
+    "https://www.anmak.com/",
+    "https://kansanmak.com/",
+    "https://www.akarmakina.com/en/",
+    "https://adoksan.com/",
+    "https://www.akarmak.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）"
+ }
+}

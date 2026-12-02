@@ -1,0 +1,970 @@
+{
+ "name": "IN-VISION Technologies AG",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜送付済み",
+ "researched_at": "2026-12-02T15:08:07.108046+00:00",
+ "official_url": "https://www.in-vision.at",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Industrial Projectors",
+    "url": "https://in-vision.at/",
+    "pass": 1
+   },
+   {
+    "quote": "Our PLM Competence Center coveres everything you need to know about this topic. No matter if you want to see a video about how to project your first hologram, or want to have more knowledge about Phase Light Modulation, you can find it here. So take a look and don't forget: We are always open to talk about your project!",
+    "url": "https://in-vision.at/",
+    "pass": 1
+   },
+   {
+    "quote": "IN-VISION offers advanced electronic subsystems for cutting-edge DLP chipsets—making high-performance DMD technology accessible to innovators across industries. Supporting the native 4K DLP991U and DLP9000X chipsets, IN-VISION’s new driver electronics simplify integration for both research and production environments.",
+    "url": "https://in-vision.at/",
+    "pass": 1
+   },
+   {
+    "quote": "Engineering Precision. Manufacturing Excellence.",
+    "url": "https://in-vision.at/",
+    "pass": 1
+   },
+   {
+    "quote": "OPIE 21-23 April 2027 I Pacifico Yokohama",
+    "url": "https://in-vision.at/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Projectors",
+    "url": "https://in-vision.at/technology_fields/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Advancing Soft Tissue Regeneration with DLP 3D Bioprinting",
+    "url": "https://in-vision.at/technology_fields/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "A proof-of-concept 3D bioprinter leverages two advantages of DLP technology for the development of on-demand soft tissue regeneration: Speed and cell viability.",
+    "url": "https://in-vision.at/technology_fields/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "April 11, 2021",
+    "url": "https://in-vision.at/technology_fields/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Ph.D. candidate at McGill University Vahid Karamzadeh told us about how multi-material DLP 3D-printing can bring us closer to 3D printing functional tissues.",
+    "url": "https://in-vision.at/technology_fields/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "When will the first organ come out of the printer?",
+    "url": "https://in-vision.at/technology_fields/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Bioprinting pioneer Dr. Y. Shrike Zhang from Harvard University gives a clear statement about this myth.",
+    "url": "https://in-vision.at/technology_fields/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "April 28, 2022",
+    "url": "https://in-vision.at/technology_fields/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "What's next after 3D-printing? It's 4D-printing!",
+    "url": "https://in-vision.at/technology_fields/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "From one- and two-way shape memory effects that expand the sustainability and field of application of printed objects. An interview with Dr. Thorsten Pretsch, Head of the research division Synthesis and Polymer Technology at the Fraunhofer Institute for Applied Polymer Research IAP in Potsdam.",
+    "url": "https://in-vision.at/technology_fields/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "What’s the Difference between SLA and DLP 3D-Printers?",
+    "url": "https://in-vision.at/technology_fields/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "The basic principles are the same, but the main difference is the light source. Read about what it means for the 3D-printing process and how to choose the best DLP projector for your application.",
+    "url": "https://in-vision.at/technology_fields/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Video: The secret of Optical Design",
+    "url": "https://in-vision.at/technology_fields/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "In our third episode of videos techscout Maggie will give you an insight into how high precision optics are designed and manufactured. Meet one of the founders of In-Vision, Wolfgang Pferscher.",
+    "url": "https://in-vision.at/technology_fields/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Video: What are the Key-Parameters of a Light Engine?",
+    "url": "https://in-vision.at/technology_fields/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "In this episode you will learn about the Key-Parameters of a UV DLP Light Projector.",
+    "url": "https://in-vision.at/technology_fields/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Projectors",
+    "url": "https://in-vision.at/about-in-vision",
+    "pass": 1
+   },
+   {
+    "quote": "With deep in-house expertise, we design and produce custom optics and complete optoelectronic systems, keeping development close to production to ensure superior quality and faster time to market.",
+    "url": "https://in-vision.at/about-in-vision",
+    "pass": 1
+   },
+   {
+    "quote": "More than 80% of our revenue comes from products less than two years old, driven by investing up to 25% of revenue in R&D and collaborating with leading institutions worldwide. Our international team of 17+ nationalities thrives on respect, trust and innovation to help customers push beyond today’s possibilities.",
+    "url": "https://in-vision.at/about-in-vision",
+    "pass": 1
+   },
+   {
+    "quote": "30% of our staff work in R&D, application development, and process engineering.",
+    "url": "https://in-vision.at/about-in-vision",
+    "pass": 1
+   },
+   {
+    "quote": "100% of our products must pass strict quality control—each projector spends at least two hours on a test bench.",
+    "url": "https://in-vision.at/about-in-vision",
+    "pass": 1
+   },
+   {
+    "quote": "21,000 mechanical parts are produced in-house each year.",
+    "url": "https://in-vision.at/about-in-vision",
+    "pass": 1
+   },
+   {
+    "quote": "2024 IN-VISION introduced with HELIOS the world´s strongest UV-Light-Projector. And is still defending this title.",
+    "url": "https://in-vision.at/about-in-vision",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Projectors",
+    "url": "https://in-vision.at/careers",
+    "pass": 1
+   },
+   {
+    "quote": "recruiting@in-vision.at",
+    "url": "https://in-vision.at/careers",
+    "pass": 1
+   },
+   {
+    "quote": "State Prize of Innovation 2019",
+    "url": "https://in-vision.at/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Projectors",
+    "url": "https://in-vision.at/imprint",
+    "pass": 1
+   },
+   {
+    "quote": "Media Proprietor and Publisher: IN-VISION Technologies AG",
+    "url": "https://in-vision.at/imprint",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Projectors",
+    "url": "https://in-vision.at/light-engines/pandia",
+    "pass": 1
+   },
+   {
+    "quote": "Stackability for more productivity:",
+    "url": "https://in-vision.at/light-engines/pandia",
+    "pass": 1
+   },
+   {
+    "quote": "The small width of the system allows projectors to be lined up down to very small pixel sizes to build systems with large building areas.",
+    "url": "https://in-vision.at/light-engines/pandia",
+    "pass": 1
+   },
+   {
+    "quote": "The built-in FPGA allows users to customize their applications or use prepared Software. The onboard FPGA opens up to 7 Gigabytes for image storage, programming logic, and DSP slices for customization.",
+    "url": "https://in-vision.at/light-engines/pandia",
+    "pass": 1
+   },
+   {
+    "quote": "two independent illumination modules provide up to three different wavelengths.",
+    "url": "https://in-vision.at/light-engines/pandia",
+    "pass": 1
+   },
+   {
+    "quote": "The optimized water cooling provides full power for all applications – up to 11 watts per wavelength.",
+    "url": "https://in-vision.at/light-engines/pandia",
+    "pass": 1
+   },
+   {
+    "quote": "PRODUCT PORTFOLIO OF INDUSTRIAL PROJECTORS",
+    "url": "https://in-vision.at/light-engines/pandia",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Projectors",
+    "url": "https://in-vision.at/light-engines-projectors",
+    "pass": 1
+   },
+   {
+    "quote": "An industrial 4K UV Projector designed for 24/7 use",
+    "url": "https://in-vision.at/light-engines-projectors",
+    "pass": 1
+   },
+   {
+    "quote": "A UV-Light Projector based on a reliable industry platform for dynamic exposure",
+    "url": "https://in-vision.at/light-engines-projectors",
+    "pass": 1
+   },
+   {
+    "quote": "Discover our Projection Lenses",
+    "url": "https://in-vision.at/light-engines-projectors",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Projectors",
+    "url": "https://in-vision.at/capabilities/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "In-Vision was established as a manufacturing shop for projection lenses already in 2000. Since then, our manufacturing capabilities have evolved. We work with state-of-the-art machinery and production processes in all our manufacturing departments.",
+    "url": "https://in-vision.at/capabilities/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Tooling for both milling and turning machinery is provided by In-Vision certified suppliers or developed in-house by our development department. All machines are provided by DMG Mori, state-of-the-art and regularly serviced. We ensure stability in temperature through adequate coolants and have preadjustment for tooling installed in every machine.",
+    "url": "https://in-vision.at/capabilities/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Our optical precision engineer, Matteo, working on a polishing machine",
+    "url": "https://in-vision.at/capabilities/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "We are one of very few companies to have their proprietary",
+    "url": "https://in-vision.at/capabilities/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "We use proprietary recipes for the coatings on our optical elements",
+    "url": "https://in-vision.at/capabilities/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Projectors",
+    "url": "https://in-vision.at/careers/employee-engagement",
+    "pass": 1
+   },
+   {
+    "quote": "We are proud to call In-Vision an innovation power-house. This means that a large part of the revenue is coming from newly developed products which causes a lot of change on daily basis. Moreover, the company has been growing throughout the last years bringing on new people almost every month.",
+    "url": "https://in-vision.at/careers/employee-engagement",
+    "pass": 1
+   },
+   {
+    "quote": "We are emotional about our work. In-Vision must always be a place people like to be, to work and to develop new ideas together. To make this happen, we also want to meet each other in a more informal atmosphere. Such team events include our annual summer party on the premises of In-Vision, a Christmas party that is getting bigger every year or our annual chestnut festivity every autumn.",
+    "url": "https://in-vision.at/careers/employee-engagement",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Projectors",
+    "url": "https://in-vision.at/careers/culture-eats-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "In a globalized economy, faster pace through digitization and more efficient means of communication, our daily lives have become more complex and crowded. The speed of innovation increases, new products are outdated sooner than ever. This environment challenges everyone and requires special attention to corporate culture.",
+    "url": "https://in-vision.at/careers/culture-eats-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "So, what are the cornerstones of our culture, really? When we address members of our team and ask them why they like to work at In-Vision, we often hear that they appreciate the personal environment. Innovation and inclusion are often brought up as well. If you read some of the stories in the career section of our website, flat hierarchy and challenges also seem to be contributing factors.",
+    "url": "https://in-vision.at/careers/culture-eats-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "The truth is, our people strategy, that we pay a lot of attention to, is more complex than that. Over the years we have identified eight strategic goals that we want to promote throughout the organization. Not all of them may be tangible for you every single day you spend at In-Vision, but every single one will surface eventually. Here they are:",
+    "url": "https://in-vision.at/careers/culture-eats-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "These are guiding principles not only for the management but for everyone at the company. They are meant to create an environment where people like to be and may explore and live up to their full potential.",
+    "url": "https://in-vision.at/careers/culture-eats-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Projectors",
+    "url": "https://in-vision.at/careers/the-values-we-share",
+    "pass": 1
+   },
+   {
+    "quote": "In an ever-growing team, you need to have a set of values that make sure, that In-Vision remains a place where everybody likes to be, feels appreciated and respected, and that new people joining the team share those ideas.",
+    "url": "https://in-vision.at/careers/the-values-we-share",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrial Projectors",
+    "url": "https://in-vision.at/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://in-vision.at/",
+    "pass": 1
+   },
+   {
+    "quote": "Engineering Precision. Manufacturing Excellence.",
+    "url": "https://in-vision.at/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore In-Vision's CNC contract manufacturing services for high-quality machined components.",
+    "url": "https://in-vision.at/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore our CNC contract manufacturing services",
+    "url": "https://in-vision.at/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://in-vision.at/technology_fields/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Projectors",
+    "url": "https://in-vision.at/technology_fields/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Projectors",
+    "url": "https://in-vision.at/about-in-vision",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://in-vision.at/about-in-vision",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Projectors",
+    "url": "https://in-vision.at/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://in-vision.at/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Projectors",
+    "url": "https://in-vision.at/imprint",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://in-vision.at/imprint",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Projectors",
+    "url": "https://in-vision.at/light-engines/pandia",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://in-vision.at/light-engines/pandia",
+    "pass": 1
+   },
+   {
+    "quote": "Onboard User-Interface for operators:",
+    "url": "https://in-vision.at/light-engines/pandia",
+    "pass": 1
+   },
+   {
+    "quote": "PRODUCT PORTFOLIO OF INDUSTRIAL PROJECTORS",
+    "url": "https://in-vision.at/light-engines/pandia",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Projectors",
+    "url": "https://in-vision.at/light-engines-projectors",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://in-vision.at/light-engines-projectors",
+    "pass": 1
+   },
+   {
+    "quote": "IN-VISION's Light Engines for industrial use",
+    "url": "https://in-vision.at/light-engines-projectors",
+    "pass": 1
+   },
+   {
+    "quote": "An industrial 4K UV Projector designed for 24/7 use",
+    "url": "https://in-vision.at/light-engines-projectors",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing on Full-HD Basis with DLP6500",
+    "url": "https://in-vision.at/light-engines-projectors",
+    "pass": 1
+   },
+   {
+    "quote": "High-intensity Light Engine for industrial applications",
+    "url": "https://in-vision.at/light-engines-projectors",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing at In-Vision",
+    "url": "https://in-vision.at/capabilities/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Projectors",
+    "url": "https://in-vision.at/capabilities/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://in-vision.at/capabilities/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "In-Vision was established as a manufacturing shop for projection lenses already in 2000. Since then, our manufacturing capabilities have evolved. We work with state-of-the-art machinery and production processes in all our manufacturing departments.",
+    "url": "https://in-vision.at/capabilities/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Projectors",
+    "url": "https://in-vision.at/careers/employee-engagement",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://in-vision.at/careers/employee-engagement",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Projectors",
+    "url": "https://in-vision.at/careers/culture-eats-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://in-vision.at/careers/culture-eats-strategy",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Projectors",
+    "url": "https://in-vision.at/careers/the-values-we-share",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://in-vision.at/careers/the-values-we-share",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Projectors",
+    "url": "https://in-vision.at/light-engines/k1900",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://in-vision.at/light-engines/k1900",
+    "pass": 1
+   },
+   {
+    "quote": "Ikarus II Full HD/1080p DLP projection module offers the benefits of a compact, light-weight, yet high-performance optical module with many options for customization. Customized modifications incl. wavelength, lens resolution, projection distance are available with a short lead time through In-Vision in-house design and production lines.",
+    "url": "https://in-vision.at/light-engines/k1900",
+    "pass": 1
+   },
+   {
+    "quote": "EU funding (€280,750): Toolless Manufacturing of Complex Structures",
+    "url": "https://www.northdata.com/IN-VISION+Technologies+AG,+Guntramsdorf/263163f",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Please do not hesitate to contact us - we look forward to talking to you soon!",
+    "url": "https://in-vision.at/",
+    "pass": 1
+   },
+   {
+    "quote": "If you put a company on your watch list, we'll notify you on your email",
+    "url": "https://www.northdata.com/IN-VISION+Technologies+AG,+Guntramsdorf/263163f",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "More than 80% of our revenue comes from products less than two years old, driven by investing up to 25% of revenue in R&D and collaborating with leading institutions worldwide. Our international team of 17+ nationalities thrives on respect, trust and innovation to help customers push beyond today’s possibilities.",
+    "url": "https://in-vision.at/about-in-vision",
+    "pass": 1
+   },
+   {
+    "quote": "We are proud to call In-Vision an innovation power-house. This means that a large part of the revenue is coming from newly developed products which causes a lot of change on daily basis. Moreover, the company has been growing throughout the last years bringing on new people almost every month.",
+    "url": "https://in-vision.at/careers/employee-engagement",
+    "pass": 1
+   },
+   {
+    "quote": "Micromirror array size",
+    "url": "https://in-vision.at/light-engines/k1900",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "In-Vision Technologies AG - LinkedIn 日本 — IN-VISION - Light is our source of power In-Vision designs and produces DLP projection systems for advanced applications like 3D-printing, metrology, lithography.",
+    "url": "https://jp.linkedin.com/company/in-vision-technologies-ag",
+    "pass": 3
+   },
+   {
+    "quote": "In-Vision Technologies AG - LinkedIn — IN-VISION - Light is our source of power In-Vision designs and produces DLP projection systems for advanced applications like 3D-printing, metrology, lithography. We provide engineering and...",
+    "url": "https://www.linkedin.com/company/in-vision-technologies-ag",
+    "pass": 3
+   },
+   {
+    "quote": "In-Vision Technologies AG | LinkedIn — IN-VISION - Light is our source of power In-Vision designs and produces DLP projection systems for advanced applications like 3D-printing, metrology, lithography. We provide engineering and...",
+    "url": "https://jp.linkedin.com/company/in-vision-technologies-ag",
+    "pass": 3
+   },
+   {
+    "quote": "InVision - 2026 Company Profile, Team, Funding, Competitors ...IN-VISION Technologies AG, Guntramsdorf, Austria - North DataWhat we are doing at In-VisionInvision Technologies 2026 Company Profile: Valuation ...Invisible Technologies Revenue 2024: $134M, $2B Valuation - LATKAIn-Vision Technologies AG Information - RocketReachIn-Vision Technologies - Overview, News & Similar companies ... — Nov 7, ",
+    "url": "https://tracxn.com/d/companies/invision/___x4-BYISTT4ljAGRmCQ8rJTK4zRqUwbZ81h5TSRJ-rA",
+    "pass": 3
+   },
+   {
+    "quote": "IN-VISION Technologies AG, Guntramsdorf, Austria - North Data — IN-VISION Technologies AG, Guntramsdorf, Austria, Firmenbuch 263163f: Public funding, Earnings, Revenue, Employees, Network, Financial information",
+    "url": "https://www.northdata.com/IN-VISION+Technologies+AG,+Guntramsdorf/263163f",
+    "pass": 3
+   },
+   {
+    "quote": "Invision Technologies 2026 Company Profile: Valuation ...Invisible Technologies Revenue 2024: $134M, $2B Valuation - LATKAIn-Vision Technologies AG Information - RocketReachIn-Vision Technologies - Overview, News & Similar companies ... — Information on valuation, funding, cap tables, investors, and executives for Invision Technologies. Use the PitchBook Platform to explore the full profile. Oct 3",
+    "url": "https://pitchbook.com/profiles/company/154995-04",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "In-Vision Technologies AG - LinkedIn IN-VISION - Light is our source of power In-Vision designs and produces DLP projection systems for advanced applications like 3D-printing, metrology, lithography. We provide engineering and...",
+    "url": "https://www.linkedin.com/company/in-vision-technologies-ag",
+    "pass": 3
+   },
+   {
+    "quote": "In-Vision Technologies AG | LinkedIn IN-VISION - Light is our source of power In-Vision designs and produces DLP projection systems for advanced applications like 3D-printing, metrology, lithography. We provide engineering and...",
+    "url": "https://jp.linkedin.com/company/in-vision-technologies-ag",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://in-vision.at/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://in-vision.at/technology_fields/additive-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://in-vision.at/about-in-vision",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://in-vision.at/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://in-vision.at/imprint",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://in-vision.at/light-engines/pandia",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://in-vision.at/light-engines-projectors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://in-vision.at/capabilities/manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://in-vision.at/careers/employee-engagement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://in-vision.at/careers/culture-eats-strategy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://in-vision.at/careers/the-values-we-share",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://in-vision.at/light-engines/k1900",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "status": "error",
+    "method": ""
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://in-vision.at/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.correns.co.jp/supplier/in-vision/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.correns.co.jp/supplier/in-vision/capabilities.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://in-vision.at/locations/in-vision-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jabra.com/ja-jp/where-to-buy/authorized-distributors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ctc-g.co.jp/news/release/20260616-02102.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intuitive.com/ja-jp/about-us/company/legal/corporate-profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://in-vision.at/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://in-vision.at/locations/in-vision-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/in-vision-technologies-ag",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.correns.co.jp/supplier/in-vision/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://in-vision.at/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://invtech.com/about/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://asiagrowthpartners.com/supplier/invision/case-study/v4638",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amd.com/en/resources/case-studies.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ivisionmobile.com/white-label/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.livechat.com/blog/best-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crn.com/partner-program-guide/ppg2025",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/invision/___x4-BYISTT4ljAGRmCQ8rJTK4zRqUwbZ81h5TSRJ-rA",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.northdata.com/IN-VISION+Technologies+AG,+Guntramsdorf/263163f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://in-vision.at/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/154995-04",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/in-vision-technologies-ag",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/in-vision-technologies-ag",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "IN-VISION Technologies AG 日本 導入",
+   "results": [
+    "https://in-vision.at/",
+    "https://www.correns.co.jp/supplier/in-vision/index.html",
+    "https://www.correns.co.jp/supplier/in-vision/capabilities.html",
+    "https://in-vision.at/locations/in-vision-japan",
+    "https://jp.linkedin.com/company/in-vision-technologies-ag",
+    "https://www.advantageaustria.org/jp/company/ja/in-vision-digital-imaging-optics-gmbh",
+    "https://www.innervision.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IN-VISION Technologies AG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jabra.com/ja-jp/where-to-buy/authorized-distributors",
+    "https://www.ctc-g.co.jp/news/release/20260616-02102.html",
+    "https://www.intuitive.com/ja-jp/about-us/company/legal/corporate-profile",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://ipsenglobal.com/ja/about/japan/",
+    "https://compalyze.co.jp/company/4010701004311",
+    "https://houjin.jp/c/4010701004311"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IN-VISION Technologies AG Japan",
+   "results": [
+    "https://in-vision.at/",
+    "https://in-vision.at/locations/in-vision-japan",
+    "https://www.linkedin.com/company/in-vision-technologies-ag",
+    "https://www.correns.co.jp/supplier/in-vision/index.html",
+    "https://jp.linkedin.com/company/in-vision-technologies-ag",
+    "https://www.opt-bg.jp/company/index/1291",
+    "https://www.correns.co.jp/supplier/in-vision/capabilities.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IN-VISION Technologies AG manufacturing customer case study",
+   "results": [
+    "https://in-vision.at/",
+    "https://invtech.com/about/case-studies/",
+    "https://asiagrowthpartners.com/supplier/invision/case-study/v4638",
+    "https://www.amd.com/en/resources/case-studies.html",
+    "https://engineered-vision.com/case-studies/",
+    "https://cnc-lohnfertigung.in-vision.at/en",
+    "https://www.infovision.com/case-study/from-digitization-to-digitalization-with-nextgen-manufacturing-execution-system-mes/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IN-VISION Technologies AG white label OR reseller OR partner program",
+   "results": [
+    "https://ivisionmobile.com/white-label/",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "https://www.crn.com/partner-program-guide/ppg2025",
+    "https://arecontvision.com/reseller-partner-program",
+    "https://www.forescout.com/partners/resellers/",
+    "https://learn.microsoft.com/en-us/partner-center/customers/indirect-provider-tasks-in-partner-center"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IN-VISION Technologies AG founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/invision/___x4-BYISTT4ljAGRmCQ8rJTK4zRqUwbZ81h5TSRJ-rA",
+    "https://www.northdata.com/IN-VISION+Technologies+AG,+Guntramsdorf/263163f",
+    "https://in-vision.at/about-us",
+    "https://pitchbook.com/profiles/company/154995-04",
+    "https://getlatka.com/companies/invisible-technologies",
+    "https://rocketreach.co/in-vision-technologies-ag-profile_b40d2774ffbc20b8",
+    "https://www.zoominfo.com/c/in-vision-technologies-ag/425784849"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com IN-VISION Technologies AG",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/dashboard",
+    "https://note.com/syousuukabu_koho/n/n95b0c2f7a44e?hl=en",
+    "https://note.com/qy_research/n/nd0bb6a71102c?hl=en",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com IN-VISION Technologies AG",
+   "results": [
+    "https://x.com/invtechnologies",
+    "https://x.com/vision_tech_inc",
+    "https://x.com/ProInvision",
+    "https://x.com/ProInvision/with_replies",
+    "https://x.com/invisionarch",
+    "https://help.x.com/zh-cn/using-x",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com IN-VISION Technologies AG",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com IN-VISION Technologies AG",
+   "results": [
+    "https://www.facebook.com/invtech/",
+    "https://www.facebook.com/invisiontechnology/",
+    "https://www.facebook.com/infravisiontechnology/",
+    "https://www.facebook.com/invtech/posts/invision-technologies-is-your-one-stop-it-shopwe-provide-the-large-scale-technol/1562880869175478/",
+    "https://www.facebook.com/p/Invision-Technologies-100083746383976/",
+    "https://www.facebook.com/invtech/posts/invision-technologies-is-proud-to-present-our-brand-new-website-visit-us-at-wwwi/919185644791567/",
+    "https://www.facebook.com/invtech/posts/at-invision-technologies-our-team-of-experts-bring-a-commitment-to-doing-the-job/1574270201369878/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IN-VISION Technologies AG note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://in-vision.at/",
+    "https://in-vision.at/imprint",
+    "https://rocketreach.co/in-vision-technologies-ag-profile_b40d2774ffbc20b8",
+    "https://cn.linkedin.com/company/in-vision-technologies-ag",
+    "https://www.linkedin.com/company/in-vision-technologies-ag",
+    "https://www.northdata.com/IN-VISION+Technologies+AG,+Guntramsdorf/263163f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IN-VISION Technologies AG X 投稿",
+   "results": [
+    "https://in-vision.at/",
+    "https://www.linkedin.com/company/in-vision-technologies-ag",
+    "https://in-vision.at/locations/headquarters",
+    "https://jp.linkedin.com/company/in-vision-technologies-ag",
+    "https://www.correns.co.jp/supplier/in-vision/index.html",
+    "https://cn.linkedin.com/company/in-vision-technologies-ag",
+    "https://www.ti.com/partner/INV"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部26頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部26頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部26頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部26頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式12頁／PDF・画像1件／外部26頁・検索12回）"
+ }
+}

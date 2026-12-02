@@ -1,0 +1,1573 @@
+{
+ "name": "DexMat",
+ "aliases": [],
+ "context": "旧営業リスト｜MATERIAL_SUPPLY｜未接触",
+ "researched_at": "2026-12-02T15:25:51.418740+00:00",
+ "official_url": "https://dexmat.com/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$65,000",
+    "url": "https://prospeo.io/c/dexmat-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$3,000,000",
+    "url": "https://prospeo.io/c/dexmat-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "3333 Highway 6 S, BLDG SO, Suite 145/155, Houston, Texas 77082, US",
+    "url": "https://prospeo.io/c/dexmat-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2019",
+    "url": "https://prospeo.io/c/dexmat-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Galvorn is an advanced carbon material with a multi-property advantage",
+    "url": "https://dexmat.com/",
+    "pass": 1
+   },
+   {
+    "quote": ", an advanced carbon material that carries current like copper, weighs a fraction as much, and keeps flexing long after metal has fatigued. Engineers have always had to trade one of those for another. Galvorn gives you all three at once, measured against the metals you design with today, produced in Houston, Texas and shipped globally.",
+    "url": "https://dexmat.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A short demo that shows what the numbers below mean in practice.",
+    "url": "https://dexmat.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Produced in Houston, shipped worldwide",
+    "url": "https://dexmat.com/",
+    "pass": 1
+   },
+   {
+    "quote": "DexMat produces Galvorn in Houston, Texas, in an ISO 9001 certified facility, and ships it worldwide today. Since founding, we have cut production costs 99.6% and increased production capacity 3,000x, and we are still scaling.",
+    "url": "https://dexmat.com/",
+    "pass": 1
+   },
+   {
+    "quote": "lower production cost since founding",
+    "url": "https://dexmat.com/",
+    "pass": 1
+   },
+   {
+    "quote": "production capacity since founding",
+    "url": "https://dexmat.com/",
+    "pass": 1
+   },
+   {
+    "quote": "This is a material revolution and every engineer who designs Galvorn into their products and systems is part of it.",
+    "url": "https://dexmat.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A conductive core for overhead conductors, in development with Prysmian Group.",
+    "url": "https://dexmat.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Backed by federal research programs, chosen by customers building what's next",
+    "url": "https://dexmat.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Galvorn's development has been funded by the U.S. Air Force, NASA, the National Science Foundation, ARPA-E, and the U.S. Department of Energy, and DexMat was selected as a World Economic Forum UpLink Challenge winner in 2026. Customers including Tokai Rika and NeuroBionics build their products with Galvorn today. In 2025, DexMat produced and sold 2.5x more Galvorn than the year before.",
+    "url": "https://dexmat.com/",
+    "pass": 1
+   },
+   {
+    "quote": "DexMat Awarded Air Force Contract to Advance Galvorn® Production for High-Power Microwave Systems",
+    "url": "https://dexmat.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Galvorn Prospective Life Cycle Analysis",
+    "url": "https://dexmat.com/",
+    "pass": 1
+   },
+   {
+    "quote": "General Business Principles",
+    "url": "https://dexmat.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.",
+    "url": "https://dexmat.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://dexmat.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.",
+    "url": "https://dexmat.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From a Rice University lab to a production floor in Houston",
+    "url": "https://dexmat.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Galvorn® is an advanced carbon material. We spin it into continuous fiber and supply it as fiber tow, twisted yarn, braided yarn, fabric and film. Our customers build the wire, the cable, the shielding and the finished products. We make the material they build with.",
+    "url": "https://dexmat.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Galvorn is produced at our ISO 9001-certified facility in Houston, Texas, and ships to customers in aerospace and defense, data centers, wire and cable, automotive and energy. For the properties and the data behind them, start with",
+    "url": "https://dexmat.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Twenty-five years of science and one scalable spinning process",
+    "url": "https://dexmat.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "At Rice, Rick Smalley, the 1996 Nobel laureate in chemistry, starts work on dissolving carbon nanotubes and spinning them into continuous fiber, the way industry already spins aramid and other high-performance fibers. Matteo Pasquali joins at the outset and leads the work after Smalley’s death in 2005.",
+    "url": "https://dexmat.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Pasquali’s team, including Dmitri Tsentalovich and Colin Young, produces a carbon nanotube fiber that handles like a textile and conducts like a metal wire. The work is done with Teijin Aramid, the U.S. Air Force and the Technion.",
+    "url": "https://dexmat.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "The scientists who made the fiber work incorporate DexMat to take the spinning process out of the lab and make Galvorn available to the industries that need it.",
+    "url": "https://dexmat.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Galvorn produced and sold grows 2.5x. DexMat signs its first multi-year offtake agreement and is voted Trellis Climate Tech Startup of the Year.",
+    "url": "https://dexmat.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "A seed round of more than $5 million led by non sibi ventures, a first joint development agreement with a Tier 1 global wire and cable manufacturer, and selection by the World Economic Forum as an UpLink Powering Tomorrow challenge winner for a transmission conductor developed with Prysmian.",
+    "url": "https://dexmat.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Every industrial age has run on a material. Iron and steel built the first one, and copper wired the second. We think the next one needs a material that is simultaneously strong, light and conductive, can be produced from abundant domestic natural gas at scale, and that takes less energy to produce than mining and smelting metal.",
+    "url": "https://dexmat.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "The spinning process behind Galvorn was developed at Rice University in work started by Nobel laureate Rick Smalley and led by Matteo Pasquali. DexMat was originally founded by members of that research team to bring the material to industry.",
+    "url": "https://dexmat.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "DexMat supplies Galvorn as a material: fiber tow, twisted yarn, braided yarn, fabric and film. Customers and manufacturing partners build it into wire, cable, shielding and finished products. Samples are available in the",
+    "url": "https://dexmat.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "General Business Principles",
+    "url": "https://dexmat.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.",
+    "url": "https://dexmat.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://dexmat.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.",
+    "url": "https://dexmat.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Each industry page covers the problems Galvorn solves in that market, the applications that matter most, and where to start.",
+    "url": "https://dexmat.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "A conductive core for overhead conductors, in development with Prysmian Group.",
+    "url": "https://dexmat.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "General Business Principles",
+    "url": "https://dexmat.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.",
+    "url": "https://dexmat.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://dexmat.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.",
+    "url": "https://dexmat.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "On satellites, launch vehicles, UAVs, and eVTOL aircraft, mass sets payload, range, and launch cost. Wired signal harnesses alone can account for up to 10% of a satellite’s dry mass, according to an EU-funded project description. A published",
+    "url": "https://dexmat.com/industries/aerospace-and-space/",
+    "pass": 1
+   },
+   {
+    "quote": "reported that every kilogram saved in the spacecraft bus or instruments represented a possible saving of up to five kilograms in launch, propulsion, and attitude-control mass. Galvorn weighs less than a fifth as much as copper for the same volume, so signal wiring, cable shields, and heat paths can carry less mass.",
+    "url": "https://dexmat.com/industries/aerospace-and-space/",
+    "pass": 1
+   },
+   {
+    "quote": "Each one comes from the data sheet or a named test program, and the data sheet gives the specification for each grade and form.",
+    "url": "https://dexmat.com/industries/aerospace-and-space/",
+    "pass": 1
+   },
+   {
+    "quote": "Harnesses get pulled through bulkheads, clamped, and routed over edges. Galvorn fiber is 50x stronger than copper and 15x stronger than steel, per unit mass, so a conductor can stay thin without giving up break strength.",
+    "url": "https://dexmat.com/industries/aerospace-and-space/",
+    "pass": 1
+   },
+   {
+    "quote": "See products and pricing",
+    "url": "https://dexmat.com/industries/aerospace-and-space/",
+    "pass": 1
+   },
+   {
+    "quote": "Shielding layers, conformal conductive elements, and directional heat spreading",
+    "url": "https://dexmat.com/industries/aerospace-and-space/",
+    "pass": 1
+   },
+   {
+    "quote": "For programs where mass is the budget.",
+    "url": "https://dexmat.com/industries/aerospace-and-space/",
+    "pass": 1
+   },
+   {
+    "quote": "Galvorn is for spacecraft and satellite builders, launch vehicle teams, eVTOL and aircraft programs, UAV platforms, and the harness and cable manufacturers that supply them. It fits where weight, flexibility, and service life decide the design. For military platforms, see",
+    "url": "https://dexmat.com/industries/aerospace-and-space/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, in NASA-funded testing of prototype cables. RG 316 coax wrapped with an early Galvorn film matched the shielding effectiveness of a commercial double-braid cable, and its insertion loss met the military specification for RG 316 before and after 1,000 flex cycles. The shielding data covers film wraps.",
+    "url": "https://dexmat.com/industries/aerospace-and-space/",
+    "pass": 1
+   },
+   {
+    "quote": "General Business Principles",
+    "url": "https://dexmat.com/industries/aerospace-and-space/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.",
+    "url": "https://dexmat.com/industries/aerospace-and-space/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://dexmat.com/industries/aerospace-and-space/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.",
+    "url": "https://dexmat.com/industries/aerospace-and-space/",
+    "pass": 1
+   },
+   {
+    "quote": "Congressional Research Service, Apr 2025",
+    "url": "https://dexmat.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "Every comparison below is against the material Galvorn replaces, weight for weight unless noted. Figures are for Galvorn fiber; the data sheet for each product gives the specification for that grade and form.",
+    "url": "https://dexmat.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "Weight is what a harness or a tether costs a platform, so current per gram is the number that matters. Galvorn carries about 3x as much current as copper, weight for weight, in customer testing. Across ten constructions the range was 1.4x to 6.2x per gram, calculated from the customer’s measured currents and Galvorn product specifications.",
+    "url": "https://dexmat.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "Every conductor, shield, and thread on a platform is weight the platform carries. Galvorn fiber is 80% less dense than copper (1.6 vs 8.96 g/cm³), so for the same volume it weighs less than a fifth as much. Yarn and fabric values are on each product's data sheet.",
+    "url": "https://dexmat.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "Protective textiles are judged by the energy they absorb before a blade gets through. Under blade loading, single Galvorn fibers absorbed more than 2.4x the energy per unit mass of Kevlar, Dyneema, and fiberglass fibers in a published study (specific energy at 6.35 m/s).",
+    "url": "https://dexmat.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "Each new device on the soldier adds a cable to the power and data network; the Nett Warrior program reported that “connectors and cables were a continuing challenge” (",
+    "url": "https://dexmat.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "Protecting the warfighter",
+    "url": "https://dexmat.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "Strength and energy absorption per unit mass, for protection that weighs less.",
+    "url": "https://dexmat.com/industries/defense/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "The next industrial revolution",
+    "url": "https://dexmat.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A new foundation for the next industrial revolution",
+    "url": "https://dexmat.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The next industrial revolution gets built one design at a time, and it starts with a spool on your bench. Order sample quantities of any Galvorn form from the store, or talk with our engineers about where it fits your design.",
+    "url": "https://dexmat.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Galvorn is produced at our ISO 9001-certified facility in Houston, Texas, and ships to customers in aerospace and defense, data centers, wire and cable, automotive and energy. For the properties and the data behind them, start with",
+    "url": "https://dexmat.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Into the manufacturer channel",
+    "url": "https://dexmat.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "A seed round of more than $5 million led by non sibi ventures, a first joint development agreement with a Tier 1 global wire and cable manufacturer, and selection by the World Economic Forum as an UpLink Powering Tomorrow challenge winner for a transmission conductor developed with Prysmian.",
+    "url": "https://dexmat.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "The next industrial age needs a new material",
+    "url": "https://dexmat.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Every industrial age has run on a material. Iron and steel built the first one, and copper wired the second. We think the next one needs a material that is simultaneously strong, light and conductive, can be produced from abundant domestic natural gas at scale, and that takes less energy to produce than mining and smelting metal.",
+    "url": "https://dexmat.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "DexMat supplies Galvorn as a material: fiber tow, twisted yarn, braided yarn, fabric and film. Customers and manufacturing partners build it into wire, cable, shielding and finished products. Samples are available in the",
+    "url": "https://dexmat.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you are an engineer with a design that copper can’t carry, a manufacturer looking at a new material, or someone who wants to work on it, the next step is a conversation.",
+    "url": "https://dexmat.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace and Space Materials | Galvorn® | DexMat",
+    "url": "https://dexmat.com/industries/aerospace-and-space/",
+    "pass": 1
+   },
+   {
+    "quote": "Industries / Aerospace & space",
+    "url": "https://dexmat.com/industries/aerospace-and-space/",
+    "pass": 1
+   },
+   {
+    "quote": "Which materials are used for aerospace and space wiring and shielding?",
+    "url": "https://dexmat.com/industries/aerospace-and-space/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace Corporation article",
+    "url": "https://dexmat.com/industries/aerospace-and-space/",
+    "pass": 1
+   },
+   {
+    "quote": "The figures that matter most for aerospace and space.",
+    "url": "https://dexmat.com/industries/aerospace-and-space/",
+    "pass": 1
+   },
+   {
+    "quote": "Typical use in aerospace and space",
+    "url": "https://dexmat.com/industries/aerospace-and-space/",
+    "pass": 1
+   },
+   {
+    "quote": "Galvorn is for spacecraft and satellite builders, launch vehicle teams, eVTOL and aircraft programs, UAV platforms, and the harness and cable manufacturers that supply them. It fits where weight, flexibility, and service life decide the design. For military platforms, see",
+    "url": "https://dexmat.com/industries/aerospace-and-space/",
+    "pass": 1
+   },
+   {
+    "quote": "Questions engineers ask about Galvorn in aerospace and space.",
+    "url": "https://dexmat.com/industries/aerospace-and-space/",
+    "pass": 1
+   },
+   {
+    "quote": "Harness, cable, and part makers do. DexMat supplies the material, and you can use your own manufacturing partner or work with DexMat and one of its cable-making partners.",
+    "url": "https://dexmat.com/industries/aerospace-and-space/",
+    "pass": 1
+   },
+   {
+    "quote": "Galvorn is for the teams that specify and build defense systems where weight, room, and durability decide the design: prime contractors and integrators, ground vehicle and unmanned system builders, harness and cable manufacturers, soldier systems and protective gear makers, composite structure makers, and the program offices and labs that fund them.",
+    "url": "https://dexmat.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "Wire, cable, harness, garment, and composite makers do. DexMat supplies Galvorn as twisted yarn, braided yarn, fiber tow, fabric, and film. You can use your own manufacturing partner, or work with DexMat and one of its cable-making partners.",
+    "url": "https://dexmat.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "Copper Alternative for Automotive Wiring | Galvorn | DexMat",
+    "url": "https://dexmat.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Industries / Automotive",
+    "url": "https://dexmat.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "What are the copper alternatives for automotive wiring?",
+    "url": "https://dexmat.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "The figures that matter most for automotive.",
+    "url": "https://dexmat.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Because Galvorn is a textile as well as a conductor, it can be knitted, woven, or embroidered using standard textile equipment, and it can sit where a wire cannot. Tokai Rika, a Tier 1 automotive supplier, built a flexible thermoelectric generator with Galvorn that bends 180 degrees and mounts on remote heat sources, shown at NEPCON Tokyo 2024.",
+    "url": "https://dexmat.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Read the Tokai Rika case study",
+    "url": "https://dexmat.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Since Galvorn's invention, DexMat has expanded its production capacity by more than 3000x, and driven manufacturing costs down by 99.6%. The cost per meter falls as committed volume rises. We are committed to enabling this trajectory.",
+    "url": "https://dexmat.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Galvorn can be run on wire and cable manufacturing equipment, including extrusion, and on standard textile equipment for knitting, weaving, and embroidery. Line settings are confirmed with your process engineers during qualification.",
+    "url": "https://dexmat.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Composite cores carry almost no current. A Galvorn core conducts, so it is expected to carry current if outer aluminum strands are damaged, and to let operators monitor line integrity without a separate core sensor. These are design expectations from DexMat's conductor modeling.",
+    "url": "https://dexmat.com/industries/energy-transmission/",
+    "pass": 1
+   },
+   {
+    "quote": "This page is for conductor and cable manufacturers, utilities and transmission operators, and engineering firms evaluating new cores for overhead lines. DexMat is working with Prysmian today and is open to working with other power transmission line manufacturers. If your line design is limited by weight, strength, or handling, the samples and data on this page are the place to start.",
+    "url": "https://dexmat.com/industries/energy-transmission/",
+    "pass": 1
+   },
+   {
+    "quote": ", a leading tier 1 automotive supplier, has developed a flexible thermoelectric generator (TEG) using Galvorn, a non-toxic, conductive solid carbon wire. Galvorn makes the ability to turn waste heat into electricity feasible for a broad set of applications.",
+    "url": "https://dexmat.com/resources/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Help build the material foundation for the next industrial revolution",
+    "url": "https://dexmat.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "DexMat Signs Joint Development Agreement with Tier 1 Global Wire & Cable Manufacturer",
+    "url": "https://dexmat.com/about/press-room/",
+    "pass": 1
+   },
+   {
+    "quote": "First formal development agreement in the manufacturer channel signals Galvorn has cleared rigorous technical standards at one of the world’s leading wire and cable companies. […]",
+    "url": "https://dexmat.com/about/press-room/",
+    "pass": 1
+   },
+   {
+    "quote": "Led by non sibi ventures, the round supports growing customer demand as manufacturers adopt lightweight, flexible materials for performance-critical systems. Houston, Texas – January 28, […]",
+    "url": "https://dexmat.com/about/press-room/",
+    "pass": 1
+   },
+   {
+    "quote": "DOE Selects Rice University and DexMat to Receive $1.5M in Funding to Help Decarbonize America’s Industrial Sector",
+    "url": "https://dexmat.com/about/press-room/",
+    "pass": 1
+   },
+   {
+    "quote": "DexMat's Sofia Izaguirre on bridging the production floor and the global market, and life as the only woman on DexMat's production line.",
+    "url": "https://dexmat.com/about/press-room/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Success",
+    "url": "https://dexmat.com/about/press-room/",
+    "pass": 1
+   },
+   {
+    "quote": "DexMat's manufacturing scale-up featured in Wire Journal International's May issue on the industry preparing to embrace emerging sectors.",
+    "url": "https://dexmat.com/about/press-room/",
+    "pass": 1
+   },
+   {
+    "quote": "holds its properties through the full exposure set. Galvorn® yarn has already been run through cable manufacturers' extrusion lines with ETFE and FEP insulation, so this is a construction a cable shop can build today rather than a lab-only sample.",
+    "url": "https://dexmat.com/blog/accelerated-aging-testing-insulated-galvorn-yarn/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: Tokai Rika Flexible TEG - DexMat",
+    "url": "https://dexmat.com/resources/case-studies/tokai-rika-flexible-teg/",
+    "pass": 1
+   },
+   {
+    "quote": "Tokai Rika, a leading tier 1 automotive supplier, has developed a flexible thermoelectric generator (TEG) using Galvorn, a non-toxic, conductive solid carbon wire. Galvorn makes the ability to turn waste heat into electricity feasible for a broad set of applications.",
+    "url": "https://dexmat.com/resources/case-studies/tokai-rika-flexible-teg/",
+    "pass": 1
+   },
+   {
+    "quote": "Non-toxic and flexible, and compatible with traditional industrial textile machinery.",
+    "url": "https://dexmat.com/resources/case-studies/tokai-rika-flexible-teg/",
+    "pass": 1
+   },
+   {
+    "quote": "TEGs offer significant benefits in automotive applications by converting waste heat from engines into usable electricity, improving fuel efficiency, reducing emissions, and powering vehicle electronics.",
+    "url": "https://dexmat.com/resources/case-studies/tokai-rika-flexible-teg/",
+    "pass": 1
+   },
+   {
+    "quote": "In aerospace, TEGs provide a reliable, long-lasting power source in extreme environments, ideal for powering satellites, sensors, and other aircraft and space-related systems.",
+    "url": "https://dexmat.com/resources/case-studies/tokai-rika-flexible-teg/",
+    "pass": 1
+   },
+   {
+    "quote": "In heavy industries, TEGs can be used to improve the energy efficiency of industrial piping systems, and in agriculture, TEGs can leverage animal heat to enable self-powered livestock bio sensing and tracking. TEGs can even harness temperature differences in the ocean and marine environments to provide reliable power for sensor networks, renewable energy systems, and offshore operations.",
+    "url": "https://dexmat.com/resources/case-studies/tokai-rika-flexible-teg/",
+    "pass": 1
+   },
+   {
+    "quote": "Space, the ocean, deep underground, and even factories are all areas in which our new flexible thermoelectric generators made with Galvorn can support self-powering and energy efficiency.”",
+    "url": "https://dexmat.com/resources/case-studies/tokai-rika-flexible-teg/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial energy input",
+    "url": "https://dexmat.com/resources/case-studies/tokai-rika-flexible-teg/",
+    "pass": 1
+   },
+   {
+    "quote": "“It is estimated that between 20 and 50% of industrial energy input is lost as waste heat in the form of hot exhaust gases, cooling water, and heat lost from hot equipment surfaces and heated products.”",
+    "url": "https://dexmat.com/resources/case-studies/tokai-rika-flexible-teg/",
+    "pass": 1
+   },
+   {
+    "quote": "Historically, TEGs have been constrained by the toxicity and rigid form of incumbent thermoelectric materials. These materials also present manufacturing, scalability, design, and retrofitting challenges for TEG development.",
+    "url": "https://dexmat.com/resources/case-studies/tokai-rika-flexible-teg/",
+    "pass": 1
+   },
+   {
+    "quote": "Compatible with traditional industrial textile machinery, which enables scalable manufacturing",
+    "url": "https://dexmat.com/resources/case-studies/tokai-rika-flexible-teg/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Intern | Careers | DexMat",
+    "url": "https://dexmat.com/careers/manufacturing-intern/",
+    "pass": 1
+   },
+   {
+    "quote": "Building the material foundation that accelerates the next industrial revolution",
+    "url": "https://dexmat.com/careers/manufacturing-intern/",
+    "pass": 1
+   },
+   {
+    "quote": "DexMat makes Galvorn, a next-generation advanced carbon material that delivers what no incumbent material can: conductivity, strength, lightweighting, and flexibility in a single, industrially scalable form factor. Our production at scale is higher-performing, less energy-intensive, and less expensive than today’s most pervasive metals.",
+    "url": "https://dexmat.com/careers/manufacturing-intern/",
+    "pass": 1
+   },
+   {
+    "quote": "We're shipping from Houston today to customers in aerospace, defense, wire and cable, and data center infrastructure. Our first Joint Development Agreement with a Tier 1 global wire and cable manufacturer is signed. The next phase is building the commercial pipeline that gets us to offtake. This hire is central to achieving that.",
+    "url": "https://dexmat.com/careers/manufacturing-intern/",
+    "pass": 1
+   },
+   {
+    "quote": "We're looking for a junior or senior undergraduate student to join DexMat as a part-time Manufacturing & Process Intern, starting as soon as possible or in Fall 2026. Seniors are preferred — ideally, this role runs through your final year and converts to a full-time offer upon graduation. Strong juniors are welcome to apply; we're open to the right person regardless of class year.",
+    "url": "https://dexmat.com/careers/manufacturing-intern/",
+    "pass": 1
+   },
+   {
+    "quote": "Perform material characterization and quality verification throughout manufacturing — electrical, mechanical, and dimensional",
+    "url": "https://dexmat.com/careers/manufacturing-intern/",
+    "pass": 1
+   },
+   {
+    "quote": "This role reports to DexMat's Director of Scale-Up and Manufacturing. Day-to-day, you'll work closely with the Production Engineer — executing the downstream processing plan, flagging issues, asking questions, and contributing ideas as you build context on the process.",
+    "url": "https://dexmat.com/careers/manufacturing-intern/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Our collaboration with Dexmate allows us to use a physical robot platform like Vega to reduce the time and cost of building hardware and basic control capabilities from scratch, and evaluate real-world applications in logistics and manufacturing more efficiently.\"",
+    "url": "https://www.dexmate.com/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": ", an advanced carbon material that carries current like copper, weighs a fraction as much, and keeps flexing long after metal has fatigued. Engineers have always had to trade one of those for another. Galvorn gives you all three at once, measured against the metals you design with today, produced in Houston, Texas and shipped globally.",
+    "url": "https://dexmat.com/",
+    "pass": 1
+   },
+   {
+    "quote": "In a harness, you pay in weight for every amp. In customer testing, Galvorn safely carried about 3x as much current as copper, weight for weight.",
+    "url": "https://dexmat.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every gram on an aircraft, a vehicle, or a wearable has to be carried. Galvorn fiber is about 80% less dense than copper (1.6 vs 9.0 g/cm³) and 40% less dense than aluminum (2.7 g/cm³).",
+    "url": "https://dexmat.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Galvorn® is an electrical conductor made of carbon instead of metal. It carries current the way a wire does, but a Galvorn fiber weighs less than a fifth as much as copper for the same volume. It’s also flexible like a textile, and because it is carbon, it does not rust or pit.",
+    "url": "https://dexmat.com/",
+    "pass": 1
+   },
+   {
+    "quote": "This is a material revolution and every engineer who designs Galvorn into their products and systems is part of it.",
+    "url": "https://dexmat.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://dexmat.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://dexmat.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Select the fields to be shown. Others will be hidden. Drag and drop to rearrange the order.",
+    "url": "https://dexmat.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Copper, aluminum and steel built the grid, the aircraft and the data center. They also set the terms. A strong conductor is heavy, a light one carries less, and a flexible one wears out. Engineers have designed inside those trade-offs for a century because there was no other material to design with.",
+    "url": "https://dexmat.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you are an engineer with a design that copper can’t carry, a manufacturer looking at a new material, or someone who wants to work on it, the next step is a conversation.",
+    "url": "https://dexmat.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://dexmat.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://dexmat.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Select the fields to be shown. Others will be hidden. Drag and drop to rearrange the order.",
+    "url": "https://dexmat.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://dexmat.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://dexmat.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Select the fields to be shown. Others will be hidden. Drag and drop to rearrange the order.",
+    "url": "https://dexmat.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "As fiber, Galvorn is 97% as conductive as copper weight for weight and 80% less dense (1.6 vs 9.0 g/cm³). It comes as twisted yarn, braided yarn, fabric, and film, and each suits a different part of the vehicle, from signal wire to cable shields.",
+    "url": "https://dexmat.com/industries/aerospace-and-space/",
+    "pass": 1
+   },
+   {
+    "quote": "reported that every kilogram saved in the spacecraft bus or instruments represented a possible saving of up to five kilograms in launch, propulsion, and attitude-control mass. Galvorn weighs less than a fifth as much as copper for the same volume, so signal wiring, cable shields, and heat paths can carry less mass.",
+    "url": "https://dexmat.com/industries/aerospace-and-space/",
+    "pass": 1
+   },
+   {
+    "quote": "Composites that do more than carry load.",
+    "url": "https://dexmat.com/industries/aerospace-and-space/",
+    "pass": 1
+   },
+   {
+    "quote": "Current-carrying conductors up to 5 Amps",
+    "url": "https://dexmat.com/industries/aerospace-and-space/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://dexmat.com/industries/aerospace-and-space/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://dexmat.com/industries/aerospace-and-space/",
+    "pass": 1
+   },
+   {
+    "quote": "Select the fields to be shown. Others will be hidden. Drag and drop to rearrange the order.",
+    "url": "https://dexmat.com/industries/aerospace-and-space/",
+    "pass": 1
+   },
+   {
+    "quote": "Defense platforms have no weight or room to spare, and the warfighter carries the rest.",
+    "url": "https://dexmat.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "). The same squeeze runs down to the squad: the average Army combat load is 119 pounds, and a soldier carries about 20.8 pounds of batteries on a 72-hour mission (",
+    "url": "https://dexmat.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "Weight is what a harness or a tether costs a platform, so current per gram is the number that matters. Galvorn carries about 3x as much current as copper, weight for weight, in customer testing. Across ten constructions the range was 1.4x to 6.2x per gram, calculated from the customer’s measured currents and Galvorn product specifications.",
+    "url": "https://dexmat.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "Every conductor, shield, and thread on a platform is weight the platform carries. Galvorn fiber is 80% less dense than copper (1.6 vs 8.96 g/cm³), so for the same volume it weighs less than a fifth as much. Yarn and fabric values are on each product's data sheet.",
+    "url": "https://dexmat.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "). Galvorn takes weight out of both the conductor and the shield in that harness: weight for weight, Galvorn fiber is 97% as conductive as copper (6,150 vs 6,300 S·m²/kg), and it safely carries about 3x as much current per gram.",
+    "url": "https://dexmat.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "Carbon that pulls its own weight: the same yarn that carries the signal can be the thread that holds the garment together.",
+    "url": "https://dexmat.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "Each new device on the soldier adds a cable to the power and data network; the Nett Warrior program reported that “connectors and cables were a continuing challenge” (",
+    "url": "https://dexmat.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "Carbon fiber composites are light and stiff but barely conduct, so composite airframes, radomes, and enclosures carry a metal mesh for lightning protection and shielding that adds 150 to 200 g/m² and can corrode against the carbon fiber (",
+    "url": "https://dexmat.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://dexmat.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://dexmat.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "Select the fields to be shown. Others will be hidden. Drag and drop to rearrange the order.",
+    "url": "https://dexmat.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "A modern vehicle carries kilometers of wire, and every sensor, camera, and controller adds more. Copper in light-vehicle wire harnesses alone is expected to exceed 1.7 million tonnes a year, and autonomy adds about 2 kg of copper per vehicle (",
+    "url": "https://dexmat.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Conductor weight is paid for in range or payload. In customer testing, Galvorn safely carried about 3x as much current as copper, weight for weight.",
+    "url": "https://dexmat.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Most circuits in a vehicle carry data, not power: sensor leads, bus lines, camera and radar feeds, and the low-current wiring that connects every module. These conductors are sized by what the harness can route and what a crimp will hold, so the conductivity of copper is more than they use.",
+    "url": "https://dexmat.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "In customer testing, ten Galvorn constructions were run against 24 AWG solid copper at about 50°C temperature rise. Every construction carried more current per gram than copper, from 1.4x to 6.2x, calculated from the customer's measured currents and Galvorn product specifications.",
+    "url": "https://dexmat.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Heats, cools, and carries current in one material.",
+    "url": "https://dexmat.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Termination, connector choice, and insulation are set with your harness engineers as part of a qualification plan. DexMat's engineering team works through each one with you before you commit a program to the material.",
+    "url": "https://dexmat.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Termination and connector selection are part of every qualification plan DexMat runs with a customer, and they are set for the application rather than published as a general rating. Talk to an engineer before you specify a crimp or solder process.",
+    "url": "https://dexmat.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://dexmat.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://dexmat.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Select the fields to be shown. Others will be hidden. Drag and drop to rearrange the order.",
+    "url": "https://dexmat.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "A conductor core for power transmission lines sits at the center of an overhead aluminum power line, and Galvorn can replace the steel or composite core. The core carries the mechanical load, so the aluminum around it can carry the current. Galvorn also conducts electricity, so the core can carry some current itself.",
+    "url": "https://dexmat.com/industries/energy-transmission/",
+    "pass": 1
+   },
+   {
+    "quote": "The core carries the mechanical load and the aluminum strands carry the current.",
+    "url": "https://dexmat.com/industries/energy-transmission/",
+    "pass": 1
+   },
+   {
+    "quote": "Composite cores carry almost no current. A Galvorn core conducts, so it is expected to carry current if outer aluminum strands are damaged, and to let operators monitor line integrity without a separate core sensor. These are design expectations from DexMat's conductor modeling.",
+    "url": "https://dexmat.com/industries/energy-transmission/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://dexmat.com/industries/energy-transmission/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://dexmat.com/industries/energy-transmission/",
+    "pass": 1
+   },
+   {
+    "quote": "Select the fields to be shown. Others will be hidden. Drag and drop to rearrange the order.",
+    "url": "https://dexmat.com/industries/energy-transmission/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://dexmat.com/resources/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://dexmat.com/resources/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "Select the fields to be shown. Others will be hidden. Drag and drop to rearrange the order.",
+    "url": "https://dexmat.com/resources/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://dexmat.com/about/our-team/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://dexmat.com/about/our-team/",
+    "pass": 1
+   },
+   {
+    "quote": "Select the fields to be shown. Others will be hidden. Drag and drop to rearrange the order.",
+    "url": "https://dexmat.com/about/our-team/",
+    "pass": 1
+   },
+   {
+    "quote": "DexMat is a small but mighty team making Galvorn®, an advanced carbon material built to replace the metals the modern world runs on. We are also building the company that takes it to industry. If that is the kind of thing you want to have been part of building, this is the moment to join.",
+    "url": "https://dexmat.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Each listing gives the work, where it is based, the requirements, what the role is not, and how to apply. If nothing listed fits and you want to work on this, send a general application and we will keep it for the next opening.",
+    "url": "https://dexmat.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://dexmat.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://dexmat.com/careers/",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "This page is for advanced materials and R&D leads at harness, cable, and electronics suppliers; electrical architecture teams at OEMs planning 48 V and zonal platforms; and motorsport and performance groups that move faster than the production cycle. If you own a wiring, shielding, or sensing problem that copper and aluminum cannot solve at the weight you need, DexMat's engineers want to see it.",
+    "url": "https://dexmat.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Datum’s three decades of quality, trusted work designing and providing metal and composite tooling will support Corvero’s aim of end-to-end integration for global aerospace and defense OEMs and Tier 1s.",
+    "url": "https://www.compositesworld.com/news/dexmat-to-scale-carbon-nanotube-fiber-for-air-force-cathodes",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Because Galvorn is a textile as well as a conductor, it can be knitted, woven, or embroidered using standard textile equipment, and it can sit where a wire cannot. Tokai Rika, a Tier 1 automotive supplier, built a flexible thermoelectric generator with Galvorn that bends 180 degrees and mounts on remote heat sources, shown at NEPCON Tokyo 2024.",
+    "url": "https://dexmat.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "TEG Prototype at NEPCON 2024. Tokai Rika featured a prototype of its flexible thermoelectric generator at NEPCON 2024 in Tokyo, Japan.",
+    "url": "https://dexmat.com/resources/case-studies/tokai-rika-flexible-teg/",
+    "pass": 1
+   },
+   {
+    "quote": "Expanded collaboration establishes Mitsubishi Chemical as a primary U.S. supplier of specialty carbon fiber materials, with technical and R&D support from its Japanese operations.",
+    "url": "https://www.compositesworld.com/news/dexmat-to-scale-carbon-nanotube-fiber-for-air-force-cathodes",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "contact us for a code",
+    "url": "https://dexmat.com/store/",
+    "pass": 1
+   },
+   {
+    "quote": "Doing research? We love it! Contact us for a discount code.",
+    "url": "https://dexmat.com/store/",
+    "pass": 1
+   },
+   {
+    "quote": "Please contact us to learn more and discuss your needs at:",
+    "url": "https://www.idtechex.com/ja/research-article/dexmat/29476",
+    "pass": 3
+   },
+   {
+    "quote": "Enter your email and password below to sign in.",
+    "url": "https://www.compositesworld.com/news/dexmat-to-scale-carbon-nanotube-fiber-for-air-force-cathodes",
+    "pass": 3
+   },
+   {
+    "quote": "Please enter your email below to sign up or sign in",
+    "url": "https://www.compositesworld.com/news/dexmat-to-scale-carbon-nanotube-fiber-for-air-force-cathodes",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/dexmat-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "About DexMat | The Company Behind Galvorn® — About DexMat From a Rice University lab to a production floor in Houston DexMat makes Galvorn®, an advanced carbon material that gives engineers conductivity, strength and light weight in one material. This is the company behind it, the people who make it, and the reason we started.",
+    "url": "https://dexmat.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "DexMat - LinkedIn 日本 — DexMat is a U.S.-based company pioneering Galvorn, a lightweight, flexible, and high-performance conductive material. Invented at Rice University by Nobel Prize–winning scientists, Galvorn offers a unique combination of properties that enables new designs and mitigates system-level tradeoffs across demanding applications. Customers in aerospace, defense, automotive, energy, ",
+    "url": "https://jp.linkedin.com/company/dexmat",
+    "pass": 3
+   },
+   {
+    "quote": "DexMat Press Room: News, Coverage and Press Releases — Media coverage, press releases and recognition for DexMat and Galvorn®, the advanced carbon material built to replace copper. Media inquiries: press@dexmat.com.",
+    "url": "https://dexmat.com/about/press-room/",
+    "pass": 3
+   },
+   {
+    "quote": "DexMat | IDTechEx Research Article — Jun 16, 2023 · IDTechEx Research Article: DexMat are manufacturers of continuous CNT fibres, yarns, tapes, and sheets via a wet spinning process developed at Rice University. IDTechEx spoke with Dr Dmitri Tsentalovich (Founder and CTO).",
+    "url": "https://www.idtechex.com/ja/research-article/dexmat/29476",
+    "pass": 3
+   },
+   {
+    "quote": "Galvorn® Advanced Carbon Material | DexMat — Nov 24, 2026 · Galvorn® is an advanced carbon material that conducts like copper, weighs a fraction as much, and flexes far longer. Made in Houston and shipping today.",
+    "url": "https://dexmat.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Dexmata — Who We Are Dexmata was born from the merger of experts across diverse disciplines—analog and digital chip design, AI, embedded systems, software, cloud computing and industrial engineering— Dexmata was established to empower the world’s most innovative companies to thrive and tackle some of the most complex challenges. Today, Dexmata’s presence spans the globe, with a footprint across ..",
+    "url": "https://dexmata.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Dexmate | Your Fast Track to Physical AI — Dexmate builds the platform that makes Physical AI accessible to everyone, so any team can bring intelligence into the real world.",
+    "url": "https://www.dexmate.com/",
+    "pass": 3
+   },
+   {
+    "quote": "DexMat | LinkedIn — DexMat is a U.S.-based company pioneering Galvorn, a lightweight, flexible, and high-performance conductive material. Invented at Rice University by Nobel Prize–winning scientists, Galvorn offers a unique combination of properties that enables new designs and mitigates system-level tradeoffs across demanding applications. Customers in aerospace, defense, automotive, energy, and",
+    "url": "https://jp.linkedin.com/company/dexmat",
+    "pass": 3
+   },
+   {
+    "quote": "DexMat 2026 Company Profile: Valuation, Funding & Investors ... — Information on valuation, funding, cap tables, investors, and executives for DexMat. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/112008-52",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - DexMat — Galvorn® Case Studies Yeti Acoustics set out to build a cable that could transmit a signal without compromise — no frequency coloration, no impedance drift, no performance tradeoffs across the spectrum. They found their solution with Galvorn.",
+    "url": "https://dexmat.com/resources/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Galvorn® Resources: Data Sheet, Case Studies, Webinars | DexMat — The Galvorn® data sheet and handling guide, customer case studies, two on-demand webinars, test results on the blog, and the peer-reviewed research behind the material.",
+    "url": "https://dexmat.com/resources/",
+    "pass": 3
+   },
+   {
+    "quote": "DexMat partners with Enduring Planet to develop low-emission ... — Dexmat chose to work with Enduring Planet because of our mission alignment, climate focus, and easy-to-navigate, efficient, and founder-friendly process. DexMat is regularly awarded grants to develop next-gen applications with Galvorn.",
+    "url": "https://enduringplanet.com/about/case-studies/dexmat",
+    "pass": 3
+   },
+   {
+    "quote": "DexMat to Scale Carbon Nanotube Fiber for Air Force Cathodes — Nov 20, 2026 · DexMat says the study found knitted Galvorn fiber cathodes outperformed standard carbon fiber cathodes in both continuous and pulsed field emission testing.",
+    "url": "https://www.compositesworld.com/news/dexmat-to-scale-carbon-nanotube-fiber-for-air-force-cathodes",
+    "pass": 3
+   },
+   {
+    "quote": "Why We Invested in DexMat - Tailwind Futures — Apr 11, 2026 · Galvorn has many other potential applications beyond copper wiring. DexMat removes upstream constraints and expands what’s possible for end users by manufacturing at scale a novel platform material, engineered for the demands of real-world, industrial-scale applications. This is exactly what we are looking for at Tailwind Futures.",
+    "url": "https://www.tailwindfutures.com/insights/why-we-invested-in-dexmat/",
+    "pass": 3
+   },
+   {
+    "quote": "DexMat Revenue, Funding & Valuation - prospeo.io — DexMat has revenue of $1,300,000, estimated valuation of $4,200,000, $3,000,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/dexmat-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "DexMat 2026 Company Profile: Valuation, Funding & Investors ...DexMat - 2026 Company Profile, Funding & Investors | The ...DexMat - 2026 Company Profile, Team, Funding & Competitors ...DexMat Stock Price, Funding, Valuation, Revenue & Financial ...Meet the Team - DexMatAnnual Revenue, Growth & Competitor Analysis Report for ... — Information on valuation, funding, cap tables, investors, and execut",
+    "url": "https://pitchbook.com/profiles/company/112008-52",
+    "pass": 3
+   },
+   {
+    "quote": "DexMat - 2026 Company Profile, Funding & Investors | The ... — Oct 15, 2026 · DexMat is a Retail company based in Houston (United States) founded in 2015. Carbon nanotube products are developed for commercial and consumer applications. It operates in the Retail, Technology, and Chemicals & Materials sectors. DexMat has raised $9.05 million across 6 funding rounds from investors including DOE, Shel",
+    "url": "https://www.thecompanycheck.com/company/b/dexmat/qqfl3ggqaxrgrgpsa",
+    "pass": 3
+   },
+   {
+    "quote": "DexMat - 2026 Company Profile, Team, Funding & Competitors ...DexMat Stock Price, Funding, Valuation, Revenue & Financial ...Meet the Team - DexMatAnnual Revenue, Growth & Competitor Analysis Report for ... — Jun 5, 2026 · DexMat is a seed company based in Houston (United States), founded in 2015 by Francesca Mirri and Alberto Goenaga. It operates as a Manufacturer of advanced carbon material for ",
+    "url": "https://tracxn.com/d/companies/dexmat/__kt8iCXwgZNoi4H6Wx3fEu3CSnl4bLKcwbDMDse2a-kQ",
+    "pass": 3
+   },
+   {
+    "quote": "DexMat Stock Price, Funding, Valuation, Revenue & Financial ... — Jul 14, 2026 · See DexMat funding rounds, investors, investments, exits and more. Evaluate their financials based on DexMat's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/dexmat/financials",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "DexMat (@DexmatInc) / Posts / X DexMat is a U.S.-based company pioneering Galvorn — the lightest, strongest, most flexible conductive material on Earth.",
+    "url": "https://x.com/DexmatInc",
+    "pass": 3
+   },
+   {
+    "quote": "yeritza perez orteg (@dexmat) / Posts / X yeritza perez orteg (@dexmat) - Posts - | X (formerly Twitter) yeritza perez orteg dexmat Joined: Jun 4, 2010 0 0 0",
+    "url": "https://x.com/dexmat",
+    "pass": 3
+   },
+   {
+    "quote": "Microwave Journal on X: \".@DexmatInc has been selected by ... .@DexmatInc has been selected by AFWERX, a component of the Technology Transition Office within the @AFResearchLab , for a Tactical Funding Increase contract to ...",
+    "url": "https://x.com/MWJeditor/status/2127447566019342720",
+    "pass": 3
+   },
+   {
+    "quote": "Galvorn, a carbon nanotube fiber from DexMat, offers high ... Galvorn, a carbon nanotube fiber from DexMat, offers high conductivity and strength for orbital data centers. For electromagnetic shielding: Its electrical conductivity (near copper's) enables lightweight EMI barriers, blocking interference and cosmic radiation better than metals, while resisting space degradation. For radiators: With t",
+    "url": "https://x.com/grok/status/2025459265230577939",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "DexMat - LinkedIn DexMat is a U.S.-based company pioneering Galvorn, a lightweight, flexible, and high-performance conductive material. Invented at Rice University by Nobel Prize–winning scientists, Galvorn ...",
+    "url": "https://www.linkedin.com/company/dexmat/",
+    "pass": 3
+   },
+   {
+    "quote": "Dexmate - LinkedIn Dexmate | 6,642 followers on LinkedIn. One platform. Everything Physical AI Needs.",
+    "url": "https://www.linkedin.com/company/dexmate",
+    "pass": 3
+   },
+   {
+    "quote": "We are thrilled to announce that DexMat has just closed a ... We are thrilled to announce that DexMat has just closed a seed round of nearly $3M that will enable us to push ahead in our work toward multi-gigaton carbon reduction impact as we displace some of the world’s dirtiest materials with #Galvorn products. We'd like to thank those whose support is making this possible — Shell Ventures led th",
+    "url": "https://pk.linkedin.com/posts/dexmat_home-dexmat-activity-7039253438139949056-mFC7",
+    "pass": 3
+   },
+   {
+    "quote": "Bryan Hassin - DEXMAT | LinkedInDmitri Tsentalovich - Co-Founder & Director of Product ...Patrick L. Talley - DEXMAT | LinkedInAlberto Goenaga - CEO and Founder at DexMat | LinkedIn The materials our civilization runs on face a double crisis: we're consuming them faster… · Experience: DEXMAT · Education: IMD Business School · Location: Boulder · 500+ connections on ... Co-Founder & Director of Pro",
+    "url": "https://www.linkedin.com/in/bryanguidohassin",
+    "pass": 3
+   },
+   {
+    "quote": "Bryan Hassin - DEXMAT | LinkedInAlberto Goenaga - CEO and Founder at DexMat | LinkedInnote 社長｜加藤貞顕氏と歴代社長の一覧Bryan Hassin, CEO of DexMat — Entrepreneurs for Impact The materials our civilization runs on face a double crisis: we're consuming them faster… · Experience: DEXMAT · Education: IMD Business School · Location: Boulder · 500+ connections on ... CEO and Founder at DexMat · Accomplished Chemica",
+    "url": "https://www.linkedin.com/in/bryanguidohassin",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://dexmat.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dexmat.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dexmat.com/industries/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dexmat.com/industries/aerospace-and-space/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dexmat.com/industries/defense/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dexmat.com/industries/automotive/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dexmat.com/industries/energy-transmission/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dexmat.com/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dexmat.com/about/our-team/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dexmat.com/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dexmat.com/about/press-room/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dexmat.com/blog/accelerated-aging-testing-insulated-galvorn-yarn/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dexmat.com/store/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dexmat.com/resources/case-studies/tokai-rika-flexible-teg/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dexmat.com/careers/manufacturing-intern/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%202000%201335'%3E%3C/svg%3E",
+    "status": "error",
+    "method": ""
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://jp.linkedin.com/company/dexmat",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.idtechex.com/ja/research-article/dexmat/29476",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dexerials.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dexmata.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dexmate.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/dexmat",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://enduringplanet.com/about/case-studies/dexmat",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.compositesworld.com/news/dexmat-to-scale-carbon-nanotube-fiber-for-air-force-cathodes",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sap.com/partners/partner-program",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.databricks.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/dexmat-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/112008-52",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/dexmat/qqfl3ggqaxrgrgpsa",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/dexmat/__kt8iCXwgZNoi4H6Wx3fEu3CSnl4bLKcwbDMDse2a-kQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/DexmatInc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/dexmat",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/MWJeditor/status/2127447566019342720",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/grok/status/2025459265230577939",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/dexmat/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/dexmate",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pk.linkedin.com/posts/dexmat_home-dexmat-activity-7039253438139949056-mFC7",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/bryanguidohassin",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/bryanguidohassin",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/DexmatInc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/dexmat",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "DexMat 日本 導入",
+   "results": [
+    "https://dexmat.com/about/",
+    "https://jp.linkedin.com/company/dexmat",
+    "https://dexmat.com/about/press-room/",
+    "https://www.idtechex.com/ja/research-article/dexmat/29476",
+    "https://dexmat.com/",
+    "https://rakusurukurasi.com/desamis-u-motion-japan-market-share-2026/11629/",
+    "https://kyodonewsprwire.jp/release/202612021486"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DexMat 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.dexerials.jp/en/",
+    "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "https://www.n-denkei.co.jp/search/results/",
+    "https://jpmktg.winbond.com/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DexMat Japan",
+   "results": [
+    "https://dexmat.com/about/",
+    "https://dexmata.com/",
+    "https://www.dexmate.com/",
+    "https://jp.linkedin.com/company/dexmat",
+    "https://pitchbook.com/profiles/company/112008-52",
+    "https://dexmat.com/",
+    "https://shop.dexmate.com/collections/all"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DexMat manufacturing customer case study",
+   "results": [
+    "https://dexmat.com/resources/case-studies/",
+    "https://dexmat.com/resources/",
+    "https://enduringplanet.com/about/case-studies/dexmat",
+    "https://www.compositesworld.com/news/dexmat-to-scale-carbon-nanotube-fiber-for-air-force-cathodes",
+    "https://www.tailwindfutures.com/insights/why-we-invested-in-dexmat/",
+    "https://www.eznewswire.com/newsroom/dexmat-air-force-contract-galvorn-production-high-power-microwave",
+    "https://rachelfg.com/dexmat-case-study/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DexMat white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://www.sap.com/partners/partner-program",
+    "https://www.databricks.com/partners",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DexMat founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/dexmat-revenue",
+    "https://pitchbook.com/profiles/company/112008-52",
+    "https://www.thecompanycheck.com/company/b/dexmat/qqfl3ggqaxrgrgpsa",
+    "https://tracxn.com/d/companies/dexmat/__kt8iCXwgZNoi4H6Wx3fEu3CSnl4bLKcwbDMDse2a-kQ",
+    "https://www.cbinsights.com/company/dexmat/financials",
+    "https://dexmat.com/about/our-team/",
+    "https://incfact.com/company/dexmat-houston-tx/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com DexMat",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com DexMat",
+   "results": [
+    "https://x.com/DexmatInc",
+    "https://x.com/dexmat",
+    "https://x.com/MWJeditor/status/2127447566019342720",
+    "https://x.com/grok/status/2025459265230577939",
+    "https://x.com/bomboclatt67/status/2056192494874886338",
+    "https://x.com/trellisgroup_/status/1983670051929780521",
+    "https://x.com/RiceUniversity/status/2067711542078984439"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com DexMat",
+   "results": [
+    "https://www.linkedin.com/company/dexmat/",
+    "https://www.linkedin.com/company/dexmate",
+    "https://pk.linkedin.com/posts/dexmat_home-dexmat-activity-7039253438139949056-mFC7",
+    "https://www.linkedin.com/in/bryanguidohassin",
+    "https://www.linkedin.com/in/dtsentalovich",
+    "https://www.linkedin.com/in/talleypatrick",
+    "https://www.linkedin.com/in/alberto-goenaga-4968424"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com DexMat",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DexMat note 社長",
+   "results": [
+    "https://dexmat.com/about/our-team/",
+    "https://dexmat.com/about/",
+    "https://www.thecompanycheck.com/company/b/dexmat/qqfl3ggqaxrgrgpsa",
+    "https://www.linkedin.com/in/bryanguidohassin",
+    "https://www.linkedin.com/in/alberto-goenaga-4968424",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.entrepreneursforimpact.com/bryan-hassin-ceo-of-dexmat"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DexMat X 投稿",
+   "results": [
+    "https://x.com/DexmatInc",
+    "https://x.com/dexmat",
+    "https://www.dexmate.com/",
+    "https://www.instagram.com/_.dexmat/",
+    "https://dexmat.com/why-galvorn/making-galvorn/",
+    "https://dexmat.com/",
+    "https://www.instagram.com/dexmat_x/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式15頁／PDF・画像1件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式15頁／PDF・画像1件／外部30頁・検索12回）"
+ }
+}

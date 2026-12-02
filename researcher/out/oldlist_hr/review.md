@@ -3041,6 +3041,11 @@
 ## Additive Flow（）
 - 「Additive Flow社が3Dプリントワークフロー最適化ソフトウェアプラットフォーム「FormFlow」を発表 | CAD Japan.com（大塚商会）」（https://www.cadjapan.com/news/2020/d20200228_02.html）
 
+## Ai Build Ltd.（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
+- 「AI Trip Planner — Build Your Japan Itinerary | Discover Japan」（https://discoverjapan.info/plan/）
+- 「Explore the map, pick your destinations, tell us your style — and our AI builds a custom day-by-day itinerary with real Japan travel experience.」（https://discoverjapan.info/plan/）
+- 「Tokyo and its surrounds. The gateway to Japan with ancient temples, cutting-edge culture, and Mt. Fuji views.」（https://discoverjapan.info/plan/）
+
 ## AMFREE（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「Stream Japan (Extended Mix) by Amfree | Listen online for free on SoundCloud」（https://soundcloud.com/amfree-official/japan-extended-mix）
 - 「Stream Japan by Amfree | Listen online for free on SoundCloud」（https://soundcloud.com/amfree-official/japan）
@@ -3201,6 +3206,13 @@
 ## FUTURE MATERIALS（https://futurematerials.co/）
 - 「Japan – Future Materials Bank」（https://www.futurematerialsbank.com/country/japan/）
 
+## GAVAZZI TESSUTI（https://www.gavazzispa.it/）
+- 「and the machines for the plied yarn. Furthermore, first in Europe, he introduced Chinese and Japanese」（https://www.datocms-assets.com/37230/1657612305-g140-ebook-interattivo.pdf）
+- 「world headquarters of the Japanese giant, which was awarded」（https://www.datocms-assets.com/37230/1657612305-g140-ebook-interattivo.pdf）
+
+## GRAPHENANO COMPOSITES（https://www.graphenano.com/）
+- 「Graphenano to supply graphene flakes for cleaning radioactive water in Japan」（https://www.graphene-info.com/graphenano）
+
 ## HEATCON COMPOSITE SYSTEMS（https://www.heatcon.com/）
 - 「Expanded collaboration establishes Mitsubishi Chemical as a primary U.S. supplier of specialty carbon fiber materials, with technical and R&D support from its Japanese operations.」（https://www.compositesworld.com/news/heatcon-to-partner-with-solvay-expand-composite-material-offerings）
 - 「HEATCON Composite Systems becomes a subsidiary of Heatcon, Inc.」（https://www.heatcon.com/about/heatcon-composite-systems/）
@@ -3263,6 +3275,10 @@
 ## TreeD Filaments（https://www.treedfilaments.com/）
 - 「TreeD Turns Japanese with High-Temp PLA and Biodegradable Flex Filaments - 3DPrint.com | Additive Manufacturing Business」（https://3dprint.com/126151/treed-pla-and-flex-filaments/）
 - 「TreeD Turns Japanese with High-Temp PLA and Biodegradable Flex Filaments」（https://3dprint.com/126151/treed-pla-and-flex-filaments/）
+
+## DexMat（https://dexmat.com/）
+- 「TEG Prototype at NEPCON 2024. Tokai Rika featured a prototype of its flexible thermoelectric generator at NEPCON 2024 in Tokyo, Japan.」（https://dexmat.com/resources/case-studies/tokai-rika-flexible-teg/）
+- 「Expanded collaboration establishes Mitsubishi Chemical as a primary U.S. supplier of specialty carbon fiber materials, with technical and R&D support from its Japanese operations.」（https://www.compositesworld.com/news/dexmat-to-scale-carbon-nanotube-fiber-for-air-force-cathodes）
 
 ## BETTERIAL Co., Ltd.（https://betterial.io/）
 - 「• サムコ（日本） ・ E-Sun Precision Industrial（台湾）」（https://www.nedo.go.jp/content/800024461.pdf）
@@ -3357,6 +3373,15 @@
 - 「MIC Certification for Japan Radio Law」（https://www.element.com/connected-technologies/product-certification-and-approvals/japan-radio-law-and-mic-certification）
 - 「What is MIC Certification for Japan Radio Law at Element?」（https://www.element.com/connected-technologies/product-certification-and-approvals/japan-radio-law-and-mic-certification）
 
+## FOLLOW-ME! Technology GmbH（https://www.follow-me-tech.com）
+- 「FOLLOW-ME! Techology GmbH was founded in 2007. This has since become the FOLLOW-ME! Technology Group with 6 subsidiaries worldwide, four in Asia (China, Korea, Japan, Asia Pacific), in North America and in Italy. The head office is located in Munich, Germany.」（https://www.follow-me-tech.com/company/）
+
+## Speedluma (Shanghai)Technology Co., Ltd（https://www.speedluma.com）
+- 「Japan, Thailand」（https://www.go4worldbusiness.com/find?searchText=speedluma+(shanghai)technology+co.,+ltd）
+- 「Looking for suppliers from : Japan, Thailand」（https://www.go4worldbusiness.com/find?searchText=speedluma+(shanghai)technology+co.,+ltd）
+- 「Destination Port : Japan」（https://www.go4worldbusiness.com/find?searchText=speedluma+(shanghai)technology+co.,+ltd）
+- 「is a controlled subsidiary of GS-Eagle Intelligent Technology (Hangzhou) Co., Ltd., responsible for the group's international business operations. We provide complete elastomer additive manufacturing solutions for industrial customers, supporting the transition from prototyping to scalable productio」（https://speedluma.com/about/）
+
 ## BINC Industries France SAS（https://www.mmptechnology.com）
 - 「With over 19 years of real experience in finishing AM parts, the MMP TECHNOLOGY® is one of the most used finishing technologies by the biggest users of AM in the USA, Europe, India, and Japan.」（https://mmptechnology.com/industries/additive/）
 - 「4020-23, Wada, Matsumoto-shi, Nagano, 390-1242, Japan」（https://mmptechnology.com/about-us/）
@@ -3378,3 +3403,12 @@
 - 「Alex Kerr (Japanologist) — Grokipedia」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)）
 - 「Alex Kerr (born June 16, 1952) is an American Japanologist, author, and cultural preservationist focused on traditional」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)）
 - 「, he pursued studies in Japanese at」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)）
+
+## BEIJING WORLDIA DIAMOND TOOLS CO.,LTD.（https://www.worldiatools.com/）
+- 「JIMTOF2026·展会开幕2026年10月26日至31日，第33届日本国际机」（https://www.worldiatools.com/）
+- 「2026年10月26日至31日，第33届日本国际机床展览会（JIMTOF）在东京有明国际会展中心（Tokyo Big Sight）举办」（https://www.worldiatools.com/news/company-news-981.html）
+- 「沃尔德携多款刀具产品与加工技术方案亮相本次展会，依托这一亚洲机床行业重要平台，与日本及周边区域客户面对面交流，」（https://www.worldiatools.com/news/company-news-981.html）
+- 「One of the first 25 companies listed on the SSE STAR Market in 2019.」（https://www.worldia-tools.com/）
+
+## CDT - Coborn Diamond Technology（https://coborn.com/）
+- 「Europe, Japan and Korea」（https://coborn.com/）

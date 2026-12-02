@@ -1,0 +1,423 @@
+{
+ "name": "ABM MAKİNE SAN. VE TİC. A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-02T14:49:19.300786+00:00",
+ "official_url": "https://www.abmgrinding.com/en",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Click for Technological Products and Solutions",
+    "url": "https://www.abmgrinding.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "ABM GRINDING TECHNOLOGY MET WITH PROFESSIONALS AT WOODTECH 2026 FAIR",
+    "url": "https://www.abmgrinding.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "ABM GRINDING TECHNOLOGY MET WITH PROFESSIONALS AT MAKTEK 2026 FAIR",
+    "url": "https://www.abmgrinding.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "With the investments we have made and the understanding of quality service, we are the company with the largest product variety in the world in the metal and woodworking machinery sectors, with the production of grinding machines and welding machines.",
+    "url": "https://www.abmgrinding.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Advertising and Sponsorship",
+    "url": "https://www.konmakfair.com/exhibitor-list/abm-makine-san-ve-tic-as-150135-3156",
+    "pass": 3
+   },
+   {
+    "quote": "Represented Companies",
+    "url": "https://www.konmakfair.com/exhibitor-list/abm-makine-san-ve-tic-as-150135-3156",
+    "pass": 3
+   },
+   {
+    "quote": "No represented companies found.",
+    "url": "https://www.konmakfair.com/exhibitor-list/abm-makine-san-ve-tic-as-150135-3156",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://woodtechistanbul.com/en/brand/abm-makine-san-ve-tic-as",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "ABM HAS MOVED TO A NEW FACTORY",
+    "url": "https://www.abmgrinding.com/en",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ABM MAKİNE SAN . VE TİC . A.Ş . - Konmak Fair — ABM MAKİNE SAN . VE TİC . A.Ş . - Konmak Fair konmakfair.com https://www.konmakfair.com > abm-...",
+    "url": "https://www.konmakfair.com/exhibitor-list/abm-makine-san-ve-tic-as-150135-3156",
+    "pass": 3
+   },
+   {
+    "quote": "ABM MAKİNE SAN . VE TİC . A.Ş . Türki̇ye ... - Woodtech Fair — ABM MAKİNE SAN . VE TİC . A.Ş . Türki̇ye ... - Woodtech Fair Woodtech Fuarı https://woodtechistanbul.com > brand",
+    "url": "https://woodtechistanbul.com/en/brand/abm-makine-san-ve-tic-as",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.abmgrinding.com/en",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.abmslicers.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.konmakfair.com/exhibitor-list/abm-makine-san-ve-tic-as-150135-3156",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.abm-antriebe.de/en/company/abm-global",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.abm-antriebe.de/en/company/abm-global",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://abminternational.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hsf.net/corporate-partners/abm/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.abm.com/company/about",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.abm-antriebe.de/en/company/abm-global",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://woodtechistanbul.com/en/brand/abm-makine-san-ve-tic-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.abm.com/perspectives-category/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://abmagency.com/account-based-marketing-for-industrial-manufacturing-companies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.influ2.com/blog/abm-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://insights.strategicabm.com/abm-case-study-elevating-relationships-through-abm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://woodtechistanbul.com/en/brand/abm-makine-san-ve-tic-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.konmakfair.com/exhibitor-list/abm-makine-san-ve-tic-as-150135-3156",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.abm.com/supplier-inclusion",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://investor.abm.com/news-releases/news-release-details/abm-reports-fourth-quarter-and-full-fiscal-2025-results-and",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sec.gov/Archives/edgar/data/771497/000077149725000031/abm-20251031.htm",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.simplysafedividends.com/world-of-dividends/posts/203-abm-industries-incorporated-abm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.alphaquery.com/stock/ABM/fundamentals/annual/revenue",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ABM MAKİNE SAN. VE TİC. A.Ş. 日本 導入",
+   "results": [
+    "https://www.abmgrinding.com/",
+    "https://www.abmslicers.com/",
+    "https://www.konmakfair.com/exhibitor-list/abm-makine-san-ve-tic-as-150135-3156",
+    "https://www.abm-antriebe.de/en/company/abm-global",
+    "https://www.abm.com/who-we-are/inspiring-innovation",
+    "https://abminternational.com/",
+    "https://www.hmtmachinery.com/blogs/news/new-partnership-abm-machinery",
+    "https://tr.linkedin.com/company/abm-makine-a-",
+    "https://abmequipment.com/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ABM MAKİNE SAN. VE TİC. A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.abmgrinding.com/",
+    "https://www.abm-antriebe.de/en/company/abm-global",
+    "https://abminternational.com/",
+    "https://www.hsf.net/corporate-partners/abm",
+    "https://www.abmslicers.com/",
+    "https://www.intl-abmc.com/index.php",
+    "https://abmequipment.com/",
+    "https://www.hashima.co.jp/license/",
+    "https://www.aokitech.co.jp/company_network_sales_agencies"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ABM MAKİNE SAN. VE TİC. A.Ş. Japan",
+   "results": [
+    "https://www.abmgrinding.com/",
+    "https://www.abm.com/company/about",
+    "https://www.abm-antriebe.de/en/company/abm-global",
+    "https://woodtechistanbul.com/en/brand/abm-makine-san-ve-tic-as",
+    "https://www.youtube.com/watch?v=h0yNCdGMNbg",
+    "https://www.machinetools.com/en/companies/337458-abm-grinding/models",
+    "https://www.konmakfair.com/exhibitor-list/abm-makine-san-ve-tic-as-150135-3156",
+    "https://www.youtube.com/channel/UCtH2suttVZjE21yDcW-huqA",
+    "https://www.abmcompany.com/",
+    "https://abmgrinding.com/en/contact"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ABM MAKİNE SAN. VE TİC. A.Ş. manufacturing customer case study",
+   "results": [
+    "https://www.abm.com/perspectives-category/case-studies",
+    "https://abmagency.com/account-based-marketing-for-industrial-manufacturing-companies/",
+    "https://www.influ2.com/blog/abm-case-studies",
+    "https://insights.strategicabm.com/abm-case-study-elevating-relationships-through-abm",
+    "https://www.linkedin.com/pulse/abm-account-based-marketing-manufacturing-sector-the-smarketers-yuguf",
+    "https://www.youtube.com/watch?v=yyGpvGdRd5Q",
+    "https://insights.strategicabm.com/abm-case-study-how-to-build-an-abm-strategy",
+    "https://www.personalabm.com/abm-case-studies/",
+    "https://www.bol-agency.com/case-studies/ultimate-abm",
+    "https://www.abmgrinding.com/tr"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ABM MAKİNE SAN. VE TİC. A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://www.abmgrinding.com/",
+    "https://woodtechistanbul.com/en/brand/abm-makine-san-ve-tic-as",
+    "https://www.konmakfair.com/exhibitor-list/abm-makine-san-ve-tic-as-150135-3156",
+    "https://www.abm.com/supplier-inclusion",
+    "https://partners.adroll.com/t/category/inventory-slash-supply?partnertype=54",
+    "https://www.hsf.net/corporate-partners/abm",
+    "https://www.abm-antriebe.de/en/company/abm-global",
+    "https://abmagency.com/why-work-with-us-2/",
+    "https://tr.linkedin.com/in/cansevk",
+    "https://support.apple.com/en-us/118206"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ABM MAKİNE SAN. VE TİC. A.Ş. founded funding employees revenue",
+   "results": [
+    "https://investor.abm.com/news-releases/news-release-details/abm-reports-fourth-quarter-and-full-fiscal-2025-results-and",
+    "https://www.sec.gov/Archives/edgar/data/771497/000077149725000031/abm-20251031.htm",
+    "https://www.simplysafedividends.com/world-of-dividends/posts/203-abm-industries-incorporated-abm",
+    "https://www.alphaquery.com/stock/ABM/fundamentals/annual/revenue",
+    "https://stockanalysis.com/stocks/abm/revenue/",
+    "https://www.reveliolabs.com/companies/abm-industries/employees",
+    "https://www.macrotrends.net/stocks/charts/ABM/abm-industries/revenue",
+    "https://6figr.com/company/abm-industries",
+    "https://en.wikipedia.org/wiki/ABM_Industries"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com ABM MAKİNE SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/winracingclub",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/suits_ceo/n/n429efb1a3965",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/fkd_01/n/n4ff2f923cf46"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ABM MAKİNE SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://x.com/NeonMakine",
+    "https://x.com/ABM_Industries/status/762742363257118720",
+    "https://x.com/abmmakine",
+    "https://x.com/AtronmacMakine",
+    "https://x.com/eralmakine",
+    "https://x.com/KulezMakine",
+    "https://x.com/MKEgovtr"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ABM MAKİNE SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://tr.linkedin.com/company/abm-makine-a-",
+    "https://tr.linkedin.com/in/cansevk",
+    "https://ec.linkedin.com/company/remas-red%C3%BCkt%C3%B6r-ve-makine-sanayi-a-%C5%9F-",
+    "https://tr.linkedin.com/company/abm-automation",
+    "https://tr.linkedin.com/in/abm-cotton-245741220",
+    "https://ca.linkedin.com/company/abm-etiket",
+    "https://ie.linkedin.com/company/alpin-makine",
+    "https://www.linkedin.com/company/ektam-makine",
+    "https://tr.linkedin.com/company/abm-%C3%B6zkan-ltd-%C5%9Fti%CC%87",
+    "https://tr.linkedin.com/company/erselheavymachinery"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com ABM MAKİNE SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://www.facebook.com/abmmakine/?locale=tr_TR",
+    "https://www.facebook.com/testeresan/",
+    "https://www.facebook.com/groups/850968066273826/posts/1914249176612371/",
+    "https://www.facebook.com/groups/850968066273826/posts/1929387858431836/",
+    "https://www.facebook.com/Wequipment/posts/seller-update-wed-like-to-welcome-the-following-well-known-companies-at-werktui/1415253227063094/",
+    "https://www.facebook.com/berkan.sahin.547/videos/abm-cs7500-45-hp-motorlu-testere/1654237429456909/",
+    "https://www.facebook.com/KetmakMakine/posts/just-started%EF%B8%8Fwe-will-be-at-hall-7-716-t%C3%BCyap-until-5th-of-may-we-are-waiting-for-/946093837207357/",
+    "https://www.facebook.com/onetooneglobal/posts/we-are-pleased-to-announce-that-our-client-arag%C3%B3n-alquiler-de-maquinaria-sa-has/1207510084305695/",
+    "https://www.facebook.com/Wequipment/posts/-top-seller-of-the-month-our-top-seller-of-the-month-is-the-family-owned-company/1122909796297440/",
+    "https://www.facebook.com/WorldSnookerTour/posts/wst-machineseekercom-german-mastersfor-the-third-year-running-were-delighted-to-/1586561596158489/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "ABM MAKİNE SAN. VE TİC. A.Ş. note 社長",
+   "results": [
+    "https://www.abm.com/news-events/abm-announces-executive-leadership-changes",
+    "https://tr.linkedin.com/in/cansevk",
+    "https://www.konmakfair.com/exhibitor-list/abm-makine-san-ve-tic-as-150135-3156",
+    "https://finance.yahoo.com/small-business/articles/abm-announces-executive-leadership-changes-200500324.html",
+    "https://www.abmgrinding.com/en/corporate/ceos-message",
+    "https://investor.abm.com/corporate-governance/executive-leadership",
+    "https://www.twm.com.tr/en/store/abmmakine",
+    "https://www.unifygtm.com/insights/executives/abm-industries-ceo",
+    "https://abm.gcs-web.com/management/scott-salmirs/",
+    "https://abmgrinding.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ABM MAKİNE SAN. VE TİC. A.Ş. X 投稿",
+   "results": [
+    "https://woodtechistanbul.com/en/brand/abm-makine-san-ve-tic-as",
+    "https://www.abmgrinding.com/",
+    "https://www.konmakfair.com/exhibitor-list/abm-makine-san-ve-tic-as-150135-3156",
+    "https://www.youtube.com/channel/UCtH2suttVZjE21yDcW-huqA",
+    "https://www.youtube.com/watch?v=MS0V_x8PN80",
+    "https://abminternational.com/machines/",
+    "https://www.maktekfuari.com/brand/abm-makine-san-ve-tic-as",
+    "https://www.abmcompany.com/",
+    "https://www.abm.com/contact",
+    "https://abmgrinding.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）"
+ }
+}

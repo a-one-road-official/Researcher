@@ -1,0 +1,1508 @@
+{
+ "name": "Bondtech Corporation",
+ "aliases": [],
+ "context": "旧営業リスト｜Composite Forming / Autoclave｜未接触",
+ "researched_at": "2026-12-02T14:59:24.658870+00:00",
+ "official_url": "https://bondtech.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Pandemic Prevention Announcement",
+    "url": "https://bondtech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "This video guides you on how to properly replace an autoclave door gasket.",
+    "url": "https://bondtech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "For more videos and information about Bondtech Corporation visit us at https://Bondtech.com.",
+    "url": "https://bondtech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Serving over 32 countries and counting, Bondtech has a proven record for international leadership in the autoclave industry.",
+    "url": "https://bondtech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision Engineering",
+    "url": "https://bondtech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Mass Production Equipment",
+    "url": "https://bondtech.co.jp/english/product.html",
+    "pass": 3
+   },
+   {
+    "quote": "Anodic Bonding Production Equipment",
+    "url": "https://bondtech.co.jp/english/product.html",
+    "pass": 3
+   },
+   {
+    "quote": "SAB Process R&D equipmen",
+    "url": "https://bondtech.co.jp/english/product.html",
+    "pass": 3
+   },
+   {
+    "quote": "High accuracy UV Nano Imprint",
+    "url": "https://bondtech.co.jp/english/product.html",
+    "pass": 3
+   },
+   {
+    "quote": "Prusa と Bondtech の8ノズル toolchanger「INDX」、 パージ材を 13mg まで削減",
+    "url": "https://media.huroc.org/articles/prusa-indx-8-nozzle-toolchanger/",
+    "pass": 3
+   },
+   {
+    "quote": "Prusa Research と Bondtech が共同開発した8ノズル toolchanger「INDX」 が CORE One/CORE One+ 用に発表",
+    "url": "https://media.huroc.org/articles/prusa-indx-8-nozzle-toolchanger/",
+    "pass": 3
+   },
+   {
+    "quote": "が、Prusa の最新機種",
+    "url": "https://media.huroc.org/articles/prusa-indx-8-nozzle-toolchanger/",
+    "pass": 3
+   },
+   {
+    "quote": "E3D ToolChanger や Prusa XL は、各ツールがそれぞれヒーター・サーミスタ・配線を備えた「フル装備のホットエンド」 を抱える構成で、追加ツールあたりの単価が高くなる",
+    "url": "https://media.huroc.org/articles/prusa-indx-8-nozzle-toolchanger/",
+    "pass": 3
+   },
+   {
+    "quote": "Bambu AMS / Prusa MMU との設計思想の違い",
+    "url": "https://media.huroc.org/articles/prusa-indx-8-nozzle-toolchanger/",
+    "pass": 3
+   },
+   {
+    "quote": "Prusa MMU3",
+    "url": "https://media.huroc.org/articles/prusa-indx-8-nozzle-toolchanger/",
+    "pass": 3
+   },
+   {
+    "quote": "（E3D ToolChanger、Prusa XL、INDX）: ノズルそのものを物理的に切り替えるため、パージは原理的に最小化",
+    "url": "https://media.huroc.org/articles/prusa-indx-8-nozzle-toolchanger/",
+    "pass": 3
+   },
+   {
+    "quote": "Prusa MMU3 も同様の構造で、パージタワーを後処理で取り除く運用が前提だった",
+    "url": "https://media.huroc.org/articles/prusa-indx-8-nozzle-toolchanger/",
+    "pass": 3
+   },
+   {
+    "quote": "CORE One は Prusa が i3 系から脱却して採用した CoreXY ベースの上位機で、今回の INDX は「単色機を 8 色機に変える純正アップグレード」 として既存ユーザーを取り込む経路に最適化されている",
+    "url": "https://media.huroc.org/articles/prusa-indx-8-nozzle-toolchanger/",
+    "pass": 3
+   },
+   {
+    "quote": "production 利用と日本国内での導入条件",
+    "url": "https://media.huroc.org/articles/prusa-indx-8-nozzle-toolchanger/",
+    "pass": 3
+   },
+   {
+    "quote": "INDX のようにパージ材を 1 桁 mg まで削減できる toolchanger は、production 利用での歩留まりを大きく改善する候補になる",
+    "url": "https://media.huroc.org/articles/prusa-indx-8-nozzle-toolchanger/",
+    "pass": 3
+   },
+   {
+    "quote": "など）が CORE One INDX を扱うかは現時点で未公表だが、Prusa は元々日本に直販と代理店を持つメーカーであり、上市後の国内入荷自体は時間の問題と見られる",
+    "url": "https://media.huroc.org/articles/prusa-indx-8-nozzle-toolchanger/",
+    "pass": 3
+   },
+   {
+    "quote": "Introducing the INDX! Fast and affordable 8-material printing exclusively on the CORE One（Prusa Research 公式 blog, 2025-11-19）",
+    "url": "https://media.huroc.org/articles/prusa-indx-8-nozzle-toolchanger/",
+    "pass": 3
+   },
+   {
+    "quote": "Prusa CORE One INDX - Unmatched Toolchanger With 8 Nozzles - Orders Now Open!（Prusa Research 公式 blog, 2026-04）",
+    "url": "https://media.huroc.org/articles/prusa-indx-8-nozzle-toolchanger/",
+    "pass": 3
+   },
+   {
+    "quote": "Prusa Research and Bondtech introduce 8-Material INDX upgrade for Prusa CORE One（Prusa 公式, 2025-11-19）",
+    "url": "https://media.huroc.org/articles/prusa-indx-8-nozzle-toolchanger/",
+    "pass": 3
+   },
+   {
+    "quote": "INDX By Bondtech – tool-changer solution for multimaterial 3D printing（Bondtech 公式）",
+    "url": "https://media.huroc.org/articles/prusa-indx-8-nozzle-toolchanger/",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech INDX - Add 8-Material Printing to Your Prusa CORE One+（Prusa 公式 製品ページ）",
+    "url": "https://media.huroc.org/articles/prusa-indx-8-nozzle-toolchanger/",
+    "pass": 3
+   },
+   {
+    "quote": "Prusa Research and Bondtech unveil 8-material INDX upgrade for Prusa CORE One at Formnext 2025（3D Printing Industry, 2025-11-19）",
+    "url": "https://media.huroc.org/articles/prusa-indx-8-nozzle-toolchanger/",
+    "pass": 3
+   },
+   {
+    "quote": "PLA（ポリ乳酸） PLA ポリ乳酸 PLA樹脂 Bambu Lab Bambu Japan バンブーラボ 3Dプリンティング 3D printing additive manufacturing AM 積層造形 3Dプリント 3Dプリンター 3Dプリンタ 3D プリント 3D プリンター Additive Manufacturing 付加製造",
+    "url": "https://media.huroc.org/articles/prusa-indx-8-nozzle-toolchanger/",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech develops and supplies manufacturing system for Semiconductor, MEMS (Micro Electro Mechanical Systems) devices and nanoimprint, with proprietary ultra high accurate alignment technology. Our advanced system achieved Ten Nanometer alignment with Piezo-6axis alignment system and the recognition system called \"MagicVision\" to precisely recognize position image by infrared-transparent .",
+    "url": "https://www.bondtech.co.jp/english/what.html",
+    "pass": 3
+   },
+   {
+    "quote": "The strength of bondtech is not an equipment supplier but a member of the research consortium which helps to determine the future of the research activities. We sometimes make a proposal by ourselves from the live information. Bondtech is the only manufacturer that can propose from chip bonder to wafer bonder including process.",
+    "url": "https://www.bondtech.co.jp/english/what.html",
+    "pass": 3
+   },
+   {
+    "quote": "We can quickly and easily understand problems and provide feedback by keeping",
+    "url": "https://www.bondtech.co.jp/english/what.html",
+    "pass": 3
+   },
+   {
+    "quote": "equipment adjustment and CS) of the project. We are able to achieve commercialization",
+    "url": "https://www.bondtech.co.jp/english/what.html",
+    "pass": 3
+   },
+   {
+    "quote": "of members with the same aspiration, and the proof of results supported",
+    "url": "https://www.bondtech.co.jp/english/what.html",
+    "pass": 3
+   },
+   {
+    "quote": "and differentiated intellectual property, we have strength in speed and",
+    "url": "https://www.bondtech.co.jp/english/what.html",
+    "pass": 3
+   },
+   {
+    "quote": "21, April, 2004",
+    "url": "https://www.bondtech.co.jp/english/what.html",
+    "pass": 3
+   },
+   {
+    "quote": "2004 High precision Chip Aligner “CA300”",
+    "url": "https://www.bondtech.co.jp/english/what.html",
+    "pass": 3
+   },
+   {
+    "quote": "2005 High precision vacuum wafer aligner “WA9000”",
+    "url": "https://www.bondtech.co.jp/english/what.html",
+    "pass": 3
+   },
+   {
+    "quote": "System, for Mass Production “WS1000”",
+    "url": "https://www.bondtech.co.jp/english/what.html",
+    "pass": 3
+   },
+   {
+    "quote": "2006-2007 NEDO 2006-2007 Grant for Venture Project “20nm Precision Alignment",
+    "url": "https://www.bondtech.co.jp/english/what.html",
+    "pass": 3
+   },
+   {
+    "quote": "2010 High precision COW for Mass Production “SCW1000”",
+    "url": "https://www.bondtech.co.jp/english/what.html",
+    "pass": 3
+   },
+   {
+    "quote": "2011 High precision UV nanoimprint S&R “SR1000”",
+    "url": "https://www.bondtech.co.jp/english/what.html",
+    "pass": 3
+   },
+   {
+    "quote": "2013 High precision COC bonder “SCA1000”",
+    "url": "https://www.bondtech.co.jp/english/what.html",
+    "pass": 3
+   },
+   {
+    "quote": "2015 Vacuum hydrophilic bonding system for 12 inch wafer for CIS mass production“WS3000",
+    "url": "https://www.bondtech.co.jp/english/what.html",
+    "pass": 3
+   },
+   {
+    "quote": "2018 Multi SAB compatible wafer bonder for R&D to mass production “WFP1500”",
+    "url": "https://www.bondtech.co.jp/english/what.html",
+    "pass": 3
+   },
+   {
+    "quote": "Extruders, Nozzles and Upgrade Kits for FDM 3D Printers | Bondtech",
+    "url": "https://www.bondtech.se/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "Extruders, Nozzles and Upgrade Kits for FDM 3D Printers",
+    "url": "https://www.bondtech.se/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech started in 2014 with one idea: Dual Drive, two gears that grip the filament to avoid slipping and grinding. That idea grew into extruders and upgrade kits, then CHT nozzles for faster melting, and now INDX, a tool changer that builds on both. Fit them to the printer you already own.",
+    "url": "https://www.bondtech.se/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "Your Printer. Your Rules.",
+    "url": "https://www.bondtech.se/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech INDX for the Prusa CORE One+, or the INDX Development Kit for the printer you build.",
+    "url": "https://www.bondtech.se/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "Kits for Prusa, Creality, Voron, Bambu Lab and more",
+    "url": "https://www.bondtech.se/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "INDX for the Prusa CORE One+ or your own build",
+    "url": "https://www.bondtech.se/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "Build Bondtech into your printer, or sell our products",
+    "url": "https://www.bondtech.se/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "Upgrade kits for Prusa, Creality, Voron, Bambu Lab and more",
+    "url": "https://www.bondtech.se/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "INDX grips with its own Dynamic eXtruder (DX), developed from ten years of Dual Drive and Pre-tension Lever work, with a CHT nozzle in every tool.",
+    "url": "https://www.bondtech.se/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "Top precision and full control.",
+    "url": "https://www.bondtech.se/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "Flick a lever to set the filament pre-tension.",
+    "url": "https://www.bondtech.se/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "By splitting the filament into three thinner strands, the nozzle melts material from within, significantly boosting flow rates and ensuring strong layer adhesion even at high print speeds.",
+    "url": "https://www.bondtech.se/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "Print faster at the same quality",
+    "url": "https://www.bondtech.se/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "STL and STEP models of Bondtech parts, firmware resources and printer configs.",
+    "url": "https://www.bondtech.se/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "Product launches, technology news and campaigns. Choose the topics you want to hear about.",
+    "url": "https://www.bondtech.se/?v=0b3b97fa6688",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrial Autoclaves Manufacturer & Repair Services | Bondtech",
+    "url": "https://bondtech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Leader in Industrial Autoclaves",
+    "url": "https://bondtech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bondtech Corp has 30 years of multi-industrial designated support.",
+    "url": "https://bondtech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"BONDTECH is a full service autoclave company designing, engineering and manufacturing autoclave systems, with material handling, for technical industries such as infectious medical waste treatment, aerospace composites, glass lamination, rubber vulcanizing, wood treating, yarn setting and many other autoclave applications in industry and medical waste management.\"",
+    "url": "https://bondtech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PLA（ポリ乳酸） PLA ポリ乳酸 PLA樹脂 Bambu Lab Bambu Japan バンブーラボ 3Dプリンティング 3D printing additive manufacturing AM 積層造形 3Dプリント 3Dプリンター 3Dプリンタ 3D プリント 3D プリンター Additive Manufacturing 付加製造",
+    "url": "https://media.huroc.org/articles/prusa-indx-8-nozzle-toolchanger/",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech develops and supplies manufacturing system for Semiconductor, MEMS (Micro Electro Mechanical Systems) devices and nanoimprint, with proprietary ultra high accurate alignment technology. Our advanced system achieved Ten Nanometer alignment with Piezo-6axis alignment system and the recognition system called \"MagicVision\" to precisely recognize position image by infrared-transparent .",
+    "url": "https://www.bondtech.co.jp/english/what.html",
+    "pass": 3
+   },
+   {
+    "quote": "The strength of bondtech is not an equipment supplier but a member of the research consortium which helps to determine the future of the research activities. We sometimes make a proposal by ourselves from the live information. Bondtech is the only manufacturer that can propose from chip bonder to wafer bonder including process.",
+    "url": "https://www.bondtech.co.jp/english/what.html",
+    "pass": 3
+   },
+   {
+    "quote": "ISO27001 & ISO9001 certified – Trusted by 300+ Clients",
+    "url": "https://certification-experts.com/case-studies/bondtech/",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech designs, manufactures and sells feeders (units that feed filament to the print head) and upgrade kits (sets that improve the filament feeding and material extrusion) that users, makers and manufacturers use to improve their printers. Our products allow you to print better, faster and with unparalleled success rate. Bondtech represents reliability and performance.",
+    "url": "https://www.bondtech.se/customer-service/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "All our products are designed in CAD, and all plastic parts have digital versions that can be 3D printed. We do supply STEP files for OEM manufacturers and makers to design their printers and seamlessly integrate our products. We also supply some plastic components as STL, that community members can print them themselves.",
+    "url": "https://www.bondtech.se/customer-service/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "Heat-creep is caused by heat flowing up through the heat-break. This softens the filament and disturbs the extrusion process because material is melting and flooding the interior of the heat-break instead of pushing material out of the nozzle. To avoid the heat-creep check the hotend cooling fan is working, and take the preventive measure of unloading the material after finishing printing.",
+    "url": "https://www.bondtech.se/customer-service/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "When we update the firmware we change the microstepping from 32 to 16 bit. We do this because the increase of resolution of our extruder, if working at 32bit, would require the E-steps to be set at 830. It’s too many steps to be generated by the 8 bit processor in the mainboard. That change in microstepping requires a Factory Reset.",
+    "url": "https://www.bondtech.se/customer-service/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "Perform a Factory Reset in your Prusa (after updating the Prusa with our firmware).",
+    "url": "https://www.bondtech.se/customer-service/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "With implementation of Marlin 1.1.9, some CR-10S users experience problems when trying to home the printer. This is most likely due the new more sensitive way Marlin handles the signals. Most printer manufacturers use mechanical switches with a capacitor to filter the noise from the signal. Unfortunately Creality does not. Which means if your signal suffers from noise you might have this problem.",
+    "url": "https://www.bondtech.se/customer-service/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "Currently all orders are shipped from our warehouse located in",
+    "url": "https://www.bondtech.se/customer-service/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "This problem was more common in the past but because filament manufacturers have better tolerances and higher quality now, it is no longer a very common problem.",
+    "url": "https://www.bondtech.se/customer-service/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "BONDTECH Case Study - SOLIDWORKS - YouTube",
+    "url": "https://www.youtube.com/watch?v=gHa-qC5bDx4",
+    "pass": 3
+   },
+   {
+    "quote": "BONDTECH Case Study - SOLIDWORKS",
+    "url": "https://www.youtube.com/watch?v=gHa-qC5bDx4",
+    "pass": 3
+   },
+   {
+    "quote": "BONDTECH Case Study - SOLIDWORKS. A pioneer in 3D printing, Bondtech uses SOLIDWORKS to develop, design and manufacture unique dual drive extruders that eliminate the risk of grinding, slipping, filament deformation and under extrusion. It was a natural choice to choose SOLIDWORKS CAD because of the functionality and the power of the software. Solid Engineer has used its expertise to",
+    "url": "https://www.youtube.com/watch?v=gHa-qC5bDx4",
+    "pass": 3
+   },
+   {
+    "quote": "DAVINCI Development Case Study - SOLIDWORKS",
+    "url": "https://www.youtube.com/watch?v=gHa-qC5bDx4",
+    "pass": 3
+   },
+   {
+    "quote": "Dyze Design produces three-dimensional (3D) printing components within the additive manufacturing industry. The company offers products including extruders, hotends, and nozzles designed for 3D printing. Dyze Design's solutions serve various sectors such as medical, architecture, automotive, and others, providing manufacturing technology. It was founded in 2015 and is based in Lemoyne, Canada.",
+    "url": "https://www.cbinsights.com/company/bondtech/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Adaxis is a robotics software company that provides software solutions for designing, programming, simulating, monitoring, and controlling robotic systems, integrating additive and subtractive manufacturing methods. The company serves sectors including aerospace, energy, art and design, and research and development. It was founded in 2021 and is based in Bidart, France.",
+    "url": "https://www.cbinsights.com/company/bondtech/financials",
+    "pass": 3
+   },
+   {
+    "quote": "33242 Metal Tank Manufacturing",
+    "url": "https://incfact.com/company/bondtech-somerset-ky/",
+    "pass": 3
+   },
+   {
+    "quote": "332 Fabricated Metal Product Manufacturing",
+    "url": "https://incfact.com/company/bondtech-somerset-ky/",
+    "pass": 3
+   },
+   {
+    "quote": "3324 Boiler, Tank & Shipping Container Manufacturing",
+    "url": "https://incfact.com/company/bondtech-somerset-ky/",
+    "pass": 3
+   },
+   {
+    "quote": "339113 Surgical Appliance & Supplies Manufacturing",
+    "url": "https://incfact.com/company/bondtech-somerset-ky/",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech is classified as operating in the Metal Tank Manufacturing industry, NAICS Code 33242.",
+    "url": "https://incfact.com/company/bondtech-somerset-ky/",
+    "pass": 3
+   },
+   {
+    "quote": "PERMIAN TANK & MANUFACTURING",
+    "url": "https://incfact.com/company/bondtech-somerset-ky/",
+    "pass": 3
+   },
+   {
+    "quote": "INDUSTRIAL MACHINE & TOOL",
+    "url": "https://incfact.com/company/bondtech-somerset-ky/",
+    "pass": 3
+   },
+   {
+    "quote": "These companies are in the same general field as Bondtech and are rapidly expanding. Companies may grow organically or through acquisition. In some cases apparently high growth rates may be caused by data that weren't available in previous years.",
+    "url": "https://incfact.com/company/bondtech-somerset-ky/",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech (Industrial Supplies and Parts) 2026 Company Profile: Valuation, Investors, Acquisition | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Supplies and Parts",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech (Industrial Supplies and Parts)",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturer and designer of dual-drive extruders intended for 3D printers.",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturer and designer of dual-drive extruders intended for 3D printers. The company specializes in filament feeders and extruders including thread inserts, drive gear kits, brass and coated nozzle, push-fit collet, set screws, heatsink, and motor gear, thereby enabling its clients to eliminate the risk of grinding, slipping, filament deformation and under-extrusion.",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech (Industrial Supplies and Parts) Valuation & Funding",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "To view Bondtech (Industrial Supplies and Parts)’s complete valuation and funding history, request access »",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech (Industrial Supplies and Parts) Comparisons",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturer and designer of dual-drive extruders intended for 3D printers. The company specializes in filament feeders",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech (Industrial Supplies and Parts) Competitors (1)",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "One of Bondtech (Industrial Supplies and Parts)’s competitors is",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech (Industrial Supplies and Parts) Patents",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech (Industrial Supplies and Parts) Recent Patent Activity",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "To view Bondtech (Industrial Supplies and Parts)’s complete patent history, request access »",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech (Industrial Supplies and Parts) Signals",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech (Industrial Supplies and Parts) Former Investors (1)",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "To view Bondtech (Industrial Supplies and Parts)’s complete investors history, request access »",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech (Industrial Supplies and Parts) Affiliates",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech (Industrial Supplies and Parts) FAQs",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "When was Bondtech (Industrial Supplies and Parts) founded?",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech (Industrial Supplies and Parts) was founded in 2014.",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "Where is Bondtech (Industrial Supplies and Parts) headquartered?",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech (Industrial Supplies and Parts) is headquartered in Varnamo, Sweden.",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "What is the size of Bondtech (Industrial Supplies and Parts)?",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech (Industrial Supplies and Parts) has 20 total employees.",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "半導体の3次元積層化技術のキーとなる表面活性化による常温接合プロセスの第一人者である東京大学の須賀唯知教授の指導のもと、表面活性化技術を搭載したウエハ接合装置を開発しました",
+    "url": "https://www.marubeni-idigio.com/product/bondtech/what.html",
+    "pass": 3
+   },
+   {
+    "quote": "・日本学術振興会ー接合界面創成技術委員会会員",
+    "url": "https://www.marubeni-idigio.com/product/bondtech/what.html",
+    "pass": 3
+   },
+   {
+    "quote": "production 利用と日本国内での導入条件",
+    "url": "https://media.huroc.org/articles/prusa-indx-8-nozzle-toolchanger/",
+    "pass": 3
+   },
+   {
+    "quote": "など）が CORE One INDX を扱うかは現時点で未公表だが、Prusa は元々日本に直販と代理店を持つメーカーであり、上市後の国内入荷自体は時間の問題と見られる",
+    "url": "https://media.huroc.org/articles/prusa-indx-8-nozzle-toolchanger/",
+    "pass": 3
+   },
+   {
+    "quote": "論点はむしろ、Founders Edition 1,000 台の世界配分のなかで、日本のユーザーや小規模ファーム運営者がどのタイミングで実機検証に入れるかにある",
+    "url": "https://media.huroc.org/articles/prusa-indx-8-nozzle-toolchanger/",
+    "pass": 3
+   },
+   {
+    "quote": "PLA（ポリ乳酸） PLA ポリ乳酸 PLA樹脂 Bambu Lab Bambu Japan バンブーラボ 3Dプリンティング 3D printing additive manufacturing AM 積層造形 3Dプリント 3Dプリンター 3Dプリンタ 3D プリント 3D プリンター Additive Manufacturing 付加製造",
+    "url": "https://media.huroc.org/articles/prusa-indx-8-nozzle-toolchanger/",
+    "pass": 3
+   },
+   {
+    "quote": "・Committee of the Japan Institute of Electronics Packaging, Kansai branch",
+    "url": "https://www.bondtech.co.jp/english/what.html",
+    "pass": 3
+   },
+   {
+    "quote": "Introducing the Prusa CORE One INDX. A toolchanger like no other, featuring 8 nozzles. Orders are now open!｜Prusa Research Japan",
+    "url": "https://note.com/prusa_japan/n/n93ad88ca958d?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "bondtech | 丸紅情報システムズbondtechBondtech INDX - Prusa CORE One+に8マテリアル印刷を追加Prusa と Bondtech の8ノズル toolchanger「INDX」、 パージ材を 13mg...Bondtech LGX Lite V2 大型ギア eXtruder ... - Amazon — ボンドテックは、独自の高精度なアライメント（位置決め）技術を搭載している、半導体やMEMS（微小電気機械システム／Micro Electro Mechanical Systems）、ナノインプリント用の製造装置を開発、提供しています。 赤外線透過画像の位置を高精度に認識するMagicVisionと呼ばれる認識システムと、6軸 ... Bondtech supplies the bonding process systems at the waf",
+    "url": "https://www.marubeni-idigio.com/product/bondtech/what.html",
+    "pass": 3
+   },
+   {
+    "quote": "bondtech — Bondtech supplies the bonding process systems at the wafer-level with the proprietary ultra high accurate alignment technology, the room temperature bonding technology and the surface activation technology.",
+    "url": "https://bondtech.co.jp/english/product.html",
+    "pass": 3
+   },
+   {
+    "quote": "Prusa と Bondtech の8ノズル toolchanger「INDX」、 パージ材を 13mg... — Apr 29, 2026 · Prusa Research と Bondtech が共同開発した8ノズル toolchanger「INDX」 が CORE One/CORE One+ 用に発表。 誘導加熱で空のパッシブノズルを瞬時に温める仕組みで、 ツール交換時のパージ材は約 13mg、 交換時間は約 12 秒。 Founders Edition は €669 / $749 から。",
+    "url": "https://media.huroc.org/articles/prusa-indx-8-nozzle-toolchanger/",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech LGX Lite V2 大型ギア eXtruder ... - Amazon — Jan 19, 2024 · Bondtech LGX Lite V2は、LGX Large Gears eXtruderをベースにしたフィラメントフィーダーで、より大きなドライブギアをベースにしたBondtechの新しいデュアルドライブテクノロジーを採用しています。 10歯モーターギアを備えた36mmラウンドステッピングモーターにのみ適合します。",
+    "url": "https://www.amazon.co.jp/Bondtech-eXtruder-ステッピングモーターなし-小型、コンパクト、軽量、手頃な価格のフィラメントフィーダー-最新のデュアルドライブテクノロジーに基づいた3Dプリンター用/dp/B0CMDHJRZ8",
+    "pass": 3
+   },
+   {
+    "quote": "bondtech — 3Dプリンタユープリントは、デスク上に置ける小型サイズで低価格を実現した、3次元CADのデザインデータをもとに自動で立体モデルを造形するシステム。ABS樹脂を造形材料としてアイデアをカタチにします。",
+    "url": "https://bondtech.co.jp/english/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "CTO - bondtechbondtech | 丸紅情報システムズIndustrial Autoclaves Manufacturer & Repair Services | Bondtechbondtech | 丸紅情報システムズBondtechAmazon.co.jp: Bondtech — Bondtech supplies the bonding process systems at the wafer-level with the proprietary ultra high accurate alignment technology, the room temperature bonding technology and the surface activation technology. They achieve the semiconductor three-dimens",
+    "url": "https://www.bondtech.co.jp/english/what.html",
+    "pass": 3
+   },
+   {
+    "quote": "bondtech | 丸紅情報システムズIndustrial Autoclaves Manufacturer & Repair Services | Bondtechbondtech | 丸紅情報システムズBondtechAmazon.co.jp: Bondtech — ボンドテックは、独自の高精度なアライメント（位置決め）技術を搭載している、半導体やMEMS（微小電気機械システム／Micro Electro Mechanical Systems）、ナノインプリント用の製造装置を開発、提供しています。 赤外線透過画像の位置を高精度に認識するMagicVisionと呼ばれる認識システムと、6軸 ... Bondtech is a full service autoclave company designing, engineering and manufacturing autoclave ",
+    "url": "https://www.marubeni-idigio.com/product/bondtech/what.html",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Autoclaves Manufacturer & Repair Services | Bondtech — Bondtech is a full service autoclave company designing, engineering and manufacturing autoclave systems. Learn more about our products here.",
+    "url": "https://bondtech.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech — Bondtech started in Sweden in 2014 with Dual Drive. Extruders, CHT nozzles, upgrade kits and the INDX tool changer for the printer you already own.",
+    "url": "https://www.bondtech.se/",
+    "pass": 3
+   },
+   {
+    "quote": "Amazon.co.jp: Bondtech — Bondtech CHT® コーティング真鍮ノズル MK 6 .4mm (1パック) - MOS Bondtech CHTノズル 0.4mm フローラルグルー、生花、コサージュ、ブートニア、リストレット、ファブリック、ウェディングクラフト用品、防水、速乾用の透明フローラル接着剤。",
+    "url": "https://www.amazon.co.jp/s?rh=p_89:Bondtech",
+    "pass": 3
+   },
+   {
+    "quote": "How Certification Experts helps Bondtech to enter the ... — Bondtech To top Case Study: Bondtech Other Case Studies Case Study: Bondtech How Certification Experts helps Bondtech Bondtech Corporation offers more than just machinery sales. They specialize in custom manufacturing to meet specific requirements, refurbishing existing machinery, and servicing equipment from all brands, including competi",
+    "url": "https://certification-experts.com/case-studies/bondtech/",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Service - Support Center for Bondtech Customers and ... — Browse through Bondtech's Customer Support Contents or request assistance by filling in a Customer Support Form. Our support team is ready to assist you.",
+    "url": "https://www.bondtech.se/customer-service/",
+    "pass": 3
+   },
+   {
+    "quote": "BONDTECH Case Study - SOLIDWORKS - YouTube — Apr 25, 2019 · A pioneer in 3D printing, Bondtech uses SOLIDWORKS to develop, design and manufacture unique dual drive extruders that eliminate the risk of grinding, slipping, filament deformation and under ...",
+    "url": "https://www.youtube.com/watch?v=gHa-qC5bDx4",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech — Bondtech · Sweden Extruders, Nozzles and Upgrade Kits for FDM 3D Printers Bondtech started in 2014 with one idea: Dual Drive, two gears that grip the filament to avoid slipping and grinding. That idea grew into extruders and upgrade kits, then CHT nozzles for faster melting, and now INDX, a tool changer that builds on both. Fit them to the printer you already own.",
+    "url": "https://www.bondtech.se/",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech Stock Price, Funding, Valuation, Revenue & Financial ... — See Bondtech funding rounds, investors, investments, exits and more. Evaluate their financials based on Bondtech's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/bondtech/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Annual Revenue, Growth & Competitor Analysis Report for ...Bondtech (Industrial Supplies and Parts) - PitchBookBondtech’s Competitors, Revenue, Number of Employees, Funding ...Bondtech Corporation - Crunchbase Company Profile & FundingBondtech Corporation Company Profile: Financials, Valuation ... — Nov 2, 2026 · (Annual sales and employees) Bondtech's annual revenues are $10 - $100 million (see e",
+    "url": "https://incfact.com/company/bondtech-somerset-ky/",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech (Industrial Supplies and Parts) - PitchBookBondtech’s Competitors, Revenue, Number of Employees, Funding ...Bondtech Corporation - Crunchbase Company Profile & FundingBondtech Corporation Company Profile: Financials, Valuation ... — Jun 14, 2016 · Information on acquisition, funding, cap tables, investors, and executives for Bondtech (Industrial Supplies and Parts). Use the PitchBook Plat",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech’s Competitors, Revenue, Number of Employees, Funding ... — Bondtech’s Profile, Revenue and Employees. Bondtech’s primary competitors include BONDTECH, Bondtechglasslamination, Bondtechautoclaveliners and 2 more.",
+    "url": "https://www.owler.com/company/bondtechcorporation",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech Corporation - Crunchbase Company Profile & Funding — Bondtech Corporation is a leading global in designing, engineering and manufacturing autoclaves systems for every industry specification, from composite autoclaves for the aerospace industry to medical waste treatment, with offices and staff from Dubai to our headquarters in the US. Bondtech operates across the private and public sector",
+    "url": "https://www.crunchbase.com/organization/bondtech-corporation",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Authorised resellers in 19 countries, or buy directly from Bondtech.",
+    "url": "https://www.bondtech.se/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "Our company is specialized on providing extrusion upgrade technology. We supply multiple OEMs, that manufacture 3d printers with wide world recognized brands; many more Makers, that create and manufacture their own 3D printers; and even more consumers and companies that want to upgrade the reliability and performance of their of-the-shelf 3D printers.",
+    "url": "https://www.bondtech.se/customer-service/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "All our products are designed in CAD, and all plastic parts have digital versions that can be 3D printed. We do supply STEP files for OEM manufacturers and makers to design their printers and seamlessly integrate our products. We also supply some plastic components as STL, that community members can print them themselves.",
+    "url": "https://www.bondtech.se/customer-service/?v=0b3b97fa6688",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "If you are experiencing problems with your ECAS PTFE-tube Push-fit Connector, please go through the steps listed below.",
+    "url": "https://www.bondtech.se/customer-service/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "Accurate information will ensure the support process is performed in an expedite way. In case of Under Warranty support requests we may ask you later for proof of purchase.",
+    "url": "https://www.bondtech.se/customer-service/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": ", as soon as the carrier picks the related package(s) at our facilities or when we deliver them to the carrier's counter.",
+    "url": "https://www.bondtech.se/customer-service/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "I have a Bondtech Extruder installed on a printer not listed above.",
+    "url": "https://www.bondtech.se/customer-service/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "X-Carriage MK3 MK3S Bear",
+    "url": "https://www.bondtech.se/customer-service/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "X-Carriage R2 MK2.5S",
+    "url": "https://www.bondtech.se/customer-service/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "X-Carriage R2 MK3S",
+    "url": "https://www.bondtech.se/customer-service/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "X-Carriage R2 Rear",
+    "url": "https://www.bondtech.se/customer-service/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "Stepper drivers that are using a digipot can adjust the value by sending a G-code. If your system uses a digipot you normally adjust the current for the motor sending M907 Exxxx where xxxx is the current in Milliamps. So to set the current to 1000 mA for the extruder motor send M907 E1000.",
+    "url": "https://www.bondtech.se/customer-service/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "If the bowden clip is not used the bowden tube will move during retractions, this can give the bowden enough momentum to break out of the bowden connector. It is also bad for your retractions since a part of the retraction distance gets eaten up of the movement of the bowden tube. If you do not have any bowden clips you can download the STL models from",
+    "url": "https://www.bondtech.se/customer-service/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/bondtech/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/bondtech/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Annual Revenue, Growth & Competitor Analysis Report for Bondtech - IncFact",
+    "url": "https://incfact.com/company/bondtech-somerset-ky/",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech Revenue, Growth & Competitor Profile",
+    "url": "https://incfact.com/company/bondtech-somerset-ky/",
+    "pass": 3
+   },
+   {
+    "quote": "See Exact Annual Revenue",
+    "url": "https://incfact.com/company/bondtech-somerset-ky/",
+    "pass": 3
+   },
+   {
+    "quote": "Note: Revenues for privately held companies are statistical evaluations.",
+    "url": "https://incfact.com/company/bondtech-somerset-ky/",
+    "pass": 3
+   },
+   {
+    "quote": "What is the company's size? (Annual sales and employees)",
+    "url": "https://incfact.com/company/bondtech-somerset-ky/",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech's annual revenues are $10 - $100 million",
+    "url": "https://incfact.com/company/bondtech-somerset-ky/",
+    "pass": 3
+   },
+   {
+    "quote": "(see exact revenue data)",
+    "url": "https://incfact.com/company/bondtech-somerset-ky/",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech Annual Revenue and Growth Rate",
+    "url": "https://incfact.com/company/bondtech-somerset-ky/",
+    "pass": 3
+   },
+   {
+    "quote": "Note: Bondtech's revenues are gauged from an analysis of company filings.",
+    "url": "https://incfact.com/company/bondtech-somerset-ky/",
+    "pass": 3
+   },
+   {
+    "quote": "These are the largest companies by revenue. However, they may not have the largest market share in this industry if they have diversified into other business lines.",
+    "url": "https://incfact.com/company/bondtech-somerset-ky/",
+    "pass": 3
+   },
+   {
+    "quote": "While some companies compete with neighboring businesses for customers, other companies may compete to attract skilled employees.",
+    "url": "https://incfact.com/company/bondtech-somerset-ky/",
+    "pass": 3
+   },
+   {
+    "quote": "These companies are in the same general field as Bondtech and are rapidly expanding. Companies may grow organically or through acquisition. In some cases apparently high growth rates may be caused by data that weren't available in previous years.",
+    "url": "https://incfact.com/company/bondtech-somerset-ky/",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech (Industrial Supplies and Parts) 2026 Company Profile: Valuation, Investors, Acquisition | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "2. Merger/Acquisition",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech (Industrial Supplies and Parts) has 20 total employees.",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "What is Bondtech (Industrial Supplies and Parts)’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Bondtech (Industrial Supplies and Parts) is",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "When was Bondtech (Industrial Supplies and Parts) acquired?",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech (Industrial Supplies and Parts) was acquired on 14-Jun-2016.",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "Who acquired Bondtech (Industrial Supplies and Parts)?",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech (Industrial Supplies and Parts) was acquired by",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "When an order is ready to ship, we send the \"Your Bondtech order is now complete\" email with the confirmation. This note includes all detailed data regarding the order.",
+    "url": "https://www.bondtech.se/customer-service/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "a new email will be send with a tracking number",
+    "url": "https://www.bondtech.se/customer-service/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "If something is wrong with your delivery please contact us as soon as possible and we will get it sorted out.",
+    "url": "https://www.bondtech.se/customer-service/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "to access the contact forms to contact us.",
+    "url": "https://www.bondtech.se/customer-service/?v=0b3b97fa6688",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Bondtechエクストルーダへの交換｜hana瀬戸英晴｜note反戦界隈が炎上している話｜源 - note（ノート）女の理想はセックスできるお父さん、男の理想はセックスできる男友達「やってみる」をやってみよう｜桜林 直子あすけんで100点しか取れなくなった私の今年買ってよかった食べもの11... エクストルーダの取り付けに関しては特に問題ありませんでした。東方さん他の方々が丁寧に説明をしてくださっています。 必要な工具もMini購入時についてきたもの＋レンチ＋ナイフぐらいです。 1.5mm Hex Key、2.5mm Hex Key、Cutting Pliers、Prusa Mini 8-10 Wrench、Wrench、Hobby Knife 部品も、のちに再利用するものはきちんと明記してくれています。 See full list on note.com 問題があったのはここからです。",
+    "url": "https://note.com/875hanako/n/n5f0aeec59f46",
+    "pass": 3
+   },
+   {
+    "quote": "Introducing the Prusa CORE One INDX. A toolchanger like no ... Apr 27, 2026 · The Bondtech INDX Founders Edition is a limited version created for early adopters. The Bondtech Founders Edition is scheduled to begin shipping in early May; please check the Bondtech website and social media for the latest updates. The convenience of 8 independent nozzles Having 8 standalone tools on a 3D printer is tr",
+    "url": "https://note.com/prusa_japan/n/n93ad88ca958d?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Bondtechエクストルーダへの交換｜hana",
+    "url": "https://note.com/875hanako/n/n5f0aeec59f46",
+    "pass": 3
+   },
+   {
+    "quote": "純正エクストルーダのフィラメントへのテンション調整ねじが効かなくなってしまいました。ということで、プリントしたいものが山ほどある状態で、中断をよぎなくされ、Black Fridayで購入したBondtechエクストルーダに交換する時機が来てしまいました。",
+    "url": "https://note.com/875hanako/n/n5f0aeec59f46",
+    "pass": 3
+   },
+   {
+    "quote": "どうして情報を残すのか？それは、トラブルの連続だったから",
+    "url": "https://note.com/875hanako/n/n5f0aeec59f46",
+    "pass": 3
+   },
+   {
+    "quote": "交換手順は詳細にBondtech社のサイトに記載がありますので、特に記事を書くつもりはなかった、のですが途中いろいろあったのでやはり記事として残しておくことにしました。",
+    "url": "https://note.com/875hanako/n/n5f0aeec59f46",
+    "pass": 3
+   },
+   {
+    "quote": "エクストルーダの取り付けに関しては特に問題ありませんでした。東方さん他の方々が丁寧に説明をしてくださっています。",
+    "url": "https://note.com/875hanako/n/n5f0aeec59f46",
+    "pass": 3
+   },
+   {
+    "quote": "必要な工具もMini購入時についてきたもの＋レンチ＋ナイフぐらいです。",
+    "url": "https://note.com/875hanako/n/n5f0aeec59f46",
+    "pass": 3
+   },
+   {
+    "quote": "Prusa Mini 8-10 Wrench",
+    "url": "https://note.com/875hanako/n/n5f0aeec59f46",
+    "pass": 3
+   },
+   {
+    "quote": "部品も、のちに再利用するものはきちんと明記してくれています。",
+    "url": "https://note.com/875hanako/n/n5f0aeec59f46",
+    "pass": 3
+   },
+   {
+    "quote": "Introducing the Prusa CORE One INDX. A toolchanger like no other, featuring 8 nozzles. Orders are now open!｜Prusa Research Japan",
+    "url": "https://note.com/prusa_japan/n/n93ad88ca958d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Introducing the Prusa CORE One INDX. A toolchanger like no other, featuring 8 nozzles. Orders are now open!",
+    "url": "https://note.com/prusa_japan/n/n93ad88ca958d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "INDX Conversion Kit: Orders Now Open",
+    "url": "https://note.com/prusa_japan/n/n93ad88ca958d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Orders for the INDX Conversion Kit for Prusa CORE One/+",
+    "url": "https://note.com/prusa_japan/n/n93ad88ca958d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "are now open. You can find the details on the product page, but we decided to gather the most important information in one place. We will provide a clear summary of what is currently available, what is coming next, and the differences between each version.",
+    "url": "https://note.com/prusa_japan/n/n93ad88ca958d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "8 nozzles. True multi-material. Nearly zero waste.",
+    "url": "https://note.com/prusa_japan/n/n93ad88ca958d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The INDX is a revolutionary product that fundamentally changes the nature of toolchanger systems. It is not an evolution of a filament switching unit, nor is it just another toolchanger. It is an entirely new architecture.",
+    "url": "https://note.com/prusa_japan/n/n93ad88ca958d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Imagine being able to load 8 different spools and swap tools in seconds with almost zero waste.",
+    "url": "https://note.com/prusa_japan/n/n93ad88ca958d?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Bondtech (@BondtechAB) / X 8,236 followers · 265 following. Sverige. Joined Jun 2012. See the latest conversations with @BondtechAB",
+    "url": "https://x.com/BondtechAB",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech on X: \"We’re at @3DPrintopia in Philadelphia and we ... We’re at @3DPrintopia in Philadelphia and we’re ready for a great weekend. Come by the Bondtech booth, check out what we’ve brought with us, talk 3D printing and most importantly, come say hi! #Bondtech #3DPrinting #INDX #Philadelphia #MakerCommunity",
+    "url": "https://x.com/BondtechAB/status/2103864817455182119",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech on X: \"At Bondtech, we believe coffee or tea tastes ... At Bondtech, we believe coffee or tea tastes even better in a great mug. That’s why Cecilia was thrilled to unpack our new mugs in yellow, green, and red. Senida already tested them — and approved 😊 What do you think — do they look good?",
+    "url": "https://x.com/BondtechAB/status/2052640895011610636",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech on X: \"Black Friday is here. Add some RED to your ... Add some RED to your Black Friday with up to 30% off selected Bondtech products. Our Black Week offers are available until November 30. https://t.co/5Dz6zNPgkc #bondtech #blackfriday #3DPrinting",
+    "url": "https://x.com/BondtechAB/status/2126209410548613461",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Bondtech Corporation - LinkedIn Bondtech Corporation | 1,926 followers on LinkedIn. When Your Priority is Quality and Service | WORLD LEADER IN THE AUTOCLAVE INDUSTRY Bondtech Corporation is a leading global in designing ...",
+    "url": "https://www.linkedin.com/company/bondtech-corp-",
+    "pass": 3
+   },
+   {
+    "quote": "BondTech - LinkedIn BondTech | 4 followers on LinkedIn. Precision strain gauge bonding systems | Bond Technologies, LLC provides advanced strain gauge bonding systems that are compatible with products from the late ...",
+    "url": "https://www.linkedin.com/company/bond-technologies-llc",
+    "pass": 3
+   },
+   {
+    "quote": "Bond Tech Industries - LinkedIn Bond Tech Industries | 142 followers on LinkedIn. Bond With Quality | Bond Tech Industries is a chemicals company based out of 16 Fisherman Dr, Brampton, Ontario, Canada.",
+    "url": "https://ca.linkedin.com/company/bond-tech-industries",
+    "pass": 3
+   },
+   {
+    "quote": "Martin Bondéus – Founder Bondtech AB | LinkedInAneta Bondal - Właściciel BondTech | LinkedInProud to be part of ISWA. ☣️ | Marcela Prado - LinkedIn PerúBondtech+corporation+chemical+engineer Jobs in India (3,000 ... Founder Bondtech AB · Erfarenhet: Bondtech AB · Utbildning: Erik Dahlbergsskolan, Jönköping · Plats: Sverige · 500+ kontakter på LinkedIn. Visa Martin Bondéus profil på LinkedIn, ett y",
+    "url": "https://se.linkedin.com/in/martin-bondéus-02a131b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Bondtech - FacebookBondtech INDX LGX BMG - FacebookBondtech Corporation | Somerset KY - FacebookBondtech - Delayed but massively improved. Our ... - FacebookBondtech - Our campaign starts today. Get 25% off our CHT ...Bondtech INDX LGX BMG - FacebookBondtech - INDX by Bondtech changed multi-color and multi ... Bondtech. 12,332 followers · 28 talking about this · 5 were here. Innovative products fo",
+    "url": "https://www.facebook.com/bondtech3D/",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech INDX LGX BMG - Facebook Welcome to the official Bondtech community! This is the ultimate home for discussing all things Bondtech. Connect directly with the Bondtech team and fellow enthusiasts to share your latest prints, ask technical questions, get advice on our full product range (extruders, nozzles, and more), and explore integration tips for your 3D printer. Let's build better prints",
+    "url": "https://www.facebook.com/groups/bondtech/",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech Corporation | Somerset KY - FacebookBondtech - Delayed but massively improved. Our ... - FacebookBondtech - Our campaign starts today. Get 25% off our CHT ...Bondtech INDX LGX BMG - FacebookBondtech - INDX by Bondtech changed multi-color and multi ... May 5, 2026 · Our team at Bondtech Corporation and IMS Fabrication showed up in style for the Somerset Foundation Gala in support of our le",
+    "url": "https://www.facebook.com/bondtechautoclaves/",
+    "pass": 3
+   },
+   {
+    "quote": "Bondtech INDX LGX BMG - Facebook Welcome to the official Bondtech community! This is the ultimate home for discussing all things Bondtech. Connect directly with the Bondtech team and fellow enthusiasts to share your latest prints, ask technical questions, get advice on our full product range (extruders, nozzles, and more), and explore integration tips for your 3D printer. Let's build better prints",
+    "url": "https://www.facebook.com/groups/bondtech/events/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://bondtech.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bondtech.com/company/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.marubeni-idigio.com/product/bondtech/what.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bondtech.co.jp/english/product.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://media.huroc.org/articles/prusa-indx-8-nozzle-toolchanger/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amazon.co.jp/Bondtech-eXtruder-%E3%82%B9%E3%83%86%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0%E3%83%A2%E3%83%BC%E3%82%BF%E3%83%BC%E3%81%AA%E3%81%97-%E5%B0%8F%E5%9E%8B%E3%80%81%E3%82%B3%E3%83%B3%E3%83%91%E3%82%AF%E3%83%88%E3%80%81%E8%BB%BD%E9%87%8F%E3%80%81%E6%89%8B%E9%A0%83%E3%81%AA%E4%BE%A1%E6%A0%BC%E3%81%AE%E3%83%95%E3%82%A3%E3%83%A9%E3%83%A1%E3%83%B3%E3%83%88%E3%83%95%E3%82%A3%E3%83%BC%E3%83%80%E3%83%BC-%E6%9C%80%E6%96%B0%E3%81%AE%E3%83%87%E3%83%A5%E3%82%A2%E3%83%AB%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC%E3%81%AB%E5%9F%BA%E3%81%A5%E3%81%84%E3%81%9F3D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E7%94%A8/dp/B0CMDHJRZ8",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://taimen-eigyo.com/words/so-dairiten/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sidebizz.net/blog/agent/general-agency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bondtech.co.jp/english/what.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marubeni-idigio.com/product/bondtech/what.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bondtech.se/?v=0b3b97fa6688",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://certification-experts.com/case-studies/bondtech/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bondtech.se/customer-service/?v=0b3b97fa6688",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=gHa-qC5bDx4",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/bondtech/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://incfact.com/company/bondtech-somerset-ky/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/229588-03",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.owler.com/company/bondtechcorporation",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/875hanako/n/n5f0aeec59f46",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/prusa_japan/n/n93ad88ca958d?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/BondtechAB",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BondtechAB/status/2103864817455182119",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BondtechAB/status/2052640895011610636",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BondtechAB/status/2126209410548613461",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/bondtech-corp-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/bond-technologies-llc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/bond-tech-industries",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://se.linkedin.com/in/martin-bondéus-02a131b",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/bondtech3D/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/bondtech/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/bondtechautoclaves/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/bondtech/events/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BondtechAB",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Bondtech 日本 導入",
+   "results": [
+    "https://www.marubeni-idigio.com/product/bondtech/what.html",
+    "https://bondtech.co.jp/english/product.html",
+    "https://media.huroc.org/articles/prusa-indx-8-nozzle-toolchanger/",
+    "https://www.amazon.co.jp/Bondtech-eXtruder-ステッピングモーターなし-小型、コンパクト、軽量、手頃な価格のフィラメントフィーダー-最新のデュアルドライブテクノロジーに基づいた3Dプリンター用/dp/B0CMDHJRZ8",
+    "https://bondtech.co.jp/english/index.html",
+    "https://www.marubeni-idigio.com/product/bondtech/",
+    "https://www.prusa3d.com/ja/p/bondtech-indx/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Bondtech 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://taimen-eigyo.com/words/so-dairiten/",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://www.sidebizz.net/blog/agent/general-agency/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://partner-prop.com/lab/partner-business/agency/91/",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://bondtech.com/",
+    "https://www.dell.com/ja-jp/blog/837894/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Bondtech Japan",
+   "results": [
+    "https://www.bondtech.co.jp/english/what.html",
+    "https://www.marubeni-idigio.com/product/bondtech/what.html",
+    "https://bondtech.com/",
+    "https://www.bondtech.se/",
+    "https://www.amazon.co.jp/s?rh=p_89:Bondtech",
+    "https://bondtech.co.jp/english/index.html",
+    "https://www.marubeni-idigio.com/product/bondtech/product.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Bondtech manufacturing customer case study",
+   "results": [
+    "https://certification-experts.com/case-studies/bondtech/",
+    "https://bondtech.com/",
+    "https://www.bondtech.se/customer-service/",
+    "https://www.youtube.com/watch?v=gHa-qC5bDx4",
+    "https://www.bondtech.se/",
+    "https://formlabs.com/blog/bondtech-vertical-integration-sls-3d-printing/",
+    "https://www.bond-tech-industries.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Bondtech white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://www.teachable.com/partners",
+    "https://www.superantispyware.com/reseller-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Bondtech founded funding employees revenue",
+   "results": [
+    "https://www.cbinsights.com/company/bondtech/financials",
+    "https://incfact.com/company/bondtech-somerset-ky/",
+    "https://pitchbook.com/profiles/company/229588-03",
+    "https://www.owler.com/company/bondtechcorporation",
+    "https://www.crunchbase.com/organization/bondtech-corporation",
+    "https://www.privco.com/company/bondtech",
+    "https://compworth.com/company/bondtech"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Bondtech",
+   "results": [
+    "https://note.com/875hanako/n/n5f0aeec59f46",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/prusa_japan/n/n93ad88ca958d?hl=en",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Bondtech",
+   "results": [
+    "https://x.com/BondtechAB",
+    "https://x.com/BondtechAB/status/2103864817455182119",
+    "https://x.com/BondtechAB/status/2052640895011610636",
+    "https://x.com/BondtechAB/status/2126209410548613461",
+    "https://x.com/BondtechAB/status/2100932862132531361",
+    "https://x.com/BondtechAB/status/2127311677137772584",
+    "https://x.com/BondtechAB/status/1912398408444227916"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Bondtech",
+   "results": [
+    "https://www.linkedin.com/company/bondtech-corp-",
+    "https://www.linkedin.com/company/bond-technologies-llc",
+    "https://ca.linkedin.com/company/bond-tech-industries",
+    "https://se.linkedin.com/in/martin-bondéus-02a131b",
+    "https://pl.linkedin.com/in/aneta-bondal-685543316",
+    "https://pe.linkedin.com/posts/marcela-prado-81ab43127_proud-to-be-part-of-iswa-activity-7328939709764628481-hw2q",
+    "https://in.linkedin.com/jobs/bondtech+corporation+chemical+engineer-jobs"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Bondtech",
+   "results": [
+    "https://www.facebook.com/bondtech3D/",
+    "https://www.facebook.com/groups/bondtech/",
+    "https://www.facebook.com/bondtechautoclaves/",
+    "https://www.facebook.com/groups/bondtech/events/",
+    "https://www.facebook.com/bondtech3D/photos/indx-by-bondtech-changed-multi-color-and-multi-material-3d-printing-foreverbondt/958603929734046/",
+    "https://www.facebook.com/bondtech3D/posts/delayed-but-massively-improvedour-automatic-tool-changer-is-evolving-fast-and-de/1099076335686804/",
+    "https://www.facebook.com/bondtech3D/posts/our-campaign-starts-today-get-25-off-our-cht-nozzles-throughout-september-dont-m/1083810000546771/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Bondtech note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://shachojp.com/p/note/",
+    "https://bondtech.co.jp/",
+    "https://bondtech.co.jp/Bond-rec/About-us.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Bondtech X 投稿",
+   "results": [
+    "https://x.com/BondtechAB",
+    "https://www.instagram.com/bondtech3d/",
+    "https://www.bondtech.se/",
+    "https://bondtech.com/",
+    "https://github.com/BondtechAB",
+    "https://x.com/BondtechAB/status/2100932862132531361",
+    "https://www.bondtech.co.jp/english/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部37頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部37頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部37頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部37頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部37頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部37頁・検索12回）"
+ }
+}

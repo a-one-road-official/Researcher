@@ -7603,11 +7603,11 @@
 
 ## 投資仮説を当時の公開情報で書き、次の開示の日に○△×で答え合わせする実務（バイアウト・株式の事後検証・答え合わせの日を先に決める）（writing investment hypotheses with contemporaneous public information and scoring them at the next disclosure date）
 - 文脈：手順・やり方
-- 手順・やり方：記載なし（読んだ24頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ24頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ24頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ24頁・検索12回）
-- 実例：記載なし（読んだ24頁・検索12回）
+- 手順・やり方：記載なし（読んだ30頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 実例：記載なし（読んだ30頁・検索12回）
 
 ## 分析の前提の点検（Key Assumptions Check）と変化の兆し（Indicators・Signposts）を企業・市場調査で使う手順（key assumptions check indicators signposts of change structured analytic techniques business research）
 - 文脈：手順・やり方
@@ -9901,6 +9901,7 @@
 ## 三角測量で一致が1つの場面・1つの時点に乗っていないかを確かめる方法（場面・時点を変えた確認・共通の偏りの一致・比べ方の書き方）（triangulation across settings and time points shared bias false corroboration reporting triangulation strategy）
 - 文脈：裏取り
 - 手順・やり方：
+  - 「Mixed Methods Research」（https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html）
   - 「Triangulation in Research: Definition, Types, Examples, and Steps」（https://researchmethod.net/triangulation/）
   - 「Triangulation in research is the deliberate use of multiple data sources, methods, investigators, or theoretical perspectives to examine the same phenomenon. Researchers compare the resulting evidence to identify convergence, complementarity, and divergence. Done well, triangulation strengthens the credibility and depth of a study, but it does not automatically prove that its conclusions are true.」（https://researchmethod.net/triangulation/）
   - 「Every research method offers only a partial view of a problem. Interviews can reveal how people interpret an experience, but participants may not accurately describe what they do. Observations can document behaviour, but they may not explain participants’ motivations. Surveys can identify patterns across a large sample, but they may remove important context.」（https://researchmethod.net/triangulation/）
@@ -9915,8 +9916,8 @@
   - 「When methodologically different sources point towards a similar conclusion, confidence in the interpretation may increase. For example, falling attendance records, student interviews, and classroom observations may all indicate reduced engagement.」（https://researchmethod.net/triangulation/）
   - 「Different methods often answer different parts of a question. A survey may show how common a problem is, while interviews explain why it occurs. The findings are not duplicates; they complement one another.」（https://researchmethod.net/triangulation/）
   - 「A contradiction is not automatically a methodological failure. It may expose an important subgroup, contextual difference, measurement problem, power relationship, or change over time.」（https://researchmethod.net/triangulation/）
-  - 「Denzin’s framework identifies four principal forms of triangulation (Denzin, 1978).」（https://researchmethod.net/triangulation/）
 - 突き合わせ・推定：
+  - 「Triangulation in Research: 4 Types & Examples — CASRAI」（https://casrai.org/guides/triangulation-in-research）
   - 「Triangulation in Research: Definition, Types, Examples, and Steps」（https://researchmethod.net/triangulation/）
   - 「Triangulation in research is the deliberate use of multiple data sources, methods, investigators, or theoretical perspectives to examine the same phenomenon. Researchers compare the resulting evidence to identify convergence, complementarity, and divergence. Done well, triangulation strengthens the credibility and depth of a study, but it does not automatically prove that its conclusions are true.」（https://researchmethod.net/triangulation/）
   - 「Triangulation addresses this problem by examining a」（https://researchmethod.net/triangulation/）
@@ -9931,26 +9932,28 @@
   - 「What Is Triangulation in Research?」（https://researchmethod.net/triangulation/）
   - 「Triangulation is a research strategy in which investigators use two or more perspectives to study the same phenomenon and then examine how the resulting evidence relates.」（https://researchmethod.net/triangulation/）
   - 「is associated particularly with Denzin’s classification of four forms: data, investigator, theory, and methodological triangulation (Denzin, 1978). It is widely used in qualitative research, mixed-methods studies, case studies, programme evaluation, education, healthcare, social」（https://researchmethod.net/triangulation/）
-  - 「The word comes from surveying and navigation. A location can be estimated more confidently when it is examined from different reference points. In research, the reference points may be:」（https://researchmethod.net/triangulation/）
 - 一次情報の探し方：
   - 「公開情報や一次情報をもとに内容を検証し、正確性・信頼性の高いコンテンツ制作を支援しています」（https://construction-dx.com/ict/triangulation）
 - 失敗・落とし穴：
+  - 「, 2016) define triangulation as strengthening causal inferences by integrating results from several different approaches, where each approach has different (and assumed to be largely unrelated) key sources of potential bias. They set out five minimum criteria for a study that claims it (」（https://casrai.org/guides/triangulation-in-research）
+  - 「Use at least two approaches whose key sources of bias are different and assumed to be largely unrelated.」（https://casrai.org/guides/triangulation-in-research）
+  - 「State explicitly the key biases of each approach.」（https://casrai.org/guides/triangulation-in-research）
+  - 「State the expected direction of each bias, ideally choosing approaches whose biases act in opposite directions.」（https://casrai.org/guides/triangulation-in-research）
+  - 「Agreement across approaches is a qualitative judgement about whether the results fit one causal story. It is not a pooled estimate, and averaging the approaches would defeat the purpose of keeping their biases separate.」（https://casrai.org/guides/triangulation-in-research）
+  - 「Several approaches with different bias structures」（https://casrai.org/guides/triangulation-in-research）
+  - 「The glucose example shows why discordance is useful: the large gap between the regression and the instrument-based estimates is itself evidence about which biases are operating and in which direction.」（https://casrai.org/guides/triangulation-in-research）
+  - 「Treat the disagreement as a finding. Check that the sources addressed the same question, identify which known weaknesses of each could produce the gap, and report the divergence with that reasoning. Lawlor and colleagues note that disagreement points to the sources of bias at work, and that the inference is strongest when the expected biases act in opposite directions.」（https://casrai.org/guides/triangulation-in-research）
+  - 「Lawlor and colleagues list five: at least two approaches with different, largely unrelated key sources of bias; the same causal question in each; accounting for the duration and timing of exposure; explicit statement of each approach’s key biases; and a stated expected direction for each bias, ideally opposing.」（https://casrai.org/guides/triangulation-in-research）
+  - 「Results from at least two approaches whose key sources of bias differ and are assumed largely unrelated, on the same causal question」（https://casrai.org/guides/triangulation-in-research）
   - 「The advantages, limitations, common mistakes, and responsible use of digital tools.」（https://researchmethod.net/triangulation/）
   - 「Triangulation supports credibility and completeness; it does not guarantee truth or eliminate all bias.」（https://researchmethod.net/triangulation/）
   - 「Different study designs with different sources of bias.」（https://researchmethod.net/triangulation/）
   - 「Exposes individual interpretive bias」（https://researchmethod.net/triangulation/）
   - 「In epidemiology and causal research, evidence triangulation can involve comparing findings from study designs with different and preferably unrelated sources of bias. The aim is not simply to repeat the same analysis, but to determine whether several imperfect approaches support a coherent causal explanation (Lawlor et al., 2016).」（https://researchmethod.net/triangulation/）
-  - 「In epidemiology, triangulation has been proposed as the integration of evidence from approaches whose important biases differ and are preferably unrelated (Lawlor et al., 2016).」（https://researchmethod.net/triangulation/）
-  - 「Agreement across designs can strengthen a causal argument when it is unlikely that the same bias produced all results. However, convergence alone still does not prove causation.」（https://researchmethod.net/triangulation/）
-  - 「Sources may share biases」（https://researchmethod.net/triangulation/）
-  - 「Triangulation cannot eliminate all bias」（https://researchmethod.net/triangulation/）
-  - 「Retrospective additions may be vulnerable to confirmation bias unless clearly justified and reported.」（https://researchmethod.net/triangulation/）
-  - 「May reproduce biases in its training data or prompt.」（https://researchmethod.net/triangulation/）
-  - 「How shared biases limit the conclusions.」（https://researchmethod.net/triangulation/）
-  - 「Are shared biases considered?」（https://researchmethod.net/triangulation/）
-  - 「A causal question can be examined through approaches with different biases.」（https://researchmethod.net/triangulation/）
-  - 「The additional source would merely duplicate the same bias.」（https://researchmethod.net/triangulation/）
 - 実例：
+  - 「Triangulation in Research: 4 Types & Examples — CASRAI」（https://casrai.org/guides/triangulation-in-research）
+  - 「Three worked examples from the epidemiology literature」（https://casrai.org/guides/triangulation-in-research）
+  - 「The glucose example shows why discordance is useful: the large gap between the regression and the instrument-based estimates is itself evidence about which biases are operating and in which direction.」（https://casrai.org/guides/triangulation-in-research）
   - 「Triangulation in Research: Definition, Types, Examples, and Steps」（https://researchmethod.net/triangulation/）
   - 「is associated particularly with Denzin’s classification of four forms: data, investigator, theory, and methodological triangulation (Denzin, 1978). It is widely used in qualitative research, mixed-methods studies, case studies, programme evaluation, education, healthcare, social」（https://researchmethod.net/triangulation/）
   - 「When methodologically different sources point towards a similar conclusion, confidence in the interpretation may increase. For example, falling attendance records, student interviews, and classroom observations may all indicate reduced engagement.」（https://researchmethod.net/triangulation/）
@@ -9963,9 +9966,6 @@
   - 「Identify negative or deviant cases.」（https://researchmethod.net/triangulation/）
   - 「Negative-case analysis.」（https://researchmethod.net/triangulation/）
   - 「For example, an observed relationship may be examined through:」（https://researchmethod.net/triangulation/）
-  - 「Interviews, observation and documents in a case study」（https://researchmethod.net/triangulation/）
-  - 「Case-by-method tables.」（https://researchmethod.net/triangulation/）
-  - 「Retrieve evidence by source or case.」（https://researchmethod.net/triangulation/）
 
 ## 競合仮説分析の診断力（どの仮説にも合う証拠を外す）と結論を兆し（サインポスト）に変える実務（Umbrex・Heuer・コンサル）（analysis of competing hypotheses diagnosticity of evidence signposts indicators consulting practice）
 - 文脈：裏取り
@@ -12128,22 +12128,64 @@
 ## 政府統計の Excel の表頭・表側の読み方と取り違えの点検（図表番号とファイル番号・行の見出しの照合）（reading government statistical spreadsheets row column headers verification data journalism）
 - 文脈：手法
 - 手順・やり方：
-  - 「Data journalism applies quantitative analysis, statistical methods, and structured datasets to the reporting and presentation of news stories. This page covers how data journalism works mechanically, what distinguishes it from adjacent forms of reporting, what tensions arise in its practice, and how its core verification steps map onto broader」（https://journalismauthority.com/data-journalism/）
-  - 「applies statistical or computational methods — frequency counts, rate calculations, regression analysis, geographic aggregation — to derive findings. Tools in common professional use include Python (particularly pandas and geopandas libraries), R, SQL, and spreadsheet software such as Microsoft Excel or Google Sheets for simpler datasets.」（https://journalismauthority.com/data-journalism/）
-  - 「requires the reporter to check every derived figure against the underlying source data, test whether the analytical method is appropriate for the dataset structure, and have a second analyst independently replicate key findings. This is the phase most directly analogous to traditional source corroboration.」（https://journalismauthority.com/data-journalism/）
-  - 「translates findings into charts, maps, tables, or interactive graphics. The Reuters Graphics team and the New York Times's The Upshot are documented examples of in-house units that have published methodologies alongside their data stories, allowing readers to inspect source datasets directly.」（https://journalismauthority.com/data-journalism/）
-  - 「Publishing full methodology and source data is the gold standard for data journalism credibility, but it can expose the identities of individuals in datasets that were disclosed under confidentiality assumptions. De-identification is not always sufficient: the Netflix Prize dataset was re-identified by Narayanan and Shmatikoff (2008,」（https://journalismauthority.com/data-journalism/）
-  - 「Dataset selection, variable operationalization, analytical method, and visualization design all involve editorial choices that shape what the data appears to show. A crime rate story using raw incident counts versus population-adjusted rates will yield structurally different findings from the same underlying police records. Data journalism is systematic, not neutral.」（https://journalismauthority.com/data-journalism/）
-  - 「- Document every transformation step in a reproducible script or annotated spreadsheet」（https://journalismauthority.com/data-journalism/）
-  - 「- Publish the methodology in a standalone note or sidebar」（https://journalismauthority.com/data-journalism/）
+  - 「データには、それぞれ異なる特徴があり、分析方法も異なる」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「データ分析における比率の適切な使い方と注意点」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「ここでは、特に重要な「構成比」「相対比」「特化係数」の3つの比率について、その違いと使い方を分かりやすく解説」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「●「レベルシフト」は、特定の時点で急激に水準が変化する現象（例: 新型コロナによるスーパー売上の急上昇）」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「●曜日による変動（例: 新型コロナウイルス陽性者数の日曜日・月曜日の減少傾向、1週間周期）」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「●月次データを年次データに集計するなど、周期でデータを合算する方法」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「●ある時点からある時点までの数値の平均値をとる方法」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「●時系列データの基本的な分析方法として、「自己相関係数」「対前年同月比」「移動平均」がある」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「●経済産業省STEAM Libraryの「新型コロナウイルスの感染者数の傾向は？」動画も、時系列データの成分について分かりやすく解説するため、参考に推奨する」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「トレンドと季節性を読み解く：時系列データの主要な分析方法」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「これらの成分を理解した上で、適切な分析方法を用いることで、データの背後にある意味を深く読み解くことが可能となる」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「ここでは、データ分析で頻繁に用いられる主要なグラフと図について、それぞれの特徴と最適な使い方を解説する」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「●四分位数の計算方法には「包括的な中央値」と「排他的な中央値」があるが、Excelのデフォルトは排他的な方法である」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「ステップ1：比較する2つの時系列データを作る」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「ステップ2：作成した2つのデータの「相関係数」を計算する」（https://note.com/arima_planning/n/n8efc8db1b201）
 - 突き合わせ・推定：
+  - 「これは「自炊が少ないのかもしれない」といった仮説の立案につながる」（https://note.com/arima_planning/n/n8efc8db1b201）
   - 「- Cross-check at least one derived statistic against a published secondary source」（https://journalismauthority.com/data-journalism/）
 - 一次情報の探し方：
+  - 「01：統計表の見方」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「：統計表の根拠となった調査名や報告書名など」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「総務省 統計局：https://www.stat.go.jp/naruhodo/12_ppdac/data.html」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「●統計表の種類：時系列、クロスセクション、パネル」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「私のような統計学ビギナーの方にとって、「自己相関係数」の表は、とても複雑に見えます」（https://note.com/arima_planning/n/n8efc8db1b201）
   - 「The scope encompasses a wide range of activities: downloading and querying government databases, filing Freedom of Information Act requests for records in structured formats (as authorized under」（https://journalismauthority.com/data-journalism/）
   - 「- Request data in machine-readable format (CSV, JSON, XML) rather than PDF」（https://journalismauthority.com/data-journalism/）
+- 失敗・落とし穴：
+  - 「03：比率の見方②＜使い⽅と注意点＞」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「データ分析における比率の適切な使い方と注意点」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「しかし、その反面、元の「規模の違い」が見えなくなってしまうことに注意が必要」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「比率を用いた相関分析を行う際は、分母と分子の関係性、特に「合計が一定になるか」に注意が必要」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「●比較する際は、データの間隔や期間の区切りに注意が必要」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「●大きな変動があった場合、翌年にもその影響が反動として現れる場合があるため、解釈に注意が必要」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「注意点: 構成比ではないデータ（相対比や平均値など）には使わない」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「08：グラフを作る時・読む時の注意点」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「グラフの落とし穴：情報を歪めない・騙されないためのグラフ作成・読解の注意点」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「●恣意的なグラフを作成しない、また、それに騙されないための注意点を把握する」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「●棒グラフは量の大きさを棒の長さで表現するため、縦軸の開始点に細心の注意を払う」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「●折れ線グラフでも同様に、縦軸を途中から始めると傾きが誇張されるため注意が必要である」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「●省略波線（にょろっとした線）も、変化を見やすくする一方で、差異を大きく見せるため、グラフの目的を見極め、ミスリードされないよう注意する」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「第2軸（二軸グラフ）に注意」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「●錯覚を引き起こしやすいため、データ分析においては推奨されず、使用されている場合は注意が必要である」（https://note.com/arima_planning/n/n8efc8db1b201）
 - 実例：
-  - 「translates findings into charts, maps, tables, or interactive graphics. The Reuters Graphics team and the New York Times's The Upshot are documented examples of in-house units that have published methodologies alongside their data stories, allowing readers to inspect source datasets directly.」（https://journalismauthority.com/data-journalism/）
-- 失敗・落とし穴：記載なし（読んだ27頁・検索12回）
+  - 「●しかし、比率は元の規模を隠してしまうことや、相関分析においては誤解を招く結果を出す可能性があるため、常に分母の大きさや背景情報、データ間の関係性を意識して慎重に扱う必要がある」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「●例えば、人口規模が大きく異なる都市の人口推移を二軸で表示し、軸の桁を意図的にずらすことで、差が縮まっているように見せかけることができる」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「●例えば、人口が少なくても面積が広い地域が濃い色で塗られていると、まるでその地域に多くの人がいるかのように見えてしまう」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「●「詐欺グラフ」などのキーワードで検索し、多様な事例を学ぶことも、騙されないための有効な手段」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「●下部：各ラグにおける自己相関係数（結果）」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「このように、例えば 「2000年1月の販売額 (1,093,343)」 は、」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「●例えば、「Lag 1」の自己相関係数0.37は、上部の表の「Lag 0」の列にあるデータ（現在の販売額）と、「Lag 1」の列にあるデータ（1ヶ月前の販売額）のペア全体を使って計算されます」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「例えば、1ヶ月前が高かったら今月も高い、といった関係性」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「例えば、1ヶ月前が高かったら今月は低い、といった関係性」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「これは、季節性（例えば、年末年始や特定の祝日などのイベントによる売上の周期的な変動）が12ヶ月周期で存在することを示唆しています」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「例えば、2000年1月から2021年12月までのスーパーの販売額のデータ」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「例えば、2000年1月のデータなら1999年1月、2000年2月のデータなら1999年2月の販売額…というように、元の時系列データを12ヶ月分過去にずらして並べます」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「ステップ3：計算結果を解釈する」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「この計算の結果、例えば「Lag 12 = 0.82」という数値が導き出されます」（https://note.com/arima_planning/n/n8efc8db1b201）
+  - 「これは、スーパーの売上が季節的な要因（例えば、夏のボーナス商戦、年末年始の需要増など）に強く影響されていることを示唆しています」（https://note.com/arima_planning/n/n8efc8db1b201）
 
 ## 情報源の評価のアドミラルティ・コード（A〜F×1〜6）を実務で使う手順と失敗例（admiralty code source grading practical OSINT analysts mistakes）
 - 文脈：手法
@@ -13832,10 +13874,10 @@
   - 「What is survivorship bias in stock market data?」（https://solotrade.io/learn/quant-quantitative-trading-158）
   - 「Why does survivorship bias inflate backtest performance?」（https://solotrade.io/learn/quant-quantitative-trading-158）
   - 「How can survivorship bias be reduced?」（https://solotrade.io/learn/quant-quantitative-trading-158）
-- 手順・やり方：記載なし（読んだ12頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ12頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ12頁・検索12回）
-- 実例：記載なし（読んだ12頁・検索12回）
+- 手順・やり方：記載なし（読んだ16頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ16頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ16頁・検索12回）
+- 実例：記載なし（読んだ16頁・検索12回）
 
 ## 調べる人の三角測量（独立した2人が同じ資料を読んで判定を比べる・一致率と食い違いの解き方）をファクトチェック・調査報道・アナリストが書いた記事（investigator triangulation independent coders agreement fact-checking analysts）
 - 文脈：突き合わせ
@@ -14671,8 +14713,8 @@
 - 検索結果の抜粋：
   - 「GitHub - Quartz/bad-data-guide: An exhaustive reference to ...The Quartz Guide to Bad Data – Global Investigative ...The Quartz guide to bad dataNewsroom Guides | Data Journalism ResourcesQuartz/bad-data-guide | GitHubAtlasRecognize Bad Data | Hands-On Data Visualization — An exhaustive reference to problems seen in real-world data along with suggestions on how to resolve them. As a reporter your 」（https://github.com/Quartz/bad-data-guide）
   - 「The Quartz guide to bad dataNewsroom Guides | Data Journalism ResourcesQuartz/bad-data-guide | GitHubAtlasRecognize Bad Data | Hands-On Data Visualization — Jul 21, 2022 · The Quartz guide to bad data This guide was written to help Quartz staff identify problems with data they report on. After publishing it on GitHub, we heard from folks in many other industries who ... The Quartz Guide to Bad Dat」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-- 突き合わせ・推定：記載なし（読んだ17頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ17頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ28頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ28頁・検索12回）
 
 ## 取引先の与信管理で決算書を実態修正して読む手順（公認会計士の解説・純資産の実態修正・格付け・上限の複数の式）（credit risk assessment adjusting book net assets private company financial statements）
 - 文脈：手法・企業調査
@@ -15284,11 +15326,82 @@
 
 ## 上場の取引先・顧客・同業の開示から非上場の会社と業界の向きを読む実務（証券アナリストの書き手・CFA Institute Enterprising Investor・Inderes・会社の発表の楽観の割り引き・4-109）（analyst using listed suppliers customers peers disclosures to infer private company industry trends blog）
 - 文脈：探し先
-- 手順・やり方：記載なし（読んだ30頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
-- 実例：記載なし（読んだ30頁・検索12回）
+- 手順・やり方：
+  - 「中核からの距離に応じて技術DDの問いをどう変えるか、買うか作るかをどの確率で分けるかの手順」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「方法：業種別の記述統計と回帰、競争の指標と翌年の買収件数の回帰（いずれも相関の分析）」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「ライセンスなど買収以外の方法で同じ技術が広がるのかも分からないと著者らは認めている」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「これは元の指標とは別物の編集部の簡易版で、研究で検証された方法ではない」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「共同の特定事業活動が調査その他の方法で明らかにされた場合として財務省令で定める場合に該当しないときは、特別勘定の金額を益金に算入する（第9項）」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「研究結果は各論文の対象・期間・方法の範囲で得られたもので、日本の個別企業・案件にそのまま当てはまるとは限りません」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「その​AIの​使い方、」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「旅行会社のM&Aでは、譲渡の方法によって旅行業の登録の扱いが変わります」（https://www.florentyna.co.jp/blog/）
+  - 「役割と書き方、準備の進め方について書いています」（https://www.florentyna.co.jp/blog/）
+  - 「株式会社が運営する場合と、学校法人などが運営する場合では、承継の方法も異なります」（https://www.florentyna.co.jp/blog/）
+  - 「譲渡の前に確かめる定めと、進め方をまとめました」（https://www.florentyna.co.jp/blog/）
+  - 「地方の会社が、県外の買い手と出会う方法」（https://www.florentyna.co.jp/blog/）
+  - 「社名を伏せて候補に打診する方法とマッチングサイトで公開する方法の違い、県外の買い手が確かめる点、相談先の選び方をまとめました」（https://www.florentyna.co.jp/blog/）
+  - 「計算の手順と、仮の数字での計算例」（https://www.florentyna.co.jp/blog/）
+  - 「計算の手順を、仮の数字を使った例で順に確かめます」（https://www.florentyna.co.jp/blog/）
+- 突き合わせ・推定：
+  - 「論文に係数の差の検定は示されておらず、2つの推定が独立と仮定した編集部の概算では、差0.0178に対して標準誤差は約0.0182で、差は標準誤差の約1.0倍にとどまる」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「本研究の「中核の外を買う」と矛盾するとは限らない」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「その場合に薄くなりやすいのは、自社開発や提携との比較だと編集部は考える（仮説）」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「第3に、距離が遠い買収の難しさは、統合の手間より先に、対象を評価する目が社内に足りないことにあると考えられる（仮説）」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「これは元の指標とは別物の編集部の簡易版で、研究で検証された方法ではない」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「シナジーの金額は接続の工数と時期から逆算して見積もる（」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「​確率は​いずれも​架空の​前提で、​研究から​推定した​値ではない」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「距離が遠いほど p の見積もりの幅は広がると考えられるので（仮説）、感応度は1点ではなく範囲で示すことになる」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「本稿で用いる数値は NBER 版と機械的に照合し、桁区切りの表記を除いて差が無いことを確かめた」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「AI×ファイナンス実務マスター講座は、AIで財務分析・モデルを作り、一次資料とExcelで検証するまでを講義動画と演習で学ぶ講座です」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「AIで作り、検証まで学ぶ8講座」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「M&Aの提案を社内で通すには、経営計画とのつながりを示し、買収で何を得るかという仮説と、うまくいかない場合の影響を、判断する人が比べられる形で示すことが土台になります」（https://www.florentyna.co.jp/blog/）
+  - 「小規模ならではの引き継ぐ価値の見つけ方、一部だけを譲る組み合わせ、廃業の時期から逆算して確かめる順番を取り上げます」（https://www.florentyna.co.jp/blog/）
+  - 「類似会社比較法（マルチプル法）とは、事業の内容が近い上場企業の株価などから倍率を求め、その倍率を対象の会社の利益などに当てはめて価値を推定する方法です」（https://www.florentyna.co.jp/blog/）
+  - 「小規模なM&Aでは、当事者どうしで話を進めることも多く、情報の漏れ、説明と実態の食い違い、代金や引継ぎをめぐる行き違いが起きることがあります」（https://www.florentyna.co.jp/blog/）
+- 一次情報の探し方：
+  - 「方法：業種別の記述統計と回帰、競争の指標と翌年の買収件数の回帰（いずれも相関の分析）」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「新規参入者の側では、同じ市場の新規株式公開（IPO）が1件多いと、同じ小分類の買収が約0.9%少ない関係があり（係数−0.00891、5%水準で有意）、全体・隣接・無関係では統計的に有意な関係は確認されなかった」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「BenaとLiの研究（2014年掲載）は、米国の1984〜2006年の合併で、特許で測った技術の重なりが大きい組み合わせほど買収が成立しやすいことを示した」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「掲載版の要旨によれば、この効果は製品市場でも重なる組み合わせでは小さく、事前に技術的なつながりがあった買い手は買収後に多くの特許を生んだ」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「S&Pの分類で遠くても、特許や人材では近いことがありうるからだ」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「有価証券報告書には「事業の内容」と「事業等のリスク」の記載項目がある」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「競合3〜5社の有価証券報告書の記載の変化を前年と比べ、新しい語のうち自社の記載と重なるものを数える（編集部の簡易版）」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「本稿はオンライン先行版の CC BY の PDF（University of Maryland の機関リポジトリ）を読み、ページは先行版の1〜22で示す」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「81.56%は案件単位、66.11%は買い手単位の統計で、業種内の平均」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「全体・隣接・無関係の IPO の係数は統計的に有意ではない」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「WP 版と掲載版の要旨では買収後の特許の記述が異なるので、本稿は掲載版の要旨に従う」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「会社の売却価格の目安は、決算書の数字を実態に合わせて直したうえで、年買法とEBITDA倍率法の2つで計算すると把握しやすくなります」（https://www.florentyna.co.jp/blog/）
+  - 「買収の案件は、仲介会社・FA、金融機関、税理士・会計士、公的な支援機関、マッチングサイト、自社からの直接打診など複数のチャネルから来ます」（https://www.florentyna.co.jp/blog/）
+  - 「社内の異動と外部の採用、少人数の始め方」（https://www.florentyna.co.jp/blog/）
+  - 「社内の異動と外部の採用の比べ方、兼務と専任の選び方、少人数で始めるときの役割の分け方について書いています」（https://www.florentyna.co.jp/blog/）
+- 失敗・落とし穴：
+  - 「この数字には2つの注意点がある」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「成功すれば4〜13年目に年9億円の増分FCF（3年遅れの分だけ小さいと仮定）、失敗すれば0」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「無関係の​分野の​買収は、​関連の​深い​買収より​失敗しやすいのですか」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「失敗談で語りたいのは、その後に何を変えたか」（https://www.florentyna.co.jp/blog/）
+  - 「起業の失敗談で読み手に残るのは、何が起きたかより、その後に何を変えたかだと考えています」（https://www.florentyna.co.jp/blog/）
+  - 「同じ失敗をくり返さないための3つの問いと、柳井正氏の『一勝九敗』、安岡正篤氏の「始終訓」から受け止めていることを書きました」（https://www.florentyna.co.jp/blog/）
+  - 「情報源ごとに分かることと扱いの注意を取り上げます」（https://www.florentyna.co.jp/blog/）
+  - 「リストが古くなる理由、更新の進め方、接触履歴に残したい項目と、情報の扱いの注意を取り上げます」（https://www.florentyna.co.jp/blog/）
+  - 「承継の前に確かめたい定めと、見直しの注意点を取り上げます」（https://www.florentyna.co.jp/blog/）
+  - 「主な種類と、使う際の注意点を取り上げます」（https://www.florentyna.co.jp/blog/）
+  - 「考え方の流れと、結果を大きく左右する前提、中小企業のM&Aで使うときの注意点を取り上げます」（https://www.florentyna.co.jp/blog/）
+  - 「引き継ぐものの整理、期間と関わり方の決め方、進め方の注意点をまとめました」（https://www.florentyna.co.jp/blog/）
+  - 「仕組みと、検討するときの注意点」（https://www.florentyna.co.jp/blog/）
+  - 「仕組みと、検討するときの注意点について書いています」（https://www.florentyna.co.jp/blog/）
+  - 「同業の上場企業の倍率を使う考え方と、注意したい点」（https://www.florentyna.co.jp/blog/）
+- 実例：
+  - 「北米の上場企業の技術買収を業種横断で調べた研究が示した、買い手の広がりと、距離を集計した案件の約6割が買い手の中核の外だったという結果」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「分類に意味があることを示す結果だが、「無関係」の買収先が買い手の事業と無縁だとまでは言えない」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「研究の相関が示すように、競合の動きと買収の時期が結びついているなら、買収は戦略の結果というより、時間に迫られた対応である場合がある」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「ここでの確率はすべて架空の前提で、研究の結果ではない」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「S&P の Non-tech の買い手を含めても結果は同様と表6の注にあるが、含めた場合の数値は示されていない」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「研究結果は各論文の対象・期間・方法の範囲で得られたもので、日本の個別企業・案件にそのまま当てはまるとは限りません」（https://otemachiprep.com/rs-193-tech-ma-expansion-outside-core/）
+  - 「記録する項目、振り返りの頻度、結果の生かし方を取り上げます」（https://www.florentyna.co.jp/blog/）
+  - 「考え方の流れと、結果を大きく左右する前提、中小企業のM&Aで使うときの注意点を取り上げます」（https://www.florentyna.co.jp/blog/）
+  - 「KPI（重要業績評価指標）は、利益や売上といった結果の数字に、どの行動や状態がつながっているかを分解して決めます」（https://www.florentyna.co.jp/blog/）
+  - 「簡易算定の結果の読み方と、数字だけでは分からない部分をまとめました」（https://www.florentyna.co.jp/blog/）
+  - 「決めていない段階で材料を集めておくことが、結果として、より広い選択肢を残します」（https://www.florentyna.co.jp/blog/）
 
 ## 鉱工業指数・生産指数の利用上の注意と作り方（県の年報の概要の頁・接続指数とリンク係数・年間補正の方法・ふくらまし・採用品目のカバー率・統計の担当者や研究者の解説・4-110）（how to use industrial production index base year linking annual revision weights coverage guide）
 - 文脈：推定
@@ -15351,11 +15464,11 @@
 
 ## 会社を網の目で見る調査報道の手法（関連会社・共通の住所や役員・登記代理人・名義の取締役・監査人の辞任などの危機の印・Graham Barrow・Reynolds Center・GIJN の書き手・4-110）（investigative journalism company network analysis shared addresses directors red flags auditor resignation）
 - 文脈：探し先
-- 手順・やり方：記載なし（読んだ30頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
-- 実例：記載なし（読んだ30頁・検索12回）
+- 手順・やり方：記載なし（読んだ25頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ25頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ25頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ25頁・検索12回）
+- 実例：記載なし（読んだ25頁・検索12回）
 
 ## 非公開の会社を記録で調べる調査報道の手順（IRE・Investigative Reporters and Editors のティップシート・裁判記録・登記の全件データの一括取得・規制当局の処分の頻度を同業と比べる・不動産の記録・4-111）（IRE tipsheet investigating private companies records court filings business registry bulk data regulatory violations）
 - 文脈：探し先
@@ -15808,11 +15921,11 @@
 
 ## 受け取ったデータの点検の手順（完全さ・重複・正確さ・整合・符号の一覧・Verification Handbook の後継と日本語の解説・GIJN・4-117）（verification handbook data quality completeness duplicates integrity check investigative）
 - 文脈：裏取り
-- 手順・やり方：記載なし（読んだ30頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
-- 実例：記載なし（読んだ30頁・検索12回）
+- 手順・やり方：記載なし（読んだ0頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ0頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ0頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ0頁・検索12回）
+- 実例：記載なし（読んだ0頁・検索12回）
 
 ## 貿易統計のミラー分析と食い違いの元（輸入CIF・輸出FOB・計上時点・相手国の帰属・再輸出・UN IMTS の編集の手引き・World Customs Journal・日本の財務省の説明・4-117）（mirror statistics bilateral trade asymmetry CIF FOB reconciliation method Comtrade）
 - 文脈：推定
@@ -17465,73 +17578,81 @@
 ## トレンドの折れ目（構造変化）の判定を少ない年数で決めない方法（折れ目の後の年数・2通りの推計を並べる・予測の当たりで比べる）（structural break detection short sample after break trend specification comparison forecast performance）
 - 文脈：突き合わせ・推定
 - 手順・やり方：
-  - 「ポリマス型人材は、AI成功のカギを握るのか」（https://www.cio.com/article/4106194/%E6%99%82%E7%B3%BB%E5%88%97%E4%BA%88%E6%B8%AC%E3%82%92%E3%80%8C%E5%BD%93%E3%81%A6%E3%82%8B%E3%80%8D%E3%82%88%E3%82%8A%E3%80%8C%E4%BD%BF%E3%81%88%E3%82%8B%E3%80%8D%E5%BD%A2%E3%81%AB%E3%81%99%E3%82%8B.html）
-  - 「しかし、これらの方法は、保険業界」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「１．年次データを使用した時系列回帰による予測方法」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「しかしながら、これらのマクロ的な予測方法は、企業が行う日々の生産活動やサービ」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「２．月次データを使用した時系列回帰による予測方法」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「「2.1 出国日本人の予測手法」と同様な方法によって、以下に交通事故死者数の」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「た重回帰分析手法も行ってみるというように、双方からアプローチするという方法がと」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「エージェントスキル：自律型 AI が変える最適化とサプライチェーンの未来」（https://www.docswell.com/s/mikiokubo/5X23G4-forecast）
-  - 「季節振幅が水準によらずほぼ一定なら加法型を用いる」（https://www.docswell.com/s/mikiokubo/5X23G4-forecast）
-  - 「月次データの年周期ならL=12、日次データの週周期ならL=7が典型である」（https://www.docswell.com/s/mikiokubo/5X23G4-forecast）
-  - 「加法型との優劣はrolling-originで決める」（https://www.docswell.com/s/mikiokubo/5X23G4-forecast）
-  - 「DeepAR：多数系列を共有する自己回帰型確率予測」（https://www.docswell.com/s/mikiokubo/5X23G4-forecast）
-  - 「T5型モデルは過去トークンから次トークンの分布を学習する」（https://www.docswell.com/s/mikiokubo/5X23G4-forecast）
-  - 「Transform er（T5）型」（https://www.docswell.com/s/mikiokubo/5X23G4-forecast）
-  - 「自動選択型の統計モデル：AutoETS・AutoCES・AutoTBATS・AutoMFLES」（https://www.docswell.com/s/mikiokubo/5X23G4-forecast）
+  - 「F66 統計の推計方法が変わると、数字はどれだけ動くのか？」（https://github.com/takayuki-0127）
+  - 「系列の段差の推定・接続の方法（平行移動・比率・三角修正）の比較」（https://github.com/takayuki-0127）
+  - 「地域の購買力（所得を消費者物価地域差指数で割る、世帯の型の重み、住居の重みの掃引）」（https://github.com/takayuki-0127）
+  - 「要因分解（住宅ストック・人口・世帯の小型化、LMDI）と都道府県パネル回帰（住宅・土地統計調査 2003〜2023年）」（https://github.com/takayuki-0127）
+  - 「集計データの要因分解（対称型シフト・シェアで都道府県の差を産業構成と産業内に分け、分散の説明割合と東京圏への集中を比較」（https://github.com/takayuki-0127）
+  - 「時系列クラスタリングと変化点（42魚種・65年の漁獲量の形を k-means で4つの型に分け、log 漁獲量の区分線形で変化点を BIC で推定、型別の減少の分解、漁業種類でも確認）」（https://github.com/takayuki-0127）
+  - 「階層型の動的因子モデル（一般職業紹介状況の都道府県別の月次〈1990〜2026年〉を全国＋7地方の因子に分解」（https://github.com/takayuki-0127）
+  - 「F155 分析の手順を変えると、答えはどこまで変わるか？」（https://github.com/takayuki-0127）
+  - 「初期3本の作り直し（回帰・クラスタリング・時系列予測を今の手順でやり直すと、9つの点のうち変わったのは3つ」（https://github.com/takayuki-0127）
+  - 「F171 人口ピラミッドの「形」は、いくつの型に分かれるか？」（https://github.com/takayuki-0127）
+  - 「前年比どうしのずれ相関（ブロック並べ替え）・Newey–West 回帰・グレンジャー因果・Bai–Perron 型の構造変化（日銀 API のマネタリーベース・M2・銀行の貸出、月次1998〜2026年」（https://github.com/takayuki-0127）
+  - 「F199 季節調整のやり方で、「景気の山」の時期は変わるのか？」（https://github.com/takayuki-0127）
+  - 「全国の影響率の20年の推移と、同じ県×年のパネルに差の差・県別トレンド・隣り合う県の比較・合成コントロールを当てた比較と検出力（影響率は1.6%→23.2%、雇用への効果はどの方法でもはっきりせず、見つけられる最小の差は通常の効果の7〜14倍）」（https://github.com/takayuki-0127）
+  - 「比べる群を作れない施策（大阪・関西万博と大阪府の日本人延べ宿泊者数）の効果を、前年比・中断時系列・合成対照・ベイズ構造時系列（CausalImpact 型）で比較、場所と時期のプラセボで方法を点検、周りの府県への波及、SQL Server 互換 SQL の DuckDB 照合、施策効果の報告ダッシュボード（架空の宿泊チェーン）」（https://github.com/takayuki-0127）
+  - 「売上の変化を KPI ツリーで分けるときの落とし穴（ツリーの切り方・分ける順番・構成）を、架空の書店のシミュレーション（シンプソンのパラドックス、シャープレイ値・LMDI）、家計調査の値段と量・構成と率の分解（4つの方法）、商業動態統計の全店と既存店で確認、SQL Server 互換 SQL の DuckDB 照合、KPI ツリーのダッシュボード（架空の書店）」（https://github.com/takayuki-0127）
 - 突き合わせ・推定：
-  - 「以上の結果から、2050年における65歳以上の人口割合を推定すると、y＝ａｘ＋ｂ」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「国立社会保障・人口問題研究所による推定は、単なるトレンド予測手法ではなく、」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「口を推計するためには、①基準人口、②将来生残率、③将来の出生率、④将来の出生」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「次に、指数回帰モデルによる推定を行ってみた」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「推定式は、ｙ＝ｂｅax すなわち、」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「表1.2.1 65歳以上の人口割合の年次推移（推定）」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「日本の将来人口推計については、コーホート要因法という精緻な要因データに基づき」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「どうであっただろうかを推定するため、以下に回帰分析による推定を行ってみることと」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「上記の推定式に基づき、出国日本人の月別推移を推定したのが、図2.1.3である」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「表2.2.4に基づき、交通事故死者数の月別推移を推定したのが、図2.2.3である」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「1)国立社会保障・人口問題研究所：日本の将来推計人口」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「検証データ上で、例えば二乗誤差を最小にする重みを求める」（https://www.docswell.com/s/mikiokubo/5X23G4-forecast）
-  - 「外れ値の影響は二乗誤差より小さく、中央値の推定に対応する」（https://www.docswell.com/s/mikiokubo/5X23G4-forecast）
-  - 「「Auto」は候補構造やパラメータを探索することであり、適切な検証分割・周期・評価指標まで自動的に保証するもの」（https://www.docswell.com/s/mikiokubo/5X23G4-forecast）
-  - 「検証窓数 rolling-originの起点数」（https://www.docswell.com/s/mikiokubo/5X23G4-forecast）
+  - 「公的統計で交絡をそろえた効果の検証もしています」（https://github.com/takayuki-0127）
+  - 「因果フォレスト・効果の異質性の検証（BLP・GATES）・プラセボ」（https://github.com/takayuki-0127）
+  - 「小地域推定（Fay–Herriot モデル・経験ベイズ）」（https://github.com/takayuki-0127）
+  - 「F45 将来人口の推計は、自分で再現できるか？」（https://github.com/takayuki-0127）
+  - 「シフトシェア（バーティク）操作変数・Rotemberg 重み・事前トレンドの検証」（https://github.com/takayuki-0127）
+  - 「F66 統計の推計方法が変わると、数字はどれだけ動くのか？」（https://github.com/takayuki-0127）
+  - 「系列の段差の推定・接続の方法（平行移動・比率・三角修正）の比較」（https://github.com/takayuki-0127）
+  - 「F89 最低賃金の効果、これまでの推定をまとめると？」（https://github.com/takayuki-0127）
+  - 「メタ分析（固定効果・ランダム効果・フォレストプロット）・推定値の選び方の感度・検出力」（https://github.com/takayuki-0127）
+  - 「区間打ち切りの生存分析（Turnbull 推定・区間尤度のパラメトリック・比例ハザード）」（https://github.com/takayuki-0127）
+  - 「階級別の度数からの分布の推定（区間の最尤推定・単調スプライン＋パレート、公表値との答え合わせ、階級の粗さとシミュレーション）」（https://github.com/takayuki-0127）
+  - 「推定のまとめ直し（6本の記事の23の推定を共通の単位に換算、都道府県パネルの再推定、比べ方ごとの整理）」（https://github.com/takayuki-0127）
+  - 「手法のまとめ直し（差の差・県境のペア比較・因果フォレスト・メタ分析の17の推定を共通の単位に換算し、使えた変動と検出力を比較）」（https://github.com/takayuki-0127）
+  - 「空間ブロック交差検証の見直し（地価・出生率・気温で4つのモデルをランダム・ブロック・都道府県ごと・緩衝帯で比較、これまでの記事の数字を横並び）」（https://github.com/takayuki-0127）
+  - 「規模の遷移行列（マルコフ連鎖）と2025年センサスでの予測検証、シフトシェア（農林業センサス 構造動態の相関表、2005〜2020年）」（https://github.com/takayuki-0127）
 - 一次情報の探し方：
-  - 「不規則変動の4つの要素から組み立てられた決定論的因果関係モデルが採用されている」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「政府や民間調査機関等が公表している各種統計データの中には、年次別データの他に、」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「法務省出入国管理統計によると、出国日本人数の年次別推移は、表2.1.1のとおりで」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「してきた安全対策の効果等が指摘されているが、一方で、警察庁統計では、発生から24」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「2)法務省：出入国管理統計 2001.」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「古典的な統計モデルから最新のAIモデルまで」（https://www.docswell.com/s/mikiokubo/5X23G4-forecast）
-  - 「季節ナイーブ法、指数平滑法、ARIMA、Theta法、Prophet、Croston法などの統計モデルから、LightGBM、XGBoost、CatBoostなどの機械学習モデル、DeepAR、Temporal Fusion Transformer、PatchTST、DLinearなどの深層学習モデル、Chronos、Chronos-Bolt、Chronos-2、Totoなどの時系列基盤モデルまで幅広く紹介します」（https://www.docswell.com/s/mikiokubo/5X23G4-forecast）
-  - 「CatBoost：順序付きターゲット統計により、カテゴリ変数のリークを抑えて処理する」（https://www.docswell.com/s/mikiokubo/5X23G4-forecast）
-  - 「自動選択型の統計モデル：AutoETS・AutoCES・AutoTBATS・AutoMFLES」（https://www.docswell.com/s/mikiokubo/5X23G4-forecast）
-  - 「AutoML実装名：ベースライン・統計・間欠需要」（https://www.docswell.com/s/mikiokubo/5X23G4-forecast）
-  - 「CatBoost：順序付きターゲット統計でリークを抑える」（https://www.docswell.com/s/mikiokubo/5X23G4-forecast）
-  - 「カテゴリ変数の符号化：リークを避けて統計量を作る」（https://www.docswell.com/s/mikiokubo/5X23G4-forecast）
-  - 「CatBoostのordered statisticsは、ランダム順序で当該行より前のデータだけからカテゴリ統計を作る」（https://www.docswell.com/s/mikiokubo/5X23G4-forecast）
-  - 「時系列では、未来時点のターゲットをカテゴリ統計へ混ぜないよう、時間順序をさらに守る必要がある」（https://www.docswell.com/s/mikiokubo/5X23G4-forecast）
-  - 「統計特徴量やD TW からクラスタID を作る 各学習窓内で再推定する」（https://www.docswell.com/s/mikiokubo/5X23G4-forecast）
+  - 「公的統計で交絡をそろえた効果の検証もしています」（https://github.com/takayuki-0127）
+  - 「その前は損害保険会社の保険数理グループで、統計を使って保険引受のリスクを分析していました」（https://github.com/takayuki-0127）
+  - 「統計検定2級・基本情報技術者」（https://github.com/takayuki-0127）
+  - 「看板記事（公的データ × 手法をくわしく）」（https://github.com/takayuki-0127）
+  - 「F21 公的統計の「いつもと違う動き」を自動で見つける」（https://github.com/takayuki-0127）
+  - 「F66 統計の推計方法が変わると、数字はどれだけ動くのか？」（https://github.com/takayuki-0127）
+  - 「F69 統計表の「-」は0なのか、欠測なのか？」（https://github.com/takayuki-0127）
+  - 「F93 PDF の統計表を機械で読むと、どれくらい間違えるか？」（https://github.com/takayuki-0127）
+  - 「PDF の表の抽出（13通り）の精度評価・検算の自動化・読み間違いの検出率」（https://github.com/takayuki-0127）
+  - 「F115 統計の公表値から、元のばらつきをどこまで復元できるか？」（https://github.com/takayuki-0127）
+  - 「要因分解（住宅ストック・人口・世帯の小型化、LMDI）と都道府県パネル回帰（住宅・土地統計調査 2003〜2023年）」（https://github.com/takayuki-0127）
+  - 「GAM と折れ線回帰（民営借家の家賃と都心・駅からの距離、住宅・土地統計調査 2018・2023年）」（https://github.com/takayuki-0127）
+  - 「財務省 貿易統計〈UN Comtrade 経由〉・IMF WEO・世界銀行、194か国×2000〜2024年）」（https://github.com/takayuki-0127）
+  - 「天候ショックの回帰（前年同月差、Newey–West）と業態・品目・曜日の比較、月の固定効果つき地域パネル（商業動態統計×気象庁 日別値、2014〜2026年）」（https://github.com/takayuki-0127）
+  - 「鉄道輸送統計調査 月次、2014〜2026年）」（https://github.com/takayuki-0127）
 - 失敗・落とし穴：
+  - 「選択バイアスの補正（Heckman の2段階、集計データ版）」（https://github.com/takayuki-0127）
+  - 「PDF の表の抽出（13通り）の精度評価・検算の自動化・読み間違いの検出率」（https://github.com/takayuki-0127）
+  - 「指数の式の比較（ラスパイレス・パーシェ・フィッシャーなど8つの式、固定基準と連鎖、代替バイアスのブートストラップ）」（https://github.com/takayuki-0127）
+  - 「テストの前の期間の値で調整する CUPED を差の差・回帰調整・層別と比較（SSDSE 1,729市区町村の模擬テストと架空サービスのシミュレーション）、前の期間の長さ・新規の割合・ウィンザー化、テスト中の値で調整する落とし穴、SQL Server 互換 SQL の照合と必要日数の計算ツール」（https://github.com/takayuki-0127）
+  - 「売上の変化を KPI ツリーで分けるときの落とし穴（ツリーの切り方・分ける順番・構成）を、架空の書店のシミュレーション（シンプソンのパラドックス、シャープレイ値・LMDI）、家計調査の値段と量・構成と率の分解（4つの方法）、商業動態統計の全店と既存店で確認、SQL Server 互換 SQL の DuckDB 照合、KPI ツリーのダッシュボード（架空の書店）」（https://github.com/takayuki-0127）
+  - 「集計の SQL でよくある誤り21個（JOIN の行の増え方・NULL・COUNT DISTINCT・日付と時間帯・ウィンドウ関数の範囲・整数の割り算）をわざと書き、商業動態統計と架空のネット書店の注文データ（シミュレーション）を DuckDB・SQLite に入れて、合計のずれと7つのテスト（照合・粒度・NULL・期間の網羅・小さなデータでの答え合わせ・値の範囲・エンジン間の一致）で見つかるかを確認、SQL Server 互換 SQL、集計チェック画面（架空の書店）」（https://github.com/takayuki-0127）
+  - 「共通ビューの書き間違いは照合では見つからない」（https://github.com/takayuki-0127）
+  - 「大きな誤りはすべて見つかり、+15%は消費者物価で9割・家計調査で2割（ふだんの揺れの差）」（https://github.com/takayuki-0127）
   - 「特に、予測時点では利用できない情報を誤って利用する「データリーク」について、実務上の注意点を整理します」（https://www.docswell.com/s/mikiokubo/5X23G4-forecast）
   - 「係数1-β/2によりCroston法の正のバイアス」（https://www.docswell.com/s/mikiokubo/5X23G4-forecast）
   - 「同じ誤りをするモデルを増やしても改善しない」（https://www.docswell.com/s/mikiokubo/5X23G4-forecast）
 - 実例：
+  - 「繰り返し売買法（Case–Shiller）・ヘドニック指数との比較・築年の補正」（https://github.com/takayuki-0127）
+  - 「新旧の市町村の対応表（廃置分合の記録からのレコードリンケージ）・按分・扱い方による結果の違い」（https://github.com/takayuki-0127）
+  - 「複数の事例をそろえたイベントスタディ・プラセボの帯・回復の基準の比較」（https://github.com/takayuki-0127）
+  - 「F117 調査の回答率が下がると、結果はどれだけずれるか？」（https://github.com/takayuki-0127）
+  - 「架空のスーパーで作った9本（KPI〜引き継ぎ）を、各回の結果ファイルから集めた63個の数字とコードの点検で振り返り、素朴なやり方と採用したやり方を同じものさしで比較、1枚の振り返りの報告を自動で作成（架空の会社）」（https://github.com/takayuki-0127）
+  - 「日本損害保険協会の上位10事故と事故ごとの調査結果（2012〜2025年度、35事故）を、建設工事費デフレーターと住宅数で割り引き、事前に書いた計画（PLAN.md）に沿って比較」（https://github.com/takayuki-0127）
+  - 「1つだけ直し忘れると照合で見つかるのは8割で、合計を変えない定義の直し忘れはすり抜け、境目のケースを入れた答え合わせは95%を見つけた」（https://github.com/takayuki-0127）
+  - 「2001・2004年の高いケースは実績の扱いで+0〜+9%と幅があった」（https://github.com/takayuki-0127）
+  - 「各フォルダにデータ・コード・図・結果と「このデータで言えないこと」まで」（https://github.com/takayuki-0127）
+  - 「Playground S6E10（航空会社の満足度予測、2026年10月）：結果は締め切り（10/31）後に記載」（https://github.com/takayuki-0127）
+  - 「時系列データでは，パラメータに構造変化すなわちパラメータ値の変化が生じる可能性がある．たとえばオイルショックやバブル崩壊は変数間の相互関係を変えるため，パラメータ値の変化を引き起こしうる．仮に構造変化があったならば，こうしたパラメータ値のヘカを考慮したうえでモデルを推定しないと，誤ったモデルを推定していることになり，推定結果に歪みが生じる．」（https://note.com/keisei_akiya/n/nbc9d5a5cc487）
   - 「後の推移にダイレクトな変化を及ぼすような場合、例えば、出国日本人の年次別推移に基」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
   - 「これらの事例をみると、いずれも人為的な要因により大きく変」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
   - 「リックな動向を加味した推移予測をどう行えばよいのか、事例を用いながら、数量化理論」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
   - 「以上の結果から、2050年における65歳以上の人口割合を推定すると、y＝ａｘ＋ｂ」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「例えば、メーカーなどは需要予測に」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「例えば、スーパーなど」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「ばよいのか、具体的な事例を用いながら、以下に紹介する」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「すると、以下のような回帰分析結果が得られる」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「表2.1.4 回帰分析結果」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「表2.1.5 年次別の回帰分析実行結果」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「表2.2.3 回帰分析結果」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「表2.2.4 年次別の回帰分析実行結果」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「本論文では、具体的な事例を用いて、数量化理論Ⅰ類と呼ばれる多変量解析手法を用」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「それらの手法のさらにきめ細かい活用事例等については、別の機会」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「予測結果を業務上の意思決定や計画立案につなげたい方」（https://www.docswell.com/s/mikiokubo/5X23G4-forecast）
 
 ## 報道機関が「独自に検証できていない」と断る作法と、その数字の扱い（通信社の配信の断り書き・他社報道の引用・未確認の印）（news agency could not independently verify attribution practice handling unverified figures）
 - 文脈：手順・やり方

@@ -1,0 +1,684 @@
+{
+ "name": "BISON S.A.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-02T14:54:40.990009+00:00",
+ "official_url": "https://bison-chuck.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "New clamping solutions – premium clamping starts here!",
+    "url": "https://bison-chuck.com/en-uk/",
+    "pass": 1
+   },
+   {
+    "quote": "Empowered by precision",
+    "url": "https://bison-chuck.com/en-uk/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision and durability you can rely on",
+    "url": "https://bison-chuck.com/en-uk/",
+    "pass": 1
+   },
+   {
+    "quote": "We are one of the world’s leading manufacturers of highest quality technological tooling and workholding for the metal working industry. For over 70 years, we’ve been providing our clients from over 60 global markets with",
+    "url": "https://bison-chuck.com/en-uk/",
+    "pass": 1
+   },
+   {
+    "quote": "European, durable and high-quality products, including: manual and power lathe chucks, cylinders, precision",
+    "url": "https://bison-chuck.com/en-uk/",
+    "pass": 1
+   },
+   {
+    "quote": "manufactured using advanced technologies. You can be confident that the solutions you choose are produced and delivered by unquestioned experts and industry leaders trusted by thousands of customers.",
+    "url": "https://bison-chuck.com/en-uk/",
+    "pass": 1
+   },
+   {
+    "quote": "quality, durability, precision and reliability.",
+    "url": "https://bison-chuck.com/en-uk/",
+    "pass": 1
+   },
+   {
+    "quote": "At our 7.5 acre factory in Bialystok, Poland, we manufacture cast iron, produce castings, harden, grind and machine products. Each of them is thoroughly controlled by BISON experts before it reaches the market.",
+    "url": "https://bison-chuck.com/en-uk/",
+    "pass": 1
+   },
+   {
+    "quote": "We do not compromise on the quality of our products, materials and technologies used. Our products meet DIN, ISO and ANSI standards. We have implemented the ISO 9001 certified quality management system.",
+    "url": "https://bison-chuck.com/en-uk/",
+    "pass": 1
+   },
+   {
+    "quote": "We provide solutions that you can be sure of.",
+    "url": "https://bison-chuck.com/en-uk/",
+    "pass": 1
+   },
+   {
+    "quote": "We are not looking for cheap solutions – we put trust in the proven resources, knowledge and skills of the BISON team. 100% of our manufacturing is done within the European Union.",
+    "url": "https://bison-chuck.com/en-uk/",
+    "pass": 1
+   },
+   {
+    "quote": "The durability and accuracy of our products is an investment that begins to pay back from day one. Discover our offers and see for yourself:",
+    "url": "https://bison-chuck.com/en-uk/",
+    "pass": 1
+   },
+   {
+    "quote": "Reliable and solid clamping is one of the foundations of an effective machining process.",
+    "url": "https://bison-chuck.com/en-uk/",
+    "pass": 1
+   },
+   {
+    "quote": "It guarantees the highest precision, but also significantly increases the quality and efficiency of production. That is why the choice of reliable clamping technology plays such an important role in the work of any professional who cannot afford to compromise while choosing unproven solutions – regardless of whether they operate in the automotive, medical, aviation or steel industry.",
+    "url": "https://bison-chuck.com/en-uk/",
+    "pass": 1
+   },
+   {
+    "quote": "At BISON SA we offer only clamping solutions that you can trust without worrying about their durability, precision and reliability.",
+    "url": "https://bison-chuck.com/en-uk/",
+    "pass": 1
+   },
+   {
+    "quote": "We provide the highest quality tooling, tailored to the needs of the most demanding projects.",
+    "url": "https://bison-chuck.com/en-uk/",
+    "pass": 1
+   },
+   {
+    "quote": "“Okuma Europe GmbH recommends BISON clamping solutions as recommendable equipment for CNC machines. BISON Brand products offer high accuracy and repeatability of clamping for precise machining. BISON products meet Okuma’s standards.”",
+    "url": "https://bison-chuck.com/en-uk/",
+    "pass": 1
+   },
+   {
+    "quote": "We strive to constantly develop and thus provide our clients with top-shelf solutions, which is why we highly value cooperation with the best in the industry.",
+    "url": "https://bison-chuck.com/en-uk/partners-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Fabryka Obrabiarek Precyzyjnych AVIA S.A.",
+    "url": "https://bison-chuck.com/en-uk/partners-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Reliable and solid clamping is one of the foundations of an effective machining process.",
+    "url": "https://bison-chuck.com/en-uk/competences-3/",
+    "pass": 1
+   },
+   {
+    "quote": "It guarantees the highest precision, but also significantly increases the quality and efficiency of production. That is why the choice of reliable clamping technology plays such an important role in the work of any professional who cannot afford to compromise while choosing unproven solutions – regardless of whether they operate in the automotive, medical, aviation or steel industry.",
+    "url": "https://bison-chuck.com/en-uk/competences-3/",
+    "pass": 1
+   },
+   {
+    "quote": "At BISON SA we offer only clamping solutions that you can trust without worrying about their durability, precision and reliability.",
+    "url": "https://bison-chuck.com/en-uk/competences-3/",
+    "pass": 1
+   },
+   {
+    "quote": "We provide the highest quality tooling, tailored to the needs of the most demanding projects.",
+    "url": "https://bison-chuck.com/en-uk/competences-3/",
+    "pass": 1
+   },
+   {
+    "quote": "of the global leaders in the production of professional tooling for machining.",
+    "url": "https://bison-chuck.com/en-uk/about-bison-2/",
+    "pass": 1
+   },
+   {
+    "quote": "We also provide engineering services and design of manufacturing equipment and processes for machining.",
+    "url": "https://bison-chuck.com/en-uk/about-bison-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Our products, marked with the BISON brand, are world-renowned for",
+    "url": "https://bison-chuck.com/en-uk/about-bison-2/",
+    "pass": 1
+   },
+   {
+    "quote": "the highest standard of design, production, durability, quality and precision.",
+    "url": "https://bison-chuck.com/en-uk/about-bison-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Behind the highest quality of our products lie an extremely long service life, accuracy, functionality and the trust of our customers.",
+    "url": "https://bison-chuck.com/en-uk/about-bison-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Empowered by precision",
+    "url": "https://bison-chuck.com/en-uk/about-bison-2/",
+    "pass": 1
+   },
+   {
+    "quote": "For years we have been producing manual and power lathe chucks, machine vises, milling fixtures and VDI toolholders delivered in dimensions according to the individual customers’ needs. We guarantee high product parameters thanks to",
+    "url": "https://bison-chuck.com/en-uk/about-bison-2/",
+    "pass": 1
+   },
+   {
+    "quote": "at every stage of production.",
+    "url": "https://bison-chuck.com/en-uk/about-bison-2/",
+    "pass": 1
+   },
+   {
+    "quote": "our production process",
+    "url": "https://bison-chuck.com/en-uk/about-bison-2/",
+    "pass": 1
+   },
+   {
+    "quote": "The entire production process takes place",
+    "url": "https://bison-chuck.com/en-uk/about-bison-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Thanks to this, at every stage – from the casting to the final finish – we know everything about our products and are able to guarantee their highest quality and",
+    "url": "https://bison-chuck.com/en-uk/about-bison-2/",
+    "pass": 1
+   },
+   {
+    "quote": "over them. In the Białystok factory we produce cast iron, heat treat and grind products. Each of them, before it enters the market, is carefully controlled by our experts.",
+    "url": "https://bison-chuck.com/en-uk/about-bison-2/",
+    "pass": 1
+   },
+   {
+    "quote": "improve our production processes,",
+    "url": "https://bison-chuck.com/en-uk/about-bison-2/",
+    "pass": 1
+   },
+   {
+    "quote": "and it is how we meet expectations of the most demanding projects.",
+    "url": "https://bison-chuck.com/en-uk/about-bison-2/",
+    "pass": 1
+   },
+   {
+    "quote": "when it comes to the quality of our products, materials and technologies used. The condition for marking a product with the BISON brand is strict control and compliance with all quality standards. Our products meet DIN, ISO and ANSI standards. We have also implemented a certified quality management system ISO 9001.",
+    "url": "https://bison-chuck.com/en-uk/about-bison-2/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "We are one of the world’s leading manufacturers of highest quality technological tooling and workholding for the metal working industry. For over 70 years, we’ve been providing our clients from over 60 global markets with",
+    "url": "https://bison-chuck.com/en-uk/",
+    "pass": 1
+   },
+   {
+    "quote": "manufactured using advanced technologies. You can be confident that the solutions you choose are produced and delivered by unquestioned experts and industry leaders trusted by thousands of customers.",
+    "url": "https://bison-chuck.com/en-uk/",
+    "pass": 1
+   },
+   {
+    "quote": "At our 7.5 acre factory in Bialystok, Poland, we manufacture cast iron, produce castings, harden, grind and machine products. Each of them is thoroughly controlled by BISON experts before it reaches the market.",
+    "url": "https://bison-chuck.com/en-uk/",
+    "pass": 1
+   },
+   {
+    "quote": "We are not looking for cheap solutions – we put trust in the proven resources, knowledge and skills of the BISON team. 100% of our manufacturing is done within the European Union.",
+    "url": "https://bison-chuck.com/en-uk/",
+    "pass": 1
+   },
+   {
+    "quote": "It guarantees the highest precision, but also significantly increases the quality and efficiency of production. That is why the choice of reliable clamping technology plays such an important role in the work of any professional who cannot afford to compromise while choosing unproven solutions – regardless of whether they operate in the automotive, medical, aviation or steel industry.",
+    "url": "https://bison-chuck.com/en-uk/",
+    "pass": 1
+   },
+   {
+    "quote": "It guarantees the highest precision, but also significantly increases the quality and efficiency of production. That is why the choice of reliable clamping technology plays such an important role in the work of any professional who cannot afford to compromise while choosing unproven solutions – regardless of whether they operate in the automotive, medical, aviation or steel industry.",
+    "url": "https://bison-chuck.com/en-uk/competences-3/",
+    "pass": 1
+   },
+   {
+    "quote": "We also provide engineering services and design of manufacturing equipment and processes for machining.",
+    "url": "https://bison-chuck.com/en-uk/about-bison-2/",
+    "pass": 1
+   },
+   {
+    "quote": "over them. In the Białystok factory we produce cast iron, heat treat and grind products. Each of them, before it enters the market, is carefully controlled by our experts.",
+    "url": "https://bison-chuck.com/en-uk/about-bison-2/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "History - Bison S.A. - Workholding technology — History - Bison S.A. - Workholding technology Bison S.A. https://bison-chuck.com > history-2",
+    "url": "https://bison-chuck.com/en-uk/history-2/",
+    "pass": 3
+   },
+   {
+    "quote": "History - Bison — History - Bison Bison S.A. https://bison-chuck.com > history",
+    "url": "https://bison-chuck.com/en-us/history/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Bison S.A. | LinkedIn Bison S.A. | LinkedIn LinkedIn https://pl.linkedin.com > bison-sa",
+    "url": "https://pl.linkedin.com/company/bison-sa",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "BISON S.A. (@BisonChuck) - Facebook BISON S.A. (@BisonChuck) - Facebook Facebook https://www.facebook.com > ... > Public figure > Producer",
+    "url": "https://www.facebook.com/BisonChuck/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://bison-chuck.com/en-uk/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bison-chuck.com/en-uk/partners-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bison-chuck.com/en-uk/competences-3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bison-chuck.com/en-uk/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bison-chuck.com/en-uk/about-bison-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bison-chuck.com/wp-content/uploads/2026/09/EN-PL-NEW-2026-03.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://bison-chuck.com/en-uk/competences-3/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://bison-chuck.com/en-uk/partners-2/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.bisonenergy.net/index.php?m=home&c=View&a=index&aid=600",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://solarjournal.jp/information/56785/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyodonewsprwire.jp/release/202507071779",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bisonbrothers.net/?m=home&c=View&a=index&aid=352",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=9391",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://sirmit-rso.com/bison/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=9136",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.facebook.com/bisonjobs/posts/calling-all-job-seekers-dreaming-of-teaching-in-japan-make-it-a-reality-with-bis/1104503285050055/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://spec-evo.fandom.com/wiki/Japanese_Bison",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/M._Bison",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960abZU5js-41TS3BhtQpcxkQwzfPTblHI7HGOmSdX2CaMpTZExo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factory-twin.com/casestudies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ds.com/insights/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bison-jacks.com/blog/customers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bisoncommerce.com/blog/same-product-new-revenue-why-white-label-works",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/brave-bison/__tCil7rmu30CNADM8eP-WbhTmMsrYDFO5wjiCTph3Y3s",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://bullfincher.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/bison-ventures",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pl.linkedin.com/company/bison-sa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BisonChuck/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BISON S.A. 日本 導入",
+   "results": [
+    "https://www.bisonenergy.net/index.php?m=home&c=View&a=index&aid=600",
+    "https://solarjournal.jp/information/56785/",
+    "https://kyodonewsprwire.jp/release/202507071779",
+    "https://bisonbrothers.net/?m=home&c=View&a=index&aid=352",
+    "https://www.shizenenergy.net/2022/12/16/investment/",
+    "https://www.linkedin.com/posts/bisonenergygroup_bison-energy-2026-solar-activity-7477511230866251776-lIuI",
+    "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E3%83%90%E3%82%A4%E3%82%BD%E3%83%B3",
+    "https://enehub.jp/news/bison-energy%E6%9D%B1%E4%BA%AC%E3%82%AC%E3%82%B9%E3%81%A8%E8%93%84%E9%9B%BB%E6%89%80%E3%81%AE%E9%9B%BB%E5%8A%9B%E9%81%8B%E7%94%A8%E5%A5%91%E7%B4%84%E3%82%92%E7%B7%A0%E7%B5%90/",
+    "https://www.wantedly.com/companies/company_9540554/post_articles/907902",
+    "https://sirmit-rso.com/bison/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BISON S.A. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=9391",
+    "https://sirmit-rso.com/bison/",
+    "https://bison-chuck.com/en-uk/history-2/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=9136",
+    "https://www.wantedly.com/companies/company_9540554/post_articles/923352",
+    "https://www.bisonenergy.net/index.php?m=home&c=Lists&a=index&tid=82",
+    "https://bisonbrothers.net/",
+    "https://www.bison.co.jp/policy/",
+    "https://algomatic.jp/news/release_ma_bison_20230601/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BISON S.A. Japan",
+   "results": [
+    "https://www.facebook.com/bisonjobs/posts/calling-all-job-seekers-dreaming-of-teaching-in-japan-make-it-a-reality-with-bis/1104503285050055/",
+    "https://spec-evo.fandom.com/wiki/Japanese_Bison",
+    "https://bison-chuck.com/en-uk/history-2/",
+    "https://en.wikipedia.org/wiki/M._Bison",
+    "https://pnwag.net/u-s-bison-trying-to-get-into-japan/",
+    "https://www.tokyo-zoo.net/en/ueno/encyclopedia/american-bison/index.html",
+    "https://bisonsa.com/en",
+    "https://bisonsa.com/en/about",
+    "https://www.bison.co.jp/",
+    "https://www.bisonenergy.net/index.php?lang=ja"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "BISON S.A. manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960abZU5js-41TS3BhtQpcxkQwzfPTblHI7HGOmSdX2CaMpTZExo",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.3ds.com/insights/customer-stories",
+    "https://www.bison-jacks.com/blog/customers/",
+    "https://markforged.com/resources/case-studies",
+    "https://www.hpe.com/us/en/customer-case-studies.html",
+    "https://www.rzsoftware.com/case-studies",
+    "https://www.focusedonmachining.com/customer-case-studies",
+    "https://www.athenaswc.com/case-studies/",
+    "https://www.casestudies.com/company/codeless-platforms/case-study/bison-machinery-ltd-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BISON S.A. white label OR reseller OR partner program",
+   "results": [
+    "https://www.bisoncommerce.com/blog/same-product-new-revenue-why-white-label-works",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://webinone.com/reseller-program",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://wayfront.com/features/resellers",
+    "https://getquantic.com/become-white-label-software-reseller/",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://suitedash.com/white-label-business-software/",
+    "https://bidscube.com/blog/how-to-choose-white-label-reseller-program/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BISON S.A. founded funding employees revenue",
+   "results": [
+    "https://bison-chuck.com/en-us/history/",
+    "https://tracxn.com/d/companies/brave-bison/__tCil7rmu30CNADM8eP-WbhTmMsrYDFO5wjiCTph3Y3s",
+    "https://bullfincher.io/",
+    "https://www.crunchbase.com/organization/bison-ventures",
+    "https://www.bison.vc/",
+    "https://pitchbook.com/profiles/company/542268-73",
+    "https://www.zoominfo.com/c/bison-innovative-products/6752051",
+    "https://fundmomentum.vc/blog/bison-ventures-160m-fund-ii-physical-ai-2026",
+    "https://www.linkedin.com/company/bison-usa-corp",
+    "https://www.owler.com/company/bisonog"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com BISON S.A.",
+   "results": [
+    "https://note.com/domuttlia3000/n/n74656294b2f7?hl=en",
+    "https://note.com/bonmoko_3/n/nedc754b80241?hl=en",
+    "https://note.com/domuttlia3000/n/nae13a9e5d5f3?hl=en",
+    "https://note.com/yasujinrai/n/ndb849ebed075?hl=en",
+    "https://note.com/domuttlia3000/n/n09d4e850cf1d?hl=en",
+    "https://note.com/rokujokazuma/n/nec7bb5fffcf1?hl=en",
+    "https://note.com/saburo15/n/n679151365bc7?hl=en",
+    "https://note.com/domuttlia3000/n/nbc73bf4366a0?hl=en",
+    "https://note.com/denndenn/n/n2ce70498f7e1",
+    "https://note.com/dahlia_mars/n/n119f406cb1b7?hl=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com BISON S.A.",
+   "results": [
+    "https://x.com/BisonInsights",
+    "https://x.com/pg_bison",
+    "https://x.com/PeterBrannen1/status/2089713010772197759",
+    "https://x.com/thebluepennant/status/2126480736287076647",
+    "https://x.com/paranoidream/status/2126621313272017057",
+    "https://x.com/PLsocialists",
+    "https://x.com/matt_larsen9",
+    "https://x.com/jja1d3n",
+    "https://x.com/GulteOfficial/status/1979868794202861914",
+    "https://x.com/inc_bison"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com BISON S.A.",
+   "results": [
+    "https://pl.linkedin.com/company/bison-sa",
+    "https://www.linkedin.com/company/bison-usa-corp",
+    "https://fr.linkedin.com/company/bison-italia-srl",
+    "https://ph.linkedin.com/in/nel-emilio-bison-663027267",
+    "https://uk.linkedin.com/company/bison-uk-ltd",
+    "https://sa.linkedin.com/company/bison-transport-inc-?trk=products_details_guest_organization_name",
+    "https://za.linkedin.com/in/pieter-van-niekerk-ca-sa-29628264",
+    "https://www.linkedin.com/company/tecnomec-agricola-sa-de-cv",
+    "https://ph.linkedin.com/in/kent-paul-bison-5329601b4"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com BISON S.A.",
+   "results": [
+    "https://www.facebook.com/BisonChuck/",
+    "https://www.facebook.com/groups/LivingQuartersHorseTrailersForum/posts/29097311726576801/",
+    "https://www.facebook.com/p/Bison-Adventure-SA-61589419622135/",
+    "https://www.facebook.com/nationaltrailersource/posts/brand-new-3h-8-lq-for-less-than-50k-check-out-this-2024-bison-competitor-sa-with/760405532779979/",
+    "https://www.facebook.com/Akancor/posts/bison-sa-2000-4000-1-1-one-way-%E0%B8%A3%E0%B8%B2%E0%B8%84%E0%B8%B2-%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B8%95%E0%B9%89%E0%B8%99-260-290-%E0%B8%9A%E0%B8%B2%E0%B8%97-%E0%B9%80%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%B1%E0%B9%89%E0%B8%99-%E0%B8%81%E0%B8%B1%E0%B8%9A-%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%AA%E0%B8%A7%E0%B8%A2-%E0%B8%A3%E0%B8%B2/779076654246914/",
+    "https://www.facebook.com/klasterEVOLUMA/posts/gzw-tech-w-bison-sa-precision-manufacturing-wejd%C5%BA-na-wy%C5%BCszy-poziom-produkcji-roz/1156048560263724/",
+    "https://www.facebook.com/bisonjobs/videos/day-1-opening-doors-to-new-opportunities-in-guam-our-aspiring-guam-bound-skilled/2075034359863574/",
+    "https://www.facebook.com/bisonjobs/posts/700000-followers-and-counting-from-all-of-us-at-bison-management-corporation-tha/1582819830551729/",
+    "https://www.facebook.com/bisonjobs/videos/getting-ready-for-a-new-journey-one-step-at-a-time-last-friday-november-20-2026/1681654316692415/",
+    "https://www.facebook.com/bisonjobs/videos/700000-followers-and-counting-from-all-of-us-at-bison-management-corporation-tha/1414568313669374/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BISON S.A. note 社長",
+   "results": [
+    "https://note.com/mitoyojinji/n/n0f040055371b",
+    "https://note.com/alphadrive_diary/m/m96a77a00636b",
+    "https://x.com/sadaaki",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/neonankiti/m/m1b869c24c8cd/hashtag/68426",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://note.com/topic/business",
+    "https://www.wantedly.com/companies/company_1284824/post_articles/483167",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BISON S.A. X 投稿",
+   "results": [
+    "https://x.com/NatlParkService/status/1785286597300105317",
+    "https://www.youtube.com/@BisonSA",
+    "https://www.youtube.com/watch?v=Cn4M8mhqMUE",
+    "https://www.reddit.com/r/BeybladeX/comments/1x7kup2/valor_bison_bison_burrow_quick_review/",
+    "https://sports.yahoo.com/articles/buccaneers-under-fire-wild-post-035819808.html",
+    "http://twitter.com/search?q=%23Bison%3E",
+    "https://www.facebook.com/nationalparkservice/posts/sharing-the-landscape-with-bison-requires-a-sense-of-awareness-more-than-anythin/1075244227976566/",
+    "https://www.genome.jp/virushostdb/297284",
+    "https://x.com/i/communities/2038631102995485056",
+    "https://bisonsa.com/en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部23頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部23頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部23頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部23頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部23頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部23頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部23頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部23頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部23頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部23頁・検索12回）"
+ }
+}
