@@ -1264,7 +1264,7 @@
   - www.meti.go.jp と 調査会社：品目の重なり 5/8（62%）
   - note.com と www.meti.go.jp：品目の重なり 5/13（38%）
   - note.com と service.xenobrain.jp：品目の重なり 3/10（30%）
-  - 調査会社 と www.riskmonster.co.jp：品目の重なり 2/8（25%）
+  - www.riskmonster.co.jp と 調査会社：品目の重なり 2/8（25%）
   - note.com と 調査会社：品目の重なり 3/12（25%）
 
 ## 出どころが1か所だけの欄（裏が薄い。穴埋めの検索の対象・4-23）

@@ -1,0 +1,384 @@
+{
+ "name": "Nova Carbon",
+ "aliases": [],
+ "context": "旧営業リスト｜Recycled Carbon Fiber / Composite Feedstock｜未接触",
+ "researched_at": "2026-12-02T02:47:59.816338+00:00",
+ "official_url": "https://nova-carbon.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Products built for industrial integration",
+    "url": "https://nova-carbon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Re-aligned tapes, oriented mats and preforms, intermediate formats compatible with infusion, prepreg, and thermoforming.",
+    "url": "https://nova-carbon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Nova Carbon® products enable our partners to prototype and qualify lightweight parts with predictable processing, consistent fiber orientation, and reliable mechanical performance.",
+    "url": "https://nova-carbon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Boat hulls and interiors (light furniture, panels), molded composite parts (hatches, covers, protections), and potential for racing boats using recycled materials.",
+    "url": "https://nova-carbon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A multidisciplinary team of engineers, PhDs and industry experts with decades of experience in advanced materials, composites and industrial processes — working together to make carbon fiber circular.",
+    "url": "https://nova-carbon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Nova Carbon® is proud to collaborate with leading partners across industry, research and investment.",
+    "url": "https://nova-carbon.com/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Products built for industrial integration",
+    "url": "https://nova-carbon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A multidisciplinary team of engineers, PhDs and industry experts with decades of experience in advanced materials, composites and industrial processes — working together to make carbon fiber circular.",
+    "url": "https://nova-carbon.com/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://nova-carbon.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://nova-carbon.com/images/logos/1773095150-alpine.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://nova-carbon.com/images/logos/1773095151-safran.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://nova-carbon.com/images/logos/1773095151-grand_large.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://nova-carbon.com/images/logos/1773095150-mer_concept.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.justwatch.com/us/tv-show/nova",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nvcc.edu/admissions/apply/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nvcc.edu/about/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nvcc.edu/academics/online/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.justwatch.com/us/tv-show/nova",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nvcc.edu/admissions/apply/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nvcc.edu/about/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nvcc.edu/academics/online/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.justwatch.com/us/tv-show/nova",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nvcc.edu/admissions/apply/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nvcc.edu/about/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nvcc.edu/academics/online/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.justwatch.com/us/tv-show/nova",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nvcc.edu/admissions/apply/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nvcc.edu/about/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nvcc.edu/academics/online/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Nova Carbon 日本 導入",
+   "results": [
+    "https://www.justwatch.com/us/tv-show/nova",
+    "https://www.nvcc.edu/admissions/apply/",
+    "https://www.nvcc.edu/about/index.html",
+    "https://www.nvcc.edu/academics/online/",
+    "https://www.pbs.org/wgbh/nova/",
+    "https://www.nvcc.edu/index.html",
+    "https://www.nvcc.edu/student-resources/technology/sis/index.html",
+    "https://catalog.nvcc.edu/",
+    "https://www.nvcc.edu/academics/programs/index.html",
+    "https://www.nvcc.edu/academics/schedule/index.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Nova Carbon 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.justwatch.com/us/tv-show/nova",
+    "https://www.nvcc.edu/admissions/apply/",
+    "https://www.nvcc.edu/about/index.html",
+    "https://www.nvcc.edu/academics/online/",
+    "https://www.pbs.org/wgbh/nova/",
+    "https://www.nvcc.edu/index.html",
+    "https://www.nvcc.edu/student-resources/technology/sis/index.html",
+    "https://catalog.nvcc.edu/",
+    "https://www.nvcc.edu/academics/programs/index.html",
+    "https://www.nvcc.edu/academics/schedule/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Nova Carbon Japan",
+   "results": [
+    "https://www.justwatch.com/us/tv-show/nova",
+    "https://www.nvcc.edu/admissions/apply/",
+    "https://www.nvcc.edu/about/index.html",
+    "https://www.nvcc.edu/academics/online/",
+    "https://www.pbs.org/wgbh/nova/",
+    "https://www.nvcc.edu/index.html",
+    "https://www.nvcc.edu/student-resources/technology/sis/index.html",
+    "https://catalog.nvcc.edu/",
+    "https://www.nvcc.edu/academics/programs/index.html",
+    "https://www.nvcc.edu/academics/schedule/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Nova Carbon manufacturing customer case study",
+   "results": [
+    "https://www.justwatch.com/us/tv-show/nova",
+    "https://www.nvcc.edu/admissions/apply/",
+    "https://www.nvcc.edu/about/index.html",
+    "https://www.nvcc.edu/academics/online/",
+    "https://www.pbs.org/wgbh/nova/",
+    "https://www.nvcc.edu/index.html",
+    "https://www.nvcc.edu/student-resources/technology/sis/index.html",
+    "https://catalog.nvcc.edu/",
+    "https://www.nvcc.edu/academics/programs/index.html",
+    "https://www.nvcc.edu/academics/schedule/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Nova Carbon white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Nova Carbon founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Nova Carbon",
+   "results": [
+    "https://www.nvcc.edu/index.html",
+    "https://www.nvcc.edu/student-resources/technology/sis/index.html",
+    "https://catalog.nvcc.edu/",
+    "https://www.justwatch.com/us/tv-show/nova",
+    "https://www.nvcc.edu/admissions/apply/",
+    "https://www.nvcc.edu/academics/programs/index.html",
+    "https://www.nvcc.edu/about/index.html",
+    "https://www.nvcc.edu/academics/online/",
+    "https://www.nvcc.edu/academics/schedule/index.html",
+    "https://www.pbs.org/wgbh/nova/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com Nova Carbon",
+   "results": [
+    "https://www.nvcc.edu/index.html",
+    "https://www.nvcc.edu/student-resources/technology/sis/index.html",
+    "https://catalog.nvcc.edu/",
+    "https://www.justwatch.com/us/tv-show/nova",
+    "https://www.nvcc.edu/admissions/apply/",
+    "https://www.nvcc.edu/academics/programs/index.html",
+    "https://www.nvcc.edu/about/index.html",
+    "https://www.nvcc.edu/academics/online/",
+    "https://www.nvcc.edu/academics/schedule/index.html",
+    "https://www.pbs.org/wgbh/nova/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com Nova Carbon",
+   "results": [
+    "https://www.nvcc.edu/index.html",
+    "https://www.nvcc.edu/student-resources/technology/sis/index.html",
+    "https://catalog.nvcc.edu/",
+    "https://www.justwatch.com/us/tv-show/nova",
+    "https://www.nvcc.edu/admissions/apply/",
+    "https://www.nvcc.edu/academics/programs/index.html",
+    "https://www.nvcc.edu/about/index.html",
+    "https://www.nvcc.edu/academics/online/",
+    "https://www.nvcc.edu/academics/schedule/index.html",
+    "https://www.pbs.org/wgbh/nova/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com Nova Carbon",
+   "results": [
+    "https://www.nvcc.edu/index.html",
+    "https://www.nvcc.edu/student-resources/technology/sis/index.html",
+    "https://catalog.nvcc.edu/",
+    "https://www.justwatch.com/us/tv-show/nova",
+    "https://www.nvcc.edu/admissions/apply/",
+    "https://www.nvcc.edu/academics/programs/index.html",
+    "https://www.nvcc.edu/about/index.html",
+    "https://www.nvcc.edu/academics/online/",
+    "https://www.nvcc.edu/academics/schedule/index.html",
+    "https://www.pbs.org/wgbh/nova/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Nova Carbon note 社長",
+   "results": [
+    "https://www.justwatch.com/us/tv-show/nova",
+    "https://www.nvcc.edu/admissions/apply/",
+    "https://www.nvcc.edu/about/index.html",
+    "https://www.nvcc.edu/academics/online/",
+    "https://www.pbs.org/wgbh/nova/",
+    "https://www.nvcc.edu/index.html",
+    "https://www.nvcc.edu/student-resources/technology/sis/index.html",
+    "https://catalog.nvcc.edu/",
+    "https://www.nvcc.edu/academics/programs/index.html",
+    "https://www.nvcc.edu/academics/schedule/index.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Nova Carbon X 投稿",
+   "results": [
+    "https://www.justwatch.com/us/tv-show/nova",
+    "https://www.nvcc.edu/admissions/apply/",
+    "https://www.nvcc.edu/about/index.html",
+    "https://www.nvcc.edu/academics/online/",
+    "https://www.pbs.org/wgbh/nova/",
+    "https://www.nvcc.edu/index.html",
+    "https://www.nvcc.edu/student-resources/technology/sis/index.html",
+    "https://catalog.nvcc.edu/",
+    "https://www.nvcc.edu/academics/programs/index.html",
+    "https://www.nvcc.edu/academics/schedule/index.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部16頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部16頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部16頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部16頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部16頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部16頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部16頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部16頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部16頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部16頁・検索12回）"
+ }
+}

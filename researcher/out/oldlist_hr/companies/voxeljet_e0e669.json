@@ -1,0 +1,1370 @@
+{
+ "name": "voxeljet",
+ "aliases": [],
+ "context": "旧営業リスト｜AM/Composite AM/DfAM｜未接触",
+ "researched_at": "2026-12-02T03:10:24.510843+00:00",
+ "official_url": "https://www.voxeljet.com/",
+ "identified_by": "search:ddgs:google:voxeljet",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$353,000",
+    "url": "https://prospeo.io/c/voxeljet-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$2,800,000",
+    "url": "https://prospeo.io/c/voxeljet-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Paul-Lenz-Straße 1a, Friedberg, Bayern 86316, DE",
+    "url": "https://prospeo.io/c/voxeljet-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1999",
+    "url": "https://prospeo.io/c/voxeljet-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Industrial 3D Printer Systems | Binder Jetting | ExOne",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Direct Polymer Printing",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "View all 3D printers",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printers Sand Casting S-Max",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printers-Sand Casting-VX4000",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printers_Sand Casting_S-Print Pro",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printers Investment casting VX1000 PMMA",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printers_Polymer Printing_VX1000 HSS",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Customized 3D printing systems for specific production requirements and applications.",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printers_Tailored systems",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "All 3D printing solutions at a glance",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Sand 3D Printing",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "products, global services and",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial 3D printing,",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "engineered for production.",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "ExOne builds the binder jetting systems that bring metal casting, sand, ceramics and polymers from digital design to finished part — for foundries, series production and everything in between.",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "With decades of engineering experience, we don’t just supply printers: we deliver faster time to part, lower tooling costs and design freedom that conventional manufacturing can’t match — turning complex ideas into reliable, repeatable output.",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "From selecting the right machine and material to surface treatment and full process integration, we support you across the entire process chain — and where standard systems reach their limits, we engineer the solution to fit.",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "As pioneers of industrial binder jetting, we have been developing patented 3D printing systems for sand, metal, ceramics, and plastics for more than three decades. From compact laboratory units to the S-9000 – the largest binder jetting system in the world – we continuously set the technological benchmark for our industry.",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "With hundreds of systems installed in foundries as well as automotive and aerospace production lines, our engineers know the requirements of every industry. We support you from process integration, maintenance trainings all the way to stable series production.",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "With locations across Germany, North America, and Asia as well as a worldwide partner and service network, we stay close to your markets. Short response times, local support, and global best practices – all from a single source.",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial 3D Printing Systems for maximum productivity",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "On-Demand 3D Printing of prototypes and smaller series",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "3D printed molds and cores for Lightweight construction",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Reaching the perfect prototype before series production: the British foundry BCP relies on 3D printed sand molds and cores not only for electric motor housings.",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "大型機「S-Max Pro」と新型「S-Print Pro」を展開",
+    "url": "https://news.sharelab.jp/3dp-news/ir/djk-exone-sand-3d-printer-260915/",
+    "pass": 3
+   },
+   {
+    "quote": "第一実業が取り扱う主な製品の一つが、産業用大型砂型3Dプリンター「S-Max Pro」である",
+    "url": "https://news.sharelab.jp/3dp-news/ir/djk-exone-sand-3d-printer-260915/",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、2026年発売の次世代砂型3Dプリンター「S-Print Pro」もラインアップする",
+    "url": "https://news.sharelab.jp/3dp-news/ir/djk-exone-sand-3d-printer-260915/",
+    "pass": 3
+   },
+   {
+    "quote": "S-Print Proは、試作開発や小ロット生産、中型サイズの砂型造型などを想定しており、高精度な造型と柔軟な材料対応によって、開発スピードの向上や工程効率化を支援する",
+    "url": "https://news.sharelab.jp/3dp-news/ir/djk-exone-sand-3d-printer-260915/",
+    "pass": 3
+   },
+   {
+    "quote": "産業用大型砂型3Dプリンター「S-Max Pro」出典：第一実業株式会社",
+    "url": "https://news.sharelab.jp/3dp-news/ir/djk-exone-sand-3d-printer-260915/",
+    "pass": 3
+   },
+   {
+    "quote": "次世代砂型3Dプリンター「S-Print Pro」（2026年発売）出典：第一実業株式会社",
+    "url": "https://news.sharelab.jp/3dp-news/ir/djk-exone-sand-3d-printer-260915/",
+    "pass": 3
+   },
+   {
+    "quote": "Sermoon D3/Pro［Creality］",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "XiP Pro[Nexa3D]",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "TruPrint 2000[TRUMPF]",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "Infinity X2 Pro［Microboards Technology Inc］",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "X1 25PRO",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "UltiMaker S7 Pro Bundle[UltiMaker]",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "MfgPro230 xS［XYZプリンティング］",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "PartProシリーズ【XYZプリンティング】",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "ProJet1200［3D Systems］",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "ProJet2500/2500W［3D Systems］",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "ProJet3500［3D Systems］",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "Raise3D pro2［RAISE3D］",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "uPrint SE Plus[Stratasys]",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.djk.co.jp/3dprinter.html",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.keyence.co.jp/products/3d-printers/3d-printers/",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "https://markforged.com/jp/3d-printers",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "ProX SLS 6100",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "https://canon.jp/biz/product/indtech/3dpsolution/3dsystems/lineup/resin-powder/sls6100",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "無断転用禁止（Unauthorized copying prohibited.）",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "Direct Polymer Printing",
+    "url": "https://www.exone.com/en/press-releases/exone-global-holdings-unifies-exone-and-voxeljet/",
+    "pass": 3
+   },
+   {
+    "quote": "View all 3D printers",
+    "url": "https://www.exone.com/en/press-releases/exone-global-holdings-unifies-exone-and-voxeljet/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printers Sand Casting S-Max",
+    "url": "https://www.exone.com/en/press-releases/exone-global-holdings-unifies-exone-and-voxeljet/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printers-Sand Casting-VX4000",
+    "url": "https://www.exone.com/en/press-releases/exone-global-holdings-unifies-exone-and-voxeljet/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printers_Sand Casting_S-Print Pro",
+    "url": "https://www.exone.com/en/press-releases/exone-global-holdings-unifies-exone-and-voxeljet/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printers Investment casting VX1000 PMMA",
+    "url": "https://www.exone.com/en/press-releases/exone-global-holdings-unifies-exone-and-voxeljet/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printers_Polymer Printing_VX1000 HSS",
+    "url": "https://www.exone.com/en/press-releases/exone-global-holdings-unifies-exone-and-voxeljet/",
+    "pass": 3
+   },
+   {
+    "quote": "Customized 3D printing systems for specific production requirements and applications.",
+    "url": "https://www.exone.com/en/press-releases/exone-global-holdings-unifies-exone-and-voxeljet/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printers_Tailored systems",
+    "url": "https://www.exone.com/en/press-releases/exone-global-holdings-unifies-exone-and-voxeljet/",
+    "pass": 3
+   },
+   {
+    "quote": "All 3D printing solutions at a glance",
+    "url": "https://www.exone.com/en/press-releases/exone-global-holdings-unifies-exone-and-voxeljet/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrial 3D Printer Systems | Binder Jetting | ExOne",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive manufacturing",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial 3D printing,",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "With decades of engineering experience, we don’t just supply printers: we deliver faster time to part, lower tooling costs and design freedom that conventional manufacturing can’t match — turning complex ideas into reliable, repeatable output.",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "As pioneers of industrial binder jetting, we have been developing patented 3D printing systems for sand, metal, ceramics, and plastics for more than three decades. From compact laboratory units to the S-9000 – the largest binder jetting system in the world – we continuously set the technological benchmark for our industry.",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "With hundreds of systems installed in foundries as well as automotive and aerospace production lines, our engineers know the requirements of every industry. We support you from process integration, maintenance trainings all the way to stable series production.",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial 3D Printing Systems for maximum productivity",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace supplies expert TITAL relies on PMMA 3D printing for investment casting patterns for titanium and aluminium, learn why.",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "3D printing and formwork construction in perfection. For a museum in the Black Forest, ExOne sets new standards for additive manufacturing in architecture.",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "One-piece design only possible with binder jetting eliminated the process step of gluing core parts together while also increasing yield since gas pockets caused by core gum no longer caused defects. Production is also faster as post-processing is reduced since the printed impeller has no drafts and up to 480 cores can be printed in one 24-hour process.",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "How new additive 3D manufacturing processes are advancing tomorrow’s aircraft design. The aircraft of the future are getting lighter and lighter. At the same time, production efficiency and manufacturing speed are increasingly becoming the focus of aircraft manufacturers and their suppliers. With no restrictions on individualization, lightweight construction and demanding or complex geometries.",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "In addition to industrial 3D printers, we also offer parts supply on request.",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial 3D Printers",
+    "url": "https://www.exone.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "INDUSTRIAL X3/X5/X7［Markforged］",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.exone.com/en/press-releases/exone-global-holdings-unifies-exone-and-voxeljet/",
+    "pass": 3
+   },
+   {
+    "quote": "Additive manufacturing",
+    "url": "https://www.exone.com/en/press-releases/exone-global-holdings-unifies-exone-and-voxeljet/",
+    "pass": 3
+   },
+   {
+    "quote": ", a U.S.-based industrial technology investment firm, today announces that",
+    "url": "https://www.exone.com/en/press-releases/exone-global-holdings-unifies-exone-and-voxeljet/",
+    "pass": 3
+   },
+   {
+    "quote": "“Our customers and partners will experience ongoing stability and consistency as we move forward,” said Eric Bader. “In bringing together ExOne’s leadership in digital sand casting and voxeljet’s capabilities in large-format industrial printing supporting sand and investment casting, our focus is to leverage our joined strengths, preserve reliability, and deliver new growth.”",
+    "url": "https://www.exone.com/en/press-releases/exone-global-holdings-unifies-exone-and-voxeljet/",
+    "pass": 3
+   },
+   {
+    "quote": "“We are thrilled to bring together two of the most respected names in industrial binder-jet and large-format additive manufacturing,” said Whitney Haring-Smith. “ExOne and voxeljet each bring unique strengths and customer relationships. Under a single ownership and with unified leadership, we intend to accelerate innovation and deepen customer commitment.”",
+    "url": "https://www.exone.com/en/press-releases/exone-global-holdings-unifies-exone-and-voxeljet/",
+    "pass": 3
+   },
+   {
+    "quote": "“I am honored to join the board of the new holding company,” said Rudolf Franz. “Both ExOne and voxeljet have set new standards for decades now by transforming casting applications through additive manufacturing. Reuniting the founders and pioneers of 3D sand printing is an exciting new step.”",
+    "url": "https://www.exone.com/en/press-releases/exone-global-holdings-unifies-exone-and-voxeljet/",
+    "pass": 3
+   },
+   {
+    "quote": "additive-manufacturing network",
+    "url": "https://www.exone.com/en/press-releases/exone-global-holdings-unifies-exone-and-voxeljet/",
+    "pass": 3
+   },
+   {
+    "quote": "designed for growth and resilience. Together, ExOne and voxeljet have deployed more than 500 industrial 3D printers with customers on every inhabited continent. The strategy leverages complementary technology portfolios, shared R&D, optimized operational 3d printing solutions, and cross-selling opportunities across both customer bases.",
+    "url": "https://www.exone.com/en/press-releases/exone-global-holdings-unifies-exone-and-voxeljet/",
+    "pass": 3
+   },
+   {
+    "quote": "Anzu Partners is an investment firm focused on clean-tech, industrial, and life-science technology companies with transformative potential. The firm partners with entrepreneurial teams to commercialize innovation through capital, strategic support, operational expertise, and global connectivity. As of 2024, Anzu Partners manages approximately $1 billion in assets.",
+    "url": "https://www.exone.com/en/press-releases/exone-global-holdings-unifies-exone-and-voxeljet/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial 3D Printers",
+    "url": "https://www.exone.com/en/press-releases/exone-global-holdings-unifies-exone-and-voxeljet/",
+    "pass": 3
+   },
+   {
+    "quote": "Voxeljet stands at the leading edge of the industrializa -",
+    "url": "https://www.postprocess.com/wp-content/uploads/2019/08/Case-Study-3D-Metal-Surface-Finishing-Voxeljet-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "tion of additive manufacturing for the high-performance",
+    "url": "https://www.postprocess.com/wp-content/uploads/2019/08/Case-Study-3D-Metal-Surface-Finishing-Voxeljet-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Machinery Manufacturing",
+    "url": "https://prospeo.io/c/voxeljet-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Plastic Parts, Metal Casting, 3D-Printing-Solutions, Enormous Building Speed At Low Running Costs, Plastic Parts For Investment Casting, Large Scale Additive Manufacturing, Molds For Casting, Molds With Dimensons Of 4X2X1 Meters, Sand Cores, Sand Molds, Powder Binder Jetting",
+    "url": "https://prospeo.io/c/voxeljet-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "voxeljet is a leading manufacturer of 3D printing systems for industrial applications and is specialized on Powder-Binder-Jetting of plastic, sand and ceramics. Our 3D printing systems offer building volumes of up to 4,000x2,000x1,000 mm. Additionally, we operate service centers in Germany, USA, India and China for the on-demand production of 3D printed molds and models.",
+    "url": "https://prospeo.io/c/voxeljet-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "By offering tremendous printing speeds including our large capacities in our service centres we are able to generate quick turn-around and serial manufacturing capability.",
+    "url": "https://prospeo.io/c/voxeljet-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Functional models for various industries such as automotive or sporting goods industry",
+    "url": "https://prospeo.io/c/voxeljet-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "The Industrial Dwellings Society (1885) Limited",
+    "url": "https://prospeo.io/c/voxeljet-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "第一実業、ExOneと国内販売代理店契約を締結―voxeljetと合わせ砂型3Dプリンターの提案体制を強化 | 業務用3Dプリンターのポータルサイト ShareLab – ShareLab NEWS",
+    "url": "https://news.sharelab.jp/3dp-news/ir/djk-exone-sand-3d-printer-260915/",
+    "pass": 3
+   },
+   {
+    "quote": "第一実業、ExOneと国内販売代理店契約を締結―voxeljetと合わせ砂型3Dプリンターの提案体制を強化",
+    "url": "https://news.sharelab.jp/3dp-news/ir/djk-exone-sand-3d-printer-260915/",
+    "pass": 3
+   },
+   {
+    "quote": "総合機械商社の第一実業株式会社は、産業用3Dプリンティングソリューションを展開する株式会社ExOneと、砂型3Dプリンターの日本国内における販売代理店契約を締結した",
+    "url": "https://news.sharelab.jp/3dp-news/ir/djk-exone-sand-3d-printer-260915/",
+    "pass": 3
+   },
+   {
+    "quote": "第一実業は2019年、ドイツのvoxeljet社と販売代理店契約を締結し、日本国内で砂型3Dプリンターの販売および技術サポートを展開してきた",
+    "url": "https://news.sharelab.jp/3dp-news/ir/djk-exone-sand-3d-printer-260915/",
+    "pass": 3
+   },
+   {
+    "quote": "これを受けて関係各社で協議を進めた結果、第一実業が両ブランドの日本国内における販売窓口を担当することで合意し、今回のExOneとの販売代理店契約に至った",
+    "url": "https://news.sharelab.jp/3dp-news/ir/djk-exone-sand-3d-printer-260915/",
+    "pass": 3
+   },
+   {
+    "quote": "産業用大型砂型3Dプリンター「S-Max Pro」出典：第一実業株式会社",
+    "url": "https://news.sharelab.jp/3dp-news/ir/djk-exone-sand-3d-printer-260915/",
+    "pass": 3
+   },
+   {
+    "quote": "次世代砂型3Dプリンター「S-Print Pro」（2026年発売）出典：第一実業株式会社",
+    "url": "https://news.sharelab.jp/3dp-news/ir/djk-exone-sand-3d-printer-260915/",
+    "pass": 3
+   },
+   {
+    "quote": "NTTデータXAM、日本軽金属と戦略的パートナーシップ契約を締結 ― 金属AM事業におけるエンドツーエンドの体制を構築",
+    "url": "https://news.sharelab.jp/3dp-news/ir/djk-exone-sand-3d-printer-260915/",
+    "pass": 3
+   },
+   {
+    "quote": "voxeljet社が完全自動化3Dプリントを自動車産業の量産に導入 | CAD Japan.com（大塚商会）",
+    "url": "https://www.cadjapan.com/news/2023/d20230606_03.html",
+    "pass": 3
+   },
+   {
+    "quote": "[株式会社スリーディー・システムズ・ジャパン]",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "Lasermeister 100Aシリーズ [株式会社ニコン]",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "JAM-5200EBM[日本電子株式会社]",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "S3DPシリーズ／GEMシリーズ[エス.ラボ株式会社]",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "REP-BOX Ⅱ[株式会社ルナクラフト]",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "FS-190LCD[株式会社エフティ・ファインテックプロダクト]",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "L-DEVO® [株式会社フュージョンテクノロジー]",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "G-ZERO L1[株式会社グーテンベルク]",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "SILICOM（シリコム）[ホッティーポリマー株式会社]",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "Creality K1 MAX FDM［株式会社サンステラ］",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "LAMDAシリーズ［日本電産マシンツール］",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "【業種別】3Dプリンターの導入事例と今後の展望",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "【業種別】3Dプリンターの導入事例と今後の展望_TOP",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "国内では第一実業株式会社が同社の製品を取り扱っています",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "VX2000を販売する第一実業株式会社では、自転車の部品に使用されるウォータージャケット、ポンプハウジング、航空機の扉などが製品実例として挙げられています",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京都千代田区神田駿河台四丁目6番地 御茶ノ水ソラシティ17階",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "本サイトは、Zenken株式会社が2020年11月調査時点での情報をもとに制作・運営しています",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "1980年代の日本なら、その辺の中小企業が、頑張って作っていただろうな",
+    "url": "https://note.com/vast_stork7878/n/nda3ec966f645",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Tripo AI、約687億円を調達 生成AIで「実用可能な3Dモデル」を数秒で生成へ",
+    "url": "https://news.sharelab.jp/3dp-news/ir/djk-exone-sand-3d-printer-260915/",
+    "pass": 3
+   },
+   {
+    "quote": "生成AIによる3Dモデル生成技術を開発するTripo AIは2026年9月1日、シリーズBおよびシリーズB+の資金調達ラウンドで、総額約30億元（2026年9月…",
+    "url": "https://news.sharelab.jp/3dp-news/ir/djk-exone-sand-3d-printer-260915/",
+    "pass": 3
+   },
+   {
+    "quote": "Les Aqueducs B3, 535 Route des Lucioles, 06560 Sophia Antipolis, France",
+    "url": "https://www.postprocess.com/wp-content/uploads/2019/08/Case-Study-3D-Metal-Surface-Finishing-Voxeljet-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "voxeljet Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/voxeljet-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At voxeljet",
+    "url": "https://prospeo.io/c/voxeljet-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/voxeljet-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Our 3D printing systems can be adjusted and optimised on various ceramic materials in close cooperation with the customer as part of a tailoring project.",
+    "url": "https://prospeo.io/c/voxeljet-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/voxeljet-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/voxeljet-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of voxeljet?",
+    "url": "https://prospeo.io/c/voxeljet-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "voxeljet generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/voxeljet-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/voxeljet-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/voxeljet-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does voxeljet have?",
+    "url": "https://prospeo.io/c/voxeljet-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/voxeljet-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "第一実業、ExOneと国内販売代理店契約を締結―voxeljetと合わせ砂型3D... — Sep 15, 2026 · ExOneとvoxeljet、両ブランドの国内販売窓口に 第一実業は2019年、ドイツのvoxeljet社と販売代理店契約を締結し、日本国内で砂型3Dプリンターの販売および技術サポートを展開してきた。",
+    "url": "https://news.sharelab.jp/3dp-news/ir/djk-exone-sand-3d-printer-260915/",
+    "pass": 3
+   },
+   {
+    "quote": "voxeljet社が完全自動化3Dプリントを自動車産業の量産に導入 | CAD Ja... — Jun 1, 2023 · voxeljet社が完全自動化3Dプリントを自動車産業の量産に導入 2023年 6月 6日 voxeljet社 2023年6月1日 voxeljet社は2023年6月1日、Loramendi社と共同で軽金属鋳造用の無機砂中子を自動的に大量生産するプロセスとシステムを開発・実装したことを発表した。",
+    "url": "https://www.cadjapan.com/news/2023/d20230606_03.html",
+    "pass": 3
+   },
+   {
+    "quote": "voxeljet、完全自動3Dプリントを自動車業界の量産に導入 — Jun 2, 2023 · voxeljetのVX1300-X 3Dプリンターと完全自動化された取り出しソリューション、Loramendiによるコアの硬化用マイクロ波を備えた製造ラインは、BMWの高性能エンジン向けに特化し、高性能で革新的なソリューションを提供します。このケースのほか、voxeljetはハレ16のD23ブースで、他の産業用3D ...",
+    "url": "https://3druck.com/ja/ケーススタディ/voxeljetは自動車産業の量産において完全自動の3dプリン-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Voxeljet - ナムウィキ — Oct 15, 2026 · Voxeljetの装置は基本的な材料の体積が非常に大きいほうだったので、材料を変えるのは難しいことでした。 VX200はコンパクトなシステムなので、素材を自由に変更しながら様々な研究や試験、生産ができる柔軟な装備として開かれている。",
+    "url": "https://ja.namu.wiki/w/Voxeljet",
+    "pass": 3
+   },
+   {
+    "quote": "産業用3Dプリンター大手ExOne社と販売代理店契約を締結 ～鋳造プロセ... — Sep 7, 2026 · 今後は、voxeljetおよびExOneの砂型3Dプリンティング技術を活用し、日本国内における鋳造プロセスの効率化、短納期化、設計自由度の向上に貢献します。 特に、試作開発、少量多品種生産、大型鋳物向けの砂型造形など、顧客ニーズに応じた提案を強化します。",
+    "url": "https://www.djk.co.jp/news/detail.html?itemid=673&dispmid=3878",
+    "pass": 3
+   },
+   {
+    "quote": "「voxeljet」の代理店・取扱店 - indexPro — indexProが提供する、代理店検索サイトです。「voxeljet」の製品を取り扱っている代理店・取扱店の情報をご提供します。",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8437",
+    "pass": 3
+   },
+   {
+    "quote": "「voxeljet AG」の代理店1社 注目ランキング【2026年】| Metoree — voxeljet AGの代理店を全国1社 (第一実業等) 掲載中。実際の口コミ・ランキング・評価から比較・お選び頂けます。上場している代理店には、第一実業などがあります。2026年10月時点でのvoxeljet AGの代理店の注目ランキングは、1位: 第一実業です。",
+    "url": "https://metoree.com/companies/673/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "voxeljetの製品情報一覧 - indexPro — voxeljetの製品情報や代理店・取扱店に関するページです。電子部品、産業部品、アプリケーション製品を探すなら国内約4700社の情報を収録している日本最大の電子・産業部品ポータルサイトindexProにお任せください。",
+    "url": "https://www.indexpro.co.jp/SearchProduct/16503",
+    "pass": 3
+   },
+   {
+    "quote": "voxeljetの業務用3Dプリンター・VX2000の強みVOXELJETモデル、販売、オークション、募集、営業所、販売代理店、サ...環境機械・産業機械の輸入販売｜株式会社サナース — Sep 28, 2023 · VX2000を製造するドイツのvoxeljet社は、20年以上にわたりさまざまなタイプの3Dプリンターを販売している会社です。このページではVX2000の特徴やスペックなどをまとめています。工業用3Dプリンターの導入を検討している方は、ぜひ参考にしてください。 VOXELJETモデル、販売、オークション、募集、営業所、販売代理店、サービスおよび修理, 充実した設備と機能で効率的な機械選定が可能 株式会社サナースの木更津マシンパークは、千葉県木更津市に位置する環境機械のショールームです。敷地面積1万平方メートルの広大な施設内には、パーツセンターとQCセンターの機能がございます。",
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "pass": 3
+   },
+   {
+    "quote": "VOXELJETモデル、販売、オークション、募集、営業所、販売代理店、サ... — VOXELJETモデル、販売、オークション、募集、営業所、販売代理店、サービスおよび修理,",
+    "url": "https://www.machinetools.com/ja/brands/voxeljet",
+    "pass": 3
+   },
+   {
+    "quote": "voxeljet - Wikipedia — voxeljet AG, which is based in Friedberg (Bayern) near Augsburg (Germany), is a manufacturer of industrial 3D printing systems. The company has been listed on the Nasdaq since 2020, and previously listed on the New York Stock Exchange since its IPO in 2013.",
+    "url": "https://en.wikipedia.org/wiki/Voxeljet",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial 3D printing on demand | voxeljet — Whether polymer models, plastic patterns or molds and cores for metal casting or finished castings, right through to effective outsourced industrial production of small and medium-sized component and sand mold series. voxeljet is at your side worldwide as a reliable on-demand 3D printing service. As a pioneer and world-leading manufacturer of professio",
+    "url": "https://www.voxeljet.com/3d-parts-on-demand/",
+    "pass": 3
+   },
+   {
+    "quote": "ExOne Global Holdings Unifies ExOne and voxeljet — Oct 23, 2025 · Anzu Partners combines ExOne and voxeljet under ExOne Global Holdings, creating a single binder jetting group for sand, polymer and ceramic printing.",
+    "url": "https://www.exone.com/en/press-releases/exone-global-holdings-unifies-exone-and-voxeljet/",
+    "pass": 3
+   },
+   {
+    "quote": "Voxeljet - ナムウィキ — Oct 15, 2026 · Voxeljet AGは、ドイツの アウグスブルク 近くのフリードベルクにある3D印刷システムの製造会社です。 同社は2013年 IPO 以来、 ニューヨーク証券取引所 にも登載された。 Voxeljet AGは、印刷システムの発展のための様々な研究を進めており、国内、海外を対象に鉄製鋳造モデルや型枠などのオーダー ...",
+    "url": "https://ja.namu.wiki/w/Voxeljet",
+    "pass": 3
+   },
+   {
+    "quote": "3D-Drucker Hersteller für die Industrie | voxeljet — Die voxeljet-Familie der 3D-Drucker für die Industrie umfasst die komplette Produktpalette vom kompakten Modell bis hin zu vollautomatisierbaren 3D-Produktionsanlagen.",
+    "url": "https://www.voxeljet.de/???-????/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies and Customer References | voxeljet — voxeljet Case Studies Whether in design, individualization, lightweight construction, bionics or in iterative product evolution. Additive manufacturing goes beyond the limits of what is currently possible. When these possibilities meet fascinating new ideas, innovative products are created that have the potential to change our world.",
+    "url": "https://www.voxeljet.com/additive-manufacturing/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Surface Finishing Metal 3D Printed Part for Voxeljet — CUSTOMER SPOTLIGHT CUSTOMER SPOTLIGHT THE SITUATION Voxeljet stands at the leading edge of the industrializa-tion of additive manufacturing for the high-performance enterprise sector. And for Voxeljet, that edge requires a smooth finish. With decades of experience in investment casting, Voxeljet created a 3D printed mold of a turbo",
+    "url": "https://www.postprocess.com/wp-content/uploads/2019/08/Case-Study-3D-Metal-Surface-Finishing-Voxeljet-2.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: voxeljet boosts customer satisfaction with SAP ... — The solution from SAP provided a single, user-friendly platform that integrated seamlessly with voxeljet's existing SAP ERP system. This enabled sales and service teams across the globe to collaborate effectively and share real-time information on orders and quotes. The implementation resulted in increased customer satisfaction, high",
+    "url": "https://www.casestudies.com/company/sap/case-study/voxeljet-increasing-customer-satisfaction-with-sap-hybris-cloud-for-customer",
+    "pass": 3
+   },
+   {
+    "quote": "Sculptures for Munich's Westpark via 3D printing | voxeljet — Westpark-Clouds Artful 3D printing Fabian Hess and Mitra Wakil create the Westpark-Clouds. voxeljet prints molds for an aluminum sculpture of a new residential area in Munich.",
+    "url": "https://www.voxeljet.com/additive-manufacturing/case-studies/art-and-design/artistic-3d-printing-for-munichs-westpark/",
+    "pass": 3
+   },
+   {
+    "quote": "Voxeljet Features Liberty Pattern Company in In-Depth Case Study — Nov 6, 2025 · Liberty Pattern is honored to be the focus of a recent case study by Voxeljet, a global leader in industrial 3D printing solutions. The article explores how our team is using cutting-edge additive manufacturing to enhance traditional sand-casting processes, reduce lead times, and improve precision in patternmaking.",
+    "url": "https://libertypattern.com/general/voxeljet/",
+    "pass": 3
+   },
+   {
+    "quote": "voxeljet Revenue, Funding & Valuation — voxeljet has revenue of $37,800,000, estimated valuation of $120,800,000, $2,800,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/voxeljet-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Voxeljet 2026 Company Profile: Valuation, Funding & Investors ...voxeljet - Financials - Quarterly Resultsvoxeljet - Financials - Annual ReportsVoxeljet - 2025 Company Profile, Team, Funding & Competitors ...Voxeljet — Company Profile | The Company CheckVoxeljet - Overview, News & Similar companies | ZoomInfo.com — Voxeljet FAQs When was Voxeljet founded? Voxeljet was founded in 1999. Where is Vox",
+    "url": "https://pitchbook.com/profiles/company/59096-98",
+    "pass": 3
+   },
+   {
+    "quote": "voxeljet - Financials - Quarterly Results — Johannes Pesch Director Business Development +49 (821) 7483 - 172 johannes.pesch@voxeljet.de",
+    "url": "https://investor.voxeljet.com/financials/quarterly-results/default.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "voxeljet - Financials - Annual Reports — Shareholders can request a hard copy of the complete audited financial statements free of charge by e-mail to investorrelations@voxeljet.de.",
+    "url": "https://investor.voxeljet.com/financials/annual-reports/default.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "Voxeljet - 2025 Company Profile, Team, Funding & Competitors ...Voxeljet — Company Profile | The Company CheckVoxeljet - Overview, News & Similar companies | ZoomInfo.com — Dec 3, 2025 · Voxeljet is an acquired company based in Friedberg (Germany), founded in 1999. It operates as a Developer of industrial-grade metal 3D Printers. Voxeljet has raised an undisclosed amount in funding. The company ha",
+    "url": "https://tracxn.com/d/companies/voxeljet/__C3xHKaXY3HT_FKMlxDFRy4o3Q41Cc1wYPcdF2hxjRng",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/voxeljet-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Investor Email Alerts",
+    "url": "https://investor.voxeljet.com/financials/quarterly-results/default.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "Investor Email Alerts",
+    "url": "https://investor.voxeljet.com/financials/annual-reports/default.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "Shareholders can request a hard copy of the complete audited financial statements free of charge by e-mail to",
+    "url": "https://investor.voxeljet.com/financials/annual-reports/default.aspx",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "10年ぶりにVoxelJet (大型3Dプリンタ装置メーカ)の動画が更新されまし... May 22, 2025 · 10年ぶりにVoxelJet社の動画が更新された。 ジョブボックスといっているけど、(2000mm×2000mm×1000mm)の箱に製品を造形していく。 今回はポリマー製品。 10年前は金属製品だった。 そして韓国で 彼らより安く、同等の製品を開発する。 という事で、現地で開発業務に関わっていた。 当時は動画でも ...",
+    "url": "https://note.com/vast_stork7878/n/nda3ec966f645",
+    "pass": 3
+   },
+   {
+    "quote": "voxeljet AG ADR（VJET）最新株価・配当情報と今後の見通し | noteマ... voxeljet AG ADR（VJET）の最新株価、配当情報、業績動向を徹底解説！今後の見通しや投資のポイントを専門家視点でわかりやすく紹介。初心者から上級者まで役立つnoteの記事が満載！",
+    "url": "https://money.note.com/us-companies/VJET",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "10年ぶりにVoxelJet(大型3Dプリンタ装置メーカ)の動画が更新されました。｜刃金からくり屋",
+    "url": "https://note.com/vast_stork7878/n/nda3ec966f645",
+    "pass": 3
+   },
+   {
+    "quote": "10年ぶりにVoxelJet(大型3Dプリンタ装置メーカ)の動画が更新されました。",
+    "url": "https://note.com/vast_stork7878/n/nda3ec966f645",
+    "pass": 3
+   },
+   {
+    "quote": "10年ぶりにVoxelJet社の動画が更新された。",
+    "url": "https://note.com/vast_stork7878/n/nda3ec966f645",
+    "pass": 3
+   },
+   {
+    "quote": "ジョブボックスといっているけど、(2000mm×2000mm×1000mm)の箱に製品を造形していく。",
+    "url": "https://note.com/vast_stork7878/n/nda3ec966f645",
+    "pass": 3
+   },
+   {
+    "quote": "という事で、現地で開発業務に関わっていた。",
+    "url": "https://note.com/vast_stork7878/n/nda3ec966f645",
+    "pass": 3
+   },
+   {
+    "quote": "当時は動画でも紹介されていなかった部分が、しっかり紹介されていて、少し悔しい。",
+    "url": "https://note.com/vast_stork7878/n/nda3ec966f645",
+    "pass": 3
+   },
+   {
+    "quote": "ただ、自分がいたチームでは、同じ様な考えで作っていたので、答え合わせとしては、同じだった。",
+    "url": "https://note.com/vast_stork7878/n/nda3ec966f645",
+    "pass": 3
+   },
+   {
+    "quote": "1980年代の日本なら、その辺の中小企業が、頑張って作っていただろうな。",
+    "url": "https://note.com/vast_stork7878/n/nda3ec966f645",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Jamie O'Neil on X: \"Aside from equity financing, Voxeljet ... Following on the equity stake, Anzu Ventures loaned Voxeljet 3.2M USD in January at 3% annual interest. A roughly 5M USD cash on hand increase for Voxeljet from the new relationship with Anzu Ventures.",
+    "url": "https://x.com/OKIronMan4/status/1642166770285920256",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "voxeljet GmbH - LinkedIn voxeljet GmbH | 10,813 followers on LinkedIn. voxeljet is a leading manufacturer of 3D printing systems for industrial applications and is specialized on Powder-Binder-Jetting of plastic, sand and ...",
+    "url": "https://www.linkedin.com/company/voxeljet-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "voxeljet GmbH | LinkedIn voxeljet GmbH | 10,794 followers on LinkedIn. voxeljet is a leading manufacturer of 3D printing systems for industrial applications and is specialized on Powder-Binder-Jetting of plastic, sand and ceramics. Our 3D printing systems offer building volumes of up to 4,000x2,000x1,000 mm. Additionally, we operate service centers in Germany, USA, India, Japan and China for the o",
+    "url": "https://in.linkedin.com/company/voxeljet-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "voxeljet GmbH | LinkedIn voxeljet GmbH | 10.809 Follower:innen auf LinkedIn. voxeljet is a leading manufacturer of 3D printing systems for industrial applications and is specialized on Powder-Binder-Jetting of plastic, sand and ceramics. Our 3D printing systems offer building volumes of up to 4,000x2,000x1,000 mm. Additionally, we operate service centers in Germany, USA, India, Japan and China for",
+    "url": "https://de.linkedin.com/company/voxeljet-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "voxeljet AG | LinkedIn voxeljet AG | 10,064 followers on LinkedIn. voxeljet is a global technology driver for advanced 3D printing solutions in industrial production environments. | voxeljet is a leading manufacturer of 3D printing systems for industrial applications and is specialized on Powder-Binder-Jetting of plastic, sand and ceramics. Our 3D printing systems offer building volumes of up to 4",
+    "url": "https://aq.linkedin.com/company/voxeljet-ag",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "voxeljet | Friedberg - Facebook voxeljet, Friedberg, Bavaria. 3 likes · 3 were here. Local business",
+    "url": "https://www.facebook.com/p/voxeljet-100067091113225/",
+    "pass": 3
+   },
+   {
+    "quote": "Foundry-Planet - ExOne Unites with voxeljet – A New... | Facebook Feb 18, 2026 · ExOne Unites with voxeljet – A New Chapter in Additive Manufacturing Begins With the combination of ExOne and voxeljet under the umbrella of ExOne Global Holdings, a circle is closing that reaches...",
+    "url": "https://www.facebook.com/FoundryPlanet/posts/exone-unites-with-voxeljet-a-new-chapter-in-additive-manufacturing-beginswith-th/1507218471408386/",
+    "pass": 3
+   },
+   {
+    "quote": "Love3Design - voxeljet Concept: The First Continuous 3D ... Sep 21, 2013 · voxeljet Concept: The First Continuous 3D Printer #love3design #print3d #emanuelebertuccelli #stampa3D #3dprint #lovedesign #3dprinter #stampanti3d",
+    "url": "https://www.facebook.com/3DLoveDesign/posts/voxeljet-concept-the-first-continuous-3d-printerlove3design-print3d-emanuelebert/471194876311519/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.exone.com/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.exone.com/wp-content/uploads/2026/07/X1_Customer_Xylem_Comparison_72dpi_RGB_1920x1280.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.exone.com/wp-content/uploads/2026/07/X1_Customer_Xylem_Comparison_CHP_72dpi_RGB_1920x10802.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://news.sharelab.jp/3dp-news/ir/djk-exone-sand-3d-printer-260915/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cadjapan.com/news/2023/d20230606_03.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3druck.com/ja/%E3%82%B1%E3%83%BC%E3%82%B9%E3%82%B9%E3%82%BF%E3%83%87%E3%82%A3/voxeljet%E3%81%AF%E8%87%AA%E5%8B%95%E8%BB%8A%E7%94%A3%E6%A5%AD%E3%81%AE%E9%87%8F%E7%94%A3%E3%81%AB%E3%81%8A%E3%81%84%E3%81%A6%E5%AE%8C%E5%85%A8%E8%87%AA%E5%8B%95%E3%81%AE3d%E3%83%97%E3%83%AA%E3%83%B3-2/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.namu.wiki/w/Voxeljet",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8437",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://metoree.com/companies/673/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/SearchProduct/16503",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Voxeljet",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exone.com/en/press-releases/exone-global-holdings-unifies-exone-and-voxeljet/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.namu.wiki/w/Voxeljet",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.postprocess.com/wp-content/uploads/2019/08/Case-Study-3D-Metal-Surface-Finishing-Voxeljet-2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.casestudies.com/company/sap/case-study/voxeljet-increasing-customer-satisfaction-with-sap-hybris-cloud-for-customer",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/voxeljet-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/59096-98",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://investor.voxeljet.com/financials/quarterly-results/default.aspx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://investor.voxeljet.com/financials/annual-reports/default.aspx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/vast_stork7878/n/nda3ec966f645",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://money.note.com/us-companies/VJET",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/OKIronMan4/status/1642166770285920256",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/voxeljet-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/voxeljet-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/voxeljet-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://aq.linkedin.com/company/voxeljet-ag",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/voxeljet-100067091113225/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/FoundryPlanet/posts/exone-unites-with-voxeljet-a-new-chapter-in-additive-manufacturing-beginswith-th/1507218471408386/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/3DLoveDesign/posts/voxeljet-concept-the-first-continuous-3d-printerlove3design-print3d-emanuelebert/471194876311519/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "voxeljet",
+   "results": [
+    "https://en.wikipedia.org/wiki/Voxeljet",
+    "https://grokipedia.com/page/voxeljet",
+    "https://www.voxeljet.com/additive-manufacturing/case-studies/",
+    "https://www.get.voxeljet.com/benchmark-hss",
+    "https://investor.voxeljet.com/investor-relations-home/default.aspx",
+    "https://www.voxeljet.com/3d-parts-on-demand/",
+    "https://www.exone.com/en/3d-printers_overview/",
+    "https://www.exone.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "voxeljet 日本 導入",
+   "results": [
+    "https://news.sharelab.jp/3dp-news/ir/djk-exone-sand-3d-printer-260915/",
+    "https://www.cadjapan.com/news/2023/d20230606_03.html",
+    "https://3druck.com/ja/ケーススタディ/voxeljetは自動車産業の量産において完全自動の3dプリン-2/",
+    "https://ja.namu.wiki/w/Voxeljet",
+    "https://www.djk.co.jp/news/detail.html?itemid=673&dispmid=3878",
+    "https://www.nsg.co.jp/ja-jp/media/ir-updates/announcements-2025/deployment-of-voxel-ai-safety-platform",
+    "https://sekapri.com/business/20251024-20007/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "voxeljet 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8437",
+    "https://metoree.com/companies/673/distributors/",
+    "https://www.indexpro.co.jp/SearchProduct/16503",
+    "https://www.recmbus-3dprint.com/list/vx2000.html",
+    "https://www.machinetools.com/ja/brands/voxeljet",
+    "https://www.exone.com/en/about-us/locations/",
+    "https://www.sun-earth.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "voxeljet Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Voxeljet",
+    "https://www.voxeljet.com/3d-parts-on-demand/",
+    "https://www.exone.com/en/press-releases/exone-global-holdings-unifies-exone-and-voxeljet/",
+    "https://ja.namu.wiki/w/Voxeljet",
+    "https://www.voxeljet.de/???-????/",
+    "https://www.indexpro.co.jp/SearchProduct/16503",
+    "https://www.exone.com/en/about-us/locations/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "voxeljet manufacturing customer case study",
+   "results": [
+    "https://www.voxeljet.com/additive-manufacturing/case-studies/",
+    "https://www.postprocess.com/wp-content/uploads/2019/08/Case-Study-3D-Metal-Surface-Finishing-Voxeljet-2.pdf",
+    "https://www.casestudies.com/company/sap/case-study/voxeljet-increasing-customer-satisfaction-with-sap-hybris-cloud-for-customer",
+    "https://www.voxeljet.com/additive-manufacturing/case-studies/art-and-design/artistic-3d-printing-for-munichs-westpark/",
+    "https://libertypattern.com/general/voxeljet/",
+    "https://www.foundry-planet.com/d/voxeljet-when-casting-molds-are-no-longer-cast-but-printed-world-s-largest-3d-printing-system-goes-into-operation-in-the-us/",
+    "https://www.exone.com/en/additive-manufacturing/case-studies/automated-serial-3d-sand-core-printing-at-bmw/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "voxeljet white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "voxeljet founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/voxeljet-revenue",
+    "https://pitchbook.com/profiles/company/59096-98",
+    "https://investor.voxeljet.com/financials/quarterly-results/default.aspx",
+    "https://investor.voxeljet.com/financials/annual-reports/default.aspx",
+    "https://tracxn.com/d/companies/voxeljet/__C3xHKaXY3HT_FKMlxDFRy4o3Q41Cc1wYPcdF2hxjRng",
+    "https://www.thecompanycheck.com/company/b/voxeljet/co9t59f8qaexeoccf",
+    "https://www.zoominfo.com/c/voxeljet-ag/243286034"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com voxeljet",
+   "results": [
+    "https://note.com/vast_stork7878/n/nda3ec966f645",
+    "https://money.note.com/us-companies/VJET",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/thomasnano/n/nf976333576bb"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com voxeljet",
+   "results": [
+    "https://x.com/OKIronMan4/status/1642166770285920256",
+    "https://x.com/",
+    "https://jf.x.com/images/media-preview/2122970622661886073",
+    "https://jf.x.com/images/media-preview/2115057854592033038",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x/download-the-x-app"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com voxeljet",
+   "results": [
+    "https://www.linkedin.com/company/voxeljet-gmbh",
+    "https://in.linkedin.com/company/voxeljet-gmbh",
+    "https://de.linkedin.com/company/voxeljet-gmbh",
+    "https://aq.linkedin.com/company/voxeljet-ag",
+    "https://cn.linkedin.com/company/voxeljet-gmbh",
+    "https://www.linkedin.com/company/voxelai",
+    "https://de.linkedin.com/in/johanna-tesfu-266961162"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com voxeljet",
+   "results": [
+    "https://www.facebook.com/p/voxeljet-100067091113225/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/FoundryPlanet/posts/exone-unites-with-voxeljet-a-new-chapter-in-additive-manufacturing-beginswith-th/1507218471408386/",
+    "https://www.facebook.com/3DLoveDesign/posts/voxeljet-concept-the-first-continuous-3d-printerlove3design-print3d-emanuelebert/471194876311519/",
+    "https://www.facebook.com/voxeljet/",
+    "https://www.facebook.com/FoundryPlanet/posts/additive-manufacturing-in-xxl-a-true-game-changer-by-voxeljet-with-the-new-vx900/1373040261492875/",
+    "https://www.facebook.com/chemets/posts/with-next-video-barbara-will-introduce-you-to-voxeljet-sandcasting-technology-vo/1729929387157770/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "voxeljet note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/Voxeljet",
+    "https://www.voxeljet.com/about-voxeljet/management/executive-board/",
+    "https://investor.voxeljet.com/governance/management-board/default.aspx",
+    "https://www.voxeljet.com/about-voxeljet/management/supervisory-board/",
+    "https://www.cbinsights.com/company/voxeljet/people",
+    "https://theorg.com/org/voxeljet",
+    "https://sekapri.com/business/20240625-17859/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "voxeljet X 投稿",
+   "results": [
+    "https://www.voxeljet.com/3d-parts-on-demand/",
+    "https://www.youtube.com/voxeljet",
+    "https://www.voxeljet.cn/",
+    "https://www.youtube.com/watch?v=xZpmNZ3LCEM",
+    "https://www.voxeljet.cn/支持和服务/",
+    "https://blog.csdn.net/fk3dpx/article/details/164252927",
+    "https://www.exone.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部31頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部31頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部31頁・検索13回）"
+ }
+}

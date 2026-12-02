@@ -1,0 +1,1341 @@
+{
+ "name": "re:3D",
+ "aliases": [],
+ "context": "旧営業リスト｜LFAM / Recycled Pellet AM｜未接触",
+ "researched_at": "2026-12-02T02:39:16.630134+00:00",
+ "official_url": "https://re3d.org/",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$4.86M",
+    "url": "https://www.caplight.com/company/re3d",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Austin, Texas",
+    "url": "https://www.caplight.com/company/re3d",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2013",
+    "url": "https://www.caplight.com/company/re3d",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Large Format Industrial 3D Printers | Gigabot by re:3D",
+    "url": "https://re3d.org/",
+    "pass": 1
+   },
+   {
+    "quote": "3D PRINTERS",
+    "url": "https://re3d.org/",
+    "pass": 1
+   },
+   {
+    "quote": "FILAMENT 3D PRINTERS",
+    "url": "https://re3d.org/",
+    "pass": 1
+   },
+   {
+    "quote": "PELLETS & FLAKE 3D PRINTERS",
+    "url": "https://re3d.org/",
+    "pass": 1
+   },
+   {
+    "quote": "3D PRINTING FROM TRASH",
+    "url": "https://re3d.org/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial 3D Printers & Services Designed for You",
+    "url": "https://re3d.org/",
+    "pass": 1
+   },
+   {
+    "quote": "Request a 3D Print",
+    "url": "https://re3d.org/",
+    "pass": 1
+   },
+   {
+    "quote": "Custom 3D Printers",
+    "url": "https://re3d.org/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printing",
+    "url": "https://re3d.org/",
+    "pass": 1
+   },
+   {
+    "quote": "is committed to empowering local change-makers by developing quality, industrial, large 3D printers that can be adapted in new markets. Our Austin, Houston and San Juan Offices are hubs for 3D printing education and community engagement. Additionally, for every 100 Gigabots delivered, re:3D donates a Gigabot to a group dedicated to making a difference.",
+    "url": "https://re3d.org/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printing News & Stories",
+    "url": "https://re3d.org/",
+    "pass": 1
+   },
+   {
+    "quote": "When the Ground Shook, the Maker Community Answered: How 3D Printing Is Helping Earthquake Relief in Venezuela",
+    "url": "https://re3d.org/",
+    "pass": 1
+   },
+   {
+    "quote": "2026 Summer Internship Perspectives <br>Dream Big, Print HUGE: From a Broken Printer to 3D Printing a Drone",
+    "url": "https://re3d.org/",
+    "pass": 1
+   },
+   {
+    "quote": "“Dream Big, Print HUGE” was the phrase I kept running into while researching the company I’d decided to spend my",
+    "url": "https://re3d.org/",
+    "pass": 1
+   },
+   {
+    "quote": "Due to a busy Q2, we never got around to posting our Q1 2026 engineering update. Some of the content",
+    "url": "https://re3d.org/",
+    "pass": 1
+   },
+   {
+    "quote": "San Juan, PR 00907",
+    "url": "https://re3d.org/",
+    "pass": 1
+   },
+   {
+    "quote": "15% off parts, materials & services when you purchase directly at shop.re3d.org or pre-pay for a printer or service quote now – Dec 7th! Use code at checkout:",
+    "url": "https://re3d.org/",
+    "pass": 1
+   },
+   {
+    "quote": "MANUFACTURING | re:3D | Life-Sized Affordable 3D Printing",
+    "url": "https://re3d.org/manufacturing-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "3D PRINTERS",
+    "url": "https://re3d.org/manufacturing-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "FILAMENT 3D PRINTERS",
+    "url": "https://re3d.org/manufacturing-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "PELLETS & FLAKE 3D PRINTERS",
+    "url": "https://re3d.org/manufacturing-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "3D PRINTING FROM TRASH",
+    "url": "https://re3d.org/manufacturing-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "2026 Summer Internship Perspectives <br>Dream Big, Print HUGE: From a Broken Printer to 3D Printing a Drone",
+    "url": "https://re3d.org/manufacturing-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "re:3D Supplies Parts for Testing America Makes AMCPR Exchange",
+    "url": "https://re3d.org/manufacturing-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "High-Voltage Innovation: Creating Tools and Training Models with a Utility Company",
+    "url": "https://re3d.org/manufacturing-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printing Sparking Innovation at Stellar Industries",
+    "url": "https://re3d.org/manufacturing-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Reconstructing Aircraft Using 3D Printing",
+    "url": "https://re3d.org/manufacturing-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Made in America: 3D Printing Prototypes for Stump Armour Molds",
+    "url": "https://re3d.org/manufacturing-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Made in America: Rapid Prototyping with “GiggleBot”",
+    "url": "https://re3d.org/manufacturing-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Bronze, Full-Scale Dinosaurs using 3D Printed Lost-PLA Casts",
+    "url": "https://re3d.org/manufacturing-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Enabling the Future: Gigabot & Open Source Prosthetics",
+    "url": "https://re3d.org/manufacturing-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "San Juan, PR 00907",
+    "url": "https://re3d.org/manufacturing-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "15% off parts, materials & services when you purchase directly at shop.re3d.org or pre-pay for a printer or service quote now – Dec 7th! Use code at checkout:",
+    "url": "https://re3d.org/manufacturing-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "EDUCATION | re:3D | Life-Sized Affordable 3D Printing",
+    "url": "https://re3d.org/education-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "3D PRINTERS",
+    "url": "https://re3d.org/education-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "FILAMENT 3D PRINTERS",
+    "url": "https://re3d.org/education-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "PELLETS & FLAKE 3D PRINTERS",
+    "url": "https://re3d.org/education-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "3D PRINTING FROM TRASH",
+    "url": "https://re3d.org/education-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "How To Make a 3D Printed Concrete Stamp",
+    "url": "https://re3d.org/education-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printed Architectural Models and Play Structures with Rice University",
+    "url": "https://re3d.org/education-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Teaching for STEM Success in High School with a 3D Printing Curriculum",
+    "url": "https://re3d.org/education-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Medical Models For Disaster Response: Why We Designed and 3D Printed Flexible Vaginas",
+    "url": "https://re3d.org/education-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "April 2, 2018",
+    "url": "https://re3d.org/education-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Prehistoric Preservation: 3D Printing Dinosaur Bones at SWAU",
+    "url": "https://re3d.org/education-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Why 3D Printing is Such a Game-Changer for Syracuse University",
+    "url": "https://re3d.org/education-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "April 27, 2017",
+    "url": "https://re3d.org/education-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Syracuse University 3D Printing Projects",
+    "url": "https://re3d.org/education-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "April 25, 2017",
+    "url": "https://re3d.org/education-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Turn Your Logo into 3D Printed Awesomeness",
+    "url": "https://re3d.org/education-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "San Juan, PR 00907",
+    "url": "https://re3d.org/education-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "15% off parts, materials & services when you purchase directly at shop.re3d.org or pre-pay for a printer or service quote now – Dec 7th! Use code at checkout:",
+    "url": "https://re3d.org/education-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "RAPID PROTOTYPING | re:3D | Life-Sized Affordable 3D Printing",
+    "url": "https://re3d.org/rapid-prototyping-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "3D PRINTERS",
+    "url": "https://re3d.org/rapid-prototyping-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "FILAMENT 3D PRINTERS",
+    "url": "https://re3d.org/rapid-prototyping-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "PELLETS & FLAKE 3D PRINTERS",
+    "url": "https://re3d.org/rapid-prototyping-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "3D PRINTING FROM TRASH",
+    "url": "https://re3d.org/rapid-prototyping-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "When the Ground Shook, the Maker Community Answered: How 3D Printing Is Helping Earthquake Relief in Venezuela",
+    "url": "https://re3d.org/rapid-prototyping-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "2026 Summer Internship Perspectives <br>Dream Big, Print HUGE: From a Broken Printer to 3D Printing a Drone",
+    "url": "https://re3d.org/rapid-prototyping-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "April 24, 2025",
+    "url": "https://re3d.org/rapid-prototyping-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "A Year of #FreePrintFriday Open-source Designs by re:3D",
+    "url": "https://re3d.org/rapid-prototyping-stories/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Large Format Industrial 3D Printers | Gigabot by re:3D",
+    "url": "https://re3d.org/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial 3D Printers & Services Designed for You",
+    "url": "https://re3d.org/",
+    "pass": 1
+   },
+   {
+    "quote": "is committed to empowering local change-makers by developing quality, industrial, large 3D printers that can be adapted in new markets. Our Austin, Houston and San Juan Offices are hubs for 3D printing education and community engagement. Additionally, for every 100 Gigabots delivered, re:3D donates a Gigabot to a group dedicated to making a difference.",
+    "url": "https://re3d.org/",
+    "pass": 1
+   },
+   {
+    "quote": "MANUFACTURING | re:3D | Life-Sized Affordable 3D Printing",
+    "url": "https://re3d.org/manufacturing-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Revolutionizing Chair Manufacturing: A Journey with Rhodes and re:3D’s Gigabot",
+    "url": "https://re3d.org/manufacturing-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Revolutionizing Chair Manufacturing: A Journey with Rhodes and re:3D’s Gigabot",
+    "url": "https://re3d.org/rapid-prototyping-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "GBX Case Study: Coffee Picking Baskets in Puerto Rico",
+    "url": "https://re3d.org/rapid-prototyping-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Revolutionizing Chair Manufacturing: A Journey with Rhodes and re:3D’s Gigabot",
+    "url": "https://re3d.org/art-design-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "With customers in 50+ countries around the world, re:3D manufactures Gigabot – the world’s largest, industrial FFF 3D printer under $9K. Gigabot rivals the printing quality of other industrial printers at 1/10 the cost and boasts a build volume starting at 30X larger than desktop models.",
+    "url": "https://re3d.org/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Recently re:3D modified Gigabot to 3D print from pellets and reclaimed plastic waste in order to truly enable affordable, sustainable, and locally drive manufacturing. Dubbed Gigabot X, this pellet/granular printer will be sold alongside the Gigabot 3+/Terabot portfolio.",
+    "url": "https://re3d.org/about/",
+    "pass": 1
+   },
+   {
+    "quote": "The headquarters for re:3D, and the factory where your Gigabot is built. We invite you to schedule a tour, take a workshop or check out a meetup and see our contract print farm!",
+    "url": "https://re3d.org/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced Manufacturing Olympics Finalist",
+    "url": "https://re3d.org/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Conduct quality assurance to ensure efficient production of industrial 3D printers.",
+    "url": "https://re3d.org/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Minimum 5 years of experience in manufacturing operations.",
+    "url": "https://re3d.org/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Think you might be the person we’re looking for? Please send us your resume and description of your mechanical background. If you’re really technical savvy, you can send in a short video too. Preference will be given for past manufacturing and 3D printing experience. This position offers full-time employment with opportunity for promotion as the company grows.",
+    "url": "https://re3d.org/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Minimum 10 years of experience in manufacturing operations.",
+    "url": "https://re3d.org/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Think you might be the person we’re looking for? Please send us your resume and description of your technical background. Preference will be given for past manufacturing and 3D printing experience. This position offers full-time employment with opportunity for promotion as the company grows.",
+    "url": "https://re3d.org/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Minimum 5 years of experience managing a manufacturing operation",
+    "url": "https://re3d.org/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Think you might be the person we’re looking for? Please send us your resume and description of your mechanical background.If you’re really technical savvy, you can send in a short video too. Preference will be given for past manufacturing and 3D printing experience. This position offers full-time employment with opportunity for promotion as the company grows.",
+    "url": "https://re3d.org/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "At least 2 years of experience with 3D printing and a general love for additive manufacturing",
+    "url": "https://re3d.org/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "1 to 5 years of sales experience, preferably in manufacturing and/or precision tools",
+    "url": "https://re3d.org/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Engages in strategic process for projects; serves as SME in 3D polymers with a strong understanding of the additive manufacturing market",
+    "url": "https://re3d.org/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Collaborates with production on scale-up and transfer of new products to manufacturing",
+    "url": "https://re3d.org/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Minimum three (3) years of industrial experience in R&D directly related to hands-on 3D printing material research and development, innovation, product development, and commercialization of new ideas",
+    "url": "https://re3d.org/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Familiar with the additive manufacturing market including technologies, materials, leading companies, and trends",
+    "url": "https://re3d.org/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Think you might be the person we’re looking for? Please send us your resume and description of your polymer science background. If you’re really technical savvy, you can send in a short video too. Preference will be given for past manufacturing and 3D printing experience. This position offers full-time employment with opportunity for promotion as the company grows.",
+    "url": "https://re3d.org/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Ability to understand and execute assigned work safely in a manufacturing environment.",
+    "url": "https://re3d.org/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Hydraulic truck manufacturing is a massive industrial operation that requires a lot of space, and the Stellar warehouses that dot the landscape each contain some portion of the truck-manufacturing process.",
+    "url": "https://re3d.org/stellar-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "A Big Machine for Big Manufacturing",
+    "url": "https://re3d.org/stellar-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Stellar manufactures big, industrial equipment to service even bigger industrial equipment. They needed something to match that. “We needed to go to something that we could build bigger things, bigger fixtures for the types of trucks that we build,” said Scott.",
+    "url": "https://re3d.org/stellar-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Revolutionizing Chair Manufacturing: A Journey with Rhodes and re:3D’s Gigabot",
+    "url": "https://re3d.org/drones-open-source-our-partnership-with-local-motors/",
+    "pass": 1
+   },
+   {
+    "quote": "Revolutionizing Chair Manufacturing: A Journey with Rhodes and re:3D’s Gigabot",
+    "url": "https://re3d.org/revolutionizing-chair-manufacturing-a-journey-with-rhodes-and-re3ds-gigabot/",
+    "pass": 1
+   },
+   {
+    "quote": "Have you ever considered how the chair you are sitting on right now was made? It’s a question that often goes overlooked in our daily lives, yet the answer reveals a world of innovation and creativity shaping the furniture industry. One of the notable players in this space is Brazilian manufacturer,",
+    "url": "https://re3d.org/revolutionizing-chair-manufacturing-a-journey-with-rhodes-and-re3ds-gigabot/",
+    "pass": 1
+   },
+   {
+    "quote": ". Founded in 1964, Rhodes has been at the forefront of chair component manufacturing, producing around 5 million components annually for various seating solutions, from office chairs to public seating in airports and stadiums.",
+    "url": "https://re3d.org/revolutionizing-chair-manufacturing-a-journey-with-rhodes-and-re3ds-gigabot/",
+    "pass": 1
+   },
+   {
+    "quote": "Júlio started small, prototyping components of chairs such as caster bases, columns, mechanisms, seats, and backrests. Rhodes also began to use Gigabot to print replacement parts for machines in their factory and has been contracted by their vendors to CAD other non-chair-related products. Because of their success with Gigabot 2, Rhodes purchased a",
+    "url": "https://re3d.org/revolutionizing-chair-manufacturing-a-journey-with-rhodes-and-re3ds-gigabot/",
+    "pass": 1
+   },
+   {
+    "quote": "After growing up and working in his family’s manufacturing business in Kenya, Mehul Shah saw the big opportunity of 3D printing and decided to pursue its untapped potential full-time. He started",
+    "url": "https://re3d.org/this-company-is-pursuing-the-untapped-potential-of-3d-printing-in-kenya/",
+    "pass": 1
+   },
+   {
+    "quote": "From their inception, the team received requests from a broad scope of industries. In the first few months, they created a cooler box for a major plastics manufacturer, CNC machined spare parts and ethanol cookstoves from sheet metal.",
+    "url": "https://re3d.org/this-company-is-pursuing-the-untapped-potential-of-3d-printing-in-kenya/",
+    "pass": 1
+   },
+   {
+    "quote": "The range of requests and the eagerness to quickly produce high-quality products at scale immediately brought Mehul and his team to the realization that it was necessary to upgrade from a desktop cube printer to an industrial size to meet customer demand.",
+    "url": "https://re3d.org/this-company-is-pursuing-the-untapped-potential-of-3d-printing-in-kenya/",
+    "pass": 1
+   },
+   {
+    "quote": "Revolutionizing Chair Manufacturing: A Journey with Rhodes and re:3D’s Gigabot",
+    "url": "https://re3d.org/this-company-is-pursuing-the-untapped-potential-of-3d-printing-in-kenya/",
+    "pass": 1
+   },
+   {
+    "quote": "Revolutionizing Chair Manufacturing: A Journey with Rhodes and re:3D’s Gigabot",
+    "url": "https://re3d.org/doug-mockett/",
+    "pass": 1
+   },
+   {
+    "quote": "Frontier & Industrial Tech",
+    "url": "https://www.caplight.com/company/re3d",
+    "pass": 3
+   },
+   {
+    "quote": "re:3D Inc. is a manufacturing company that produces Gigabot, an affordable, large-scale industrial 3D printer, and aims to enable printing from recycled plastic waste.",
+    "url": "https://www.caplight.com/company/re3d",
+    "pass": 3
+   },
+   {
+    "quote": "Frontier & Industrial Tech, Energy & Sustainability",
+    "url": "https://www.caplight.com/company/re3d",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing, Circular Economy, Smart Manufacturing, Sustainable Materials",
+    "url": "https://www.caplight.com/company/re3d",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@re3D.org",
+    "url": "https://re3d.org/",
+    "pass": 1
+   },
+   {
+    "quote": "sales@re3D.org",
+    "url": "https://re3d.org/",
+    "pass": 1
+   },
+   {
+    "quote": "info@re3D.org",
+    "url": "https://re3d.org/manufacturing-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "sales@re3D.org",
+    "url": "https://re3d.org/manufacturing-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "info@re3D.org",
+    "url": "https://re3d.org/education-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "sales@re3D.org",
+    "url": "https://re3d.org/education-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "info@re3D.org",
+    "url": "https://re3d.org/rapid-prototyping-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "sales@re3D.org",
+    "url": "https://re3d.org/rapid-prototyping-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "info@re3D.org",
+    "url": "https://re3d.org/research-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "sales@re3D.org",
+    "url": "https://re3d.org/research-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "info@re3D.org",
+    "url": "https://re3d.org/healthcare-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "sales@re3D.org",
+    "url": "https://re3d.org/healthcare-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "info@re3D.org",
+    "url": "https://re3d.org/art-design-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "sales@re3D.org",
+    "url": "https://re3d.org/art-design-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Gigalab is currently hosted at Engine-4, a co-working space located in Bayamon. For more information, please send an email to",
+    "url": "https://re3d.org/about/",
+    "pass": 1
+   },
+   {
+    "quote": "info@re3d.org",
+    "url": "https://re3d.org/about/",
+    "pass": 1
+   },
+   {
+    "quote": "info@re3D.org",
+    "url": "https://re3d.org/about/",
+    "pass": 1
+   },
+   {
+    "quote": "sales@re3D.org",
+    "url": "https://re3d.org/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Demonstrated attention to detail and ability to craft clear, concise emails to support customers",
+    "url": "https://re3d.org/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "info@re3D.org",
+    "url": "https://re3d.org/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "sales@re3D.org",
+    "url": "https://re3d.org/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "info@re3D.org",
+    "url": "https://re3d.org/stellar-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "sales@re3D.org",
+    "url": "https://re3d.org/stellar-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "info@re3D.org",
+    "url": "https://re3d.org/drones-open-source-our-partnership-with-local-motors/",
+    "pass": 1
+   },
+   {
+    "quote": "sales@re3D.org",
+    "url": "https://re3d.org/drones-open-source-our-partnership-with-local-motors/",
+    "pass": 1
+   },
+   {
+    "quote": "info@re3D.org",
+    "url": "https://re3d.org/revolutionizing-chair-manufacturing-a-journey-with-rhodes-and-re3ds-gigabot/",
+    "pass": 1
+   },
+   {
+    "quote": "sales@re3D.org",
+    "url": "https://re3d.org/revolutionizing-chair-manufacturing-a-journey-with-rhodes-and-re3ds-gigabot/",
+    "pass": 1
+   },
+   {
+    "quote": "info@re3D.org",
+    "url": "https://re3d.org/this-company-is-pursuing-the-untapped-potential-of-3d-printing-in-kenya/",
+    "pass": 1
+   },
+   {
+    "quote": "sales@re3D.org",
+    "url": "https://re3d.org/this-company-is-pursuing-the-untapped-potential-of-3d-printing-in-kenya/",
+    "pass": 1
+   },
+   {
+    "quote": "info@re3D.org",
+    "url": "https://re3d.org/doug-mockett/",
+    "pass": 1
+   },
+   {
+    "quote": "sales@re3D.org",
+    "url": "https://re3d.org/doug-mockett/",
+    "pass": 1
+   },
+   {
+    "quote": "info@re3D.org",
+    "url": "https://re3d.org/3d-printing-magic-wheelchairs-for-kids/",
+    "pass": 1
+   },
+   {
+    "quote": "sales@re3D.org",
+    "url": "https://re3d.org/3d-printing-magic-wheelchairs-for-kids/",
+    "pass": 1
+   },
+   {
+    "quote": "info@re3D.org",
+    "url": "https://re3d.org/gigabot-3-firmware-4-2-0/",
+    "pass": 1
+   },
+   {
+    "quote": "sales@re3D.org",
+    "url": "https://re3d.org/gigabot-3-firmware-4-2-0/",
+    "pass": 1
+   },
+   {
+    "quote": "For institutional investors. Book with your work email.",
+    "url": "https://www.caplight.com/company/re3d",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Reimagining Themed Experience Design with Large-Scale 3D Printing: UCF’s Domain Bizarre Project",
+    "url": "https://re3d.org/art-design-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Spun out of Engineers Without Borders – NASA Johnson Space Center in 2013, re:3D® Inc. is a social enterprise pioneering new innovations to decimate the cost & scale barriers to 3D printing in order to create jobs & enable problem-solvers worldwide to independently address local needs.",
+    "url": "https://re3d.org/about/",
+    "pass": 1
+   },
+   {
+    "quote": "With no outside investment, all developments to improve the ecosystem around creating human scale 3D printing solutions has been accomplished through open partnerships, crowdfunding and cash awards. re:3D’s revenue is generated from direct hardware sales as well as training, maintenance, installation, design and contract printing services.",
+    "url": "https://re3d.org/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Work as part of a team and help to create a good working environment and atmosphere.",
+    "url": "https://re3d.org/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "In a slightly less hectic area of the assembly building, a large wooden crate on wheels has arrived. It’s Stellar’s second Gigabot.",
+    "url": "https://re3d.org/stellar-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "As part of the LMDRONES projects that you can find on Local Motors, we want to welcome re:3D and their Gigabot 3D printer as they join our LM Drone efforts!",
+    "url": "https://re3d.org/drones-open-source-our-partnership-with-local-motors/",
+    "pass": 1
+   },
+   {
+    "quote": "The all day event included open tuning, demonstrations, races, and freestyle flying. Matt Jackson, Alaric Egli, and Alex Palmer of Local Motors brought a variety of different drones to take part in the event. Matthew began printing with the re:3D Gigabot as soon as it arrived, showing it’s potential and usability for creating parts, wings, and even a full size Wing FPV.",
+    "url": "https://re3d.org/drones-open-source-our-partnership-with-local-motors/",
+    "pass": 1
+   },
+   {
+    "quote": "Gigabot arrives at Local Motors Phoenix facility after participating in the International Drone day festivities at Aerodrome near Las Vegas, Nevada. Engineers at Local Motors are excited to train on the Gigabot and start running their first prints!",
+    "url": "https://re3d.org/drones-open-source-our-partnership-with-local-motors/",
+    "pass": 1
+   },
+   {
+    "quote": "\"A Gigabot se pagou muitas vezes. Ter essa capacidade internamente elimina as limitações de desenvolvimento. Por exemplo, já criei um protótipo de base de cadeira onde cada uma das cinco patas eram diferentes, permitindo-me avaliar a melhor estética para o produto em uma única peça.\"",
+    "url": "https://re3d.org/revolutionizing-chair-manufacturing-a-journey-with-rhodes-and-re3ds-gigabot/",
+    "pass": 1
+   },
+   {
+    "quote": "fosse impresso durante todo o ano. Ele também testou todos os tipos de cola no mercado, incluindo spray de cabelo, para fazer as impressões aderirem à mesa de impressão, já que o Gigabot 2 original da re:3D não vinha com a tecnologia",
+    "url": "https://re3d.org/revolutionizing-chair-manufacturing-a-journey-with-rhodes-and-re3ds-gigabot/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Preciso ter um protótipo para garantir a montagem e a confiabilidade, especialmente para o design da peça. [A Gigabot] me permitiu experimentar novas tecnologias de fixação, algo que não era possível há algum tempo, pois eu precisava de um molde para criar a geometria necessária.\"",
+    "url": "https://re3d.org/revolutionizing-chair-manufacturing-a-journey-with-rhodes-and-re3ds-gigabot/",
+    "pass": 1
+   },
+   {
+    "quote": "needed a printer not only with the capacity, capability, and adaptability essential to the variable needs of customers and their various requests, but also a printer that was easy to use and repair, and that came with world-class customer support available to them in Nairobi. In-depth research led them to Gigabot, and a video confirmed their decision to become part of the",
+    "url": "https://re3d.org/this-company-is-pursuing-the-untapped-potential-of-3d-printing-in-kenya/",
+    "pass": 1
+   },
+   {
+    "quote": ". “The co-founders Matt and Erich both serve on the board of Magic Wheelchair, and as part of this amazing connection all of our volunteers get access to the school,” Ryan says. “We have cream of the crop special effects artists helping our build teams! The school has completely changed how I take a build on.”",
+    "url": "https://re3d.org/3d-printing-magic-wheelchairs-for-kids/",
+    "pass": 1
+   },
+   {
+    "quote": "Magic Wheelchair’s impact is very real for the recipients of their work, which, as Ryan explains, transcends the category of “costumes.” “What we really are building are experiences,” Ryan explains. “Experiences that allow that barrier of ‘disability’ to essentially be swallowed up by these epic costumes.”",
+    "url": "https://re3d.org/3d-printing-magic-wheelchairs-for-kids/",
+    "pass": 1
+   },
+   {
+    "quote": "Previously, a single homing switch existed on the left Y motor, resulting in a carriage that was not consistently parallel to the machine frame. During a filament change, it was possible for an accidental displacement of the carriage, losing positional accuracy (Figure 4).",
+    "url": "https://re3d.org/gigabot-3-firmware-4-2-0/",
+    "pass": 1
+   },
+   {
+    "quote": "The advantages of this feature are listed on the Marlin website and are as follows:",
+    "url": "https://re3d.org/gigabot-3-firmware-4-2-0/",
+    "pass": 1
+   },
+   {
+    "quote": "Will re:3D Inc. IPO soon?",
+    "url": "https://www.caplight.com/company/re3d",
+    "pass": 3
+   },
+   {
+    "quote": "No public IPO plans have been announced for re:3D Inc..",
+    "url": "https://www.caplight.com/company/re3d",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Large Format Industrial 3D Printers | Gigabot by re:3D — Relentlessly focused on social responsibility, re:3D ® is committed to empowering local change-makers by developing quality, industrial, large 3D printers that can be adapted in new markets.",
+    "url": "https://re3d.org/",
+    "pass": 3
+   },
+   {
+    "quote": "Re:3D 2026 Company Profile: Valuation, Funding & Investors ...re3D – Strategic Position & Company Metrics – 2026 – Houstonre:3D - Products, Competitors, Financials, Employees ...re:3D - Crunchbase Company Profile & Fundingrestor3d 2026 Company Profile: Valuation, Funding & Investors ...re:3D Inc. Valuation & Funding History | Caplightre:3D Inc Overview | SignalHire Company Profile — Information on",
+    "url": "https://pitchbook.com/profiles/company/89110-45",
+    "pass": 3
+   },
+   {
+    "quote": "re:3D - Crunchbase Company Profile & Fundingrestor3d 2026 Company Profile: Valuation, Funding & Investors ...re:3D Inc. Valuation & Funding History | Caplightre:3D Inc Overview | SignalHire Company Profile — Currently, re:3D is scaling manufacturing operations, and exploring alternate materials and feedstocks with global leaders in material and life sciences. Information on valuation, funding, cap",
+    "url": "https://www.crunchbase.com/organization/re-3d",
+    "pass": 3
+   },
+   {
+    "quote": "restor3d 2026 Company Profile: Valuation, Funding & Investors ...re:3D Inc. Valuation & Funding History | Caplightre:3D Inc Overview | SignalHire Company Profile — Information on valuation, funding, cap tables, investors, and executives for restor3d. Use the PitchBook Platform to explore the full profile. Explore re:3D Inc. valuation and funding history on Caplight. Research private-market stock w",
+    "url": "https://pitchbook.com/profiles/company/223425-10",
+    "pass": 3
+   },
+   {
+    "quote": "re:3D Inc. Valuation & Funding History | Caplight — Explore re:3D Inc. valuation and funding history on Caplight. Research private-market stock with pricing context, where available.",
+    "url": "https://www.caplight.com/company/re3d",
+    "pass": 3
+   },
+   {
+    "quote": "re:3D - Products, Competitors, Financials, Employees ... — re:3D operates as a social enterprise specializing in large-scale industrial three-dimensional (3D) printers and services within the additive manufacturing industry.",
+    "url": "https://www.cbinsights.com/company/re3d1",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "re:3D (@re_3D) / X Sep 25, 2017 · re:3D @re_3D This is the old re:3D Twitter -- find us @ re3Dprinting twitter.com/re3Dprinting Joined September 2017",
+    "url": "https://x.com/re_3D",
+    "pass": 3
+   },
+   {
+    "quote": "re:3D (@re3Dprinting) / X Our 2025 FGF User Group talks continue with re:3D's Senior Engineer, Patrick Ferrell! He will speak about the Gigabot X FGF printer and the challenges posed by In-Space Manufacturing.",
+    "url": "https://x.com/re3Dprinting",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "re:3D | Austin TX - Facebookre:3D - Exciting News! This month's presenter ... - Facebookre:3D - One of the most exciting parts of our team's day is ...re:3D's entry for NASA's #LunaRecycle Challenge has a proven ...Re:Live 3D | Quezon City - Facebookre:3D - re:3D is proud to announce that we have... | FacebookRealD - Facebook Jul 30, 2026 · #FreePrintFriday 🚀 This week we're sharing re:3D Thermofo",
+    "url": "https://www.facebook.com/re3Dprinting/",
+    "pass": 3
+   },
+   {
+    "quote": "re:3D - re:3D is proud to announce that we have... | Facebook Apr 1, 2026 · Come and discover the ins and outs of a working 3D printing facility and industrial 3D printer manufacturer. We’re a social enterprise founded by former NASA employees on a mission to create innovative, sustainable methods for giving plastic waste a second life as useful, attractive consumer goods.",
+    "url": "https://www.facebook.com/re3Dprinting/posts/re3d-is-proud-to-announce-that-we-have-restructured-our-design-contract-print-se/1510721930763530/",
+    "pass": 3
+   },
+   {
+    "quote": "re:3D - Exciting News! This month's presenter ... - Facebook Jun 12, 2024 · #FreePrintFriday 🚀 This week we're sharing re:3D Thermoformable Splints—a family of flat-printed, thermoformable splints and immobilizers designed for rapid, low- resource fabrication in disaster and relief settings.",
+    "url": "https://www.facebook.com/re3Dprinting/posts/-exciting-news-this-months-presenter-for-re3ds-fgf-user-group-is-dr-michael-bori/998054792030249/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://re3d.org/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re3d.org/manufacturing-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re3d.org/education-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re3d.org/rapid-prototyping-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re3d.org/research-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re3d.org/healthcare-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re3d.org/art-design-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re3d.org/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re3d.org/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re3d.org/stellar-industries/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re3d.org/drones-open-source-our-partnership-with-local-motors/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re3d.org/revolutionizing-chair-manufacturing-a-journey-with-rhodes-and-re3ds-gigabot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re3d.org/this-company-is-pursuing-the-untapped-potential-of-3d-printing-in-kenya/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re3d.org/doug-mockett/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re3d.org/3d-printing-magic-wheelchairs-for-kids/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://re3d.org/gigabot-3-firmware-4-2-0/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://re3d.org/wp-content/uploads/2024/10/United-States-Air-Force-Rapid-Sustainment-Office-Advanced-Manufacturing-Olympics-Finalist.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://re3d.org/wp-content/uploads/2024/04/re3D-blog-Rhodes-chair-manufacturing.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://re3d.org/wp-content/uploads/2024/04/re3D-blog-Rhodes-chair-manufacturing-3D-printed-part.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://re3d.org/wp-content/uploads/2024/04/re3D-blog-Rhodes-chair-manufacturing-Prototype-2.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.raise3d.jp/case",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.raise3d.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://deskmin.net/2026/08/02/%E6%97%A5%E6%9C%AC3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%A8%E3%81%AF%EF%BC%9Fraise3d%E5%9B%BD%E5%86%85%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97%E3%81%AE/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%83%92%E3%83%A5%E3%83%BC%E3%83%AC%E3%83%83%E3%83%88%E3%83%BB%E3%83%91%E3%83%83%E3%82%AB%E3%83%BC%E3%83%89",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://news.sharelab.jp/study/study-usageguide-dealers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koaglobal.com/corporate/offices/distributors1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thermofisher.com/us/en/home/about-us/profile.html",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/Re:Japan",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://r3dstudiotlv.com/japan",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.raise3d.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intellspot.com/3d-product-rendering-success-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.livechat.com/blog/best-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.text.com/blog/saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botpenguin.com/blogs/best-saas-reseller-programs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/89110-45",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/re-3d",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/223425-10",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.caplight.com/company/re3d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/re_3D",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/re3Dprinting",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/re3Dprinting/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/re3Dprinting/posts/re3d-is-proud-to-announce-that-we-have-restructured-our-design-contract-print-se/1510721930763530/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/re3Dprinting/posts/-exciting-news-this-months-presenter-for-re3ds-fgf-user-group-is-dr-michael-bori/998054792030249/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/re_3D",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/re3Dprinting",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "re:3D 日本 導入",
+   "results": [
+    "https://www.raise3d.jp/case",
+    "https://www.raise3d.jp/",
+    "https://deskmin.net/2026/08/02/日本3dプリンター株式会社とは？raise3d国内総代理店の/",
+    "https://re3d.org/",
+    "https://prtimes.jp/main/html/rd/p/000000034.000139187.html",
+    "https://3dprinter.co.jp/case/",
+    "https://prtimes.jp/main/html/rd/p/000000023.000139187.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "re:3D 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本ヒューレット・パッカード",
+    "https://news.sharelab.jp/study/study-usageguide-dealers/",
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://www.thermofisher.com/jp/ja/home/about-us/profile.html",
+    "https://www.msh-systems.com/partners/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.swissre.com/japan/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "re:3D Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Re:Japan",
+    "https://r3dstudiotlv.com/japan",
+    "https://re3d.org/",
+    "https://www.raise3d.jp/",
+    "https://www.raise3d.jp/3dprinter/e3",
+    "https://jp.linkedin.com/company/re-3d",
+    "https://re3d.org/gigabot/",
+    "https://3dprinter.co.jp/product/raise3d/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "re:3D manufacturing customer case study",
+   "results": [
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548",
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452",
+    "https://www.intellspot.com/3d-product-rendering-success-case-studies/",
+    "https://support.stratasys.com/en/resources/case-studies",
+    "https://www.neway3dp.com/study-cases",
+    "https://www.3ds.com/cloud/customer-success-stories"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "re:3D white label OR reseller OR partner program",
+   "results": [
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://www.text.com/blog/saas-reseller-programs/",
+    "https://botpenguin.com/blogs/best-saas-reseller-programs",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://reply.io/blog/best-saas-reseller-programs/",
+    "https://botpenguin.com/blogs/white-label-reseller-program",
+    "https://www.mycompanyworks.com/reseller"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "re:3D founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/89110-45",
+    "https://www.crunchbase.com/organization/re-3d",
+    "https://pitchbook.com/profiles/company/223425-10",
+    "https://www.caplight.com/company/re3d",
+    "https://www.cbinsights.com/company/re3d1",
+    "https://compworth.com/company/re3d",
+    "https://www.signalhire.com/companies/re-3d"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com re:3D",
+   "results": [
+    "https://note.com/eukarya/n/n4c80997d4bce",
+    "https://note.com/eukarya",
+    "https://note.com/aiux_unite",
+    "https://note.com/eukarya/n/n75c8eea7b31e",
+    "https://note.com/hyu_nisworks/n/n9bebadee1b65?hl=en",
+    "https://note.com/kony179/n/n41b54541818f",
+    "https://note.com/maxonjapan/n/na01753925c7e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com re:3D",
+   "results": [
+    "https://x.com/Mercenaries3DHD",
+    "https://x.com/re_3D",
+    "https://x.com/Reb_Re_3d",
+    "https://x.com/re3Dprinting",
+    "https://x.com/Rigid3d",
+    "https://x.com/AkanesREArts",
+    "https://x.com/re_color_3d"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com re:3D",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com re:3D",
+   "results": [
+    "https://www.facebook.com/re3Dprinting/",
+    "https://www.facebook.com/Relive3Dstudio/",
+    "https://www.facebook.com/re3Dprinting/posts/re3d-is-proud-to-announce-that-we-have-restructured-our-design-contract-print-se/1510721930763530/",
+    "https://www.facebook.com/re3Dprinting/posts/-exciting-news-this-months-presenter-for-re3ds-fgf-user-group-is-dr-michael-bori/998054792030249/",
+    "https://www.facebook.com/RealD3D/",
+    "https://www.facebook.com/re3Dprinting/photos/one-of-the-most-exciting-parts-of-our-teams-day-is-meeting-rad-humans-who-drop-i/1439227991246258/",
+    "https://www.facebook.com/re3Dprinting/videos/re3ds-entry-for-nasas-lunarecycle-challenge-has-a-proven-dual-use-in-addition-to/1030082522965007/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "re:3D note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/sadaaki",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/yoshiakiimachi",
+    "https://re3d.org/",
+    "https://jp.linkedin.com/company/re-3d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "re:3D X 投稿",
+   "results": [
+    "https://x.com/Reb_Re_3d",
+    "https://x.com/re_3D",
+    "https://x.com/re3Dprinting",
+    "https://re3d.org/",
+    "https://x.com/re3_games",
+    "https://re3d.org/portfolio/gigabot-x/",
+    "https://re3d.org/gigabot/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式16頁／PDF・画像4件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式16頁／PDF・画像4件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式16頁／PDF・画像4件／外部29頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式16頁／PDF・画像4件／外部29頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式16頁／PDF・画像4件／外部29頁・検索12回）"
+ }
+}

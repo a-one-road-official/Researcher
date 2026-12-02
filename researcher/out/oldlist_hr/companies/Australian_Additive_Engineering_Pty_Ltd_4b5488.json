@@ -1,0 +1,372 @@
+{
+ "name": "Australian Additive Engineering Pty Ltd",
+ "aliases": [],
+ "context": "旧営業リスト｜Metal AM｜未接触",
+ "researched_at": "2026-12-02T03:04:04.040189+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "I want to contact a business listed on your website",
+    "url": "https://www.australiacheck.com/vic/australian-additive-engineering",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Australian Private Company",
+    "url": "https://www.australiacheck.com/vic/australian-additive-engineering",
+    "pass": 3
+   },
+   {
+    "quote": "Australian Additive Engineering Pty Ltd is a Victoria based Australian Private Company, its ABN was registered 22nd February 2021. It's registered for GST.",
+    "url": "https://www.australiacheck.com/vic/australian-additive-engineering",
+    "pass": 3
+   },
+   {
+    "quote": "Seaside Project Group Pty Ltd",
+    "url": "https://www.australiacheck.com/vic/australian-additive-engineering",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AUSTRALIAN ADDITIVE ENGINEERING PTY LTD | Australia Business ... — AUSTRALIAN ADDITIVE ENGINEERING PTY LTD was effectived on 22 Feb 2021 as an Australian Private Company which located on VIC 3025. It's ABN (Austrlian Business NO.) is: 88648130198, So far the company has been operating for 5 years 9 months, and 7 days. Australian Additive Engineering Pty Ltd is Active.",
+    "url": "https://au.companiesdb.net/companies/australian-additive-engineering-pty-ltd/",
+    "pass": 3
+   },
+   {
+    "quote": "Australian Additive Engineering Pty Ltd - ABN 88 648 130 198Contact Us - Additive Engineering AustraliaAustralian Additive Engineering Pty Ltd - ASIC - Company ...AUSTRALIAN ADDITIVE ENGINEERING PTY LTD · Australia — Mar 1, 2021 · Australian Additive Engineering Pty Ltd (ABN 88 648 130 198) is a Victoria based Australian Private Company registered 22 February 2021. It is registered for GST. Let's ",
+    "url": "https://www.australiacheck.com/vic/australian-additive-engineering",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://additiveengineering.com.au/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://additiveaustralia.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://additiveengineering.com.au/contact-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nttdata-xam.com/news/info/article_8906/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%BB%E3%83%90%E3%83%BC%E3%83%9E%E3%83%B3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.australian_additive_engineering_pty_ltd.91694d9c226870791dd4bb0caef09aba.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://additiveengineering.com.au/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://additiveaustralia.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://au.companiesdb.net/companies/australian-additive-engineering-pty-ltd/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.australiacheck.com/vic/australian-additive-engineering",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://additiveengineering.com.au/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://additiveaustralia.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.australianmanufacturing.com.au/case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.additiveindustries.com/cases/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.microsoft.com/en-US/partnership/partner-benefits-guide",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/australian-additive-engineering/560824529",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/additive-engineering",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/additive-engineering",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://au.companiesdb.net/companies/australian-additive-engineering-pty-ltd/",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Australian Additive Engineering Pty Ltd 日本 導入",
+   "results": [
+    "https://additiveengineering.com.au/",
+    "https://additiveaustralia.com/",
+    "https://additiveengineering.com.au/contact-us/",
+    "https://www.nttdata-xam.com/news/info/article_8906/",
+    "https://www.pwr.com.au/",
+    "https://www.cct-inc.co.jp/koto-online/archives/746",
+    "https://www.dmgmori.co.jp/sp/am/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Australian Additive Engineering Pty Ltd 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ニューバーガー・バーマン",
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://www.dnb.com/business-directory/company-profiles.australian_additive_engineering_pty_ltd.91694d9c226870791dd4bb0caef09aba.html",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.jetro.go.jp/invest/setting_up/section1/page1.html",
+    "https://jpmktg.winbond.com/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Australian Additive Engineering Pty Ltd Japan",
+   "results": [
+    "https://additiveengineering.com.au/",
+    "https://additiveaustralia.com/",
+    "https://au.companiesdb.net/companies/australian-additive-engineering-pty-ltd/",
+    "https://www.australiacheck.com/vic/australian-additive-engineering",
+    "https://additiveengineering.com.au/contact-us/",
+    "https://aus.databasesets.com/aus-company/acn/648130198",
+    "https://opengovau.com/company/648130198"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Australian Additive Engineering Pty Ltd manufacturing customer case study",
+   "results": [
+    "https://additiveengineering.com.au/",
+    "https://additiveaustralia.com/",
+    "https://www.australianmanufacturing.com.au/case-study/",
+    "https://www.additiveindustries.com/cases/",
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452",
+    "https://www.tth.com/resources/case-studies",
+    "https://www.osti.gov/servlets/purl/1828245"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Australian Additive Engineering Pty Ltd white label OR reseller OR partner program",
+   "results": [
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.microsoft.com/en-US/partnership/partner-benefits-guide",
+    "https://partner.vw.com/partner",
+    "https://www.teachable.com/partners",
+    "https://www.shopify.com/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Australian Additive Engineering Pty Ltd founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/australian-additive-engineering/560824529",
+    "https://www.cbinsights.com/company/additive-engineering",
+    "https://www.crunchbase.com/organization/additive-engineering",
+    "https://au.companiesdb.net/companies/australian-additive-engineering-pty-ltd/",
+    "https://www.zoominfo.com/c/additive-engineering/560824529",
+    "https://app.dealroom.co/companies/additive_engineering",
+    "https://www.australiadatahouse.com/company/a/australian-additive-engineering-pty-ltd-0648130198"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Australian Additive Engineering Pty Ltd",
+   "results": [
+    "https://note.com/tag/首里城正殿",
+    "https://note.com/okouchi340045",
+    "https://note.com/musicjunkie369/n/n5cd8173f97ef",
+    "https://note.com/ready_acacia712/n/n2fc557abfae0",
+    "https://note.com/matome4/n/nd018cecc021e",
+    "https://note.com/draft_candidate/n/n362de93eb3f9",
+    "https://note.com/draft_candidate/m/mc6ed818cf2b4"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Australian Additive Engineering Pty Ltd",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Australian Additive Engineering Pty Ltd",
+   "results": [
+    "https://au.linkedin.com/company/additive-australia",
+    "https://www.linkedin.com/company/additive-engineering-australia",
+    "https://au.linkedin.com/in/gary-l-39171b15b",
+    "https://www.linkedin.com/posts/additive-engineering-australia_additive-engineering-linkedin-activity-6977791046814502912-murM",
+    "https://au.linkedin.com/company/additive-engineering-solutions",
+    "https://au.linkedin.com/company/amiga-engineering-pty-ltd",
+    "https://au.linkedin.com/in/jarrad-bonavia-26a483149"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Australian Additive Engineering Pty Ltd",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Australian Additive Engineering Pty Ltd note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Australian Additive Engineering Pty Ltd X 投稿",
+   "results": [
+    "https://additiveengineering.com.au/",
+    "https://additiveaustralia.com/",
+    "https://additiveengineering.com.au/contact-us/",
+    "https://au.companiesdb.net/companies/australian-additive-engineering-pty-ltd/",
+    "https://bbs.fobshanghai.com/company/1768kct7485k6u1.html",
+    "https://www.australiacheck.com/vic/australian-additive-engineering",
+    "https://x.com/AMHub_AMTIL"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）"
+ }
+}

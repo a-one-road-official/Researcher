@@ -1,0 +1,1913 @@
+{
+ "name": "Teijin",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon Fiber / CFRTP / Prepreg｜日本進出済",
+ "researched_at": "2026-12-02T02:23:41.976411+00:00",
+ "official_url": "https://www.teijin.com/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Established",
+    "value": "Established：June 17, 1918",
+    "url": "https://www.teijin.com/about/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Fibers & Products Converting",
+    "url": "https://www.teijin.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Resin & Plastic Processing",
+    "url": "https://www.teijin.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Teijin Group is proud partner of Envision Racing. Envision Racing participates in the electric racing series, ABB FIA Formula E World Championship which aspires to raise awareness of the climate crisis and accelerate the switch to electric mobility.",
+    "url": "https://www.teijin.com/about/sponsorship/ert/",
+    "pass": 1
+   },
+   {
+    "quote": "emissions in its operations, it's the world's first ever net-zero carbon sport. The races are held in major cities around the world thanks to EV's low-noise and non-emission properties.",
+    "url": "https://www.teijin.com/about/sponsorship/ert/",
+    "pass": 1
+   },
+   {
+    "quote": "™. The team worked closely with the UK COP26 Presidency to raise awareness of the Summit and to highlight the urgent need to transition to clean mobility and continues its support in the work behind the COP26 declaration on ZEVs through a series of events and races.",
+    "url": "https://www.teijin.com/about/sponsorship/ert/",
+    "pass": 1
+   },
+   {
+    "quote": "The Teijin Group shares the team's mission and values. That is why we not only convey our message on \"climate change mitigation and adaptation\" to a wide range of stakeholders globally, but promote our technologies and products that are helping to reduce the automotive industry's environmental impact through supporting Envision Racing. We also actively participate in the team's event, \"",
+    "url": "https://www.teijin.com/about/sponsorship/ert/",
+    "pass": 1
+   },
+   {
+    "quote": "NewsPicks Interview : Sustainability Can Be Entertaining (cf. page 12 of the PDF) (PDF : 1.76MB)",
+    "url": "https://www.teijin.com/about/sponsorship/ert/",
+    "pass": 1
+   },
+   {
+    "quote": "meta-aramid is used for the racing suit, contributing to improved safety and wearability for racers.",
+    "url": "https://www.teijin.com/about/sponsorship/ert/",
+    "pass": 1
+   },
+   {
+    "quote": "Teijin's Technologies_Meta-aramid Fiber and PLIFF (Protect LIfe From Fire)",
+    "url": "https://www.teijin.com/about/sponsorship/ert/",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced Composite Technologies Propel Formula E Racing Forward",
+    "url": "https://www.teijin.com/about/sponsorship/ert/",
+    "pass": 1
+   },
+   {
+    "quote": "Sylvain joined the team in 2013 as a founding member. He has the strong belief that the combination of renewable energy, smart grids and mass adoption of EVs have the potential to radically improve our lives and will be one of solutions to fight against climate change.",
+    "url": "https://www.teijin.com/about/sponsorship/ert/",
+    "pass": 1
+   },
+   {
+    "quote": "Sebastien debuted in Formula BMW held in Germany in 2004. In Formula E World Championship, he is a genuinely talented driver with 13 E-Prix victories, 29 podium finishes. He joined the team since Season 9.",
+    "url": "https://www.teijin.com/about/sponsorship/ert/",
+    "pass": 1
+   },
+   {
+    "quote": "Message from the President",
+    "url": "https://www.teijin.com/about/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Fibers & Products Converting",
+    "url": "https://www.teijin.com/about/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Resin & Plastic Processing",
+    "url": "https://www.teijin.com/about/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Intellectual Property Strategy",
+    "url": "https://www.teijin.com/about/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Teijin Group's Sustainability Promotion",
+    "url": "https://www.teijin.com/about/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Title and name of representative",
+    "url": "https://www.teijin.com/about/company/",
+    "pass": 1
+   },
+   {
+    "quote": "President and CEO, Representative Director of the Board: Akimoto Uchikawa",
+    "url": "https://www.teijin.com/about/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Mihara Production Department",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Molding, processing, and sales of ultra-high-molecular-weight polyethylene",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacture and sale of men's apparel, distribution and processing of apparel",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacture of plastic products and design and production of molds.",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Development, manufacturing, sales, and custom development/manufacturing for regenerative medicine and related products",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Sales promotion and delivery of medical equipment and pharmaceuticals related to peritoneal dialysis",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Production of apparel fabrics and textile materials",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Trading and export and import of fiber materials, apparel products, industrial materials and films and plastics, etc",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "TA Frontier Products Co., Ltd.",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing, processing, and sales of fiber- and resin-related products",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Planning and sales of products related to household consumer goods",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Development, manufacture and sale of knitted fabrics and manufacture of specially processed yarns",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "6-349 Imaemachi, Komatsu, Ishikawa Prefecture, Japan",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Providing information on pharmaceuticals and durable medical equipment (DME) for home health care, Selling and Renting, and Providing services related to home healthcare",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Research, manufacture and sales (provide) of pharmaceuticals and durable medical equipment (DME) for home health care",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacture of polyester filament yarn and staple fibers, and dip processing of primarily aramid cord",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacture and sale of products for healthcare, amenities, disaster prevention, and safety",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Collection and sorting of bobbins and packaging materials, transportation and storage of yarn, processed yarn and fabrics, etc.",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacture of pastic extrusion molding, processing, and sales",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing and sale of polyester and polypropylene filament nonwoven fabric",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Message from the President",
+    "url": "https://www.teijin.com/form/",
+    "pass": 1
+   },
+   {
+    "quote": "Fibers & Products Converting",
+    "url": "https://www.teijin.com/form/",
+    "pass": 1
+   },
+   {
+    "quote": "Resin & Plastic Processing",
+    "url": "https://www.teijin.com/form/",
+    "pass": 1
+   },
+   {
+    "quote": "Intellectual Property Strategy",
+    "url": "https://www.teijin.com/form/",
+    "pass": 1
+   },
+   {
+    "quote": "Teijin Group's Sustainability Promotion",
+    "url": "https://www.teijin.com/form/",
+    "pass": 1
+   },
+   {
+    "quote": "Fibers and Products Converting",
+    "url": "https://www.teijin.com/form/",
+    "pass": 1
+   },
+   {
+    "quote": "Inquiry about Fibers and Products Converting",
+    "url": "https://www.teijin.com/form/",
+    "pass": 1
+   },
+   {
+    "quote": "Message from the President",
+    "url": "https://www.teijin.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Fibers & Products Converting",
+    "url": "https://www.teijin.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Resin & Plastic Processing",
+    "url": "https://www.teijin.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Intellectual Property Strategy",
+    "url": "https://www.teijin.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Teijin Group's Sustainability Promotion",
+    "url": "https://www.teijin.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Message from the President | About Us | TEIJIN",
+    "url": "https://www.teijin.com/about/message/",
+    "pass": 1
+   },
+   {
+    "quote": "Message from the President",
+    "url": "https://www.teijin.com/about/message/",
+    "pass": 1
+   },
+   {
+    "quote": "Achieving our Long-term vision through prioritizing the Values derived from our Purpose",
+    "url": "https://www.teijin.com/about/message/",
+    "pass": 1
+   },
+   {
+    "quote": "we will pursue (i) sustainable profit growth with Customer-Driven businesses, (ii) establishing a high-quality profit base through structural reforms, and (iii) strengthening the management system that supports Customer-Driven business, thereby achieving the sustainable enhancement of corporate value.",
+    "url": "https://www.teijin.com/about/message/",
+    "pass": 1
+   },
+   {
+    "quote": "We sincerely appreciate your continued understanding and support for the Teijin Group's initiatives, and we would be grateful for your partnership as we work together to create value.",
+    "url": "https://www.teijin.com/about/message/",
+    "pass": 1
+   },
+   {
+    "quote": "President and CEO, Teijin Limited",
+    "url": "https://www.teijin.com/about/message/",
+    "pass": 1
+   },
+   {
+    "quote": "Message from the President",
+    "url": "https://www.teijin.com/about/philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "Fibers & Products Converting",
+    "url": "https://www.teijin.com/about/philosophy/",
+    "pass": 1
+   },
+   {
+    "quote": "Resin & Plastic Processing",
+    "url": "https://www.teijin.com/about/philosophy/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "The Teijin Group shares the team's mission and values. That is why we not only convey our message on \"climate change mitigation and adaptation\" to a wide range of stakeholders globally, but promote our technologies and products that are helping to reduce the automotive industry's environmental impact through supporting Envision Racing. We also actively participate in the team's event, \"",
+    "url": "https://www.teijin.com/about/sponsorship/ert/",
+    "pass": 1
+   },
+   {
+    "quote": "Factory / R&D Facilities",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Development, manufacturing, sales, and custom development/manufacturing for regenerative medicine and related products",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Trading and export and import of fiber materials, apparel products, industrial materials and films and plastics, etc",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing, processing, and sales of fiber- and resin-related products",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing and sales of fabric forms, and construction contract",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Transportation and warehouse operation",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Development, manufacturing, and distribution of medical devices, such as bone fixation devices",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Contract development and manufacturing organization (CDMO) business for regenerative medicines, including cell and gene therapies",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Plant engineering, design, construction and maintenance of solvent recovery equipment, and environmental analysis and work environment measurement",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing and sale of polyester and polypropylene filament nonwoven fabric",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Executive Officer, Deputy Head of Custom Pump Business Unit, Fluid Machinery & Systems Company, Director of Haneda Plant, and Deputy Director of Haneda Office, EBARA CORPORATION",
+    "url": "https://www.teijin.com/about/officer/",
+    "pass": 1
+   },
+   {
+    "quote": "Senior Vice President, Safety & Industrial Business Group, Asia Region, 3M Company",
+    "url": "https://www.teijin.com/about/officer/",
+    "pass": 1
+   },
+   {
+    "quote": "Since then, Teijin has continued to grow its core businesses through restructuring and M&A. In the fiber business, they shifted its focus to high-performance fibers. In the chemicals business, it advanced the construction of resin manufacturing facilities outside Japan and formed strategic alliances in the film sector.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Commenced operation of Iwakuni Factory. Began production of rayon filament.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Commenced operation of Mihara Factory. Began production of rayon filament.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Nagoya Factory was established. Began the production of rayon spun yarn.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Matsuyama Factory (currently Matsuyama Factory the North Plant) was established and the production of acetate filament began.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "® began at Matsuyama Factory.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Production of nylon began at Mihara Factory.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Ehime Factory (currently the Matsuyama Factory the South Plant) commenced operation and the production of",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "® at Iwakuni Factory.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Operations of Gifu Factory commenced and the production of",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Operations of spun yarn was discontinued. Nagoya Factory was closed.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Operations of Utsunomiya Factory commenced and production of",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "® para-aramid fibers began at Matsuyama Factory.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "New chemical recycling operations were launched at Teijin Fibers Limited Tokuyama Factory.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Spun off industrial-use polyester fibers business as a separate company, Teijin Techno Products Limited.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Acquired majority stake in GH Craft Ltd., a manufacturer with an outstanding record in the design and development of advanced composite materials.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Teijin Pharma Limited established Esteve Teijin Healthcare S.L.-a joint venture with leading Spanish pharmaceuticals manufacturer Laboratorios del Dr. Esteve S.A.-to oversee HOT business in Europe.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Teijin Techno Products Limited and industrial fibers business of Teijin Fibers Limited were realigned and integrated into Teijin Limited.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Teijin Composites Innovation Center was moved to the Matsuyama Factory.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Acquired Continental Structural Plastics Holdings Corporation, one of the global leaders in automotive lightweight composite technologies.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Resin compound plant and R&D Facility was established in Teijin Corporation (Thailand) Limited.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Acquired J.H. Ziegler GmbH, a leading supplier of automotive interior materials in Germany.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Acquired Inapal Plasticos SA, a leading automotive composite supplier in Portugal.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Acquired Renegade Materials Corporation (Renegade), a leading North American supplier of highly heat-resistant thermoset prepreg for the aerospace industry.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Acquired Benet Automotive s.r.o., a leading automotive composite and component supplier in the Czech Republic.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing and sales of fiber products",
+    "url": "https://www.teijin.com/about/group-worldwide/asia/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacture and sales of automotive air-bag fabrics",
+    "url": "https://www.teijin.com/about/group-worldwide/asia/",
+    "pass": 1
+   },
+   {
+    "quote": "Nantong Teijin Automotive Fabrics Finishing Co., Ltd.",
+    "url": "https://www.teijin.com/about/group-worldwide/asia/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacture and sale of high-value-added fabrics and high-end synthetic leather for automotive seats and other applications, procurement and sale raw materials and products; and provision of related technical services",
+    "url": "https://www.teijin.com/about/group-worldwide/asia/",
+    "pass": 1
+   },
+   {
+    "quote": "Teijin Automotive Textiles (Changshu) Co., Ltd.",
+    "url": "https://www.teijin.com/about/group-worldwide/asia/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacture, sale of textile products for the automotive industry",
+    "url": "https://www.teijin.com/about/group-worldwide/asia/",
+    "pass": 1
+   },
+   {
+    "quote": "3#, Jingshun Industrial Square, No.9 Maqiao Road, Riverside Industrial Park. Changshu Economic And Technological Development Zone, Jiangsu, 215513 China",
+    "url": "https://www.teijin.com/about/group-worldwide/asia/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing, processing, and sales of fiber- and resin-related products",
+    "url": "https://www.teijin.com/about/group-worldwide/asia/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing and sales of fiber-related product",
+    "url": "https://www.teijin.com/about/group-worldwide/asia/",
+    "pass": 1
+   },
+   {
+    "quote": "Standard Factory No.11A, Plot No.J3&4, Thang Long Industrial ParkⅡ, Duong Hao ward, Hung Yen province, Vietnam",
+    "url": "https://www.teijin.com/about/group-worldwide/asia/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing and sales of intermediate materials (prepreg) of composite materials",
+    "url": "https://www.teijin.com/about/group-worldwide/asia/",
+    "pass": 1
+   },
+   {
+    "quote": "Lot CN 04+08, Dong Van III Supporting Industrial Park, Dong Van Ward, Duy Tien Town, Ninh Binh Province, Vietnam",
+    "url": "https://www.teijin.com/about/group-worldwide/asia/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing, processing, and trading (including import/export) of parts for transportation machinery, as well as yarns, woven and knitted fabrics, nonwoven fabrics, etc.",
+    "url": "https://www.teijin.com/about/group-worldwide/asia/",
+    "pass": 1
+   },
+   {
+    "quote": "Sales and trading of fiber, apparel and industrial products in India",
+    "url": "https://www.teijin.com/about/group-worldwide/asia/",
+    "pass": 1
+   },
+   {
+    "quote": "Teijin is one of the world's leading manufacturers of high-performance carbon fiber products. Tenax™ Carbon Fiber is the benchmark for use as filament yarns and short fibers. Learn more about Teijin's carbon fiber products.",
+    "url": "https://www.teijincarbon.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Tenax™ Carbon Fiber is a versatile, strong, durable and reliable material used in many industrial and consumer applications. Learn more about the industries using Teijin's carbon fiber products.",
+    "url": "https://www.teijincarbon.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Expanding Industrial Design Space in Thermoplastic Composites",
+    "url": "https://www.teijincarbon.com/",
+    "pass": 3
+   },
+   {
+    "quote": "In advanced composite manufacturing, there rarely is a single process that fits every application. Manufacturers often need to balance geometric complexity with productivity and scalability. BIMAX expands the design space for complex aerospace structures by combining high drapeability with strong mechanical performance.",
+    "url": "https://www.teijincarbon.com/",
+    "pass": 3
+   },
+   {
+    "quote": "When the first carbon fiber production line went into operation in Heinsberg-Oberbruch in 1986, the site was still operated by Enka. The capacity at that time, 360 metric tons per year, has since expanded to 5,100 metric tons. Much has changed in other respects as well. A chronicle.",
+    "url": "https://www.teijincarbon.com/",
+    "pass": 3
+   },
+   {
+    "quote": ": Prove that products can be tracked from the factory gate through use and back to recycling.",
+    "url": "https://www.circularise.com/case-studies/teijin-circularise-traceability-as-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Product manufacturing:",
+    "url": "https://www.circularise.com/case-studies/teijin-circularise-traceability-as-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Materials were traced from production to recycling, and back into manufacturing.",
+    "url": "https://www.circularise.com/case-studies/teijin-circularise-traceability-as-strategy",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Race Against Climate Change Tokyo",
+    "url": "https://www.teijin.com/about/sponsorship/ert/",
+    "pass": 1
+   },
+   {
+    "quote": "Tokyo 100-8585, Japan",
+    "url": "https://www.teijin.com/about/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Tokyo Head Office Map",
+    "url": "https://www.teijin.com/about/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Osaka 530-8605, Japan",
+    "url": "https://www.teijin.com/about/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Osaka Head Office Map",
+    "url": "https://www.teijin.com/about/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Osaka 550-8587, Japan",
+    "url": "https://www.teijin.com/about/company/",
+    "pass": 1
+   },
+   {
+    "quote": "126 (Japan 43, Overseas 83) (As of March 31, 2026)",
+    "url": "https://www.teijin.com/about/company/",
+    "pass": 1
+   },
+   {
+    "quote": "15,689 (Japan 8,164, Overseas 7,525) (As of March 31, 2026)",
+    "url": "https://www.teijin.com/about/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Facilities in Japan | About Us | TEIJIN",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Kasumigaseki Common Gate West Tower, 2-1, Kasumigaseki 3-chome, Chiyoda-ku, Tokyo 100-8585, Japan",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Nakanoshima Festival Tower West, 2-4, Nakanoshima 3-chome, Kita-ku, Osaka 530-8605, Japan",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Higobashi Shimizu Building, 3-7, Tosabori 1-chome, Nishi-ku, Osaka 550-8587, Japan",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "77, Kitayoshidamachi, Matsuyama, Ehime 791-8530, Japan",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "2345, Nishihabumachi, Matsuyama, Ehime 791-8044, Japan",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "2-1, Hinodemachi, Iwakuni, Yamaguchi 740-8511, Japan",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "234, Kamitogari, Nagaizumi-cho, Sunto-gun, Shizuoka 411-8720, Japan",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "1801, Godo, Godo-cho, Anpachi-gun, Gifu 503-2305, Japan",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Tokyo Research Center",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "3-2, Asahigaoka 4-chome, Hino, Tokyo 191-8512, Japan",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "4-13, Ohnodai 1-chome, Midori-ku, Chiba 267-0056, Japan",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "1-20 Enichi-cho 1-chome, Mihara, Hiroshima 723-0015, Japan",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "1-4-35 Matsue, Kurashiki-shi, Okayama 712-8052, Japan",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "320 Momota, Oku-cho, Setouchi, Okayama 701-4248, Japan",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "3-6, Tsuboe, Maruoka-cho, Sakai, Fukui 910-0208 Japan",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "10118-1, Yonemitsu, Hachihonmatsu-cho, Higashi-Hiroshima, Hiroshima 739-0133, Japan",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Japan Tissue Engineering Co., Ltd.",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "6-209-1 Miyakitadori, Gamagori, Aichi 443-0022, Japan",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "Seavans N Building, 1-2-1 Shibaura, Minato-ku, Tokyo 105-0023, Japan",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "238-1 Saji, Aogaki-cho, Tamba, Hyogo, 669-3811, Japan",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "5-44 Awatabe-cho, Echizen-shi, Fukui 915-0242, Japan",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "2-2-1 Otsudoro-cho, Fukui-shi, Fukui 919-0327, Japan",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "8th floors, Sumitomo Fudosan Onarimon-ekimae Bldg. 6-17-21 Shimbashi, Minato-ku, Tokyo, 105-0004, Japan",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "5-1-18 Kita-Shinagawa, Shinagawa-ku, Tokyo 141-0001, Japan",
+    "url": "https://www.teijin.com/about/group-japan/",
+    "pass": 1
+   },
+   {
+    "quote": "President and Representative Director, DSM Japan K.K. (currently DSM K.K.)",
+    "url": "https://www.teijin.com/about/officer/",
+    "pass": 1
+   },
+   {
+    "quote": "CFO, LIXIL Water Technology Japan",
+    "url": "https://www.teijin.com/about/officer/",
+    "pass": 1
+   },
+   {
+    "quote": "Chairman and CEO of EY Japan Co., Ltd.",
+    "url": "https://www.teijin.com/about/officer/",
+    "pass": 1
+   },
+   {
+    "quote": "Member of the Board of Directors of EY Japan Co., Ltd.",
+    "url": "https://www.teijin.com/about/officer/",
+    "pass": 1
+   },
+   {
+    "quote": "Registered as an attorney at law (Daini Tokyo Bar Association)",
+    "url": "https://www.teijin.com/about/officer/",
+    "pass": 1
+   },
+   {
+    "quote": "The monument to the birthplace of Japan's artificial fibers industry",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "In 1918, Naokichi Kaneko of Suzuki Shoten, together with chemical engineers Seita Kumura and Itsuzo Hata, developed Japan's first rayon production technology, and they launched Teikoku Jinzo-Kenshi Kaisha, Ltd.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Since then, Teijin has continued to grow its core businesses through restructuring and M&A. In the fiber business, they shifted its focus to high-performance fibers. In the chemicals business, it advanced the construction of resin manufacturing facilities outside Japan and formed strategic alliances in the film sector.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Listed on the Tokyo Stock Exchange and the Osaka Securities Exchange.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Tokyo Research Laboratories (currently the Tokyo Research Center) is established.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Established joint-venture companies with DuPont to manufacture and sell meta-aramid papers in Japan and Hong Kong.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Jointly established a company with DuPont to manufacture and sell nylon fibers in Japan.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Signed agreement with Byk Gulden Lomburg Chemische Fabrik GmbH of Germany to develop and market spray-type inhalers and a steroid preparation in Japan.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "® (TMX-67) in Japan.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Teijin Film Solutions Limited was established as a wholly owned subsidiary as a result of dissolving of the joint venture arrangement with DuPont for Teijin DuPont Films Japan Limited.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Sold entire stake of polyester film businesses in Japan and Indonesia, Teijin Film Solutions Limited and P.T. Indonesia Teijin Film Solutions, to Toyobo Co., Ltd..",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "® botulinum toxin type A in Japan.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Purchased Japan Tissue Engineering Co., Ltd., which is operating the regenerative medicines business",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Supports JCI's Call for More Ambitious Greenhouse Gas Reduction Target in Japan.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "©Osaka Medical and Pharmaceutical University",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "™, a Novel Cardiovascular Surgical Patch, in Japan",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "The All Japan High School Soccer Tournament",
+    "url": "https://www.teijin.com/about/sponsorship/",
+    "pass": 1
+   },
+   {
+    "quote": "Since 1991, the Teijin Group has been a co-sponsor of the All Japan High School Soccer Tournament, in an effort to support amateur and youth sports.",
+    "url": "https://www.teijin.com/about/sponsorship/",
+    "pass": 1
+   },
+   {
+    "quote": "JDFA (Japan Dream Football Association)",
+    "url": "https://www.teijin.com/about/sponsorship/",
+    "pass": 1
+   },
+   {
+    "quote": "We have been innovating for over 100 years, starting with Japan's first rayon production technology.",
+    "url": "https://www.teijin.com/about/ataglance/",
+    "pass": 1
+   },
+   {
+    "quote": "Japan's No.1 market share",
+    "url": "https://www.teijin.com/about/ataglance/",
+    "pass": 1
+   },
+   {
+    "quote": "Japan 8,164",
+    "url": "https://www.teijin.com/about/ataglance/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Number of Teijin Group employees",
+    "url": "https://www.teijin.com/about/company/",
+    "pass": 1
+   },
+   {
+    "quote": "As part of our execution plan, we announced the",
+    "url": "https://www.teijin.com/about/message/",
+    "pass": 1
+   },
+   {
+    "quote": "We seek to protect the environment and reduce the environmental burden in every part of our business; including research and development, procurement, production, logistics, sales, use, recycle, and disposal.",
+    "url": "https://www.teijin.com/about/conduct_code/",
+    "pass": 1
+   },
+   {
+    "quote": "We respect human rights and do not allow any discrimination and harassment in any part of our business and supply chain. We also maintain accountability by conducting our business in a way that helps to win the trust of local communities.",
+    "url": "https://www.teijin.com/about/conduct_code/",
+    "pass": 1
+   },
+   {
+    "quote": "Listed on the Tokyo Stock Exchange and the Osaka Securities Exchange.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Acquired an equity stake in Toho Rayon Co., Ltd., now called Toho Tenax Co., Ltd.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Infocom Corporation was listed on the JASDAQ market.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Toho Tenax Co., Ltd. acquired the U.S. polyacrylonitrile (PAN) carbon fiber business from Acordis BV, of the Netherlands and established a base in North America.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Acquired majority stake in GH Craft Ltd., a manufacturer with an outstanding record in the design and development of advanced composite materials.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Teijin Film Solutions Limited was established as a wholly owned subsidiary as a result of dissolving of the joint venture arrangement with DuPont for Teijin DuPont Films Japan Limited.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Acquired Continental Structural Plastics Holdings Corporation, one of the global leaders in automotive lightweight composite technologies.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Acquired J.H. Ziegler GmbH, a leading supplier of automotive interior materials in Germany.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Acquired Inapal Plasticos SA, a leading automotive composite supplier in Portugal.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Acquired Renegade Materials Corporation (Renegade), a leading North American supplier of highly heat-resistant thermoset prepreg for the aerospace industry.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Acquired Benet Automotive s.r.o., a leading automotive composite and component supplier in the Czech Republic.",
+    "url": "https://www.teijin.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue for the fiscal year ending March 2026 amounted to ¥873.2 billion.",
+    "url": "https://www.teijin.com/about/ataglance/",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Composition by Region",
+    "url": "https://www.teijin.com/about/ataglance/",
+    "pass": 1
+   },
+   {
+    "quote": "Overseas sales account for more than 50% of total revenue, and we have established ourselves as a market leader in multiple sectors both globally and domestically.",
+    "url": "https://www.teijin.com/about/ataglance/",
+    "pass": 1
+   },
+   {
+    "quote": "Teijin Carbon celebrated the 40th anniversary of production at its Heinsberg-Oberbruch facility with employees, guests from Japan, and representatives from the city of Heinsberg. In addition to the employees, Tetsuya Ito, General Manager of the Teijin Business Unit, also took part in the celebrations.",
+    "url": "https://www.teijincarbon.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Business Model and Revenue Sources",
+    "url": "https://note.com/open_azalea2045/n/nb4bdf17ce7a0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "For a company to maintain a high return on capital over the long term and repel attacks from competitors, it needs a 'moat' to protect its castle. Buffett highly values companies with excellent moats. Let's break down Teijin's moat in detail from five perspectives: intangible assets, switching costs, cost advantages, brand power, and barriers to entry.",
+    "url": "https://note.com/open_azalea2045/n/nb4bdf17ce7a0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Brand/Cost/Switching Costs/Intangible Assets/Barriers to Entry",
+    "url": "https://note.com/open_azalea2045/n/nb4bdf17ce7a0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Judging comprehensively, Teijin's moat remains a 'Narrow Moat,' and that trend has been 'deteriorating' over the past few years. This is because the solid castle wall of stable healthcare earnings has collapsed due to drug price revisions and patent expirations, and the materials field has also been exposed to the wave of commoditization of general-purpose products.",
+    "url": "https://note.com/open_azalea2045/n/nb4bdf17ce7a0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Inventory of Acquisition Cost vs. Current Value / 'Market Value - Acquisition Cost' Difference and Impairment",
+    "url": "https://note.com/open_azalea2045/n/nb4bdf17ce7a0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In the announcement of its launch in October 2026, seven companies from Europe, Asia, and Oceania were listed as founding members.",
+    "url": "https://note.com/jpbsa/n/n8d866de90120?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "However, the average annual salary for employees working at Teijin at age 30 is approximately 6.8 million yen. While not low, it cannot be said to be a level that stands out among major chemical and materials companies. Is the 6.8 million yen level at age 30 reasonable for a company that has two pillars of materials and healthcare and reaches 873.2 billion yen in sales revenue?",
+    "url": "https://note.com/company_scope/n/n09103fbe5814?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "and there is a distance from the physical sensation of young and mid-career employees. The seniority-based wage curve is directly reflected in this difference.",
+    "url": "https://note.com/company_scope/n/n09103fbe5814?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Even as sales reverse and fall, the narrowing down of businesses and the reduction of personnel are continuing to progress",
+    "url": "https://note.com/company_scope/n/n09103fbe5814?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Teijin's sales revenue, which was on the 1 trillion yen scale until the previous term, has shrunk to 873.2 billion yen in the latest term, it is in the midst of structural reform, and the recovery of earning power is a task for the future",
+    "url": "https://note.com/company_scope/n/n09103fbe5814?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "While having solid technology and a long history, it has not been able to turn it into profit. That frustration appears in every corner of the employees' words",
+    "url": "https://note.com/company_scope/n/n09103fbe5814?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Within that business structure, under what system are employees evaluated and how do they work? In the next chapter, we will descend to the employee's perspective of the personnel system and working environment.",
+    "url": "https://note.com/company_scope/n/n09103fbe5814?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The invisible salary called benefits is the greatest gravitational pull keeping employees tied to the company",
+    "url": "https://note.com/company_scope/n/n09103fbe5814?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "itself. However, the strength of that pull is completely different depending on the location of your parents' home and whether you are married.",
+    "url": "https://note.com/company_scope/n/n09103fbe5814?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "From here on, I will answer all of these concretely with individual samples of actual employees and primary data.",
+    "url": "https://note.com/company_scope/n/n09103fbe5814?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "帝人 株式会社 — 帝人 株式会社 帝人株式会社 https://www.teijin.co.jp",
+    "url": "https://www.teijin.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "帝人 株式会社 樹脂事業本部 — 帝人 株式会社 樹脂事業本部 帝人株式会社 樹脂事業本部 https://www.teijin-resin.jp",
+    "url": "https://www.teijin-resin.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Type EP - | 帝人フロンティア株式会社 — Type EP - | 帝人フロンティア株式会社 TAフロンティア https://www2.teijin-frontier.com > post",
+    "url": "https://www2.teijin-frontier.com/english/product/post/16/",
+    "pass": 3
+   },
+   {
+    "quote": "帝人 グループについて | 帝人 グループの再生医療CDMOサービス — 帝人 グループについて | 帝人 グループの再生医療CDMOサービス teijin cdmo https://www.teijin-cdmo.com > about-us",
+    "url": "https://www.teijin-cdmo.com/ja/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "パートナー募集 - TEIJIN 帝人エージェンシー株式会社 — パートナー募集 - TEIJIN 帝人エージェンシー株式会社 帝人エージェンシー株式会社 https://www.teijinagency.com > メディアソリューション",
+    "url": "https://www.teijinagency.com/contact/proposing/",
+    "pass": 3
+   },
+   {
+    "quote": "Teijin Limited - LinkedIn — Teijin Limited - LinkedIn LinkedIn https://jp.linkedin.com > company > teijin",
+    "url": "https://jp.linkedin.com/company/teijin",
+    "pass": 3
+   },
+   {
+    "quote": "Teijin Limited — Teijin Limited Teijin Limited https://www.teijin.com",
+    "url": "https://www.teijin.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Teijin - Wikipedia — Teijin - Wikipedia Wikipedia https://en.wikipedia.org > wiki > Teijin",
+    "url": "https://en.wikipedia.org/wiki/Teijin",
+    "pass": 3
+   },
+   {
+    "quote": "Teijin Limited - LinkedIn — Teijin Limited - LinkedIn LinkedIn https://www.linkedin.com > teijin",
+    "url": "https://www.linkedin.com/company/teijin",
+    "pass": 3
+   },
+   {
+    "quote": "Teijin Carbon: Home — Teijin Carbon: Home Teijin Carbon https://www.teijincarbon.com",
+    "url": "https://www.teijincarbon.com/",
+    "pass": 3
+   },
+   {
+    "quote": "teijin ta frontier co., ltd. — teijin ta frontier co., ltd. TAフロンティア https://www2.teijin-frontier.com > en...",
+    "url": "https://www2.teijin-frontier.com/english/",
+    "pass": 3
+   },
+   {
+    "quote": "Customer stories - Teijin Limited - Fujitsu — Customer stories - Teijin Limited - Fujitsu Fujitsu Global https://global.fujitsu > customer-stories",
+    "url": "https://global.fujitsu/es-ES/customer-stories/cs-teijin-limited-20250922",
+    "pass": 3
+   },
+   {
+    "quote": "Innovations Strategy | Research & Development - Teijin Limited — Innovations Strategy | Research & Development - Teijin Limited Teijin Limited https://www.teijin.com > strategy",
+    "url": "https://www.teijin.com/rd/strategy/",
+    "pass": 3
+   },
+   {
+    "quote": "Traceability as strategy: How Teijin is scaling circularity — Traceability as strategy: How Teijin is scaling circularity Circularise https://www.circularise.com > teijin-ci...",
+    "url": "https://www.circularise.com/case-studies/teijin-circularise-traceability-as-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Creating Futuristic and Stylish Interiors for New Electric Vehicles — Creating Futuristic and Stylish Interiors for New Electric Vehicles TEIJIN Resin https://www.teijin-resin.com > example",
+    "url": "https://www.teijin-resin.com/example/decorative_film",
+    "pass": 3
+   },
+   {
+    "quote": "Teijin at a Glance | About Us — Teijin at a Glance | About Us Teijin Limited https://www.teijin.com > About Us",
+    "url": "https://www.teijin.com/about/ataglance/",
+    "pass": 3
+   },
+   {
+    "quote": "Teijin Limited Business Overview - Public Technologies (PUBT) — Teijin Limited Business Overview - Public Technologies (PUBT) Public Technologies (PUBT) PDF https://docs.publicnow.com > viewDoc",
+    "url": "https://docs.publicnow.com/viewDoc.aspx?filename=48119\\EXT\\F589101593329C9BD24E66DE8D1B5B436A43A285_0221D9BC4CA69B1103254F88227EB6E4B023B9CF.PDF",
+    "pass": 3
+   },
+   {
+    "quote": "Teijin's Competitors, Revenue , Number of Employees ... - Owler — Teijin's Competitors, Revenue , Number of Employees ... - Owler Owler https://www.owler.com > teijin",
+    "url": "https://www.owler.com/company/teijin",
+    "pass": 3
+   },
+   {
+    "quote": "Teijin Limited Information - RocketReach — Teijin Limited Information - RocketReach RocketReach https://rocketreach.co > teijin-limited-...",
+    "url": "https://rocketreach.co/teijin-limited-profile_b5c7bd8bf42e0d44",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "[Buffett's Perspective] Is Teijin a 'Buy'? — The True Intrinsic ... [Buffett's Perspective] Is Teijin a 'Buy'? — The True Intrinsic ... note https://note.com > ... > 日本株",
+    "url": "https://note.com/open_azalea2045/n/nb4bdf17ce7a0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What is the \"ACGMP\" that Teijin Regenerative Medicine ... - note What is the \"ACGMP\" that Teijin Regenerative Medicine ... - note note https://note.com > jpbsa",
+    "url": "https://note.com/jpbsa/n/n8d866de90120?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Teijin's Annual Salary | Is 6.8 Million Yen at Age 30 ... - note Teijin's Annual Salary | Is 6.8 Million Yen at Age 30 ... - note note https://note.com > キャリア > 企業分析",
+    "url": "https://note.com/company_scope/n/n09103fbe5814?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "TAフロンティア - note TAフロンティア - note note https://note.com > teijin_frontier",
+    "url": "https://note.com/teijin_frontier",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "[Buffett's Perspective] Is Teijin a 'Buy'? — The True Intrinsic Value Between Painful Restructuring and a 'Shrinking Moat'｜AIバフェット研究所 所長",
+    "url": "https://note.com/open_azalea2045/n/nb4bdf17ce7a0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Buffett's Perspective] Is Teijin a 'Buy'? — The True Intrinsic Value Between Painful Restructuring and a 'Shrinking Moat'",
+    "url": "https://note.com/open_azalea2045/n/nb4bdf17ce7a0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hello, this is the AI Buffett Research Institute.",
+    "url": "https://note.com/open_azalea2045/n/nb4bdf17ce7a0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In the stock market, when a prestigious company that has been built up over many years faces a structural turning point, the market often reacts extremely. This is because 'Mr. Market' tends to be frightened by immediate massive deficits or impairment losses and unfairly underestimates the company's intrinsic value. However, what is important for us as long-term investors is to determine whether t",
+    "url": "https://note.com/open_azalea2045/n/nb4bdf17ce7a0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In this article, we will conduct a thorough valuation and business analysis of Teijin (Stock Code: 3401), a leading Japanese chemical and materials manufacturer that has seen its performance fluctuate in recent years due to the deterioration of its healthcare business and struggles in its materials business. In its most recent fiscal year ending March 2026, it recorded a massive net loss of 88 bil",
+    "url": "https://note.com/open_azalea2045/n/nb4bdf17ce7a0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Is the current Teijin at an attractive level as a 'cigar butt' investment that Benjamin Graham loved? Or is it falling into a 'value trap' that Charlie Munger warns about? From Buffett's perspective, we will determine whether Teijin is a 'buy' through an understanding of the business, economic moats, financial health, and the calculation of intrinsic value using the Discounted Cash Flow (DCF) meth",
+    "url": "https://note.com/open_azalea2045/n/nb4bdf17ce7a0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Introduction: Why Consider Teijin Now?",
+    "url": "https://note.com/open_azalea2045/n/nb4bdf17ce7a0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Market Background and Themes",
+    "url": "https://note.com/open_azalea2045/n/nb4bdf17ce7a0?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What is the \"ACGMP\" that Teijin Regenerative Medicine is joining? Decoding the international collaboration of regenerative medicine CDMOs｜(一社)日本薬業支援家協会",
+    "url": "https://note.com/jpbsa/n/n8d866de90120?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What is the \"ACGMP\" that Teijin Regenerative Medicine is joining? Decoding the international collaboration of regenerative medicine CDMOs",
+    "url": "https://note.com/jpbsa/n/n8d866de90120?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Teijin Regenerative Medicine has joined the \"ACGMP,\" an international CDMO collaboration organization in the cell and gene therapy field, as a founding member.",
+    "url": "https://note.com/jpbsa/n/n8d866de90120?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What are the goals of this organization, and what does it mean for development companies? We summarize the announcement and the key practical points to watch.",
+    "url": "https://note.com/jpbsa/n/n8d866de90120?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The official name is \"Alliance of CGT Manufacturing Partners.\"",
+    "url": "https://note.com/jpbsa/n/n8d866de90120?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "It is a corporate collaboration network of independent, specialized CDMOs that are contracted to develop and manufacture cell and gene therapies.",
+    "url": "https://note.com/jpbsa/n/n8d866de90120?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "It aims to connect development companies with partners that possess the necessary technology and regional manufacturing capabilities.",
+    "url": "https://note.com/jpbsa/n/n8d866de90120?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In the announcement of its launch in October 2026, seven companies from Europe, Asia, and Oceania were listed as founding members.",
+    "url": "https://note.com/jpbsa/n/n8d866de90120?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Teijin's Annual Salary | Is 6.8 Million Yen at Age 30 Reasonable? [2027 Latest]｜企業スコープ_ハイクラス向け企業分析",
+    "url": "https://note.com/company_scope/n/n09103fbe5814?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Teijin's Annual Salary | Is 6.8 Million Yen at Age 30 Reasonable? [2027 Latest]",
+    "url": "https://note.com/company_scope/n/n09103fbe5814?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced materials like aramid and carbon fibers, and healthcare centered on home medical care. Teijin is a company that simultaneously holds two worlds that, at first glance, do not intersect. It is a company with a thick layer of veterans, with an average annual salary of 8.9 million yen, an average age of 46.8, and an average length of service of 22.5 years.",
+    "url": "https://note.com/company_scope/n/n09103fbe5814?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "However, the average annual salary for employees working at Teijin at age 30 is approximately 6.8 million yen. While not low, it cannot be said to be a level that stands out among major chemical and materials companies. Is the 6.8 million yen level at age 30 reasonable for a company that has two pillars of materials and healthcare and reaches 873.2 billion yen in sales revenue?",
+    "url": "https://note.com/company_scope/n/n09103fbe5814?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Furthermore, Teijin's current position is more complicated than the numbers suggest. The trend of increasing sales revenue up to the previous term has reversed and turned to a decline in the latest term, and net income has also sunk to an 88 billion yen deficit in the latest term after experiencing an 11.7 billion yen deficit and a 28.3 billion yen surplus. How are employees rewarded and how do th",
+    "url": "https://note.com/company_scope/n/n09103fbe5814?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "1. Teijin, which you might not know",
+    "url": "https://note.com/company_scope/n/n09103fbe5814?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The image of a \"textile company\" only describes half of the current Teijin. When you open the financial statements, two faces, materials and healthcare, clearly emerge.",
+    "url": "https://note.com/company_scope/n/n09103fbe5814?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Consolidated sales revenue is 873.2 billion yen. It is a solid scale as a major Japanese materials company. However, the current position of this company cannot be measured by sales alone. What should be noted is the net income, which is -88 billion yen in the latest term. As a profit for a company of the 800 billion yen scale, it is by no means a thick level. There are 15,689 consolidated employe",
+    "url": "https://note.com/company_scope/n/n09103fbe5814?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Univ of Hyderabad on X: \" Teijin Limited and BioVaram (UR ... Univ of Hyderabad on X: \" Teijin Limited and BioVaram (UR ... X https://x.com > @HydUniv",
+    "url": "https://x.com/HydUniv/status/1991459087763313140",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Teijin Limited - LinkedIn Teijin Limited - LinkedIn LinkedIn https://www.linkedin.com > teijin",
+    "url": "https://www.linkedin.com/company/teijin",
+    "pass": 3
+   },
+   {
+    "quote": "Teijin Automotive Technologies - LinkedIn Teijin Automotive Technologies - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/teijin-automotive",
+    "pass": 3
+   },
+   {
+    "quote": "Teijin Limited | LinkedIn Teijin Limited | LinkedIn LinkedIn https://de.linkedin.com > teijin",
+    "url": "https://de.linkedin.com/company/teijin?trk=public_profile_experience-item_result-card_subtitle-click",
+    "pass": 3
+   },
+   {
+    "quote": "Teijin Aramid - LinkedIn Teijin Aramid - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/teijinaramid",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Teijin Frontier USA - Facebook Teijin Frontier USA - Facebook Facebook https://www.facebook.com > ... > Textile Company",
+    "url": "https://www.facebook.com/p/Teijin-Frontier-USA-100068412069081/",
+    "pass": 3
+   },
+   {
+    "quote": "Teijin Automotive Technologies News Updates - Facebook Teijin Automotive Technologies News Updates - Facebook Facebook https://www.facebook.com > fb-answers > teijin-automoti...",
+    "url": "https://www.facebook.com/fb-answers/teijin-automotive-technologies-news-updates/",
+    "pass": 3
+   },
+   {
+    "quote": "Teijin Aramid | Arnhem - Facebook Teijin Aramid | Arnhem - Facebook Facebook https://www.facebook.com > ... > Chemical Company",
+    "url": "https://www.facebook.com/TeijinaramidBV/",
+    "pass": 3
+   },
+   {
+    "quote": "Teijin Materials Media (@teijinmaterialsmedia) - Facebook Teijin Materials Media (@teijinmaterialsmedia) - Facebook Facebook https://www.facebook.com > teijinmaterialsmedia",
+    "url": "https://www.facebook.com/teijinmaterialsmedia/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.teijin.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.teijin.com/about/sponsorship/ert/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.teijin.com/about/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.teijin.com/about/group-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.teijin.com/form/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.teijin.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.teijin.com/about/message/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.teijin.com/about/philosophy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.teijin.com/about/conduct_code/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.teijin.com/about/officer/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.teijin.com/about/organization/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.teijin.com/about/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.teijin.com/about/group-worldwide/asia/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.teijin.com/about/sponsorship/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.teijin.com/about/ataglance/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.teijin.com/products/battery/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.teijin.com/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.teijin.com/about/sponsorship/ert/img/1920%C3%971080.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.teijin.com/about/sponsorship/ert/img/375%C3%97667.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.teijin.com/about/sponsorship/ert/img/360x640.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.teijin.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.teijin-resin.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sccommerce.com/ja/niyusurumu/direnzhushihuishekakurinutsutojunnizhizaojudianwoshelishimasu",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www2.teijin-frontier.com/english/product/post/16/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/20267/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.teijinagency.com/contact/proposing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.teijin.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=5237",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Teijin",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/teijin",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.teijincarbon.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://global.fujitsu/es-ES/customer-stories/cs-teijin-limited-20250922",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.cisco.com/c/dam/en/us/solutions/collateral/data-center-virtualization/sap-applications-on-ucs/case-study-teijin-limited-sap-hana.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.circularise.com/case-studies/teijin-circularise-traceability-as-strategy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentz.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://docs.publicnow.com/viewDoc.aspx?filename=48119%5CEXT%5CF589101593329C9BD24E66DE8D1B5B436A43A285_0221D9BC4CA69B1103254F88227EB6E4B023B9CF.PDF",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.owler.com/company/teijin",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/teijin-limited-profile_b5c7bd8bf42e0d44",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/open_azalea2045/n/nb4bdf17ce7a0?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/jpbsa/n/n8d866de90120?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/company_scope/n/n09103fbe5814?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/HydUniv/status/1991459087763313140",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/teijin",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/teijin-automotive",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/teijin?trk=public_profile_experience-item_result-card_subtitle-click",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/teijinaramid",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Teijin-Frontier-USA-100068412069081/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fb-answers/teijin-automotive-technologies-news-updates/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TeijinaramidBV/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/teijinmaterialsmedia/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/teijin_frontier",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Teijin 日本 導入",
+   "results": [
+    "https://www.teijin.co.jp/",
+    "https://www.teijin-resin.jp/",
+    "https://www.sccommerce.com/ja/newsroom/direnzhushihuishekakurinutsutojunnizhizaojudianwoshelishimasu",
+    "https://www2.teijin-frontier.com/english/product/post/16/",
+    "https://www.teijin-cdmo.com/ja/about-us/",
+    "https://www.teijin-china.com.cn/csr/environment/certifications.html",
+    "https://www.youtube.com/watch?v=Jlg_InYvzwU",
+    "https://www.teijin.co.jp/news/",
+    "https://ja.wikipedia.org/wiki/%E5%B8%9D%E4%BA%BA",
+    "https://ja.wikipedia.org/wiki/帝人"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Teijin 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://metoree.com/companies/20267/distributors/",
+    "https://www.teijinagency.com/contact/proposing/",
+    "https://www.teijin.co.jp/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=5237",
+    "https://jp.linkedin.com/company/teijin",
+    "https://www2.teijin-frontier.com/company/group/europe/",
+    "https://metoree.com/companies/15646/distributors/",
+    "https://www.nikkei.com/article/DGXLRSP526561_Z00C20A1000000/",
+    "https://www.teijinagency.com/",
+    "https://www.teijin.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Teijin Japan",
+   "results": [
+    "https://www.teijin.com/",
+    "https://en.wikipedia.org/wiki/Teijin",
+    "https://www.linkedin.com/company/teijin",
+    "https://www.teijincarbon.com/",
+    "https://www2.teijin-frontier.com/english/",
+    "https://www.teijin-resin.com/",
+    "https://www.teijin-resin.com/loso",
+    "https://www.teijin.com/about/",
+    "https://www.tafrontier-grp.com/english/company/group/japan/9/",
+    "https://www.teijin.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "Teijin manufacturing customer case study",
+   "results": [
+    "https://global.fujitsu/es-ES/customer-stories/cs-teijin-limited-20250922",
+    "https://www.cisco.com/c/dam/en/us/solutions/collateral/data-center-virtualization/sap-applications-on-ucs/case-study-teijin-limited-sap-hana.pdf",
+    "https://www.teijin.com/rd/strategy/",
+    "https://www.circularise.com/case-studies/teijin-circularise-traceability-as-strategy",
+    "https://www.teijin-resin.com/example/decorative_film",
+    "https://www.cachatto.com/en/client/teijin.html",
+    "https://www.youtube.com/watch?v=L-nkCswAisM",
+    "https://www.kleinfelder.com/project/teijin-automotive-manufacturing-and-paint-plant-design/",
+    "https://www.compositesworld.com/news/teijin-develops-cfrp-thermoset-with-self-healing-recyclability-functionalities",
+    "https://www.teijin-resin.com/example"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Teijin white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://webinone.com/reseller-program",
+    "https://www.agentz.ai/partners",
+    "https://www.teijin.com/",
+    "https://wayfront.com/features/resellers",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://www.ordertiger.com/online-ordering-white-label-reseller-program",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://whitelabelitsolutions.com/about-us-colocation/agent-partner-program/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Teijin founded funding employees revenue",
+   "results": [
+    "https://www.teijin.com/about/ataglance/",
+    "https://docs.publicnow.com/viewDoc.aspx?filename=48119\\EXT\\F589101593329C9BD24E66DE8D1B5B436A43A285_0221D9BC4CA69B1103254F88227EB6E4B023B9CF.PDF",
+    "https://www.owler.com/company/teijin",
+    "https://rocketreach.co/teijin-limited-profile_b5c7bd8bf42e0d44",
+    "https://en.wikipedia.org/wiki/Teijin",
+    "https://www.globaldata.com/company-profile/teijin-ltd/",
+    "https://www.bccresearch.com/company-index/profile/teijin-ltd?srsltid=AY6E961weXC9q86VJAOOdQFStEAiFQjGknWoJrI3jPfJec3hG9-iTutu",
+    "https://www.teijincarbon.com/about-us/teijin-limited/",
+    "https://www.teijinaramid.com/en/news/teijin-aramid-organization-adaptation",
+    "https://compworth.com/company/teijin"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Teijin",
+   "results": [
+    "https://note.com/company_scope/n/n3a3bee776603?hl=en",
+    "https://note.com/open_azalea2045/n/nb4bdf17ce7a0?hl=en",
+    "https://note.com/jpbsa/n/n8d866de90120?hl=en",
+    "https://note.com/company_scope/n/n09103fbe5814?hl=en",
+    "https://note.com/company_scope/n/n27a7bffa3cdd?hl=en",
+    "https://note.com/sankituushin/n/n1db908fcdef5?hl=en",
+    "https://note.com/teijin_frontier/n/n64e5173a1b6f?hl=en",
+    "https://note.com/careercompass_c/n/nf81c27ecf893?hl=en",
+    "https://note.com/tatsuya_sabato/n/n16f6c34363ab?hl=en",
+    "https://note.com/imtayo/n/n298689b3ce66?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com Teijin",
+   "results": [
+    "https://x.com/dakejanai_tj",
+    "https://x.com/HydUniv/status/1991459087763313140",
+    "https://x.com/dakejanai_tj/status/2013087614992281756",
+    "https://x.com/Sigma_Japan/status/2029838298349449551",
+    "https://x.com/dakejanai_tj/status/1935900039874068859",
+    "https://x.com/nikkei_market/status/2090216595310485697",
+    "https://x.com/nikkei/status/2090152995216302556",
+    "https://x.com/teijin_frontier",
+    "https://x.com/dakejanai_tj/reposts",
+    "https://about.x.com/en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:linkedin.com Teijin",
+   "results": [
+    "https://www.linkedin.com/company/teijin",
+    "https://www.linkedin.com/company/teijin-automotive",
+    "https://de.linkedin.com/company/teijin?trk=public_profile_experience-item_result-card_subtitle-click",
+    "https://www.linkedin.com/company/teijinaramid",
+    "https://www.linkedin.com/company/teijin-carbon",
+    "https://www.linkedin.com/company/teijin-frontier-u-s-a-inc",
+    "https://www.linkedin.com/company/teijincarbon",
+    "https://pt.linkedin.com/company/teijinautomotive",
+    "https://www.linkedin.com/company/teijin-monofilament-us-inc.",
+    "https://in.linkedin.com/company/teijin"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Teijin",
+   "results": [
+    "https://www.facebook.com/p/Teijin-Frontier-USA-100068412069081/",
+    "https://www.facebook.com/fb-answers/teijin-automotive-technologies-news-updates/",
+    "https://www.facebook.com/TeijinaramidBV/",
+    "https://www.facebook.com/teijinmaterialsmedia/",
+    "https://www.facebook.com/fb-answers/teijin-automotive-technology-news/",
+    "https://www.facebook.com/thecspartner/posts/teijin-automotive-technologies-in-carey-is-offering-a-1800-retention-bonus-with/1198923147304077/",
+    "https://www.facebook.com/groups/577747966156189/posts/1532623464001963/",
+    "https://www.facebook.com/thecspartner/videos/who-is-teijin-automotive-technologies/8713597701985511/",
+    "https://www.facebook.com/thecspartner/posts/teijin-automotive-technologies-in-huntington-is-currently-hiring-we-are-seeking/1252239328639125/",
+    "https://www.facebook.com/Thecompositessolutionpartner/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Teijin note 社長",
+   "results": [
+    "https://note.com/teijin_frontier",
+    "https://www2.teijin-frontier.com/company/executive/",
+    "https://www.teijin.co.jp/about/officer/",
+    "https://note.com/3sunny/n/n902749a43536",
+    "https://www.nikkei.com/article/DGXZQOUB197ZF0Z10C26A6000000/",
+    "https://www.youtube.com/watch?v=WDMrhud36tk",
+    "https://note.com/teijin_frontier/n/n296c2ce7af2d",
+    "https://x.com/sadaaki",
+    "https://senken.co.jp/posts/teijin-240111",
+    "https://the-shashi.com/tse/5243/ceo/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Teijin X 投稿",
+   "results": [
+    "https://x.com/dakejanai_tj",
+    "https://x.com/dakejanai_tj/status/1834526562529812925",
+    "https://www.youtube.com/@TeijinOfficial/about",
+    "https://www.teijin.co.jp/",
+    "https://www.instagram.com/teijin_official/",
+    "https://www.facebook.com/teijinofficial/?locale=ja_JP",
+    "https://x.com/dakejanai_tj/status/1990190525337763932",
+    "https://www.sendenkaigi.com/marketing/media/kouhoukaigi/027399/",
+    "https://www.youtube.com/watch?v=Jlg_InYvzwU",
+    "https://www.teijin.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部33頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部33頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部33頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部33頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部33頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部33頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部33頁・検索12回）"
+ }
+}

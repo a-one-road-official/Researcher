@@ -1,0 +1,444 @@
+{
+ "name": "南寳樹脂化學工廠股份有限公司",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon Composite/CFRP｜未接触",
+ "researched_at": "2026-12-02T02:28:43.191130+00:00",
+ "official_url": "https://www.nanpao.com.tw/",
+ "identified_by": "search:ddgs:google:株式会社南寳樹脂化學工廠股份有限公司",
+ "profile": {},
+ "evidence": {
+  "連絡先": [
+   {
+    "quote": "您可以透過 info@nanpao.com 行使查詢、更正或刪除等個資權利",
+    "url": "https://www.nanpao.com.tw/",
+    "pass": 1
+   },
+   {
+    "quote": "您可以透過 info@nanpao.com 行使查詢、更正或刪除等個資權利",
+    "url": "https://www.nanpao.com.tw/about.aspx",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "南寳樹脂化學工廠股份有限公司 - 台灣循環經濟大聯盟精選會員 — 南寳樹脂化學工廠股份有限公司 - 台灣循環經濟大聯盟精選會員 sdd.nat.gov.tw https://sdd.nat.gov.tw > cepo",
+    "url": "https://sdd.nat.gov.tw/cepo/Tce100List.aspx?uid=dabf226b-ec9b-4d6a-bb36-b591ecf2a1c2",
+    "pass": 3
+   },
+   {
+    "quote": "南寳樹脂化學工廠股份有限公司 - 台北市進出口商業同業公會 — 南寳樹脂化學工廠股份有限公司 - 台北市進出口商業同業公會 台北市進出口商業同業公會 IEAT https://www.ieatpe.org.tw > trade_8",
+    "url": "https://www.ieatpe.org.tw/ch/80th/award/trade_8.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "南寳樹脂化學工廠股份有限公司 -臺灣化工史料館 — 南寳樹脂化學工廠股份有限公司 -臺灣化工史料館 成功大學化工系 https://www.che.ncku.edu.tw > histori...",
+    "url": "https://www.che.ncku.edu.tw/historicalgallery2/index.php?option=module&lang=cht&task=pageinfo&id=642&index=3",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "黃堂慶雲15歲中學畢業就被送到日本留學，進入大阪藥學專門學校(大阪大學藥學部前身)學習西藥",
+    "url": "https://www.che.ncku.edu.tw/historicalgallery2/index.php?option=module&lang=cht&task=pageinfo&id=642&index=3",
+    "pass": 3
+   },
+   {
+    "quote": "當時樹脂還是新的物質，為了解更多其運用與技術，黃堂慶雲先後將擔任生產管理工作的三弟黃慶芳以及負責推廣銷路的四弟黃慶源前往日本研究樹脂，返台之後開始製造醋酸乙烯與尿素膠、印染樹脂與鞋用強力膠，成功地推出815防水漆壓克力樹脂、鞋用膠和接枝型氯平橡膠接著劑等產品",
+    "url": "https://www.che.ncku.edu.tw/historicalgallery2/index.php?option=module&lang=cht&task=pageinfo&id=642&index=3",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.nanpao.com.tw/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nanpao.com.tw/about.aspx",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://sdd.nat.gov.tw/cepo/Tce100List.aspx?uid=dabf226b-ec9b-4d6a-bb36-b591ecf2a1c2",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ieatpe.org.tw/ch/80th/award/trade_8.aspx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.104.com.tw/company/y3m7lj4",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.104.com.tw/company/y3m7lj4",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://zh.wikipedia.org/zh-tw/%E5%8D%97%E5%AF%B6%E6%A8%B9%E8%84%82",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nanpaotech.com.tw/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.104.com.tw/company/y3m7lj4",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.che.ncku.edu.tw/historicalgallery2/index.php?option=module&lang=cht&task=pageinfo&id=642&index=3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kohkin.net/products/search/index.php/search?keyword_name=%E5%8D%97%E5%AE%9D%E6%A8%B9%E8%84%82%E5%8C%96%E5%AD%A6%E5%B7%A5%E5%BB%A0%E8%82%A1%E5%88%86%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nanpao.com/csr.aspx?id=58",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.magnaplate.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.athenaswc.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rpworld.com/en-us/resources/case-study/consumer-electronics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.104.com.tw/company/y3m7lj4",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www-ws.ccp.com.tw/001/Upload/25/relfile/290/7684/729094c5-a969-4505-9242-794c4f136617.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.linkedin.com/company/nanpao-resins-group",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://talent.104.com.tw/company/456f5b6c-5b85-46f4-a91f-82d5f6c6233a?companyTab=CompanyInfo",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://findbiz.nat.gov.tw/fts/company/74229304",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "南寳樹脂化學工廠股份有限公司",
+   "results": [
+    "https://www.nanpao.com.tw/",
+    "https://www.104.com.tw/company/y3m7lj4",
+    "https://zh.wikipedia.org/zh-tw/%E5%8D%97%E5%AF%B6%E6%A8%B9%E8%84%82",
+    "https://twincn.com/item.aspx?no=74229304",
+    "https://www.1111.com.tw/corp/595024/",
+    "https://gc.ccu.edu.tw/p/405-1040-67227,c4155.php",
+    "https://zh.wikipedia.org/zh-tw/南寶樹脂",
+    "https://www.findcompany.com.tw/南寶樹脂化學工廠股份有限公司",
+    "https://www.ieatpe.org.tw/ch/80th/award/trade_8.aspx",
+    "https://www.nanpao.com.tw/contact.aspx"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "株式会社南寳樹脂化學工廠股份有限公司",
+   "results": [
+    "https://www.nanpao.com.tw/",
+    "https://zh.wikipedia.org/zh-tw/%E5%8D%97%E5%AF%B6%E6%A8%B9%E8%84%82",
+    "https://gc.ccu.edu.tw/p/405-1040-67227,c4155.php",
+    "https://www.1111.com.tw/corp/595024/",
+    "https://www.linkedin.com/company/nanpao-resins-group",
+    "https://talent.104.com.tw/company/456f5b6c-5b85-46f4-a91f-82d5f6c6233a?companyTab=CompanyInfo",
+    "https://baike.baidu.com/item/%E5%8D%97%E5%AE%9D%E6%A0%91%E8%84%82%E5%8C%96%E5%AD%A6%E5%B7%A5%E5%8E%82%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/7119966",
+    "https://www.nanpao.com.tw/contact.aspx",
+    "https://45plus.wda.gov.tw/CompanyInfo.aspx?n=8&s=95948",
+    "https://zh.wikipedia.org/zh-tw/南寶集團"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "南寳樹脂化學工廠股份有限公司 日本 導入",
+   "results": [
+    "https://www.nanpao.com.tw/",
+    "https://sdd.nat.gov.tw/cepo/Tce100List.aspx?uid=dabf226b-ec9b-4d6a-bb36-b591ecf2a1c2",
+    "https://www.ieatpe.org.tw/ch/80th/award/trade_8.aspx",
+    "https://www.104.com.tw/company/y3m7lj4",
+    "https://zh.wikipedia.org/zh-tw/%E5%8D%97%E5%AF%B6%E6%A8%B9%E8%84%82",
+    "https://www.facebook.com/chemcareer/posts/%E5%8F%83%E5%B1%95%E4%BC%81%E6%A5%AD%E4%BB%8B%E7%B4%B9-%E5%8D%97%E5%AF%B3%E6%A8%B9%E8%84%82%E5%8C%96%E5%AD%B8%E5%B7%A5%E5%BB%A0%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-%E5%8F%B0%E7%81%A3%E6%8E%A5%E8%91%97%E5%8A%91%E9%BE%8D%E9%A0%AD-%E5%85%A8%E7%90%83%E9%9E%8B%E7%94%A8%E8%86%A0%E5%89%8D%E4%B8%89%E5%A4%A7%E5%93%81%E7%89%8C-%E6%8E%A5%E8%BB%8C%E9%AB%98%E7%AB%AF%E6%87%89%E7%94%A8%E6%9D%90%E6%96%99-%E5%8D%97%E5%AF%B3%E6%A8%B9%E8%84%82%E8%87%AA1963%E5%B9%B4%E5%89%B5%E7%AB%8B%E4%BB%A5%E4%BE%86%E6%B7%B1%E8%80%95%E6%8E%A5%E8%91%97%E5%8A%91%E8%88%87%E7%89%B9%E7%94%A8%E5%8C%96%E5%AD%B8%E5%93%81%E9%A0%98%E5%9F%9F%E7%99%BC%E5%B1%95%E5%87%BA/122262965228015814/",
+    "https://job.taiwanjobs.gov.tw/internet/jobwanted/company_desc2.aspx?EMPLOYER_ID=95948",
+    "https://twincn.com/item.aspx?no=74229304",
+    "https://tw.linkedin.com/company/%E5%8D%97%E5%AF%B6%E6%A8%B9%E8%84%82%E5%8C%96%E5%AD%B8%E5%B7%A5%E5%BB%A0%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8",
+    "https://www.che.ncku.edu.tw/historicalgallery2/index.php?option=module&lang=cht&task=pageinfo&id=642&index=3"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "南寳樹脂化學工廠股份有限公司 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.nanpao.com.tw/",
+    "https://www.104.com.tw/company/y3m7lj4",
+    "https://zh.wikipedia.org/zh-tw/%E5%8D%97%E5%AF%B6%E6%A8%B9%E8%84%82",
+    "http://www.nanpaotech.com.tw/",
+    "https://www.kohkin.net/products/search/index.php/search?keyword_name=%E5%8D%97%E5%AE%9D%E6%A8%B9%E8%84%82%E5%8C%96%E5%AD%A6%E5%B7%A5%E5%BB%A0%E8%82%A1%E5%88%86%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8",
+    "https://baike.baidu.com/item/%E5%8D%97%E5%AE%9D%E6%A0%91%E8%84%82%E5%8C%96%E5%AD%A6%E5%B7%A5%E5%8E%82%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/7119966",
+    "https://www.nanpao.com.tw/contact.aspx",
+    "https://business.com.tw/cust/nan-pao/home.htm",
+    "https://www.nanpaoglue.com/ja/company-history/",
+    "https://ja.wikipedia.org/wiki/ダナハー"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "南寳樹脂化學工廠股份有限公司 Japan",
+   "results": [
+    "https://www.nanpao.com.tw/",
+    "https://www.104.com.tw/company/y3m7lj4",
+    "https://www.che.ncku.edu.tw/historicalgallery2/index.php?option=module&lang=cht&task=pageinfo&id=642&index=3",
+    "https://www.kohkin.net/products/search/index.php/search?keyword_name=%E5%8D%97%E5%AE%9D%E6%A8%B9%E8%84%82%E5%8C%96%E5%AD%A6%E5%B7%A5%E5%BB%A0%E8%82%A1%E5%88%86%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8",
+    "https://www.nanpao.com.tw/history.aspx",
+    "https://zh.wikipedia.org/zh-tw/%E5%8D%97%E5%AF%B6%E6%A8%B9%E8%84%82",
+    "https://twincn.com/item.aspx?no=74229304",
+    "https://tw.linkedin.com/company/%E5%8D%97%E5%AF%B6%E6%A8%B9%E8%84%82%E5%8C%96%E5%AD%B8%E5%B7%A5%E5%BB%A0%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8",
+    "https://baike.baidu.com/item/%E5%8D%97%E5%AE%9D%E6%A0%91%E8%84%82%E5%8C%96%E5%AD%A6%E5%B7%A5%E5%8E%82%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/7119966",
+    "https://zh.wikipedia.org/zh-tw/南寶樹脂"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "南寳樹脂化學工廠股份有限公司 manufacturing customer case study",
+   "results": [
+    "https://www.nanpao.com/csr.aspx?id=58",
+    "https://www.magnaplate.com/resources/case-studies",
+    "https://www.athenaswc.com/case-studies/",
+    "https://www.rpworld.com/en-us/resources/case-study/consumer-electronics/",
+    "https://abmagency.com/global-chemical-manufacturer-case-study/",
+    "https://nanocomposix.com/pages/case-studies",
+    "https://views.paperflite.com/collections/5f23a1cccca182254253f408",
+    "https://chemtrend.com/company/case-studies/",
+    "https://www.qualitetch.com/case_study/case-study-product-innovation/",
+    "https://www.104.com.tw/company/y3m7lj4"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "南寳樹脂化學工廠股份有限公司 white label OR reseller OR partner program",
+   "results": [
+    "https://www.nanpao.com.tw/img/CSR/%E5%8D%97%E5%AF%B3%E6%A8%B9%E8%84%82-2024ESG(CH)-%E6%9C%80%E5%BE%8C%E7%89%88%E6%9C%AC.pdf",
+    "https://www.104.com.tw/company/y3m7lj4",
+    "https://www.nanpao.com.tw/",
+    "https://www-ws.ccp.com.tw/001/Upload/25/relfile/290/7684/729094c5-a969-4505-9242-794c4f136617.pdf",
+    "https://ppg.ly.gov.tw/ppg/download/agenda1/02/agendaAnnex/11/03/09/1103091651.pdf",
+    "https://www.trade.gov.tw/App_Ashx/File.ashx?FileID=7CBDC5C0A1C53894",
+    "https://www.ftc.gov.tw/upload/1120106-28.pdf",
+    "https://talent.104.com.tw/company/456f5b6c-5b85-46f4-a91f-82d5f6c6233a?companyTab=CompanyInfo",
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "南寳樹脂化學工廠股份有限公司 founded funding employees revenue",
+   "results": [
+    "https://www.linkedin.com/company/nanpao-resins-group",
+    "https://www.nanpao.com.tw/",
+    "https://talent.104.com.tw/company/456f5b6c-5b85-46f4-a91f-82d5f6c6233a?companyTab=CompanyInfo",
+    "https://findbiz.nat.gov.tw/fts/company/74229304",
+    "https://rocketreach.co/nan-pao-resins-chemical-co-ltd-profile_b7540588c53f28ab",
+    "https://ntucace.ntu.edu.tw/institution/profile.detail/sn/145",
+    "https://www.1111.com.tw/corp/595024/",
+    "https://formosaoversee.com/companies/tw-4766",
+    "https://zh.wikipedia.org/zh-tw/%E5%8D%97%E5%AF%B6%E6%A8%B9%E8%84%82",
+    "https://zh.wikipedia.org/wiki/南寶樹脂"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 南寳樹脂化學工廠股份有限公司",
+   "results": [
+    "https://note.com/hashtag/python",
+    "https://note.com/inokun/n/n7efa91c9eeb2",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/daikidomon/n/nda4c7c33c74f",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/atelier_kasi/n/n191d4b9a7011",
+    "https://note.com/tiyu/n/nf9fff74208ab"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 南寳樹脂化學工廠股份有限公司",
+   "results": [
+    "https://x.com/QQ_Timmy/status/2032781937761522100",
+    "https://x.com/hiscoraline/status/2117883148188909857",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/brockm/status/2117196161069273236",
+    "https://x.com/paygoddesslilly/status/2115668034924781701",
+    "https://x.com/7NewsBrisbane/status/2125869220307091754",
+    "https://x.com/bigmonkeong/status/2125283574727282817"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 南寳樹脂化學工廠股份有限公司",
+   "results": [
+    "https://www.linkedin.com/company/nanpao-resins-group",
+    "https://tw.linkedin.com/company/%E5%8D%97%E5%AF%B6%E6%A8%B9%E8%84%82%E5%8C%96%E5%AD%B8%E5%B7%A5%E5%BB%A0%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8",
+    "https://tw.linkedin.com/company/nanpao-resins-group",
+    "https://www.linkedin.com/company/%E5%8D%97%E5%AF%B6%E6%A8%B9%E8%84%82%E5%8C%96%E5%AD%B8%E5%B7%A5%E5%BB%A0%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8",
+    "https://tw.linkedin.com/in/%E7%A7%89%E7%92%8B-%E6%9E%97-99312911a",
+    "https://tw.linkedin.com/in/eddie741022",
+    "https://www.linkedin.com/pub/dir/Licheng/Lin",
+    "https://tw.linkedin.com/pub/dir/%E7%A7%80%E8%8B%B1/%E9%99%B3/tw-0-%E5%8F%B0%E7%81%A3",
+    "https://tw.linkedin.com/in/%E7%BE%BF%E5%A9%B7-%E6%9E%97-36730b14b"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com 南寳樹脂化學工廠股份有限公司",
+   "results": [
+    "https://www.facebook.com/nanpao.coating/",
+    "https://www.facebook.com/NanpaoRecruiting/",
+    "https://www.facebook.com/p/%E8%AC%9D%E5%AE%97%E7%BF%B0-100093943381902/",
+    "https://www.facebook.com/NanpaoCyclingTeam/",
+    "https://www.facebook.com/nanpao.coating/videos/%E7%85%A5%E6%96%B0%E7%99%BB%E5%A0%B4-%E9%82%84%E5%9C%A8%E7%82%BA%E4%BA%86%E5%AE%B6%E4%B8%AD%E5%A3%81%E7%99%8C%E8%88%87%E7%89%86%E9%82%8A%E8%A3%82%E7%B8%AB%E7%99%BC%E6%84%81%E5%97%8E-%E5%8D%97%E5%AF%B6%E8%A3%9C%E7%89%86%E8%86%8F-%E5%85%A8%E6%96%B0%E5%8C%85%E8%A3%9D%E4%BA%AE%E7%9C%BC%E4%B8%8A%E5%B8%82-%E7%89%86%E9%9D%A2%E5%89%9D%E8%90%BD%E7%B4%B0%E5%BE%AE%E8%A3%82%E7%B8%AB%E6%83%B1%E4%BA%BA%E5%A3%81%E7%99%8C-%E4%BF%AE%E8%A3%9C%E7%89%86%E9%9D%A2%E4%B8%8D%E7%94%A8%E6%90%9E%E5%BE%97%E5%A4%A7%E8%B2%BB%E5%91%A8%E7%AB%A0%E4%BA%A4%E7%B5%A6%E5%8D%97%E5%AF%B6%E5%BD%88%E6%80%A7%E8%A3%9C%E7%89%86%E8%86%8F%E8%AE%93%E5%B1%85%E5%AE%B6%E4%BF%AE%E5%BE%A9%E8%AE%8A%E5%BE%97%E8%B6%85%E7%B0%A1/1938727346814399/",
+    "https://www.facebook.com/weeklyfans/videos/%E5%8D%97%E5%AF%B64766%E9%BB%8F%E8%91%97%E5%8A%91%E5%B8%9D%E5%9C%8B%E9%80%86%E8%A5%B2%E9%8A%85%E7%AE%94%E5%BB%A0%E9%87%91%E5%B1%858358%E6%BC%B2%E4%B8%8D%E5%81%9C%E9%97%9C%E9%8D%B5%E8%A8%8A%E8%99%9F%E7%9C%8B%E4%BB%80%E9%BA%BC%E8%B3%BA%E8%B2%A1%E5%AF%8C-%E7%9C%8B%E5%85%88%E6%8E%A2ep27/788146286951641/",
+    "https://www.facebook.com/tnblood/posts/-7%E6%9C%8812%E6%97%A5%E5%85%AD-%E8%A5%BF%E6%B8%AF%E5%8D%80%E5%85%AC%E6%89%80-%E5%8F%B0%E5%8D%97%E5%B8%82%E8%A5%BF%E6%B8%AF%E5%8D%80%E6%96%87%E5%8C%96%E8%B7%AF1%E8%99%9F09001700%EF%B8%8F-%E4%B8%BB%E8%BE%A6%E5%96%AE%E4%BD%8D%E5%8D%97%E5%AF%B6%E6%A8%B9%E8%84%82%E5%8C%96%E5%AD%B8%E5%B7%A5%E5%BB%A0%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-%E5%A4%A7%E7%81%A3%E5%BB%A3%E8%AD%B7%E5%AE%AE-%E8%87%BA%E5%8D%97%E5%B8%82%E6%B0%B8%E5%BA%B7%E5%8D%80%E5%A4%A7%E7%81%A3%E8%B7%AF286%E8%99%9F0830170/1151576017015622/",
+    "https://www.facebook.com/nanpao.coating/posts/%E6%82%A8%E4%BB%A5%E7%82%BA%E9%9A%94%E7%86%B1%E6%BC%86%E5%8F%AA%E6%9C%89%E4%B8%80%E7%A8%AE%E5%97%8E-%E5%85%B6%E5%AF%A6%E5%8D%97%E5%AF%B6%E6%BC%86%E7%9A%84%E7%94%A2%E5%93%81%E7%A8%AE%E9%A1%9E%E8%B6%85%E9%BD%8A%E5%85%A8%E6%80%8E%E9%BA%BC%E7%94%A8%E6%80%8E%E9%BA%BC%E5%A1%97-%E5%A1%97%E5%9C%A8%E5%93%AA%E8%A3%A1%E9%80%9A%E9%80%9A%E5%B9%AB%E4%BD%A0%E6%83%B3%E5%A5%BD%E4%BA%86-%E6%B0%B4%E6%80%A7%E9%85%8D%E6%96%B9-%E4%BD%8E%E6%B0%A3%E5%91%B3%E7%92%B0%E4%BF%9D%E5%8F%88%E5%A5%BD%E6%96%BD%E5%B7%A5-%E6%B2%B9%E6%80%A7%E5%BC%B7%E6%95%88%E5%9E%8B-%E9%81%A9%E5%90%88%E9%AB%98%E6%BA%AB%E9%87%8D%E8%B2%A0%E8%8D%B7%E7%92%B0%E5%A2%83-%E5%BF%AB%E4%B9%BE%E5%9E%8B-%E7%AF%80/1113060210848238/",
+    "https://www.facebook.com/nanpao.coating/posts/%E5%8D%97%E5%AF%B6%E5%BD%88%E6%80%A7%E8%A3%9C%E7%89%86%E8%86%8F-%E5%8A%9F%E8%83%BD%E5%A4%A7%E8%A7%A3%E5%AF%86%E7%82%BA%E4%BB%80%E9%BA%BC%E5%85%A7%E8%A1%8C%E8%81%B7%E4%BA%BA%E5%92%8C%E5%B0%88%E6%A5%AD%E5%B7%A5%E7%8F%AD%E5%9C%A8%E9%9D%A2%E5%B0%8D%E8%BC%95%E9%9A%94%E9%96%93%E7%9F%BD%E9%85%B8%E9%88%A3%E6%9D%BF%E5%92%8C%E5%A4%BE%E6%9D%BF%E6%8E%A5%E7%B8%AB%E6%99%82%E6%8C%87%E5%AE%9A%E8%A6%81%E7%94%A8%E9%80%99%E7%BD%90%E7%AD%94%E6%A1%88%E5%B0%B1%E6%98%AF%E5%8D%97%E5%AF%B6%E6%A8%B9%E8%84%82-%E5%BD%88%E6%80%A7%E8%A3%9C%E5%BC%B7%E8%86%8F-%E7%9A%84%E6%A0%B8%E5%BF%83%E7%A7%91%E6%8A%80%E5%88%A5%E5%86%8D%E6%8B%BF%E6%99%AE%E9%80%9A%E6%89%B9%E5%9C%9F%E4%BE%86%E7%82%BA%E9%9B%A3%E4%BD%A0%E7%9A%84%E7%89%86/1439210188233237/",
+    "https://www.facebook.com/tainantoday/posts/%E8%87%BA%E5%8D%97%E5%B8%82%E5%AE%89%E5%AE%9A%E5%8D%80%E5%BE%B5%E6%89%8D%E6%B4%BB%E5%8B%95-%E5%8D%97%E8%8C%82%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E8%83%BD%E5%85%83%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%89%E9%8B%90%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E6%96%B0%E5%85%83%E8%B1%AA%E4%BC%81%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E8%91%A6%E5%9C%A8%E8%9E%BA%E5%B8%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%B7%A8%E5%A8%81%E5%92%8C%E6%8F%9A%E5%BE%AE%E6%8E%A7%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%8D%97%E5%AF%B6%E6%A8%B9%E8%84%82%E5%8C%96%E5%AD%B8%E5%B7%A5%E5%BB%A0/1653122438064127/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "南寳樹脂化學工廠股份有限公司 note 社長",
+   "results": [
+    "https://www.nanpao.com.tw/",
+    "https://www.che.ncku.edu.tw/historicalgallery2/index.php?option=module&lang=cht&task=pageinfo&id=642&index=3",
+    "https://ntucace.ntu.edu.tw/institution/profile.detail/sn/145",
+    "https://zh.wikipedia.org/zh-tw/%E5%8D%97%E5%AF%B6%E6%A8%B9%E8%84%82",
+    "https://tw.linkedin.com/company/%E5%8D%97%E5%AF%B6%E6%A8%B9%E8%84%82%E5%8C%96%E5%AD%B8%E5%B7%A5%E5%BB%A0%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8",
+    "https://note.com/monovate/m/ma3a154c406f5",
+    "https://tw.stock.yahoo.com/news/%E5%8C%96%E5%B7%A5%E5%88%87%E5%85%A5%E5%8D%8A%E5%B0%8E%E9%AB%94%E8%86%A0%E6%9D%90-%E5%8D%97%E5%AF%B6%E5%9F%B7%E8%A1%8C%E9%95%B7%E8%A8%B1%E6%98%8E%E7%8F%BE%EF%BC%9A%E5%B7%B2%E9%96%8B%E5%A7%8B%E8%B2%A2%E7%8D%BB%E7%87%9F%E6%94%B6-091330287.html",
+    "https://history.nutn.edu.tw/Download/SectionFiles/1917/1370/8A951545-DD32-4360-86B9-D3EF1CABAED0.pdf",
+    "https://note.com/kyushu_catalyst/n/nf66757ce2aa0",
+    "https://zh.wikipedia.org/zh-tw/南寶樹脂"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "南寳樹脂化學工廠股份有限公司 X 投稿",
+   "results": [
+    "https://www.nanpao.com.tw/",
+    "https://today.line.me/tw/v3/article/2D7KYQB?view=topic&referral=TOPIC-anti-fraud",
+    "https://www.facebook.com/nanpao.coating/videos/%E8%BF%91%E6%9C%9F%E6%9C%89%E4%B8%8D%E6%98%8E%E5%85%AC%E5%8F%B8%E7%9B%9C%E7%94%A8%E5%8D%97%E5%AF%B6%E5%93%81%E7%89%8C%E5%8F%8A%E5%BD%A2%E8%B1%A1%E8%B2%A9%E5%94%AE%E4%B8%8D%E6%98%8E%E7%94%A2%E5%93%81%E8%AB%8B%E6%B3%A8%E6%84%8F%E6%AD%A3%E7%89%88%E5%8D%97%E5%AF%B6%E6%A8%B9%E8%84%82%E7%B5%95%E4%B8%8D%E6%9C%83%E5%9C%A8%E4%B8%8D%E6%98%8E%E7%B6%B2%E7%AB%99%E6%88%96%E7%B2%89%E5%B0%88%E5%81%9A%E7%89%B9%E5%83%B9%E9%8A%B7%E5%94%AE-%E5%8A%A3%E8%B3%AA%E4%BB%BF%E5%86%92%E5%93%81%E7%9A%84%E9%A0%81%E9%9D%A2%E6%9C%83%E5%B0%8E%E8%87%B4%E6%82%A8%E5%8F%AF%E8%83%BD%E6%B6%89%E5%8F%8A%E8%A2%AB%E8%A9%90%E9%A8%99%E4%BB%A5%E5%8F%8A%E7%97%85%E6%AF%92%E7%9A%84%E7%B6%B2%E9%A0%81%E9%80%A3%E7%B5%90-%E4%B8%8D%E8%A6%81%E9%9A%A8/1500003834876470/",
+    "https://sdd.nat.gov.tw/cepo/Tce100List.aspx?uid=dabf226b-ec9b-4d6a-bb36-b591ecf2a1c2",
+    "https://www.youtube.com/watch?v=9mhg8kDHZVY",
+    "https://www.setn.com/news/1905212",
+    "https://udn.com/news/story/7252/9744622",
+    "https://www.nanpao.com.tw/news-show.aspx?id=6540",
+    "https://tw.stock.yahoo.com/news/%E5%8C%96%E5%B7%A5%E5%88%87%E5%85%A5%E5%8D%8A%E5%B0%8E%E9%AB%94%E8%86%A0%E6%9D%90-%E5%8D%97%E5%AF%B6%E5%9F%B7%E8%A1%8C%E9%95%B7%E8%A8%B1%E6%98%8E%E7%8F%BE%EF%BC%9A%E5%B7%B2%E9%96%8B%E5%A7%8B%E8%B2%A2%E7%8D%BB%E7%87%9F%E6%94%B6-091330287.html",
+    "https://www.ieatpe.org.tw/ch/80th/award/trade_8.aspx"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索14回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索14回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索14回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索14回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索14回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索14回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索14回）",
+  "製造業の実績": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索14回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索14回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索14回）"
+ }
+}

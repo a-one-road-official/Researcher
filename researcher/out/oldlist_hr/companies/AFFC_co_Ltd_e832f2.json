@@ -1,0 +1,550 @@
+{
+ "name": "AFFC. co., Ltd",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-02T02:30:43.497229+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.affc.com.hk/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hkaia.org.hk/member_logo_details.php?page_title=hongkong_aviation_industry_search_engine&lang=en&id=89&type=10",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mediazone.com.hk/hkmvc/2016/05/28/redefining-quality-service-customer-care-airport-freight-forwarding-centre-co-ltd/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shkp.com/en-US/our-business/non-property-portfolio-businesses/infrastructure-and-other-businesses/airport-freight-forwarding-centre",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.affc.com.hk/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://afb.co.jp/wp-admin/*",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fc-kamei.net/ID30",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://afc-shop.com/afc/company/profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://afc-lab.jp/en/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afc.jp/english/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://afcsuperfood.com/aboutafc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lifestreamgroup.com/about-afc?srsltid=AY6E962nQdVqk6U2Uof1NQpKKE9rm71THRm9XO7FsByHOTYizSyNrv0K",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fergusonindustrial.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afcind.com/afc-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.athenaswc.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fourjaw.com/tell-your-manufacturing-story",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://affclix.com/white-label",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://whitelabelpartner.com/white-label-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afcind.com/custom-packaging-private-labeling",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://afcsushi.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/53801-83",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ibisworld.com/australia/company/afc-group-holdings-limited/513490/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finance.yahoo.com/quote/2927.T/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/afc-industries/1109871379",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "AFFC. co., Ltd",
+   "results": [
+    "https://www.affc.com.hk/",
+    "http://www.shkp.com/en-US/our-business/non-property-portfolio-businesses/infrastructure-and-other-businesses/airport-freight-forwarding-centre",
+    "https://en.wikipedia.org/wiki/Airport_Freight_Forwarding_Centre",
+    "https://hkaia.org.hk/member_logo_details.php?page_title=hongkong_aviation_industry_search_engine&lang=en&id=89&type=10",
+    "https://hk.linkedin.com/company/airport-freight-forwarding-centre",
+    "https://sunhinglogistics.com/en/infrastructure/hkairport/",
+    "https://www.schednet.com/listing/com_dtl.asp?footer=tdc&banner=no&div=SEA&region=HK&subsidiary_id=9180900000011",
+    "https://cn.linkedin.com/company/airport-freight-forwarding-centre"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "株式会社AFFC. co., Ltd",
+   "results": [
+    "https://www.aasc-world.com/en/about/",
+    "https://www.affc.com.hk/",
+    "https://www.afc-am.jp/",
+    "https://www.afc.jp/",
+    "https://www.ams-life.co.jp/ams",
+    "https://hkaia.org.hk/member_logo_details.php?page_title=hongkong_aviation_industry_search_engine&lang=en&id=89&type=10",
+    "https://afc-shop.com/afc/company/profile",
+    "https://finance.yahoo.com/quote/8864.T/profile/",
+    "https://afecoltd.com/company/",
+    "https://www.emis.com/php/company-profile/KR/Affc_CoLtd_en_23270278.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "AFFC. co., Ltd 株式会社",
+   "results": [
+    "https://www.affc.com.hk/",
+    "https://www.affc.com.hk/about-us/",
+    "http://www.shkp.com/en-US/our-business/non-property-portfolio-businesses/infrastructure-and-other-businesses/airport-freight-forwarding-centre",
+    "https://hkaia.org.hk/member_logo_details.php?page_title=hongkong_aviation_industry_search_engine&lang=en&id=89&type=10",
+    "https://hk.linkedin.com/company/airport-freight-forwarding-centre",
+    "https://en.wikipedia.org/wiki/Airport_Freight_Forwarding_Centre",
+    "https://www.affc.com.hk/strengths/",
+    "https://www.afc.jp/company/profile.html",
+    "https://afc-shop.com/afc/company/profile",
+    "https://www.emis.com/php/company-profile/KR/Affc_CoLtd_en_23270278.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ＡＦＦＣ．　ｃｏ．，　Ｌｔｄ",
+   "results": [
+    "https://www.affc.com.hk/",
+    "https://www.bloomberg.com/profile/company/7780640Z:JP",
+    "https://panjiva.com/Afc-Co-Ltd/10361097",
+    "https://www.afcind.com/",
+    "https://hkaia.org.hk/member_logo_details.php?page_title=hongkong_aviation_industry_search_engine&lang=en&id=89&type=10",
+    "http://www.shkp.com/en-US/our-business/non-property-portfolio-businesses/infrastructure-and-other-businesses/airport-freight-forwarding-centre",
+    "https://find-and-update.company-information.service.gov.uk/company/13433429",
+    "https://www.credit-agricole.com/en/business-lines-and-brands/all-brands/gac-sofinco-afc-co.ltd",
+    "https://cn.linkedin.com/company/airport-freight-forwarding-centre",
+    "https://www.emis.com/php/company-profile/KR/Affc_CoLtd_en_23270278.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "AFFC.co.,Ltd",
+   "results": [
+    "https://www.affc.com.hk/",
+    "https://www.afcind.com/",
+    "https://www.bloomberg.com/profile/company/7780640Z:JP",
+    "https://panjiva.com/Afc-Co-Ltd/10361097",
+    "https://hkaia.org.hk/member_logo_details.php?page_title=hongkong_aviation_industry_search_engine&lang=en&id=89&type=10",
+    "https://cn.linkedin.com/company/airport-freight-forwarding-centre",
+    "http://www.shkp.com/en-US/our-business/non-property-portfolio-businesses/infrastructure-and-other-businesses/airport-freight-forwarding-centre",
+    "https://find-and-update.company-information.service.gov.uk/company/13433429",
+    "https://www.afceur.com/",
+    "https://www.emis.com/php/company-profile/KR/Affc_CoLtd_en_23270278.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "AFFC. co., Ltd Japan",
+   "results": [
+    "https://www.asiafashionfair.jp/exhibitor-en/about.html",
+    "https://afcsushi.com/about-afc/",
+    "https://www.bloomberg.com/profile/company/7780640Z:JP",
+    "https://afc-lab.jp/en/company/",
+    "https://www.lifestreamgroup.com/about-afc?srsltid=AY6E962pHO5XEzFSeliO0R9Tw6lh4kviGZgrb0t7RUcdy-f5GSo6dF1z",
+    "https://hk.linkedin.com/company/airport-freight-forwarding-centre",
+    "https://www.affc.com.hk/",
+    "https://afclifescienceinternational.com/",
+    "https://afcjapan.shop/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "AFFC. co., Ltd 日本",
+   "results": [
+    "https://www.afc.jp/english/company/group.html",
+    "https://www.afcind.com/",
+    "https://www.bloomberg.com/profile/company/7780640Z:JP",
+    "https://www.aasc-world.com/en/about/",
+    "https://fercamjapan.co.jp/company/",
+    "https://company.affinity-japan.com/company-profile/",
+    "https://hk.linkedin.com/company/airport-freight-forwarding-centre",
+    "https://www.ams-life.co.jp/ams",
+    "https://www.afrex.jp/overseas/",
+    "https://www.emis.com/php/company-profile/KR/Affc_CoLtd_en_23270278.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "AFFC. co., Ltd K.K.",
+   "results": [
+    "https://www.affc.com.hk/",
+    "https://www.affc.com.hk/about-us/",
+    "https://hkaia.org.hk/member_logo_details.php?page_title=hongkong_aviation_industry_search_engine&lang=en&id=89&type=10",
+    "http://www.shkp.com/en-US/our-business/non-property-portfolio-businesses/infrastructure-and-other-businesses/airport-freight-forwarding-centre",
+    "https://en.wikipedia.org/wiki/Airport_Freight_Forwarding_Centre",
+    "https://hk.linkedin.com/company/airport-freight-forwarding-centre",
+    "https://www.affc.com.hk/professional-services/",
+    "https://cn.linkedin.com/company/airport-freight-forwarding-centre",
+    "https://www.affc.com.hk/logistic-support/",
+    "https://www.emis.com/php/company-profile/KR/Affc_CoLtd_en_23270278.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "AFFC. co., Ltd 日本 導入",
+   "results": [
+    "https://www.affc.com.hk/",
+    "https://hkaia.org.hk/member_logo_details.php?page_title=hongkong_aviation_industry_search_engine&lang=en&id=89&type=10",
+    "https://www.mediazone.com.hk/hkmvc/2016/05/28/redefining-quality-service-customer-care-airport-freight-forwarding-centre-co-ltd/",
+    "http://www.shkp.com/en-US/our-business/non-property-portfolio-businesses/infrastructure-and-other-businesses/airport-freight-forwarding-centre",
+    "https://www.afc.jp/english/",
+    "https://aslipangan.com/affc-our-finance-products",
+    "https://sitc.co.jp/archives/13224",
+    "https://www.youtube.com/watch?v=n9VwKqqNf2Y",
+    "https://www.hascojapan.co.jp/asp/newscat.asp?nc_id=4",
+    "https://www.emis.com/php/company-profile/KR/Affc_CoLtd_en_23270278.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "AFFC. co., Ltd 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.affc.com.hk/",
+    "https://afb.co.jp/wp-admin/*",
+    "https://fc-kamei.net/ID30",
+    "https://afc-shop.com/afc/company/profile",
+    "https://and-pro.jp/company-info-113/",
+    "https://compalyze.co.jp/api/company/9010001225727/export",
+    "https://www.bgent.net/view/1422",
+    "https://www.afc.com.tw/ja/",
+    "https://connectingdna.com/vendor/28594",
+    "https://en.wikipedia.org/wiki/JAFCO"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "AFFC. co., Ltd Japan",
+   "results": [
+    "https://afc-lab.jp/en/company/",
+    "https://www.afc.jp/english/",
+    "https://afcsuperfood.com/aboutafc/",
+    "https://www.lifestreamgroup.com/about-afc?srsltid=AY6E962nQdVqk6U2Uof1NQpKKE9rm71THRm9XO7FsByHOTYizSyNrv0K",
+    "http://www.ams-life.com/eng/",
+    "https://afcsushi.com/about-afc/",
+    "https://www.bloomberg.com/profile/company/7780640Z:JP",
+    "https://afc-shop.com/",
+    "https://www.afcind.com/",
+    "https://www.emis.com/php/company-profile/KR/Affc_CoLtd_en_23270278.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "AFFC. co., Ltd manufacturing customer case study",
+   "results": [
+    "https://www.fergusonindustrial.com/case-studies/",
+    "https://www.afcind.com/afc-case-studies",
+    "https://www.athenaswc.com/case-studies/",
+    "https://fourjaw.com/tell-your-manufacturing-story",
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E961GVwrH4849N3etgQKGEzTLPYIrafr2qKOw0BJIyV_BgJKiz5iL",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://www.accountmate.com/casestudies-manufacturing/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://www.volumill.com/sites/default/files/case_studies/AFC_06242013B.pdf"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "AFFC. co., Ltd white label OR reseller OR partner program",
+   "results": [
+    "https://affclix.com/white-label",
+    "https://whitelabelpartner.com/white-label-reseller-programs/",
+    "https://www.afcind.com/custom-packaging-private-labeling",
+    "https://afcsushi.com/",
+    "https://www.afcind.com/about-us",
+    "https://www.bertramcapital.com/portfolio/afc-industries",
+    "https://www.africafc.org/news-and-insights/news/afc-smdf-and-xcalibur-partner-to-boost-nigerias-geological-data-capabilities",
+    "https://www.linkedin.com/company/afcgrp",
+    "https://www.greenclimate.fund/partners/accredited-entities/afc",
+    "https://partners.adobe.com/s/directory/channel?lang=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "AFFC. co., Ltd founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/53801-83",
+    "https://www.ibisworld.com/australia/company/afc-group-holdings-limited/513490/",
+    "https://finance.yahoo.com/quote/2927.T/",
+    "https://www.zoominfo.com/c/afc-industries/1109871379",
+    "https://www.privco.com/company/afc-acquisition",
+    "https://tracxn.com/d/legal-entities/india/afc-india-limited/__yPlAGsHKTmLd4OiwxJk1_KUsgDGaPLMwBPnmNZp5D9M",
+    "https://www.otcmarkets.com/stock/AFFU/news/Affluence-Corporation-Issues-Shareholder-Letter-Highlighting-Post-Merger-Financial-Performance-Restructuring-Progress-an?id=491789",
+    "https://www.sec.gov/Archives/edgar/data/1704720/000170472026000025/exhibit992-20254qcannaesha.htm",
+    "https://aurelius-group.com/aurelius-finance-company-provides-8m-cross-border-working-capital-facility-to-footballco-media-limited",
+    "https://www.emis.com/php/company-profile/KR/Affc_CoLtd_en_23270278.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com AFFC. co., Ltd",
+   "results": [
+    "https://note.com/taniguchi_fumiya/n/n0392db6a511b",
+    "https://note.com/seigo77",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/akasakaakino",
+    "https://note.com/zaffer_ltd/n/ncc792c0affc7",
+    "https://note.com/dashboard",
+    "https://note.com/keirimanx/n/nb43889bf90da",
+    "https://note.com/triad_pr/n/n3c09affc4284"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com AFFC. co., Ltd",
+   "results": [
+    "https://x.com/DailyDarkWeb/status/2126186371677130801",
+    "https://x.com/JapexL/status/2104777125798768963",
+    "https://x.com/adelinahaha",
+    "https://x.com/CaledorianMage",
+    "https://x.com/BelfryTheatre",
+    "https://x.com/WalsallWoodFC",
+    "https://x.com/histori21",
+    "https://x.com/AAAAA319452",
+    "https://x.com/AFFC_UAE",
+    "https://x.com/AFFCSoccer"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com AFFC. co., Ltd",
+   "results": [
+    "https://tw.linkedin.com/company/asiatic-fiber-corporation-afc-",
+    "https://cn.linkedin.com/company/airport-freight-forwarding-centre",
+    "https://ke.linkedin.com/in/african-female-filmmakers-collective-affc-3b271826b",
+    "https://hk.linkedin.com/company/airport-freight-forwarding-centre",
+    "https://www.linkedin.com/company/al-fayhaa-construction-and-contracting",
+    "https://cd.linkedin.com/in/sajid-valani-579205298",
+    "https://www.linkedin.com/pub/dir/Kento/Takemura",
+    "https://ca.linkedin.com/company/aafc-aac",
+    "https://sg.linkedin.com/in/clarence-chai-55b4a3",
+    "https://www.linkedin.com/company/affc-activities"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com AFFC. co., Ltd",
+   "results": [
+    "https://www.facebook.com/AIMFreightForwarding/",
+    "https://www.facebook.com/nhenamibia/videos/underway-the-national-housing-enterprise-nhe-is-currently-hosting-its-3rd-annual/3579987502139171/",
+    "https://www.facebook.com/japana.sieuthinhat/posts/afc-hd-ams-life-science-co-ltd-g%E1%BB%8Di-t%E1%BA%AFt-ams-afc-%C4%91%C6%B0%E1%BB%A3c-th%C3%A0nh-l%E1%BA%ADp-n%C4%83m-1969-v%C3%A0-l%C3%A0-m%E1%BB%99t/675195744637163/",
+    "https://www.facebook.com/arabianfalcons.ae/videos/jabarie-howell-shares-his-thoughts-heading-into-the-uaefa-fa-cup-brought-to-you/1004317562077489/",
+    "https://www.facebook.com/interfoamchina/",
+    "https://www.facebook.com/dbs.sg/videos/the-keyword-for-the-ai-industry-scaling-dbs-affc-2026/1902923594003612/",
+    "https://www.facebook.com/RoslynWakariAssociationFootballClub/posts/starting-xi-heres-your-roslyn-wakari-starting-xi-for-our-final-abl-premier-men-m/1784025490111315/",
+    "https://www.facebook.com/ArmedForcesFC/posts/fulltime-we-did-it-guys-3-points-at-homeaffc-1-0-gombak%EF%B8%8F-williams-wisdom-ogolo-p/963038945820868/",
+    "https://www.facebook.com/groups/2606490539622396/posts/4524520631152701/",
+    "https://www.facebook.com/dbs.sg/posts/as-ai-moves-at-blistering-speed-the-traditional-company-structure-is-fast-becomi/1519635673525052/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "AFFC. co., Ltd note 社長",
+   "results": [
+    "https://note.com/aucnet",
+    "https://note.com/infinia_column",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/kouhou_ff",
+    "https://www.americanexpress.com/ja-jp/business/trends-and-insights/articles/note/",
+    "https://note.com/cbp189/n/nfe57c972839a",
+    "https://www.jafco.co.jp/andjafco-post/2023-03-16-000234/",
+    "https://dimension-note.jp/articles/interview/11696/",
+    "https://www.nxcl.co.jp/corporate/message/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "AFFC. co., Ltd X 投稿",
+   "results": [
+    "https://x.com/TheAFCCL_jp/status/1610867894010933250",
+    "https://www.reddit.com/r/Scams/comments/1l93z2b/us_possibly_won_a_twitter_giveaway_trying_to_safe/?tl=ja",
+    "https://www.47news.jp/11133253.html",
+    "https://note.com/hidetoshi_h_/n/na5d4bfd9ae0b",
+    "https://note.com/note_kasegu/n/nfa5f50159849",
+    "https://www.universalsharing.com/?collections/products/U007172952373304.html",
+    "https://poradnia-zdrowie.pl/?e=edsoptgq5dgqnqx",
+    "https://x.com/affc_",
+    "https://www.saramin.co.kr/zf_user/company-info/view/csn/QUN2Nkk5NTRtUHRCNVhNWllQQ1pwUT09/company_nm/(주)에이에프에프씨",
+    "https://discovery.patsnap.com/company/affc/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

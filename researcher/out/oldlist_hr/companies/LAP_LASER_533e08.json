@@ -1,0 +1,1485 @@
+{
+ "name": "LAP LASER",
+ "aliases": [],
+ "context": "旧営業リスト｜Composite manufacturing equipment｜未接触",
+ "researched_at": "2026-12-02T02:27:42.560695+00:00",
+ "official_url": "https://www.lap-laser.com/",
+ "identified_by": "search:yahoo_jp:LAP LASER",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "東京都中央区新川2丁目30-11\n新川OMKビル5F",
+    "url": "https://prtimes.jp/main/html/rd/p/000000002.000003300.html",
+    "pass": 3
+   },
+   {
+    "label": "所在地",
+    "value": "東京都中央区新川2丁目30-11新川OMKビル5F",
+    "url": "https://prtimes.jp/main/html/rd/p/000000002.000003300.html",
+    "pass": 3
+   },
+   {
+    "label": "所在地",
+    "value": "東京都中央区新川2丁目30-11新川OMKビル5F",
+    "url": "https://www.excite.co.jp/news/article/Prtimes_2012-04-01-3300-2/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Laser Projection, Laser Measurement and QA | LAP",
+    "url": "https://www.lap-laser.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD-PRO Xpert – Redefining laser projection",
+    "url": "https://www.lap-laser.com/",
+    "pass": 1
+   },
+   {
+    "quote": "More than 75 new installations worldwide – Discover what makes our advanced CAD-PRO Xpert laser projection system stand out in industrial manufacturing.",
+    "url": "https://www.lap-laser.com/",
+    "pass": 1
+   },
+   {
+    "quote": "LUNA 3D is our Surface Guided Radiation Therapy system to support reproducible patient positioning and monitor patient surface motion at LINAC and CT.",
+    "url": "https://www.lap-laser.com/",
+    "pass": 1
+   },
+   {
+    "quote": "INSPECT-PRO – AI-powered QA",
+    "url": "https://www.lap-laser.com/",
+    "pass": 1
+   },
+   {
+    "quote": "LAP is excited to present INSPECT-PRO – our AI-powered camera system for quality assurance in laser projection processes.",
+    "url": "https://www.lap-laser.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Experience precise profile measurement and surface inspection in one powerful measuring gauge.",
+    "url": "https://www.lap-laser.com/",
+    "pass": 1
+   },
+   {
+    "quote": "LUNA 3D SGRT and LAP lasers support precise patient positioning. RadCalc dosimetric verification software and LAP phantoms help assure quality throughout radiation therapy.",
+    "url": "https://www.lap-laser.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We help you save time and improve quality",
+    "url": "https://www.lap-laser.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Laserprojection for industry / small businesses and laser measurement in the steel industry.",
+    "url": "https://www.lap-laser.com/",
+    "pass": 1
+   },
+   {
+    "quote": "BSW supports the testing and further development of the 4D EAGLE S 50 measuring system at its production site in Germany",
+    "url": "https://www.lap-laser.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Steeltec AG, a renowned Swiss producer of high-quality steel, has successfully commissioned the state-of-the-art 4D EAGLE S measuring system developed…",
+    "url": "https://www.lap-laser.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Meet LAP at the largest North American trade show for the precast concrete industry. We look forward to seeing you at booth no. 2701, hall 1.",
+    "url": "https://www.lap-laser.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Gain practical insights into commissioning RadCalc Monte Carlo on Halcyon and learn how statistical process control was used to determine institution-specific QA limits based on 2,385 patient plans.",
+    "url": "https://www.lap-laser.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SERVOLASER Xpert - Increase performance with precise laser positioning",
+    "url": "https://www.lap-laser.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Join our webinar to learn how AI-powered inspection with LAP's INSPECT-PRO camera system elevates quality and process reliability in composite layup processes",
+    "url": "https://www.lap-laser.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prefabricated house production",
+    "url": "https://www.lap-laser.com/company/locations-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Production of timber roof truss",
+    "url": "https://www.lap-laser.com/company/locations-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Production of glulam truss",
+    "url": "https://www.lap-laser.com/company/locations-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Products for radiation therapy",
+    "url": "https://www.lap-laser.com/company/locations-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Laser projection for all industries",
+    "url": "https://www.lap-laser.com/company/locations-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Projection of outlines and shapes based on CAD Data",
+    "url": "https://www.lap-laser.com/company/locations-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Projection of movable lines controlled by PLC or IPC",
+    "url": "https://www.lap-laser.com/company/locations-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Projection of stationary lines, crosses or points",
+    "url": "https://www.lap-laser.com/company/locations-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Measuring long products",
+    "url": "https://www.lap-laser.com/company/locations-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD-PRO Xpert laser projectors",
+    "url": "https://www.lap-laser.com/company/locations-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Laser projection system configuration",
+    "url": "https://www.lap-laser.com/company/locations-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD-PRO laser projectors",
+    "url": "https://www.lap-laser.com/company/locations-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "PRO-SOFT laser projection software",
+    "url": "https://www.lap-laser.com/company/locations-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "INSPECT-PRO quality assurance",
+    "url": "https://www.lap-laser.com/company/locations-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "DTEC-PRO camera system",
+    "url": "https://www.lap-laser.com/company/locations-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Laser projection and laser measurement for all industries",
+    "url": "https://www.lap-laser.com/company/locations-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Only products for Radiation Therapy",
+    "url": "https://www.lap-laser.com/company/locations-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Join our webinar to learn how AI-powered inspection with LAP's INSPECT-PRO camera system elevates quality and process reliability in composite layup processes.",
+    "url": "https://www.lap-laser.com/company/webinars/detail/foreign-object-detection-in-composite-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Using video sequences, we will demonstrate the FOD workflow step by step and show how INSPECT-PRO works with LAP's CAD-PRO Xpert laser projection system and PRO-SOFT operating software. Discover how combining laser guidance with AI-powered inspection can improve process reliability, ensure consistent quality, and make manual composite manufacturing more efficient.",
+    "url": "https://www.lap-laser.com/company/webinars/detail/foreign-object-detection-in-composite-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "FOD workflow – how it works in practice",
+    "url": "https://www.lap-laser.com/company/webinars/detail/foreign-object-detection-in-composite-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "AI training for specific production requirements",
+    "url": "https://www.lap-laser.com/company/webinars/detail/foreign-object-detection-in-composite-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "See AI-powered FOD with INSPECT-PRO in action",
+    "url": "https://www.lap-laser.com/company/webinars/detail/foreign-object-detection-in-composite-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Harald Grimm, Product Manager",
+    "url": "https://www.lap-laser.com/company/webinars/detail/foreign-object-detection-in-composite-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Prefabricated house production",
+    "url": "https://www.lap-laser.com/industry/",
+    "pass": 1
+   },
+   {
+    "quote": "Production of timber roof truss",
+    "url": "https://www.lap-laser.com/industry/",
+    "pass": 1
+   },
+   {
+    "quote": "Production of glulam truss",
+    "url": "https://www.lap-laser.com/industry/",
+    "pass": 1
+   },
+   {
+    "quote": "Products for radiation therapy",
+    "url": "https://www.lap-laser.com/industry/",
+    "pass": 1
+   },
+   {
+    "quote": "Laser projection for all industries",
+    "url": "https://www.lap-laser.com/industry/",
+    "pass": 1
+   },
+   {
+    "quote": "Projection of outlines and shapes based on CAD Data",
+    "url": "https://www.lap-laser.com/industry/",
+    "pass": 1
+   },
+   {
+    "quote": "Projection of movable lines controlled by PLC or IPC",
+    "url": "https://www.lap-laser.com/industry/",
+    "pass": 1
+   },
+   {
+    "quote": "Projection of stationary lines, crosses or points",
+    "url": "https://www.lap-laser.com/industry/",
+    "pass": 1
+   },
+   {
+    "quote": "Measuring long products",
+    "url": "https://www.lap-laser.com/industry/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD-PRO Xpert laser projectors",
+    "url": "https://www.lap-laser.com/industry/",
+    "pass": 1
+   },
+   {
+    "quote": "Laser projection system configuration",
+    "url": "https://www.lap-laser.com/industry/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD-PRO laser projectors",
+    "url": "https://www.lap-laser.com/industry/",
+    "pass": 1
+   },
+   {
+    "quote": "PRO-SOFT laser projection software",
+    "url": "https://www.lap-laser.com/industry/",
+    "pass": 1
+   },
+   {
+    "quote": "INSPECT-PRO quality assurance",
+    "url": "https://www.lap-laser.com/industry/",
+    "pass": 1
+   },
+   {
+    "quote": "DTEC-PRO camera system",
+    "url": "https://www.lap-laser.com/industry/",
+    "pass": 1
+   },
+   {
+    "quote": "Laser projection and laser measurement for all industries",
+    "url": "https://www.lap-laser.com/industry/",
+    "pass": 1
+   },
+   {
+    "quote": "We help you to achieve time savings and quality improvements. Discover which solutions we offer to meet the specific needs of your industry.",
+    "url": "https://www.lap-laser.com/industry/",
+    "pass": 1
+   },
+   {
+    "quote": "Laser template projectors from LAP precisely display welding and drilling points and outlines for positioning, aligning, and joining steel parts.",
+    "url": "https://www.lap-laser.com/industry/",
+    "pass": 1
+   },
+   {
+    "quote": "Laser projection systems for alignment and positioning during production of aircrafts, helicopters and space vehicles",
+    "url": "https://www.lap-laser.com/industry/",
+    "pass": 1
+   },
+   {
+    "quote": "Laser projection systems for composite layup, hull assembly, and interior hull / deck construction of high-performance yachts and boats",
+    "url": "https://www.lap-laser.com/industry/",
+    "pass": 1
+   },
+   {
+    "quote": "Laser projection systems for companies specialized on manufacturing composite parts",
+    "url": "https://www.lap-laser.com/industry/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "More than 75 new installations worldwide – Discover what makes our advanced CAD-PRO Xpert laser projection system stand out in industrial manufacturing.",
+    "url": "https://www.lap-laser.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial applications",
+    "url": "https://www.lap-laser.com/",
+    "pass": 1
+   },
+   {
+    "quote": "World's first 4D EAGLE S 50 in industrial operation",
+    "url": "https://www.lap-laser.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore the advantages of the latest SERVOLASER Xpert generation for tire building and other demanding industrial applications",
+    "url": "https://www.lap-laser.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Foreign Object Detection in composite manufacturing",
+    "url": "https://www.lap-laser.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Rotor blade manufacturing",
+    "url": "https://www.lap-laser.com/company/locations-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial line laser",
+    "url": "https://www.lap-laser.com/company/locations-and-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Foreign Object Detection in composite manufacturing",
+    "url": "https://www.lap-laser.com/company/webinars/detail/foreign-object-detection-in-composite-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Using video sequences, we will demonstrate the FOD workflow step by step and show how INSPECT-PRO works with LAP's CAD-PRO Xpert laser projection system and PRO-SOFT operating software. Discover how combining laser guidance with AI-powered inspection can improve process reliability, ensure consistent quality, and make manual composite manufacturing more efficient.",
+    "url": "https://www.lap-laser.com/company/webinars/detail/foreign-object-detection-in-composite-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how to strengthen quality assurance in composite manufacturing",
+    "url": "https://www.lap-laser.com/company/webinars/detail/foreign-object-detection-in-composite-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Rotor blade manufacturing",
+    "url": "https://www.lap-laser.com/industry/",
+    "pass": 1
+   },
+   {
+    "quote": "Laser projection systems for companies specialized on manufacturing composite parts",
+    "url": "https://www.lap-laser.com/industry/",
+    "pass": 1
+   },
+   {
+    "quote": "Movable laser positioning systems for precise tire manufacturing on tire building machines and for quality control",
+    "url": "https://www.lap-laser.com/industry/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial line laser",
+    "url": "https://www.lap-laser.com/industry/",
+    "pass": 1
+   },
+   {
+    "quote": "Laser projectors for rotor blade manufacturing | LAP",
+    "url": "https://www.lap-laser.com/industry/rotor-blade-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Laser projectors for rotor blade manufacturing",
+    "url": "https://www.lap-laser.com/industry/rotor-blade-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Our laser projection systems support the production of light and efficient rotor blades. Increase productivity by manufacturing in high quality and accuracy, and with less cost.",
+    "url": "https://www.lap-laser.com/industry/rotor-blade-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Accelaration of production processes in rotor blade manufacturing",
+    "url": "https://www.lap-laser.com/industry/rotor-blade-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Using our phantoms, you can complete your usual quality assurance tasks in less time and with less effort. We achieve maximum customer benefit by developing and optimizing our laser systems and phantoms in accordance with recommendations from world-leading scientific institutions, experienced medical physicists, and device manufacturers.",
+    "url": "https://www.lap-laser.com/industry/radiation-therapy",
+    "pass": 1
+   },
+   {
+    "quote": "An individual room design, drawn up in close collaboration with CT and MRI manufacturers, provides you with the necessary security, even before your scanner is installed. During installation, training, and of course following a successful launch, we are always reachable through our global service network.",
+    "url": "https://www.lap-laser.com/industry/radiation-therapy",
+    "pass": 1
+   },
+   {
+    "quote": "Rotor blade manufacturing",
+    "url": "https://www.lap-laser.com/products/category/laser-projection-for-all-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial line laser",
+    "url": "https://www.lap-laser.com/products/category/laser-projection-for-all-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial cleansing of all components",
+    "url": "https://www.lap-laser.com/service/maintenance-contracts/industry/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing excellence",
+    "url": "https://www.lap-laser.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "We manufacture at our headquarters in Lüneburg, Germany, on an area of over 6,600 m². Integrated quality assurance and quality management in accordance with DIN EN ISO 9001 ensure the highest manufacturing quality.",
+    "url": "https://www.lap-laser.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Rotor blade manufacturing",
+    "url": "https://www.lap-laser.com/company/quality-and-compliance/",
+    "pass": 1
+   },
+   {
+    "quote": "As a medical product manufacturer certified to EN ISO 13485, we meet the industry's rigorous standards. In medical products, quality is essential, as it directly impacts patients' safety and well-being. We regularly and successfully undergo audits by our customers.",
+    "url": "https://www.lap-laser.com/company/quality-and-compliance/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial line laser",
+    "url": "https://www.lap-laser.com/company/quality-and-compliance/",
+    "pass": 1
+   },
+   {
+    "quote": "World's first 4D EAGLE S 50 in industrial operation",
+    "url": "https://www.lap-laser.com/company/news/",
+    "pass": 1
+   },
+   {
+    "quote": "Rotor blade manufacturing",
+    "url": "https://www.lap-laser.com/company/events/",
+    "pass": 1
+   },
+   {
+    "quote": "Meet LAP at the German Pavilion to connect with our experts at the international manufacturing event.",
+    "url": "https://www.lap-laser.com/company/events/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial line laser",
+    "url": "https://www.lap-laser.com/company/events/",
+    "pass": 1
+   },
+   {
+    "quote": "World's first 4D EAGLE S 50 in industrial operation",
+    "url": "https://www.lap-laser.com/company/news/detail/worlds-first-4d-eagle-s-50-in-industrial-operation/",
+    "pass": 1
+   },
+   {
+    "quote": "Rotor blade manufacturing",
+    "url": "https://www.lap-laser.com/company/news/detail/worlds-first-4d-eagle-s-50-in-industrial-operation/",
+    "pass": 1
+   },
+   {
+    "quote": "World's first 4D EAGLE S 50 measuring system in industrial operation in the rolling mill at BSW in Kehl, Germany",
+    "url": "https://www.lap-laser.com/company/news/detail/worlds-first-4d-eagle-s-50-in-industrial-operation/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial line laser",
+    "url": "https://www.lap-laser.com/company/news/detail/worlds-first-4d-eagle-s-50-in-industrial-operation/",
+    "pass": 1
+   },
+   {
+    "quote": "Rotor blade manufacturing",
+    "url": "https://www.lap-laser.com/company/news/detail/steeltec-integrates-the-4d-eagle-s-measuring-system/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial line laser",
+    "url": "https://www.lap-laser.com/company/news/detail/steeltec-integrates-the-4d-eagle-s-measuring-system/",
+    "pass": 1
+   },
+   {
+    "quote": "Rotor blade manufacturing",
+    "url": "https://www.lap-laser.com/products/category/laser-projection-for-all-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial line laser",
+    "url": "https://www.lap-laser.com/products/category/laser-projection-for-all-industries",
+    "pass": 1
+   },
+   {
+    "quote": "SmartRoMaIn – Smart Rotorblade Manufacturing and Inspection",
+    "url": "https://www.lap-laser.com/smartromain-smart-rotorblade-manufacturing-and-inspection/",
+    "pass": 1
+   },
+   {
+    "quote": "Advancing quality assurance and intelligent process support for rotor blade manufacturing",
+    "url": "https://www.lap-laser.com/smartromain-smart-rotorblade-manufacturing-and-inspection/",
+    "pass": 1
+   },
+   {
+    "quote": "Rotor blade manufacturing for wind energy applications requires reliable production processes, consistent quality standards and efficient handling of large-scale composite structures. As manufacturing environments continue to evolve, the demand for intelligent digital support and advanced inspection technologies is steadily increasing.",
+    "url": "https://www.lap-laser.com/smartromain-smart-rotorblade-manufacturing-and-inspection/",
+    "pass": 1
+   },
+   {
+    "quote": "The collaborative research project explored potential approaches for process-integrated inspection, digital visualization and manufacturing support technologies within industrial production environments. The project focused on strengthening the foundation for future-oriented, data-driven manufacturing processes in the renewable energy sector.",
+    "url": "https://www.lap-laser.com/smartromain-smart-rotorblade-manufacturing-and-inspection/",
+    "pass": 1
+   },
+   {
+    "quote": "The objective of the project was to investigate and evaluate advanced technologies for optical inspection, process support and integrated quality assurance in manufacturing environments.",
+    "url": "https://www.lap-laser.com/smartromain-smart-rotorblade-manufacturing-and-inspection/",
+    "pass": 1
+   },
+   {
+    "quote": "user-oriented assistance systems for manufacturing personnel.",
+    "url": "https://www.lap-laser.com/smartromain-smart-rotorblade-manufacturing-and-inspection/",
+    "pass": 1
+   },
+   {
+    "quote": "Within the project, modular concepts for optical inspection and visualization systems were developed and evaluated in representative industrial environments.",
+    "url": "https://www.lap-laser.com/smartromain-smart-rotorblade-manufacturing-and-inspection/",
+    "pass": 1
+   },
+   {
+    "quote": "The work included the integration of imaging technologies, digital interfaces and visualization components with the aim of supporting manufacturing and quality-related workflows. In parallel, approaches for process-related data acquisition and user-oriented visualization were investigated and tested in representative production scenarios.",
+    "url": "https://www.lap-laser.com/smartromain-smart-rotorblade-manufacturing-and-inspection/",
+    "pass": 1
+   },
+   {
+    "quote": "Through the collaborative development approach, the project contributes to the further development of digital manufacturing technologies and explores concepts for intelligent production environments in renewable energy manufacturing.",
+    "url": "https://www.lap-laser.com/smartromain-smart-rotorblade-manufacturing-and-inspection/",
+    "pass": 1
+   },
+   {
+    "quote": "Rotor blade manufacturing",
+    "url": "https://www.lap-laser.com/company/news/detail/lap-expands-distributor-network-in-australia-and-new-zealand/",
+    "pass": 1
+   },
+   {
+    "quote": "Alorium specialises in connecting healthcare and scientific organisations with highly specialised technologies. With long-term experience in medical physics, oncology, radiation protection, and healthcare, the company also supports customers and manufacturers with regulatory approvals, logistics and local market access.",
+    "url": "https://www.lap-laser.com/company/news/detail/lap-expands-distributor-network-in-australia-and-new-zealand/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial line laser",
+    "url": "https://www.lap-laser.com/company/news/detail/lap-expands-distributor-network-in-australia-and-new-zealand/",
+    "pass": 1
+   },
+   {
+    "quote": "manufacturing Applikationen, Germany",
+    "url": "https://dwqqsnxxyt153.cloudfront.net/fileadmin/user_upload/en/_news/2026/webinars/webiste_teaserbild_inspect-pro_webinar_on_demand_richtig.jpg",
+    "pass": 2
+   },
+   {
+    "quote": "Medical Device Appointment Setting Case Study: LAP | Leads at Scale",
+    "url": "https://leadsatscale.com/portfolio/lap-laser",
+    "pass": 3
+   },
+   {
+    "quote": "MANUFACTURING / LASER SYSTEMS",
+    "url": "https://leadsatscale.com/portfolio/lap-laser",
+    "pass": 3
+   },
+   {
+    "quote": "SaaS Platform Validates 134 Co-Manufacturing Partners Through Comprehensive Market Research Campaign",
+    "url": "https://leadsatscale.com/portfolio/lap-laser",
+    "pass": 3
+   },
+   {
+    "quote": "A SaaS platform needed to verify capabilities and contact information for 15,000+ manufacturing partners. Leads at Scale executed a comprehensive market research campaign that transformed their platform's data quality.",
+    "url": "https://leadsatscale.com/portfolio/lap-laser",
+    "pass": 3
+   },
+   {
+    "quote": "Less time, zero defects: Laser projection for manufacturing of mobile homes",
+    "url": "https://www.youtube.com/channel/UCB5Db9lDyDuSu9e9Cu4Ae-g",
+    "pass": 3
+   },
+   {
+    "quote": "Precise positioning with LAP LD point lasers in automotive manufacturing",
+    "url": "https://www.youtube.com/channel/UCB5Db9lDyDuSu9e9Cu4Ae-g",
+    "pass": 3
+   },
+   {
+    "quote": "Application: Laser projection for manufacturing of mobiles homes",
+    "url": "https://www.youtube.com/channel/UCB5Db9lDyDuSu9e9Cu4Ae-g",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "We will arrange in advance a maintenance appointment that fits your schedule. This avoids downtime and ensures smooth operation.",
+    "url": "https://www.lap-laser.com/service/maintenance-contracts/industry/",
+    "pass": 1
+   },
+   {
+    "quote": "Every year, LAP supplies 15,000 units to customers in industries as diverse as radiation therapy, steel production, and composite processing. With 300 employees at 8 locations in Europe, America, and Asia, LAP generated a turnover in 2025 of €69.6 million.",
+    "url": "https://www.lap-laser.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Today's investments lay the groundwork for tomorrow’s success. In recent years, LAP has invested tens of millions of dollars in new products and infrastructure. In terms of revenue, this is well above the industry average and signals our determination to grow.",
+    "url": "https://www.lap-laser.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "LAP's greatest strength is its employees. Through their identification with the company, team spirit, and commitment to our customers, they ensure that quality, stability, and German engineering are not merely words, but reality. For this reason, individual professional development has a high priority and is supported with €1,000 per employee, per year.",
+    "url": "https://www.lap-laser.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Our measuring instruments enable the user to quickly and efficiently carry out prescribed and voluntary quality assurance measures.",
+    "url": "https://www.lap-laser.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Only those who work passionately on a task can achieve outstanding results in the long term. In addition to our employees’ individual professional development, we also focus on success as a group.",
+    "url": "https://www.lap-laser.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Our employee participation program offers the opportunity to participate financially in LAP's success. Nearly 70% of our employees have 'invested' in LAP and thus expressed their confidence in the company.",
+    "url": "https://www.lap-laser.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Responsible, lawful, and sustainable action is an integral part of our corporate culture and contributes significantly to the success of LAP. Our compliance management ensures adherence to legal requirements and internal company guidelines.",
+    "url": "https://www.lap-laser.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "At the heart of compliance management is the globally applicable Code of Conduct, which is binding for all LAP employees, suppliers, and sales partners. It defines the essential principles to which LAP is committed in its dealings with employees, customers, suppliers, society, and the environment in the context of its business activities.",
+    "url": "https://www.lap-laser.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "LifeLine offers sophisticated software for quality assurance in radiation therapy for faster, easier, and independent verification of dose calculations. Headquartered in Austin, Texas, LifeLine supports future-oriented growth in LAP's core business of radiation therapy. LifeLine Software Inc. has been part of LAP since 2019.",
+    "url": "https://www.lap-laser.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Beyond that, the Sustainability Board initiates and oversees key sustainability initiatives, including ESG reporting, internal and external audits, and internal knowledge sharing. It also acts as a central point of contact for sustainability-related inquiries from employees, customers, partners, and investors.",
+    "url": "https://www.lap-laser.com/company/sustainability/",
+    "pass": 1
+   },
+   {
+    "quote": "We have chosen the quality assurance software RadCalc to perform IVD because it allows 3D dose reconstruction of transit and through-air EPID images on the planning CT dataset. Acquired in-vivo images are transmitted back through the patient to determine the incident fluence, differentiating it",
+    "url": "https://www.lap-laser.com/company/news/detail/efomp-epid-based-in-vivo-dosimetry-with-lap-radcalc-software-a-user-experience/",
+    "pass": 1
+   },
+   {
+    "quote": "This routine was first implemented for the head and neck region to detect replanning needs due to patient’s weight loss or tumour shrinking during the treatment period. An example is reported in Figures 2 and 3, showing IVD dose distributions and DVH acquired on two different days, the first one at the start of the treatment and the second one halfway through the treatment course.",
+    "url": "https://www.lap-laser.com/company/news/detail/efomp-epid-based-in-vivo-dosimetry-with-lap-radcalc-software-a-user-experience/",
+    "pass": 1
+   },
+   {
+    "quote": "The work included the integration of imaging technologies, digital interfaces and visualization components with the aim of supporting manufacturing and quality-related workflows. In parallel, approaches for process-related data acquisition and user-oriented visualization were investigated and tested in representative production scenarios.",
+    "url": "https://www.lap-laser.com/smartromain-smart-rotorblade-manufacturing-and-inspection/",
+    "pass": 1
+   },
+   {
+    "quote": "LAP is one of the world's leading suppliers of laser projection and laser measurement systems, shipping 15,000 units a year to industries from radiation therapy to steel production and composite processing. The company has 300 employees across 8 locations in Europe, America, and Asia, with 2022 turnover of €64.5 million.",
+    "url": "https://leadsatscale.com/portfolio/lap-laser",
+    "pass": 3
+   },
+   {
+    "quote": "With 300 employees at 8 locations in Europe, America, and Asia, LAP generated a turnover of 64.5 million euros in 2022.",
+    "url": "https://leadsatscale.com/portfolio/lap-laser",
+    "pass": 3
+   },
+   {
+    "quote": "Laser projection for cut part offloading after composite cutting",
+    "url": "https://www.youtube.com/channel/UCB5Db9lDyDuSu9e9Cu4Ae-g",
+    "pass": 3
+   },
+   {
+    "quote": "LAP Laser Applikationen Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+    "url": "https://www.reveliolabs.com/companies/lap-laser-applikationen/employees",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does",
+    "url": "https://www.reveliolabs.com/companies/lap-laser-applikationen/employees",
+    "pass": 3
+   },
+   {
+    "quote": "total employees worldwide as of",
+    "url": "https://www.reveliolabs.com/companies/lap-laser-applikationen/employees",
+    "pass": 3
+   },
+   {
+    "quote": "from 407 employees in 2023 to 397 in 2026",
+    "url": "https://www.reveliolabs.com/companies/lap-laser-applikationen/employees",
+    "pass": 3
+   },
+   {
+    "quote": "of total employees, followed by East Asia and North America.",
+    "url": "https://www.reveliolabs.com/companies/lap-laser-applikationen/employees",
+    "pass": 3
+   },
+   {
+    "quote": "LAP Laser Applikationen employees by region",
+    "url": "https://www.reveliolabs.com/companies/lap-laser-applikationen/employees",
+    "pass": 3
+   },
+   {
+    "quote": "LAP Laser Applikationen employees by department",
+    "url": "https://www.reveliolabs.com/companies/lap-laser-applikationen/employees",
+    "pass": 3
+   },
+   {
+    "quote": "globally. Employees in North America receive the highest compensation, with median pay approximately",
+    "url": "https://www.reveliolabs.com/companies/lap-laser-applikationen/employees",
+    "pass": 3
+   },
+   {
+    "quote": "employees, up from",
+    "url": "https://www.reveliolabs.com/companies/lap-laser-applikationen/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Where are LAP Laser Applikationen employees located?",
+    "url": "https://www.reveliolabs.com/companies/lap-laser-applikationen/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Most LAP Laser Applikationen employees are based in Western Europe (",
+    "url": "https://www.reveliolabs.com/companies/lap-laser-applikationen/employees",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "For more information on our take-back services, please contact us or refer to the documents below.",
+    "url": "https://www.lap-laser.com/company/quality-and-compliance/recycling-and-disposal/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "LAP LASER（ラップレーザー）｜輸入商品 | 株式会社トミタ",
+    "url": "https://www.tomitaj.co.jp/products/import/laplaser/index.php",
+    "pass": 3
+   },
+   {
+    "quote": "放射線治療用レーザーポインターを手がける独LAP GmbH Laser Applikationenと日本総代理店契約を締結 | メディカル・エキスパート株式会社のプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000002.000003300.html",
+    "pass": 3
+   },
+   {
+    "quote": "放射線治療用レーザーポインターを手がける独LAP GmbH Laser Applikationenと日本総代理店契約を締結",
+    "url": "https://prtimes.jp/main/html/rd/p/000000002.000003300.html",
+    "pass": 3
+   },
+   {
+    "quote": "メディカル・エキスパート株式会社（本社：東京都中央区、代表取締役：江川 真人 以下、メディカル・エキスパート）は、LAP GmbHLaser Applikationen（以下、LAP LASER 社）と、医療機器用の放射線治療用レーザーポインターの販売において、販売代理店契約を締結いたしました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000002.000003300.html",
+    "pass": 3
+   },
+   {
+    "quote": "メディカル・エキスパートは、国内の正規総代理店としてLAP LASERの放射線治療用レーザーポインターの取り扱いを順次開始いたします",
+    "url": "https://prtimes.jp/main/html/rd/p/000000002.000003300.html",
+    "pass": 3
+   },
+   {
+    "quote": "■メディカル・エキスパート株式会社について",
+    "url": "https://prtimes.jp/main/html/rd/p/000000002.000003300.html",
+    "pass": 3
+   },
+   {
+    "quote": "本社：東京都中央区 社員数：５０名",
+    "url": "https://prtimes.jp/main/html/rd/p/000000002.000003300.html",
+    "pass": 3
+   },
+   {
+    "quote": "所在地：東京都中央区新川2丁目30-11新川OMKビル5F",
+    "url": "https://prtimes.jp/main/html/rd/p/000000002.000003300.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京都中央区新川2丁目30-11新川OMKビル5F",
+    "url": "https://prtimes.jp/main/html/rd/p/000000002.000003300.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京都中央区新川2丁目30-11",
+    "url": "https://prtimes.jp/main/html/rd/p/000000002.000003300.html",
+    "pass": 3
+   },
+   {
+    "quote": "放射線治療用レーザーポインターを手がける独LAP GmbH Laser Applikationenと日本総代理店契約を締結 - エキサイトニュース",
+    "url": "https://www.excite.co.jp/news/article/Prtimes_2012-04-01-3300-2/",
+    "pass": 3
+   },
+   {
+    "quote": "放射線治療用レーザーポインターを手がける独LAP GmbH Laser Applikationenと日本総代理店契約を締結",
+    "url": "https://www.excite.co.jp/news/article/Prtimes_2012-04-01-3300-2/",
+    "pass": 3
+   },
+   {
+    "quote": "メディカル・エキスパート株式会社（本社：東京都中央区、代表取締役：江川 真人 以下、メディカル・エキスパート）は、LAP GmbHLaser Applikationen（以下、LAP LASER 社）と、医療機器用の放射線治療用レーザーポインターの販売において、販売代理店契約を締結いたしました",
+    "url": "https://www.excite.co.jp/news/article/Prtimes_2012-04-01-3300-2/",
+    "pass": 3
+   },
+   {
+    "quote": "メディカル・エキスパートは、国内の正規総代理店としてLAP LASERの放射線治療用レーザーポインターの取り扱いを順次開始いたします",
+    "url": "https://www.excite.co.jp/news/article/Prtimes_2012-04-01-3300-2/",
+    "pass": 3
+   },
+   {
+    "quote": "■メディカル・エキスパート株式会社について",
+    "url": "https://www.excite.co.jp/news/article/Prtimes_2012-04-01-3300-2/",
+    "pass": 3
+   },
+   {
+    "quote": "本社：東京都中央区 社員数：５０名",
+    "url": "https://www.excite.co.jp/news/article/Prtimes_2012-04-01-3300-2/",
+    "pass": 3
+   },
+   {
+    "quote": "所在地：東京都中央区新川2丁目30-11新川OMKビル5F",
+    "url": "https://www.excite.co.jp/news/article/Prtimes_2012-04-01-3300-2/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都中央区新川2丁目30-11新川OMKビル5F",
+    "url": "https://www.excite.co.jp/news/article/Prtimes_2012-04-01-3300-2/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Laser Projection, Laser Measurement and QA | LAP — Laser Projection, Laser Measurement and QA | LAP LAP GmbH Laser Applikationen https://www.lap-laser.com",
+    "url": "https://www.lap-laser.com/",
+    "pass": 3
+   },
+   {
+    "quote": "LAP LASER （ ラップ レーザー）｜輸入商品 - 株式会社トミタ — LAP LASER （ ラップ レーザー）｜輸入商品 - 株式会社トミタ 株式会社トミタ https://www.tomitaj.co.jp > products > import > laplaser",
+    "url": "https://www.tomitaj.co.jp/products/import/laplaser/index.php",
+    "pass": 3
+   },
+   {
+    "quote": "LAP LASER （ ラップレーザー ）｜輸入商品 - 株式会社トミタ — LAP LASER （ ラップレーザー ）｜輸入商品 - 株式会社トミタ 株式会社トミタ https://www.tomitaj.co.jp > products > import > laplaser",
+    "url": "https://www.tomitaj.co.jp/products/import/laplaser/index.php",
+    "pass": 3
+   },
+   {
+    "quote": "LAP LASER （ラップレーザー）｜輸入商品 - 株式会社トミタ — LAP LASER （ラップレーザー）｜輸入商品 - 株式会社トミタ 株式会社トミタ https://www.tomitaj.co.jp > products > import > laplaser",
+    "url": "https://www.tomitaj.co.jp/products/import/laplaser/index.php",
+    "pass": 3
+   },
+   {
+    "quote": "Locations - LAP Laser — Locations - LAP Laser LAP GmbH Laser Applikationen https://www.lap-laser.com > company",
+    "url": "https://www.lap-laser.com/company/locations-and-partners/",
+    "pass": 3
+   },
+   {
+    "quote": "LAP LASER | 株式会社データ・デザイン - メトリー — LAP LASER | 株式会社データ・デザイン - メトリー Metoree https://metoree.com > 万能投影機",
+    "url": "https://metoree.com/products/142903/",
+    "pass": 3
+   },
+   {
+    "quote": "laplaser - YouTube — laplaser - YouTube YouTube https://www.youtube.com > channel",
+    "url": "https://www.youtube.com/channel/UCB5Db9lDyDuSu9e9Cu4Ae-g",
+    "pass": 3
+   },
+   {
+    "quote": "LAP Laser | LinkedIn — LAP Laser | LinkedIn LinkedIn https://www.linkedin.com > lap-laser",
+    "url": "https://www.linkedin.com/company/lap-laser",
+    "pass": 3
+   },
+   {
+    "quote": "LAP Laser - Valuation, Funding & Investors - PitchBook — LAP Laser - Valuation, Funding & Investors - PitchBook PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/149601-25",
+    "pass": 3
+   },
+   {
+    "quote": "LAP Laser Applikationen Number of Employees 2026 — LAP Laser Applikationen Number of Employees 2026 Revelio Labs https://www.reveliolabs.com > emplo...",
+    "url": "https://www.reveliolabs.com/companies/lap-laser-applikationen/employees",
+    "pass": 3
+   },
+   {
+    "quote": "LAP Laser LLC Average Salary, Pay Ranges & Benefits — LAP Laser LLC Average Salary, Pay Ranges & Benefits Salary.com https://www.salary.com > company",
+    "url": "https://www.salary.com/research/company/lap-laser-llc-salary",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "LAP Laser GmbH (@lap_laser) / X LAP Laser GmbH (@lap_laser) / X X https://x.com > lap_laser",
+    "url": "https://x.com/lap_laser",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "LAP Laser | LinkedIn LAP Laser | LinkedIn LinkedIn https://www.linkedin.com > lap-laser",
+    "url": "https://www.linkedin.com/company/lap-laser",
+    "pass": 3
+   },
+   {
+    "quote": "LAP Laser Measurement | LinkedIn LAP Laser Measurement | LinkedIn LinkedIn https://www.linkedin.com > showcase",
+    "url": "https://www.linkedin.com/showcase/lap-laser-measurement/",
+    "pass": 3
+   },
+   {
+    "quote": "LAP Laser Projection | LinkedIn LAP Laser Projection | LinkedIn LinkedIn https://de.linkedin.com > showcase > l...",
+    "url": "https://de.linkedin.com/showcase/lap-laser-projection/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "LAP GmbH Laser Applikationen | Lüneburg - Facebook LAP GmbH Laser Applikationen | Lüneburg - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/laplaser/",
+    "pass": 3
+   },
+   {
+    "quote": "LAP DORADO CT-1-5-400 Laser Positioning System - Facebook LAP DORADO CT-1-5-400 Laser Positioning System - Facebook Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/876200305834269/posts/29459348017092783/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.lap-laser.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lap-laser.com/company/locations-and-partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lap-laser.com/company/webinars/detail/foreign-object-detection-in-composite-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lap-laser.com/industry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lap-laser.com/industry/rotor-blade-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lap-laser.com/industry/radiation-therapy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lap-laser.com/products/category/laser-projection-for-all-industries/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lap-laser.com/service/maintenance-contracts/industry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lap-laser.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lap-laser.com/company/sustainability/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lap-laser.com/company/quality-and-compliance/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lap-laser.com/company/news/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lap-laser.com/company/events/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lap-laser.com/company/news/detail/worlds-first-4d-eagle-s-50-in-industrial-operation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lap-laser.com/company/news/detail/efomp-epid-based-in-vivo-dosimetry-with-lap-radcalc-software-a-user-experience/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lap-laser.com/company/news/detail/steeltec-integrates-the-4d-eagle-s-measuring-system/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lap-laser.com/products/category/laser-projection-for-all-industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lap-laser.com/smartromain-smart-rotorblade-manufacturing-and-inspection/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lap-laser.com/company/quality-and-compliance/recycling-and-disposal/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lap-laser.com/company/news/detail/lap-expands-distributor-network-in-australia-and-new-zealand/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://dwqqsnxxyt153.cloudfront.net/fileadmin/user_upload/en/corporate/produktion1_480x320.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://dwqqsnxxyt153.cloudfront.net/fileadmin/user_upload/icons/icon_partnerweltweit.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://dwqqsnxxyt153.cloudfront.net/fileadmin/user_upload/en/_news/2026/webinars/webiste_teaserbild_inspect-pro_webinar_on_demand_richtig.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.tomitaj.co.jp/products/import/laplaser/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.randek.com/ja/systems/lap-cad-pro",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000002.000003300.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tomitaj.co.jp/products/import/laplaser/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000002.000003300.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.excite.co.jp/news/article/Prtimes_2012-04-01-3300-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tomitaj.co.jp/products/import/laplaser/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datadesign.co.jp/lap/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://leadsatscale.com/portfolio/lap-laser",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/channel/UCB5Db9lDyDuSu9e9Cu4Ae-g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://industrialrobotics.com/case-study/production-ready-laser-ablation-for-sensitive-medical-device-components/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ikpartners.com/investments/lap-group/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/149601-25",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/lap-laser-applikationen/employees",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ikpartners.com/investments/lap-group/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/lap_laser",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/lap-laser",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/showcase/lap-laser-measurement/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/showcase/lap-laser-projection/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/laplaser/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/876200305834269/posts/29459348017092783/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/laplaser/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "LAP LASER",
+   "results": [
+    "https://www.lap-laser.com/",
+    "https://www.linkedin.com/company/lap-laser",
+    "https://www.youtube.com/user/laplaser",
+    "https://www.radcalc.com/company/about-us/",
+    "https://www.rpdinc.com/lap-lasers-578",
+    "https://ja.wikipedia.org/wiki/LA_Lakers",
+    "https://www.lap-laser.com/company/",
+    "https://www.lap-laser.com/service/",
+    "https://www.lap-laser.com/products/category/products-for-radiation-therapy/",
+    "https://www.lap-laser.com.cn/wp-content/uploads/2021/11/fly_product_overview_laser_in_rt_en.pdf"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "LAP LASER 日本 導入",
+   "results": [
+    "https://www.lap-laser.com/",
+    "https://www.tomitaj.co.jp/products/import/laplaser/index.php",
+    "https://www.randek.com/ja/systems/lap-cad-pro",
+    "https://prtimes.jp/main/html/rd/p/000000002.000003300.html",
+    "https://www.datadesign.co.jp/lap/",
+    "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%83%E3%83%97%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC",
+    "http://www.excite.co.jp/news/article/Prtimes_2012-04-01-3300-2/",
+    "https://metoree.com/catalogs/upZRuS8V5O/",
+    "https://www.incom.co.jp/products/detail.php?company_id=722&product_id=96396",
+    "https://en.wikipedia.org/wiki/Lap"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "LAP LASER 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.tomitaj.co.jp/products/import/laplaser/index.php",
+    "https://prtimes.jp/main/html/rd/p/000000002.000003300.html",
+    "https://www.lap-laser.com/",
+    "http://www.excite.co.jp/news/article/Prtimes_2012-04-01-3300-2/",
+    "https://metoree.com/categories/laser-light-source/41900/",
+    "https://www.japanlaser.co.jp/",
+    "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%83%E3%83%97%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC",
+    "https://medical-ex.co.jp/product/276",
+    "https://www.lap-laser.com/company/locations-and-partners/",
+    "https://en.wikipedia.org/wiki/Lap"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "LAP LASER Japan",
+   "results": [
+    "https://www.tomitaj.co.jp/products/import/laplaser/index.php",
+    "https://www.lap-laser.com/company/locations-and-partners/",
+    "https://www.lap-laser.com/",
+    "https://www.datadesign.co.jp/lap/overview/",
+    "https://metoree.com/products/142903/",
+    "https://www.incom.co.jp/products/detail.php?company_id=722&product_id=96396",
+    "https://www.radcalc.com/company/about-us/",
+    "https://medical-ex.co.jp/product/276",
+    "https://www.material-expo.jp/nagoya/ja-jp/search/2026/products/details.exh-1c2e1126-2036-4aef-870e-3514989c6626.lap%20laser%E7%A4%BE%20%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC%20xrtalign.pro-5d47743e-2fbc-4977-b020-f6515eee4318.html",
+    "https://en.wikipedia.org/wiki/Lap"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 23
+  },
+  {
+   "query": "LAP LASER manufacturing customer case study",
+   "results": [
+    "https://leadsatscale.com/portfolio/lap-laser",
+    "https://www.lap-laser.com/",
+    "https://www.youtube.com/channel/UCB5Db9lDyDuSu9e9Cu4Ae-g",
+    "https://industrialrobotics.com/case-study/production-ready-laser-ablation-for-sensitive-medical-device-components/",
+    "https://www.linkedin.com/company/lap-laser",
+    "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "https://genedge.org/impact/genedge-success-stories/laser-thermal-case-study/",
+    "https://leadsatscale.com/portfolio/lap-laser-healthcare-campaign",
+    "https://pitchbook.com/profiles/company/149601-25",
+    "https://en.wikipedia.org/wiki/Lap"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "LAP LASER white label OR reseller OR partner program",
+   "results": [
+    "https://ikpartners.com/investments/lap-group/",
+    "https://www.lap-laser.com/",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://webinone.com/reseller-program",
+    "https://www.radcalc.com/company/locations/",
+    "https://easysignage.com/digital-signage-software-partner-white-label/",
+    "https://directory.imts.com/8_0/exhibitor/1002249/LAP-of-America-Laser-Applications",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://en.wikipedia.org/wiki/Lap"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "LAP LASER founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/149601-25",
+    "https://www.reveliolabs.com/companies/lap-laser-applikationen/employees",
+    "https://ikpartners.com/investments/lap-group/",
+    "https://www.lap-laser.com/company/",
+    "https://www.salary.com/research/company/lap-laser-llc-salary",
+    "https://leadsatscale.com/portfolio/lap-laser-healthcare-campaign",
+    "https://www.pwc.de/en/branchen-und-markte/tombstones/deal-announcement-lap-gmbh-laser-applikationen.html",
+    "https://www.radcalc.com/company/about-us/",
+    "https://www.privsource.com/acquisitions/deal/ik-investment-partners-acquires-lap-gmbh-lap-laser-ane_3ASzA9",
+    "https://en.wikipedia.org/wiki/Lap"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:note.com LAP LASER",
+   "results": [
+    "https://note.com/ahetan114514/n/nc69094d17d66?hl=en",
+    "https://note.com/stgkohinata/n/nc69ee995affb?hl=en",
+    "https://note.com/nagoya_ura/n/n5fb2a2db4a67?hl=en",
+    "https://note.com/ano_rta/n/n054cbba5651c?hl=en",
+    "https://note.com/fine_yarrow878/n/n3efdcc6be7ff?hl=en",
+    "https://note.com/81drangea/n/n6b43b8245c8c?hl=en",
+    "https://note.com/tori_music/n/n42d4af622a04",
+    "https://note.com/takechin1987/n/nc72860fc8ba3?hl=en",
+    "https://www.lap-laser.com/",
+    "https://www.lap-laser.com/company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "site:x.com LAP LASER",
+   "results": [
+    "https://x.com/lap_laser",
+    "https://x.com/CultLaser/status/2122751688767365331",
+    "https://x.com/CLF_STFC",
+    "https://x.com/cathavenbr/status/1385260125166968836",
+    "https://x.com/m_lubieniecki/status/2112992488390795764",
+    "https://x.com/CultLaser/status/2122751814139363787",
+    "https://x.com/BajaDesigns",
+    "https://x.com/FoxNews/status/2115510084952547435",
+    "https://x.com/m_lubieniecki/status/2125597717145481487",
+    "https://www.lap-laser.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:linkedin.com LAP LASER",
+   "results": [
+    "https://www.linkedin.com/company/lap-laser",
+    "https://www.linkedin.com/showcase/lap-laser-measurement/",
+    "https://www.linkedin.com/showcase/lap-radiation-therapy/",
+    "https://de.linkedin.com/showcase/lap-laser-projection/",
+    "https://www.linkedin.com/in/shawn-hamell-4a3a5249",
+    "https://de.linkedin.com/in/timothy-barnett667/en",
+    "https://sg.linkedin.com/jobs/view/sales-manager-healthcare-apac-m-f-x-at-lap-laser-4433234147",
+    "https://sg.linkedin.com/in/christine-lee-cpa-australia-388693121",
+    "https://www.linkedin.com/company/lap-of-america-l.c.",
+    "https://www.lap-laser.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "site:facebook.com LAP LASER",
+   "results": [
+    "https://www.facebook.com/laplaser/",
+    "https://www.facebook.com/laplaser/videos/an-intuitive-laser-adjustment-via-remote-control-enables-you-to-focus-on-whats-i/427164039977002/",
+    "https://www.facebook.com/groups/876200305834269/posts/29459348017092783/",
+    "https://www.facebook.com/laplaser/videos/%F0%9D%90%84%F0%9D%90%B1%F0%9D%90%A9%F0%9D%90%A5%F0%9D%90%A8%F0%9D%90%AB%F0%9D%90%9E-%F0%9D%90%AD%F0%9D%90%A1%F0%9D%90%9E-%F0%9D%90%9F%F0%9D%90%9E%F0%9D%90%9A%F0%9D%90%AD%F0%9D%90%AE%F0%9D%90%AB%F0%9D%90%9E%F0%9D%90%AC-%F0%9D%90%A8%F0%9D%90%9F-%F0%9D%90%82%F0%9D%90%80%F0%9D%90%83-%F0%9D%90%8F%F0%9D%90%91%F0%9D%90%8E-%F0%9D%90%97%F0%9D%90%A9%F0%9D%90%9E%F0%9D%90%AB%F0%9D%90%ADredefining-laser-projection-with-the-new-ca/977523277052310/",
+    "https://www.facebook.com/groups/1340630926008388/posts/6673013549436739/",
+    "https://www.facebook.com/kkmlaplasersurgicalcenter/",
+    "https://www.facebook.com/laplaser/posts/greetings-from-metstrade-day-1-metstrade-is-in-full-swing-visit-lap-at-booth-103/1600890815172971/",
+    "https://www.facebook.com/groups/1383639615375423/posts/1904743106598402/",
+    "https://www.facebook.com/KKMClinic/",
+    "https://www.lap-laser.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "LAP LASER note 社長",
+   "results": [
+    "https://www.lap-laser.com/service/",
+    "https://pitchbook.com/profiles/company/149601-25",
+    "https://www.pressebox.com/pressrelease/lap-gmbh-laser-applikationen/lap-to-present-live-webinar-higher-performance-in-composite-manufacturing-with-laser-projection/boxid/850809",
+    "https://www.scribd.com/document/1067275120/LAP-LD-Installation-and-Operation-Manual",
+    "https://www.lap-laser.com/company/news/detail/lap-leaps-into-the-future-with-collaboration-and-innovation/",
+    "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%83%E3%83%97%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC",
+    "https://www.youtube.com/watch?v=uK0GrlCFquU",
+    "https://rocketreach.co/lap-laser-management_b54da2f0f6779c51",
+    "https://www.zoominfo.com/pic/lap-laser-llc/51777280",
+    "https://en.wikipedia.org/wiki/Lap"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "LAP LASER X 投稿",
+   "results": [
+    "https://www.lap-laser.com/",
+    "https://www.youtube.com/user/laplaser",
+    "https://www.youtube.com/watch?v=eIoi8KmP74U",
+    "https://www.facebook.com/laplaser/",
+    "https://www.instagram.com/lap_laser/",
+    "https://x.com/lap_laser",
+    "https://www.youtube.com/watch?v=wEknQNvaGUI",
+    "https://www.tomitaj.co.jp/products/pdf/import05.pdf",
+    "https://en.wikipedia.org/wiki/Lap",
+    "https://www.merriam-webster.com/dictionary/lap"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像3件／外部24頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像3件／外部24頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像3件／外部24頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像3件／外部24頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像3件／外部24頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式20頁／PDF・画像3件／外部24頁・検索13回）"
+ }
+}

@@ -3020,6 +3020,14 @@
 - 「單軸向碳纖維補強材料是以臺灣塑膠工業股份有限公司生產之700ksi等級碳纖維（TC36S）與玻璃纖維為原材料，並引進全球最先進的德國機械設備和日本復合材料技術生產而成之高性能碳纖維補強材料」（https://vip.arch-world.com.tw/Intro_82390.html）
 - 「單軸向碳纖維補強材料是以臺灣塑膠工業股份有限公司生產之700ksi等級碳纖維（TC36S）與玻璃纖維為原材料，並引進全球最先進的德國機械設備和日本復合材料技術生產而成之高性能碳纖維補強材料」（https://www.arch-world.com.tw/Company/82390.html）
 
+## 南寳樹脂化學工廠股份有限公司（https://www.nanpao.com.tw/）
+- 「黃堂慶雲15歲中學畢業就被送到日本留學，進入大阪藥學專門學校(大阪大學藥學部前身)學習西藥」（https://www.che.ncku.edu.tw/historicalgallery2/index.php?option=module&lang=cht&task=pageinfo&id=642&index=3）
+- 「當時樹脂還是新的物質，為了解更多其運用與技術，黃堂慶雲先後將擔任生產管理工作的三弟黃慶芳以及負責推廣銷路的四弟黃慶源前往日本研究樹脂，返台之後開始製造醋酸乙烯與尿素膠、印染樹脂與鞋用強力膠，成功地推出815防水漆壓克力樹脂、鞋用膠和接枝型氯平橡膠接著劑等產品」（https://www.che.ncku.edu.tw/historicalgallery2/index.php?option=module&lang=cht&task=pageinfo&id=642&index=3）
+
+## 昶瀚應用材料股份有限公司（）
+- 「區域涵蓋美國，歐洲，日本跟其他區域」（https://www.518.com.tw/company-aZ72bj.html）
+- 「我們的集團銷售網路涵蓋台灣，中國，日本，泰國，印度，印尼，越南」（https://www.518.com.tw/company-aZ72bj.html）
+
 ## Additive Flow（）
 - 「Additive Flow社が3Dプリントワークフロー最適化ソフトウェアプラットフォーム「FormFlow」を発表 | CAD Japan.com（大塚商会）」（https://www.cadjapan.com/news/2020/d20200228_02.html）
 
@@ -3080,6 +3088,9 @@
 - 「After more than ten years of product development and sales, the company is now ready to reenforce its presence on the Japanese market, together with」（https://blog.wor-con.com/en/industry/vbn-components-and-htl-sign-strategic-partnership/）
 - 「“We are proud and honoured to have agreed with HTL, a Japanese enterprise in the field of high technology business, to represent us in the area of additive manufacturing. We are convinced that this strategic agreement will be most important in the business development on the Japanese market,” says」（https://blog.wor-con.com/en/industry/vbn-components-and-htl-sign-strategic-partnership/）
 
+## JuggerBot 3D（https://juggerbot3d.com/）
+- 「Juggerbot 3D社がPVC対応の大型3Dプリンター「Tradesman Series P3-44 ASTRA」をリリース | CAD Japan.com（大塚商会）」（https://www.cadjapan.com/news/2024/d20241111_03.html）
+
 ## ALIGNED VISION（https://alignedvisiongroup.com/）
 - 「In Japan, where the population is shrinking, finding people to take on these roles is extremely difficult. It is said that it takes years of experience for a maintenance worker to become fully proficient. How to shorten this time is a challenge that every company is currently facing.」（https://note.com/mcmr/n/n02a4715987df?hl=en）
 
@@ -3113,6 +3124,17 @@
 ## ILIUM COMPOSITES（https://iliumcomposites.com/）
 - 「Expanded collaboration establishes Mitsubishi Chemical as a primary U.S. supplier of specialty carbon fiber materials, with technical and R&D support from its Japanese operations.」（https://www.compositesworld.com/products/ilium-composites-launches-industrial-grade-amplify-surface-veil）
 - 「as a wholly owned subsidiary of BFG International」（https://www.bfginternational.com/about-us/ilium-composites）
+
+## TeXtreme / Oxeon（https://textreme.com/）
+- 「The store shows prices automatically in your local currency, so you do not need to convert anything. We support the euro (EUR), the US dollar (USD), the Canadian dollar (CAD), the British pound (GBP), the New Zealand dollar (NZD), the Japanese yen (JPY) and the Australian dollar (AUD).」（https://textreme.it/en）
+
+## Twikit（https://www.twikit.com/）
+- 「今回の東京都知事選、相変わらず日本のメディアは腐ってた」（https://note.com/diy_smile/n/n52aec5eba567）
+- 「個人献金は2ヶ月で岸田総理を超え日本一の2億円」（https://note.com/diy_smile/n/n52aec5eba567）
+- 「Text: 東京終了及び日本終了のお知らせ」（https://note.com/diy_smile/n/n52aec5eba567）
+
+## Nano-C（https://nano-c.com/）
+- 「Nagoya, Japan」（https://pitchbook.com/profiles/company/56447-02）
 
 ## Fortify（https://www.3dfortify.com）
 - 「24時間365日の日本語サポートは、リアルタイム性が求められる金融機関にとって生命線です」（https://www.fortify.jp/）

@@ -8,7 +8,7 @@
  ],
  "context": "統計の読み方",
  "kind": "market",
- "researched_at": "2026-11-11T02:58:30.142880+00:00",
+ "researched_at": "2026-12-02T02:34:11.162861+00:00",
  "evidence": {
   "一次情報の探し方": [
    {
@@ -102,38 +102,6 @@
     "first_seen": "2026-11-08"
    }
   ],
-  "手順・やり方": [
-   {
-    "quote": "製造業の人手不足をデータで読む——ものづくり白書・統計の正しい読み方と稟議への使い方",
-    "url": "https://smart-factory.funaisoken.co.jp/blogs/column/factorydx20260804_1",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "同じ統計でも「読み方」と「使い方」で稟議の通過率はまったく変わります",
-    "url": "https://smart-factory.funaisoken.co.jp/blogs/column/factorydx20260804_1",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "従業員や幹部の退職が直接の引き金となった「従業員退職型」も",
-    "url": "https://smart-factory.funaisoken.co.jp/blogs/column/factorydx20260804_1",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "最後に、集めたデータを意思決定につなげる「使い方の型」を",
-    "url": "https://smart-factory.funaisoken.co.jp/blogs/column/factorydx20260804_1",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "つの型に共通する原則は、",
-    "url": "https://smart-factory.funaisoken.co.jp/blogs/column/factorydx20260804_1",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
   "突き合わせ・推定": [
    {
     "quote": "「白書で構造を掴み、月次統計で現在地を確認し、推計で未来を語る」",
@@ -184,6 +152,38 @@
     "first_seen": "2026-11-08"
    }
   ],
+  "手順・やり方": [
+   {
+    "quote": "製造業の人手不足をデータで読む——ものづくり白書・統計の正しい読み方と稟議への使い方",
+    "url": "https://smart-factory.funaisoken.co.jp/blogs/column/factorydx20260804_1",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "同じ統計でも「読み方」と「使い方」で稟議の通過率はまったく変わります",
+    "url": "https://smart-factory.funaisoken.co.jp/blogs/column/factorydx20260804_1",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "従業員や幹部の退職が直接の引き金となった「従業員退職型」も",
+    "url": "https://smart-factory.funaisoken.co.jp/blogs/column/factorydx20260804_1",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "最後に、集めたデータを意思決定につなげる「使い方の型」を",
+    "url": "https://smart-factory.funaisoken.co.jp/blogs/column/factorydx20260804_1",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "つの型に共通する原則は、",
+    "url": "https://smart-factory.funaisoken.co.jp/blogs/column/factorydx20260804_1",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
   "実例": [
    {
     "quote": "、実際の成功事例は",
@@ -209,39 +209,29 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.jmrlsi.co.jp/membership/concept/report/economy/idx201303-01.html",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://release.nikkei.co.jp/attach_file/0536613_01.pdf",
+    "url": "https://www.wis-jma.go.jp/sataid/nw/IR20210627.Z0810",
     "status": "robots_disallowed",
     "method": ""
    },
    {
-    "url": "https://www.jiji.com/jc/article?k=2026060301043&g=eco",
-    "status": "ok",
-    "method": "http"
+    "url": "https://release.nikkei.co.jp/attach_file/0503826_01.pdf",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
-    "url": "https://www.jasendai.or.jp/about/magazine/pdf/kawara/140_r4_02.pdf",
+    "url": "https://www.stat.go.jp/library/opac/Index_search/bdetail?idx=82&tmtl=3&jcode=000000148&vsw=1&vidx=66&ppg=30&rgtn=WZ2120715&hidx=0",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://str.toyokeizai.net/files/user/images/magazine/toyo/teisei/%E9%80%B1%E5%88%8A%E6%9D%B1%E6%B4%8B%E7%B5%8C%E6%B8%8811%E6%9C%8811%E6%97%A5%E5%8F%B7_p72%E8%A8%82%E6%AD%A3.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://release.nikkei.co.jp/attach_file/0500885_01.pdf",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://www.jasendai.or.jp/about/magazine/pdf/bn_s/2210.pdf",
+    "status": "ok",
+    "method": "pdf"
    },
    {
     "url": "https://www.murc.jp/wp-json/wp/v2/economy_reports/93643/",
@@ -249,47 +239,67 @@
     "method": "http"
    },
    {
+    "url": "https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Japanese/Japanese.txt",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kanazawa-gu.ac.jp/wp-content/uploads/2025/02/kgu_kiyou202503.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://conference.ciec.or.jp/pdf/2024pcc/2024PCC_ronbun.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://log-innovation.rku.ac.jp/laboratory/pdf/distribution71_total.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.alumni-toyo.jp/activity/pdf/bank_h24.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.kagawa-nct.ac.jp/prospectus/publication/nenpou/nenpou2016.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://release.nikkei.co.jp/attach_file/0542303_01.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.jasendai.or.jp/about/magazine/pdf/bn_s/1905.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
     "url": "https://assets.kpmg.com/content/dam/kpmgsites/jp/pdf/2023/jp-kpi60.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.surugaya.lol/documents/pr/ja/20180329_econtext.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://note.com/alert_hyssop1862/n/n84b1c14bb573",
+    "url": "https://www.mql5.com/ja/publish/1/1/43152409",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://shohyoubookreview.com/archives/16735",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.murc.jp/wp-json/wp/v2/economy_reports/93723/",
-    "status": "http_404",
-    "method": "http"
-   },
-   {
-    "url": "https://sitereports.nabunken.go.jp/ja/search-article?all=%E8%A8%88%E9%87%8F%E5%8C%96",
+    "url": "https://rku.repo.nii.ac.jp/records/2000282",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://stat-lab.jp/",
+    "url": "https://pub.nikkan.co.jp/book/b10021070.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://shohyoubookreview.com/archives/16447",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://smart-factory.funaisoken.co.jp/blogs/column/factorydx20260804_1",
+    "url": "https://note.com/alert_hyssop1862/n/n84b1c14bb573",
     "status": "ok",
     "method": "http"
    },
@@ -299,33 +309,33 @@
     "method": "http"
    },
    {
-    "url": "https://www.wis-jma.go.jp/sataid/ec/I220261012.Z2020",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://school.data-learning.com/media/manufacturing-data-analysis/",
+    "url": "https://note.com/chocon_0125/n/n5f247a81453f",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.100-76.pdf",
+    "url": "https://smart-factory.funaisoken.co.jp/blogs/column/factorydx20260804_1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ndlsearch.ndl.go.jp/rnavi/business/post_102151",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/naruhodo/7_shurui/chousatoukei.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.600-13-upd1.pdf?utm_source=chatgpt.com",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.bls.gov/opub/btn/volume-9/forty-years-of-falling-manufacturing-employment.htm",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://nam.org/mfgdata/",
+    "url": "https://nam.org/mfgdata/facts-about-manufacturing-expanded/",
     "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.mckinsey.com/mgi/our-research/ramping-up-manufacturing-in-america",
-    "status": "network_error:ReadTimeout",
     "method": "http"
    },
    {
@@ -337,6 +347,16 @@
     "url": "https://iot-analytics.com/us-manufacturing-reshoring-boom-what-the-data-says/",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://www.nber.org/research/data/nber-ces-manufacturing-industry-database",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mvplogistics.com/blog/manufacturing-industry-statistics/",
+    "status": "ok",
+    "method": "http"
    }
   ]
  },
@@ -344,39 +364,37 @@
   {
    "query": "統計を自分で加工して読む製造業の実務家の連載（基準年=100の指数化・規模別の分解・退出による平均の上がり・本文の丸め語と表の値の差） site:note.com",
    "results": [
-    "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
-    "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "https://www.jmrlsi.co.jp/membership/concept/report/economy/idx201303-01.html?",
-    "https://release.nikkei.co.jp/attach_file/0536613_01.pdf",
-    "https://www.jiji.com/jc/article?k=2026060301043&g=eco",
-    "https://www.jasendai.or.jp/about/magazine/pdf/kawara/140_r4_02.pdf",
-    "https://www.murc.jp/wp-json/wp/v2/economy_reports/93723",
-    "https://sitereports.nabunken.go.jp/ja/search-article?all=%E8%A8%88%E9%87%8F%E5%8C%96",
-    "https://www.surugaya.lol/documents/pr/ja/20180329_econtext.pdf",
-    "https://note.com/fact_st_ory"
+    "https://www.wis-jma.go.jp/sataid/nw/IR20210627.Z0810",
+    "https://release.nikkei.co.jp/attach_file/0503826_01.pdf",
+    "https://www.stat.go.jp/library/opac/Index_search/bdetail?idx=82&tmtl=3&jcode=000000148&vsw=1&vidx=66&ppg=30&rgtn=WZ2120715&hidx=0",
+    "https://str.toyokeizai.net/files/user/images/magazine/toyo/teisei/%E9%80%B1%E5%88%8A%E6%9D%B1%E6%B4%8B%E7%B5%8C%E6%B8%8811%E6%9C%8811%E6%97%A5%E5%8F%B7_p72%E8%A8%82%E6%AD%A3.pdf",
+    "https://www.jasendai.or.jp/about/magazine/pdf/bn_s/2210.pdf",
+    "https://www.murc.jp/wp-json/wp/v2/economy_reports/93643",
+    "https://assets.kpmg.com/content/dam/kpmgsites/jp/pdf/2023/jp-kpi60.pdf",
+    "https://www.mql5.com/ja/publish/1/1/43152409",
+    "https://www.kanazawa-gu.ac.jp/wp-content/uploads/2025/02/kgu_kiyou202503.pdf"
    ],
    "engines": [
-    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
   },
   {
    "query": "統計を自分で加工して読む製造業の実務家の連載（基準年=100の指数化・規模別の分解・退出による平均の上がり・本文の丸め語と表の値の差） note",
    "results": [
-    "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
-    "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "https://release.nikkei.co.jp/attach_file/0500885_01.pdf",
-    "https://www.jmrlsi.co.jp/membership/concept/report/economy/idx201303-01.html?",
-    "https://www.jasendai.or.jp/about/magazine/pdf/kawara/140_r4_02.pdf",
-    "https://www.murc.jp/wp-json/wp/v2/economy_reports/93643",
-    "https://assets.kpmg.com/content/dam/kpmgsites/jp/pdf/2023/jp-kpi60.pdf",
-    "https://www.surugaya.lol/documents/pr/ja/20180329_econtext.pdf",
-    "https://www.jiji.com/jc/article?k=2026060301043&g=eco",
+    "https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Japanese/Japanese.txt",
+    "https://www.kanazawa-gu.ac.jp/wp-content/uploads/2025/02/kgu_kiyou202503.pdf",
+    "https://conference.ciec.or.jp/pdf/2024pcc/2024PCC_ronbun.pdf",
+    "https://log-innovation.rku.ac.jp/laboratory/pdf/distribution71_total.pdf",
+    "https://www.alumni-toyo.jp/activity/pdf/bank_h24.pdf",
+    "https://www.kagawa-nct.ac.jp/prospectus/publication/nenpou/nenpou2016.pdf",
+    "https://goirantours.com/everything-about-dizin-ski-resort-of-tehran/",
+    "https://www.crecer-m.com/category/consultingblog/",
+    "https://nhf.iq/prime-minister-mohammed-shia-al-sudani-inaugurates-the-national-health-manufacturing-plant/",
     "https://note.com/alert_hyssop1862/n/n84b1c14bb573"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -384,16 +402,16 @@
   {
    "query": "統計を自分で加工して読む製造業の実務家の連載（基準年=100の指数化・規模別の分解・退出による平均の上がり・本文の丸め語と表の値の差） やり方",
    "results": [
-    "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
-    "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "https://www.jmrlsi.co.jp/membership/concept/report/economy/idx201303-01.html?",
-    "https://release.nikkei.co.jp/attach_file/0536613_01.pdf",
-    "https://www.jiji.com/jc/article?k=2026060301043&g=eco",
-    "https://www.jasendai.or.jp/about/magazine/pdf/kawara/140_r4_02.pdf",
-    "https://www.murc.jp/wp-json/wp/v2/economy_reports/93723",
-    "https://sitereports.nabunken.go.jp/ja/search-article?all=%E8%A8%88%E9%87%8F%E5%8C%96",
-    "https://www.surugaya.lol/documents/pr/ja/20180329_econtext.pdf",
-    "https://shohyoubookreview.com/archives/16735"
+    "https://www.wis-jma.go.jp/sataid/nw/IR20210627.Z0810",
+    "https://release.nikkei.co.jp/attach_file/0542303_01.pdf",
+    "https://str.toyokeizai.net/files/user/images/magazine/toyo/teisei/%E9%80%B1%E5%88%8A%E6%9D%B1%E6%B4%8B%E7%B5%8C%E6%B8%8811%E6%9C%8811%E6%97%A5%E5%8F%B7_p72%E8%A8%82%E6%AD%A3.pdf",
+    "https://www.jasendai.or.jp/about/magazine/pdf/bn_s/1905.pdf",
+    "https://www.murc.jp/wp-json/wp/v2/economy_reports/93643",
+    "https://assets.kpmg.com/content/dam/kpmgsites/jp/pdf/2023/jp-kpi60.pdf",
+    "https://www.mql5.com/ja/publish/1/1/43152409",
+    "https://rku.repo.nii.ac.jp/records/2000282",
+    "https://www.kanazawa-gu.ac.jp/wp-content/uploads/2025/02/kgu_kiyou202503.pdf",
+    "https://pub.nikkan.co.jp/book/b10021070.html"
    ],
    "engines": [
     "ddgs:google",
@@ -404,16 +422,16 @@
   {
    "query": "統計を自分で加工して読む製造業の実務家の連載（基準年=100の指数化・規模別の分解・退出による平均の上がり・本文の丸め語と表の値の差） 事例",
    "results": [
-    "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
-    "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "https://www.wis-jma.go.jp/sataid/ec/I220261012.Z2020",
-    "https://www.jmrlsi.co.jp/membership/concept/report/economy/idx201303-01.html?",
-    "https://release.nikkei.co.jp/attach_file/0500885_01.pdf",
-    "https://www.jasendai.or.jp/about/magazine/pdf/kawara/140_r4_02.pdf",
-    "https://www.murc.jp/wp-json/wp/v2/economy_reports/93723",
-    "https://www.jiji.com/jc/article?k=2026060301043&g=eco",
-    "https://www.surugaya.lol/documents/pr/ja/20180329_econtext.pdf",
-    "https://shohyoubookreview.com/archives/16735"
+    "https://www.wis-jma.go.jp/sataid/nw/IR20210627.Z0810",
+    "https://release.nikkei.co.jp/attach_file/0503826_01.pdf",
+    "https://str.toyokeizai.net/files/user/images/magazine/toyo/teisei/%E9%80%B1%E5%88%8A%E6%9D%B1%E6%B4%8B%E7%B5%8C%E6%B8%8811%E6%9C%8811%E6%97%A5%E5%8F%B7_p72%E8%A8%82%E6%AD%A3.pdf",
+    "https://www.jasendai.or.jp/about/magazine/pdf/bn_s/2210.pdf",
+    "https://www.murc.jp/wp-json/wp/v2/economy_reports/93643",
+    "https://assets.kpmg.com/content/dam/kpmgsites/jp/pdf/2023/jp-kpi60.pdf",
+    "https://www.mql5.com/ja/publish/1/1/43152409",
+    "https://www.kanazawa-gu.ac.jp/wp-content/uploads/2025/02/kgu_kiyou202503.pdf",
+    "https://rku.repo.nii.ac.jp/records/2000282",
+    "https://note.com/alert_hyssop1862/n/n84b1c14bb573"
    ],
    "engines": [
     "ddgs:bing",
@@ -424,39 +442,33 @@
   {
    "query": "practitioner columns re-analysing manufacturing statistics index base year survivorship",
    "results": [
-    "https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.100-76.pdf",
-    "https://www.bls.gov/opub/btn/volume-9/forty-years-of-falling-manufacturing-employment.htm",
-    "https://nam.org/mfgdata/",
-    "https://www.mckinsey.com/mgi/our-research/ramping-up-manufacturing-in-america",
+    "https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.600-13-upd1.pdf?utm_source=chatgpt.com",
+    "https://nam.org/mfgdata/facts-about-manufacturing-expanded/",
     "https://www.clevelandfed.org/publications/economic-commentary/2026/ec-202621-trends-in-manufacturing-in-the-united-states",
     "https://iot-analytics.com/us-manufacturing-reshoring-boom-what-the-data-says/",
-    "https://www.cato.org/blog/manufacturing-employment-data-confirms-concentrated-benefits-dispersed-costs-trumps-tariffs",
-    "https://eig.org/manufacturing-rebound/",
-    "https://www.census.gov/programs-surveys/asm/about.html",
-    "https://www.sunriseclassesiss.com/post/how-is-the-base-year-selected-for-index-numbers-and-why-does-it-need-to-be-updated"
+    "https://www.nber.org/research/data/nber-ces-manufacturing-industry-database",
+    "https://mvplogistics.com/blog/manufacturing-industry-statistics/",
+    "https://www.deloitte.com/us/en/insights/industry/manufacturing-industrial-products/manufacturing-industry-outlook.html",
+    "https://lehd.ces.census.gov/applications/creat/paper-profile/1036",
+    "https://library.morgan.edu/c.php?g=885876&p=10764694",
+    "https://en.wikipedia.org/wiki/Survivorship_bias"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 16
   },
   {
    "query": "site:note.com 統計を自分で加工して読む製造業の実務家の連載（基準年=100の指数化・規模別の分解・退出による平均の上がり・本文の丸め語と表の値の差）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
-   "query": "site:x.com 統計を自分で加工して読む製造業の実務家の連載（基準年=100の指数化・規模別の分解・退出による平均の上がり・本文の丸め語と表の値の差）",
    "results": [
-    "https://x.com/OgawaSeisakusho",
-    "https://x.com/OgawaSeisakusho/status/2102136799686701103",
-    "https://x.com/OgawaSeisakusho/status/2110533866247336076",
-    "https://x.com/OgawaSeisakusho/status/2109751403480854654",
-    "https://x.com/OgawaSeisakusho/status/2070355916252409986",
-    "https://x.com/OgawaSeisakusho/status/2102560195989901604",
-    "https://x.com/OgawaSeisakusho/status/2114826491607560531"
+    "https://note.com/fact_st_ory",
+    "https://note.com/ogawa_tech/n/n9e137a5a84b4",
+    "https://note.com/alert_hyssop1862/n/n84b1c14bb573",
+    "https://note.com/chocon_0125/n/n5f247a81453f",
+    "https://note.com/xborder/n/n98883cf6a464",
+    "https://note.com/stats47/n/naf04e81afb7b",
+    "https://note.com/great_chimp5478/n/n6f109b868684"
    ],
    "engines": [
     "ddgs:bing"
@@ -464,21 +476,15 @@
    "n_hits": 7
   },
   {
-   "query": "site:linkedin.com 統計を自分で加工して読む製造業の実務家の連載（基準年=100の指数化・規模別の分解・退出による平均の上がり・本文の丸め語と表の値の差）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
-   "query": "site:facebook.com 統計を自分で加工して読む製造業の実務家の連載（基準年=100の指数化・規模別の分解・退出による平均の上がり・本文の丸め語と表の値の差）",
+   "query": "site:x.com 統計を自分で加工して読む製造業の実務家の連載（基準年=100の指数化・規模別の分解・退出による平均の上がり・本文の丸め語と表の値の差）",
    "results": [
-    "https://www.facebook.com/stat.japan/",
-    "https://www.facebook.com/100064621122412/posts/1308781351285890/",
-    "https://www.facebook.com/ibaraki.tokei/posts/2024年経済構造実態調査製造業事業所調査茨城県結果を公表しました事業所数従業者数製造品出荷額等付加価値額などを従業者規模地域別市町村別などに集計しました詳細は/1384167243755964/",
-    "https://www.facebook.com/ikemotokatsuyukifb/posts/社員が自分たちで機械を改造し人がいなくても動くようにした製造会社があります徳島市の西精工ナットなどの部品をつくる1923年創業のメーカーですこの会社では毎朝50/1761322232669953/",
-    "https://www.facebook.com/JMPjpn/videos/製造業向け-jmpを使った統計的検定手法の概要と利用例/1303778027224556/",
-    "https://www.facebook.com/nbpbooknavi/posts/生成ai時代その判断に迷いはない最後に頼れるのは統計の基礎力ですざっくり理解で実務に生かす生成ai時代に求められる判断できる力統計リテラシーの入門書として好適な/1920865492643689/",
-    "https://www.facebook.com/timetakashima/photos/最近なんでも自分でやらないといけないと思い込んでいる経営者が多いという話をよく聞きます先日中村さんと1to1をしました中村さんは中国でのoem製造委託輸入のプロ/122184383492742827/"
+    "https://x.com/OgawaSeisakusho",
+    "https://x.com/OgawaSeisakusho/status/2059745207231635618",
+    "https://x.com/OgawaSeisakusho/status/2102136799686701103",
+    "https://x.com/OgawaSeisakusho/status/2102560195989901604",
+    "https://x.com/OgawaSeisakusho/status/2110533866247336076",
+    "https://x.com/OgawaSeisakusho/status/2070355916252409986",
+    "https://x.com/OgawaSeisakusho/status/2067409710362640447"
    ],
    "engines": [
     "ddgs:google"
@@ -486,18 +492,50 @@
    "n_hits": 7
   },
   {
+   "query": "site:linkedin.com 統計を自分で加工して読む製造業の実務家の連載（基準年=100の指数化・規模別の分解・退出による平均の上がり・本文の丸め語と表の値の差）",
+   "results": [
+    "https://jp.linkedin.com/in/文昭-木村-4238a9401",
+    "https://jp.linkedin.com/pulse/ワイヤー放電加工機-edm-市場レポート2026年から2033年にかけて138の成長が見込まれる人口統計データと成長可能性-wj2ue",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7433858128661757952/",
+    "https://www.linkedin.com/pulse/製造現場の再生自分は必要とされているという実感が現場の潜在能力を解き放つ-美徳-鈴木-gxrsc/",
+    "https://tw.linkedin.com/in/裕峰-魏-6b79b3358",
+    "https://jp.linkedin.com/posts/megumi-sunagawa-4264b93aa_もうひとつの会社の決算-有料コンテンツのコラムより一部抜粋-製造業の家業を-activity-7515390606043705345-0LW0",
+    "https://jp.linkedin.com/learning/introduction-to-lean-manufacturing-best-practices-for-production-workers-37661177/8738002"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 統計を自分で加工して読む製造業の実務家の連載（基準年=100の指数化・規模別の分解・退出による平均の上がり・本文の丸め語と表の値の差）",
+   "results": [
+    "https://www.facebook.com/stat.japan/",
+    "https://www.facebook.com/100083411615279/posts/統計製程管制與先進製程控制產能與良率是製造業的重要命脈同時良率反應了實際的製程能力如何有效地提升製程能力以大幅減少不良品或重工的成本更是各個企業所關注的課題本章/162934069830313/",
+    "https://www.facebook.com/JMPjpn/videos/製造業向け-jmpを使った統計的検定手法の概要と利用例/1303778027224556/",
+    "https://www.facebook.com/moshimo.laboratory/",
+    "https://www.facebook.com/techdesignpage/posts/技術者のための実務で役立つ統計解析入門シリーズhttpstech-djpcolumnds_begginer5統計ビギナーでも大丈夫オンデマンドなので何度でも繰り/266251228629431/",
+    "https://www.facebook.com/ibaraki.tokei/posts/2024年経済構造実態調査製造業事業所調査茨城県結果を公表しました事業所数従業者数製造品出荷額等付加価値額などを従業者規模地域別市町村別などに集計しました詳細は/1384167243755964/",
+    "https://www.facebook.com/impress.corp/photos/好評につき第2刷重版決定pythonデータ分析-実践ハンドブック-実務で使えるデータ加工のテクニック本書はpythonやpandasの基礎を身につけた方がデータ/1442165474381803/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
    "query": "統計を自分で加工して読む製造業の実務家の連載（基準年=100の指数化・規模別の分解・退出による平均の上がり・本文の丸め語と表の値の差） note 社長",
    "results": [
-    "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
-    "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "https://www.jmrlsi.co.jp/membership/concept/report/economy/idx201303-01.html?",
-    "https://release.nikkei.co.jp/attach_file/0536613_01.pdf",
-    "https://www.jiji.com/jc/article?k=2026060301043&g=eco",
-    "https://www.jasendai.or.jp/about/magazine/pdf/kawara/140_r4_02.pdf",
-    "https://www.murc.jp/wp-json/wp/v2/economy_reports/93723",
-    "https://sitereports.nabunken.go.jp/ja/search-article?all=%E8%A8%88%E9%87%8F%E5%8C%96",
-    "https://www.surugaya.lol/documents/pr/ja/20180329_econtext.pdf",
-    "https://shohyoubookreview.com/archives/16735"
+    "https://www.wis-jma.go.jp/sataid/nw/IR20210627.Z0810",
+    "https://release.nikkei.co.jp/attach_file/0503826_01.pdf",
+    "https://www.stat.go.jp/library/opac/Index_search/bdetail?idx=82&tmtl=3&jcode=000000148&vsw=1&vidx=66&ppg=30&rgtn=WZ2120715&hidx=0",
+    "https://str.toyokeizai.net/files/user/images/magazine/toyo/teisei/%E9%80%B1%E5%88%8A%E6%9D%B1%E6%B4%8B%E7%B5%8C%E6%B8%8811%E6%9C%8811%E6%97%A5%E5%8F%B7_p72%E8%A8%82%E6%AD%A3.pdf",
+    "https://www.jasendai.or.jp/about/magazine/pdf/bn_s/2210.pdf",
+    "https://www.murc.jp/wp-json/wp/v2/economy_reports/93643",
+    "https://assets.kpmg.com/content/dam/kpmgsites/jp/pdf/2023/jp-kpi60.pdf",
+    "https://www.mql5.com/ja/publish/1/1/43152409",
+    "https://www.kanazawa-gu.ac.jp/wp-content/uploads/2025/02/kgu_kiyou202503.pdf",
+    "https://note.com/alert_hyssop1862/n/n84b1c14bb573"
    ],
    "engines": [
     "ddgs:google",
@@ -508,16 +546,16 @@
   {
    "query": "統計を自分で加工して読む製造業の実務家の連載（基準年=100の指数化・規模別の分解・退出による平均の上がり・本文の丸め語と表の値の差） X 投稿",
    "results": [
-    "https://www.boj.or.jp/statistics/outline/exp/pi/faqprice05.htm",
-    "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "https://www.jmrlsi.co.jp/membership/concept/report/economy/idx201303-01.html?",
-    "https://release.nikkei.co.jp/attach_file/0536613_01.pdf",
-    "https://www.jiji.com/jc/article?k=2026060301043&g=eco",
-    "https://www.jasendai.or.jp/about/magazine/pdf/kawara/140_r4_02.pdf",
-    "https://www.murc.jp/wp-json/wp/v2/economy_reports/93723",
-    "https://sitereports.nabunken.go.jp/ja/search-article?all=%E8%A8%88%E9%87%8F%E5%8C%96",
-    "https://www.surugaya.lol/documents/pr/ja/20180329_econtext.pdf",
-    "https://shohyoubookreview.com/archives/16735"
+    "https://www.wis-jma.go.jp/sataid/nw/IR20210627.Z0810",
+    "https://release.nikkei.co.jp/attach_file/0503826_01.pdf",
+    "https://www.stat.go.jp/library/opac/Index_search/bdetail?idx=82&tmtl=3&jcode=000000148&vsw=1&vidx=66&ppg=30&rgtn=WZ2120715&hidx=0",
+    "https://str.toyokeizai.net/files/user/images/magazine/toyo/teisei/%E9%80%B1%E5%88%8A%E6%9D%B1%E6%B4%8B%E7%B5%8C%E6%B8%8811%E6%9C%8811%E6%97%A5%E5%8F%B7_p72%E8%A8%82%E6%AD%A3.pdf",
+    "https://www.jasendai.or.jp/about/magazine/pdf/bn_s/2210.pdf",
+    "https://www.murc.jp/wp-json/wp/v2/economy_reports/93643",
+    "https://assets.kpmg.com/content/dam/kpmgsites/jp/pdf/2023/jp-kpi60.pdf",
+    "https://www.mql5.com/ja/publish/1/1/43152409",
+    "https://www.nikkan.co.jp/articles/view/798382",
+    "https://pub.nikkan.co.jp/book/b10021070.html"
    ],
    "engines": [
     "ddgs:google",
@@ -528,27 +566,28 @@
   {
    "query": "practitioner columns re-analysing manufacturing statistics index base year survivorship site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/research-public-survivor-bias-meets-customer-trust-christina-garnett-2gfae",
-    "https://www.linkedin.com/in/lee-fleisher-b0779743",
-    "https://www.linkedin.com/in/briansduhn",
-    "https://www.linkedin.com/pulse/all-assets-uncorrelated-some-more-than-others-chris-hodgeman-j6yyc",
-    "https://hk.linkedin.com/in/andrewcwilkinson",
-    "https://www.linkedin.com/in/yushicheung",
-    "https://www.linkedin.com/in/avni-kulkarni-1aaa5b153",
     "https://www.linkedin.com/in/alexandre-tilly",
-    "https://ca.linkedin.com/in/panchajanya-banerjee",
-    "https://www.linkedin.com/in/samantrip"
+    "https://co.linkedin.com/in/pau-orti/en",
+    "https://hk.linkedin.com/in/andrewcwilkinson",
+    "https://mx.linkedin.com/in/geraledesma/es",
+    "https://ca.linkedin.com/in/nadeem-hussain-b5677a5",
+    "https://uk.linkedin.com/in/benjamin-david-evans",
+    "https://www.linkedin.com/top-content/supply-chain-management/mastering-statistical-analysis/how-survivorship-bias-skews-data-analysis/",
+    "https://www.linkedin.com/top-content/science/best-practices-for-data-management/avoiding-survivorship-bias-in-analytics/",
+    "https://gt.linkedin.com/posts/anthony-dibble_one-of-my-favourite-examples-of-survivorship-activity-7005070401663815680-EBpa",
+    "https://in.linkedin.com/posts/ajit-shashank-34bb7a97_survivorship-bias-amp-world-war-ii-during-activity-7055748637829591040-oyx1"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 13
   }
  ],
  "missing": {
-  "失敗・落とし穴": "記載なし（読んだ26頁・検索12回）"
+  "失敗・落とし穴": "記載なし（読んだ30頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 5,
+ "runs": 6,
  "first_researched_at": "2026-11-08T07:52:58.645251+00:00"
 }

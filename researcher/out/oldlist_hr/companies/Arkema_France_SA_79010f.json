@@ -1,0 +1,437 @@
+{
+ "name": "Arkema France SA",
+ "aliases": [],
+ "context": "旧営業リスト｜Polymer/composite materials｜未接触",
+ "researched_at": "2026-12-02T02:59:57.303359+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Arkema France SA - Company Profile and News - Bloomberg Markets「日本法人」の英語・英語例文・英語表現 - Weblio和英辞書デル・テクノロジーズ株式会社 企業情報 | Dell 日本マイクロソフト、アジア事業のリーダーに津坂美樹と侯阳を任命秦英之 - Wikipedia — Company profile page for Arkema France SA including stock price, company news, executives, board members, and contact information 「日本法人」は英語でどう表現する？【英訳】Japanese subsidiary... - 1000万語以上収録！英訳・英文・英単語の使い分けならWeblio英和・和英辞書 Mar 18, 2026",
+    "url": "https://www.bloomberg.com/profile/company/3635847Z:FP",
+    "pass": 3
+   },
+   {
+    "quote": "アルケマ（Arkema）とはどんな会社？会社概要や業績を解説 -海外事業...アルケマウェブサイト | 高機能ポリマーArkema France SA - Company Profile and News - Bloomberg Markets — Nov 21, 2024 · フランスの化学・素材企業アルケマ（Arkema）はアルケマ（Arkema）は、フランスに本社を置く化学メーカーです。。その競争力と海外展開戦略を解説します。海外拠点の開設・パートナー開拓のご相談はPROVEまで。海外事業の参考事例・戦略立案のご相談はPROVEにどうぞ。 ウェブサイトと所在地 世界55カ国にある工場、研究開発センター、オフィス、主要ブランドの専用ウェブサイトを一覧で ... Company profile page for Arkema France SA including stock price",
+    "url": "https://www.provej.jp/column/st/arkema/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Arkema - LinkedIn Arkema Fabrication de produits chimiques Puteaux, Île-de-France 319 024 abonnés Matériaux innovants pour un monde durable Présentation Offres d’emploi Vie d’entreprise À propos Chaque jour, nos 21 150 collaborateurs mettent en œuvre leurs connaissances et compétences pour faire face aux différents défis majeurs de notre monde.",
+    "url": "https://fr.linkedin.com/company/arkema",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Arkema - FacebookArkema | Villers-Saint-Paul - FacebookArkema Sport - FacebookArkema | Saint-Laurent-Blangy - FacebookArkema France - FacebookArkema - Une journée des familles pour marquer... | FacebookDécouvrez l'envers du décor en entrant dans les coulisses de ... Oct 23, 2026 · Arkema. 41,689 followers · 131 talking about this · 273 were here. Innovative materials for a sustainable world. Arkem",
+    "url": "https://www.facebook.com/ArkemaGroup/",
+    "pass": 3
+   },
+   {
+    "quote": "Arkema | Villers-Saint-Paul - Facebook Arkema (Z.I. des Près Roseaux, L'usine, Villers-Saint-Paul, France) Chemical Company All 1 review",
+    "url": "https://www.facebook.com/Arkema-463285424072747/",
+    "pass": 3
+   },
+   {
+    "quote": "Arkema Sport - FacebookArkema | Saint-Laurent-Blangy - FacebookArkema France - FacebookArkema - Une journée des familles pour marquer... | FacebookDécouvrez l'envers du décor en entrant dans les coulisses de ... Nov 10, 2026 · Arkema Sport. 16,560 followers · 2,584 talking about this. Bienvenue sur Arkema Sport, compte dédié à nos engagements sponsoring #ArkemaPL #FFF Arkema, Saint-Laurent-Blangy.",
+    "url": "https://www.facebook.com/arkemasport/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Reposts by Arkema France (@Arkema_fr) / X - x.com From l.lefigaro.fr 1 1 343 Arkema France reposted Fondation CGénial @Fond_CGenial Mar 13 🤝En collaboration avec Sport Dans La Ville et @ Arkema_fr, nous avons proposé différentes activités à 21 jeunes pendant les vacances scolaires en Île-de-France et dans le Rhône. 👉🏾 Visite de laboratoires, Atelier Mix'I.T, Atelier Yes We Code!, échanges avec des",
+    "url": "https://x.com/Arkema_fr/reposts",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%82%B1%E3%83%9E",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arkema.com/japan/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.provej.jp/column/st/arkema/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nihon-polymer.co.jp/2023/11/03/4642/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arkema.com/france/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/3635847Z:FP",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%82%B1%E3%83%9E",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Arkema",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arkema.com/france/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arkema.com/japan/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hpp.arkema.com/en/resources/case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://uat.arkema.com/global/en/resources/case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rootinc.com/pdfs/case-studies/Arkema_case_study.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://aiformanufacturing.org/companies/arkema",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/epa/AKE/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arkema.com/files/live/sites/shared_arkema/files/downloads/investorrelations/en/finance/arkema-consolidated-financial-statements-2025.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/52355-53",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/arkema/___6uV6kTvG-IQBFNGKlpQGHfgtW0UMg9Nxw3xuMamI7M",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/company/arkema",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ArkemaGroup/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Arkema-463285424072747/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/arkemasport/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Arkema_fr/reposts",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Arkema France SA 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/アルケマ",
+    "https://www.arkema.com/japan/en/",
+    "https://www.provej.jp/column/st/arkema/",
+    "https://nihon-polymer.co.jp/2023/11/03/4642/",
+    "https://www.shokubai.co.jp/ja/news/202205316250/",
+    "https://www.arkema.com/japan/ja/",
+    "https://hpp.arkema.com/ja/websites-and-locations/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arkema France SA 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://www.arkema.com/france/en/",
+    "https://www.bloomberg.com/profile/company/3635847Z:FP",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://www.arkema.com/japan/ja/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://news.microsoft.com/source/asia/features/microsoft-names-miki-tsusaka-and-yang-hou-to-lead-its-business-across-asia/?lang=ja"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arkema France SA Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/アルケマ",
+    "https://en.wikipedia.org/wiki/Arkema",
+    "https://www.arkema.com/france/en/",
+    "https://www.arkema.com/japan/en/",
+    "https://www.provej.jp/column/st/arkema/",
+    "https://www.bloomberg.com/profile/company/3635847Z:FP",
+    "https://hpp.arkema.com/ja/websites-and-locations/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arkema France SA manufacturing customer case study",
+   "results": [
+    "https://hpp.arkema.com/en/resources/case-study/",
+    "https://uat.arkema.com/global/en/resources/case-study/",
+    "https://www.rootinc.com/pdfs/case-studies/Arkema_case_study.pdf",
+    "https://aiformanufacturing.org/companies/arkema",
+    "https://www.arkema.com/global/en/social-responsibility/relations-with-stakeholders/customers/",
+    "https://www.rootinc.com/case_studies/arkema/",
+    "https://coatingmaterials.arkema.com/en/documents/webzine/case-study/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arkema France SA white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partner.vw.com/partner",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.databricks.com/partners/partner-program",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://www.teachable.com/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arkema France SA founded funding employees revenue",
+   "results": [
+    "https://stockanalysis.com/quote/epa/AKE/revenue/",
+    "https://www.arkema.com/files/live/sites/shared_arkema/files/downloads/investorrelations/en/finance/arkema-consolidated-financial-statements-2025.pdf",
+    "https://pitchbook.com/profiles/company/52355-53",
+    "https://tracxn.com/d/companies/arkema/___6uV6kTvG-IQBFNGKlpQGHfgtW0UMg9Nxw3xuMamI7M",
+    "https://www.pappers.fr/entreprise/arkema-france-319632790",
+    "https://rocketreach.co/arkema-profile_b5c63f4ef42e0c5f",
+    "https://www.arkema.com/global/en/investor-relations/financials/financial-results/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Arkema France SA",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/dashboard",
+    "https://note.com/hirokimiyano",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/tiyu/n/nf9fff74208ab"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Arkema France SA",
+   "results": [
+    "https://x.com:2096/Arkema_fr",
+    "https://x.com/Arkema_group/status/2108444852212191449",
+    "https://x.com/Arkema_fr/with_replies",
+    "https://x.com/Arkema_Americas",
+    "https://x.com/MBPatil/status/2097622856867983416",
+    "https://x.com/Arkema_group",
+    "https://x.com/clem_reporter"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Arkema France SA",
+   "results": [
+    "https://www.linkedin.com/company/arkema/",
+    "https://fr.linkedin.com/company/arkema",
+    "https://www.linkedin.com/pub/dir/+/Arkema/fr-0-France",
+    "https://fr.linkedin.com/company/arkema/jobs",
+    "https://br.linkedin.com/showcase/arkemaspecialtysurfactants/",
+    "https://www.linkedin.com/company/arkema/jobs/",
+    "https://www.linkedin.com/company/arkema/life/france"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Arkema France SA",
+   "results": [
+    "https://www.facebook.com/ArkemaGroup/",
+    "https://www.facebook.com/Arkema-463285424072747/",
+    "https://www.facebook.com/arkemasport/",
+    "https://www.facebook.com/Arkema-351520585271718/",
+    "https://www.facebook.com/pages/Arkema-France/154495211237850/",
+    "https://www.facebook.com/ArkemaGroup/posts/une-journée-des-familles-pour-marquer-linauguration-de-notre-nouveau-siège-socia/1129832632518432/",
+    "https://www.facebook.com/ArkemaGroup/videos/découvrez-lenvers-du-décor-en-entrant-dans-les-coulisses-de-lusine-darkema-à-gen/364581789549673/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arkema France SA note 社長",
+   "results": [
+    "https://fr.wikipedia.org/wiki/Thierry_Le_Hénaff",
+    "https://www.arkema.com/global/en/arkema-group/governance/executive-committee/",
+    "https://www.theofficialboard.fr/organigramme/arkema",
+    "https://www.theofficialboard.com/org-chart/arkema",
+    "https://craft.co/arkema/executives",
+    "https://www.bloomberg.com/profile/person/5292534",
+    "https://www.arkema.com/global/en/investor-relations/corporate-governance/governance/executive-committee/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arkema France SA X 投稿",
+   "results": [
+    "https://x.com/Arkema_fr/reposts",
+    "https://www.arkema.com/france/en/",
+    "https://www.arkema.com/france/fr/",
+    "https://www.dnb.com/business-directory/company-profiles.arkema_france_sa.59f5033589daa8ebd39c1d9948b54720.html",
+    "https://www.pappers.fr/entreprise/arkema-france-319632790",
+    "https://x.com/Arkema_group",
+    "https://www.arkema.cn/zh/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）"
+ }
+}

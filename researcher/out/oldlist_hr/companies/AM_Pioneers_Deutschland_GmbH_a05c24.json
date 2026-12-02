@@ -1,0 +1,449 @@
+{
+ "name": "AM Pioneers Deutschland GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜AM engineering｜未接触",
+ "researched_at": "2026-12-02T02:49:38.473278+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "Reseller and Service Provider for Additive Manufacturing",
+    "url": "https://www.enforcetac.com/en/exhibitors/am-pioneers-deutschland-gmbh-2642957",
+    "pass": 3
+   },
+   {
+    "quote": "We are Europe's leading partner for consulting and implementation of 3D printing technologies in industrial manufacturing. AM Pioneers was founded in 2021 with the aim of supporting manufacturing companies in integrating additive manufacturing (3D printing) into their existing production processes.",
+    "url": "https://www.enforcetac.com/en/exhibitors/am-pioneers-deutschland-gmbh-2642957",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AM Pioneers Deutschland GmbH | Company - enforcetac.com — We are Europe's leading partner for consulting and implementation of 3D printing technologies in industrial manufacturing. AM Pioneers was founded in 2021 with the aim of supporting manufacturing companies in integrating additive manufacturing (3D printing) into their existing production processes.",
+    "url": "https://www.enforcetac.com/en/exhibitors/am-pioneers-deutschland-gmbh-2642957",
+    "pass": 3
+   },
+   {
+    "quote": "Exhibitor - AM Pioneers Deutschland GmbH — Main exhibitor ARC IMPACT (Desktop Metal), United States of America Co-exhibitor AM Pioneers Deutschland GmbH, Germany",
+    "url": "https://exhibitors.ceramitec.com/en/exhibitors-details/exhibitors-brands-cross-references/exhibitors-brands-cross-references-details/exhibitorDetail/ID/1516128/?cHash=676445fe47a519b4a71eb5b7bdfd0f07",
+    "pass": 3
+   },
+   {
+    "quote": "AM Pioneers Deutschland GmbH, Esslingen | Firmenauskunft — Kurzbeschreibung der AM Pioneers Deutschland GmbH AM Pioneers Deutschland GmbH mit Sitz in Esslingen ist im Handelsregister mit der Rechtsform Gesellschaft mit beschränkter Haftung eingetragen. Das Unternehmen wird beim Amtsgericht 70190 Stuttgart unter der Handelsregister-Nummer HRB 780968 geführt. Das Unternehmen ist wirtschaftsaktiv. Di",
+    "url": "https://firmeneintrag.creditreform.de/73734/7331315006/AM_PIONEERS_DEUTSCHLAND_GMBH",
+    "pass": 3
+   },
+   {
+    "quote": "AM Pioneers Deutschland GmbH, Esslingen am Neckar — Oct 20, 2026 · AM Pioneers Deutschland GmbH Boschstr. in Esslingen am Neckar Pliensauvorstadt, ☎ 0711 25254..., ⌚ Öffnungszeiten, E-Mail und mehr.",
+    "url": "https://web2.cylex.de/firma-home/am-pioneers-deutschland-gmbh-15786622.html",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Reseller and Service Provider for Additive Manufacturing",
+    "url": "https://www.enforcetac.com/en/exhibitors/am-pioneers-deutschland-gmbh-2642957",
+    "pass": 3
+   },
+   {
+    "quote": "We are Europe's leading partner for consulting and implementation of 3D printing technologies in industrial manufacturing. AM Pioneers was founded in 2021 with the aim of supporting manufacturing companies in integrating additive manufacturing (3D printing) into their existing production processes.",
+    "url": "https://www.enforcetac.com/en/exhibitors/am-pioneers-deutschland-gmbh-2642957",
+    "pass": 3
+   },
+   {
+    "quote": "Watch our company video",
+    "url": "https://www.enforcetac.com/en/exhibitors/am-pioneers-deutschland-gmbh-2642957",
+    "pass": 3
+   },
+   {
+    "quote": "AM Pioneers Deutschland GmbH Video",
+    "url": "https://www.enforcetac.com/en/exhibitors/am-pioneers-deutschland-gmbh-2642957",
+    "pass": 3
+   },
+   {
+    "quote": "3d printer",
+    "url": "https://www.enforcetac.com/en/exhibitors/am-pioneers-deutschland-gmbh-2642957",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Reseller and Service Provider for Additive Manufacturing",
+    "url": "https://www.enforcetac.com/en/exhibitors/am-pioneers-deutschland-gmbh-2642957",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "FacebookSales Pioneers GmbH | Mainz - FacebookAM Polymers GmbH | Willich - Facebook When this happens, it's usually because the owner only shared it with a small group of people, changed who can see it or it's been deleted. Nov 11, 2019 · Nike erforscht, wie das Sortiment in Intersport-Filialen in ganz Europa perfekt präsentiert werden kann. Wir suchen Dich, um diese wichtigen Daten vor Ort zu sam",
+    "url": "https://www.facebook.com/pioneer.dj.germany/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://am-pioneers.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://am-pioneers.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3druck.com/ja/%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9/am-pioneers%E3%81%A8%E3%81%AE3d%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AD%E3%83%B3%E3%82%B0-24109065/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://cn.linkedin.com/company/am-pioneers-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enforcetac.com/en/exhibitors/am-pioneers-deutschland-gmbh-2642957",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://exhibitors.ceramitec.com/en/exhibitors-details/exhibitors-brands-cross-references/exhibitors-brands-cross-references-details/exhibitorDetail/ID/1516128/?cHash=676445fe47a519b4a71eb5b7bdfd0f07",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://am-pioneers.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://am-pioneers.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://firmeneintrag.creditreform.de/73734/7331315006/AM_PIONEERS_DEUTSCHLAND_GMBH",
+    "status": "http_247",
+    "method": "http"
+   },
+   {
+    "url": "https://web2.cylex.de/firma-home/am-pioneers-deutschland-gmbh-15786622.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://am-pioneers.com/en/our-customers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://am-pioneers.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pioneers.io/pioneers_case-studies/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/am-pioneers-gmbh_emeadmifc-case-studysocial-media-tile-activity-7134831313856942080-j6U_",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/am-pioneers-gmbh/556766499",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/pioneers-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.firmenatlas.com/firma/513079d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/am-pioneers",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/pioneer.dj.germany/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "AM Pioneers Deutschland GmbH 日本 導入",
+   "results": [
+    "https://am-pioneers.com/",
+    "https://am-pioneers.com/en/",
+    "https://3druck.com/ja/プレスリリース/am-pioneersとの3dプリントにおけるネットワーキング-24109065/",
+    "https://cn.linkedin.com/company/am-pioneers-gmbh",
+    "https://www.enforcetac.com/en/exhibitors/am-pioneers-deutschland-gmbh-2642957",
+    "https://www.metal-am.com/am-pioneers-opens-new-technology-center-in-esslingen/",
+    "https://www.amd.com/ja.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AM Pioneers Deutschland GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://www.enforcetac.com/en/exhibitors/am-pioneers-deutschland-gmbh-2642957",
+    "https://exhibitors.ceramitec.com/en/exhibitors-details/exhibitors-brands-cross-references/exhibitors-brands-cross-references-details/exhibitorDetail/ID/1516128/?cHash=676445fe47a519b4a71eb5b7bdfd0f07",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/am-pioneers-deutschland-gmbh.html",
+    "https://www.haimer.com/en",
+    "https://www.aon.com/japan/company-overview",
+    "https://distymap.com/distributors",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://www.se.com/jp/ja/work/support/locator/map/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "AM Pioneers Deutschland GmbH Japan",
+   "results": [
+    "https://am-pioneers.com/en/",
+    "https://am-pioneers.com/",
+    "https://firmeneintrag.creditreform.de/73734/7331315006/AM_PIONEERS_DEUTSCHLAND_GMBH",
+    "https://web2.cylex.de/firma-home/am-pioneers-deutschland-gmbh-15786622.html",
+    "https://www.enforcetac.com/en/exhibitors/am-pioneers-deutschland-gmbh-2642957",
+    "https://www.linkedin.com/company/am-pioneers-gmbh",
+    "https://implisense.com/en/companies/am-pioneers-deutschland-gmbh-esslingen-am-neckar-DEW8A9MEQW79"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AM Pioneers Deutschland GmbH manufacturing customer case study",
+   "results": [
+    "https://am-pioneers.com/en/our-customers/",
+    "https://am-pioneers.com/en/",
+    "https://pioneers.io/pioneers_case-studies/",
+    "https://www.linkedin.com/posts/am-pioneers-gmbh_emeadmifc-case-studysocial-media-tile-activity-7134831313856942080-j6U_",
+    "https://de.linkedin.com/posts/am-pioneers-gmbh_case-study-mhh-bioprints-custom-ear-implants-activity-7280508159570407424-P5cm",
+    "https://www.enforcetac.com/en/exhibitors/am-pioneers-deutschland-gmbh-2642957",
+    "https://www.metal-am.com/category/company/am-pioneers/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AM Pioneers Deutschland GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.mycompanyworks.com/reseller",
+    "https://reseller.amazon.com/",
+    "https://www.teachable.com/partners"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AM Pioneers Deutschland GmbH founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/am-pioneers-gmbh/556766499",
+    "https://prospeo.io/c/pioneers-revenue",
+    "https://www.firmenatlas.com/firma/513079d",
+    "https://www.crunchbase.com/organization/am-pioneers",
+    "https://am-pioneers.com/",
+    "https://fusionbase.com/de/data/organization/e5659b287cf81d6c3331471bc9896ec0/am-pioneers-deutschland-gmbh",
+    "https://am-pioneers.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com AM Pioneers Deutschland GmbH",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/winracingclub",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/suzukan01/n/n03dd42e7794c",
+    "https://note.com/umamusume_sui/n/nbaa80fbeea73"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com AM Pioneers Deutschland GmbH",
+   "results": [
+    "https://x.com/Pioneer_de/status/1053209140376543233",
+    "https://jf.x.com/images/media-preview/2107855102254227865",
+    "https://x.com/Danunation3/status/2118386106068881459",
+    "https://x.com/ameriapioneers",
+    "https://x.com/Netpioneer_GmbH",
+    "https://x.com/pioneersusa",
+    "https://business.x.com/en/advertising"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com AM Pioneers Deutschland GmbH",
+   "results": [
+    "https://www.linkedin.com/company/am-pioneers-gmbh",
+    "https://www.linkedin.com/posts/am-pioneers-gmbh_ampioneers-innovation-3ddruck-activity-7293238843044995072-AZQE",
+    "https://www.linkedin.com/posts/am-pioneers-gmbh_ampioneers-3ddruck-additivemanufacturing-activity-7310653790217555968-Cy_1",
+    "https://www.linkedin.com/posts/am-pioneers-gmbh_metav2022-ampioneers-focusingoninnovation-activity-6945267449772568576-wPR0",
+    "https://www.linkedin.com/posts/am-pioneers-gmbh_enforcetac-ampioneers-additivefertigung-activity-7297233349956321282-b6Zq",
+    "https://de.linkedin.com/posts/am-pioneers-gmbh_ampioneers-3ddruck-biochip-activity-7196524728918937601-qzCQ",
+    "https://de.linkedin.com/posts/am-pioneers-gmbh_meettheteam-3ddruck-salesengineering-activity-7160172699925794817-PRy3"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com AM Pioneers Deutschland GmbH",
+   "results": [
+    "https://www.facebook.com/100095231700517/",
+    "https://www.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/pioneer.dj.germany/",
+    "https://www.facebook.com/SalesPioneersGmbH/",
+    "https://www.facebook.com/ampolymers/",
+    "https://www.facebook.com/100095231700517/posts/warum-gerade-binder-jetting-das-additive-fertigungsverfahren-revolutioniert-die-/103865882797802/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AM Pioneers Deutschland GmbH note 社長",
+   "results": [
+    "https://am-pioneers.com/impressum/",
+    "https://am-pioneers.com/",
+    "https://app.implisense.com/en/companies/am-pioneers-deutschland-gmbh-esslingen-am-neckar--DEW8A9MEQW79",
+    "https://firmeneintrag.creditreform.de/73734/7331315006/AM_PIONEERS_DEUTSCHLAND_GMBH",
+    "https://fusionbase.com/de/data/organization/e5659b287cf81d6c3331471bc9896ec0/am-pioneers-deutschland-gmbh",
+    "https://www.companyhouse.de/AM-Pioneers-Deutschland-GmbH-Esslingen-am-Neckar",
+    "https://www.northdata.de/Pfleiderer,+Christian+Manfred,+Nürtingen/15g"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AM Pioneers Deutschland GmbH X 投稿",
+   "results": [
+    "https://am-pioneers.com/",
+    "https://www.enforcetac.com/en/exhibitors/am-pioneers-deutschland-gmbh-2642957",
+    "https://www.enforcetac.com/de-de/aussteller/am-pioneers-deutschland-gmbh-2642957",
+    "https://cn.linkedin.com/company/am-pioneers-gmbh",
+    "https://web2.cylex.de/firma-home/am-pioneers-deutschland-gmbh-15786622.html",
+    "https://am-pioneers.com/uber-uns/",
+    "https://x.com/ThePioneerDe/status/2126950094670876813"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）"
+ }
+}

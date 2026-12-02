@@ -1,0 +1,421 @@
+{
+ "name": "AVIACOMP",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced materials / Composite ecosystem｜未接触",
+ "researched_at": "2026-12-02T03:08:38.049194+00:00",
+ "official_url": "http://aviacompinternational.com/",
+ "identified_by": "search:ddgs:bing:AVIACOMP",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "AVIACOMP has been providing high",
+    "url": "http://aviacompinternational.com/",
+    "pass": 1
+   },
+   {
+    "quote": "manufacturers since 1982. All of our products are proudly made in the U.S.A.",
+    "url": "http://aviacompinternational.com/",
+    "pass": 1
+   },
+   {
+    "quote": "number one priority and pride ourselves on the top notch service we",
+    "url": "http://aviacompinternational.com/",
+    "pass": 1
+   },
+   {
+    "quote": "provide at AVIACOMP. We hope you enjoy your visit to our website.",
+    "url": "http://aviacompinternational.com/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "manufacturers since 1982. All of our products are proudly made in the U.S.A.",
+    "url": "http://aviacompinternational.com/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "If you have any questions or comments please feel free to contact us.",
+    "url": "http://aviacompinternational.com/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Aviacomp International - Overview, News & Similar companies ... — Compare insights from companies similar to Aviacomp International, focusing on performance, financial data, growth rates, and unique benchmarks to identify key industry trends and opportunities.",
+    "url": "https://www.zoominfo.com/c/aviacomp-international-llc/528053468",
+    "pass": 3
+   },
+   {
+    "quote": "Aviacomp 2026 Company Profile: Valuation, Investors ...Aviacomp SAS, Toulouse, France - North DataAVIA – Company Insights & Financial Strength – 2026AVIACOMP - LinkedInAviacomp International LLC Overview - Salary.comAir Company - 2026 Company Profile, Team, Funding ... - Tracxn — Information on acquisition, funding, investors, and executives for Aviacomp. Use the PitchBook Platform to explore the ",
+    "url": "https://pitchbook.com/profiles/company/207859-15",
+    "pass": 3
+   },
+   {
+    "quote": "Aviacomp SAS, Toulouse, France - North Data — Aviacomp SAS, Toulouse, France, Siren 504313891: Earnings, Revenue, Patents, Employees, Network, Financial information",
+    "url": "https://www.northdata.com/Aviacomp+SAS,+Toulouse/Siren+504313891",
+    "pass": 3
+   },
+   {
+    "quote": "AVIACOMP - LinkedIn — AVIACOMP, as part of SOGECLAIR Group, is a leading company in Composite Thermoplastics and major supplier for fuel tanks access covers for both major aircraft programs.",
+    "url": "https://www.linkedin.com/company/aviacomp",
+    "pass": 3
+   },
+   {
+    "quote": "Aviacomp International LLC Overview - Salary.com — Discover essential details about Aviacomp International LLC, including address, contact, and journey of our company's evolution.",
+    "url": "https://www.salary.com/research/company/aviacomp-international-llc-overview",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Pk on X: \"McCormick Lavéra Refinery (Petroineos) Manoir ... McCormick 🇫🇷 Lavéra Refinery (Petroineos) Manoir Industries & CTI Elkem Silicones Aviacomp Tooling Suppliers XTC Energy & Orano battery refineries This probably is a very small list when comparing the kind of command 🇨🇳 has on French industry.",
+    "url": "https://x.com/pk00202500/status/2125585254442475814",
+    "pass": 3
+   },
+   {
+    "quote": "Pk (@pk00202500) / X McCormick 🇫🇷 Lavéra Refinery (Petroineos) Manoir Industries & CTI Elkem Silicones Aviacomp Tooling Suppliers XTC Energy & Orano battery refineries This probably is a very small list when comparing the kind of command 🇨🇳 has on French industry.",
+    "url": "https://x.com/pk00202500",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Aviacomp - Facebook Aviacomp - Facebook ... Aviacomp",
+    "url": "https://www.facebook.com/pages/Aviacomp/863311027390901/",
+    "pass": 3
+   },
+   {
+    "quote": "Gourmet'S chez Aviacomp - Facebook Jul 19, 2019 · Details Aviacomp Toulouse a placé toute sa confiance en Gourmet'S pour donner une touche gourmande,",
+    "url": "https://www.facebook.com/events/aviacomp/gourmets-chez-aviacomp/312882606289027/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "AVIACOMP - LinkedIn AVIACOMP, as part of SOGECLAIR Group, is a leading company in Composite Thermoplastics and major supplier for fuel tanks access covers for both major aircraft programs.",
+    "url": "https://www.linkedin.com/company/aviacomp",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://aviacompinternational.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.jaxa.jp/press/2026/12/20261201-2_j.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aviationwire.jp/archives/355552",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yomiuri.co.jp/national/20261201-GYT1T00126/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://xenospectrum.com/jaxa-ncamp-japan-branch/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vietjetair.com/ja/pages/1597294066507/%E6%97%85%E8%A1%8C%E4%BB%A3%E7%90%86%E5%BA%97-1703659319237",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dolphin-s.co.jp.siteindices.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vseaviation.com/distribution-main/distribution",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.avix-import.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.whitelabelcomm.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/aviacomp-international-llc/528053468",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/207859-15",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northdata.com/Aviacomp+SAS,+Toulouse/Siren+504313891",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/aviacomp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/pk00202500/status/2125585254442475814",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/pk00202500",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/Aviacomp/863311027390901/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/events/aviacomp/gourmets-chez-aviacomp/312882606289027/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/aviacomp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/pk00202500/status/2125585254442475814",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "AVIACOMP",
+   "results": [
+    "https://ja.wikipedia.org/wiki/AV-Comparatives",
+    "https://grokipedia.com/page/kosmos_airlines",
+    "http://aviacompinternational.com/",
+    "https://www.linkedin.com/company/aviacomp",
+    "https://marketplace.aviationweek.com/suppliers/aviacomp/",
+    "https://www.space-aero.org/en/member/aviacomp/",
+    "https://sogeclair.com/en/equipment/innovative-materials/composite-thermoplastic",
+    "https://www.avicomp.com/en/",
+    "https://www.avicomp.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "AVIACOMP 日本 導入",
+   "results": [
+    "https://www.jaxa.jp/press/2026/12/20261201-2_j.html",
+    "https://www.aviationwire.jp/archives/355552",
+    "https://www.yomiuri.co.jp/national/20261201-GYT1T00126/",
+    "https://xenospectrum.com/jaxa-ncamp-japan-branch/",
+    "https://www.avicomp.com/en/",
+    "https://www.nikkei.com/article/DGXZQOUA019740R01C26A2000000/",
+    "https://www.avicom.co.jp/service/data-link/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AVIACOMP 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.vietjetair.com/ja/pages/1597294066507/旅行代理店-1703659319237",
+    "https://dolphin-s.co.jp.siteindices.com/",
+    "https://www.vseaviation.com/distribution-main/distribution",
+    "https://www.avix-import.com/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki",
+    "https://westarpos.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AVIACOMP Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "AVIACOMP manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "AVIACOMP white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.whitelabelcomm.com/",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AVIACOMP founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/aviacomp-international-llc/528053468",
+    "https://pitchbook.com/profiles/company/207859-15",
+    "https://www.northdata.com/Aviacomp+SAS,+Toulouse/Siren+504313891",
+    "https://www.linkedin.com/company/aviacomp",
+    "https://www.salary.com/research/company/aviacomp-international-llc-overview",
+    "https://tracxn.com/d/companies/aircompany/__n5xkiMieor_AFzkSBg_LaOmqeOjkoFfy0yAT8NSMx8U",
+    "https://compworth.com/company/avia"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com AVIACOMP",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/nikkyo/n/n72fbc5c51f5e",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com AVIACOMP",
+   "results": [
+    "https://about.x.com/en",
+    "https://x.com/",
+    "https://x.com/pk00202500/status/2125585254442475814",
+    "https://x.com/pk00202500",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/irtSaintEx",
+    "https://help.x.com/en/using-x/create-x-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com AVIACOMP",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com AVIACOMP",
+   "results": [
+    "https://www.facebook.com/pages/Aviacomp/863311027390901/",
+    "https://www.facebook.com/events/aviacomp/gourmets-chez-aviacomp/312882606289027/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/MonEntreprise-Estunescène-370135010291411/videos/un-aparté-tout-en-intimité-pour-cette-équipe-aviacomp-travail-collectif-dégustat/462671384501549/",
+    "https://www.facebook.com/actifeu.net/posts/formation-epimanipévacuationclient-aviacomp/1196142393871340/",
+    "https://www.facebook.com/quinette.clement/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AVIACOMP note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "http://aviacompinternational.com/",
+    "https://www.linkedin.com/company/aviacomp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AVIACOMP X 投稿",
+   "results": [
+    "http://aviacompinternational.com/",
+    "https://www.linkedin.com/company/aviacomp",
+    "https://x.com/pk00202500/status/2125585254442475814",
+    "https://sogeclair.com/fr/equipment/materiaux-innovants/composite-thermoplastique",
+    "https://www.avicomp.com/en/",
+    "https://www.avicomp.com/",
+    "https://x.com/twitcasting_jp/status/2100831269575868441"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索13回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索13回）"
+ }
+}

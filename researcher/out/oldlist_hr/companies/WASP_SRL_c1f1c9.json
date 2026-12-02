@@ -1,0 +1,411 @@
+{
+ "name": "WASP SRL",
+ "aliases": [],
+ "context": "旧営業リスト｜Large-format AM｜未接触",
+ "researched_at": "2026-12-02T02:29:11.462668+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.3dwasp.com/ja/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://simplyprint.io/ja/compatibility/wasp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.copangroup.com/ja/%E5%8F%96%E6%89%B1%E8%A3%BD%E5%93%81/wasp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.sharelab.jp/3dp-news/others-3dprinter/3dpc-wasp-230522/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dwasp.com/ja/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://simplyprint.io/ja/compatibility/wasp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.copangroup.com/ja/%E5%8F%96%E6%89%B1%E8%A3%BD%E5%93%81/wasp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.material-expo.jp/tokyo/ja-jp/search/2026mwt0930/directory/details.wasp%20srl.org-e4e86eef-3038-425d-9939-834bd7688805.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dwasp.com/en/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://industryeurope.com/sectors/transportation/wasp-brings-its-3d-printing-technologies-to-tokyo-for-manufa/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dprint.com/320467/libwork-3d-prints-residential-home-in-japan-with-wasp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/channel/UCaO-f7F5-ozt3F4uR-3EZjw",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E961q_LzdGiBTeg4sAW98nNhmsYlblFL7aInkwTaZ9RaUefQf4wc-",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prototypingsolutions.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dsystems.com/customer-stories/next-generation-wafer-table-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vshaper.com/case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://simplyprint.io/compatibility/wasp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dwasp.com/en/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.waspbarcode.com/partners/programs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dwasp.com/en/about-us/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/wasp-493d",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/wasp/__IcZhpQ-UN-18VS7AeMJmCJqVJaQnO4ggDp9ulrPjXGM",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/y-combinator_wasp-has-raised-37m-in-seed-funding-to-activity-7318709844759232512-E4Gf",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "WASP SRL 日本 導入",
+   "results": [
+    "https://www.3dwasp.com/ja/",
+    "https://simplyprint.io/ja/compatibility/wasp",
+    "https://www.copangroup.com/ja/%E5%8F%96%E6%89%B1%E8%A3%BD%E5%93%81/wasp/",
+    "https://news.sharelab.jp/3dp-news/others-3dprinter/3dpc-wasp-230522/",
+    "https://skhonpo.com/blogs/blog/wasp3s",
+    "https://www.3dpc.co.jp/products/wasp",
+    "https://www.beckmancoulter.co.jp/files/blog/customer_voice/vol37/Quality_Leaders_Digest_Vol-37.pdf",
+    "https://www.material-expo.jp/tokyo/ja-jp/search/2026mwt0930/directory/details.org-e4e86eef-3038-425d-9939-834bd7688805.html",
+    "https://ken-it.world/it/2023/04/wasp-3d-printer-landed-japan.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "WASP SRL 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.3dwasp.com/ja/",
+    "https://simplyprint.io/ja/compatibility/wasp",
+    "https://www.copangroup.com/ja/%E5%8F%96%E6%89%B1%E8%A3%BD%E5%93%81/wasp/",
+    "https://www.material-expo.jp/tokyo/ja-jp/search/2026mwt0930/directory/details.wasp%20srl.org-e4e86eef-3038-425d-9939-834bd7688805.html",
+    "https://skhonpo.com/blogs/blog/wasp3s",
+    "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-clay",
+    "https://www.copangroup.com/ja/%E3%83%AA%E3%82%BD%E3%83%BC%E3%82%B9/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "https://www.peigenesis.com/?srsltid=AY6E962JV_o00NEUnJrKFf8sWPgBXTlfO-SboliS5CiWudoW6jHruM0c",
+    "https://news.sharelab.jp/cases/construction/wasp-by-250110/",
+    "https://www.atlassian.com/ja/blog/atlassian-japan-launched"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "WASP SRL Japan",
+   "results": [
+    "https://www.3dwasp.com/en/",
+    "https://industryeurope.com/sectors/transportation/wasp-brings-its-3d-printing-technologies-to-tokyo-for-manufa/",
+    "https://3dprint.com/320467/libwork-3d-prints-residential-home-in-japan-with-wasp/",
+    "https://www.youtube.com/channel/UCaO-f7F5-ozt3F4uR-3EZjw",
+    "https://www.industrytap.com/wasp-brings-a-new-approach-to-manufacturing-in-japan-the-customized-serial-production-thanks-to-the-digital-clay-factory/67367",
+    "https://www.linkedin.com/posts/wasp-project_wasp-clay-3d-printers-at-am-japan-tokyo-2023-activity-7080559312686784512-SgEO",
+    "http://additivemanufacturing.global/index.php/en/print-en/commercial/7645-wasp-presents-its-3d-printing-technologies-at-two-international-trade-fairs-in-italy-and-japan",
+    "https://it.linkedin.com/company/wasp-project",
+    "https://www.instagram.com/3dwasp/",
+    "https://www.bloomberg.com/profile/company/1923952D:IM"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "WASP SRL manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E961q_LzdGiBTeg4sAW98nNhmsYlblFL7aInkwTaZ9RaUefQf4wc-",
+    "https://prototypingsolutions.com/case-studies/",
+    "https://www.3dsystems.com/customer-stories/next-generation-wafer-table-case-study",
+    "https://vshaper.com/case-study",
+    "https://www.sculpteo.com/en/resources/customer-stories/",
+    "https://www.waspbarcode.com/case-studies",
+    "https://www.additive-x.com/x-case-studies?srsltid=AY6E9603F8L97hSo-MGuPkmPDidGLeIALEDXxl-bfOJ241L8it-7pHri",
+    "https://www.shapediver.com/blog/getting-to-know-wasp-italian-3d-printing-innovation",
+    "https://www.3dwasp.com/en/",
+    "https://www.casestudies.com/company/carbon-creative/case-study/wasp-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "WASP SRL white label OR reseller OR partner program",
+   "results": [
+    "https://simplyprint.io/compatibility/wasp",
+    "https://www.3dwasp.com/en/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.waspbarcode.com/partners/programs",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "WASP SRL founded funding employees revenue",
+   "results": [
+    "https://www.3dwasp.com/en/about-us/",
+    "https://www.crunchbase.com/organization/wasp-493d",
+    "https://tracxn.com/d/companies/wasp/__IcZhpQ-UN-18VS7AeMJmCJqVJaQnO4ggDp9ulrPjXGM",
+    "https://www.linkedin.com/posts/y-combinator_wasp-has-raised-37m-in-seed-funding-to-activity-7318709844759232512-E4Gf",
+    "https://www.saas-capital.com/blog-posts/revenue-per-employee-benchmarks-for-private-saas-companies/",
+    "https://bullfincher.io/",
+    "https://www.zoominfo.com/c/wasp-barcode-technologies/262029314",
+    "https://www.bbs.unibo.it/ricerca/trade-off-between-utopia-and-business-opportunity-in-wasp/",
+    "https://www.reveliolabs.com/news/tech/startups-are-hiring-less-and-raising-more",
+    "https://getlatka.com/companies/wasp"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com WASP SRL",
+   "results": [
+    "https://note.com/yoshiyatabe/n/n86fd0aadca82",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/eager_tiger5557",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/brave_raven4464",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/edutechnology/n/n8efa57cad42e"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com WASP SRL",
+   "results": [
+    "https://x.com/MakerFaireRome/status/2127349298924777613",
+    "https://x.com/MakerFaireRome",
+    "https://x.com/RINA1861",
+    "https://x.com/KNAC",
+    "https://x.com/StevieTuff",
+    "https://x.com/BABY_THE_STARS/status/2119996538403594264",
+    "https://x.com/anitecassinform",
+    "https://x.com/TimesLIVE/status/2125103716541812853",
+    "https://x.com/Yudaidhun"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com WASP SRL",
+   "results": [
+    "https://it.linkedin.com/company/wasp-project",
+    "https://www.linkedin.com/in/massimo-moretti-31794243",
+    "https://it.linkedin.com/in/sara-zingaro-008180227/en",
+    "https://it.linkedin.com/in/marcel-crisan-772a24109/en",
+    "https://www.linkedin.com/posts/wasp-project_3dprintedarchitecture-additivemanufacturing-activity-7440065323401101312-O5dN",
+    "https://se.linkedin.com/in/gabriele-calzolari",
+    "https://www.linkedin.com/in/frank-cassara-6a3b9432",
+    "https://www.linkedin.com/in/nicholas-voulgaris-a64ab519",
+    "https://it.linkedin.com/in/paola-volonghi-8ba50b63",
+    "https://www.linkedin.com/company/wasp-project"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com WASP SRL",
+   "results": [
+    "https://www.facebook.com/3dwasp/videos/crane-wasp-is-a-modular-collaborative-construction-3d-printing-system-that-reima/2138516816917108/",
+    "https://www.facebook.com/3dwasp/",
+    "https://www.facebook.com/3dwasp/videos/at-milanbergamoairport-ol-cas%C3%A9l-comes-to-life-the-first-airport-service-building/1218025273653221/",
+    "https://www.facebook.com/eastridingcouncil/posts/if-you-need-a-wasp-nest-treating-in-your-home-or-garden-we-can-helpproviding-a-p/1492495429572250/",
+    "https://www.facebook.com/61593044198535/posts/-need-a-wasp-nest-removed-today-rapture-pest-control-solutions-is-your-fast-reli/122107975893434806/",
+    "https://www.facebook.com/PestArrestNorthEast/posts/with-wasp-season-underway-heres-what-one-of-our-customers-had-to-say-after-we-de/1564094288841470/",
+    "https://www.facebook.com/groups/1721028548153015/posts/4449529588636217/",
+    "https://www.facebook.com/eastridingcouncil/posts/if-you-need-a-wasp-nest-treating-in-your-home-or-garden-we-can-help-providing-a/1438872831601177/",
+    "https://www.facebook.com/NorthEastDerbyshireDC/posts/got-wasps-our-wasp-treatment-service-is-just-80-including-vat-with-an-additional/1038136395075917/",
+    "https://www.facebook.com/wasp-srl-282752511889451/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "WASP SRL note 社長",
+   "results": [
+    "https://www.3dwasp.com/en/about-us/",
+    "https://us.metoree.com/companies/150015/",
+    "https://it.linkedin.com/company/wasp-project",
+    "https://www.3dwasp.shop/en/contact-us/",
+    "https://www.shapediver.com/blog/getting-to-know-wasp-italian-3d-printing-innovation",
+    "https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223245.pdf",
+    "https://www.facebook.com/3dwasp/",
+    "https://www.copangroup.com/product-ranges/product-wasp/",
+    "https://www.instagram.com/3dwasp/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "WASP SRL X 投稿",
+   "results": [
+    "https://www.3dwasp.com/ja/",
+    "https://it.linkedin.com/company/wasp-project",
+    "https://www.instagram.com/3dwasp/",
+    "https://www.facebook.com/3dwasp/",
+    "https://simplyprint.io/ja/compatibility/wasp-delta-wasp-2040-industrial-x",
+    "https://www.youtube.com/wasprojecteam",
+    "https://www.3dwasp.com/en/wasp-hub/",
+    "https://fabscene.com/new/special/wasp-recycled-materials-earth-3d-printing/",
+    "https://x.com/peinlike",
+    "https://x.com/waspsalads"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）"
+ }
+}

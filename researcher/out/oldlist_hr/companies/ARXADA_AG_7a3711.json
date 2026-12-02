@@ -1,0 +1,569 @@
+{
+ "name": "ARXADA AG",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced materials / Composite ecosystem｜未接触",
+ "researched_at": "2026-12-02T02:59:24.847025+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "PrimaColl®（食品・飲料向け高純度バイオアクティブコラーゲン、動物由来成分ゼロ）の商業スケール発酵製造を受託",
+    "url": "https://cdmo.jp/companies/arxada/",
+    "pass": 3
+   },
+   {
+    "quote": "Geltor PrimaColl® commercial manufacturing (PRNewswire 2022)",
+    "url": "https://cdmo.jp/companies/arxada/",
+    "pass": 3
+   },
+   {
+    "quote": "Natron-Arxada Prussian Blue production (BusinessWire 2022)",
+    "url": "https://cdmo.jp/companies/arxada/",
+    "pass": 3
+   },
+   {
+    "quote": "LSI Rebrands as Arxada (Arxada press release)",
+    "url": "https://cdmo.jp/companies/arxada/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Geltor PrimaColl® commercial manufacturing (PRNewswire 2022)",
+    "url": "https://cdmo.jp/companies/arxada/",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "LSI Rebrands as Arxada (Arxada press release)",
+    "url": "https://cdmo.jp/companies/arxada/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "アークサーダ（Arxada）｜低分子合成・発酵バイオテクノロジーの統合C... — Aug 12, 2026 · アークサーダ（Arxada AG）は、スイスのバーゼルに本社を置くスペシャルティケミカル企業のCDMO部門として、スイス・Vispの化学合成拠点とチェコ・Kouřimの発酵バイオテクノロジー拠点という2つのサイトを統合したコントラクト開発製造サービスを提供する。",
+    "url": "https://cdmo.jp/companies/arxada/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Enviro Tech, an Arxada Company (@EnviroTech_Chem) / X We develop game-changing chemical solutions for multiple industries, including agriculture, animal health, food and beverage, water treatment, meat processing, and more.",
+    "url": "https://x.com/envirotech_chem",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Arxada AG - Facebook Arxada AG - Facebook ... Arxada AG",
+    "url": "https://www.facebook.com/Arxada-AG-109803231806069/",
+    "pass": 3
+   },
+   {
+    "quote": "Arxada AG, Bioatrium, Moderna and Lonza AG - Facebook Arxada AG, Bioatrium, Moderna and Lonza AG",
+    "url": "https://www.facebook.com/Arxada-AG-Bioatrium-Moderna-and-Lonza-AG-115050754793789/",
+    "pass": 3
+   },
+   {
+    "quote": "Arxada NZ - FacebookArxada Agro - FacebookArxada Biotec S.r.o Kouřim - FacebookArxada LLC (formerly Lonza... - Williamsport Sun-Gazette ... Nov 7, 2023 · Taking over the Eastern North Island territory is Jason Payne, who brings with him a combination of practical agricultural experience, coupled with an agricultural science degree from Massey. Na Arxada, cada solução começa em uma hipótese científ",
+    "url": "https://www.facebook.com/ArxadaNZ/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Sanjeev Rastogi - Arxada | LinkedInArxada CEO, Founder, Key Executive Team, Board of Directors ...Arxada CEO and Key Executive Team - Craft.co会社概要 - arxada JAPAN · Experience: Arxada · Location: Clinton · 500+ connections on LinkedIn. View Sanjeev Rastogi’s profile on LinkedIn, a professional community of 1 billion members. Explore {Arxada's key management people. Discover current leadership team ",
+    "url": "https://www.linkedin.com/in/sanjeev-rastogi-8854b04",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.arxada.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ulprospector.com/ja/asia/PersonalCare/Detail/846/443556/Arxada",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://cdmo.jp/companies/arxada/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://arxada-japan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arxada.com/en/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arxada.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.arxada.com/en/company/locations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.arxada_japan_ltd.df4a069c4f133253b1ee6e7e1a445858.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ulprospector.com/ja/asia/PersonalCare/Detail/846/443556/Arxada",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://arxada-japan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ey.com/en_us/insights/consulting/ey-consulting-case-studies/arxada-chemical-supply-chain-planning",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.scribd.com/document/1038256946/Arxada-Case-Study-PDF-File",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.avolutionsoftware.com/our-resources/arxada-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://omp.com/resource-center/case-studies/fast-tracking-value-how-arxada-chemical-supply-chain-planning-transformation-paid-off",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.arxada.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arista.com/en/partner/partner-program",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/arxada",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/arxada/__LUEIYSiH__0djFp2pzHVgYWfVG0cDp2mpyJ_Cgv_ko0",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/437507-29",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arxada.com/content/dam/arxada/Corporate/Investor-Relations/Arxada+Company+Presentation+April+2024.pdf",
+    "status": "http_404",
+    "method": "pdf"
+   },
+   {
+    "url": "https://x.com/envirotech_chem",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Arxada-AG-109803231806069/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Arxada-AG-Bioatrium-Moderna-and-Lonza-AG-115050754793789/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ArxadaNZ/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/sanjeev-rastogi-8854b04",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ARXADA AG",
+   "results": [
+    "https://www.arxada.com/en",
+    "https://www.bloomberg.com/profile/company/1959060D:SW",
+    "https://cmspublishstage.arxada.com/en",
+    "https://cmspublishstage.arxada.com/en/company",
+    "https://www.chemanager-online.com/en/companies/arxada-ag",
+    "https://chemdmart.com/company-profile/arxada-ag",
+    "https://www.arxada.com/en/wood-protection/americas/who-we-are"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社ARXADA AG",
+   "results": [
+    "https://www.arxada.com/en",
+    "https://www.bloomberg.com/profile/company/1959060D:SW",
+    "https://www.arxada.com/en/company",
+    "http://arxada-japan.com/",
+    "https://www.chemanager-online.com/en/companies/arxada-ag",
+    "https://jp.linkedin.com/company/arxada",
+    "https://www.agropages.com/CompanyDirectory/Detail-24653.htm"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ARXADA AG 株式会社",
+   "results": [
+    "https://arxada-japan.com/",
+    "https://arxada-japan.com/company/",
+    "https://www.bloomberg.com/profile/company/1959060D:SW",
+    "https://www.ulprospector.com/ja/asia/PersonalCare/Detail/846/443556/Arxada",
+    "https://www.chemanager-online.com/en/companies/arxada-ag",
+    "https://chemdmart.com/company-profile/arxada-ag",
+    "https://www.arxada.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＡＲＸＡＤＡ　ＡＧ",
+   "results": [
+    "https://en.wikipedia.org/wiki/Lonza_Group",
+    "https://www.arxada.com/en",
+    "https://www.arxada.com/en/company",
+    "https://cmspublishstage.arxada.com/en",
+    "https://www.bloomberg.com/profile/company/1959060D:SW",
+    "https://www.linkedin.com/company/arxada/",
+    "https://www.zoominfo.com/c/arxada-ag/562593900"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ARXADAAG",
+   "results": [
+    "https://www.arxada.com/en",
+    "https://www.arxada.com/en/company",
+    "https://www.bloomberg.com/profile/company/1959060D:SW",
+    "https://www.chemanager-online.com/en/companies/arxada-ag",
+    "https://www.linkedin.com/company/arxada/",
+    "https://www.theofficialboard.com/org-chart/arxada",
+    "https://www.business-informations.ch/en/ARXADA-AG.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ARXADA AG Japan",
+   "results": [
+    "https://www.arxada.com/en/company/locations",
+    "https://www.dnb.com/business-directory/company-profiles.arxada_japan_ltd.df4a069c4f133253b1ee6e7e1a445858.html",
+    "https://www.ulprospector.com/ja/asia/PersonalCare/Detail/846/443556/Arxada",
+    "https://arxada-japan.com/",
+    "https://arxada-japan.com/company/",
+    "https://www.arxada.com/",
+    "https://jp.linkedin.com/company/arxada"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ARXADA AG 日本",
+   "results": [
+    "https://arxada-japan.com/",
+    "https://www.arxada.com/en",
+    "https://www.ulprospector.com/ja/asia/PersonalCare/Detail/846/443556/Arxada",
+    "https://www.dnb.com/business-directory/company-profiles.arxada_japan_ltd.df4a069c4f133253b1ee6e7e1a445858.html",
+    "https://arxada-japan.com/company/",
+    "https://www.arxada.com/en/company/locations",
+    "https://mono.ipros.com/company/detail/2112492/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ARXADA AG K.K.",
+   "results": [
+    "https://www.arxada.com/en",
+    "https://www.arxada.com/en/company",
+    "https://cmspublishstage.arxada.com/en",
+    "https://www.bloomberg.com/profile/company/1959060D:SW",
+    "https://www.chemanager-online.com/en/companies/arxada-ag",
+    "https://chemdmart.com/company-profile/arxada-ag",
+    "https://www.linkedin.com/company/arxada/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ARXADA AG 日本 導入",
+   "results": [
+    "https://www.arxada.com/en",
+    "https://www.ulprospector.com/ja/asia/PersonalCare/Detail/846/443556/Arxada",
+    "https://cdmo.jp/companies/arxada/",
+    "http://arxada-japan.com/",
+    "https://arxada-japan.com/company/",
+    "https://www.arxada.com/en/company/locations",
+    "https://mono.ipros.com/company/detail/2112492/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ARXADA AG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://www.arxada.com/en/contact",
+    "https://www.arxada.com/",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.atlassian.com/ja/blog/atlassian-japan-launched",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ARXADA AG Japan",
+   "results": [
+    "https://www.arxada.com/en/company/locations",
+    "https://www.dnb.com/business-directory/company-profiles.arxada_japan_ltd.df4a069c4f133253b1ee6e7e1a445858.html",
+    "https://www.ulprospector.com/ja/asia/PersonalCare/Detail/846/443556/Arxada",
+    "https://arxada-japan.com/",
+    "https://arxada-japan.com/company/",
+    "https://www.arxada.com/",
+    "https://jp.linkedin.com/company/arxada"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ARXADA AG manufacturing customer case study",
+   "results": [
+    "https://www.ey.com/en_us/insights/consulting/ey-consulting-case-studies/arxada-chemical-supply-chain-planning",
+    "https://www.scribd.com/document/1038256946/Arxada-Case-Study-PDF-File",
+    "https://www.avolutionsoftware.com/our-resources/arxada-case-study/",
+    "https://omp.com/resource-center/case-studies/fast-tracking-value-how-arxada-chemical-supply-chain-planning-transformation-paid-off",
+    "https://forecastworx.ai/case-studies/arxada-supply-chain-planning-research",
+    "https://www.qualityone.com/case-studies/arxada/integrated-quality-management-unifying-systems-processes-people",
+    "https://cmspublishstage.arxada.com/en/media/2025/From-Fermentation-to-Final-Product--Small-Molecule-Manufacturing---a-case-study"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ARXADA AG white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.arxada.com/en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.arista.com/en/partner/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.adobe.com/s/directory/channel?lang=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ARXADA AG founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/arxada",
+    "https://tracxn.com/d/companies/arxada/__LUEIYSiH__0djFp2pzHVgYWfVG0cDp2mpyJ_Cgv_ko0",
+    "https://pitchbook.com/profiles/company/437507-29",
+    "https://www.arxada.com/content/dam/arxada/Corporate/Investor-Relations/Arxada+Company+Presentation+April+2024.pdf",
+    "https://www.zoominfo.com/c/arxada-ag/562593900",
+    "https://incfact.com/company/arxada-morristown-nj/",
+    "https://rocketreach.co/arxada-profile_b7f75b87c2a04082"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ARXADA AG",
+   "results": [
+    "https://note.com/better_equation/n/nb323118ed8ba",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/cgbeginner/n/n5856d402f125"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ARXADA AG",
+   "results": [
+    "https://x.com/arxadajapan",
+    "https://x.com/business/status/2048801069216494034",
+    "https://x.com/",
+    "https://x.com/envirotech_chem",
+    "https://x.com/hashtag/TheHaloSeries",
+    "https://x.com/ByRobertMurray/status/2126423613406691718",
+    "https://x.com/JesseRogersESPN/status/2126779497932579082"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ARXADA AG",
+   "results": [
+    "https://www.linkedin.com/company/arxada/",
+    "https://www.linkedin.com/company/arxada/jobs",
+    "https://uk.linkedin.com/company/arxadaeimeawoodprotection",
+    "https://www.linkedin.com/company/arxada/life",
+    "https://www.linkedin.com/jobs/view/director-of-operations-modesto-ca-at-arxada-4454802018",
+    "https://www.linkedin.com/company/arxadawoodprotection",
+    "https://www.linkedin.com/company/arxada-south-america"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ARXADA AG",
+   "results": [
+    "https://www.facebook.com/Arxada-AG-109803231806069/",
+    "https://www.facebook.com/Arxada-LLC-105669632057487/",
+    "https://www.facebook.com/Arxada-AG-Bioatrium-Moderna-and-Lonza-AG-115050754793789/",
+    "https://www.facebook.com/ArxadaNZ/",
+    "https://www.facebook.com/arxada.agro/",
+    "https://www.facebook.com/Arxada-Biotec-Sro-Kouřim-125316310490009/",
+    "https://www.facebook.com/SunGazette/posts/arxada-llc-formerly-lonza-specialty-ingredients-at-3500-trenton-ave-williamsport/5642509602437821/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ARXADA AG note 社長",
+   "results": [
+    "https://www.arxada.com/en/Investors",
+    "https://www.theofficialboard.com/org-chart/arxada",
+    "https://www.linkedin.com/in/sanjeev-rastogi-8854b04",
+    "https://www.cbinsights.com/company/arxada/people",
+    "https://craft.co/arxada/executives",
+    "https://www.arxada.com/en/company/Leadership",
+    "https://arxada-japan.com/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ARXADA AG X 投稿",
+   "results": [
+    "https://www.arxada.com/en/Investors",
+    "http://arxada-japan.com/",
+    "https://arxada.co.nz/",
+    "https://arxada-my.sharepoint.com.mcas.ms/",
+    "https://www.freepatentsonline.com/y2025/0169494.html",
+    "https://www.arxada.com/en",
+    "https://x.com/amagaerumidori/status/2127770112912683053"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）"
+ }
+}

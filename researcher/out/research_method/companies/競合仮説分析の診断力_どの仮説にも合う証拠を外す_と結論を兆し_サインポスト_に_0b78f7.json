@@ -8,8 +8,264 @@
  ],
  "context": "裏取り",
  "kind": "market",
- "researched_at": "2026-11-11T03:04:30.017848+00:00",
+ "researched_at": "2026-12-02T02:23:40.455643+00:00",
  "evidence": {
+  "実例": [
+   {
+    "quote": "Business Case Development",
+    "url": "https://umbrex.com/resources/frameworks/competitive-intelligence-frameworks/analysis-of-competing-hypotheses/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "6. Example: Analysis of Competing Hypotheses in Action",
+    "url": "https://umbrex.com/resources/frameworks/competitive-intelligence-frameworks/analysis-of-competing-hypotheses/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Example (2014 Crimea):",
+    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Analysis-of-Competing-Hypotheses",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "\"70% probability\" should actually happen in 70% of cases.",
+    "url": "https://olivlaw.com/en/us/learning/methodology/ach",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Business Case Development",
+    "url": "https://umbrex.com/resources/frameworks/competitive-intelligence-frameworks/signposts-and-indicators-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "A team usually starts with two to four scenarios or a handful of high-stakes assumptions. For each one, it identifies the developments that would distinguish that future from the alternatives. If management believes a regulation-led market shift is possible, for example, the signposts might include draft legislation, subsidy programs, enforcement patterns, or competitor capital commitments.",
+    "url": "https://umbrex.com/resources/frameworks/competitive-intelligence-frameworks/signposts-and-indicators-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "6. Example: Signposts and Indicators Analysis in Action",
+    "url": "https://umbrex.com/resources/frameworks/competitive-intelligence-frameworks/signposts-and-indicators-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ous foresight examples would be in monitoring",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "TABLE 1. EXAMPLE OF A DOUBLE­ENTRY TABLE",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "in the way of accurate forecasts regarding the future. Cognitive biases, for example, are rules of",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "website. Heuer, who invented ACH, participated in its development. See Case Study examples and Selective Bibliography.",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Let’s imagine an unstable country as an example. When asked, analysts might come up with",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "of the competing hypotheses. Should this be the case, the analyst would either need to collect",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "regarding the analysis. For example, if this analysis indicates that the economy has not stabi-",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "main question. For example, the original question “Which industries and tribal groups are",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "example, given that the assumption check revealed that the evidence did, indeed, support the",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "For example, imagine there are three main industries in country x, automotive, textile and min-",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "enough information to answer a question. In the above example, it is entirely possible that data",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "SACH Case Study: Ghana Telecommunications",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Note: The following case study conducted for a private client using SACH has been modified",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ment based on the limited evidence available. For purposes of this case study, the analysts",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Tools, Tutorials, Critiques and Case Studies",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": ". While counterintuitive, it tests the explanatory power of a proposed hypothesis, whether it’s the analyst’s favored one or not. Every hypothesis receives a “fair shake,” with the analyst verifying evidence alignment to each one. So, ACH acknowledges the presence of biases (in this case, a form of",
+    "url": "https://anticitizenone.medium.com/analysis-of-competing-hypotheses-176bd8147dbc",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "is an excellent example of ACH implementation in CTI.",
+    "url": "https://anticitizenone.medium.com/analysis-of-competing-hypotheses-176bd8147dbc",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "The following is an example of the final matrix from a post by Scott J. Roberts, where he applies ACH to understand whether or not the Republican National Committee and Donald J. Trump for President, Inc were victims of similar attacks as the Democratic National Committee [2]. In his post he goes step-by-step on how he created and refined his ACH matrix.",
+    "url": "https://isc.sans.edu/diary/22460",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "This was a very brief introduction of ACH, and in my next diary I will apply ACH to a practical recent case. But I definitely encourage those interested to go through Heuer’s book for a deeper explanation of such model.",
+    "url": "https://isc.sans.edu/diary/22460",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "Competitor Analysis and Profiling",
+    "url": "https://umbrex.com/resources/frameworks/competitive-intelligence-frameworks/analysis-of-competing-hypotheses/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Competitor Profiling Framework",
+    "url": "https://umbrex.com/resources/frameworks/competitive-intelligence-frameworks/analysis-of-competing-hypotheses/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Competitor Analysis and Profiling",
+    "url": "https://umbrex.com/resources/frameworks/competitive-intelligence-frameworks/signposts-and-indicators-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Competitor Profiling Framework",
+    "url": "https://umbrex.com/resources/frameworks/competitive-intelligence-frameworks/signposts-and-indicators-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "04B0000017, Bedford, MA: MITRE, October 2004. URL: https://pdfs.semanticscholar.",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "org/7fe4/d4276e683293997f09758c79800787f52d0c.pdf. Accessed June 5, 2018.",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "No. 7, January 2000, 50 pp. URL: https://fas.org/irp/eprint/folker.pdf. Accessed May 20, 2018.",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "www.doria.fi/bitstream/handle/10024/102142/Hart%20%28NetFinal%29.pdf?sequence=2.",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "monographs/psychology-of-intelligence-analysis/PsychofIntelNew.pdf. Accessed June 5, 2018.",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "S--3800--SE.pdf. Accessed June 7, 2018.",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "pp. 205-231. URL: https://link.springer.com/content/pdf/10.1007%2Fs40070-013-0001-x.pdf.",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "The-Five-Habits-Article.pdf. Accessed June 6, 2018",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "www.dtic.mil/get-tr-doc/pdf?AD=ADA463907. Accessed May 20, 2018.",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "TR2005-01.pdf. Accessed June 6, 2018.",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "tradecraftprimer-apr09-1.pdf. Accessed May 7, 2018.",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "such as ACH. URL: http://c4i.gmu.edu/wp-content/uploads/AFCEA-gmkuk-2016-Rieber.pdf.",
+    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
   "失敗・落とし穴": [
    {
     "quote": "ACH is especially valuable because it is designed to reduce confirmation bias. It does not promise certainty. It gives teams a disciplined way to compare alternative explanations, expose assumptions, and decide what they need to monitor next.",
@@ -693,269 +949,13 @@
     "pass": 3,
     "first_seen": "2026-11-06"
    }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "Competitor Analysis and Profiling",
-    "url": "https://umbrex.com/resources/frameworks/competitive-intelligence-frameworks/analysis-of-competing-hypotheses/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Competitor Profiling Framework",
-    "url": "https://umbrex.com/resources/frameworks/competitive-intelligence-frameworks/analysis-of-competing-hypotheses/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Competitor Analysis and Profiling",
-    "url": "https://umbrex.com/resources/frameworks/competitive-intelligence-frameworks/signposts-and-indicators-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Competitor Profiling Framework",
-    "url": "https://umbrex.com/resources/frameworks/competitive-intelligence-frameworks/signposts-and-indicators-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "04B0000017, Bedford, MA: MITRE, October 2004. URL: https://pdfs.semanticscholar.",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "org/7fe4/d4276e683293997f09758c79800787f52d0c.pdf. Accessed June 5, 2018.",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "No. 7, January 2000, 50 pp. URL: https://fas.org/irp/eprint/folker.pdf. Accessed May 20, 2018.",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "www.doria.fi/bitstream/handle/10024/102142/Hart%20%28NetFinal%29.pdf?sequence=2.",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "monographs/psychology-of-intelligence-analysis/PsychofIntelNew.pdf. Accessed June 5, 2018.",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "S--3800--SE.pdf. Accessed June 7, 2018.",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "pp. 205-231. URL: https://link.springer.com/content/pdf/10.1007%2Fs40070-013-0001-x.pdf.",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "The-Five-Habits-Article.pdf. Accessed June 6, 2018",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "www.dtic.mil/get-tr-doc/pdf?AD=ADA463907. Accessed May 20, 2018.",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "TR2005-01.pdf. Accessed June 6, 2018.",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "tradecraftprimer-apr09-1.pdf. Accessed May 7, 2018.",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "such as ACH. URL: http://c4i.gmu.edu/wp-content/uploads/AFCEA-gmkuk-2016-Rieber.pdf.",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "Business Case Development",
-    "url": "https://umbrex.com/resources/frameworks/competitive-intelligence-frameworks/analysis-of-competing-hypotheses/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "6. Example: Analysis of Competing Hypotheses in Action",
-    "url": "https://umbrex.com/resources/frameworks/competitive-intelligence-frameworks/analysis-of-competing-hypotheses/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Example (2014 Crimea):",
-    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Analysis-of-Competing-Hypotheses",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "\"70% probability\" should actually happen in 70% of cases.",
-    "url": "https://olivlaw.com/en/us/learning/methodology/ach",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Business Case Development",
-    "url": "https://umbrex.com/resources/frameworks/competitive-intelligence-frameworks/signposts-and-indicators-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "A team usually starts with two to four scenarios or a handful of high-stakes assumptions. For each one, it identifies the developments that would distinguish that future from the alternatives. If management believes a regulation-led market shift is possible, for example, the signposts might include draft legislation, subsidy programs, enforcement patterns, or competitor capital commitments.",
-    "url": "https://umbrex.com/resources/frameworks/competitive-intelligence-frameworks/signposts-and-indicators-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "6. Example: Signposts and Indicators Analysis in Action",
-    "url": "https://umbrex.com/resources/frameworks/competitive-intelligence-frameworks/signposts-and-indicators-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ous foresight examples would be in monitoring",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "TABLE 1. EXAMPLE OF A DOUBLE­ENTRY TABLE",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "in the way of accurate forecasts regarding the future. Cognitive biases, for example, are rules of",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "website. Heuer, who invented ACH, participated in its development. See Case Study examples and Selective Bibliography.",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Let’s imagine an unstable country as an example. When asked, analysts might come up with",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "of the competing hypotheses. Should this be the case, the analyst would either need to collect",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "regarding the analysis. For example, if this analysis indicates that the economy has not stabi-",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "main question. For example, the original question “Which industries and tribal groups are",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "example, given that the assumption check revealed that the evidence did, indeed, support the",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "For example, imagine there are three main industries in country x, automotive, textile and min-",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "enough information to answer a question. In the above example, it is entirely possible that data",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "SACH Case Study: Ghana Telecommunications",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Note: The following case study conducted for a private client using SACH has been modified",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ment based on the limited evidence available. For purposes of this case study, the analysts",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Tools, Tutorials, Critiques and Case Studies",
-    "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analysis-of-competing-hypotheses.pdf?postId=73706",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": ". While counterintuitive, it tests the explanatory power of a proposed hypothesis, whether it’s the analyst’s favored one or not. Every hypothesis receives a “fair shake,” with the analyst verifying evidence alignment to each one. So, ACH acknowledges the presence of biases (in this case, a form of",
-    "url": "https://anticitizenone.medium.com/analysis-of-competing-hypotheses-176bd8147dbc",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "is an excellent example of ACH implementation in CTI.",
-    "url": "https://anticitizenone.medium.com/analysis-of-competing-hypotheses-176bd8147dbc",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "The following is an example of the final matrix from a post by Scott J. Roberts, where he applies ACH to understand whether or not the Republican National Committee and Donald J. Trump for President, Inc were victims of similar attacks as the Democratic National Committee [2]. In his post he goes step-by-step on how he created and refined his ACH matrix.",
-    "url": "https://isc.sans.edu/diary/22460",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "This was a very brief introduction of ACH, and in my next diary I will apply ACH to a practical recent case. But I definitely encourage those interested to go through Heuer’s book for a deeper explanation of such model.",
-    "url": "https://isc.sans.edu/diary/22460",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/haurix/n/ncc5a33f069f9",
+    "url": "https://note.com/tsunobuchi/n/n14a67db1074a",
     "status": "ok",
     "method": "http"
    },
@@ -965,42 +965,7 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/anozaki/n/nd511373e2117",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/ai_jarvis/n/n033d7d103f6f",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/kronos1229/n/n3c926b00859c",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/noiri_testo/n/nbd05fd6704dd",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tsunobuchi/n/n14a67db1074a",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://diamond.jp/articles/-/290369",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/293",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/trinias/n/na3043fa737d2",
     "status": "ok",
     "method": "http"
    },
@@ -1010,17 +975,42 @@
     "method": "http"
    },
    {
+    "url": "https://note.com/trinias/n/na3043fa737d2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://atsumori.shop/archives/2346",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.chusanren.or.jp/sc/sdata/4814.html",
+    "url": "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://biznavi.smrj.go.jp/books/tools/item04/",
+    "url": "https://note.com/terueda/n/n475afe44e5cd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://philarchive.org/archive/KAMTAS-6v5",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.concord-career.com/dictionary/hypothesis-thinking/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bi.ksc.co.jp/tips/data-utilization/formulating-hypotheses",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
     "status": "ok",
     "method": "http"
    },
@@ -1030,47 +1020,7 @@
     "method": "http"
    },
    {
-    "url": "https://www.insource.co.jp/bup/kasetsu_kouchiku.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.nishimura.com/ja/knowledge/publications?currentstatus=0&unselect_seminar_sponsor=0&page=289",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.consulnote.com/articles/thinking/hypothesis-building/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://rde.ac/journal/view.php?doi=10.5395/rde.202",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.media-theater.com/blog/competition-analysis/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.missiondrivenbrand.jp/entry/thinking_abduction",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.gixo.jp/blog/4450/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://engineers.ntt.com/entry/202412-competing-hypothesis-analysis/entry",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://media.deskrex.ai/glossary-competitive-analysis-2026/",
+    "url": "https://constep.jp/column/2819",
     "status": "ok",
     "method": "http"
    },
@@ -1091,16 +1041,16 @@
    },
    {
     "url": "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://isc.sans.edu/captcha.html",
-    "status": "ok",
+    "status": "http_429",
     "method": "http"
    },
    {
     "url": "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://isc.sans.edu/diary/22460",
     "status": "ok",
     "method": "http"
    }
@@ -1109,79 +1059,56 @@
  "search_log": [
   {
    "query": "競合仮説分析の診断力（どの仮説にも合う証拠を外す）と結論を兆し（サインポスト）に変える実務（Umbrex・Heuer・コンサル） site:note.com",
-   "results": [
-    "https://note.com/haurix/n/ncc5a33f069f9",
-    "https://note.com/ia_wake/n/ne7dcc8132cdf",
-    "https://note.com/anozaki/n/nd511373e2117",
-    "https://note.com/ai_jarvis/n/n033d7d103f6f",
-    "https://note.com/kronos1229/n/n3c926b00859c",
-    "https://note.com/noiri_testo/n/nbd05fd6704dd",
-    "https://note.com/takahitosasaki83/n/n46a21dced431"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "競合仮説分析の診断力（どの仮説にも合う証拠を外す）と結論を兆し（サインポスト）に変える実務（Umbrex・Heuer・コンサル） note",
    "results": [
-    "https://note.com/ia_wake/n/ne7dcc8132cdf",
     "https://note.com/tsunobuchi/n/n14a67db1074a",
+    "https://note.com/ia_wake/n/ne7dcc8132cdf",
     "https://diamond.jp/articles/-/290369",
-    "https://nano.globis.ac.jp/r/digital-glossary/article/293",
-    "https://note.com/trinias/n/na3043fa737d2",
     "https://qiita.com/seahawk/items/dac052f04656ffc5adb7",
+    "https://note.com/trinias/n/na3043fa737d2",
     "https://atsumori.shop/archives/2346",
-    "https://note.com/haurix/n/ncc5a33f069f9",
-    "https://researchmap.jp/yuko.nishitani/misc/46777759",
-    "https://engineers.ntt.com/entry/202412-competing-hypothesis-analysis/entry"
+    "https://www.youtube.com/watch?v=LWToj0tl62I",
+    "https://metricgate.com/blogs/ja/null-vs-alternative-hypothesis-explained/",
+    "https://startup-station.jp/tn/blog/competition/"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 12
+   "n_hits": 9
   },
   {
    "query": "競合仮説分析の診断力（どの仮説にも合う証拠を外す）と結論を兆し（サインポスト）に変える実務（Umbrex・Heuer・コンサル） やり方",
    "results": [
-    "https://www.chusanren.or.jp/sc/sdata/4814.html",
-    "https://diamond.jp/articles/-/290369",
-    "https://biznavi.smrj.go.jp/books/tools/item04/",
-    "https://note.com/tsunobuchi/n/n14a67db1074a",
-    "https://qiita.com/seahawk/items/dac052f04656ffc5adb7",
-    "https://freeasy24.research-plus.net/blog/c264",
-    "https://www.insource.co.jp/bup/kasetsu_kouchiku.html",
-    "https://www.nishimura.com/ja/knowledge/publications?currentstatus=0&unselect_seminar_sponsor=0&page=289",
-    "https://www.consulnote.com/articles/thinking/hypothesis-building/",
-    "https://engineers.ntt.com/entry/202412-competing-hypothesis-analysis/entry"
+    "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
+    "https://note.com/terueda/n/n475afe44e5cd"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 2
   },
   {
    "query": "競合仮説分析の診断力（どの仮説にも合う証拠を外す）と結論を兆し（サインポスト）に変える実務（Umbrex・Heuer・コンサル） 事例",
    "results": [
-    "https://note.com/tsunobuchi/n/n14a67db1074a",
+    "https://philarchive.org/archive/KAMTAS-6v5",
+    "https://www.concord-career.com/dictionary/hypothesis-thinking/",
+    "https://www.bi.ksc.co.jp/tips/data-utilization/formulating-hypotheses",
+    "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
     "https://freeasy24.research-plus.net/blog/c264",
-    "https://qiita.com/seahawk/items/dac052f04656ffc5adb7",
-    "https://rde.ac/DOIx.php?id=10.5395/rde.202",
-    "https://www.insource.co.jp/bup/kasetsu_kouchiku.html",
-    "https://www.media-theater.com/blog/competition-analysis/",
-    "https://nano.globis.ac.jp/r/digital-glossary/article/293",
-    "https://www.missiondrivenbrand.jp/entry/thinking_abduction",
-    "https://www.gixo.jp/blog/4450/",
-    "https://engineers.ntt.com/entry/202412-competing-hypothesis-analysis/entry"
+    "https://note.com/tsunobuchi/n/n14a67db1074a",
+    "https://constep.jp/column/2819",
+    "https://cyber-synapse.com/business-knowledge/business_skill/thinking-hypo-business/",
+    "https://www.consulnote.com/articles/thinking/hypothesis-building/"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 9
   },
   {
    "query": "analysis of competing hypotheses diagnosticity of evidence signposts indicators consulting practice",
@@ -1191,141 +1118,85 @@
     "https://www.youtube.com/watch?v=xt4EnzvGA4w",
     "https://onlinelibrary.wiley.com/doi/full/10.1002/acp.3550",
     "https://en.wikipedia.org/wiki/Analysis_of_competing_hypotheses",
-    "https://isc.sans.edu/diary/22460",
     "https://sosintel.co.uk/mastering-the-analysis-of-competing-hypotheses-ach-a-practical-framework-for-clear-thinking/",
-    "https://www.researchgate.net/publication/331942237_The_analysis_of_competing_hypotheses_in_intelligence_analysis",
+    "https://isc.sans.edu/diary/22460",
     "https://pherson.org/wp-content/uploads/2013/06/06.-How-Does-ACH-Improve-Analysis_FINAL.pdf",
-    "https://www.analysistoolbox.com/tutorials/analysis-of-competing-hypotheses"
+    "https://philarchive.org/archive/JONCEF-2"
    ],
    "engines": [
-    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 9
   },
   {
    "query": "site:note.com 競合仮説分析の診断力（どの仮説にも合う証拠を外す）と結論を兆し（サインポスト）に変える実務（Umbrex・Heuer・コンサル）",
-   "results": [
-    "https://note.com/haurix/n/ncc5a33f069f9",
-    "https://note.com/ia_wake/n/ne7dcc8132cdf",
-    "https://note.com/anozaki/n/nd511373e2117",
-    "https://note.com/kronos1229/n/n3c926b00859c",
-    "https://note.com/ai_jarvis/n/n033d7d103f6f",
-    "https://note.com/noiri_testo/n/nbd05fd6704dd",
-    "https://note.com/shijochosa_labo/n/n247833d8c458"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:x.com 競合仮説分析の診断力（どの仮説にも合う証拠を外す）と結論を兆し（サインポスト）に変える実務（Umbrex・Heuer・コンサル）",
-   "results": [
-    "https://x.com/deskrex/status/2099755099178631512",
-    "https://x.com/yuki__shu1224/status/2102525653228888113",
-    "https://x.com/Mar_3simai/status/2072976940001349783",
-    "https://x.com/horino_ec/status/2102894389182013708",
-    "https://x.com/HaradaTeruichi/status/2091329596881019111",
-    "https://x.com/monja_no_KENT/status/2113905583522726179",
-    "https://x.com/NoriYoshitomi/status/2111970361424466149"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:linkedin.com 競合仮説分析の診断力（どの仮説にも合う証拠を外す）と結論を兆し（サインポスト）に変える実務（Umbrex・Heuer・コンサル）",
-   "results": [
-    "https://jp.linkedin.com/pulse/understanding-competitive-analysis-ms-pmp-pmi-acp-lssbb-6fxbc?tl=ja",
-    "https://jp.linkedin.com/pulse/understanding-competitor-analysis-product-management-oginni-jeremiah-r0vye?tl=ja",
-    "https://jp.linkedin.com/pulse/competitor-analysis-beyond-benchmarking-towards-strategic-au-ncagc?tl=ja",
-    "https://www.linkedin.com/posts/rokkakuakio_経営戦略は仮説という前提で適宜修正を六角明雄中小企業診断士経営コンサルタントビジネス-activity-7178781876155813888-fAZj",
-    "https://jp.linkedin.com/pulse/competitor-strategy-analysis-methods-objectives-advantages-anybiz?tl=ja",
-    "https://jp.linkedin.com/pulse/mastering-product-competitor-analysis-key-building-edge-felegari-wq3mf?tl=ja",
-    "https://jp.linkedin.com/pulse/competitive-analysis-assessing-competition-reshu-bansal?tl=ja"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:facebook.com 競合仮説分析の診断力（どの仮説にも合う証拠を外す）と結論を兆し（サインポスト）に変える実務（Umbrex・Heuer・コンサル）",
-   "results": [
-    "https://www.facebook.com/kizukai.cs/videos/打ち手を提案する仮説検証型コンサルティングプラットフォームuchite/1029219447226723/",
-    "https://www.facebook.com/physicaltherapydiagnosis/posts/第3回ベイズ推定の考え方を用いた仮説検定-ベイズファクターとは第1回第2回の記事はお読みになられましたでしょうかいよいよ今回は実践的なベイズ統計を用いた仮説検定/929881922260287/",
-    "https://www.facebook.com/tomoki.usui.3/videos/臨床推論は結論ではなく仮説をつくる評価で見つかった筋力低下や可動域制限それは重要な手がかりかもしれませんでもその時点ではまだ確定した原因ではなく仮説です臨床家の/2002881367058396/",
-    "https://www.facebook.com/toukei.kentei/posts/統計的仮説検定仮説検定に関する場合分けを考えましょう母平均の検定については次のように分かれますサンプルサイズが大きい場合母集団が正規分布に従うと仮定できる場合一/979781915475840/",
-    "https://www.facebook.com/physicaltherapydiagnosis/posts/久しぶりの投稿です今回は統計基礎編として統計の仮説について説明します統計の基礎編統計の仮説帰無仮説と対立仮説統計は差があることを証明したい場合まず仮説を立てます/1331441210370969/",
-    "https://www.facebook.com/JMPjpn/videos/528969957916204/",
-    "https://www.facebook.com/anagramsinc/posts/競合分析シート作成のコツ自社競合ともに一覧表にまとめて可視化する比較項目はサービスに応じて決める強みをハイライトしておく口コミなど定性的データも入れるlpのファ/5549763918413262/"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "競合仮説分析の診断力（どの仮説にも合う証拠を外す）と結論を兆し（サインポスト）に変える実務（Umbrex・Heuer・コンサル） note 社長",
    "results": [
+    "https://note.com/terueda/n/n475afe44e5cd",
     "https://note.com/ia_wake/n/ne7dcc8132cdf",
-    "https://diamond.jp/articles/-/290369",
-    "https://note.com/tsunobuchi/n/n14a67db1074a",
-    "https://nano.globis.ac.jp/r/digital-glossary/article/293",
-    "https://www.consulnote.com/articles/thinking/hypothesis-building/",
+    "https://note.com/domonjo01/n/n448f18bb8733",
+    "https://constep.jp/column/2819",
+    "https://agenda-note.com/brands/detail/id=3667&pno=1",
+    "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
+    "https://landsknecht.jp/books/",
     "https://note.com/trinias/n/na3043fa737d2",
-    "https://qiita.com/seahawk/items/dac052f04656ffc5adb7",
-    "https://www.insource.co.jp/bup/kasetsu_kouchiku.html",
-    "https://atsumori.shop/archives/2346",
-    "https://engineers.ntt.com/entry/202412-competing-hypothesis-analysis/entry"
+    "https://www.nikkei.com/article/DGXMZO65074540W0A011C2000000"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 13
+   "n_hits": 9
   },
   {
    "query": "競合仮説分析の診断力（どの仮説にも合う証拠を外す）と結論を兆し（サインポスト）に変える実務（Umbrex・Heuer・コンサル） X 投稿",
    "results": [
+    "https://philarchive.org/archive/KAMTAS-6v5",
+    "https://www.youtube.com/watch?v=0e-_kHlL8z4",
     "https://note.com/tsunobuchi/n/n14a67db1074a",
-    "https://diamond.jp/articles/-/290369",
-    "https://rde.ac/DOIx.php?id=10.5395/rde.202",
-    "https://qiita.com/seahawk/items/dac052f04656ffc5adb7",
-    "https://www.insource.co.jp/bup/kasetsu_kouchiku.html",
-    "https://freeasy24.research-plus.net/blog/c264",
-    "https://www.youtube.com/watch?v=naMOTULJ3Mg",
-    "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93",
-    "https://nano.globis.ac.jp/r/digital-glossary/article/293",
-    "https://engineers.ntt.com/entry/202412-competing-hypothesis-analysis/entry"
+    "https://jp.weforum.org/stories/leadership/people-who-think-further-into-the-future-less-likely-to-take-risks",
+    "https://agenda-note.com/brands/detail/id=3667&pno=1",
+    "https://www.axc.ne.jp/insights/article/work/10907/",
+    "https://globis.jp/article/3692/",
+    "https://constep.jp/column/2819",
+    "https://atsumori.shop/archives/category/%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E6%80%9D%E8%80%83%E8%A1%93"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 9
   },
   {
    "query": "analysis of competing hypotheses diagnosticity of evidence signposts indicators consulting practice site:linkedin.com",
-   "results": [
-    "https://www.linkedin.com/learning/advanced-strategic-threat-intelligence-research-and-reporting/analysis-of-competing-hypotheses-ach",
-    "https://www.linkedin.com/pulse/how-using-analysis-competing-hypotheses-shows-whats-ppiwe",
-    "https://www.linkedin.com/pulse/analysis-competing-hypotheses-ach-powerful-tool-aml-damián",
-    "https://www.linkedin.com/learning/advanced-cyber-threat-intelligence/analysis-of-competing-hypothesis",
-    "https://www.linkedin.com/pulse/d1-hypothesis-testing-nomene-chekki-endqf",
-    "https://www.linkedin.com/company/open-source-analysis-of-competing-hypotheses-project",
-    "https://www.linkedin.com/pulse/ai-grounding-via-analysis-competing-hypotheses-eugene-bobukh-1sxtc"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 11,
+ "runs": 12,
  "first_researched_at": "2026-11-06T23:05:40.420718+00:00"
 }

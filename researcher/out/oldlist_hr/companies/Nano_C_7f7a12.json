@@ -1,0 +1,944 @@
+{
+ "name": "Nano-C",
+ "aliases": [],
+ "context": "旧営業リスト｜CNT / Carbon Nanomaterials｜未接触",
+ "researched_at": "2026-12-02T02:34:56.681551+00:00",
+ "official_url": "https://nano-c.com/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$149,000",
+    "url": "https://prospeo.io/c/nano-c-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$83,799,800",
+    "url": "https://prospeo.io/c/nano-c-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "33 Southwest Park, Westwood, MA 02090, US",
+    "url": "https://prospeo.io/c/nano-c-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2001",
+    "url": "https://prospeo.io/c/nano-c-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Enabling Smaller Features with High Carbon Content SoC in Advanced Lithography",
+    "url": "https://www.nano-c.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Stacking a perovskite top cell on silicon is the most practical route to the next big step in solar efficiency.",
+    "url": "https://www.nano-c.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Nano-C Presents New Solution-Processable Fullerene Derivatives for Perovskite/Silicon Tandem Solar Cells at WCPEC-9",
+    "url": "https://www.nano-c.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The World's Leading Conference for Flexible and Printed Electronics, Munich, Germany",
+    "url": "https://www.nano-c.com/",
+    "pass": 1
+   },
+   {
+    "quote": "with the 17th SilicoNPV Conference in Karlsruhe, Germany, from April 5-9, 2027.",
+    "url": "https://www.nano-c.com/",
+    "pass": 1
+   },
+   {
+    "quote": "to Full-scale Production.",
+    "url": "https://www.nano-c.com/",
+    "pass": 1
+   },
+   {
+    "quote": "End-to-end process ownership.",
+    "url": "https://www.nano-c.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Consistent, traceable materials and a technical team ready to optimize formulations and processes for your specific application.",
+    "url": "https://www.nano-c.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Founded in 2001 and headquartered in Westwood, Massachusetts, Nano-C is a leading developer of nanostructured carbon, electronic materials, and specialty chemicals. Through its expertise in chemistry and unique energy-efficient processes, Nano-C enables the creation of smaller, lighter, and more durable devices across the electronics, energy, and semiconductor industries.",
+    "url": "https://www.nano-c.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Nano-C was founded on a simple but profound insight: that the carbon atom, properly controlled, could change the world. More than two decades later, that insight is becoming reality, and we have expanded these insights beyond carbon — nowhere is that more evident than in the next generation of photovoltaic devices, semiconductor manufacturing, and high-efficiency batteries .",
+    "url": "https://www.nano-c.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "When I look at what our interlayer materials have enabled, the efficiency records, the stability benchmarks, the collaborations with leading institutions across multiple continents, I am proud of what this team has built. And I am more energized than ever about what comes next.",
+    "url": "https://www.nano-c.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Viktor Vejins President & CEO, Nano-C",
+    "url": "https://www.nano-c.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Today, Nano-C operates from its facility in Westwood, Massachusetts, with a growing portfolio of products, patents, knowhow, and manufacturing assets. We are proud to be an",
+    "url": "https://www.nano-c.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "High Carbon, Solution-Processable Materials for Advanced Lithography",
+    "url": "https://www.nano-c.com/semi",
+    "pass": 3
+   },
+   {
+    "quote": "particularly for multilayer etch processes. Nano-C’s ultra-high carbon content and minimal hydrogen presence provide superior etch resistance, reduce feature distortion, and enhance thermal stability, eliminating common issues seen with conventional SoCs. These unique properties make fullerene SoCs ideal for enabling the next generation of high-precision, high-performance semiconductor devices.",
+    "url": "https://www.nano-c.com/semi",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced Spin-On Carbon (SOC) hardmasks and underlayers are critical for enabling sub-7nm, high-NA EUV lithography. These materials must deliver exceptional etch resistance, precise film uniformity, and high-temperature stability to facilitate advanced 3D device scaling.",
+    "url": "https://www.nano-c.com/semi",
+    "pass": 3
+   },
+   {
+    "quote": "Nano-C's LiquidCarbon formulations deliver CVD-level carbon loading in a solution-processable ink, purpose-built for advanced lithography hardmask applications.",
+    "url": "https://www.nano-c.com/semi",
+    "pass": 3
+   },
+   {
+    "quote": "Nano-C Enables Scalable Device Fabrication and Improved Reproducibility with Slot-die Coater — infinityPV",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "Nano-C Enables Scalable Device Fabrication and Improved Reproducibility with Slot-die Coater",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "“Key takeaways from my side are simplicity of use, excellent reproducibility, different coating and drying options, it is a well-crafted and designed piece of equipment for our R&D needs.”",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "wanted to complement its traditional spin coating process with a scalable deposition method that better reflects how commercial devices are produced.",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "wanted to fabricate internal reference devices using slot-die coating to better represent industrial processing. The goal was to validate material performance using a scalable deposition technique while maintaining high device quality, reproducibility, and an efficient laboratory workflow.",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "The company therefore looked for a compact, easy-to-use coating system that could be quickly integrated into its R&D activities without requiring extensive training or setup.",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "because it combined a compact footprint with simple operation and precise process control. According to Dr. Paul Brookes, Director of Device Fabrication and Testing, the system was operational within approximately ten minutes of unpacking and required very little training to begin producing results.",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "The team found it easy to switch between coating methods, adjust process parameters, and program the integrated syringe pump. Rather than operating the system through a computer, they chose to use the touchscreen interface because of its simplicity, while appreciating the option for PC control if needed.",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "produced slot-die coated devices with performance comparable to their spin-coated references. Within the second week, the team observed improved efficiency and reproducibility, with slot-die coated devices routinely outperforming their spin-coated counterparts.",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "Regarding fabricated devices and the performance of end devices verses our spin coated devices, we were able to produce comparable results within a few days of optimization. In fact, within the second week of working with the tool our device efficiency and reproducibility have increased, and we routinely see improved performance over our spin coated devices.",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "I can thoroughly recommend the infinityPV Slot-die coater system, key takeaways from my side are simplicity of use, excellent reproducibility, different coating and drying options, it is a well-crafted and designed piece of equipment for our R&D needs.",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "Qurie Uses infinityPV Laboratory Roll-to-Roll Coater for Electrocaloric Material Prototyping",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "Discover why Qurie selected infinityPV's Laboratory Roll-to-Roll Coater for electrocaloric material prototyping after evaluating suppliers across Europe and Asia.",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "Discover how the Technical University of Denmark used slot-die coating to develop reproducible pharmaceutical thin films for drug delivery with precision, scalability, and control.",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "Learn how Nano-C use the Slot-die Coater to produce high-quality reference devices, validate advanced materials, and bridge laboratory research with scalable manufacturing.",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "April 22, 2026",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "High-Quality Perovskite Solar Modules Produced Using Roll-to-Roll Coating Technology at Halocell Energy",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "Halocell Energy uses R2R equipment to validate and optimize perovskite solar coating processes at lab scale, enabling faster development, improved performance, and scalable low-cost photovoltaic manufacturing.",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "The infinityPV slot-die heads offer unparalleled performance across various materials and size. Available in PEEK, Stainless and Titanium in standard widths of 40 mm, 65 mm, 115 mm, 165 mm, 195 mm and 305 mm.",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "Slot-die Coater Pro Platform",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "coating area, the Slot-die Coater Pro is a compact solution for laboratory-scale coating. Its modular platform offers reliable coating performance and flexible configuration options, allowing researchers to adapt the system to their specific coating and printing requirements.",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "With a 100 × 270 mm coating area, the Slot-die Coater Mini is a compact and lightweight solution for laboratory-scale coating. It combines straightforward operation with precise positioning and consistent coating performance, providing a practical setup for small-scale thin-film experiments.",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "With micrometer screws and a digital display, the Air Knife Pro allows for fine-tuning the air knife position, giving you reliable control that’s ideal for applications requiring consistent, repeatable results.",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "The simple flexographic roller system can be used for printing many types of materials when preparing single devices among others the back silver for inverted geometry device.",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "Upgrade from the standard hot plate to the heated vacuum chuck, capable of reaching up to 100 °C. This advanced feature provides precise workholding for thin foils and substrates, minimizing deformation during coating and printing.",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "Through its patented products and processes, and its distinct competencies in the chemistry of these materials, Nano-C is enabling a revolution in device design, manufacture and performance, and it is committed to their responsible development and use.",
+    "url": "https://prospeo.io/c/nano-c-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/nano-c-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Nano-C has approximately",
+    "url": "https://prospeo.io/c/nano-c-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/nano-c-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/nano-c-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/nano-c-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Nano-C 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/56447-02",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of advanced materials designed to improve performance and manufacturability across solar energy, energy storage, and semiconductor technologies.",
+    "url": "https://pitchbook.com/profiles/company/56447-02",
+    "pass": 3
+   },
+   {
+    "quote": "2ndary - Private",
+    "url": "https://pitchbook.com/profiles/company/56447-02",
+    "pass": 3
+   },
+   {
+    "quote": "Privately Held (backing)",
+    "url": "https://pitchbook.com/profiles/company/56447-02",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/56447-02",
+    "pass": 3
+   },
+   {
+    "quote": "15. Secondary Transaction - Private",
+    "url": "https://pitchbook.com/profiles/company/56447-02",
+    "pass": 3
+   },
+   {
+    "quote": "15-Apr-2020",
+    "url": "https://pitchbook.com/profiles/company/56447-02",
+    "pass": 3
+   },
+   {
+    "quote": "17-Apr-2018",
+    "url": "https://pitchbook.com/profiles/company/56447-02",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/56447-02",
+    "pass": 3
+   },
+   {
+    "quote": "Calculated using Exit Type probabilities, the company’s stage, and PitchBook’s historical returns data.",
+    "url": "https://pitchbook.com/profiles/company/56447-02",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of advanced materials designed to improve performance and manufacturability across solar energy, energy storag",
+    "url": "https://pitchbook.com/profiles/company/56447-02",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/56447-02",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Nano-C was founded on a simple but profound insight: that the carbon atom, properly controlled, could change the world. More than two decades later, that insight is becoming reality, and we have expanded these insights beyond carbon — nowhere is that more evident than in the next generation of photovoltaic devices, semiconductor manufacturing, and high-efficiency batteries .",
+    "url": "https://www.nano-c.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Today, Nano-C operates from its facility in Westwood, Massachusetts, with a growing portfolio of products, patents, knowhow, and manufacturing assets. We are proud to be an",
+    "url": "https://www.nano-c.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Semiconductor Manufacturing — Nano-C - Engineered Materials for High Performance",
+    "url": "https://www.nano-c.com/semi",
+    "pass": 3
+   },
+   {
+    "quote": "Semiconductor Manufacturing",
+    "url": "https://www.nano-c.com/semi",
+    "pass": 3
+   },
+   {
+    "quote": "advanced semiconductor manufacturing,",
+    "url": "https://www.nano-c.com/semi",
+    "pass": 3
+   },
+   {
+    "quote": "Nano-C's large portfolio of High Carbon Formulations are ideally suited to address the next generation challenges for semiconductor manufacturing.",
+    "url": "https://www.nano-c.com/semi",
+    "pass": 3
+   },
+   {
+    "quote": "To demonstrate that these materials perform under manufacturing-relevant conditions,",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "wanted to fabricate internal reference devices using slot-die coating to better represent industrial processing. The goal was to validate material performance using a scalable deposition technique while maintaining high device quality, reproducibility, and an efficient laboratory workflow.",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "Discover how SOLiTHOR develops high-energy-density solid-state batteries and optimizes the manufacturing of composite cathodes and solid composite electrolytes using the InfinityPV Laboratory Roll-to-Roll Coater.",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "Learn how Nano-C use the Slot-die Coater to produce high-quality reference devices, validate advanced materials, and bridge laboratory research with scalable manufacturing.",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "Halocell Energy uses R2R equipment to validate and optimize perovskite solar coating processes at lab scale, enabling faster development, improved performance, and scalable low-cost photovoltaic manufacturing.",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "We Are Trusted by the World’s Top Scientists",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "We are a Danish company that push the boundaries of what’s possible in printed and flexible electronics. Driven by innovation and a commitment to sustainability, we design and manufacture state-of-the-art laboratory equipment for slot-die coating and roll-to-roll processing that bridges the gap between research and industrial-scale production.",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "Chemical Manufacturing",
+    "url": "https://prospeo.io/c/nano-c-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced Manufacturing",
+    "url": "https://pitchbook.com/profiles/company/56447-02",
+    "pass": 3
+   },
+   {
+    "quote": "Additional financial insights in the Manufacturing industry",
+    "url": "https://www.zoominfo.com/financial/nano-c/50987898",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Nano-C - Engineered Materials for High Performance — Nano-C offers engineered high-performance materials for solar, semiconductor, and battery applications, including nanostructured carbon-based solutions.",
+    "url": "https://www.nano-c.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Semiconductor Manufacturing — Nano-C - Engineered Materials ... — Nano-C’s ultra-high carbon content and minimal hydrogen presence provide superior etch resistance, reduce feature distortion, and enhance thermal stability, eliminating common issues seen with conventional SoCs.",
+    "url": "https://www.nano-c.com/semi",
+    "pass": 3
+   },
+   {
+    "quote": "Nano-C - Engineered Materials for High Performance — Nano-C is an ISO 9001 certified company. Nano-C offers engineered high-performance materials for solar, semiconductor, and battery applications, including nanostructured carbon-based solutions.",
+    "url": "https://www.nano-c.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Nano-C Enables Scalable Device Fabrication and Improved ... — Jun 30, 2026 · Learn how Nano-C use the Slot-die Coater to produce high-quality reference devices, validate advanced materials, and bridge laboratory research with scalable manufacturing.",
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "pass": 3
+   },
+   {
+    "quote": "About Us — Nano-C - Engineered Materials for High Performance — To that core, Nano-C has added a range of novel specialty materials and chemicals that combine to meet the precise and evolving demands of partners across solar energy, semiconductor manufacturing, displays, and electronics.",
+    "url": "https://www.nano-c.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "Nano-C Revenue, Funding & Valuation - prospeo.io — Nano-C is a leading innovator in the chemistry of nanostructured carbon, including fullerenes, nanotubes (CNT), and their chemical derivatives. These materials are critical elements in emerging high-value applications in the electronics and energy markets.",
+    "url": "https://prospeo.io/c/nano-c-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Nano-C – Performance Metrics & Competitor Intelligence – 2026 — Each of Nano-C's 27 employees contributes approximately $555.6K to total revenue. With 25 years in business, Nano-C brings significant industry experience. When was Nano-C founded? How much revenue does Nano-C generate? How much funding has Nano-C raised? Nano-C has raised a total of $80M in funding. How many employees does Nano-C hav",
+    "url": "https://compworth.com/company/nano-c",
+    "pass": 3
+   },
+   {
+    "quote": "Nano-C 2026 Company Profile: Valuation, Funding & Investors ...Nano-C Funding: How Much Did They Raise & Key InvestorsNano C — Company Profile | The Company CheckAnnual Revenue, Growth & Competitor Analysis Report for Nano ...Nano C - 2026 Company Profile, Team, Funding & Competitors ... — Information on valuation, funding, cap tables, investors, and executives for Nano-C. Use the PitchBook Platfo",
+    "url": "https://pitchbook.com/profiles/company/56447-02",
+    "pass": 3
+   },
+   {
+    "quote": "Nano-C Funding: How Much Did They Raise & Key Investors — Discover Nano-C's funding history, total raised, key investors, and what's next for growth.",
+    "url": "https://www.zoominfo.com/financial/nano-c/50987898",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Nano-C Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/nano-c-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Nano-C",
+    "url": "https://prospeo.io/c/nano-c-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/nano-c-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/nano-c-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/nano-c-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Nano-C?",
+    "url": "https://prospeo.io/c/nano-c-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Nano-C generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/nano-c-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/nano-c-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/nano-c-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Nano-C have?",
+    "url": "https://prospeo.io/c/nano-c-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/nano-c-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/56447-02",
+    "pass": 3
+   },
+   {
+    "quote": "Nano-C has 35 total employees.",
+    "url": "https://pitchbook.com/profiles/company/56447-02",
+    "pass": 3
+   },
+   {
+    "quote": "What is Nano-C’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/56447-02",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Nano-C is",
+    "url": "https://pitchbook.com/profiles/company/56447-02",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/nano-c-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/56447-02",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Nagoya, Japan",
+    "url": "https://pitchbook.com/profiles/company/56447-02",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Nano-C, Inc. | LinkedIn Founded in 2001 and headquartered in Westwood, Massachusetts, Nano-C is a leading developer of nanostructured carbon, electronic materials, and specialty chemicals.",
+    "url": "https://www.linkedin.com/company/nano-c-inc/",
+    "pass": 3
+   },
+   {
+    "quote": "Nano C - -- | LinkedInNano C. - Delhi, India | Professional Profile | LinkedInGabriel Haddad - Product and formulation engineer at Nano-C ...nano c - Microsoft | LinkedInHenning Richter - VP, Research and Development at Nano-C, Inc ...Nano C? Jobs in United States (11,000+ Open Roles) | LinkedIn -- · Experience: NANOCA$H · Location: 11237 · 1 connection on LinkedIn. View Nano C’s profile on Linked",
+    "url": "https://www.linkedin.com/in/nano-c-70b06727a",
+    "pass": 3
+   },
+   {
+    "quote": "Gabriel Haddad - Product and formulation engineer at Nano-C ...nano c - Microsoft | LinkedInHenning Richter - VP, Research and Development at Nano-C, Inc ...Nano C? Jobs in United States (11,000+ Open Roles) | LinkedIn Product and formulation engineer at Nano-C · Experience: Nano-C, Inc. · Education: Imperial College London · Location: London · 500+ connections on LinkedIn. View Gabriel Haddad’s p",
+    "url": "https://uk.linkedin.com/in/gabriel-haddad-6102b9193",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.nano-c.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nano-c.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nano-c.com/about",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.nano-c.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nano-c.com/semi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.natumedica.jp/shopdetail/000000000377/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sikagisi-no-tobira.com/articles/sprintray-nano-regional-availability-20261015.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E8%8A%AF%E5%9B%BD%E9%9A%9B%E9%9B%86%E6%88%90%E9%9B%BB%E8%B7%AF%E8%A3%BD%E9%80%A0",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thermofisher.com/us/en/home/about-us/profile.html",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.postation.jp/chip/naura-technology",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nano-c.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nanojapan.co/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nano-c.com/semi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nanojapan.co/collections/all",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nano-c.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nano-purification.com/en-us/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nano-c.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nanosystems.com/become-partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fatbit.com/join-our-partnership-program.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fatbit.com/partner-program-engagement-models.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/nano-c-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/nano-c",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/56447-02",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.zoominfo.com/financial/nano-c/50987898",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/nano-c-inc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/nano-c-70b06727a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/gabriel-haddad-6102b9193",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Nano-C 日本 導入",
+   "results": [
+    "https://www.nano-c.com/",
+    "https://www.nano-c.com/semi",
+    "https://www.natumedica.jp/shopdetail/000000000377/",
+    "https://sikagisi-no-tobira.com/articles/sprintray-nano-regional-availability-20261015.html",
+    "https://www.nipponseika-cosme.com/products/nanorepair-c",
+    "https://roms.inc/product/ec-logistics/nano-stream",
+    "https://www.meti.go.jp/meti_lib/report/2024FY/000092.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nano-C 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/中芯国際集成電路製造",
+    "https://www.thermofisher.com/jp/ja/home/about-us/profile.html",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.postation.jp/chip/naura-technology",
+    "https://www.nacoo.com/corporate/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.aon.com/japan/company-overview"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nano-C Japan",
+   "results": [
+    "https://www.nano-c.com/",
+    "https://nanojapan.co/",
+    "https://www.nano-c.com/semi",
+    "https://nanojapan.co/collections/all",
+    "https://nano-japan.com/",
+    "https://nanojapan.online/collections/frontpage",
+    "http://www.japan-nano.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nano-C manufacturing customer case study",
+   "results": [
+    "https://www.nano-c.com/",
+    "https://www.infinitypv.com/case-study/nano-c-enables-scalable-device-fabrication-and-improved-reproducibility-with-slot-die-coater",
+    "https://www.nano-purification.com/en-us/resources/case-studies",
+    "https://www.nano-c.com/about",
+    "https://www.nano-purification.com/en-uk/resources/case-studies",
+    "https://www.nano-ops.net/case-studies",
+    "https://www.casestudies.com/company/nano"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nano-C white label OR reseller OR partner program",
+   "results": [
+    "https://www.nanosystems.com/become-partner/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.fatbit.com/join-our-partnership-program.html",
+    "https://www.fatbit.com/partner-program-engagement-models.html",
+    "https://partners.cloud.google.com/",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://botpenguin.com/blogs/white-label-reseller-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nano-C founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/nano-c-revenue",
+    "https://compworth.com/company/nano-c",
+    "https://pitchbook.com/profiles/company/56447-02",
+    "https://www.zoominfo.com/financial/nano-c/50987898",
+    "https://www.thecompanycheck.com/company/b/nano-c/cxhzetmq4c8p144um",
+    "https://incfact.com/company/nanoc-westwood-ma/",
+    "https://tracxn.com/d/companies/nanoc/__jh5xyYToQAEDakU6f_-z27Vj6l8SklqeNeRv_4BVS0w"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Nano-C",
+   "results": [
+    "https://note.com/nano_lab2023/n/n14c69d1a9b1f",
+    "https://note.com/sigmo77/n/n3d217f372895?hl=en",
+    "https://note.com/foil_charm/n/n32d736033e97?hl=en",
+    "https://note.com/r2c3/n/nc9f4e4b87051?hl=en",
+    "https://note.com/muramitsu/n/nc320b50a71c4",
+    "https://note.com/muramitsu/n/n0eea6eb0714a",
+    "https://note.com/nano_hana7/n/n6df6c7c9e6eb?hl=en"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Nano-C",
+   "results": [
+    "https://x.com/A_nano_C",
+    "https://x.com/nano_c10",
+    "https://x.com/nano",
+    "https://x.com/nano_na8c",
+    "https://x.com/nanamilksims",
+    "https://x.com/Dstudio_ai",
+    "https://x.com/8_nano_c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Nano-C",
+   "results": [
+    "https://www.linkedin.com/company/nano-c-inc/",
+    "https://www.linkedin.com/in/nano-c-70b06727a",
+    "https://in.linkedin.com/in/nano-c-727ba1384",
+    "https://uk.linkedin.com/in/gabriel-haddad-6102b9193",
+    "https://www.linkedin.com/in/nano-c-3809013b4",
+    "https://www.linkedin.com/in/henning-richter-9248b55",
+    "https://www.linkedin.com/jobs/nano-c?-jobs"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Nano-C",
+   "results": [
+    "https://www.facebook.com/p/Mariano-Nano-C-Tangson-61566389819380/",
+    "https://www.facebook.com/NANOCHUGE/",
+    "https://business.facebook.com/groups/canterburyresidents/",
+    "https://www.facebook.com/NanoMouscron/",
+    "https://www.facebook.com/kogarashifilmsparanaquecity/",
+    "https://l.facebook.com/marketplace/106209802743565/usb-adapters/",
+    "https://www.facebook.com/impressivebrows/videos/which-brow-type-is-right-for-you-swipe-through-6-real-client-results-nano-nano-c/1143705301535149/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nano-C note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.nano-c.com/",
+    "https://www.nano-c.com/about",
+    "https://kigyo-scope.jp/company/4571/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://jp.linkedin.com/in/shiro-akinaga-6914a8256",
+    "https://jp.linkedin.com/company/nano-c-inc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nano-C X 投稿",
+   "results": [
+    "https://www.nano-c.com/",
+    "https://www.worldscientific.com/page/nano/submission-guidelines",
+    "https://pubs.acs.org/nalefd/pages/info-for-authors",
+    "https://manusights.com/zh/journals/acs-nano",
+    "https://pubs.acs.org/journal/ancac3",
+    "https://zhuanlan.zhihu.com/p/1984190024472872189",
+    "https://researcher-resources.acs.org/publish/author_guidelines?coden=ancac3"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部27頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部27頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部27頁・検索12回）"
+ }
+}

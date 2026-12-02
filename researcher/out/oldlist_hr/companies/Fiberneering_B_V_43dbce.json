@@ -1,0 +1,327 @@
+{
+ "name": "Fiberneering B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜POLYMER_AM｜未接触",
+ "researched_at": "2026-12-02T03:03:09.017414+00:00",
+ "official_url": "https://www.fiberneering.com/en/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Fiberneering | Groots in 3D Printing",
+    "url": "https://www.fiberneering.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Most3DPrint",
+    "url": "https://www.fiberneering.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Benieuwd naar Most3DPrint? Je wordt automatisch doorgestuurd. Gebeurt dat niet vanzelf?",
+    "url": "https://www.fiberneering.com/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.fiberneering.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jp.linkedin.com/company/fiberneering",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.idtechex.com/portal.v2/pages/company-profile.ja.asp?articleid=17938&portaltopicid=142&prev=true",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jabra.com/ja-jp/where-to-buy/authorized-distributors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/ja-JP/contact-us/CompanyInfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://starlink.com/jp/support/article/9b7746f8-e2ee-0fd4-7ffb-3bbe0ab35cbc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/fiberneering",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.casestudies.com/customer/fiberneering",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/materialise/case-study/how-fiberneering-reduced-their-data-and-build-preparation-time-by-90",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://novelt.com/en/cases/204/fiberneering",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ribboncommunications.com/partners/partner-reseller-locator",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bidscube.com/blog/how-to-choose-white-label-reseller-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wolterskluwer.com/en/solutions/bizfilings/partner-with-us/reseller",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/fiberneering/359365378",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/fiberneering/__2il0j8Zj_wtsHjeSxISGWSxLFA94QF-_j_JnZr-oAsA",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://rocketreach.co/fiberneering-profile_b44d9417fd1b14ae",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/fiberneering",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Fiberneering B.V. 日本 導入",
+   "results": [
+    "https://www.fiberneering.com/en/",
+    "https://www.fiberneering.com/en/3d-print-service/",
+    "https://jp.linkedin.com/company/fiberneering",
+    "https://www.idtechex.com/portal.v2/pages/company-profile.ja.asp?articleid=17938&portaltopicid=142&prev=true",
+    "https://www.idtechex.com/tw/timeline/fiberneering/c128178",
+    "https://jp.linkedin.com/pulse/特殊石英光ファイバーの日本メーカー2026年版-sterna-metrics-wl8ze",
+    "https://www.forbo.com/flooring/ja-jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Fiberneering B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jabra.com/ja-jp/where-to-buy/authorized-distributors",
+    "https://www.smith-nephew.com/ja-JP/contact-us/CompanyInfo",
+    "https://starlink.com/jp/support/article/9b7746f8-e2ee-0fd4-7ffb-3bbe0ab35cbc",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.ieiworld.com/en/about/worldwide-offices.php",
+    "https://www.dsm-firmenich.com/ja-jp/home.html",
+    "https://www.databricks.com/jp/company/contact/office-locations"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Fiberneering B.V. Japan",
+   "results": [
+    "https://jp.linkedin.com/company/fiberneering",
+    "https://www.fiberneering.com/",
+    "https://www.fiberneering.com/en/building-composites-in-new-ways/",
+    "https://www.fiberneering.com/en/3d-printing-for-architecture/",
+    "https://www.fiberneering.com/en/",
+    "https://www.fiberneering.com/en/contact-us/",
+    "https://www.fiberneering.com/en/3d-print-service/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Fiberneering B.V. manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/customer/fiberneering",
+    "https://www.fiberneering.com/en/",
+    "https://www.casestudies.com/company/materialise/case-study/how-fiberneering-reduced-their-data-and-build-preparation-time-by-90",
+    "https://novelt.com/en/cases/204/fiberneering",
+    "https://www.materialise.com/en/inspiration/cases/fiberneering-data-build-prep-time",
+    "https://www.fiberneering.com/en/3d-printing-for-architecture/",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/fiberneering-data-build-prep-time.pdf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Fiberneering B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://ribboncommunications.com/partners/partner-reseller-locator",
+    "https://bidscube.com/blog/how-to-choose-white-label-reseller-program/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.wolterskluwer.com/en/solutions/bizfilings/partner-with-us/reseller",
+    "https://www.loftware.com/partners/channel-partner-program",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://scrupp.com/white-label-vs-reseller"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Fiberneering B.V. founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/fiberneering/359365378",
+    "https://tracxn.com/d/companies/fiberneering/__2il0j8Zj_wtsHjeSxISGWSxLFA94QF-_j_JnZr-oAsA",
+    "https://rocketreach.co/fiberneering-profile_b44d9417fd1b14ae",
+    "https://www.crunchbase.com/organization/fiberneering",
+    "https://app.dealroom.co/companies/fiberneering",
+    "https://www.cbinsights.com/company/fiberneering",
+    "https://www.cbinsights.com/company/fiberneering/financials"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Fiberneering B.V.",
+   "results": [
+    "https://note.com/tag/クレイフェイス",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/taida_reizi/n/ncf7255a9db72",
+    "https://note.com/taida_reizi/n/nce434b91bd49",
+    "https://note.com/tiyu/n/nf9fff74208ab"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Fiberneering B.V.",
+   "results": [
+    "https://x.com/Fiberneering",
+    "https://x.com/Fiberneering/status/1045017072231731200",
+    "https://x.com/ZwincNL/status/1276421902844735488",
+    "https://x.com/",
+    "https://x.com/MeijerMedia",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/Didiss_15/status/2105919191639380435"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Fiberneering B.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Fiberneering B.V.",
+   "results": [
+    "https://www.facebook.com/fiberneering/",
+    "https://www.facebook.com/people/Fiberneering-3D-Printing/100063871849741/",
+    "https://www.facebook.com/Fiberneering-1043015035731989/",
+    "https://www.facebook.com/fiberneering/photos/1234998426530729/",
+    "https://www.facebook.com/fiberneering/posts/1235001733197065/",
+    "https://www.facebook.com/100063464529999/",
+    "https://www.facebook.com/cmmagazine/posts/fiberneering-aims-to-limit-costs-and-make-composites-production-more-effective-w/10157767399250349/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Fiberneering B.V. note 社長",
+   "results": [
+    "https://www.fiberneering.com/en/",
+    "https://www.f6s.com/member/jasperbouwmeester",
+    "https://www.fiberneering.com/en/contact-us/",
+    "https://www.cbinsights.com/company/fiberneering/people",
+    "https://rocketreach.co/fiberneering-management_b44d9417fd1b14ae",
+    "https://contactout.com/Jasper-Bouwmeester-84245754",
+    "https://www.linkedin.com/posts/jasperbouwmeester_fiberneering-wordt-onderdeel-van-koninklijke-activity-7326240315999203328-aSo8"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Fiberneering B.V. X 投稿",
+   "results": [
+    "https://x.com/Fiberneering",
+    "https://www.fiberneering.com/en/",
+    "https://www.fiberneering.com/",
+    "https://www.instagram.com/fiberneering/",
+    "https://www.fiberneering.com/en/3d-print-service/",
+    "https://www.fiberneering.com/en/contact-us/",
+    "https://x.com/ZwincNL/status/1276421902844735488"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）"
+ }
+}

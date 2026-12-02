@@ -1,0 +1,431 @@
+{
+ "name": "有鍵有限公司",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon Composite/CFRP｜未接触",
+ "researched_at": "2026-12-02T02:56:06.271565+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "有鍵有限公司 - 公司登記查詢中心 — 有鍵有限公司 UNICHEM INTERNATIONAL CORPORATION 統編:34361278,地址:臺北市松山區復興北路431號4樓",
+    "url": "https://www.findcompany.com.tw/有鍵有限公司",
+    "pass": 3
+   },
+   {
+    "quote": "有鍵有限公司-台灣公司網 - 台灣新聞網 — 有鍵有限公司(UNICHEM INTERNATIONAL CORPORATION),統編:34361278,電話:02-27131542,傳真:02-27161139,公司所在地:臺北市松山區復興北路431號4樓,代表人姓名:金彥英,董監事:金彥英,設立日期:070年07月25日",
+    "url": "https://www.twincn.com/item.aspx?no=34361278",
+    "pass": 3
+   },
+   {
+    "quote": "有鍵有限公司 - alltwcompany.com — 有鍵有限公司位於台北市松山區，營業登記地址:台北市松山區復興北路431號4樓，有鍵有限公司的統一編號:34361278，營業稅籍分類屬於其他食品批發，有鍵有限公司的負責人是金彥英，資本額:5,000,000元，商業司營業登記狀態:核准設立",
+    "url": "https://alltwcompany.com/nd-C-34361278-有鍵有限公司.html",
+    "pass": 3
+   },
+   {
+    "quote": "有鍵有限公司 · 金彥英 · 臺北市松山區復興北路431號 — 有鍵有限公司 統一編號為 34361278. 代表負責人為 金彥英. 所在地為臺北市松山區復興北路431號。",
+    "url": "https://opengovtw.com/ban/34361278",
+    "pass": 3
+   },
+   {
+    "quote": "有鍵有限公司 - 黃頁任意門 — 有鍵有限公司,統編:34361278,地址:台北市松山區復興北路431號4樓,負責人:金彥英,電話:02-27131543,設立日期:1981-07-25,變更日期:2021-10-14,公司狀態:核准設立,營業項目:菸酒批發業,食品什貨批發業,化學原料批發業,菸酒零售業,國際貿易業",
+    "url": "https://twypage.com/sd-175686-C-台北-有鍵有限公司.html",
+    "pass": 3
+   },
+   {
+    "quote": "有鍵有限公司 · 金彥英 · 臺北市松山區復興北路431號有鍵有限公司 (33項情報)-台灣公司情報網有鍵有限公司 統一編號：34361278 | 公司資訊網 — 有鍵有限公司 統一編號為 34361278. 代表負責人為 金彥英. 所在地為臺北市松山區復興北路431號。 有鍵有限公司,統一編號:34361278,電話:02-27131542,傳真:02-27161139,公司所在地:臺北市松山區復興北路431號4樓,代表人姓名:金彥英,代表法人(1),OpenData(17) 稅籍資料 統一編號 34361278 營業狀況 營業中 營業名稱 有鍵有限公司 營業登記地址 臺北市松山區復興北路431號4樓 資本額 (元) 5,000,000 組織種類 有限公司 設立日期 1983-04-20 使用統一發票 有使用 登記營業項目 454999 未分類其他食品批發 464211 電子器材、電子設",
+    "url": "https://opengovtw.com/ban/34361278",
+    "pass": 3
+   },
+   {
+    "quote": "有鍵有限公司 · 金彥英 · 臺北市松山區復興北路431號OneKey - 2026 Company Profile, Team, Funding & Competitors ...The INKEY List - 2026 Company Profile, Team, Funding ... - TracxnCompany Revenue Lookup | Search Any Company's Revenuefounded – Overview – Funding, Revenue & Growth – 2026Akzo Nobel - 2026 Company Profile, Funding & Investors | The ... — 有鍵有限公司 統一編號為 34361278. 代表負責人為 金彥英. 所在地為臺北市松山區復興北路431號。 Jun 12, 2026 · O",
+    "url": "https://opengovtw.com/ban/34361278",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.findcompany.com.tw/%E6%9C%89%E9%8D%B5%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.twincn.com/item.aspx?no=34361278",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alltwcompany.com/nd-C-34361278-%E6%9C%89%E9%8D%B5%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://opengovtw.com/ban/34361278",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nokia.com/ja_jp/about-us/data/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://context.reverso.net/%E7%BF%BB%E8%A8%B3/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%8B%B1%E8%AA%9E/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.findcompany.com.tw/%E6%9C%89%E9%8D%B5%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.twincn.com/item.aspx?no=34361278",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alltwcompany.com/nd-C-34361278-%E6%9C%89%E9%8D%B5%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://twypage.com/sd-175686-C-%E5%8F%B0%E5%8C%97-%E6%9C%89%E9%8D%B5%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mckinsey.com/about-us/case-studies",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.infor.com/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.samsung.com/us/business/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/replika.ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://opengovtw.com/ban/34361278",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/onekey/__Ho4jPpp6V9txd5UY4y0-EOmZUaEQj9lVCqjCkMwkUO4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tracxn.com/d/companies/the-inkey-list/__lylou6im1ENQnOJYmfksRbHOZN9Zndy2IHXVIhtdWdc",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "有鍵有限公司",
+   "results": [
+    "https://ja.wikipedia.org/wiki/有限公司",
+    "https://www.findcompany.com.tw/有鍵有限公司",
+    "https://www.twincn.com/item.aspx?no=34361278",
+    "https://alltwcompany.com/nd-C-34361278-有鍵有限公司.html",
+    "https://twypage.com/sd-175686-C-台北-有鍵有限公司.html",
+    "https://company.5432.tw/?q=34361278",
+    "https://www.twfile.com/item.aspx?no=34361278",
+    "https://opengovtw.com/ban/34361278"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "株式会社有鍵有限公司",
+   "results": [
+    "https://www.twincn.com/item.aspx?no=34361278",
+    "https://www.findcompany.com.tw/index.php/有鍵有限公司",
+    "https://alltwcompany.com/nd-C-34361278-有鍵有限公司.html",
+    "https://opengovtw.com/ban/34361278",
+    "https://twypage.com/sd-175686-C-台北-有鍵有限公司.html",
+    "https://mygov.tw/company/34361278",
+    "https://lawplayer.com/company/34361278"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "有鍵有限公司 株式会社",
+   "results": [
+    "https://www.findcompany.com.tw/index.php/有鍵有限公司",
+    "https://www.twincn.com/item.aspx?no=34361278",
+    "https://mygov.tw/company/34361278",
+    "https://alltwcompany.com/nd-C-34361278-有鍵有限公司.html",
+    "https://twypage.com/sd-175686-C-台北-有鍵有限公司.html",
+    "https://www.twfile.com/item.aspx?no=34361278",
+    "https://opengovtw.com/ban/34361278"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "有鍵有限公司 日本 導入",
+   "results": [
+    "https://www.findcompany.com.tw/有鍵有限公司",
+    "https://www.twincn.com/item.aspx?no=34361278",
+    "https://alltwcompany.com/nd-C-34361278-有鍵有限公司.html",
+    "https://opengovtw.com/ban/34361278",
+    "https://www.knews.com.tw/news/8656EB5A70951C8B970855272BD343ED",
+    "https://note.com/a305/n/n38977c30f07d",
+    "https://findbiz.nat.gov.tw/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "有鍵有限公司 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.nokia.com/ja_jp/about-us/data/",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "有鍵有限公司 Japan",
+   "results": [
+    "https://www.findcompany.com.tw/有鍵有限公司",
+    "https://www.twincn.com/item.aspx?no=34361278",
+    "https://alltwcompany.com/nd-C-34361278-有鍵有限公司.html",
+    "https://twypage.com/sd-175686-C-台北-有鍵有限公司.html",
+    "https://opengovtw.com/ban/34361278",
+    "https://www.twfile.com/item.aspx?no=34361278",
+    "https://tw-company.info/company/34361278"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "有鍵有限公司 manufacturing customer case study",
+   "results": [
+    "https://www.mckinsey.com/about-us/case-studies",
+    "https://www.casestudies.com/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.infor.com/customer-stories",
+    "https://www.checkpoint.com/downloads/customer-stories/manufacturing-case-study.pdf",
+    "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "https://www.acumatica.com/success-stories/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "有鍵有限公司 white label OR reseller OR partner program",
+   "results": [
+    "https://www.servicenow.com/partners.html",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.samsung.com/us/business/partners/",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.canva.com/partners/reseller/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "有鍵有限公司 founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/replika.ai",
+    "https://opengovtw.com/ban/34361278",
+    "https://tracxn.com/d/companies/onekey/__Ho4jPpp6V9txd5UY4y0-EOmZUaEQj9lVCqjCkMwkUO4",
+    "https://tracxn.com/d/companies/the-inkey-list/__lylou6im1ENQnOJYmfksRbHOZN9Zndy2IHXVIhtdWdc",
+    "https://companydata.com/company-revenue-lookup/",
+    "https://compworth.com/company/founded",
+    "https://www.thecompanycheck.com/company/b/akzo-nobel/duk1hq51ol1t8rlpk"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 有鍵有限公司",
+   "results": [
+    "https://note.com/tag/クレイフェイス",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://tales.note.com/top/mystery",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/mu_note07/n/n1be06024dc95",
+    "https://note.com/yoneyan_ss/n/n745f1f64a5d7"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 有鍵有限公司",
+   "results": [
+    "https://x.com/",
+    "https://about.x.com/en",
+    "https://x.com/keyboardwah/status/2064660903996555280",
+    "https://x.com/LeeAnZelo",
+    "https://x.com/Yuzumi_Neon/status/2042540555373285687",
+    "https://x.com/fishisntbig",
+    "https://x.com/ChiefGroup_HK/status/2127757311871766559"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 有鍵有限公司",
+   "results": [
+    "https://tw.linkedin.com/in/燕姬-陳-1999aa214",
+    "https://tw.linkedin.com/in/燕姬-陳-b084a9b4",
+    "https://www.linkedin.com/login/",
+    "https://www.linkedin.com/",
+    "https://in.linkedin.com/company/jiahsin",
+    "https://cn.linkedin.com/posts/燕姬-陳-b084a9b4_億鍵有限公司為專業印刷廠專營項目為各式貼紙自粘性貼紙布標吊牌燙金信封-activity-6635683320044843008-aZ85",
+    "https://cn.linkedin.com/pulse/大家好-我是員林人-專業貼紙印刷-如大家有需要印刷貼紙-敬請各位多多支持-燕姬-陳"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 有鍵有限公司",
+   "results": [
+    "https://www.facebook.com/anita.a57/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/tony8757tw/",
+    "https://www.facebook.com/profile.php/?id=100064182395099",
+    "https://business.facebook.com/groups/375848033866916/",
+    "https://www.facebook.com/p/能通包裝材料行億鍵有限公司-100064182395099/",
+    "https://www.facebook.com/耀鍵實業有限公司-345086802177345/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "有鍵有限公司 note 社長",
+   "results": [
+    "https://www.twincn.com/item.aspx?no=34361278",
+    "https://opengovtw.com/ban/34361278",
+    "https://www.findcompany.com.tw/有鍵有限公司",
+    "https://alltwcompany.com/nd-C-34361278-有鍵有限公司.html",
+    "https://lawplayer.com/company/34361278",
+    "https://tw-company.info/company/34361278",
+    "https://twypage.com/sd-175686-C-台北-有鍵有限公司.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "有鍵有限公司 X 投稿",
+   "results": [
+    "https://alltwcompany.com/nd-C-34361278-有鍵有限公司.html",
+    "https://www.findcompany.com.tw/有鍵有限公司",
+    "https://www.twincn.com/item.aspx?no=34361278",
+    "https://twypage.com/sd-175686-C-台北-有鍵有限公司.html",
+    "https://opengovtw.com/ban/34361278",
+    "https://company.5432.tw/?q=34361278",
+    "https://www.companyinfotw.com/post/2db5bb96-34361278"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）"
+ }
+}

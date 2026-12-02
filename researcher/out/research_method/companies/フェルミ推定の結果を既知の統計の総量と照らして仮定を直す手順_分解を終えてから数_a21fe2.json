@@ -8,9 +8,23 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-11-11T03:04:11.293634+00:00",
+ "researched_at": "2026-12-02T02:41:24.777095+00:00",
  "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "フェルミ推定 の解き方やメリットを解説！活用の注意点は？ — フェルミ推定 の解き方やメリットを解説！活用の注意点は？ クロス・マーケティング https://www.cross-m.co.jp > marketing > mkc20260925",
+    "url": "https://www.cross-m.co.jp/column/marketing/mkc20260925",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
   "一次情報の探し方": [
+   {
+    "quote": "例: AI / 情報Ⅰ / Python / 統計 / 資格 / 学習法",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "2026年12月10日(木) ソング本部 デザインチーム 採用セミナー",
     "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
@@ -414,275 +428,111 @@
     "first_seen": "2026-11-06"
    }
   ],
-  "検索結果の抜粋": [
+  "失敗・落とし穴": [
    {
-    "quote": "フェルミ推定 の解き方やメリットを解説！活用の注意点は？ — フェルミ推定 の解き方やメリットを解説！活用の注意点は？ クロス・マーケティング https://www.cross-m.co.jp > marketing > mkc20260925",
-    "url": "https://www.cross-m.co.jp/column/marketing/mkc20260925",
+    "quote": "計算の単位、仮定を変えた場合の比較、推定結果を伝えるときの注意点も整理しました",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
     "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "手順・やり方": [
+    "first_seen": "2026-12-02"
+   },
    {
-    "quote": "フェルミ推定のやり方完全ガイド｜MPCフレームワークと5つの思考モデル｜ k_bird｜Branding Strategist｜ASAKO",
+    "quote": "６．フェルミ推定で起こりやすい計算と説明の誤り",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "最終的に求めたい単位になるかを見ると、式の誤りに気づきやすくなります",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "実際の数値と違っていたら、推定は失敗ですか？",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "その中で多くのビジネスパーソンが、KPIや既存データといった「目に見える指標」に過度に依存する「可視化依存社会」の罠に嵌まっている",
     "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "フェルミ推定のやり方完全ガイド｜MPCフレームワークと5つの思考モデル",
+    "quote": "脳が「未知のもの」に対して拒絶反応を起こす際、特定の「心理的な罠」に嵌まっているからだ",
     "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "正しい手順とフレームワークさえ踏めば、誰にでも習得可能な「論理的思考の技術」であり、再現性のある「方法論」だ",
+    "quote": "罠-1：正解主義の呪縛",
     "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "よって今回は、ビジネスにおける思考ツールである「フェルミ推定のやり方」について、その本質から実務への応用手順までを徹底的に解説しよう",
+    "quote": "一つ目の罠は、日本の教育で植え付けられた「テストには必ず1つの絶対的な正解がある」という思い込みだ",
     "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "推定を科学する「MPCフレームワーク」完全版――初心者からプロまで使える3ステップ",
+    "quote": "罠-2：知識依存の罠",
     "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "この3ステップを順に踏むことで、どんな難問も解体可能になる",
+    "quote": "罠-3：計算衝動の罠",
     "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "、論理の設計図を作る最も重要なステップだ",
+    "quote": "思考の停止を防ぐ「7つの認知バイアス」――論理の罠を回避せよ",
     "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "数式の設計図（モデル）が完成したら、次はその各変数に「具体的な数値」を割り当てるステップだ",
+    "quote": "以下の「心理の罠」に陥っていないか、常に客観的なメタ認知を働かせる必要がある",
     "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "フェルミ推定「5つの解体モデル」詳説――あらゆる市場規模を因数分解する手順",
+    "quote": "KPIや数値データなどの「目に見える」情報に注意が奪われ「目に見えない」質的な側面や、背景にあるストーリーは軽視されていく",
     "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "MPCフレームワークの「M（モデリング）」を成功させるには、目的に合った「型」の選択が不可欠だ",
+    "quote": "使って、失敗して、組み合わせて、初めてあなたの血肉となる",
     "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "「誰が欲しがっているか」という消費者の総量から攻める、BtoCビジネスの基本型だ",
-    "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "フレームワークという「型」があっても、代入する数字という「弾丸」がなければ戦えない",
-    "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "実務への応用：生成AIの市場規模予測――MPCフレームワークの全プロセス",
-    "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "具体的に、今話題の「生成AIの個人向け有料プラン」の日本市場規模を、MPCフレームワークで推定してみよう",
-    "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "❶ Step 1：M（Modeling）",
-    "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "【過去問題あり】フェルミ推定とは？基礎知識・例題・やり方まで解説｜キャリアトラス｜就職・転職を応援する情報メディア",
+    "quote": "コンサルティングファームの面接では、ほぼ間違いなくフェルミ推定の問題が出題されるため、事前の対策は必須です",
     "url": "https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "【過去問題あり】フェルミ推定とは？基礎知識・例題・やり方まで解説",
-    "url": "https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "フェルミ推定のやり方を5ステップで解説",
-    "url": "https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "経験を積むほどにスムーズに解けるようになる一方、未経験者にとってはアプローチ方法すら思い浮かばない、独特で難解な課題です",
-    "url": "https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "具体的な手順を順序立てて話し、面接官があなたの考え方を追いやすいようにすることが重要です",
-    "url": "https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "面接官は、問題へのアプローチ方法や解決策を導くまでのプロセスを重視しています",
-    "url": "https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "フェルミ推定を解く際には基本的に下記の5つのステップに沿って解いていくと良いでしょう",
-    "url": "https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "前提条件を共有した後、次に問題解決のアプローチ方法を決定します",
-    "url": "https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "このステップでは、焦らず正確に計算を行うことを意識しましょう",
-    "url": "https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "1～4のステップで設定した計算式や得られた数値が、実際の数値とどの程度乖離しているかを検証します",
-    "url": "https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "以上の5つのステップを理解したうえで、実際に問題に挑戦してみましょう",
-    "url": "https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "問題の理解、要素分解、数値代入と計算、結論の検証といった各ステップにかける時間をあらかじめ決めておくことで、時間内に解答をまとめることができます",
-    "url": "https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "では過去出題されたフェルミ推定の次のステップである、ケース面接のお題を複数無料掲載しています",
-    "url": "https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "書籍を活用したり、模擬面接を受けるなど、様々な方法で練習を重ねましょう",
-    "url": "https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "【例文30選】短い自己PR | 元人事が履歴書・ES・面接で端的に伝える方法を解説",
-    "url": "https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "フェルミ推定とは？初心者でもわかる使い方・例題・面接対策ガイド - ねんごろ",
+    "quote": "【7】初心者がやりがちな失敗と回避法",
     "url": "https://nengoro.com/column/marketing/fermi/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "フェルミ推定とは？初心者でもわかる使い方・例題・面接対策ガイド",
+    "quote": "ここを勘違いして「大きな数字を出せば評価される」と思い込むと失敗します",
     "url": "https://nengoro.com/column/marketing/fermi/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "この記事では、定義や歴史から入り、基本の手順や例題、面接での答え方、実務での活用方法までを体系的に整理しました",
-    "url": "https://nengoro.com/column/marketing/fermi/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "【3】フェルミ推定の手順を解説",
-    "url": "https://nengoro.com/column/marketing/fermi/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "【4】フェルミ推定の基本ステップを例題で体験",
-    "url": "https://nengoro.com/column/marketing/fermi/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "【9】まとめ：フェルミ推定を使いこなすコツ",
-    "url": "https://nengoro.com/column/marketing/fermi/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "初心者でも簡単に試せる方法で、特別な数学の知識がなくても取り組めるのが魅力なんです",
-    "url": "https://nengoro.com/column/marketing/fermi/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "」で誰でも挑戦できる合理的な近似の方法と言えます",
-    "url": "https://nengoro.com/column/marketing/fermi/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ステップ1：日本の人口を仮定（1.2億人）",
-    "url": "https://nengoro.com/column/marketing/fermi/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ステップ2：1店舗あたりがカバーする人口を仮定（2,000人）",
-    "url": "https://nengoro.com/column/marketing/fermi/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ステップ3：人口 ÷ 1店舗あたりの人口 = コンビニ数（約6万店）",
-    "url": "https://nengoro.com/column/marketing/fermi/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "そこでここでは、初心者でも順番に進められるように、基本のステップを5つに整理しました",
-    "url": "https://nengoro.com/column/marketing/fermi/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "5-3. 面接での答え方フレームワーク",
-    "url": "https://nengoro.com/column/marketing/fermi/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "フェルミ推定はシンプルな手法だからこそ、慣れないうちは典型的なミスに陥りやすいんです",
+    "quote": "面接でも実務でも「惜しい…！」という結果にならないよう、初心者が気をつけるべき失敗とその回避策を整理しました",
     "url": "https://nengoro.com/column/marketing/fermi/",
     "pass": 3,
     "first_seen": "2026-11-07"
@@ -694,49 +544,37 @@
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "コンサル転職のフェルミ推定対策｜解き方5ステップと暗記数値 | GeeklyMedia(ギークリーメディア) | Geekly（ギークリー） IT・Web・ゲーム業界専門の人材紹介会社",
-    "url": "https://www.geekly.co.jp/column/cat-jobsearch/selection/consultant_fermi_problem/",
+    "quote": "初心者が失敗を避けるには、①根拠ある仮定を置く、②計算プロセスを省略しない、③無理に正解に寄せない──この3点を意識するだけで精度が一気に上がります",
+    "url": "https://nengoro.com/column/marketing/fermi/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "コンサル転職のフェルミ推定対策｜解き方5ステップと暗記数値",
-    "url": "https://www.geekly.co.jp/column/cat-jobsearch/selection/consultant_fermi_problem/",
+    "quote": "失敗を避ける導入のコツも紹介し、集客と利益改善のヒントを得られます",
+    "url": "https://nengoro.com/column/marketing/fermi/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "この記事では、ケース面接を突破するためのフェルミ推定の解き方5ステップ、暗記必須の基礎数値、金額・個数推定の模範解答例を分かりやすく解説します",
-    "url": "https://www.geekly.co.jp/column/cat-jobsearch/selection/consultant_fermi_problem/",
+    "quote": "生成AIとは？仕組み・種類・できること・注意点をわかりやすく解説",
+    "url": "https://nengoro.com/column/marketing/fermi/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "フェルミ推定は、情報が不足した状況下で、仮定に基づき大まかな推計値を算出する思考方法です",
-    "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ケース面接とは？流れや対策方法から例題・回答例まで徹底解説",
-    "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "面接は一つの質問に何秒くらいが適切？だらだら回答をスマートにするコツ",
-    "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "解き方の4ステップと注意点",
+    "quote": "フェルミ推定の解き方やメリットを解説！活用の注意点は？ | リサーチ・市場調査ならクロス・マーケティング",
     "url": "https://www.cross-m.co.jp/column/marketing/mkc20260925",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "前提条件の設定からMECEな要素分解、仮定数値の計算、結果の検証という手順とともに、得られる結果は特定の範囲にとどまる概算であることや数値化できない課題には適用できない留意点が分かります",
+    "quote": "フェルミ推定の解き方やメリットを解説！活用の注意点は？",
+    "url": "https://www.cross-m.co.jp/column/marketing/mkc20260925",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "解き方の4ステップと注意点",
     "url": "https://www.cross-m.co.jp/column/marketing/mkc20260925",
     "pass": 3,
     "first_seen": "2026-11-06"
@@ -748,349 +586,127 @@
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "フェルミ推定の解き方を、「日本の年間コーヒー消費量」を例に、4つのステップで解説します",
-    "url": "https://www.cross-m.co.jp/column/marketing/mkc20260925",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ステップ1：前提条件の確認（問題の明確化）",
-    "url": "https://www.cross-m.co.jp/column/marketing/mkc20260925",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ステップ2：要素分解をして公式を作成（因数分解）",
-    "url": "https://www.cross-m.co.jp/column/marketing/mkc20260925",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ステップ3：公式に数字を入力（計算）",
-    "url": "https://www.cross-m.co.jp/column/marketing/mkc20260925",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "都度計算するのではなく、要素分解がすべて完了してからまとめて数値を当てはめるのが効率的なやり方です",
-    "url": "https://www.cross-m.co.jp/column/marketing/mkc20260925",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ステップ4：妥当性の検証・結論の提示",
-    "url": "https://www.cross-m.co.jp/column/marketing/mkc20260925",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "前のステップでの推定値は約70万トンでしたが、実際の日本の年間コーヒー消費量（約43万トン）と比較すると、大きなズレがあることがわかります",
-    "url": "https://www.cross-m.co.jp/column/marketing/mkc20260925",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "そのような場面では、デザイン思考やSWOT分析など、別のフレームワークや思考法を取り入れることが必要です",
-    "url": "https://www.cross-m.co.jp/column/marketing/mkc20260925",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "本記事でご紹介した4つのステップを参考に、ぜひ日々のマーケティング活動にフェルミ推定を取り入れてみてください",
-    "url": "https://www.cross-m.co.jp/column/marketing/mkc20260925",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "【フェルミ推定】基礎知識や最新例題から具体的なやり方について解説 | マイビジョン",
+    "quote": "結果が極端な場合は、前提条件や計算式、桁数に誤りがないかを見直しましょう",
     "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "【フェルミ推定】基礎知識や最新例題から具体的なやり方について解説",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "フェルミ推定の基礎知識や5つの手順、難易度別の例題・解答例、面接で評価されるポイントまで解説",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "フェルミ推定を解くための5つの手順",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "手順1．問いの定義と前提条件を確認する",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "手順2．推定に使うアプローチを決める",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "手順3．計算に必要な要素へ因数分解する",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "手順4．根拠のある数値を代入して計算する",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "手順5．計算結果が現実的か検証する",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "フェルミは、限られた情報から物理現象などの規模を素早く概算する能力に優れていたことから、この推定方法がフェルミ推定と呼ばれるようになりました",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "たとえば店舗売上を求める場合でも、来店客数から考える方法のほか、座席数や回転数から推定する方法もあります",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "フェルミ推定の問題は、大きくストック型とフロー型に分けて考えられます",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ストック型は特定時点に存在する数量を求める問題で、フロー型は一定期間に発生する数量や金額を求める問題です",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "フロー型では、1日・1ヶ月・1年など、どの期間を対象にするかによって答えが変わります",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "フェルミ推定は、一定の手順に沿って考えることで、初めて見る問題でも回答を組み立てやすくなります",
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "フェルミ推定の手順を、実際の問いに沿って確認する",
+    "quote": "推定値が大きく乖離した場合は、いずれかの仮定に誤りがある可能性が高いため、前提に立ち返って修正する",
     "url": "https://www.concord-career.com/dictionary/fermi/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "したがって、フェルミ推定の構造を理解することはケース面接の解答品質を高める土台となるが、ケース面接の準備はそれ以外の分析フレームワークの理解も含む広いものである",
-    "url": "https://www.concord-career.com/dictionary/fermi/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Q3.フェルミ推定の手順はどのように進めるのか？",
-    "url": "https://www.concord-career.com/dictionary/fermi/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "基本的な手順は5段階で構成される",
-    "url": "https://www.concord-career.com/dictionary/fermi/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "概念と手順の概要をおさえておくことが、実務においても選考においても十分な知識基盤となるだろう",
-    "url": "https://www.concord-career.com/dictionary/fermi/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "構想策定から実行支援、現場への定着まで一貫して関与するハンズオン型のコンサルティングを強みとしています",
-    "url": "https://www.concord-career.com/dictionary/fermi/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "本メディアはそのコンテンツ部門として、ケース面接・フェルミ推定・フレームワーク・コンサルキャリアに関する実践的な情報を発信しています",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/how-to-solve-fermi",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "フェルミ推定を「なんとなく計算する」のと「再現性のある手順で解く」のでは、面接での評価に大きな差が生まれます",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/how-to-solve-fermi",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "5ステップの解法フレーム",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/how-to-solve-fermi",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "と、ストック型・フロー型の選び方、仮定の立て方、計算・検算の作法まで、フェルミ推定の解き方を完全解説します",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/how-to-solve-fermi",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "一度この手順を身につければ、初見の問題でも落ち着いて対処できます",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/how-to-solve-fermi",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "フェルミ推定を解く5ステップとは？",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/how-to-solve-fermi",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "フェルミ推定の解法は、以下の5ステップで構成されます",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/how-to-solve-fermi",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "このフレームを体に染み込ませることが、面接での安定したパフォーマンスにつながります",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/how-to-solve-fermi",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "この1ステップを省くと計算の途中で方向性がブレる",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/how-to-solve-fermi",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "分解アプローチの選択（ストック型 vs フロー型）",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/how-to-solve-fermi",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "「ある時点での数量（在庫）」を推定するならストック型、「一定期間の流れ（売上・購買量）」を推定するならフロー型を選ぶ",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/how-to-solve-fermi",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "フェルミ推定の分解は「ストック型」と「フロー型」の2つに大別されます",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/how-to-solve-fermi",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "上級者は同じ問題をストック型とフロー型の両方で解き、近い数値が出ることを確認して精度を高めます",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/how-to-solve-fermi",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "例題：「日本のコンビニ軒数」を5ステップで解く",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/how-to-solve-fermi",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ここまでのステップを使って、「日本のコンビニは何軒か」を実際に解いてみます",
-    "url": "https://casemaster-pro.com/media/fermi-estimation/how-to-solve-fermi",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "岡山大学在学中、最終面接で不採用となった友人の姿をきっかけに、選考プロセスそのものが評価されるスカウト型就活サービス『ABABA』を創業",
+    "quote": "数える範囲を曖昧にしたまま計算を進めると、論理展開が成り立たなくなるため注意しましょう",
     "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "フェルミ推定には明確な「型」と「武器になる知識」があります",
+    "quote": "その場合は指摘を速やかに受け入れ、誤りがあれば修正しましょう",
     "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "フェルミ推定とは、具体的な情報やデータが揃っていない状況において、大まかな推計値を求める特殊な思考方法です",
-    "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "とくにコンサルティングファームでは、クライアントの課題を定量的に整理する力が求められるため、フェルミ推定が適した選考方法とされています",
-    "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "それぞれの過程において、どのような方法で進めていくのか、フェルミ推定のやり方について解説します",
-    "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "最初に、全体を分解して積み上げる方法か、平均値を基準に掛け合わせる方法かを選択しましょう",
-    "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "たとえば「国内のカフェ利用者数」を算出する際は、人口を基準にして年代別の利用割合や来店頻度を掛け合わせて考える方法が挙げられるでしょう",
-    "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "別の視点として、店舗数と一店舗あたりの来客数から算出する方法もあります",
-    "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "GDP：500兆円キャッシュレス決済を現金以外の決済方法（クレジットカード・コード・NFCなど）と仮定キャッシュレス決済の普及率を人口全体の50％と仮定キャッシュレス決済の利用対象を娯楽と仮定（個人支出の30％とする）",
-    "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "フェルミ推定が難しいと感じる人必見！押さえるべき3つのコツ",
-    "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "丁寧に進めてもやはり難しくて、フェルミ推定がうまくできない場合は、以下のコツを押さえてみましょう",
-    "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "たとえば東京のタクシー台数を推定する場合、人口を基に乗車頻度と掛け合わせる型を選びます",
+    "quote": "面接は早い方がいい？日程や時間帯の選び方と注意点",
     "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
     "pass": 3,
     "first_seen": "2026-11-06"
    }
   ],
   "突き合わせ・推定": [
+   {
+    "quote": "フェルミ推定のやり方｜例題で学ぶ要素分解・計算・推定値の確かめ方 – 塾講師K5の学習準備室",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "フェルミ推定は、求めたい数量をいくつかの要素に分け、分かっている情報と明示した仮定から概算する方法です",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この記事では、フェルミ推定の基本手順を、架空の店舗の例題で解説します",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "計算の単位、仮定を変えた場合の比較、推定結果を伝えるときの注意点も整理しました",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "１．フェルミ推定とは？分からない数量を、考えられる要素に分ける方法",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "計算が正しいことと、推定値が妥当であることは別です",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "２．フェルミ推定を進める５つの手順",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "３．例題：架空のカフェの一日の来店人数を推定する",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "一つの推定値だけでは、前提がずれたときの影響が分かりません",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "５．推定値は、上限・別の視点・実測データで点検する",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ただし、この上限を下回ったことだけで、110人という推定が正しいと確認できたわけではありません",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "別の見方で、食い違いを探す",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "推定に使った座席稼働率とは別の情報で比べると、見落としていた条件を探せます",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "推定は、一度の答えを守るためではなく、情報が増えたときに見通しを改善するために行います",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "６．フェルミ推定で起こりやすい計算と説明の誤り",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "フェルミ推定のやり方完全ガイド｜MPCフレームワークと5つの思考モデル｜ k_bird｜Branding Strategist｜ASAKO",
     "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
@@ -1812,87 +1428,339 @@
     "first_seen": "2026-11-06"
    }
   ],
-  "失敗・落とし穴": [
+  "手順・やり方": [
    {
-    "quote": "その中で多くのビジネスパーソンが、KPIや既存データといった「目に見える指標」に過度に依存する「可視化依存社会」の罠に嵌まっている",
+    "quote": "フェルミ推定のやり方｜例題で学ぶ要素分解・計算・推定値の確かめ方 – 塾講師K5の学習準備室",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "フェルミ推定は、求めたい数量をいくつかの要素に分け、分かっている情報と明示した仮定から概算する方法です",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この記事では、フェルミ推定の基本手順を、架空の店舗の例題で解説します",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "１．フェルミ推定とは？分からない数量を、考えられる要素に分ける方法",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "２．フェルミ推定を進める５つの手順",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "上限や別の計算方法と比べ、前提を見直す",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ここでは、計算方法を学ぶために、架空のカフェを考えます",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "説明するときは、「この前提なら、一日およそ110人」と伝え、計算過程には108人を残す方法があります",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "開発スケジュールの立て方｜工数見積もり・バッファ・AI活用の実践手順",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "例えば、一定範囲の読書や問題演習に必要な時間を概算し、実際に取り組んで差を確認する方法があります",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "得られる情報と対象に合う方法から始め、別の視点が点検に役立つ場合に追加します",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "【種類別一覧】グループディスカッションのテーマ70選！コツも伝授",
+    "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "フェルミ推定のやり方完全ガイド｜MPCフレームワークと5つの思考モデル｜ k_bird｜Branding Strategist｜ASAKO",
     "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "脳が「未知のもの」に対して拒絶反応を起こす際、特定の「心理的な罠」に嵌まっているからだ",
+    "quote": "フェルミ推定のやり方完全ガイド｜MPCフレームワークと5つの思考モデル",
     "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "罠-1：正解主義の呪縛",
+    "quote": "正しい手順とフレームワークさえ踏めば、誰にでも習得可能な「論理的思考の技術」であり、再現性のある「方法論」だ",
     "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "一つ目の罠は、日本の教育で植え付けられた「テストには必ず1つの絶対的な正解がある」という思い込みだ",
+    "quote": "よって今回は、ビジネスにおける思考ツールである「フェルミ推定のやり方」について、その本質から実務への応用手順までを徹底的に解説しよう",
     "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "罠-2：知識依存の罠",
+    "quote": "推定を科学する「MPCフレームワーク」完全版――初心者からプロまで使える3ステップ",
     "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "罠-3：計算衝動の罠",
+    "quote": "この3ステップを順に踏むことで、どんな難問も解体可能になる",
     "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "思考の停止を防ぐ「7つの認知バイアス」――論理の罠を回避せよ",
+    "quote": "、論理の設計図を作る最も重要なステップだ",
     "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "以下の「心理の罠」に陥っていないか、常に客観的なメタ認知を働かせる必要がある",
+    "quote": "数式の設計図（モデル）が完成したら、次はその各変数に「具体的な数値」を割り当てるステップだ",
     "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "KPIや数値データなどの「目に見える」情報に注意が奪われ「目に見えない」質的な側面や、背景にあるストーリーは軽視されていく",
+    "quote": "フェルミ推定「5つの解体モデル」詳説――あらゆる市場規模を因数分解する手順",
     "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "使って、失敗して、組み合わせて、初めてあなたの血肉となる",
+    "quote": "MPCフレームワークの「M（モデリング）」を成功させるには、目的に合った「型」の選択が不可欠だ",
     "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "コンサルティングファームの面接では、ほぼ間違いなくフェルミ推定の問題が出題されるため、事前の対策は必須です",
+    "quote": "「誰が欲しがっているか」という消費者の総量から攻める、BtoCビジネスの基本型だ",
+    "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "フレームワークという「型」があっても、代入する数字という「弾丸」がなければ戦えない",
+    "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "実務への応用：生成AIの市場規模予測――MPCフレームワークの全プロセス",
+    "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "具体的に、今話題の「生成AIの個人向け有料プラン」の日本市場規模を、MPCフレームワークで推定してみよう",
+    "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "❶ Step 1：M（Modeling）",
+    "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "【過去問題あり】フェルミ推定とは？基礎知識・例題・やり方まで解説｜キャリアトラス｜就職・転職を応援する情報メディア",
     "url": "https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "【7】初心者がやりがちな失敗と回避法",
+    "quote": "【過去問題あり】フェルミ推定とは？基礎知識・例題・やり方まで解説",
+    "url": "https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "フェルミ推定のやり方を5ステップで解説",
+    "url": "https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "経験を積むほどにスムーズに解けるようになる一方、未経験者にとってはアプローチ方法すら思い浮かばない、独特で難解な課題です",
+    "url": "https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "具体的な手順を順序立てて話し、面接官があなたの考え方を追いやすいようにすることが重要です",
+    "url": "https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "面接官は、問題へのアプローチ方法や解決策を導くまでのプロセスを重視しています",
+    "url": "https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "フェルミ推定を解く際には基本的に下記の5つのステップに沿って解いていくと良いでしょう",
+    "url": "https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "前提条件を共有した後、次に問題解決のアプローチ方法を決定します",
+    "url": "https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "このステップでは、焦らず正確に計算を行うことを意識しましょう",
+    "url": "https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "1～4のステップで設定した計算式や得られた数値が、実際の数値とどの程度乖離しているかを検証します",
+    "url": "https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "以上の5つのステップを理解したうえで、実際に問題に挑戦してみましょう",
+    "url": "https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "問題の理解、要素分解、数値代入と計算、結論の検証といった各ステップにかける時間をあらかじめ決めておくことで、時間内に解答をまとめることができます",
+    "url": "https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "では過去出題されたフェルミ推定の次のステップである、ケース面接のお題を複数無料掲載しています",
+    "url": "https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "書籍を活用したり、模擬面接を受けるなど、様々な方法で練習を重ねましょう",
+    "url": "https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "【例文30選】短い自己PR | 元人事が履歴書・ES・面接で端的に伝える方法を解説",
+    "url": "https://www.neo-career.co.jp/careertrus/shukatsu_gd_fermi",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "フェルミ推定とは？初心者でもわかる使い方・例題・面接対策ガイド - ねんごろ",
     "url": "https://nengoro.com/column/marketing/fermi/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "ここを勘違いして「大きな数字を出せば評価される」と思い込むと失敗します",
+    "quote": "フェルミ推定とは？初心者でもわかる使い方・例題・面接対策ガイド",
     "url": "https://nengoro.com/column/marketing/fermi/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "面接でも実務でも「惜しい…！」という結果にならないよう、初心者が気をつけるべき失敗とその回避策を整理しました",
+    "quote": "この記事では、定義や歴史から入り、基本の手順や例題、面接での答え方、実務での活用方法までを体系的に整理しました",
+    "url": "https://nengoro.com/column/marketing/fermi/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "【3】フェルミ推定の手順を解説",
+    "url": "https://nengoro.com/column/marketing/fermi/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "【4】フェルミ推定の基本ステップを例題で体験",
+    "url": "https://nengoro.com/column/marketing/fermi/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "【9】まとめ：フェルミ推定を使いこなすコツ",
+    "url": "https://nengoro.com/column/marketing/fermi/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "初心者でも簡単に試せる方法で、特別な数学の知識がなくても取り組めるのが魅力なんです",
+    "url": "https://nengoro.com/column/marketing/fermi/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "」で誰でも挑戦できる合理的な近似の方法と言えます",
+    "url": "https://nengoro.com/column/marketing/fermi/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ステップ1：日本の人口を仮定（1.2億人）",
+    "url": "https://nengoro.com/column/marketing/fermi/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ステップ2：1店舗あたりがカバーする人口を仮定（2,000人）",
+    "url": "https://nengoro.com/column/marketing/fermi/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ステップ3：人口 ÷ 1店舗あたりの人口 = コンビニ数（約6万店）",
+    "url": "https://nengoro.com/column/marketing/fermi/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "そこでここでは、初心者でも順番に進められるように、基本のステップを5つに整理しました",
+    "url": "https://nengoro.com/column/marketing/fermi/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "5-3. 面接での答え方フレームワーク",
+    "url": "https://nengoro.com/column/marketing/fermi/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "フェルミ推定はシンプルな手法だからこそ、慣れないうちは典型的なミスに陥りやすいんです",
     "url": "https://nengoro.com/column/marketing/fermi/",
     "pass": 3,
     "first_seen": "2026-11-07"
@@ -1904,37 +1772,49 @@
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "初心者が失敗を避けるには、①根拠ある仮定を置く、②計算プロセスを省略しない、③無理に正解に寄せない──この3点を意識するだけで精度が一気に上がります",
-    "url": "https://nengoro.com/column/marketing/fermi/",
+    "quote": "コンサル転職のフェルミ推定対策｜解き方5ステップと暗記数値 | GeeklyMedia(ギークリーメディア) | Geekly（ギークリー） IT・Web・ゲーム業界専門の人材紹介会社",
+    "url": "https://www.geekly.co.jp/column/cat-jobsearch/selection/consultant_fermi_problem/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "失敗を避ける導入のコツも紹介し、集客と利益改善のヒントを得られます",
-    "url": "https://nengoro.com/column/marketing/fermi/",
+    "quote": "コンサル転職のフェルミ推定対策｜解き方5ステップと暗記数値",
+    "url": "https://www.geekly.co.jp/column/cat-jobsearch/selection/consultant_fermi_problem/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "生成AIとは？仕組み・種類・できること・注意点をわかりやすく解説",
-    "url": "https://nengoro.com/column/marketing/fermi/",
+    "quote": "この記事では、ケース面接を突破するためのフェルミ推定の解き方5ステップ、暗記必須の基礎数値、金額・個数推定の模範解答例を分かりやすく解説します",
+    "url": "https://www.geekly.co.jp/column/cat-jobsearch/selection/consultant_fermi_problem/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "フェルミ推定の解き方やメリットを解説！活用の注意点は？ | リサーチ・市場調査ならクロス・マーケティング",
-    "url": "https://www.cross-m.co.jp/column/marketing/mkc20260925",
+    "quote": "フェルミ推定は、情報が不足した状況下で、仮定に基づき大まかな推計値を算出する思考方法です",
+    "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-11-07"
    },
    {
-    "quote": "フェルミ推定の解き方やメリットを解説！活用の注意点は？",
-    "url": "https://www.cross-m.co.jp/column/marketing/mkc20260925",
+    "quote": "ケース面接とは？流れや対策方法から例題・回答例まで徹底解説",
+    "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "面接は一つの質問に何秒くらいが適切？だらだら回答をスマートにするコツ",
+    "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
    },
    {
     "quote": "解き方の4ステップと注意点",
+    "url": "https://www.cross-m.co.jp/column/marketing/mkc20260925",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "前提条件の設定からMECEな要素分解、仮定数値の計算、結果の検証という手順とともに、得られる結果は特定の範囲にとどまる概算であることや数値化できない課題には適用できない留意点が分かります",
     "url": "https://www.cross-m.co.jp/column/marketing/mkc20260925",
     "pass": 3,
     "first_seen": "2026-11-06"
@@ -1946,37 +1826,439 @@
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "結果が極端な場合は、前提条件や計算式、桁数に誤りがないかを見直しましょう",
+    "quote": "フェルミ推定の解き方を、「日本の年間コーヒー消費量」を例に、4つのステップで解説します",
+    "url": "https://www.cross-m.co.jp/column/marketing/mkc20260925",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ステップ1：前提条件の確認（問題の明確化）",
+    "url": "https://www.cross-m.co.jp/column/marketing/mkc20260925",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ステップ2：要素分解をして公式を作成（因数分解）",
+    "url": "https://www.cross-m.co.jp/column/marketing/mkc20260925",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ステップ3：公式に数字を入力（計算）",
+    "url": "https://www.cross-m.co.jp/column/marketing/mkc20260925",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "都度計算するのではなく、要素分解がすべて完了してからまとめて数値を当てはめるのが効率的なやり方です",
+    "url": "https://www.cross-m.co.jp/column/marketing/mkc20260925",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ステップ4：妥当性の検証・結論の提示",
+    "url": "https://www.cross-m.co.jp/column/marketing/mkc20260925",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "前のステップでの推定値は約70万トンでしたが、実際の日本の年間コーヒー消費量（約43万トン）と比較すると、大きなズレがあることがわかります",
+    "url": "https://www.cross-m.co.jp/column/marketing/mkc20260925",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "そのような場面では、デザイン思考やSWOT分析など、別のフレームワークや思考法を取り入れることが必要です",
+    "url": "https://www.cross-m.co.jp/column/marketing/mkc20260925",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "本記事でご紹介した4つのステップを参考に、ぜひ日々のマーケティング活動にフェルミ推定を取り入れてみてください",
+    "url": "https://www.cross-m.co.jp/column/marketing/mkc20260925",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "【フェルミ推定】基礎知識や最新例題から具体的なやり方について解説 | マイビジョン",
     "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "推定値が大きく乖離した場合は、いずれかの仮定に誤りがある可能性が高いため、前提に立ち返って修正する",
+    "quote": "【フェルミ推定】基礎知識や最新例題から具体的なやり方について解説",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "フェルミ推定の基礎知識や5つの手順、難易度別の例題・解答例、面接で評価されるポイントまで解説",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "フェルミ推定を解くための5つの手順",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "手順1．問いの定義と前提条件を確認する",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "手順2．推定に使うアプローチを決める",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "手順3．計算に必要な要素へ因数分解する",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "手順4．根拠のある数値を代入して計算する",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "手順5．計算結果が現実的か検証する",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "フェルミは、限られた情報から物理現象などの規模を素早く概算する能力に優れていたことから、この推定方法がフェルミ推定と呼ばれるようになりました",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "たとえば店舗売上を求める場合でも、来店客数から考える方法のほか、座席数や回転数から推定する方法もあります",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "フェルミ推定の問題は、大きくストック型とフロー型に分けて考えられます",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ストック型は特定時点に存在する数量を求める問題で、フロー型は一定期間に発生する数量や金額を求める問題です",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "フロー型では、1日・1ヶ月・1年など、どの期間を対象にするかによって答えが変わります",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "フェルミ推定は、一定の手順に沿って考えることで、初めて見る問題でも回答を組み立てやすくなります",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "フェルミ推定の手順を、実際の問いに沿って確認する",
     "url": "https://www.concord-career.com/dictionary/fermi/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "数える範囲を曖昧にしたまま計算を進めると、論理展開が成り立たなくなるため注意しましょう",
+    "quote": "したがって、フェルミ推定の構造を理解することはケース面接の解答品質を高める土台となるが、ケース面接の準備はそれ以外の分析フレームワークの理解も含む広いものである",
+    "url": "https://www.concord-career.com/dictionary/fermi/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Q3.フェルミ推定の手順はどのように進めるのか？",
+    "url": "https://www.concord-career.com/dictionary/fermi/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "基本的な手順は5段階で構成される",
+    "url": "https://www.concord-career.com/dictionary/fermi/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "概念と手順の概要をおさえておくことが、実務においても選考においても十分な知識基盤となるだろう",
+    "url": "https://www.concord-career.com/dictionary/fermi/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "構想策定から実行支援、現場への定着まで一貫して関与するハンズオン型のコンサルティングを強みとしています",
+    "url": "https://www.concord-career.com/dictionary/fermi/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "本メディアはそのコンテンツ部門として、ケース面接・フェルミ推定・フレームワーク・コンサルキャリアに関する実践的な情報を発信しています",
+    "url": "https://casemaster-pro.com/media/fermi-estimation/how-to-solve-fermi",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "フェルミ推定を「なんとなく計算する」のと「再現性のある手順で解く」のでは、面接での評価に大きな差が生まれます",
+    "url": "https://casemaster-pro.com/media/fermi-estimation/how-to-solve-fermi",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "5ステップの解法フレーム",
+    "url": "https://casemaster-pro.com/media/fermi-estimation/how-to-solve-fermi",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "と、ストック型・フロー型の選び方、仮定の立て方、計算・検算の作法まで、フェルミ推定の解き方を完全解説します",
+    "url": "https://casemaster-pro.com/media/fermi-estimation/how-to-solve-fermi",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "一度この手順を身につければ、初見の問題でも落ち着いて対処できます",
+    "url": "https://casemaster-pro.com/media/fermi-estimation/how-to-solve-fermi",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "フェルミ推定を解く5ステップとは？",
+    "url": "https://casemaster-pro.com/media/fermi-estimation/how-to-solve-fermi",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "フェルミ推定の解法は、以下の5ステップで構成されます",
+    "url": "https://casemaster-pro.com/media/fermi-estimation/how-to-solve-fermi",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "このフレームを体に染み込ませることが、面接での安定したパフォーマンスにつながります",
+    "url": "https://casemaster-pro.com/media/fermi-estimation/how-to-solve-fermi",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "この1ステップを省くと計算の途中で方向性がブレる",
+    "url": "https://casemaster-pro.com/media/fermi-estimation/how-to-solve-fermi",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "分解アプローチの選択（ストック型 vs フロー型）",
+    "url": "https://casemaster-pro.com/media/fermi-estimation/how-to-solve-fermi",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "「ある時点での数量（在庫）」を推定するならストック型、「一定期間の流れ（売上・購買量）」を推定するならフロー型を選ぶ",
+    "url": "https://casemaster-pro.com/media/fermi-estimation/how-to-solve-fermi",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "フェルミ推定の分解は「ストック型」と「フロー型」の2つに大別されます",
+    "url": "https://casemaster-pro.com/media/fermi-estimation/how-to-solve-fermi",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "上級者は同じ問題をストック型とフロー型の両方で解き、近い数値が出ることを確認して精度を高めます",
+    "url": "https://casemaster-pro.com/media/fermi-estimation/how-to-solve-fermi",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "例題：「日本のコンビニ軒数」を5ステップで解く",
+    "url": "https://casemaster-pro.com/media/fermi-estimation/how-to-solve-fermi",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ここまでのステップを使って、「日本のコンビニは何軒か」を実際に解いてみます",
+    "url": "https://casemaster-pro.com/media/fermi-estimation/how-to-solve-fermi",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "岡山大学在学中、最終面接で不採用となった友人の姿をきっかけに、選考プロセスそのものが評価されるスカウト型就活サービス『ABABA』を創業",
     "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "その場合は指摘を速やかに受け入れ、誤りがあれば修正しましょう",
+    "quote": "フェルミ推定には明確な「型」と「武器になる知識」があります",
     "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "面接は早い方がいい？日程や時間帯の選び方と注意点",
+    "quote": "フェルミ推定とは、具体的な情報やデータが揃っていない状況において、大まかな推計値を求める特殊な思考方法です",
+    "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "とくにコンサルティングファームでは、クライアントの課題を定量的に整理する力が求められるため、フェルミ推定が適した選考方法とされています",
+    "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "それぞれの過程において、どのような方法で進めていくのか、フェルミ推定のやり方について解説します",
+    "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "最初に、全体を分解して積み上げる方法か、平均値を基準に掛け合わせる方法かを選択しましょう",
+    "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "たとえば「国内のカフェ利用者数」を算出する際は、人口を基準にして年代別の利用割合や来店頻度を掛け合わせて考える方法が挙げられるでしょう",
+    "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "別の視点として、店舗数と一店舗あたりの来客数から算出する方法もあります",
+    "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "GDP：500兆円キャッシュレス決済を現金以外の決済方法（クレジットカード・コード・NFCなど）と仮定キャッシュレス決済の普及率を人口全体の50％と仮定キャッシュレス決済の利用対象を娯楽と仮定（個人支出の30％とする）",
+    "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "フェルミ推定が難しいと感じる人必見！押さえるべき3つのコツ",
+    "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "丁寧に進めてもやはり難しくて、フェルミ推定がうまくできない場合は、以下のコツを押さえてみましょう",
+    "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "たとえば東京のタクシー台数を推定する場合、人口を基に乗車頻度と掛け合わせる型を選びます",
     "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
     "pass": 3,
     "first_seen": "2026-11-06"
    }
   ],
   "実例": [
+   {
+    "quote": "数字を出して終わりにせず、どの前提が結果を左右するか、何を調べれば見積もりを改善できるかまで考えます",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "計算の単位、仮定を変えた場合の比較、推定結果を伝えるときの注意点も整理しました",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "例えば、一日の来店人数を直接知らなくても、営業時間や時間帯別の来店人数を仮定すれば、概算できます",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ただし、計算式が整っていても、仮定が適切でなければ結果は現実から離れます",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "同じ人が二回来店したときに、二人分として数えるかどうかで結果が変わります",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "まずは、結果に関係する主要な要素で式を作り、違いが大きそうな部分だけを分けましょう",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "例えば、飲食店なら昼と夕方で利用状況が違うかもしれません",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この設定では、計算結果は108人です",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "４．仮定を変えて、結果がどれくらい動くかを見る",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "例えば、午後から夕方の稼働率が不確かなら、その数値だけを変えて計算し直します",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "これは、選んだ仮定を変えた場合の計算結果です",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "滞在時間など、ほかの前提も変われば、結果はこの範囲の外になる可能性があります",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "一つずつ変える比較は、どの前提が結果に影響するかを整理するためのものです",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この条件での計算結果が260人を超えていたら、式や単位を見直す必要があります",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "実際の結果と違っていたら、数値を合わせるためだけに仮定を変更しないようにします",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "「外資系コンサルのケース面接（入社試験）のための特殊なクイズ」",
     "url": "https://note.com/missiondrivencom/n/n9201e39a1296",
@@ -2619,57 +2901,12 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://www.cross-m.co.jp/column/marketing/mkc20260925",
+    "url": "https://note.com/case2offer/n/nedbc40d4c9ba",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://fortna.co.jp/what-is-fermi-estimation/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://akagiconsulting.com/blog/fermi-estimate/3140/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.concord-career.com/dictionary/fermi/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.antelope.co.jp/navigation/consul/consulfaq/index15.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://br-campus.jp/articles/report/2109",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.macromill.com/service/words/fermi-estimation/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://casemensetsu.com/fermi-estimation/how-to",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://casemaster-pro.com/media/fermi-estimation/how-to-solve-fermi",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.swing.waku-works.com/articles/fermi",
+    "url": "https://note.com/lineaconsulting/n/n56ea55fb25fa",
     "status": "ok",
     "method": "http"
    },
@@ -2679,52 +2916,87 @@
     "method": "http"
    },
    {
-    "url": "https://recruit.zein.jp/newgrad/consulshukatsu/20250829-fermiestimate-consultant/",
+    "url": "https://note.com/alpha_career_jp/n/n9fd031099fd6",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.kotora.jp/n/nf70d2a04c8b7?gs=1b049fc81f8cc99ce03819329de9b945",
+    "url": "https://note.com/kuma_kuma_con/n/n180b5c785972",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://case-train.com/tips/fermi-estimation-basics",
+    "url": "https://note.com/iku2104/n/n1d031f1469bc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://casemensetsu.com/fermi-estimation/how-to",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kadomaru-consulting.com/fermi-estimation-how-to-steps/",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://casematch.jp/column/newgrads-fermi-examples/",
+    "url": "https://www.swing.waku-works.com/articles/fermi",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://en.wikipedia.org/wiki/Fermi_problem",
+    "url": "https://my-vision.co.jp/articles/fermi-estimation-explanation",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.datainterview.com/blog/estimation-and-fermi-interview-questions",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.lesswrong.com/posts/PsEppdvgRisz5xAHG/fermi-estimates",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://literacyideas.com/an-excellent-collection-of-fermi-problems-for-your-class/",
+    "url": "https://mbb-tenshoku.com/fermi-100-knock/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://mcpmarket.com/ja/tools/skills/fermi-estimation-thinking-pattern",
+    "url": "https://crexgroup.com/ja/data/column/market-research-basics/fermi-estimation-how-to/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://probablygood.org/core-concepts/fermi-estimates/",
+    "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.puzzledquant.com/blog/fermi-estimation-interview-questions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bestpmjobs.com/resources/interview-prep/estimation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thinkinsights.net/consulting/fermi-estimation-thinking",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://soreno.ai/articles/estimation-fermi-questions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://copilotinterview.com/blog/estimation-interview-questions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://quantvault.org/fermi-estimation-interview-questions.html",
     "status": "ok",
     "method": "http"
    }
@@ -2734,133 +3006,13 @@
   {
    "query": "フェルミ推定の結果を既知の統計の総量と照らして仮定を直す手順（分解を終えてから数を入れる・クロス・マーケティング等の調査会社の解説） site:note.com",
    "results": [
-    "https://www.cross-m.co.jp/column/marketing/mkc20260925",
-    "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "https://fortna.co.jp/what-is-fermi-estimation/",
-    "https://akagiconsulting.com/blog/fermi-estimate/3140/",
-    "https://www.concord-career.com/dictionary/fermi/",
-    "https://www.youtube.com/watch?v=Cb_gNYX5BnU",
-    "https://www.antelope.co.jp/navigation/consul/consulfaq/index15.html",
-    "https://br-campus.jp/articles/report/2109",
-    "https://recruit.zein.jp/newgrad/consulshukatsu/20250829-fermiestimate-consultant/",
-    "https://note.com/case2offer/n/nedbc40d4c9ba"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "フェルミ推定の結果を既知の統計の総量と照らして仮定を直す手順（分解を終えてから数を入れる・クロス・マーケティング等の調査会社の解説） note",
-   "results": [
-    "https://www.cross-m.co.jp/column/marketing/mkc20260925",
-    "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "https://fortna.co.jp/what-is-fermi-estimation/",
-    "https://akagiconsulting.com/blog/fermi-estimate/3140/",
-    "https://www.concord-career.com/dictionary/fermi/",
-    "https://www.youtube.com/watch?v=Cb_gNYX5BnU",
-    "https://br-campus.jp/articles/report/2109",
-    "https://www.antelope.co.jp/navigation/consul/consulfaq/index15.html",
-    "https://www.macromill.com/service/words/fermi-estimation/",
-    "https://casemensetsu.com/fermi-estimation/how-to"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "フェルミ推定の結果を既知の統計の総量と照らして仮定を直す手順（分解を終えてから数を入れる・クロス・マーケティング等の調査会社の解説） やり方",
-   "results": [
-    "https://www.cross-m.co.jp/column/marketing/mkc20260925",
-    "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "https://fortna.co.jp/what-is-fermi-estimation/",
-    "https://akagiconsulting.com/blog/fermi-estimate/3140/",
-    "https://www.concord-career.com/dictionary/fermi/",
-    "https://www.youtube.com/watch?v=Cb_gNYX5BnU",
-    "https://www.antelope.co.jp/navigation/consul/consulfaq/index15.html",
-    "https://br-campus.jp/articles/report/2109",
-    "https://recruit.zein.jp/newgrad/consulshukatsu/20250829-fermiestimate-consultant/",
-    "https://casemensetsu.com/fermi-estimation/how-to"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "フェルミ推定の結果を既知の統計の総量と照らして仮定を直す手順（分解を終えてから数を入れる・クロス・マーケティング等の調査会社の解説） 事例",
-   "results": [
-    "https://www.cross-m.co.jp/column/marketing/mkc20260925",
-    "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "https://fortna.co.jp/what-is-fermi-estimation/",
-    "https://akagiconsulting.com/blog/fermi-estimate/3140/",
-    "https://www.concord-career.com/dictionary/fermi/",
-    "https://www.youtube.com/watch?v=Cb_gNYX5BnU",
-    "https://br-campus.jp/articles/report/2109",
-    "https://www.antelope.co.jp/navigation/consul/consulfaq/index15.html",
-    "https://www.macromill.com/service/words/fermi-estimation/",
-    "https://casemensetsu.com/fermi-estimation/how-to"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "Fermi estimation sanity check against known statistics revise assumptions market research firm",
-   "results": [
-    "https://en.wikipedia.org/wiki/Fermi_problem",
-    "https://www.datainterview.com/blog/estimation-and-fermi-interview-questions",
-    "https://www.lesswrong.com/posts/PsEppdvgRisz5xAHG/fermi-estimates",
-    "https://literacyideas.com/an-excellent-collection-of-fermi-problems-for-your-class/",
-    "https://mcpmarket.com/tools/skills/fermi-estimation-thinking-pattern",
-    "https://www.youtube.com/watch?v=_61lnQ8BQRw",
-    "https://probablygood.org/core-concepts/fermi-estimates/",
-    "https://brilliant.org/wiki/fermi-estimate/",
-    "https://fasterthannormal.co/mental-models/fermi-problem",
-    "https://www.bestpmjobs.com/resources/interview-prep/estimation"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
-   "query": "site:note.com フェルミ推定の結果を既知の統計の総量と照らして仮定を直す手順（分解を終えてから数を入れる・クロス・マーケティング等の調査会社の解説）",
-   "results": [
-    "https://note.com/careercompass_c/n/ndf74319dbb24",
-    "https://note.com/paguinu/n/nec79f1bf2be4",
-    "https://note.com/sabaithailang/n/n92f627750e40",
-    "https://note.com/masafumi_abe/n/n21980fd1d7f0",
-    "https://note.com/market_analysis/n/n1362170e41cf",
-    "https://note.com/jack4manastalk/n/ne356da0a34cb",
-    "https://note.com/mmww/n/nab680260c3c4",
-    "https://note.com/hasirunikudanngo/n/n0cedc9267704",
-    "https://note.com/hasirunikudanngo/n/n20440c0b3d49",
-    "https://note.com/cano_yohaku/n/n3b0f512a29f2"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "site:x.com フェルミ推定の結果を既知の統計の総量と照らして仮定を直す手順（分解を終えてから数を入れる・クロス・マーケティング等の調査会社の解説）",
-   "results": [
-    "https://x.com/minami_methods/status/2067177977188892672",
-    "https://x.com/InternGuide/status/2105644396989337870",
-    "https://x.com/TierUP_official/status/2010291537012502901",
-    "https://x.com/escape_ccareer/status/2116306654929231949",
-    "https://x.com/ennoshita_s/status/1749625499540955428",
-    "https://x.com/Strategists__/status/2083492943407485314",
-    "https://x.com/juntoku_y/status/1559012348156907521"
+    "https://note.com/case2offer/n/nedbc40d4c9ba",
+    "https://note.com/lineaconsulting/n/n56ea55fb25fa",
+    "https://note.com/bizthink_lab/n/n24ba6b78044f",
+    "https://note.com/alpha_career_jp/n/n9fd031099fd6",
+    "https://note.com/kuma_kuma_con/n/n180b5c785972",
+    "https://note.com/iku2104/n/n1d031f1469bc",
+    "https://note.com/chiteki/n/n5f65ea083b81"
    ],
    "engines": [
     "ddgs:google"
@@ -2868,100 +3020,477 @@
    "n_hits": 7
   },
   {
-   "query": "site:linkedin.com フェルミ推定の結果を既知の統計の総量と照らして仮定を直す手順（分解を終えてから数を入れる・クロス・マーケティング等の調査会社の解説）",
+   "query": "フェルミ推定の結果を既知の統計の総量と照らして仮定を直す手順（分解を終えてから数を入れる・クロス・マーケティング等の調査会社の解説） note",
    "results": [
-    "https://jp.linkedin.com/posts/antelope-career-consulting-inc-_2026年最新版フェルミ推定とはコンサルフェルミ面接の例題解き方練習方法-activity-7515702236459581441-SACL",
-    "https://jp.linkedin.com/posts/concord-executive_基礎からわかるケース対策シリーズ第3回-コンサル面接で頻出フェルミ推定は-activity-7524395227474989056-yZz6",
-    "https://www.linkedin.com/posts/comodobiz_論理的思考を身につけるフェルミ推定とはビジョンの策定にも活きる-調査や-activity-7290162749098074112-0Rue",
-    "https://jp.linkedin.com/posts/早稲田大学マーケティング研究会_早稲田大学マーケティング研究会-マーケティング-フェルミ推定-activity-7404807166068523008-pmRs",
-    "https://jp.linkedin.com/posts/masaya-mori-26661178_シリーズ思考と創造性第6回-フェルミ推定-不確実な対象を分解仮説概算-activity-7500296364837191680-rPVJ",
-    "https://jp.linkedin.com/pulse/フェルミ推定を用いて日本国内でmri検査の対象となる人口を試算してみよう-michio-okazaki-plrrc?tl=ja",
-    "https://jp.linkedin.com/posts/yoheikawazoe_コロンビア大学day-2フェルミ推定-データ分析のクラスですからフェルミ推定-activity-7206060969150599171-9Ip8"
+    "https://casemensetsu.com/fermi-estimation/how-to",
+    "https://note.com/bizthink_lab/n/n24ba6b78044f",
+    "https://note.com/lineaconsulting/n/n56ea55fb25fa",
+    "https://kadomaru-consulting.com/fermi-estimation-how-to-steps/",
+    "https://www.swing.waku-works.com/articles/fermi",
+    "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "https://info-study.com/fermi-estimate-calculation-model-consulting/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フェルミ推定の結果を既知の統計の総量と照らして仮定を直す手順（分解を終えてから数を入れる・クロス・マーケティング等の調査会社の解説） やり方",
+   "results": [
+    "https://casemensetsu.com/fermi-estimation/how-to",
+    "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "https://mbb-tenshoku.com/fermi-100-knock/",
+    "https://note.com/bizthink_lab/n/n24ba6b78044f",
+    "https://www.swing.waku-works.com/articles/fermi",
+    "https://crexgroup.com/ja/data/column/market-research-basics/fermi-estimation-how-to/",
+    "https://note.com/alpha_career_jp/n/n9fd031099fd6"
    ],
    "engines": [
     "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "フェルミ推定の結果を既知の統計の総量と照らして仮定を直す手順（分解を終えてから数を入れる・クロス・マーケティング等の調査会社の解説） 事例",
+   "results": [
+    "https://casemensetsu.com/fermi-estimation/how-to",
+    "https://note.com/alpha_career_jp/n/n9fd031099fd6",
+    "https://note.com/bizthink_lab/n/n24ba6b78044f",
+    "https://www.swing.waku-works.com/articles/fermi",
+    "https://my-vision.co.jp/articles/fermi-estimation-explanation",
+    "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
+    "https://mbb-tenshoku.com/fermi-100-knock/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Fermi estimation sanity check against known statistics revise assumptions market research firm",
+   "results": [
+    "https://www.puzzledquant.com/blog/fermi-estimation-interview-questions",
+    "https://www.bestpmjobs.com/resources/interview-prep/estimation",
+    "https://thinkinsights.net/consulting/fermi-estimation-thinking",
+    "https://soreno.ai/articles/estimation-fermi-questions",
+    "https://copilotinterview.com/blog/estimation-interview-questions",
+    "https://quantvault.org/fermi-estimation-interview-questions.html",
+    "https://www.techinterview.org/post/3233474595/fermi-estimation-quant-interviews/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com フェルミ推定の結果を既知の統計の総量と照らして仮定を直す手順（分解を終えてから数を入れる・クロス・マーケティング等の調査会社の解説）",
+   "results": [
+    "https://note.com/case2offer/n/nedbc40d4c9ba",
+    "https://note.com/missiondrivencom/n/n9201e39a1296",
+    "https://note.com/alpha_career_jp/n/n9fd031099fd6",
+    "https://note.com/lineaconsulting/n/n56ea55fb25fa",
+    "https://note.com/chiteki/n/n5f65ea083b81",
+    "https://note.com/iku2104/n/n1d031f1469bc",
+    "https://note.com/bizthink_lab/n/n24ba6b78044f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com フェルミ推定の結果を既知の統計の総量と照らして仮定を直す手順（分解を終えてから数を入れる・クロス・マーケティング等の調査会社の解説）",
+   "results": [
+    "https://x.com/InternGuide/status/2105644396989337870",
+    "https://x.com/minami_methods/status/2067177977188892672",
+    "https://x.com/TierUP_official/status/2010291537012502901",
+    "https://x.com/escape_ccareer/status/2116306654929231949",
+    "https://x.com/ennoshita_s/status/1749625499540955428",
+    "https://x.com/Strategists__/status/2083492943407485314",
+    "https://x.com/grok/status/2081355160698167682"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com フェルミ推定の結果を既知の統計の総量と照らして仮定を直す手順（分解を終えてから数を入れる・クロス・マーケティング等の調査会社の解説）",
+   "results": [
+    "https://jp.linkedin.com/posts/antelope-career-consulting-inc-_2026年最新版フェルミ推定とはコンサルフェルミ面接の例題解き方練習方法-activity-7515702236459581441-SACL",
+    "https://jp.linkedin.com/posts/正樹-飯塚-b1ba94228_ケース面接-フェルミ推定-コンサル-activity-7495028703052161024-r0vd",
+    "https://www.linkedin.com/posts/comodobiz_論理的思考を身につけるフェルミ推定とはビジョンの策定にも活きる-調査や-activity-7290162749098074112-0Rue",
+    "https://jp.linkedin.com/posts/satoru-takagi_フェルミ推定-論理的思考-問題解決-activity-7511087408235520000-K1vl",
+    "https://jp.linkedin.com/posts/早稲田大学マーケティング研究会_早稲田大学マーケティング研究会-マーケティング-フェルミ推定-activity-7404807166068523008-pmRs",
+    "https://jp.linkedin.com/posts/masaya-mori-26661178_シリーズ思考と創造性第6回-フェルミ推定-不確実な対象を分解仮説概算-activity-7500296364837191680-rPVJ",
+    "https://jp.linkedin.com/pulse/フェルミ推定を用いて日本国内でmri検査の対象となる人口を試算してみよう-michio-okazaki-plrrc?tl=ja"
+   ],
+   "engines": [
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
    "query": "site:facebook.com フェルミ推定の結果を既知の統計の総量と照らして仮定を直す手順（分解を終えてから数を入れる・クロス・マーケティング等の調査会社の解説）",
    "results": [
+    "https://www.facebook.com/naganomath01/posts/blog更新-東京にはマンホールはいくつあるかのような問題について既知のデータと推定量を組み合わせてだいたいの値を見積もる手法をフェルミ推定といいます最近では入/1881624741888446/",
     "https://www.facebook.com/imakarasuugaku/posts/フェルミ推定の神髄とはフェルミ推定とはおおよそわかってない量を求めるのにわかっている情報から推論していく手法のことです最近では就職転職試験対策で必要性に迫られて/3673852389338591/",
     "https://www.facebook.com/dzero.since2013/videos/細谷功の思考の積み木-第2号-フェルミ推定/462589092658187/",
     "https://www.facebook.com/imakarasuugaku/posts/フェルミ推定とはフェルミ推定とはよくわかっていない量を求める際に様々な情報を論理的に推論していきある程度の誤差を許容した上で導きだす手法のことです物理学者である/3668768529846977/",
     "https://www.facebook.com/KawaiixScience/photos/フェルミ推定クリスマス特別問題サンタクロースの移動速度一人のサンタクロースが一晩で全世界の子供にプレゼントを届けるには時速何キロで移動すればいいでしょうか-とい/564851580260702/",
-    "https://www.facebook.com/imakarasuugaku/posts/新無料セミナーピックアップ実例と共にフェルミ推定を学ぶ大人気飲食チェーンから学ぶフェルミ推定体験-就職転職対策として差がつく数的思考力httpswakaraco/1153326199674086/",
-    "https://www.facebook.com/ayumi.minekawa/videos/隠れ失業率しってる統計マジックに惑わされないように女性はたくましく生きていかないとです数字を読み取る力をつけると本当にやらなきゃいけないことが見えてきますこの間/1303294107727839/",
-    "https://www.facebook.com/naganomath01/posts/1881624741888446/"
+    "https://www.facebook.com/onecareer.jp/posts/フェルミ推定未経験者にはまるでやり方が思いつかない特殊な課題そんなフェルミ推定のノウハウをお伝えします️フェルミ推定を概算する力回答に必要な最低限の知識問題回答/2713305535578800/",
+    "https://www.facebook.com/imakarasuugaku/posts/新無料セミナーピックアップ実例と共にフェルミ推定を学ぶ大人気飲食チェーンから学ぶフェルミ推定体験-就職転職対策として差がつく数的思考力httpswakaraco/1153326199674086/"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
   {
    "query": "フェルミ推定の結果を既知の統計の総量と照らして仮定を直す手順（分解を終えてから数を入れる・クロス・マーケティング等の調査会社の解説） note 社長",
    "results": [
-    "https://www.cross-m.co.jp/column/marketing/mkc20260925",
-    "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "https://fortna.co.jp/what-is-fermi-estimation/",
-    "https://akagiconsulting.com/blog/fermi-estimate/3140/",
-    "https://www.concord-career.com/dictionary/fermi/",
-    "https://www.youtube.com/watch?v=Cb_gNYX5BnU",
-    "https://www.antelope.co.jp/navigation/consul/consulfaq/index15.html",
-    "https://br-campus.jp/articles/report/2109",
+    "https://casemensetsu.com/fermi-estimation/how-to",
+    "https://note.com/bizthink_lab/n/n24ba6b78044f",
+    "https://note.com/alpha_career_jp/n/n9fd031099fd6",
     "https://recruit.zein.jp/newgrad/consulshukatsu/20250829-fermiestimate-consultant/",
-    "https://casemensetsu.com/fermi-estimation/how-to"
+    "https://www.swing.waku-works.com/articles/fermi",
+    "https://note.kotora.jp/n/nf70d2a04c8b7",
+    "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 14
+   "n_hits": 7
   },
   {
    "query": "フェルミ推定の結果を既知の統計の総量と照らして仮定を直す手順（分解を終えてから数を入れる・クロス・マーケティング等の調査会社の解説） X 投稿",
    "results": [
-    "https://www.cross-m.co.jp/column/marketing/mkc20260925",
+    "https://casemensetsu.com/fermi-estimation/how-to",
+    "https://note.com/alpha_career_jp/n/n9fd031099fd6",
+    "https://note.com/bizthink_lab/n/n24ba6b78044f",
     "https://my-vision.co.jp/articles/fermi-estimation-explanation",
-    "https://fortna.co.jp/what-is-fermi-estimation/",
-    "https://akagiconsulting.com/blog/fermi-estimate/3140/",
-    "https://www.concord-career.com/dictionary/fermi/",
-    "https://www.youtube.com/watch?v=Cb_gNYX5BnU",
-    "https://www.antelope.co.jp/navigation/consul/consulfaq/index15.html",
-    "https://br-campus.jp/articles/report/2109",
     "https://recruit.zein.jp/newgrad/consulshukatsu/20250829-fermiestimate-consultant/",
-    "https://casemensetsu.com/fermi-estimation/how-to"
+    "https://mbb-tenshoku.com/fermi-100-knock/",
+    "https://www.cross-m.co.jp/column/marketing/mkc20260925"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 14
+   "n_hits": 7
   },
   {
    "query": "Fermi estimation sanity check against known statistics revise assumptions market research firm site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/farisalami_stop-wasting-time-on-unviable-business-ideas-activity-7517319811979268097-j1Wf",
-    "https://www.linkedin.com/pulse/counting-trees-back-envelope-robert-nasi-z5cof",
-    "https://www.linkedin.com/in/shukla-rohan",
-    "https://www.linkedin.com/in/anirudh-gajula-362453202",
-    "https://www.linkedin.com/in/julia-lagas-682552155",
-    "https://www.linkedin.com/in/ashwin-agnihotri",
-    "https://www.linkedin.com/in/caleb-kahan-7448b0158",
-    "https://www.linkedin.com/in/vineeth-gopu",
-    "https://www.linkedin.com/in/pireylow",
-    "https://www.linkedin.com/in/isabella-quan-4292a4211"
+    "https://www.linkedin.com/posts/adrian-rhodes-b101b64_a-clever-way-to-estimate-enormous-numbers-activity-7503021366586109952-4lJC",
+    "https://www.linkedin.com/pulse/how-estimate-market-size-5-10-minutes-florian-wolf",
+    "https://pe.linkedin.com/pulse/fermi-estimation-product-backlogs-tim-robinson",
+    "https://in.linkedin.com/posts/mysuperai_fermi-problems-are-estimation-challenges-activity-7054847502591623169-eqso",
+    "https://www.linkedin.com/pulse/how-solve-fermi-questions-pm-interviews-armstrong-holdco-llc-pzb3c",
+    "https://www.linkedin.com/posts/suman-lamichhane-141665177_dataanalytics-datascience-criticalthinking-activity-7505682787874578432-2waY",
+    "https://www.linkedin.com/pulse/ballpark-vs-fermi-estimation-how-when-use-techniques-chintamani-5cinc"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 17
+   "n_hits": 7
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 11,
+ "new_this_run": {
+  "一次情報の探し方": [
+   {
+    "quote": "例: AI / 情報Ⅰ / Python / 統計 / 資格 / 学習法",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "計算の単位、仮定を変えた場合の比較、推定結果を伝えるときの注意点も整理しました",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "６．フェルミ推定で起こりやすい計算と説明の誤り",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "最終的に求めたい単位になるかを見ると、式の誤りに気づきやすくなります",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "実際の数値と違っていたら、推定は失敗ですか？",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "フェルミ推定のやり方｜例題で学ぶ要素分解・計算・推定値の確かめ方 – 塾講師K5の学習準備室",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "フェルミ推定は、求めたい数量をいくつかの要素に分け、分かっている情報と明示した仮定から概算する方法です",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この記事では、フェルミ推定の基本手順を、架空の店舗の例題で解説します",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "計算の単位、仮定を変えた場合の比較、推定結果を伝えるときの注意点も整理しました",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "１．フェルミ推定とは？分からない数量を、考えられる要素に分ける方法",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "計算が正しいことと、推定値が妥当であることは別です",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "２．フェルミ推定を進める５つの手順",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "３．例題：架空のカフェの一日の来店人数を推定する",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "一つの推定値だけでは、前提がずれたときの影響が分かりません",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "５．推定値は、上限・別の視点・実測データで点検する",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ただし、この上限を下回ったことだけで、110人という推定が正しいと確認できたわけではありません",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "別の見方で、食い違いを探す",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "推定に使った座席稼働率とは別の情報で比べると、見落としていた条件を探せます",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "推定は、一度の答えを守るためではなく、情報が増えたときに見通しを改善するために行います",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "６．フェルミ推定で起こりやすい計算と説明の誤り",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "フェルミ推定のやり方｜例題で学ぶ要素分解・計算・推定値の確かめ方 – 塾講師K5の学習準備室",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "フェルミ推定は、求めたい数量をいくつかの要素に分け、分かっている情報と明示した仮定から概算する方法です",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この記事では、フェルミ推定の基本手順を、架空の店舗の例題で解説します",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "１．フェルミ推定とは？分からない数量を、考えられる要素に分ける方法",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "２．フェルミ推定を進める５つの手順",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "上限や別の計算方法と比べ、前提を見直す",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ここでは、計算方法を学ぶために、架空のカフェを考えます",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "説明するときは、「この前提なら、一日およそ110人」と伝え、計算過程には108人を残す方法があります",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "開発スケジュールの立て方｜工数見積もり・バッファ・AI活用の実践手順",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "例えば、一定範囲の読書や問題演習に必要な時間を概算し、実際に取り組んで差を確認する方法があります",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "得られる情報と対象に合う方法から始め、別の視点が点検に役立つ場合に追加します",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "【種類別一覧】グループディスカッションのテーマ70選！コツも伝授",
+    "url": "https://hr.ababa.co.jp/article/interview-prep/fermi-estimation-examples/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "数字を出して終わりにせず、どの前提が結果を左右するか、何を調べれば見積もりを改善できるかまで考えます",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "計算の単位、仮定を変えた場合の比較、推定結果を伝えるときの注意点も整理しました",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "例えば、一日の来店人数を直接知らなくても、営業時間や時間帯別の来店人数を仮定すれば、概算できます",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ただし、計算式が整っていても、仮定が適切でなければ結果は現実から離れます",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "同じ人が二回来店したときに、二人分として数えるかどうかで結果が変わります",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "まずは、結果に関係する主要な要素で式を作り、違いが大きそうな部分だけを分けましょう",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "例えば、飲食店なら昼と夕方で利用状況が違うかもしれません",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この設定では、計算結果は108人です",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "４．仮定を変えて、結果がどれくらい動くかを見る",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "例えば、午後から夕方の稼働率が不確かなら、その数値だけを変えて計算し直します",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "これは、選んだ仮定を変えた場合の計算結果です",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "滞在時間など、ほかの前提も変われば、結果はこの範囲の外になる可能性があります",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "一つずつ変える比較は、どの前提が結果に影響するかを整理するためのものです",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この条件での計算結果が260人を超えていたら、式や単位を見直す必要があります",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "実際の結果と違っていたら、数値を合わせるためだけに仮定を変更しないようにします",
+    "url": "https://info-study.com/fermi-estimate-calculation-model-consulting/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ]
+ },
+ "runs": 12,
  "first_researched_at": "2026-11-06T23:05:48.541377+00:00"
 }

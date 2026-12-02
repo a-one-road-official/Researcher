@@ -1,0 +1,340 @@
+{
+ "name": "DELFÍN S.r.l.",
+ "aliases": [],
+ "context": "旧営業リスト｜AM service｜未接触",
+ "researched_at": "2026-12-02T03:16:17.522489+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Delfin Srl - Packaging Machinery Specialists | Malo - Facebook⚡... - Delfin Srl - Packaging Machinery Specialists | FacebookHave you... - Delfin Srl - Packaging Machinery Specialists ...Plásticos delfín S.R.L | Lima - FacebookPlásticos delfín S.R.L | Lima - FacebookHow many times have you thought about automatizing your ...Introducing the world of Delfin | Delfin Srl - Packaging ... Delfin Srl - P",
+    "url": "https://www.facebook.com/delfin.italy/",
+    "pass": 3
+   },
+   {
+    "quote": "Plásticos delfín S.R.L | Lima - Facebook En Plásticos Delfín S.R.L., con más de 26 años de trayectoria en el mercado nacional, ofrecemos bolsas blancas de alta densidad fabricadas bajo los más altos estándares de calidad, durabilidad y resistencia. Brindamos soluciones confiables para el sector textil, lavanderías comerciales, industrias y distribución a nivel nacional.",
+    "url": "https://www.facebook.com/people/Plásticos-delfín-SRL/100058599288556/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "http://delfin.co.jp/40",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://delfin.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://delfinjapan.com/about",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000011.000031434.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E9%99%BD%E6%9C%89%E9%99%90%E8%B2%AC%E4%BB%BB%E7%9B%A3%E6%9F%BB%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ccifj.or.jp/ja/adhesion/annuaire-en-ligne.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.galderma.com/jp-jp/japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://delfinjapan.com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://delfin.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://delfin.co.jp/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://delfinjapan.com/about",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.delfinvacuums.com/en/customer/case-studies/foundry-sand-extraction",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=i2I5iDfBzpw",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/delfinindustrialvacuums_case-studydelfin-high-vacuum-range-lobe-activity-7135273645530079233-Wu7K",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.delfinvacuums.com/en/company/our-story",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://delinea.com/partners/register-a-deal",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.deel.com/blog/introducing-deel-white-label/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.psprint.com/resources/reseller-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/delfin.italy/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/Plásticos-delfín-SRL/100058599288556/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "DELFÍN S.r.l. 日本 導入",
+   "results": [
+    "http://delfin.co.jp/40",
+    "https://delfin.co.jp/",
+    "https://delfinjapan.com/about",
+    "https://prtimes.jp/main/html/rd/p/000000011.000031434.html",
+    "https://delfingen.com/ja/",
+    "https://delfinjapan.com/",
+    "https://prtimes.jp/main/html/rd/p/000000002.000031434.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DELFÍN S.r.l. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/太陽有限責任監査法人",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.ccifj.or.jp/ja/adhesion/annuaire-en-ligne.html",
+    "https://www.galderma.com/jp-jp/japan",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.bms.com/jp/about-us/key-facts.html",
+    "https://www.deel.com/ja/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DELFÍN S.r.l. Japan",
+   "results": [
+    "https://delfinjapan.com/",
+    "https://delfin.co.jp/",
+    "http://delfin.co.jp/about",
+    "https://delfinjapan.com/about",
+    "http://www.delfini-j.com/",
+    "https://www.facebook.com/delfin.co.jp/",
+    "https://delfingen.com/ja/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DELFÍN S.r.l. manufacturing customer case study",
+   "results": [
+    "https://www.delfinvacuums.com/en/customer/case-studies/foundry-sand-extraction",
+    "https://www.youtube.com/watch?v=i2I5iDfBzpw",
+    "https://www.linkedin.com/posts/delfinindustrialvacuums_case-studydelfin-high-vacuum-range-lobe-activity-7135273645530079233-Wu7K",
+    "https://www.delfinvacuums.com/en/company/our-story",
+    "http://delfin.it/en/",
+    "https://delfin.it/it/",
+    "http://delfinfs.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DELFÍN S.r.l. white label OR reseller OR partner program",
+   "results": [
+    "https://delinea.com/partners/register-a-deal",
+    "https://www.deel.com/blog/introducing-deel-white-label/",
+    "https://www.psprint.com/resources/reseller-program/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://scrupp.com/white-label-vs-reseller",
+    "https://suitedash.com/reseller-program/",
+    "https://wayfront.com/features/resellers"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DELFÍN S.r.l. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com DELFÍN S.r.l.",
+   "results": [
+    "https://note.com/",
+    "https://note.com/brave_raven4464",
+    "https://note.com/lively_pika8336/n/n5adf36c23e7b",
+    "https://note.com/draft_hakkutsu/n/n67da7a62cc3e",
+    "https://note.com/shipsumb/n/n97a725ab9fbe",
+    "https://note.com/matsuda_mdfarm/n/n579f66efa982",
+    "https://note.com/nobhori/n/na5470d891196"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com DELFÍN S.r.l.",
+   "results": [
+    "https://x.com/DelfinSC",
+    "https://jf.x.com/images/media-preview/1765664447060721748",
+    "https://jf.x.com/images/media-preview/2117830570260697244",
+    "https://x.com/EspinayDelfin",
+    "https://x.com/delfinproject",
+    "https://x.com/DelfinTubes",
+    "https://x.com/mariosdelfin1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com DELFÍN S.r.l.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com DELFÍN S.r.l.",
+   "results": [
+    "https://www.facebook.com/delfin.italy/",
+    "https://www.facebook.com/people/Plásticos-delfín-SRL/100058599288556/",
+    "https://www.facebook.com/p/Plásticos-delfín-SRL-100058599288556/",
+    "https://www.facebook.com/delfin.italy/posts/-creativity-and-precision-our-automatic-packaging-lines-are-designed-to-guarante/628111369867027/",
+    "https://www.facebook.com/delfin.italy/posts/have-you-guessed-it-right-we-introduce-our-new-wafer-packaging-linedesigned-to-a/1140326715312154/",
+    "https://www.facebook.com/delfin.italy/videos/how-many-times-have-you-thought-about-automatizing-your-production-of-biscuits-t/1009499122216283/",
+    "https://www.facebook.com/delfin.italy/videos/introducing-the-world-of-delfin/348897642670699/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DELFÍN S.r.l. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DELFÍN S.r.l. X 投稿",
+   "results": [
+    "https://x.com/delfinSwolf465/status/2110696088449749488",
+    "http://delfin.it/en/",
+    "https://www.instagram.com/delfin.srl/",
+    "https://www.instagram.com/p/Dei-6QkkaSa/",
+    "https://delfin.it/it/",
+    "https://www.delfinsarl.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 6
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）"
+ }
+}
