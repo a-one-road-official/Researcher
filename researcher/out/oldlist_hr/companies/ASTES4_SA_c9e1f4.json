@@ -1,0 +1,706 @@
+{
+ "name": "ASTES4 SA",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-02T18:35:17.541207+00:00",
+ "official_url": "https://www.astes4.ch/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "’s application expertise enables the development of advanced production systems designed to enhance efficiency, operational continuity, and competitiveness.",
+    "url": "https://www.astes4.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "for process management",
+    "url": "https://www.astes4.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "for production digitalization",
+    "url": "https://www.astes4.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "team supports companies at every stage of the project, from technical consulting to commissioning, ensuring a direct connection with Mitsubishi Electric.",
+    "url": "https://www.astes4.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether fiber or CO₂, our laser machines guarantee clean, precise cuts up to 25 mm thick, minimal maintenance, and full compatibility with automation and software systems.",
+    "url": "https://www.astes4.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "The result? Maximum productivity, reduced downtime, and total control over the production flow, all from a single trusted partner.",
+    "url": "https://www.astes4.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether fiber or CO₂, our laser machines guarantee clean and precise cuts up to 25 mm thick, minimal maintenance, and full compatibility with automation systems and software.",
+    "url": "https://www.astes4.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "A powerful 4-head Cartesian gripper system that picks up cut pieces, removes waste, and stacks pallets, optimizing productivity and eliminating manual handling.",
+    "url": "https://www.astes4.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Professional, agile, and high-speed sorting",
+    "url": "https://www.astes4.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "From loading/unloading (SkyWay) to sorting and multi-tower storage (StoreGo), ASTES4 offers modular automation that grows with your production.",
+    "url": "https://www.astes4.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "WATCH THE FULL VIDEO AND DISCOVER ASTES4 TECHNOLOGY",
+    "url": "https://www.astes4.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Astes4 Core Product",
+    "url": "https://www.astes4.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "by providing a complete unmanned metal cutting and parts handling process, fully integrated in the Customer upstream & downstream production phases.",
+    "url": "https://www.astes4.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "cell manages the entire production flow from raw material loading to picking and sorting cut parts in an intelligent manner to support the following manufacturing phases.",
+    "url": "https://www.astes4.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "versatile design able to adapt to any production volume",
+    "url": "https://www.astes4.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Watch the videos of Astes4 systems installed by our clients",
+    "url": "https://www.astes4.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "THE FUTURE OF LASER PROCESSING: LEARN MORE",
+    "url": "https://www.astes4.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Astes4 has always been at the forefront of technological innovation, providing advanced and innovative solutions to meet the most demanding challenges in laser cutting process automation.",
+    "url": "https://www.astes4.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Astes4 solutions represent a technological leap forward in terms of process optimization. With its fully automated and unique part picking and sorting technology, Astes4 greatly simplifies the process of preparing cut parts, thus enabling a smooth production flow with minimal logistical and human intervention.",
+    "url": "https://www.astes4.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Watch the videos to see some highlights.",
+    "url": "https://www.astes4.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "The efficient production cell",
+    "url": "https://www.astes4.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "The Swiss Made Software label is dedicated to promoting the Swiss software industry, both at home and abroad. It embodies Swiss values such as quality, reliability, and precision, particularly in software development.",
+    "url": "https://www.astes4.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "www.MitsubishiElectric.com/fa/support prd.gnews@nk.MitsubishiElectric.co.jp",
+    "url": "https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Will strengthen global sheet metal laser processing machine business",
+    "url": "https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ASTES4 SA (ASTES4), a company based in Switzerland that is engaged in development, production and sales",
+    "url": "https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "of patented automated sorting solutions for sheet metal laser processing machines, on August 3. With ASTES4",
+    "url": "https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "processing machines. The company aims to further expand its worldwide business through this acquisition.",
+    "url": "https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Sheet metal laser processing machine Automated sorting system",
+    "url": "https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Mitsubishi Electric’s sheet metal laser processing machine business is developing globally in Japan, the",
+    "url": "https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Americas, Europe, China, Southeast Asia and India. The lack of human resources in production facilities and",
+    "url": "https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the ability of fiber lasers to produce higher volumes generally escalate the demand for a significant increase",
+    "url": "https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "in productivity by automating sheet metal laser processing, including pre- and post-processing. Sheet metal",
+    "url": "https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "laser processing involves loading the material, laser cutting, unloading cut materials as well as removing and",
+    "url": "https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ASTES4 provides flexible automated sorting solutions for the loading, unloading and specially sorting of",
+    "url": "https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "with sorting solutions for sheet metal laser processing machines to provide its valued customers with integrated",
+    "url": "https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "solutions that require less manual loading, unloading and sorting to realize higher productivity and efficiency.",
+    "url": "https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Business Development, production and sales of automated sorting solutions for sheet",
+    "url": "https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "metal laser processing machines",
+    "url": "https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "With nearly 100 years of experience in providing reliable, high-quality products, Mitsubishi Electric",
+    "url": "https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Corporation (TOK YO: 6503) is a recognized world leader in the manufacture, marketing and sales of electrical",
+    "url": "https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "and electronic equipment used in information processing and communications, space development and satellite",
+    "url": "https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "for integrated laser cutting and industrial automation solutions.",
+    "url": "https://www.astes4.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Smart Factory solutions",
+    "url": "https://www.astes4.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "lexible manufacturing systems (FMS)",
+    "url": "https://www.astes4.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "cell manages the entire production flow from raw material loading to picking and sorting cut parts in an intelligent manner to support the following manufacturing phases.",
+    "url": "https://www.astes4.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Automation Machinery Department",
+    "url": "https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Factory Automation Systems Group Public Relations Division",
+    "url": "https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "communications, consumer electronics, industrial technology, energy, transportation and building equipment.",
+    "url": "https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Astes4, part of Mitsubishi Electric, offers the most advanced laser cutting solutions on the market.",
+    "url": "https://www.astes4.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "SortCAM is easy to use and configures sorting, kitting, stacking, and pallet arrangement in just 5 clicks, with full traceability and ERP compatibility.",
+    "url": "https://www.astes4.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Other particular functions such as brushing of laser cutting slats or complete flatbed replacement can be carried out automatically.",
+    "url": "https://www.astes4.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "TOKYO, August 6, 2018 — Mitsubishi Electric Corporation (TOKYO: 6503) announced the acquisition of",
+    "url": "https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "processing machines. The company aims to further expand its worldwide business through this acquisition.",
+    "url": "https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ASTES4 SA - LinkedIn — ASTES4 SA | 6,430 followers on LinkedIn. Advanced Sorting System company #AdvancedSorting | ASTES4, a Group Company of Mitsubishi Electric, specializes in delivering world-class equipment for ...",
+    "url": "https://www.linkedin.com/company/astes4-sa",
+    "pass": 3
+   },
+   {
+    "quote": "Astes4 Sa - to Balerna, Switzerland | Kompass — Astes4 SA (Research, general, Balerna) Service •",
+    "url": "https://gb.kompass.com/c/astes4-sa/ch879331/",
+    "pass": 3
+   },
+   {
+    "quote": "三菱電機、スイスの板金レーザー加工自動仕分け装置メーカーASTES4 SA... — Aug 3, 2018 · 【プレスリリース】発表日:2018年8月3日グローバルで板金レーザー事業の売上を拡大スイス 板金レーザー加工自動仕分け装置メーカーASTES4 SA買収 ...",
+    "url": "https://www.nikkei.com/article/DGXLRSP487094_T00C18A8000000/",
+    "pass": 3
+   },
+   {
+    "quote": "ASTES4 SA | LinkedIn — ASTES4, a Group Company of Mitsubishi Electric, specializes in delivering world-class equipment for sheet metal processing. Its portfolio ranges from advanced laser cutting machines to fully...",
+    "url": "https://jp.linkedin.com/company/astes4-sa",
+    "pass": 3
+   },
+   {
+    "quote": "Mitsubishi Electric to Acquire ASTES4 SA in Switzerland — ASTES4 provides flexible automated sorting solutions for the loading, unloading and specially sorting of various materials using its own patented technology with superior system engineering capabilities that can integrate the entire automation system.",
+    "url": "https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ASTES4’s Competitors, Revenue, Number of Employees, Funding ... — ASTES4’s Profile, Revenue and Employees. ASTES4 SA is a provider of patented automated sorting solutions for sheet metal laser processing machines.",
+    "url": "https://www.owler.com/company/astes4",
+    "pass": 3
+   },
+   {
+    "quote": "ASTES4 SA Information - RocketReachAstes4 2026 Company Profile: Valuation, Investors ... - PitchBookASTES4 - Crunchbase Company Profile & FundingASTES4 Stock Price, Funding, Valuation, Revenue & Financial ...Astes4 - Overview, News & Similar companies | ZoomInfo.comAST SpaceMobile (ASTS) Revenue 2019-2026 - Stock Analysis — ASTES4 SA is a Manufacturing, Automation Machinery Manufacturing, and Indu",
+    "url": "https://rocketreach.co/astes4-sa-profile_b5f3c8a0f42d3489",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "7-3, Marunouchi 2-chome, Chiyoda-ku, Tokyo, 100-8310 Japan",
+    "url": "https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "TOKYO, August 6, 2018 — Mitsubishi Electric Corporation (TOKYO: 6503) announced the acquisition of",
+    "url": "https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Mitsubishi Electric’s sheet metal laser processing machine business is developing globally in Japan, the",
+    "url": "https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "*At an exchange rate of 106 yen to the US dollar, the rate given by the Tokyo Foreign Exchange Market on",
+    "url": "https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ASTES4 SA - LinkedIn With one of the most comprehensive and technologically advanced product portfolios on the market, ASTES4 offers fully automated FMS production cells for sheet metal cutting and processing.",
+    "url": "https://www.linkedin.com/company/astes4-sa",
+    "pass": 3
+   },
+   {
+    "quote": "ASTES4 SA | LinkedIn Chi siamo ASTES4, società del Gruppo Mitsubishi Electric, è specializzata nella fornitura di soluzioni di livello mondiale per la lavorazione della lamiera, che spaziano dalle macchine per il...",
+    "url": "https://it.linkedin.com/company/astes4-sa",
+    "pass": 3
+   },
+   {
+    "quote": "Massimo Morlotti – CEO and President @ ASTES4 SA // EMBA ...Astes4 Sa Jobs in Worldwide (5,000+ Open Roles) | LinkedInYasuyuki Miyamoto – ASTES4 SA - Engineer | LinkedInMattia Bacarella - R&D Lead Software Engineer @ Astes4 SA ...ASTES4SortPro - why are 4 heads required? | ASTES4 SA - LinkedIn CEO and President @ ASTES4 SA // EMBA @ Politecnico of Milan · I am a mechanical engineer graduated at th",
+    "url": "https://ch.linkedin.com/in/massimo-morlotti-05a334ba",
+    "pass": 3
+   },
+   {
+    "quote": "Astes4 Sa Jobs in Worldwide (5,000+ Open Roles) | LinkedIn Nov 13, 2026 · Today’s top 5,000+ Astes4 Sa jobs in Worldwide. Leverage your professional network, and get hired. New Astes4 Sa jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/astes4-sa-jobs-worldwide",
+    "pass": 3
+   },
+   {
+    "quote": "Massimo Morlotti – CEO and President @ ASTES4 SA // EMBA ...Astes4 SA, Balerna, Switzerland - companexia.comASTES4 SA - LinkedInASTES4 SA Management Team | Org Chart - RocketReachASTES4 S.A. - MITSUBISHI ELECTRIC Europe CEO and President @ ASTES4 SA // EMBA @ Politecnico of Milan · I am a mechanical engineer graduated at the Polytechnical University, Milano, Italy after a period of 2 years of stud",
+    "url": "https://ch.linkedin.com/in/massimo-morlotti-05a334ba",
+    "pass": 3
+   },
+   {
+    "quote": "ASTES4 SA - LinkedIn ASTES4, a Group Company of Mitsubishi Electric, specializes in delivering world-class equipment for sheet metal processing. Its portfolio ranges from advanced laser cutting machines to fully...",
+    "url": "https://jp.linkedin.com/company/astes4-sa",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Astes4 SA | Balerna - FacebookAstes4 SA - Astes4 is associated with “Swiss Made Software ...Astes4 SA - Astes4 is associated with “Swiss Made... | FacebookAstes4 SA - We’re ready! Starting tomorrow ... - FacebookAstes4 SA - Member of Mitsubishi Electric Company - FacebookAstes4 SA - The patented #openSource automation system...Astes4 XL SIZE | Forceful and extra robust 4 head system ... Oct 21, 20",
+    "url": "https://www.facebook.com/astes4/",
+    "pass": 3
+   },
+   {
+    "quote": "Astes4 SA - Astes4 is associated with “Swiss Made Software ... Jun 30, 2021 · Astes4 is associated with “Swiss Made Software”. The swiss made software label is dedicated to promoting the Swiss software industry, both at home and...",
+    "url": "https://www.facebook.com/astes4/photos/astes4-is-associated-with-swiss-made-softwarethe-swiss-made-software-label-is-de/1485770585106248/",
+    "pass": 3
+   },
+   {
+    "quote": "Astes4 SA - Astes4 is associated with “Swiss Made... | Facebook Jun 30, 2021 · Astes4 is associated with “Swiss Made Software”. The swiss made software label is dedicated to promoting the Swiss software industry, both at home and...",
+    "url": "https://www.facebook.com/astes4/posts/astes4-is-associated-with-swiss-made-softwarethe-swiss-made-software-label-is-de/1485770828439557/",
+    "pass": 3
+   },
+   {
+    "quote": "Astes4 SA - We’re ready! Starting tomorrow ... - Facebook Oct 20, 2025 · Built entirely with Mitsubishi components, it ensures unmatched reliability and performance. Catch us on video at @samuexpopn Pordenone – Hall 4, Booth 2 📅 February 5–7 #MitsubishiLaser #GXfAdvanced #Astes4 #LaserCutting #FiberLaser",
+    "url": "https://www.facebook.com/astes4/posts/-were-ready-starting-tomorrow-youll-find-us-at-blechexpo-messe-2025-in-stuttgart/1407230131105427/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.astes4.ch/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.linkedin.com/company/astes4-sa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://gb.kompass.com/c/astes4-sa/ch879331/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/astes4-sa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://europe.mitsubishielectric.com/en/about/local/locations/emea_europeandcis033/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sap.com/partners/partner-program",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.salesforce.com/partners/become-a-partner/?bc=OTH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.owler.com/company/astes4",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/astes4-sa-profile_b5f3c8a0f42d3489",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/148554-10",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/astes4",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/astes4-sa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/company/astes4-sa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ch.linkedin.com/in/massimo-morlotti-05a334ba",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/astes4-sa-jobs-worldwide",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/astes4/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/astes4/photos/astes4-is-associated-with-swiss-made-softwarethe-swiss-made-software-label-is-de/1485770585106248/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/astes4/posts/astes4-is-associated-with-swiss-made-softwarethe-swiss-made-software-label-is-de/1485770828439557/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/astes4/posts/-were-ready-starting-tomorrow-youll-find-us-at-blechexpo-messe-2025-in-stuttgart/1407230131105427/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ch.linkedin.com/in/massimo-morlotti-05a334ba",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/astes4-sa",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ASTES4 SA 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ASTES4 SA 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.astes4.ch/",
+    "https://www.astes4.ch/contact-2/",
+    "https://www.linkedin.com/company/astes4-sa",
+    "https://gb.kompass.com/c/astes4-sa/ch879331/",
+    "https://www.nikkei.com/article/DGXLRSP487094_T00C18A8000000/",
+    "https://www.mcmachinery.com/news/what-mitsubishi-electrics-acquisition-of-astes4-sa-means-for-mc-machinery/",
+    "https://www.kelacyber.com/ja/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ASTES4 SA Japan",
+   "results": [
+    "https://www.astes4.ch/",
+    "https://jp.linkedin.com/company/astes4-sa",
+    "https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf",
+    "https://europe.mitsubishielectric.com/en/about/local/locations/emea_europeandcis033/",
+    "https://www.astes4.ch/astes4-dealers-in-the-world/",
+    "https://www.mitsubishielectric.co.jp/fa/products/faspec/detail.do?kisyu=/laser&formNm=ASTES4-SORT",
+    "https://www.mitsubishielectric.co.jp/fa/products/mecha/laser/pmerit/cuttingl/astes4/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ASTES4 SA manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ASTES4 SA white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.sap.com/partners/partner-program",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://www.seoreseller.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ASTES4 SA founded funding employees revenue",
+   "results": [
+    "https://www.owler.com/company/astes4",
+    "https://rocketreach.co/astes4-sa-profile_b5f3c8a0f42d3489",
+    "https://pitchbook.com/profiles/company/148554-10",
+    "https://www.crunchbase.com/organization/astes4",
+    "https://www.cbinsights.com/company/astes4/financials",
+    "https://www.zoominfo.com/c/astes4-sa/426957058",
+    "https://stockanalysis.com/stocks/asts/revenue/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ASTES4 SA",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/lithe_allium4803",
+    "https://note.com/diparururun",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/dsm_niigata/n/n8640134d27c2",
+    "https://note.com/mugiwaraturisi/n/nb79b7e458ea5",
+    "https://note.com/ruuuko0329/n/n12d5e33bd6a6"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ASTES4 SA",
+   "results": [
+    "https://x.com/",
+    "https://x.com/ActionSA_KZN",
+    "https://x.com/Lea_EFC/status/2127095548050080083",
+    "https://x.com/AssIndustrieTI",
+    "https://x.com/jessesingal/status/2126001388484268365",
+    "https://x.com/NickiJhabvala/status/2127129414702190677",
+    "https://x.com/TDavenport_NFL/status/2123151312934084792"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ASTES4 SA",
+   "results": [
+    "https://www.linkedin.com/company/astes4-sa",
+    "https://it.linkedin.com/company/astes4-sa",
+    "https://ch.linkedin.com/in/massimo-morlotti-05a334ba",
+    "https://www.linkedin.com/jobs/astes4-sa-jobs-worldwide",
+    "https://ch.linkedin.com/in/yasuyuki-miyamoto-0788a420a",
+    "https://it.linkedin.com/in/mattia-bacarella",
+    "https://ie.linkedin.com/posts/astes4-sa_astes4sortpro-why-are-4-heads-required-activity-7029393757175169025-mtmv"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ASTES4 SA",
+   "results": [
+    "https://www.facebook.com/astes4/",
+    "https://www.facebook.com/astes4/photos/astes4-is-associated-with-swiss-made-softwarethe-swiss-made-software-label-is-de/1485770585106248/",
+    "https://www.facebook.com/astes4/posts/astes4-is-associated-with-swiss-made-softwarethe-swiss-made-software-label-is-de/1485770828439557/",
+    "https://www.facebook.com/astes4/posts/-were-ready-starting-tomorrow-youll-find-us-at-blechexpo-messe-2025-in-stuttgart/1407230131105427/",
+    "https://www.facebook.com/Astes4-SA-Member-of-Mitsubishi-Electric-Company-101365634727183/",
+    "https://www.facebook.com/astes4/posts/the-patented-opensource-automation-system-astes4-sa-can-be-perfectly-integrated-/1546697245680248/",
+    "https://www.facebook.com/astes4/videos/astes4-xl-size/1198620353894105/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ASTES4 SA note 社長",
+   "results": [
+    "https://business-monitor.ch/en/companies/552218-astes4-sa/management",
+    "https://www.astes4.ch/",
+    "https://ch.linkedin.com/in/massimo-morlotti-05a334ba",
+    "https://companexia.com/en/companies/astes4-sa.EC6twOdJWvuWdJbPk3z4ug.html",
+    "https://jp.linkedin.com/company/astes4-sa",
+    "https://rocketreach.co/astes4-sa-management_b5f3c8a0f42d3489",
+    "https://europe.mitsubishielectric.com/en/about/local/locations/emea_europeandcis033/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ASTES4 SA X 投稿",
+   "results": [
+    "https://www.astes4.ch/",
+    "https://www.instagram.com/astes4_sa/",
+    "https://jp.linkedin.com/company/astes4-sa",
+    "https://www.youtube.com/watch?v=OPtIQGmZZdI",
+    "https://www.astes4.ch/astes4-sortpro/",
+    "https://www.youtube.com/playlist?list=PLn1X0gRDUIaPq5ltwlIVwMgyAvqTQNWue",
+    "https://x.com/2nd_sab_asti/status/2126733078555193658"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）"
+ }
+}

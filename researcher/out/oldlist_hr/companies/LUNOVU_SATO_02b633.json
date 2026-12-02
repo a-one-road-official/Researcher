@@ -1,0 +1,1216 @@
+{
+ "name": "LUNOVU / SATO",
+ "aliases": [],
+ "context": "旧営業リスト｜pLMD: steel・Ni・Co・Al。酸素感受性材はiLMD等で別仕様確認 × 粉末レーザーDED、CNCガントリー／ロボット｜未接触",
+ "researched_at": "2026-12-02T18:06:22.418453+00:00",
+ "official_url": "https://lunovu.com/en/plmd-production-systems/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "LUNOVU - pLMD production systems",
+    "url": "https://lunovu.com/en/plmd-production-systems/",
+    "pass": 1
+   },
+   {
+    "quote": "pLMD production systems",
+    "url": "https://lunovu.com/en/plmd-production-systems/",
+    "pass": 1
+   },
+   {
+    "quote": "Productivity for industrial applications",
+    "url": "https://lunovu.com/en/plmd-production-systems/",
+    "pass": 1
+   },
+   {
+    "quote": "LUNOVU pLMD machines are production systems with medium to large size working volumes. Maximum productivity is first priority. Used for coating applications, tool and mold making or for repair applications, users appreciate the robust design and its economical operation due to the unique scan/toolpath generation technology.",
+    "url": "https://lunovu.com/en/plmd-production-systems/",
+    "pass": 1
+   },
+   {
+    "quote": "This is achieved by a proprietary digital process chain. Furthermore, the mechanical setup, the optical system and the control system are designed in a strictly open and upgradeable manner. At any time, additional components and functionalities can be added. Needless to say that fast data exchange and a seamless intergration into production networks are a standard.",
+    "url": "https://lunovu.com/en/plmd-production-systems/",
+    "pass": 1
+   },
+   {
+    "quote": "A variety of materials and processes has already been pre-qualified so that corresponding processes can be transferred with the machine. Material classes are e.g. steel, nickel based or cobalt based alloys, aluminum alloys and special hard material mixtures (e.g. carbides in Ni based matrix).",
+    "url": "https://lunovu.com/en/plmd-production-systems/",
+    "pass": 1
+   },
+   {
+    "quote": "pLMD systems are prepared for upgrades such as an extended, CAD-based toolpath planning, pyrometers, thermal cameras, additional axes, clamping devices etc.",
+    "url": "https://lunovu.com/en/plmd-production-systems/",
+    "pass": 1
+   },
+   {
+    "quote": "Other Lunovu products",
+    "url": "https://lunovu.com/en/plmd-production-systems/",
+    "pass": 1
+   },
+   {
+    "quote": "Produkte | SATO Maschinenbau GmbH & Co. KG",
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Under the Lunovu® brand, we combine state-of-the-art technologies to make additive manufacturing of metallic materials (LMD/DED) with powder and/or wire as simple and economical as possible. This often allows complex processes to be carried out directly on the machine without the need for complex CAD/CAM programming.",
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "From coating tasks to hybrid manufacturing and repair processes to pure 3D printing, there are virtually no limits.",
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "for maximum productivity",
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Pre-defined frame sizes from compact up to 20 cubic meters working space",
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Particularly economical thanks to proprietary scanning and web planning solution for minimal setup effort",
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Special machines, e.g., including inert gas chamber for processing aluminum or titanium",
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Particularly user-friendly interface, high reproducibility, and customer-specific configuration possible",
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Proprietary software solution for coating tasks directly on the machine control system",
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "pass": 3
+   },
+   {
+    "quote": ".for detailed information on our lunovu products",
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "In addition, we offer various workstation solutions for setting up complex 3D printing tasks.",
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "This data is processed using complex algorithms in the LunoSCAN software.",
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "LunoSIM displays a simulation of the actual system, including all interfering contours, and uses precisely stored kinematic characteristics.",
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Executing the generated machining program is then just another mouse click away.",
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "After entering the desired build-up height or number of layers, the system can either use predefined process parameters (track widths and heights, build-up strategies, etc.), or the user can define them themselves in an intuitive dialog.",
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "In most cases, the entire process from scanning to the first welded seam takes only a few minutes!",
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "for detailed information on our Lunovu products.",
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Achieving 24/7 Automation in Water Treatment Membrane Production",
+    "url": "https://satoasiapacific.com/insights/case/",
+    "pass": 3
+   },
+   {
+    "quote": "Barcode Traceability Solution Enables Production Visibility and Drives Onsite Efficiency",
+    "url": "https://satoasiapacific.com/insights/case/",
+    "pass": 3
+   },
+   {
+    "quote": "Dish Network implements SATO 2-Sided Thermal (2ST) printing",
+    "url": "https://satoasiapacific.com/insights/case/",
+    "pass": 3
+   },
+   {
+    "quote": "Emas Seri Nur Improves In-Store Inventory Visibility and Accuracy with RFID",
+    "url": "https://satoasiapacific.com/insights/case/",
+    "pass": 3
+   },
+   {
+    "quote": "Fruit Packer Conquers Produce Traceability Challenge",
+    "url": "https://satoasiapacific.com/insights/case/",
+    "pass": 3
+   },
+   {
+    "quote": "Global Biotechnology Leader Improves Inventory Visibility with PJM RFID Smart Dropbox",
+    "url": "https://satoasiapacific.com/insights/case/",
+    "pass": 3
+   },
+   {
+    "quote": "Global Retailer Transforms Printing with SATO AEP",
+    "url": "https://satoasiapacific.com/insights/case/",
+    "pass": 3
+   },
+   {
+    "quote": "GS1-128 and Print & Apply: Perfect Partners",
+    "url": "https://satoasiapacific.com/insights/case/",
+    "pass": 3
+   },
+   {
+    "quote": "How a premium brand streamlined in-store RFID tagging with SATO CT4-LX",
+    "url": "https://satoasiapacific.com/insights/case/",
+    "pass": 3
+   },
+   {
+    "quote": "Krispy Kreme streamlines label process with a portable print and apply unit",
+    "url": "https://satoasiapacific.com/insights/case/",
+    "pass": 3
+   },
+   {
+    "quote": "Meeting RFID Mandates with S84NX RFID Print Engine",
+    "url": "https://satoasiapacific.com/insights/case/",
+    "pass": 3
+   },
+   {
+    "quote": "Nichirin Vietnam Improves Spare Parts Management Accuracy and Shortens Stock-Take Time by 94%",
+    "url": "https://satoasiapacific.com/insights/case/",
+    "pass": 3
+   },
+   {
+    "quote": "Precision in Every Byte: SATO’s RFID Revolution in Computer Spare Parts",
+    "url": "https://satoasiapacific.com/insights/case/",
+    "pass": 3
+   },
+   {
+    "quote": "Print, Tag, Win: SATO’s RFID Solution for Metal and Non-Metal Labels",
+    "url": "https://satoasiapacific.com/insights/case/",
+    "pass": 3
+   },
+   {
+    "quote": "Printing Labels Using the Bitburger Data Highway",
+    "url": "https://satoasiapacific.com/insights/case/",
+    "pass": 3
+   },
+   {
+    "quote": "Produce Company Overcomes Labeling Challenge",
+    "url": "https://satoasiapacific.com/insights/case/",
+    "pass": 3
+   },
+   {
+    "quote": "Quality Control, Work-in-Process Tracking",
+    "url": "https://satoasiapacific.com/insights/case/",
+    "pass": 3
+   },
+   {
+    "quote": "SATO's S8408 Print Engine Featured in Diagraph's E-Series",
+    "url": "https://satoasiapacific.com/insights/case/",
+    "pass": 3
+   },
+   {
+    "quote": "SATO’s RFID Pallet Tracking System Improves Sterilization of Medical Products",
+    "url": "https://satoasiapacific.com/insights/case/",
+    "pass": 3
+   },
+   {
+    "quote": "SCU Improves Asset Traceability and Accuracy with SATO RFID",
+    "url": "https://satoasiapacific.com/insights/case/",
+    "pass": 3
+   },
+   {
+    "quote": "Streamline Logistics Label Printing for Cost Reduction & Productivity Improvement",
+    "url": "https://satoasiapacific.com/insights/case/",
+    "pass": 3
+   },
+   {
+    "quote": "Technology Manufacturer Improves Shipping Accuracy and Product Traceability",
+    "url": "https://satoasiapacific.com/insights/case/",
+    "pass": 3
+   },
+   {
+    "quote": "Veterinary Lab Streamlines Specimen Labeling with SATO WS2 Printers",
+    "url": "https://satoasiapacific.com/insights/case/",
+    "pass": 3
+   },
+   {
+    "quote": "SATO strives to be the most trusted Auto-ID solution provider worldwide, bringing cutting edge labeling and tagging solutions to customers across diverse markets including manufacturing, logistics, retail, food & beverage and healthcare.",
+    "url": "https://satoasiapacific.com/insights/case/",
+    "pass": 3
+   },
+   {
+    "quote": "LUNOVU - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "url": "https://www.cbinsights.com/company/lunovu",
+    "pass": 3
+   },
+   {
+    "quote": "The Mosaic Score is an algorithm that measures the overall financial health and market potential of private companies.",
+    "url": "https://www.cbinsights.com/company/lunovu",
+    "pass": 3
+   },
+   {
+    "quote": "PeroBOOST project to research efficient, stable lead-free perovskite solar cells",
+    "url": "https://www.cbinsights.com/company/lunovu",
+    "pass": 3
+   },
+   {
+    "quote": "LUNOVU's latest funding round is Private Equity.",
+    "url": "https://www.cbinsights.com/company/lunovu",
+    "pass": 3
+   },
+   {
+    "quote": "Competitors of LUNOVU include ThinkMetal, TSC, Promethean, Rongsu, Metallizing Service Company and 7 more.",
+    "url": "https://www.cbinsights.com/company/lunovu",
+    "pass": 3
+   },
+   {
+    "quote": "3D Microprint",
+    "url": "https://www.cbinsights.com/company/lunovu",
+    "pass": 3
+   },
+   {
+    "quote": "AddUp specializes in metal additive manufacturing, providing machines and software for creating metal parts using Powder Bed Fusion and Directed Energy Deposition technologies. It is based in Strasbourg, France.",
+    "url": "https://www.cbinsights.com/company/lunovu",
+    "pass": 3
+   },
+   {
+    "quote": "permits us to improve and customize your experience. You can read more about your",
+    "url": "https://www.cbinsights.com/company/lunovu",
+    "pass": 3
+   },
+   {
+    "quote": "LUNOVU Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/lunovu/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Valuations are submitted by companies, mined from state filings or news, provided by VentureSource, or based on a comparables valuation model.",
+    "url": "https://www.cbinsights.com/company/lunovu/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Private Equity funding round",
+    "url": "https://www.cbinsights.com/company/lunovu/financials",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://lunovu.com/en/plmd-production-systems/",
+    "pass": 1
+   },
+   {
+    "quote": "Productivity for industrial applications",
+    "url": "https://lunovu.com/en/plmd-production-systems/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing Metals",
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Under the Lunovu® brand, we combine state-of-the-art technologies to make additive manufacturing of metallic materials (LMD/DED) with powder and/or wire as simple and economical as possible. This often allows complex processes to be carried out directly on the machine without the need for complex CAD/CAM programming.",
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "From coating tasks to hybrid manufacturing and repair processes to pure 3D printing, there are virtually no limits.",
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Based on 6-axis industrial robots (e.g., KUKA, ABB, Comau), often supplemented by 7th/8th axes for workpiece positioning",
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Financial Strains to Operational Gains: How SATO’s RFID Solution Rescues Apparel Manufacturer",
+    "url": "https://satoasiapacific.com/insights/case/",
+    "pass": 3
+   },
+   {
+    "quote": "SATO- SOTI Case Study",
+    "url": "https://satoasiapacific.com/insights/case/",
+    "pass": 3
+   },
+   {
+    "quote": "Technology Manufacturer Improves Shipping Accuracy and Product Traceability",
+    "url": "https://satoasiapacific.com/insights/case/",
+    "pass": 3
+   },
+   {
+    "quote": "Using RAIN RFID to Manage Reverse Logistics of Orthopedic Implants Loan Kits",
+    "url": "https://satoasiapacific.com/insights/case/",
+    "pass": 3
+   },
+   {
+    "quote": "SATO strives to be the most trusted Auto-ID solution provider worldwide, bringing cutting edge labeling and tagging solutions to customers across diverse markets including manufacturing, logistics, retail, food & beverage and healthcare.",
+    "url": "https://satoasiapacific.com/insights/case/",
+    "pass": 3
+   },
+   {
+    "quote": "AddUp specializes in metal additive manufacturing, providing machines and software for creating metal parts using Powder Bed Fusion and Directed Energy Deposition technologies. It is based in Strasbourg, France.",
+    "url": "https://www.cbinsights.com/company/lunovu",
+    "pass": 3
+   },
+   {
+    "quote": "AddUp specializes in metal additive manufacturing, providing machines and software for creating metal parts using Powder Bed Fusion and Directed Energy Deposition technologies. It is based in Strasbourg, France.",
+    "url": "https://www.cbinsights.com/company/lunovu/financials",
+    "pass": 3
+   },
+   {
+    "quote": "- NEWSjp: \"Accenture showcases practical examples of generative AI agents: contract drafting, CAD design changes, and quality improvement in manufacturing,\" report on the press study session held on November 9, 2026 https://news.jp/i/1493405059987964576",
+    "url": "https://note.com/sato_hiro_dx/n/nd44438d6748d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In this note, I deliver the latest news on DX promotion and AI utilization in the manufacturing industry, along with tips on how to apply them in the field, every morning. Please follow me to help with your morning information gathering.",
+    "url": "https://note.com/sato_hiro_dx/n/nd44438d6748d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Only AI running in production is a weapon—A new perspective on vendor selection as shown by Lenovo's in-house factory track record｜ひろのDXノート",
+    "url": "https://note.com/sato_hiro_dx/n/n07c871f0dd35?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Only AI running in production is a weapon—A new perspective on vendor selection as shown by Lenovo's in-house factory track record",
+    "url": "https://note.com/sato_hiro_dx/n/n07c871f0dd35?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "However, what caught my attention was not the magnitude of the numbers, but the fact that \"the seller is selling the AI that they are running in their own factories.\"",
+    "url": "https://note.com/sato_hiro_dx/n/n07c871f0dd35?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The significance of the seller's AI running on their own production lines",
+    "url": "https://note.com/sato_hiro_dx/n/n07c871f0dd35?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Next is in-factory logistics. The content describes stabilizing material flow with autonomous robots responsible for line-side delivery, picking, kitting, and inter-process transport, leading to improvements in Overall Equipment Effectiveness (OEE) (Source: ibid.).",
+    "url": "https://note.com/sato_hiro_dx/n/n07c871f0dd35?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "StartHome (Business Wire distribution) \"Lenovo showcases production-ready AI at Hannover Messe 2026—reducing manufacturing lead time by up to 85%\" November 10, 2026",
+    "url": "https://note.com/sato_hiro_dx/n/n07c871f0dd35?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In this note, I deliver the latest news on DX promotion and AI utilization in the manufacturing industry, along with how to apply it in the field, every morning. Please follow and use it for your morning information gathering.",
+    "url": "https://note.com/sato_hiro_dx/n/n07c871f0dd35?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Local AI that stays within the factory—How does the DX promotion field view CKD's challenge?｜ひろのDXノート",
+    "url": "https://note.com/sato_hiro_dx/n/nb1e522846006?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Local AI that stays within the factory—How does the DX promotion field view CKD's challenge?",
+    "url": "https://note.com/sato_hiro_dx/n/nb1e522846006?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This news is significant for DX promotion managers in the manufacturing industry because the decision of \"where to place AI\" is becoming a part of on-site work.",
+    "url": "https://note.com/sato_hiro_dx/n/nb1e522846006?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "(2) What will happen on the front lines of large manufacturing companies? (Prediction)",
+    "url": "https://note.com/sato_hiro_dx/n/nb1e522846006?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・ITmedia AI+ \"Local AI that stays within the factory: How to create an environment that produces results? CKD's challenge aiming beyond chat and RAG\" Published November 13, 2026",
+    "url": "https://note.com/sato_hiro_dx/n/nb1e522846006?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・AIdiver \"Accenture's 'RDE' rather than 'FDE': Emphasizing a structure that prioritizes adoption and results; a case study of a 70% reduction in planned man-hours\" Published November 12, 2026",
+    "url": "https://note.com/sato_hiro_dx/n/nb1e522846006?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In this note, I deliver the latest news on DX promotion and AI utilization in the manufacturing industry, along with tips on how to apply them in the field, every morning. Please follow and use this for your morning information gathering.",
+    "url": "https://note.com/sato_hiro_dx/n/nb1e522846006?hl=en",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Under the Lunovu® brand, we combine state-of-the-art technologies to make additive manufacturing of metallic materials (LMD/DED) with powder and/or wire as simple and economical as possible. This often allows complex processes to be carried out directly on the machine without the need for complex CAD/CAM programming.",
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "LUNOVU - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "url": "https://www.cbinsights.com/company/lunovu",
+    "pass": 3
+   },
+   {
+    "quote": "LUNOVU Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/lunovu/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/lunovu/financials",
+    "pass": 3
+   },
+   {
+    "quote": "This news is significant for DX promotion managers in the manufacturing industry because the decision of \"where to place AI\" is becoming a part of on-site work.",
+    "url": "https://note.com/sato_hiro_dx/n/nb1e522846006?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "LUNOVU - Home — Lunovu is a product brand of SATO Maschinenbau GmbH & Co. KG. For us, additive manufacturing does not only mean a revolutionary novel manufacturing technology, but also an added value for its user.",
+    "url": "https://lunovu.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "大幅面增材/DED/激光熔覆系统 Lunovu by Sato Maschinenbau GmbH & Co... — LUNOVU针对上述所有问题开发了一套整体解决方案。 LunoSUITE将表面识别传感器与专门开发的软件组件相结合，赋予LUNOVU激光熔覆（LMD）系统智能。 这使您摆脱了耗时且容易出错的编程任务，并在许多情况下甚至可以实现以前难以想象的应用。",
+    "url": "https://www.nanjixiong.com/thread-177768-1-1.html",
+    "pass": 3
+   },
+   {
+    "quote": "Produkte | SATO Maschinenbau GmbH & Co. KG — Under the Lunovu® brand, we combine state-of-the-art technologies to make additive manufacturing of metallic materials (LMD/DED) with powder and/or wire as simple and economical as possible.",
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "LUNOVUのeLMD – アディティブマニュファクチャリング入門のための新し... — Feb 2, 2017 · 事前の知識がなくても、標準的なワークピースジオメトリのための基本的なプロセスと事前に準備されたプログラムがすでに統合されているため、LMDプロセスへの導入はすぐに可能です。",
+    "url": "https://3druck.com/ja/プレスリリース/elmd-von-lunovu-新しい機械システムは、アディティブマニュ-2/",
+    "pass": 3
+   },
+   {
+    "quote": "導入事例｜サトー - SATO — RFIDを活用した工程管理システムの導入 低温や粗面により強い、鋼材向け管理ラベルへ RFID照合システム×音声検品システムで誤出荷ゼロに TBロジスティクス株式会社様 ラベルの改良で貼り付け作業を軽減し、“剥がれない安心”を実現",
+    "url": "https://www.sato.co.jp/case/case_index.html",
+    "pass": 3
+   },
+   {
+    "quote": "LUNOVU - Home — Lunovu is a product brand of SATO Maschinenbau GmbH & Co. KG. For us, additive manufacturing does not only mean a revolutionary novel manufacturing technology, but also an added value for its user. A value that is generated through intelligent digital process chains. This is what makes our DED/laser cladding machine systems so special. Together with our customers we can solve compl",
+    "url": "https://lunovu.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "LUNOVU - Contact — Communication has highest priority at LUNOVU - with customers, users or with anyone who is as enthusiastic about technology as we are. You can reach us at",
+    "url": "https://lunovu.com/en/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Produkte | SATO Maschinenbau GmbH & Co. KG — Under the Lunovu® brand, we combine state-of-the-art technologies to make additive manufacturing of metallic materials (LMD/DED) with powder and/or wire as simple and economical as possible. This often allows complex processes to be carried out directly on the machine without the need for complex CAD/CAM programming. From coating tasks to hybrid manufac",
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "LUNOVU | LinkedIn — LUNOVU ist eine Produktmarke der SATO Maschinenbau GmbH & Co. KG. Die SATO Maschinenbau GmbH & Co. KG ist einer der führenden Hersteller für thermische Schneidsysteme. Mit Sitz in Mönchengladbach entwickeln wir als interdisziplinäres Team innovative und intuitiv bedienbare Maschinensysteme. Die Produktreihe Lunovu umfasst intelligente und intuitiv bedienbar Maschinen für additi",
+    "url": "https://de.linkedin.com/company/lunovu",
+    "pass": 3
+   },
+   {
+    "quote": "Lunovu | Additive Manufacturing Company - AMPulse — Develops laser cladding and Directed Energy Deposition (DED) systems for… Specializes in Hardware. Based in Herzogenrath, North Rhine-Westphalia, Germany.…",
+    "url": "https://www.ampulse.online/company/lunovu-by-sato-maschinenbau-gmbh-co-kg",
+    "pass": 3
+   },
+   {
+    "quote": "LUNOVU - Technology — 3D sensor technology and sophisticated algorithms open up comletely new applications. It makes our products so unique, and provides the decisive added value to the user. Read more about the fascinating world of the LUNOVU technology.",
+    "url": "https://lunovu.com/en/technology/",
+    "pass": 3
+   },
+   {
+    "quote": "LUNOVU - Machine Solutions — Machine Solutions LUNOVU products For each application the perfect system: integrated laser machine systems for production and development. Highly productive, intelligent and flexible at the same time.",
+    "url": "https://lunovu.com/en/machine-solutions/",
+    "pass": 3
+   },
+   {
+    "quote": "LUNOVU - Products, Competitors, Financials, Employees ... — LUNOVU is a product brand of SATO Maschinenbau GmbH & Co. KG, specializing in additive manufacturing and laser cladding technologies. The company offers machine systems designed for professional production environments, including processes such as coating components, repairing parts, and 3D printing.",
+    "url": "https://www.cbinsights.com/company/lunovu",
+    "pass": 3
+   },
+   {
+    "quote": "LUNOVU - Home — Together with our customers we can solve complex manufacturing tasks in a much more economical way than before. In many cases we can even find disruptive new solutions, paving the way towards entirely new applications and products.",
+    "url": "https://lunovu.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "LUNOVU - Additive Manufacturing — Creating three-dimensional metallic components directly from CAD data is certainly one of the most outstanding applications of LUNOVU LMD technology. It offers high build rates, the ability to manufacture different materials in one process, and last but not least, a superior material quality.",
+    "url": "https://lunovu.com/en/additive-manufacturing-en/",
+    "pass": 3
+   },
+   {
+    "quote": "Produkte | SATO Maschinenbau GmbH & Co. KG — From coating tasks to hybrid manufacturing and repair processes to pure 3D printing, there are virtually no limits. The specially developed LunoSUITE offers solutions ranging from component scanning and path planning to simulation—directly on the control system and integrated into the machine.",
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies | SATO — Discover use cases, expert insights, and foundational knowledge to help solve your labeling and operational challenges.",
+    "url": "https://www.satoasiapacific.com/insights/case/",
+    "pass": 3
+   },
+   {
+    "quote": "Success Stories | SATO — Discover use cases, expert insights, and foundational knowledge to help solve your labeling and operational challenges.",
+    "url": "https://www.satoamerica.com/insights/case/",
+    "pass": 3
+   },
+   {
+    "quote": "LUNOVU 2026 Company Profile: Valuation, Funding & Investors ...LUNOVU - Products, Competitors, Financials, Employees ...Lunovu - Crunchbase Company Profile & FundingLUNOVU Stock Price, Funding, Valuation, Revenue & Financial ...LUNOVU - HomeLUNOVU GmbH, Herzogenrath, Germany - North DataLUNOVU Company Profile - Office Locations, Competitors ... — Information on valuation, funding, acquisitions, in",
+    "url": "https://pitchbook.com/profiles/company/439107-40",
+    "pass": 3
+   },
+   {
+    "quote": "Lunovu - Crunchbase Company Profile & Funding — Lunovu is a machine manufacturer that develops and builds intelligent laser machine systems. Production systems for laser metal deposition with medium to large build volumes, designed for industrial applications such as toolmaking, coating, repair, and additive manufacturing.",
+    "url": "https://www.crunchbase.com/organization/lunovu",
+    "pass": 3
+   },
+   {
+    "quote": "LUNOVU Stock Price, Funding, Valuation, Revenue & Financial ... — See LUNOVU funding rounds, investors, investments, exits and more. Evaluate their financials based on LUNOVU's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/lunovu/financials",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "2026.10.19｜Tomoaki Sato - note（ノート） When comparing numerical values, include evaluation criteria and sources, and do not confuse vendor announcements, personal reviews, forecasts, and reproducible measurements. #20261019 #20261019 Tomoaki Sato トップ 科学・テクノロジー インフラ・ネットワーク",
+    "url": "https://note.com/tomoaki_sato789/n/nd0f8eaac5bba?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AI is shifting from the 'selling side' to the 'on-site side ... Recommended reading: \"Only AI that runs in production becomes a weapon—Lenovo\" https://note.com/sato_hiro_dx/n/n07c871f0dd35 I am accepting 90-minute brainstorming sessions on how to proceed with DX promotion. Please reach out if you are stuck on theme selection or struggling with the retention of training programs.",
+    "url": "https://note.com/sato_hiro_dx/n/nd44438d6748d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Only AI running in production is a weapon—A new perspective ... Practical edition here: \"What to do in the first 90 days after becoming a DX promotion manager\" https://note.com/sato_hiro_dx/n/n86eec51b9e1e I am accepting 90-minute brainstorming sessions on how to proceed with DX promotion. Please feel free to reach out if you are stuck on theme selection or struggling with the establishment of tra",
+    "url": "https://note.com/sato_hiro_dx/n/n07c871f0dd35?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Local AI that stays within the factory—How does the DX ... Recommended reading: \"Chat AI and 'Working AI' are different—Using Muse for a week\" https://note.com/sato_hiro_dx/n/n380dbb84be37 I am accepting 90-minute brainstorming sessions on how to proceed with DX promotion. Please feel free to reach out if you are stuck on theme selection or struggling with the adoption of training programs.",
+    "url": "https://note.com/sato_hiro_dx/n/nb1e522846006?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "2026.10.19｜Tomoaki Sato",
+    "url": "https://note.com/tomoaki_sato789/n/nd0f8eaac5bba?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "1. 推論を収益化するにはラック全体の性能と運用コストが重要",
+    "url": "https://note.com/tomoaki_sato789/n/nd0f8eaac5bba?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "RebellionsはRebel 100とオープンソース基盤を組み合わせ、サーバーからラック/ポッドまで提供する低消費電力推論構成を紹介した。ベンダーの性能・電力主張は、モデル、バッチ、稼働率、ソフトウェア成熟度を揃えて比較する必要がある。",
+    "url": "https://note.com/tomoaki_sato789/n/nd0f8eaac5bba?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Astera LabsのXPUラック/Hypercastや、Lenovo/NVIDIA/IronのAIギガファクトリー討論は、多様なアクセラレータ、ネットワーク、液冷をまとめ、Time to First Token（TTFT）を収益化の要件として扱った。TTFTだけでなく、品質、スループット、設備稼働率、電力・冷却費、導入リードタイムを含むTCOで評価する。",
+    "url": "https://note.com/tomoaki_sato789/n/nd0f8eaac5bba?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "SupermicroのDCBBSはシステム/ラック/データセンターの三段階で設計し、B300/NVL72級の熱負荷をモジュール液冷と導入サービスで扱う構想として紹介された。製品計画と顧客環境での実稼働・保守実績を分ける。",
+    "url": "https://note.com/tomoaki_sato789/n/nd0f8eaac5bba?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "DeepSeek V4.1 Flashの複数レビューは、トークン効率やエンジニアリングタスクの改善を報告する一方、510GBモデルをM3 Ultra上でSSDオフロードする事例ではメモリ使用約280GBと説明された。個人環境の結果であり、SSD I/O、実効速度、精度、熱、24時間稼働時の安定性を再現可能な条件で確認する。",
+    "url": "https://note.com/tomoaki_sato789/n/nd0f8eaac5bba?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "2. 電力・冷却はグリッドからラックまで協調して設計する",
+    "url": "https://note.com/tomoaki_sato789/n/nd0f8eaac5bba?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Axiomの「Grid to Rack」構想とEPC Power買収は、供給電力からサーバー製造までを一体化し、800V DCを含むAI電源の効率・展開速度を高める狙いを示した。統合戦略や「電源革命」という表現は、変換損失、安全性、標準化、導入期間の測定値と区別する。",
+    "url": "https://note.com/tomoaki_sato789/n/nd0f8eaac5bba?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AI is shifting from the 'selling side' to the 'on-site side'—How does the DX promotion field view the expanded partnership between Fujitsu and Google Cloud?｜ひろのDXノート",
+    "url": "https://note.com/sato_hiro_dx/n/nd44438d6748d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AI is shifting from the 'selling side' to the 'on-site side'—How does the DX promotion field view the expanded partnership between Fujitsu and Google Cloud?",
+    "url": "https://note.com/sato_hiro_dx/n/nd44438d6748d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On November 19, 2026, Fujitsu announced that it has expanded its strategic partnership with Google Cloud Japan (Source: Fujitsu press release). The partnership initiatives focus on four areas: strengthening cybersecurity using AI, utilizing the cloud in environments with high security requirements, enhancing transformation support through Forward Deployed Engineers (FDE), and promoting AI in the r",
+    "url": "https://note.com/sato_hiro_dx/n/nd44438d6748d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What caught my attention in this announcement was neither security nor retail. It was the third point: 'enhancing support through FDE.' Fujitsu states that it will provide a platform on Google Cloud to streamline and accelerate AI implementation, allowing FDEs to focus more on dialogue with customers and problem-solving (Source: ibid.). Fujitsu also plans to use Google Cloud technology internally ",
+    "url": "https://note.com/sato_hiro_dx/n/nd44438d6748d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "## What is an FDE—The difference from 'propose, deliver, and finish'",
+    "url": "https://note.com/sato_hiro_dx/n/nd44438d6748d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "FDE refers to a way of working where engineers deeply embed themselves into the customer's operational site, handling everything from identifying issues to AI implementation, operation, and improvement as a single process. While traditional system implementation followed a flow of 'listening to requirements, building, and delivering,' FDEs remain on-site and work alongside AI to reshape the way bu",
+    "url": "https://note.com/sato_hiro_dx/n/nd44438d6748d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In fact, this trend is not limited to Fujitsu. Accenture also introduced a specialized team with the same philosophy called 'RDE' at a press study session on November 9, 2026 (Source: NEWSjp). I see the fact that major vendors are all putting 'people who enter the field' at the forefront as evidence that the competitive axis of AI adoption is shifting.",
+    "url": "https://note.com/sato_hiro_dx/n/nd44438d6748d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "## What will happen in the field of DX promotion",
+    "url": "https://note.com/sato_hiro_dx/n/nd44438d6748d?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Only AI running in production is a weapon—A new perspective on vendor selection as shown by Lenovo's in-house factory track record｜ひろのDXノート",
+    "url": "https://note.com/sato_hiro_dx/n/n07c871f0dd35?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Only AI running in production is a weapon—A new perspective on vendor selection as shown by Lenovo's in-house factory track record",
+    "url": "https://note.com/sato_hiro_dx/n/n07c871f0dd35?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "At Hannover Messe 2026, Lenovo showcased AI solutions that have been proven at scale within its own global manufacturing facilities (Source: StartHome/Business Wire). With 94% of manufacturers planning to expand AI investment in 2026 and an expected return of $2.86 for every dollar invested, the starting point of the announcement is that interest is shifting from proof-of-concept (PoC) to actual o",
+    "url": "https://note.com/sato_hiro_dx/n/n07c871f0dd35?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "However, what caught my attention was not the magnitude of the numbers, but the fact that \"the seller is selling the AI that they are running in their own factories.\"",
+    "url": "https://note.com/sato_hiro_dx/n/n07c871f0dd35?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The significance of the seller's AI running on their own production lines",
+    "url": "https://note.com/sato_hiro_dx/n/n07c871f0dd35?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Summarizing the content of the announcement, Lenovo's AI spans three areas.",
+    "url": "https://note.com/sato_hiro_dx/n/n07c871f0dd35?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "First is quality. By combining computer vision, edge AI, and digital twins, defects are detected at the point of origin, allowing for immediate response before they affect downstream processes. The company states that it has introduced automated quality inspection robot cells at its facilities in Brazil, Hungary, and Mexico, achieving measurable results (Source: StartHome/Business Wire).",
+    "url": "https://note.com/sato_hiro_dx/n/n07c871f0dd35?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Next is in-factory logistics. The content describes stabilizing material flow with autonomous robots responsible for line-side delivery, picking, kitting, and inter-process transport, leading to improvements in Overall Equipment Effectiveness (OEE) (Source: ibid.).",
+    "url": "https://note.com/sato_hiro_dx/n/n07c871f0dd35?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Local AI that stays within the factory—How does the DX promotion field view CKD's challenge?｜ひろのDXノート",
+    "url": "https://note.com/sato_hiro_dx/n/nb1e522846006?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Local AI that stays within the factory—How does the DX promotion field view CKD's challenge?",
+    "url": "https://note.com/sato_hiro_dx/n/nb1e522846006?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial machinery manufacturer CKD is advancing verification of \"local AI\" that stays within the factory. By running an AI agent infrastructure on a small AI computer, on-site operators can issue instructions to transport robots using natural language. Such initiatives were introduced in an ITmedia AI+ article (November 13, 2026) (Source: ITmedia AI+). This is not about \"office AI\" like chat or",
+    "url": "https://note.com/sato_hiro_dx/n/nb1e522846006?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "CKD is verifying the control of robot cars (autonomous mobile robots) by running the AI agent infrastructure \"DigitalBase\" from software vendor DigitalBase on Lenovo's small AI computer \"ThinkStation PGX\" (Source: ITmedia AI+). The mechanism works by having a person give a voice command like \"Go to that area,\" which the AI then connects to the robot car via MCP (a standard for connecting AI to ext",
+    "url": "https://note.com/sato_hiro_dx/n/nb1e522846006?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The background involves two barriers. One is data sovereignty. Each piece of equipment in a factory contains technical product information related to production processing and assembly, and there is a risk in uploading that to cloud-based AI for use (Source: ITmedia AI+). The other is cost. In a usage scenario where robots are operated, the AI performs 5 to 6 round trips of status checks and opera",
+    "url": "https://note.com/sato_hiro_dx/n/nb1e522846006?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In the same context, at an Accenture press study session (November 9, 2026), figures showing the current status of Japanese companies were presented. While 42% of Japanese companies were verifying the introduction of advanced AI—the highest among the surveyed countries—the percentage that had moved to the full-scale deployment phase remained at 24%, falling below the global average of 31% (Source:",
+    "url": "https://note.com/sato_hiro_dx/n/nb1e522846006?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "■ How does the DX promotion field view this?",
+    "url": "https://note.com/sato_hiro_dx/n/nb1e522846006?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This news is significant for DX promotion managers in the manufacturing industry because the decision of \"where to place AI\" is becoming a part of on-site work.",
+    "url": "https://note.com/sato_hiro_dx/n/nb1e522846006?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Sato (@sato_pequeno) / X Tu carisma, tus risas y tu alegría fueron una parte fundamental de los grandes logros que conseguimos juntos. En menos de dos años dejaste una huella en La Levianeta y nos trajiste la copa más importante de nuestra historia. Gracias por formar parte de LEVIATÁN @sato_pequeno.",
+    "url": "https://x.com/sato_pequeno",
+    "pass": 3
+   },
+   {
+    "quote": "TheSatoProject (@TheSatoProject) / X Join The Sato Project as a volunteer to help rescue, foster, and advocate for Sato dogs through donations, transportation, and community partnerships.",
+    "url": "https://x.com/thesatoproject",
+    "pass": 3
+   },
+   {
+    "quote": "J Sato (@j_sato) / X 9 40 4.4K J Sato @j_sato Nov 22 米国の大手銀行が利用規約を更新：AIエージェントが暴走して顧客の口座残高をゼロにしたり損失を与えたりした場合に、銀行は返金・補償をしないと",
+    "url": "https://x.com/j_sato",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "LUNOVU - LinkedIn About us LUNOVU is a product brand of SATO Maschinenbau GmbH & Co. KG. SATO Maschinenbau GmbH & Co. KG is one of the leading manufacturers of thermal cutting systems.",
+    "url": "https://www.linkedin.com/company/lunovu/?originalSubdomain=de",
+    "pass": 3
+   },
+   {
+    "quote": "#formnext2026 #lunovu #sato #maschinenbau #lunoone - LinkedIn Ihr Lunovu-Team #Formnext2026 #LUNOVU #SATO #Maschinenbau #LunoOne #AdditiveManufacturing #LaserDED #WireDED #AdvancedManufacturing #Bauteilreparatur #Windkraft",
+    "url": "https://www.linkedin.com/posts/activity-7528177623538163712-1hdW",
+    "pass": 3
+   },
+   {
+    "quote": "#sato #innovation #maschinenbau #additivefertigung # ... Mit der Übernahme der Assets von Lunovu erweitern wir unsere Kompetenz im Bereich der additiven Fertigung und können unseren Kunden eine noch breitere Palette zukunftsweisender Technologien...",
+    "url": "https://de.linkedin.com/posts/lunovu_sato-innovation-maschinenbau-activity-7264902862298615809-B_zz",
+    "pass": 3
+   },
+   {
+    "quote": "LUNOVU en LinkedIn: #additivemanufacturing # ... Customized LMD/DED equipment for R&D! Part of a LUNOVU system which is currently under construction. Read more: https://lnkd.in/g3hMNUdQ #additivemanufacturing…",
+    "url": "https://es.linkedin.com/posts/lunovu_additivemanufacturing-lasermetaldeposition-activity-6968938274753044480-3oY_",
+    "pass": 3
+   },
+   {
+    "quote": "LUNOVU - LinkedIn The Lunovu product range includes intelligent and intuitive machines for additive manufacturing processes, designed for professional production environments.",
+    "url": "https://www.linkedin.com/company/lunovu/?originalSubdomain=de",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "SATO Maschinenbau - Facebook Dec 23, 2024 · Nach einer mehrjährigen Zusammenarbeit und erfolgreich umgesetzten Kundenprojekten haben wir den präzisen Maschinenbau der SATO Maschinenbau GmbH & Co. KG und die Intelligenz der LUNOVU Software-Lösungen vereint: Gemeinsam machen wir die Freude am Drucken von",
+    "url": "https://www.facebook.com/p/SATO-Maschinenbau-61554383311500/",
+    "pass": 3
+   },
+   {
+    "quote": "Nga Vũ (@LunoVu) • Facebook, Connect with friends Nga Vũ is on Facebook. Join Facebook to connect with Nga Vũ and others you may know. Facebook gives people the power to share and makes the world more open and connected.",
+    "url": "https://www.facebook.com/LunoVu/",
+    "pass": 3
+   },
+   {
+    "quote": "Hinter den Kulissen: Die Meister... - SATO Maschinenbau ... Mar 28, 2024 · zurück. SATO Maschinenbau GmbH & Co. KG und LUNOVU haben die Zeit genutzt und gemeinsam die Weichen für die Zukunft gestellt. Nach einer mehrjährigen Zusammenarbeit und erfolgreich umgesetzten Kundenprojekten haben wir den präzisen Maschinenbau der SATO Maschinenbau GmbH & Co. KG und die Intelligenz der LUNOVU Software- Lös",
+    "url": "https://www.facebook.com/61554383311500/posts/hinter-den-kulissen-die-meister-ihres-fachs-beim-aufbau-unserer-maschinen-teamwo/122141254868146110/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://lunovu.com/en/plmd-production-systems/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lunovu.com/wp-content/uploads/plmd_lunovu.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://lunovu.com/wp-content/uploads/plmd_von_anwendern_fuer_anwender.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://lunovu.com/wp-content/uploads/plmd_zukunf_inbegrifen.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.nanjixiong.com/thread-177768-1-1.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3druck.com/ja/%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9/elmd-von-lunovu-%E6%96%B0%E3%81%97%E3%81%84%E6%A9%9F%E6%A2%B0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AF%E3%80%81%E3%82%A2%E3%83%87%E3%82%A3%E3%83%86%E3%82%A3%E3%83%96%E3%83%9E%E3%83%8B%E3%83%A5-2/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/company/lunovu",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sato.de/en/additivemanufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://satoasiapacific.com/insights/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/439107-40",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/lunovu",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/lunovu",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/lunovu/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tomoaki_sato789/n/nd0f8eaac5bba?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sato_hiro_dx/n/nd44438d6748d?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sato_hiro_dx/n/n07c871f0dd35?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sato_hiro_dx/n/nb1e522846006?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/sato_pequeno",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/thesatoproject",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/j_sato",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/lunovu/?originalSubdomain=de",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/activity-7528177623538163712-1hdW",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/posts/lunovu_sato-innovation-maschinenbau-activity-7264902862298615809-B_zz",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://es.linkedin.com/posts/lunovu_additivemanufacturing-lasermetaldeposition-activity-6968938274753044480-3oY_",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/SATO-Maschinenbau-61554383311500/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/LunoVu/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61554383311500/posts/hinter-den-kulissen-die-meister-ihres-fachs-beim-aufbau-unserer-maschinen-teamwo/122141254868146110/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/lunovu/?originalSubdomain=de",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "LUNOVU / SATO 日本 導入",
+   "results": [
+    "https://lunovu.com/en/",
+    "https://www.nanjixiong.com/thread-177768-1-1.html",
+    "https://www.sato.de/en/additivemanufacturing",
+    "https://3druck.com/ja/プレスリリース/elmd-von-lunovu-新しい機械システムは、アディティブマニュ-2/",
+    "https://www.sato.co.jp/case/case_index.html",
+    "https://www.sato.co.jp/",
+    "https://response.jp/article/2026/11/19/419235.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LUNOVU / SATO 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://lunovu.com/en/",
+    "https://lunovu.com/en/contact/",
+    "https://www.sato.de/en/additivemanufacturing",
+    "https://de.linkedin.com/company/lunovu",
+    "https://www.ampulse.online/company/lunovu-by-sato-maschinenbau-gmbh-co-kg",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.kelacyber.com/ja/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LUNOVU / SATO Japan",
+   "results": [
+    "https://lunovu.com/en/",
+    "https://lunovu.com/en/technology/",
+    "https://www.sato.de/en/additivemanufacturing",
+    "https://lunovu.com/en/machine-solutions/",
+    "https://www.cbinsights.com/company/lunovu",
+    "https://www.linkedin.com/company/lunovu/?originalSubdomain=de",
+    "https://lunovu.com/technologie/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LUNOVU / SATO manufacturing customer case study",
+   "results": [
+    "https://lunovu.com/en/",
+    "https://lunovu.com/en/additive-manufacturing-en/",
+    "https://www.sato.de/en/additivemanufacturing",
+    "https://www.satoasiapacific.com/insights/case/",
+    "https://www.satoamerica.com/insights/case/",
+    "https://www.casestudies.com/company/sato",
+    "https://www.featuredcustomers.com/vendor/sato/case-studies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LUNOVU / SATO white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.shopify.com/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LUNOVU / SATO founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/439107-40",
+    "https://www.cbinsights.com/company/lunovu",
+    "https://www.crunchbase.com/organization/lunovu",
+    "https://www.cbinsights.com/company/lunovu/financials",
+    "https://lunovu.com/en/",
+    "https://www.northdata.com/LUNOVU+GmbH,+Herzogenrath/Amtsgericht+Aachen+HRB+18488",
+    "https://craft.co/lunovu"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com LUNOVU / SATO",
+   "results": [
+    "https://note.com/tomoaki_sato789/n/nd0f8eaac5bba?hl=en",
+    "https://note.com/sato_hiro_dx/n/nd44438d6748d?hl=en",
+    "https://note.com/sato_hiro_dx/n/n07c871f0dd35?hl=en",
+    "https://note.com/sato_hiro_dx/n/nb1e522846006?hl=en",
+    "https://note.com/sato_100/n/n15bb985c885d?hl=en",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/kunihiko_sato/n/nef10222ab4b0"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com LUNOVU / SATO",
+   "results": [
+    "https://x.com/sato_pequeno",
+    "https://x.com/",
+    "https://x.com/thesatoproject",
+    "https://x.com/j_sato",
+    "https://x.com/sato_nji",
+    "https://x.com/masimasi0",
+    "https://x.com/stanislasrig/status/2112464384417055138"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com LUNOVU / SATO",
+   "results": [
+    "https://www.linkedin.com/company/lunovu/?originalSubdomain=de",
+    "https://www.linkedin.com/posts/activity-7528177623538163712-1hdW",
+    "https://de.linkedin.com/posts/lunovu_sato-innovation-maschinenbau-activity-7264902862298615809-B_zz",
+    "https://es.linkedin.com/posts/lunovu_additivemanufacturing-lasermetaldeposition-activity-6968938274753044480-3oY_",
+    "https://www.linkedin.com/posts/activity-7524450594783150080-3oHJ",
+    "https://www.linkedin.com/posts/philipp-gingter_lunovu-sato-activity-7348959906122653696-z0NS",
+    "https://de.linkedin.com/posts/lunovu_formnext2026-lunovu-sato-activity-7528795783844970496-DK2U"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com LUNOVU / SATO",
+   "results": [
+    "https://www.facebook.com/p/SATO-Maschinenbau-61554383311500/",
+    "https://www.facebook.com/LunoVu/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/61554383311500/posts/hinter-den-kulissen-die-meister-ihres-fachs-beim-aufbau-unserer-maschinen-teamwo/122141254868146110/",
+    "https://www.facebook.com/people/SATO-Maschinenbau/61554383311500/",
+    "https://www.facebook.com/lunovu.alex/",
+    "https://www.facebook.com/SATOAmerica/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LUNOVU / SATO note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://lunovu.com/en/",
+    "https://www.linkedin.com/company/lunovu/?originalSubdomain=de",
+    "https://lunovu.com/en/technology/",
+    "https://www.cbinsights.com/company/lunovu/people",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://www.sato-global.com/ja/about/company/executives/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LUNOVU / SATO X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部31頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部31頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部31頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部31頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部31頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部31頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部31頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部31頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部31頁・検索12回）"
+ }
+}

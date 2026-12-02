@@ -1,0 +1,418 @@
+{
+ "name": "DAEJIN HYDRAULIC MACHINERY CO.,LTD.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-02T18:06:35.420826+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/daejin-hydraulic-machinery-coltd",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "DAEJIN HYDRAULIC MACHINERY CO.,LTD. - maktekfuari.com — Daejin Hydraulic Machinery (TECPOS), established in 1995 and headquartered in Busan, South Korea, is a premier manufacturer specializing in high-performance hydraulic tools and equipment.",
+    "url": "https://www.maktekfuari.com/en/brand/daejin-hydraulic-machinery-coltd",
+    "pass": 3
+   },
+   {
+    "quote": "DAEJIN HYDRAULIC MACHINERY CO.,LTD. - maktekfuari.com — Backed by decades of engineering expertise, dedicated R&D, and international certifications (such as ISO 9001, ISO 14001, and CE), Daejin has built a strong reputation for delivering durable, precision-engineered solutions to global markets.",
+    "url": "https://www.maktekfuari.com/en/brand/daejin-hydraulic-machinery-coltd",
+    "pass": 3
+   },
+   {
+    "quote": "DAEJIN HYDRAULIC MACHINERY CO., LTD. ( (주)대진유압기계 ... — DAEJIN HYDRAULIC MACHINERY CO., LTD.: Korean industrial machinery manufacturer in Busan, 36 employees, since 1999, 1 public procurement contracts. Official website, location map, phone & email (free sign-in), verified public records.",
+    "url": "https://industry.aigalaxy-map.com/companies/daejin-hydraulic-machinery-co-ltd",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.komachine.com/en/companies/daejin-hydraulic-machinery",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.djmachine.net/eng/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.komachine.com/en/companies/daejin-hydraulic-machinery/products",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/daejin-hydraulic-machinery-coltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.djmachine.net/eng/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.komachine.com/en/companies/daejin-hydraulic-machinery",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.komachine.com/en/companies/daejin-hydraulic-machinery/products",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/daejin-hydraulic-machinery-coltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trademo.com/companies/daejin-hydraulic-machinery-co-ltd/34629998",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.komachine.com/en/companies/daejin-hydraulic-machinery",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.pacermonitor.com/public/case/59285361/Central_Conveyor_Company,_LLC_v_Daejin_Inc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.djmachine.net/eng/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Daejin_Machinery_CoLtd_en_13865200.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Daejin_Machinery_Co_en_13883524.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.komachine.com/en/companies/daejin-hydraulic-machinery",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/daejin-dc09",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "DAEJIN HYDRAULIC MACHINERY CO.,LTD.",
+   "results": [
+    "https://www.komachine.com/en/companies/daejin-hydraulic-machinery",
+    "http://www.djmachine.net/eng/",
+    "https://www.komachine.com/en/companies/daejin-hydraulic-machinery/products",
+    "https://www.maktekfuari.com/en/brand/daejin-hydraulic-machinery-coltd",
+    "https://kor.bizdirlib.com/node/9139",
+    "http://en.tecpos.com/front/phtml/index.php",
+    "http://www.daejinco.co.kr/en/main.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社DAEJIN HYDRAULIC MACHINERY CO.,LTD.",
+   "results": [
+    "http://www.djmachine.net/eng/",
+    "https://www.komachine.com/en/companies/daejin-hydraulic-machinery",
+    "https://kor.bizdirlib.com/node/9139",
+    "https://www.komachine.com/en/companies/daejin-hydraulic-machinery/products",
+    "http://en.tecpos.com/front/phtml/index.php",
+    "http://www.daejinco.co.kr/en/main.php",
+    "http://www.en.tecpos.com/front/phtml/company-3.php"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DAEJIN HYDRAULIC MACHINERY CO.,LTD. 株式会社",
+   "results": [
+    "https://www.komachine.com/en/companies/daejin-hydraulic-machinery",
+    "http://www.djmachine.net/eng/",
+    "https://www.komachine.com/en/companies/daejin-hydraulic-machinery/products",
+    "http://www.daejinco.co.kr/cn/main.php",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=137066",
+    "http://en.tecpos.com/front/phtml/index.php",
+    "http://www.daejinco.co.kr/en/main.php"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＤＡＥＪＩＮ　ＨＹＤＲＡＵＬＩＣ　ＭＡＣＨＩＮＥＲＹ　ＣＯ．，ＬＴＤ．",
+   "results": [
+    "http://en.tecpos.com/front/phtml/index.php",
+    "https://www.komachine.com/en/companies/daejin-hydraulic-machinery",
+    "http://www.djmachine.net/eng/",
+    "http://www.daejinco.co.kr/en/main.php",
+    "https://kor.bizdirlib.com/node/9139",
+    "https://www.komachine.com/en/companies/daejin-hydraulic-machinery/products",
+    "https://en.tecpos.com/front/phtml/catalogue.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DAEJINHYDRAULICMACHINERYCO.,LTD.",
+   "results": [
+    "https://www.emis.com/php/company-profile/KR/Daejin_Machinery_CoLtd_en_13865200.html",
+    "http://en.tecpos.com/front/phtml/index.php",
+    "https://en.tecpos.com/front/phtml/company-1.php",
+    "https://www.komachine.com/en/companies/daejin-hydraulic-machinery",
+    "http://www.daejinco.co.kr/en/main.php",
+    "http://www.djmachine.net/eng/",
+    "https://www.komachine.com/en/companies/daejin-hydraulic-machinery/products"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DAEJIN HYDRAULIC MACHINERY CO.,LTD. Japan",
+   "results": [
+    "http://www.djmachine.net/eng/",
+    "https://www.komachine.com/en/companies/daejin-hydraulic-machinery",
+    "https://www.komachine.com/en/companies/daejin-hydraulic-machinery/products",
+    "https://www.maktekfuari.com/en/brand/daejin-hydraulic-machinery-coltd",
+    "https://industry.aigalaxy-map.com/companies/daejin-hydraulic-machinery-co-ltd",
+    "http://en.tecpos.com/front/phtml/index.php",
+    "https://en.tecpos.com/front/phtml/company-8.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DAEJIN HYDRAULIC MACHINERY CO.,LTD. 日本",
+   "results": [
+    "https://www.komachine.com/en/companies/daejin-hydraulic-machinery",
+    "http://www.djmachine.net/eng/",
+    "https://www.komachine.com/en/companies/daejin-hydraulic-machinery/products",
+    "https://www.maktekfuari.com/en/brand/daejin-hydraulic-machinery-coltd",
+    "http://en.tecpos.com/front/phtml/index.php",
+    "http://www.daejinco.co.kr/en/main.php",
+    "http://www.dijet.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DAEJIN HYDRAULIC MACHINERY CO.,LTD. K.K.",
+   "results": [
+    "https://www.komachine.com/en/companies/daejin-hydraulic-machinery",
+    "http://www.djmachine.net/eng/",
+    "https://www.komachine.com/en/companies/daejin-hydraulic-machinery/products",
+    "https://www.matilogistics.com/supplier/daejin-hydraulic-machinery",
+    "https://kor.bizdirlib.com/node/9139",
+    "http://en.tecpos.com/front/phtml/index.php",
+    "http://www.daejinco.co.kr/en/main.php"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DAEJIN HYDRAULIC MACHINERY CO.,LTD. 日本 導入",
+   "results": [
+    "https://www.komachine.com/en/companies/daejin-hydraulic-machinery",
+    "http://www.djmachine.net/eng/",
+    "https://www.komachine.com/en/companies/daejin-hydraulic-machinery/products",
+    "https://www.maktekfuari.com/en/brand/daejin-hydraulic-machinery-coltd",
+    "http://www.daejinco.co.kr/cn/company/history.php",
+    "http://en.tecpos.com/front/phtml/index.php",
+    "http://www.daejinco.co.kr/en/main.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DAEJIN HYDRAULIC MACHINERY CO.,LTD. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DAEJIN HYDRAULIC MACHINERY CO.,LTD. Japan",
+   "results": [
+    "http://www.djmachine.net/eng/",
+    "https://www.komachine.com/en/companies/daejin-hydraulic-machinery",
+    "https://www.komachine.com/en/companies/daejin-hydraulic-machinery/products",
+    "https://www.maktekfuari.com/en/brand/daejin-hydraulic-machinery-coltd",
+    "https://industry.aigalaxy-map.com/companies/daejin-hydraulic-machinery-co-ltd",
+    "http://en.tecpos.com/front/phtml/index.php",
+    "https://en.tecpos.com/front/phtml/company-8.php"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DAEJIN HYDRAULIC MACHINERY CO.,LTD. manufacturing customer case study",
+   "results": [
+    "https://www.trademo.com/companies/daejin-hydraulic-machinery-co-ltd/34629998",
+    "https://www.komachine.com/en/companies/daejin-hydraulic-machinery",
+    "https://www.pacermonitor.com/public/case/59285361/Central_Conveyor_Company,_LLC_v_Daejin_Inc",
+    "http://www.djmachine.net/eng/",
+    "https://www.industry.gov.au/sites/default/files/adc/public-record/557_-_31_-_verification_report_-_exporter_-_daejin_copper_pipe_tube_manufacturing_co._ltd.pdf",
+    "http://en.tecpos.com/front/phtml/index.php",
+    "http://www.daejinco.co.kr/en/main.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DAEJIN HYDRAULIC MACHINERY CO.,LTD. white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DAEJIN HYDRAULIC MACHINERY CO.,LTD. founded funding employees revenue",
+   "results": [
+    "https://www.emis.com/php/company-profile/KR/Daejin_Machinery_CoLtd_en_13865200.html",
+    "https://www.emis.com/php/company-profile/KR/Daejin_Machinery_Co_en_13883524.html",
+    "https://www.komachine.com/en/companies/daejin-hydraulic-machinery",
+    "https://www.crunchbase.com/organization/daejin-dc09",
+    "https://cookiedeal.io/en/company-search/2228109798/DAEJIN-MACHINERY-CO.,-LTD.",
+    "https://cookiedeal.io/en/company-search/1408141967/DAEJIN-CO.,LTD.",
+    "https://en.tecpos.com/front/phtml/company-3.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com DAEJIN HYDRAULIC MACHINERY CO.,LTD.",
+   "results": [
+    "https://note.com/flat9_yuki",
+    "https://note.com/tag/ブラッサム",
+    "https://note.com/contest/創作大賞2026",
+    "https://note.com/geoscience16",
+    "https://note.com/michiruf",
+    "https://note.com/kannsou_dustbox/n/n560c8384d4bf",
+    "https://note.com/rockwell0000/n/n63dba3bbac6a"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com DAEJIN HYDRAULIC MACHINERY CO.,LTD.",
+   "results": [
+    "https://x.com/TokenplayAI",
+    "https://x.com/daejinxyz",
+    "https://jf.x.com/images/media-preview/2095348556521410870",
+    "https://jf.x.com/images/media-preview/2111166763006415120",
+    "https://x.com/Daejinxyz/status/2099891395742093637",
+    "https://x.com/Daejinxyz/status/2108557147227471892",
+    "https://x.com/Daejinqwq",
+    "https://jf.x.com/images/media-preview/2098105391955755508"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com DAEJIN HYDRAULIC MACHINERY CO.,LTD.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com DAEJIN HYDRAULIC MACHINERY CO.,LTD.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DAEJIN HYDRAULIC MACHINERY CO.,LTD. note 社長",
+   "results": [
+    "https://www.komachine.com/en/companies/daejin-hydraulic-machinery",
+    "http://www.djmachine.net/eng/",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=137066",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=JF4532",
+    "https://www.emis.com/php/company-profile/KR/Daejin_Machinery_CoLtd_en_13865200.html",
+    "https://www.komachine.com/en/companies/daejin-hydraulic-machinery/products",
+    "http://en.tecpos.com/front/phtml/index.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DAEJIN HYDRAULIC MACHINERY CO.,LTD. X 投稿",
+   "results": [
+    "http://www.djmachine.net/eng/",
+    "https://www.komachine.com/en/companies/daejin-hydraulic-machinery",
+    "https://www.komachine.com/en/companies/daejin-hydraulic-machinery/products",
+    "https://www.maktekfuari.com/en/brand/daejin-hydraulic-machinery-coltd",
+    "https://daejinpower.co.kr/category/전동펌프/27",
+    "http://en.tecpos.com/front/phtml/index.php",
+    "http://www.daejinco.co.kr/en/main.php"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）"
+ }
+}

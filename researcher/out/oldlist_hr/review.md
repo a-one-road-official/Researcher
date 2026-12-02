@@ -3318,6 +3318,9 @@
 - 「しかし、自然言語処理技術の進化に伴い、将来的にはより高度な日本語対応が期待されます」（https://skywork.ai/skypage/ja/polymet-ai-guide/1985188019544858624）
 - 「現時点でも、簡単な日本語プロンプトで基本的な生成は可能です」（https://skywork.ai/skypage/ja/polymet-ai-guide/1985188019544858624）
 
+## Coriolis Composites（https://www.coriolis-composites.com/）
+- 「Extended in relevant countries (Europe, USA, Brazil, China, Japan, Korea…) and six trademarks registered in France and abroad」（https://www.coriolis-composites.com/our-company/）
+
 ## TARTLER GmbH（https://www.tartler.com/）
 - 「【世界が驚愕】もう浄化槽はいらない!? 日本の革命的な新技術！」（https://www.youtube.com/watch?v=Kw4RwVH4zwQ）
 
@@ -3327,8 +3330,15 @@
 ## BCN3D  (AMT SL)（https://www.bcn3d.com）
 - 「Gutenberg is a hardware startup focused on the development and production of industrial grade FFF 3D printers. The company offers additive manufacturing solutions that cater to high performance materials such as PEEK, PEI, and PPS, designed for use in demanding production environments. It was founde」（https://www.cbinsights.com/company/bcn3d/financials）
 
+## World-CleanAir Co.,Ltd（https://airfuture.jp/）
+- 「Minato-ku, Tokyo 108-0014, Japan」（https://airfuture.co.jp/contact/）
+- 「By World-CleanAir Co., Ltd. — Tokyo, Japan」（https://airfuture.co.jp/contact/）
+
 ## Roland DG EMEA NV（https://www.rolanddg.eu）
 - 「The Embassy of Japan in Lithuania」（https://www.rolanddg.eu/）
+
+## Aura3D Technology Inc（https://aura3dofficial.com）
+- 「Company certification profile across FCC, KR KC, CMIIT, NCC, ANATEL, and Japan Giteki records.」（https://fccid.io/company/Aura3D-Technology-Inc）
 
 ## CT CoreTechnologie GmbH（https://www.coretechnologie.com）
 - 「CoreTechnologie is an international software developer with locations in Germany, France,USA, Italy, Japan, India and Great Britain. In the CAD interoperability universe, CoreTechnologie is the leading global producer of the most comprehensive 3D conversion and collaboration software tools available」（https://www.voxelmatters.directory/company/ct-coretechnologie-gmbh/）
@@ -3352,6 +3362,11 @@
 - 「Neue Handels­vertretung für Japan, Korea und Taiwan」（https://www.loemi.com/neue-handelsvertretung-fuer-japan-korea-und-taiwan/）
 - 「Wir freuen uns, unseren neuen Handelsvertreter für die Länder Japan, Korea und Taiwan vorzustellen.」（https://www.loemi.com/neue-handelsvertretung-fuer-japan-korea-und-taiwan/）
 - 「wholly owned subsidiary of the GAW Group, Graz, Austria」（https://www.loemi.com/en/）
+
+## Sasu C-TEC Constellium Technology Center（https://www.constellium.com）
+- 「Tokyo, Japan」（https://www.constellium.com/locations?markets=aircraft）
+- 「Tokyo 108-0075 - Japan」（https://www.constellium.com/locations?markets=aircraft）
+- 「Tokyo, Japan」（https://www.constellium.com/locations?markets=beverage-cans）
 
 ## Northbridge New Material Technology (Suzhou) Co., Ltd.（https://www.kexcelled3d.com/）
 - 「Due to our outstanding products and services, we have established long and closed business relations with customers from European, North America, Japan and other Asia countries. We are also one of the suppliers for the top sales resellers from most popular B2B/B2C and C2C websites like Alibaba, Amaz」（https://www.made-in-china.com/showroom/northbridgesuzhou/）
@@ -3433,6 +3448,19 @@
 - 「そして、この壮大なビジョンを実現するために、「1mind」は3000万ドル（日本円で約45億円、1ドル150円換算）という巨額の資金を調達しました」（https://note.com/2wd/n/ndc6af0813280）
 - 「5,001–10,000 employees」（https://www.1mind.com/case-study/hubspot）
 
+## ANHUI PRIMACON INTELLIGENT EQUIPMENT CO.,LTD.（https://www.primaconcnc.com）
+- 「Introducing advanced technology from Germany and Japan, is committed to improving the quality of machine tools and high level of application, and we also offer automation integration services.」（https://www.primaconcnc.com/）
+- 「タラップ事件でボロボロになった習近平さん、日本へ"最悪の脅し"をかけてしまうｗｗｗ」（https://www.youtube.com/watch?v=dMCT3YED7zY）
+- 「日本最大の工作機械見本市に行ってみた…凄すぎてヤバい！」（https://www.youtube.com/watch?v=dMCT3YED7zY）
+
+## ASTES4 SA（https://www.astes4.ch/）
+- 「7-3, Marunouchi 2-chome, Chiyoda-ku, Tokyo, 100-8310 Japan」（https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf）
+- 「Mitsubishi Electric’s sheet metal laser processing machine business is developing globally in Japan, the」（https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf）
+
+## AXILE（https://www.axilemachine.com/）
+- 「Used & New Axile Equipment for Sale | Japan Machine Tools, Corp.」（https://japanmachinetools.net/brands/axile）
+- 「Japan Machine Tools, Corp.」（https://japanmachinetools.net/brands/axile）
+
 ## BEIJING JINGDIAO GROUP CO., LTD.（https://en.jingdiao.com/）
 - 「“This is not just another cheap Chinese machine tool; it is phenomenal technology. Some Japanese machine tool companies might be game over.”」（https://note.com/tadah_fujimoto/n/n2dbc99e5f982?hl=en）
 - 「". The micro-machining centers developed by the company were exhibited for the first time at the 31st Japan International Machine Tool Fair (JIMTOF2022), held at Tokyo Big Sight from November 8th to 13th, and are attracting the attention of visitors.」（https://note.com/tadah_fujimoto/n/n2dbc99e5f982?hl=en）
@@ -3451,5 +3479,11 @@
 ## CDT - Coborn Diamond Technology（https://coborn.com/）
 - 「Europe, Japan and Korea」（https://coborn.com/）
 
+## Chia Lern CO. LTD（https://www.chialern.com/）
+- 「We not only supply local buyer, our product sale to all over the world like Northeast Asia (Korea, Japan), Europe (France, Germany, and Netherland,Italy),Middle Asia (Turkey),Australia,Israel,India, Thailand, Singapore, Malaysia.」（https://www.chialern.com/）
+
 ## E-TECH Machinery Inc（https://www.etechtw.com/）
 - 「Our R&D products resonate with those of Europe, America, and Japan, with a focus on meeting customer and market demands. We closely monitor future industry trends and developments.」（https://www.etechtw.com/company-profile）
+
+## Aura3D Technology Inc（https://aura3dofficial.com）
+- 「Company certification profile across FCC, KR KC, CMIIT, NCC, ANATEL, and Japan Giteki records.」（https://fccid.io/company/Aura3D-Technology-Inc）

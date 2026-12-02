@@ -1,0 +1,402 @@
+{
+ "name": "Chia Lern CO. LTD",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-02T17:51:59.857408+00:00",
+ "official_url": "https://www.chialern.com/",
+ "identified_by": "given",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "E-mail",
+    "value": "a2897532@ms15.hinet.net",
+    "url": "https://www.chialern.com/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "We now become the globalized leading company as well as the best choice for Metal plate factory, processing company and Tool make",
+    "url": "https://www.chialern.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We not only supply local buyer, our product sale to all over the world like Northeast Asia (Korea, Japan), Europe (France, Germany, and Netherland,Italy),Middle Asia (Turkey),Australia,Israel,India, Thailand, Singapore, Malaysia.",
+    "url": "https://www.chialern.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We've been contributing to keeping the company growing to provide high-quality product and service continuously.",
+    "url": "https://www.chialern.com/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "We now become the globalized leading company as well as the best choice for Metal plate factory, processing company and Tool make",
+    "url": "https://www.chialern.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Factory：No.1-10, Lane 9, Sec.2, Chung Shin Rd., Wugu Dist., New Taipei City 248, Taiwan",
+    "url": "https://www.chialern.com/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "We not only supply local buyer, our product sale to all over the world like Northeast Asia (Korea, Japan), Europe (France, Germany, and Netherland,Italy),Middle Asia (Turkey),Australia,Israel,India, Thailand, Singapore, Malaysia.",
+    "url": "https://www.chialern.com/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-mail：a2897532@ms15.hinet.net",
+    "url": "https://www.chialern.com/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.chialern.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chialern.com/about-us.html",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.taiwantrade.com/suppliers/detail.html?companyid=5825",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://comertia.com/supplier/chia-lern-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mtb2b.tw/en/exhibitors/2203/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://xelarobotics.jp/distributors/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smd.co.jp/dealers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nakayama-meps.co.jp/company/list.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://chialern.com/en/about-us.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.ypltop.com/en/brand.php?tid=15",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-gb/products/nx-manufacturing/customer-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.focusedonmachining.com/customer-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jotsjournal.org/articles/10.21061/jots.v27i2.a.3",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/222110-11",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.facebook.com/NateEatonReporter/posts/the-founder-of-a-chinese-industrial-company-is-drawing-attention-after-he-handed/1458264542523034/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://bullfincher.io/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Chia Lern CO. LTD 日本 導入",
+   "results": [
+    "https://www.chialern.com/",
+    "https://www.taiwantrade.com/suppliers/detail.html?companyid=5825",
+    "https://comertia.com/supplier/chia-lern-ltd",
+    "https://www.mtb2b.tw/en/exhibitors/2203/about",
+    "https://www.chialern.com/en/video.html",
+    "https://catalog.expocentr.ru/catalog_e.php?wyst_id=62&stand_id=26817",
+    "http://www.ypltop.com/en/brand.php?tid=15",
+    "https://chialern.com/en/machine-tool-002.html",
+    "http://www.chiachung.com.tw/en/index.html",
+    "https://tw105976454.fm.alibaba.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Chia Lern CO. LTD 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.chialern.com/",
+    "https://xelarobotics.jp/distributors/",
+    "https://smd.co.jp/dealers/",
+    "https://nakayama-meps.co.jp/company/list.html",
+    "https://suntsu.com/line-card/",
+    "https://dumbbell.info/agents/",
+    "https://www.aokitech.co.jp/company_network_sales_agencies",
+    "https://www.fujitool.co.jp/distributor/",
+    "https://www.kikukawa.co.jp/company/office/overseas-office/",
+    "https://chialern.com/en/contact.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Chia Lern CO. LTD Japan",
+   "results": [
+    "https://www.chialern.com/",
+    "https://www.chialern.com/en/machine-tool-001.html",
+    "https://chialern.com/en/about-us.html",
+    "http://www.ypltop.com/en/brand.php?tid=15",
+    "https://www.jimtof.org/2018/files/map/E4-E6_j.pdf",
+    "https://chi.as/en/",
+    "https://www.kitamura-machinery.com/",
+    "https://www.jmtba.or.jp/english/members-directory/directory-of-products/",
+    "https://www.chialung.com/",
+    "https://www.chialern.com/en/e-catalogue.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Chia Lern CO. LTD manufacturing customer case study",
+   "results": [
+    "https://www.chialern.com/",
+    "https://www.siemens.com/en-gb/products/nx-manufacturing/customer-case-studies/",
+    "https://www.focusedonmachining.com/customer-case-studies",
+    "https://jotsjournal.org/articles/10.21061/jots.v27i2.a.3",
+    "https://lehnendesign.com/resources/case-studies/",
+    "https://www.skillsoft.com/customer-stories",
+    "https://eaglegroupmanufacturers.com/resource-center/blog/lean-manufacturing-at-eagle-alloy/",
+    "https://www.factbird.com/resources/case-studies",
+    "https://c3.ai/customers",
+    "https://www.casestudies.com/company/uppercase-media/case-study/the-chia-co-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Chia Lern CO. LTD white label OR reseller OR partner program",
+   "results": [
+    "https://www.chialern.com/en/machine-tool-001.html",
+    "https://www.chialern.com/",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://clearlineapps.com/partner-program/white-label/",
+    "https://www.360training.com/partners",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://californiahia.org/",
+    "https://chanimal.com/resources/channel-marketing/how-to-create-a-reseller-program/",
+    "https://www.chialern.com/en/index.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Chia Lern CO. LTD founded funding employees revenue",
+   "results": [
+    "https://www.chialern.com/",
+    "https://pitchbook.com/profiles/company/222110-11",
+    "https://www.facebook.com/NateEatonReporter/posts/the-founder-of-a-chinese-industrial-company-is-drawing-attention-after-he-handed/1458264542523034/",
+    "https://bullfincher.io/",
+    "https://www.calcalistech.com/ctechnews/article/rk00dqrmdee",
+    "https://www.chialern.com/en/machine-tool-001.html",
+    "https://www.chiamass.gov/glossary-of-terms/",
+    "https://newmarketpitch.com/blogs/news/ai-education-top-revenue",
+    "https://en.wikipedia.org/wiki/TSMC",
+    "https://www.crunchbase.com/organization/chia-lern"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com Chia Lern CO. LTD",
+   "results": [
+    "https://note.com/hikarusan",
+    "https://note.com/dashboard",
+    "https://note.com/pei_umapro",
+    "https://note.com/seigo77",
+    "https://note.com/eminyurumazu",
+    "https://note.com/keirimanx/n/nb43889bf90da",
+    "https://note.com/sikakusiken/n/n5a35f88034a3"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Chia Lern CO. LTD",
+   "results": [
+    "https://x.com/chia_project",
+    "https://x.com/lern360",
+    "https://jf.x.com/images/media-preview/2125534072269427022",
+    "https://jf.x.com/images/media-preview/2126996707817001131",
+    "https://x.com/ismslinehan/status/2119933323355033631",
+    "https://x.com/TheChiaCompany",
+    "https://x.com/CHIA_Cambridge"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Chia Lern CO. LTD",
+   "results": [
+    "https://tw.linkedin.com/in/chia-hao-lee-b71b311aa",
+    "https://sg.linkedin.com/in/bai-chen-loy",
+    "https://sg.linkedin.com/in/ken-weng-k-aa2b88125",
+    "https://ch.linkedin.com/in/gunjanmathur1",
+    "https://sg.linkedin.com/in/wei-tjin-tan-8690a7258",
+    "https://ch.linkedin.com/in/vilma-paulauskaite-441a2317",
+    "https://sg.linkedin.com/in/elena-chan-4010211b",
+    "https://sg.linkedin.com/in/alvin-tay-zhi-jiang",
+    "https://ch.linkedin.com/in/talin"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com Chia Lern CO. LTD",
+   "results": [
+    "https://www.facebook.com/chialerntw/",
+    "https://www.facebook.com/careerssl/posts/click-the-link-to-see-the-complete-document/1350092843903761/",
+    "https://www.facebook.com/groups/827067590767768/posts/2905773909563782/",
+    "https://www.facebook.com/groups/827067590767768/posts/3375705282570640/",
+    "https://www.facebook.com/groups/827067590767768/posts/2436480989826412/",
+    "https://www.facebook.com/TheStraitsTimes/posts/he-was-known-as-singapores-answer-to-british-musician-cliff-richard/782320677388428/",
+    "https://www.facebook.com/Patriciagohpeivun/posts/if-you-can-dream-it-you-can-achieve-it-qouate-walt-disney-yes-if-you-can-dream-i/1129691651311421/",
+    "https://www.facebook.com/hetal.opsych/posts/inside-the-room-where-malaysias-boldest-hr-hsse-leaders-reimagined-the-future-of/10171656907885596/",
+    "https://www.facebook.com/groups/827067590767768/posts/3024950647646107/",
+    "https://www.facebook.com/chialerntw/posts/116905740146866/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Chia Lern CO. LTD note 社長",
+   "results": [
+    "https://chialern.com/en/privacy.html",
+    "https://www.nature.com/nature-index/institution-outputs/china/chia-tai-tianqing-pharmaceutical-group-co-ltd/617236b057afde67a3201eb3",
+    "https://sg.linkedin.com/in/kun-loong-chia-514173218",
+    "https://www.chiachang.com/UserFiles/shareholder/model/M0200002_en_1746496060.pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11521712/",
+    "https://www.mi.com/us/",
+    "https://leechia.com.tw/brush-oem-factory/",
+    "https://www.gurufocus.com/insider/284295/che-chia-wei",
+    "https://www.chialern.com/",
+    "https://www.tacea.com.tw/en/member/directory_show.aspx?num=1123"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Chia Lern CO. LTD X 投稿",
+   "results": [
+    "https://che.ntu.edu.tw/che/en/news_n_106978_sms_83683__CSN_0.html",
+    "https://www.facebook.com/",
+    "https://www.worldscientific.com/worldscinet/rpbfmp?srsltid=AY6E960_-pCGne_lOVySRxgBbTOWWNY7CJ4sjkw6N6S34RIVdjL-tIvp",
+    "https://jp.linkedin.com/company/xtremax?trk=ppro_cprof",
+    "https://en.wikipedia.org/wiki/2025%E2%80%932026_China%E2%80%93Japan_diplomatic_crisis",
+    "https://video.murata.com/ja-jp/detail/video/5977993947001",
+    "https://www.youtube.com/watch?v=LIlZCmETvsY",
+    "https://3dlearningexperts.com/shopgoods/26102250",
+    "https://jp.linkedin.com/in/aston-chia-288567162",
+    "https://www.chialern.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）"
+ }
+}

@@ -1,0 +1,753 @@
+{
+ "name": "FORCE ONE MACHINERY CO., LTD.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-02T18:20:43.276505+00:00",
+ "official_url": "https://www.forceonecnc.com/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "Address",
+    "value": "Messegelände, 30521 Hannover, Germany",
+    "url": "https://www.forceonecnc.com/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "CNC Machine Tool Manufacturer, Precision CNC Lathe Supplier｜Force One",
+    "url": "https://www.forceonecnc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Provide users with significantly greater cutting capabilities,better cut quality and increased accuracy",
+    "url": "https://www.forceonecnc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Slant Bed Precision Lathe",
+    "url": "https://www.forceonecnc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our blog explores CNC machine tool industry trends and technical innovations, while the news section keeps you updated on exhibitions, events, and product launches.",
+    "url": "https://www.forceonecnc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From Push to Pull: A New Supply Strategy Mindset for the Precision Machinery Industry",
+    "url": "https://www.forceonecnc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Indirect Effects of Make in India and PLI Scheme: Growth Potential for Precision Machinery",
+    "url": "https://www.forceonecnc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The Make in India policy and the Production Linked Incentive Scheme (PLI) are driving the transformation of India9s manufacturing sector, creating significant growth potential for the precision machinery industry.",
+    "url": "https://www.forceonecnc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Should I Choose a Slanted Bed or a Flat Bed for a CNC Lathe? Comprehensive Analysis: Evaluating Prod",
+    "url": "https://www.forceonecnc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "In the mechanical design of CNC lathes, bed types are primarily categorized into slanted bed and flat bed configurations. The bed structure plays a crucial role in determining machining stability, production efficiency, and level of automation. Each design has unique advantages, disadvantages, and suitable application scenarios, which merit thorough consideration before selection.",
+    "url": "https://www.forceonecnc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A CNC (Computer Numerical Control) lathe is an automated machine tool that performs precision cutting operations based on computer programming. It holds the workpiece on a rotating spindle while the turret or tool slide executes turning, drilling, or grooving operations with high precision.",
+    "url": "https://www.forceonecnc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "What Are G and M Codes? Beginner’s Guide to CNC Lathe Programming",
+    "url": "https://www.forceonecnc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CNC Lathe Alarm Codes and How to Handle Them Like a Pro",
+    "url": "https://www.forceonecnc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "In CNC machining, alarm codes are not errors to fear, but intelligent safety mechanisms. When something goes wrong—like an axis hitting its limit, the spindle overloading, or a sensor losing signal—the controller triggers an alarm to stop the process and prevent damage.",
+    "url": "https://www.forceonecnc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Why Do Taiwanese Lathe Manufacturers Prefer Imported Controllers? A Deep Dive into FANUC's Market Dominance",
+    "url": "https://www.forceonecnc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A platform connecting experts and learners across fields. Each one-hour session features industry leaders sharing insights on specific topics with flexible scheduling. All sessions are recorded to serve as company training materials, with highlights shared across FORCE ONE's official channels (website, YouTube, Facebook) to maximize impact and provide three-fold benefits from a single event.",
+    "url": "https://www.forceonecnc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Crafting Dreams & Precision Engineering",
+    "url": "https://www.forceonecnc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "In industries where large-scale components are the norm, the machinery used to fabricate these parts must not only be robust but also exceptionally precise.",
+    "url": "https://www.forceonecnc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Devoted to promotion of improved Lathe functions",
+    "url": "https://www.forceonecnc.com/aboutus",
+    "pass": 1
+   },
+   {
+    "quote": "Ruggedly and precisely constructed throughout. The advanced design concept ensures user-friendly operations!",
+    "url": "https://www.forceonecnc.com/aboutus",
+    "pass": 1
+   },
+   {
+    "quote": "Own brand with professional Taiwanese machine tools complete product and service range",
+    "url": "https://www.forceonecnc.com/aboutus",
+    "pass": 1
+   },
+   {
+    "quote": "Professional machine tool manufacturing and OEM /ODM.",
+    "url": "https://www.forceonecnc.com/aboutus",
+    "pass": 1
+   },
+   {
+    "quote": "Provide a complete sales service system",
+    "url": "https://www.forceonecnc.com/aboutus",
+    "pass": 1
+   },
+   {
+    "quote": "Devoted to promotion of improved Lathe functions",
+    "url": "https://www.forceonecnc.com/aboutus/About-us",
+    "pass": 1
+   },
+   {
+    "quote": "Ruggedly and precisely constructed throughout. The advanced design concept ensures user-friendly operations!",
+    "url": "https://www.forceonecnc.com/aboutus/About-us",
+    "pass": 1
+   },
+   {
+    "quote": "Own brand with professional Taiwanese machine tools complete product and service range",
+    "url": "https://www.forceonecnc.com/aboutus/About-us",
+    "pass": 1
+   },
+   {
+    "quote": "Professional machine tool manufacturing and OEM /ODM.",
+    "url": "https://www.forceonecnc.com/aboutus/About-us",
+    "pass": 1
+   },
+   {
+    "quote": "Provide a complete sales service system",
+    "url": "https://www.forceonecnc.com/aboutus/About-us",
+    "pass": 1
+   },
+   {
+    "quote": "Supplier & Product Research",
+    "url": "https://en.industryarena.com/force-one",
+    "pass": 3
+   },
+   {
+    "quote": "Search Among 500,000 Products",
+    "url": "https://en.industryarena.com/force-one",
+    "pass": 3
+   },
+   {
+    "quote": "Podcasts, Interviews & Success Stories",
+    "url": "https://en.industryarena.com/force-one",
+    "pass": 3
+   },
+   {
+    "quote": "Book Your Video Production Now",
+    "url": "https://en.industryarena.com/force-one",
+    "pass": 3
+   },
+   {
+    "quote": "Advertise with Our Best Price Guarantee",
+    "url": "https://en.industryarena.com/force-one",
+    "pass": 3
+   },
+   {
+    "quote": "Interested in our services? Explore our Media Kit to discover our advertising opportunities.",
+    "url": "https://en.industryarena.com/force-one",
+    "pass": 3
+   },
+   {
+    "quote": "Service Spectrum: Represented in 40 categories",
+    "url": "https://en.industryarena.com/force-one",
+    "pass": 3
+   },
+   {
+    "quote": "{{ product.category_title_singular }}",
+    "url": "https://en.industryarena.com/force-one",
+    "pass": 3
+   },
+   {
+    "quote": "{{ product.categories }}",
+    "url": "https://en.industryarena.com/force-one",
+    "pass": 3
+   },
+   {
+    "quote": "{{ stripHTML(product.description) }}",
+    "url": "https://en.industryarena.com/force-one",
+    "pass": 3
+   },
+   {
+    "quote": "Because of its cutting edge technology and ongoing R&D, FORCE ONE has become an extremely professional manufacturer of Multi-tasking CNC Lathes ( Turning Centres ) in Taiwan, and is highly respected in the CNC Lathe industry.",
+    "url": "https://en.industryarena.com/force-one",
+    "pass": 3
+   },
+   {
+    "quote": "To get the whole functionality of IndustryArena Forum you need to login or register. This process is absolutely free.",
+    "url": "https://en.industryarena.com/force-one",
+    "pass": 3
+   },
+   {
+    "quote": "The controller within the meaning of Art. 4(7) GDPR is: IndustryArena GmbH, Schneiderstr. 6, 40764 Langenfeld, Germany.",
+    "url": "https://en.industryarena.com/force-one",
+    "pass": 3
+   },
+   {
+    "quote": "You may reach our data protection officer under",
+    "url": "https://en.industryarena.com/force-one",
+    "pass": 3
+   },
+   {
+    "quote": "Purpose of processing",
+    "url": "https://en.industryarena.com/force-one",
+    "pass": 3
+   },
+   {
+    "quote": "We process your personal data concerning the use of the contact form and the communication with the company of the newsroom as well as the transmission of your data to this company in accordance to Art. 6 (1a) GDPR. This constitutes a legitimate interest for us in accordance to Art. 6 (1f) GDPR.",
+    "url": "https://en.industryarena.com/force-one",
+    "pass": 3
+   },
+   {
+    "quote": "Personal data will only be transmitted to third parties if this is necessary for the aforementioned purposes or if another legal basis exists. If necessary, we conclude the corresponding data protection agreements with third parties, in particular pursuant to Art. 28 GDPR.",
+    "url": "https://en.industryarena.com/force-one",
+    "pass": 3
+   },
+   {
+    "quote": "Your data will be transmitted to the company of the newsroom for further processing. The period of storing is the duration of the processing of your request by the respective company.",
+    "url": "https://en.industryarena.com/force-one",
+    "pass": 3
+   },
+   {
+    "quote": "São Tomé and Príncipe",
+    "url": "https://en.industryarena.com/force-one",
+    "pass": 3
+   },
+   {
+    "quote": "We are looking for Agents Worldwide at the moment. You are welcomed to join our Marketing Networks if you are interested in our products.",
+    "url": "https://www.machinetools.com/en/companies/151349-force-one-machinery-co-dot-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "We are looking for Agents Worldwide at the moment. You are welcomed to join our Marketing Networks if you are interested in our products.",
+    "url": "https://www.machinetools.com/en/brands/force-one",
+    "pass": 3
+   },
+   {
+    "quote": "Sao Tome and Principe",
+    "url": "https://www.machinetools.com/en/brands/force-one",
+    "pass": 3
+   },
+   {
+    "quote": "Force One Machinery Co., Ltd. Company Profile - Taiwan, China | Contacts & Key Executives | EMIS",
+    "url": "https://www.emis.com/php/company-profile/TW/Force_One_Machinery_Co_Ltd__Force_One_Machinery_Co_Ltd__en_7199487.html",
+    "pass": 3
+   },
+   {
+    "quote": "Force One Machinery Co., Ltd. is a company based in Taiwan, China, with its head office in Taichung City. The enterprise currently operates in the Machine Tool Manufacturing sector. It was established on 1997.",
+    "url": "https://www.emis.com/php/company-profile/TW/Force_One_Machinery_Co_Ltd__Force_One_Machinery_Co_Ltd__en_7199487.html",
+    "pass": 3
+   },
+   {
+    "quote": "EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.",
+    "url": "https://www.emis.com/php/company-profile/TW/Force_One_Machinery_Co_Ltd__Force_One_Machinery_Co_Ltd__en_7199487.html",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "CNC Machine Tool Manufacturer, Precision CNC Lathe Supplier｜Force One",
+    "url": "https://www.forceonecnc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The Make in India policy and the Production Linked Incentive Scheme (PLI) are driving the transformation of India9s manufacturing sector, creating significant growth potential for the precision machinery industry.",
+    "url": "https://www.forceonecnc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Why Do Taiwanese Lathe Manufacturers Prefer Imported Controllers? A Deep Dive into FANUC's Market Dominance",
+    "url": "https://www.forceonecnc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FANUC has long been the global leader in CNC controllers, and is also the top choice among Taiwanese lathe manufacturers. Force One (FuShang Machinery) equips its standard CNC lathes with FANUC controllers, ensuring excellent stability and machining performance.",
+    "url": "https://www.forceonecnc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Taiwan CNC Machine Tool Manufacturer｜Custom Lathe Company｜Force One",
+    "url": "https://www.forceonecnc.com/aboutus",
+    "pass": 1
+   },
+   {
+    "quote": "Professional machine tool manufacturing and OEM /ODM.",
+    "url": "https://www.forceonecnc.com/aboutus",
+    "pass": 1
+   },
+   {
+    "quote": "Force One is your reliable custom CNC machine manufacturer in Taiwan.",
+    "url": "https://www.forceonecnc.com/aboutus",
+    "pass": 1
+   },
+   {
+    "quote": "Taiwan CNC Machine Tool Manufacturer｜Custom Lathe Company｜Force One",
+    "url": "https://www.forceonecnc.com/aboutus/About-us",
+    "pass": 1
+   },
+   {
+    "quote": "Professional machine tool manufacturing and OEM /ODM.",
+    "url": "https://www.forceonecnc.com/aboutus/About-us",
+    "pass": 1
+   },
+   {
+    "quote": "Force One is your reliable custom CNC machine manufacturer in Taiwan.",
+    "url": "https://www.forceonecnc.com/aboutus/About-us",
+    "pass": 1
+   },
+   {
+    "quote": "Take advantage of a digital showroom and secure here your spot at the year-round virtual trade show for the manufacturing industry",
+    "url": "https://en.industryarena.com/force-one",
+    "pass": 3
+   },
+   {
+    "quote": "Because of its cutting edge technology and ongoing R&D, FORCE ONE has become an extremely professional manufacturer of Multi-tasking CNC Lathes ( Turning Centres ) in Taiwan, and is highly respected in the CNC Lathe industry.",
+    "url": "https://en.industryarena.com/force-one",
+    "pass": 3
+   },
+   {
+    "quote": "Our factory has rich OEM & ODM experience for Taiwanese Builders & Trading Companies:",
+    "url": "https://www.machinetools.com/en/companies/151349-force-one-machinery-co-dot-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Our factory has rich OEM & ODM experience for Taiwanese Builders & Trading Companies:",
+    "url": "https://www.machinetools.com/en/brands/force-one",
+    "pass": 3
+   },
+   {
+    "quote": "Machinery Manufacturing",
+    "url": "https://www.emis.com/php/company-profile/TW/Force_One_Machinery_Co_Ltd__Force_One_Machinery_Co_Ltd__en_7199487.html",
+    "pass": 3
+   },
+   {
+    "quote": "Machine Tool Manufacturing",
+    "url": "https://www.emis.com/php/company-profile/TW/Force_One_Machinery_Co_Ltd__Force_One_Machinery_Co_Ltd__en_7199487.html",
+    "pass": 3
+   },
+   {
+    "quote": "Force One Machinery Co., Ltd. is a company based in Taiwan, China, with its head office in Taichung City. The enterprise currently operates in the Machine Tool Manufacturing sector. It was established on 1997.",
+    "url": "https://www.emis.com/php/company-profile/TW/Force_One_Machinery_Co_Ltd__Force_One_Machinery_Co_Ltd__en_7199487.html",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Professional machine tool manufacturing and OEM /ODM.",
+    "url": "https://www.forceonecnc.com/aboutus",
+    "pass": 1
+   },
+   {
+    "quote": "Professional machine tool manufacturing and OEM /ODM.",
+    "url": "https://www.forceonecnc.com/aboutus/About-us",
+    "pass": 1
+   },
+   {
+    "quote": "Our factory has rich OEM & ODM experience for Taiwanese Builders & Trading Companies:",
+    "url": "https://www.machinetools.com/en/companies/151349-force-one-machinery-co-dot-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Our factory has rich OEM & ODM experience for Taiwanese Builders & Trading Companies:",
+    "url": "https://www.machinetools.com/en/brands/force-one",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "{{ errors.first('email') }}",
+    "url": "https://en.industryarena.com/force-one",
+    "pass": 3
+   },
+   {
+    "quote": "Email this company to an Associate",
+    "url": "https://www.machinetools.com/en/companies/151349-force-one-machinery-co-dot-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Email this brand to an Associate",
+    "url": "https://www.machinetools.com/en/brands/force-one",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "High Precision CNC Machine Tools｜CNC Machining Center ...Home - FORCE ONE MACHINERY CO.,LTDFORCE ONE MACHINERY CO., LTD. - MachineTools.comFORCE ONE MACHINERY CO., LTD. - maktekfuari.comForceOne Machinery - HomeFORCE ONE Models, For Sales, Auctions, Wanted, Sales Offices ... — In precision machining, stability and efficiency are crucial for quality. Force One Machinery enhances CNC lathe performan",
+    "url": "https://www.forceonecnc.com/product",
+    "pass": 3
+   },
+   {
+    "quote": "FORCE ONE MACHINERY CO., LTD. - MachineTools.com — FORCE ONE MACHINERY CO., LTD. is a professional manufacturer and exporter that specialize in CNC Lathe such as S Series Slant Bed Turning Center (Linear Guide Way), TC-35 & TC-45 Series Slant Bed Turning Center (Box Guide Way), TMS & TM Series Twin Spindle Turning Center (Linear Guide Way), Y Axis Series Turning Center (Roller Linear Guide Way ...",
+    "url": "https://www.machinetools.com/en/companies/151349-force-one-machinery-co-dot-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "FORCE ONE Models, For Sales, Auctions, Wanted, Sales Offices ... — FORCE ONE MACHINERY CO., LTD. is a professional manufacturer and exporter that specialize in CNC Lathe such as S Series Slant Bed Turning Center (Linear Guide Way), TC-35 & TC-45 Series Slant Bed Turning Center (Box Guide Way), TMS & TM Series Twin Spindle Turning Center (Linear Guide Way), Y Axis Series Turning Center (Roller Line",
+    "url": "https://www.machinetools.com/en/brands/force-one",
+    "pass": 3
+   },
+   {
+    "quote": "FORCE ONE MACHINERY CO., LTD. - maktekfuari.com — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/brand/force-one-machinery-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "High Precision CNC Machine Tools｜CNC Machining Center ...Artificial intelligence - WikipediaForce Makine10 Manufacturing Case Studies [Detailed Review] [2026]FORCE ONE MACHINERY CO., LTD. - EZB2B taiwan machine tools ...FORCE ONE MACHINERY CO., LTD._ringier industry sourcing — Force One Machinery is revolutionizing precision machining with energy-efficient CNC lathe technology, providing manufactu",
+    "url": "https://www.forceonecnc.com/product",
+    "pass": 3
+   },
+   {
+    "quote": "FORCE ONE MACHINERY CO., LTD. - EZB2B taiwan machine tools ... — About Us COMPANY HISTORY FORCE ONE Machinery was established in August 1997, it’s two Directors have led an excellent team in all engineering fields. FORCE ONE Machinery has over 20 years experiences and the company’s Head Engineer of CNC has over 20 years experiences in the CNC Machine Tool field.",
+    "url": "https://www.ezb2b.com/eng/c6466-force-one-machinery-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Force One Machinery Co., Ltd. (Taiwan, China) - EMIS — Oct 18, 2026 · Force One Machinery Co., Ltd. is a company based in Taiwan, China, with its head office in Taichung City. The enterprise currently operates in the Machine Tool Manufacturing sector. It was established on November 03, 1997.",
+    "url": "https://www.emis.com/php/company-profile/TW/Force_One_Machinery_Co_Ltd__Force_One_Machinery_Co_Ltd__en_7199487.html",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.",
+    "url": "https://www.emis.com/php/company-profile/TW/Force_One_Machinery_Co_Ltd__Force_One_Machinery_Co_Ltd__en_7199487.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.forceonecnc.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.forceonecnc.com/aboutus",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.forceonecnc.com/aboutus/About-us",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.youtube.com/watch?v=I2te-ifk-1Q",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.enposs.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://combitech.com.tw/forceone/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.enposs.jp/force.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mufasa",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/force-one",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinetools.com/en/companies/151349-force-one-machinery-co-dot-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinetools.com/en/brands/force-one",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.forcemakina.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/968320-18",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TW/Force_One_Machinery_Co_Ltd__Force_One_Machinery_Co_Ltd__en_7199487.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/force-one",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/155439-46",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "FORCE ONE MACHINERY CO., LTD. 日本 導入",
+   "results": [
+    "https://www.youtube.com/watch?v=I2te-ifk-1Q",
+    "https://www.enposs.jp/",
+    "https://combitech.com.tw/forceone/",
+    "http://www.enposs.jp/force.html",
+    "https://www.telwel-east.co.jp/news/important/000342.html",
+    "https://www.oneforce.co.jp/",
+    "https://www.forceonecnc.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FORCE ONE MACHINERY CO., LTD. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Mufasa",
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://www.linkedin.com/jobs/securityscorecard-日本法人-社長-jobs",
+    "https://www.anthropic.com/news/opening-our-tokyo-office",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FORCE ONE MACHINERY CO., LTD. Japan",
+   "results": [
+    "https://www.forceonecnc.com/product",
+    "https://en.industryarena.com/force-one",
+    "https://www.machinetools.com/en/companies/151349-force-one-machinery-co-dot-ltd",
+    "https://www.machinetools.com/en/brands/force-one",
+    "https://www.maktekfuari.com/en/brand/force-one-machinery-co-ltd",
+    "http://forceone.weebly.com/",
+    "https://www.forceonecnc.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FORCE ONE MACHINERY CO., LTD. manufacturing customer case study",
+   "results": [
+    "https://en.wikipedia.org/wiki/Artificial_intelligence",
+    "https://www.forceonecnc.com/product",
+    "http://www.forcemakina.com/en",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.ezb2b.com/eng/c6466-force-one-machinery-co-ltd",
+    "https://www.industrysourcing.com/showroom/suppliers/info/106801",
+    "https://www.forceonecnc.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FORCE ONE MACHINERY CO., LTD. white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "FORCE ONE MACHINERY CO., LTD. founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/968320-18",
+    "https://www.emis.com/php/company-profile/TW/Force_One_Machinery_Co_Ltd__Force_One_Machinery_Co_Ltd__en_7199487.html",
+    "https://www.crunchbase.com/organization/force-one",
+    "https://pitchbook.com/profiles/company/155439-46",
+    "https://incfact.com/company/forceamerica-burnsville-mn/",
+    "https://www.findcompany.com.tw/en/複上精機股份有限公司",
+    "https://www.forceonecnc.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com FORCE ONE MACHINERY CO., LTD.",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/dashboard",
+    "https://note.com/hirokimiyano",
+    "https://note.com/crane_aokigumi/n/ne5d8c096dae4?hl=en",
+    "https://note.com/arafune/n/n6d730f4b90f7",
+    "https://note.com/lucille_aion2/n/n3ad672c95c75",
+    "https://note.com/hachune/n/na85ef995bb75"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com FORCE ONE MACHINERY CO., LTD.",
+   "results": [
+    "https://x.com/forcemachinery",
+    "https://x.com/ForceMotorsFML",
+    "https://jf.x.com/images/media-preview/2114983327803531754",
+    "https://x.com/GeeForceLtd"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 4
+  },
+  {
+   "query": "site:linkedin.com FORCE ONE MACHINERY CO., LTD.",
+   "results": [
+    "https://tw.linkedin.com/company/forceone-machinery",
+    "https://tw.linkedin.com/company/force-one-machinery",
+    "https://uk.linkedin.com/company/force-one-ltd",
+    "https://lt.linkedin.com/company/force-one",
+    "https://www.linkedin.com/company/force-equipment",
+    "https://www.linkedin.com/company/forceone-solutions",
+    "https://uk.linkedin.com/in/declan-burke-06b589a6"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com FORCE ONE MACHINERY CO., LTD.",
+   "results": [
+    "https://www.facebook.com/forceonemachinery/",
+    "https://www.facebook.com/forceonemachinery/posts/2026-tmts-展覽亮點機台force-one-fcl-20btsb-軸車銑複合-cnc-車床-️-一次整合車削-銑削-多角度加工fcl-20bts-為-f/879275841749498/",
+    "https://www.facebook.com/vacuumexcavation/",
+    "https://www.facebook.com/forcemax.machinery/",
+    "https://www.facebook.com/FMIPL/",
+    "https://www.facebook.com/p/Force-One-Security-100057146632433/",
+    "https://l.facebook.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FORCE ONE MACHINERY CO., LTD. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.twincn.com/item.aspx?no=16188254",
+    "https://x.com/torachan0129a",
+    "https://www.findcompany.com.tw/en/複上精機股份有限公司",
+    "https://www.forceonecnc.com/",
+    "https://www.findcompany.com.tw/複上精機股份有限公司",
+    "https://www.companys.com.tw/16188254"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FORCE ONE MACHINERY CO., LTD. X 投稿",
+   "results": [
+    "https://www.youtube.com/watch?v=eGdavKzY31o",
+    "https://www.cens.com/censv1/en/advpages.jsp?SUP_ID=1873",
+    "https://www.facebook.com/forceonemachinery/",
+    "https://www.facebook.com/forceonemachinery/posts/2026-tmts-展覽亮點機台force-one-fcl-20btsb-軸車銑複合-cnc-車床-️-一次整合車削-銑削-多角度加工fcl-20bts-為-f/879275841749498/",
+    "https://www.youtube.com/@forceonemachineryco.ltd.1309",
+    "https://x.com/forcejd/status/2050267843485417979",
+    "https://www.forceonecnc.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部18頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部18頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部18頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部18頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部18頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部18頁・検索12回）"
+ }
+}

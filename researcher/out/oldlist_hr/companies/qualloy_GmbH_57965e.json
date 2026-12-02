@@ -1,0 +1,387 @@
+{
+ "name": "qualloy GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜Metal alloys｜未接触",
+ "researched_at": "2026-12-02T18:13:03.303647+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Subscribe to our newsletter and get updates on new products, blog posts, and announcements right to your inbox!",
+    "url": "https://qualloy.com/imprint",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Qualloy - 2026 Company Profile, Funding & Investors | The ... — About Qualloy Qualloy is a Chemicals & Materials company. Qualloy offers products and services including Metal Powder Marketplace, AI Material Finder, and Custom Powder. Its focus areas include Chemicals and Materials and Diversified Chemicals. Its legal entity is qualloy GmbH.",
+    "url": "https://www.thecompanycheck.com/company/b/qualloy/al0jnhcnqt9w0rdh7",
+    "pass": 3
+   },
+   {
+    "quote": "qualloy GmbH - fusionbase.com — qualloy GmbH: Revenue, Funding, Turnover, Employees, Network, Business Information",
+    "url": "https://fusionbase.com/en/data/organization/aecc59aab0610d96e0c3525a293618ed/qualloy-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "qualloy GmbH | Exhibitor Formnext 2026 — qualloy GmbH is a Germany-based supplier of high-quality metal powders for additive manufacturing (AM), offering a comprehensive portfolio ranging from standard alloys to fully customized powder solutions. We combine reliable quality, competitive pricing, and fast delivery with technical expertise. With qualloy select, our premium powder line developed and ",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/qualloy-gmbh.html",
+    "pass": 3
+   },
+   {
+    "quote": "qualloy GmbH | Exhibitor Formnext 2026 — About us qualloy GmbH is a Germany-based supplier of high-quality metal powders for additive manufacturing (AM), offering a comprehensive portfolio ranging from standard alloys to fully customized powder solutions. We combine reliable quality, competitive pricing, and fast delivery with technical expertise.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/qualloy-gmbh.html",
+    "pass": 3
+   },
+   {
+    "quote": "Eplus3D, Rosswag Engineering, and qualloy announce Strategic ... — Apr 28, 2026 · - Yannik Wilkens, CEO, qualloy GmbH This partnership reflects a shared vision to accelerate the industrialization of metal additive manufacturing by combining the machine technology of Eplus3D, the material innovation of qualloy, and the application, industrialization, and process expertise of Rosswag Engineering.",
+    "url": "https://www.eplus3d.com/eplus3d-metal-additive-manufacturing-strategic-collaboration.html",
+    "pass": 3
+   },
+   {
+    "quote": "qualloy GmbH, Mettmann, Germany - North Data — Performance indicators Average salaries per employee Base/share capital Cash on hand Cost of materials Earnings Earnings CAGR Employee number Equity Equity ratio Liabilities Number of public fundings per year Patents per year Pension provisions Real estate Receivables Return on equity Return on sales Revenue Revenue CAGR Revenue per employee Taxes Tax",
+    "url": "https://www.northdata.com/qualloy+GmbH,+Mettmann/Amtsgericht+Düsseldorf+HRB+96509",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://qualloy.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/769432-51",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://3druck.com/ja/%E7%94%A3%E6%A5%AD/eplus3d%E3%80%81rosswag%E3%80%81qualloy%E3%81%8C%E9%87%91%E5%B1%9E3d%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E7%94%A8%E9%8B%BC%E7%B2%89%E6%9C%AB%E3%82%92%E8%AA%8D%E5%AE%9A-09165582/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://qualloy.com/materials?dest=US",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://qualloy.com/imprint",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://qualloy.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/qualloy/al0jnhcnqt9w0rdh7",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://fusionbase.com/en/data/organization/aecc59aab0610d96e0c3525a293618ed/qualloy-gmbh",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://qualloy.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://qualloy.com/blog",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.metal-powder.tech/rosswag-invests-in-qualloys-metal-powder-marketplace/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/qualloy-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/769432-51",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://fusionbase.com/en/data/organization/aecc59aab0610d96e0c3525a293618ed/qualloy-gmbh",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/qualloy/al0jnhcnqt9w0rdh7",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "qualloy GmbH 日本 導入",
+   "results": [
+    "https://qualloy.com/",
+    "https://pitchbook.com/profiles/company/769432-51",
+    "https://3druck.com/ja/産業/eplus3d、rosswag、qualloyが金属3dプリント用鋼粉末を認定-09165582/",
+    "https://qualloy.com/materials",
+    "https://www.eneos.co.jp/newsrelease/2026/20260717_01_01_mr07.html",
+    "https://news.sharelab.jp/3dp-news/ir/eplus3d-rosswag-qualloy-validated-metal-powder-261124/",
+    "https://3druck.com/ja/産業/クオロイとロズワッグ、3d印刷用金属粉末のデジタ-2/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "qualloy GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://qualloy.com/imprint",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://qualloy.com/",
+    "https://www.atlassian.com/ja/blog/atlassian-japan-launched",
+    "https://www.dell.com/ja-jp/blog/837894/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "qualloy GmbH Japan",
+   "results": [
+    "https://qualloy.com/",
+    "https://www.thecompanycheck.com/company/b/qualloy/al0jnhcnqt9w0rdh7",
+    "https://fusionbase.com/en/data/organization/aecc59aab0610d96e0c3525a293618ed/qualloy-gmbh",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/qualloy-gmbh.html",
+    "https://www.metal-powder.tech/qualloy-launches-its-own-powder-under-qualloy-select-range/",
+    "https://qualloy.com/team",
+    "https://www.additivecompanion.com/providers/qualloy-gmbh"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "qualloy GmbH manufacturing customer case study",
+   "results": [
+    "https://qualloy.com/",
+    "https://qualloy.com/blog",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/qualloy-gmbh.html",
+    "https://www.metal-powder.tech/rosswag-invests-in-qualloys-metal-powder-marketplace/",
+    "https://www.eplus3d.com/eplus3d-metal-additive-manufacturing-strategic-collaboration.html",
+    "https://www.additivecompanion.com/providers/qualloy-gmbh",
+    "https://medium.com/qualloy/metal-powder-production-of-non-reactive-materials-3b3043e57d6d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "qualloy GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.seoreseller.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://creators.riotgames.com/en-us",
+    "https://www.databricks.com/partners/partner-program",
+    "https://qualloy.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "qualloy GmbH founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/qualloy-revenue",
+    "https://pitchbook.com/profiles/company/769432-51",
+    "https://fusionbase.com/en/data/organization/aecc59aab0610d96e0c3525a293618ed/qualloy-gmbh",
+    "https://www.thecompanycheck.com/company/b/qualloy/al0jnhcnqt9w0rdh7",
+    "https://www.northdata.com/qualloy+GmbH,+Mettmann/Amtsgericht+Düsseldorf+HRB+96509",
+    "https://www.crunchbase.com/organization/qualloy",
+    "https://qualloy.com/team"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com qualloy GmbH",
+   "results": [
+    "https://note.com/",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/seigo77",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/hayakawagomi/n/n682bacc31330"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com qualloy GmbH",
+   "results": [
+    "https://x.com/3DPrint_com/status/2120872523516793201",
+    "https://x.com/",
+    "https://x.com/3DPrint_com/status/2120980029819486428",
+    "https://x.com/WadeFlavor/status/2125289951621189980",
+    "https://legal.x.com/content/dam/legal-twitter/site-assets/x-privacy-policy-2026-09-21/en/x-privacy-policy-2026-09-21.pdf",
+    "https://x.com/hiscoraline/status/2117883148188909857",
+    "https://x.com/valmetglobal"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com qualloy GmbH",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com qualloy GmbH",
+   "results": [
+    "https://www.facebook.com/3dPrintingIndustry/posts/qualloy-and-rosswag-engineering-form-strategic-partnership-to-expand-metal-powde/1058704662956452/",
+    "https://www.facebook.com/3DAdept/posts/qualloy-aims-to-make-purchasing-metal-powders-cheaper-and-more-transparent-by-pr/725081143106679/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/gospelassemblychurch/",
+    "https://www.facebook.com/3dPrintingIndustry/posts/qualloy-and-addimap-collaborate-to-provide-comprehensive-metal-3d-printing-platf/652960560197533/",
+    "https://www.facebook.com/silverfoxdsm/",
+    "https://www.facebook.com/p/Italian-American-Cultural-Center-of-Iowa-100063209352613/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "qualloy GmbH note 社長",
+   "results": [
+    "https://qualloy.com/",
+    "https://pitchbook.com/profiles/company/769432-51",
+    "https://www.thecompanycheck.com/company/b/qualloy/al0jnhcnqt9w0rdh7",
+    "https://fusionbase.com/en/data/organization/aecc59aab0610d96e0c3525a293618ed/qualloy-gmbh",
+    "https://www.companyhouse.de/qualloy-GmbH-Duesseldorf",
+    "https://www.webvalid.de/company/qualloy+GmbH,+Düsseldorf/HRB+96509",
+    "https://qualloy.com/team"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "qualloy GmbH X 投稿",
+   "results": [
+    "https://www.linkedin.com/company/qualloy/",
+    "https://pitchbook.com/profiles/company/769432-51",
+    "https://www.metal-powder.tech/qualloy-launches-its-own-powder-under-qualloy-select-range/",
+    "https://qualloy.com/",
+    "https://qualloy.com/materials",
+    "https://x.com/mqupdates",
+    "https://x.com/odaautogmbh/status/2127729586100388307"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）"
+ }
+}

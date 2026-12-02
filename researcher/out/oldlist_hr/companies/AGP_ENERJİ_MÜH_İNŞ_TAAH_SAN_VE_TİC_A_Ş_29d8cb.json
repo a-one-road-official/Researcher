@@ -1,0 +1,249 @@
+{
+ "name": "AGP ENERJİ MÜH. İNŞ. TAAH. SAN. VE TİC. A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T18:07:51.930594+00:00",
+ "official_url": "https://www.agpenerji.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "AGP Energy Engineering Inc. is among the leading companies in its sector with products such as Transformers, Reactors, Voltage",
+    "url": "https://www.maktekfuari.com/en/brand/agp-enerji-muh-ins-taah-san-ve-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "Regulators, UPS-Uninterruptible Power Supply and Rectifiers that it produces in its factory with a closed area of ??1600 m2 located in Dudullu OSB. Our products that we produce in the field of low voltage industrial",
+    "url": "https://www.maktekfuari.com/en/brand/agp-enerji-muh-ins-taah-san-ve-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "AGP Energy Inc. continuously develops and increases its production potential with its innovative approach",
+    "url": "https://www.maktekfuari.com/en/brand/agp-enerji-muh-ins-taah-san-ve-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "Our company, which has the ability to produce Transformers and Voltage",
+    "url": "https://www.maktekfuari.com/en/brand/agp-enerji-muh-ins-taah-san-ve-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "Regulators up to 2500 kVA power, designs and manufactures Transformers and Reactors for special projects.",
+    "url": "https://www.maktekfuari.com/en/brand/agp-enerji-muh-ins-taah-san-ve-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/agp-enerji-muh-ins-taah-san-ve-tic-as",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Regulators, UPS-Uninterruptible Power Supply and Rectifiers that it produces in its factory with a closed area of ??1600 m2 located in Dudullu OSB. Our products that we produce in the field of low voltage industrial",
+    "url": "https://www.maktekfuari.com/en/brand/agp-enerji-muh-ins-taah-san-ve-tic-as",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AGP ENERJİ MÜH. İNŞ. TAAH. SAN. VE TİC. A.Ş. — AGP Energy Engineering Inc. is among the leading companies in its sector with products such as Transformers, Reactors, Voltage Regulators, UPS-Uninterruptible Power Supply and Rectifiers that it produces in its factory with a closed area of ??1600 m2 located in Dudullu OSB.",
+    "url": "https://www.maktekfuari.com/en/brand/agp-enerji-muh-ins-taah-san-ve-tic-as",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.agpenerji.com/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://agplus.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agtrafo.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/agp-enerji-muh-ins-taah-san-ve-tic-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agplus.com.tr/kurumsal",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.salesforce.com/partners/become-a-partner/?bc=OTH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/partners/programs/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "AGP ENERJİ MÜH. İNŞ. TAAH. SAN. VE TİC. A.Ş. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "AGP ENERJİ MÜH. İNŞ. TAAH. SAN. VE TİC. A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "AGP ENERJİ MÜH. İNŞ. TAAH. SAN. VE TİC. A.Ş. Japan",
+   "results": [
+    "https://agplus.com.tr/",
+    "https://www.agtrafo.com/",
+    "https://www.maktekfuari.com/en/brand/agp-enerji-muh-ins-taah-san-ve-tic-as",
+    "https://www.agplus.com.tr/kurumsal",
+    "https://agregulator.com/",
+    "https://agups.com/",
+    "https://tr.linkedin.com/company/agp-enerji-mühendislik-a.ş."
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AGP ENERJİ MÜH. İNŞ. TAAH. SAN. VE TİC. A.Ş. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "AGP ENERJİ MÜH. İNŞ. TAAH. SAN. VE TİC. A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://aws.amazon.com/partners/programs/",
+    "https://www.sap.com/partners/partner-program",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "https://maktekkonya.com/en/brand/agp-enerji-muh-ins-taah-san-ve-tic-as",
+    "https://www.google.com/",
+    "https://wa.me/",
+    "https://images.google.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "AGP ENERJİ MÜH. İNŞ. TAAH. SAN. VE TİC. A.Ş. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com AGP ENERJİ MÜH. İNŞ. TAAH. SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://note.com/Hidetoshi_H_",
+    "https://note.com/mentalcare_jnl/n/n9c74b85f4f64",
+    "https://note.com/erukiti/n/n20daf914bac1",
+    "https://note.com/taida_reizi/n/ncf7255a9db72",
+    "https://note.com/grand_wren6791/n/n7fabb37a77ce",
+    "https://note.com/social_explorer/n/n24f98246eddb",
+    "https://note.com/toraijin/n/n8b12b3645a0a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com AGP ENERJİ MÜH. İNŞ. TAAH. SAN. VE TİC. A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com AGP ENERJİ MÜH. İNŞ. TAAH. SAN. VE TİC. A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com AGP ENERJİ MÜH. İNŞ. TAAH. SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://www.facebook.com/AgpEnerji/",
+    "https://www.facebook.com/AgpEnerji/posts/firmamız-güç-elektroniği-alanında-15-yıllık-tecrübesi-ile-kesintisiz-enerji-çözü/283452211810204/",
+    "https://www.facebook.com/AgpEnerji/posts/7215ee9c/1481178240485226/",
+    "https://www.facebook.com/AgpEnerji/posts/anadolunun-gücüne-güç-katmaya-devam-ediyoruz-aydın-ilimizin-organize-sanayi-bölg/825884900900263/",
+    "https://www.facebook.com/AgpEnerji/posts/agp-enerji-gücünüze-güç-katar/884136441741775/",
+    "https://www.facebook.com/AgpEnerji/posts/898603896961696/",
+    "https://www.facebook.com/AgpEnerji/posts/wwwagpluscomtr-sayfamızın-ingilizce-kısmı-yayına-başladı-web-sayfamızdan-ups-kes/365864800235611/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AGP ENERJİ MÜH. İNŞ. TAAH. SAN. VE TİC. A.Ş. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "AGP ENERJİ MÜH. İNŞ. TAAH. SAN. VE TİC. A.Ş. X 投稿",
+   "results": [
+    "https://agplus.com.tr/",
+    "https://www.agtrafo.com/",
+    "https://www.agplus.com.tr/iletisim",
+    "https://agups.com/",
+    "https://agregulator.com/",
+    "https://www.facebook.com/AgpEnerji/",
+    "https://tr.linkedin.com/company/agp-enerji-mühendislik-a.ş."
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）"
+ }
+}

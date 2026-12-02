@@ -9,71 +9,205 @@
  ],
  "context": "手順・やり方",
  "kind": "market",
- "researched_at": "2026-11-11T23:22:14.089925+00:00",
+ "researched_at": "2026-12-02T17:47:59.924847+00:00",
  "evidence": {
-  "突き合わせ・推定": [
+  "一次情報の探し方": [
    {
-    "quote": "掛け算すると、入力が約17,498ドル、出力が約15,000ドルで、",
-    "url": "https://note.com/marketing_veji/n/n0cfb4b749249",
+    "quote": "Stage 1: Data Profiling",
+    "url": "https://matchdatapro.com/entity-resolution-guide/",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "競合よりも早く、より多くの仮説検証を試行することで、成功率を高められる",
+    "quote": "Well-configured pipelines on clean, standardised data achieve 93–97% precision and 88–93% recall. Precision measures what fraction of identified matches are correct. Recall measures what fraction of true matches were found. Accuracy depends heavily on data quality going in — profiling and standardisation before matching are the single biggest levers for improving both metrics.",
+    "url": "https://matchdatapro.com/entity-resolution-guide/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ": 顧客から預かったデータや、特定の目的で契約・購入した外部データ（SaaSの統計情報や外部調査データなど）を、元の契約範囲を超えて二次利用したり、別プロジェクトに流用したりすることを禁止する",
     "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "例（1）複数部門間での「データ連携ニーズ」と「定義の矛盾」が発生した時",
+    "quote": ": 分析目的であっても、個人を特定できる情報（氏名、詳細な住所等）をそのまま扱うことは原則禁止とし、適切なマスキングや統計化処理を必須とする",
     "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "他と照合されることで強力な間接識別子となる空間情報",
+    "quote": "非構造化データ（テキスト文書、メール、議事録、PDF等）は、個人情報がテキスト中の任意の箇所に出現し得るため、同じアプローチでは対応できない",
     "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "データの民主化を進めるためには、利用者の想像力を刺激するショーケース的な呼び水が必要だという仮説がある",
+    "quote": "顧客から受領したPDFをデータ基盤に連携したい",
     "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "この仮説に立つと、企業のバリューチェインの根幹を成す主要なトランザクションや全社共通マスタに限り、明確な分析ユースケースが顕在化していなくても経営・DMO主導で例外的に連携を考えたい場面が多い",
+    "quote": "ガバナンスチーム自らが、カタログの利用ログやメタデータの統計情報を集計し、それを元にアクションを提示することで、データ駆動組織としてあるべき背中を見せる必要がある",
     "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "したがって、「データ基盤におけるマスタデータ生成の是非」節と矛盾しない",
+    "quote": "カタログの利用ログやメタデータの統計情報を集計し、ダッシュボード化して公開する",
     "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "データカタログに登録されているオーナー・スチュワードのメールアドレスと、最新の人事マスタを定期的に突き合わせるスクリプトをDMO側で用意する",
+    "quote": "このタイムラグがビジネス上許容できるかを事前に定義し、リアルタイム性が不可欠な場合は、データ基盤を経由しない「基幹系同士の直接連携」を採用する方針とする",
     "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "AIモデルの特性に合わせたデータ連携仕様の評価と、新モデルへの切り替えに伴うデータ検証",
+    "quote": "3の帰結として、具体的な技術トレンド（データメッシュアーキテクチャ）を採用する",
     "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "Most organizations underestimate how much time survivorship rule design requires. Before building any technical infrastructure, invest time in understanding which source systems are most reliable for each data attribute. That knowledge is the foundation everything else is built on.",
+    "quote": "Before writing survivorship rules or configuring matching logic, conduct a thorough data profiling exercise across all source systems. Understand the actual quality, completeness, and reliability of each field in each system. Rules designed without this knowledge are guesses. Rules designed with it are grounded in evidence.",
     "url": "https://www.latentview.com/blog/mdm-golden-record/",
     "pass": 3,
     "first_seen": "2026-11-09"
    }
   ],
+  "失敗・落とし穴": [
+   {
+    "quote": "that naive benchmark estimates can mislead. They built estimators that correct for sampling bias. Label a random sample of clusters, not just the pairs your model found hard.",
+    "url": "https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "One common mistake in survivorship MDM is deciding that a single system should control the complete master record.",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ": 何がダメかだけではなく、どうすれば安全に使えるかの道筋を示す",
+    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "各国の商習慣や法規制（GDPR等）が異なるため、ローカルの取引データまでグローバルで統一しようとすると失敗しやすい",
+    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "運用にあたっての、推奨や注意点は以下の通り",
+    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "データカタログの「最終更新日」という表記には注意が必要である",
+    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "高機能なツールは運用に乗せるまでの設定が重く、立ち上げ期にはオーバースペックとなり「導入しただけで使われない」失敗に陥りやすい",
+    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "テストに失敗した場合は、不完全なデータを下流のダッシュボードへ連携させないようパイプラインを自動停止させ、品質低下を未然に防ぐ",
+    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "トレンドに振り回されないように注意すること",
+    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "事実の正しさに加え、データのバイアスの監視や、AIが処理しやすいデータ分布・形式への変換精度の担保",
+    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "生成AIサービスの利用に関する注意喚起（個人情報保護委員会）",
+    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "AIの回答精度やバイアスを定期モニタリングし、源泉データの不備をカタログへフィードバックする",
+    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
   "手順・やり方": [
+   {
+    "quote": "How to Prepare for the Databricks DEA-C01 Exam?",
+    "url": "https://community.databricks.com/t5/get-started-discussions/blueprint-entity-resolution-dedup-amp-golden-records-on/td-p/150885",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Common Entity Resolution Failure Patterns and How to Fix Them",
+    "url": "https://matchdatapro.com/entity-resolution-guide/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "features and resolution steps",
+    "url": "https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Give agents a resolve step that turns names into stable IDs, then let every other tool take the ID.",
+    "url": "https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Agents call a resolve step before they query, turning a name or email into a stable entity ID. They then fetch facts by that ID from the warehouse, graph, or documents. Reltio and Senzing both ship MCP servers for this kind of access. The key is returning the ID with its confidence and sources so the agent can cite them.",
+    "url": "https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Entity matching may show that all three records belong to the same customer. Survivorship deals with the next step: Which customer name, phone number, and address should the mastered record use?",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "can use deterministic, probabilistic, or AI-assisted matching methods to find records that may refer to the same real-world entity.",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Different attributes can need different survivorship methods. Mature",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "This method can help with company names, addresses, product descriptions, and other fields where extra detail matters.",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "作って、どれか1つでも当たれば候補にするのがコツです",
     "url": "https://note.com/marketing_veji/n/n0cfb4b749249",
@@ -311,6 +445,96 @@
   ],
   "実例": [
    {
+    "quote": "A practical example: your CRM has one record for “Acme Corp.” Your billing system has one record for “ACME Corporation.” Neither system has a duplicate internally. But both records refer to the same customer. Deduplication alone will not surface this. Entity resolution will.",
+    "url": "https://matchdatapro.com/entity-resolution-guide/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "No. Entity resolution is specifically designed for the case where no shared identifier exists. The pipeline uses composite fuzzy scores across name, address, phone, email, and other available fields to determine match probability. Shared identifiers (such as a national ID or tax number) are used as high-weight anchor fields when available, but they are not required for the system to function.",
+    "url": "https://matchdatapro.com/entity-resolution-guide/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Identity resolution decides which records describe the same real thing. Entity mastering decides what the company should trust once they do. It picks a value for each attribute, assigns a stable ID, routes doubtful cases to people, and keeps that entity correct as sources change. Resolution is a matching problem, while mastering is an ongoing governance job.",
+    "url": "https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Survivorship rules choose which value wins when matched sources disagree. Common strategies are source priority, most recent update, most frequent value, oldest value, and minimum or maximum value. Reltio, for example, documents more than ten strategies and defaults to the most recent update. Good programs set rules per attribute rather than one rule for the whole record.",
+    "url": "https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Take these three customer records as an example:",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The platform then checks the values held across the matched records. For example:",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Source precedence assigns greater importance to one system for a particular attribute. For example:",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Some fields change often and need the newest acceptable information. Examples include:",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "In this case, the system checks the timestamps attached to the values and selects the latest value that meets the required conditions.",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Organizations can also give different trust levels to sources or individual records. For example, an address checked and approved by a data steward may be preferred over a newer address that hasn't been verified yet.",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "For example: Use the ERP legal name when the value has been verified. If it has not been verified, use the CRM name when it was updated within the last 12 months. If neither condition is met, send the conflict to a data steward.",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "For example, two trusted systems may show different legal names, and both values may have strong supporting evidence.",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "can send the case to a data steward.",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Source precedence gives a particular source system greater priority for a defined attribute. For example, an organization may use ERP for legal names and CRM for contact information.",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Yes. Mature MDM systems can send uncertain or exceptional cases to governed stewardship workflows, where stewards can review the available information and override an automated decision when required.",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
     "quote": "社名の末尾2文字もキーにしているのは、前株・後株や「〇〇株式会社」「株式会社〇〇」で先頭が変わるケースを拾うためです",
     "url": "https://note.com/marketing_veji/n/n0cfb4b749249",
     "pass": 3,
@@ -503,119 +727,69 @@
     "first_seen": "2026-11-09"
    }
   ],
-  "失敗・落とし穴": [
+  "突き合わせ・推定": [
    {
-    "quote": ": 何がダメかだけではなく、どうすれば安全に使えるかの道筋を示す",
+    "quote": "that naive benchmark estimates can mislead. They built estimators that correct for sampling bias. Label a random sample of clusters, not just the pairs your model found hard.",
+    "url": "https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "掛け算すると、入力が約17,498ドル、出力が約15,000ドルで、",
+    "url": "https://note.com/marketing_veji/n/n0cfb4b749249",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "競合よりも早く、より多くの仮説検証を試行することで、成功率を高められる",
     "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "各国の商習慣や法規制（GDPR等）が異なるため、ローカルの取引データまでグローバルで統一しようとすると失敗しやすい",
+    "quote": "例（1）複数部門間での「データ連携ニーズ」と「定義の矛盾」が発生した時",
     "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "運用にあたっての、推奨や注意点は以下の通り",
+    "quote": "他と照合されることで強力な間接識別子となる空間情報",
     "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "データカタログの「最終更新日」という表記には注意が必要である",
+    "quote": "データの民主化を進めるためには、利用者の想像力を刺激するショーケース的な呼び水が必要だという仮説がある",
     "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "高機能なツールは運用に乗せるまでの設定が重く、立ち上げ期にはオーバースペックとなり「導入しただけで使われない」失敗に陥りやすい",
+    "quote": "この仮説に立つと、企業のバリューチェインの根幹を成す主要なトランザクションや全社共通マスタに限り、明確な分析ユースケースが顕在化していなくても経営・DMO主導で例外的に連携を考えたい場面が多い",
     "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "テストに失敗した場合は、不完全なデータを下流のダッシュボードへ連携させないようパイプラインを自動停止させ、品質低下を未然に防ぐ",
+    "quote": "したがって、「データ基盤におけるマスタデータ生成の是非」節と矛盾しない",
     "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "トレンドに振り回されないように注意すること",
+    "quote": "データカタログに登録されているオーナー・スチュワードのメールアドレスと、最新の人事マスタを定期的に突き合わせるスクリプトをDMO側で用意する",
     "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "事実の正しさに加え、データのバイアスの監視や、AIが処理しやすいデータ分布・形式への変換精度の担保",
+    "quote": "AIモデルの特性に合わせたデータ連携仕様の評価と、新モデルへの切り替えに伴うデータ検証",
     "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "生成AIサービスの利用に関する注意喚起（個人情報保護委員会）",
-    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "AIの回答精度やバイアスを定期モニタリングし、源泉データの不備をカタログへフィードバックする",
-    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": ": 顧客から預かったデータや、特定の目的で契約・購入した外部データ（SaaSの統計情報や外部調査データなど）を、元の契約範囲を超えて二次利用したり、別プロジェクトに流用したりすることを禁止する",
-    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": ": 分析目的であっても、個人を特定できる情報（氏名、詳細な住所等）をそのまま扱うことは原則禁止とし、適切なマスキングや統計化処理を必須とする",
-    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "非構造化データ（テキスト文書、メール、議事録、PDF等）は、個人情報がテキスト中の任意の箇所に出現し得るため、同じアプローチでは対応できない",
-    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "顧客から受領したPDFをデータ基盤に連携したい",
-    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ガバナンスチーム自らが、カタログの利用ログやメタデータの統計情報を集計し、それを元にアクションを提示することで、データ駆動組織としてあるべき背中を見せる必要がある",
-    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "カタログの利用ログやメタデータの統計情報を集計し、ダッシュボード化して公開する",
-    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "このタイムラグがビジネス上許容できるかを事前に定義し、リアルタイム性が不可欠な場合は、データ基盤を経由しない「基幹系同士の直接連携」を採用する方針とする",
-    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "3の帰結として、具体的な技術トレンド（データメッシュアーキテクチャ）を採用する",
-    "url": "https://future-architect.github.io/arch-guidelines/documents/forDataGovernance/data_governance_guidelines.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Before writing survivorship rules or configuring matching logic, conduct a thorough data profiling exercise across all source systems. Understand the actual quality, completeness, and reliability of each field in each system. Rules designed without this knowledge are guesses. Rules designed with it are grounded in evidence.",
+    "quote": "Most organizations underestimate how much time survivorship rule design requires. Before building any technical infrastructure, invest time in understanding which source systems are most reliable for each data attribute. That knowledge is the foundation everything else is built on.",
     "url": "https://www.latentview.com/blog/mdm-golden-record/",
     "pass": 3,
     "first_seen": "2026-11-09"
@@ -631,32 +805,12 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/mellow_launch/n/ncb987e21a503",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/famous_auklet634/n/n2dc0db47a808",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tender_clam9623/n/n465fdb4107a5",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/syunsaku_asada/n/n82bed9c2f7df",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/marketing_veji/n/n0cfb4b749249",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://usonar.co.jp/blog/6256.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kenji_tocho/n/n4d13a249425f",
     "status": "ok",
     "method": "http"
    },
@@ -666,37 +820,22 @@
     "method": "http"
    },
    {
-    "url": "https://cdp.com/ja/glossary/identity-resolution/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tekkon/m/macd539b7ca4c",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://start-link.jp/hubspot-ai/hubspot/hubspot-features/hubspot-duplicate-records-merge",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://zenn.dev/yujmatsu/articles/20260406_dmbok_ch9_10_mdm",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://mbgd.nibb.ac.jp/htbin/MBGD_funccat_html.pl?name=ppv:NJ69_RS00660",
+    "url": "https://moshi.sawakenweb.com/user/lectures/1766/detail",
     "status": "robots_disallowed",
     "method": ""
    },
    {
-    "url": "https://ehm-yuge-h.esnet.ed.jp/json/blogs/saveLikeJson/1/108/7113",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://data-viz-lab.com/statistical-data-cleansing",
+    "status": "ok",
+    "method": "http"
    },
    {
-    "url": "https://cdp.com/ja/glossary/single-customer-view-scv/",
+    "url": "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
     "status": "ok",
     "method": "http"
    },
@@ -706,12 +845,22 @@
     "method": "http"
    },
    {
-    "url": "https://mita-js.minato-tky.ed.jp/json/blogs/saveLikeJson/1/13/14806",
+    "url": "https://mita-js.minato-tky.ed.jp/json/blogs/saveLikeJson/1/13/14912",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://futana-e.esnet.ed.jp/json/blogs/saveLikeJson/1/21/4606",
     "status": "robots_disallowed",
     "method": ""
    },
    {
-    "url": "https://takatsuki-greenlions.com/pdf/barudo.pdf",
+    "url": "https://cdp.com/ja/glossary/customer-360/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fmworld.net/digital-paper/pdf/grid-rule-tate.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -726,22 +875,12 @@
     "method": "http"
    },
    {
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "url": "https://researchmap.jp/andrew_robertson/works/42736666?lang=ja",
     "status": "ok",
-    "method": "http"
+    "method": "browser"
    },
    {
-    "url": "https://sfx4.usaco.co.jp/showa?url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rft.genre=article&rft_id=info:doi/10.1002/pon.70588",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://www.ibm.com/docs/SSWSR9_11.5.0/com.ibm.swg.im.mdmhs.release.roadmap.doc/topics/PDFs/ja/mdm_overview_JA.pdf",
-    "status": "http_403",
-    "method": "pdf"
-   },
-   {
-    "url": "https://renue.co.jp/posts/master-data-management-mdm-golden-record-ai-data-quality-governance-guide",
+    "url": "https://salesnow.jp/media/125/",
     "status": "ok",
     "method": "http"
    },
@@ -756,22 +895,22 @@
     "method": "http"
    },
    {
+    "url": "https://matchdatapro.com/entity-resolution-guide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://profisee.com/blog/mdm-survivorship/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.tamr.com/what-are-golden-records",
+    "url": "https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://aerospike.com/blog/entity-resolution-golden-record/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://marionoioso.com/master-data-management-golden-record/",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
     "status": "ok",
     "method": "http"
    }
@@ -781,315 +920,353 @@
   {
    "query": "名寄せで1つの値に絞る規則（ゴールデンレコード・残す値の規則・ブロッキング）の実務 site:note.com",
    "results": [
-    "https://note.com/aozora7kumo7kaze/n/n468270fb1d6a",
-    "https://note.com/mellow_launch/n/ncb987e21a503",
-    "https://note.com/famous_auklet634/n/n2dc0db47a808",
-    "https://note.com/tender_clam9623/n/n465fdb4107a5",
-    "https://note.com/syunsaku_asada/n/n82bed9c2f7df",
-    "https://note.com/marketing_veji/n/n0cfb4b749249",
-    "https://note.com/atstream/n/na4971a88118f",
-    "https://note.com/tender_clam9623/n/n5116d5a7bd28"
+    "https://note.com/aozora7kumo7kaze/n/n468270fb1d6a"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 8
+   "n_hits": 1
   },
   {
    "query": "名寄せで1つの値に絞る規則（ゴールデンレコード・残す値の規則・ブロッキング）の実務 note",
    "results": [
     "https://usonar.co.jp/blog/6256.html",
+    "https://note.com/kenji_tocho/n/n4d13a249425f",
     "https://www.issoh.co.jp/column/details/18983/",
-    "https://cdp.com/ja/glossary/identity-resolution/",
-    "https://note.com/tekkon/m/macd539b7ca4c",
-    "https://start-link.jp/hubspot-ai/hubspot/hubspot-features/hubspot-duplicate-records-merge",
     "https://zenn.dev/yujmatsu/articles/20260406_dmbok_ch9_10_mdm",
-    "https://mita-js.minato-tky.ed.jp/json/blogs/saveLikeJson/1/13/14813",
+    "https://moshi.sawakenweb.com/user/lectures/1766/detail",
     "https://data-viz-lab.com/statistical-data-cleansing",
-    "https://renue.co.jp/posts/master-data-management-mdm-golden-record-ai-data-quality-governance-guide",
-    "https://data-viz-lab.com/data-matching-and-data-cleansing"
+    "https://norudakeset-ishikawa.net/wp-content/uploads/8.pdf",
+    "https://note.com/kuweb/n/n6932ce117368"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 8
   },
   {
    "query": "名寄せで1つの値に絞る規則（ゴールデンレコード・残す値の規則・ブロッキング）の実務 やり方",
    "results": [
-    "https://mbgd.nibb.ac.jp/htbin/MBGD_funccat_html.pl?name=ppv:NJ69_RS00660",
-    "https://ehm-yuge-h.esnet.ed.jp/json/blogs/saveLikeJson/1/108/7113",
-    "https://cdp.com/ja/glossary/single-customer-view-scv/",
+    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
     "https://qiita.com/daimonji-bucket/items/47f806624a5924f2d47b",
-    "https://mita-js.minato-tky.ed.jp/json/blogs/saveLikeJson/1/13/14806",
-    "https://takatsuki-greenlions.com/pdf/barudo.pdf",
-    "https://da.library.ryukoku.ac.jp/iiif/200440/1/manifest.json",
-    "https://www.tsuji.ac.jp/branding/material/?training=&2008%2C04%2C01=",
-    "https://www.sento.group/concepts/nayose",
-    "https://renue.co.jp/posts/master-data-management-mdm-golden-record-ai-data-quality-governance-guide"
+    "https://mita-js.minato-tky.ed.jp/json/blogs/saveLikeJson/1/13/14912",
+    "https://futana-e.esnet.ed.jp/json/blogs/saveLikeJson/1/21/4606",
+    "https://cdp.com/ja/glossary/customer-360/",
+    "https://www.fmworld.net/digital-paper/pdf/grid-rule-tate.pdf",
+    "https://www.youtube.com/watch?v=czAlsM-nv8U",
+    "https://da.library.ryukoku.ac.jp/iiif/230702/1/manifest.json"
    ],
    "engines": [
-    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 8
   },
   {
    "query": "名寄せで1つの値に絞る規則（ゴールデンレコード・残す値の規則・ブロッキング）の実務 事例",
    "results": [
     "https://usonar.co.jp/blog/6256.html",
-    "https://cdp.com/ja/glossary/identity-resolution/",
     "https://zenn.dev/yujmatsu/articles/20260406_dmbok_ch9_10_mdm",
     "https://tech.dentsusoken.com/entry/databricks-entity-resolution-overview",
     "https://metricgate.com/blogs/ja/exact-matching-vs-fuzzy-matching/",
-    "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "https://sfx4.usaco.co.jp/showa?url_ver=Z39.88-2004&ctx_ver=Z39.88-2004&rft.genre=article&rft_id=info:doi/10.1002/pon.70588",
-    "https://www.ibm.com/docs/SSWSR9_11.5.0/com.ibm.swg.im.mdmhs.release.roadmap.doc/topics/PDFs/ja/mdm_overview_JA.pdf",
-    "https://renue.co.jp/posts/master-data-management-mdm-golden-record-ai-data-quality-governance-guide",
-    "https://sf-katsuyou.hateblo.jp/entry/2026/06/10/011903"
+    "https://qiita.com/daimonji-bucket/items/47f806624a5924f2d47b",
+    "https://cdp.com/ja/glossary/customer-360/",
+    "https://researchmap.jp/andrew_robertson/works/42736666?lang=ja",
+    "https://salesnow.jp/media/125/"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 14
+   "n_hits": 8
   },
   {
    "query": "entity resolution survivorship rules golden record blocking practical guide",
    "results": [
     "https://dataladder.com/guide-to-data-survivorship-how-to-build-the-golden-record/",
     "https://community.databricks.com/t5/get-started-discussions/blueprint-entity-resolution-dedup-amp-golden-records-on/td-p/150885",
+    "https://matchdatapro.com/entity-resolution-guide/",
     "https://profisee.com/blog/mdm-survivorship/",
-    "https://www.tamr.com/what-are-golden-records",
+    "https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer",
+    "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "https://senzing.com/what-is-entity-resolution/",
     "https://aerospike.com/blog/entity-resolution-golden-record/",
-    "https://marionoioso.com/2026/01/29/master-data-management-golden-record/",
-    "https://www.latentview.com/blog/mdm-golden-record/",
-    "https://goldright.com/blogs/golden-record-stammdaten-verwalten",
-    "https://www.zingg.ai/post/entity-resolution-at-scale-part-3-blocking",
-    "https://entitybind.com/guides/survivorship-and-golden-records"
+    "https://towardsdatascience.com/practical-guide-to-entity-resolution-part-1-f7893402ea7e/"
    ],
    "engines": [
-    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 14
+   "n_hits": 9
   },
   {
    "query": "site:note.com 名寄せで1つの値に絞る規則（ゴールデンレコード・残す値の規則・ブロッキング）の実務",
    "results": [
-    "https://note.com/aozora7kumo7kaze/n/n468270fb1d6a",
-    "https://note.com/mellow_launch/n/ncb987e21a503",
-    "https://note.com/famous_auklet634/n/n2dc0db47a808",
-    "https://note.com/tender_clam9623/n/n465fdb4107a5",
-    "https://note.com/marketing_veji/n/n0cfb4b749249",
-    "https://note.com/tender_clam9623/n/n5116d5a7bd28",
-    "https://note.com/atstream/n/na4971a88118f",
-    "https://note.com/syunsaku_asada/n/n82bed9c2f7df"
+    "https://note.com/aozora7kumo7kaze/n/n468270fb1d6a"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 8
+   "n_hits": 1
   },
   {
    "query": "site:x.com 名寄せで1つの値に絞る規則（ゴールデンレコード・残す値の規則・ブロッキング）の実務",
-   "results": [
-    "https://x.com/uchida704/status/2107002877705347540",
-    "https://x.com/yaoyoroztech/status/2104405771513704773",
-    "https://x.com/flcn_one",
-    "https://x.com/techcirc_daihyo/status/2113602180351455608",
-    "https://x.com/Cora64189920179/status/2096129978245279925",
-    "https://x.com/edinetdb/status/2029142380398719118",
-    "https://x.com/kokumin_otsuka/status/2093702262082457903"
-   ],
-   "engines": [
-    "ddgs:yahoo"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:linkedin.com 名寄せで1つの値に絞る規則（ゴールデンレコード・残す値の規則・ブロッキング）の実務",
-   "results": [
-    "https://jp.linkedin.com/pulse/unlocking-power-golden-records-comprehensive-note-data-nguyen?tl=ja",
-    "https://jp.linkedin.com/pulse/golden-record-achieving-data-excellence-through-truth-vijay-nmumc?tl=ja",
-    "https://jp.linkedin.com/pulse/master-data-hub-golden-record-sap-mdginformatica-question-karidi-cgxac?tl=ja",
-    "https://www.linkedin.com/posts/kan-hasegawa_epc規則62a1条の通知に対して取りうる３つのオプション-activity-7250133969248149505-8j47",
-    "https://www.linkedin.com/posts/ntt-com-online_2025128開催セミナー名寄せの本質と実践-mdm実務者のための再入門-activity-7277261975917621250-eVin",
-    "https://in.linkedin.com/posts/khayama_全プランで-dns-レコードにコメントを追加可能にpro-以上のプランで-dns-activity-7011335214819930112-JCuu",
-    "https://jp.linkedin.com/posts/datarobot-japan_datarobot-codespaceでllmを活用した名寄せ処理をやってみた-activity-7298587463697014784-zCK7"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:facebook.com 名寄せで1つの値に絞る規則（ゴールデンレコード・残す値の規則・ブロッキング）の実務",
-   "results": [
-    "https://www.facebook.com/InfaJapan/posts/ゴールデンレコードとはマスターデータ管理mdmの世界にはゴールデンレコードという概念があります用語の定義からゴールデンレコードの作成と維持にあたっての重要な検討/1775885499296853/",
-    "https://www.facebook.com/business/help/1643671879847552/",
-    "https://www.facebook.com/business/help/1035626911721747/",
-    "https://www.facebook.com/riskmonster/photos/salesforce-ユーザー必見rismon企業データfor-salesforceを導入いただくとデータクレンジング1万件を無償提供業務効率化と名寄せによるデ/1425275429410803/",
-    "https://www.facebook.com/masahiro.oyanagi/videos/件数の多さも驚きだが-本当に怖いのは名寄せだ９月２４日から１０月１６日までの２３日間国内の企業が公表した個人情報の流出恐れを含むは主要１２件だけで延べ１億件を超/1666935744848778/",
-    "https://www.facebook.com/taiyoseiki/videos/いつもご覧いただきありがとうございます玉掛け用具だと思ってないかい玉掛け用具の中には見た目は玉掛け用具だけれど実は違うモノがあるから気を付けないといけないよ中で/1882163526293750/",
-    "https://www.facebook.com/toshihide.edih.sasaki/videos/連投で綱木さん関連gsブームの1968年頃は月一の小遣いは特にないかわりにシングルレコードを1枚は買ってもらう約束だったスパイダーステンプターズは特枠のカウント/1039210519144011/"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "名寄せで1つの値に絞る規則（ゴールデンレコード・残す値の規則・ブロッキング）の実務 note 社長",
    "results": [
-    "https://mita-js.minato-tky.ed.jp/json/blogs/saveLikeJson/1/12/14810",
-    "https://norudakeset-ishikawa.net/wp-content/uploads/9.pdf",
+    "https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B",
+    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "https://futana-e.esnet.ed.jp/json/blogs/saveLikeJson/1/21/4604",
     "https://researchmap.jp/blogs/blog_entries/view/76981/a81221bd843574c2c857b180b7e39858",
-    "https://note.com/gold_lab_jp/archives",
-    "https://engineweb.jp/article/detail/3354462?page=1",
-    "https://www.murc.jp/wp-json/wp/v2/column_reports/93337/revisions",
-    "https://wiki.ffo.jp/wiki.cgi?Command=Note&id=800&INT=1",
-    "https://ameblo.jp/dotmoney/page-2.html",
+    "https://note.com/tag/%E4%BC%8F%E5%AD%97",
+    "https://www.mql5.com/ja/publish/1/1/43152409",
+    "https://www.murc.jp/wp-json/wp/v2/column_reports/94029/revisions",
     "https://www.meti.go.jp/policy/it_policy/privacy/5.pdf",
-    "https://renue.co.jp/posts/master-data-management-mdm-golden-record-ai-data-quality-governance-guide"
+    "https://note.com/sugachan_jinji/n/nce651fef5f8e"
    ],
    "engines": [
-    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
   },
   {
    "query": "名寄せで1つの値に絞る規則（ゴールデンレコード・残す値の規則・ブロッキング）の実務 X 投稿",
    "results": [
+    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "https://note.com/pokemimi/n/n6306c1aff751",
+    "https://x.com/shiki_jp/article/2122634591446220933/media/2122631068063072256",
     "https://www.audiokinetic.com/ja/public-library/2025.1.10_9233/?source=Unity&id=unity_known_issues_limitations.html",
-    "https://ehm-yuge-h.esnet.ed.jp/json/blogs/saveLikeJson/1/108/7113",
-    "https://project.nikkeibp.co.jp/NHCdigital/special/051400032/index.html",
-    "https://mita-js.minato-tky.ed.jp/json/blogs/saveLikeJson/9/31/14820",
-    "https://da.library.ryukoku.ac.jp/iiif/200819/1/manifest.json",
-    "https://avex.jp/janne/heya/pv08/02.htm",
-    "https://future-architect.github.io/arch-guidelines/documents/forDataManagement/datamanagement_guidelines.html",
-    "https://en.gakuseishinbun.jp/fr/%E3%83%86%E3%83%AA%E3%83%BC%E4%BC%8A%E8%97%A4%E3%80%80%E3%82%B3%E3%83%A9%E3%83%A0vol-20%E3%80%80%E5%9C%B0%E6%96%B9%E3%81%AE%E5%9B%B3%E6%9B%B8%E9%A4%A8-%E7%9B%9B%E3%82%8A%E4%B8%8A%E3%81%8C%E3%81%A3/",
-    "https://note.com/ren_webstep/n/n124ecfdd369c",
-    "https://renue.co.jp/posts/master-data-management-mdm-golden-record-ai-data-quality-governance-guide"
+    "https://mita-js.minato-tky.ed.jp/json/blogs/saveLikeJson/9/31/14894",
+    "https://futana-e.esnet.ed.jp/json/blogs/saveLikeJson/1/21/4604",
+    "https://avex.jp/janne/heya/jac08/02.htm",
+    "https://web.hh-online.jp/upload/1357311.webm",
+    "https://future-architect.github.io/arch-guidelines/documents/forDataManagement/datamanagement_guidelines.html"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
   },
   {
    "query": "entity resolution survivorship rules golden record blocking practical guide site:linkedin.com",
    "results": [
     "https://www.linkedin.com/pulse/master-data-hub-golden-record-sap-mdginformatica-question-karidi-cgxac",
     "https://www.linkedin.com/pulse/mdm-renaissance-why-master-data-just-became-ai-athmaraman-jambunathan-q6c9e",
+    "https://www.linkedin.com/pulse/top-10-scenario-based-mdm-interview-questions-answer-tips-hjggc",
+    "https://in.linkedin.com/in/jatin-maheshwari-62863912",
     "https://in.linkedin.com/in/anandashish7",
-    "https://ca.linkedin.com/in/gunjan-tauklee-b2b86892",
+    "https://lu.linkedin.com/in/pedromtq",
     "https://www.linkedin.com/pulse/life-insurance-domain-architecture-detailed-practical-choudhury-uj78c",
+    "https://in.linkedin.com/in/vishalgdeshmukh",
     "https://www.linkedin.com/in/aarongagnon",
-    "https://www.linkedin.com/in/orrin",
-    "https://in.linkedin.com/in/utkarsh-singh-597830169",
-    "https://www.linkedin.com/in/lokvamsi",
-    "https://www.linkedin.com/in/databasemanagement"
+    "https://www.linkedin.com/in/wenzelandrew"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 10
   }
  ],
  "missing": {},
  "new_this_run": {
-  "突き合わせ・推定": [
+  "一次情報の探し方": [
    {
-    "quote": "掛け算すると、入力が約17,498ドル、出力が約15,000ドルで、",
-    "url": "https://note.com/marketing_veji/n/n0cfb4b749249",
+    "quote": "Stage 1: Data Profiling",
+    "url": "https://matchdatapro.com/entity-resolution-guide/",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Well-configured pipelines on clean, standardised data achieve 93–97% precision and 88–93% recall. Precision measures what fraction of identified matches are correct. Recall measures what fraction of true matches were found. Accuracy depends heavily on data quality going in — profiling and standardisation before matching are the single biggest levers for improving both metrics.",
+    "url": "https://matchdatapro.com/entity-resolution-guide/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "that naive benchmark estimates can mislead. They built estimators that correct for sampling bias. Label a random sample of clusters, not just the pairs your model found hard.",
+    "url": "https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "One common mistake in survivorship MDM is deciding that a single system should control the complete master record.",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "pass": 3,
+    "first_seen": "2026-12-02"
    }
   ],
   "手順・やり方": [
    {
-    "quote": "作って、どれか1つでも当たれば候補にするのがコツです",
-    "url": "https://note.com/marketing_veji/n/n0cfb4b749249",
+    "quote": "How to Prepare for the Databricks DEA-C01 Exam?",
+    "url": "https://community.databricks.com/t5/get-started-discussions/blueprint-entity-resolution-dedup-amp-golden-records-on/td-p/150885",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "手順（全5ステップ）",
-    "url": "https://note.com/marketing_veji/n/n0cfb4b749249",
+    "quote": "Common Entity Resolution Failure Patterns and How to Fix Them",
+    "url": "https://matchdatapro.com/entity-resolution-guide/",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "method: 'post',",
-    "url": "https://note.com/marketing_veji/n/n0cfb4b749249",
+    "quote": "features and resolution steps",
+    "url": "https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "匿名化して外部AIに渡す具体的な手順は、NDAつき資料の匿名化について書いた別記事で扱っているので、そちらをどうぞ",
-    "url": "https://note.com/marketing_veji/n/n0cfb4b749249",
+    "quote": "Give agents a resolve step that turns names into stable IDs, then let every other tool take the ID.",
+    "url": "https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "同じ考え方で「全部AIに投げない」自動化を組んだのが、Yahoo広告のレポートを全自動化する手順です",
-    "url": "https://note.com/marketing_veji/n/n0cfb4b749249",
+    "quote": "Agents call a resolve step before they query, turning a name or email into a stable entity ID. They then fetch facts by that ID from the warehouse, graph, or documents. Reltio and Senzing both ship MCP servers for this kind of access. The key is returning the ID with its confidence and sources so the agent can cite them.",
+    "url": "https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Entity matching may show that all three records belong to the same customer. Survivorship deals with the next step: Which customer name, phone number, and address should the mastered record use?",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "can use deterministic, probabilistic, or AI-assisted matching methods to find records that may refer to the same real-world entity.",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Different attributes can need different survivorship methods. Mature",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "This method can help with company names, addresses, product descriptions, and other fields where extra detail matters.",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "pass": 3,
+    "first_seen": "2026-12-02"
    }
   ],
   "実例": [
    {
-    "quote": "社名の末尾2文字もキーにしているのは、前株・後株や「〇〇株式会社」「株式会社〇〇」で先頭が変わるケースを拾うためです",
-    "url": "https://note.com/marketing_veji/n/n0cfb4b749249",
+    "quote": "A practical example: your CRM has one record for “Acme Corp.” Your billing system has one record for “ACME Corporation.” Neither system has a duplicate internally. But both records refer to the same customer. Deduplication alone will not surface this. Entity resolution will.",
+    "url": "https://matchdatapro.com/entity-resolution-guide/",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "：判定結果シートの「人の最終確認」列に、必要な行だけ「同一」「別」と書きます",
-    "url": "https://note.com/marketing_veji/n/n0cfb4b749249",
+    "quote": "No. Entity resolution is specifically designed for the case where no shared identifier exists. The pipeline uses composite fuzzy scores across name, address, phone, email, and other available fields to determine match probability. Shared identifiers (such as a national ID or tax number) are used as high-weight anchor fields when available, but they are not required for the system to function.",
+    "url": "https://matchdatapro.com/entity-resolution-guide/",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "* 出力シート「判定結果」は自動生成されます",
-    "url": "https://note.com/marketing_veji/n/n0cfb4b749249",
+    "quote": "Identity resolution decides which records describe the same real thing. Entity mastering decides what the company should trust once they do. It picks a value for each attribute, assigns a stable ID, routes doubtful cases to people, and keeps that entity correct as sources change. Resolution is a matching problem, while mastering is an ongoing governance job.",
+    "url": "https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "OUT : '判定結果',",
-    "url": "https://note.com/marketing_veji/n/n0cfb4b749249",
+    "quote": "Survivorship rules choose which value wins when matched sources disagree. Common strategies are source priority, most recent update, most frequent value, oldest value, and minimum or maximum value. Reltio, for example, documents more than ten strategies and defaults to the most recent update. Good programs set rules per attribute rather than one rule for the whole record.",
+    "url": "https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "return t.toUpperCase();",
-    "url": "https://note.com/marketing_veji/n/n0cfb4b749249",
+    "quote": "Take these three customer records as an example:",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "function normMail_(s) { return nfkc_(s).trim().toLowerCase(); }",
-    "url": "https://note.com/marketing_veji/n/n0cfb4b749249",
+    "quote": "The platform then checks the values held across the matched records. For example:",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "（ランサーズの出品ページに掲載された事例／2026年9月時点で確認）",
-    "url": "https://note.com/marketing_veji/n/n0cfb4b749249",
+    "quote": "Source precedence assigns greater importance to one system for a particular attribute. For example:",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Some fields change often and need the newest acceptable information. Examples include:",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "In this case, the system checks the timestamps attached to the values and selects the latest value that meets the required conditions.",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Organizations can also give different trust levels to sources or individual records. For example, an address checked and approved by a data steward may be preferred over a newer address that hasn't been verified yet.",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "For example: Use the ERP legal name when the value has been verified. If it has not been verified, use the CRM name when it was updated within the last 12 months. If neither condition is met, send the conflict to a data steward.",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "For example, two trusted systems may show different legal names, and both values may have strong supporting evidence.",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "can send the case to a data steward.",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Source precedence gives a particular source system greater priority for a defined attribute. For example, an organization may use ERP for legal names and CRM for contact information.",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Yes. Mature MDM systems can send uncertain or exceptional cases to governed stewardship workflows, where stewards can review the available information and override an automated decision when required.",
+    "url": "https://www.lakefusion.ai/blog/mdm-survivorship-rules",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "that naive benchmark estimates can mislead. They built estimators that correct for sampling bias. Label a random sample of clusters, not just the pairs your model found hard.",
+    "url": "https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer",
+    "pass": 3,
+    "first_seen": "2026-12-02"
    }
   ]
  },
- "runs": 2,
+ "runs": 3,
  "first_researched_at": "2026-11-09T14:01:55.550182+00:00"
 }

@@ -1,0 +1,280 @@
+{
+ "name": "DESİTA YAZILIM MÜHENDİSLİK TURİZM İNŞ. SAN. TİC. LTD. ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T18:20:00.424185+00:00",
+ "official_url": "https://desita.com.tr/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "CNC Programlama CAM yazılımı",
+    "url": "https://desita.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Pro 3D HSR & Pro 3D HSM",
+    "url": "https://desita.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Programı her yerden alabilirsiniz ama önemli olan eğitim ve posttur. Desita Yazılım tüm süreç yönetimi bizimle beraber yürütüyor. Çalıştığınız firmanın vizyonu çok önemli.",
+    "url": "https://desita.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Desita Yazılım, müşterilerine olağanüstü bir deneyim sunmaktadır. Satış sürecindeki profesyonellikleri sayesinde, her müşterimizin iş gereksinimlerini anlamak, doğru CAD/CAM yazılım ürünlerini seçmelerine yardımcı olurlar.",
+    "url": "https://desita.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Desita Yazılım, 20 yılı aşkın tecrübesiyle satmakta olduğu yazılımlarla birçok başarıya imza atmıştır, bunlar arasında Satış Birincilikleri, En Değerli Bayi, En Çok Ciro Yapan Bayi gibi prestijli ödüller bulunmaktadır.",
+    "url": "https://desita.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/desita-yazilim-muhendislik-turizm-ins-san-tic-ltd-sti-145190-3162",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://maktekkonya.com/en/product-detail/brand/desita-yazilim-muhendislik-turizm-ins-san-tic-ltd-sti",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "SolidCAM for Operators: Tezgâh Başında Özgürlük Zamanı!",
+    "url": "https://desita.com.tr/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "DESİTA YAZILIM MÜHENDİSLİK TURİZM İNŞ. SAN. TİC. LTD. ŞTİ. — DESITA ; It offers holistic solutions to all its customers with program sales, technical support and training, with its 18 years of CAD/CAM experience, strong infrastructure, institutionalized organizational structure and a young and experienced team that knows the produ...",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/desita-yazilim-muhendislik-turizm-ins-san-tic-ltd-sti-145190-3162",
+    "pass": 3
+   },
+   {
+    "quote": "DESİTA YAZILIM MÜHENDİSLİK TURİZM İNŞ. SAN. TİC. LTD. ŞTİ. — Desita; As the Turkish Distributor of VisualCAM, RhinoCAM Products and the authorized dealer of SolidCAM and Cimatron products, it serves all over Turkey with its young and dynamic staff.",
+    "url": "https://maktekkonya.com/en/product-detail/brand/desita-yazilim-muhendislik-turizm-ins-san-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "DESİTA YAZILIM MÜHENDİSLİK TURİZM İNŞ. SAN. TİC. LTD. ŞTİ. — Hakkımızda: 2008 Yılında kurulan Desita Yazılım Mühendislik Ltd.Şti kurulduğu günden itibaren CAD CAM CAE sektörlerinde faaliyet göstermektedir.",
+    "url": "https://maktekkonya.com/katilimci-listesi/desita-yazilim-muhendislik-turizm-ins-san-tic-ltd-sti-164194-3264",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://desita.com.tr/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://jpn.mizuno.com/shop/fitting_takashimadaira",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kariyer.net/firma-profil/desita-yazilim-muhendislik-turizm-ins-san-tic-49272-332251",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/desita-yazilim-muhendislik-turizm-ins-san-tic-ltd-sti-145190-3162",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://maktekkonya.com/en/product-detail/brand/desita-yazilim-muhendislik-turizm-ins-san-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.superantispyware.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "DESİTA YAZILIM MÜHENDİSLİK TURİZM İNŞ. SAN. TİC. LTD. ŞTİ. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DESİTA YAZILIM MÜHENDİSLİK TURİZM İNŞ. SAN. TİC. LTD. ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ナイアンティック",
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://jpn.mizuno.com/shop/fitting_takashimadaira",
+    "https://www.kariyer.net/firma-profil/desita-yazilim-muhendislik-turizm-ins-san-tic-49272-332251",
+    "https://desita.com.tr/",
+    "https://www.maktekfuari.com/en/exhibitor-list/desita-yazilim-muhendislik-turizm-ins-san-tic-ltd-sti-145190-3162",
+    "https://maktekkonya.com/en/product-detail/brand/desita-yazilim-muhendislik-turizm-ins-san-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DESİTA YAZILIM MÜHENDİSLİK TURİZM İNŞ. SAN. TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "https://desita.com.tr/",
+    "https://desita.com.tr/iletisim/",
+    "https://www.maktekfuari.com/en/exhibitor-list/desita-yazilim-muhendislik-turizm-ins-san-tic-ltd-sti-145190-3162",
+    "https://maktekkonya.com/en/product-detail/brand/desita-yazilim-muhendislik-turizm-ins-san-tic-ltd-sti",
+    "https://maktekkonya.com/katilimci-listesi/desita-yazilim-muhendislik-turizm-ins-san-tic-ltd-sti-164194-3264",
+    "https://www.bulurum.com/details/7_2b5c514kb20400ca3f147b_j4h6jd7",
+    "https://www.kariyer.net/firma-profil/desita-yazilim-muhendislik-turizm-ins-san-tic-49272-332251"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DESİTA YAZILIM MÜHENDİSLİK TURİZM İNŞ. SAN. TİC. LTD. ŞTİ. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DESİTA YAZILIM MÜHENDİSLİK TURİZM İNŞ. SAN. TİC. LTD. ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.superantispyware.com/reseller-program",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partner.vw.com/partner"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DESİTA YAZILIM MÜHENDİSLİK TURİZM İNŞ. SAN. TİC. LTD. ŞTİ. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com DESİTA YAZILIM MÜHENDİSLİK TURİZM İNŞ. SAN. TİC. LTD. ŞTİ.",
+   "results": [
+    "https://note.com/grand_wren6791/n/n7fabb37a77ce",
+    "https://note.com/catap_art3d/n/nacce52421e4a",
+    "https://note.com/fujikura_kazuma/n/nbfc66900c5a8",
+    "https://note.com/k33kkkk/n/n69fc3fa0bcf8",
+    "https://note.com/osakiyu/n/nd8e0b1442457",
+    "https://note.com/kuwaman_88/n/n1526cea3ed49",
+    "https://note.com/kiku_keizai/n/n192bf742f018"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com DESİTA YAZILIM MÜHENDİSLİK TURİZM İNŞ. SAN. TİC. LTD. ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com DESİTA YAZILIM MÜHENDİSLİK TURİZM İNŞ. SAN. TİC. LTD. ŞTİ.",
+   "results": [
+    "https://tr.linkedin.com/in/desita-yazilim-mühendislik-84ba81122",
+    "https://tr.linkedin.com/company/desita-yazilim",
+    "https://www.linkedin.com/pub/dir/Yazilim/+",
+    "https://www.linkedin.com/posts/ayhan-erdoğan-88080a1a2_yeni-projemizde-desitayazılım-activity-7259173172082556929-qWTr",
+    "https://at.linkedin.com/posts/arif-akay-42b7098b_desita-yazılım-ltd-şti-olarak-işe-alım-activity-7058839383747043328-wbdY",
+    "https://tr.linkedin.com/in/arif-akay-42b7098b",
+    "https://tr.linkedin.com/jobs/view/muhasebe-uzmanı-at-desıta-yazılım-4382549525"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com DESİTA YAZILIM MÜHENDİSLİK TURİZM İNŞ. SAN. TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.facebook.com/Desita-Yazılım-Mühendislik-100128518406451/about/",
+    "https://www.facebook.com/groups/desita.yazilim/",
+    "https://www.facebook.com/desita.yazilimm/posts/bugün-günlerden-desita3-yıllık-abonelik-anlaşması-yapan-müşterimiz-için-yerinde-/779596754194075/",
+    "https://www.facebook.com/desita.yazilimm/posts/desita-yazılım-ile-mutlu-müşterilerabtekin-kalıp-döküm-firmamızın-desita-yazilim/940316591455423/",
+    "https://www.facebook.com/desita.yazilimm/posts/tuzla-bölgesindeki-müşterimizi-yerinde-ziyaret-ederek-solidcam-2022-yenilikleri-/729110495909368/",
+    "https://www.facebook.com/desita.yazilimm/videos/desita-yazilim-mühendislik-olarak-haydarpasa-mesleki-ve-teknik-anadolu-lisesinde/630364192732628/",
+    "https://www.facebook.com/desita.yazilimm/videos/müşterimiz-aydın-torna-firmamızın-bir-takım-işleri-sanat-harikası-işler-yapan-ay/866939425471840/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DESİTA YAZILIM MÜHENDİSLİK TURİZM İNŞ. SAN. TİC. LTD. ŞTİ. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DESİTA YAZILIM MÜHENDİSLİK TURİZM İNŞ. SAN. TİC. LTD. ŞTİ. X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）"
+ }
+}

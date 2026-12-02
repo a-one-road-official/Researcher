@@ -8,7 +8,7 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-11-11T23:12:37.517004+00:00",
+ "researched_at": "2026-12-02T18:05:07.609823+00:00",
  "evidence": {
   "実例": [
    {
@@ -164,6 +164,388 @@
    {
     "quote": "Before submitting your systematic review manuscript, verify your PRISMA compliance against published examples and the official checklist to catch any reporting gaps.",
     "url": "https://paperguide.ai/blog/prisma-guidelines/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "PRISMA Full Form & Meaning: Not a Methodology — CASRAI",
+    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "PRISMA — Preferred Reporting Items for Systematic Reviews and Meta-Analyses — is a reporting checklist, not a methodology. This guide covers the full 27-item PRISMA 2020 checklist, the flow diagram, how to use PRISMA in practice, and its main extensions.",
+    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "PRISMA stands for Preferred Reporting Items for Systematic Reviews and Meta-Analyses. It is not a research method — it is PRISMA 2020, the 27-item reporting checklist that specifies what a finished systematic review or meta-analysis must report, not how to search, screen, or synthesize evidence.",
+    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "The rules for conducting a review live in the Cochrane Handbook; a PRISMA-compliant review can still rest on flawed methodology.",
+    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "covering what to report in the title, abstract, introduction, methods, results, discussion, and “other information” sections of a systematic review.",
+    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Because it is a reporting standard, satisfying PRISMA is a necessary but not sufficient condition for a good systematic review. A review can be PRISMA-compliant on paper — every checklist item ticked — while still resting on a biased search or an inappropriate meta-analysis. The methodological rules for actually",
+    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Report per the separate PRISMA 2020 for Abstracts checklist (objectives, methods, results, limitations, funding).",
+    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Methods — Eligibility criteria",
+    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Methods — Information sources",
+    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Methods — Search strategy",
+    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Methods — Selection process",
+    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Methods — Data collection process",
+    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Methods — Risk of bias assessment",
+    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Specify the method and tool used to assess risk of bias, and how many reviewers were involved.",
+    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Methods — Effect measures",
+    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Systematic reviews and meta-analyses are among the most influential forms of evidence synthesis in medical research but publication depends on more than having a statistically significant pooled estimate. Authors must demonstrate transparent methods, reproducible searches, explicit eligibility criteria, appropriate risk-of-bias assessment, defensible statistical synthesis, and complete reporting.",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "The PRISMA 2020 guidelines provide the principal reporting framework for systematic reviews and meta-analyses. The updated guideline replaced PRISMA 2009 and introduced a revised 27-item checklist, an expanded checklist, a dedicated abstract checklist, and updated flow diagrams.",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "For researchers preparing a manuscript in 2026, the practical objective is straightforward: build the review so that every major methodological decision can be located, justified, reproduced, and audited.",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "PRISMA stands for Preferred Reporting Items for Systematic reviews and Meta-Analyses. PRISMA 2020 is a reporting guideline designed to help authors communicate why a review was conducted, how evidence was identified and selected, what methods were used, and what the review found.",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "The framework contains 27 main checklist items, organized across seven sections:",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "PRISMA is a reporting guideline, not a tool for determining whether the underlying systematic review is methodologically high quality. The original PRISMA publication explicitly cautioned against using the checklist as a quality-assessment instrument.",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "A manuscript can contain sophisticated statistical methods and still receive editorial criticism if readers cannot determine:",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Step 1: Define a Focused Review Question",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "State an explicit review objective or research question. Depending on the research design, authors may structure the question around PICO Population, Intervention, Comparator, and Outcome or another appropriate framework.",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "For diagnostic studies, prognostic research, qualitative evidence, epidemiological questions, or complex interventions, alternative frameworks may be more appropriate.",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Do not formulate the research question after seeing the search results or pooled estimate. Changing the question or outcome emphasis in response to available evidence can introduce selective reporting and undermine methodological credibility.",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Step 2: Establish Eligibility Criteria Before Screening",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Step 3: Build a Reproducible Literature Search",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Search methodology is one of the most heavily scrutinized components of a systematic review.",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Step 4: Document Study Selection With the PRISMA Flow Diagram",
+    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Clinical Research Institute, American University of Beirut, Beirut, Lebanon; Department of Health Research Methods, Evidence, and Impact, McMaster University, Hamilton, Ontario, Canada",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Methods Centre, Bruyère Research Institute, Ottawa, Ontario, Canada; School of Epidemiology and Public Health, Faculty of Medicine, University of Ottawa, Ottawa, Canada",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "We have updated the PRISMA 2009 statement (to PRISMA 2020) to ensure currency and relevance and to reflect advances in systematic review methodology and terminology.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "); a development paper (which outlines the steps taken to update the PRISMA 2009 statement and provides rationale for modifications to the original items",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "—A review that uses explicit, systematic methods to collate and synthesize findings of studies that address a clearly formulated question",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "—The combination of quantitative results of two or more studies. This encompasses meta-analysis of effect estimates (described below) and other methods, such as combining P values, calculating the range and distribution of observed effects, and vote counting based on the direction of effect (see McKenzie and Brennan",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "for a description of each method)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Consider providing additional information in the title, such as the method of analysis used (for example, “a systematic review with meta-analysis”), the designs of included studies (for example, “a systematic review of randomised trials”), or an indication that the review is an update of an existing review or a continually updated (“living”) systematic review.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "but has been revised to make the wording consistent with the PRISMA 2020 statement and includes a new item recommending authors specify the methods used to present and synthesize results (item #6). The checklist includes the following 12 items:",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Specify the methods used to assess risk of bias in the included studies",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Specify the methods used to present and synthesise results",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "An abstract providing key information about the main objective(s) or question(s) that the review addresses, methods, results, and implications of the findings should help readers decide whether to access the full report.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "), consider presenting a logic model (sometimes referred to as a conceptual framework or theory of change) to visually display the hypothesised relationship between intervention components and outcomes.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Provide an explicit statement of all objective(s) or question(s) the review addresses, expressed in terms of a relevant question formulation framework (see Booth et al",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "for various frameworks).",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "PRISMA Guidelines: Step-by-Step Workflow + Examples",
+    "url": "https://paperguide.ai/blog/prisma-guidelines/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "After reading this guide, you will understand what PRISMA recommends, how to apply the 27-item checklist step by step, how to create a compliant flow diagram, and how to avoid the most common reporting mistakes in your own systematic review.",
+    "url": "https://paperguide.ai/blog/prisma-guidelines/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "The checklist covers seven sections: title, abstract, introduction, methods, results, discussion, and other information",
+    "url": "https://paperguide.ai/blog/prisma-guidelines/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "PRISMA is a reporting guideline, not a methodological tool. It tells you what to report, not how to conduct the review itself",
+    "url": "https://paperguide.ai/blog/prisma-guidelines/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "PRISMA is a reporting guideline, not a method for conducting a review. The distinction matters: PRISMA tells you what to include when you write up your systematic review, not how to design or execute one.",
+    "url": "https://paperguide.ai/blog/prisma-guidelines/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "The original PRISMA statement was published in 2009 and updated in 2020 to reflect advances in systematic review methodology over the previous decade. PRISMA 2020 replaces the earlier version and includes new items related to automation tools, risk of bias assessment, certainty of evidence, and protocol registration.",
+    "url": "https://paperguide.ai/blog/prisma-guidelines/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Recommends reporting individual study and overall bias assessment methods",
+    "url": "https://paperguide.ai/blog/prisma-guidelines/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Provide a structured abstract that includes the objective, data sources, study eligibility criteria, participants, interventions, study appraisal methods, synthesis methods, results, limitations, conclusions, and registration information.",
+    "url": "https://paperguide.ai/blog/prisma-guidelines/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Describe the rationale for the review, referencing what is already known and what gaps exist. State the research questions and objectives, including the population, intervention, comparator, and outcome (PICO) framework where applicable.",
+    "url": "https://paperguide.ai/blog/prisma-guidelines/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Section 4: Methods (Items 5-16)",
+    "url": "https://paperguide.ai/blog/prisma-guidelines/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Synthesis methods (Item 13).",
+    "url": "https://paperguide.ai/blog/prisma-guidelines/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Describe methods used to assess the risk of reporting bias across studies, such as",
+    "url": "https://paperguide.ai/blog/prisma-guidelines/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Report the approach used to assess certainty of evidence, such as the GRADE framework.",
+    "url": "https://paperguide.ai/blog/prisma-guidelines/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Other methods (Item 16).",
+    "url": "https://paperguide.ai/blog/prisma-guidelines/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Describe any additional methods not covered above, such as network meta-analysis or dose-response analysis.",
+    "url": "https://paperguide.ai/blog/prisma-guidelines/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "Specify the primary source of funding for the review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "pagm061901.w1.pdf",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "(757.9KB, pdf)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "pass": 3,
     "first_seen": "2026-11-08"
    }
@@ -669,388 +1051,6 @@
     "pass": 3,
     "first_seen": "2026-11-08"
    }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "Specify the primary source of funding for the review",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "pagm061901.w1.pdf",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "(757.9KB, pdf)",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "PRISMA Full Form & Meaning: Not a Methodology — CASRAI",
-    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "PRISMA — Preferred Reporting Items for Systematic Reviews and Meta-Analyses — is a reporting checklist, not a methodology. This guide covers the full 27-item PRISMA 2020 checklist, the flow diagram, how to use PRISMA in practice, and its main extensions.",
-    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "PRISMA stands for Preferred Reporting Items for Systematic Reviews and Meta-Analyses. It is not a research method — it is PRISMA 2020, the 27-item reporting checklist that specifies what a finished systematic review or meta-analysis must report, not how to search, screen, or synthesize evidence.",
-    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "The rules for conducting a review live in the Cochrane Handbook; a PRISMA-compliant review can still rest on flawed methodology.",
-    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "covering what to report in the title, abstract, introduction, methods, results, discussion, and “other information” sections of a systematic review.",
-    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Because it is a reporting standard, satisfying PRISMA is a necessary but not sufficient condition for a good systematic review. A review can be PRISMA-compliant on paper — every checklist item ticked — while still resting on a biased search or an inappropriate meta-analysis. The methodological rules for actually",
-    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Report per the separate PRISMA 2020 for Abstracts checklist (objectives, methods, results, limitations, funding).",
-    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Methods — Eligibility criteria",
-    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Methods — Information sources",
-    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Methods — Search strategy",
-    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Methods — Selection process",
-    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Methods — Data collection process",
-    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Methods — Risk of bias assessment",
-    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Specify the method and tool used to assess risk of bias, and how many reviewers were involved.",
-    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Methods — Effect measures",
-    "url": "https://casrai.org/guides/prisma-and-systematic-review-methodology",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Systematic reviews and meta-analyses are among the most influential forms of evidence synthesis in medical research but publication depends on more than having a statistically significant pooled estimate. Authors must demonstrate transparent methods, reproducible searches, explicit eligibility criteria, appropriate risk-of-bias assessment, defensible statistical synthesis, and complete reporting.",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "The PRISMA 2020 guidelines provide the principal reporting framework for systematic reviews and meta-analyses. The updated guideline replaced PRISMA 2009 and introduced a revised 27-item checklist, an expanded checklist, a dedicated abstract checklist, and updated flow diagrams.",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "For researchers preparing a manuscript in 2026, the practical objective is straightforward: build the review so that every major methodological decision can be located, justified, reproduced, and audited.",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "PRISMA stands for Preferred Reporting Items for Systematic reviews and Meta-Analyses. PRISMA 2020 is a reporting guideline designed to help authors communicate why a review was conducted, how evidence was identified and selected, what methods were used, and what the review found.",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "The framework contains 27 main checklist items, organized across seven sections:",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "PRISMA is a reporting guideline, not a tool for determining whether the underlying systematic review is methodologically high quality. The original PRISMA publication explicitly cautioned against using the checklist as a quality-assessment instrument.",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "A manuscript can contain sophisticated statistical methods and still receive editorial criticism if readers cannot determine:",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Step 1: Define a Focused Review Question",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "State an explicit review objective or research question. Depending on the research design, authors may structure the question around PICO Population, Intervention, Comparator, and Outcome or another appropriate framework.",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "For diagnostic studies, prognostic research, qualitative evidence, epidemiological questions, or complex interventions, alternative frameworks may be more appropriate.",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Do not formulate the research question after seeing the search results or pooled estimate. Changing the question or outcome emphasis in response to available evidence can introduce selective reporting and undermine methodological credibility.",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Step 2: Establish Eligibility Criteria Before Screening",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Step 3: Build a Reproducible Literature Search",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Search methodology is one of the most heavily scrutinized components of a systematic review.",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Step 4: Document Study Selection With the PRISMA Flow Diagram",
-    "url": "https://clinicapress.com/blog/prisma-2020-guidelines-systematic-review-meta-analysis/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Clinical Research Institute, American University of Beirut, Beirut, Lebanon; Department of Health Research Methods, Evidence, and Impact, McMaster University, Hamilton, Ontario, Canada",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Methods Centre, Bruyère Research Institute, Ottawa, Ontario, Canada; School of Epidemiology and Public Health, Faculty of Medicine, University of Ottawa, Ottawa, Canada",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "We have updated the PRISMA 2009 statement (to PRISMA 2020) to ensure currency and relevance and to reflect advances in systematic review methodology and terminology.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "); a development paper (which outlines the steps taken to update the PRISMA 2009 statement and provides rationale for modifications to the original items",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "—A review that uses explicit, systematic methods to collate and synthesize findings of studies that address a clearly formulated question",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "—The combination of quantitative results of two or more studies. This encompasses meta-analysis of effect estimates (described below) and other methods, such as combining P values, calculating the range and distribution of observed effects, and vote counting based on the direction of effect (see McKenzie and Brennan",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "for a description of each method)",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Consider providing additional information in the title, such as the method of analysis used (for example, “a systematic review with meta-analysis”), the designs of included studies (for example, “a systematic review of randomised trials”), or an indication that the review is an update of an existing review or a continually updated (“living”) systematic review.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "but has been revised to make the wording consistent with the PRISMA 2020 statement and includes a new item recommending authors specify the methods used to present and synthesize results (item #6). The checklist includes the following 12 items:",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Specify the methods used to assess risk of bias in the included studies",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Specify the methods used to present and synthesise results",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "An abstract providing key information about the main objective(s) or question(s) that the review addresses, methods, results, and implications of the findings should help readers decide whether to access the full report.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "), consider presenting a logic model (sometimes referred to as a conceptual framework or theory of change) to visually display the hypothesised relationship between intervention components and outcomes.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Provide an explicit statement of all objective(s) or question(s) the review addresses, expressed in terms of a relevant question formulation framework (see Booth et al",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "for various frameworks).",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "PRISMA Guidelines: Step-by-Step Workflow + Examples",
-    "url": "https://paperguide.ai/blog/prisma-guidelines/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "After reading this guide, you will understand what PRISMA recommends, how to apply the 27-item checklist step by step, how to create a compliant flow diagram, and how to avoid the most common reporting mistakes in your own systematic review.",
-    "url": "https://paperguide.ai/blog/prisma-guidelines/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "The checklist covers seven sections: title, abstract, introduction, methods, results, discussion, and other information",
-    "url": "https://paperguide.ai/blog/prisma-guidelines/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "PRISMA is a reporting guideline, not a methodological tool. It tells you what to report, not how to conduct the review itself",
-    "url": "https://paperguide.ai/blog/prisma-guidelines/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "PRISMA is a reporting guideline, not a method for conducting a review. The distinction matters: PRISMA tells you what to include when you write up your systematic review, not how to design or execute one.",
-    "url": "https://paperguide.ai/blog/prisma-guidelines/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "The original PRISMA statement was published in 2009 and updated in 2020 to reflect advances in systematic review methodology over the previous decade. PRISMA 2020 replaces the earlier version and includes new items related to automation tools, risk of bias assessment, certainty of evidence, and protocol registration.",
-    "url": "https://paperguide.ai/blog/prisma-guidelines/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Recommends reporting individual study and overall bias assessment methods",
-    "url": "https://paperguide.ai/blog/prisma-guidelines/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Provide a structured abstract that includes the objective, data sources, study eligibility criteria, participants, interventions, study appraisal methods, synthesis methods, results, limitations, conclusions, and registration information.",
-    "url": "https://paperguide.ai/blog/prisma-guidelines/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Describe the rationale for the review, referencing what is already known and what gaps exist. State the research questions and objectives, including the population, intervention, comparator, and outcome (PICO) framework where applicable.",
-    "url": "https://paperguide.ai/blog/prisma-guidelines/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Section 4: Methods (Items 5-16)",
-    "url": "https://paperguide.ai/blog/prisma-guidelines/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Synthesis methods (Item 13).",
-    "url": "https://paperguide.ai/blog/prisma-guidelines/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Describe methods used to assess the risk of reporting bias across studies, such as",
-    "url": "https://paperguide.ai/blog/prisma-guidelines/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Report the approach used to assess certainty of evidence, such as the GRADE framework.",
-    "url": "https://paperguide.ai/blog/prisma-guidelines/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Other methods (Item 16).",
-    "url": "https://paperguide.ai/blog/prisma-guidelines/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Describe any additional methods not covered above, such as network meta-analysis or dose-response analysis.",
-    "url": "https://paperguide.ai/blog/prisma-guidelines/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
   ]
  },
  "figures": {},
@@ -1062,12 +1062,12 @@
     "method": "pdf"
    },
    {
-    "url": "https://kinousei.sunsho.co.jp/column/6/21/",
+    "url": "https://jaohfa.com/wp/wp-content/uploads/news/PRISMA2020%E3%81%AE%E7%95%99%E6%84%8F%E7%82%B9%E7%AC%AC1%E7%89%88%E4%B8%80%E5%BC%8F250317.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
-    "url": "https://jaohfa.com/wp/wp-content/uploads/news/PRISMA2020%E3%81%AE%E7%95%99%E6%84%8F%E7%82%B9%E7%AC%AC1%E7%89%88%E4%B8%80%E5%BC%8F250317.pdf",
+    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -1077,89 +1077,29 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.prisma-statement.org/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
     "url": "https://www.gatsbi.com/ja/resources/prisma-guidelines",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8008539/",
+    "url": "https://delight.sanei.or.jp/column/individual.html?entry_id=66",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://best-biostatistics.com/review/publication-stat-write.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://support.microsoft.com/ja-jp/forms/check-and-share-your-form-results",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://forest.watch.impress.co.jp/docs/serial/offitech/2087804.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.math.sci.ehime-u.ac.jp/~ishikawa/0422-ps-stat.pdf",
-    "status": "ok",
+    "url": "https://www.j-sctr.org/publications/bn/14_10.pdf",
+    "status": "network_error:ConnectTimeout",
     "method": "pdf"
    },
    {
-    "url": "https://datachemeng.com/several_experiments_in_the_same_experimental_conditions/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://mdsc.kyushu-u.ac.jp/wp/wp-content/uploads/2023/07/7a88a180ee6166757fe23f82fa579cdc.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://orea.or.jp/cp-bin/wordpress5/wp-content/uploads/2025/01/shinrijikken_tebiki_par2.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://kei-science.com/statistics-hypothesis-testing/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://gemini.google.com/?hl=ja",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.intra-mart.jp/im-press/useful/multi-regression_analysis",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://best-biostatistics.com/stat-test/anova.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/seodoa_academy/n/n3c0a142cadc2",
+    "url": "https://japan.editverse.com/prisma-systematic-review-reporting/",
     "status": "ok",
     "method": "http"
    },
    {
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "status": "ok",
-    "method": "http"
+    "method": "browser"
    },
    {
     "url": "https://www.bmj.com/content/372/bmj.n71",
@@ -1172,18 +1112,18 @@
     "method": "http"
    },
    {
+    "url": "https://directivepublications.org/blog/risk-of-bias-tools",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.prisma-statement.org/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://library.hmsom.edu/SystematicReviews/Risk_Bias",
     "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://guides.mclibrary.duke.edu/sysreview/assess",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.sciencedirect.com/science/article/pii/S1743919121000522",
-    "status": "http_403",
     "method": "http"
    }
   ]
@@ -1193,35 +1133,34 @@
    "query": "1つの資料に結果が複数あるときに採る値を選ぶ規則と、質でなく偏りの危険で確度を付ける考え方（PRISMA 2020 の解説・系統的レビュー・ファクトチェックの手引きの書き手） site:note.com",
    "results": [
     "https://www.lifescience.co.jp/yk/jpt_online/prisma/j20210831.pdf",
-    "https://kinousei.sunsho.co.jp/column/6/21/",
     "https://jaohfa.com/wp/wp-content/uploads/news/PRISMA2020%E3%81%AE%E7%95%99%E6%84%8F%E7%82%B9%E7%AC%AC1%E7%89%88%E4%B8%80%E5%BC%8F250317.pdf",
-    "https://www.caa.go.jp/policies/policy/food_labeling/foods_with_health_claims/info_session/assets/food_labeling_cms206_241226_05.pdf",
-    "https://www.prisma-statement.org/",
     "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "https://www.gatsbi.com/ja/resources/prisma-guidelines",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8008539/",
+    "https://www.caa.go.jp/policies/policy/food_labeling/foods_with_health_claims/info_session/assets/food_labeling_cms206_241226_05.pdf",
     "https://www.youtube.com/watch?v=jfrYiUS4nTk",
-    "https://note.com/kimatta_kotae/n/n2cdb8416843a"
+    "https://www.gatsbi.com/ja/resources/prisma-guidelines",
+    "https://delight.sanei.or.jp/column/individual.html?entry_id=66",
+    "https://www.j-sctr.org/publications/bn/14_10.pdf",
+    "https://japan.editverse.com/prisma-systematic-review-reporting/",
+    "https://note.com/ipass_study_note/n/nb968d92c0a5a"
    ],
    "engines": [
     "ddgs:bing",
-    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 16
   },
   {
    "query": "1つの資料に結果が複数あるときに採る値を選ぶ規則と、質でなく偏りの危険で確度を付ける考え方（PRISMA 2020 の解説・系統的レビュー・ファクトチェックの手引きの書き手） note",
    "results": [
     "https://www.lifescience.co.jp/yk/jpt_online/prisma/j20210831.pdf",
-    "https://kinousei.sunsho.co.jp/column/6/21/",
     "https://jaohfa.com/wp/wp-content/uploads/news/PRISMA2020%E3%81%AE%E7%95%99%E6%84%8F%E7%82%B9%E7%AC%AC1%E7%89%88%E4%B8%80%E5%BC%8F250317.pdf",
-    "https://www.caa.go.jp/policies/policy/food_labeling/foods_with_health_claims/info_session/assets/food_labeling_cms206_241226_05.pdf",
-    "https://www.prisma-statement.org/",
     "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "https://www.caa.go.jp/policies/policy/food_labeling/foods_with_health_claims/info_session/assets/food_labeling_cms206_241226_05.pdf",
+    "https://www.youtube.com/watch?v=jfrYiUS4nTk",
     "https://www.gatsbi.com/ja/resources/prisma-guidelines",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8008539/",
-    "https://www.youtube.com/watch?v=jfrYiUS4nTk"
+    "https://delight.sanei.or.jp/column/individual.html?entry_id=66",
+    "https://www.j-sctr.org/publications/bn/14_10.pdf",
+    "https://japan.editverse.com/prisma-systematic-review-reporting/"
    ],
    "engines": [
     "yahoo_jp"
@@ -1232,42 +1171,37 @@
    "query": "1つの資料に結果が複数あるときに採る値を選ぶ規則と、質でなく偏りの危険で確度を付ける考え方（PRISMA 2020 の解説・系統的レビュー・ファクトチェックの手引きの書き手） やり方",
    "results": [
     "https://www.lifescience.co.jp/yk/jpt_online/prisma/j20210831.pdf",
-    "https://kinousei.sunsho.co.jp/column/6/21/",
     "https://jaohfa.com/wp/wp-content/uploads/news/PRISMA2020%E3%81%AE%E7%95%99%E6%84%8F%E7%82%B9%E7%AC%AC1%E7%89%88%E4%B8%80%E5%BC%8F250317.pdf",
-    "https://www.caa.go.jp/policies/policy/food_labeling/foods_with_health_claims/info_session/assets/food_labeling_cms206_241226_05.pdf",
-    "https://www.prisma-statement.org/",
     "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "https://www.gatsbi.com/ja/resources/prisma-guidelines",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8008539/",
+    "https://www.caa.go.jp/policies/policy/food_labeling/foods_with_health_claims/info_session/assets/food_labeling_cms206_241226_05.pdf",
     "https://www.youtube.com/watch?v=jfrYiUS4nTk",
-    "https://best-biostatistics.com/review/publication-stat-write.html"
+    "https://www.gatsbi.com/ja/resources/prisma-guidelines",
+    "https://delight.sanei.or.jp/column/individual.html?entry_id=66",
+    "https://www.j-sctr.org/publications/bn/14_10.pdf",
+    "https://japan.editverse.com/prisma-systematic-review-reporting/"
    ],
    "engines": [
-    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
   },
   {
    "query": "1つの資料に結果が複数あるときに採る値を選ぶ規則と、質でなく偏りの危険で確度を付ける考え方（PRISMA 2020 の解説・系統的レビュー・ファクトチェックの手引きの書き手） 事例",
    "results": [
     "https://www.lifescience.co.jp/yk/jpt_online/prisma/j20210831.pdf",
-    "https://kinousei.sunsho.co.jp/column/6/21/",
     "https://jaohfa.com/wp/wp-content/uploads/news/PRISMA2020%E3%81%AE%E7%95%99%E6%84%8F%E7%82%B9%E7%AC%AC1%E7%89%88%E4%B8%80%E5%BC%8F250317.pdf",
-    "https://www.caa.go.jp/policies/policy/food_labeling/foods_with_health_claims/info_session/assets/food_labeling_cms206_241226_05.pdf",
-    "https://www.prisma-statement.org/",
     "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "https://www.gatsbi.com/ja/resources/prisma-guidelines",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8008539/",
+    "https://www.caa.go.jp/policies/policy/food_labeling/foods_with_health_claims/info_session/assets/food_labeling_cms206_241226_05.pdf",
     "https://www.youtube.com/watch?v=jfrYiUS4nTk",
-    "https://orea.or.jp/cp-bin/wordpress5/wp-content/uploads/2025/01/shinrijikken_tebiki_par2.pdf"
+    "https://www.gatsbi.com/ja/resources/prisma-guidelines",
+    "https://delight.sanei.or.jp/column/individual.html?entry_id=66",
+    "https://www.j-sctr.org/publications/bn/14_10.pdf",
+    "https://japan.editverse.com/prisma-systematic-review-reporting/"
    ],
    "engines": [
-    "ddgs:google",
-    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 20
+   "n_hits": 9
   },
   {
    "query": "selection of results multiple results per study risk of bias vs quality PRISMA 2020 explanation",
@@ -1275,36 +1209,36 @@
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005925/",
     "https://www.bmj.com/content/372/bmj.n71",
     "https://guides.himmelfarb.gwu.edu/systematic_review/reporting-quality-risk-of-bias",
+    "https://directivepublications.org/blog/risk-of-bias-tools",
     "https://www.prisma-statement.org/",
     "https://library.hmsom.edu/SystematicReviews/Risk_Bias",
-    "https://guides.mclibrary.duke.edu/sysreview/assess",
     "https://www.sciencedirect.com/science/article/pii/S1743919121000522",
-    "https://libguides.lib.rochester.edu/systematicreviews/step10",
-    "https://www.researchgate.net/post/When-performing-a-systematic-review-the-PRISMA-guidelines-recommend-assessing-individual-risk-of-bias-How-do-I-assess-the-risk-of-bias",
-    "https://www.bmj.com/content/372/bmj.n160"
+    "https://researchgold.org/blog/risk-of-bias-systematic-review-complete-guide",
+    "https://guides.lib.unc.edu/systematic-reviews/assess-quality",
+    "https://www.researchgate.net/publication/350469265_PRISMA_2020_explanation_and_elaboration_Updated_guidance_and_exemplars_for_reporting_systematic_reviews"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 16
   },
   {
    "query": "site:note.com 1つの資料に結果が複数あるときに採る値を選ぶ規則と、質でなく偏りの危険で確度を付ける考え方（PRISMA 2020 の解説・系統的レビュー・ファクトチェックの手引きの書き手）",
    "results": [
     "https://note.com/pingue7/n/neebf3001025a",
-    "https://note.com/reading_monkey/n/ndbee20392934",
-    "https://note.com/ainest/n/n61ea38cb0f17",
     "https://note.com/mxe05064/n/n15cf04403e39",
-    "https://note.com/super_human/n/n62b8a87e9d9c",
-    "https://note.com/dsm_niigata/n/n94ca8a83a130",
+    "https://note.com/medknowledge_ai/n/n62a7cfd8b308",
+    "https://note.com/ainest/n/n61ea38cb0f17",
     "https://note.com/hitachiphysio/n/nea12bc3423ea",
+    "https://note.com/super_human/n/n62b8a87e9d9c",
+    "https://note.com/mxe05064/n/n332de67c26ed",
+    "https://note.com/dsm_niigata/n/n94ca8a83a130",
     "https://note.com/id_sugar_salt/n/n59dc105331c8",
-    "https://note.com/rami_engineer/n/n8ecd7ac00cc4",
-    "https://note.com/ippei_shimiuzu/n/na7bf5f69fa84"
+    "https://note.com/rami_engineer/n/n8ecd7ac00cc4"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -1312,73 +1246,69 @@
   {
    "query": "site:x.com 1つの資料に結果が複数あるときに採る値を選ぶ規則と、質でなく偏りの危険で確度を付ける考え方（PRISMA 2020 の解説・系統的レビュー・ファクトチェックの手引きの書き手）",
    "results": [
-    "https://x.com/i/grok/share/GJewy3EcYzHYZsqVavogvJRQC",
     "https://x.com/rihaeiyou",
-    "https://x.com/TMS_Japan/status/2118649021879537794",
-    "https://x.com/ymori117",
+    "https://x.com/diceroll_alice",
+    "https://x.com/OK_squared_/status/1254699486762266624",
+    "https://x.com/mbtifv1997961",
     "https://x.com/LSI12d0tRdpb89X",
-    "https://jf.x.com/images/media-preview/2110917534530822560",
-    "https://jf.x.com/images/media-preview/2106381460500316488",
-    "https://help.x.com/ja/using-x/top-search-results-faqs",
-    "https://x.com/koutarou_furuno/status/2101174969950671123",
-    "https://x.com/kmsakura397582/status/2099654169506570503"
+    "https://jf.x.com/images/media-preview/2097322389986054319",
+    "https://jf.x.com/images/media-preview/2093146266301518005",
+    "https://x.com/MSOfficeJP/status/2116085198458610034",
+    "https://x.com/hillbig/status/2099986084805689455",
+    "https://help.x.com/ja/managing-your-account/how-to-use-the-delegate-feature"
    ],
    "engines": [
-    "ddgs:bing",
     "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 13
+   "n_hits": 12
   },
   {
    "query": "site:linkedin.com 1つの資料に結果が複数あるときに採る値を選ぶ規則と、質でなく偏りの危険で確度を付ける考え方（PRISMA 2020 の解説・系統的レビュー・ファクトチェックの手引きの書き手）",
    "results": [
-    "https://jp.linkedin.com/in/kaho-hiromatsu-861300248",
-    "https://www.linkedin.com/in/ryanroslansky",
-    "https://jp.linkedin.com/pulse/感覚値と期待値のズレサイコロを6回振ったときに6が出る確率は665-michio-okazaki-cvdlc",
     "https://jp.linkedin.com/pulse/extracting-multiple-matching-values-excel-3-smart-methods-mandke-m99bf?tl=ja",
+    "https://jp.linkedin.com/pulse/感覚値と期待値のズレサイコロを6回振ったときに6が出る確率は665-michio-okazaki-cvdlc",
     "https://in.linkedin.com/posts/kazuro-furuya-8a0266229_人が例えば道を選択をするとき必ず悪口を言われると心せよ-2股の分かれ道で右を採ると-activity-7026546639637004288-a-oC",
     "https://www.linkedin.com/feed/update/urn:li:activity:7327512850145390592/",
     "https://jp.linkedin.com/learning/excel-pivot-tables-365-2019/796397",
-    "https://jp.linkedin.com/learning/solidworks-2021-essential-training-assemblies-and-sketches/3030119"
+    "https://jp.linkedin.com/posts/一-森-b6a74441_高分子材料の特性を効率的に予測発見するための統合型プラットフォームadept-polygraphmt-activity-7478553100044095488-4AWC",
+    "https://jp.linkedin.com/learning/excel-formulas-and-functions-365-2019/2909366"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 1つの資料に結果が複数あるときに採る値を選ぶ規則と、質でなく偏りの危険で確度を付ける考え方（PRISMA 2020 の解説・系統的レビュー・ファクトチェックの手引きの書き手）",
+   "results": [
+    "https://www.facebook.com/groups/wellbeinginfo/posts/2133736534103700/",
+    "https://www.facebook.com/groups/sannsai.kinoko/permalink/4476188399297269/",
+    "https://www.facebook.com/passion.mac.hirosaki/videos/選択肢が複数あるとき違いが分からず迷ってしまうことはありませんか-そんなときに使えるのがcompareスラッシュコマンド-複数の項目を並べて比較し判断しやすい形/1668086924381957/",
+    "https://www.facebook.com/Microsoft365Japan/videos/excel-40-年の常識を変えるアップデート1-セル-1-つの値-の制約がなくなり1-つのセル内から複数の情報を識別これによりセル内で配列やネストも可能にex/1105755518992422/",
+    "https://www.facebook.com/hioki.co.jp/videos/複数の計測器を簡単コントロール計測器統合制御をexcelで実現するアドインsequence-maker-詳しくはこちらhttpssequencemakerhio/4405721939548569/",
+    "https://www.facebook.com/mashmatrix/videos/列のコピペで複数の値をかんたんフィルタリング/400214403872759/",
+    "https://www.facebook.com/senbokuhome/videos/ただいま手洗い使わないの想定内です帰宅してすぐは結局みんな洗面所で手を洗ってるそれ分かってたからトイレのすぐ近くに手洗いを作りましたトイレ使ったときの手洗いとし/4282922572014553/",
+    "https://www.facebook.com/kwlabo/posts/人材戦略は採る育てるだけではない事業成長に向けた人材戦略の実態を調査アクシスコンサルティングでは採用活動や人材組織戦略に関わる管理職人事採用責任者648名を対象/1607138461454954/"
+   ],
+   "engines": [
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 8
   },
   {
-   "query": "site:facebook.com 1つの資料に結果が複数あるときに採る値を選ぶ規則と、質でなく偏りの危険で確度を付ける考え方（PRISMA 2020 の解説・系統的レビュー・ファクトチェックの手引きの書き手）",
-   "results": [
-    "https://www.facebook.com/groups/wellbeinginfo/permalink/2133736534103700/",
-    "https://www.facebook.com/groups/wellbeinginfo/posts/2133736534103700/",
-    "https://www.facebook.com/hioki.co.jp/videos/複数の計測器を簡単コントロール計測器統合制御をexcelで実現するアドインsequence-maker-詳しくはこちらhttpssequencemakerhio/4405721939548569/",
-    "https://www.facebook.com/groups/sannsai.kinoko/permalink/4476188399297269/",
-    "https://www.facebook.com/reel/1668086924381957/",
-    "https://www.facebook.com/Microsoft365Japan/videos/excel-40-年の常識を変えるアップデート1-セル-1-つの値-の制約がなくなり1-つのセル内から複数の情報を識別これによりセル内で配列やネストも可能にex/1105755518992422/",
-    "https://www.facebook.com/mashmatrix/videos/列のコピペで複数の値をかんたんフィルタリング/400214403872759/",
-    "https://www.facebook.com/KouzaiNouen/posts/野菜を収穫するという意味のとるいつもどの漢字を使えばいいのか悩みます取る採る獲る穫る誰かおせーてー/1044429285650201/",
-    "https://www.facebook.com/JMPjpn/videos/グラフビルダーでダイアログボックス形式でのグラフ作成/3056004481357288/"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
    "query": "1つの資料に結果が複数あるときに採る値を選ぶ規則と、質でなく偏りの危険で確度を付ける考え方（PRISMA 2020 の解説・系統的レビュー・ファクトチェックの手引きの書き手） note 社長",
    "results": [
     "https://www.lifescience.co.jp/yk/jpt_online/prisma/j20210831.pdf",
-    "https://kinousei.sunsho.co.jp/column/6/21/",
     "https://jaohfa.com/wp/wp-content/uploads/news/PRISMA2020%E3%81%AE%E7%95%99%E6%84%8F%E7%82%B9%E7%AC%AC1%E7%89%88%E4%B8%80%E5%BC%8F250317.pdf",
-    "https://www.caa.go.jp/policies/policy/food_labeling/foods_with_health_claims/info_session/assets/food_labeling_cms206_241226_05.pdf",
-    "https://www.prisma-statement.org/",
     "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
+    "https://www.caa.go.jp/policies/policy/food_labeling/foods_with_health_claims/info_session/assets/food_labeling_cms206_241226_05.pdf",
+    "https://www.youtube.com/watch?v=jfrYiUS4nTk",
     "https://www.gatsbi.com/ja/resources/prisma-guidelines",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8008539/",
-    "https://www.youtube.com/watch?v=jfrYiUS4nTk"
+    "https://delight.sanei.or.jp/column/individual.html?entry_id=66",
+    "https://www.j-sctr.org/publications/bn/14_10.pdf",
+    "https://japan.editverse.com/prisma-systematic-review-reporting/"
    ],
    "engines": [
     "yahoo_jp"
@@ -1389,45 +1319,42 @@
    "query": "1つの資料に結果が複数あるときに採る値を選ぶ規則と、質でなく偏りの危険で確度を付ける考え方（PRISMA 2020 の解説・系統的レビュー・ファクトチェックの手引きの書き手） X 投稿",
    "results": [
     "https://www.lifescience.co.jp/yk/jpt_online/prisma/j20210831.pdf",
-    "https://kinousei.sunsho.co.jp/column/6/21/",
     "https://jaohfa.com/wp/wp-content/uploads/news/PRISMA2020%E3%81%AE%E7%95%99%E6%84%8F%E7%82%B9%E7%AC%AC1%E7%89%88%E4%B8%80%E5%BC%8F250317.pdf",
-    "https://www.caa.go.jp/policies/policy/food_labeling/foods_with_health_claims/info_session/assets/food_labeling_cms206_241226_05.pdf",
-    "https://www.prisma-statement.org/",
     "https://static1.squarespace.com/static/65b880e13b6ca75573dfe217/t/65badbf81df7265877e04da6/1706744831271/PRISMA-S+in+Japanese.pdf",
-    "https://www.gatsbi.com/ja/resources/prisma-guidelines",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8008539/",
+    "https://www.caa.go.jp/policies/policy/food_labeling/foods_with_health_claims/info_session/assets/food_labeling_cms206_241226_05.pdf",
     "https://www.youtube.com/watch?v=jfrYiUS4nTk",
-    "https://best-biostatistics.com/review/publication-stat-write.html"
+    "https://www.gatsbi.com/ja/resources/prisma-guidelines",
+    "https://delight.sanei.or.jp/column/individual.html?entry_id=66",
+    "https://www.j-sctr.org/publications/bn/14_10.pdf",
+    "https://japan.editverse.com/prisma-systematic-review-reporting/"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
   },
   {
    "query": "selection of results multiple results per study risk of bias vs quality PRISMA 2020 explanation site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/peter-munene-9ab033b8_systematicreview-phd-masters-activity-7484245329698099200-ZFux",
-    "https://www.linkedin.com/posts/david-innocent-5427a3199_systematicreview-criticalappraisal-riskofbias-activity-7493226954008154112-ZSMP",
     "https://www.linkedin.com/posts/emmanueltsekleves_systematicreview-prisma-research-activity-7382755520362733568-w6tr",
-    "https://www.linkedin.com/posts/a-prof-karen-lamb-8292a740_clinicians-and-health-researchers-are-often-activity-7510247854091808768-J8ct",
+    "https://www.linkedin.com/posts/peter-munene-9ab033b8_systematicreview-phd-masters-activity-7484245329698099200-ZFux",
+    "https://www.linkedin.com/pulse/methods-scientific-literature-review-eu-mdr-compliance-med",
+    "https://www.linkedin.com/posts/suryanandan_systematicreview-literaturereview-researchmethods-activity-7517477204512145408-HHZm",
+    "https://www.linkedin.com/posts/peter-munene-9ab033b8_%F0%9D%97%A7%F0%9D%97%B5%F0%9D%97%B2-%F0%9D%97%A5%F0%9D%97%B2%F0%9D%98%80%F0%9D%97%B2%F0%9D%97%AE%F0%9D%97%BF%F0%9D%97%B0%F0%9D%97%B5-%F0%9D%97%97%F0%9D%97%B2%F0%9D%98%80%F0%9D%97%B6%F0%9D%97%B4%F0%9D%97%BB-%F0%9D%97%9B%F0%9D%97%B6-activity-7496191785765855232-pbIp",
     "https://www.linkedin.com/posts/dr-iana-yana-malasevskaia-75a814246_systematicreview-metaanalysis-publicationbias-activity-7368599490594766850-KG9_",
-    "https://www.linkedin.com/posts/david-innocent-5427a3199_one-of-the-biggest-mistakes-researchers-make-activity-7488143090390679552-8m3n",
+    "https://www.linkedin.com/posts/innocent-rejoicing-73b793204_one-of-the-most-common-sources-of-confusion-activity-7482389952182411264-wa9V",
     "https://www.linkedin.com/posts/peter-munene-9ab033b8_%F0%9D%9F%AD%F0%9D%9F%AC-%F0%9D%97%A7%F0%9D%98%86%F0%9D%97%BD%F0%9D%97%B2%F0%9D%98%80-%F0%9D%97%BC%F0%9D%97%B3-%F0%9D%97%9F%F0%9D%97%B6%F0%9D%98%81%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%AE%F0%9D%98%81%F0%9D%98%82%F0%9D%97%BF%F0%9D%97%B2-activity-7518942543242477568-mY1n",
-    "https://www.linkedin.com/posts/david-innocent-5427a3199_systematicreview-researchmethods-evidencesynthesis-activity-7503362976398344192-siN4",
-    "https://www.linkedin.com/pulse/how-conduct-meta-analysis-8-practical-steps-dr-naureen-aleem-s3jxf",
-    "https://www.linkedin.com/posts/dr-monika-saigal-107186207_simplifiedresearchseries-kruskalwallistest-activity-7515454078257180672-37yT"
+    "https://www.linkedin.com/posts/david-innocent-5427a3199_systematicreview-criticalappraisal-riskofbias-activity-7493226954008154112-ZSMP",
+    "https://www.linkedin.com/pulse/how-conduct-meta-analysis-8-practical-steps-dr-naureen-aleem-s3jxf"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 10
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 6,
+ "runs": 7,
  "first_researched_at": "2026-11-08T04:01:59.656820+00:00"
 }

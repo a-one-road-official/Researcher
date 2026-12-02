@@ -1,0 +1,339 @@
+{
+ "name": "REINFORCE 3D S.L.",
+ "aliases": [],
+ "context": "旧営業リスト｜Continuous fiber AM｜未接触",
+ "researched_at": "2026-12-02T18:20:08.961624+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://reinforce3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://reinforce-co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3druck.com/ja/%E7%94%A3%E6%A5%AD/3d%E3%83%97%E3%83%AA%E3%83%B3%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%B9%8A%E7%B6%AD%E8%A3%9C%E5%BC%B7%E3%81%AE%E6%9C%80%E9%81%A9%E5%8C%96%E3%81%AB%E9%96%A2%E3%81%99/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://reinforce3d.com/delta/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://reinforce3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://reinforce3d.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/reinforce3d/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tracxn.com/d/companies/reinforce3d/__J_xyXcMgKUCTHdYHuGMQTqkBvBWGcHwlpXHBCcfvifc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://reinforce3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://reinforce3d.com/resources/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fineeng.eu/interview-with-reinforce3d/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=YWzhq0scKT0",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.constantcontact.com/blog/reseller-partner-program/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.remofirst.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/reinforce3d-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/reinforce-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/reinforce3d/__J_xyXcMgKUCTHdYHuGMQTqkBvBWGcHwlpXHBCcfvifc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/reinforce-3d",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "REINFORCE 3D S.L. 日本 導入",
+   "results": [
+    "https://reinforce3d.com/",
+    "https://reinforce-co.jp/",
+    "https://3druck.com/ja/産業/3dプリンティングにおける繊維補強の最適化に関す/",
+    "https://reinforce3d.com/delta/",
+    "https://3druck.com/ja/ブログ/reinforce3d-が3dプリントの補強にデルタを導入-26123600/",
+    "https://www.jtp.co.jp/news/2026-05-12-002/",
+    "https://www.raise3d.jp/case"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REINFORCE 3D S.L. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "REINFORCE 3D S.L. Japan",
+   "results": [
+    "https://reinforce3d.com/",
+    "https://reinforce3d.com/about-us/",
+    "https://www.linkedin.com/company/reinforce3d/",
+    "https://tracxn.com/d/companies/reinforce3d/__J_xyXcMgKUCTHdYHuGMQTqkBvBWGcHwlpXHBCcfvifc",
+    "https://www.dnb.com/business-directory/company-profiles.reinforce3d_sociedad_limitada.0fdfd747b94df6d628db32a7aa12b4bc.html",
+    "https://www.addimat.es/en/companies/members/reinforce3d-2",
+    "https://mga-net.com/members/reinforce-3d/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REINFORCE 3D S.L. manufacturing customer case study",
+   "results": [
+    "https://reinforce3d.com/",
+    "https://reinforce3d.com/resources/",
+    "https://fineeng.eu/interview-with-reinforce3d/",
+    "https://www.youtube.com/watch?v=YWzhq0scKT0",
+    "https://www.3dnatives.com/en/reinforce3d-cfip-post-processing-3d-printed-parts-continuous-fibers-231020234/",
+    "https://www.compositesworld.com/news/reinforce-3d-forms-alliance-with-3d-printing-company-spring-srl",
+    "https://www.compositesworld.com/articles/reinforcing-hollow-3d-printed-parts-with-continuous-fiber-composites"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REINFORCE 3D S.L. white label OR reseller OR partner program",
+   "results": [
+    "https://www.constantcontact.com/blog/reseller-partner-program/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.remofirst.com/reseller",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://learn.microsoft.com/en-us/partner-center/customers/indirect-provider-tasks-in-partner-center",
+    "https://www.gartner.com/reviews/market/software-resellers"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REINFORCE 3D S.L. founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/reinforce3d-revenue",
+    "https://prospeo.io/c/reinforce-revenue",
+    "https://tracxn.com/d/companies/reinforce3d/__J_xyXcMgKUCTHdYHuGMQTqkBvBWGcHwlpXHBCcfvifc",
+    "https://www.crunchbase.com/organization/reinforce-3d",
+    "https://pitchbook.com/profiles/company/863294-68",
+    "https://www.crunchbase.com/organization/reinforce-3d/financial_details",
+    "https://www.iberinform.es/empresa/9864220/reinforce3d"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com REINFORCE 3D S.L.",
+   "results": [
+    "https://note.com/drp_japan2026",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/tag/ビデオチャット",
+    "https://note.com/royal_vole835",
+    "https://note.com/quirky_hosta1908/n/nd6d649b7840e",
+    "https://note.com/nifty_eagle6655/n/ne52a37467903",
+    "https://note.com/katsuo_stock/n/n1cf15991d7a9"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com REINFORCE 3D S.L.",
+   "results": [
+    "https://x.com/Reinforce",
+    "https://jf.x.com/images/media-preview/2126796956982706561",
+    "https://jf.x.com/images/media-preview/2126535267788144822",
+    "https://x.com/SReinForce_cn",
+    "https://x.com/reinforce_qstpl",
+    "https://x.com/reinforce_fi/status/2106010216936407128",
+    "https://x.com/reinforce_fi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com REINFORCE 3D S.L.",
+   "results": [
+    "https://www.linkedin.com/company/reinforce3d/",
+    "https://es.linkedin.com/in/blanca-garro-ceballos",
+    "https://www.linkedin.com/company/reinforceqst",
+    "https://uk.linkedin.com/company/reinforce-technology",
+    "https://es.linkedin.com/in/marccrescenti",
+    "https://br.linkedin.com/company/gruporeinforce",
+    "https://in.linkedin.com/company/reinforce-designs-pvt-ltd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com REINFORCE 3D S.L.",
+   "results": [
+    "https://www.facebook.com/Reinforcepvtltd/",
+    "https://www.facebook.com/ReinforceQSTPL/",
+    "https://www.facebook.com/ReinforceDesigns/",
+    "https://www.facebook.com/fb-answers/how-to-reinforce-3d-printed-parts/",
+    "https://www.facebook.com/SL3DOfficial/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/SL3DGroup/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REINFORCE 3D S.L. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://reinforce3d.com/",
+    "https://reinforce3d.com/about-us/",
+    "https://es.linkedin.com/in/blanca-garro-ceballos",
+    "https://www.iberinform.es/empresa/9864220/reinforce3d",
+    "https://www.linkedin.com/company/reinforce3d/",
+    "https://www.jeccomposites.com/news/by-jec/engineers-are-rarely-trained-in-business-blanca-garro-ceo-reinforce3d/?news_type=process-manufacturing&end_use_application=aerospace,automotive-road-transportation,defence-security-ballistics,sports-leisure-recreation&exceptionaltags=people-in-composites,women-in-composites"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REINFORCE 3D S.L. X 投稿",
+   "results": [
+    "https://reinforce3d.com/",
+    "https://reinforce3d.com/resources/",
+    "https://www.youtube.com/watch?v=oc4bFm7nDfk",
+    "https://beablecapital.com/reinforce-3d/",
+    "https://www.youtube.com/@Reinforce3D",
+    "https://x.com/reinforce0419/status/2121099356287963450",
+    "https://x.com/reinforce1225/status/2097154621827670518"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）"
+ }
+}

@@ -1,0 +1,391 @@
+{
+ "name": "PORTEC GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜AM engineering｜未接触",
+ "researched_at": "2026-12-02T18:08:13.110165+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Portec AG | Aadorf - FacebookPortec Metallbausysteme GmbH | Münster - FacebookProtec GmbH | Heppenheim - FacebookPORTEC Metallbausysteme GmbH - FacebookPortec - FacebookProtec Mobil Q18 | Andechs - FacebookPortec Solutions - Facebook Dec 25, 2023 · Portec AG, Aadorf. 82 followers. We are the inventor and producer of METAPOR® and ESPOR® micro-porous materials Mar 11, 2023 · Portec Metallbausysteme ",
+    "url": "https://www.facebook.com/portecag/",
+    "pass": 3
+   },
+   {
+    "quote": "Portec Metallbausysteme GmbH | Münster - Facebook Mar 11, 2023 · Portec Metallbausysteme GmbH, Münster. 22 likes. Ihr Spezialist für die Planung, Produktion und Montage von Metallbauarbeiten und Blechbearbeitung.",
+    "url": "https://www.facebook.com/people/Portec-Metallbausysteme-GmbH/100091004259482/",
+    "pass": 3
+   },
+   {
+    "quote": "PORTEC Metallbausysteme GmbH - Facebook PORTEC Metallbausysteme GmbH",
+    "url": "https://www.facebook.com/PORTEC-Metallbausysteme-GmbH-1388656637857693/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://portec-jp.com/en/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://portec-jp.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://minkara.carview.co.jp/partsreview/review.aspx?mk=215170",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.portec-gmbh.de/de/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.portech.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://portec-jp.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://portec-jp.com/en/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.portecsolutions.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.portec-gmbh.de/de/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://protechdesign.com/customercasestudy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/disguise/case-study/protec-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/fp-design/case-study/protec-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.portec.de/en/blechbearbeitung",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sap.com/partners/partner-program",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/portec-metallbausysteme-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/portec",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/portec/xkx4qs5f7onojs6tx",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/portec-inc-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/portecag/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/Portec-Metallbausysteme-GmbH/100091004259482/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/PORTEC-Metallbausysteme-GmbH-1388656637857693/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "PORTEC GmbH 日本 導入",
+   "results": [
+    "https://portec-jp.com/en/about/",
+    "https://portec-jp.com/en/",
+    "https://minkara.carview.co.jp/partsreview/review.aspx?mk=215170",
+    "https://www.portec-gmbh.de/",
+    "https://www.portech.co.jp/",
+    "https://frontiertechno.com/blog/ポーテックジャパン（東莞宝特電業股份有限公司/",
+    "https://potec.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PORTEC GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.portech.co.jp/",
+    "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "https://www.marriott.com/ja/marriott/aboutmarriott.mi",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PORTEC GmbH Japan",
+   "results": [
+    "https://portec-jp.com/en/",
+    "https://portec-jp.com/en/about/",
+    "https://www.portecsolutions.com/",
+    "https://www.portec-gmbh.de/",
+    "http://www.portec-gmbh.de/gb/index.php",
+    "https://www.portech.co.jp/",
+    "https://www.protech-japan.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PORTEC GmbH manufacturing customer case study",
+   "results": [
+    "https://protechdesign.com/customercasestudy/",
+    "https://www.casestudies.com/company/disguise/case-study/protec-customer-case-study",
+    "https://www.casestudies.com/company/fp-design/case-study/protec-customer-case-study",
+    "https://www.portec.de/en/blechbearbeitung",
+    "http://www.portec-gmbh.de/gb/index.php",
+    "https://www.portec-gmbh.de/gb/leistungen.php",
+    "https://www.portec.de/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PORTEC GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.sap.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partners.wiz.io/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PORTEC GmbH founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/portec-metallbausysteme-revenue",
+    "https://compworth.com/company/portec",
+    "https://www.thecompanycheck.com/company/b/portec/xkx4qs5f7onojs6tx",
+    "https://prospeo.io/c/portec-inc-revenue",
+    "https://www.crunchbase.com/organization/portec-4703",
+    "https://www.crunchbase.com/organization/portec-metallbausysteme",
+    "https://pitchbook.com/profiles/company/12285-55"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com PORTEC GmbH",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/seigo77",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/arafune/n/n6d730f4b90f7",
+    "https://note.com/hatomuneotoko/n/naa4bf911c77e",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/hitode_boshi/n/n4c29b88fab76"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com PORTEC GmbH",
+   "results": [
+    "https://x.com/_ShankarSiva/status/1173343798342180864",
+    "https://x.com/portec_zac",
+    "https://x.com/",
+    "https://x.com/Protec",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/PROTECstem",
+    "https://x.com/pgsween/status/2119543118500364626"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com PORTEC GmbH",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com PORTEC GmbH",
+   "results": [
+    "https://www.facebook.com/portecag/",
+    "https://www.facebook.com/people/Portec-Metallbausysteme-GmbH/100091004259482/",
+    "https://www.facebook.com/Protec-GmbH/",
+    "https://www.facebook.com/PORTEC-Metallbausysteme-GmbH-1388656637857693/",
+    "https://www.facebook.com/portecmexico/",
+    "https://www.facebook.com/portec.solutions/",
+    "https://www.facebook.com/protecmobil/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PORTEC GmbH note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.portec-gmbh.de/gb/unternehmen.php",
+    "https://www.portec-gmbh.de/de/kontakt.php",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://portec-jp.com/en/about/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PORTEC GmbH X 投稿",
+   "results": [
+    "https://x.com/portec2",
+    "https://www.portec.de/",
+    "https://www.portec.de/en/",
+    "https://www.portec-gmbh.de/",
+    "http://www.portec-gmbh.de/gb/index.php",
+    "https://protec-med.com/",
+    "https://x.com/Poteko_ro/status/2127759244594393165"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）"
+ }
+}

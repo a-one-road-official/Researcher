@@ -8,8 +8,982 @@
  ],
  "context": "同一性",
  "kind": "market",
- "researched_at": "2026-12-01T04:31:10.260350+00:00",
+ "researched_at": "2026-12-02T17:55:39.776018+00:00",
  "evidence": {
+  "実例": [
+   {
+    "quote": "Cの結果は評価者別傾向を見るために追加した架空の設定です",
+    "url": "https://note.com/creater102/n/ndb8a06e06102",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "安いAIに任せて、迷ったときだけ高いAIに回すと、本当に安くなる？｜Hightouchが報告した名寄せ監査の結果と、業務に当てはめる前に見ておく点",
+    "url": "https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Best Entity Resolution Tools by Use Case",
+    "url": "https://dataladder.com/best-entity-resolution-software/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "combine entity resolution with graph analytics, relationship discovery and case investigation. These platforms are commonly evaluated for fraud, financial crime,",
+    "url": "https://dataladder.com/best-entity-resolution-software/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Official documentation, published benchmarks, customer case studies and third-party reviews",
+    "url": "https://dataladder.com/best-entity-resolution-software/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Implementation demands, ecosystem dependencies and use cases for which the product may not be appropriate",
+    "url": "https://dataladder.com/best-entity-resolution-software/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": ", data quality and MDM platforms by intended use case, matching approach, deployment model, technical requirements, public evidence and limitations. The tools are not ranked as universally best because suitability depends on the organization’s data, infrastructure and intended outcome.",
+    "url": "https://dataladder.com/best-entity-resolution-software/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Large financial institutions, government agencies and investigative teams that need to resolve entities and analyze networks for fraud, AML, KYC and other risk-related use cases.",
+    "url": "https://dataladder.com/best-entity-resolution-software/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Quantexa publishes platform documentation, solution descriptions, customer case studies and guidance for monitoring and tuning entity-resolution quality. Performance and outcome figures presented by the company should still be treated as vendor-reported unless supported by an independently documented evaluation.",
+    "url": "https://dataladder.com/best-entity-resolution-software/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Rule-based results identify the rule that generated a match, while ML workflows return group-level—and in some cases record-level—confidence information. AWS Entity Resolution does not provide a complete data-steward review and survivorship workflow, so uncertain matches may need to be reviewed in another application.",
+    "url": "https://dataladder.com/best-entity-resolution-software/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Zingg requires data engineering skills to configure schemas, prepare labeled examples, operate Spark jobs, integrate sources and manage outputs. Python APIs are available, but Python workflows still execute through Spark and the Zingg runtime.",
+    "url": "https://dataladder.com/best-entity-resolution-software/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Compare the best-fit use case, deployment model, and technical requirements of eight entity resolution and MDM platforms.",
+    "url": "https://dataladder.com/best-entity-resolution-software/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Comparison of eight entity resolution software tools by best-fit use case, deployment model, and whether coding is required.",
+    "url": "https://dataladder.com/best-entity-resolution-software/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Product documentation, tuning guidance and customer case studies",
+    "url": "https://dataladder.com/best-entity-resolution-software/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The best entity resolution software depends on the use case. DataMatch Enterprise is a strong fit for code-free data quality and matching; Senzing for embedded real-time resolution; Quantexa for fraud and AML analysis; Informatica and Reltio for enterprise MDM; Tamr for ML-assisted mastering; AWS Entity Resolution for AWS workflows; and Zingg for open-source Spark implementations.",
+    "url": "https://dataladder.com/best-entity-resolution-software/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "No. Entity resolution can use deterministic rules, exact matching, fuzzy comparisons, probabilistic methods, machine learning or a combination of techniques. Machine learning can reduce manual rule creation in some cases, but it may introduce requirements for training data, feedback, monitoring and model explainability.",
+    "url": "https://dataladder.com/best-entity-resolution-software/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば、人事システムの「社員ID：00125」と、勤怠システムの「社員番号：125」が同じ人を指す場合、両方のIDを対応付ける必要があります",
+    "url": "https://saireco.jp/hr-system-nav/1758/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "照合した結果、同じ人物だと確認できてから、対応付けや統合方法を決めます",
+    "url": "https://saireco.jp/hr-system-nav/1758/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "例えば、過去の所属と現在の所属は、同じ人にひも付く別の履歴として残す必要があります",
+    "url": "https://saireco.jp/hr-system-nav/1758/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "例えば、所属は発令記録、住所は承認済みの変更申請、雇用区分は雇用契約に基づいて確認するといったルールです",
+    "url": "https://saireco.jp/hr-system-nav/1758/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "例えば、人物を継続して識別するIDと、入社から退職までの雇用期間を識別するIDを分ける方法があります",
+    "url": "https://saireco.jp/hr-system-nav/1758/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "例えば、次のように段階を分けます",
+    "url": "https://saireco.jp/hr-system-nav/1758/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "確認結果は、次のような項目とともに記録します",
+    "url": "https://saireco.jp/hr-system-nav/1758/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "6. 件数・履歴・業務結果を検証する",
+    "url": "https://saireco.jp/hr-system-nav/1758/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "データの形式、人物の対応関係、業務で使用した結果を確認します",
+    "url": "https://saireco.jp/hr-system-nav/1758/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "例えば、人事管理システムへの移行が目的なら、名寄せ後のデータを小範囲で取り込み、従業員数、所属、履歴、関連情報とのひも付きを確認します",
+    "url": "https://saireco.jp/hr-system-nav/1758/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "全件処理は、試行結果に問題がないことを確認してから実施します",
+    "url": "https://saireco.jp/hr-system-nav/1758/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "5. 名寄せ結果を他システムへ反映したか確認する",
+    "url": "https://saireco.jp/hr-system-nav/1758/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "どのシステムを正本とするか、名寄せ結果をどの方向へ反映するか、過去データをどう扱うかを決めます",
+    "url": "https://saireco.jp/hr-system-nav/1758/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "統合前後の人数・行数、履歴、集計結果を検証し、判定根拠とIDの対応関係を記録することが重要です",
+    "url": "https://saireco.jp/hr-system-nav/1758/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "3分でわかる！サイレコの機能特徴と活用事例資料をご提供しています",
+    "url": "https://saireco.jp/hr-system-nav/1758/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "In this section, we review two case studies in human rights statistics.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "One case study that has been of interest is the ongoing Syrian conflict. To our knowledge, the Human Rights Data Analysis Group (HRDAG) provided the first published work in this domain (",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Another application that has been recently used in science has been voter registration databases, which are publicly available (and often online) in the United States. For example, the North Carolina State Board of Elections (NCSBE) publicly posts its voter registration database (",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "for examples of public records from this dataset. The process through which voter registration records are matched with other official records can have a profound influence on one’s ability to vote. Georgia’s controversial “exact match” law (",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Table 1. Example of public NCSBE records retrieved from for the county of Durham in North Carolina and corresponding to unique voter registration numbers.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Remark: While our motivating examples have highlighted individuals, we would like to note that entity resolution can apply to businesses and objects.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "). While being application specific, these evaluations showcase the potential of probabilistic approaches when linking noisy data, both accounting for uncertainty and providing good performance.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "provides an example of attribute information from compared marriage and birth records from the original (",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Table 2. Example of attribute information from marriage and birth records.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "The Fellegi-Sunter framework relies on crucial simplifying assumptions. The first assumption is that comparison vectors between the record pairs should be independent from one another. This is usually not satisfied in practice. For example, when Newcombe",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": ") in the special case of bipartite record linkage. The authors assumed a prior on the “matching pairs,” a prior on the “matching configuration matrix,” and a Dirichlet prior on the",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": ") apply their proposed methodology with deterministic blocking rules to the case study on human rights in El Salvador. In addition to proposing new methodology, Sadinle (",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": ") used the unsupervised Fellegi-Sunter framework to obtain univariate matching weights for all record pairs, before using labeled examples to fit a mixture model to the matching weights. This allows the authors to calibrate the model and potentially select better thresholds. Third, self-learning algorithms generalize the semisupervised EM algorithm considered in (",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "顧客データの重複や不整合によって、営業の連携ミスや分析結果のゆがみが生まれてしまう――こうした課題を抱える企業は少なくありません",
+    "url": "https://data-viz-lab.com/name-collection",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "最新情報が反映されず分析結果が不正確になるリスク",
+    "url": "https://data-viz-lab.com/name-collection",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "企業では、顧客情報や取引先情報などをさまざまなシステムで管理しているケースが多く、同じ顧客が別のIDや表記で登録されていることがあります",
+    "url": "https://data-viz-lab.com/name-collection",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "BtoB企業では、同一グループ内の複数拠点が個別に管理されているケースが多く、企業単位での正確な名寄せが営業や分析の効率を左右します",
+    "url": "https://data-viz-lab.com/name-collection",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "結果として、営業担当が同じ顧客に重複してアプローチしたり、別の部署が異なる情報を基に対応したりといった混乱が起こります",
+    "url": "https://data-viz-lab.com/name-collection",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "たとえば、SFA上では最新の担当者情報に更新されているのに、請求システムでは古い担当者のままになっているようなケースです",
+    "url": "https://data-viz-lab.com/name-collection",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "結果として、請求書の誤送付や確認作業の手戻りが発生し、業務効率が大きく損なわれます",
+    "url": "https://data-viz-lab.com/name-collection",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "たとえば、「株式会社」と「(株)」を統一したり、「東京」と「TOKYO」のような表記の違いを修正したりするケースがあります",
+    "url": "https://data-viz-lab.com/name-collection",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "名寄せでは、顧客の住所や氏名などの個人情報を扱うケースが多く、適切なセキュリティ対策が求められます",
+    "url": "https://data-viz-lab.com/name-collection",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "さらに、名寄せの結果を検証し、どの部分で誤判定や漏れが起きたかを分析して改善を重ねることで、品質は徐々に向上します",
+    "url": "https://data-viz-lab.com/name-collection",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "機械的な判断では対応しきれない曖昧なデータや、特例的なケースが存在するため、人の目による最終確認が欠かせません",
+    "url": "https://data-viz-lab.com/name-collection",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "たとえば、AIが高確率で同一と判断しても、実際には異なる顧客だったというケースがあります",
+    "url": "https://data-viz-lab.com/name-collection",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "しかし、業務の仕組みやデータ管理の状況によっては、早急に取り組むべきケースがあります",
+    "url": "https://data-viz-lab.com/name-collection",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "長期間にわたってデータを蓄積している企業では、古い情報と最新の情報が混在しているケースが少なくありません",
+    "url": "https://data-viz-lab.com/name-collection",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "この状態で名寄せを行わずに分析やマーケティングを実施すると、実際の状況と乖離した結果が出てしまいます",
+    "url": "https://data-viz-lab.com/name-collection",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "システムをまたいで顧客の全体像を把握しようとしたとき、初めてその規模の大きさに直面するケースも珍しくありません",
+    "url": "https://geniee.co.jp/media/cdp/whatis-nameidentification/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "各部門がそれぞれの業務に最適化されたツールを選んだ結果として生まれる構造であり、意図的に重複させているわけではありません",
+    "url": "https://geniee.co.jp/media/cdp/whatis-nameidentification/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "営業担当者が別々に同じ顧客へ連絡してしまうケースは、顧客側から見ると「この会社は社内で情報共有ができていない」という印象を与えます",
+    "url": "https://geniee.co.jp/media/cdp/whatis-nameidentification/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "統合結果は目視確認のプロセスも設けておくと、誤統合の早期発見につながります",
+    "url": "https://geniee.co.jp/media/cdp/whatis-nameidentification/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "「名寄せをした」という事実で安心してしまい、その後の運用設計を怠るケースが多く見られます",
+    "url": "https://geniee.co.jp/media/cdp/whatis-nameidentification/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "食品のAI需要予測で食品ロス削減と欠品防止を両立する方法｜導入事例と5つの実践ポイント",
+    "url": "https://geniee.co.jp/media/cdp/whatis-nameidentification/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "SalesforceやHubSpotを導入している企業では、同一企業が複数レコードとして登録されるケースが頻繁に発生します",
+    "url": "https://salesnow.jp/media/124/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ステップ5：結果検証と継続的なメンテナンス",
+    "url": "https://salesnow.jp/media/124/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "たとえば、A列に企業名が入力されている場合、B列に「=COUNTIF(A:A,A2)」と入力し、結果が2以上のレコードを抽出します",
+    "url": "https://salesnow.jp/media/124/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "手順書が残っていても、判断基準は担当者の頭の中にしかないケースがほとんどです",
+    "url": "https://salesnow.jp/media/124/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "これが効くのは「@会社名.co.jp」のようなコーポレートメールでフォーム送信があったケースに限られます",
+    "url": "https://salesnow.jp/media/124/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "実際の問い合わせフォームでは、担当者個人のGmail・Yahooメール等での送信や、コーポレートメールでも会社レコードのドメイン情報が空の場合など、ドメインベースだけでは捌けないケースが大量に発生します",
+    "url": "https://salesnow.jp/media/124/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "複数候補・候補なしのケースを定期的に確認することで、マッピング条件の調整や個別対応の判断ができます",
+    "url": "https://salesnow.jp/media/124/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ルール定義や辞書整備を経ずに、日本語の依頼だけで統合結果が返ってくる形が現実になりました",
+    "url": "https://salesnow.jp/media/124/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "「以下の企業リストを、SalesNowの企業データを参照しながら名寄せしてください：①表記ゆれの正規化、②企業を一意に識別するコードでの重複統合、③統合結果と判断根拠（コード一致／所在地一致／代表者一致など）の出力",
+    "url": "https://salesnow.jp/media/124/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "5.6 マッチング結果を確認してデータを統合する",
+    "url": "https://sharebook.mybridge.com/blog/article13",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "統合結果を関係部門に共有し、実際の運用で不整合が生じていないかを確認することで、判定ルールが妥当だったかを最終的に見極められます",
+    "url": "https://sharebook.mybridge.com/blog/article13",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "判定方法は、値の突き合わせ方（完全一致・部分一致・あいまい一致）と、複数項目の結果をまとめる重み付け判定に分かれます",
+    "url": "https://sharebook.mybridge.com/blog/article13",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "営業・マーケティング・情報システムのいずれかが主導するケースが多いですが、部署をまたいでデータを使う以上、単独では判断基準がずれます",
+    "url": "https://sharebook.mybridge.com/blog/article13",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "もっともらしく誤った統合が行われるほか、行のズレによる誤統合の事例も報告されており、最終判断は必ず人が確認する運用が前提です",
+    "url": "https://sharebook.mybridge.com/blog/article13",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "自動確定できた割合と、自動確定した結果の正しさを分けて測ること",
+    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "公開している合成データ2,000件のベンチマークを使い、指標の分母、曖昧な入力の採点、測定結果の読み方を整理します",
+    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "正解を付けた評価データに適用して、結果を測る必要があります",
+    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ほとんどの入力を人手確認へ回せば、自動確定した結果の誤りは減らしやすくなります",
+    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "正解データを作るときには、入力だけでは一社に決められないケースも考える必要があります",
+    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "合成2,000件の測定結果を読む",
+    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ここからは、2026年7月20日付の結果JSONに記録された測定値です",
+    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "一方、公開している閾値カーブには、候補のスコアに別の閾値を当てた比較結果もあります",
+    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "これは候補のスコアを使った事後分析であり、本番の設定を変えて測り直した結果ではありません",
+    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "閾値を選ぶ材料にはなりますが、0.85が最適だと示した結果ではありません",
+    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "合成データで観測した結果を、そのまま顧客の取引先マスタや本番の全入力へ当てはめることはできません",
+    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "同じ判定ルールでも、入力の構成が違えば測定結果は変わります",
+    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "には、入力の生成器、検証用データ（fixture）、曖昧行のラベル、集計コード、測定結果があります",
+    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "API経由で照合結果まで測り直すには、同じfixtureを投入済みの検証APIとAPIキーが必要です",
+    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "本文の精度やカバレッジは7月20日付の保存結果、9月27日に確認したのは入力の再構築です",
+    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "名寄せの結果は、必ずしも全ての項目を一つの行に押し込むことではありません",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "個人の情報では、氏名や住所が似ていても、同一人物と断定できないケースがあります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "作業結果は、統合した件数だけで評価しないようにします",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "小さな範囲で試行し、結果を業務担当者が確認してから全体に適用すると、影響の大きい誤りを抑えられます",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例外となるケースや、判断できない場合の扱いも決めておきます",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "どの程度の誤りを許容できるかは業務によって異なるため、試行結果を確認しながら調整します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "照合の結果をまとめる際は、どの記録を代表情報として扱うかを決めます",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "たとえば、同姓同名、同じ住所に複数の企業があるケース、旧社名と新社名、異体字を含む氏名などを重点的に確認します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "結果として、郵送やメール配信の無駄を見直し、顧客とのやり取りにおける不自然な重複を減らすことにつながります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "関数やマクロを使った場合も、少数のデータで結果を確認してから全体へ適用します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "AIを使った照合機能がある場合も、類似度の根拠や判定結果を確認できるかが重要です",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "導入前に実データの一部で試し、処理結果を担当者が評価します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ただし、実際の作業では、照合候補を確認した結果、新たな表記差や誤りが分かり、再度クレンジングが必要になることもあります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "両者を一度きりの直線的な工程と考えず、結果を確認しながら必要な修正を重ねます",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "その後、統合結果を確認し、元データや変更履歴を追跡できる状態にします",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "実践事例：ROBOT PAYMENTが名寄せ率3倍に引き上げハウスリスト掘り起こしで成果を上げた取り組み",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "基本の仕組み・5つのマッチングアルゴリズム・設計5ステップ・前処理（正規化・クレンジング）・照合キー戦略・精度を高める運用ポイント・ツール活用・アルゴリズム別の精度コスト比較・ROBOT PAYMENT事例・SalesNow MCPによる自然言語実装・着手前チェックリストまでを順に扱います",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "BtoB営業の現場では、CRM・SFA・MAなど複数のシステムにデータが分散しているケースが一般的です",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "AI・機械学習方式とは、過去の名寄せ事例を学習データとして、同一判定のパターンをアルゴリズムに自動学習させるマッチング方式です",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ある調査では、営業担当者がデータの重複確認や修正に1人あたり週平均2.5時間を費やしているという結果も出ています",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "法人番号は一意性が高く最も信頼性の高いキーですが、データベースに法人番号が含まれていないケースも多いため、複数のキーを組み合わせる設計が現実的です",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "第一・第二照合キーで判定できないケースには、補助照合キーを活用します",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "たとえば、グループ企業を誤って統合してしまうケースが多発する場合は、「社名に『グループ』『ホールディングス』を含む場合は住所一致を必須条件にする」といったルールを追加します",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "名寄せロジックの高度化を起点とした掘り起こし施策の結果、新規受注企業の30%がハウスリストの掘り起こしから生まれるようになりました",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "SalesNow導入事例 株式会社ROBOT PAYMENT",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "SalesNow導入事例ページ（株式会社ROBOT PAYMENT）",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": ". Consider the case of two records for the same patient, one of which indicates a severe drug allergy. A physician working with the alternate record may unknowingly prescribe a fatal drug.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900213/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": ". In previous work we demonstrated that setting parameters by optimization reduced the number of questionable cases assigned to manual review for common entity resolution algorithms",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900213/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "This study aimed to 1) establish the necessary training set size for optimizing common entity resolution algorithms to two thresholds; and 2) to determine whether training set and questionable cases can be minimized by active learning. That is, by sampling only the most informative cases to human labeling",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900213/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "For example, rule 3 will give a high score to cases where either the address or the phone number in two records are very similar, while rule 5 will penalize the total score if either the name or the date of birth are very dissimilar (",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900213/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Two-threshold algorithms were constructed to minimize errors as well as manual review set size. We, therefore, report error rates as false positive (FP) for cases classified as duplicate; false negative (FN) for cases classified as non-duplicates; and the size of the manual review set in percentage (of the 10,000 record pair test set) (",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900213/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": ". Active learning is often performed by sampling the most informative cases",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900213/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": ". Since the optimization process is computationally expensive we sampled a range of cases without considering the added contribution of each individual case. More sophisticated active learning methods may perform better (i.e., decrease manual review without compromising precision)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900213/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": ". Further, as opposed to single threshold entity resolution, the literature on two-thresholds with manual review of questionable cases is limited. Most studies have considered manual review too expensive and focused on automatic classification using a single threshold",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900213/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": ". It is possible that our baseline parameter setting was not optimal. Alternatively, the difference in performance could have been the result of aiming to maximize precision even at the cost of recall. Also, possibly our dataset was more complex. In any case, following optimization our results were superior.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900213/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "iteration the active learning training sets have included all of the available duplicate records (602) in the dataset. Continuing to enrich the training set with examples of duplicate records might improve performance.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900213/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Manual review required six reviewers just over seven days for 20,000 record-pairs. Manual review of all questionable cases is a task of considerably larger magnitude (i.e., 190,000 record-pairs in our institution). However, the cost of such a review would arguably be much less than a single malpractice settlement due to fragmented information in duplicate records",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900213/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": ". Further, reviewed questionable cases could be used to enrich the training set, similar to active learning",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900213/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "名寄せの必要性は感じていても、「どの項目をキーにすればいいのか」「判定ルールをどう設計するのか」という具体的な手順が見えず、作業が止まっているケースは少なくありません",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "判定ルールとは、キー同士の比較結果をどの条件で「同一」と見なすかを定義するものです",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "以下では、企業データ・個人データ・ECデータの3つのケース別に、推奨キーと複合キーの組み合わせ方を整理します",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ただし、法人番号が登録されていない取引先や、古いデータには番号が存在しないケースもあります",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "担当者が異なるシステムや部門で同じ企業を別レコードとして登録してしまうケースは多く、法人番号による統合はその根本的な解決策になります",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "会員データの統合では、実店舗とECサイトで会員IDが別々に管理されているケースが多く見られます",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "棚卸しの結果として、「このシステムには法人番号が存在しないため複合キーを使う」「メールアドレスの欠損率が高いため電話番号を補助キーにする」といった判断が具体的にできるようになります",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "この段階を省略して実装に進むと、後工程で設計の見直しが必要になるケースが多いため、丁寧に進めることが重要です",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "一致ルールで照合するフィールドと一致条件（完全一致・部分一致など）を定義し、重複ルールでその結果に対してアラートを出すか自動ブロックするかを設定します",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "顧客データが複数のシステムに分散していて集約に手間がかかっているケースや、社内に分析専門家がおらずデータ活用の進め方に迷っているケースでは、導入支援チームによる要件定義と運用支援チームによる伴走サポートが整っている点も、選定時の判断材料になります",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "たとえば、同じビルに入居する別会社が「企業名の一部＋住所」の複合キーで同一と判定されたり、類似した名前の別人が氏名だけで統合されたりするケースが該当します",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "食品のAI需要予測で食品ロス削減と欠品防止を両立する方法｜導入事例と5つの実践ポイント",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "業務担当者が正解ラベルを付け、結果と照合します",
+    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "12〜24か月以上のケースがあります",
+    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "特に、データ調査と、名寄せ結果を各システムに戻す連携では、工数が増えやすくなります",
+    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "BtoB企業の事例：分散した顧客リストを統合しABM施策を強化",
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "BtoC企業の事例：世帯名寄せによるDMコストの削減",
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "金融業界の事例：本人確認精度向上とコンプライアンス対応",
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "AIやBIに投入する元データの品質が低ければ、出力される分析結果や予測の精度も比例して低下するためです",
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "結果として、MAのシナリオ分岐が精緻になったり、SFAで失注理由の分析がしやすくなったりと、ツール投資のROIが大きく変わります",
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "たとえばBtoCの大手小売企業では、世帯単位での名寄せを徹底した結果、DM発送費が年間で十数%単位で圧縮できたという事例も珍しくありません",
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ルールを決めずに処理へ入ると、後から「このケースはどうする？」が頻発し、プロジェクトが止まります",
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "想定される例外ケースまでリストアップしておくと、手戻りを抑えられるでしょう",
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "マッチング結果は必ず検証担当者がサンプルチェックを行い、「別人を同一人物と誤統合していないか」「本来統合すべきレコードを見逃していないか」の双方向で確認することが重要です",
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "完全一致を採用する場合は、前段のクレンジング精度が結果を左右します",
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "戸籍名では旧漢字を使うけれど、申込フォームでは新漢字で入力する、といったケースで同一人物のレコードが別扱いになります",
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "作業中に「このケースはどう処理する？」という判断が都度発生し、担当者が変わるたびに処理方針がブレて、結果的にデータの一貫性が失われます",
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例外ケースのカタログまで含めて関係部門と合意しておくと、プロジェクト中盤で「解釈のズレ」が発覚するリスクを大幅に減らせるでしょう",
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "プロジェクトとして始まっても、運用移管の設計を省いた結果、再発を繰り返すケースは非常に多く見られます",
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "IT部門やデータ部門だけで進めて、営業・マーケ・サポートといった現場利用部門を巻き込まないと、完成したマスタが現場で活用されない結果に終わりがちです",
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "SNS・note（X・検索結果の抜粋）": [
    {
     "quote": "ISM株式会社 on X: \"AIの「正解ラベル」って何？ 果物写真の仕分けで... AIの「正解ラベル」って何？ 果物写真の仕分けでわかる学習の手がかり 正解ラベルは、学習用データに添える分類名や正解の値です。 架空の果物写真を例に、データとラベルの関係、学習と予測の違い、正解付きでも間違える余地を説明します。",
@@ -42,303 +1016,43 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "一次情報の探し方": [
-   {
-    "quote": "【公式】株式会社MichibikuGroup｜AI×採用で工数削減",
-    "url": "https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Combines profiling, cleansing, matching, deduplication and golden-record creation in a code-free workflow",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "単純に「更新日が新しい値を残す」というルールでは、誤った情報を採用する可能性があります",
-    "url": "https://saireco.jp/hr-system-nav/1758/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "正本や原資料を確認してから採用する値を決めます",
-    "url": "https://saireco.jp/hr-system-nav/1758/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "統合後は、どのデータを採用したのか履歴を残し、検証可能な状態を維持することが重要です",
-    "url": "https://data-viz-lab.com/name-collection",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "完全一致・部分一致・あいまい一致など、どの基準を採用するかを明確にし、データ特性に合った手法を選ぶことが精度向上につながります",
-    "url": "https://data-viz-lab.com/name-collection",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "需要予測モデルの種類と選び方｜統計・機械学習の使い分けを解説",
-    "url": "https://geniee.co.jp/media/cdp/whatis-nameidentification/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "公的な法人番号は「法人」に対して付与される番号のため、法人格を持たない事業体や、同一法人内の部署・拠点単位までは区別できません",
-    "url": "https://salesnow.jp/media/124/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "SalesNowはこの粒度差を埋めるためにJCコードを採用しています",
-    "url": "https://salesnow.jp/media/124/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "：登記された法人に幅広く付与されており、BtoB領域の対象を広くカバーする",
-    "url": "https://salesnow.jp/media/124/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "会社情報の更新・従業員数推移・求人出稿状況・ニュース／プレスリリース配信・上場状況という5つの一次データから算出しており、「どの企業が今動いているか」をアプローチ順の判断材料に使えます",
-    "url": "https://salesnow.jp/media/124/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "品番が手入力で揺れている、図面番号はあるが版がない、写真ファイル名から個体が追えない、測定値がPDFの画像にしかない、といった欠落はAI以前の課題です",
-    "url": "https://tomastc.com/blog/manufacturing-nonconforming-product-disposition-ai-thailand-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "文書名だけが似ていても、顧客、品番、適用開始条件が一致しない限り審議資料へ自動採用しません",
-    "url": "https://tomastc.com/blog/manufacturing-nonconforming-product-disposition-ai-thailand-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "This PDF file includes:",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "sciadv.abi8021_sm.pdf",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "(573.4KB, pdf)",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "A. McCallum, K. Bellare, F. Pereira, A conditional random field for discriminatively-trained finite-state string edit distance. arXiv:",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "PDF (193.1 KB)",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "資料の用途と限界を理解し、登記事項証明書など他の情報と組み合わせることが大切です",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "過去の一定期間で値動きが小さくても、企業の決算、政策変更、災害や地政学的な出来事などで急に価格が動く場合があります",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "計算には、データの散らばり具合を示す統計量である標準偏差がよく使われます",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば年率20％という表示は、一定の統計上の仮定を置いたときに、年間の収益率の標準的な振れ幅を表します",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "株式なら企業の業績見通しの変更、決算発表、新製品や規制に関するニュースなどが、売買の判断を変えるきっかけになります",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ただし、統計上のばらつきは上昇と下落の両方を含みます",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "標準偏差とは、データが平均値の周辺にどの程度散らばっているかを測る統計量です",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "決算や金融政策の発表などを控え、市場参加者が大きな値動きを警戒すると、オプションへの需要が高まり、IVが上昇することがあります",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "株式では、個別企業の業績や決算、製品発表、業界の見通しなどが価格変動に影響します",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "氏名や所属、雇用契約、勤怠、給与、評価、保有資格、研修履歴などを扱い、採用から入社、配置、育成、退職まで、従業員に関わるさまざまな場面で利用されます",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "従業員情報の管理を基礎として、労務手続きや勤怠、給与、人事評価、採用、分析などが組み合わされています",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "特化型は、労務手続き、人事評価、採用、勤怠など、特定の業務に重点を置くシステムです",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "分布の形が分析手法の前提に関わる場合は、ヒストグラムや統計的な確認を行い、目的に応じた方法を選びます",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2020年末から2025年末までなら5年ですが、2020年度と2025年度の決算値を比較するときは、各値がどの時点を表すかを確かめます",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "年度のラベルだけで機械的に判断せず、決算期、対象期間、データの基準日をそろえるのが基本です",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "完全一致方式を採用する場合は、事前の正規化処理が不可欠です",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "金融機関や大手企業など、判定の透明性が求められる組織で多く採用されています",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "SalesNowは独自のJCコードを基準に名寄せを行い、法人番号を公的キーとして紐づけて管理しているため、ユーザーのCRM/SFAデータに法人番号を自動付与することもできます",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "同社はSalesNowを導入し、独自のJCコードを基準とした照合ロジックを採用することで名寄せ率を以前の3倍まで引き上げました",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "☐ 採用するマッチングアルゴリズム（完全一致/あいまい一致/類似度スコアリング/ルールベース/AI）の組み合わせが決まっている",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "PDF (718.7 KB)",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900213/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "法人番号は国税庁長官が法人等（設立登記法人・国の機関・地方公共団体など）に対して1つ指定する13桁の識別番号であり、企業名や所在地が変更されても番号自体は変わりません",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "最新日付優先は更新日時が新しいレコードの値を採用する方式で、最新情報を維持したい項目（電話番号・住所など）に適しています",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "需要予測モデルの種類と選び方｜統計・機械学習の使い分けを解説",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "：統合後に、どのレコードの値を採用するかの取り決め",
-    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "代表レコードは、項目ごとに採用基準を決めます",
-    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "データクリーニングはデータクレンジングとほぼ同義で使われる場面が多く、機械学習や統計分析の前処理という文脈でより多く登場する言葉です",
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "完全一致を採用する場合は、前段のクレンジング精度が結果を左右します",
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "数万件を超えるデータでは、Python（pandas）やSQL、あるいは専用ツールの採用を検討すべきです",
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "金融機関や通信業、保険業界の大規模顧客マスタ整備で採用されるケースが目立ちます",
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "エンタープライズ領域での採用実績が豊富で、ガバナンス機能や権限管理も充実しています",
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "手順・やり方": [
+   {
+    "quote": "図1：画像だけでなく、境界や判定手順がラベルを決めます",
+    "url": "https://note.com/creater102/n/ndb8a06e06102",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ここでの参照基準は、手順書に従った人の判定です",
+    "url": "https://note.com/creater102/n/ndb8a06e06102",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "複数人が同じ答えでも、手順そのものが目的とずれていれば、そのずれは残ります",
+    "url": "https://note.com/creater102/n/ndb8a06e06102",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "食い違った画像と手順書を並べて、境界の解釈を確認します",
+    "url": "https://note.com/creater102/n/ndb8a06e06102",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "不一致例に加え、一致例からも一定の方法で選んで見直す余地を残します",
+    "url": "https://note.com/creater102/n/ndb8a06e06102",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "評価者間で数字の使い方をそろえる説明も必要です",
+    "url": "https://note.com/creater102/n/ndb8a06e06102",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "Excel pandas 取引先名の表記ゆれを一括名寄せ｜マスタ重複で月6件出ていた二重請求を0件にした3手順",
     "url": "https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B",
@@ -1354,531 +2068,315 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "失敗・落とし穴": [
+  "一次情報の探し方": [
    {
-    "quote": "顧客名表記揺れで機会を逃す組織：データ滞留を生む失敗の法則",
+    "quote": "参照基準とは、対象の状態を判定するために採用する基準です",
+    "url": "https://note.com/creater102/n/ndb8a06e06102",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "【公式】株式会社MichibikuGroup｜AI×採用で工数削減",
     "url": "https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "人事データの名寄せとは？同一人物を正しく判定・統合する手順と注意点 |人事管理システム業務効率化ナビ | saireco（サイレコ）人事管理システム",
+    "quote": "Combines profiling, cleansing, matching, deduplication and golden-record creation in a code-free workflow",
+    "url": "https://dataladder.com/best-entity-resolution-software/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "単純に「更新日が新しい値を残す」というルールでは、誤った情報を採用する可能性があります",
     "url": "https://saireco.jp/hr-system-nav/1758/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "人事データの名寄せとは？同一人物を正しく判定・統合する手順と注意点",
+    "quote": "正本や原資料を確認してから採用する値を決めます",
     "url": "https://saireco.jp/hr-system-nav/1758/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "本記事では、照合キーの決め方から候補抽出、判定、統合、検証までを、人事データ特有の注意点とともに解説します",
-    "url": "https://saireco.jp/hr-system-nav/1758/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "異動、再雇用、退職後の再利用に注意する",
-    "url": "https://saireco.jp/hr-system-nav/1758/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "変換ルールに誤りが見つかった場合に、元の情報へ戻って確認できます",
-    "url": "https://saireco.jp/hr-system-nav/1758/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "入力誤り、ID再利用、別人への誤登録を確認する",
-    "url": "https://saireco.jp/hr-system-nav/1758/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "誤統合と情報欠落を防ぐ5つの注意点",
-    "url": "https://saireco.jp/hr-system-nav/1758/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "氏名が異なる場合も、旧姓や入力誤りの可能性があるため、直ちに別人とは判断できません",
-    "url": "https://saireco.jp/hr-system-nav/1758/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "また、更新日時が新しくても、入力誤りや未承認の情報である可能性があります",
-    "url": "https://saireco.jp/hr-system-nav/1758/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "同姓同名や入力誤りの可能性もあるため、社員ID、入社日、過去の所属など、利用できる別の情報や原資料も確認します",
-    "url": "https://saireco.jp/hr-system-nav/1758/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "こうした誤りは、経営の信頼性にも関わる重大な問題です",
+    "quote": "統合後は、どのデータを採用したのか履歴を残し、検証可能な状態を維持することが重要です",
     "url": "https://data-viz-lab.com/name-collection",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "各ステップの作業内容と注意点を順に確認します",
+    "quote": "完全一致・部分一致・あいまい一致など、どの基準を採用するかを明確にし、データ特性に合った手法を選ぶことが精度向上につながります",
+    "url": "https://data-viz-lab.com/name-collection",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "需要予測モデルの種類と選び方｜統計・機械学習の使い分けを解説",
     "url": "https://geniee.co.jp/media/cdp/whatis-nameidentification/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "典型的な失敗パターンを把握した上で、継続的に機能させる仕組みをセットで設計することが重要です",
-    "url": "https://geniee.co.jp/media/cdp/whatis-nameidentification/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "名寄せの失敗は、大きく4つのパターンに集約されます",
-    "url": "https://geniee.co.jp/media/cdp/whatis-nameidentification/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "需要予測AIとは？仕組み・導入メリット・失敗しない5ステップを解説",
-    "url": "https://geniee.co.jp/media/cdp/whatis-nameidentification/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ここを混同したまま着手すると順序を誤り、どれだけ手を動かしても精度が上がりません",
+    "quote": "公的な法人番号は「法人」に対して付与される番号のため、法人格を持たない事業体や、同一法人内の部署・拠点単位までは区別できません",
     "url": "https://salesnow.jp/media/124/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "顧客データ統合とは？進め方5ステップ・ツール比較・失敗例まで解説",
+    "quote": "SalesNowはこの粒度差を埋めるためにJCコードを採用しています",
     "url": "https://salesnow.jp/media/124/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "多くの場合、それは「データが汚いから」ではなく「汚いデータのせいで判断を誤った」という具体的な失敗体験です",
+    "quote": "：登記された法人に幅広く付与されており、BtoB領域の対象を広くカバーする",
     "url": "https://salesnow.jp/media/124/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "どのキーも万能ではないため、注意点とセットで理解しておくことが重要です",
+    "quote": "会社情報の更新・従業員数推移・求人出稿状況・ニュース／プレスリリース配信・上場状況という5つの一次データから算出しており、「どの企業が今動いているか」をアプローチ順の判断材料に使えます",
     "url": "https://salesnow.jp/media/124/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "なお、企業データベースに接続していない生成AI単体にCSVを貼り付けて名寄せさせると、表記の似た別社を統合するといった誤りが起こります",
-    "url": "https://salesnow.jp/media/124/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "RFPには、案件ID、品番、ロット・シリアル、数量、保留理由、処置コード、承認状態、再検査結果、解除時刻について「どこが正本か」「誰が更新できるか」「どこへ通知するか」「失敗時にどう再送するか」を表にします",
+    "quote": "品番が手入力で揺れている、図面番号はあるが版がない、写真ファイル名から個体が追えない、測定値がPDFの画像にしかない、といった欠落はAI以前の課題です",
     "url": "https://tomastc.com/blog/manufacturing-nonconforming-product-disposition-ai-thailand-2026/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "ERPへの解除通知だけ失敗した場合、品質側で解除が承認されていても出荷側は保留を維持し、再送または人手復旧を求めます",
+    "quote": "文書名だけが似ていても、顧客、品番、適用開始条件が一致しない限り審議資料へ自動採用しません",
     "url": "https://tomastc.com/blog/manufacturing-nonconforming-product-disposition-ai-thailand-2026/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "正常な記録だけでなく、仕様改訂直後、部分数量のみ保留、計測単位違い、再検査の失敗、顧客承認が必要な特採、原本欠落、同一ロットの複数案件を含めます",
-    "url": "https://tomastc.com/blog/manufacturing-nonconforming-product-disposition-ai-thailand-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "情報システム担当者は連携失敗の検知と復旧を受け持ちますが、品質上の保留を勝手に解除する権限は持ちません",
-    "url": "https://tomastc.com/blog/manufacturing-nonconforming-product-disposition-ai-thailand-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "), the use of a uniform prior on the set of links or nonlinks, in practice, leads to one having a biased estimation of the sample. This, in turn, led to the development of subjective priors on the linkage structure, which have appeared in (",
+    "quote": "This PDF file includes:",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "Big data, selection bias, and the statistical patterns of mortality in conflict. SAIS Rev. Int. Aff.",
+    "quote": "sciadv.abi8021_sm.pdf",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "Seeing the non-stars: (Some) sources of bias in past disambiguation approaches and a new public tool leveraging labeled records. Res. Policy",
+    "quote": "(573.4KB, pdf)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "Size-biased sampling of Poisson point processes and excursions. Probability Theory Related Fields",
+    "quote": "A. McCallum, K. Bellare, F. Pereira, A conditional random field for discriminatively-trained finite-state string edit distance. arXiv:",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "データクレンジングとの違いや、よくある失敗例も交えて紹介します",
-    "url": "https://sharebook.mybridge.com/blog/article13",
+    "quote": "PDF (193.1 KB)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-11-07"
    },
    {
-    "quote": "とくに注意したいのが、顧客の信頼を損なうミスです",
-    "url": "https://sharebook.mybridge.com/blog/article13",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "4. 名寄せの対象となる顧客情報と注意点",
-    "url": "https://sharebook.mybridge.com/blog/article13",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "一意性が高く精度を上げやすいが、ハイフンや国番号、部署ごとの代表番号に注意",
-    "url": "https://sharebook.mybridge.com/blog/article13",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "5. 失敗しない名寄せの進め方",
-    "url": "https://sharebook.mybridge.com/blog/article13",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "9. 名寄せでよくある失敗例",
-    "url": "https://sharebook.mybridge.com/blog/article13",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "大量の名刺を一括処理するコツと注意点も紹介",
-    "url": "https://sharebook.mybridge.com/blog/article13",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "エクセルでの名刺管理の手順や必要な項目、名刺画像の取込方、楽な入力法といった具体的な方法から、注意すべきポイントなどを解説しています",
-    "url": "https://sharebook.mybridge.com/blog/article13",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "しかもジャッジを候補モデル自身にすると、自分の出力を高く付ける self-enhancement bias（MT-Bench で報告された傾向）が入る",
-    "url": "https://note.com/zephel01/n/n42f04bb3e886",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "どの採点器も最後は「成功か失敗か、品質0〜100」という同じ形に正規化して返す",
-    "url": "https://note.com/zephel01/n/n42f04bb3e886",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ほとんどの入力を人手確認へ回せば、自動確定した結果の誤りは減らしやすくなります",
-    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "人手に戻る件数と、自動処理に混ざる誤りを、一つの数字で表そうとしないための2軸です",
-    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "この条件で自動確定した1,363件では、誤りが観測されませんでした",
-    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "DBに存在しない企業を混ぜる評価では、同じ集計式をそのまま使えない点にも注意が必要です",
-    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "この合成セットでのconfident判定の誤り",
-    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "このセットでは、0.70の点でも誤りが観測されていないからです",
-    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "【基礎から実務まで】名寄せとは？意味・進め方・注意点をわかりやすく解説｜グロービス経営大学院 ナノ単科",
+    "quote": "資料の用途と限界を理解し、登記事項証明書など他の情報と組み合わせることが大切です",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "【基礎から実務まで】名寄せとは？意味・進め方・注意点をわかりやすく解説",
+    "quote": "過去の一定期間で値動きが小さくても、企業の決算、政策変更、災害や地政学的な出来事などで急に価格が動く場合があります",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "寮や集合住宅、事業所なども同じ住所を共有するため、住所の一致だけで世帯を判断すると誤りが生じます",
+    "quote": "計算には、データの散らばり具合を示す統計量である標準偏差がよく使われます",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "データクレンジングとは、データの誤りや欠損、表記のばらつきなどを確認し、決めた基準に沿って修正・整理する作業です",
+    "quote": "例えば年率20％という表示は、一定の統計上の仮定を置いたときに、年間の収益率の標準的な振れ幅を表します",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "小さな範囲で試行し、結果を業務担当者が確認してから全体に適用すると、影響の大きい誤りを抑えられます",
+    "quote": "株式なら企業の業績見通しの変更、決算発表、新製品や規制に関するニュースなどが、売買の判断を変えるきっかけになります",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "どの程度の誤りを許容できるかは業務によって異なるため、試行結果を確認しながら調整します",
+    "quote": "ただし、統計上のばらつきは上昇と下落の両方を含みます",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "統合後は、無作為に選んだ記録や誤りが起きやすいパターンを確認し、誤統合と見落としの両方を検証します",
+    "quote": "標準偏差とは、データが平均値の周辺にどの程度散らばっているかを測る統計量です",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "顧客情報を修正する担当者、統合を承認する責任者、誤りが見つかった場合の戻し方を決めておくと、継続運用が安定します",
+    "quote": "決算や金融政策の発表などを控え、市場参加者が大きな値動きを警戒すると、オプションへの需要が高まり、IVが上昇することがあります",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "ただし、名寄せだけでデータが正確になるわけではなく、欠損や入力誤り、集計条件も別途確認する必要があります",
+    "quote": "株式では、個別企業の業績や決算、製品発表、業界の見通しなどが価格変動に影響します",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "名寄せで注意すべきなのは、別の対象を一つにまとめる誤統合です",
+    "quote": "氏名や所属、雇用契約、勤怠、給与、評価、保有資格、研修履歴などを扱い、採用から入社、配置、育成、退職まで、従業員に関わるさまざまな場面で利用されます",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "どちらの誤りが業務に大きな影響を及ぼすのかを検討し、用途に応じた判定基準を設ける必要があります",
+    "quote": "従業員情報の管理を基礎として、労務手続きや勤怠、給与、人事評価、採用、分析などが組み合わされています",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "どのシステムから取得した値か、いつ更新されたか、どのルールで統合したかを追えるようにしておけば、誤りを発見した際に原因を調べやすくなります",
+    "quote": "特化型は、労務手続き、人事評価、採用、勤怠など、特定の業務に重点を置くシステムです",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "入力欄の形式をそろえる、必須項目を適切に設定する、選択肢を用意する、既存顧客の候補を表示するといった工夫で、登録時の誤りや重複を抑えやすくなります",
+    "quote": "分布の形が分析手法の前提に関わる場合は、ヒストグラムや統計的な確認を行い、目的に応じた方法を選びます",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "ただし、実際の作業では、照合候補を確認した結果、新たな表記差や誤りが分かり、再度クレンジングが必要になることもあります",
+    "quote": "2020年末から2025年末までなら5年ですが、2020年度と2025年度の決算値を比較するときは、各値がどの時点を表すかを確かめます",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "【基礎から解説】ボラティリティの意味とは？リスクとの関係や活用方法、注意点",
+    "quote": "年度のラベルだけで機械的に判断せず、決算期、対象期間、データの基準日をそろえるのが基本です",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "ただし、十分な学習データ（一般的に数千件以上の正解ペア）が必要であり、導入初期のコストが高い点に注意が必要です",
+    "quote": "完全一致方式を採用する場合は、事前の正規化処理が不可欠です",
     "url": "https://salesnow.jp/media/125/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "本記事では、名寄せロジックの基本構造から、企業・個人・ECデータ別のキー設計、アルゴリズムの選び方、Excelや専用ツールを使った実装手順、そして運用でよく起きる失敗とその回避策まで、実務に直結する内容を順に整理しています",
+    "quote": "金融機関や大手企業など、判定の透明性が求められる組織で多く採用されています",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "SalesNowは独自のJCコードを基準に名寄せを行い、法人番号を公的キーとして紐づけて管理しているため、ユーザーのCRM/SFAデータに法人番号を自動付与することもできます",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "同社はSalesNowを導入し、独自のJCコードを基準とした照合ロジックを採用することで名寄せ率を以前の3倍まで引き上げました",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "☐ 採用するマッチングアルゴリズム（完全一致/あいまい一致/類似度スコアリング/ルールベース/AI）の組み合わせが決まっている",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "PDF (718.7 KB)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900213/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "法人番号は国税庁長官が法人等（設立登記法人・国の機関・地方公共団体など）に対して1つ指定する13桁の識別番号であり、企業名や所在地が変更されても番号自体は変わりません",
     "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "名寄せの実装経験がある担当者でも、同じ失敗パターンに繰り返し陥ることがあります",
+    "quote": "最新日付優先は更新日時が新しいレコードの値を採用する方式で、最新情報を維持したい項目（電話番号・住所など）に適しています",
     "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "ここでは代表的な4つの失敗パターンを、発生原因・影響・回避策のセットで整理します",
+    "quote": "需要予測モデルの種類と選び方｜統計・機械学習の使い分けを解説",
     "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "失敗1：クレンジング不足のままマッチングを実行し精度が出ない",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "失敗2：キー設定が甘く誤統合（false positive）が発生する",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "失敗3：個人情報の誤統合によるプライバシーリスク",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "失敗4：一度きりの名寄せで終わり新規データの重複が再発する",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "この記事では、名寄せロジックを構成するキー・判定ルール・アルゴリズムの3要素から始まり、データ種別ごとのキー設計、アルゴリズムの選び方、4ステップの実装手順、そして運用でよく起きる失敗パターンまでを整理しました",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "需要予測AIとは？仕組み・導入メリット・失敗しない5ステップを解説",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "機能に加えて、ファイルの欠損・重複、APIのタイムアウト、再取り込み、途中失敗からの再開も試します",
+    "quote": "：統合後に、どのレコードの値を採用するかの取り決め",
     "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "：良かった例だけでなく、失敗例や未判定例を示せる会社は、実運用の課題を説明しやすい傾向があります",
+    "quote": "代表レコードは、項目ごとに採用基準を決めます",
     "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "名寄せ・データクレンジングのやり方完全ガイド｜手順5ステップと失敗しないための実務ポイント - DATA VIZ LAB｜データビズラボ",
+    "quote": "データクリーニングはデータクレンジングとほぼ同義で使われる場面が多く、機械学習や統計分析の前処理という文脈でより多く登場する言葉です",
     "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "名寄せ・データクレンジングのやり方完全ガイド｜手順5ステップと失敗しないための実務ポイント",
+    "quote": "完全一致を採用する場合は、前段のクレンジング精度が結果を左右します",
     "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "本記事では、名寄せとデータクレンジングの違いから実務で使える5ステップの進め方、マッチング精度を高める判定方法、よくある失敗パターンと回避策まで、現場担当者が明日から動けるレベルで具体的に解説しています",
+    "quote": "数万件を超えるデータでは、Python（pandas）やSQL、あるいは専用ツールの採用を検討すべきです",
     "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "データドリブン経営やDX推進の土台となるデータ品質を短期間で底上げしたい方は、ぜひ本記事の手順と失敗回避のポイントを自社プロジェクトに取り入れてみてください",
+    "quote": "金融機関や通信業、保険業界の大規模顧客マスタ整備で採用されるケースが目立ちます",
     "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "名寄せ・データクレンジングでよくある失敗パターンと回避策",
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "失敗1：ルールを決めずに作業を始めてしまう",
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "失敗2：Excelだけで処理しようとして精度が出ない",
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "失敗3：一度きりの実施で運用フローを設計していない",
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "失敗4：過剰統合・誤統合による別人データのマージ",
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "失敗5：現場担当者を巻き込まずに進めて活用されない",
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "こうした辞書は、一度作って終わりではなく、新しいパターンが見つかるたびに追加・改訂していく運用が前提となる点に注意してください",
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "名寄せ・データクレンジングプロジェクトには、業界や企業規模を問わず繰り返し発生する失敗パターンがあります",
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ここでは代表的な5つの失敗例と、それぞれの回避策を整理し、自社プロジェクトで同じ轍を踏まないためのチェックリストとして活用できる形にまとめます",
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "最も多い失敗は、クレンジングルールや名寄せの判定基準を決めずに、手を動かし始めてしまうパターンです",
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ただし導入コストと運用負荷が高く、専任エンジニアが必要なケースが多いため、中小企業にとってはオーバースペックになりやすい点に注意が必要です",
+    "quote": "エンタープライズ領域での採用実績が豊富で、ガバナンス機能や権限管理も充実しています",
     "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
     "pass": 3,
     "first_seen": "2026-11-05"
    }
   ],
   "突き合わせ・推定": [
+   {
+    "quote": "不一致の内容や目的によって、許容できる食い違いは違います",
+    "url": "https://note.com/creater102/n/ndb8a06e06102",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "犯罪による個人情報漏洩も起きるなか、なぜ企業の負担軽減を求めるのか――2026年改正個人情報保護法と経団連の提言を検証する",
     "url": "https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B",
@@ -2738,6 +3236,562 @@
     "first_seen": "2026-11-05"
    }
   ],
+  "検索結果の抜粋": [
+   {
+    "quote": "「名寄せ」って何？具体例と作業のポイント（特許情報分析）正解ラベルは誰が決める？参照基準とアノテーション品質を小さな実験...図面AIの精度はどう確かめる？正解例・見逃し・誤検出で評価する方法...取引先の登録審査に月11.3時間？名寄せをAIに任せる6ステップ｜マナ・...「この2件、同じ人ですよね？」——コードに“同じ”を判定させるときの8... — 検索結果を、単純に（データベースに収録された名義通りに）集計したのが、下記の「名寄せ前」リストです。左側「出願人」欄を見ると「あれ？今は存在しない会社名が多いよね。」と気付かれた方も多いと思います。 鉄鋼業界は2002年に川崎製鉄とNKKが経営統合 2012年に新日鉄と住金が合併していて、他に社名変更などもありました。 上記「名寄せ前」の表の中から、主な関係図を抜粋すると ざっくりで下記のようになります。 この関係図を踏まえて、黄色い系列",
+    "url": "https://note.com/sakaimisato/n/nf27719c00e5e",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "Bを真実と決めていないため、食い違う欄をそのままAの「誤り」とは呼べません",
+    "url": "https://note.com/creater102/n/ndb8a06e06102",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "さらに、正解の状態が同じなら、二人の誤りは独立に起こるものとします",
+    "url": "https://note.com/creater102/n/ndb8a06e06102",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "実データでは誤りが独立とは限りませんし、陽性割合を変えると難しさも変わるかもしれません",
+    "url": "https://note.com/creater102/n/ndb8a06e06102",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「低い自信だけ再確認する」と決めると、自信を持った共通の誤りを拾えません",
+    "url": "https://note.com/creater102/n/ndb8a06e06102",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "顧客名表記揺れで機会を逃す組織：データ滞留を生む失敗の法則",
+    "url": "https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "人事データの名寄せとは？同一人物を正しく判定・統合する手順と注意点 |人事管理システム業務効率化ナビ | saireco（サイレコ）人事管理システム",
+    "url": "https://saireco.jp/hr-system-nav/1758/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "人事データの名寄せとは？同一人物を正しく判定・統合する手順と注意点",
+    "url": "https://saireco.jp/hr-system-nav/1758/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "本記事では、照合キーの決め方から候補抽出、判定、統合、検証までを、人事データ特有の注意点とともに解説します",
+    "url": "https://saireco.jp/hr-system-nav/1758/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "異動、再雇用、退職後の再利用に注意する",
+    "url": "https://saireco.jp/hr-system-nav/1758/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "変換ルールに誤りが見つかった場合に、元の情報へ戻って確認できます",
+    "url": "https://saireco.jp/hr-system-nav/1758/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "入力誤り、ID再利用、別人への誤登録を確認する",
+    "url": "https://saireco.jp/hr-system-nav/1758/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "誤統合と情報欠落を防ぐ5つの注意点",
+    "url": "https://saireco.jp/hr-system-nav/1758/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "氏名が異なる場合も、旧姓や入力誤りの可能性があるため、直ちに別人とは判断できません",
+    "url": "https://saireco.jp/hr-system-nav/1758/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "また、更新日時が新しくても、入力誤りや未承認の情報である可能性があります",
+    "url": "https://saireco.jp/hr-system-nav/1758/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "同姓同名や入力誤りの可能性もあるため、社員ID、入社日、過去の所属など、利用できる別の情報や原資料も確認します",
+    "url": "https://saireco.jp/hr-system-nav/1758/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "こうした誤りは、経営の信頼性にも関わる重大な問題です",
+    "url": "https://data-viz-lab.com/name-collection",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "各ステップの作業内容と注意点を順に確認します",
+    "url": "https://geniee.co.jp/media/cdp/whatis-nameidentification/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "典型的な失敗パターンを把握した上で、継続的に機能させる仕組みをセットで設計することが重要です",
+    "url": "https://geniee.co.jp/media/cdp/whatis-nameidentification/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "名寄せの失敗は、大きく4つのパターンに集約されます",
+    "url": "https://geniee.co.jp/media/cdp/whatis-nameidentification/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "需要予測AIとは？仕組み・導入メリット・失敗しない5ステップを解説",
+    "url": "https://geniee.co.jp/media/cdp/whatis-nameidentification/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ここを混同したまま着手すると順序を誤り、どれだけ手を動かしても精度が上がりません",
+    "url": "https://salesnow.jp/media/124/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "顧客データ統合とは？進め方5ステップ・ツール比較・失敗例まで解説",
+    "url": "https://salesnow.jp/media/124/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "多くの場合、それは「データが汚いから」ではなく「汚いデータのせいで判断を誤った」という具体的な失敗体験です",
+    "url": "https://salesnow.jp/media/124/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "どのキーも万能ではないため、注意点とセットで理解しておくことが重要です",
+    "url": "https://salesnow.jp/media/124/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "なお、企業データベースに接続していない生成AI単体にCSVを貼り付けて名寄せさせると、表記の似た別社を統合するといった誤りが起こります",
+    "url": "https://salesnow.jp/media/124/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "RFPには、案件ID、品番、ロット・シリアル、数量、保留理由、処置コード、承認状態、再検査結果、解除時刻について「どこが正本か」「誰が更新できるか」「どこへ通知するか」「失敗時にどう再送するか」を表にします",
+    "url": "https://tomastc.com/blog/manufacturing-nonconforming-product-disposition-ai-thailand-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ERPへの解除通知だけ失敗した場合、品質側で解除が承認されていても出荷側は保留を維持し、再送または人手復旧を求めます",
+    "url": "https://tomastc.com/blog/manufacturing-nonconforming-product-disposition-ai-thailand-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "正常な記録だけでなく、仕様改訂直後、部分数量のみ保留、計測単位違い、再検査の失敗、顧客承認が必要な特採、原本欠落、同一ロットの複数案件を含めます",
+    "url": "https://tomastc.com/blog/manufacturing-nonconforming-product-disposition-ai-thailand-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "情報システム担当者は連携失敗の検知と復旧を受け持ちますが、品質上の保留を勝手に解除する権限は持ちません",
+    "url": "https://tomastc.com/blog/manufacturing-nonconforming-product-disposition-ai-thailand-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "), the use of a uniform prior on the set of links or nonlinks, in practice, leads to one having a biased estimation of the sample. This, in turn, led to the development of subjective priors on the linkage structure, which have appeared in (",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Big data, selection bias, and the statistical patterns of mortality in conflict. SAIS Rev. Int. Aff.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Seeing the non-stars: (Some) sources of bias in past disambiguation approaches and a new public tool leveraging labeled records. Res. Policy",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Size-biased sampling of Poisson point processes and excursions. Probability Theory Related Fields",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "データクレンジングとの違いや、よくある失敗例も交えて紹介します",
+    "url": "https://sharebook.mybridge.com/blog/article13",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "とくに注意したいのが、顧客の信頼を損なうミスです",
+    "url": "https://sharebook.mybridge.com/blog/article13",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "4. 名寄せの対象となる顧客情報と注意点",
+    "url": "https://sharebook.mybridge.com/blog/article13",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "一意性が高く精度を上げやすいが、ハイフンや国番号、部署ごとの代表番号に注意",
+    "url": "https://sharebook.mybridge.com/blog/article13",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "5. 失敗しない名寄せの進め方",
+    "url": "https://sharebook.mybridge.com/blog/article13",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "9. 名寄せでよくある失敗例",
+    "url": "https://sharebook.mybridge.com/blog/article13",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "大量の名刺を一括処理するコツと注意点も紹介",
+    "url": "https://sharebook.mybridge.com/blog/article13",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "エクセルでの名刺管理の手順や必要な項目、名刺画像の取込方、楽な入力法といった具体的な方法から、注意すべきポイントなどを解説しています",
+    "url": "https://sharebook.mybridge.com/blog/article13",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "しかもジャッジを候補モデル自身にすると、自分の出力を高く付ける self-enhancement bias（MT-Bench で報告された傾向）が入る",
+    "url": "https://note.com/zephel01/n/n42f04bb3e886",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "どの採点器も最後は「成功か失敗か、品質0〜100」という同じ形に正規化して返す",
+    "url": "https://note.com/zephel01/n/n42f04bb3e886",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ほとんどの入力を人手確認へ回せば、自動確定した結果の誤りは減らしやすくなります",
+    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "人手に戻る件数と、自動処理に混ざる誤りを、一つの数字で表そうとしないための2軸です",
+    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "この条件で自動確定した1,363件では、誤りが観測されませんでした",
+    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "DBに存在しない企業を混ぜる評価では、同じ集計式をそのまま使えない点にも注意が必要です",
+    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "この合成セットでのconfident判定の誤り",
+    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "このセットでは、0.70の点でも誤りが観測されていないからです",
+    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "【基礎から実務まで】名寄せとは？意味・進め方・注意点をわかりやすく解説｜グロービス経営大学院 ナノ単科",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "【基礎から実務まで】名寄せとは？意味・進め方・注意点をわかりやすく解説",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "寮や集合住宅、事業所なども同じ住所を共有するため、住所の一致だけで世帯を判断すると誤りが生じます",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "データクレンジングとは、データの誤りや欠損、表記のばらつきなどを確認し、決めた基準に沿って修正・整理する作業です",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "小さな範囲で試行し、結果を業務担当者が確認してから全体に適用すると、影響の大きい誤りを抑えられます",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "どの程度の誤りを許容できるかは業務によって異なるため、試行結果を確認しながら調整します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "統合後は、無作為に選んだ記録や誤りが起きやすいパターンを確認し、誤統合と見落としの両方を検証します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "顧客情報を修正する担当者、統合を承認する責任者、誤りが見つかった場合の戻し方を決めておくと、継続運用が安定します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ただし、名寄せだけでデータが正確になるわけではなく、欠損や入力誤り、集計条件も別途確認する必要があります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "名寄せで注意すべきなのは、別の対象を一つにまとめる誤統合です",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "どちらの誤りが業務に大きな影響を及ぼすのかを検討し、用途に応じた判定基準を設ける必要があります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "どのシステムから取得した値か、いつ更新されたか、どのルールで統合したかを追えるようにしておけば、誤りを発見した際に原因を調べやすくなります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "入力欄の形式をそろえる、必須項目を適切に設定する、選択肢を用意する、既存顧客の候補を表示するといった工夫で、登録時の誤りや重複を抑えやすくなります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ただし、実際の作業では、照合候補を確認した結果、新たな表記差や誤りが分かり、再度クレンジングが必要になることもあります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "【基礎から解説】ボラティリティの意味とは？リスクとの関係や活用方法、注意点",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ただし、十分な学習データ（一般的に数千件以上の正解ペア）が必要であり、導入初期のコストが高い点に注意が必要です",
+    "url": "https://salesnow.jp/media/125/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "本記事では、名寄せロジックの基本構造から、企業・個人・ECデータ別のキー設計、アルゴリズムの選び方、Excelや専用ツールを使った実装手順、そして運用でよく起きる失敗とその回避策まで、実務に直結する内容を順に整理しています",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "名寄せの実装経験がある担当者でも、同じ失敗パターンに繰り返し陥ることがあります",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ここでは代表的な4つの失敗パターンを、発生原因・影響・回避策のセットで整理します",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "失敗1：クレンジング不足のままマッチングを実行し精度が出ない",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "失敗2：キー設定が甘く誤統合（false positive）が発生する",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "失敗3：個人情報の誤統合によるプライバシーリスク",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "失敗4：一度きりの名寄せで終わり新規データの重複が再発する",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "この記事では、名寄せロジックを構成するキー・判定ルール・アルゴリズムの3要素から始まり、データ種別ごとのキー設計、アルゴリズムの選び方、4ステップの実装手順、そして運用でよく起きる失敗パターンまでを整理しました",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "需要予測AIとは？仕組み・導入メリット・失敗しない5ステップを解説",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "機能に加えて、ファイルの欠損・重複、APIのタイムアウト、再取り込み、途中失敗からの再開も試します",
+    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "：良かった例だけでなく、失敗例や未判定例を示せる会社は、実運用の課題を説明しやすい傾向があります",
+    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "名寄せ・データクレンジングのやり方完全ガイド｜手順5ステップと失敗しないための実務ポイント - DATA VIZ LAB｜データビズラボ",
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "名寄せ・データクレンジングのやり方完全ガイド｜手順5ステップと失敗しないための実務ポイント",
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "本記事では、名寄せとデータクレンジングの違いから実務で使える5ステップの進め方、マッチング精度を高める判定方法、よくある失敗パターンと回避策まで、現場担当者が明日から動けるレベルで具体的に解説しています",
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "データドリブン経営やDX推進の土台となるデータ品質を短期間で底上げしたい方は、ぜひ本記事の手順と失敗回避のポイントを自社プロジェクトに取り入れてみてください",
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "名寄せ・データクレンジングでよくある失敗パターンと回避策",
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "失敗1：ルールを決めずに作業を始めてしまう",
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "失敗2：Excelだけで処理しようとして精度が出ない",
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "失敗3：一度きりの実施で運用フローを設計していない",
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "失敗4：過剰統合・誤統合による別人データのマージ",
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "失敗5：現場担当者を巻き込まずに進めて活用されない",
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "こうした辞書は、一度作って終わりではなく、新しいパターンが見つかるたびに追加・改訂していく運用が前提となる点に注意してください",
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "名寄せ・データクレンジングプロジェクトには、業界や企業規模を問わず繰り返し発生する失敗パターンがあります",
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ここでは代表的な5つの失敗例と、それぞれの回避策を整理し、自社プロジェクトで同じ轍を踏まないためのチェックリストとして活用できる形にまとめます",
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "最も多い失敗は、クレンジングルールや名寄せの判定基準を決めずに、手を動かし始めてしまうパターンです",
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ただし導入コストと運用負荷が高く、専任エンジニアが必要なケースが多いため、中小企業にとってはオーバースペックになりやすい点に注意が必要です",
+    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "SNS・note（LinkedIn・検索結果の抜粋）": [
    {
     "quote": "Yasuyuki Takahashiさんの投稿 **データラベリング（Data Labelling）**とは、 未整理・未分類のデータに「正解となるラベル」を付与する作業のことです。 教師あり学習（Supervised Learning）では、 入力データ（特徴量）＋正解ラベル のセットを使ってモデルを学習させます。",
@@ -2751,1001 +3805,18 @@
     "pass": 3,
     "first_seen": "2026-11-05"
    }
-  ],
-  "実例": [
-   {
-    "quote": "安いAIに任せて、迷ったときだけ高いAIに回すと、本当に安くなる？｜Hightouchが報告した名寄せ監査の結果と、業務に当てはめる前に見ておく点",
-    "url": "https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Best Entity Resolution Tools by Use Case",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "combine entity resolution with graph analytics, relationship discovery and case investigation. These platforms are commonly evaluated for fraud, financial crime,",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Official documentation, published benchmarks, customer case studies and third-party reviews",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Implementation demands, ecosystem dependencies and use cases for which the product may not be appropriate",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": ", data quality and MDM platforms by intended use case, matching approach, deployment model, technical requirements, public evidence and limitations. The tools are not ranked as universally best because suitability depends on the organization’s data, infrastructure and intended outcome.",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Large financial institutions, government agencies and investigative teams that need to resolve entities and analyze networks for fraud, AML, KYC and other risk-related use cases.",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Quantexa publishes platform documentation, solution descriptions, customer case studies and guidance for monitoring and tuning entity-resolution quality. Performance and outcome figures presented by the company should still be treated as vendor-reported unless supported by an independently documented evaluation.",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Rule-based results identify the rule that generated a match, while ML workflows return group-level—and in some cases record-level—confidence information. AWS Entity Resolution does not provide a complete data-steward review and survivorship workflow, so uncertain matches may need to be reviewed in another application.",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Zingg requires data engineering skills to configure schemas, prepare labeled examples, operate Spark jobs, integrate sources and manage outputs. Python APIs are available, but Python workflows still execute through Spark and the Zingg runtime.",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Compare the best-fit use case, deployment model, and technical requirements of eight entity resolution and MDM platforms.",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Comparison of eight entity resolution software tools by best-fit use case, deployment model, and whether coding is required.",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Product documentation, tuning guidance and customer case studies",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "The best entity resolution software depends on the use case. DataMatch Enterprise is a strong fit for code-free data quality and matching; Senzing for embedded real-time resolution; Quantexa for fraud and AML analysis; Informatica and Reltio for enterprise MDM; Tamr for ML-assisted mastering; AWS Entity Resolution for AWS workflows; and Zingg for open-source Spark implementations.",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "No. Entity resolution can use deterministic rules, exact matching, fuzzy comparisons, probabilistic methods, machine learning or a combination of techniques. Machine learning can reduce manual rule creation in some cases, but it may introduce requirements for training data, feedback, monitoring and model explainability.",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "例えば、人事システムの「社員ID：00125」と、勤怠システムの「社員番号：125」が同じ人を指す場合、両方のIDを対応付ける必要があります",
-    "url": "https://saireco.jp/hr-system-nav/1758/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "照合した結果、同じ人物だと確認できてから、対応付けや統合方法を決めます",
-    "url": "https://saireco.jp/hr-system-nav/1758/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "例えば、過去の所属と現在の所属は、同じ人にひも付く別の履歴として残す必要があります",
-    "url": "https://saireco.jp/hr-system-nav/1758/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "例えば、所属は発令記録、住所は承認済みの変更申請、雇用区分は雇用契約に基づいて確認するといったルールです",
-    "url": "https://saireco.jp/hr-system-nav/1758/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "例えば、人物を継続して識別するIDと、入社から退職までの雇用期間を識別するIDを分ける方法があります",
-    "url": "https://saireco.jp/hr-system-nav/1758/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "例えば、次のように段階を分けます",
-    "url": "https://saireco.jp/hr-system-nav/1758/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "確認結果は、次のような項目とともに記録します",
-    "url": "https://saireco.jp/hr-system-nav/1758/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "6. 件数・履歴・業務結果を検証する",
-    "url": "https://saireco.jp/hr-system-nav/1758/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "データの形式、人物の対応関係、業務で使用した結果を確認します",
-    "url": "https://saireco.jp/hr-system-nav/1758/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "例えば、人事管理システムへの移行が目的なら、名寄せ後のデータを小範囲で取り込み、従業員数、所属、履歴、関連情報とのひも付きを確認します",
-    "url": "https://saireco.jp/hr-system-nav/1758/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "全件処理は、試行結果に問題がないことを確認してから実施します",
-    "url": "https://saireco.jp/hr-system-nav/1758/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "5. 名寄せ結果を他システムへ反映したか確認する",
-    "url": "https://saireco.jp/hr-system-nav/1758/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "どのシステムを正本とするか、名寄せ結果をどの方向へ反映するか、過去データをどう扱うかを決めます",
-    "url": "https://saireco.jp/hr-system-nav/1758/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "統合前後の人数・行数、履歴、集計結果を検証し、判定根拠とIDの対応関係を記録することが重要です",
-    "url": "https://saireco.jp/hr-system-nav/1758/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "3分でわかる！サイレコの機能特徴と活用事例資料をご提供しています",
-    "url": "https://saireco.jp/hr-system-nav/1758/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "In this section, we review two case studies in human rights statistics.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "One case study that has been of interest is the ongoing Syrian conflict. To our knowledge, the Human Rights Data Analysis Group (HRDAG) provided the first published work in this domain (",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Another application that has been recently used in science has been voter registration databases, which are publicly available (and often online) in the United States. For example, the North Carolina State Board of Elections (NCSBE) publicly posts its voter registration database (",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "for examples of public records from this dataset. The process through which voter registration records are matched with other official records can have a profound influence on one’s ability to vote. Georgia’s controversial “exact match” law (",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Table 1. Example of public NCSBE records retrieved from for the county of Durham in North Carolina and corresponding to unique voter registration numbers.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Remark: While our motivating examples have highlighted individuals, we would like to note that entity resolution can apply to businesses and objects.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "). While being application specific, these evaluations showcase the potential of probabilistic approaches when linking noisy data, both accounting for uncertainty and providing good performance.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "provides an example of attribute information from compared marriage and birth records from the original (",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Table 2. Example of attribute information from marriage and birth records.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "The Fellegi-Sunter framework relies on crucial simplifying assumptions. The first assumption is that comparison vectors between the record pairs should be independent from one another. This is usually not satisfied in practice. For example, when Newcombe",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": ") in the special case of bipartite record linkage. The authors assumed a prior on the “matching pairs,” a prior on the “matching configuration matrix,” and a Dirichlet prior on the",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": ") apply their proposed methodology with deterministic blocking rules to the case study on human rights in El Salvador. In addition to proposing new methodology, Sadinle (",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": ") used the unsupervised Fellegi-Sunter framework to obtain univariate matching weights for all record pairs, before using labeled examples to fit a mixture model to the matching weights. This allows the authors to calibrate the model and potentially select better thresholds. Third, self-learning algorithms generalize the semisupervised EM algorithm considered in (",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "顧客データの重複や不整合によって、営業の連携ミスや分析結果のゆがみが生まれてしまう――こうした課題を抱える企業は少なくありません",
-    "url": "https://data-viz-lab.com/name-collection",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "最新情報が反映されず分析結果が不正確になるリスク",
-    "url": "https://data-viz-lab.com/name-collection",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "企業では、顧客情報や取引先情報などをさまざまなシステムで管理しているケースが多く、同じ顧客が別のIDや表記で登録されていることがあります",
-    "url": "https://data-viz-lab.com/name-collection",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "BtoB企業では、同一グループ内の複数拠点が個別に管理されているケースが多く、企業単位での正確な名寄せが営業や分析の効率を左右します",
-    "url": "https://data-viz-lab.com/name-collection",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "結果として、営業担当が同じ顧客に重複してアプローチしたり、別の部署が異なる情報を基に対応したりといった混乱が起こります",
-    "url": "https://data-viz-lab.com/name-collection",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "たとえば、SFA上では最新の担当者情報に更新されているのに、請求システムでは古い担当者のままになっているようなケースです",
-    "url": "https://data-viz-lab.com/name-collection",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "結果として、請求書の誤送付や確認作業の手戻りが発生し、業務効率が大きく損なわれます",
-    "url": "https://data-viz-lab.com/name-collection",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "たとえば、「株式会社」と「(株)」を統一したり、「東京」と「TOKYO」のような表記の違いを修正したりするケースがあります",
-    "url": "https://data-viz-lab.com/name-collection",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "名寄せでは、顧客の住所や氏名などの個人情報を扱うケースが多く、適切なセキュリティ対策が求められます",
-    "url": "https://data-viz-lab.com/name-collection",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "さらに、名寄せの結果を検証し、どの部分で誤判定や漏れが起きたかを分析して改善を重ねることで、品質は徐々に向上します",
-    "url": "https://data-viz-lab.com/name-collection",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "機械的な判断では対応しきれない曖昧なデータや、特例的なケースが存在するため、人の目による最終確認が欠かせません",
-    "url": "https://data-viz-lab.com/name-collection",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "たとえば、AIが高確率で同一と判断しても、実際には異なる顧客だったというケースがあります",
-    "url": "https://data-viz-lab.com/name-collection",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "しかし、業務の仕組みやデータ管理の状況によっては、早急に取り組むべきケースがあります",
-    "url": "https://data-viz-lab.com/name-collection",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "長期間にわたってデータを蓄積している企業では、古い情報と最新の情報が混在しているケースが少なくありません",
-    "url": "https://data-viz-lab.com/name-collection",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "この状態で名寄せを行わずに分析やマーケティングを実施すると、実際の状況と乖離した結果が出てしまいます",
-    "url": "https://data-viz-lab.com/name-collection",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "システムをまたいで顧客の全体像を把握しようとしたとき、初めてその規模の大きさに直面するケースも珍しくありません",
-    "url": "https://geniee.co.jp/media/cdp/whatis-nameidentification/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "各部門がそれぞれの業務に最適化されたツールを選んだ結果として生まれる構造であり、意図的に重複させているわけではありません",
-    "url": "https://geniee.co.jp/media/cdp/whatis-nameidentification/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "営業担当者が別々に同じ顧客へ連絡してしまうケースは、顧客側から見ると「この会社は社内で情報共有ができていない」という印象を与えます",
-    "url": "https://geniee.co.jp/media/cdp/whatis-nameidentification/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "統合結果は目視確認のプロセスも設けておくと、誤統合の早期発見につながります",
-    "url": "https://geniee.co.jp/media/cdp/whatis-nameidentification/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "「名寄せをした」という事実で安心してしまい、その後の運用設計を怠るケースが多く見られます",
-    "url": "https://geniee.co.jp/media/cdp/whatis-nameidentification/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "食品のAI需要予測で食品ロス削減と欠品防止を両立する方法｜導入事例と5つの実践ポイント",
-    "url": "https://geniee.co.jp/media/cdp/whatis-nameidentification/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "SalesforceやHubSpotを導入している企業では、同一企業が複数レコードとして登録されるケースが頻繁に発生します",
-    "url": "https://salesnow.jp/media/124/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ステップ5：結果検証と継続的なメンテナンス",
-    "url": "https://salesnow.jp/media/124/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "たとえば、A列に企業名が入力されている場合、B列に「=COUNTIF(A:A,A2)」と入力し、結果が2以上のレコードを抽出します",
-    "url": "https://salesnow.jp/media/124/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "手順書が残っていても、判断基準は担当者の頭の中にしかないケースがほとんどです",
-    "url": "https://salesnow.jp/media/124/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "これが効くのは「@会社名.co.jp」のようなコーポレートメールでフォーム送信があったケースに限られます",
-    "url": "https://salesnow.jp/media/124/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "実際の問い合わせフォームでは、担当者個人のGmail・Yahooメール等での送信や、コーポレートメールでも会社レコードのドメイン情報が空の場合など、ドメインベースだけでは捌けないケースが大量に発生します",
-    "url": "https://salesnow.jp/media/124/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "複数候補・候補なしのケースを定期的に確認することで、マッピング条件の調整や個別対応の判断ができます",
-    "url": "https://salesnow.jp/media/124/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ルール定義や辞書整備を経ずに、日本語の依頼だけで統合結果が返ってくる形が現実になりました",
-    "url": "https://salesnow.jp/media/124/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "「以下の企業リストを、SalesNowの企業データを参照しながら名寄せしてください：①表記ゆれの正規化、②企業を一意に識別するコードでの重複統合、③統合結果と判断根拠（コード一致／所在地一致／代表者一致など）の出力",
-    "url": "https://salesnow.jp/media/124/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "5.6 マッチング結果を確認してデータを統合する",
-    "url": "https://sharebook.mybridge.com/blog/article13",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "統合結果を関係部門に共有し、実際の運用で不整合が生じていないかを確認することで、判定ルールが妥当だったかを最終的に見極められます",
-    "url": "https://sharebook.mybridge.com/blog/article13",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "判定方法は、値の突き合わせ方（完全一致・部分一致・あいまい一致）と、複数項目の結果をまとめる重み付け判定に分かれます",
-    "url": "https://sharebook.mybridge.com/blog/article13",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "営業・マーケティング・情報システムのいずれかが主導するケースが多いですが、部署をまたいでデータを使う以上、単独では判断基準がずれます",
-    "url": "https://sharebook.mybridge.com/blog/article13",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "もっともらしく誤った統合が行われるほか、行のズレによる誤統合の事例も報告されており、最終判断は必ず人が確認する運用が前提です",
-    "url": "https://sharebook.mybridge.com/blog/article13",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "自動確定できた割合と、自動確定した結果の正しさを分けて測ること",
-    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "公開している合成データ2,000件のベンチマークを使い、指標の分母、曖昧な入力の採点、測定結果の読み方を整理します",
-    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "正解を付けた評価データに適用して、結果を測る必要があります",
-    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ほとんどの入力を人手確認へ回せば、自動確定した結果の誤りは減らしやすくなります",
-    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "正解データを作るときには、入力だけでは一社に決められないケースも考える必要があります",
-    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "合成2,000件の測定結果を読む",
-    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ここからは、2026年7月20日付の結果JSONに記録された測定値です",
-    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "一方、公開している閾値カーブには、候補のスコアに別の閾値を当てた比較結果もあります",
-    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "これは候補のスコアを使った事後分析であり、本番の設定を変えて測り直した結果ではありません",
-    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "閾値を選ぶ材料にはなりますが、0.85が最適だと示した結果ではありません",
-    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "合成データで観測した結果を、そのまま顧客の取引先マスタや本番の全入力へ当てはめることはできません",
-    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "同じ判定ルールでも、入力の構成が違えば測定結果は変わります",
-    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "には、入力の生成器、検証用データ（fixture）、曖昧行のラベル、集計コード、測定結果があります",
-    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "API経由で照合結果まで測り直すには、同じfixtureを投入済みの検証APIとAPIキーが必要です",
-    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "本文の精度やカバレッジは7月20日付の保存結果、9月27日に確認したのは入力の再構築です",
-    "url": "https://zenn.dev/takuma_kanazawa/articles/9da6868bb2dd96",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "名寄せの結果は、必ずしも全ての項目を一つの行に押し込むことではありません",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "個人の情報では、氏名や住所が似ていても、同一人物と断定できないケースがあります",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "作業結果は、統合した件数だけで評価しないようにします",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "小さな範囲で試行し、結果を業務担当者が確認してから全体に適用すると、影響の大きい誤りを抑えられます",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例外となるケースや、判断できない場合の扱いも決めておきます",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "どの程度の誤りを許容できるかは業務によって異なるため、試行結果を確認しながら調整します",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "照合の結果をまとめる際は、どの記録を代表情報として扱うかを決めます",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "たとえば、同姓同名、同じ住所に複数の企業があるケース、旧社名と新社名、異体字を含む氏名などを重点的に確認します",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "結果として、郵送やメール配信の無駄を見直し、顧客とのやり取りにおける不自然な重複を減らすことにつながります",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "関数やマクロを使った場合も、少数のデータで結果を確認してから全体へ適用します",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "AIを使った照合機能がある場合も、類似度の根拠や判定結果を確認できるかが重要です",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "導入前に実データの一部で試し、処理結果を担当者が評価します",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ただし、実際の作業では、照合候補を確認した結果、新たな表記差や誤りが分かり、再度クレンジングが必要になることもあります",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "両者を一度きりの直線的な工程と考えず、結果を確認しながら必要な修正を重ねます",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "その後、統合結果を確認し、元データや変更履歴を追跡できる状態にします",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "実践事例：ROBOT PAYMENTが名寄せ率3倍に引き上げハウスリスト掘り起こしで成果を上げた取り組み",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "基本の仕組み・5つのマッチングアルゴリズム・設計5ステップ・前処理（正規化・クレンジング）・照合キー戦略・精度を高める運用ポイント・ツール活用・アルゴリズム別の精度コスト比較・ROBOT PAYMENT事例・SalesNow MCPによる自然言語実装・着手前チェックリストまでを順に扱います",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "BtoB営業の現場では、CRM・SFA・MAなど複数のシステムにデータが分散しているケースが一般的です",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "AI・機械学習方式とは、過去の名寄せ事例を学習データとして、同一判定のパターンをアルゴリズムに自動学習させるマッチング方式です",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ある調査では、営業担当者がデータの重複確認や修正に1人あたり週平均2.5時間を費やしているという結果も出ています",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "法人番号は一意性が高く最も信頼性の高いキーですが、データベースに法人番号が含まれていないケースも多いため、複数のキーを組み合わせる設計が現実的です",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "第一・第二照合キーで判定できないケースには、補助照合キーを活用します",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "たとえば、グループ企業を誤って統合してしまうケースが多発する場合は、「社名に『グループ』『ホールディングス』を含む場合は住所一致を必須条件にする」といったルールを追加します",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "名寄せロジックの高度化を起点とした掘り起こし施策の結果、新規受注企業の30%がハウスリストの掘り起こしから生まれるようになりました",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "SalesNow導入事例 株式会社ROBOT PAYMENT",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "SalesNow導入事例ページ（株式会社ROBOT PAYMENT）",
-    "url": "https://salesnow.jp/media/125/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": ". Consider the case of two records for the same patient, one of which indicates a severe drug allergy. A physician working with the alternate record may unknowingly prescribe a fatal drug.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900213/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": ". In previous work we demonstrated that setting parameters by optimization reduced the number of questionable cases assigned to manual review for common entity resolution algorithms",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900213/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "This study aimed to 1) establish the necessary training set size for optimizing common entity resolution algorithms to two thresholds; and 2) to determine whether training set and questionable cases can be minimized by active learning. That is, by sampling only the most informative cases to human labeling",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900213/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "For example, rule 3 will give a high score to cases where either the address or the phone number in two records are very similar, while rule 5 will penalize the total score if either the name or the date of birth are very dissimilar (",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900213/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Two-threshold algorithms were constructed to minimize errors as well as manual review set size. We, therefore, report error rates as false positive (FP) for cases classified as duplicate; false negative (FN) for cases classified as non-duplicates; and the size of the manual review set in percentage (of the 10,000 record pair test set) (",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900213/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": ". Active learning is often performed by sampling the most informative cases",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900213/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": ". Since the optimization process is computationally expensive we sampled a range of cases without considering the added contribution of each individual case. More sophisticated active learning methods may perform better (i.e., decrease manual review without compromising precision)",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900213/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": ". Further, as opposed to single threshold entity resolution, the literature on two-thresholds with manual review of questionable cases is limited. Most studies have considered manual review too expensive and focused on automatic classification using a single threshold",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900213/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": ". It is possible that our baseline parameter setting was not optimal. Alternatively, the difference in performance could have been the result of aiming to maximize precision even at the cost of recall. Also, possibly our dataset was more complex. In any case, following optimization our results were superior.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900213/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "iteration the active learning training sets have included all of the available duplicate records (602) in the dataset. Continuing to enrich the training set with examples of duplicate records might improve performance.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900213/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Manual review required six reviewers just over seven days for 20,000 record-pairs. Manual review of all questionable cases is a task of considerably larger magnitude (i.e., 190,000 record-pairs in our institution). However, the cost of such a review would arguably be much less than a single malpractice settlement due to fragmented information in duplicate records",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900213/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": ". Further, reviewed questionable cases could be used to enrich the training set, similar to active learning",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900213/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "名寄せの必要性は感じていても、「どの項目をキーにすればいいのか」「判定ルールをどう設計するのか」という具体的な手順が見えず、作業が止まっているケースは少なくありません",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "判定ルールとは、キー同士の比較結果をどの条件で「同一」と見なすかを定義するものです",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "以下では、企業データ・個人データ・ECデータの3つのケース別に、推奨キーと複合キーの組み合わせ方を整理します",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ただし、法人番号が登録されていない取引先や、古いデータには番号が存在しないケースもあります",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "担当者が異なるシステムや部門で同じ企業を別レコードとして登録してしまうケースは多く、法人番号による統合はその根本的な解決策になります",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "会員データの統合では、実店舗とECサイトで会員IDが別々に管理されているケースが多く見られます",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "棚卸しの結果として、「このシステムには法人番号が存在しないため複合キーを使う」「メールアドレスの欠損率が高いため電話番号を補助キーにする」といった判断が具体的にできるようになります",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "この段階を省略して実装に進むと、後工程で設計の見直しが必要になるケースが多いため、丁寧に進めることが重要です",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "一致ルールで照合するフィールドと一致条件（完全一致・部分一致など）を定義し、重複ルールでその結果に対してアラートを出すか自動ブロックするかを設定します",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "顧客データが複数のシステムに分散していて集約に手間がかかっているケースや、社内に分析専門家がおらずデータ活用の進め方に迷っているケースでは、導入支援チームによる要件定義と運用支援チームによる伴走サポートが整っている点も、選定時の判断材料になります",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "たとえば、同じビルに入居する別会社が「企業名の一部＋住所」の複合キーで同一と判定されたり、類似した名前の別人が氏名だけで統合されたりするケースが該当します",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "食品のAI需要予測で食品ロス削減と欠品防止を両立する方法｜導入事例と5つの実践ポイント",
-    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "業務担当者が正解ラベルを付け、結果と照合します",
-    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "12〜24か月以上のケースがあります",
-    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "特に、データ調査と、名寄せ結果を各システムに戻す連携では、工数が増えやすくなります",
-    "url": "https://www.ripla.co.jp/blog/system/entity-resolution-process/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "BtoB企業の事例：分散した顧客リストを統合しABM施策を強化",
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "BtoC企業の事例：世帯名寄せによるDMコストの削減",
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "金融業界の事例：本人確認精度向上とコンプライアンス対応",
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "AIやBIに投入する元データの品質が低ければ、出力される分析結果や予測の精度も比例して低下するためです",
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "結果として、MAのシナリオ分岐が精緻になったり、SFAで失注理由の分析がしやすくなったりと、ツール投資のROIが大きく変わります",
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "たとえばBtoCの大手小売企業では、世帯単位での名寄せを徹底した結果、DM発送費が年間で十数%単位で圧縮できたという事例も珍しくありません",
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ルールを決めずに処理へ入ると、後から「このケースはどうする？」が頻発し、プロジェクトが止まります",
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "想定される例外ケースまでリストアップしておくと、手戻りを抑えられるでしょう",
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "マッチング結果は必ず検証担当者がサンプルチェックを行い、「別人を同一人物と誤統合していないか」「本来統合すべきレコードを見逃していないか」の双方向で確認することが重要です",
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "完全一致を採用する場合は、前段のクレンジング精度が結果を左右します",
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "戸籍名では旧漢字を使うけれど、申込フォームでは新漢字で入力する、といったケースで同一人物のレコードが別扱いになります",
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "作業中に「このケースはどう処理する？」という判断が都度発生し、担当者が変わるたびに処理方針がブレて、結果的にデータの一貫性が失われます",
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例外ケースのカタログまで含めて関係部門と合意しておくと、プロジェクト中盤で「解釈のズレ」が発覚するリスクを大幅に減らせるでしょう",
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "プロジェクトとして始まっても、運用移管の設計を省いた結果、再発を繰り返すケースは非常に多く見られます",
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "IT部門やデータ部門だけで進めて、営業・マーケ・サポートといった現場利用部門を巻き込まないと、完成したマスタが現場で活用されない結果に終わりがちです",
-    "url": "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/right_raven3866/n/n287fed7d6010",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/comix_ceo162230/n/nd2c12b22d57c",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/frievea/n/nd4c7044918f4",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/tender_hawk4482/n/ne99993b74788",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/sai_note2222/n/n3455c961f865",
+    "url": "https://note.com/sakaimisato/n/nf27719c00e5e",
     "status": "ok",
     "method": "http"
    },
@@ -3755,67 +3826,17 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/zephel01/n/n42f04bb3e886",
+    "url": "https://note.com/creater102/n/ndb8a06e06102",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B",
+    "url": "https://note.com/manaworks_axdx/n/n5f4f961cffb2",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ja.exploratory.io/note/kanaugust/2825695731264545/note_content/note.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://totono.sc-consulting.co.jp/blog/nayose-toha.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.astrsk-inc.com/9a5a22c0ccf5484ab6fe1bb04da0c6ac",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://mita-js.minato-tky.ed.jp/json/blogs/saveLikeJson/9/31/14912",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://www.sento.group/concepts/nayose",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://usonar.co.jp/blog/b_1935.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://datacrew-inc.com/column/name-matching/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://data-viz-lab.com/name-collection",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://mazrica.com/product/businesslab/dx/about-name-identification-tools/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://exploratory.io/note/exploratory/Exploratory-AI-qAH2IfR0",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.nttdata-value.co.jp/method/addresses",
+    "url": "https://note.com/rmondo/n/n2477484cf8ea",
     "status": "ok",
     "method": "http"
    },
@@ -3825,43 +3846,53 @@
     "method": "http"
    },
    {
-    "url": "https://www.jpo.go.jp/system/laws/rule/guideline/patent/handbook_shinsa/document/index/app_d.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://jp.sansan.com/media/aggregation-of-names/",
+    "url": "https://datacrew-inc.com/column/name-matching/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://warp.da.ndl.go.jp/collections/https://www.nier.go.jp/masakazu/Myweb/GSL/sample/smamples[1].html",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.salesforce.com/jp/blog/jp-duplicate-data-integration/?bc=OTH",
+    "url": "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://arxiv.org/html/2607.26298v1",
+    "url": "https://usonar.co.jp/blog/b_1935.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900213/",
+    "url": "https://colet-lab.jp/column/ai-system/delivery-note-invoice-matching-ai-accounting/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://dataladder.com/best-entity-resolution-software/",
+    "url": "https://timewell.jp/columns/counterparty-screening-operations-design",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://dl.acm.org/doi/10.1145/3828660",
-    "status": "http_403",
+    "url": "https://saireco.jp/hr-system-nav/1758/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dev.classmethod.jp/articles/typesafe-jev-table/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arxiv.org/html/2404.05622",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fuzzy.direct/build-gold-standard-dataset-entity-resolution",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://past.dev/guides/testing-entity-resolution",
+    "status": "ok",
     "method": "http"
    },
    {
@@ -3870,9 +3901,14 @@
     "method": "http"
    },
    {
-    "url": "https://vldb.org/pvldb/vol3/R18.pdf",
+    "url": "https://www.vldb.org/pvldb/vol5/p2018_lisegetoor_vldb2012.pdf",
     "status": "ok",
     "method": "pdf"
+   },
+   {
+    "url": "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://x.com/ism_tech_jp/status/2122899025934372996",
@@ -3890,149 +3926,13 @@
   {
    "query": "名寄せ・照合の正解例（正解ラベル）で判定を検証する実務（失敗例・未判定例の扱い・自動で上書きしない） site:note.com",
    "results": [
-    "https://note.com/right_raven3866/n/n287fed7d6010",
-    "https://note.com/comix_ceo162230/n/nd2c12b22d57c",
-    "https://note.com/frievea/n/nd4c7044918f4",
     "https://note.com/tender_hawk4482/n/ne99993b74788",
-    "https://note.com/sai_note2222/n/n3455c961f865",
+    "https://note.com/sakaimisato/n/nf27719c00e5e",
     "https://note.com/hearty_acacia322/n/n6b62d63f88ca",
     "https://note.com/creater102/n/ndb8a06e06102",
-    "https://note.com/sn_osamu_araki/n/n4e7a4ca63b8f",
+    "https://note.com/manaworks_axdx/n/n5f4f961cffb2",
     "https://note.com/rmondo/n/n2477484cf8ea",
-    "https://note.com/shizuka_sakusen/n/n8f64b76d7b12"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 10
-  },
-  {
-   "query": "名寄せ・照合の正解例（正解ラベル）で判定を検証する実務（失敗例・未判定例の扱い・自動で上書きしない） note",
-   "results": [
-    "https://note.com/zephel01/n/n42f04bb3e886",
-    "https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B",
-    "https://ja.exploratory.io/note/kanaugust/2825695731264545/note_content/note.html",
-    "https://totono.sc-consulting.co.jp/blog/nayose-toha.html",
-    "https://www.astrsk-inc.com/9a5a22c0ccf5484ab6fe1bb04da0c6ac",
-    "https://mita-js.minato-tky.ed.jp/json/blogs/saveLikeJson/9/31/14912",
-    "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "https://koga-e6.koga.ed.jp/json/blogs/saveLikeJson/5/48/6807",
-    "https://note.com/makokon/n/nbd17fed7cdc2",
-    "https://note.com/tender_hawk4482/n/ne99993b74788"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "名寄せ・照合の正解例（正解ラベル）で判定を検証する実務（失敗例・未判定例の扱い・自動で上書きしない） やり方",
-   "results": [
-    "https://www.sento.group/concepts/nayose",
-    "https://usonar.co.jp/blog/b_1935.html",
-    "https://datacrew-inc.com/column/name-matching/",
-    "https://data-viz-lab.com/name-collection",
-    "https://totono.sc-consulting.co.jp/blog/nayose-toha.html",
-    "https://mazrica.com/product/businesslab/dx/about-name-identification-tools/",
-    "https://exploratory.io/note/exploratory/Exploratory-AI-qAH2IfR0",
-    "https://salesnow.jp/media/124/",
-    "https://nano.globis.ac.jp/r/digital-glossary/article/248",
-    "https://data-viz-lab.com/data-matching-and-data-cleansing"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "名寄せ・照合の正解例（正解ラベル）で判定を検証する実務（失敗例・未判定例の扱い・自動で上書きしない） 事例",
-   "results": [
-    "https://www.nttdata-value.co.jp/method/addresses",
-    "https://usonar.co.jp/blog/b_1935.html",
-    "https://data-viz-lab.com/data-matching-and-data-cleansing",
-    "https://www.sento.group/concepts/nayose",
-    "https://www.jpo.go.jp/system/laws/rule/guideline/patent/handbook_shinsa/document/index/app_d.pdf",
-    "https://jp.sansan.com/media/aggregation-of-names/",
-    "https://www.nier.go.jp/masakazu/Myweb/GSL/sample/smamples%5B1%5D.html",
-    "https://totono.sc-consulting.co.jp/blog/nayose-toha.html",
-    "https://www.salesforce.com/jp/blog/jp-duplicate-data-integration/",
-    "https://datacrew-inc.com/column/name-matching/"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "entity resolution gold standard labeled pairs evaluation precision recall manual review",
-   "results": [
-    "https://arxiv.org/html/2607.26298v1",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900213/",
-    "https://dataladder.com/best-entity-resolution-software/",
-    "https://dl.acm.org/doi/10.1145/3828660",
-    "https://www.peopledatalabs.com/data-lab/datafication/entity-resolution-guide",
-    "https://vldb.org/pvldb/vol3/R18.pdf",
-    "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "https://aws.amazon.com/blogs/industries/measuring-the-accuracy-of-rule-or-ml-based-matching-in-aws-entity-resolution/",
-    "https://medium.com/data-science/practical-guide-to-entity-resolution-part-5-5ecdd0005470",
-    "https://arxiv.org/html/2404.05622"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
-   "query": "site:note.com 名寄せ・照合の正解例（正解ラベル）で判定を検証する実務（失敗例・未判定例の扱い・自動で上書きしない）",
-   "results": [
-    "https://note.com/right_raven3866/n/n287fed7d6010",
-    "https://note.com/comix_ceo162230/n/nd2c12b22d57c",
-    "https://note.com/frievea/n/nd4c7044918f4",
-    "https://note.com/tender_hawk4482/n/ne99993b74788",
-    "https://note.com/sai_note2222/n/n3455c961f865",
-    "https://note.com/hearty_acacia322/n/n6b62d63f88ca",
-    "https://note.com/creater102/n/ndb8a06e06102",
-    "https://note.com/sn_osamu_araki/n/n4e7a4ca63b8f",
-    "https://note.com/rmondo/n/n2477484cf8ea",
-    "https://note.com/kotsukotsu_jimu/n/n857c9e47ff8c"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 10
-  },
-  {
-   "query": "site:x.com 名寄せ・照合の正解例（正解ラベル）で判定を検証する実務（失敗例・未判定例の扱い・自動で上書きしない）",
-   "results": [
-    "https://x.com/ism_tech_jp/status/2122899025934372996",
-    "https://x.com/wired_jp/status/2085244528185975179",
-    "https://x.com/triangle_chain/status/2123870600045433208",
-    "https://x.com/hiroki_daichi/status/2124416530964160546",
-    "https://x.com/triangle_chain/status/2116038822903546140",
-    "https://x.com/ai_nurseman/status/2120975305183830271",
-    "https://x.com/gembashift_jp/status/2115413322321510663"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:linkedin.com 名寄せ・照合の正解例（正解ラベル）で判定を検証する実務（失敗例・未判定例の扱い・自動で上書きしない）",
-   "results": [
-    "https://jp.linkedin.com/posts/datarobot-japan_datarobot-codespaceでllmを活用した名寄せ処理をやってみた-activity-7298587463697014784-zCK7",
-    "https://jp.linkedin.com/posts/kenya-sakurai-65790218b_請求書処理をaiで自動化すると聞くとocrで読み取れば終わりと思われがちです-activity-7480733712117178368-v-Ul",
-    "https://www.linkedin.com/posts/issei-takahashi-233022172_生成aiが自社の決算の数字を間違えていないかを継続して確かめるための照合テストの-activity-7520742180177498112-L8fK",
-    "https://www.linkedin.com/feed/update/urn:li:activity:7347495354709196801/",
-    "https://jp.linkedin.com/pulse/understanding-verification-validation-key-pillars-quality-ttcyc?tl=ja",
-    "https://jp.linkedin.com/posts/tokuhiro-sato-6b3582239_ダブルチェックを意味のある作業に変える5つの条件-1-前任者の結果を見ない独立確認-activity-7432937534877470720-riJZ",
-    "https://jp.linkedin.com/posts/yuukimiyake_生成aiによるoffice資料作成で本当に難しいのは生成ではなく検収かもしれません-activity-7509301211054129152-jmkz"
+    "https://note.com/davincix/n/n56cb8e192307"
    ],
    "engines": [
     "ddgs:google"
@@ -4040,15 +3940,117 @@
    "n_hits": 7
   },
   {
+   "query": "名寄せ・照合の正解例（正解ラベル）で判定を検証する実務（失敗例・未判定例の扱い・自動で上書きしない） note",
+   "results": [
+    "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "https://datacrew-inc.com/column/name-matching/",
+    "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "https://note.com/tender_hawk4482/n/ne99993b74788",
+    "https://usonar.co.jp/blog/b_1935.html",
+    "https://note.com/hearty_acacia322/n/n6b62d63f88ca",
+    "https://colet-lab.jp/column/ai-system/delivery-note-invoice-matching-ai-accounting/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "名寄せ・照合の正解例（正解ラベル）で判定を検証する実務（失敗例・未判定例の扱い・自動で上書きしない） やり方",
+   "results": [
+    "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "https://datacrew-inc.com/column/name-matching/",
+    "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "https://usonar.co.jp/blog/b_1935.html",
+    "https://timewell.jp/columns/counterparty-screening-operations-design",
+    "https://saireco.jp/hr-system-nav/1758/",
+    "https://colet-lab.jp/column/ai-system/delivery-note-invoice-matching-ai-accounting/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "名寄せ・照合の正解例（正解ラベル）で判定を検証する実務（失敗例・未判定例の扱い・自動で上書きしない） 事例",
+   "results": [
+    "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "https://datacrew-inc.com/column/name-matching/",
+    "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "https://timewell.jp/columns/counterparty-screening-operations-design",
+    "https://usonar.co.jp/blog/b_1935.html",
+    "https://dev.classmethod.jp/articles/typesafe-jev-table/",
+    "https://saireco.jp/hr-system-nav/1758/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "entity resolution gold standard labeled pairs evaluation precision recall manual review",
+   "results": [
+    "https://arxiv.org/html/2404.05622",
+    "https://fuzzy.direct/build-gold-standard-dataset-entity-resolution",
+    "https://past.dev/guides/testing-entity-resolution",
+    "https://www.peopledatalabs.com/data-lab/datafication/entity-resolution-guide",
+    "https://www.vldb.org/pvldb/vol5/p2018_lisegetoor_vldb2012.pdf",
+    "https://tilores.io/content/precision-and-recall-in-entity-identity-resolution",
+    "https://joss.theoj.org/papers/10.21105/joss.05619.pdf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 名寄せ・照合の正解例（正解ラベル）で判定を検証する実務（失敗例・未判定例の扱い・自動で上書きしない）",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com 名寄せ・照合の正解例（正解ラベル）で判定を検証する実務（失敗例・未判定例の扱い・自動で上書きしない）",
+   "results": [
+    "https://x.com/ism_tech_jp/status/2122899025934372996",
+    "https://x.com/wired_jp/status/2085244528185975179",
+    "https://x.com/hiroki_daichi/status/2124416530964160546",
+    "https://x.com/ai_nurseman/status/2120975305183830271",
+    "https://x.com/triangle_chain/status/2116038822903546140",
+    "https://x.com/ecojojo24/status/2107630025491255662",
+    "https://x.com/ecojojo24/status/2107442936090956140"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 名寄せ・照合の正解例（正解ラベル）で判定を検証する実務（失敗例・未判定例の扱い・自動で上書きしない）",
+   "results": [
+    "https://jp.linkedin.com/posts/datarobot-japan_datarobot-codespaceでllmを活用した名寄せ処理をやってみた-activity-7298587463697014784-zCK7",
+    "https://es.linkedin.com/in/adrianamarroquinrodriguez",
+    "https://jp.linkedin.com/posts/kenya-sakurai-65790218b_請求書処理をaiで自動化すると聞くとocrで読み取れば終わりと思われがちです-activity-7480733712117178368-v-Ul",
+    "https://www.linkedin.com/posts/issei-takahashi-233022172_生成aiが自社の決算の数字を間違えていないかを継続して確かめるための照合テストの-activity-7520742180177498112-L8fK",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7347495354709196801/",
+    "https://jp.linkedin.com/posts/yuukimiyake_生成aiによるoffice資料作成で本当に難しいのは生成ではなく検収かもしれません-activity-7509301211054129152-jmkz",
+    "https://jp.linkedin.com/posts/tokuhiro-sato-6b3582239_ダブルチェックを意味のある作業に変える5つの条件-1-前任者の結果を見ない独立確認-activity-7432937534877470720-riJZ"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
    "query": "site:facebook.com 名寄せ・照合の正解例（正解ラベル）で判定を検証する実務（失敗例・未判定例の扱い・自動で上書きしない）",
    "results": [
+    "https://www.facebook.com/shuji.yamada.733/posts/大会第四日目ビデオ判定検証が高校野球にもついに導入これまでで3度リクエストが行われ昨日108回の大会史上初めて審判の判定が覆り福島県の初出場校東日大昌平高校の甲/28069243922717173/",
+    "https://www.facebook.com/NipponSoftOfficial/photos/ma合併後の顧客データの統合でお困りではありませんかmaにともなうシステム統合ではデータの品質整合性の壁名寄せの難しさといった課題をいかに解決していくかが顧客デ/122278510886231505/",
     "https://www.facebook.com/sratohokuinc/posts/研究者の名前がデータベースに異なる形式で登録されることは学術研究や資金調達の際に混乱を招く可能性があります名寄せの課題を解決することで研究者の業績の正確な評価や/857495186385362/",
-    "https://www.facebook.com/MitsubishiElectricFA.JP/posts/課題解決ガイドブック照合機能でラクラク解決変更したプログラムやパラメータの箇所が分からないそんなお悩みはございませんかシーケンサ用のエンジニアリングツール-gx/711581991127674/",
     "https://www.facebook.com/jinminmou/videos/ラベルのスキャン積荷目録との照合貨物情報の識別広東省深セン市にある深セン空港では税関ロボットが様々な作業を担い果物や水産物など生鮮貨物の検査を補助しているこれに/1662711265438817/",
-    "https://www.facebook.com/JapanKomori/videos/印刷機の機能紹介念のためもう一度確認しておこう版キズの見落としによる不正紙の発生を防ぐため何度も確認を重ねるその積み重ねが現場の負担になっていませんか刷版データ/1087052840354007/",
+    "https://www.facebook.com/MitsubishiElectricFA.JP/posts/課題解決ガイドブック照合機能でラクラク解決変更したプログラムやパラメータの箇所が分からないそんなお悩みはございませんかシーケンサ用のエンジニアリングツール-gx/711581991127674/",
     "https://www.facebook.com/hiroshi.nakata.1447/videos/福岡で電気工事の担当者が自分都合で作ってみてますきっと役に立つはず️今回は火が付いた現場に入った何が正解か分からない施工図ないプロット配置️原設計を元に図面を書/1049181820860584/",
-    "https://www.facebook.com/MitsubishiElectricFA.JP/posts/便利機能紹介gx-works3-ユースケース編シーケンサの運用で既存プログラムからの変更箇所がわからなくなって困ったことはありませんかそのお悩みgxworks3/568435528775655/",
-    "https://www.facebook.com/MitsubishiElectricFA.JP/posts/便利機能紹介gx-works3-照合機能シーケンサとパソコンにバックアップしている-gxworks3-のプロジェクトが不一致となって困ったことはありませんかその/595314109421130/"
+    "https://www.facebook.com/mikagecpa/posts/チェックシート付給与と外注費の判定基準違いを具体例で解説判例紹介個人への報酬支払が外注費か給与かの判定は税務調査でもよく問題になる論点ですどちらも経費にはなりま/2387725304695137/"
    ],
    "engines": [
     "ddgs:google"
@@ -4058,317 +4060,141 @@
   {
    "query": "名寄せ・照合の正解例（正解ラベル）で判定を検証する実務（失敗例・未判定例の扱い・自動で上書きしない） note 社長",
    "results": [
-    "https://totono.sc-consulting.co.jp/blog/nayose-toha.html",
-    "https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B",
-    "https://www.astrsk-inc.com/9a5a22c0ccf5484ab6fe1bb04da0c6ac",
+    "https://data-viz-lab.com/data-matching-and-data-cleansing",
     "https://datacrew-inc.com/column/name-matching/",
-    "https://exploratory.io/note/exploratory/Exploratory-AI-qAH2IfR0",
-    "https://note.com/atstream/n/n15ddcade7e85",
-    "https://www.creativehope.co.jp/crh_media/media/name-collection.html",
-    "https://mita-js.minato-tky.ed.jp/json/blogs/saveLikeJson/9/31/14894",
-    "https://note.com/michibikugroup/n/n138dc00939ca"
+    "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "https://saireco.jp/hr-system-nav/1758/",
+    "https://timewell.jp/columns/counterparty-screening-operations-design",
+    "https://note.com/tender_hawk4482/n/ne99993b74788",
+    "https://note.com/hearty_acacia322/n/n6b62d63f88ca"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 9
+   "n_hits": 7
   },
   {
    "query": "名寄せ・照合の正解例（正解ラベル）で判定を検証する実務（失敗例・未判定例の扱い・自動で上書きしない） X 投稿",
    "results": [
-    "https://tofu.misosil.com/articles/x-ai-transparency-labels-test-2026/",
-    "https://ja.exploratory.io/note/kanaugust/2825695731264545/note_content/note.html",
-    "https://mita-js.minato-tky.ed.jp/json/blogs/saveLikeJson/9/31/14894",
-    "https://prompt.or.jp/blog/page/9",
-    "https://x.com/i/trending/2053843503801581801",
-    "https://totono.sc-consulting.co.jp/blog/nayose-toha.html",
-    "https://note.com/munou_ac/n/n936b117e3fe1",
-    "https://snshub-media.com/column/automated-label-account-transparency/",
-    "https://hashout.jp/sns/14802/",
-    "https://timewell.jp/columns/counterparty-screening-operations-design"
+    "https://datacrew-inc.com/column/name-matching/",
+    "https://data-viz-lab.com/data-matching-and-data-cleansing",
+    "https://timewell.jp/columns/counterparty-screening-operations-design",
+    "https://geniee.co.jp/media/cdp/data-deduplication-matching-logic/",
+    "https://usonar.co.jp/blog/b_1935.html",
+    "https://note.com/hearty_acacia322/n/n6b62d63f88ca",
+    "https://colet-lab.jp/column/ai-system/delivery-note-invoice-matching-ai-accounting/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "entity resolution gold standard labeled pairs evaluation precision recall manual review site:linkedin.com",
-   "results": [
-    "https://www.linkedin.com/top-content/artificial-intelligence/llm-performance-metrics/llm-evaluation-metrics-and-hybrid-approaches/",
-    "https://www.linkedin.com/pulse/mcp-rag-llm-mastery-300-interview-questions-answers-himanshu-agarwal-0leuf",
-    "https://www.linkedin.com/in/cbratkovics",
-    "https://www.linkedin.com/in/alexander-coyle-7a4845203",
-    "https://www.linkedin.com/in/sarangbathalapalli",
-    "https://www.linkedin.com/in/munimahmedprogrammer",
-    "https://www.linkedin.com/in/davy-weissenbacher-13b9658",
-    "https://in.linkedin.com/in/pratik-datta-a5b30337",
-    "https://www.linkedin.com/in/hariprakashkarthikeyan",
-    "https://in.linkedin.com/in/sourangshu-pal-0774b212a"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   }
  ],
  "missing": {},
  "new_this_run": {
-  "SNS・note（X・検索結果の抜粋）": [
+  "実例": [
    {
-    "quote": "ISM株式会社 on X: \"AIの「正解ラベル」って何？ 果物写真の仕分けで... AIの「正解ラベル」って何？ 果物写真の仕分けでわかる学習の手がかり 正解ラベルは、学習用データに添える分類名や正解の値です。 架空の果物写真を例に、データとラベルの関係、学習と予測の違い、正解付きでも間違える余地を説明します。",
-    "url": "https://x.com/ism_tech_jp/status/2122899025934372996",
+    "quote": "Cの結果は評価者別傾向を見るために追加した架空の設定です",
+    "url": "https://note.com/creater102/n/ndb8a06e06102",
     "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "【公式】株式会社MichibikuGroup｜AI×採用で工数削減",
-    "url": "https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Combines profiling, cleansing, matching, deduplication and golden-record creation in a code-free workflow",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    }
   ],
   "手順・やり方": [
    {
-    "quote": "Excel pandas 取引先名の表記ゆれを一括名寄せ｜マスタ重複で月6件出ていた二重請求を0件にした3手順",
-    "url": "https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B",
+    "quote": "図1：画像だけでなく、境界や判定手順がラベルを決めます",
+    "url": "https://note.com/creater102/n/ndb8a06e06102",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "7ステップ、一晩",
-    "url": "https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B",
+    "quote": "ここでの参照基準は、手順書に従った人の判定です",
+    "url": "https://note.com/creater102/n/ndb8a06e06102",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "Salesforceの顧客データで、新しい使い方を始める前に見直すこと",
-    "url": "https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B",
+    "quote": "複数人が同じ答えでも、手順そのものが目的とずれていれば、そのずれは残ります",
+    "url": "https://note.com/creater102/n/ndb8a06e06102",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "取引先マスターの重複を防ぐAI名寄せ5ステップ",
-    "url": "https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B",
+    "quote": "食い違った画像と手順書を並べて、境界の解釈を確認します",
+    "url": "https://note.com/creater102/n/ndb8a06e06102",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "Offers a Spark-based framework for engineering-led implementations",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
+    "quote": "不一致例に加え、一致例からも一定の方法で選んで見直す余地を残します",
+    "url": "https://note.com/creater102/n/ndb8a06e06102",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "offer managed matching services or customizable frameworks for teams that want to build entity resolution within an existing data platform.",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
+    "quote": "評価者間で数字の使い方をそろえる説明も必要です",
+    "url": "https://note.com/creater102/n/ndb8a06e06102",
     "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "We selected platforms that offer entity resolution as a documented capability and represent distinct implementation categories, including data quality software, embedded ER engines, graph-based investigation platforms, master data management systems, managed cloud services and open-source frameworks.",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Exact, fuzzy, rule-based, probabilistic, machine-learning, graph-based or hybrid methods",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "10-million-record benchmark methodology",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Reltio supports configurable match rules, match-level cleansing, fuzzy comparison methods and AI-powered entity resolution. Records identified as representing the same entity can be consolidated into profiles with persistent identifiers, source crosswalks and dynamically calculated survivorship values.",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Data engineering teams that want an open-source, machine-learning-based entity resolution framework they can configure and run within their own data infrastructure.",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Open-source entity resolution framework with commercial enterprise editions",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Public 10M-record performance methodology, comparative studies and customer reviews",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "How to Evaluate Entity Resolution Software",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "No. Entity resolution can use deterministic rules, exact matching, fuzzy comparisons, probabilistic methods, machine learning or a combination of techniques. Machine learning can reduce manual rule creation in some cases, but it may introduce requirements for training data, feedback, monitoring and model explainability.",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "How to Use Metaphone and Double Metaphone Algorithms for Phonetic Name Matching",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "CRM Data Cleansing: How to Audit, Clean, and Maintain Customer Records",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "How to Detect Duplicate Invoices Using Fuzzy and Numeric Matching",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    }
   ],
-  "失敗・落とし穴": [
+  "一次情報の探し方": [
    {
-    "quote": "顧客名表記揺れで機会を逃す組織：データ滞留を生む失敗の法則",
-    "url": "https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B",
+    "quote": "参照基準とは、対象の状態を判定するために採用する基準です",
+    "url": "https://note.com/creater102/n/ndb8a06e06102",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    }
   ],
   "突き合わせ・推定": [
    {
-    "quote": "犯罪による個人情報漏洩も起きるなか、なぜ企業の負担軽減を求めるのか――2026年改正個人情報保護法と経団連の提言を検証する",
-    "url": "https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B",
+    "quote": "不一致の内容や目的によって、許容できる食い違いは違います",
+    "url": "https://note.com/creater102/n/ndb8a06e06102",
     "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Excel照合の前にやるデータ整形｜表記ゆれ・全角半角・空白をそろえる名寄せの基本",
-    "url": "https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "9. Estimate implementation and maintenance effort",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    }
   ],
-  "実例": [
+  "検索結果の抜粋": [
    {
-    "quote": "安いAIに任せて、迷ったときだけ高いAIに回すと、本当に安くなる？｜Hightouchが報告した名寄せ監査の結果と、業務に当てはめる前に見ておく点",
-    "url": "https://note.com/tag/%E5%90%8D%E5%AF%84%E3%81%9B",
+    "quote": "「名寄せ」って何？具体例と作業のポイント（特許情報分析）正解ラベルは誰が決める？参照基準とアノテーション品質を小さな実験...図面AIの精度はどう確かめる？正解例・見逃し・誤検出で評価する方法...取引先の登録審査に月11.3時間？名寄せをAIに任せる6ステップ｜マナ・...「この2件、同じ人ですよね？」——コードに“同じ”を判定させるときの8... — 検索結果を、単純に（データベースに収録された名義通りに）集計したのが、下記の「名寄せ前」リストです。左側「出願人」欄を見ると「あれ？今は存在しない会社名が多いよね。」と気付かれた方も多いと思います。 鉄鋼業界は2002年に川崎製鉄とNKKが経営統合 2012年に新日鉄と住金が合併していて、他に社名変更などもありました。 上記「名寄せ前」の表の中から、主な関係図を抜粋すると ざっくりで下記のようになります。 この関係図を踏まえて、黄色い系列",
+    "url": "https://note.com/sakaimisato/n/nf27719c00e5e",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "Bを真実と決めていないため、食い違う欄をそのままAの「誤り」とは呼べません",
+    "url": "https://note.com/creater102/n/ndb8a06e06102",
+    "pass": 3,
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "Best Entity Resolution Tools by Use Case",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
+    "quote": "さらに、正解の状態が同じなら、二人の誤りは独立に起こるものとします",
+    "url": "https://note.com/creater102/n/ndb8a06e06102",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "combine entity resolution with graph analytics, relationship discovery and case investigation. These platforms are commonly evaluated for fraud, financial crime,",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
+    "quote": "実データでは誤りが独立とは限りませんし、陽性割合を変えると難しさも変わるかもしれません",
+    "url": "https://note.com/creater102/n/ndb8a06e06102",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "Official documentation, published benchmarks, customer case studies and third-party reviews",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
+    "quote": "「低い自信だけ再確認する」と決めると、自信を持った共通の誤りを拾えません",
+    "url": "https://note.com/creater102/n/ndb8a06e06102",
     "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Implementation demands, ecosystem dependencies and use cases for which the product may not be appropriate",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": ", data quality and MDM platforms by intended use case, matching approach, deployment model, technical requirements, public evidence and limitations. The tools are not ranked as universally best because suitability depends on the organization’s data, infrastructure and intended outcome.",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Large financial institutions, government agencies and investigative teams that need to resolve entities and analyze networks for fraud, AML, KYC and other risk-related use cases.",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Quantexa publishes platform documentation, solution descriptions, customer case studies and guidance for monitoring and tuning entity-resolution quality. Performance and outcome figures presented by the company should still be treated as vendor-reported unless supported by an independently documented evaluation.",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Rule-based results identify the rule that generated a match, while ML workflows return group-level—and in some cases record-level—confidence information. AWS Entity Resolution does not provide a complete data-steward review and survivorship workflow, so uncertain matches may need to be reviewed in another application.",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Zingg requires data engineering skills to configure schemas, prepare labeled examples, operate Spark jobs, integrate sources and manage outputs. Python APIs are available, but Python workflows still execute through Spark and the Zingg runtime.",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Compare the best-fit use case, deployment model, and technical requirements of eight entity resolution and MDM platforms.",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Comparison of eight entity resolution software tools by best-fit use case, deployment model, and whether coding is required.",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Product documentation, tuning guidance and customer case studies",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "The best entity resolution software depends on the use case. DataMatch Enterprise is a strong fit for code-free data quality and matching; Senzing for embedded real-time resolution; Quantexa for fraud and AML analysis; Informatica and Reltio for enterprise MDM; Tamr for ML-assisted mastering; AWS Entity Resolution for AWS workflows; and Zingg for open-source Spark implementations.",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "No. Entity resolution can use deterministic rules, exact matching, fuzzy comparisons, probabilistic methods, machine learning or a combination of techniques. Machine learning can reduce manual rule creation in some cases, but it may introduce requirements for training data, feedback, monitoring and model explainability.",
-    "url": "https://dataladder.com/best-entity-resolution-software/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-02"
    }
   ]
  },
- "runs": 20,
+ "runs": 21,
  "first_researched_at": "2026-11-05T14:42:32.210314+00:00"
 }

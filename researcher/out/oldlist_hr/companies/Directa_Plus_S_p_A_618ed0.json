@@ -1,0 +1,380 @@
+{
+ "name": "Directa Plus S.p.A.",
+ "aliases": [],
+ "context": "旧営業リスト｜MATERIAL_SUPPLY｜未接触",
+ "researched_at": "2026-12-02T18:03:41.668005+00:00",
+ "official_url": "https://www.directa-plus.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Directa Plus S.p.A. — Directa Plus S.p.A. Directa Plus https://www.directa-plus.com",
+    "url": "https://www.directa-plus.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Directa Plus S.p.A. | Exhibitor Techtextil 2026 - Messe Frankfurt — Directa Plus S.p.A. | Exhibitor Techtextil 2026 - Messe Frankfurt Techtextil https://techtextil.messefrankfurt.com > ...",
+    "url": "https://techtextil.messefrankfurt.com/frankfurt/en/exhibitor-search.detail.html/directa-plus-spa.html",
+    "pass": 3
+   },
+   {
+    "quote": "Contacts – Directa Plus S.p.A. — Contacts – Directa Plus S.p.A. Directa Plus https://www.directa-plus.com > contacts",
+    "url": "https://www.directa-plus.com/contacts/",
+    "pass": 3
+   },
+   {
+    "quote": "Key People – Directa Plus S.p.A. — Key People – Directa Plus S.p.A. Directa Plus https://www.directa-plus.com > key-p...",
+    "url": "https://www.directa-plus.com/key-people/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.directa-plus.com/",
+    "status": "http_403",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://techtextil.messefrankfurt.com/frankfurt/en/exhibitor-search.detail.html/directa-plus-spa.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/directa-plus/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.dynamic-plus.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://and-pro.jp/company-info-40605/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.fdcp.co.jp/Form/User/UserRegistRegulation.aspx?nurl=%2FForm%2FShop%2FShopDetail.aspx%3Frsid%3D12466%26bid%3Dcanal4c&srsltid=AY6E963VyTcC-3G9I4jG_sfFMS9-6n66iy_41qTCfWMaD1rhjO2IqBhn",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://1cs.jp/hcs/csc/company/group/displayGroupSalon.do",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/directa-plus/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://techtextil.messefrankfurt.com/frankfurt/en/exhibitor-search.detail.html/directa-plus-spa.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.graphene-info.com/directa-plus",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/directa-plus/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://quadplus.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elisaindustriq.com/resources/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techtextil.messefrankfurt.com/frankfurt/en/exhibitor-search.detail.html/directa-plus-spa.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/directa-plus/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.graphene-info.com/directa-plus",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://senecavct.co.uk/portfolio-company/directa-plus-plc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marketscreener.com/quote/stock/DIRECTA-PLUS-PLC-120797353/company/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://finance.yahoo.com/quote/DTPKF/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Directa Plus S.p.A. 日本 導入",
+   "results": [
+    "https://www.directa-plus.com/",
+    "https://techtextil.messefrankfurt.com/frankfurt/en/exhibitor-search.detail.html/directa-plus-spa.html",
+    "https://www.linkedin.com/company/directa-plus/",
+    "https://www.directa-plus.com/contacts/",
+    "https://www.graphene-info.com/directa-plus",
+    "https://www.youtube.com/watch?v=ROluDyAzylw",
+    "https://www.ajbell.co.uk/news/articles/brief-directa-plus-appoints-administrators-progresses-setcar-sale",
+    "https://www.directa-plus.com/about-us/",
+    "https://www.idtechex.com/zh/timeline/directa-plus/c85435"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Directa Plus S.p.A. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.dynamic-plus.com/",
+    "https://and-pro.jp/company-info-40605/",
+    "https://www.fdcp.co.jp/Form/User/UserRegistRegulation.aspx?nurl=%2FForm%2FShop%2FShopDetail.aspx%3Frsid%3D12466%26bid%3Dcanal4c&srsltid=AY6E963VyTcC-3G9I4jG_sfFMS9-6n66iy_41qTCfWMaD1rhjO2IqBhn",
+    "https://1cs.jp/hcs/csc/company/group/displayGroupSalon.do",
+    "https://delitoplus.com/about/",
+    "https://compalyze.co.jp/api/company/9180305008472/export",
+    "https://dgpr.jp/",
+    "https://deltaplus.co.jp/",
+    "https://www.fudohsan.jp/company/10815",
+    "https://www.jabra.com/ja-jp/where-to-buy/authorized-distributors"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Directa Plus S.p.A. Japan",
+   "results": [
+    "https://www.directa-plus.com/",
+    "https://www.linkedin.com/company/directa-plus/",
+    "https://techtextil.messefrankfurt.com/frankfurt/en/exhibitor-search.detail.html/directa-plus-spa.html",
+    "https://www.graphene-info.com/directa-plus",
+    "https://www.directa-plus.com/about-us/",
+    "https://www.fibre2fashion.com/interviews/industry-speak/directa-plus-spa/razvan-popescu/1618-1",
+    "https://www.facebook.com/DirectaPlus/",
+    "https://www.cervotessile.it/en/cervotessile-and-directa-plus-unveil-the-benefits-of-g-graphene-in-next-generation-linings/",
+    "https://fourthquarter.com/work/directaplus/",
+    "https://www.dnb.com/business-directory/company-profiles.directa_plus_spa.8abf1466cc243e7cf375601341879567.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Directa Plus S.p.A. manufacturing customer case study",
+   "results": [
+    "https://www.directa-plus.com/about-us/",
+    "https://www.linkedin.com/company/directa-plus/",
+    "https://quadplus.com/case-studies/",
+    "https://www.elisaindustriq.com/resources/customer-stories",
+    "https://techtextil.messefrankfurt.com/frankfurt/en/exhibitor-search.detail.html/directa-plus-spa.html",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://www.3ds.com/insights/customer-stories",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.ptc.com/en/case-studies?srsltid=AY6E9602upBbnlkj0uEZ2-BxSdd6awPDpmcGz-N0Rp_-6jgrhJQBwnvw",
+    "https://www.directa-plus.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Directa Plus S.p.A. white label OR reseller OR partner program",
+   "results": [
+    "https://www.directa-plus.com/",
+    "https://techtextil.messefrankfurt.com/frankfurt/en/exhibitor-search.detail.html/directa-plus-spa.html",
+    "https://www.linkedin.com/company/directa-plus/",
+    "https://www.graphene-info.com/directa-plus",
+    "https://apps.goodmanmfg.com/brochures/files/65664f08aafbdCB-PLABPLS_10-23%20Final.pdf",
+    "https://www.fours.com/prm/partner-portal/",
+    "https://viirtue.com/partner-program/white-label/",
+    "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://webinone.com/reseller-program",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Directa Plus S.p.A. founded funding employees revenue",
+   "results": [
+    "https://www.directa-plus.com/key-people/",
+    "https://senecavct.co.uk/portfolio-company/directa-plus-plc/",
+    "https://www.marketscreener.com/quote/stock/DIRECTA-PLUS-PLC-120797353/company/",
+    "https://finance.yahoo.com/quote/DTPKF/",
+    "https://investing.thisismoney.co.uk/quote/DCTA",
+    "https://www.londonstockexchange.com/en/news/article/DCTA/notice-of-results/17056479",
+    "https://markets.ft.com/data/announce/detail?dockey=1323-17056479-5K9LT2VKLGRNC5O5HCTUT08G1V",
+    "https://www.indacosgr.com/portfolio-item/directa-plus/",
+    "https://www.directa-plus.com/financial-results/",
+    "https://compworth.com/company/directa-plus"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Directa Plus S.p.A.",
+   "results": [
+    "https://note.com/jolly_ixia372/n/n330f27034761",
+    "https://note.com/seigo77",
+    "https://note.com/kentabright",
+    "https://note.com/hitode_boshi",
+    "https://note.com/tag/文藝大賞2026",
+    "https://note.com/muratamika2021",
+    "https://note.com/noble_mole5462/n/nfe5fbc0c3f2d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Directa Plus S.p.A.",
+   "results": [
+    "https://x.com/F1",
+    "https://x.com/HeleBun",
+    "https://x.com/ivankodcerro",
+    "https://x.com/roiback",
+    "https://x.com/FerminSuarez03",
+    "https://x.com/LuisCarlos",
+    "https://x.com/ESPNKnockOut",
+    "https://x.com/KatiaRochaM/with_replies",
+    "https://x.com/ValeriaGalviz",
+    "https://x.com/acciondirectasp"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com Directa Plus S.p.A.",
+   "results": [
+    "https://www.linkedin.com/company/directa-plus/",
+    "https://it.linkedin.com/in/giulio-cesareo-a8801710",
+    "https://jp.linkedin.com/company/directa-plus",
+    "https://it.linkedin.com/in/davidecesareo",
+    "https://www.linkedin.com/pulse/graphene-based-materials-water-purification-zwrzf",
+    "https://kr.linkedin.com/company/angstron-materials",
+    "https://it.linkedin.com/in/riccardoparrini",
+    "https://it.linkedin.com/in/stefano-lavazza-131777106",
+    "https://it.linkedin.com/in/giovanna-salati-6128012a",
+    "https://it.linkedin.com/company/directa-plus"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Directa Plus S.p.A.",
+   "results": [
+    "https://www.facebook.com/DirectaPlus/posts/aram-manoukian-presidente-di-lechler-spa-ha-tagliato-con-successo-il-traguardo-d/1292675340875746/",
+    "https://www.facebook.com/CERAWeek/posts/we-are-excited-to-announce-paolo-rocca-president-chief-executive-officer-at-tech/1644802049860642/",
+    "https://www.facebook.com/brugolaoeb/posts/a-hundred-years-of-history-encapsulated-in-a-stampthe-commemorative-stamp-dedica/1353258323502262/",
+    "https://www.facebook.com/SiciGise/posts/gisecto-has-just-begun-with-giuseppe-tarantini-doing-the-honors-in-padua-joined/10159937034629564/",
+    "https://www.facebook.com/Sandos.Caracol.Eco.Resort.Spa/posts/booking-your-vacation-with-sandos-is-now-easier-than-ever-at-sandos-hotels-resor/1496676149160789/",
+    "https://www.facebook.com/iterchimica/?locale=it_IT",
+    "https://www.facebook.com/luxuryspany/",
+    "https://www.facebook.com/100057314714835/posts/ahora-en-lettys-cafe-mini-pasteles-por-solo-5-jueves-domingo-estaremos-ofreciend/1506052497981893/",
+    "https://www.facebook.com/rcmart/posts/tamiya-tt-02-mercedes-amg-gt3-evo-orange-painted-body-4wd-shaft-drive-onroad-ep-/1447227607448202/",
+    "https://www.facebook.com/DirectaPlus/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Directa Plus S.p.A. note 社長",
+   "results": [
+    "https://www.directa-plus.com/",
+    "https://www.linkedin.com/company/directa-plus/",
+    "https://www.graphene-info.com/directa-plus",
+    "https://www.fibre2fashion.com/interviews/industry-speak/directa-plus-spa/razvan-popescu/1618-1",
+    "https://www.directa-plus.com/about-us/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9785025/",
+    "https://uk.investing.com/news/stock-market-news/directa-plus-enters-administration-shares-face-delisting-93CH-4631571",
+    "https://www.fidelity.com/news/article/default/202610301012PR_NEWS_USPR_____LN85614"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Directa Plus S.p.A. X 投稿",
+   "results": [
+    "https://www.directa-plus.com/",
+    "https://www.linkedin.com/company/directa-plus/",
+    "https://techtextil.messefrankfurt.com/frankfurt/en/exhibitor-search.detail.html/directa-plus-spa.html",
+    "https://www.graphene-info.com/directa-plus",
+    "https://www.youtube.com/user/directaplus",
+    "https://www.facebook.com/DirectaPlus/",
+    "https://www.directa-plus.com/contacts/",
+    "https://www.instagram.com/directa_plus/",
+    "https://www.azom.com/article.aspx?ArticleID=19324"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）"
+ }
+}

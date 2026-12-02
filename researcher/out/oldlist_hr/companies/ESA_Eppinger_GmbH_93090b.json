@@ -1,0 +1,918 @@
+{
+ "name": "ESA Eppinger GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-02T18:02:08.115950+00:00",
+ "official_url": "https://eppinger.de/en/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Eppinger – Precision that makes the difference - Eppinger - Group",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "EPPINGER PRODUCT DIVERSITY",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "What counts most for us is extreme accuracy and the highest quality, so that not even the smallest inaccuracy will affect your production process.",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Select out of our extensive product range the needed driven tool holder for your complete CNC machining.",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "The right product for every situation: whether coaxial or angular arrangement between input and output - we got the right drive solution.",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "According to your requirements we develop customised gear units from prototypes through toseries production for a wide range of industries.",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "The Eppinger gearing technology offers outstanding products which convince through quality, precision and performance.",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Development and manufacturing precisely tailored to your machine concept and application process",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Wide range of products",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Online product database",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "State-of-the-art production and testing technologies for consistently reliable products",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "WORLDWIDE REPRESENTATIONS",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "A worldwide representation.",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "A6 Premier Centre",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Premier Way,",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Garkalnes pag., Ropazu novads",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "ul. Starprzygodzka 25",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Topol pri Medvodah 39",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "R364 building, Al Wasi properties",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "prollauer@suttontools.com.au",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Dist. Nanjing PRC 210039",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Eppinger Tooling Asia Private Ltd.",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Gear Domestic Representative",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "193 00 Praha 9-Horni Pocernice",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Eppinger Tool Holders – Precision that makes the difference",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Supplier & Product Research",
+    "url": "https://en.industryarena.com/esa-eppinger",
+    "pass": 3
+   },
+   {
+    "quote": "Search Among 500,000 Products",
+    "url": "https://en.industryarena.com/esa-eppinger",
+    "pass": 3
+   },
+   {
+    "quote": "Podcasts, Interviews & Success Stories",
+    "url": "https://en.industryarena.com/esa-eppinger",
+    "pass": 3
+   },
+   {
+    "quote": "Book Your Video Production Now",
+    "url": "https://en.industryarena.com/esa-eppinger",
+    "pass": 3
+   },
+   {
+    "quote": "Advertise with Our Best Price Guarantee",
+    "url": "https://en.industryarena.com/esa-eppinger",
+    "pass": 3
+   },
+   {
+    "quote": "Interested in our services? Explore our Media Kit to discover our advertising opportunities.",
+    "url": "https://en.industryarena.com/esa-eppinger",
+    "pass": 3
+   },
+   {
+    "quote": "Service Spectrum: Represented in 17 categories",
+    "url": "https://en.industryarena.com/esa-eppinger",
+    "pass": 3
+   },
+   {
+    "quote": "{{ product.category_title_singular }}",
+    "url": "https://en.industryarena.com/esa-eppinger",
+    "pass": 3
+   },
+   {
+    "quote": "{{ product.categories }}",
+    "url": "https://en.industryarena.com/esa-eppinger",
+    "pass": 3
+   },
+   {
+    "quote": "{{ stripHTML(product.description) }}",
+    "url": "https://en.industryarena.com/esa-eppinger",
+    "pass": 3
+   },
+   {
+    "quote": "The Eppinger Group - with its nearly 500 employees is worldwide one of the leading companies in the field of development and production of tool holders for CNC turning & milling centres as well as precision gears at the highest level.",
+    "url": "https://en.industryarena.com/esa-eppinger",
+    "pass": 3
+   },
+   {
+    "quote": "We offer individual and end-to-end solutions from a single source - from development and design to production.",
+    "url": "https://en.industryarena.com/esa-eppinger",
+    "pass": 3
+   },
+   {
+    "quote": "Whether fixed and driven tool holders or complete tooling systems, bevel gears - especially spiral, hypoid and zerol gears, rotary tables for machine tools or special precision gears, such as angular gears and coaxial gears as well as geared motors - products and solutions of the Eppinger Group are indispensable in machine and plant engineering, robotics or CNC technology.",
+    "url": "https://en.industryarena.com/esa-eppinger",
+    "pass": 3
+   },
+   {
+    "quote": "Owner-managed already in the third generation, we are proud to rely on nearly 100 years of tradition and experience.",
+    "url": "https://en.industryarena.com/esa-eppinger",
+    "pass": 3
+   },
+   {
+    "quote": "To get the whole functionality of IndustryArena Forum you need to login or register. This process is absolutely free.",
+    "url": "https://en.industryarena.com/esa-eppinger",
+    "pass": 3
+   },
+   {
+    "quote": "The controller within the meaning of Art. 4(7) GDPR is: IndustryArena GmbH, Schneiderstr. 6, 40764 Langenfeld, Germany.",
+    "url": "https://en.industryarena.com/esa-eppinger",
+    "pass": 3
+   },
+   {
+    "quote": "You may reach our data protection officer under",
+    "url": "https://en.industryarena.com/esa-eppinger",
+    "pass": 3
+   },
+   {
+    "quote": "Purpose of processing",
+    "url": "https://en.industryarena.com/esa-eppinger",
+    "pass": 3
+   },
+   {
+    "quote": "We process your personal data concerning the use of the contact form and the communication with the company of the newsroom as well as the transmission of your data to this company in accordance to Art. 6 (1a) GDPR. This constitutes a legitimate interest for us in accordance to Art. 6 (1f) GDPR.",
+    "url": "https://en.industryarena.com/esa-eppinger",
+    "pass": 3
+   },
+   {
+    "quote": "Personal data will only be transmitted to third parties if this is necessary for the aforementioned purposes or if another legal basis exists. If necessary, we conclude the corresponding data protection agreements with third parties, in particular pursuant to Art. 28 GDPR.",
+    "url": "https://en.industryarena.com/esa-eppinger",
+    "pass": 3
+   },
+   {
+    "quote": "Your data will be transmitted to the company of the newsroom for further processing. The period of storing is the duration of the processing of your request by the respective company.",
+    "url": "https://en.industryarena.com/esa-eppinger",
+    "pass": 3
+   },
+   {
+    "quote": "São Tomé and Príncipe",
+    "url": "https://en.industryarena.com/esa-eppinger",
+    "pass": 3
+   },
+   {
+    "quote": "(Cyprus, Guernsey, Jersey, Liechtenstein, Luxembourg, Malta, Monaco)",
+    "url": "https://www.northdata.com/ESA+Eppinger+GmbH+&+Co%C2%B7+KG,+Denkendorf/Amtsgericht+Stuttgart+HRA+211353",
+    "pass": 3
+   },
+   {
+    "quote": "Sh. Bashkëveprim Reciprok",
+    "url": "https://www.northdata.com/ESA+Eppinger+GmbH+&+Co%C2%B7+KG,+Denkendorf/Amtsgericht+Stuttgart+HRA+211353",
+    "pass": 3
+   },
+   {
+    "quote": "Power search is only available to our premium service subscribers.",
+    "url": "https://www.northdata.com/ESA+Eppinger+GmbH+&+Co%C2%B7+KG,+Denkendorf/Amtsgericht+Stuttgart+HRA+211353",
+    "pass": 3
+   },
+   {
+    "quote": "Learn more about the North Data Premium Service",
+    "url": "https://www.northdata.com/ESA+Eppinger+GmbH+&+Co%C2%B7+KG,+Denkendorf/Amtsgericht+Stuttgart+HRA+211353",
+    "pass": 3
+   },
+   {
+    "quote": "Insolvency proceedings update",
+    "url": "https://www.northdata.com/ESA+Eppinger+GmbH+&+Co%C2%B7+KG,+Denkendorf/Amtsgericht+Stuttgart+HRA+211353",
+    "pass": 3
+   },
+   {
+    "quote": "This feature is only available to our premium service subscribers.",
+    "url": "https://www.northdata.com/ESA+Eppinger+GmbH+&+Co%C2%B7+KG,+Denkendorf/Amtsgericht+Stuttgart+HRA+211353",
+    "pass": 3
+   },
+   {
+    "quote": "A dossier provides comprehensive company details as a PDF, together",
+    "url": "https://www.northdata.com/ESA+Eppinger+GmbH+&+Co%C2%B7+KG,+Denkendorf/Amtsgericht+Stuttgart+HRA+211353",
+    "pass": 3
+   },
+   {
+    "quote": "Premium plans starting from",
+    "url": "https://www.northdata.com/ESA+Eppinger+GmbH+&+Co%C2%B7+KG,+Denkendorf/Amtsgericht+Stuttgart+HRA+211353",
+    "pass": 3
+   },
+   {
+    "quote": "have errors, and is provided on an \"as is\" basis with no guarantees of",
+    "url": "https://www.northdata.com/ESA+Eppinger+GmbH+&+Co%C2%B7+KG,+Denkendorf/Amtsgericht+Stuttgart+HRA+211353",
+    "pass": 3
+   },
+   {
+    "quote": "Printing is only available to North Data premium service",
+    "url": "https://www.northdata.com/ESA+Eppinger+GmbH+&+Co%C2%B7+KG,+Denkendorf/Amtsgericht+Stuttgart+HRA+211353",
+    "pass": 3
+   },
+   {
+    "quote": "Power search is only available to our premium service subscribers.",
+    "url": "https://www.northdata.com/ESA+Eppinger+GmbH,+Denkendorf/Amtsgericht+Stuttgart+HRB+789358",
+    "pass": 3
+   },
+   {
+    "quote": "Learn more about the North Data Premium Service",
+    "url": "https://www.northdata.com/ESA+Eppinger+GmbH,+Denkendorf/Amtsgericht+Stuttgart+HRB+789358",
+    "pass": 3
+   },
+   {
+    "quote": "This feature is only available to our premium service subscribers.",
+    "url": "https://www.northdata.com/ESA+Eppinger+GmbH,+Denkendorf/Amtsgericht+Stuttgart+HRB+789358",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Development and manufacturing precisely tailored to your machine concept and application process",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "From design and construction to manufacturing and assembly",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Solutions for every company – from small businesses to machine manufacturers",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "One of the largest manufacturers of tool holders for CNC lathes",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "33A Block, Industrial Area of Thessaloniki",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Martor Industrial Units",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Parque Industrial Concordia",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Spartan Industrial Township",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Take advantage of a digital showroom and secure here your spot at the year-round virtual trade show for the manufacturing industry",
+    "url": "https://en.industryarena.com/esa-eppinger",
+    "pass": 3
+   },
+   {
+    "quote": "Whether fixed and driven tool holders or complete tooling systems, bevel gears - especially spiral, hypoid and zerol gears, rotary tables for machine tools or special precision gears, such as angular gears and coaxial gears as well as geared motors - products and solutions of the Eppinger Group are indispensable in machine and plant engineering, robotics or CNC technology.",
+    "url": "https://en.industryarena.com/esa-eppinger",
+    "pass": 3
+   },
+   {
+    "quote": "UK standard industrial classification of economic activities (",
+    "url": "https://www.northdata.com/ESA+Eppinger+GmbH+&+Co%C2%B7+KG,+Denkendorf/Amtsgericht+Stuttgart+HRA+211353",
+    "pass": 3
+   },
+   {
+    "quote": "International Standard Industrial Classification (United Nations industry classification system) (",
+    "url": "https://www.northdata.com/ESA+Eppinger+GmbH+&+Co%C2%B7+KG,+Denkendorf/Amtsgericht+Stuttgart+HRA+211353",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "2-3-12 Honjonishi, Higashiosaka City",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "578-0965, Osaka",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "2-3-12 Honjonishi, Higashi-Osaka",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "The right product for every situation: whether coaxial or angular arrangement between input and output - we got the right drive solution.",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "The Eppinger Group - with its nearly 500 employees is worldwide one of the leading companies in the field of development and production of tool holders for CNC turning & milling centres as well as precision gears at the highest level.",
+    "url": "https://en.industryarena.com/esa-eppinger",
+    "pass": 3
+   },
+   {
+    "quote": "For this company, Revenue numbers are only available to",
+    "url": "https://www.northdata.com/ESA+Eppinger+GmbH,+Denkendorf/Amtsgericht+Stuttgart+HRB+789358",
+    "pass": 3
+   },
+   {
+    "quote": "For this company, Employees numbers are only available to",
+    "url": "https://www.northdata.com/ESA+Eppinger+GmbH,+Denkendorf/Amtsgericht+Stuttgart+HRB+789358",
+    "pass": 3
+   },
+   {
+    "quote": "Patent: Machine tool with a movable tool carrier, tool carrier and tool holder",
+    "url": "https://www.northdata.com/ESA+Eppinger+GmbH,+Denkendorf/Amtsgericht+Stuttgart+HRB+789358",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@krauss-spanntechnik.de",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "info@loesch-werkzeuge.de",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "info@mastrogiannis.gr",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "sales@advancedcuttingtools.co.uk",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "sales@crenolandwilson.com",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "sales@crhollands.co.uk",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "sales@dpge-rebuilds.co.uk",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "sales@rileyshutt.co.uk",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "info@beta.ostrowwlkp.pl",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "info@okumaaustralia.com.au",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "info@romanicomponents.it",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Do you have any questions, suggestions or comments? You are welcome to contact us directly, we are looking forward to your contact.",
+    "url": "https://eppinger.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "{{ errors.first('email') }}",
+    "url": "https://en.industryarena.com/esa-eppinger",
+    "pass": 3
+   },
+   {
+    "quote": "If you put a company on your watch list, we'll notify you on your email",
+    "url": "https://www.northdata.com/ESA+Eppinger+GmbH+&+Co%C2%B7+KG,+Denkendorf/Amtsgericht+Stuttgart+HRA+211353",
+    "pass": 3
+   },
+   {
+    "quote": "If you put a company on your watch list, we'll notify you on your email",
+    "url": "https://www.northdata.com/ESA+Eppinger+GmbH,+Denkendorf/Amtsgericht+Stuttgart+HRB+789358",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ESA Eppinger GmbH - LinkedIn 日本 — ESA Eppinger GmbH | LinkedInのフォロワー数2,124人。OVER 100 YEARS OF INNOVATION | Die Eppinger-Gruppe - ist ein mittelständisches, familiengeführtes Maschinenbau-Unternehmen mit Sitz in Denkendorf, nahe Stuttgart in Baden-Württemberg. Das Unternehmen ist seit 100 Jahren spezialisiert auf Präzisionswerkzeuge für Drehmaschinen und gehört zu den Weltmarktführern in seiner Bra",
+    "url": "https://jp.linkedin.com/company/esa-eppinger-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Home - ESA Eppinger GmbH — About ESA Eppinger GmbH The Eppinger Group - with its nearly 500 employees is worldwide one of the leading companies in the field of development and production of tool holders for CNC turning & milling centres as well as precision gears at the highest level. We offer individual and end-to-end solutions from a single source - from development and design to production. The",
+    "url": "https://en.industryarena.com/esa-eppinger",
+    "pass": 3
+   },
+   {
+    "quote": "ESA Eppinger GmbH Erfahrungen & Bewertungen - ProvenExpert.com — Als Hersteller von Werkzeughaltern und Getrieben ist die ESA Eppinger GmbH in der CNC-Drehmaschinen-Branche aktiv. Das Produktportfolio umfasst feststehende und angetriebene Werkzeughalter sowie verschiedene Getriebearten, darunter Servogetriebe... und Planetengetriebe.",
+    "url": "https://www.provenexpert.com/de-de/esa-eppinger-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "ESA Eppinger GmbH & Co. KG, Denkendorf, Germany ︎ — ESA Eppinger GmbH & Co. KG, Denkendorf, Germany, District Court of Stuttgart HRA 211353: Financial information",
+    "url": "https://www.northdata.com/ESA+Eppinger+GmbH+&+Co·+KG,+Denkendorf/Amtsgericht+Stuttgart+HRA+211353",
+    "pass": 3
+   },
+   {
+    "quote": "ESA Eppinger GmbH, Denkendorf, Germany, District Court of ... — Earnings Earnings CAGR Employee number Equity Equity ratio Liabilities Number of public fundings per year Ownership Concentration Patents per year Pension provisions Real estate Receivables Return on equity Return on sales Revenue Revenue CAGR Revenue per employee Taxes Tax ratio Total assets Total public funding per year Trademarks p",
+    "url": "https://www.northdata.com/ESA+Eppinger+GmbH,+Denkendorf/Amtsgericht+Stuttgart+HRB+789358",
+    "pass": 3
+   },
+   {
+    "quote": "ESA Eppinger GmbH Overview & Revenue | ContactOutEES Eppinger Engineering Solutions GmbH – Revenue, Valuation &…About Us - Eppinger - GroupEppinger - Overview, News & Similar companies | ZoomInfo.com — ESA Eppinger GmbH is a Machinery Manufacturing company founded in 1925, headquartered in Sofia, Bulgaria. See $1.7M revenue and verified contacts. Discover EES Eppinger Engineering Solutions GmbH's ",
+    "url": "https://contactout.com/company/ESA-Eppinger-GmbH-8839",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ESA Eppinger GmbH - LinkedIn ESA Eppinger GmbH | 2,128 followers on LinkedIn. OVER 100 YEARS OF INNOVATION | ERFAHRUNG IST DURCH NICHTS ZU ERSETZEN ESA Eppinger ist seid 1925 ein Familiengeführtes Unternehmen. Die ...",
+    "url": "https://www.linkedin.com/company/esa-eppinger-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "ESA Eppinger GmbH | LinkedIn ESA Eppinger GmbH | 2.129 Follower:innen auf LinkedIn. OVER 100 YEARS OF INNOVATION | Die Eppinger-Gruppe - ist ein mittelständisches, familiengeführtes Maschinenbau-Unternehmen mit Sitz in Denkendorf, nahe Stuttgart in Baden-Württemberg. Das Unternehmen ist seit 100 Jahren spezialisiert auf Präzisionswerkzeuge für Drehmaschinen und gehört zu den Weltmarktführern in se",
+    "url": "https://de.linkedin.com/company/esa-eppinger-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "ESA Eppinger GmbH | LinkedIn ESA Eppinger GmbH | 2,113 followers on LinkedIn. OVER 100 YEARS OF INNOVATION | ERFAHRUNG IST DURCH NICHTS ZU ERSETZEN ESA Eppinger ist seid 1925 ein Familiengeführtes Unternehmen. Die Produktpalette umfasst feststehende und angetriebene Werkzeughalter und komplette Werkzeugsysteme. Die Produktmarken ESA und PRECI-FLEX® haben bei Fachleuten aufgrund ihrer außergewöhnli",
+    "url": "https://by.linkedin.com/company/esa-eppinger-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "ESA Eppinger GmbH | LinkedIn ESA Eppinger GmbH | 2.106 Follower:innen auf LinkedIn. OVER 100 YEARS OF INNOVATION | Die Eppinger-Gruppe - ist ein mittelständisches, familiengeführtes Maschinenbau-Unternehmen mit Sitz in Denkendorf, nahe Stuttgart in Baden-Württemberg. Das Unternehmen ist seit 100 Jahren spezialisiert auf Präzisionswerkzeuge für Drehmaschinen und gehört zu den Weltmarktführern in se",
+    "url": "https://ch.linkedin.com/company/esa-eppinger-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Marie Strunk-Eppinger – Managing Director @ESA Eppinger GmbH ... Managing Director @ESA Eppinger GmbH | Leading women in Tech | We are shaping the future of machining: full of passion, innovative and cooperative, at home in the world and rooted in the LÄND. · “What happens when an art lover takes over a mechanical engineering company? Simple: she leads it with empathy, innovative strength – and br",
+    "url": "https://de.linkedin.com/in/marie-strunk-eppinger",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ESA Eppinger GmbH | Denkendorf - Facebook ESA Eppinger GmbH, Denkendorf. 252 likes · 1 was here. Bei Fachleuten ist Eppinger schon seit Jahrzehnten ein Begriff für Innovation, Präzision und Zuver",
+    "url": "https://www.facebook.com/eppinger.de/about/",
+    "pass": 3
+   },
+   {
+    "quote": "ESA Eppinger GmbH - Facebook ESA Eppinger GmbH",
+    "url": "https://www.facebook.com/pages/ESA-Eppinger-GmbH/228815713800516/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://eppinger.de/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://eppinger.de/files/images/logos/ET%20Logo%20One%20line%20black.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eppinger.de/files/images/logos/Techniks_logo_black.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eppinger.de/files/images/logos/Eppinger%20black.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://eppinger.de/files/images/logos/Parlec_black.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://katalog.eppinger.de/default/index/jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eppinger-tooling.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/esa-eppinger",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://katalog.eppinger.de/default/index/jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eppinger-tooling.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/esa-eppinger",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://katalog.eppinger.de/default/index/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sap.com/partners/partner-program",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Eppendorf_(company)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northdata.com/ESA+Eppinger+GmbH+&+Co%C2%B7+KG,+Denkendorf/Amtsgericht+Stuttgart+HRA+211353",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northdata.com/ESA+Eppinger+GmbH,+Denkendorf/Amtsgericht+Stuttgart+HRB+789358",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://contactout.com/company/ESA-Eppinger-GmbH-8839",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/esa-eppinger-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/esa-eppinger-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://by.linkedin.com/company/esa-eppinger-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ch.linkedin.com/company/esa-eppinger-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/eppinger.de/about/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/ESA-Eppinger-GmbH/228815713800516/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/marie-strunk-eppinger",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ESA Eppinger GmbH 日本 導入",
+   "results": [
+    "https://katalog.eppinger.de/default/index/jp",
+    "https://eppinger.de/en/",
+    "https://eppinger-tooling.com/",
+    "https://eppinger.de/",
+    "https://jp.linkedin.com/company/esa-eppinger-gmbh",
+    "https://eppingertechnologies.com/",
+    "https://www.eppendorf.com/jp-ja/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ESA Eppinger GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://eppinger.de/en/",
+    "https://en.industryarena.com/esa-eppinger",
+    "https://eppinger.de/en/products",
+    "https://eppingertechnologies.com/",
+    "https://www.volza.com/company-profile/esa-eppinger-gmbh-77635988/",
+    "https://katalog.eppinger.de/default/index/en"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ESA Eppinger GmbH Japan",
+   "results": [
+    "https://eppinger.de/en/",
+    "https://katalog.eppinger.de/default/index/jp",
+    "https://eppinger.de/en/company",
+    "https://eppinger-tooling.com/",
+    "https://en.industryarena.com/esa-eppinger",
+    "https://chemdmart.com/company-profile/esa-eppinger-gmbh",
+    "https://exsystool.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ESA Eppinger GmbH manufacturing customer case study",
+   "results": [
+    "https://eppinger.de/en/",
+    "https://eppinger.de/en/solutions",
+    "https://en.industryarena.com/esa-eppinger",
+    "https://katalog.eppinger.de/default/index/en",
+    "https://www.provenexpert.com/de-de/esa-eppinger-gmbh/",
+    "https://exsystool.com/",
+    "https://patents.justia.com/assignee/esa-eppinger-gmbh"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ESA Eppinger GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.sap.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/enroll-as-indirect-reseller",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ESA Eppinger GmbH founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Eppendorf_(company)",
+    "https://www.northdata.com/ESA+Eppinger+GmbH+&+Co·+KG,+Denkendorf/Amtsgericht+Stuttgart+HRA+211353",
+    "https://www.northdata.com/ESA+Eppinger+GmbH,+Denkendorf/Amtsgericht+Stuttgart+HRB+789358",
+    "https://contactout.com/company/ESA-Eppinger-GmbH-8839",
+    "https://compworth.com/company/ees-eppinger-engineering-solutions-gmbh",
+    "https://eppinger.de/en/company/about-us",
+    "https://www.zoominfo.com/c/eppinger-gmbh/462436637"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ESA Eppinger GmbH",
+   "results": [
+    "https://note.com/winracingclub",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/brave_raven4464",
+    "https://note.com/toppos_12/n/nbc1219340332",
+    "https://note.com/witty_ixora1236/n/n1cd8f2bfe754",
+    "https://note.com/yoneyan_ss/n/n745f1f64a5d7",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ESA Eppinger GmbH",
+   "results": [
+    "https://x.com/EPPINGER_USA",
+    "https://x.com/EES_GmbH",
+    "https://x.com/esa_gmbh",
+    "https://x.com/ESA_EO",
+    "https://x.com/",
+    "https://x.com/esa",
+    "https://x.com/humilliatedTina"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ESA Eppinger GmbH",
+   "results": [
+    "https://www.linkedin.com/company/esa-eppinger-gmbh",
+    "https://de.linkedin.com/company/esa-eppinger-gmbh",
+    "https://by.linkedin.com/company/esa-eppinger-gmbh",
+    "https://ch.linkedin.com/company/esa-eppinger-gmbh",
+    "https://es.linkedin.com/company/esa-eppinger-gmbh",
+    "https://rs.linkedin.com/company/esa-eppinger-gmbh",
+    "https://br.linkedin.com/company/esa-eppinger-gmbh"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ESA Eppinger GmbH",
+   "results": [
+    "https://www.facebook.com/eppinger.de/about/",
+    "https://www.facebook.com/ESA-Eppinger-393064007569117/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/pages/ESA-Eppinger-GmbH/228815713800516/",
+    "https://www.facebook.com/eppinger.de/posts/2933090013682763/",
+    "https://www.facebook.com/eppinger.de/posts/unsere-neue-homepage-ist-online-eppinger-livetooling-homepage-maschinenbau-cnc-h/3138904059768023/",
+    "https://www.facebook.com/reel/1511455792627928/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ESA Eppinger GmbH note 社長",
+   "results": [
+    "https://eppinger.de/en/imprint",
+    "https://katalog.eppinger.de/default/impressum/en",
+    "https://eppinger.de/en/",
+    "https://de.linkedin.com/in/marie-strunk-eppinger",
+    "https://openregister.de/company/DE-HRB-D2601-276895",
+    "https://en.industryarena.com/esa-eppinger/imprint",
+    "https://theorg.com/org/esa-eppinger-gmbh/org-chart/marie-strunk-eppinger"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ESA Eppinger GmbH X 投稿",
+   "results": [
+    "https://eppinger.de/en/",
+    "https://eppinger.de/",
+    "https://www.instagram.com/esa_eppinger_gmbh/",
+    "https://katalog.eppinger.de/default/impressum/en",
+    "https://eppinger-tooling.com/",
+    "https://katalog.eppinger.de/default/index/en",
+    "https://en.industryarena.com/esa-eppinger"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部23頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部23頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部23頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部23頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部23頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部23頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部23頁・検索12回）"
+ }
+}

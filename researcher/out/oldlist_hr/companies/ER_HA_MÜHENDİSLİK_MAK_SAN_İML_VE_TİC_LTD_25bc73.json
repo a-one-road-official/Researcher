@@ -1,0 +1,858 @@
+{
+ "name": "ER-HA MÜHENDİSLİK MAK.SAN. İML. VE TİC.LTD. ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T17:57:25.419259+00:00",
+ "official_url": "https://www.erha.ai/",
+ "identified_by": "given",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "Contact",
+    "value": "claire@studio-martin.fr",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Écran de profil mobile",
+    "url": "https://www.erha.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "!212 · strova/web · preview prête",
+    "url": "https://www.erha.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Strova · production · 12 personnes touchées",
+    "url": "https://www.erha.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Nora, le total du panier plante en prod, tu peux regarder ?",
+    "url": "https://www.erha.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Je m'en occupe. J'ai la stack trace, je prépare le correctif.",
+    "url": "https://www.erha.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "La merge request est prête, avec sa preview. Tu relis ?",
+    "url": "https://www.erha.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Le total est calculé après le chargement des lignes. Test ajouté sur un panier vide.",
+    "url": "https://www.erha.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "+ preview supprimée, mise en production lancée",
+    "url": "https://www.erha.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "#175 Total du panier · merge request prête",
+    "url": "https://www.erha.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Du ticket à la mise en production",
+    "url": "https://www.erha.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Un projet ERHA relie votre dépôt, votre tableau de tâches, vos erreurs et votre hébergement. Les agents font avancer les tâches, votre équipe relit et décide.",
+    "url": "https://www.erha.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Un kanban où les agents prennent des tâches",
+    "url": "https://www.erha.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Vos applications tournent à côté de vos tâches et de vos erreurs. Une mise en ligne, une preview ou une erreur se suivent dans le même projet.",
+    "url": "https://www.erha.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Une preview par merge request",
+    "url": "https://www.erha.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Chaque merge request a sa version de test, avec ses propres services. Elle est supprimée quand la merge request est fermée.",
+    "url": "https://www.erha.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "GitHub, GitLab, Jira, Slack, Linear, Vercel, Upsun, Sentry, Microsoft Teams, Discord, Notion, Figma, Bitbucket, Supabase, Netlify, Cloudflare, PostgreSQL, MySQL, MongoDB, Firebase, Confluence, ClickUp, Trello, Asana, Basecamp, Stripe, Google Sheets, WordPress, Webflow, Ghost, Google Analytics, Telegram, Todoist, Coda, Mailgun, Lemon Squeezy, Shopify, BigCommerce, PayPal",
+    "url": "https://www.erha.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Les agents proposent des merge requests. Votre équipe relit et fusionne.",
+    "url": "https://www.erha.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Un prix par siège, du crédit IA inclus",
+    "url": "https://www.erha.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Gratuit pour commencer. Les agents ne comptent pas comme des sièges, et chaque offre, la gratuite comprise, inclut du crédit IA tous les mois.",
+    "url": "https://www.erha.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Projets, tableau et chat IA sur votre site",
+    "url": "https://www.erha.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Projets privés et rôles par projet",
+    "url": "https://www.erha.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Accompagnement sur la stratégie produit et le développement de fonctionnalités",
+    "url": "https://www.erha.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Prix HT, par siège et par mois, en facturation mensuelle",
+    "url": "https://www.erha.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Vous retrouvez un tableau de tâches, un backlog et des versions. La différence : des agents IA font partie de l'équipe. Ils prennent des tâches, écrivent le code dans votre dépôt et ouvrent la merge request. Le même projet suit aussi vos erreurs de production et l'hébergement de vos applications. Vous pouvez importer vos tickets GitHub, GitLab et Jira.",
+    "url": "https://www.erha.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Un agent ne met rien en production sans votre accord : il propose une merge request, un second agent la relit, et vous la testez sur sa preview. Si le résultat ne vous convient pas, vous expliquez pourquoi dans la tâche et l'agent reprend. Quand il lui manque une information, il pose la question au lieu de deviner.",
+    "url": "https://www.erha.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "L'IA répond à vos visiteurs à partir de vos contenus et cite sa source. Quand un visiteur demande à parler à quelqu'un, votre équipe prend le relais.",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "Thomas a repris la conversation",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "Une balise à coller, sur WordPress comme sur tout autre site",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "Sur WordPress comme sur Next.js, le chat s'installe avec une balise",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "Vos visiteurs obtiennent une réponse tirée de vos contenus, le soir et le week-end compris.",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "Je préfère en parler avec quelqu'un.",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "Si votre centre d'aide est sur Zendesk, reliez-le au chat. L'IA suit ses mises à jour d'elle-même : elle utilise les nouveaux articles et oublie ceux que vous supprimez.",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "Ajoutez vos grilles tarifaires, vos conditions générales ou vos fiches produit. Le chat lit les fichiers PDF, Word, PowerPoint et texte, ainsi que les tableurs.",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "Quel délai pour récupérer un compte supprimé ?",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "Je ne trouve pas cette information dans l'aide de Relevo. Pouvez-vous préciser votre question ? Je peux aussi la transmettre à l'équipe.",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "Si la réponse ne figure pas dans vos contenus, le chat le dit au visiteur et lui demande de préciser sa question. Il propose ensuite de la transmettre à votre équipe.",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "Relais automatique : après plusieurs questions sans réponse, l'IA passe la conversation à votre équipe",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "Votre équipe prend le relais, avec tout l'échange",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "Dès qu'un membre de votre équipe répond, l'IA cesse d'écrire au visiteur. Elle peut toutefois proposer un brouillon de réponse, que votre équipe relit avant de l'envoyer.",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "Si un message reste non lu au-delà du délai que vous avez fixé, votre équipe est prévenue par email. Un visiteur qui a quitté la page reçoit la réponse de la même façon, s'il a laissé son adresse.",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "Bonjour, peut-on importer nos projets depuis un fichier CSV ?",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "L'import s'arrête à la ligne 200 avec une erreur. Je préfère en parler avec quelqu'un.",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "Bonjour Claire, c'est Thomas. Je reproduis le problème et j'ouvre une tâche. Je vous réponds ici dès que c'est corrigé.",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "Au fil des messages, le chat remplit la fiche du visiteur : son nom, son email, son entreprise et son besoin. Votre équipe retrouve cette fiche avec la conversation, dans la boîte Support.",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "Suite donnée : si la demande doit attendre, une tâche est créée sur le tableau du projet",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "Bug signalé au projet Strova",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "L'import CSV accepte les projets, les tâches et les membres. Les colonnes attendues sont dans la documentation.",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "Au-delà de la durée que vous fixez, ERHA anonymise ou supprime les conversations.",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "Exportez ou supprimez toutes les conversations d'un visiteur, retrouvées à partir de son email.",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "Pas de dépense imprévue",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "ERHA reçoit les erreurs de vos applications grâce au SDK Sentry. D'un clic, un agent prépare le correctif et votre équipe relit sa merge request.",
+    "url": "https://www.erha.ai/solutions/correction-bugs-ia",
+    "pass": 1
+   },
+   {
+    "quote": "SDK officiels de Sentry pris en charge",
+    "url": "https://www.erha.ai/solutions/correction-bugs-ia",
+    "pass": 1
+   },
+   {
+    "quote": "Production · version 2.4.1 · 12 personnes touchées",
+    "url": "https://www.erha.ai/solutions/correction-bugs-ia",
+    "pass": 1
+   },
+   {
+    "quote": "Fixes ERHA-128 · preview prête",
+    "url": "https://www.erha.ai/solutions/correction-bugs-ia",
+    "pass": 1
+   },
+   {
+    "quote": "Vous apprenez le bug par un client",
+    "url": "https://www.erha.ai/solutions/correction-bugs-ia",
+    "pass": 1
+   },
+   {
+    "quote": "Activez la détection des bugs sur chacune de vos applications, chez votre hébergeur actuel comme sur ERHA Cloud, l'hébergement proposé par ERHA.",
+    "url": "https://www.erha.ai/solutions/correction-bugs-ia",
+    "pass": 1
+   },
+   {
+    "quote": "ERHA reçoit les erreurs envoyées par les SDK officiels de Sentry : il n'existe pas de SDK propre à ERHA. Sur un site sans build (WordPress, HTML), une balise script suffit.",
+    "url": "https://www.erha.ai/solutions/correction-bugs-ia",
+    "pass": 1
+   },
+   {
+    "quote": "La fiche de chaque erreur indique les versions, les environnements et les pages concernés, ainsi que les personnes touchées. ERHA réunit les occurrences d'une même erreur grâce à leur empreinte et lit vos source maps.",
+    "url": "https://www.erha.ai/solutions/correction-bugs-ia",
+    "pass": 1
+   },
+   {
+    "quote": "La tâche attend dans la « Boîte des erreurs », pour ne pas encombrer le tableau kanban de votre projet. Elle rejoint ce tableau quand une personne ou un agent s'en occupe.",
+    "url": "https://www.erha.ai/solutions/correction-bugs-ia",
+    "pass": 1
+   },
+   {
+    "quote": "Vous choisissez le mode de livraison de chaque application : merge request ou commit direct. En mode merge request, l'agent pousse le correctif sur une branche propre à la tâche et ouvre une merge request. Votre équipe la relit et, avec ERHA Cloud, la teste sur sa preview, puis la fusionne.",
+    "url": "https://www.erha.ai/solutions/correction-bugs-ia",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Nora, le total du panier plante en prod, tu peux regarder ?",
+    "url": "https://www.erha.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "@Nora le total du panier plante en prod, tu peux corriger ?",
+    "url": "https://www.erha.ai/solutions/assistant-ia-slack-teams",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Vous fixez une dépense maximale. Quand elle est atteinte, les agents s'arrêtent.",
+    "url": "https://www.erha.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "L'import s'arrête à la ligne 200 avec une erreur. Je préfère en parler avec quelqu'un.",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "Ouvrez la fiche d'une erreur et cliquez sur « Corriger automatiquement ». Quand la merge request de l'agent arrive, relisez-la, puis fusionnez-la.",
+    "url": "https://www.erha.ai/solutions/correction-bugs-ia",
+    "pass": 1
+   },
+   {
+    "quote": "Non. Gardez le SDK officiel de Sentry et remplacez son DSN par celui que fournit ERHA. Vos erreurs arrivent alors dans ERHA au lieu de Sentry, sans autre SDK à installer.",
+    "url": "https://www.erha.ai/solutions/correction-bugs-ia",
+    "pass": 1
+   },
+   {
+    "quote": "Dans une tâche du tableau kanban, cliquez sur « Démarrer » : ERHA désigne les agents utiles et leur répartit le travail. Ils se relaient, et chacun note dans la tâche ce qu'il transmet au suivant.",
+    "url": "https://www.erha.ai/solutions/agents-ia-developpement",
+    "pass": 1
+   },
+   {
+    "quote": "La consommation de chaque agent et le crédit IA restant s'affichent en euros dans la page Facturation. Vous fixez un plafond de dépense pour votre espace ERHA et un budget par agent : quand il est atteint, les agents s'arrêtent.",
+    "url": "https://www.erha.ai/solutions/agents-ia-developpement",
+    "pass": 1
+   },
+   {
+    "quote": "Rédigez la tâche dans le tableau kanban et cliquez sur « Démarrer ». Les agents écrivent le code, puis votre équipe relit leur travail.",
+    "url": "https://www.erha.ai/solutions/agents-ia-developpement",
+    "pass": 1
+   },
+   {
+    "quote": "Le chef de projet de l'éditeur écrit la tâche dans le tableau kanban et clique sur « Démarrer ».",
+    "url": "https://www.erha.ai/solutions/agents-ia-developpement",
+    "pass": 1
+   },
+   {
+    "quote": "Le chef de projet répond, et le travail reprend. La tâche arrive ensuite dans la colonne « En revue », avec sa merge request.",
+    "url": "https://www.erha.ai/solutions/agents-ia-developpement",
+    "pass": 1
+   },
+   {
+    "quote": "Écrivez vos tâches dans le tableau kanban ou le backlog, ou importez vos tickets GitHub, GitLab et Jira. Dans une tâche, cliquez sur « Démarrer » : ERHA choisit les agents nécessaires et répartit le travail entre eux.",
+    "url": "https://www.erha.ai/solutions/developpement-application",
+    "pass": 1
+   },
+   {
+    "quote": "Le CTO écrit la tâche « Rappel avant rendez-vous » et clique sur « Démarrer » pour la confier aux agents.",
+    "url": "https://www.erha.ai/solutions/developpement-application",
+    "pass": 1
+   },
+   {
+    "quote": "Le correctif est fusionné, mais personne ne vérifie qu'il est arrivé en production, ni que l'erreur ne revient pas.",
+    "url": "https://www.erha.ai/solutions/maintenance-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "Les tâches arrivent dans le projet de votre choix, sans que personne ait à recopier le message. Sur le tableau kanban, elles portent le badge « Déclencheur ».",
+    "url": "https://www.erha.ai/solutions/assistant-ia-slack-teams",
+    "pass": 1
+   },
+   {
+    "quote": "Une option du déclencheur confie chaque nouvelle tâche aux agents, sans que personne ait à cliquer sur « Démarrer » dans la tâche. ERHA choisit alors ceux dont elle a besoin et répartit le travail entre eux.",
+    "url": "https://www.erha.ai/solutions/assistant-ia-slack-teams",
+    "pass": 1
+   },
+   {
+    "quote": "Oui. Chaque événement reçu par un déclencheur est facturé comme une opération, l'unité de la ligne « Outils connectés » de votre facture. Le travail des agents est décompté à part, sur le crédit IA de votre offre. Ce coût entre dans le plafond de dépense de votre espace : une fois ce plafond atteint, les agents s'arrêtent.",
+    "url": "https://www.erha.ai/solutions/assistant-ia-slack-teams",
+    "pass": 1
+   },
+   {
+    "quote": "Page Démarrage rapide",
+    "url": "https://www.erha.ai/solutions/contenu-blog-seo",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Sans IA, le chat devient une messagerie entre vos visiteurs et votre équipe. Celle-ci répond depuis la boîte « Support » de la console ERHA, l'interface web où vous réglez aussi le chat. Elle reçoit un email quand un message attend.",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "Si un message reste non lu au-delà du délai que vous avez fixé, votre équipe est prévenue par email. Un visiteur qui a quitté la page reçoit la réponse de la même façon, s'il a laissé son adresse.",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "Au fil des messages, le chat remplit la fiche du visiteur : son nom, son email, son entreprise et son besoin. Votre équipe retrouve cette fiche avec la conversation, dans la boîte Support.",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "Visiteur connecté : votre site peut transmettre son nom et son email au chat",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "Historique : retrouvez les conversations d'une personne à partir de son email",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "Exportez ou supprimez toutes les conversations d'un visiteur, retrouvées à partir de son email.",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   },
+   {
+    "quote": "Toute la conversation, avec la fiche du visiteur : ses coordonnées, son besoin et les pages qu'il a visitées. Votre équipe la retrouve dans la boîte « Support » de la console. Si personne ne la lit dans le délai que vous avez fixé, un email prévient les membres de l'équipe.",
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.erha.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.erha.ai/solutions/chatbot-site-web",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.erha.ai/solutions/correction-bugs-ia",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.erha.ai/solutions/agents-ia-developpement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.erha.ai/solutions/developpement-application",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.erha.ai/solutions/maintenance-site-web",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.erha.ai/solutions/assistant-ia-slack-teams",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.erha.ai/solutions/contenu-blog-seo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.erha.ai/solutions",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://yandex.com/maps/org/erha_muhendislik/238845201339/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.erhaproje.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.erhaengineering.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.innomotics.com/hub/tr/partnerfinder/detail/91045",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.maktekfuari.com/product-detail/brand/er-ha-muhendislik-maksan-iml-ve-ticltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.erhaengineering.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pakkens.com/ja/dealers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pmmanipulators.com/tr/erha-hakkinda",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.erhaengineering.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yandex.com/maps/org/erha_muhendislik/238845201339/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tr.linkedin.com/company/pm-manipulators",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.erhaproje.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/precision-manufacturing-case-studies--39176?srsltid=AY6E9635MO9gUGUQaJXJJ8Z1hUxRPQz68TnLrZ8dDdSbdncIo4yabc7j",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://appliedmfg.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://caddi.com/en-us/case-studies/amerequip/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/product-detail/brand/er-ha-muhendislik-maksan-iml-ve-ticltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.erhaengineering.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/pm-manipulators",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://dealroom.co/lists/engineering-and-manufacturing-equipment-startups/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/product-detail/brand/er-ha-muhendislik-maksan-iml-ve-ticltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bullfincher.io/ranking/top-engineering-and-construction-companies-in-turkey-by-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/pm-manipulators",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ER-HA MÜHENDİSLİK MAK.SAN. İML. VE TİC.LTD. ŞTİ. 日本 導入",
+   "results": [
+    "https://yandex.com/maps/org/erha_muhendislik/238845201339/",
+    "https://www.erhaproje.com.tr/",
+    "https://www.erhaengineering.com/",
+    "https://www.innomotics.com/hub/tr/partnerfinder/detail/91045",
+    "https://tr.linkedin.com/company/pm-manipulators",
+    "https://www.instagram.com/reel/DRy7h6VDOMO/",
+    "https://www.apple.com/legal/sla/docs/Safari10ElCapitan.pdf",
+    "https://www.ermakina.com.tr/",
+    "https://www.instagram.com/pmmanipulators/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ER-HA MÜHENDİSLİK MAK.SAN. İML. VE TİC.LTD. ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.maktekfuari.com/product-detail/brand/er-ha-muhendislik-maksan-iml-ve-ticltd-sti",
+    "https://www.erhaengineering.com/",
+    "https://www.pakkens.com/ja/dealers",
+    "https://pmmanipulators.com/tr/erha-hakkinda",
+    "https://tr.linkedin.com/company/pm-manipulators",
+    "https://yandex.com/maps/org/erha_muhendislik/238845201339/",
+    "https://jp.extrudehone.com/global-agents/",
+    "http://www.r-i.co.jp/eng/mainmenu.html",
+    "https://hmeworld.com/supplier/3900"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ER-HA MÜHENDİSLİK MAK.SAN. İML. VE TİC.LTD. ŞTİ. Japan",
+   "results": [
+    "https://www.erhaengineering.com/",
+    "https://yandex.com/maps/org/erha_muhendislik/238845201339/",
+    "https://tr.linkedin.com/company/pm-manipulators",
+    "https://www.erhaproje.com.tr/",
+    "https://www.instagram.com/reel/DRy7h6VDOMO/",
+    "https://mib.org.tr/firm/erha-muhendislik/",
+    "https://www.instagram.com/pmmanipulators/",
+    "https://tr.linkedin.com/company/erha-kal%C4%B1p-makine-m%C3%BChendislik",
+    "https://www.erhasteel.com/",
+    "https://erhaengineering.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ER-HA MÜHENDİSLİK MAK.SAN. İML. VE TİC.LTD. ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/precision-manufacturing-case-studies--39176?srsltid=AY6E9635MO9gUGUQaJXJJ8Z1hUxRPQz68TnLrZ8dDdSbdncIo4yabc7j",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://appliedmfg.com/case-studies/",
+    "https://caddi.com/en-us/case-studies/amerequip/",
+    "https://www.mdpi.com/2076-3417/14/20/9417",
+    "https://www.automate.org/news/case-studies-effective-use-of-machine-learning-in-manufacturing-128",
+    "https://www.elisaindustriq.com/resources/customer-stories",
+    "https://dac.digital/machine-learning-use-cases-in-manufacturing/",
+    "https://www.intechopen.com/chapters/87328",
+    "https://erhaengineering.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ER-HA MÜHENDİSLİK MAK.SAN. İML. VE TİC.LTD. ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://www.maktekfuari.com/product-detail/brand/er-ha-muhendislik-maksan-iml-ve-ticltd-sti",
+    "https://www.erhaengineering.com/",
+    "https://tr.linkedin.com/company/pm-manipulators",
+    "https://www.erha.ai/en",
+    "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://pmmanipulators.com/en/about-erha-engineering",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.instagram.com/reel/DRy7h6VDOMO/",
+    "https://en.wikipedia.org/wiki/CDW"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ER-HA MÜHENDİSLİK MAK.SAN. İML. VE TİC.LTD. ŞTİ. founded funding employees revenue",
+   "results": [
+    "https://dealroom.co/lists/engineering-and-manufacturing-equipment-startups/",
+    "https://www.maktekfuari.com/product-detail/brand/er-ha-muhendislik-maksan-iml-ve-ticltd-sti",
+    "https://bullfincher.io/ranking/top-engineering-and-construction-companies-in-turkey-by-revenue",
+    "https://tr.linkedin.com/company/pm-manipulators",
+    "https://www.sec.gov/Archives/edgar/vprr/0904/09045892.pdf",
+    "https://www.erhaengineering.com/",
+    "https://teamhood.com/engineering-firm-statistics/",
+    "https://pmmanipulators.com/tr/erha-hakkinda",
+    "https://www.developmentaid.org/organizations/view/488179/engineering-enterprises",
+    "https://www.emis.com/php/company-profile/TR/Er_Ha_Muhendislik_Makina_Sanayi_Imalat_Ve_Ticaret_Ltd_Sti_en_13501071.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com ER-HA MÜHENDİSLİK MAK.SAN. İML. VE TİC.LTD. ŞTİ.",
+   "results": [
+    "https://note.com/fountain_/n/n6001cb1ffab8",
+    "https://note.com/shiny_shin/n/n049413e74d82",
+    "https://note.com/shige_kon/n/n040bde07b52f",
+    "https://note.com/2ch3ch/n/nfd6c38d4fa4d",
+    "https://note.com/1aqua1/n/ne5defbf971db",
+    "https://note.com/citypod_nagoya/n/nc76cae1b2db0",
+    "https://note.com/inkan_takumi/n/nae2ca2e949e3"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ER-HA MÜHENDİSLİK MAK.SAN. İML. VE TİC.LTD. ŞTİ.",
+   "results": [
+    "https://x.com/hamle_muh",
+    "https://x.com/indesinc",
+    "https://jf.x.com/images/media-preview/2097199150538625270",
+    "https://jf.x.com/images/media-preview/2105059619764858968",
+    "https://x.com/eralmakine",
+    "https://x.com/muhendisIikTR",
+    "https://x.com/ytumakmuhbolumu"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ER-HA MÜHENDİSLİK MAK.SAN. İML. VE TİC.LTD. ŞTİ.",
+   "results": [
+    "https://tr.linkedin.com/company/er-ka-m%C3%BChendislik",
+    "https://tr.linkedin.com/directory/companies/e-5",
+    "https://tr.linkedin.com/in/feyza-meral-4a2b75183",
+    "https://tr.linkedin.com/company/ib-er-prosthetics",
+    "https://tr.linkedin.com/company/er-makina",
+    "https://tr.linkedin.com/in/harun-er-397b721a1",
+    "https://tr.linkedin.com/company/er-d%C3%B6k%C3%BCm-makina-sanayi-ve-ticaret-a-%C5%9F",
+    "https://tr.linkedin.com/directory/companies/h-1",
+    "https://www.linkedin.com/company/birikim-muhendislik-ve-endustriyel-yuklenim-as"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com ER-HA MÜHENDİSLİK MAK.SAN. İML. VE TİC.LTD. ŞTİ.",
+   "results": [
+    "https://www.facebook.com/hardoxofficial/videos/experience-tss-m%C3%BChendislik-makine-san-ve-tic-ltd-%C5%9Fti-at-bauma-2025-tss-m%C3%BChendisl/663828786024901/",
+    "https://www.facebook.com/p/Arya-Otomasyon-M%C3%BChendislik-Elk-Elkt-Bil-In%C5%9F-San-Ve-Tic-Ltd-%C5%9Eti-100065182470830/",
+    "https://www.facebook.com/tss.muhendislik.makine/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/GedikIleriDokumTeknolojileri/videos/gedik-d%C3%B6k%C3%BCm-ve-vana-%C3%BCretim-tesislerimiz/1252543318172297/",
+    "https://www.facebook.com/hardoxofficial/posts/new-hardox-in-my-body-member-in-t%C3%BCrkiye-somen-machinery-industry-and-trade-ltd-i/1228883349460961/",
+    "https://www.facebook.com/fenermekanik/",
+    "https://www.facebook.com/ErkmenFerforjeWroughtiron/",
+    "https://www.facebook.com/LeicaGeosystems/posts/two-lanes-of-the-street-in-the-maslak-neighbourhood-of-sar%C4%B1yer-istanbul-experien/1059713589625426/",
+    "https://www.facebook.com/formamakna/videos/forma-makina-a%C5%9Fperfection-at-every-layerour-contact-informationhttpsformamakinac/1298701348709279/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "ER-HA MÜHENDİSLİK MAK.SAN. İML. VE TİC.LTD. ŞTİ. note 社長",
+   "results": [
+    "https://www.erhaengineering.com/",
+    "https://tr.linkedin.com/company/pm-manipulators",
+    "https://www.instagram.com/reel/DRy7h6VDOMO/",
+    "https://www.youtube.com/watch?v=23X0fE8O6IU",
+    "https://www.ermakusa.com/en-US/about/board-of-directors",
+    "https://www.instagram.com/pmmanipulators/",
+    "https://www.linkedin.com/posts/erhandoruk_hach-mca-activity-7194333291846496256-SzMm",
+    "https://www.canmuhendislik.com/en/corporate/about-us",
+    "https://dehatech.com/board-of-directors/",
+    "https://erhaengineering.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ER-HA MÜHENDİSLİK MAK.SAN. İML. VE TİC.LTD. ŞTİ. X 投稿",
+   "results": [
+    "https://www.maktekfuari.com/product-detail/brand/er-ha-muhendislik-maksan-iml-ve-ticltd-sti",
+    "https://www.erhaengineering.com/",
+    "https://www.instagram.com/reel/DRy7h6VDOMO/",
+    "https://pmmanipulators.com/en/",
+    "https://tr.linkedin.com/company/pm-manipulators",
+    "https://www.instagram.com/erhamuhendislik/",
+    "https://x.com/Siemens/with_replies",
+    "https://er-makine.com.tr/en",
+    "https://er-el.com.tr/en",
+    "https://erhaengineering.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部23頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部23頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部23頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部23頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部23頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部23頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部23頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部23頁・検索12回）"
+ }
+}

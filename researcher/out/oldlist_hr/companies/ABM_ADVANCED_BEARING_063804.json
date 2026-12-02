@@ -1,0 +1,458 @@
+{
+ "name": "ABM - ADVANCED BEARING",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T17:59:22.742206+00:00",
+ "official_url": "https://abm-bearings.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Super Precision Angular Contact Ball Bearings",
+    "url": "https://abm-bearings.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ABM specializes in developing leading-edge super precision angular contact ball bearing series for modern machine tool spindles, precision instruments, and other devices ....",
+    "url": "https://abm-bearings.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aside from dedicating developing various super precision ball bearings, we pride ourselves providing best solution and advice for our machine tool OEM clients. In 2016, ABM was ....",
+    "url": "https://abm-bearings.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Anti-friction rolling bearing has its long standing history with our lives since over a century ago. In the late 80’s, CNC high-performance machine tools entirely replaced traditional machine tools. Bearings, the key elements of machine tools, became the high sought-after products, with demand on supreme accuracy, rigidity, longer servicing life and ultimate efficiency.",
+    "url": "https://abm-bearings.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "ABM was founded in 1994 in Taichung, the hub of Taiwan’s machine tool industry. Since then, we have focused on producing super precision angular contact ball bearings, all in either ISO P4 or P2 grade, for the applications in machine tool spindles and servo driving systems.",
+    "url": "https://abm-bearings.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Since the beginning years, ABM has been dedicated to developing various super precision ball bearings for machine tool industry. We pride ourselves by implementing cutting-edge innovations on:",
+    "url": "https://abm-bearings.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "ABM continued to grow and expand to the untapped market in spindle repair – which eventually led us stepping into spindle supplier market. Aside from the machine tool industry, we sought opportunities in the markets of laser instrument (distance probing), turbocharger, electric car, and servo motor etc.",
+    "url": "https://abm-bearings.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "are our most valuable assets. The talented and dedicated work force in design, producing, marketing and servicing is the spirit and foundation of ABM’s success to date.",
+    "url": "https://abm-bearings.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Anti-friction rolling bearing has its long standing history with our lives since over a century ago. In the late 80’s, CNC high-performance machine tools entirely replaced traditional machine tools. Bearings, the key elements of machine tools, became the high sought-after products, with demand on supreme accuracy, rigidity, longer servicing life and ultimate efficiency.",
+    "url": "http://abm-bearings.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "ABM was founded in 1994 in Taichung, the hub of Taiwan’s machine tool industry. Since then, we have focused on producing super precision angular contact ball bearings, all in either ISO P4 or P2 grade, for the applications in machine tool spindles and servo driving systems.",
+    "url": "http://abm-bearings.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Since the beginning years, ABM has been dedicated to developing various super precision ball bearings for machine tool industry. We pride ourselves by implementing cutting-edge innovations on:",
+    "url": "http://abm-bearings.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "ABM continued to grow and expand to the untapped market in spindle repair – which eventually led us stepping into spindle supplier market. Aside from the machine tool industry, we sought opportunities in the markets of laser instrument (distance probing), turbocharger, electric car, and servo motor etc.",
+    "url": "http://abm-bearings.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "are our most valuable assets. The talented and dedicated work force in design, producing, marketing and servicing is the spirit and foundation of ABM’s success to date.",
+    "url": "http://abm-bearings.com/about-us/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Advanced Bearing Manufacturing",
+    "url": "https://abm-bearings.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ABOUT US – Advanced Bearing Manufacturing",
+    "url": "https://abm-bearings.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "ABOUT US – Advanced Bearing Manufacturing",
+    "url": "http://abm-bearings.com/about-us/",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Aside from dedicating developing various super precision ball bearings, we pride ourselves providing best solution and advice for our machine tool OEM clients. In 2016, ABM was ....",
+    "url": "https://abm-bearings.com/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "WHY CHOOSE ABM - Advanced Bearing Manufacturing — WHY CHOOSE ABM - Advanced Bearing Manufacturing Advanced Bearing Manufacturing https://abm-bearings.com > why-choo...",
+    "url": "https://abm-bearings.com/why-choose-abm/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://abm-bearings.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://abm-bearings.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://abm-bearings.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.dieselandgasturbineguide.net/c/c.aspx/MIB011/productdetail/558",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indeed.com/cmp/Advanced-Bearing-Materials,-LLC",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://kanameca.com/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.abm-c.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://careerforum.net/ja/company_list/3737/company_detail/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dieselandgasturbineguide.net/c/c.aspx/MIB011/productdetail/558",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.miba.com/en/product-areas/engine-bearings/engine-bearing-manufacturer-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.abm.com/perspectives-category/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://abmagency.com/large-format-custom-printing-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.demandbase.com/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.abm.com/supplier-inclusion",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dieselandgasturbineguide.net/c/c.aspx/MIB011/productdetail/558",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vector.co/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://investor.abm.com/news-releases/news-release-details/abm-reports-fiscal-third-quarter-2026-results",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/abm-industries-abm-posts-record-224642119.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.simplysafedividends.com/world-of-dividends/posts/203-abm-industries-incorporated-abm",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ABM - ADVANCED BEARING 日本 導入",
+   "results": [
+    "https://abm-bearings.com/",
+    "https://www.dieselandgasturbineguide.net/c/c.aspx/MIB011/productdetail/558",
+    "https://www.indeed.com/cmp/Advanced-Bearing-Materials,-LLC",
+    "https://abm-bearings.com/about-us/",
+    "https://www.miba.com/en/product-areas/engine-bearings/engine-bearing-manufacturer-us",
+    "https://abm-bearings.com/why-choose-abm/",
+    "https://www.indeed.com/cmp/Advanced-Bearing-Materials,-LLC/locations/IN/Greensburg",
+    "https://www.abm-drives.us/",
+    "https://www.abm.com/careers"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ABM - ADVANCED BEARING 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://abm-bearings.com/",
+    "https://kanameca.com/products/",
+    "https://www.abm-c.co.jp/",
+    "https://careerforum.net/ja/company_list/3737/company_detail/",
+    "https://www.arnoldmagnetics.com/",
+    "https://bbguide.jp/shop/",
+    "https://www.maderv.com/contact/contact.htm",
+    "https://advance-riko.com/company/domestic/",
+    "https://www.alpha-line.jp/shop/shop_99.html",
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ABM - ADVANCED BEARING Japan",
+   "results": [
+    "https://abm-bearings.com/",
+    "https://www.dieselandgasturbineguide.net/c/c.aspx/MIB011/productdetail/558",
+    "https://abm-bearings.com/about-us/",
+    "https://www.miba.com/en/product-areas/engine-bearings/engine-bearing-manufacturer-us",
+    "https://www.indeed.com/cmp/Advanced-Bearing-Materials,-LLC",
+    "https://www.minebeamitsumi-aerospace.com/product/advanced-bearing-mechatronic-solutions",
+    "https://abm-bearings.com/products/",
+    "https://www.minebeamitsumi.com/english/product/bearing/",
+    "https://www.miba.com/en/product-areas/industrial-bearings",
+    "https://www.eksenrulman.com/uploads/product/eksen-rulman-fener-mili-rulmanlar-abm-katalog.pdf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ABM - ADVANCED BEARING manufacturing customer case study",
+   "results": [
+    "https://abm-bearings.com/",
+    "https://www.abm.com/perspectives-category/case-studies",
+    "https://abmagency.com/large-format-custom-printing-case-study/",
+    "https://www.demandbase.com/resources/case-studies/",
+    "https://nskmetals.com/resources/case-studies/",
+    "https://www.linkedin.com/pulse/abm-account-based-marketing-manufacturing-sector-the-smarketers-yuguf",
+    "https://abm-bearings.com/about-us/",
+    "https://www.influ2.com/blog/abm-case-studies",
+    "https://abmnow.com/category/case-studies/",
+    "https://info.abm.com/ABMVantage-casestudy.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ABM - ADVANCED BEARING white label OR reseller OR partner program",
+   "results": [
+    "https://abm-bearings.com/why-choose-abm/",
+    "https://www.abm.com/supplier-inclusion",
+    "https://www.dieselandgasturbineguide.net/c/c.aspx/MIB011/productdetail/558",
+    "https://www.vector.co/partners",
+    "https://abm-bearings.com/",
+    "https://abmagency.com/1many-abm-services-for-manufacturing-and-industrial-companies/",
+    "https://abmnow.com/",
+    "https://www.hubspot.com/products/abm-software",
+    "https://abmlogic.com/demand-generation-for-partners/",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ABM - ADVANCED BEARING founded funding employees revenue",
+   "results": [
+    "https://abm-bearings.com/about-us/",
+    "https://investor.abm.com/news-releases/news-release-details/abm-reports-fiscal-third-quarter-2026-results",
+    "https://finance.yahoo.com/markets/stocks/articles/abm-industries-abm-posts-record-224642119.html",
+    "https://www.simplysafedividends.com/world-of-dividends/posts/203-abm-industries-incorporated-abm",
+    "https://www.sec.gov/Archives/edgar/data/771497/000077149725000031/abm-20251031.htm",
+    "https://stockanalysis.com/stocks/abm/revenue/",
+    "https://www.reveliolabs.com/companies/abm-industries/employees",
+    "https://www.dieselandgasturbineguide.net/c/c.aspx/MIB011/productdetail/558",
+    "https://6figr.com/company/abm-industries",
+    "https://stockanalysis.com/stocks/abm/financials/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com ABM - ADVANCED BEARING",
+   "results": [
+    "https://note.com/tag/もしもの愛",
+    "https://note.com/tag/みいちゃんと山田さん",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/aaa_pita/n/n400fc4f4e38e",
+    "https://note.com/witty_clover608/n/na857017670b3"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ABM - ADVANCED BEARING",
+   "results": [
+    "https://x.com/ACSSustainable",
+    "https://x.com/6thManVentures",
+    "https://x.com/AngryRumi7",
+    "https://x.com/ABM_Industries",
+    "https://x.com/ABM_Journal",
+    "https://jf.x.com/images/media-preview/2126796956982706561",
+    "https://jf.x.com/images/media-preview/2095348556521410870",
+    "https://x.com/_Investor_Feed_/status/2078003504007037235",
+    "https://x.com/dhuppsala",
+    "https://x.com/jessesingal/status/2126001388484268365"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com ABM - ADVANCED BEARING",
+   "results": [
+    "https://www.linkedin.com/in/peter-schroth",
+    "https://ch.linkedin.com/in/orhan-alp",
+    "https://www.linkedin.com/in/greg-hall-7136a813",
+    "https://www.linkedin.com/in/toriwhaley",
+    "https://in.linkedin.com/in/thammaiah-p-c-744a7bbb",
+    "https://www.linkedin.com/in/nicole-de-castro1",
+    "https://www.linkedin.com/in/samantha-laundy-b870a59b",
+    "https://www.linkedin.com/in/marcusalan",
+    "https://uk.linkedin.com/in/lianne-oconnor",
+    "https://www.linkedin.com/company/abmachines.ae"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com ABM - ADVANCED BEARING",
+   "results": [
+    "https://www.facebook.com/gdcchamber/posts/industry-spotlights-around-greensburg-decatur-county-continue-our-goal-during-in/653402690162572/",
+    "https://www.facebook.com/CityofGreensburgIN/posts/a-new-global-connection-from-austria-to-greensburg-in-we-were-proud-to-join-aust/1463604729279850/",
+    "https://www.facebook.com/VoteMarsh/posts/7-million-investment-30-new-jobs-another-big-win-for-greensburg-yesterday-marked/1843656813948608/",
+    "https://www.facebook.com/taylor.d.smith2/",
+    "https://www.facebook.com/AlpineITW/videos/take-material-handling-to-the-next-level-now-integrated-with-the-alpine-linear-s/1161283146339086/",
+    "https://www.facebook.com/groups/752553803370735/posts/1231479995478111/",
+    "https://www.facebook.com/HLMandoAftermarket/videos/mando-shock-absorber/147480157506059/",
+    "https://www.facebook.com/DepartmentOfTertiaryEducationFinancing/posts/public-noticesponsorship-application-procedures-forlocal-placement-20172018the-p/1461673457224373/",
+    "https://www.facebook.com/IndiconLLC/videos/this-just-in-indicon-has-officially-moved-into-their-new-headquarters-due-to-our/4285915265008665/",
+    "https://www.facebook.com/ABM-Advanced-Bearing-Materials-422725371172095/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ABM - ADVANCED BEARING note 社長",
+   "results": [
+    "https://abm-bearings.com/",
+    "https://www.dieselandgasturbineguide.net/c/c.aspx/MIB011/productdetail/558",
+    "https://abm-bearings.com/about-us/",
+    "https://www.miba.com/en/product-areas/engine-bearings/engine-bearing-manufacturer-us",
+    "https://investor.abm.com/corporate-governance/board-of-directors",
+    "https://abm-bearings.com/author/abm/",
+    "https://www.bakerhughes.com/sites/bakerhughes/files/2020-10/BakerHughes_Bearings-102920_0.pdf",
+    "https://www.youtube.com/watch?v=vk_aB7LQ8LI",
+    "https://en.wikipedia.org/wiki/ABM_Industries",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "ABM - ADVANCED BEARING X 投稿",
+   "results": [
+    "https://abm-bearings.com/",
+    "https://www.dieselandgasturbineguide.net/c/c.aspx/MIB011/productdetail/558",
+    "https://abm-bearings.com/about-us/",
+    "https://www.miba.com/en/product-areas/engine-bearings/engine-bearing-manufacturer-us",
+    "https://x.com/ABM_Industries",
+    "https://abm-bearings.com/products/",
+    "https://www.practicalmachinist.com/forum/threads/ball-screw-thrust-bearing-sets-suppliers.327468/",
+    "https://investor.abm.com/",
+    "https://en.wikipedia.org/wiki/Glossary_of_military_abbreviations",
+    "https://x.com/ABM_Journal"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部16頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部16頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部16頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部16頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部16頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部16頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部16頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部16頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部16頁・検索12回）"
+ }
+}

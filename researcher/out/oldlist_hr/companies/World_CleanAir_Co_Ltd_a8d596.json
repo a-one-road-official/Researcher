@@ -1,0 +1,508 @@
+{
+ "name": "World-CleanAir Co.,Ltd",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜FORMNEXT案件",
+ "researched_at": "2026-12-02T17:52:55.840291+00:00",
+ "official_url": "https://airfuture.jp/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "東京都港区高輪3-4-13第二高輪偕成ビル7階",
+    "url": "https://airfuture.jp/",
+    "pass": 1
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：2024年9月",
+    "url": "https://airfuture.jp/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "東京都港区高輪3-4-13第二高輪偕成ビル7階",
+    "url": "https://airfuture.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "東京都千代田区「九段下駅」 徒歩0",
+    "url": "https://airfuture.jp/product/img/dent_logos01.jpg",
+    "pass": 2
+   },
+   {
+    "quote": "Minato-ku, Tokyo 108-0014, Japan",
+    "url": "https://airfuture.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "By World-CleanAir Co., Ltd. — Tokyo, Japan",
+    "url": "https://airfuture.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Contact World-CleanAir | Product & Distribution Inquiries",
+    "url": "https://airfuture.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Choose a product or distribution inquiry below. Share your intended use and country so we can discuss relevant options.",
+    "url": "https://airfuture.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "For product questions, technical information or help choosing between Air Future Lab, Air Future and Air Future mini.",
+    "url": "https://airfuture.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Send a product or distribution inquiry. Your details will be processed by our website and sent to World-CleanAir by email. Please read our",
+    "url": "https://airfuture.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "We will reply to the email address you provided.",
+    "url": "https://airfuture.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing & Additive Manufacturing",
+    "url": "https://airfuture.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Food Production & Processing",
+    "url": "https://airfuture.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Privacy Policy Agreement *",
+    "url": "https://airfuture.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Manufacturing & Industrial",
+    "url": "https://airfuture.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing & Additive Manufacturing",
+    "url": "https://airfuture.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Send a product or distribution inquiry. Your details will be processed by our website and sent to World-CleanAir by email. Please read our",
+    "url": "https://airfuture.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "We will reply to the email address you provided.",
+    "url": "https://airfuture.co.jp/contact/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://airfuture.jp/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://airfuture.jp/product/img/dent_logos01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://airfuture.jp/product/img/dent_logos02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://airfuture.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/2010401185429",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dentwave.com/partner_companies/2200",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://web.quint-j.co.jp/books/dental_add2025/pageindices/index130.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airfuture.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dentwave.com/partner_companies/2200",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://web.quint-j.co.jp/books/dental_add2025/pageindices/index130.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=2010401185429",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airfuture.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.airworld-jp.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://find-and-update.company-information.service.gov.uk/company/14892841",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.theworldfolio.com/interviews/cleaner-more-comfort/4952/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airfuture.co.jp/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cleanair.co.uk/hvac-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://clean-air.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://qleanair.com/customer-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.airgradient.com/professional/resellers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intermedia.com/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://omc.cloud/partners-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wayfront.com/features/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cleanairfund.org/resource/air-quality-funding-2026/key-findings/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Clean_Air_Products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.privco.com/company/atmosair-solutions_private_stock_annual_report_financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bullfincher.io/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "World-CleanAir Co.,Ltd 日本 導入",
+   "results": [
+    "https://airfuture.co.jp/products",
+    "https://compalyze.co.jp/company/2010401185429",
+    "https://www.dentwave.com/partner_companies/2200",
+    "https://web.quint-j.co.jp/books/dental_add2025/pageindices/index130.html",
+    "https://www.blueair.jp/?srsltid=AY6E96003Yb-k4MrNWUt5yiu3CKkP72i3cEbESsGRYP9pqhGIEO9KIJD",
+    "https://www.camfil.com/?srsltid=AY6E960elSIlC2q4IkUuLQKXy2TcaydI_swttOlvFwlkYI3sYAJcWS0-",
+    "https://airfuture.jp/",
+    "https://www.tenneco.com/solutions/clean-air",
+    "https://www.nederman.com/",
+    "https://companydata.tsujigawa.com/company2/2010401185429/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "World-CleanAir Co.,Ltd 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://airfuture.co.jp/contact/",
+    "https://www.dentwave.com/partner_companies/2200",
+    "https://web.quint-j.co.jp/books/dental_add2025/pageindices/index130.html",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=2010401185429",
+    "https://greencoretech.com/agency/",
+    "https://toukibo.ai-con.lawyer/search-service/result/2010401185429",
+    "https://www.cleanairmonitoringsolutions.com/distributors",
+    "https://massc.jp/agency/",
+    "https://biz-maps.com/item/KL1m47ExYy",
+    "https://ja.wikipedia.org/wiki/船舶代理店"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 22
+  },
+  {
+   "query": "World-CleanAir Co.,Ltd Japan",
+   "results": [
+    "https://airfuture.co.jp/contact/",
+    "https://www.airworld-jp.com/en/",
+    "https://find-and-update.company-information.service.gov.uk/company/14892841",
+    "https://www.theworldfolio.com/interviews/cleaner-more-comfort/4952/",
+    "https://www.worldenergyes.com/clean-air-solutions",
+    "https://mono.ipros.com/en/product/detail/2000717034/",
+    "https://www.clea-japan.com/en/products/air_shower/item_t2730",
+    "https://www.wcc.co.jp/dcms_media/other/Catalogue_en_Company%20profile.pdf",
+    "https://airfuture.co.jp/privacy",
+    "https://compalyze.co.jp/company/2010401185429"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "World-CleanAir Co.,Ltd manufacturing customer case study",
+   "results": [
+    "https://airfuture.co.jp/case-studies/",
+    "https://www.cleanair.co.uk/hvac-case-studies/",
+    "https://clean-air.com/case-studies/",
+    "https://qleanair.com/customer-stories/",
+    "https://www.cleanairltd.co.uk/fume-cupboards/installations/graphene-engineering-and-innovation-centre/",
+    "https://cleanairtechnologies.co.uk/case-study-technology.cfm",
+    "https://www.airclear.net/case-studies/",
+    "https://www.wellairsolutions.com/proof",
+    "https://www.aircleaningspecialists.com/auto-parts-manufacturing-dust-removal.php",
+    "https://worldclassind.com/case-studies/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "World-CleanAir Co.,Ltd white label OR reseller OR partner program",
+   "results": [
+    "https://www.airgradient.com/professional/resellers/",
+    "https://www.intermedia.com/resellers",
+    "https://omc.cloud/partners-program",
+    "https://wayfront.com/features/resellers",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://kannect.co/partner/",
+    "https://webinone.com/reseller-program",
+    "https://www.agentz.ai/partners",
+    "https://hostadvice.com/reseller/white-label-hosting/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "World-CleanAir Co.,Ltd founded funding employees revenue",
+   "results": [
+    "https://www.cleanairfund.org/resource/air-quality-funding-2026/key-findings/",
+    "https://growjo.com/company/Clean_Air_Products",
+    "https://www.privco.com/company/atmosair-solutions_private_stock_annual_report_financials",
+    "https://bullfincher.io/",
+    "https://s40026.pcdn.co/wp-content/uploads/The-State-of-Global-Air-Quality-Funding-2025.pdf",
+    "https://www.influencewatch.org/organization/clean-air-fund/",
+    "https://www.zoominfo.com/c/clean-air-engineering/8421399",
+    "https://pitchbook.com/profiles/company/136420-57",
+    "https://dealroom.co/companies/air/",
+    "https://en.wikipedia.org/wiki/List_of_largest_companies_by_revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com World-CleanAir Co.,Ltd",
+   "results": [
+    "https://note.com/hgrx/n/n767f72889199?hl=en",
+    "https://note.com/aircon_kosuke/n/nbb33d6453b6b?hl=en",
+    "https://note.com/3233400r/n/n39c9c6c4bd91?hl=en",
+    "https://note.com/a113/n/n24a0483d5aac?hl=en",
+    "https://note.com/apexevolution/n/nefde44925606?hl=en",
+    "https://note.com/trang_1985/n/n1bc51c250e76?hl=en",
+    "https://note.com/nnakanpasar/n/nb02753e3e89d?hl=en",
+    "https://note.com/reiko_sage_oba04/n/n70a32aa22e8b?hl=en",
+    "https://note.com/carnorama_japan/n/n6283a3667c6a",
+    "https://note.com/witty_jacana219/n/n84748aed9f02"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com World-CleanAir Co.,Ltd",
+   "results": [
+    "https://x.com/CREACleanAir",
+    "https://x.com/IQAir",
+    "https://x.com/WorldBankIndia",
+    "https://x.com/PRO_SCCL/status/2103744870976500054",
+    "https://x.com/WHO/status/2121558836137935344",
+    "https://x.com/UNGeneva/status/2098517211295949224",
+    "https://x.com/astemoglobal",
+    "https://x.com/rcrohit7",
+    "https://x.com/aedmans/status/2072305633248809409",
+    "https://x.com/DaleVince/status/1967290488551031204"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com World-CleanAir Co.,Ltd",
+   "results": [
+    "https://www.linkedin.com/company/clean-air-institute",
+    "https://www.linkedin.com/company/cleanair-industries",
+    "https://uk.linkedin.com/company/total-clean-air",
+    "https://uk.linkedin.com/in/marie-wren-a3369269",
+    "https://www.linkedin.com/company/zehnder-clean-air-solutions",
+    "https://uk.linkedin.com/in/amitmehraccsa",
+    "https://in.linkedin.com/in/sachin-panwar-7b702137",
+    "https://www.linkedin.com/company/clean-air-journal",
+    "https://www.linkedin.com/posts/the-world-bank-group_accelerating-access-to-clean-air-for-a-livable-activity-7502818088925593600-89XA"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com World-CleanAir Co.,Ltd",
+   "results": [
+    "https://www.facebook.com/VolarisUSA/posts/this-world-clean-air-day-with-cielitolimpio-every-flight-becomes-a-chance-to-car/1190020153281366/",
+    "https://www.facebook.com/bloombergdotorg/videos/-bangkokour-team-joined-partners-including-clean-air-asia-c40-cities-breathe-cit/931545989849608/",
+    "https://www.facebook.com/CLEANAIRTHAILAND/",
+    "https://www.facebook.com/iqair/posts/join-us-in-building-a-world-where-every-community-has-the-power-to-fight-polluti/1023985726429290/",
+    "https://www.facebook.com/bloombergdotorg/videos/clean-air-saves-livesthats-why-were-expanding-breathe-cities-with-our-partners-c/2017772228860879/",
+    "https://www.facebook.com/10tvNewsTelugu/posts/10tv-global-footprints-exports-champions-madan-benergi-arekapudi-mak-clean-air-s/1170408455367754/",
+    "https://www.facebook.com/earthshotprize/videos/most-people-are-surprised-by-how-bad-the-air-quality-is-when-they-first-see-the/3308723512848573/",
+    "https://www.facebook.com/61583124825414/posts/clean-air-solutions-with-global-reach-since-2013-qingda-environmental-has-suppor/122144270943104160/",
+    "https://www.facebook.com/punjabepa/videos/advancing-clean-air-action-under-punjab-clean-air-program-pcap-a-world-bank-impl/2386133091794916/",
+    "https://www.facebook.com/WorldAirLogistics/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "World-CleanAir Co.,Ltd note 社長",
+   "results": [
+    "https://www.dentwave.com/partner_companies/2200",
+    "https://compalyze.co.jp/company/2010401185429",
+    "https://web.quint-j.co.jp/books/dental_add2025/pageindices/index130.html",
+    "https://documents1.worldbank.org/curated/en/099060525033528377/pdf/P176456-fd25d1c4-c05a-4740-9984-ada6a89056a2.pdf",
+    "https://note.com/takita_masaki50/n/n0e79f08a0f9e",
+    "https://in.linkedin.com/in/sachin-panwar-7b702137",
+    "https://www.cleanairfund.org/clean-air-africas-cities/lagos/",
+    "https://www.federalregister.gov/documents/2026/02/18/2026-03157/rescission-of-the-greenhouse-gas-endangerment-finding-and-motor-vehicle-greenhouse-gas-emission",
+    "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(23)00277-6/fulltext",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "World-CleanAir Co.,Ltd X 投稿",
+   "results": [
+    "https://airfuture.jp/",
+    "https://x.com/CleanAirFund",
+    "https://www.dentwave.com/partner_companies/2200",
+    "https://web.quint-j.co.jp/books/dental_add2025/pageindices/index130.html",
+    "https://compalyze.co.jp/company/2010401185429",
+    "https://jp.weforum.org/stories/climate-action-and-waste-reduction/how-we-prioritize-clean-air-in-an-ai-powered-world",
+    "https://www.instagram.com/reel/Dc_gxfvgA2-/",
+    "https://nasto.co.jp/2357124",
+    "https://www.instagram.com/sho_muro/",
+    "https://en.wikipedia.org/wiki/Yokohama"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部24頁・検索12回）"
+ }
+}

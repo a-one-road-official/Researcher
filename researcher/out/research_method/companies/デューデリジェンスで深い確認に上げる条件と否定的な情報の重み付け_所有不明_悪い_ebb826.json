@@ -8,230 +8,8 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-12-01T04:36:56.309417+00:00",
+ "researched_at": "2026-12-02T17:56:41.976112+00:00",
  "evidence": {
-  "手順・やり方": [
-   {
-    "quote": "This guide covers what triggers EDD, how each step of the investigation should run, and what a completed file needs to contain to support the decision made about a high-risk customer.",
-    "url": "https://www.sigma360.com/enhanced-due-diligence/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "The common thread across all four frameworks is the",
-    "url": "https://www.sigma360.com/enhanced-due-diligence/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Customers based in, or transacting through, countries on the FATF grey list or black list are strong grounds for EDD under most frameworks. As of the June 2026 FATF plenary, 22 jurisdictions are under increased monitoring, including Iraq and Bosnia and Herzegovina, which were added at that session.",
-    "url": "https://www.sigma360.com/enhanced-due-diligence/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Relationships established remotely, where identity verification methods do not meet a recognized assurance standard, require EDD to compensate for the reduced identity assurance.",
-    "url": "https://www.sigma360.com/enhanced-due-diligence/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "fall under a separate EDD obligations framework (FATF Recommendation 13), and a large bank may maintain hundreds of respondent relationships requiring periodic review simultaneously.",
-    "url": "https://www.sigma360.com/enhanced-due-diligence/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": ", which most frameworks mandate for high-risk onboarding decisions, become an operational constraint when escalation queues are large enough to slow decisions.",
-    "url": "https://www.sigma360.com/enhanced-due-diligence/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Every alert, decision, and review action is logged automatically, giving compliance teams a complete record of every investigation step. Analysts work from a prioritized queue of structured findings, which means their time goes to judgment calls, not data gathering.",
-    "url": "https://www.sigma360.com/enhanced-due-diligence/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Senior management, in most frameworks. FATF Recommendation 12 requires senior management approval for PEP relationships, and FCA FCG 5.3 extends this expectation to high-risk customer decisions more broadly. Analyst-level approval does not satisfy either requirement.",
-    "url": "https://www.sigma360.com/enhanced-due-diligence/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Sigma360's privacy program is designed to address the requirements of multiple data-protection frameworks, including the EU and UK GDPR, and applicable U.S. state privacy laws. Sigma360 has achieved SOC 2 Type II certification, protecting your data, workflow, and reputation at any scale.",
-    "url": "https://www.sigma360.com/enhanced-due-diligence/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Evidence that analysts have been trained on what constitutes a genuine hit, how to assess materiality, and when to escalate to the MLRO.",
-    "url": "https://www.fluxforce.ai/glossary/adverse-media-screening",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "is the most widely cited public benchmark for testing methodology.",
-    "url": "https://www.fluxforce.ai/glossary/adverse-media-screening",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Common challenges and how to address them",
-    "url": "https://www.fluxforce.ai/glossary/adverse-media-screening",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "framework, operating alongside sanctions screening and PEP checks as the three primary name-screening disciplines. Together, they form the screening layer of a customer due diligence program. Its findings feed into and draw from adjacent controls across the AML stack.",
-    "url": "https://www.fluxforce.ai/glossary/adverse-media-screening",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": ", but across every major framework the direction is the same:",
-    "url": "https://www.sigma360.com/adverse-media-screening/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "The four major regional frameworks follow the same direction:",
-    "url": "https://www.sigma360.com/adverse-media-screening/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Taken together, these frameworks confirm that",
-    "url": "https://www.sigma360.com/adverse-media-screening/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Regulated financial institutions (banks, payment firms, fintechs, insurers, and asset managers) face the clearest obligations under AML/CFT frameworks.",
-    "url": "https://www.sigma360.com/adverse-media-screening/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Sigma360's privacy program is designed to address the requirements of multiple data-protection frameworks, including the EU and UK GDPR, and applicable U.S. state privacy laws. Sigma360 has achieved SOC 2 Type II certification, protecting your data, workflow, and reputation at any scale.",
-    "url": "https://www.sigma360.com/adverse-media-screening/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "that inform how most countries structure their AML frameworks, including the expectation that firms understand the nature of a customer's business and assess risk on an ongoing basis.",
-    "url": "https://www.azakaw.com/blog/adverse-media-screening",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "for licensed financial institutions sit within the federal legal framework and related Central Bank guidance, which draws on FATF standards. Other GCC jurisdictions have their own legislation and regulators.",
-    "url": "https://www.azakaw.com/blog/adverse-media-screening",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Required as part of CDD/EDD frameworks; triggers enhanced due diligence",
-    "url": "https://www.azakaw.com/blog/adverse-media-screening",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "How to verify if a company is legit",
-    "url": "https://www.azakaw.com/blog/adverse-media-screening",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Adverse Media Screening In 2026: What It Misses & How To Fix",
-    "url": "https://www.neotas.com/adverse-media-screening/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Explore detailed insights into our methodologies, platform capabilities, and industry-specific applications.",
-    "url": "https://www.neotas.com/adverse-media-screening/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Third Party Risk Management Framework",
-    "url": "https://www.neotas.com/adverse-media-screening/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "A clean adverse media screening result means a name did not match a curated, pre-collected database. It does not mean no risk exists. A structured database is a filtered snapshot: a vendor collects news, decides what counts as relevant, tags it to an entity, and serves the match. Every step is an editorial call made before you ever ran the search.",
-    "url": "https://www.neotas.com/adverse-media-screening/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "The full TPRM guide covering how to build a program that satisfies DOJ, UK and EU expectations, including risk tiering, due diligence depth by tier, and governance.",
-    "url": "https://www.neotas.com/adverse-media-screening/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "How open-source investigation reaches the unindexed and local-language web that structured adverse media databases miss, with the methods analysts use to verify and document findings.",
-    "url": "https://www.neotas.com/adverse-media-screening/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "How adverse media screening fits alongside sanctions and PEP screening in a financial crime compliance framework, and where analyst-led investigation adds defensibility.",
-    "url": "https://www.neotas.com/adverse-media-screening/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "The adverse media screening step can be automated, and should be for speed and coverage across a portfolio. The adjudication step, deciding whether a hit is your subject, whether it is material, and what to do, needs human judgment for high-stakes decisions. Automate the collection, investigate the material findings.",
-    "url": "https://www.neotas.com/adverse-media-screening/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Third-Party Risk Management Framework",
-    "url": "https://www.neotas.com/adverse-media-screening/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "Financial crime compliance costs institutions an estimated",
-    "url": "https://www.sigma360.com/adverse-media-screening/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "– To cross-check emerging risks",
-    "url": "https://www.facctum.com/terms/adverse-media-screening",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "cleanly while court filings, regulatory announcements, or investigative reporting document serious risks that no list has yet captured.",
-    "url": "https://www.sigma360.com/adverse-media-screening/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Court records and legal filings",
-    "url": "https://www.sigma360.com/adverse-media-screening/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "A database can only match what someone already collected and tagged. Court filings that were never digitized, regulatory actions in jurisdictions with weak data infrastructure, and disputes settled privately never enter the index. The absence of a hit is the absence of a record in that vendor’s collection, not the absence of risk.",
-    "url": "https://www.neotas.com/adverse-media-screening/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
   "実例": [
    {
     "quote": "AI in Financial Crime Compliance: Benefits and Use Cases",
@@ -432,6 +210,40 @@
     "first_seen": "2026-11-09"
    }
   ],
+  "一次情報の探し方": [
+   {
+    "quote": "cleanly while court filings, regulatory announcements, or investigative reporting document serious risks that no list has yet captured.",
+    "url": "https://www.sigma360.com/adverse-media-screening/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Court records and legal filings",
+    "url": "https://www.sigma360.com/adverse-media-screening/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "A database can only match what someone already collected and tagged. Court filings that were never digitized, regulatory actions in jurisdictions with weak data infrastructure, and disputes settled privately never enter the index. The absence of a hit is the absence of a record in that vendor’s collection, not the absence of risk.",
+    "url": "https://www.neotas.com/adverse-media-screening/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "Financial crime compliance costs institutions an estimated",
+    "url": "https://www.sigma360.com/adverse-media-screening/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "– To cross-check emerging risks",
+    "url": "https://www.facctum.com/terms/adverse-media-screening",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
   "失敗・落とし穴": [
    {
     "quote": "What are the most common mistakes in adverse media screening programs?",
@@ -451,383 +263,7 @@
     "pass": 3,
     "first_seen": "2026-11-09"
    }
-  ]
- },
- "figures": {},
- "checked": {
-  "pass3": [
-   {
-    "url": "https://note.com/tsunobuchi/n/n5100dbf82075",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tatsuya_sabato/n/nb15ceb1c2f71",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tsunobuchi/n/n9429495db6f7",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tatsuya_sabato/n/nc89d18d2f054",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/hirokimiyano/n/nd546170d0789",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tatsuya_sabato/n/n18b97f873c54",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/maco0411/n/nd2597e31f53a",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/pe_gogo/n/n938ffe1f2eeb",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://nkbb.nikkei.co.jp/rc/column/due-diligence-meaning/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://office-lso.com/venture-support/dd/due-diligence-toha/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/maco0411/n/n4222e00ccac3",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://nihon-teikei.co.jp/ma-advisor-due-diligence-seller-preparation-guide/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.yamada-cg.co.jp/learning/due_diligence/",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.nihon-ma.co.jp/magazine/learn/due-diligence/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.ht-tax.or.jp/navi/due-diligence-flow",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.legalontech.com/jp/media/legal-due-diligence",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.tokucho.co.jp/due-diligence/?srsltid=AY6E960d1XqZ4k0aZyYOiI_Z99pfBb4UHxJpOk51WY5C7k8lEUq_6B7z",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://univis-law.com/knowledge/1618/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.yamada-cg.co.jp/learning/due-diligence/",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.yotsubasougou.jp/works/problem/m-a/ma-legal-due-diligence/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://blueworks.co.jp/topics/post-6573/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://macpa.jp/consulting/blog/m-and-a-due-diligence-limitations-solutions/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.sigma360.com/enhanced-due-diligence/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.fluxforce.ai/glossary/adverse-media-screening",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.azakaw.com/blog/adverse-media-screening",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://mco.mycomplianceoffice.com/blog/managing-adverse-media-screening-a-critical-element-of-aml-compliance",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.lseg.com/en/risk-intelligence/financial-crime-risk-management/adverse-media-screening",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.neotas.com/adverse-media-screening/",
-    "status": "ok",
-    "method": "http"
-   }
-  ]
- },
- "search_log": [
-  {
-   "query": "デューデリジェンスで深い確認に上げる条件と否定的な情報の重み付け（所有不明・悪い報道・越境・出どころの食い違い・継続の見張り・4-119） site:note.com",
-   "results": [
-    "https://note.com/tsunobuchi/n/n5100dbf82075",
-    "https://note.com/tatsuya_sabato/n/nb15ceb1c2f71",
-    "https://note.com/tsunobuchi/n/n9429495db6f7",
-    "https://note.com/tatsuya_sabato/n/nc89d18d2f054",
-    "https://note.com/hirokimiyano/n/nd546170d0789",
-    "https://note.com/tatsuya_sabato/n/n18b97f873c54",
-    "https://note.com/hirokimiyano/n/ne692644d7b92",
-    "https://note.com/hirokimiyano/n/n21a78f6c3838",
-    "https://note.com/hirokimiyano/n/ndfc2abb4c0e0",
-    "https://note.com/lucid_lotus6287/n/n8b90cf6208ca"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "デューデリジェンスで深い確認に上げる条件と否定的な情報の重み付け（所有不明・悪い報道・越境・出どころの食い違い・継続の見張り・4-119） note",
-   "results": [
-    "https://note.com/maco0411/n/nd2597e31f53a",
-    "https://note.com/pe_gogo/n/n938ffe1f2eeb",
-    "https://nkbb.nikkei.co.jp/rc/column/due-diligence-meaning/",
-    "https://office-lso.com/venture-support/dd/due-diligence-toha/",
-    "https://note.com/maco0411/n/n4222e00ccac3",
-    "https://nihon-teikei.co.jp/ma-advisor-due-diligence-seller-preparation-guide/",
-    "https://ma.kotora.jp/archives/rec-news/rec-news-668",
-    "https://www.lexology.com/library/detail.aspx?g=421ff29d-8955-46e8-a23e-8ed75fdf8f87",
-    "https://macpa.jp/consulting/blog/m-and-a-due-diligence-limitations-solutions/",
-    "https://note.com/clean_broom590/n/n01060eed5d1d"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
-   "query": "デューデリジェンスで深い確認に上げる条件と否定的な情報の重み付け（所有不明・悪い報道・越境・出どころの食い違い・継続の見張り・4-119） やり方",
-   "results": [
-    "https://www.yamada-cg.co.jp/learning/due_diligence/",
-    "https://www.nihon-ma.co.jp/magazine/learn/due-diligence/",
-    "https://nkbb.nikkei.co.jp/rc/column/due-diligence-meaning/",
-    "https://www.ht-tax.or.jp/navi/due-diligence-flow",
-    "https://www.legalontech.com/jp/media/legal-due-diligence",
-    "https://nihon-teikei.co.jp/ma-advisor-due-diligence-seller-preparation-guide/",
-    "https://www.tokucho.co.jp/due-diligence/?srsltid=AY6E960d1XqZ4k0aZyYOiI_Z99pfBb4UHxJpOk51WY5C7k8lEUq_6B7z",
-    "https://www.youtube.com/watch?v=MijP1glFdk4",
-    "https://univis-law.com/knowledge/1618/",
-    "https://paradigm-shift.co.jp/media/mergers-cquisitions-dd/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "デューデリジェンスで深い確認に上げる条件と否定的な情報の重み付け（所有不明・悪い報道・越境・出どころの食い違い・継続の見張り・4-119） 事例",
-   "results": [
-    "https://www.nihon-ma.co.jp/magazine/learn/due-diligence/",
-    "https://nkbb.nikkei.co.jp/rc/column/due-diligence-meaning/",
-    "https://www.yamada-cg.co.jp/learning/due-diligence/",
-    "https://www.yotsubasougou.jp/works/problem/m-a/ma-legal-due-diligence/",
-    "https://office-lso.com/venture-support/dd/due-diligence-toha/",
-    "https://nihon-teikei.co.jp/ma-advisor-due-diligence-seller-preparation-guide/",
-    "https://www.legalontech.com/jp/media/legal-due-diligence",
-    "https://blueworks.co.jp/topics/post-6573/",
-    "https://macpa.jp/consulting/blog/m-and-a-due-diligence-limitations-solutions/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "enhanced due diligence escalation triggers adverse media weighting OSINT",
-   "results": [
-    "https://www.sigma360.com/enhanced-due-diligence/",
-    "https://www.fluxforce.ai/glossary/adverse-media-screening",
-    "https://www.azakaw.com/blog/adverse-media-screening",
-    "https://mco.mycomplianceoffice.com/blog/managing-adverse-media-screening-a-critical-element-of-aml-compliance",
-    "https://www.lseg.com/en/risk-intelligence/financial-crime-risk-management/adverse-media-screening",
-    "https://www.neotas.com/adverse-media-screening/",
-    "https://smartkyc.com/12-essential-steps-for-an-effective-adverse-media-screening-system/",
-    "https://scoreplex.io/blog/edd-false-positives/",
-    "https://www.cynopsis-solutions.com/adverse-media-screening-in-aml",
-    "https://paraben.com/blog/how-osint-supports-compliance-and-due-diligence"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "site:note.com デューデリジェンスで深い確認に上げる条件と否定的な情報の重み付け（所有不明・悪い報道・越境・出どころの食い違い・継続の見張り・4-119）",
-   "results": [
-    "https://note.com/tsunobuchi/n/n5100dbf82075",
-    "https://note.com/ripla_business/n/nd9ce9ebad15b",
-    "https://note.com/lucid_lotus6287/n/nf1e2c53bb01e",
-    "https://note.com/tatsuya_sabato/n/ne6231483ebc7",
-    "https://note.com/tatsuya_sabato/n/n811555afa132",
-    "https://note.com/pe_gogo/n/n938ffe1f2eeb",
-    "https://note.com/ideal_fox0403/n/nb9c6ad5a9c03",
-    "https://note.com/pe_gogo/n/n24ac2a8096f9",
-    "https://note.com/nagi_edumny/n/n79f005c8666f",
-    "https://note.com/jamtiga/n/n991d1a0f4d0c"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 12
-  },
-  {
-   "query": "site:x.com デューデリジェンスで深い確認に上げる条件と否定的な情報の重み付け（所有不明・悪い報道・越境・出どころの食い違い・継続の見張り・4-119）",
-   "results": [
-    "https://x.com/HERENGA_Onuki/status/2112657862220783680",
-    "https://x.com/murayama3939/status/2032229925839876216",
-    "https://x.com/nozaki_mastudio/status/2067190199118148042",
-    "https://x.com/AtsunoriKjM/status/2110203944005689822",
-    "https://x.com/HERENGA_Onuki/status/2106658832835596303",
-    "https://x.com/ejima_ma/status/2065539804494774356",
-    "https://x.com/ohnocpatax/status/1693099203164295200"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:linkedin.com デューデリジェンスで深い確認に上げる条件と否定的な情報の重み付け（所有不明・悪い報道・越境・出どころの食い違い・継続の見張り・4-119）",
-   "results": [
-    "https://jp.linkedin.com/pulse/common-due-diligence-pitfalls-how-avoid-them-the-vant-group-aajqc?tl=ja",
-    "https://jp.linkedin.com/pulse/how-due-diligence-drives-ma-success-key-strategies-risk-singh-gds8f?tl=ja",
-    "https://sg.linkedin.com/posts/yuki-li-b5586b206_trackersのチェックリストでデューデリジェンスをスピードアップ-activity-6989062314410881024-tfHW",
-    "https://jp.linkedin.com/pulse/due-diligence-legal-backbone-smart-business-decisions-eldash-law-1q5mf?tl=ja",
-    "https://jp.linkedin.com/pulse/余計なデューデリジェンスの罠-mark-bivens",
-    "https://jp.linkedin.com/posts/toshihisa-nagai_ddでは見抜けない構造リスク-デューデリジェンスddは事実を確認するための手続-activity-7433254623458775041-jL9l",
-    "https://jp.linkedin.com/pulse/due-diligence-disclosure-why-must-vendors-endure-both-wendy-hart?tl=ja"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:facebook.com デューデリジェンスで深い確認に上げる条件と否定的な情報の重み付け（所有不明・悪い報道・越境・出どころの食い違い・継続の見張り・4-119）",
-   "results": [
-    "https://www.facebook.com/japanvcassociation/posts/jvcaでは経済産業省-新規事業創造推進室より委託を受け投資家向けデューデリジェンスqaddqならびに四半期レポーティングqr雛形を作成しこのたび経済産業省のホ/3027995623914070/",
-    "https://www.facebook.com/UNDPTokyo/posts/undp外務省主催ビジネスと人権年次ダイアログ人権のためのビジネスケース政策デューディリジェンス情報開示を通じた新たな貿易時代の構築ビジネスと人権-をテーマに各/1337022631803797/",
-    "https://www.facebook.com/HuffPostJapan/posts/取引先を含むサプライチェーンの全過程で人権侵害のリスクを確認する人権デューデリジェンス日本も法律で企業に義務づけるべきなのか自民党と経団連で温度差があるようです/2003677709786701/",
-    "https://www.facebook.com/UNDPTokyo/photos/undp外務省主催ビジネスと人権年次ダイアログ人権のためのビジネスケース政策デューディリジェンス情報開示を通じた新たな貿易時代の構築ビジネスと人権-をテーマに各/1337020418470685/",
-    "https://www.facebook.com/funaisoken/posts/ma成長戦略デューデリジェンスで描く100億企業化への道-maにおいて投資対象の価値やリスクを評価するデューデリジェンスddは事業の成長性やシナジー効果を判断し/1522259086576961/",
-    "https://www.facebook.com/EYJapanOfficial/posts/失敗しない財務デューデリジェンスの活用方法デューデリジェンス-の結果を効果的に活用しma業務を進めることができるようmaと財務デューデリジェンスの流れと各ステッ/5581706358575341/",
-    "https://www.facebook.com/Mofa.Japan/photos/2月4日外務省と国連開発計画はビジネスと人権年次ダイアログ人権のためのビジネスケース政策デューディリジェンス情報開示を通じた新たな貿易時代の構築を国連大学で開催/1333679635466168/"
-   ],
-   "engines": [
-    "ddgs:yahoo"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "デューデリジェンスで深い確認に上げる条件と否定的な情報の重み付け（所有不明・悪い報道・越境・出どころの食い違い・継続の見張り・4-119） note 社長",
-   "results": [
-    "https://note.com/pe_gogo/n/n938ffe1f2eeb",
-    "https://note.com/maco0411/n/nd2597e31f53a",
-    "https://nkbb.nikkei.co.jp/rc/column/due-diligence-meaning/",
-    "https://office-lso.com/venture-support/dd/due-diligence-toha/",
-    "https://www.youtube.com/watch?v=MijP1glFdk4",
-    "https://www.nihon-ma.co.jp/magazine/learn/due-diligence/",
-    "https://nihon-teikei.co.jp/ma-advisor-due-diligence-seller-preparation-guide/",
-    "https://www.legalontech.com/jp/media/legal-due-diligence",
-    "https://macpa.jp/consulting/blog/m-and-a-due-diligence-limitations-solutions/",
-    "https://note.com/gennmai/n/n789adc2990a3"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "デューデリジェンスで深い確認に上げる条件と否定的な情報の重み付け（所有不明・悪い報道・越境・出どころの食い違い・継続の見張り・4-119） X 投稿",
-   "results": [
-    "https://www.paulhastings.com/ja/thought-leadership/legal-due-diligence-what-really-matters",
-    "https://www.yamada-cg.co.jp/learning/due_diligence/",
-    "https://nkbb.nikkei.co.jp/rc/column/due-diligence-meaning/",
-    "https://www.masudafunai.com/articles/13632",
-    "https://www.youtube.com/watch?v=MijP1glFdk4",
-    "https://www.legalontech.com/jp/media/legal-due-diligence",
-    "https://macpa.jp/consulting/blog/m-and-a-due-diligence-limitations-solutions/",
-    "https://otemachiprep.com/glossary/confirmatory-due-diligence/",
-    "https://www.lexology.com/library/detail.aspx?g=421ff29d-8955-46e8-a23e-8ed75fdf8f87",
-    "https://www.ma-pmi-agent.co.jp/cmb/ma/column20251025.html"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "enhanced due diligence escalation triggers adverse media weighting OSINT site:linkedin.com",
-   "results": [
-    "https://www.linkedin.com/in/svetarobski",
-    "https://ae.linkedin.com/in/sirnabeel",
-    "https://in.linkedin.com/in/ratna-singh-aml-compliance",
-    "https://ro.linkedin.com/in/tatomir-mihai-593875166",
-    "https://my.linkedin.com/in/shobah-mani-segaran-884971114",
-    "https://it.linkedin.com/in/julia-bridcut-21493212",
-    "https://sg.linkedin.com/in/jonathan-low-b77aa7295",
-    "https://www.linkedin.com/in/adspotting",
-    "https://sg.linkedin.com/in/foohongkong",
-    "https://uk.linkedin.com/in/sarahmerker"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  }
- ],
- "missing": {},
- "new_this_run": {
+  ],
   "手順・やり方": [
    {
     "quote": "This guide covers what triggers EDD, how each step of the investigation should run, and what a completed file needs to contain to support the decision made about a high-risk customer.",
@@ -882,47 +318,221 @@
     "url": "https://www.sigma360.com/enhanced-due-diligence/",
     "pass": 3,
     "first_seen": "2026-12-01"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "AI in Financial Crime Compliance: Benefits and Use Cases",
-    "url": "https://www.sigma360.com/enhanced-due-diligence/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
    },
    {
-    "quote": "Fintechs onboard at higher velocity than traditional banks, which means EDD cases triggered by PEP matches, jurisdiction flags, or complex ownership structures accumulate faster.",
-    "url": "https://www.sigma360.com/enhanced-due-diligence/",
+    "quote": "Evidence that analysts have been trained on what constitutes a genuine hit, how to assess materiality, and when to escalate to the MLRO.",
+    "url": "https://www.fluxforce.ai/glossary/adverse-media-screening",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-09"
    },
    {
-    "quote": "Does the investigation process trace ownership to the natural person level in every case?",
-    "url": "https://www.sigma360.com/enhanced-due-diligence/",
+    "quote": "is the most widely cited public benchmark for testing methodology.",
+    "url": "https://www.fluxforce.ai/glossary/adverse-media-screening",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-09"
    },
    {
-    "quote": "A single high-risk EDD case can take days when analysts are pulling data from multiple systems across jurisdictions. The more cases in the queue, the harder it becomes to maintain the standard each file requires.",
-    "url": "https://www.sigma360.com/enhanced-due-diligence/",
+    "quote": "Common challenges and how to address them",
+    "url": "https://www.fluxforce.ai/glossary/adverse-media-screening",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-09"
    },
    {
-    "quote": "to see how Sigma360's EDD Agent works on your use case.",
-    "url": "https://www.sigma360.com/enhanced-due-diligence/",
+    "quote": "framework, operating alongside sanctions screening and PEP checks as the three primary name-screening disciplines. Together, they form the screening layer of a customer due diligence program. Its findings feed into and draw from adjacent controls across the AML stack.",
+    "url": "https://www.fluxforce.ai/glossary/adverse-media-screening",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-09"
    },
    {
-    "quote": "For a straightforward PEP case with clean documentation, it typically takes a few days. For a complex corporate structure spanning multiple jurisdictions or requiring additional documentation from the customer, it can take up to several weeks.",
-    "url": "https://www.sigma360.com/enhanced-due-diligence/",
+    "quote": ", but across every major framework the direction is the same:",
+    "url": "https://www.sigma360.com/adverse-media-screening/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "The four major regional frameworks follow the same direction:",
+    "url": "https://www.sigma360.com/adverse-media-screening/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Taken together, these frameworks confirm that",
+    "url": "https://www.sigma360.com/adverse-media-screening/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Regulated financial institutions (banks, payment firms, fintechs, insurers, and asset managers) face the clearest obligations under AML/CFT frameworks.",
+    "url": "https://www.sigma360.com/adverse-media-screening/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Sigma360's privacy program is designed to address the requirements of multiple data-protection frameworks, including the EU and UK GDPR, and applicable U.S. state privacy laws. Sigma360 has achieved SOC 2 Type II certification, protecting your data, workflow, and reputation at any scale.",
+    "url": "https://www.sigma360.com/adverse-media-screening/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "that inform how most countries structure their AML frameworks, including the expectation that firms understand the nature of a customer's business and assess risk on an ongoing basis.",
+    "url": "https://www.azakaw.com/blog/adverse-media-screening",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "for licensed financial institutions sit within the federal legal framework and related Central Bank guidance, which draws on FATF standards. Other GCC jurisdictions have their own legislation and regulators.",
+    "url": "https://www.azakaw.com/blog/adverse-media-screening",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Required as part of CDD/EDD frameworks; triggers enhanced due diligence",
+    "url": "https://www.azakaw.com/blog/adverse-media-screening",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "How to verify if a company is legit",
+    "url": "https://www.azakaw.com/blog/adverse-media-screening",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Adverse Media Screening In 2026: What It Misses & How To Fix",
+    "url": "https://www.neotas.com/adverse-media-screening/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Explore detailed insights into our methodologies, platform capabilities, and industry-specific applications.",
+    "url": "https://www.neotas.com/adverse-media-screening/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Third Party Risk Management Framework",
+    "url": "https://www.neotas.com/adverse-media-screening/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "A clean adverse media screening result means a name did not match a curated, pre-collected database. It does not mean no risk exists. A structured database is a filtered snapshot: a vendor collects news, decides what counts as relevant, tags it to an entity, and serves the match. Every step is an editorial call made before you ever ran the search.",
+    "url": "https://www.neotas.com/adverse-media-screening/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "The full TPRM guide covering how to build a program that satisfies DOJ, UK and EU expectations, including risk tiering, due diligence depth by tier, and governance.",
+    "url": "https://www.neotas.com/adverse-media-screening/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "How open-source investigation reaches the unindexed and local-language web that structured adverse media databases miss, with the methods analysts use to verify and document findings.",
+    "url": "https://www.neotas.com/adverse-media-screening/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "How adverse media screening fits alongside sanctions and PEP screening in a financial crime compliance framework, and where analyst-led investigation adds defensibility.",
+    "url": "https://www.neotas.com/adverse-media-screening/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "The adverse media screening step can be automated, and should be for speed and coverage across a portfolio. The adjudication step, deciding whether a hit is your subject, whether it is material, and what to do, needs human judgment for high-stakes decisions. Automate the collection, investigate the material findings.",
+    "url": "https://www.neotas.com/adverse-media-screening/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Third-Party Risk Management Framework",
+    "url": "https://www.neotas.com/adverse-media-screening/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
    }
   ]
  },
- "runs": 3,
+ "figures": {},
+ "checked": {
+  "pass3": []
+ },
+ "search_log": [
+  {
+   "query": "デューデリジェンスで深い確認に上げる条件と否定的な情報の重み付け（所有不明・悪い報道・越境・出どころの食い違い・継続の見張り・4-119） site:note.com",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "デューデリジェンスで深い確認に上げる条件と否定的な情報の重み付け（所有不明・悪い報道・越境・出どころの食い違い・継続の見張り・4-119） note",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "デューデリジェンスで深い確認に上げる条件と否定的な情報の重み付け（所有不明・悪い報道・越境・出どころの食い違い・継続の見張り・4-119） やり方",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "デューデリジェンスで深い確認に上げる条件と否定的な情報の重み付け（所有不明・悪い報道・越境・出どころの食い違い・継続の見張り・4-119） 事例",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "enhanced due diligence escalation triggers adverse media weighting OSINT",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com デューデリジェンスで深い確認に上げる条件と否定的な情報の重み付け（所有不明・悪い報道・越境・出どころの食い違い・継続の見張り・4-119）",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com デューデリジェンスで深い確認に上げる条件と否定的な情報の重み付け（所有不明・悪い報道・越境・出どころの食い違い・継続の見張り・4-119）",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com デューデリジェンスで深い確認に上げる条件と否定的な情報の重み付け（所有不明・悪い報道・越境・出どころの食い違い・継続の見張り・4-119）",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com デューデリジェンスで深い確認に上げる条件と否定的な情報の重み付け（所有不明・悪い報道・越境・出どころの食い違い・継続の見張り・4-119）",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "デューデリジェンスで深い確認に上げる条件と否定的な情報の重み付け（所有不明・悪い報道・越境・出どころの食い違い・継続の見張り・4-119） note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "デューデリジェンスで深い確認に上げる条件と否定的な情報の重み付け（所有不明・悪い報道・越境・出どころの食い違い・継続の見張り・4-119） X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "enhanced due diligence escalation triggers adverse media weighting OSINT site:linkedin.com",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {},
+ "new_this_run": {},
+ "runs": 4,
  "first_researched_at": "2026-11-09T02:57:13.148652+00:00"
 }

@@ -1,0 +1,1561 @@
+{
+ "name": "EXACT",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T18:06:22.814583+00:00",
+ "official_url": "https://www.exact.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Numbers are the key to any business. Having the right numbers allows you to manage costs, improve efficiency and grow. More than 675,000 businesses and accountants are already using our innovative cloud-based software to manage their numbers. Come on in and see what Exact can do for you.",
+    "url": "https://www.exact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our business software gives you optimal insight into the financial health of your company. Our finance software serves as the core, while our ERP software is designed to connect and automate all your business processes. What's more, we apply the latest",
+    "url": "https://www.exact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "to provide you and your customers with even better support.",
+    "url": "https://www.exact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "At Exact, we embrace challenges and see change as an opportunity to pursue innovation. We offer future-oriented software solutions, powered by advanced AI technologies, that help small and medium-sized businesses and their accountants automate business processes. We strive to make a difference for our customers, colleagues and society at large.",
+    "url": "https://www.exact.com/",
+    "pass": 1
+   },
+   {
+    "quote": ": We offer complete solutions for accounting, commerce, manufacturing, hospitality, professional services, construction and more.",
+    "url": "https://www.exact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Finance Professionals",
+    "url": "https://www.exact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Provides professional reporting and control to Finance Professionals and CFOs reporting in multi company organizations. ​",
+    "url": "https://www.exact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AI Agents for Purchase, Banking and Debtor Management with professional reporting that automatically aligns with adjusted processes provide the basis for professional business control.",
+    "url": "https://www.exact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ensure optimized ordering processes for wholesale and manufacturing operations that answer growing customer demand, with VAT and valuation aligned automatically by our integral ERP and accounting approach. ​",
+    "url": "https://www.exact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Accountants prefer to work with Exact since it ensures efficient and effective collaboration with their clients and provides consistent control over all administrations with AI Agents.​",
+    "url": "https://www.exact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Firms benefit from specific Tax and Annual Reporting editions and leverage Practice Management capabilities.",
+    "url": "https://www.exact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We are Exact. Market leaders in business software and that for already 40 years. The creation of future-proof growth is our mission. We are committed to this goal, not only for our customers, but also for our colleagues and society. So that we can be of value for everyone in the long run.",
+    "url": "https://www.exact.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Automation is the key to saving time and gaining insight. Whether you are using our financial software or specific ERP products, our aim is to make things as easy for you as possible – whether you are an entrepreneur, an accountant or a finance professional. The result: efficient business processes and well-founded decision-making. What is more, the application of the",
+    "url": "https://www.exact.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "means this is easier than ever. Reliability and user-friendliness are the two qualities that guide how we develop our smart business software. We are also actively building links to apps of other providers. This gives you the freedom to expand the software and synchronise it with your unique business processes. That way, you can achieve your goals and continue to grow – both now and in the future.",
+    "url": "https://www.exact.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We focus on quality and deliver what we promise.",
+    "url": "https://www.exact.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Are you looking for a first job or a next step in your career? Are you a specialist in .NET programming, strong in customer service or a commercial talent? Wherever your strength lies, you'll have the chance to take them further",
+    "url": "https://www.exact.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Contribute to our products that are used daily by thousands of customers.",
+    "url": "https://www.exact.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Provide optimal support, advice, and insights to move our organisation forward.",
+    "url": "https://www.exact.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We facilitate formal learning activities, training and coaching as well as interactions with colleagues and the use of specific tools. We do this using the My Development Journey; your personalised learning journey. Because at Exact, we help each other to be the best version of ourselves.",
+    "url": "https://www.exact.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Work more efficiently and improve your insight",
+    "url": "https://www.exact.com/about-us/artificial-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Artificial intelligence is not a promise of future value. As an entrepreneur, finance professional or accountant, it gives you the power to work smarter today. At Exact, we use AI to transform processes. Tasks that used to be complex or time-consuming can now be done more efficiently. By taking work off your hands, we help you to make an even greater impact.",
+    "url": "https://www.exact.com/about-us/artificial-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "The new reality of entrepreneurship",
+    "url": "https://www.exact.com/about-us/artificial-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Product Officer",
+    "url": "https://www.exact.com/about-us/artificial-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Our Purchase Agent processes purchase invoices automatically. It recognises discrepancies in purchase invoices and makes smart suggestions to post transactions in the correct general ledger account, with 98% accuracy.",
+    "url": "https://www.exact.com/about-us/artificial-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Our Bank Agent automatically processes bank transactions, linking payments to both purchase and sales invoices and the correct general ledger account using AI. Exact uses this approach to monitor more than 100 million transactions a month – for flawless accounting.",
+    "url": "https://www.exact.com/about-us/artificial-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Our Debtor Agent uses AI to automate your debtor management. It predicts payment dates based on forecasts and helps you choose the right communication profile for each customer to ensure payment reminders are sent automatically and in the right tone of voice. Thanks to this feature, the number of days that invoices remain outstanding (DSO) has been reduced by up to 20%.",
+    "url": "https://www.exact.com/about-us/artificial-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Our Financial Agent gives you fast and flexible insight into your company’s financial health using over 40 KPIs. Discover relationships between your costs, revenue and margins without manual searches or exports. Ask just one question to have the agent interpret your financial data. It takes only seconds to go from figures to actionable insights and recommendations, precisely when you need them.",
+    "url": "https://www.exact.com/about-us/artificial-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Our CRM Agent prepares you for meetings and conversations with customers by sharing valuable information about your customers based on up-to-date insights from Exact. This is combined with external sources authorised by Exact, such as sector reports from banks and industry associations.",
+    "url": "https://www.exact.com/about-us/artificial-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Routine tasks are automated. Smart AI agents complete tasks, flag exceptions and address issues proactively. Your own focus shifts from carrying out the work to guiding and planning ahead.",
+    "url": "https://www.exact.com/about-us/artificial-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "From reactive to preventive",
+    "url": "https://www.exact.com/about-us/artificial-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "AI identifies deviations, risks and opportunities sooner than people do. Processes become more predictable and your operations more robust. Instead of implementing corrections after the fact, you can avoid problems and respond faster to new opportunities.",
+    "url": "https://www.exact.com/about-us/artificial-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "AI makes connections between data, recognises patterns and translates them into clear, actionable insights. This makes decisions simpler, faster and more well-founded, improving your control over the future.",
+    "url": "https://www.exact.com/about-us/artificial-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Privacy and security: AI you can trust",
+    "url": "https://www.exact.com/about-us/artificial-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Exact is the leader in the international market for business and financial software. Helping companies grow, is our ultimate goal. We do this by helping small and medium-sized companies and their accountants automate business processes. We also offer industry-specific solutions for accountancy, trade, manufacturing, business services and construction.",
+    "url": "https://www.exact.com/careers/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We focus on quality and deliver what we promise.",
+    "url": "https://www.exact.com/careers/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Discover where your talents lie, improve your well-being and learn how to build effective routines.",
+    "url": "https://www.exact.com/careers/my-development-journey",
+    "pass": 1
+   },
+   {
+    "quote": "Develop your organisational skills in time and project management.",
+    "url": "https://www.exact.com/careers/my-development-journey",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how to communicate effectively and improve collaboration with others.",
+    "url": "https://www.exact.com/careers/my-development-journey",
+    "pass": 1
+   },
+   {
+    "quote": "Determine your own north star and choose the right power skills and learning objectives to reach your destination. Specific moments of reflection allow you to look back and learn from your progress and new routines.",
+    "url": "https://www.exact.com/careers/my-development-journey",
+    "pass": 1
+   },
+   {
+    "quote": "He still vividly remembers his first weeks at Exact. \"The induction process is very well organised; you are not simply thrown in at the deep end. As a result, I immediately had a good feeling about Exact. Even if you've been working here for some time already, development opportunities continuously come up, such as joint or individual training courses.\"",
+    "url": "https://www.exact.com/careers/about-us/our-people/matthias-van-oostveen",
+    "pass": 1
+   },
+   {
+    "quote": "\"Having fun at work is paramount for me. When I'm working in a fun environment, it provides me with energy. A combination of hard work, a fun atmosphere, and continuous learning. For me, having that means I always enjoy going to work. I'm someone who gets bored fairly quickly, so challenge and variety are very important to me.\"",
+    "url": "https://www.exact.com/careers/about-us/our-people/matthias-van-oostveen",
+    "pass": 1
+   },
+   {
+    "quote": "Yael started working at Exact as a UX designer 7 years ago. As the team grew, so did her responsibilities. Today she leads the entire UX team.",
+    "url": "https://www.exact.com/careers/about-us/our-people/yael-shpak",
+    "pass": 1
+   },
+   {
+    "quote": "Erik Rutten works as a Senior UX Designer. He is the Team Lead for a close-knit group of colleagues. They work together to ensure that Exact's mobile and online applications are user-friendly. \"I am trusted and have freedom in my work. Our team is a recent addition which keeps getting included in more projects.\"",
+    "url": "https://www.exact.com/careers/about-us/our-people/erik-rutten",
+    "pass": 1
+   },
+   {
+    "quote": "Before joining Exact, Erik worked at a design agency in Amsterdam. Prior to that he worked for a wide range of clients on a freelance basis, tackling both smaller and more extensive projects. \"I chose to join Exact because I wanted to work in a corporate environment where I'd really get to understand the user's DNA, and that of the organisation too.\"",
+    "url": "https://www.exact.com/careers/about-us/our-people/erik-rutten",
+    "pass": 1
+   },
+   {
+    "quote": "Erik is always eager to participate in CSR activities (corporate social responsibility). Last year he helped make up packages for the food bank and he and his team cleaned up the beach on Schiermonnikoog. \"It's an uphill struggle, but every bit helps. Our UX team is currently pondering our next CSR project.\"",
+    "url": "https://www.exact.com/careers/about-us/our-people/erik-rutten",
+    "pass": 1
+   },
+   {
+    "quote": "Twice a day, Erik and his team break for coffee at the espresso bar in the atrium, where they talk about anything but work. \"That builds team spirit. I also regularly go for a run between tasks. It helps clear my mind and keeps me creative. I love the fact that Exact offers such an excellent work-life balance.\"",
+    "url": "https://www.exact.com/careers/about-us/our-people/erik-rutten",
+    "pass": 1
+   },
+   {
+    "quote": "With our wide range of different products, we work with many types of",
+    "url": "https://www.exact.com/careers/about-us/our-people",
+    "pass": 1
+   },
+   {
+    "quote": "department houses our marketing and communication gurus. Our",
+    "url": "https://www.exact.com/careers/about-us/our-people",
+    "pass": 1
+   },
+   {
+    "quote": "colleagues work on our new and existing products and in",
+    "url": "https://www.exact.com/careers/about-us/our-people",
+    "pass": 1
+   },
+   {
+    "quote": "クラウド型の場合にはGDPR（EU一般データ保護規則、 英 : General Data Protection Regulation）に準拠したパートナー企業のデータセンターを利用することも可能",
+    "url": "https://kn.itmedia.co.jp/coresys/erp/product/31060/",
+    "pass": 3
+   },
+   {
+    "quote": "MeasureColor Production",
+    "url": "https://www.xrite.com/ja-jp/service-support/product-support/portable-spectrophotometers/exact",
+    "pass": 3
+   },
+   {
+    "quote": "IntelliTrax2 Pro",
+    "url": "https://www.xrite.com/ja-jp/service-support/product-support/portable-spectrophotometers/exact",
+    "pass": 3
+   },
+   {
+    "quote": "i1Publish Pro 3",
+    "url": "https://www.xrite.com/ja-jp/service-support/product-support/portable-spectrophotometers/exact",
+    "pass": 3
+   },
+   {
+    "quote": "i1Profiler ユーザーガイド1.6.1",
+    "url": "https://www.xrite.com/ja-jp/service-support/product-support/portable-spectrophotometers/exact",
+    "pass": 3
+   },
+   {
+    "quote": "NetProfiler 3 v3.6.2.1",
+    "url": "https://www.xrite.com/ja-jp/service-support/product-support/portable-spectrophotometers/exact",
+    "pass": 3
+   },
+   {
+    "quote": "iQC Printの [QCセットレポート] にトライアル測定データが表示されない",
+    "url": "https://www.xrite.com/ja-jp/service-support/product-support/portable-spectrophotometers/exact",
+    "pass": 3
+   },
+   {
+    "quote": "Certifying / Repairing a Product",
+    "url": "https://www.xrite.com/ja-jp/service-support/product-support/portable-spectrophotometers/exact",
+    "pass": 3
+   },
+   {
+    "quote": "© Cambridge University Press)",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/exact",
+    "pass": 3
+   },
+   {
+    "quote": "Although workplace accidents were all too common, the committee argued that nonoccupational disability and sickness affected even more citizens and exacted an even greater toll on families and economic productivity.",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/exact",
+    "pass": 3
+   },
+   {
+    "quote": "Instead, chaos reigned in the vacuum, and the ' action groups ' proliferated, roaming largely unrestrained and exacting ' revolutionary ' justice where they saw fit.",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/exact",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": ": We offer complete solutions for accounting, commerce, manufacturing, hospitality, professional services, construction and more.",
+    "url": "https://www.exact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ensure optimized ordering processes for wholesale and manufacturing operations that answer growing customer demand, with VAT and valuation aligned automatically by our integral ERP and accounting approach. ​",
+    "url": "https://www.exact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Exact is the leader in the international market for business and financial software. Helping companies grow, is our ultimate goal. We do this by helping small and medium-sized companies and their accountants automate business processes. We also offer industry-specific solutions for accountancy, trade, manufacturing, business services and construction.",
+    "url": "https://www.exact.com/careers/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Japanese forged clubs are the core of our catalog: the reason we started with Miura, Honma, and Srixon, and why they remain our primary recommendation for most players. In this article we cover the construction reasons behind that preference, and which additional manufacturers meet the same build standard.",
+    "url": "https://exactgolf.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Most of our heads are handmade in Japan and shipped to our German workshop. Heads from other manufacturers we carry arrive directly from their factories. Every single one, regardless of origin, is weighed, inspected, and built to your specification here in Germany. This is what we do since 1987, already in the 2nd generation!",
+    "url": "https://exactgolf.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Operational Excellence on the Production Floor - Exact x Forestall",
+    "url": "https://exactforestall.com/en/case-study-operational-excellence-on-the-production-floor/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Operational Excellence on the Production Floor",
+    "url": "https://exactforestall.com/en/case-study-operational-excellence-on-the-production-floor/",
+    "pass": 3
+   },
+   {
+    "quote": "The customer identified quality challenge which was affecting production. Exact x Forestall was contracted to provide sorting and quality inspection services to ensure that only compliant components were delivered to the production line and the end customer.",
+    "url": "https://exactforestall.com/en/case-study-operational-excellence-on-the-production-floor/",
+    "pass": 3
+   },
+   {
+    "quote": "Since 2017, more than 46 million automotive components have been inspected.",
+    "url": "https://exactforestall.com/en/case-study-operational-excellence-on-the-production-floor/",
+    "pass": 3
+   },
+   {
+    "quote": "This is the same prompt-to-app loop non-technical operators use to ship production dashboards without an engineering team. You do not need a data team to track rounds, models, and milestones — you need one prompt.",
+    "url": "https://www.taskade.com/blog/anthropic-claude-history",
+    "pass": 3
+   },
+   {
+    "quote": "The headline is the count of findings; the number that determines whether the tool is trustworthy is the fraction that survive review. That ratio — a yield rate, in manufacturing terms — is the one worth instrumenting in your own",
+    "url": "https://www.taskade.com/blog/anthropic-claude-history",
+    "pass": 3
+   },
+   {
+    "quote": "For Anthropic's broader strategy, Mythos and Glasswing are the clearest expression yet of what \"responsible scaling\" means in practice: build the capability, classify it, gate access, and run it through trusted operators rather than general API access. Two months later, that playbook produced a full model launch.",
+    "url": "https://www.taskade.com/blog/anthropic-claude-history",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Construction, Hospitality and Agencies are supported with specific solutions as well.",
+    "url": "https://www.exact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ディスプレイメーカー＆プリンターメーカー対象 OEM ソリューション",
+    "url": "https://www.xrite.com/ja-jp/service-support/product-support/portable-spectrophotometers/exact",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Our Financial Agent gives you fast and flexible insight into your company’s financial health using over 40 KPIs. Discover relationships between your costs, revenue and margins without manual searches or exports. Ask just one question to have the agent interpret your financial data. It takes only seconds to go from figures to actionable insights and recommendations, precisely when you need them.",
+    "url": "https://www.exact.com/about-us/artificial-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Routine tasks are automated. Smart AI agents complete tasks, flag exceptions and address issues proactively. Your own focus shifts from carrying out the work to guiding and planning ahead.",
+    "url": "https://www.exact.com/about-us/artificial-intelligence",
+    "pass": 1
+   },
+   {
+    "quote": "Curious to find out more? Read how our employees themselves experience working at Exact.",
+    "url": "https://www.exact.com/careers/my-development-journey",
+    "pass": 1
+   },
+   {
+    "quote": "exacto, arrancar, exigir…",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/exact",
+    "pass": 3
+   },
+   {
+    "quote": "Click on the arrows to change the translation direction.",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/exact",
+    "pass": 3
+   },
+   {
+    "quote": "Most of our heads are handmade in Japan and shipped to our German workshop. Heads from other manufacturers we carry arrive directly from their factories. Every single one, regardless of origin, is weighed, inspected, and built to your specification here in Germany. This is what we do since 1987, already in the 2nd generation!",
+    "url": "https://exactgolf.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Anthropic History 2026: Claude AI Timeline, Funding & IPO",
+    "url": "https://www.taskade.com/blog/anthropic-claude-history",
+    "pass": 3
+   },
+   {
+    "quote": "about $17 billion of revenue in the third quarter of 2026 alone",
+    "url": "https://www.taskade.com/blog/anthropic-claude-history",
+    "pass": 3
+   },
+   {
+    "quote": "IPO roadshow that began November 10, 2026 (ticker ANT)",
+    "url": "https://www.taskade.com/blog/anthropic-claude-history",
+    "pass": 3
+   },
+   {
+    "quote": "IPO roadshow launched November 10, 2026",
+    "url": "https://www.taskade.com/blog/anthropic-claude-history",
+    "pass": 3
+   },
+   {
+    "quote": "on Nasdaq, a",
+    "url": "https://www.taskade.com/blog/anthropic-claude-history",
+    "pass": 3
+   },
+   {
+    "quote": "$17B of Q3 2026 revenue.",
+    "url": "https://www.taskade.com/blog/anthropic-claude-history",
+    "pass": 3
+   },
+   {
+    "quote": "launched its IPO roadshow on November 10, 2026",
+    "url": "https://www.taskade.com/blog/anthropic-claude-history",
+    "pass": 3
+   },
+   {
+    "quote": ", Nasdaq Global Select Market, 1,127,000,000 Class A shares sold including the underwriters' option. The roadshow launched November 10 with a range of $70 to $78",
+    "url": "https://www.taskade.com/blog/anthropic-claude-history",
+    "pass": 3
+   },
+   {
+    "quote": "it shipped anything, and Claude 1 arrived",
+    "url": "https://www.taskade.com/blog/anthropic-claude-history",
+    "pass": 3
+   },
+   {
+    "quote": "Claude started from behind. ChatGPT launched on November 30, 2022 and passed 1 million users in five days, per Sam Altman. Claude 1 arrived on March 14, 2023, and at parity it read as one more chatbot. Anthropic did not win by being a more polite ChatGPT. It won by picking axes ChatGPT did not lead.",
+    "url": "https://www.taskade.com/blog/anthropic-claude-history",
+    "pass": 3
+   },
+   {
+    "quote": "Anthropic will go public at a $2 trillion valuation, \"the biggest IPO ever\"",
+    "url": "https://www.taskade.com/blog/anthropic-claude-history",
+    "pass": 3
+   },
+   {
+    "quote": "$965B valuation, IPO roadshow",
+    "url": "https://www.taskade.com/blog/anthropic-claude-history",
+    "pass": 3
+   },
+   {
+    "quote": "- \"a live tracker of Anthropic's funding rounds, model launches, and IPO news, with an agent that answers questions and an automation that flags new headlines\", and get a working company-tracker app with a Table, a Calendar, agents, and automations. Point it at any company after that.",
+    "url": "https://www.taskade.com/blog/anthropic-claude-history",
+    "pass": 3
+   },
+   {
+    "quote": "The two-horse race at the AI frontier, side by side. No attacks - just the facts. The Anthropic rows are as of November 12, 2026; the OpenAI valuation and IPO rows are as of June 1, 2026:",
+    "url": "https://www.taskade.com/blog/anthropic-claude-history",
+    "pass": 3
+   },
+   {
+    "quote": "Public S-1 October 26, 2026. Priced November 18 at $83.00, trading on Nasdaq under ANT since November 19",
+    "url": "https://www.taskade.com/blog/anthropic-claude-history",
+    "pass": 3
+   },
+   {
+    "quote": "This is the least-written-about fact in Anthropic's story, and arguably the most load-bearing. Almost every frontier AI lab is narrated through a single founder. Anthropic put the operating half of the company in a named co-founder role from the start, rather than hiring an operator later. Dario's own description of the arrangement, given on camera in June 2026:",
+    "url": "https://www.taskade.com/blog/anthropic-claude-history",
+    "pass": 3
+   },
+   {
+    "quote": "At a company that went from roughly $0.8 billion to $965 billion in five years, that is extraordinary — founding teams usually fracture somewhere between Series C and the IPO window. But the superlative some retellings attach to it does not hold:",
+    "url": "https://www.taskade.com/blog/anthropic-claude-history",
+    "pass": 3
+   },
+   {
+    "quote": "Its Class A shares began trading on Nasdaq under the ticker ANT on November 19, 2026, and its shareholders include venture and growth investors and strategic backers Amazon, Google, Microsoft, and Nvidia. Nobody has disclosed those stakes as verified percentages, so be wary of any article that quotes \"Amazon owns X%.\" What",
+    "url": "https://www.taskade.com/blog/anthropic-claude-history",
+    "pass": 3
+   },
+   {
+    "quote": "The final IPO prospectus states that the seven co-founders pool votes by majority in a Founder LLC that holds one Class F share worth 50.1% of voting power",
+    "url": "https://www.taskade.com/blog/anthropic-claude-history",
+    "pass": 3
+   },
+   {
+    "quote": "Seven authorized seats: four directors elected by the Trust (one seat vacant at the IPO) and three by Class A and Class F holders",
+    "url": "https://www.taskade.com/blog/anthropic-claude-history",
+    "pass": 3
+   },
+   {
+    "quote": "— each token becomes a vector of thousands of numbers. Directions in this space carry meaning: gender, plurality, sentiment, \"Italian-ness,\" and tens of thousands of other axes Claude discovered during training. The classic demonstration is that",
+    "url": "https://www.taskade.com/blog/anthropic-claude-history",
+    "pass": 3
+   },
+   {
+    "quote": "Ask for an animated video and it asks about length, tone, visual direction, motion style, where it will be published, and how it should end — each question with a \"decide for me\" escape. This is Claude Code's spec-clarification habit carried into a visual tool.",
+    "url": "https://www.taskade.com/blog/anthropic-claude-history",
+    "pass": 3
+   },
+   {
+    "quote": "ServiceNow employees on Claude internally",
+    "url": "https://www.taskade.com/blog/anthropic-claude-history",
+    "pass": 3
+   },
+   {
+    "quote": "85% of the Fortune 500",
+    "url": "https://www.taskade.com/blog/anthropic-claude-history",
+    "pass": 3
+   },
+   {
+    "quote": "As part of \"Project Rainier,\" Amazon built a vast network of data centers and custom AI chips specifically optimized for Anthropic's workloads. In return, Claude is deeply integrated into Amazon Bedrock, AWS's managed AI service.",
+    "url": "https://www.taskade.com/blog/anthropic-claude-history",
+    "pass": 3
+   },
+   {
+    "quote": "When the time came to think about prospective schools, my alma mater was among the several candidates he listed.",
+    "url": "https://note.com/cool_fox6824/n/n53397708025a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Carrying that kind of unease, I sat at my desk day after day.",
+    "url": "https://note.com/cool_fox6824/n/n53397708025a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I graduated, became a dentist, got married, had children, and now my child has become an exam candidate.",
+    "url": "https://note.com/cool_fox6824/n/n53397708025a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "For me, the desperation I felt during exam preparation became part of the foundation of my subsequent life.",
+    "url": "https://note.com/cool_fox6824/n/n53397708025a?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "世界125カ国、10万社を超える企業に、40以上の言語で基幹業務パッケージを提供している（日本国内約20社稼働中",
+    "url": "https://kn.itmedia.co.jp/coresys/erp/product/31060/",
+    "pass": 3
+   },
+   {
+    "quote": "【アジア対応国・エリア】：日本、中国、香港、台湾、フィリピン、ベトナム、タイ、シンガポール、マレーシア、インドネシア、インド",
+    "url": "https://kn.itmedia.co.jp/coresys/erp/product/31060/",
+    "pass": 3
+   },
+   {
+    "quote": "JBAプロセス・イノベーション・コンサルティング株式会社",
+    "url": "https://kn.itmedia.co.jp/coresys/erp/product/31060/",
+    "pass": 3
+   },
+   {
+    "quote": "ITmediaはアイティメディア株式会社の登録商標です",
+    "url": "https://kn.itmedia.co.jp/coresys/erp/product/31060/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社オリテックスは機械修理・パソコン修理からセッティングやハードウェア構成などお客様のお手伝いを致します",
+    "url": "http://www.oritex.co.jp/Eigyou/Eigyou_Exact.html",
+    "pass": 3
+   },
+   {
+    "quote": "Exactソフトウェア�鰍ﾌ中小企業向けERPシステムの販売代理店です",
+    "url": "http://www.oritex.co.jp/Eigyou/Eigyou_Exact.html",
+    "pass": 3
+   },
+   {
+    "quote": "チームの情報共有・共同作業のオープンソースを実測で比較（ライセンス・日本語対応・更新）",
+    "url": "https://exbridge.jp/ai-system/exact/",
+    "pass": 3
+   },
+   {
+    "quote": "OSSを自分で立てて日本語化する代わりに、日本語で作った当社の製品を自社のサーバーに置く方法もあります",
+    "url": "https://exbridge.jp/ai-system/exact/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、この土台に対して日本語化、画面や項目の変更、権限、帳票、既存システムとの連携を加えて、御社の業務に合う状態にします",
+    "url": "https://exbridge.jp/ai-system/exact/",
+    "pass": 3
+   },
+   {
+    "quote": "Exactには日本語のファイルがありません",
+    "url": "https://exbridge.jp/ai-system/exact/",
+    "pass": 3
+   },
+   {
+    "quote": "機能の一覧、日本語ファイルの実測、同じ分類のOSSとの比べ方など、技術者向けの情報は",
+    "url": "https://exbridge.jp/ai-system/exact/",
+    "pass": 3
+   },
+   {
+    "quote": "Exactの日本語化・改修・導入（バイブOSS）を、御社のお客様に販売できます",
+    "url": "https://exbridge.jp/ai-system/exact/",
+    "pass": 3
+   },
+   {
+    "quote": "ライセンス、日本語対応、規模を比べて選べます",
+    "url": "https://exbridge.jp/ai-system/exact/",
+    "pass": 3
+   },
+   {
+    "quote": "かかるのはサーバー代と、日本語化や自社向けの変更にかかる費用です",
+    "url": "https://exbridge.jp/ai-system/exact/",
+    "pass": 3
+   },
+   {
+    "quote": "判定は、GitHubの公開ファイル一覧から日本語ロケールの実ファイルを数えた結果です（配布用のビルド成果物は除外）",
+    "url": "https://exbridge.jp/ai-system/exact/",
+    "pass": 3
+   },
+   {
+    "quote": "日本語化が必要な場合は、当社がその作業を含めて導入します",
+    "url": "https://exbridge.jp/ai-system/exact/",
+    "pass": 3
+   },
+   {
+    "quote": "この用途に使えるオープンソースとして公開されており、当社ではこれを土台に日本語化と自社向けの変更を行って導入します",
+    "url": "https://exbridge.jp/ai-system/exact/",
+    "pass": 3
+   },
+   {
+    "quote": "eXact用のJapan Colorジョブテンプレート",
+    "url": "https://www.xrite.com/ja-jp/service-support/product-support/portable-spectrophotometers/exact",
+    "pass": 3
+   },
+   {
+    "quote": "How to say exact in Japanese",
+    "url": "https://www.wordhippo.com/what-is/the/japanese-word-for-b55e22fe7830e8fe49f48f834b913ef8618f0521.html",
+    "pass": 3
+   },
+   {
+    "quote": "More Japanese words for exact",
+    "url": "https://www.wordhippo.com/what-is/the/japanese-word-for-b55e22fe7830e8fe49f48f834b913ef8618f0521.html",
+    "pass": 3
+   },
+   {
+    "quote": "Translate to Japanese",
+    "url": "https://www.wordhippo.com/what-is/the/japanese-word-for-b55e22fe7830e8fe49f48f834b913ef8618f0521.html",
+    "pass": 3
+   },
+   {
+    "quote": "EXACT | translate English to Japanese - Cambridge Dictionary",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/exact",
+    "pass": 3
+   },
+   {
+    "quote": "– English–Japanese dictionary",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/exact",
+    "pass": 3
+   },
+   {
+    "quote": "Cambridge English–Japanese Dictionary",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/exact",
+    "pass": 3
+   },
+   {
+    "quote": "| GLOBAL English–Japanese Dictionary",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/exact",
+    "pass": 3
+   },
+   {
+    "quote": "GLOBAL English–Japanese",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/exact",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese forged clubs are the core of our catalog: the reason we started with Miura, Honma, and Srixon, and why they remain our primary recommendation for most players. In this article we cover the construction reasons behind that preference, and which additional manufacturers meet the same build standard.",
+    "url": "https://exactgolf.com/",
+    "pass": 3
+   },
+   {
+    "quote": "MORE ABOUT JAPANESE GOLF CLUBS",
+    "url": "https://exactgolf.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Most of our heads are handmade in Japan and shipped to our German workshop. Heads from other manufacturers we carry arrive directly from their factories. Every single one, regardless of origin, is weighed, inspected, and built to your specification here in Germany. This is what we do since 1987, already in the 2nd generation!",
+    "url": "https://exactgolf.com/",
+    "pass": 3
+   },
+   {
+    "quote": "AIが「株式会社」と「（株）」のような表記揺れを自動で統一",
+    "url": "https://note.com/dataanalysislabo/n/n07e98af03a85",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "グローバル対応ERP Exact Globe Next - 【キーマンズネット】IT、IT製...日本導入が決定したホンダ「インテグラ Type S」最速試乗 シビック Ty...ORITEX_ExactExactでチームの情報共有・共同作業｜業務での使い方と導入ポータブル 0°/45° 分光濃度計 eXact｜エックスライトサポート | X-Ri...米国生産乗用車の日本導入を決定 | Honda 企業情報サイトExactとは｜機能・ライセンス・日本語対応（実測） | Kurage — グローバルな実績を持つ多言語、多通貨に対応したERP Exact Globe Nextのグローバルな導入実績や製品機能を詳しく紹介(1.99MB) Exact Globe Nextの主な特長、機能の概要、参考ライセンス価格、動作環境、導入実績などについて紹介し ... 6 days ago · 国土交通省",
+    "url": "https://kn.itmedia.co.jp/coresys/erp/product/31060/",
+    "pass": 3
+   },
+   {
+    "quote": "ORITEX_Exact — 世界16万ﾕｰｻﾞｰに導入済み。 日本の商習慣に対応しています。 ﾏﾈｼﾞﾒﾝﾄが参加できる・導入ｺﾝｻﾙ重視・ﾄﾚｰﾆﾝｸﾞ不要の簡単操作・ﾃﾞｰﾀﾍﾞｰｽ公開 Exactｴﾝﾀｰﾌﾟﾗｲｽﾞ： ①ERPと②e-Businessを完全統合、ｼｰﾑﾚｽ連携。",
+    "url": "http://www.oritex.co.jp/Eigyou/Eigyou_Exact.html",
+    "pass": 3
+   },
+   {
+    "quote": "Exactでチームの情報共有・共同作業｜業務での使い方と導入 — Oct 26, 2026 · Exactをチームの情報共有・共同作業の業務にどう使うかと、導入の進め方をまとめました。幅広い画像を複数人で共同ラベリングできるオンラインプラットフォームです。名古屋のシステム開発会社が日本語化から導入まで行います。",
+    "url": "https://exbridge.jp/ai-system/exact/",
+    "pass": 3
+   },
+   {
+    "quote": "ポータブル 0°/45° 分光濃度計 eXact｜エックスライトサポート | X-Ri... — ポータブル 0°/45° 分光濃度計 eXactに関する製品サポートや役に立つ技術情報をご提供します。最新版ソフトウェア、トラブルシューティング、ドキュメント、ファームウェアアップデートなどに簡単にアクセスいただけます。",
+    "url": "https://www.xrite.com/ja-jp/service-support/product-support/portable-spectrophotometers/exact",
+    "pass": 3
+   },
+   {
+    "quote": "Exactとは｜機能・ライセンス・日本語対応（実測） | Kurage — アノテーションの変更履歴を管理する作業 Whole Slide Imaging画像へのアノテーション 業務でExactを導入するなら このページはExactそのものの情報（機能、日本語ファイルの実測、ライセンス、同じ分類のOSSとの比較）です。",
+    "url": "https://kurage.exbridge.jp/oss/exact/",
+    "pass": 3
+   },
+   {
+    "quote": "How to say exact in Japanese - WordHippo — Japanese words for exact include 精密, 詳しい, 入念, 寸分たがわず and 几帳面な. Find more Japanese words at wordhippo.com!",
+    "url": "https://www.wordhippo.com/what-is/the/japanese-word-for-b55e22fe7830e8fe49f48f834b913ef8618f0521.html",
+    "pass": 3
+   },
+   {
+    "quote": "EXACT | translate English to Japanese - Cambridge Dictionary — EXACT translate: 正確な, 正確（せいかく）な. Learn more in the Cambridge English-Japanese Dictionary.",
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/exact",
+    "pass": 3
+   },
+   {
+    "quote": "Custom-Built Golf Clubs | All Brands, Your Spec | ExactGolf — Buy custom-built golf clubs: Miura & Honma irons, wedges, drivers and fairways, each individually assembled to your fitting spec at ExactGolf.",
+    "url": "https://exactgolf.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Time in Japan nowexact | translation English to Japanese: Cambridge DictionaryHow to Say “Exactly” in Japanese — 3 days ago · Exact time now, time zone, time difference, sunrise/sunset time and key facts for Japan. exact translations: 正確な. Learn more in the Cambridge English-Japanese Dictionary. Oct 4, 2026 · The English word 'exactly' is translated into Japanese as 正確に. 正確に is used to convey accu",
+    "url": "https://time.is/Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Customer experiences about Exact for Manufacturing | Exact — Curious about the customer experiences with Exact for Manufacturing? Then get inspired by various videos and stories about our customers.",
+    "url": "https://www.exact.com/us/customer-stories/manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Exact - Customer Case Study — Exact partnered with KRFTWRK to solve key challenges. \"Exact - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/krftwrk/case-study/exact-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Exact - Customer Case Study — Exact (Software Development) partnered with Attaché (Advertising Services) to solve key challenges. \"Exact - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/attache/case-study/exact-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Operational Excellence on the Production Floor — Jul 23, 2026 · Context The customer identified quality challenge which was affecting production. Exact x Forestall was contracted to provide sorting and quality inspection services to ensure that only compliant components were delivered to the production line and the end customer. Challenge Our Partner experienced an increased number of ",
+    "url": "https://exactforestall.com/en/case-study-operational-excellence-on-the-production-floor/",
+    "pass": 3
+   },
+   {
+    "quote": "Discover the experiences with Exact from our customers | Exact — Curious about the customer experiences with Exact? Discover why more than 400,000 entrepreneurs already rely on Exact software.",
+    "url": "https://www.exact.com/us/customer-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Exact (company) - Wikipedia — Exact is a Dutch software company that offers accounting, ERP, and other software for small and medium enterprises. Exact develops cloud-based and on-premises software for industries such as accountancy, wholesale distribution, professional services and manufacturing, serving more than 500,000 companies.",
+    "url": "https://en.wikipedia.org/wiki/Exact_(company)",
+    "pass": 3
+   },
+   {
+    "quote": "Exact – Company Insights & Financial Strength – 2026 — About Exact Exact, founded in 1984 in Columbus, Ohio, provides business software that streamlines accounting and ERP for small businesses. Reported revenue is $495.7M and the company has 2400+ employees. Exact provides business software platforms that streamline accounting and ERP processes for small companies. Based in Columbus, Ohio, Exact's",
+    "url": "https://compworth.com/company/exact",
+    "pass": 3
+   },
+   {
+    "quote": "Exact Group 2026 Company Profile: Valuation, Funding ...Anthropic History 2026: Claude AI Timeline, Funding & IPOExact Revenue, Funding & Valuation - prospeo.ioLovable Revenue 2026: $500M, $13.3B ValuationExact - 2026 Company Profile, Team, Funding & Competitors ... — Information on valuation, funding, acquisitions, investors, and executives for Exact Group. Use the PitchBook Platform to explore t",
+    "url": "https://pitchbook.com/profiles/company/58108-60",
+    "pass": 3
+   },
+   {
+    "quote": "Exact Revenue, Funding & Valuation - prospeo.io — Exact has revenue of $1,197,770, estimated valuation of $3,900,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/exact-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Avasari is the only PM Mike Krieger (Anthropic's CPO) has hired from cold email — a signal for how fast the company moves past conventional hiring funnels. His framing of the workload:",
+    "url": "https://www.taskade.com/blog/anthropic-claude-history",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "その2つの文字列 本当に同じですか？ EXACT関数がもたらす信頼と安心... Mar 27, 2025 · EXACT関数を活用すれば、登録ミスを瞬時に発見し、データの正確性を保つことができます。 ② パスワードや識別コードの照合 セキュリティを重視する場面では、入力されたパスワードや識別コードが正しく登録されているかを厳密に確認する必要があります。",
+    "url": "https://note.com/dataanalysislabo/n/n07e98af03a85",
+    "pass": 3
+   },
+   {
+    "quote": "Excelの EXACT（イグザクト）関数で比較せよ！！！ May 13, 2026 · Excelの EXACT（イグザクト）関数は、 2つの文字列が「完全に」一致しているかどうかを比較する ための関数です。 一致していれば TRUE（真）、少しでも違っていれば FALSE（偽）を返します。 1. 基本的な書式 Excel",
+    "url": "https://note.com/tekada/n/nec8e208bc8e6",
+    "pass": 3
+   },
+   {
+    "quote": "The Story of Buying the Exact Same Book Again After 25 Years For the first time in 25 years, I bought the exact same book again. It's a collection of past university entrance exam questions. What's more, it's for my alma mater. I never imagined that at my age, I would be picking up this book once more ...",
+    "url": "https://note.com/cool_fox6824/n/n53397708025a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AndroidのSCHEDULE_EXACT_ALARM権限についてのメモ Apr 16, 2024 · Android 12: Using SCHEDULE_EXACT_ALARM permission to get/show data at specific time are safe in Google Play Policy? I have an Android app on Play store for 8 years. Recently Goo stackoverflow.com そこで上記を見つけて、 Android12では自動で付与されるということが書かれている。",
+    "url": "https://note.com/kazaman97/n/n954ec3bd6d78",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "その2つの文字列 本当に同じですか？ EXACT関数がもたらす信頼と安心｜データ分析ラボ | 生成AI 最新トレンド",
+    "url": "https://note.com/dataanalysislabo/n/n07e98af03a85",
+    "pass": 3
+   },
+   {
+    "quote": "その2つの文字列 本当に同じですか？ EXACT関数がもたらす信頼と安心",
+    "url": "https://note.com/dataanalysislabo/n/n07e98af03a85",
+    "pass": 3
+   },
+   {
+    "quote": "データ分析ラボ | 生成AI 最新トレンド",
+    "url": "https://note.com/dataanalysislabo/n/n07e98af03a85",
+    "pass": 3
+   },
+   {
+    "quote": "仕事でもプライベートでも、私たちは日々「違い」を見極めながら生きています。契約書の数字が1つ違うだけで、大きな損害につながることもあります。メールアドレスが1文字違うだけで、大切な連絡が届かないこともあるでしょう。わずかな違いが、大きな結果を生む世界。",
+    "url": "https://note.com/dataanalysislabo/n/n07e98af03a85",
+    "pass": 3
+   },
+   {
+    "quote": "Excelにも、その「違い」を見極めるための関数があります。それが",
+    "url": "https://note.com/dataanalysislabo/n/n07e98af03a85",
+    "pass": 3
+   },
+   {
+    "quote": "この関数は、文字列が完全に一致しているかどうかを判定するもの。見た目は同じでも、微細な違いを見逃さない精密な目を持っています。この記事では、EXACT関数の魅力と活用法をお届けします。",
+    "url": "https://note.com/dataanalysislabo/n/n07e98af03a85",
+    "pass": 3
+   },
+   {
+    "quote": "EXACT関数は、2つの文字列が完全に一致しているかどうかを判定し、一致していればTRUE、一致していなければFALSEを返します。",
+    "url": "https://note.com/dataanalysislabo/n/n07e98af03a85",
+    "pass": 3
+   },
+   {
+    "quote": "=EXACT(\"Excel\", \"Excel\") → TRUE",
+    "url": "https://note.com/dataanalysislabo/n/n07e98af03a85",
+    "pass": 3
+   },
+   {
+    "quote": "Excelの EXACT（イグザクト）関数で比較せよ！！！｜たかだん２",
+    "url": "https://note.com/tekada/n/nec8e208bc8e6",
+    "pass": 3
+   },
+   {
+    "quote": "Excelの EXACT（イグザクト）関数で比較せよ！！！",
+    "url": "https://note.com/tekada/n/nec8e208bc8e6",
+    "pass": 3
+   },
+   {
+    "quote": "Excelの EXACT（イグザクト）関数は、",
+    "url": "https://note.com/tekada/n/nec8e208bc8e6",
+    "pass": 3
+   },
+   {
+    "quote": "2つの文字列が「完全に」一致しているかどうかを比較する",
+    "url": "https://note.com/tekada/n/nec8e208bc8e6",
+    "pass": 3
+   },
+   {
+    "quote": "一致していれば TRUE（真）、少しでも違っていれば FALSE（偽）を返します。",
+    "url": "https://note.com/tekada/n/nec8e208bc8e6",
+    "pass": 3
+   },
+   {
+    "quote": "比較したい2つのセル、またはテキストを直接指定します。",
+    "url": "https://note.com/tekada/n/nec8e208bc8e6",
+    "pass": 3
+   },
+   {
+    "quote": "2. 最大の特徴：大文字・小文字を厳密に区別する",
+    "url": "https://note.com/tekada/n/nec8e208bc8e6",
+    "pass": 3
+   },
+   {
+    "quote": "通常の =（イコール）を使った比較（例：=A1=B1）では、英語の大文字と小文字は同じものとして扱われます。しかし、",
+    "url": "https://note.com/tekada/n/nec8e208bc8e6",
+    "pass": 3
+   },
+   {
+    "quote": "The Story of Buying the Exact Same Book Again After 25 Years｜歯科医師/まさと先生🦷まき先生/お口と体はつながってる",
+    "url": "https://note.com/cool_fox6824/n/n53397708025a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Story of Buying the Exact Same Book Again After 25 Years",
+    "url": "https://note.com/cool_fox6824/n/n53397708025a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "歯科医師/まさと先生🦷まき先生/お口と体はつながってる",
+    "url": "https://note.com/cool_fox6824/n/n53397708025a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "For the first time in 25 years, I bought the exact same book again.",
+    "url": "https://note.com/cool_fox6824/n/n53397708025a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "It's a collection of past university entrance exam questions.",
+    "url": "https://note.com/cool_fox6824/n/n53397708025a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What's more, it's for my alma mater.",
+    "url": "https://note.com/cool_fox6824/n/n53397708025a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I never imagined that at my age, I would be picking up this book once more.",
+    "url": "https://note.com/cool_fox6824/n/n53397708025a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Why I Bought It Again",
+    "url": "https://note.com/cool_fox6824/n/n53397708025a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "AndroidのSCHEDULE_EXACT_ALARM権限についてのメモ｜kazaman",
+    "url": "https://note.com/kazaman97/n/n954ec3bd6d78",
+    "pass": 3
+   },
+   {
+    "quote": "AndroidのSCHEDULE_EXACT_ALARM権限についてのメモ",
+    "url": "https://note.com/kazaman97/n/n954ec3bd6d78",
+    "pass": 3
+   },
+   {
+    "quote": "https://developer.android.com/about/versions/14/changes/schedule-exact-alarms",
+    "url": "https://note.com/kazaman97/n/n954ec3bd6d78",
+    "pass": 3
+   },
+   {
+    "quote": "これ見る限り、SCHEDULE_EXACT_ALARMは、Android12ではデフォルトで付与されていたが、Android13以降をターゲットにすると、デフォルトで付与しなくなったという解釈した。",
+    "url": "https://note.com/kazaman97/n/n954ec3bd6d78",
+    "pass": 3
+   },
+   {
+    "quote": "けど、ターゲットをAndroid13以降にしても、Android12においてはデフォルトで付与されるされていたので、少し調査してみた。",
+    "url": "https://note.com/kazaman97/n/n954ec3bd6d78",
+    "pass": 3
+   },
+   {
+    "quote": "Android12では自動で付与されるということが書かれている。",
+    "url": "https://note.com/kazaman97/n/n954ec3bd6d78",
+    "pass": 3
+   },
+   {
+    "quote": "だが、ベンダーによってはシステム側で自動付与されない場合もあるので、Android12をサポートしている場合、やはりアラームとリマインダーの権限チェックとユーザへの権限許可は促す必要がある。",
+    "url": "https://note.com/kazaman97/n/n954ec3bd6d78",
+    "pass": 3
+   },
+   {
+    "quote": "Android13,14はUSE_EXACT_ALARMを有効にしている場合、自動で付与される。",
+    "url": "https://note.com/kazaman97/n/n954ec3bd6d78",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Exact (@Exact) / X We build cloud business software for SMEs and accountants. For Dutch updates follow @Exact_NL.",
+    "url": "https://x.com/Exact",
+    "pass": 3
+   },
+   {
+    "quote": "EXACT Sports (@EXACTSports) / X EXACT Sports @EXACTSports Nov 11, 2024 EXACT Rankings and the All State Game team up to find the best middle school talent in the nation for the 2025 All State Game! 🎉 THIS Thursday (11/14), players can self-nominate through EXACT Rankings to be recognized as top talent in the state 👀 #AllStateGame #EXACTRankings 00:00 All State Game 2",
+    "url": "https://x.com/EXACTSports",
+    "pass": 3
+   },
+   {
+    "quote": "Exact Sciences (@ExactSciences) / X Exact Sciences is now Abbott. Together, we will transform the way the world approaches cancer. Follow @AbbottNews for future news and updates.",
+    "url": "https://x.com/exactsciences",
+    "pass": 3
+   },
+   {
+    "quote": "Expo on X: \"Exact is stupid fast. 120fps scrolling, near ... Exact is stupid fast. 120fps scrolling, near-instant startup, and web perf right up there with Astro. You write UI in Contract, a typed language that's built by @ccheever and agents for agents.",
+    "url": "https://x.com/expo/status/2119805185967169720",
+    "pass": 3
+   },
+   {
+    "quote": "Exact (@Exact) / X Today, Exact has acquired go2UBL to support customers to further digitize their business processes. go2UBL is a specialized software provider that converts scanned documents into UBL-format.",
+    "url": "https://x.com/Exact",
+    "pass": 3
+   },
+   {
+    "quote": "Charlie Cheever on X: \"I want to share a preview of something ... I want to share a preview of something I've been working on called Exact. It's a new Agent Native app framework written in Rust. It's extremely fast and tries to let you build exactly the experience you want with no compromises.",
+    "url": "https://x.com/ccheever/status/2119764253242695754",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Exact - LinkedIn Exact | 110,658 followers on LinkedIn. Exact develops innovative business software for entrepreneurs, accountants and finance professionals. Our products, equipped with advanced technologies such ...",
+    "url": "https://www.linkedin.com/company/exact",
+    "pass": 3
+   },
+   {
+    "quote": "Exact: Jobs | LinkedIn Exact | 110,618 followers on LinkedIn. Exact develops innovative business software for entrepreneurs, accountants and finance professionals. Our products, equipped with advanced technologies such ...",
+    "url": "https://www.linkedin.com/company/exact/jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Exact | LinkedIn Exact | 110,658 pengikut di LinkedIn. Exact develops innovative business software for entrepreneurs, accountants and finance professionals. Our products, equipped with advanced technologies such as AI, automate business processes: financial and operational processes for companies in wholesale distribution, manufacturing, construction, hospitality and business services. This saves ",
+    "url": "https://my.linkedin.com/company/exact",
+    "pass": 3
+   },
+   {
+    "quote": "Exact.pe | LinkedIn Exact.pe | 3566 seguidores en LinkedIn. Digitalización, Tercerización e Intermediación laboral en un solo lugar. ¡Somos Exact! | Somos una empresa peruana con más de 25 años de experiencia en la gestión de procesos operativos y documentos. Desde nuestro inicio, hemos ayudado a las organizaciones en la reducción de costos y el aumento de la productividad. Contamos con un equipo ",
+    "url": "https://pe.linkedin.com/company/exact-sac",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Exact Clothing - FacebookExact - FacebookMeta Developer Documentation | Meta APIs, SDKs & GuidesExact - FacebookExact-Ag Custom Farm Toys - Facebookexact_corp | Modesto CA - FacebookExact Check Diagnostic Center | Quezon City - Facebook Come test them for yourself in store at Exact. #Exact #ExactFragrance #VanillaSilkAndSmoke #NewIn #SignatureScent #LocallyMade #PerfumeTok #FragranceTok #GiftIdeas",
+    "url": "https://www.facebook.com/exactclothing/",
+    "pass": 3
+   },
+   {
+    "quote": "Exact - FacebookMeta Developer Documentation | Meta APIs, SDKs & GuidesExact - FacebookExact-Ag Custom Farm Toys - Facebookexact_corp | Modesto CA - FacebookExact Check Diagnostic Center | Quezon City - Facebook Jul 22, 2025 · Exact. 43,284 followers · 106 talking about this. Exact develops innovative business software, equipped with advanced technologies such as AI, for entrepreneurs, accountants",
+    "url": "https://www.facebook.com/ExactGlobal/",
+    "pass": 3
+   },
+   {
+    "quote": "Exact - FacebookExact-Ag Custom Farm Toys - Facebookexact_corp | Modesto CA - FacebookExact Check Diagnostic Center | Quezon City - Facebook Exact Games Day 2026 was not only celebrated in our Kuala Lumpur office, but also in Ipoh and Melaka, bringing colleagues together across all three locations. What started as a day of friendly competition quickly turned into a celebration of teamwork, energy,",
+    "url": "https://www.facebook.com/ExactMalaysia/",
+    "pass": 3
+   },
+   {
+    "quote": "Exact-Ag Custom Farm Toys - Facebookexact_corp | Modesto CA - FacebookExact Check Diagnostic Center | Quezon City - Facebook Dec 8, 2019 · Exact-Ag Custom Farm Toys. 9,244 followers · 6 talking about this. Est. 2011 Nov 3, 2026 · exact_corp, Modesto. 7,250 followers · 22 talking about this. Exact Corporation manufactures the most innovative low-dust nut harvesting equipment in Modesto. All of our ",
+    "url": "https://www.facebook.com/ExactAgCustoms/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.exact.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exact.com/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exact.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exact.com/about-us/artificial-intelligence",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exact.com/careers/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exact.com/careers/my-development-journey",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exact.com/careers/about-us/our-people/matthias-van-oostveen",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exact.com/careers/about-us/our-people/yael-shpak",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exact.com/careers/about-us/our-people/erik-rutten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exact.com/careers/about-us/our-people",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.exact.com/images/logo/customers/cyso.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.exact.com/images/logo/customers/ny-pizza.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.exact.com/images/logo/customers/isatis.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.exact.com/images/logo/customers/xxl-nutrition.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://kn.itmedia.co.jp/coresys/erp/product/31060/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.oritex.co.jp/Eigyou/Eigyou_Exact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://exbridge.jp/ai-system/exact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.xrite.com/ja-jp/service-support/product-support/portable-spectrophotometers/exact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/East_Japan_Railway_Company",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wordhippo.com/what-is/the/japanese-word-for-b55e22fe7830e8fe49f48f834b913ef8618f0521.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dictionary.cambridge.org/dictionary/english-japanese/exact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://exactgolf.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/krftwrk/case-study/exact-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/attache/case-study/exact-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://exactforestall.com/en/case-study-operational-excellence-on-the-production-floor/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/partners/programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Exact_(company)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/exact",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/58108-60",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taskade.com/blog/anthropic-claude-history",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/dataanalysislabo/n/n07e98af03a85",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tekada/n/nec8e208bc8e6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/cool_fox6824/n/n53397708025a?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kazaman97/n/n954ec3bd6d78",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Exact",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/EXACTSports",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/exactsciences",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/expo/status/2119805185967169720",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/exact",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/exact/jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://my.linkedin.com/company/exact",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pe.linkedin.com/company/exact-sac",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/exactclothing/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ExactGlobal/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ExactMalaysia/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ExactAgCustoms/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Exact",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ccheever/status/2119764253242695754",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "EXACT 日本 導入",
+   "results": [
+    "https://kn.itmedia.co.jp/coresys/erp/product/31060/",
+    "http://www.oritex.co.jp/Eigyou/Eigyou_Exact.html",
+    "https://exbridge.jp/ai-system/exact/",
+    "https://www.xrite.com/ja-jp/service-support/product-support/portable-spectrophotometers/exact",
+    "https://kurage.exbridge.jp/oss/exact/",
+    "https://car.watch.impress.co.jp/docs/news/impression/2159046.html",
+    "https://global.honda/jp/news/2026/4260305b.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EXACT 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EXACT Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/East_Japan_Railway_Company",
+    "https://www.wordhippo.com/what-is/the/japanese-word-for-b55e22fe7830e8fe49f48f834b913ef8618f0521.html",
+    "https://dictionary.cambridge.org/dictionary/english-japanese/exact",
+    "https://exactgolf.com/",
+    "https://time.is/Japan",
+    "https://dictionary.cambridge.org/us/dictionary/english-japanese/exact",
+    "https://howtosayguide.com/how-to-say-exactly-in-japanese/",
+    "https://www.exactsciences.com/ja-JP"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "EXACT manufacturing customer case study",
+   "results": [
+    "https://www.exact.com/us/customer-stories/manufacturing",
+    "https://www.casestudies.com/company/krftwrk/case-study/exact-customer-case-study",
+    "https://www.casestudies.com/company/attache/case-study/exact-customer-case-study",
+    "https://exactforestall.com/en/case-study-operational-excellence-on-the-production-floor/",
+    "https://www.exact.com/us/customer-stories",
+    "https://staubmfg.com/case-studies/case-study-reliability-exact-same-part-since-1997/",
+    "https://exactitconsulting.com/wp-content/uploads/2026/06/InspireCaseStudy.pdf"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EXACT white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://aws.amazon.com/partners/programs/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.canva.com/partners/reseller/",
+    "https://www.seoreseller.com/",
+    "https://www.bartendersoftware.com/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EXACT founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Exact_(company)",
+    "https://compworth.com/company/exact",
+    "https://pitchbook.com/profiles/company/58108-60",
+    "https://www.taskade.com/blog/anthropic-claude-history",
+    "https://prospeo.io/c/exact-revenue",
+    "https://getlatka.com/companies/lovable.dev",
+    "https://tracxn.com/d/companies/exact/__pDgilNNeOsjPrxGqmNbUp6ctZb-fsVUBnFOes5YWuIc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com EXACT",
+   "results": [
+    "https://note.com/dataanalysislabo/n/n07e98af03a85",
+    "https://note.com/tekada/n/nec8e208bc8e6",
+    "https://note.com/cool_fox6824/n/n53397708025a?hl=en",
+    "https://note.com/kazaman97/n/n954ec3bd6d78",
+    "https://note.com/green_days/n/n91181e2ae49c",
+    "https://note.com/dashboard",
+    "https://note.com/sacred_dark/n/nad118243bd7a"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com EXACT",
+   "results": [
+    "https://x.com/Exact",
+    "https://x.com/EXACTSports",
+    "https://x.com/exactsciences",
+    "https://x.com/expo/status/2119805185967169720",
+    "https://help.x.com/en/using-x/x-advanced-search",
+    "https://x.com/WallStreetApes/status/2118857294494720367",
+    "https://x.com/MLFootball/status/2117444169845076384"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com EXACT",
+   "results": [
+    "https://www.linkedin.com/company/exact",
+    "https://www.linkedin.com/company/exact/jobs",
+    "https://my.linkedin.com/company/exact",
+    "https://pe.linkedin.com/company/exact-sac",
+    "https://ca.linkedin.com/company/exact-technology-corporation",
+    "https://in.linkedin.com/company/exactspace",
+    "https://ca.linkedin.com/company/exact-sciences"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com EXACT",
+   "results": [
+    "https://www.facebook.com/exactclothing/",
+    "https://www.facebook.com/ExactGlobal/",
+    "https://www.facebook.com/ExactMalaysia/",
+    "https://www.facebook.com/ExactAgCustoms/",
+    "https://www.facebook.com/exactcorporation/",
+    "https://www.facebook.com/exactcheck/",
+    "https://developers.facebook.com/docs/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EXACT note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://www.active-note.jp/nagasehayumi/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EXACT X 投稿",
+   "results": [
+    "https://x.com/Exact",
+    "https://www.xrite.com/-/media/xrite/files/manuals_and_userguides/e/exact_user_guide/exact_user_guide_ja_jp.pdf",
+    "https://x.com/ccheever/status/2119764253242695754",
+    "https://search.yahoo.co.jp/realtime/search/投稿/",
+    "https://addness.co.jp/media/x-publishing-post/",
+    "https://network.mobile.rakuten.co.jp/sumakatsu/contents/articles/2026/00643/",
+    "https://sananeblog.com/x-schedule-tool-manual/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部41頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部41頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部41頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部41頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部41頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部41頁・検索12回）"
+ }
+}

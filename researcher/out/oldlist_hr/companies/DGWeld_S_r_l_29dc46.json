@@ -1,0 +1,411 @@
+{
+ "name": "DGWeld S.r.l.",
+ "aliases": [],
+ "context": "旧営業リスト｜ROBOTIC_WELDING_METAL_AM｜未接触",
+ "researched_at": "2026-12-02T18:22:09.866392+00:00",
+ "official_url": "https://dgweld.it/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "3D Printing",
+    "url": "https://dgweld.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Design, engineering, installation and configuration of robotic cells for welding. Post sales support for process fine tuning and training of customers’ operators and technicians.",
+    "url": "https://dgweld.it/",
+    "pass": 1
+   },
+   {
+    "quote": "3D metal printing",
+    "url": "https://dgweld.it/",
+    "pass": 1
+   },
+   {
+    "quote": "DGWELD has recently implemented 3d Metal additive technology for 3D printing. We use DED technology by Meltio, which we are also official integrators as well as WAAM technology.",
+    "url": "https://dgweld.it/",
+    "pass": 1
+   },
+   {
+    "quote": "DGWeld is attentive to the environment and works in full compliance with environmental principles, reducing consumption and waste.",
+    "url": "https://dgweld.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Thanks to DGWeld’s know-how and competencies, forges all over the world can regenerate and extend the life cycle of their dies hence reducing their consumption of precious resources.",
+    "url": "https://dgweld.it/",
+    "pass": 1
+   },
+   {
+    "quote": "We care deeply about the wonderful environment that we have inherited and profoundly feel the duty to leave an even better place for the next generations to come. Starting from our daily choices and up to the partners we do business with.",
+    "url": "https://dgweld.it/",
+    "pass": 1
+   },
+   {
+    "quote": "DGWeld is a proactive implementer of solutions that safe guard our customers, our employees and our partners over and above the requirements of the most demanding legislations. DGWeld is actively sponsoring sport associations that value the spirit of fair competition, healthy life style and friendship.",
+    "url": "https://dgweld.it/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printing",
+    "url": "https://dgweld.it/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Professional and reliable",
+    "url": "https://dgweld.it/company/",
+    "pass": 1
+   },
+   {
+    "quote": "The headquarter located in Tradate, north of Milan, can count on the contribution of 20 professionals busy with R&D, engineering, production, customer support, sales and administration. DGWeld today also has 2 foreign production branches, one in Russia and one in France.",
+    "url": "https://dgweld.it/company/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Robotic solutions for welding and industrial automation | DGWeld",
+    "url": "https://dgweld.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Components",
+    "url": "https://dgweld.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Design, engineering, installation and configuration of robotic cells for welding. Post sales support for process fine tuning and training of customers’ operators and technicians.",
+    "url": "https://dgweld.it/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Metal Additive Manufacturing",
+    "url": "https://dgweld.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Components",
+    "url": "https://dgweld.it/company/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "DGWeld is a proactive implementer of solutions that safe guard our customers, our employees and our partners over and above the requirements of the most demanding legislations. DGWeld is actively sponsoring sport associations that value the spirit of fair competition, healthy life style and friendship.",
+    "url": "https://dgweld.it/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://dgweld.it/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dgweld.it/company/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jp.linkedin.com/company/dgweld-srl",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=xHzJf2SrlJY",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://it.linkedin.com/in/luca-giamberini-825895a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E5%A4%96%E8%B3%87%E7%B3%BB%E4%BC%81%E6%A5%AD%E3%81%AE%E4%B8%80%E8%A6%A7",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://db.g-search.or.jp/comp/QTYG.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/dgweld-srl",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://dg-japan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/dgweld-srl",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://aipe.it/en/nuovo-socio-aggregato-dgweld/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.text.com/blog/saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getzendo.io/blog/best-white-label-software-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/dgweld-srl-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/dg-weld",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://incfact.com/company/dgweldingmanufacturing-eagan-mn/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/455820-85",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "DGWeld S.r.l. 日本 導入",
+   "results": [
+    "https://dgweld.it/",
+    "https://jp.linkedin.com/company/dgweld-srl",
+    "https://www.youtube.com/watch?v=xHzJf2SrlJY",
+    "https://it.linkedin.com/in/luca-giamberini-825895a",
+    "https://dgweld.it/technology/",
+    "https://www.dnb.com/business-directory/company-profiles.dg_weld_srl.63cb390d12b395692b13c14e87d95bd3.html",
+    "https://dwel.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DGWeld S.r.l. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本の外資系企業の一覧",
+    "https://db.g-search.or.jp/comp/QTYG.html",
+    "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.daiwa.com/jp/brand/network",
+    "https://japan.ahk.de/ja",
+    "https://www.supermicro.com/ja-jp/about"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DGWeld S.r.l. Japan",
+   "results": [
+    "https://dgweld.it/",
+    "https://jp.linkedin.com/company/dgweld-srl",
+    "https://dgweld.it/company/",
+    "https://dg-japan.com/",
+    "https://fr.linkedin.com/company/dgweld-srl",
+    "https://www.dnb.com/business-directory/company-profiles.dg_weld_srl.63cb390d12b395692b13c14e87d95bd3.html",
+    "https://www.dnb.com/business-directory/company-profiles.dg_weld_srl.90d80df3ae671d8a9e940e145cb5800b.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DGWeld S.r.l. manufacturing customer case study",
+   "results": [
+    "https://dgweld.it/",
+    "https://dgweld.it/technology/",
+    "https://www.linkedin.com/company/dgweld-srl",
+    "https://aipe.it/en/nuovo-socio-aggregato-dgweld/",
+    "https://www.linkedin.com/posts/dgweld-srl_we-always-get-amazed-by-our-customers-activity-7129845580285026304-kGL8",
+    "https://www.manufacturingtechnologyinsights.com/dg-weld",
+    "https://www.impreseterritorio.org/it/comunita/racconti-di-impresa/d-g-weld-l-azienda-dove-i-robot-sono-alleati-degli-uomini.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DGWeld S.r.l. white label OR reseller OR partner program",
+   "results": [
+    "https://www.text.com/blog/saas-reseller-programs/",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://getzendo.io/blog/best-white-label-software-to-resell/",
+    "https://www.personizely.net/blog/white-label-saas",
+    "https://reply.io/blog/best-saas-reseller-programs/",
+    "https://dataimpulse.com/blog/best-proxy-reseller-programs/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DGWeld S.r.l. founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/dgweld-srl-revenue",
+    "https://www.crunchbase.com/organization/dg-weld",
+    "https://incfact.com/company/dgweldingmanufacturing-eagan-mn/",
+    "https://pitchbook.com/profiles/company/455820-85",
+    "https://dgweld.it/",
+    "https://www.reportaziende.it/dg_weld_srl_va_02712460126",
+    "https://www.dnb.com/business-directory/company-profiles.dg_weld_srl.63cb390d12b395692b13c14e87d95bd3.html",
+    "https://dgweld.it/company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:note.com DGWeld S.r.l.",
+   "results": [
+    "https://note.com/urumaicizhi",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/akiman/n/n71cff9589662",
+    "https://note.com/tag/フライパン料理",
+    "https://note.com/arafune/n/n6d730f4b90f7",
+    "https://note.com/yuugure0_0/n/n4206f473e528",
+    "https://note.com/taida_reizi/n/ncf7255a9db72"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com DGWeld S.r.l.",
+   "results": [
+    "https://x.com/DgweldingH",
+    "https://help.x.com/content/dam/help-twitter/twitter-logo.png",
+    "https://jf.x.com/images/media-preview/2123001181245186273",
+    "https://x.com/breakingbaht/status/2043654424384397543",
+    "https://x.com/dgweld/status/1120130225164181506",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/WeldumDynamic"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com DGWeld S.r.l.",
+   "results": [
+    "https://www.linkedin.com/company/dgweld-srl",
+    "https://www.linkedin.com/company/dgwelding",
+    "https://ru.linkedin.com/company/dgweld-srl",
+    "https://fr.linkedin.com/company/dgweld-srl",
+    "https://it.linkedin.com/in/luca-giamberini-825895a",
+    "https://it.linkedin.com/in/muhammad-faisal-666a632a8",
+    "https://in.linkedin.com/posts/dgweld-srl_meltio-yaskawaitalia-activity-6985243477642997760-_Ap2"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com DGWeld S.r.l.",
+   "results": [
+    "https://www.facebook.com/dgweld-1636994989903952/",
+    "https://www.facebook.com/DGWeldStudio/",
+    "https://www.facebook.com/p/DG-Welding-Repairs-100071414105439/",
+    "https://www.facebook.com/100071414105439/",
+    "https://www.facebook.com/p/DG-Welding-100090185152271/",
+    "https://www.facebook.com/dgwelding/",
+    "https://www.facebook.com/dustindgwelding1/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DGWeld S.r.l. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DGWeld S.r.l. X 投稿",
+   "results": [
+    "https://dgweld.it/",
+    "https://dgweld.it/it/",
+    "https://dgweld.it/company/",
+    "https://jp.linkedin.com/company/dgweld-srl",
+    "https://dgweld.it/what-we-do/",
+    "https://dgweld.it/contacts/",
+    "https://dgweld.it/technology/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）"
+ }
+}

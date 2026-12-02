@@ -9,9 +9,87 @@
  ],
  "context": "突き合わせ・推定",
  "kind": "market",
- "researched_at": "2026-11-11T23:17:08.002358+00:00",
+ "researched_at": "2026-12-02T18:10:50.164093+00:00",
  "evidence": {
   "実例": [
+   {
+    "quote": "例えば外食では、従来の統計が大手チェーン中心であったのに対し、新しい統計は経済センサスを母集団とするため、中小・零細企業の動向や、テイクアウト需要で底堅かったファーストフードと、大きな下押し圧力を受けた居酒屋業態との差をより的確に捉えられる",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "今回の見直しで大きな成果となったクレジットカードデータの活用は、今後の統計作成における一つのモデルケースになると予想される",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "画通り調査は行われているが、調査結果は思わしくない",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "した 1 次 QE の結果をみると、従来の 1 次 QE に比べて 2 次 QE に近かったのはわずか 2 四半",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "期だけで、残りの 6 四半期は従来の推計手法の方が精度が高いという結果である（財務省",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "2 次 QE の代わりに第一次年次推計や第二次年次推計と比べても同様の結果だ",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "企業のうち 30％から 40％の企業は従来調査の結果と速報値とで数値が一致せず、その多くが速",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この結果からみると、法人企業統計の速報値の利用は難しそうだ",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "内閣府（2020）「2015 年（平成 27 年）基準改定における統合比率の再推計結果：国内家計最終",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "内閣府（2021） 「法人企業統計調査附帯調査の結果を踏まえた検討」第29 回国民経済計算体系",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "(for example, a given month or quarter) a revision can be defined as",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ". However, most often, the real-time dataset is read diagonally, since this allows to build time series of revisions on which the descriptive analysis is carried out. For example, the main diagonal (in red) collects all the data series when it was first released, the first sub-diagonal (in orange) collects all the data series after it was revised once, and so on.",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "As an example, the file below reports a revision triangle of the GDP series, and it has been published to demonstrate the reliability of the GDP estimates for the Euro area. The reported revision triangle is relative to the period 2017:Q4-2020:Q3. In particular, this example shows an application to the Quarter on Quarter percentage rates of changes of seasonally and calendar adjusted GDP.",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "その結果、企業物価指数",
     "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
@@ -349,7 +427,1193 @@
     "first_seen": "2026-11-09"
    }
   ],
+  "手順・やり方": [
+   {
+    "quote": "今回の見直しでは、単なる統計上の基準変更にとどまらず、2020年以降の新型コロナウイルス感染症の流行によって生じた不可逆的な消費行動の変化が反映されている",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "感染症の拡大は、飲食や宿泊といった対面型サービス消費に大幅な落ち込みと業種内のばらつきをもたらした",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "これまでの推計手法では、これらの急激な変化を十分に捉えきれない可能性があったため、新たな基礎統計の採用や算出方法の改善が行われた",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "また、旅行収支（インバウンド・アウトバウンド消費）の補外推計方法についても、出入国者数と連動しない留学生等の取引分を考慮する形に修正し、予測精度の向上が図られている",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "指数の信頼性を高めるため、長期的な消費トレンドの把握方法も改善された",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "さらに、金融サービスや生命保険の推計方法も、GDP統計の概念に合わせた付加価値ベースの算出方法へと改善され、サービス消費全体の見直しが図られている",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "法人企業統計の速報化はあきらめて、推計方法を変えないというのが既定路線かもしれない",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "1 次 QE と 2 次 QE の改定幅を小さくする方法の一つとして、 「1次 QE と同様 2 次 QE にも",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "2 つ目の案は、法人企業統計の速報値を加工する方法だ",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この方法が１次QE の精度を落としている可能性があ",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "新型コロナウイルスのような大きなショックが起こった時この仮置き値を使って設備投資を推",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "報値を加工して２次 QE に近づける方法を模索するなど、今後も速報値改善への努力は続ける",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Topic 4 Revisions Analysis | Time Series Methods for Official Statistics",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Time Series Methods for Official Statistics",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The introduction of new methods and concepts: e.g. improvements in the estimation methods, changes in classifications, introduction of new definitions;",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Eurostat (2014), “Memobust Handbook on Methodology of Modern Business Statistics”.",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "5．調査価格の種類（価格の調査方法） .......................................... 24",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "9．毎月の価格調査・指数作成の手順 ............................................ 42",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "12－1．欠測価格の補完方法（原則ルール：横ばい補完）",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "12－2．市況性が強い品目における補完方法（前月比補完）",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "12－3．価格変動に季節性が強い品目における補完方法（前年比補完）",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "3．品質調整方法 .............................................................. 54",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "4．品質調整方法の選択手順 .................................................... 70",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "4－1．品質調整方法の選択フローチャート",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "4－2．自動車関連品目における品質調整方法の選択手順",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "2－1．工業製品の推計方法",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "2－2．非工業製品の推計方法",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "5．参考指数のウエイト算定方法 ................................................ 79",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "1－3．指数の計算方法",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "2－2．指数の算式・計算方法",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "3－4．指数の計算方法",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "International Seminar on Timeliness, Methodology and Comparability",
+    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "organisational and methodological aspects readers can refer to Di Fonzo (2005a, 2005b).",
+    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "Google検索「Preferred Sources（優先ソース）」設定方法",
+    "url": "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "※設定済みの方はステップ２でチェックがついています",
+    "url": "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "1－3．指数の計算方法 .................................................... 27",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "2－4．指数の計算方法 .................................................... 28",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "2．公表方法 .................................................................... 32",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "2．調査事項と調査方法 .......................................................... 36",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "5．価格調査方法の種類 .......................................................... 42",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "5－4．料率型調査 ........................................................ 48",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "6．報告者負担軽減を企図した調査先調査以外の方法による価格調査 .................. 55",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "1－2．品質調整時の指数の計算方法 ........................................ 65",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "2．品質調整方法 ................................................................ 67",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "2－6．その他の調整方法： 「純粋な価格変動分」を利用可能なケース ........... 72",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "3．品質調整方法の選択手順 ...................................................... 72",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "3－1．欠測価格の補完方法 ................................................ 80",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "・①銘柄指定調査、②平均価格調査、③モデル価格調査、④料率型調査、⑤労働時",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "4 後述する対象範囲や価格調査方法の設計にあたっては、IMFや OECD 等の国際機関が公表して",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Theory and Practice\" (2004) 、Eurostat-OECD, \"Eurostat-OECD Methodological Guide for Developing",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "その趣旨は、いわゆる分散型の統計機構の下で各省が独自に統計調",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "また、現行の統計行政は、よく知られているように分散型であり、各府省の統計部",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "また、各論の永濱利廣氏の論文にあるように、いわゆる分散型の統計行政で",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "つまり、日本では、中央レベルでは分散型の統計機構",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "集中型機構ともいえる＊2",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "一性を図るため、調査方法、分類基準、定義などについての調査を実施している",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "②加工統計の加工方法が公表されていること、③第三者が再現可能であること等が挙",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "がない、統計間で重複がみられるなど、分散型統計行政の弊害が大きくなっているた",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "JIPデータベースの作成方法は、深尾・宮川（2008）第 2章に詳しく書かれているので、",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "実質化方法 1990年価格の1970－80年実質値を1995年価格の1980年以降の実質値にリンクして推計 基準年次（1965,70,75,80,85年）の価格指数をリンクして1985年基準の価格指数系列を作成",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "推計方法 RAS法ベンチマーク・イヤー法 KEO-RAS法（ダブルベンチマーク）恒久棚卸法",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "データベースは、共通の計測方法の下での国際比較が可能となっている",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "方法が考えられるが、大きく粗資本ストックと純資本ストックに分けることができる",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "しているが、各物価指数が共通の方法で計測されているわけではない",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "常に有機的な活用方法を想定して統計を整備しているかどうか、という点である",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "can also lead to revisions. Finally, revisions can result from methodological",
+    "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "This method identifies five peaks and four troughs in the business cycle between",
+    "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "share of household consumption in GDP. This method of weighting revisions",
+    "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "that such a tendency will persist in the future. In particular, methodological",
+    "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "construction methods, see ABS (2007, 2011, 2012). The ABS is one of only",
+    "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ABS (2012), ‘Australian System of National Accounts: Concepts Sources and Methods’,",
+    "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Harding D and A Pagan (2002), ‘Dissecting the Cycle: A Methodological Investigation’,",
+    "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "【解説】GDP統計の2020年基準への改定に伴う消費活動指数の見直し｜Yoshi_eco",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "【解説】GDP統計の2020年基準への改定に伴う消費活動指数の見直し",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "GDP統計2020年基準改定への準拠",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "日本銀行が公表する消費活動指数は、内閣府の国民経済計算（GDP統計）との整合性を保つため、定期的かつ大幅な見直しを行っている",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "今回の刷新の最大の柱は、2025年12月に内閣府が実施したGDP統計の「2020年（令和2年）基準改定」への対応である",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "GDP統計の基準改定はおおむね5年ごとに実施されており、今回は2020年の産業連関表や国勢統計といった構造統計をベンチマークとして取り込み、1994年1-3月期まで遡って計数が再推計された",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "今回の見直しでは、単なる統計上の基準変更にとどまらず、2020年以降の新型コロナウイルス感染症の流行によって生じた不可逆的な消費行動の変化が反映されている",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "これまでの推計手法では、これらの急激な変化を十分に捉えきれない可能性があったため、新たな基礎統計の採用や算出方法の改善が行われた",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "具体的には、従来の需要側統計に加えて、後述するクレジットカード決済データなどのオルタナティブデータを活用することで、消費の実勢をよりきめ細かく反映する仕組みが導入された",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "これまでは、月次の速報性を重視する観点から、独自の推計値を積み上げてきたが、今回の見直しからはGDP統計の「第二次年次推計」の値が利用可能な期間について、指数がGDP統計と年単位で一致するように水準調整を行う運用が開始された",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この調整により、ヘッドライン指数だけでなく形態別の各指数についても、確定したGDP統計の個人消費推計値との乖離が最小限に抑えられるようになる",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "消費活動指数は「速報性」と「包括性」を両立する指標として期待されているが、確定値であるGDP統計との連動性を強化することで、景気判断の材料としての確実性が一段と高まったと言える",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "これにより、従来の商業動態統計では十分に捕捉できなかった「無店舗小売業（EC専門事業者）」による販売額を、家電、飲食料品、衣料品、医薬品・化粧品などの品目ごとに取り込むことが可能となった",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "感染症の影響を大きく受けた「外食」や「宿泊」については、基礎統計を「サービス産業動向調査」へと切り替えることで、業種内のばらつきをより正確に把握できるようになった",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "例えば外食では、従来の統計が大手チェーン中心であったのに対し、新しい統計は経済センサスを母集団とするため、中小・零細企業の動向や、テイクアウト需要で底堅かったファーストフードと、大きな下押し圧力を受けた居酒屋業態との差をより的確に捉えられる",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "GDP 速報、年次推計との改定幅は改善－法人企業統計の速報化",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "政府が抜本的な統計改革に着手してから約 5 年が経過した",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「公的統計の整備に関する基本的な計画（第Ⅲ期基本計画） 」が策定されたのは2017 年で、計",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "これを機に国内総生産（GDP）統計の改革、特に景気指標として",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "国全体の経済活動を表すＧＤＰ統計は、さまざまな統計をモザイクのように組み合わせた加",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "統計改革の成果として GDP 統計の改定幅が改善したのかどうかを確かめてみよう",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "QE と第一次年次推計の改定幅縮小の主因は、需要側統計のウエート低下である（図表２）",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "間最終消費の需要側統計のウエートは、2016 年 12 月以前は全体の 30％程度だった",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "側統計のウエートも 50％から 30％に低下した",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "民間最終消費支出と民間企業設備投資の QE を推計する際、需要側統計と供給側統計を加重平",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "民間最終消費支出の場合、需要側統計は家計調査、供給",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "民間企業設備投資の場合、需要側統計は法人企業",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "統計、供給側統計は鉱工業指数などである",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "消費に関してはサービス産業動向調査の利用などで、第一次年次推計と同じ統計がQE 推",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "図表 2 低下する需要側統計のウエート",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "https://ec.europa.eu/eurostat/cros/system/files/Quality Aspects-02-T-Revisions of Economic Official Statistics v1.0.pdf",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "https://ec.europa.eu/eurostat/documents/4031688/8971242/KS-02-18-142-EN-N.pdf/e7f85f07-91db-4312-8118-f729c75878c7?t=1528447068000",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF.pdf/42d365e5-8a65-42f4-bc0b-aacb02c93cf7?t=1558683870000",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "第5 章 採用品目 .............................................. 15",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "2．品目の採用基準 ............................................................ 16",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "3．採用品目数 ................................................................ 17",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "4．採用商品カバレッジ ........................................................ 17",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "4－1．採用商品と非採用商品・採用商品カバレッジ",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "4－2．採用商品カバレッジと指数精度",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "6．外部データの採用 .......................................................... 33",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "6－1．市況系の品目における採用",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "6－2．価格動向のばらつきが大きい品目における採用",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "4．非採用商品のインピュート .................................................. 79",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "2－2．採用商品カバレッジ",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "・①銘柄指定調査、②平均価格調査、③モデル価格調査、④建値調査等を採用",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "・一部の品目では、他機関統計や外部データベースを活用",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "業統計の出荷額から、2019 年貿易統",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "の国内向け出荷額（2019 年工業統計",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "1 http://www.oecd.org/dataoecd/13/49/35440080.pdf",
+    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "A full user guide is provided: http://www.oecd.org/dataoecd/48/20/36888799.pdf",
+    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "ＧＤＰ統計の基準改定で何が変わったのか－日本経済の姿を再点検する |ニッセイ基礎研究所",
+    "url": "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ＧＤＰ統計の基準改定で何が変わったのか－日本経済の姿を再点検する | ニッセイ基礎研究所",
+    "url": "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ＧＤＰ統計の基準改定で何が変わったのか－日本経済の姿を再点検する",
+    "url": "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "GDP統計（国民経済計算）は2025年12月に基準改定（2015年基準→2020年基準）が実施され、2024年度の名目GDPは26.9兆円（GDP比4.4％）上方改定された",
+    "url": "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "・ 2018年～ 統計委員会専門委員",
+    "url": "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "【ＧＤＰ統計の基準改定で何が変わったのか－日本経済の姿を再点検する】【シンクタンク】ニッセイ基礎研究所は、保険・年金・社会保障、経済・金融・不動産、暮らし・高齢社会、経営・ビジネスなどの各専門領域の研究員を抱え、様々な情報提供を行っています",
+    "url": "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ＧＤＰ統計の基準改定で何が変わったのか－日本経済の姿を再点検するのレポート Topへ",
+    "url": "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "第 5章 採用品目 ....................................................... 16",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "3．採用品目数 .................................................................. 18",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "5．採用商品カバレッジ .......................................................... 18",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "5－1．採用商品と採用商品カバレッジ ...................................... 18",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "5－2．採用商品カバレッジと指数精度 ...................................... 19",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "6－1．外部データの採用 .................................................. 55",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "BOX 2．報告者負担軽減と指数精度向上を両立したオルタナティブ・データの採用 ...... 58",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "間当たり単価調査、⑥マージン調査等を採用",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "公的統計や、業界統計等を利用",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "価格指数は、内閣府『国民経済計算』 （SNA：GDP 統計） 、経済産業省『第3 次産業活",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "動指数』などの統計において、デフレーターとして利用されている",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "体系、分類編成、採用品目、ウエイト、指数の計算、接続指数、指数の公表）につい",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "たがって、総務省『消費者物価指数』において個人向けサービスとして採用されてい",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "なお、企業には、民間企業のほか、公的企業や官公庁等を含む",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "動向を近似しうる採用品目等が存在するか、の 2 点を勘案している",
+    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "戦後の統計体系の見直しに向けた作業が内閣府の統計委員会を中心に行われている",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "現在の統計体系は、戦後の混乱した日本経済を建て直し、国民生活の安定を確保する",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "こうした中で実施された 60年ぶりの今回の統計法の全面改訂は、 新たな時代にふさ",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "わしい統計の構築に向けた幕開けといえるものである",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "本年秋には、 「公的統計の整備",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "時代から取り残されつつある現在の統計体系を見直すには、多様なアクターが参加",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "われわれは、統計利用者の立場から、現在の統計の諸",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "問題、今後の課題について議論を重ね、今回、新たな時代にふさわしい統計改革につ",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "1. 統計の役割と最近の統計制度見直しの経緯",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "(1) 統計の目的",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "統計は現実に生じていることの実態を把握することが目的であるが、 その用途には、",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "(2) 統計制度見直しの経緯",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "今回の統計制度の見直しの議論は、当時、経済財政諮問会議民間議員であった吉川",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "洋氏（東京大学大学院経済学研究科教授）が、日本の抱える統計の問題を経済財政諮",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "は、行政改革の一つとして、農林水産統計に偏った要員配置等を含めて、既存の統計",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
   "突き合わせ・推定": [
+   {
+    "quote": "GDP統計の基準改定はおおむね5年ごとに実施されており、今回は2020年の産業連関表や国勢統計といった構造統計をベンチマークとして取り込み、1994年1-3月期まで遡って計数が再推計された",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "これまでの推計手法では、これらの急激な変化を十分に捉えきれない可能性があったため、新たな基礎統計の採用や算出方法の改善が行われた",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "また、旅行収支（インバウンド・アウトバウンド消費）の補外推計方法についても、出入国者数と連動しない留学生等の取引分を考慮する形に修正し、予測精度の向上が図られている",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "これまでは、月次の速報性を重視する観点から、独自の推計値を積み上げてきたが、今回の見直しからはGDP統計の「第二次年次推計」の値が利用可能な期間について、指数がGDP統計と年単位で一致するように水準調整を行う運用が開始された",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この調整により、ヘッドライン指数だけでなく形態別の各指数についても、確定したGDP統計の個人消費推計値との乖離が最小限に抑えられるようになる",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "2. 【推計手法の進化】デジタル化とサービス消費の捕捉",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "新たな推計では、オルタナティブデータである「JCB消費NOW」のクレジットカード決済情報を活用している",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "さらに、金融サービスや生命保険の推計方法も、GDP統計の概念に合わせた付加価値ベースの算出方法へと改善され、サービス消費全体の見直しが図られている",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "GDP 速報、年次推計との改定幅は改善－法人企業統計の速報化",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "検証には、東京財団政策研究所のリアルタ",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "毎年 12 月には第一次年次推計が発表され、前年度とその四半期ＱＥが改定",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "され、さらにその 1 年後には第二次年次推計が発表され、改定される",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "QE、2 次ＱＥと第一次年次推計、1 次ＱＥと第一次年次推計の改定幅について分析している",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "図表１ QE から年次推計への改定幅は縮小",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "2 次 QE と第一次年次推計、1 次 QE と第一次年次推計との間の改定幅は縮小した",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "6 月期から 2015 年 1－3 月期の MAE は、2 次速報から年次推計では 0.380％だったが、2015 年",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "年次推計の改定は 0.461％ポイントから 0.271％ポイントに縮小した",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "QE と第一次年次推計の改定幅縮小の主因は、需要側統計のウエート低下である（図表２）",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "民間最終消費支出と民間企業設備投資の QE を推計する際、需要側統計と供給側統計を加重平",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "側を統合する際の比率は年次推計への当てはまりに応じて決めており、データが更新されるた",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "２つ目の理由は、需要側・供給側に分けずに推計される共通推計品目が増えていることであ",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "消費に関してはサービス産業動向調査の利用などで、第一次年次推計と同じ統計がQE 推",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「書籍」 、 「文化サービス」など16 品目が共通推計項目に追加され、共通推計項目は全体の60％",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Given a particular indicator (that is, a time series) and two subsequent estimates of it, which both refer to the same period",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "is a a preliminary (or earlier) estimate and",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "a later (more recent) estimate of the indicator. This definition of revision is used when dealing with indicators measured in growth rates (period-on-period or year-on-year growth rates). Instead, when dealing with revisions to values in level, we define revisions in relative terms:",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "represents the point in time when the vintage that contained that particular estimate of the indicator was released, that is, when the indicator relative to time",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "was estimated. The real-time dataset is constructed as follows.",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ", from the preliminary estimates to the latest (such information is useful to assess the reliability of the earlier estimates). Finally, when triangles are read along the main diagonal (or the first sub-diagonal, or the second sub-diagonal, …), they give the time series of the first (or second, or third, …) releases. To be more specific, assuming that",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "is the preliminary estimate of the indicator relative to time",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "It is easy to understand why it is called triangle, since the grey part of the table represents forecasts and not data that is actually available at the moment of its release. The first column collects the subsequent revisions that have been made to update the estimate of the indicator relative to time",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Correlation between revision and earlier estimate (test if revisions are “noise”).",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "is statistically significant, this implies that there was information available at the time of the first estimate which was not efficiently exploited and therefore the revisions can be interpreted as “noise”.",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Correlation between revision and earlier estimate (test if revisions are “news”).",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "are the standard deviations of the latest and preliminary estimates, respectively, and",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "is the proportion of MSR which is not caused by systematic differences between earlier and later estimates.",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "2－1．工業製品の推計方法",
     "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
@@ -767,6 +2031,36 @@
   ],
   "失敗・落とし穴": [
    {
+    "quote": "The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "It indicates the average size of the revisions. However, unlike the mean revision, it does not provide an indication of the directional bias and it is therefore more stable.",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Finally, this correlation measure is used to assess wether there is bias in the revision process (that is, if the revision process is in some way predictable).",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Is the average level of revision close to zero, or is there an indication that a possible bias exists in the earlier estimate?",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
     "quote": "指数を上回るバイアス（ 「ドリフト」と呼ぶ）が生じるデメリットが存在することか",
     "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
     "pass": 3,
@@ -832,823 +2126,114 @@
     "pass": 3,
     "first_seen": "2026-11-09"
    }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "第5 章 採用品目 .............................................. 15",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "2．品目の採用基準 ............................................................ 16",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "3．採用品目数 ................................................................ 17",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "4．採用商品カバレッジ ........................................................ 17",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "4－1．採用商品と非採用商品・採用商品カバレッジ",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "4－2．採用商品カバレッジと指数精度",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "6．外部データの採用 .......................................................... 33",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "6－1．市況系の品目における採用",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "6－2．価格動向のばらつきが大きい品目における採用",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "4．非採用商品のインピュート .................................................. 79",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "2－2．採用商品カバレッジ",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "・①銘柄指定調査、②平均価格調査、③モデル価格調査、④建値調査等を採用",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "・一部の品目では、他機関統計や外部データベースを活用",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "業統計の出荷額から、2019 年貿易統",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "の国内向け出荷額（2019 年工業統計",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "1 http://www.oecd.org/dataoecd/13/49/35440080.pdf",
-    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "A full user guide is provided: http://www.oecd.org/dataoecd/48/20/36888799.pdf",
-    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "ＧＤＰ統計の基準改定で何が変わったのか－日本経済の姿を再点検する |ニッセイ基礎研究所",
-    "url": "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ＧＤＰ統計の基準改定で何が変わったのか－日本経済の姿を再点検する | ニッセイ基礎研究所",
-    "url": "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ＧＤＰ統計の基準改定で何が変わったのか－日本経済の姿を再点検する",
-    "url": "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "GDP統計（国民経済計算）は2025年12月に基準改定（2015年基準→2020年基準）が実施され、2024年度の名目GDPは26.9兆円（GDP比4.4％）上方改定された",
-    "url": "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "・ 2018年～ 統計委員会専門委員",
-    "url": "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "【ＧＤＰ統計の基準改定で何が変わったのか－日本経済の姿を再点検する】【シンクタンク】ニッセイ基礎研究所は、保険・年金・社会保障、経済・金融・不動産、暮らし・高齢社会、経営・ビジネスなどの各専門領域の研究員を抱え、様々な情報提供を行っています",
-    "url": "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ＧＤＰ統計の基準改定で何が変わったのか－日本経済の姿を再点検するのレポート Topへ",
-    "url": "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "第 5章 採用品目 ....................................................... 16",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "3．採用品目数 .................................................................. 18",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "5．採用商品カバレッジ .......................................................... 18",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "5－1．採用商品と採用商品カバレッジ ...................................... 18",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "5－2．採用商品カバレッジと指数精度 ...................................... 19",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "6－1．外部データの採用 .................................................. 55",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "BOX 2．報告者負担軽減と指数精度向上を両立したオルタナティブ・データの採用 ...... 58",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "間当たり単価調査、⑥マージン調査等を採用",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "公的統計や、業界統計等を利用",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "価格指数は、内閣府『国民経済計算』 （SNA：GDP 統計） 、経済産業省『第3 次産業活",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "動指数』などの統計において、デフレーターとして利用されている",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "体系、分類編成、採用品目、ウエイト、指数の計算、接続指数、指数の公表）につい",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "たがって、総務省『消費者物価指数』において個人向けサービスとして採用されてい",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "なお、企業には、民間企業のほか、公的企業や官公庁等を含む",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "動向を近似しうる採用品目等が存在するか、の 2 点を勘案している",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "戦後の統計体系の見直しに向けた作業が内閣府の統計委員会を中心に行われている",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "現在の統計体系は、戦後の混乱した日本経済を建て直し、国民生活の安定を確保する",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "こうした中で実施された 60年ぶりの今回の統計法の全面改訂は、 新たな時代にふさ",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "わしい統計の構築に向けた幕開けといえるものである",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "本年秋には、 「公的統計の整備",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "時代から取り残されつつある現在の統計体系を見直すには、多様なアクターが参加",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "われわれは、統計利用者の立場から、現在の統計の諸",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "問題、今後の課題について議論を重ね、今回、新たな時代にふさわしい統計改革につ",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "1. 統計の役割と最近の統計制度見直しの経緯",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "(1) 統計の目的",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "統計は現実に生じていることの実態を把握することが目的であるが、 その用途には、",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "(2) 統計制度見直しの経緯",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "今回の統計制度の見直しの議論は、当時、経済財政諮問会議民間議員であった吉川",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "洋氏（東京大学大学院経済学研究科教授）が、日本の抱える統計の問題を経済財政諮",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "は、行政改革の一つとして、農林水産統計に偏った要員配置等を含めて、既存の統計",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "5．調査価格の種類（価格の調査方法） .......................................... 24",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "9．毎月の価格調査・指数作成の手順 ............................................ 42",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "12－1．欠測価格の補完方法（原則ルール：横ばい補完）",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "12－2．市況性が強い品目における補完方法（前月比補完）",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "12－3．価格変動に季節性が強い品目における補完方法（前年比補完）",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "3．品質調整方法 .............................................................. 54",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "4．品質調整方法の選択手順 .................................................... 70",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "4－1．品質調整方法の選択フローチャート",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "4－2．自動車関連品目における品質調整方法の選択手順",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "2－1．工業製品の推計方法",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "2－2．非工業製品の推計方法",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "5．参考指数のウエイト算定方法 ................................................ 79",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "1－3．指数の計算方法",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "2－2．指数の算式・計算方法",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "3－4．指数の計算方法",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "International Seminar on Timeliness, Methodology and Comparability",
-    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "organisational and methodological aspects readers can refer to Di Fonzo (2005a, 2005b).",
-    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Google検索「Preferred Sources（優先ソース）」設定方法",
-    "url": "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "※設定済みの方はステップ２でチェックがついています",
-    "url": "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "1－3．指数の計算方法 .................................................... 27",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "2－4．指数の計算方法 .................................................... 28",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "2．公表方法 .................................................................... 32",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "2．調査事項と調査方法 .......................................................... 36",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "5．価格調査方法の種類 .......................................................... 42",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "5－4．料率型調査 ........................................................ 48",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "6．報告者負担軽減を企図した調査先調査以外の方法による価格調査 .................. 55",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "1－2．品質調整時の指数の計算方法 ........................................ 65",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "2．品質調整方法 ................................................................ 67",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "2－6．その他の調整方法： 「純粋な価格変動分」を利用可能なケース ........... 72",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "3．品質調整方法の選択手順 ...................................................... 72",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "3－1．欠測価格の補完方法 ................................................ 80",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "・①銘柄指定調査、②平均価格調査、③モデル価格調査、④料率型調査、⑤労働時",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "4 後述する対象範囲や価格調査方法の設計にあたっては、IMFや OECD 等の国際機関が公表して",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Theory and Practice\" (2004) 、Eurostat-OECD, \"Eurostat-OECD Methodological Guide for Developing",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "その趣旨は、いわゆる分散型の統計機構の下で各省が独自に統計調",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "また、現行の統計行政は、よく知られているように分散型であり、各府省の統計部",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "また、各論の永濱利廣氏の論文にあるように、いわゆる分散型の統計行政で",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "つまり、日本では、中央レベルでは分散型の統計機構",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "集中型機構ともいえる＊2",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "一性を図るため、調査方法、分類基準、定義などについての調査を実施している",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "②加工統計の加工方法が公表されていること、③第三者が再現可能であること等が挙",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "がない、統計間で重複がみられるなど、分散型統計行政の弊害が大きくなっているた",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "JIPデータベースの作成方法は、深尾・宮川（2008）第 2章に詳しく書かれているので、",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "実質化方法 1990年価格の1970－80年実質値を1995年価格の1980年以降の実質値にリンクして推計 基準年次（1965,70,75,80,85年）の価格指数をリンクして1985年基準の価格指数系列を作成",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "推計方法 RAS法ベンチマーク・イヤー法 KEO-RAS法（ダブルベンチマーク）恒久棚卸法",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "データベースは、共通の計測方法の下での国際比較が可能となっている",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "方法が考えられるが、大きく粗資本ストックと純資本ストックに分けることができる",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "しているが、各物価指数が共通の方法で計測されているわけではない",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "常に有機的な活用方法を想定して統計を整備しているかどうか、という点である",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "can also lead to revisions. Finally, revisions can result from methodological",
-    "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "This method identifies five peaks and four troughs in the business cycle between",
-    "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "share of household consumption in GDP. This method of weighting revisions",
-    "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "that such a tendency will persist in the future. In particular, methodological",
-    "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "construction methods, see ABS (2007, 2011, 2012). The ABS is one of only",
-    "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ABS (2012), ‘Australian System of National Accounts: Concepts Sources and Methods’,",
-    "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Harding D and A Pagan (2002), ‘Dissecting the Cycle: A Methodological Investigation’,",
-    "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/reading_monkey/n/nd296c3a4db64",
+    "url": "https://note.com/good_poppy696/n/n5a548ce40e91",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/hatankokka/n/ne30fff7cfedc",
+    "url": "https://note.com/kamokita/n/nb7ff0731ba46",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kagawatomo/n/n5cbaf70a8af2",
+    "url": "https://note.com/good_poppy696/n/n4f00eca6d7e1",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/modern_flea8708/n/nf3264b862676",
+    "url": "https://note.com/alert_hyssop1862/n/n816aedb5f3d1",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/modern_flea8708/n/nf1a50a77bbea",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/taituna/n/n44d52e324ffd",
+    "url": "https://note.com/fatinayami/n/nfe3fbf11e355",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
-    "status": "ok",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AD%A3%E7%A2%BA%E5%BA%A6%E3%81%A8%E7%B2%BE%E5%BA%A6",
+    "status": "http_429",
     "method": "http"
    },
    {
-    "url": "https://www.world-economic-review.jp/impact/article4135.html",
-    "status": "ok",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B2%BE%E5%BA%A6_(%E7%AE%97%E8%A1%93)",
+    "status": "http_429",
     "method": "http"
    },
    {
-    "url": "https://note.com/todobuono/n/nd3a52dd79974",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.stat.go.jp/info/guide/public/cpi/pdf/250730_4.pdf",
+    "url": "https://www.soumu.go.jp/main_content/000451214.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.esri.cao.go.jp/jp/sna/data/reference1/siryou/siryou_top.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.soumu.go.jp/main_content/001021457.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.morihamada.com/ja/insights/newsletters/o66093",
+    "url": "https://web-ext.u-aizu.ac.jp/labs/ce-as/ME1/G1Intro/node10.html",
     "status": "ok",
     "method": "http"
    },
    {
     "url": "https://ja.wikipedia.org/wiki/%E5%9F%BA%E6%BA%96%E6%94%B9%E5%AE%9A",
-    "status": "ok",
+    "status": "http_429",
     "method": "http"
    },
    {
-    "url": "https://www.jma.go.jp/jma/kishou/know/stats/shishin/shishin_all.pdf",
+    "url": "https://www.jstage.jst.go.jp/article/jsprs/50/6/50_386/_pdf/-char/ja",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://warp.da.ndl.go.jp/collections/https://www.nier.go.jp/yoshioka/cofs_new/s24jp/chap5.htm",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://ja.wikipedia.org/wiki/%E6%AD%A3%E7%A2%BA%E5%BA%A6%E3%81%A8%E7%B2%BE%E5%BA%A6",
+    "url": "https://lab.main.jp/research/posts/seasonal-adjustment-statistical-revisions/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.mhlw.go.jp/content/12400000/001252076.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://data-viz-lab.com/statistical-data-cleansing",
+    "url": "https://metricgate.com/blogs/ja/accuracy-vs-precision-in-statistics/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.pmda.go.jp/files/000245627.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.e-stat.go.jp/classifications/terms/90/00/4212",
+    "url": "https://docs.ropensci.org/reviser/articles/revision-analysis.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/20677.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
-    "status": "ok",
+    "url": "https://www.researchgate.net/profile/Michela-Gamba/publication/265235059_Interpreting_the_results_of_Revision_Analyses_Recommended_Summary_Statistics/links/5d7661f04585151ee4a99a44/Interpreting-the-results-of-Revision-Analyses-Recommended-Summary-Statistics.pdf",
+    "status": "http_403",
     "method": "pdf"
    },
    {
-    "url": "https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-01",
+    "url": "https://cran.r-project.org/web/packages/reviser/vignettes/understanding-revisions.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://stats.je/revisions-policy/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
-    "status": "ok",
+    "url": "https://www.researchgate.net/publication/329714604_Chapter_20_Revisions_Handbook_on_Seasonal_Adjustment_editors_Mazzi_Ladiray_Rieser",
+    "status": "http_403",
     "method": "http"
    }
   ]
@@ -1657,132 +2242,109 @@
   {
    "query": "統計の改定の小ささと精度を分ける読み方（改定方針・平均改定・平均絶対改定・方法変更の除外） site:note.com",
    "results": [
-    "https://note.com/reading_monkey/n/nd296c3a4db64",
-    "https://note.com/hatankokka/n/ne30fff7cfedc",
-    "https://note.com/kagawatomo/n/n5cbaf70a8af2",
-    "https://note.com/modern_flea8708/n/nf3264b862676",
-    "https://note.com/modern_flea8708/n/nf1a50a77bbea",
-    "https://note.com/taituna/n/n44d52e324ffd",
-    "https://note.com/zenkok/n/ncb8411ddfcd8",
-    "https://note.com/zenkok/n/n866418d067c8",
-    "https://note.com/horizon_it00/n/nfb770f8be88a",
-    "https://note.com/modern_flea8708/n/n988bc31b2e1f"
+    "https://note.com/good_poppy696/n/n5a548ce40e91",
+    "https://note.com/kamokita/n/nb7ff0731ba46",
+    "https://note.com/good_poppy696/n/n4f00eca6d7e1",
+    "https://note.com/alert_hyssop1862/n/n816aedb5f3d1",
+    "https://note.com/y44901726/n/n5825ef745b88",
+    "https://note.com/fatinayami/n/nfe3fbf11e355",
+    "https://note.com/kampachi8888/n/n0b011f610401"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 18
+   "n_hits": 7
   },
   {
    "query": "統計の改定の小ささと精度を分ける読み方（改定方針・平均改定・平均絶対改定・方法変更の除外） note",
    "results": [
-    "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
-    "https://www.world-economic-review.jp/impact/article4135.html",
-    "https://note.com/todobuono/n/nd3a52dd79974",
-    "https://www.stat.go.jp/info/guide/public/cpi/pdf/250730_4.pdf",
-    "https://www.esri.cao.go.jp/jp/sna/data/reference1/siryou/siryou_top.html",
-    "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "https://www.enecho.meti.go.jp/appli/public_offer/2024/data/0203_01_04.pdf",
-    "https://www.jsmi.gr.jp/wp/docu/2021/10/mekkinhoshouguideline2021.pdf",
-    "https://www.nikkei.com/article/DGKKZO89653480X20C25A6KE8000/",
-    "https://ja.wikipedia.org/wiki/正確度と精度"
+    "https://ja.wikipedia.org/wiki/正確度と精度",
+    "https://ja.wikipedia.org/wiki/精度_(算術)",
+    "https://www.soumu.go.jp/main_content/000451214.pdf",
+    "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "https://note.com/fatinayami/n/nfe3fbf11e355",
+    "https://note.com/alert_hyssop1862/n/n816aedb5f3d1",
+    "https://web-ext.u-aizu.ac.jp/labs/ce-as/ME1/G1Intro/node10.html"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "統計の改定の小ささと精度を分ける読み方（改定方針・平均改定・平均絶対改定・方法変更の除外） やり方",
    "results": [
-    "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
-    "https://www.world-economic-review.jp/impact/article4135.html",
-    "https://www.soumu.go.jp/main_content/001021457.pdf",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://note.com/todobuono/n/nd3a52dd79974",
-    "https://www.esri.cao.go.jp/jp/sna/data/reference1/siryou/siryou_top.html",
-    "https://ja.wikipedia.org/wiki/%E5%9F%BA%E6%BA%96%E6%94%B9%E5%AE%9A",
-    "https://www.jma.go.jp/jma/kishou/know/stats/shishin/shishin_all.pdf",
-    "https://www.nier.go.jp/yoshioka/cofs_new/s24jp/chap5.htm",
-    "https://ja.wikipedia.org/wiki/正確度と精度"
+    "https://ja.wikipedia.org/wiki/正確度と精度",
+    "https://ja.wikipedia.org/wiki/基準改定",
+    "https://www.soumu.go.jp/main_content/000451214.pdf",
+    "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "https://www.jstage.jst.go.jp/article/jsprs/50/6/50_386/_pdf/-char/ja",
+    "https://lab.main.jp/research/posts/seasonal-adjustment-statistical-revisions/",
+    "https://web-ext.u-aizu.ac.jp/labs/ce-as/ME1/G1Intro/node10.html"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "統計の改定の小ささと精度を分ける読み方（改定方針・平均改定・平均絶対改定・方法変更の除外） 事例",
    "results": [
-    "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
-    "https://www.world-economic-review.jp/impact/article4135.html",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://www.stat.go.jp/info/guide/public/cpi/pdf/250730_4.pdf",
-    "https://www.mhlw.go.jp/content/12400000/001252076.pdf",
-    "https://www.boj.or.jp/statistics/outline/exp/pi/sppi_2020/exsppi20a.pdf",
-    "https://data-viz-lab.com/statistical-data-cleansing",
-    "https://www.pmda.go.jp/files/000245627.pdf",
-    "https://nira.or.jp/paper/report0810.pdf",
-    "https://ja.wikipedia.org/wiki/正確度と精度"
+    "https://ja.wikipedia.org/wiki/正確度と精度",
+    "https://ja.wikipedia.org/wiki/精度_(算術)",
+    "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "https://www.soumu.go.jp/main_content/000451214.pdf",
+    "https://web-ext.u-aizu.ac.jp/labs/ce-as/ME1/G1Intro/node10.html",
+    "https://metricgate.com/blogs/ja/accuracy-vs-precision-in-statistics/",
+    "https://lab.main.jp/research/posts/seasonal-adjustment-statistical-revisions/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "statistical revisions analysis mean revision mean absolute revision revision policy methodological change exclusion",
    "results": [
-    "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf",
-    "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/gdprevisionsinbluebook2020/2026",
-    "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
-    "https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-01",
-    "https://stats.je/revisions-policy/",
-    "https://www.rba.gov.au/publications/bulletin/2013/mar/2.html",
-    "https://docs.ropensci.org/reviser/articles/understanding-revisions.html",
-    "https://www.suerf.org/wp-content/uploads/2024/02/SUERF-Policy-Brief-807_Asimakopoulos-et-al.pdf",
-    "https://arxiv.org/html/2607.05882v2"
+    "https://docs.ropensci.org/reviser/articles/revision-analysis.html",
+    "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/20677.pdf",
+    "https://www.researchgate.net/profile/Michela-Gamba/publication/265235059_Interpreting_the_results_of_Revision_Analyses_Recommended_Summary_Statistics/links/5d7661f04585151ee4a99a44/Interpreting-the-results-of-Revision-Analyses-Recommended-Summary-Statistics.pdf",
+    "https://cran.r-project.org/web/packages/reviser/vignettes/understanding-revisions.html",
+    "https://www.researchgate.net/publication/329714604_Chapter_20_Revisions_Handbook_on_Seasonal_Adjustment_editors_Mazzi_Ladiray_Rieser",
+    "https://ropensci.org/blog/2026/04/13/reviser/"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 9
+   "n_hits": 7
   },
   {
    "query": "site:note.com 統計の改定の小ささと精度を分ける読み方（改定方針・平均改定・平均絶対改定・方法変更の除外）",
    "results": [
-    "https://note.com/reading_monkey/n/nd296c3a4db64",
-    "https://note.com/hatankokka/n/ne30fff7cfedc",
-    "https://note.com/kagawatomo/n/n5cbaf70a8af2",
-    "https://note.com/modern_flea8708/n/nf3264b862676",
-    "https://note.com/modern_flea8708/n/n988bc31b2e1f",
-    "https://note.com/zenkok/n/n866418d067c8",
-    "https://note.com/modern_flea8708/n/nf1a50a77bbea",
-    "https://note.com/modern_flea8708/n/nabf4489f6eb0",
-    "https://note.com/xoperation/n/n93109494872d",
-    "https://note.com/sohtanagasaka/n/n4e209489f0aa"
+    "https://note.com/kamokita/n/nb7ff0731ba46",
+    "https://note.com/good_poppy696/n/n5a548ce40e91",
+    "https://note.com/good_poppy696/n/n4f00eca6d7e1",
+    "https://note.com/alert_hyssop1862/n/n816aedb5f3d1",
+    "https://note.com/y44901726/n/n5825ef745b88",
+    "https://note.com/threeplussix/n/nfdf2ea6e4a9d",
+    "https://note.com/koelab/n/n64df2afcaf36"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "site:x.com 統計の改定の小ささと精度を分ける読み方（改定方針・平均改定・平均絶対改定・方法変更の除外）",
    "results": [
-    "https://x.com/genkuroki/status/2059420520643547145",
-    "https://x.com/genkuroki/status/2106291089032548421",
-    "https://x.com/sug100foroba/status/2034941120170672461",
     "https://x.com/morihiroaki/article/2089490968110325766",
-    "https://x.com/joggingnyanko/status/2058059819802927117",
     "https://x.com/smo_yutohisano/status/2074054537707663494",
-    "https://x.com/8pq3aioo/status/2086178193791410401"
+    "https://x.com/sug100foroba/status/2034941120170672461",
+    "https://x.com/genkuroki/status/2106291089032548421",
+    "https://x.com/energy_manage11/status/2103092170039410985",
+    "https://x.com/genkuroki/status/2059420520643547145",
+    "https://x.com/grok/status/2119351180312650031"
    ],
    "engines": [
     "ddgs:google"
@@ -1800,566 +2362,709 @@
    "results": [
     "https://www.facebook.com/takao.komine/posts/私の読書日記46西村清彦肥後雅博gdp統計年末に大幅改定-it投資大幅に上振れも日本経済新聞経済教室2025年6月30日この論文によると年末にはgdp統計の見直/24004518159235919/",
     "https://www.facebook.com/masashi.hagihara/posts/日経朝刊国勢調査に行政情報の活用がようやく動き始める現在住民基本台帳で調査自体を代替することはできないとあるが都市部の多くの自治体が未回収でも聞き取りぜず住民基/10243997374491051/",
+    "https://www.facebook.com/KiyoharaKeikoMitaka/posts/文部科学省統計業務の質の向上に向けた専門家会議副主査に就任信頼される統計の確立を目指して3月27日文部科学省において統計業務の質の向上に向けた専門家会議の第1回/1398200245654199/",
     "https://www.facebook.com/mdv.medicaldatavision/photos/2026年度診療報酬改定webセミナーを12月16日火開催-2040年に向けた診療報酬が動き出すvol1-メディカルデータビジョン株式会社東京都千代田区代表取締/1372228588023438/",
-    "https://www.facebook.com/medwatch.jp/posts/947321672044020/",
-    "https://www.facebook.com/onosokki/posts/faqより指示精度と分解能って何が違うのリニアゲージセンサに関して指示精度と分解能って何が違うのとよく聞かれますこれはリニアゲージセンサに限ったことではなく計測/3805920176152142/",
-    "https://www.facebook.com/reel/1745923492701033/",
-    "https://www.facebook.com/100057264017806/posts/皆さんご存知かと思いますが去年鉄骨精度指針が改定されていますまだお持ちでない方はお早めに/1047565785260659/"
+    "https://www.facebook.com/100048889824064/posts/youtubeとか見ていてaiのナレーションが方を-ほうと読むのが大嫌いで気になってしょうがないのでchatgptきいてみたとても良いご指摘です方という漢字は文/1231068861866096/",
+    "https://www.facebook.com/YamanakaClinic/photos/診療報酬改定2026について2026年6月1日月診療報酬が改定され窓口でのお支払いいただく診療料金が一部変更されます公費適応の場合を除く何卒ご理解のほどよろしく/1536130261538464/",
+    "https://www.facebook.com/reel/1745923492701033/"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
   {
    "query": "統計の改定の小ささと精度を分ける読み方（改定方針・平均改定・平均絶対改定・方法変更の除外） note 社長",
    "results": [
-    "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
-    "https://www.world-economic-review.jp/impact/article4135.html",
-    "https://note.com/todobuono/n/nd3a52dd79974",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://www.esri.cao.go.jp/jp/sna/data/reference1/siryou/siryou_top.html",
-    "https://www.nikkei.com/article/DGXZQOUA2320A0T21C25A0000000/",
-    "https://note.com/kamokita/n/nfd77d26195f9",
-    "https://www.stat.go.jp/info/guide/public/cpi/pdf/250730_4.pdf",
-    "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "https://ja.wikipedia.org/wiki/正確度と精度"
+    "https://ja.wikipedia.org/wiki/正確度と精度",
+    "https://ja.wikipedia.org/wiki/基準改定",
+    "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "https://www.soumu.go.jp/main_content/000451214.pdf",
+    "https://web-ext.u-aizu.ac.jp/labs/ce-as/ME1/G1Intro/node10.html",
+    "https://lab.main.jp/research/posts/seasonal-adjustment-statistical-revisions/",
+    "https://www.jstage.jst.go.jp/article/jsprs/50/6/50_386/_pdf/-char/ja"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "統計の改定の小ささと精度を分ける読み方（改定方針・平均改定・平均絶対改定・方法変更の除外） X 投稿",
    "results": [
-    "https://www.nli-research.co.jp/report/detail/id=84399?site=nli",
-    "https://www.world-economic-review.jp/impact/article4135.html",
-    "https://www.dlri.co.jp/pdf/macro/2019/naga20191216gdp.pdf",
-    "https://www.boj.or.jp/research/brp/ron_2026/ron260430a.htm",
-    "https://www.nikkei.com/article/DGXZQOCD167AL0W5A610C2000000/",
-    "https://www.maxmouse.co.jp/tips/changelog_twitter/",
-    "https://www.reuters.com/article/opinion/198600-idUSKCN11L0UL/",
-    "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a198106.htm",
-    "https://x.com/FFBuncho/status/2001141127605530690",
-    "https://ja.wikipedia.org/wiki/正確度と精度"
+    "https://ja.wikipedia.org/wiki/正確度と精度",
+    "https://ja.wikipedia.org/wiki/精度_(算術)",
+    "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "https://www.soumu.go.jp/main_content/000451214.pdf",
+    "https://web-ext.u-aizu.ac.jp/labs/ce-as/ME1/G1Intro/node10.html",
+    "https://www.jstage.jst.go.jp/article/jsprs/50/6/50_386/_pdf/-char/ja",
+    "https://www.esri.cao.go.jp/jp/sna/data/reference1/sakusei_top.html"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "statistical revisions analysis mean revision mean absolute revision revision policy methodological change exclusion site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/in/kelseyoflaherty",
-    "https://www.linkedin.com/posts/jonas-ludvigsson-28a9a04_and-things-to-consider-when-activity-7510613180176384000-bgzy",
-    "https://be.linkedin.com/in/francipapa",
-    "https://ng.linkedin.com/in/adaeze-oreh-8a66604",
-    "https://be.linkedin.com/in/lasse-simon-stoetzer",
-    "https://in.linkedin.com/in/rounak-raman",
-    "https://na.linkedin.com/in/alina-mbango-80504575",
-    "https://ca.linkedin.com/in/lilit-aramyan",
-    "https://in.linkedin.com/in/supriya-madan-kalla-4b34b615",
-    "https://ie.linkedin.com/in/maryhausfeld"
+    "https://www.linkedin.com/advice/1/how-can-you-effectively-manage-feedback-revisions",
+    "https://www.linkedin.com/advice/3/your-statistical-methodology-faces-major-revision-demands-xorrc",
+    "https://fr.linkedin.com/pulse/complete-guide-reporting-publishing-medical-research-kanik-phd-piovc?tl=fr",
+    "https://www.linkedin.com/pulse/understanding-baseline-change-percentage-clinical-data-baghai-6hmue",
+    "https://www.linkedin.com/advice/0/how-do-you-incorporate-feedback-revisions-your-statistical",
+    "https://www.linkedin.com/advice/0/your-statistical-methodologies-need-revision-mid-project-fytae",
+    "https://www.linkedin.com/pulse/understanding-change-from-baseline-outcome-clinical-research-oh"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 17
+   "n_hits": 7
   }
  ],
  "missing": {},
  "new_this_run": {
   "実例": [
    {
-    "quote": "その結果、企業物価指数",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "quote": "例えば外食では、従来の統計が大手チェーン中心であったのに対し、新しい統計は経済センサスを母集団とするため、中小・零細企業の動向や、テイクアウト需要で底堅かったファーストフードと、大きな下押し圧力を受けた居酒屋業態との差をより的確に捉えられる",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "例えば技術進歩が著しく指数の下落テンポが大きい財に",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "quote": "今回の見直しで大きな成果となったクレジットカードデータの活用は、今後の統計作成における一つのモデルケースになると予想される",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "例えば、類別「情報通信機器」の輸入物価指数の品目「録",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "quote": "画通り調査は行われているが、調査結果は思わしくない",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "14 例えば、『工業統計』6桁分類において、「その他の～」や「他に分類されない～」等の多種多",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "quote": "した 1 次 QE の結果をみると、従来の 1 次 QE に比べて 2 次 QE に近かったのはわずか 2 四半",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "もっとも、 その結果、 価格データを代用している非採用商品のシェ",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "quote": "期だけで、残りの 6 四半期は従来の推計手法の方が精度が高いという結果である（財務省",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "ぼす属性条件を、影響度合が大きい順に2 つ選択し（例えば、商品の種類、用途） 、そ",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "quote": "2 次 QE の代わりに第一次年次推計や第二次年次推計と比べても同様の結果だ",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "シェア（例えば、詳細な商品種類別・用途別・販売先別の企業シェア）に関するデー",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "quote": "企業のうち 30％から 40％の企業は従来調査の結果と速報値とで数値が一致せず、その多くが速",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "生するが、取引内容（条件）の違いによる価格差が大きいケースがある",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "quote": "この結果からみると、法人企業統計の速報値の利用は難しそうだ",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "め、 商品グループ内の品質の違いが平均値引率や利益率・原価率に影響を及ぼす結果、",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "quote": "内閣府（2020）「2015 年（平成 27 年）基準改定における統合比率の再推計結果：国内家計最終",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "査」を行っているケースがある（類別「生産用機器」の品目「金型」）",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "quote": "内閣府（2021） 「法人企業統計調査附帯調査の結果を踏まえた検討」第29 回国民経済計算体系",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "例えば、輸入物価指数では、類別「石油・石炭・天然ガ",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "quote": "(for example, a given month or quarter) a revision can be defined as",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "なる、③取引ごとに品質や価格が異なるオーダーメード商品である、 の各ケースでは、",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "quote": ". However, most often, the real-time dataset is read diagonally, since this allows to build time series of revisions on which the descriptive analysis is carried out. For example, the main diagonal (in red) collects all the data series when it was first released, the first sub-diagonal (in orange) collects all the data series after it was revised once, and so on.",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "（多品種少量生産により品目内に多数の商品が存在するケース：医薬品）",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "quote": "As an example, the file below reports a revision triangle of the GDP series, and it has been published to demonstrate the reliability of the GDP estimates for the Euro area. The reported revision triangle is relative to the period 2017:Q4-2020:Q3. In particular, this example shows an application to the Quarter on Quarter percentage rates of changes of seasonally and calendar adjusted GDP.",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
     "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "この結果、多数の価格を指数に取り込むことがで",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "（地域ごとに商品の価格動向が異なるケース：建設資材関連品目）",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Having France as an example the automated program produces the following output:",
-    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Numerous graphs are generated by the package, for example:",
-    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "situation and how their policies are working (or not). As an example some have suggested that more ‘flash",
-    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "2－1．工業製品の推計方法",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "2－2．非工業製品の推計方法",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "推計した額から、2020 年貿易統計の",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "すなわち、企業間で取引される財であっても、(1)取引額を推計できない商品（土",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "される等、概念上、企業物価指数から除外される財の取引額、各々を推計し、企業物",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "2 国内・輸出・輸入の各取引額は、基礎統計等の 2019 年と 2020 年の平均値を用いて推計してい",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "4 輸出入取引には、 『産業連関表』を基に推計した、通関を経由しない特殊貿易（航空機・船舶へ",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "企業物価指数の速報計数の正確さを検証するため、速報時点から3 か月後時点まで",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "of Rapid Estimates of Economic Trends",
-    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "This paper examines the revisions histories of eighteen OECD member countries for the first estimates of",
-    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "P: First published estimate of GDP,",
-    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "L: Latest published estimate of GDP (at least 3 years after the first),",
-    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Y1: Estimate published 1 year later,",
-    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Y2: Estimate published 2 years later,",
-    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Y3: Estimate published 3 years later,",
-    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Revisions between three years later estimates (Y3) and the first published estimates (P)",
-    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "where Lt is the later estimate, Pt is the earlier estimate,",
-    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "small and then that there are reliable estimates.",
-    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "The relative mean absolute revision allows one to assess the relative robustness of the two estimates, as it",
-    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "two estimates of the same target, but made in different instants of time. This statistic needs to be associated",
-    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "three years later estimates (Y3) and the first published estimates (P) – Germany and the United States. Only",
-    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Revisions between one, two and three years later estimates (Y1, Y2, and Y3) and the first published estimates",
-    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Variance of Later estimate 0.1749 0.1833 0.2044 0.1434 0.1833 0.2044 0.1434 0.2044",
-    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "指数を上回るバイアス（ 「ドリフト」と呼ぶ）が生じるデメリットが存在することか",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "指数を用いて『貿易統計』の名目額を実質化する際には、注意が必要である（⇒ウエ",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "の担当者でチェックを行い、入力ミスがないように細心の注意を払っている",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "い補完価格が最もバイアスを与えないと考えられるためである",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "第5 章 採用品目 .............................................. 15",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "2．品目の採用基準 ............................................................ 16",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "3．採用品目数 ................................................................ 17",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "4．採用商品カバレッジ ........................................................ 17",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "4－1．採用商品と非採用商品・採用商品カバレッジ",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "4－2．採用商品カバレッジと指数精度",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "6．外部データの採用 .......................................................... 33",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "6－1．市況系の品目における採用",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "6－2．価格動向のばらつきが大きい品目における採用",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "4．非採用商品のインピュート .................................................. 79",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "2－2．採用商品カバレッジ",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "・①銘柄指定調査、②平均価格調査、③モデル価格調査、④建値調査等を採用",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "・一部の品目では、他機関統計や外部データベースを活用",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "業統計の出荷額から、2019 年貿易統",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "の国内向け出荷額（2019 年工業統計",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "1 http://www.oecd.org/dataoecd/13/49/35440080.pdf",
-    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "A full user guide is provided: http://www.oecd.org/dataoecd/48/20/36888799.pdf",
-    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    }
   ],
   "手順・やり方": [
    {
-    "quote": "5．調査価格の種類（価格の調査方法） .......................................... 24",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "quote": "今回の見直しでは、単なる統計上の基準変更にとどまらず、2020年以降の新型コロナウイルス感染症の流行によって生じた不可逆的な消費行動の変化が反映されている",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "9．毎月の価格調査・指数作成の手順 ............................................ 42",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "quote": "感染症の拡大は、飲食や宿泊といった対面型サービス消費に大幅な落ち込みと業種内のばらつきをもたらした",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "12－1．欠測価格の補完方法（原則ルール：横ばい補完）",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "quote": "これまでの推計手法では、これらの急激な変化を十分に捉えきれない可能性があったため、新たな基礎統計の採用や算出方法の改善が行われた",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "12－2．市況性が強い品目における補完方法（前月比補完）",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "quote": "また、旅行収支（インバウンド・アウトバウンド消費）の補外推計方法についても、出入国者数と連動しない留学生等の取引分を考慮する形に修正し、予測精度の向上が図られている",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "12－3．価格変動に季節性が強い品目における補完方法（前年比補完）",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "quote": "指数の信頼性を高めるため、長期的な消費トレンドの把握方法も改善された",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "3．品質調整方法 .............................................................. 54",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "quote": "さらに、金融サービスや生命保険の推計方法も、GDP統計の概念に合わせた付加価値ベースの算出方法へと改善され、サービス消費全体の見直しが図られている",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "4．品質調整方法の選択手順 .................................................... 70",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "quote": "法人企業統計の速報化はあきらめて、推計方法を変えないというのが既定路線かもしれない",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "4－1．品質調整方法の選択フローチャート",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "quote": "1 次 QE と 2 次 QE の改定幅を小さくする方法の一つとして、 「1次 QE と同様 2 次 QE にも",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "4－2．自動車関連品目における品質調整方法の選択手順",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "quote": "2 つ目の案は、法人企業統計の速報値を加工する方法だ",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "2－1．工業製品の推計方法",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "quote": "この方法が１次QE の精度を落としている可能性があ",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "2－2．非工業製品の推計方法",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "quote": "新型コロナウイルスのような大きなショックが起こった時この仮置き値を使って設備投資を推",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "5．参考指数のウエイト算定方法 ................................................ 79",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "quote": "報値を加工して２次 QE に近づける方法を模索するなど、今後も速報値改善への努力は続ける",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "1－3．指数の計算方法",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "quote": "Topic 4 Revisions Analysis | Time Series Methods for Official Statistics",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "2－2．指数の算式・計算方法",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "quote": "Time Series Methods for Official Statistics",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "3－4．指数の計算方法",
-    "url": "https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20a.pdf",
+    "quote": "The introduction of new methods and concepts: e.g. improvements in the estimation methods, changes in classifications, introduction of new definitions;",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "International Seminar on Timeliness, Methodology and Comparability",
-    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
+    "quote": "Eurostat (2014), “Memobust Handbook on Methodology of Modern Business Statistics”.",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "【解説】GDP統計の2020年基準への改定に伴う消費活動指数の見直し｜Yoshi_eco",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "organisational and methodological aspects readers can refer to Di Fonzo (2005a, 2005b).",
-    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2009/ottawa/AC188-S62a.PDF",
+    "quote": "【解説】GDP統計の2020年基準への改定に伴う消費活動指数の見直し",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "GDP統計2020年基準改定への準拠",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "日本銀行が公表する消費活動指数は、内閣府の国民経済計算（GDP統計）との整合性を保つため、定期的かつ大幅な見直しを行っている",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "今回の刷新の最大の柱は、2025年12月に内閣府が実施したGDP統計の「2020年（令和2年）基準改定」への対応である",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "GDP統計の基準改定はおおむね5年ごとに実施されており、今回は2020年の産業連関表や国勢統計といった構造統計をベンチマークとして取り込み、1994年1-3月期まで遡って計数が再推計された",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "今回の見直しでは、単なる統計上の基準変更にとどまらず、2020年以降の新型コロナウイルス感染症の流行によって生じた不可逆的な消費行動の変化が反映されている",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "これまでの推計手法では、これらの急激な変化を十分に捉えきれない可能性があったため、新たな基礎統計の採用や算出方法の改善が行われた",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "具体的には、従来の需要側統計に加えて、後述するクレジットカード決済データなどのオルタナティブデータを活用することで、消費の実勢をよりきめ細かく反映する仕組みが導入された",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "これまでは、月次の速報性を重視する観点から、独自の推計値を積み上げてきたが、今回の見直しからはGDP統計の「第二次年次推計」の値が利用可能な期間について、指数がGDP統計と年単位で一致するように水準調整を行う運用が開始された",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この調整により、ヘッドライン指数だけでなく形態別の各指数についても、確定したGDP統計の個人消費推計値との乖離が最小限に抑えられるようになる",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "消費活動指数は「速報性」と「包括性」を両立する指標として期待されているが、確定値であるGDP統計との連動性を強化することで、景気判断の材料としての確実性が一段と高まったと言える",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "これにより、従来の商業動態統計では十分に捕捉できなかった「無店舗小売業（EC専門事業者）」による販売額を、家電、飲食料品、衣料品、医薬品・化粧品などの品目ごとに取り込むことが可能となった",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "感染症の影響を大きく受けた「外食」や「宿泊」については、基礎統計を「サービス産業動向調査」へと切り替えることで、業種内のばらつきをより正確に把握できるようになった",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "例えば外食では、従来の統計が大手チェーン中心であったのに対し、新しい統計は経済センサスを母集団とするため、中小・零細企業の動向や、テイクアウト需要で底堅かったファーストフードと、大きな下押し圧力を受けた居酒屋業態との差をより的確に捉えられる",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "GDP 速報、年次推計との改定幅は改善－法人企業統計の速報化",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "政府が抜本的な統計改革に着手してから約 5 年が経過した",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「公的統計の整備に関する基本的な計画（第Ⅲ期基本計画） 」が策定されたのは2017 年で、計",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "これを機に国内総生産（GDP）統計の改革、特に景気指標として",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "国全体の経済活動を表すＧＤＰ統計は、さまざまな統計をモザイクのように組み合わせた加",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "統計改革の成果として GDP 統計の改定幅が改善したのかどうかを確かめてみよう",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "QE と第一次年次推計の改定幅縮小の主因は、需要側統計のウエート低下である（図表２）",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "間最終消費の需要側統計のウエートは、2016 年 12 月以前は全体の 30％程度だった",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "側統計のウエートも 50％から 30％に低下した",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "民間最終消費支出と民間企業設備投資の QE を推計する際、需要側統計と供給側統計を加重平",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "民間最終消費支出の場合、需要側統計は家計調査、供給",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "民間企業設備投資の場合、需要側統計は法人企業",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "統計、供給側統計は鉱工業指数などである",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "消費に関してはサービス産業動向調査の利用などで、第一次年次推計と同じ統計がQE 推",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "図表 2 低下する需要側統計のウエート",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "https://ec.europa.eu/eurostat/cros/system/files/Quality Aspects-02-T-Revisions of Economic Official Statistics v1.0.pdf",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "https://ec.europa.eu/eurostat/documents/4031688/8971242/KS-02-18-142-EN-N.pdf/e7f85f07-91db-4312-8118-f729c75878c7?t=1528447068000",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF.pdf/42d365e5-8a65-42f4-bc0b-aacb02c93cf7?t=1558683870000",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "GDP統計の基準改定はおおむね5年ごとに実施されており、今回は2020年の産業連関表や国勢統計といった構造統計をベンチマークとして取り込み、1994年1-3月期まで遡って計数が再推計された",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "これまでの推計手法では、これらの急激な変化を十分に捉えきれない可能性があったため、新たな基礎統計の採用や算出方法の改善が行われた",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "また、旅行収支（インバウンド・アウトバウンド消費）の補外推計方法についても、出入国者数と連動しない留学生等の取引分を考慮する形に修正し、予測精度の向上が図られている",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "これまでは、月次の速報性を重視する観点から、独自の推計値を積み上げてきたが、今回の見直しからはGDP統計の「第二次年次推計」の値が利用可能な期間について、指数がGDP統計と年単位で一致するように水準調整を行う運用が開始された",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この調整により、ヘッドライン指数だけでなく形態別の各指数についても、確定したGDP統計の個人消費推計値との乖離が最小限に抑えられるようになる",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "2. 【推計手法の進化】デジタル化とサービス消費の捕捉",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "新たな推計では、オルタナティブデータである「JCB消費NOW」のクレジットカード決済情報を活用している",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "さらに、金融サービスや生命保険の推計方法も、GDP統計の概念に合わせた付加価値ベースの算出方法へと改善され、サービス消費全体の見直しが図られている",
+    "url": "https://note.com/y44901726/n/n5825ef745b88",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "GDP 速報、年次推計との改定幅は改善－法人企業統計の速報化",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "検証には、東京財団政策研究所のリアルタ",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "毎年 12 月には第一次年次推計が発表され、前年度とその四半期ＱＥが改定",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "され、さらにその 1 年後には第二次年次推計が発表され、改定される",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "QE、2 次ＱＥと第一次年次推計、1 次ＱＥと第一次年次推計の改定幅について分析している",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "図表１ QE から年次推計への改定幅は縮小",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "2 次 QE と第一次年次推計、1 次 QE と第一次年次推計との間の改定幅は縮小した",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "6 月期から 2015 年 1－3 月期の MAE は、2 次速報から年次推計では 0.380％だったが、2015 年",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "年次推計の改定は 0.461％ポイントから 0.271％ポイントに縮小した",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "QE と第一次年次推計の改定幅縮小の主因は、需要側統計のウエート低下である（図表２）",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "民間最終消費支出と民間企業設備投資の QE を推計する際、需要側統計と供給側統計を加重平",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "側を統合する際の比率は年次推計への当てはまりに応じて決めており、データが更新されるた",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "２つ目の理由は、需要側・供給側に分けずに推計される共通推計品目が増えていることであ",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "消費に関してはサービス産業動向調査の利用などで、第一次年次推計と同じ統計がQE 推",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「書籍」 、 「文化サービス」など16 品目が共通推計項目に追加され、共通推計項目は全体の60％",
+    "url": "https://www.soumu.go.jp/main_content/000808714.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Given a particular indicator (that is, a time series) and two subsequent estimates of it, which both refer to the same period",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "is a a preliminary (or earlier) estimate and",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "a later (more recent) estimate of the indicator. This definition of revision is used when dealing with indicators measured in growth rates (period-on-period or year-on-year growth rates). Instead, when dealing with revisions to values in level, we define revisions in relative terms:",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "represents the point in time when the vintage that contained that particular estimate of the indicator was released, that is, when the indicator relative to time",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "was estimated. The real-time dataset is constructed as follows.",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ", from the preliminary estimates to the latest (such information is useful to assess the reliability of the earlier estimates). Finally, when triangles are read along the main diagonal (or the first sub-diagonal, or the second sub-diagonal, …), they give the time series of the first (or second, or third, …) releases. To be more specific, assuming that",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "is the preliminary estimate of the indicator relative to time",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "It is easy to understand why it is called triangle, since the grey part of the table represents forecasts and not data that is actually available at the moment of its release. The first column collects the subsequent revisions that have been made to update the estimate of the indicator relative to time",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Correlation between revision and earlier estimate (test if revisions are “noise”).",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "is statistically significant, this implies that there was information available at the time of the first estimate which was not efficiently exploited and therefore the revisions can be interpreted as “noise”.",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Correlation between revision and earlier estimate (test if revisions are “news”).",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "are the standard deviations of the latest and preliminary estimates, respectively, and",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "is the proportion of MSR which is not caused by systematic differences between earlier and later estimates.",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "It indicates the average size of the revisions. However, unlike the mean revision, it does not provide an indication of the directional bias and it is therefore more stable.",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Finally, this correlation measure is used to assess wether there is bias in the revision process (that is, if the revision process is in some way predictable).",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Is the average level of revision close to zero, or is there an indication that a possible bias exists in the earlier estimate?",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
    }
   ]
  },
- "runs": 2,
+ "runs": 3,
  "first_researched_at": "2026-11-09T14:04:02.809872+00:00"
 }

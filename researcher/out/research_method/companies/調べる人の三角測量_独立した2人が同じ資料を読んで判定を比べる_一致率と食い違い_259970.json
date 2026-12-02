@@ -8,53 +8,113 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-11-11T18:42:05.580843+00:00",
+ "researched_at": "2026-12-02T18:00:40.324481+00:00",
  "evidence": {},
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/kasano/n/n5300393c2f30",
+    "url": "https://www.rde.ac/journal/view.php?doi=10.5395/rde.2010.35.2.126",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://note.com/atb001/n/n5c13e4cfc350",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://note.com/momoen_de/n/n538df6651dac",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://note.com/right_slug9974/n/n801d823a9429",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://note.com/santaruru/n/nf46e3d68cfee",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://note.com/chiteki/n/na21c1f529c02",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%A7%92%E6%B8%AC%E9%87%8F",
+    "url": "https://www.courage-sapuri.jp/backnumber/10411/",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://www.aeha.or.jp/assessment/kz/htm/rei/rei03.htm",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://nan.ac/solutions/23743",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuji.ac.jp/press/news/cat919/plt-2--68.html?training=&2011%2C03%2C01=&2010%2C02%2C09=",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://researchmap.jp/nakashimay/presentations/55368062",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.etsankyu.com/ja/wp-content/uploads/2021/01/news-test.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.daiichi-g.co.jp/joho/info/special/series/05/02/index.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://scholarcompass.net/columns/184",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ccckmit.wdfiles.com/local--html/ja%3Aexam/1e395d9d1baa7e9ed0e8b7a9ac0fc958fb6491ed-1143864500327764124/ccckmit.wikidot.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://atcoder.jp/contests/dp/submissions/31278283",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoto-minpo.net/yamasen/archives/images/study_070905.php",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hackers.ac/lecture/iframe?location=1&subject_no=1&source=teacher&search_lec_lvl_cd=%EA%B8%B0%EB%B3%B8%2C%EC%A4%91%EA%B8%89&bigpart_yn=hide",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://warp.da.ndl.go.jp/collections/https://www.nier.go.jp/08tyousa/08mondai.htm",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://onlinejudge.u-aizu.ac.jp/services/ice/?problemId=1607",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://kumamoto-chushaken.com/pdf-test/2g-mondai19.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://kindai.repo.nii.ac.jp/records/2002584",
+    "status": "ok",
+    "method": "browser"
    },
    {
     "url": "https://rossan-reskilling.com/business_strategy/triangulation-bias-research-design/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://scholar.google.com/?hl=ja",
     "status": "ok",
     "method": "http"
    },
@@ -64,19 +124,19 @@
     "method": "http"
    },
    {
-    "url": "https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://mindthegraph.com/blog/ja/%E7%A0%94%E7%A9%B6%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%B8%89%E8%A7%92%E6%B8%AC%E9%87%8F%E3%81%A8%E3%81%AF%E4%BD%95%E3%81%8B%EF%BC%9F/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.google.com/?hl=ja",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://oceanone.hatenablog.com/entry/2020/02/19/234241",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8816392/",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://www.atlasworkspace.ai/blog/researcher-triangulation",
@@ -84,27 +144,22 @@
     "method": "http"
    },
    {
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
+    "url": "https://journals.sagepub.com/doi/10.1177/1609406919899220",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://link.springer.com/article/10.1007/s11135-026-02908-6",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.ajqr.org/download/inter-coder-agreement-in-qualitative-coding-considerations-for-its-use-14887.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://qdacity.com/investigator-triangulation/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://altss.com/glossary/source-triangulation",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.quirkos.com/blog/post/inter-rater-reliaiblity-qualitative-coding-data/",
+    "url": "https://www.publicmediaalliance.org/tools/fact-checking-investigative-journalism/",
     "status": "ok",
     "method": "http"
    }
@@ -114,83 +169,111 @@
   {
    "query": "調べる人の三角測量（独立した2人が同じ資料を読んで判定を比べる・一致率と食い違いの解き方）をファクトチェック・調査報道・アナリストが書いた記事 site:note.com",
    "results": [
-    "https://note.com/kasano/n/n5300393c2f30",
-    "https://note.com/atb001/n/n5c13e4cfc350",
-    "https://note.com/momoen_de/n/n538df6651dac",
-    "https://note.com/right_slug9974/n/n801d823a9429",
-    "https://note.com/santaruru/n/nf46e3d68cfee",
-    "https://note.com/chiteki/n/na21c1f529c02",
-    "https://note.com/ai_audit/n/n9213df7f1618"
+    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
+    "https://www.courage-sapuri.jp/backnumber/10411/",
+    "https://www.aeha.or.jp/assessment/kz/htm/rei/rei03.htm",
+    "https://nan.ac/solutions/23743",
+    "https://www.tsuji.ac.jp/press/news/cat919/plt-2--68.html?training=&2011%2C03%2C01=&2010%2C02%2C09=",
+    "https://researchmap.jp/nakashimay/presentations/55368062",
+    "https://www.etsankyu.com/ja/wp-content/uploads/2021/01/news-test.pdf",
+    "https://udai.c-learning.jp/s/class/index/cn46310620",
+    "http://www.daiichi-g.co.jp/joho/info/special/series/05/02/index.html",
+    "https://note.com/kasano/n/n5300393c2f30"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "調べる人の三角測量（独立した2人が同じ資料を読んで判定を比べる・一致率と食い違いの解き方）をファクトチェック・調査報道・アナリストが書いた記事 note",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
+    "https://www.courage-sapuri.jp/backnumber/10411/",
+    "https://www.aeha.or.jp/assessment/kz/htm/rei/rei03.htm",
+    "https://nan.ac/solutions/23743",
+    "https://www.tsuji.ac.jp/press/news/cat919/plt-2--68.html?training=&2011%2C03%2C01=&2010%2C02%2C09=",
+    "https://researchmap.jp/nakashimay/presentations/55368062",
+    "https://www.etsankyu.com/ja/wp-content/uploads/2021/01/news-test.pdf",
+    "http://www.daiichi-g.co.jp/joho/info/special/series/05/02/index.html",
+    "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
+    "https://scholarcompass.net/columns/184"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
   },
   {
    "query": "調べる人の三角測量（独立した2人が同じ資料を読んで判定を比べる・一致率と食い違いの解き方）をファクトチェック・調査報道・アナリストが書いた記事 やり方",
    "results": [
-    "https://ja.wikipedia.org/wiki/三角測量",
-    "https://rossan-reskilling.com/business_strategy/triangulation-bias-research-design/",
-    "https://scholar.google.com/?hl=ja",
-    "https://playbook.ankr.design/methods/triangulation/",
-    "https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research",
-    "https://mindthegraph.com/blog/ja/研究における三角測量とは何か？/",
-    "https://www.jmediawiki.org/三角測量と呼ばれ、CSCL+研究における評価の/Triangulation_(social_science)"
+    "https://ccckmit.wikidot.com/ja:exam/html/1e395d9d1baa7e9ed0e8b7a9ac0fc958fb6491ed-1143864500327764124",
+    "https://atcoder.jp/contests/dp/submissions/31278283",
+    "https://www.kyoto-minpo.net/yamasen/archives/images/study_070905.php",
+    "https://www.hackers.ac/site/lecture/lecture_201_champ_list.php?loc=1&no=1&level=%B1%E2%BA%BB,%C1%DF%B1%DE",
+    "https://www.nier.go.jp/08tyousa/08mondai.htm",
+    "https://onlinejudge.u-aizu.ac.jp/services/ice/?problemId=1607",
+    "https://www.youtube.com/watch?v=fgB6tuJlGcQ",
+    "https://kumamoto-chushaken.com/pdf-test/2g-mondai19.pdf",
+    "https://kindai.repo.nii.ac.jp/records/2002584"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "調べる人の三角測量（独立した2人が同じ資料を読んで判定を比べる・一致率と食い違いの解き方）をファクトチェック・調査報道・アナリストが書いた記事 事例",
    "results": [
-    "https://ja.wikipedia.org/wiki/三角測量",
-    "https://rossan-reskilling.com/business_strategy/triangulation-bias-research-design/",
-    "https://playbook.ankr.design/methods/triangulation/",
-    "https://scholar.google.com/?hl=ja",
-    "https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research",
-    "https://mindthegraph.com/blog/ja/研究における三角測量とは何か？/",
-    "https://www.google.com/?hl=ja"
+    "https://ccckmit.wikidot.com/ja:exam/html/1e395d9d1baa7e9ed0e8b7a9ac0fc958fb6491ed-1143864500327764124",
+    "https://www.kyoto-minpo.net/yamasen/archives/images/study_070905.php",
+    "https://atcoder.jp/contests/dp/submissions/31278283",
+    "https://www.hackers.ac/site/lecture/lecture_201_champ_list.php?loc=1&no=1&level=%B1%E2%BA%BB,%C1%DF%B1%DE",
+    "https://www.nier.go.jp/08tyousa/08mondai.htm",
+    "https://onlinejudge.u-aizu.ac.jp/services/ice/?problemId=1607",
+    "https://www.youtube.com/watch?v=fgB6tuJlGcQ",
+    "https://kumamoto-chushaken.com/pdf-test/2g-mondai19.pdf",
+    "https://kindai.repo.nii.ac.jp/records/2002584",
+    "https://scholarcompass.net/columns/184"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "investigator triangulation independent coders agreement fact-checking analysts",
    "results": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8816392/",
     "https://www.atlasworkspace.ai/blog/researcher-triangulation",
+    "https://journals.sagepub.com/doi/10.1177/1609406919899220",
+    "https://link.springer.com/article/10.1007/s11135-026-02908-6",
+    "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
+    "https://www.publicmediaalliance.org/tools/fact-checking-investigative-journalism/",
+    "https://www.sciencedirect.com/science/article/pii/S0164121223001024",
     "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "https://www.ajqr.org/download/inter-coder-agreement-in-qualitative-coding-considerations-for-its-use-14887.pdf",
-    "https://qdacity.com/investigator-triangulation/",
-    "https://altss.com/glossary/source-triangulation",
-    "https://www.quirkos.com/blog/post/inter-rater-reliaiblity-qualitative-coding-data/",
-    "https://link.springer.com/article/10.1007/s11135-021-01152-4"
+    "https://casrai.org/guides/triangulation-in-research",
+    "https://www.researchgate.net/publication/382547374_The_Role_of_Triangulation_in_Qualitative_Research_Converging_Perspectives"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 14
   },
   {
    "query": "site:note.com 調べる人の三角測量（独立した2人が同じ資料を読んで判定を比べる・一致率と食い違いの解き方）をファクトチェック・調査報道・アナリストが書いた記事",
    "results": [
     "https://note.com/kasano/n/n5300393c2f30",
     "https://note.com/atb001/n/n5c13e4cfc350",
-    "https://note.com/santaruru/n/nf46e3d68cfee",
-    "https://note.com/unique_hornet966/n/n050aacdf4a96",
     "https://note.com/momoen_de/n/n538df6651dac",
+    "https://note.com/kasouken_/n/n6a5ece62f6ae",
     "https://note.com/ai_audit/n/n9213df7f1618",
-    "https://note.com/shiny_bee4370/n/n37a5554a82f6"
+    "https://note.com/aiworklab_jp/n/nfded0b0b3e1a",
+    "https://note.com/flowup/n/n453a122773e1"
    ],
    "engines": [
     "ddgs:google"
@@ -200,32 +283,32 @@
   {
    "query": "site:x.com 調べる人の三角測量（独立した2人が同じ資料を読んで判定を比べる・一致率と食い違いの解き方）をファクトチェック・調査報道・アナリストが書いた記事",
    "results": [
-    "https://x.com/triangulation60",
-    "https://x.com/hito_lab_pt/status/2118986852636254316",
-    "https://x.com/NitteikokuS2/status/2107049087321391500",
-    "https://x.com/ysokubu_999/status/2109917060746903567",
+    "https://x.com/grok/status/2124512235485561257",
     "https://x.com/shigeroido/status/2093810734497255622",
-    "https://x.com/tawa0327/status/2083659031089201200",
-    "https://x.com/relyonline/status/2074055786641387686"
+    "https://x.com/momotokimito/status/2122263866541543930",
+    "https://x.com/D_Dogshin/status/2066860113659666463",
+    "https://x.com/1055Abcde/status/2124980892506722365",
+    "https://x.com/relyonline/status/2074055786641387686",
+    "https://x.com/nankawakannai/status/2073436669639069852"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
    "query": "site:linkedin.com 調べる人の三角測量（独立した2人が同じ資料を読んで判定を比べる・一致率と食い違いの解き方）をファクトチェック・調査報道・アナリストが書いた記事",
    "results": [
+    "https://jp.linkedin.com/pulse/issue-4the-triangulation-phenomenon-should-i-bother-eft3f?tl=ja",
     "https://jp.linkedin.com/pulse/triangulating-data-dr-selena-fisk-htgpc?tl=ja",
-    "https://be.linkedin.com/in/adel-bouchemaa-3aab764b",
-    "https://jp.linkedin.com/pulse/leadership-triangulation-bill-keever-oly?tl=ja",
     "https://jp.linkedin.com/pulse/data-triangulation-arun-kumar-zzruc?tl=ja",
     "https://jp.linkedin.com/pulse/better-decisions-start-right-people-ray-dalio-triangulating-0mb6f?tl=ja",
-    "https://www.linkedin.com/posts/利明-和泉-331756322_同じ物件情報を扱っていても相談したい相手は分かれる差がつくのは情報の量ではなく-activity-7507831166876483584-YF7I",
-    "https://www.linkedin.com/posts/clo-chief-learning-officers-summit-india_tiss-clo-awards-india-2026-activity-7451883061585301506-6wiD"
+    "https://jp.linkedin.com/pulse/why-sharpest-communication-insights-come-from-data-michael-burke-phd-wrytc?tl=ja",
+    "https://jp.linkedin.com/pulse/psychological-triangulation-circular-continuum-raymond-rivera-mba-jio0c?tl=ja",
+    "https://jp.linkedin.com/pulse/smarter-advantage-triangulating-ai-human-knowledge-alex-adamopoulos-u1w6e?tl=ja"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
@@ -234,74 +317,86 @@
    "results": [
     "https://www.facebook.com/media/set/?set=a.971729412937126",
     "https://www.facebook.com/MiyazuCity/videos/歴史ってこんなにおもしろいkids学芸員として活動した宮津の小学生7人本物の資料を見て触れて調べる中で子どもたちはどんなことを感じたのでしょう神社に納めたもの色/1513708453857007/",
+    "https://www.facebook.com/yoshiyuki.hatakeyama.90/posts/同じことが書いてあるのにaの資料はなんか信用できるbのlpはよく分からないから後でいいやってことはよくある中身をちゃんと比べる前にもう気持ちが決まっちゃってる感/40241077385539146/",
     "https://www.facebook.com/hakodateburatanbou/posts/第２１７回八幡町大川町田家町巡りその４道南の地図は田家町の大称寺が基点-明治８年開拓使が三角測量で正確な北海道地図を作るため一本木村北斗市一本木と亀田村現函館市/931406549013492/",
     "https://www.facebook.com/media/set/?set=a.794514740658595",
     "https://www.facebook.com/yoshitaka.yamauchi.5/posts/同じ資料でも受付総務経営者では受け取り方は変わるだろうか日々営業コラム260706これまで営業活動では資料をお渡しすることを一つの区切りとして考えていました-し/26547246928284346/",
-    "https://www.facebook.com/higashihiroshima.lib/photos/全国コンクール結果発表東広島市立図書館第29回図書館を使った調べる学習コンクール全国コンクールの結果が出ました今年度は東広島市のコンクールの受賞作より2作品が全/1197337162606028/",
-    "https://www.facebook.com/seigetsu.yamada/videos/1２３2回測量５遺跡測量の例１岡山県コウモリ塚古墳内部を測量した図２画像を基に各方法から見た二次元の図を作り出したモノ３レーザー測量は手作業に比べて極めて再現性/1415580974021654/"
+    "https://www.facebook.com/OsakaCityDansyuAssociation/posts/一身独立して一国独立す福澤諭吉が学問のすゝめで説いた一人ひとりの人間が自立した精神と知性を持つことこそが国家の真の独立をもたらすという根幹の理念です他者や政府へ/1297595439056610/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
   {
    "query": "調べる人の三角測量（独立した2人が同じ資料を読んで判定を比べる・一致率と食い違いの解き方）をファクトチェック・調査報道・アナリストが書いた記事 note 社長",
    "results": [
-    "https://ja.wikipedia.org/wiki/三角測量",
-    "https://rossan-reskilling.com/business_strategy/triangulation-bias-research-design/",
-    "https://playbook.ankr.design/methods/triangulation/",
-    "https://scholar.google.com/?hl=ja",
-    "https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research",
-    "https://note.com/chiteki/n/na21c1f529c02",
-    "https://mindthegraph.com/blog/ja/研究における三角測量とは何か？/"
+    "https://ccckmit.wikidot.com/ja:exam/html/1e395d9d1baa7e9ed0e8b7a9ac0fc958fb6491ed-1143864500327764124",
+    "https://atcoder.jp/contests/dp/submissions/31278283",
+    "https://www.kyoto-minpo.net/yamasen/archives/images/study_070905.php",
+    "https://www.hackers.ac/site/lecture/lecture_201_champ_list.php?loc=1&no=1&level=%B1%E2%BA%BB,%C1%DF%B1%DE",
+    "https://www.nier.go.jp/08tyousa/08mondai.htm",
+    "https://onlinejudge.u-aizu.ac.jp/services/ice/?problemId=1607",
+    "https://www.youtube.com/watch?v=fgB6tuJlGcQ",
+    "https://kumamoto-chushaken.com/pdf-test/2g-mondai19.pdf",
+    "https://kindai.repo.nii.ac.jp/records/2002584",
+    "https://scholarcompass.net/columns/184"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "調べる人の三角測量（独立した2人が同じ資料を読んで判定を比べる・一致率と食い違いの解き方）をファクトチェック・調査報道・アナリストが書いた記事 X 投稿",
    "results": [
-    "https://ja.wikipedia.org/wiki/三角測量",
-    "https://rossan-reskilling.com/business_strategy/triangulation-bias-research-design/",
-    "https://scholar.google.com/?hl=ja",
-    "https://playbook.ankr.design/methods/triangulation/",
-    "https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research",
-    "https://mindthegraph.com/blog/ja/研究における三角測量とは何か？/",
-    "https://www.jmediawiki.org/三角測量と呼ばれ、CSCL+研究における評価の/Triangulation_(social_science)"
+    "https://ccckmit.wikidot.com/ja:exam/html/1e395d9d1baa7e9ed0e8b7a9ac0fc958fb6491ed-1143864500327764124",
+    "https://atcoder.jp/contests/dp/submissions/31278283",
+    "https://www.kyoto-minpo.net/yamasen/archives/images/study_070905.php",
+    "https://www.hackers.ac/site/lecture/lecture_201_champ_list.php?loc=1&no=1&level=%B1%E2%BA%BB,%C1%DF%B1%DE",
+    "https://www.nier.go.jp/08tyousa/08mondai.htm",
+    "https://onlinejudge.u-aizu.ac.jp/services/ice/?problemId=1607",
+    "https://www.youtube.com/watch?v=fgB6tuJlGcQ",
+    "https://kumamoto-chushaken.com/pdf-test/2g-mondai19.pdf",
+    "https://kindai.repo.nii.ac.jp/records/2002584",
+    "https://scholarcompass.net/columns/184"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "investigator triangulation independent coders agreement fact-checking analysts site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/top-content/technology/data-analysis-and-decision-making/triangulating-data-for-fair-assessment/",
-    "https://www.linkedin.com/advice/0/how-do-you-use-triangulation-enhance",
-    "https://ph.linkedin.com/jobs/view/fact-checking-analyst-at-alignerr-4411298651",
-    "https://id.linkedin.com/jobs/view/fact-checking-analyst-at-alignerr-4386039059",
-    "https://ph.linkedin.com/jobs/view/fact-checking-analyst-at-alignerr-4404942149",
-    "https://id.linkedin.com/jobs/view/fact-checking-analyst-at-alignerr-4393291144",
-    "https://www.linkedin.com/advice/0/what-role-triangulation-research-design-skills-research-0pdkc"
+    "https://www.linkedin.com/pulse/who-pushed-keys-fact-attribution-framework-digital-james-henning-kshme",
+    "https://www.linkedin.com/posts/peter-munene-9ab033b8_%F0%9D%97%A5%F0%9D%97%B2%F0%9D%98%80%F0%9D%97%B2%F0%9D%97%AE%F0%9D%97%BF%F0%9D%97%B0%F0%9D%97%B5-%F0%9D%97%A0%F0%9D%97%B2%F0%9D%98%81%F0%9D%97%B5%F0%9D%97%BC%F0%9D%97%B1%F0%9D%97%BC%F0%9D%97%B9%F0%9D%97%BC%F0%9D%97%B4%F0%9D%98%86-%F0%9D%97%A7%F0%9D%97%BF%F0%9D%97%B2%F0%9D%97%B2-activity-7460299976611573760-DKtB",
+    "https://www.linkedin.com/top-content/artificial-intelligence/balancing-ai-and-human-expertise/ai-generated-content-vs-credible-analysis/",
+    "https://www.linkedin.com/posts/amobi-onovo-ph-d-global-health-pgdip-data-science-mph-epidemiology-135a1025_evidencelab-dataquality-deduplication-activity-7518326608022196224-UNBT",
+    "https://pk.linkedin.com/in/arhum-kammran",
+    "https://www.linkedin.com/in/ericadziedzic",
+    "https://www.linkedin.com/pulse/dissecting-case-study-research-stake-merriam-icmc-bimtech",
+    "https://www.linkedin.com/posts/peter-munene-9ab033b8_%F0%9D%97%A7%F0%9D%97%B5%F0%9D%97%B2-%F0%9D%97%A5%F0%9D%97%B2%F0%9D%98%80%F0%9D%97%B2%F0%9D%97%AE%F0%9D%97%BF%F0%9D%97%B0%F0%9D%97%B5-%F0%9D%97%A2%F0%9D%97%BB%F0%9D%97%B6%F0%9D%97%BC%F0%9D%97%BB-%F0%9D%97%A0%F0%9D%97%BC%F0%9D%97%B1-activity-7404785790926688258-BeQq",
+    "https://ca.linkedin.com/in/ashkanebadi",
+    "https://www.linkedin.com/in/williamcgillette"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   }
  ],
  "missing": {
-  "手順・やり方": "記載なし（読んだ19頁・検索12回）",
-  "突き合わせ・推定": "記載なし（読んだ19頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ19頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ19頁・検索12回）",
-  "実例": "記載なし（読んだ19頁・検索12回）"
+  "手順・やり方": "記載なし（読んだ30頁・検索12回）",
+  "突き合わせ・推定": "記載なし（読んだ30頁・検索12回）",
+  "一次情報の探し方": "記載なし（読んだ30頁・検索12回）",
+  "失敗・落とし穴": "記載なし（読んだ30頁・検索12回）",
+  "実例": "記載なし（読んだ30頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 6,
+ "runs": 7,
  "first_researched_at": "2026-11-08T03:58:57.305473+00:00"
 }

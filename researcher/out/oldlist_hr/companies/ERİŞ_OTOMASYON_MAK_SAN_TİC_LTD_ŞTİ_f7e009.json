@@ -1,0 +1,381 @@
+{
+ "name": "ERİŞ OTOMASYON MAK.SAN.TİC.LTD.ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T17:59:31.571211+00:00",
+ "official_url": "https://www.erismakina.com.tr/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Metaller için presler,mekanik,transfer",
+    "url": "https://maktekkonya.com/brand/eris-otomasyon-maksanticltdsti",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.erismakina.com.tr/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://erisrs.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/eris-makina",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.instagram.com/eris_makina/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mib.org.tr/firm/eris/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://maktekkonya.com/brand/eris-otomasyon-maksanticltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://erisrs.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.te.com/ja/customer-support/authorized-distributors.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://erisrs.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eris.asia/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eris.hr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tachibana.asia/?page_id=33255",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mceneryautomation.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://appliedmfg.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://industrialrobotics.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.remofirst.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.globalitvision.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/eris/__deUAem3q4kzDJY_mYUCspp7fV7TapTcIpWSywyKmdXc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://investor.diodes.com/news-releases/news-release-details/diodes-incorporated-announces-investment-eris-technology",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eris.com.tw/financialReport_EN.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://erisinnovation.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ERİŞ OTOMASYON MAK.SAN.TİC.LTD.ŞTİ. 日本 導入",
+   "results": [
+    "https://www.erismakina.com.tr/",
+    "https://erisrs.com/",
+    "https://tr.linkedin.com/company/eris-makina",
+    "https://www.instagram.com/eris_makina/",
+    "https://mib.org.tr/firm/eris/",
+    "http://erismakina.makinaalsat.com/",
+    "https://www.innomotics.com/hub/tr/partnerfinder/detail/91045",
+    "https://makinecim.com/tr/magaza/erismakina",
+    "https://www.erismakina.com.tr/index.php/iletisim-bilgileri/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ERİŞ OTOMASYON MAK.SAN.TİC.LTD.ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://mib.org.tr/firm/eris/",
+    "https://maktekkonya.com/brand/eris-otomasyon-maksanticltdsti",
+    "https://erisrs.com/",
+    "https://www.te.com/ja/customer-support/authorized-distributors.html",
+    "https://eris.hr/",
+    "https://www.system-square.com/company/overseas-agency/",
+    "https://www.aokitech.co.jp/company_network_sales_agencies",
+    "https://www.eris-eu.com/",
+    "https://www.instagram.com/erisrs/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ERİŞ OTOMASYON MAK.SAN.TİC.LTD.ŞTİ. Japan",
+   "results": [
+    "https://erisrs.com/",
+    "https://www.eris.asia/en",
+    "https://eris.hr/",
+    "https://www.tachibana.asia/?page_id=33255",
+    "https://erisinnovation.com/",
+    "https://www.eris-eu.com/eris-commercial",
+    "https://www.turkish-manufacturers.com/companies/eris-makina-san-tic_51336.html",
+    "https://www.erismakina.com.tr/",
+    "https://tr.linkedin.com/company/eris-makina",
+    "https://www.maktekfuari.com/en/brand/eris-otomasyon-maksanticltdsti"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ERİŞ OTOMASYON MAK.SAN.TİC.LTD.ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://www.mceneryautomation.com/case-studies",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://appliedmfg.com/case-studies/",
+    "https://industrialrobotics.com/case-studies/",
+    "https://etechgroup.com/case-studies/",
+    "https://www.elisaindustriq.com/resources/customer-stories",
+    "https://www.estesgrp.com/resources/successful-case-studies/",
+    "https://convergixautomation.com/case-studies",
+    "https://mobile-industrial-robots.com/cases",
+    "https://www.machineer.com.tr/tr/firmalar/eris-otomasyon-mak"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ERİŞ OTOMASYON MAK.SAN.TİC.LTD.ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://www.erismakina.com.tr/",
+    "https://www.remofirst.com/reseller",
+    "https://www.globalitvision.com/partner-program/",
+    "https://www.e2msolutions.com/ai-service-reseller-partner/",
+    "https://www.adaptarobotics.com/eris/",
+    "https://product.costar.com/suiteapps/professionals/companies/detail/pw2127t/summary",
+    "https://erisrs.com/",
+    "https://licensesaas.com/white-label-saas-for-resellers",
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ERİŞ OTOMASYON MAK.SAN.TİC.LTD.ŞTİ. founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/eris/__deUAem3q4kzDJY_mYUCspp7fV7TapTcIpWSywyKmdXc",
+    "https://investor.diodes.com/news-releases/news-release-details/diodes-incorporated-announces-investment-eris-technology",
+    "https://www.eris.com.tw/financialReport_EN.php",
+    "https://erisinnovation.com/",
+    "https://www.capterra.com/p/10025163/ERIS/",
+    "https://erisrs.com/about/",
+    "https://find-and-update.company-information.service.gov.uk/company/16897305",
+    "https://pitchbook.com/profiles/company/160090-03",
+    "https://www.annualreports.com/Company/aeeris"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com ERİŞ OTOMASYON MAK.SAN.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://note.com/tag/男女7人夏物語",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/login",
+    "https://note.com/naru797574",
+    "https://note.com/tag/わたしの知らない子どもたち",
+    "https://note.com/racing_book/n/n24d2e9b5d0b8"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ERİŞ OTOMASYON MAK.SAN.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://x.com/ozka_makina",
+    "https://x.com/ulasotomasyon/",
+    "https://jf.x.com/images/media-preview/2101394316526510263",
+    "https://x.com/erislergida",
+    "https://x.com/ErisKablo",
+    "https://x.com/eralmakine",
+    "https://x.com/SbcOtomasyon"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ERİŞ OTOMASYON MAK.SAN.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://tr.linkedin.com/company/eris-makina",
+    "https://tr.linkedin.com/in/eri%C5%9F-karaca-905a363b8",
+    "https://tr.linkedin.com/in/emine-sancak-a5a779151",
+    "https://tr.linkedin.com/in/kivanc-eris-1a420640",
+    "https://tr.linkedin.com/in/murat-eri%C5%9F-98b9a6247",
+    "https://tr.linkedin.com/in/mert-efe-eri%C5%9F-813753180",
+    "https://jp.linkedin.com/company/gama-gamaaku-com",
+    "https://tr.linkedin.com/company/alta-enerji-muhendislik-tic-ltd-sti",
+    "https://tr.linkedin.com/company/simbiosis-mekatronik-bili%C5%9Fim-san-ve-tic-ltd-%C5%9Fti",
+    "https://tr.linkedin.com/in/ers-otomasyon-99b5791a5"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com ERİŞ OTOMASYON MAK.SAN.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://www.facebook.com/erismakina1/?locale=tr_TR",
+    "https://www.facebook.com/dernek.essiad/photos/y%C3%B6netim-kurulu-ba%C5%9Fkan%C4%B1m%C4%B1z-hakan-semerci-y%C3%B6netim-kurulu-ba%C5%9Fkan-yard%C4%B1mc%C4%B1m%C4%B1z-g%C3%BCray-/1327034564104903/",
+    "https://www.facebook.com/groups/silivriis/",
+    "https://www.facebook.com/groups/1242007382548749/",
+    "https://www.facebook.com/groups/385628266345652/",
+    "https://www.facebook.com/Eriş-Otomasyon-Makina-San-ve-Tic-Ltdİti-176599249961723/",
+    "https://www.facebook.com/uzarotomasyon/",
+    "https://www.facebook.com/aydinelektrikotomasyon/",
+    "https://www.facebook.com/grupline.ersel/",
+    "https://www.facebook.com/destekotomasyon/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "ERİŞ OTOMASYON MAK.SAN.TİC.LTD.ŞTİ. note 社長",
+   "results": [
+    "https://erisrs.com/",
+    "https://tr.linkedin.com/in/hakan-eri%C5%9F-70050211a",
+    "https://www.erismakina.com.tr/index.php/iletisim-bilgileri/",
+    "https://www.instagram.com/erisrs/",
+    "https://meosteknik.com/?p=1780",
+    "https://publish-p53802-e553105.adobeaemcloud.com/ceo-corner.html",
+    "https://erislergida.com.tr/tr/page/hakkimizda",
+    "https://tr.linkedin.com/in/eri%C5%9F-karaca-905a363b8",
+    "https://soundcloud.com/stendustriradyo/3-eri-makina-genel-m-d-r-hakan",
+    "https://www.machineer.com.tr/tr/firmalar/eris-otomasyon-mak"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ERİŞ OTOMASYON MAK.SAN.TİC.LTD.ŞTİ. X 投稿",
+   "results": [
+    "https://erisrs.com/",
+    "https://x.com/ifrc/media",
+    "https://www.erismakina.com.tr/index.php/iletisim-bilgileri/",
+    "https://tr.linkedin.com/in/hakan-eri%C5%9F-70050211a",
+    "https://yandex.com.tr/maps/org/eris_makina/66245089969/",
+    "https://www.instagram.com/eris_makina/",
+    "https://www.facebook.com/erismakina1/",
+    "http://erismakina.makinaalsat.com/",
+    "https://www.imesdilovasi.org/firmalar/eris-pervane-dokum-sanayi-ve-ticaret-ltd-sti/",
+    "https://maktekkonya.com/brand/eris-otomasyon-maksanticltdsti"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）"
+ }
+}
