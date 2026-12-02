@@ -1,0 +1,868 @@
+{
+ "name": "Xiamen Antinsky Industry Co., Ltd.",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜FORMNEXT案件",
+ "researched_at": "2026-12-02T10:20:01.265599+00:00",
+ "official_url": "https://antinsky3d.com/",
+ "identified_by": "given",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "Email",
+    "value": "info@pt3ds.com",
+    "url": "https://antinsky3d.com/BeReseller/",
+    "pass": 1
+   },
+   {
+    "label": "Email",
+    "value": "store@zenix.lk (LK Sales)",
+    "url": "https://antinsky3d.com/BeReseller/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Address",
+    "value": "Sun Stella Co., Ltd. 6th Floor, Higashi Ikebukuro 5-Chome Building, 5-7-3 Higashi Ikebukuro, Toshima-ku, Tokyo",
+    "url": "https://antinsky3d.com/BeReseller/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "ANTINSKY | Premium 3D Printer Filament & Resin Manufacturer",
+    "url": "https://antinsky3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printer",
+    "url": "https://antinsky3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ERGATE01-PRO",
+    "url": "https://antinsky3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ceramic 3D Printer",
+    "url": "https://antinsky3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Full Color Multi Material 3D Printer",
+    "url": "https://antinsky3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AliExpress（B2C）",
+    "url": "https://antinsky3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A Complete 3D Printing Solution",
+    "url": "https://antinsky3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From Home Lighting to Footwear and Jewelry: How 3D Printing Is Redefining Product Design",
+    "url": "https://antinsky3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "3D printing is nolonger limited to prototyping, model making, or DIY projects. Today, anincreasing number of designers and brands are incorporating 3D printing intoreal consumer products, bringing ...",
+    "url": "https://antinsky3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ANTINSKY TPE-65A Printing Guide: Two Filament Feeding Solutions for Smoother Flexible Filament Printing",
+    "url": "https://antinsky3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Two Assisted-Feeding Solutions for Smoother Flexible Filament PrintingWhen printing with flexible filaments such as 2.85mm TPE, the high flexibility of the material makes it prone to dry friction a...",
+    "url": "https://antinsky3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "3D knowledge, and improve printing skills",
+    "url": "https://antinsky3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Get the latest 3D printing news, products and exclusive deals",
+    "url": "https://antinsky3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Download test files, print parameters, safety data sheets, and other resources",
+    "url": "https://antinsky3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Let the professional and considerate customer service personnel solve your problems for you.",
+    "url": "https://antinsky3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printing Beginner's Guide",
+    "url": "https://antinsky3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore the world of 3D printing, learn and start your creative journey",
+    "url": "https://antinsky3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Product Performance Parameters",
+    "url": "https://antinsky3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "About ANTINSKY | Premium 3D Printer Filament & Resin Manufacturer Since 2018 - The most popular dental 3d printing resin",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printer",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "ERGATE01-PRO",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "Ceramic 3D Printer",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "Full Color Multi Material 3D Printer",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "AliExpress（B2C）",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "Founded in 2018, Xiamen Antinsky Industry Co., Ltd. focuses on 3D‑printing technology R&D and applications.",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "Through our focus on precision, product diversity and specialized applications, we have become one of China’s leading resin exporters in the 3D‑printing supply chain.",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "Over the past two years, demand for FDM filaments has surged, driven by a growing hobbyist community, the rise of small‑batch manufacturing, and desktop FDM printers moving into industrial use. Meanwhile, demand for engineering‑grade materials such as carbon‑fiber‑filled nylon and PPS is on the rise.",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "To meet this shift, we are building a new filament manufacturing plant in Hunan Province equipped with 80 dedicated extrusion lines. This is no pilot project; it is our commitment to full‑scale industrial production, covering the complete temperature spectrum of materials.",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "Going forward, Xiamen JZCX Co., Ltd. will keep deepening its footprint in the 3D‑printing industry. We will keep launching innovative products and technical services, delivering more efficient, smarter 3D‑printing solutions for global customers.",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "We believe continuous innovation and progress are key to meeting customers’ growing demands and building a brighter future together.",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "Rapid growth brings 3D‑printing into every detail of daily life.",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "R&D‑driven enterprise",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "fficial launch of 80 FDM production lines",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "World’s first cold‑printing platform launched",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "We have established business partnerships with over 100 global brands in 3D printing, dental and industrial‑equipment sectors.",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "Innovative, quality‑focused advanced‑manufacturing enterprises are welcome to join our e‑commerce platform.",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "Our products are sold across Western Europe, North America, the Middle East, East Asia, South Asia, Southeast Asia, South America and Oceania",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "Pre‑production samples are mandatory before mass production.",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "Final inspection is carried out prior to shipment.",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "3D printers, 3D‑printing filaments, 3D scanners, 3D‑printing spare & replacement parts, 3D‑printing machine accessories, 3D resins.",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "Beyond premium 3D‑printing materials, we offer comprehensive trading services for 3D‑printer spare parts. We maintain abundant stock for everything from core printer components to auxiliary accessories, backed by professional after‑sales support",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "Download test files, print parameters, safety data sheets, and other resources",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "Let the professional and considerate customer service personnel solve your problems for you.",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "Become a 3D Printer Filament & Resin Reseller | ANTINSKY Wholesale - The most popular dental 3d printing resin",
+    "url": "https://antinsky3d.com/BeReseller/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printer",
+    "url": "https://antinsky3d.com/BeReseller/",
+    "pass": 1
+   },
+   {
+    "quote": "ERGATE01-PRO",
+    "url": "https://antinsky3d.com/BeReseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Ceramic 3D Printer",
+    "url": "https://antinsky3d.com/BeReseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Full Color Multi Material 3D Printer",
+    "url": "https://antinsky3d.com/BeReseller/",
+    "pass": 1
+   },
+   {
+    "quote": "AliExpress（B2C）",
+    "url": "https://antinsky3d.com/BeReseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Protech3D Store",
+    "url": "https://antinsky3d.com/BeReseller/",
+    "pass": 1
+   },
+   {
+    "quote": "INNO Station is a leading professional enterprise in the 3D printing industry headquartered in Hong Kong.",
+    "url": "https://antinsky3d.com/BeReseller/",
+    "pass": 1
+   },
+   {
+    "quote": "The company distributes 3D printers, photopolymer resins and a full range of supporting equipment, and is an authorized distributor of multiple top-tier global brands.",
+    "url": "https://antinsky3d.com/BeReseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Partner Brands of 3D Printers:",
+    "url": "https://antinsky3d.com/BeReseller/",
+    "pass": 1
+   },
+   {
+    "quote": "DENT-MARKET has its own unique product range and competitive prices, which will help you choose suitable Postal code: dent.market.shop@gmail.comPhone: 7 915 280-78-77",
+    "url": "https://antinsky3d.com/BeReseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Postal Code:resinprinter@sunstella.co.jp",
+    "url": "https://antinsky3d.com/BeReseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Purchase ANTINSKY products",
+    "url": "https://antinsky3d.com/BeReseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Product Performance Parameters",
+    "url": "https://antinsky3d.com/BeReseller/",
+    "pass": 1
+   },
+   {
+    "quote": "蚁在云端3D打印网 - The most popular dental 3d printing resin",
+    "url": "https://antinsky3d.com/AboutUs/News.html",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printer",
+    "url": "https://antinsky3d.com/AboutUs/News.html",
+    "pass": 1
+   },
+   {
+    "quote": "ERGATE01-PRO",
+    "url": "https://antinsky3d.com/AboutUs/News.html",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "ANTINSKY | Premium 3D Printer Filament & Resin Manufacturer",
+    "url": "https://antinsky3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "About ANTINSKY | Premium 3D Printer Filament & Resin Manufacturer Since 2018 - The most popular dental 3d printing resin",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "Resin is our core business. We supply standard, dental, casting and engineering‑grade photopolymer resins to manufacturers and dental labs in over 60 countries.",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "Over the past two years, demand for FDM filaments has surged, driven by a growing hobbyist community, the rise of small‑batch manufacturing, and desktop FDM printers moving into industrial use. Meanwhile, demand for engineering‑grade materials such as carbon‑fiber‑filled nylon and PPS is on the rise.",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "To meet this shift, we are building a new filament manufacturing plant in Hunan Province equipped with 80 dedicated extrusion lines. This is no pilot project; it is our commitment to full‑scale industrial production, covering the complete temperature spectrum of materials.",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "fficial launch of 80 FDM production lines",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "We have established business partnerships with over 100 global brands in 3D printing, dental and industrial‑equipment sectors.",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "Innovative, quality‑focused advanced‑manufacturing enterprises are welcome to join our e‑commerce platform.",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "Competitive OEM factory",
+    "url": "http://www.antinsky.cn/ja_JP/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Xiamen Antinsky Industry Co, Ltd. | Verified Manufacturer on Alibaba.com",
+    "url": "https://suppliers.alibaba.com/xiamen-antinsky-industry-co-ltd_2204128401758",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing capabilities, equipment, and production workflow.",
+    "url": "https://suppliers.alibaba.com/xiamen-antinsky-industry-co-ltd_2204128401758",
+    "pass": 3
+   },
+   {
+    "quote": "Facility photos showcasing our manufacturing capabilities and quality standards.",
+    "url": "https://suppliers.alibaba.com/xiamen-antinsky-industry-co-ltd_2204128401758",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Final inspection is carried out prior to shipment.",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 1
+   },
+   {
+    "quote": "ANTINSKY's New Products Debut on All3DP: TPE-65A, PBST-Flex, and Filament Tangle Cutter Set to Arriv",
+    "url": "https://antinsky3d.com/AboutUs/News.html",
+    "pass": 1
+   },
+   {
+    "quote": "After-Sales Support — Contact Antinsky for Service & Warranty | Antinsky 3D - The most popular dental 3d printing resin",
+    "url": "https://antinsky3d.com/AfterSales/",
+    "pass": 1
+   },
+   {
+    "quote": "Established in 2018-07-10 · 8 years export experience · 15 employees · 500m² facility",
+    "url": "https://suppliers.alibaba.com/xiamen-antinsky-industry-co-ltd_2204128401758",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Become a 3D Printer Filament & Resin Reseller | ANTINSKY Wholesale - The most popular dental 3d printing resin",
+    "url": "https://antinsky3d.com/BeReseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Competitive OEM factory",
+    "url": "http://www.antinsky.cn/ja_JP/index.html",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Address: Sun Stella Co., Ltd. 6th Floor, Higashi Ikebukuro 5-Chome Building, 5-7-3 Higashi Ikebukuro, Toshima-ku, Tokyo",
+    "url": "https://antinsky3d.com/BeReseller/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Email: info@pt3ds.com",
+    "url": "https://antinsky3d.com/BeReseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Info@Arab3D.com",
+    "url": "https://antinsky3d.com/BeReseller/",
+    "pass": 1
+   },
+   {
+    "quote": "info@azarin3D.com",
+    "url": "https://antinsky3d.com/BeReseller/",
+    "pass": 1
+   },
+   {
+    "quote": "info@innostation3d.com",
+    "url": "https://antinsky3d.com/BeReseller/",
+    "pass": 1
+   },
+   {
+    "quote": "Email: store@zenix.lk (LK Sales)",
+    "url": "https://antinsky3d.com/BeReseller/",
+    "pass": 1
+   },
+   {
+    "quote": "It is recommended to contact us through the corresponding channel above to get help faster.",
+    "url": "https://antinsky3d.com/BeReseller/",
+    "pass": 1
+   },
+   {
+    "quote": "It is recommended to contact us through the corresponding channel above to get help faster.",
+    "url": "https://antinsky3d.com/AfterSales/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 - Xiamen Antinsky Industry Co, Ltd. — Xiamen Antinsky Industry Co, Ltd. プロダクト:3Dプリンター、3D材料、3Dスキャナー、3Dプリント製品",
+    "url": "http://www.antinsky.cn/ja_JP/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Company Overview - Xiamen Antinsky Industry Co, Ltd. — Xiamen Antinsky Industry Co, Ltd. Products:3D Printer, 3D Materials, 3D Scaner, 3D Printing Products",
+    "url": "http://www.antinsky.cn/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Company Overview - Xiamen Antinsky Industry Co, Ltd. — Xiamen Antinsky Industry Co, Ltd. Products:3D Printer, 3D Materials, 3D Scaner, 3D Printing Products",
+    "url": "https://antinsky.en.alibaba.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Antinsky - Xiamen Antinsky Industry Co, Ltd. — Explore our Antinsky collection, featuring main products like 3D Printer, 3D Materials, and 128+ more items from Xiamen Antinsky Industry Co, Ltd. on Alibaba.com.",
+    "url": "https://antinsky.en.alibaba.com/productgrouplist-819026759/Antinsky.html",
+    "pass": 3
+   },
+   {
+    "quote": "Xiamen Antinsky Industry Co., Ltd. | Exhibitor Formnext 2026 — Xiamen Antinsky Industry Co., Ltd. has been focusing on the research and application of 3D printing technology since its establishment in 2018. As a leader in the industry, we not only have the most complete range of photosensitive resin categories, but also have achieved significant results in product accuracy, diversity, and professi",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/xiamen-antinsky-industry-co-ltd.html",
+    "pass": 3
+   },
+   {
+    "quote": "Xiamen Antinsky Industry Co, Ltd. | Verified Manufacturer on ... — Xiamen Antinsky Industry Co, Ltd. is a verified manufacturer established in 2018 with 8 years of export experience",
+    "url": "https://suppliers.alibaba.com/xiamen-antinsky-industry-co-ltd_2204128401758",
+    "pass": 3
+   },
+   {
+    "quote": "Discover Xiamen Antinsky Industry: Your Gateway to Cutting ... — Oct 8, 2026 · Discover Xiamen Antinsky Industry: Your Gateway to Cutting-Edge Manufacturing Excellence Xiamen Antinsky Industry is a dynamic manufacturing enterprise based in Xiamen, China, specializing in precision-engineered components and industrial solutions for global markets. With a strong focus on innovation, quality control, ",
+    "url": "https://www.after-8.net/discover-xiamen-antinsky-industry-your-gateway-to-cutting-edge-manufacturing-excellence/",
+    "pass": 3
+   },
+   {
+    "quote": "About ANTINSKY | Premium 3D Printer Filament & Resin ... — Founded in 2018, Xiamen Antinsky Industry Co., Ltd. focuses on 3D‑printing technology R&D and applications. Resin is our core business. We supply standard, dental, casting and engineering‑grade photopolymer resins to manufacturers and dental labs in over 60 countries. Through our focus on precision, product diversity and specialized applic",
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ANTINSKY 3D Printing for FDM Users - Facebook Jun 5, 2026 · Company Profile Established in 2018, Xiamen Antinsky Industry Co., Ltd. is a high-tech enterprise focusing on 3D printing materials. The company is committed to providing high-quality products and services to customers through technological innovation and strict quality control.",
+    "url": "https://www.facebook.com/groups/1000316982077504/people/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://antinsky3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://antinsky3d.com/About/Antinsky.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://antinsky3d.com/BeReseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://antinsky3d.com/AboutUs/News.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://antinsky3d.com/h-nd-693.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://antinsky3d.com/AfterSales/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://antinsky.com/ja-jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.antinsky.cn/ja_JP/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://antinsky.com/ja-jp/pages/%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-%E3%82%8F%E3%81%9F%E3%81%97%E3%81%9F%E3%81%A1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://antinsky.en.alibaba.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://antinsky.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/profile.php/?id=100066768133135",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "http://www.antinsky.cn/ja_JP/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://antinsky.en.alibaba.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://antinsky.com/pages/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/CATL",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Customer_experience",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/xiamen-antinsky-industry-co-ltd.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suppliers.alibaba.com/xiamen-antinsky-industry-co-ltd_2204128401758",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.g2.com/what-is-a-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sap.com/partners/partner-program.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/anta",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/xiamen-yanjan-new-materials/knr3w8w3kah1ijmk6",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://antinsky.com/pages/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/groups/1000316982077504/people/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Xiamen Antinsky Industry 日本 導入",
+   "results": [
+    "https://antinsky.com/ja-jp",
+    "http://www.antinsky.cn/ja_JP/index.html",
+    "https://antinsky.com/ja-jp/pages/について-わたしたち",
+    "https://antinsky3d.com/",
+    "http://www.antinsky.cn/index.html",
+    "https://www.nikkan.co.jp/releases/view/201030",
+    "https://japanese.alibaba.com/product-detail/Antinsky-HeatMixer-HM100-Heated-Resin-Mixer-1601014271864.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xiamen Antinsky Industry 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://antinsky.en.alibaba.com/",
+    "https://antinsky.com/",
+    "https://www.facebook.com/profile.php/?id=100066768133135",
+    "https://antinsky3d.com/",
+    "https://antinsky.en.alibaba.com/productgrouplist-819026759/Antinsky.html",
+    "http://www.antinsky.cn/zh_CN/index.html",
+    "https://www.qcc.com/firm/bb2e106fac24f076a49efe7a9d73aee4.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xiamen Antinsky Industry Japan",
+   "results": [
+    "https://antinsky3d.com/",
+    "http://www.antinsky.cn/ja_JP/index.html",
+    "https://antinsky.en.alibaba.com/",
+    "https://antinsky.com/pages/about-us",
+    "https://antinsky.com/",
+    "https://antinsky3d.com/About/Antinsky.html",
+    "https://antinsky.en.alibaba.com/custom_page_1.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xiamen Antinsky Industry manufacturing customer case study",
+   "results": [
+    "https://en.wikipedia.org/wiki/CATL",
+    "https://en.wikipedia.org/wiki/Customer_experience",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/xiamen-antinsky-industry-co-ltd.html",
+    "https://suppliers.alibaba.com/xiamen-antinsky-industry-co-ltd_2204128401758",
+    "https://www.after-8.net/discover-xiamen-antinsky-industry-your-gateway-to-cutting-edge-manufacturing-excellence/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://antinsky3d.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xiamen Antinsky Industry white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://www.sap.com/partners/partner-program.html",
+    "https://www.databricks.com/partners/partner-program",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "https://www.upcounsel.com/reseller-agreement"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xiamen Antinsky Industry founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/anta",
+    "https://antinsky3d.com/About/Antinsky.html",
+    "https://www.thecompanycheck.com/company/b/xiamen-yanjan-new-materials/knr3w8w3kah1ijmk6",
+    "https://antinsky.com/pages/about-us",
+    "https://antinsky3d.com/",
+    "http://www.antinsky.cn/index.html",
+    "https://www.qcc.com/firm/bb2e106fac24f076a49efe7a9d73aee4.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Xiamen Antinsky Industry",
+   "results": [
+    "https://note.com/muratamika2021",
+    "https://note.com/dashboard",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Xiamen Antinsky Industry",
+   "results": [
+    "https://x.com/antinsky_com",
+    "https://x.com/XiamenLt",
+    "https://x.com/ashishist/status/2127682362540425617",
+    "https://x.com/",
+    "https://x.com/themaritimenet/status/2126907944042201311",
+    "https://x.com/jessesingal/status/2126001388484268365",
+    "https://x.com/bigmonkeong/status/2125283574727282817"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Xiamen Antinsky Industry",
+   "results": [
+    "https://www.linkedin.com/company/allskill",
+    "https://www.linkedin.com/company/xiamen-stick-industry-co--ltd",
+    "https://cn.linkedin.com/in/industry-xiamen-nature-b32885a3",
+    "https://hk.linkedin.com/company/seaforest",
+    "https://au.linkedin.com/company/login-nl",
+    "https://za.linkedin.com/jobs/eduvos-jobs",
+    "https://pk.linkedin.com/in/abu-bakr-aman-46818b38a"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Xiamen Antinsky Industry",
+   "results": [
+    "https://www.facebook.com/profile.php/?id=100066768133135",
+    "https://www.facebook.com/p/Antinsky-3d-100066768133135/",
+    "https://www.facebook.com/groups/1000316982077504/people/",
+    "https://www.facebook.com/groups/antinsky3d/",
+    "https://www.facebook.com/groups/antinsky3d/posts/1344350329988031/",
+    "https://www.facebook.com/groups/527152811707791/people/",
+    "https://www.facebook.com/story.php/?story_fbid=1047394720829456&id=100066768133135"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xiamen Antinsky Industry note 社長",
+   "results": [
+    "https://antinsky3d.com/h-nd-282.html",
+    "https://antinsky.com/pages/about-us",
+    "https://antinsky3d.com/cn/aboutus/",
+    "https://antinsky.com/",
+    "http://www.antinsky.cn/zh_CN/index.html",
+    "https://www.qcc.com/firm/bb2e106fac24f076a49efe7a9d73aee4.html",
+    "https://aiqicha.baidu.com/company_detail_10195745148728"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xiamen Antinsky Industry X 投稿",
+   "results": [
+    "https://online.tctasia.cn/en/showroom-2026/products/631hmi",
+    "https://antinsky3d.com/",
+    "https://online.tctasia.cn/en/showroom-2026/products/31ehmg",
+    "https://antinsky.com/pages/about-us",
+    "https://www.facebook.com/profile.php/?id=100066768133135",
+    "https://antinsky.com/",
+    "https://www.instagram.com/reel/DKbCUUOyqnQ/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部21頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部21頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部21頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部21頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部21頁・検索12回）"
+ }
+}

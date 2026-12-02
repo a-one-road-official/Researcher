@@ -1,0 +1,1679 @@
+{
+ "name": "Kumho Petrochemical",
+ "aliases": [],
+ "context": "旧営業リスト｜MWCNT_MATERIALS｜未接触",
+ "researched_at": "2026-12-02T10:20:41.586732+00:00",
+ "official_url": "https://www.kkpc.com/eng/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：Dec 28. 1970",
+    "url": "https://www.kkpc.com/eng/company/intro/intro/",
+    "pass": 1
+   },
+   {
+    "label": "Founded :",
+    "value": "Founded :：Dec 28, 1970",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "label": "Founded :",
+    "value": "Founded :：Dec 10, 1976",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "label": "Founded :",
+    "value": "Founded :：June 5, 1985",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "label": "Founded :",
+    "value": "Founded :：Sep 11, 1989",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "label": "Founded :",
+    "value": "Founded :：Sep 29, 2000",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "label": "Founded :",
+    "value": "Founded :：Sep 22, 2009",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "label": "Founded :",
+    "value": "Founded :：May 31, 2012",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "label": "Founded :",
+    "value": "Founded :：Jul 14, 1989",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "label": "Founded :",
+    "value": "Founded :：Sept 09, 2013",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "label": "Founded :",
+    "value": "Founded :：Mar 25, 2014",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "label": "Founded :",
+    "value": "Founded :：Apr 30, 2013",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "label": "Founded :",
+    "value": "Founded :：Oct 11, 2006",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "label": "Founded :",
+    "value": "Founded :：Jan 09, 2020",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "label": "Founded :",
+    "value": "Founded :：Sept 13, 2023",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "label": "Founded :",
+    "value": "Founded :：Sept 11, 2024",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "label": "Founded :",
+    "value": "Founded :：Jul 20, 2015",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Signature Tower East Wing, 100 Cheonggyecheon-ro, Jung-gu, Seoul, Republic of Korea",
+    "url": "https://www.kkpc.com/eng/company/intro/intro/",
+    "pass": 1
+   },
+   {
+    "label": "Address :",
+    "value": "10-14 th Floor, Signature Tower East Wing, 100 Cheonggyecheon-ro, Jung-gu, Seoul, Korea",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "label": "Address :",
+    "value": "8 th Floor, Signature Tower East Wing, 100 Cheonggyecheon-ro, Jung-gu, Seoul, Korea",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "label": "Address :",
+    "value": "9 th Floor, Signature Tower East Wing, 100 Cheonggyecheon-ro, Jung-gu, Seoul, Korea",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "label": "Address :",
+    "value": "11 th Floor, Signature Tower East Wing, 100 Cheonggyecheon-ro, Jung-gu, Seoul, Korea",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "label": "Address :",
+    "value": "4 th Floor, Signature Tower East Wing, 100 Cheonggyecheon-ro, Jung-gu, Seoul, Korea",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "label": "Address :",
+    "value": "78 Gongdan 1-ro, Sanam-myeon, Sacheon-si, Gyeongsangnam-do, Korea",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "label": "Address :",
+    "value": "7 th Floor, Signature Tower West Wing, 100 Cheonggyecheon-ro, Jung-gu, Seoul, Korea",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "label": "Address :",
+    "value": "101-3 Jangsu-dong, Gwangsan-gu, Gwangju, Korea",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "label": "Address :",
+    "value": "197 Nambu-ro, Noam-dong, Gangneung-si, Kangwon Special Self-Governing Province, Korea",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "label": "Address :",
+    "value": "479-60 Baeksu-ro, Baeksu-eup, Yeonggwang-gun, Jeollanam-do, Korea",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "label": "Address :",
+    "value": "240 Yeosusandan 4-ro, Yeosu-si, Jeollanam-do, Korea",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "label": "Address :",
+    "value": "165 Sandan 2-gil, Sapgyo-eup, Yesan-gun, Chungcheongnam-do, Korea",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "label": "Address :",
+    "value": "1293-4 Hwachi-dong, Yeosu-si, Jeollanam-do, Korea",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "label": "Address :",
+    "value": "41 Nakdongnam-ro 533beon-gil, Gangseo-gu, Busan, Korea",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "label": "Address :",
+    "value": "41 Gwangnyeo-ro, Naeseo-eup, Masanhoewon-gu, Changwon-si, Gyeongsangnam-do, Korea",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "ESG Policy and Practice guidance",
+    "url": "https://www.kkpc.com/eng/",
+    "pass": 1
+   },
+   {
+    "quote": "As a global leader of synthetic rubber, we offer the highest quality of synthetic rubber, from products for general use such as SBR and BR to highly functional SSBR and NdBR optimized for the tire efficiency labeling program.",
+    "url": "https://www.kkpc.com/eng/",
+    "pass": 1
+   },
+   {
+    "quote": "From food containers to automobiles, we provide most of the resin products you need in your daily life. We are expanding the scope of products to a highly functional line with enhanced energy efficiency and eco-friendliness.",
+    "url": "https://www.kkpc.com/eng/",
+    "pass": 1
+   },
+   {
+    "quote": "We offer rubber chemicals that increase the stability and durability of rubber products such as tires. Focused on anti-oxidants and anti-aging agents, we boast of world-class quality and production capacity.",
+    "url": "https://www.kkpc.com/eng/",
+    "pass": 1
+   },
+   {
+    "quote": "As a collective energy business, we supply steam and electricity produced through the operation of a combined heat and power plant. We are expanding our fields to the areas of renewable energy, such as solar thermal, solar light, TDF, and biomass.",
+    "url": "https://www.kkpc.com/eng/",
+    "pass": 1
+   },
+   {
+    "quote": "Our business activities contribute to the society while providing support so that the disadvantaged can be independent.",
+    "url": "https://www.kkpc.com/eng/",
+    "pass": 1
+   },
+   {
+    "quote": "ESG Policy and Practice guidance",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "to become the best business enterprise",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "Kumho Petrochemical runs ‘Mutually Beneficial and Cooperative Programs,’ aiming at facilitating a virtuous cycle of growth as well as forming a long-term and stable trust relationship. In order to become a company oriented toward fair trade and in order to thrive together with our partner companies, Kumho Petrochemical provides detailed of fair trade on the co-prosperity management.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "Four Principles Of Fair Trade",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "Issuance and Preservation",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "Ⅱ. Composition of Practices",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "1. Preparation of Selection Standards for Contract Conclusion Methods",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "① Private Contract: A contract signed by arbitrarily selecting an appropriate counterparty without competitive methods such as bidding.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "B. Due to characteristics of the business, based on private contracts with existing clients, contract methods can be selected/operated in consideration of the characteristics of the transaction (including importance, transactable partner companies, transaction amount).",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "In case when there is no room for competition due to a rise in price of raw materials or other similar reasons",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "In case when the financial condition of a participating company is necessary to prevent poor contract performance",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "In case of purchasing a product certified for standard marking or environmental labeling",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "2. Operation of Registration Process for Companies Desiring for Contraction",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "The registration process for new companies wishing for transaction is operated by the contract related business department.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "3. Establishment of PRM (Partner Relationship Management)",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "A. Kumho Petrochemical shall establish PRM, and promote win-win growth with its partner companies through open management practices rather than closed partner management ones.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "B. Kumho Petrochemical shall provide a cyberspace for its partner companies or organize meetings to share practical suggestions and requests them to support cooperation necessary to establish fair transaction practices.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "4. Operation of a Small and Medium-sized Enterprises (SMEs) Support Organization",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "A. Pre-issuance of Documents",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "In principle, the contract is signed in advance, and is concluded at least with Kumho Petrochemical’s signature and seal before starting works such as delivery.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "The contract shall contain details such as the subcontract price and payment methods.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "and content stipulated in the Enforcement Decree including the requirements for adjustment of the subcontract price according to changes in raw material price.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "If additional requests are made within a period significantly shorter than a normally permitted period, a written agreement on the main content is made in advance.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "The unit price is decided through consultation with a reasonable calculation method that considers. quantity/quality/specification/delivery date/payment method/material price/labor cost or market price trend, as well as includes appropriate management costs and profits.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "If there is a reason for change in the initial unit price during the contract period, a unit price adjustment can be applied to the other party. In this case, it will be decided again through mutual consultation within 30 days (can be extended by 30 days) from the date of application.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "ESG Policy and Practice guidance",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/partnershipAgreement/",
+    "pass": 1
+   },
+   {
+    "quote": "We aim to practice fair trade and become a company that grows together with our partners.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/partnershipAgreement/",
+    "pass": 1
+   },
+   {
+    "quote": "To this end, we make efforts to be faithful to the basics and principles based on a responsibility for society and the company.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/partnershipAgreement/",
+    "pass": 1
+   },
+   {
+    "quote": "we provide guidelines for the four primary fair trade practices to become a company aiming for fair trade and growing",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/partnershipAgreement/",
+    "pass": 1
+   },
+   {
+    "quote": "we prepare the following agreements on the foundation of international standards and regulations as well as related laws.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/partnershipAgreement/",
+    "pass": 1
+   },
+   {
+    "quote": "We pursue sustainable procurement based on mutual efforts to comply with the following items and capitalize on this effort to",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/partnershipAgreement/",
+    "pass": 1
+   },
+   {
+    "quote": "Comply with environmental management regulations in the entire manufacturing processes and encourage the establishment of eco-friendly methods.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/partnershipAgreement/",
+    "pass": 1
+   },
+   {
+    "quote": "Create a safe working environment through the continuous improvement of facilities and accident prevention efforts.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/partnershipAgreement/",
+    "pass": 1
+   },
+   {
+    "quote": "Make efforts in the mid- to long-term for energy efficiency, climate protection, and waste reduction.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/partnershipAgreement/",
+    "pass": 1
+   },
+   {
+    "quote": "Support protecting internationally proclaimed human rights and do not force workers to work against their free will. (Prohibition of human trafficking and forced labor)",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/partnershipAgreement/",
+    "pass": 1
+   },
+   {
+    "quote": "Prohibit the employment of children under the minimum working age by law. (Prohibition of child labor)",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/partnershipAgreement/",
+    "pass": 1
+   },
+   {
+    "quote": "Maintain integrity in trade relationships and strictly prohibit the provision of gifts, money or valuables, financial benefits, or other financial convenience.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/partnershipAgreement/",
+    "pass": 1
+   },
+   {
+    "quote": "Comply with anti-corruption standards under laws and prohibit all other illegal and unethical acts.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/partnershipAgreement/",
+    "pass": 1
+   },
+   {
+    "quote": "Do not leak, store, or use trade secrets, corporate information, or personal information acquired in the course of trade without prior approval.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/partnershipAgreement/",
+    "pass": 1
+   },
+   {
+    "quote": "We and our partners comply with this agreement in a global business environment and commit to our best efforts to improve the sustainability of our business relationships",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/partnershipAgreement/",
+    "pass": 1
+   },
+   {
+    "quote": "ESG Policy and Practice guidance",
+    "url": "https://www.kkpc.com/eng/company/intro/intro/",
+    "pass": 1
+   },
+   {
+    "quote": "We will provide the world’s best",
+    "url": "https://www.kkpc.com/eng/company/intro/intro/",
+    "pass": 1
+   },
+   {
+    "quote": "products and become a reliable",
+    "url": "https://www.kkpc.com/eng/company/intro/intro/",
+    "pass": 1
+   },
+   {
+    "quote": "innovation and will become a global petrochemical company that develops and provides higher values",
+    "url": "https://www.kkpc.com/eng/company/intro/intro/",
+    "pass": 1
+   },
+   {
+    "quote": "our expertise in IT, energy, and logistics to provide",
+    "url": "https://www.kkpc.com/eng/company/intro/intro/",
+    "pass": 1
+   },
+   {
+    "quote": "higher-value petrochemical products. We are cons-tantly challenging and changing our system to be-come a major player in the petrochemical industry.",
+    "url": "https://www.kkpc.com/eng/company/intro/intro/",
+    "pass": 1
+   },
+   {
+    "quote": "We have tirelessly provided the highest quality to our customers.",
+    "url": "https://www.kkpc.com/eng/company/intro/intro/",
+    "pass": 1
+   },
+   {
+    "quote": "ESG Policy and Practice guidance",
+    "url": "https://www.kkpc.com/eng/company/ceo/intro1/",
+    "pass": 1
+   },
+   {
+    "quote": "Since its foundation in 1970, Kumho Petrochemical has grown into a global petrochemical company by establishing a business portfolio that encompasses synthetic rubber, synthetic resin, specialty chemicals, carbon nanotubes(CNT), energy, and building materials—a result of our continued efforts to provide better future value.",
+    "url": "https://www.kkpc.com/eng/company/ceo/intro1/",
+    "pass": 1
+   },
+   {
+    "quote": "The recent structural changes in the industry and emerging threats in the business environment have invited unprecedented challenges yet inspired innovation in the petrochemical industry.",
+    "url": "https://www.kkpc.com/eng/company/ceo/intro1/",
+    "pass": 1
+   },
+   {
+    "quote": "In line with these changes, Kumho Petrochemical plans to become a “solution partner.” Beyond product and technology development, we aim to achieve the highest level in each of the business process, services, and human resources fields and provide optimal solutions to prioritize customer needs.",
+    "url": "https://www.kkpc.com/eng/company/ceo/intro1/",
+    "pass": 1
+   },
+   {
+    "quote": "Our company will strive to improve the safety and environment of the organization and society as a whole. We aim to do so while securing growth engines by diversifying our portfolio with new types of businesses and building a structure for stable profitability, with the end goal of becoming a company trusted by all stakeholders.",
+    "url": "https://www.kkpc.com/eng/company/ceo/intro1/",
+    "pass": 1
+   },
+   {
+    "quote": "Apr. 1996",
+    "url": "https://www.kkpc.com/eng/company/ceo/intro1/",
+    "pass": 1
+   },
+   {
+    "quote": "Vice President in Sales Division, Kumho P&B Chemicals",
+    "url": "https://www.kkpc.com/eng/company/ceo/intro1/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "As a collective energy business, we supply steam and electricity produced through the operation of a combined heat and power plant. We are expanding our fields to the areas of renewable energy, such as solar thermal, solar light, TDF, and biomass.",
+    "url": "https://www.kkpc.com/eng/",
+    "pass": 1
+   },
+   {
+    "quote": "Refusal to acknowledge or reply in writing within 15 days of receiving a request for confirmation of details of a work entrusted by a partner company for a verbally consigned work (order) details such as consigned work content, the subcontract price, the date of consignment.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "After entrusting works such as manufacturing without setting the price, determining the price to be lower than normally paid without consulting with the partner company.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "Establishing a provision to make costs related to matters which are responsible for Kumho Petrochemical such as complaint management and industrial accidents borne by a partner company.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "In case of a unit price reduction caused by reasons such as falling raw material prices or growing quantity, it is resolved with reasonable grounds for decreasing unit price due to increasing quantity.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "Acts of consigning manufacturing of several items and refusing to receive other items due to defects in some items, or refusing to receive based on reasons such as cancellation or suspension of order by the ordering company.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "Returning the subject matter, etc. by reason of delay in the supply, although it is caused by delay in the supply of raw materials.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "In case of having Kumho Petrochemical purchase goods necessary for manufacturing or performing service or using its equipment, the act of deducting more than appropriate purchase prices or costs of usage from payment.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "The act of making partner companies pay employment insurance premiums, occupational safety and health management expenses, other expenses that shall be borne by Kumho Petrochemical in accordance with the Act on the Collection of Insurance Premiums for Employment Insurance and Industrial Accident Compensation Insurance and the Occupational Safety and Health Act.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "The act of lowering already determined subcontract fees based on the reason of continuous ordering or of cutting costs after making a contract on total payments on the ground of specific manufacturing or construction details.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "1. Partner companies include not only subcontractors stipulated in Subcontracting Act, but also general consigned companies, which are expected to be the counterparties to transactions with Kumho Petrochemical such as manufacturing, construction, service outsourcing businesses.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "- Requirements, methods and procedures for adjustment of subcontract price according to price fluctuations of materials such as raw materials after the consignment of works including manufacturing objects.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "- Entrustment with manufacturing: before the partner company starts work for entrusted jobs such as product delivery.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "- A method of transmitting through a telecommunication line and recording it in a file provided in an electronic recording device used by the partner company",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "- A method of providing information of documents to the partner company through a telecommunication line and recording it in a file provided in an electronic recording device used by the partner company (e.g., the Web)",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "If Kumho Petrochemical does not pay the subcontract price set by the ‘consignment’ for works such as manufacturing to the partner company and wants to pay a price reduced from the set amount, the company shall issue a reduction letter to the partner company.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "If the contract value is increased or decreased due to any change in design or economic situation or other reasons after entrustment with manufacturing, etc., Kumho Petrochemical shall notify the relevant partner company of the reasons for and details on such increase or decrease.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "Documents stated with the details of the application and consultations, the adjusted amount, and the reasons for the adjustment where subcontractor files an application for the adjustment of the subcontract consideration such to circumstances such as price fluctuation caused by raw material",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "Comply with environmental management regulations in the entire manufacturing processes and encourage the establishment of eco-friendly methods.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/partnershipAgreement/",
+    "pass": 1
+   },
+   {
+    "quote": "Kumho Petrochemical, founded in 1970 and possessing the largest synthetic rubber manufacturing capacity in the world, is doing businesses in various fields,",
+    "url": "https://www.kkpc.com/eng/company/intro/intro/",
+    "pass": 1
+   },
+   {
+    "quote": "which has grown as an active player in Korea’s industrial development for the past 50 years, will stand at the forefront of material",
+    "url": "https://www.kkpc.com/eng/company/intro/intro/",
+    "pass": 1
+   },
+   {
+    "quote": "manufacturing capabilities. We have put together",
+    "url": "https://www.kkpc.com/eng/company/intro/intro/",
+    "pass": 1
+   },
+   {
+    "quote": "Our company will strive to improve the safety and environment of the organization and society as a whole. We aim to do so while securing growth engines by diversifying our portfolio with new types of businesses and building a structure for stable profitability, with the end goal of becoming a company trusted by all stakeholders.",
+    "url": "https://www.kkpc.com/eng/company/ceo/intro1/",
+    "pass": 1
+   },
+   {
+    "quote": "Current) Chief Executive Officer, Ehwa Diamond Industrial Co., Ltd.",
+    "url": "https://www.kkpc.com/eng/company/directors/directorsList/",
+    "pass": 1
+   },
+   {
+    "quote": "It can be used by zooming in/out in 1 to 1 ratio of horizontal vs. vertical sizes.",
+    "url": "https://www.kkpc.com/eng/company/ci/ci/",
+    "pass": 1
+   },
+   {
+    "quote": "Completion of the Jinshan factory of Shanghai Kumho Sunny Plastics Co., Ltd",
+    "url": "https://www.kkpc.com/eng/company/history/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Beginning of commercial production in the CNT factory",
+    "url": "https://www.kkpc.com/eng/company/history/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Founded Carbon Nanotube(CNT) plant",
+    "url": "https://www.kkpc.com/eng/company/history/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Korea Energy Power Plant incorporated as an affiliate (Founded on May 2012)",
+    "url": "https://www.kkpc.com/eng/company/history/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Completion of the Yesan building materials plant",
+    "url": "https://www.kkpc.com/eng/company/history/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Completion of the Yeosu synthetic rubber plant II",
+    "url": "https://www.kkpc.com/eng/company/history/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Started operation of Yeosu Cogeneration Power Plant II",
+    "url": "https://www.kkpc.com/eng/company/history/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Installed new Yeosu NdBR manufacturing facilities",
+    "url": "https://www.kkpc.com/eng/company/history/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Started operation of Yeosu Cogeneration Power Plant",
+    "url": "https://www.kkpc.com/eng/company/history/history/",
+    "pass": 1
+   },
+   {
+    "quote": "1997 Completed construction of Yeosu Cogeneration Power Plant",
+    "url": "https://www.kkpc.com/eng/company/history/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Completion of the Asan electronic chemicals plant",
+    "url": "https://www.kkpc.com/eng/company/history/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Started Ulsan BD plant operation",
+    "url": "https://www.kkpc.com/eng/company/history/history/",
+    "pass": 1
+   },
+   {
+    "quote": "1988 Completed construction of multipurpose BR plant",
+    "url": "https://www.kkpc.com/eng/company/history/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Started Ulsan multipurpose SBR –LATEX plant operation",
+    "url": "https://www.kkpc.com/eng/company/history/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Started Yeosu multipurpose BR plant operation",
+    "url": "https://www.kkpc.com/eng/company/history/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Started Yeosu BR plant operation",
+    "url": "https://www.kkpc.com/eng/company/history/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Started Yeosu BD plant operation",
+    "url": "https://www.kkpc.com/eng/company/history/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Started Ulsan SBR plant operation",
+    "url": "https://www.kkpc.com/eng/company/history/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Completion of synthetic rubber plant (Ulsan), with the capacity of 250,000 tons of SBR (synthetic rubber business)",
+    "url": "https://www.kkpc.com/eng/company/history/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Korea Industrial Safety & Health Public Corporation",
+    "url": "https://www.kkpc.com/eng/company/history/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Korea Industrial Technology Association",
+    "url": "https://www.kkpc.com/eng/company/history/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Ulsan Synthetic Rubber Plant",
+    "url": "https://www.kkpc.com/eng/company/history/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Accident Award Excellent Workplace / Presidential Award",
+    "url": "https://www.kkpc.com/eng/company/history/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Ulsan Synthetic Resin Plant",
+    "url": "https://www.kkpc.com/eng/company/history/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Yeosu Synthetic Rubber Plant",
+    "url": "https://www.kkpc.com/eng/company/history/history/",
+    "pass": 1
+   },
+   {
+    "quote": "we have expanded its end-use possibilities into other industrial items, such as golf balls, medical products, footwear, asphalt modifiers,",
+    "url": "https://www.kkpc.com/eng/company/bizarea/bizarea/",
+    "pass": 1
+   },
+   {
+    "quote": "We supply industrial products as well as everyday general-purpose products, such as automotive parts,",
+    "url": "https://www.kkpc.com/eng/company/bizarea/bizarea/",
+    "pass": 1
+   },
+   {
+    "quote": "We are leading the industrial materials innovation through developments of main composite materials, such as synthetic resins, synthetic rubbers, etc.",
+    "url": "https://www.kkpc.com/eng/company/bizarea/bizarea/",
+    "pass": 1
+   },
+   {
+    "quote": "we produce steam and electricity through cogeneration plants operations. Currently, we are expanding the scope of our business into new and renewable energies,",
+    "url": "https://www.kkpc.com/eng/company/bizarea/bizarea/",
+    "pass": 1
+   },
+   {
+    "quote": "We are pushing forward with development of new eco-friendly oxidation inhibitors and developing eco-friendly manufacturing technology of 4ADPA, which is a main ingredient of antiaging agents: NASH (Nucleophilic Aromatic Substitution of Hydrogen) technology has been adopted to manufacture 4ADPA..",
+    "url": "https://www.kkpc.com/eng/company/rnd/rnd/",
+    "pass": 1
+   },
+   {
+    "quote": "polymers, energy, sensors, etc. As a new growth engine, we developed, through years of research, high-quality carbon nano-tubes and unique manufacturing technology.",
+    "url": "https://www.kkpc.com/eng/company/rnd/rnd/",
+    "pass": 1
+   },
+   {
+    "quote": "We are conducting studies for developing new processes and studies of creative and innovative technologies utilizing basic technologies including factory design,",
+    "url": "https://www.kkpc.com/eng/company/rnd/rnd/",
+    "pass": 1
+   },
+   {
+    "quote": "Since the first operation of Ulsan plant in 1973, the Central Research Center has worked on strengthening the synthetic rubber base and has expanded its scope of business and research into other areas,",
+    "url": "https://www.kkpc.com/eng/company/rnd/rnd/",
+    "pass": 1
+   },
+   {
+    "quote": "Ulsan Synthetic Rubber Plant",
+    "url": "https://www.kkpc.com/eng/company/global/global/",
+    "pass": 1
+   },
+   {
+    "quote": "Ulsan Synthetic Resin Plant",
+    "url": "https://www.kkpc.com/eng/company/global/global/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "We will carry out the seven action plans",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "Inspection is promptly carried out in accordance with pre-determined inspection regulations and procedures.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "Setting a significantly lower execution budget than the original contract price and determining the price to be low on the grounds that construction shall be carried out within the same execution budget.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "Acts of interfering in personnel management by having a partner company obtain its direction or approval in appointing or dismissing executives and employees or by making the partner company hire a specific person against the will of the partner company.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "Mobilizing field workers to execute construction against the will of a partner company, even though construction is being carried out normally.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "The act of having a partner company buy Kumho Petrochemical’s goods which is necessary for delivery or use its equipment, and making the partner pay all or part of the payments for the purchase or usage before the payment due date.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "Acts of misusing technical data acquired from partner companies for itself or a third party.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "To determine a reasonable payment due date, after carrying out the inspection necessary upon Kumho Petrochemical’s receipt of subject matter etc. from the partner company, the inspection results are notified to the subcontractor in the document.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "Kumho Petrochemical and the partner companies must all retain documents listed above in Ⅱ. and prescribed in Article 6 (Retention of Documents) (1) of the Act. Documents to be retained shall be those stating the following matters in Table 2",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "We encourage our partner companies to fulfill these social responsibilities together with us. As part of it,",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/partnershipAgreement/",
+    "pass": 1
+   },
+   {
+    "quote": "Do not leak, store, or use trade secrets, corporate information, or personal information acquired in the course of trade without prior approval.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/partnershipAgreement/",
+    "pass": 1
+   },
+   {
+    "quote": "Former) Plenipotentiary to the United Arab Emirates",
+    "url": "https://www.kkpc.com/eng/company/directors/directorsList/",
+    "pass": 1
+   },
+   {
+    "quote": "We work to create a virtuous cycle of growth where both company and employees grow.",
+    "url": "https://www.kkpc.com/eng/company/vision/vision/",
+    "pass": 1
+   },
+   {
+    "quote": "Acquisition of 100% equity interest in Kumho Polychem Co., Ltd.",
+    "url": "https://www.kkpc.com/eng/company/history/history/",
+    "pass": 1
+   },
+   {
+    "quote": "2018 Acquisition of Kumho P&B Chemicals",
+    "url": "https://www.kkpc.com/eng/company/history/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Acquisition of 100% equity interest in Kumho T&L Co., Ltd.",
+    "url": "https://www.kkpc.com/eng/company/history/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Acquisition of 100% equity interest in Kumho P&B Chemicals, Inc.",
+    "url": "https://www.kkpc.com/eng/company/history/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Kumho Petrochemical goes public (IPO)",
+    "url": "https://www.kkpc.com/eng/company/history/history/",
+    "pass": 1
+   },
+   {
+    "quote": "We are the country’s first producer of synthetic rubber to become a part of advances in automobile and tire industries,",
+    "url": "https://www.kkpc.com/eng/company/bizarea/bizarea/",
+    "pass": 1
+   },
+   {
+    "quote": "Kumho P&B Chemicals, a wholly-owned subsidiary of Kumho Petrochemical,",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "quote": "is now a wholly-owned subsidiary of Kumho Petrochemical Group. The company",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "quote": ", carrying out equipment and building restoration simultaneously. The main restoration activities included:",
+    "url": "https://www.belfor.com/kr/en/resources/kumho-petrochemical-fire-restoration-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "To meet the customer’s required schedule, BELFOR Korea carried out seven workstreams simultaneously. This coordinated approach enabled Kumho Petrochemical to maintain its production schedule and return to normal business operations as quickly as possible.",
+    "url": "https://www.belfor.com/kr/en/resources/kumho-petrochemical-fire-restoration-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "while allowing the array to continue operating even if two controllers",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Kumho_Petrochemical.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "all-flash array (AFA). It also upgraded its",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Kumho_Petrochemical.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "array to continue operating even if two",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Kumho_Petrochemical.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "notice. The only warranties for Hewlett Packard Enterprise products and services are set forth in the express warranty statements",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Kumho_Petrochemical.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "accompanying such products and services. Nothing herein should be construed as constituting an additional warranty.",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Kumho_Petrochemical.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Kumho Petrochemical (011780.KS) - Revenue",
+    "url": "https://companiesmarketcap.com/kumho-petrochemical/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue for Kumho Petrochemical (011780.KS)",
+    "url": "https://companiesmarketcap.com/kumho-petrochemical/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue in 2026 (TTM):",
+    "url": "https://companiesmarketcap.com/kumho-petrochemical/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "'s latest financial reports the company's current revenue (TTM",
+    "url": "https://companiesmarketcap.com/kumho-petrochemical/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": ". In 2025 the company made a revenue of",
+    "url": "https://companiesmarketcap.com/kumho-petrochemical/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "a decrease over the revenue in the year 2024 that were of",
+    "url": "https://companiesmarketcap.com/kumho-petrochemical/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": ". The revenue is the total amount of income that a company generates by the sale of goods or services. Unlike with the",
+    "url": "https://companiesmarketcap.com/kumho-petrochemical/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue history for Kumho Petrochemical from 2011 to 2026",
+    "url": "https://companiesmarketcap.com/kumho-petrochemical/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "The market capitalization sometimes referred as Marketcap, is the value of a publicly listed company.",
+    "url": "https://companiesmarketcap.com/kumho-petrochemical/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Kumho Petrochemical (011780.KS) - Revenue",
+    "url": "https://companiesmarketcap.com/inr/kumho-petrochemical/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue for Kumho Petrochemical (011780.KS)",
+    "url": "https://companiesmarketcap.com/inr/kumho-petrochemical/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue in 2026 (TTM):",
+    "url": "https://companiesmarketcap.com/inr/kumho-petrochemical/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "'s latest financial reports the company's current revenue (TTM",
+    "url": "https://companiesmarketcap.com/inr/kumho-petrochemical/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": ". In 2025 the company made a revenue of",
+    "url": "https://companiesmarketcap.com/inr/kumho-petrochemical/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "a decrease over the revenue in the year 2024 that were of",
+    "url": "https://companiesmarketcap.com/inr/kumho-petrochemical/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": ". The revenue is the total amount of income that a company generates by the sale of goods or services. Unlike with the",
+    "url": "https://companiesmarketcap.com/inr/kumho-petrochemical/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue history for Kumho Petrochemical from 2011 to 2026",
+    "url": "https://companiesmarketcap.com/inr/kumho-petrochemical/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "The market capitalization sometimes referred as Marketcap, is the value of a publicly listed company.",
+    "url": "https://companiesmarketcap.com/inr/kumho-petrochemical/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "朴燦求（パク・チャング）会長が率いる財閥で、18の子会社を傘下に持ちます",
+    "url": "https://note.com/investor_/n/n6e72d2ce30de",
+    "pass": 3
+   },
+   {
+    "quote": "錦湖石油化学は1976年に設立され、1988年にKOSPIに上場しました",
+    "url": "https://note.com/investor_/n/n6e72d2ce30de",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "In case of changing the partner selection standards, the details are individually notified in advance through means including notice of the partner companies’ portal system, e-mail, or written notice to the companies subject to renewal registration.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "The results of partner selection can be individually notified through the partner companies’ portal system, e-mail, or written notice, and unselected companies are notified with the reasons for the results.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   },
+   {
+    "quote": "- The written notice of the request for confirmation of the above-mentioned consignment details and written reply to the request for confirmation of the consignment details shall be sent to the address of Kumho Petrochemical and the partner company, through contents-certified mail or other methods (e-mail is excluded) the content of and receipt of the notice and reply shall be checked.",
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Mitsubishi Yuka Shell R&D Center, Japan",
+    "url": "https://www.kkpc.com/eng/company/ceo/intro1/",
+    "pass": 1
+   },
+   {
+    "quote": "and Japan Synthetic Rubber (now ENEOS)—supported by the government’s",
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "pass": 1
+   },
+   {
+    "quote": "Kumho Petrochemical製合成ゴム（SBR、S-SBR、BR、NBR、SBS） | クラレトレーディング株式会社",
+    "url": "https://trading.kuraray.com/ja/products/rubber/",
+    "pass": 3
+   },
+   {
+    "quote": "クラレトレーディングは、Kumho Petrochemical社製の合成ゴムを取り扱う輸入販売代理店として、日本全国への販売に対応しております",
+    "url": "https://trading.kuraray.com/ja/products/rubber/",
+    "pass": 3
+   },
+   {
+    "quote": "日本でいえばJSR（合成ゴム）とデンカ（特殊化学）を合わせたような存在ですが、売上の約6割が合成ゴム、約26%が合成樹脂（ABS・PS）というコモディティ寄りのプロダクトミックスです",
+    "url": "https://note.com/investor_/n/n6e72d2ce30de",
+    "pass": 3
+   },
+   {
+    "quote": "注目すべきは、かつて日本の合成ゴム大手だったJSRが半導体材料にピボットし、合成ゴム事業をENEOS素材に譲渡したことです",
+    "url": "https://note.com/investor_/n/n6e72d2ce30de",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "KUMHO PETROCHEMICAL — Kumho Petrochemical Ventures into CO₂Conversion to Liquefied Carbonic Acid 2023.12.03 Idemitsu Kosan, KUMHO Petrochemical and Sumitomo Corporation sign MOU to Create a Bio Material Supply Chain 2023.05.17",
+    "url": "https://www.kkpc.com/eng/",
+    "pass": 3
+   },
+   {
+    "quote": "Kumho Petrochemical、CCUS施設を完成「二酸化炭素はコストではなく新... — Sep 12, 2025 · Kumho Petrochemical（CEO Baek Jong-hoon）は、CCUS（二酸化炭素回収・利用・貯留）施設の建設を完了し、竣工式を開催したと発表しました。",
+    "url": "https://division.nagase.co.jp/pu-portal/4442/",
+    "pass": 3
+   },
+   {
+    "quote": "Kumho Petrochemical製合成ゴム（SBR、S-SBR、BR、NBR、SBS） — Kumho Petrochemical Co., Ltd.は1970年の設立以来、世界最大級の合成ゴム生産能力を誇り、合成樹脂、特殊化学品、ナノカーボン、エネルギー、建材など、幅広い分野で事業を展開しています。 合成ゴム分野では、SBR、S-SBR、BR、NBR、SBSを生産しており、その規模は合わせて年間約90万トンに及びます ...",
+    "url": "https://trading.kuraray.com/ja/products/rubber/",
+    "pass": 3
+   },
+   {
+    "quote": "KUMHO PETROCHEMICAL — We supply carbon nanotube with 100 times the tensile strength of iron and 1,000 times the electrical conductivity of copper. Through the development of composite matter such as synthetic resin and synthetic rubber, we are leading innovation in the material field.",
+    "url": "https://www.kkpc.com/eng/",
+    "pass": 3
+   },
+   {
+    "quote": "KUMHO PETROCHEMICAL - kkpc.com — We are the country’s first producer of synthetic rubber to become a part of advances in automobile and tire industries, and we have the world’s largest production capacity in general-purpose synthetic rubber, such as SBR and BR.",
+    "url": "https://www.kkpc.com/eng/company/bizarea/bizarea/",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How Kumho Petrochemical Uses Software ... — Explore case studies featuring Kumho Petrochemical as the customer — learn how vendors and partners helped Kumho Petrochemical solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/kumho-petrochemical",
+    "pass": 3
+   },
+   {
+    "quote": "Kumho Petrochemical Fire Restoration Case Study — See how BELFOR Korea restored fire-damaged electrical equipment and facilities at Kumho Petrochemical’s Yeosu plant in just 55 days using chemical cleaning and industrial restoration.",
+    "url": "https://www.belfor.com/kr/en/resources/kumho-petrochemical-fire-restoration-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Kumho Petrochemical achieves 60% faster ERP ... — Kumho Petrochemical (Chemicals) partnered with Hewlett Packard Enterprise (Information Technology and Services) to solve key challenges. \"Kumho Petrochemical Reduces Costs and Improves System Stability\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/hewlett-packard-enterprise/case-study/kumho-petrochemical-reduces-costs-and-improves-system-stability",
+    "pass": 3
+   },
+   {
+    "quote": "HPE 3PAR StoreServ 7450 Solution | IT Case Study | Kumho ... — Founded in 1970 and headquartered in Seoul, South Korea, Kumho Petrochemical has the largest synthetic rubber manufacturing capacity in the world. It operates in several fields, including synthetic resins, speciality chemicals, electronic materials, nanocarbon, energy, and building materials.",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Kumho_Petrochemical.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Kumho Petrochemical reduces costs and improves system ... — Case Study Business growth and the explosive increase in data volumes had reduced the performance of Kumho Petrochemical’s vital SAP ERP system. Rather than upgrading its old systems, the South Korean company decided to implement a new SAP platform.",
+    "url": "https://www.contentree.com/caseStudy/kumho-petrochemical-reduces-costs-and-improves-system-stability-hpe-servers-and-storage-support-sap-erp-upgrade-for-synthetic-rubber-manufacturer_328854",
+    "pass": 3
+   },
+   {
+    "quote": "Kumho Petrochemical - Wikipedia — It was the first success case since Kumho Asiana Group entered into a 'workout' program to pay down the debt at the end of 2009.",
+    "url": "https://en.wikipedia.org/wiki/Kumho_Petrochemical",
+    "pass": 3
+   },
+   {
+    "quote": "Kumho Petrochemical (011780.KS) - Revenue — Current and historical revenue charts for Kumho Petrochemical. As of December 2026 Kumho Petrochemical's TTM revenue is of $4.92 Billion USD",
+    "url": "https://companiesmarketcap.com/kumho-petrochemical/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Kumho Petro Chemical Co.,Ltd (KRX:011780) Financials Overview — 10 hours ago · Financials overview for Kumho Petro Chemical Co.,Ltd (KRX:011780) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends.",
+    "url": "https://stockanalysis.com/quote/krx/011780/financials/",
+    "pass": 3
+   },
+   {
+    "quote": "Kumho Petrochemical (011780.KS) - Revenue — Current and historical revenue charts for Kumho Petrochemical. As of December 2026 Kumho Petrochemical's TTM revenue is of ₹457.87 Billion",
+    "url": "https://companiesmarketcap.com/inr/kumho-petrochemical/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Kumho Petrochemical 2026 Company Profile: Stock Performance ... — Information on stock, financials, earnings, subsidiaries, investors, and executives for Kumho Petrochemical. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/165625-39",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【SBI証券で買える！韓国株】なぜ合成ゴムメーカーがEVの恩恵を受ける... Apr 14, 2026 · 最終的な投資判断は、必ずご自身の責任と判断で行ってください。 --- 1. エグゼクティブサマリー Kumho Petrochemical Co., Ltd.（錦湖石油化学 / KRX: 011780）は、 合成ゴム（SBR・BR）の生産能力で世界最大級を誇る韓国の石油化学企業 です。",
+    "url": "https://note.com/investor_/n/n6e72d2ce30de",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【SBI証券で買える！韓国株】なぜ合成ゴムメーカーがEVの恩恵を受けるのか——錦湖石油化学、SSBR 15.8万トンとEuro 7規制が開くタイヤ素材の未来｜インベスターK",
+    "url": "https://note.com/investor_/n/n6e72d2ce30de",
+    "pass": 3
+   },
+   {
+    "quote": "【SBI証券で買える！韓国株】なぜ合成ゴムメーカーがEVの恩恵を受けるのか——錦湖石油化学、SSBR 15.8万トンとEuro 7規制が開くタイヤ素材の未来",
+    "url": "https://note.com/investor_/n/n6e72d2ce30de",
+    "pass": 3
+   },
+   {
+    "quote": "SBI証券で買える韓国株 銘柄分析シリーズ",
+    "url": "https://note.com/investor_/n/n6e72d2ce30de",
+    "pass": 3
+   },
+   {
+    "quote": "本noteおよびメンバーシップ内の内容は、特定銘柄の売買を推奨するものではなく、情報提供・教育を目的としたものです。記載する情報は公開情報に基づいていますが、その正確性・完全性を保証するものではありません。最終的な投資判断は、必ずご自身の責任と判断で行ってください。",
+    "url": "https://note.com/investor_/n/n6e72d2ce30de",
+    "pass": 3
+   },
+   {
+    "quote": "Kumho Petrochemical Co., Ltd.（錦湖石油化学 / KRX: 011780）は、",
+    "url": "https://note.com/investor_/n/n6e72d2ce30de",
+    "pass": 3
+   },
+   {
+    "quote": "合成ゴム（SBR・BR）の生産能力で世界最大級を誇る韓国の石油化学企業",
+    "url": "https://note.com/investor_/n/n6e72d2ce30de",
+    "pass": 3
+   },
+   {
+    "quote": "です。日本でいえばJSR（合成ゴム）とデンカ（特殊化学）を合わせたような存在ですが、売上の約6割が合成ゴム、約26%が合成樹脂（ABS・PS）というコモディティ寄りのプロダクトミックスです。",
+    "url": "https://note.com/investor_/n/n6e72d2ce30de",
+    "pass": 3
+   },
+   {
+    "quote": "SBI証券では「錦湖アシアナグループの合成ゴム・合成樹脂メーカー」と説明されていますが、",
+    "url": "https://note.com/investor_/n/n6e72d2ce30de",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "European Rubber Journal on X: \"Kumho Petrochemical synthetic ... Kumho Petrochemical synthetic rubber earnings plunge in Q3 https://t.co/rFELDOd4G6 #KKPC #KumhoPetrochemical #SyntheticRubber #RubberIndustry #TireIndustry #earnings #Q3 #costs #RawMaterials #IranWar #MiddleEast #Competition",
+    "url": "https://x.com/RubberJournal/status/2119706030485713088",
+    "pass": 3
+   },
+   {
+    "quote": "Rubber News (@RubberNews) / X The IISRP has announced Jay (Jong Hoon) Baek of Kumho Petrochemical Co. Ltd. and Kinsuk Naskar of the Rubber Technology Centre at the Indian Institute of Technology Kharagpur as its 2027 General Award and Technical Award winners, respectively.",
+    "url": "https://x.com/RubberNews",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "#Kumho produces 710... - Global Petrochemical Platform | Facebook Aug 5, 2016 · #Kumho produces 710 kt/annum of #Phenol from #Cumene #Kor #Skorea #Yeosu #GPCP #Petrochemical #Petrochemicals #Chemical #Chemicals",
+    "url": "https://www.facebook.com/GPCPLTD/posts/kumho-produces-710-ktannum-of-phenol-from-cumenekorskoreayeosugpcppetrochemicalp/1070816032995230/",
+    "pass": 3
+   },
+   {
+    "quote": "The Korea Times - Kumho Petrochemical Group has been ... Oct 11, 2024 · Kumho Petrochemical Group has been assessing its long-term business plans and pushing ahead with sustainable strategies as growth in its industry was...",
+    "url": "https://www.facebook.com/thekoreatimes/posts/kumho-petrochemical-group-has-been-assessing-its-long-term-business-plans-and-pu/859641216341645/",
+    "pass": 3
+   },
+   {
+    "quote": "The Korea Times - Kumho Petrochemical Group said Monday it ... Mar 9, 2026 · Kumho Petrochemical Group said Monday it is seeking to overcome widening market uncertainties and a prolonged supply glut across the global petrochemical industry by shifting its focus to a high value-added business structure.",
+    "url": "https://www.facebook.com/thekoreatimes/posts/kumho-petrochemical-group-said-monday-it-is-seeking-to-overcome-widening-market-/1244562967849466/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Jay (Jong Hoon) Baek 님 - Korea Kumho Petrochemical Co., Ltd ...KUMHO PETROCHEMICALJong-hoon Baek, CEO of Kumho Petrochemical Co., Ltd. Korea Kumho Petrochemical Co., Ltd. CEO & President · 경력: Korea Kumho Petrochemical Co., Ltd. · 학력: Seogang University · 지역: 대한민국 · LinkedIn의 1촌 186명. LinkedIn에서 Jay (Jong Hoon)... Kumho Petrochemical Ventures into CO₂Conversion to Liquefied Carbonic Acid 2023.12.0",
+    "url": "https://kr.linkedin.com/in/jay-jong-hoon-baek-00b512110",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kkpc.com/eng/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkpc.com/eng/winwin/winwin/sharedGrowth/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkpc.com/eng/winwin/winwin/partnershipAgreement/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkpc.com/eng/company/intro/intro/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkpc.com/eng/company/ceo/intro1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkpc.com/eng/company/directors/directorsList/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkpc.com/eng/company/vision/vision/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkpc.com/eng/company/ci/ci/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkpc.com/eng/company/history/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkpc.com/eng/company/bizarea/bizarea/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkpc.com/eng/company/rnd/rnd/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkpc.com/eng/company/global/global/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkpc.com/eng/company/affiliate/affiliate/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkpc.com/eng/recruit/talent/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkpc.com/eng/recruit/aboutJob/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkpc.com/download/?seq=3324",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kkpc.com/download/?seq=3326",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kkpc.com/download/?seq=3328",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kkpc.com/download/?seq=3330",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kkpc.com/download/?seq=3332",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E9%8C%A6%E6%B9%96%E7%9F%B3%E6%B2%B9%E5%8C%96%E5%AD%A6",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://division.nagase.co.jp/pu-portal/4442/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mk.co.kr/jp/special-edition/10970802",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trading.kuraray.com/ja/products/rubber/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.polychem.co.kr/jpn/company/group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.polychem.co.kr/jpn/product/kepa?seq=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kjchemicals.co.jp/en/index.html",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E9%8C%A6%E6%B9%96%E7%9F%B3%E6%B2%B9%E5%8C%96%E5%AD%A6",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.polychem.co.kr/jpn/company/intro",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/kumho-petrochemical",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.belfor.com/kr/en/resources/kumho-petrochemical-fire-restoration-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/hewlett-packard-enterprise/case-study/kumho-petrochemical-reduces-costs-and-improves-system-stability",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Kumho_Petrochemical.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Kumho_Petrochemical",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://companiesmarketcap.com/kumho-petrochemical/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/krx/011780/financials/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://companiesmarketcap.com/inr/kumho-petrochemical/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/investor_/n/n6e72d2ce30de",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/RubberJournal/status/2119706030485713088",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/RubberNews",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/GPCPLTD/posts/kumho-produces-710-ktannum-of-phenol-from-cumenekorskoreayeosugpcppetrochemicalp/1070816032995230/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/thekoreatimes/posts/kumho-petrochemical-group-has-been-assessing-its-long-term-business-plans-and-pu/859641216341645/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/thekoreatimes/posts/kumho-petrochemical-group-said-monday-it-is-seeking-to-overcome-widening-market-/1244562967849466/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://kr.linkedin.com/in/jay-jong-hoon-baek-00b512110",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Kumho Petrochemical 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/錦湖石油化学",
+    "https://www.kkpc.com/eng/",
+    "https://division.nagase.co.jp/pu-portal/4442/",
+    "https://www.mk.co.kr/jp/special-edition/10970802",
+    "https://web-material3.yokogawa.com/BU36J35A11-03.pdf",
+    "https://www.polychem.co.kr/jpn/company/intro",
+    "https://www.polychem.co.kr/jpn/company/vision"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kumho Petrochemical 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://trading.kuraray.com/ja/products/rubber/",
+    "https://www.polychem.co.kr/jpn/company/group",
+    "https://www.polychem.co.kr/jpn/product/kepa?seq=1",
+    "https://www.kjchemicals.co.jp/en/index.html",
+    "https://trading.kuraray.com/ja/business/chemical/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.kumhotire.co.jp/shop/kanto"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kumho Petrochemical Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/錦湖石油化学",
+    "https://www.kkpc.com/eng/",
+    "https://www.kkpc.com/eng/company/bizarea/bizarea/",
+    "https://www.polychem.co.kr/jpn/company/intro",
+    "https://www.polychem.co.kr/jpn/company/group",
+    "https://www.kmci.co.kr/jpn/intro/overview",
+    "https://www.kmci.co.kr/jpn/intro/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kumho Petrochemical manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/customer/kumho-petrochemical",
+    "https://www.belfor.com/kr/en/resources/kumho-petrochemical-fire-restoration-case-study/",
+    "https://www.casestudies.com/company/hewlett-packard-enterprise/case-study/kumho-petrochemical-reduces-costs-and-improves-system-stability",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Kumho_Petrochemical.pdf",
+    "https://www.contentree.com/caseStudy/kumho-petrochemical-reduces-costs-and-improves-system-stability-hpe-servers-and-storage-support-sap-erp-upgrade-for-synthetic-rubber-manufacturer_328854",
+    "https://www.polyether-factory.com/archives/49959",
+    "https://www.kkpc.com/eng/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kumho Petrochemical white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Kumho Petrochemical founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Kumho_Petrochemical",
+    "https://companiesmarketcap.com/kumho-petrochemical/revenue/",
+    "https://stockanalysis.com/quote/krx/011780/financials/",
+    "https://companiesmarketcap.com/inr/kumho-petrochemical/revenue/",
+    "https://pitchbook.com/profiles/company/165625-39",
+    "https://stockanalysis.com/quote/krx/011780/revenue/",
+    "https://www.kkpc.com/eng/invest/finance/statementsList/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Kumho Petrochemical",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/investor_/n/n6e72d2ce30de",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/suzukan01/n/n03dd42e7794c",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/hayakawagomi/n/n682bacc31330"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Kumho Petrochemical",
+   "results": [
+    "https://x.com/RubberJournal/status/2119706030485713088",
+    "https://x.com/KumhoTireUSA",
+    "https://x.com/",
+    "https://x.com/RubberNews",
+    "https://x.com/BastionMediaFR/status/2111423458085315043",
+    "https://x.com/jessesingal/status/2126001388484268365",
+    "https://x.com/derspiegel/status/2126351499790066086"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Kumho Petrochemical",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Kumho Petrochemical",
+   "results": [
+    "https://www.facebook.com/GPCPLTD/posts/kumho-produces-710-ktannum-of-phenol-from-cumenekorskoreayeosugpcppetrochemicalp/1070816032995230/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/thekoreatimes/posts/kumho-petrochemical-group-has-been-assessing-its-long-term-business-plans-and-pu/859641216341645/",
+    "https://www.facebook.com/thekoreatimes/posts/kumho-petrochemical-group-said-monday-it-is-seeking-to-overcome-widening-market-/1244562967849466/",
+    "https://www.facebook.com/rubberjournal.asia/posts/aug-06-2021-south-korean-chemicals-maker-kumho-petrochemical-has-developed-a-sus/3801801159920704/",
+    "https://www.facebook.com/Kumho-Petrochemical-110723542373231/",
+    "https://www.facebook.com/thepeninsulatimes/posts/a-nephews-rebellion-broke-out-over-kumho-petrochemicals-management-rights-how-ma/174863897642119/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kumho Petrochemical note 社長",
+   "results": [
+    "https://www.koreawho.com/profile/ParkJun-kyung",
+    "https://www.koreawho.com/profile/ParkChankoo",
+    "https://www.kumhopolychem.com/eng/company/directors/directorsList/",
+    "https://kr.linkedin.com/in/jay-jong-hoon-baek-00b512110",
+    "https://www.kkpc.com/eng/",
+    "https://www.alchedek.com/news/articleView.html?idxno=242",
+    "https://www.kkpc.com/chn/company/directors/directorsList/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kumho Petrochemical X 投稿",
+   "results": [
+    "https://en.wikipedia.org/wiki/Kumho_Petrochemical",
+    "https://www.kkpc.com/eng/",
+    "https://www.mk.co.kr/en/special-edition/11271150",
+    "https://en.sedaily.com/business/2026/11/06/kumho-petrochemical-posts-first-quarterly-loss-in-11-years",
+    "https://www.kkpc.com/eng/product/specialtyChemicals/productDetail/?seq=20",
+    "https://www.kpb.co.kr/eng/management/quality",
+    "https://kkpc.co.kr/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

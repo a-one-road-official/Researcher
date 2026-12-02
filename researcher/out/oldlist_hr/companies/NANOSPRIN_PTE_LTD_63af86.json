@@ -1,0 +1,392 @@
+{
+ "name": "NANOSPRIN PTE. LTD.",
+ "aliases": [],
+ "context": "旧営業リスト｜Nanomaterials/CNT｜未接触",
+ "researched_at": "2026-12-02T09:41:13.244271+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "镜片增材制造/智能眼镜增材 NANOSPRIN PTE . LTD . - 南极熊 — 镜片增材制造/智能眼镜增材 NANOSPRIN PTE . LTD . - 南极熊 南极熊 3D打印 https://www.nanjixiong.com > thread-...",
+    "url": "https://www.nanjixiong.com/thread-177727-1-1.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.hannovermesse.de/exhibitor/nanosprin/N1617171",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.nanjixiong.com/thread-177727-1-1.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.nanoinprint.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.naganoscience.com/ja/post-11054/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nxp.jp/support/sample-and-buy/distributor-network:DISTRIBUTORS",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://atkeytech.ntt-at.com/optic1_distributor.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/suleyman-turgut-mba_moveon-technologies-is-excited-to-be-spinning-activity-7392240882676248576-V3r-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=0_2IAm-YkGc",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.nanoscribe.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960-z9ALqDjGZ-5S7ZKKVXg0t64l65744S2HLkXNOGp5yoe1PqPY",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3deo.co/metal-3d-printing-applications-customer-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.com/en/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/us/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.startupsg.gov.sg/profiles/15877",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/nanospan/__AYQUqI5QYJ-gYu4K4qgAIZHGXAwaQu8XyTtksS_NdBg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.genesisventures.co/portfolio/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://morphotonics.com/morphotonics-announces-first-closing-of-a-10-million-series-b-funding-round/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "NANOSPRIN PTE. LTD. 日本 導入",
+   "results": [
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/FORMNEXT/nanosprin-pte-ltd.html",
+    "https://www.hannovermesse.de/exhibitor/nanosprin/N1617171",
+    "https://www.nanjixiong.com/thread-177727-1-1.html",
+    "https://www.nanoinprint.com/",
+    "https://www.dnp.co.jp/news/detail/1187450_1587.html",
+    "https://apac.nipponsanso.com/ja/newsroom/%E3%82%B7%E3%83%B3%E3%82%AC%E3%83%9D%E3%83%BC%E3%83%AB/",
+    "https://www.panpacific.com/content/pphg-revamp/ja/newsroom.html",
+    "https://www.nanosun-main.com/",
+    "https://www.nssol.nipponsteel.com/ss/global/",
+    "https://www.sgpbusiness.com/company/Nanosprin-Pte-Ltd"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "NANOSPRIN PTE. LTD. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/FORMNEXT/nanosprin-pte-ltd.html",
+    "https://www.naganoscience.com/ja/post-11054/",
+    "https://www.nxp.jp/support/sample-and-buy/distributor-network:DISTRIBUTORS",
+    "https://atkeytech.ntt-at.com/optic1_distributor.html",
+    "https://www.batop.de/japanese/sales-offices_jp.html",
+    "https://www.tadano.co.jp/wp-content/uploads/2025/01/integrated_report2018_10.pdf",
+    "https://www.nidec.com/jp/nidec-advancetechnology/products/distributor/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=4305",
+    "https://www.konan-em.com/sanki/base/base_03.php",
+    "https://www.sgpbusiness.com/company/Nanosprin-Pte-Ltd"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "NANOSPRIN PTE. LTD. Japan",
+   "results": [
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/FORMNEXT/nanosprin-pte-ltd.html",
+    "https://www.linkedin.com/posts/suleyman-turgut-mba_moveon-technologies-is-excited-to-be-spinning-activity-7392240882676248576-V3r-",
+    "https://www.youtube.com/watch?v=0_2IAm-YkGc",
+    "https://www.nanoscribe.com/en/",
+    "https://www.nanjixiong.com/thread-177727-1-1.html",
+    "https://www.nsti.org/directory/countries/JP",
+    "https://www.nanomrna.co.jp/",
+    "https://www.nanophoton.net/",
+    "https://www.nanosystemsjp.co.jp/",
+    "https://www.sgpbusiness.com/company/Nanosprin-Pte-Ltd"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "NANOSPRIN PTE. LTD. manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960-z9ALqDjGZ-5S7ZKKVXg0t64l65744S2HLkXNOGp5yoe1PqPY",
+    "https://www.3deo.co/metal-3d-printing-applications-customer-case-studies/",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://markforged.com/resources/case-studies",
+    "https://ink.library.smu.edu.sg/cgi/viewcontent.cgi?article=1458&context=etd_coll",
+    "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "https://www.sculpteo.com/en/resources/customer-stories/",
+    "https://prototypingsolutions.com/case-studies/",
+    "https://www.ampulse.online/company/nanosprin-pte-ltd"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "NANOSPRIN PTE. LTD. white label OR reseller OR partner program",
+   "results": [
+    "https://www.mastercard.com/us/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://webinone.com/reseller-program",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/FORMNEXT/nanosprin-pte-ltd.html",
+    "https://www.novisign.com/partners/",
+    "https://www.monkeybusiness.agency/reseller-partner-program",
+    "https://getquantic.com/become-white-label-software-reseller/",
+    "https://intandem.vcita.com/blog/partners/different-types-of-white-label-partnerships",
+    "https://whitelabelitsolutions.com/about-us-colocation/agent-partner-program/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "NANOSPRIN PTE. LTD. founded funding employees revenue",
+   "results": [
+    "https://www.startupsg.gov.sg/profiles/15877",
+    "https://tracxn.com/d/companies/nanospan/__AYQUqI5QYJ-gYu4K4qgAIZHGXAwaQu8XyTtksS_NdBg",
+    "https://www.genesisventures.co/portfolio/",
+    "https://morphotonics.com/morphotonics-announces-first-closing-of-a-10-million-series-b-funding-round/",
+    "https://pitchbook.com/profiles/company/60887-71",
+    "https://www.indsights.sg/resources/",
+    "https://dealroom.co/companies/nano-c/",
+    "https://a2dventures.com/blog",
+    "https://www.cbinsights.com/company/nano-c/financials",
+    "https://sgpgrid.com/company-details/nanosprin-pte-ltd"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com NANOSPRIN PTE. LTD.",
+   "results": [
+    "https://note.com/inokun/n/n7efa91c9eeb2",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/cgbeginner/n/n5856d402f125",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/kentabright/n/nb116f899a6ac"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com NANOSPRIN PTE. LTD.",
+   "results": [
+    "https://x.com/",
+    "https://x.com/JonHeyman/status/2127250762116010264",
+    "https://x.com/NateAtkins_/status/2121320362768298030",
+    "https://x.com/capitalradiob/status/2115361013121814857",
+    "https://x.com/herandrews/status/2123386577745481793",
+    "https://x.com/stanislasrig/status/2112464384417055138",
+    "https://x.com/rapsheet/status/2126026803752087706"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com NANOSPRIN PTE. LTD.",
+   "results": [
+    "https://sg.linkedin.com/in/jacob-weng-828492205",
+    "https://sg.linkedin.com/in/ruifeng-lin-0a33b458",
+    "https://sg.linkedin.com/in/choong-heng-ng-6600331a4",
+    "https://sg.linkedin.com/in/py-teo-1932b44",
+    "https://sg.linkedin.com/in/desmond-lim-869523",
+    "https://sg.linkedin.com/in/adam-lim-851b9483",
+    "https://sg.linkedin.com/company/moveon-technologies-advanced-optical-mfg.-",
+    "https://sg.linkedin.com/company/addept3d",
+    "https://sg.linkedin.com/in/hockchin-goh-942b012b",
+    "https://www.linkedin.com/company/nanosprin"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com NANOSPRIN PTE. LTD.",
+   "results": [
+    "https://www.facebook.com/namicsg/",
+    "https://www.facebook.com/BrukerSpatial/",
+    "https://www.facebook.com/nanospringSA/",
+    "https://www.facebook.com/nano.spring.natural/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/imperiallifesciences/posts/the-nanostring-technologies-ncounter-platform-provides-a-simple-and-cost-effecti/2229924483716060/",
+    "https://www.facebook.com/imperiallifesciences/posts/1858884814153364/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NANOSPRIN PTE. LTD. note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://diamond.jp/articles/-/388572",
+    "https://agenda-note.com/brands/detail/id=1339",
+    "https://www.ga-tech.co.jp/news/t5sp95e9nmw0wj9/",
+    "https://www.sgpbusiness.com/company/Nanosprin-Pte-Ltd"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "NANOSPRIN PTE. LTD. X 投稿",
+   "results": [
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/FORMNEXT/nanosprin-pte-ltd.html",
+    "https://www.nanoscribe.com/en/products/quantum-x-shape-high-resolution-3d-printer/",
+    "https://www.nanoinprint.com/",
+    "https://x.com/Nano_MDPI",
+    "https://hxtech.sg/nanoscribe-products",
+    "https://www.azom.com/news.aspx?newsID=65332",
+    "https://www.youtube.com/watch?v=6U_NTOCIkrM",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10221050/",
+    "https://lmstech.com.sg/nanomechanical-surface-testing/nano-imprint-lithography/",
+    "https://www.ampulse.online/company/nanosprin-pte-ltd"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）"
+ }
+}

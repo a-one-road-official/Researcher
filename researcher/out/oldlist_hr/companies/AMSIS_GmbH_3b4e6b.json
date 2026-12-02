@@ -1,0 +1,989 @@
+{
+ "name": "AMSIS GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜送付済み",
+ "researched_at": "2026-12-02T09:53:57.549199+00:00",
+ "official_url": "https://www.amsis.de",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Seed",
+    "value": "Nov 4, 2021 Demo Demo Demo Demo",
+    "url": "https://www.caplight.com/company/amsis",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "AMSIS | Simulation-Based LPBF Build Preparation",
+    "url": "https://www.amsis.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "LPBF build preparation software",
+    "url": "https://www.amsis.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "GENESIS simulates thermal behaviour in metal 3D printing — analysing heat distribution, flagging overheated zones automatically, and optimising exposure strategies before printing starts.",
+    "url": "https://www.amsis.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Print Suite for AM engineers. GENESIS API for system manufacturers.",
+    "url": "https://www.amsis.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Real parts, prepared in GENESIS and printed on production machines.",
+    "url": "https://www.amsis.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "excellent. Their professionalism, technical expertise, and commitment to delivering",
+    "url": "https://www.amsis.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "effective solutions made a real difference throughout the project. We particularly",
+    "url": "https://www.amsis.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "appreciated their responsiveness and collaborative approach. This partnership",
+    "url": "https://www.amsis.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "The hatching technology of AMSIS GmbH to reduce support structures and distortion is unique on the market. By using their simulation-based hatching strategies in GENESIS we have been able to effectively minimize distortion in tube parts. We will enhance our cooperation with AMSIS to improve the other aspects of powder bed laser beam melting process.",
+    "url": "https://www.amsis.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "In first tests it was found that the possible overhang without using supports could be improved from 45° to 23°. Based on these promising results it can be stated, that this tool will find its way into serial production of AM parts.",
+    "url": "https://www.amsis.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Senior Expert Additive Manufacturing · Premium Aerotec GmbH",
+    "url": "https://www.amsis.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Trade shows, success stories, articles and press releases — what is happening at AMSIS and with GENESIS.",
+    "url": "https://www.amsis.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "AMSIS Achieves Full Integration of GENESIS Print Suite with EOS Systems",
+    "url": "https://www.amsis.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us about the part — geometry, material, machine. We will show you what the simulation finds before you print it.",
+    "url": "https://www.amsis.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Build preparation with physical intelligence",
+    "url": "https://www.amsis.de/success-stories/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Simulation inside your production pipeline",
+    "url": "https://www.amsis.de/success-stories/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Support-free printing",
+    "url": "https://www.amsis.de/success-stories/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Named projects with numbers behind them — how machine owners and contract manufacturers cut support, build time and rework with GENESIS.",
+    "url": "https://www.amsis.de/success-stories/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "How GENESIS uses physics-based intelligence to optimise build preparation in large-scale LPBF — fast to simulate, deterministically calculated, economically scalable.",
+    "url": "https://www.amsis.de/success-stories/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "GENESIS Print Suite →",
+    "url": "https://www.amsis.de/success-stories/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "The collaboration combines simulation-based build preparation with industrial manufacturing expertise to explore more robust and efficient laser powder bed fusion processes.",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "— AMSIS, developer of GENESIS Print Suite, and LISI AEROSPACE Additive Manufacturing announce a collaboration to evaluate simulation-based build preparation for metal additive manufacturing in aerospace, space and defense.",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "The companies combine AMSIS’s thermal simulation and laser powder bed fusion (LPBF) build-preparation expertise with LISI’s experience in designing, manufacturing and qualifying complex metallic components. They aim to improve process robustness and repeatability, reduce manufacturing effort and support the transition from design to industrial production.",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "GENESIS Print Suite combines build preparation with thermal simulation and simulation-driven exposure strategies. The software helps users identify areas at risk of overheating and adapt process strategies, supporting efforts to reduce support requirements and improve manufacturing efficiency.",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "LISI AEROSPACE Additive Manufacturing brings expertise in co-design, process control and serial production of flight components for aerospace and space customers. Results from real parts provide industrial feedback to assess and refine simulation-based build preparation.",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Together, the companies will evaluate how simulation-based process preparation can address practical manufacturing challenges and support new applications.",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "“Working with LISI AEROSPACE Additive Manufacturing gives us direct feedback from the industrial production of aerospace and space parts. This is exactly what we need to keep improving GENESIS and make demanding LPBF builds more predictable,” said Steffen Reinfurth, CO-CEO, AMSIS.",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "As part of the collaboration, LISI AEROSPACE Additive Manufacturing has completed a titanium bracket test build on an EOS M290 using build preparation generated with AMSIS GENESIS. The companies are evaluating the as-built results to identify improvements to exposure strategies, support design and subsequent test builds.",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "The evaluation will focus on build preparation, thermal process prediction and the potential to reduce support structures and post-processing effort. It will also examine process robustness, repeatability and manufacturing efficiency. Further results will be shared once the evaluation is complete.",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "“This first titanium test build prepared with GENESIS is very encouraging. By working closely with AMSIS on the next builds, we want to measure how far simulation-based build preparation can reduce supports and post-processing, while keeping the process robust and repeatable,” said Sébastien EYRIGNOUX, Sales and R&D Manager, LISI AEROSPACE Additive Manufacturing.",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Presenting the collaboration in November 2026",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "The companies plan to present the collaboration at two international industry events:",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Visitors can learn more about GENESIS, simulation-based LPBF process optimization and the industrialization of metal additive manufacturing at the AMSIS booth at Formnext (Hall 12.0, Booth D22) and the LISI AEROSPACE Additive Manufacturing booth at Space Tech Expo Europe (Booth F36).",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "AMSIS GmbH is a Bremen, Germany-based software company specializing in metal additive manufacturing. Its GENESIS Print Suite combines build preparation, thermal simulation and simulation-driven process optimization for laser powder bed fusion, helping users and machine manufacturers prepare metal additive manufacturing jobs.",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "LISI AEROSPACE designs and produces a very wide range of assembly systems, hydraulic fittings and high value-added metal structural components for the world’s leading players in the aerospace sector.",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "GENESIS Print Suite →",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "How GENESIS uses physics-based intelligence to optimise build preparation in large-scale LPBF — fast to simulate, deterministically calculated, economically scalable.",
+    "url": "https://www.amsis.de/success-stories/cetim-large-parts-controlled-distortion/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "CETIM, the French technical institute for the mechanical engineering industry, is pushing large-format Laser Powder Bed Fusion from prototype towards industrial serial production. At that scale, build preparation becomes the decisive lever — one unfavourable orientation does not cost a single part, it can cost an entire build job running many hours.",
+    "url": "https://www.amsis.de/success-stories/cetim-large-parts-controlled-distortion/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "The larger the part, the more critical thermal management becomes. High and uneven heat input creates residual stress and distortion. Conventionally this is countered with support structures that dissipate heat and fix geometry — but support costs material, build time and laborious post-processing, and often cannot be removed from internal geometries at all.",
+    "url": "https://www.amsis.de/success-stories/cetim-large-parts-controlled-distortion/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "GENESIS Print Suite →",
+    "url": "https://www.amsis.de/success-stories/cetim-large-parts-controlled-distortion/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Build preparation with physical intelligence",
+    "url": "https://www.amsis.de/events/additive-manufacturing-strategies-2027/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Simulation inside your production pipeline",
+    "url": "https://www.amsis.de/events/additive-manufacturing-strategies-2027/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Support-free printing",
+    "url": "https://www.amsis.de/events/additive-manufacturing-strategies-2027/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "AMSIS Achieves Full Integration of GENESIS Print Suite with EOS Systems",
+    "url": "https://www.amsis.de/events/additive-manufacturing-strategies-2027/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "GENESIS Print Suite →",
+    "url": "https://www.amsis.de/events/additive-manufacturing-strategies-2027/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "CEO Prof. Dr.-Ing. Vasily Ploshikhin",
+    "url": "https://getlatka.com/companies/amsis.de",
+    "pass": 3
+   },
+   {
+    "quote": "Prof. Dr.-Ing. Vasily Ploshikhin founded AMSIS GmbH in 2017 and runs it as CEO. AMSIS GmbH has 8 employees (October 2025, LinkedIn).",
+    "url": "https://getlatka.com/companies/amsis.de",
+    "pass": 3
+   },
+   {
+    "quote": "Prof. Dr.-Ing. Vasily Ploshikhin",
+    "url": "https://getlatka.com/companies/amsis.de",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing Software",
+    "url": "https://getlatka.com/companies/amsis.de",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing and social media tools",
+    "url": "https://getlatka.com/companies/amsis.de",
+    "pass": 3
+   },
+   {
+    "quote": "AMSIS GmbH is a software company that develops simulation-based data preparation solutions for the industrial additive manufacturing market.",
+    "url": "https://www.caplight.com/company/amsis",
+    "pass": 3
+   },
+   {
+    "quote": "Smart Manufacturing, 3D Printing",
+    "url": "https://www.caplight.com/company/amsis",
+    "pass": 3
+   },
+   {
+    "quote": "Historical view of private secondary pricing and transaction trends.",
+    "url": "https://www.caplight.com/company/amsis",
+    "pass": 3
+   },
+   {
+    "quote": "Caplight clients see full MarketPrice™ history and secondary transactions.",
+    "url": "https://www.caplight.com/company/amsis",
+    "pass": 3
+   },
+   {
+    "quote": "Proprietary index based on bid/ask volume and sentiment.",
+    "url": "https://www.caplight.com/company/amsis",
+    "pass": 3
+   },
+   {
+    "quote": "AMSIS GmbH filings preview — column headings only; records require access",
+    "url": "https://www.caplight.com/company/amsis",
+    "pass": 3
+   },
+   {
+    "quote": "Common questions about AMSIS GmbH's valuation, share price, and market status.",
+    "url": "https://www.caplight.com/company/amsis",
+    "pass": 3
+   },
+   {
+    "quote": "Is AMSIS GmbH a public or private company?",
+    "url": "https://www.caplight.com/company/amsis",
+    "pass": 3
+   },
+   {
+    "quote": "AMSIS GmbH is a private company.",
+    "url": "https://www.caplight.com/company/amsis",
+    "pass": 3
+   },
+   {
+    "quote": "What is the share price of AMSIS GmbH?",
+    "url": "https://www.caplight.com/company/amsis",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Print Suite for AM engineers. GENESIS API for system manufacturers.",
+    "url": "https://www.amsis.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced Additive Manufacturing · CETIM",
+    "url": "https://www.amsis.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Senior Expert Additive Manufacturing · Premium Aerotec GmbH",
+    "url": "https://www.amsis.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "AMSIS and LISI AEROSPACE Additive Manufacturing collaboration",
+    "url": "https://www.amsis.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Named projects with numbers behind them — how machine owners and contract manufacturers cut support, build time and rework with GENESIS.",
+    "url": "https://www.amsis.de/success-stories/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "AMSIS and LISI AEROSPACE Additive Manufacturing collaboration – AMSIS",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "AMSIS and LISI AEROSPACE Additive Manufacturing collaboration",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "The collaboration combines simulation-based build preparation with industrial manufacturing expertise to explore more robust and efficient laser powder bed fusion processes.",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "— AMSIS, developer of GENESIS Print Suite, and LISI AEROSPACE Additive Manufacturing announce a collaboration to evaluate simulation-based build preparation for metal additive manufacturing in aerospace, space and defense.",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "The companies combine AMSIS’s thermal simulation and laser powder bed fusion (LPBF) build-preparation expertise with LISI’s experience in designing, manufacturing and qualifying complex metallic components. They aim to improve process robustness and repeatability, reduce manufacturing effort and support the transition from design to industrial production.",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Combining software and industrial expertise",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "GENESIS Print Suite combines build preparation with thermal simulation and simulation-driven exposure strategies. The software helps users identify areas at risk of overheating and adapt process strategies, supporting efforts to reduce support requirements and improve manufacturing efficiency.",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "LISI AEROSPACE Additive Manufacturing brings expertise in co-design, process control and serial production of flight components for aerospace and space customers. Results from real parts provide industrial feedback to assess and refine simulation-based build preparation.",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Together, the companies will evaluate how simulation-based process preparation can address practical manufacturing challenges and support new applications.",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "“Working with LISI AEROSPACE Additive Manufacturing gives us direct feedback from the industrial production of aerospace and space parts. This is exactly what we need to keep improving GENESIS and make demanding LPBF builds more predictable,” said Steffen Reinfurth, CO-CEO, AMSIS.",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Evaluating an industrial test build",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "As part of the collaboration, LISI AEROSPACE Additive Manufacturing has completed a titanium bracket test build on an EOS M290 using build preparation generated with AMSIS GENESIS. The companies are evaluating the as-built results to identify improvements to exposure strategies, support design and subsequent test builds.",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "The evaluation will focus on build preparation, thermal process prediction and the potential to reduce support structures and post-processing effort. It will also examine process robustness, repeatability and manufacturing efficiency. Further results will be shared once the evaluation is complete.",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "“This first titanium test build prepared with GENESIS is very encouraging. By working closely with AMSIS on the next builds, we want to measure how far simulation-based build preparation can reduce supports and post-processing, while keeping the process robust and repeatable,” said Sébastien EYRIGNOUX, Sales and R&D Manager, LISI AEROSPACE Additive Manufacturing.",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Visitors can learn more about GENESIS, simulation-based LPBF process optimization and the industrialization of metal additive manufacturing at the AMSIS booth at Formnext (Hall 12.0, Booth D22) and the LISI AEROSPACE Additive Manufacturing booth at Space Tech Expo Europe (Booth F36).",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "AMSIS GmbH is a Bremen, Germany-based software company specializing in metal additive manufacturing. Its GENESIS Print Suite combines build preparation, thermal simulation and simulation-driven process optimization for laser powder bed fusion, helping users and machine manufacturers prepare metal additive manufacturing jobs.",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "About LISI AEROSPACE Additive Manufacturing",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "LISI AEROSPACE Additive Manufacturing (LAAM) specializes in the design and metal additive manufacturing of components for the aerospace, space and defense industries. Its expertise includes complex geometries, lightweight components and designs that integrate multiple functions into a single part.",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "LISI AEROSPACE designs and produces a very wide range of assembly systems, hydraulic fittings and high value-added metal structural components for the world’s leading players in the aerospace sector.",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "www.lisi-aerospace-am.com",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "LISI AEROSPACE Additive Manufacturing",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "CETIM, the French technical institute for the mechanical engineering industry, is pushing large-format Laser Powder Bed Fusion from prototype towards industrial serial production. At that scale, build preparation becomes the decisive lever — one unfavourable orientation does not cost a single part, it can cost an entire build job running many hours.",
+    "url": "https://www.amsis.de/success-stories/cetim-large-parts-controlled-distortion/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Get the full case study",
+    "url": "https://www.amsis.de/success-stories/cetim-large-parts-controlled-distortion/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing Strategies 2027 – AMSIS",
+    "url": "https://www.amsis.de/events/additive-manufacturing-strategies-2027/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing Strategies 2027",
+    "url": "https://www.amsis.de/events/additive-manufacturing-strategies-2027/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "AMSIS and LISI AEROSPACE Additive Manufacturing collaboration",
+    "url": "https://www.amsis.de/events/additive-manufacturing-strategies-2027/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Frontier & Industrial Tech",
+    "url": "https://www.caplight.com/company/amsis",
+    "pass": 3
+   },
+   {
+    "quote": "AMSIS GmbH operates in Frontier & Industrial Tech and is based in Bremen. Its latest recorded funding round was a Seed round in November 2021.",
+    "url": "https://www.caplight.com/company/amsis",
+    "pass": 3
+   },
+   {
+    "quote": "AMSIS GmbH is a software company that develops simulation-based data preparation solutions for the industrial additive manufacturing market.",
+    "url": "https://www.caplight.com/company/amsis",
+    "pass": 3
+   },
+   {
+    "quote": "Smart Manufacturing, 3D Printing",
+    "url": "https://www.caplight.com/company/amsis",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "OEM access for machine builders →",
+    "url": "https://www.amsis.de/success-stories/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "OEM access for machine builders →",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "OEM access for machine builders →",
+    "url": "https://www.amsis.de/success-stories/cetim-large-parts-controlled-distortion/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "OEM access for machine builders →",
+    "url": "https://www.amsis.de/events/additive-manufacturing-strategies-2027/?lang=en",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "As part of the collaboration, LISI AEROSPACE Additive Manufacturing has completed a titanium bracket test build on an EOS M290 using build preparation generated with AMSIS GENESIS. The companies are evaluating the as-built results to identify improvements to exposure strategies, support design and subsequent test builds.",
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "AMSIS GmbH Revenue 2025: $880K Est.",
+    "url": "https://getlatka.com/companies/amsis.de",
+    "pass": 3
+   },
+   {
+    "quote": "AMSIS GmbH has not published its revenue. GetLatka estimates it at about $880K a year (October 2025).",
+    "url": "https://getlatka.com/companies/amsis.de",
+    "pass": 3
+   },
+   {
+    "quote": "AMSIS GmbH CEO, founders & employees",
+    "url": "https://getlatka.com/companies/amsis.de",
+    "pass": 3
+   },
+   {
+    "quote": "Prof. Dr.-Ing. Vasily Ploshikhin founded AMSIS GmbH in 2017 and runs it as CEO. AMSIS GmbH has 8 employees (October 2025, LinkedIn).",
+    "url": "https://getlatka.com/companies/amsis.de",
+    "pass": 3
+   },
+   {
+    "quote": "What is AMSIS GmbH's revenue?",
+    "url": "https://getlatka.com/companies/amsis.de",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates AMSIS GmbH's revenue at about",
+    "url": "https://getlatka.com/companies/amsis.de",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does AMSIS GmbH have?",
+    "url": "https://getlatka.com/companies/amsis.de",
+    "pass": 3
+   },
+   {
+    "quote": "employees as of October 2025, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/amsis.de",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/amsis.de",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/amsis.de",
+    "pass": 3
+   },
+   {
+    "quote": "Will AMSIS GmbH IPO soon?",
+    "url": "https://www.caplight.com/company/amsis",
+    "pass": 3
+   },
+   {
+    "quote": "No public IPO plans have been announced for AMSIS GmbH.",
+    "url": "https://www.caplight.com/company/amsis",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Reserve your place. We will confirm your participation by email.",
+    "url": "https://www.amsis.de/events/additive-manufacturing-strategies-2027/?lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "For institutional investors. Book with your work email.",
+    "url": "https://www.caplight.com/company/amsis",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AMSIS | Simulation-Based LPBF Build Preparation — The hatching technology of AMSIS GmbH to reduce support structures and distortion is unique on the market. By using their simulation-based hatching strategies in GENESIS we have been able to effectively minimize distortion in tube parts. We will enhance our cooperation with AMSIS to improve the other aspects of powder bed laser beam melting ...",
+    "url": "https://www.amsis.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "AMSIS | Simulationsbasierte Datenvorbereitung für LPBF — The hatching technology of AMSIS GmbH to reduce support structures and distortion is unique on the market. By using their simulation-based hatching strategies in GENESIS we have been able to effectively minimize distortion in tube parts. We will enhance our cooperation with AMSIS to improve the other aspects of powder bed laser beam melting ",
+    "url": "https://www.amsis.de/",
+    "pass": 3
+   },
+   {
+    "quote": "Contact AMSIS and Book a Demo — Start building with confidence Tell us about the part — geometry, material, machine. We will show you what the simulation finds before you print it. Find us AMSIS GmbH Lise-Meitner-Straße 5 28359 Bremen Germany info@amsis.de +49 421 16 10 41 31",
+    "url": "https://www.amsis.de/en/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "AMSIS GmbH | Exhibitor Formnext 2026 — Founded in Bremen in 2017 as a spin-off of the ISEMP chair at the University of Bremen, AMSIS GmbH develops software for the fast-growing industrial market of additive manufacturing. Its data-preparation software GENESIS improves the quality of additively manufactured parts and reduces production costs. It combines deep knowledge of 3D-printing technology wit",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/amsis-gmbh.html",
+    "pass": 3
+   },
+   {
+    "quote": "Home - AMSIS — Supplier AMSIS GmbH Brahmsstr. 30 28209 Bremen 0049 (0)421/21862360 0049 (0)421/21862360 Phone Message HomepageChatImprint",
+    "url": "https://en.industryarena.com/amsis",
+    "pass": 3
+   },
+   {
+    "quote": "️ AMSIS GmbH is combining software ... - LinkedIn — 🎙️ AMSIS GmbH is combining software engineering with its deep understanding of the physics of metal additive manufacturing (AM) to help manufacturers gain more control of the AM build process ...",
+    "url": "https://www.linkedin.com/posts/the-tct-group_amsis-gmbh-is-combining-software-engineering-activity-7515411275426709505-Ilea",
+    "pass": 3
+   },
+   {
+    "quote": "AMSIS GmbH Revenue 2025: $880K Est. - getlatka.com — Sep 2, 2026 · AMSIS GmbH 2025 estimated revenue: $880K. 8 employees. Industry: 3D Design Software. Founded 2017. HQ: Germany. Updated Sep 2, 2026.",
+    "url": "https://getlatka.com/companies/amsis.de",
+    "pass": 3
+   },
+   {
+    "quote": "AMSIS GmbH Valuation & Funding History | Caplight — Nov 4, 2021 · AMSIS GmbH operates in Frontier & Industrial Tech and is based in Bremen. Its latest recorded funding round was a Seed round in November 2021. AMSIS GmbH is a software company that develops simulation-based data preparation solutions for the industrial additive manufacturing market.",
+    "url": "https://www.caplight.com/company/amsis",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "AMSIS GmbH | LinkedIn AMSIS GmbH | 587 Follower:innen auf LinkedIn. Confidence in every Layer | Smart Physics. Proven Profit. AMSIS makes additive manufacturing ready for industrial reality.",
+    "url": "https://de.linkedin.com/company/amsis-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "#additivemanufacturing #metalam #leadership #amsis | AMSIS GmbH We’re pleased to announce that Steffen Reinfurth has been appointed CEO of AMSIS, joining founder Vasily Ploshikhin in a shared leadership structure. Steffen brings more than 20 years of ...",
+    "url": "https://www.linkedin.com/posts/amsis-gmbh_additivemanufacturing-metalam-leadership-activity-7525822712980881409-LvE7",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.amsis.de/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amsis.de/success-stories/?lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amsis.de/press/amsis-and-lisi-aerospace-additive-manufacturing-collaborate-to-advance-metal-additive-manufacturing-for-aerospace-space-and-defense/?lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amsis.de/success-stories/cetim-large-parts-controlled-distortion/?lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amsis.de/events/additive-manufacturing-strategies-2027/?lang=en",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.amsis.de/wp-content/themes/amsis-genesis/assets/images/logos/amsis-logo-weiss.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.amsis.de/wp-content/plugins/amsis-core/assets/partners-white/eos.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.amsis.de/wp-content/plugins/amsis-core/assets/partners-white/nikon-slm.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.amsis.de/wp-content/plugins/amsis-core/assets/partners-white/dmg-mori.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://3druck.com/ja/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0/amsis%E3%81%B8%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%EF%BC%9A%E9%87%91%E5%B1%9E3d%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E3%81%AB%E3%81%8A%E3%81%84%E3%81%A6%E3%82%B7%E3%83%9F/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://3druck.com/ja/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0/amsis%E3%80%81%E6%9C%80%E9%81%A9%E5%8C%96%E3%81%95%E3%82%8C%E3%81%9F3d%E3%83%97%E3%83%AA%E3%83%B3%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%BB%E3%83%97%E3%83%AD%E3%82%BB%E3%82%B9%E3%81%AE%E3%81%9F/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.amsis_kk.b2a3dff65adc91ada4ee27655e998857.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/amsis-gmbh.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/solutions/case-studies/browse-customer-success-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3druck.com/en/programs/interview-with-amsis-what-simulation-must-enable-in-metal-3d-printing-39163445/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/the-tct-group_amsis-gmbh-is-combining-software-engineering-activity-7515411275426709505-Ilea",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.autodesk.com/customer-stories/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ibm.com/partnerplus",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://getlatka.com/companies/amsis.de",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/amsis/__XhLPpDkKPFMLr7ndejj3DFFyB99Dw149L23fyCycurw",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.caplight.com/company/amsis",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northdata.com/AMSYS+GmbH+&+Co%C2%B7+KG,+Mainz/HRA+3314",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/company/amsis-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/amsis-gmbh_additivemanufacturing-metalam-leadership-activity-7525822712980881409-LvE7",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "AMSIS GmbH 日本 導入",
+   "results": [
+    "https://www.amsis.de/en/",
+    "https://www.amsis.de/",
+    "https://3druck.com/ja/プログラム/amsisへのインタビュー：金属3dプリントにおいてシミ/",
+    "https://3druck.com/ja/プログラム/amsis、最適化された3dプリンティング・プロセスのた/",
+    "https://jp.linkedin.com/pulse/高度な製造システムamsの日本メーカー2026年版-next-car-ai-q4vpf",
+    "https://www.atpress.ne.jp/news/14690",
+    "https://guide.jsae.or.jp/topics/338718/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AMSIS GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "AMSIS GmbH Japan",
+   "results": [
+    "https://www.amsis.de/en/",
+    "https://www.amsis.de/en/contact/",
+    "https://www.dnb.com/business-directory/company-profiles.amsis_kk.b2a3dff65adc91ada4ee27655e998857.html",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/amsis-gmbh.html",
+    "https://en.industryarena.com/amsis",
+    "https://kr.linkedin.com/company/amsis-gmbh",
+    "https://www.amsis.eu/en/home"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AMSIS GmbH manufacturing customer case study",
+   "results": [
+    "https://aws.amazon.com/solutions/case-studies/browse-customer-success-stories/",
+    "https://3druck.com/en/programs/interview-with-amsis-what-simulation-must-enable-in-metal-3d-printing-39163445/",
+    "https://www.linkedin.com/posts/the-tct-group_amsis-gmbh-is-combining-software-engineering-activity-7515411275426709505-Ilea",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://www.linkedin.com/posts/amsis-gmbh_additivemanufacturing-lpbf-metalam-activity-7513874824956596224-YMIx",
+    "https://www.amsis.de/success-stories/?lang=en",
+    "https://www.amsis.de/success-stories/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AMSIS GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.ibm.com/partnerplus",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.autodesk.com/support/partners",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "https://sketchup.trimble.com/en/resellers"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AMSIS GmbH founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/amsis.de",
+    "https://tracxn.com/d/companies/amsis/__XhLPpDkKPFMLr7ndejj3DFFyB99Dw149L23fyCycurw",
+    "https://www.caplight.com/company/amsis",
+    "https://www.northdata.com/AMSYS+GmbH+&+Co·+KG,+Mainz/HRA+3314",
+    "https://www.crunchbase.com/organization/amsis/financial_details",
+    "https://www.cbinsights.com/company/amsis/financials",
+    "https://compworth.com/company/amsys-group"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com AMSIS GmbH",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/amussis_note/n/naaf28d107d13?hl=en",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com AMSIS GmbH",
+   "results": [
+    "https://x.com/amsistech",
+    "https://x.com/obsolescencecom/status/1054276226762850304",
+    "https://x.com/amsis_thomas",
+    "https://x.com/CM_Specialist",
+    "https://x.com/amsysis",
+    "https://x.com/weareams",
+    "https://x.com/AMSYS_Sphere360/status/2053505381972705688"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com AMSIS GmbH",
+   "results": [
+    "https://de.linkedin.com/company/amsis-gmbh",
+    "https://de.linkedin.com/company/actimx",
+    "https://jp.linkedin.com/company/amsys-gmbh-co-kg",
+    "https://www.linkedin.com/company/amsis-limited",
+    "https://www.linkedin.com/posts/the-tct-group_amsis-gmbh-is-combining-software-engineering-activity-7515411275426709505-Ilea",
+    "https://www.linkedin.com/posts/amsis-gmbh_formnext-additivemanufacturing-metalam-activity-7528721251406856192-rw-c",
+    "https://www.linkedin.com/posts/amsis-gmbh_themis-formnext2026-additivemanufacturing-activity-7528359726489845760-0qfR"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com AMSIS GmbH",
+   "results": [
+    "https://www.facebook.com/amsis.amsis.3/",
+    "https://www.facebook.com/amsisltd/",
+    "https://www.facebook.com/amsis.mutual/",
+    "https://www.facebook.com/amsis.pharmaceuticals/",
+    "https://www.facebook.com/profile.php/?id=61560676327911",
+    "https://www.facebook.com/amsisconsulting/",
+    "https://www.facebook.com/wearesamaritan/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AMSIS GmbH note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.linkedin.com/posts/amsis-gmbh_additivemanufacturing-metalam-leadership-activity-7525822712980881409-LvE7",
+    "https://app.fundz.net/executives/amsis-gmbh-hired-65ea",
+    "https://www.tctmagazine.com/amsis-appoints-steffen-reinfurth-as-co-ceo-alongside-company-founder/",
+    "https://filamentfeed.com/article/amsis-steffen-reinfurth-co-ceo-genesis-simulation-november-2026",
+    "https://www.amsis.de/",
+    "https://www.amsis.de/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AMSIS GmbH X 投稿",
+   "results": [
+    "https://www.amsis.de/en/",
+    "https://www.amsis.de/",
+    "https://de.industryarena.com/amsis",
+    "https://en.industryarena.com/amsis",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/amsis-gmbh.html",
+    "https://www.linkedin.com/posts/activity-7529446019273719808-E3Qy",
+    "https://www.linkedin.com/posts/amsis-gmbh_additivemanufacturing-lpbf-metalam-activity-7523649024860798976-UYX2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部18頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部18頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部18頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部18頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部18頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部18頁・検索12回）"
+ }
+}

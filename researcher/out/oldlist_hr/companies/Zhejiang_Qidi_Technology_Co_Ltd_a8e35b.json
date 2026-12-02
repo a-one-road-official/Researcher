@@ -1,0 +1,888 @@
+{
+ "name": "Zhejiang Qidi Technology Co., Ltd.",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜送付済み",
+ "researched_at": "2026-12-02T09:49:45.458646+00:00",
+ "official_url": "https://www.qidi3d.com",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2014",
+    "url": "https://craft.co/qidi-technology",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "HQ",
+    "value": "Wenzhou, CN | view all locations",
+    "url": "https://craft.co/qidi-technology",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "QIDI Tech | Form Your Reality with QIDI Tech 3D Printers",
+    "url": "https://qidi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "🏆3D Printing Contest",
+    "url": "https://qidi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Q1 Pro",
+    "url": "https://qidi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Special Price-Filament",
+    "url": "https://qidi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "For Q1-Pro",
+    "url": "https://qidi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "LOWEST PRICES OF THE YEAR.",
+    "url": "https://qidi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Smart, Safe, and Blazing Fast — the AI 3D Printer for Kids",
+    "url": "https://qidi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Christmas 3D Printing Contest",
+    "url": "https://qidi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bring Christmas magic to life with 3D printing!",
+    "url": "https://qidi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Redefining your first 3D printer",
+    "url": "https://qidi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printers",
+    "url": "https://qidi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ready, set, print!",
+    "url": "https://qidi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prepare for a year of great 3D projects",
+    "url": "https://qidi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock Your Creativity with Our 3D Printers!",
+    "url": "https://qidi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Best-Selling 3D Printer",
+    "url": "https://qidi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore our stunning 3D printing creations below.",
+    "url": "https://qidi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Inspirations From Content Creators",
+    "url": "https://qidi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Check out some of the most interesting projects & stories.",
+    "url": "https://qidi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Lets Compare Qidi's Newest 3D Printers",
+    "url": "https://qidi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Is the New Qidi Plus 5 the BEST Value Mid-Large 3D Printer?",
+    "url": "https://qidi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The Printer Qidi Should've Built First",
+    "url": "https://qidi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "I Tested QIDI’s Biggest Printer… Here’s the Truth (Max4)",
+    "url": "https://qidi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "New Qidi Max4 3D Printer Review-BEST Large Format Value?",
+    "url": "https://qidi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The NEW QIDI Q2 is packed with features at an unbeatable price!",
+    "url": "https://qidi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SHU61 - QIDI Q2 - Una piacevole sorpresa - Questa stampante 3D è una bomba !!!",
+    "url": "https://qidi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "QIDI | 3D Printer Manufacturer Since 2014",
+    "url": "https://qidi3d.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "🏆3D Printing Contest",
+    "url": "https://qidi3d.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Q1 Pro",
+    "url": "https://qidi3d.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Special Price-Filament",
+    "url": "https://qidi3d.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "For Q1-Pro",
+    "url": "https://qidi3d.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Blueprints to Masterpieces",
+    "url": "https://qidi3d.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "QIDI Tech is made up of passionate engineers who believe in one vision, enabling 3D printing to spark creative projects around the globe. Our vision is to design product and tools that make the creative process more engaging, education, and most importantly fun.",
+    "url": "https://qidi3d.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Our story formed in 2014, QIDI Tech began with a small team of engineers with a big vision: we wanted to make 3D printing",
+    "url": "https://qidi3d.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "QIDI Tech 3D printers are created to be intuitive and efficient, after all, delivering a hassle free printing process for all users from the beginning should be the top priority. Our extensive manufacturing plant and advanced research and development center embody our commitment to creativity, excellence, and teamwork.",
+    "url": "https://qidi3d.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Recognized Excellence in 3D Printing Innovation",
+    "url": "https://qidi3d.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Discover the world of 3D printing today.",
+    "url": "https://qidi3d.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "QIDI Black Friday & Cyber Monday 2026: Shop 3D Printer Deals and More",
+    "url": "https://qidi3d.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Subscribe now for the latest updates, exclusive promotions, and news from QIDI.",
+    "url": "https://qidi3d.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printers",
+    "url": "https://qidi3d.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "INTELLECTUAL PROPERTY RIGHTS",
+    "url": "https://qidi3d.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Who Makes Qidi 3D Printers in 2026: Company and Origin Guide",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "Who Makes Qidi 3D Printers",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "QIDI Tech makes Qidi 3D printers; its U.S. store names Di Jia Technology Limited, while model specific regulatory filings identify Zhejiang Qidi Technology Co., Ltd. as manufacturer for certain printers.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "A 3D printer is not just a box that extrudes plastic. Its usefulness depends on firmware, slicer profiles, replacement parts, and whether the company helps when a first print fails.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "Qidi’s own company pages describe a manufacturing plant and research operation, while filings tie specific printer models to a Chinese manufacturer. The cautious answer stays within those named models.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "This guide separates the company names, origin evidence, current product availability, comparison points, and the practical warranty and support path.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "Current product examples",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "Where Are Qidi Printers Made",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "Frequently Asked Questions About Qidi 3D Printers",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "describes QIDI Tech as a 3D printer developer and manufacturer founded in 2014. It lists Di Jia Technology Limited as the company name for the store.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "Regulatory records for particular printers name Zhejiang Qidi Technology Co., Ltd. as manufacturer. That is a model specific legal designation, not a reason to ignore the different company named for online sales.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "Model filings place Zhejiang Qidi Technology in China and identify it for specific 3D printer models. Qidi also describes its own manufacturing plant, but its U.S. store’s Hong Kong company address is not a factory origin statement.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "A product shipping from a U.S. warehouse can still have been built abroad. Conversely, a package shipped from China is not by itself proof of the country where every component was made.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "QIDI’s live store and accessory listings reference Q2, Max4, and Plus family machines, among other products. The exact portfolio changes, so check the current printer storefront for availability.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "Also verify accessory compatibility. QIDI’s multi color upgrade kit distinguishes Plus4, Q2, and Max4 variants. Similar looking connectors or product names do not make parts universally interchangeable.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "A Qidi enclosed printer can serve someone who wants to explore a range of filament materials. The right choice depends on ventilation, workspace, desired parts, and the amount of maintenance you are willing to do.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "Begin with what you plan to print. Large prototypes, small detailed parts, and engineering plastics may require different build volumes, hot end temperatures, and controlled environments.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "Check the current product manual for electricity, ventilation, noise, and placement requirements. A printer can be capable of a material without making that material safe to use in a poorly ventilated bedroom.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "QIDI publishes software, firmware, and product support pages. A printer’s firmware revision can matter for a fix, but do not update casually in the middle of a working project without reading the model’s release notes.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "Check that your chosen slicer has a maintained profile for the exact machine. A profile for a related Qidi model may not match its bed size, nozzle, or motion settings.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrial Grade Composites",
+    "url": "https://qidi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Deliver Industrial-Grade Results",
+    "url": "https://qidi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by industry leaders worldwide",
+    "url": "https://qidi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "QIDI | 3D Printer Manufacturer Since 2014",
+    "url": "https://qidi3d.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Grade Composites",
+    "url": "https://qidi3d.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "QIDI Tech 3D printers are created to be intuitive and efficient, after all, delivering a hassle free printing process for all users from the beginning should be the top priority. Our extensive manufacturing plant and advanced research and development center embody our commitment to creativity, excellence, and teamwork.",
+    "url": "https://qidi3d.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by industry leaders worldwide",
+    "url": "https://qidi3d.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "QIDI Tech makes Qidi 3D printers; its U.S. store names Di Jia Technology Limited, while model specific regulatory filings identify Zhejiang Qidi Technology Co., Ltd. as manufacturer for certain printers.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "The Qidi name appears beside several legal entities online, so it is easy to confuse a store company, a regulated manufacturer, and the actual assembly site.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "Qidi’s own company pages describe a manufacturing plant and research operation, while filings tie specific printer models to a Chinese manufacturer. The cautious answer stays within those named models.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "Named regulatory manufacturer",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "describes QIDI Tech as a 3D printer developer and manufacturer founded in 2014. It lists Di Jia Technology Limited as the company name for the store.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "Regulatory records for particular printers name Zhejiang Qidi Technology Co., Ltd. as manufacturer. That is a model specific legal designation, not a reason to ignore the different company named for online sales.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "The straightforward consumer answer is QIDI Tech. For an exact legal manufacturer, use the current label, manual, and compliance record for the model rather than treating every Qidi name as interchangeable.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "Model filings place Zhejiang Qidi Technology in China and identify it for specific 3D printer models. Qidi also describes its own manufacturing plant, but its U.S. store’s Hong Kong company address is not a factory origin statement.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "A product shipping from a U.S. warehouse can still have been built abroad. Conversely, a package shipped from China is not by itself proof of the country where every component was made.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "If an origin document is required, check the machine label and ask QIDI for the exact model and serial batch. Do not infer every machine’s plant from one older filing or an unrelated company with a similar name.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "was updated in June 2026 and describes repair, replacement, or refund for qualifying manufacturing defects during the applicable period. It treats some consumable and wear parts differently.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "QIDI Tech is the maker brand, with Di Jia Technology Limited named on the store and Zhejiang Qidi Technology identified in filings for specified machines. The available evidence points to Chinese manufacturing for documented models without proving one plant makes every Qidi product.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "Qidi’s product records identify a Chinese manufacturer for particular printers, while its U.S. store lists a Hong Kong company. Check the exact model for legal and origin details.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "QIDI describes itself as a printer manufacturer with a plant and research center, and specified model filings name a Qidi technology company as manufacturer.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "I am Jack Neel, a mechanical engineer, researcher, and writer. I created this website to share my knowledge about different brands and products with you. I research the manufacturers behind the brands and provide you with the information you need to make smart buying decisions.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "Questions about product manufacturers? Just ask! We're happy to help.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "Zhejiang QIDI Technology (浙江起迪科技有限公司) is a company that specializes in fused deposition modeling 3D printers. It offers 3D printers, industrial-grade composites, common filaments, and accessories.",
+    "url": "https://craft.co/qidi-technology",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing & Industrial",
+    "url": "https://craft.co/qidi-technology",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://craft.co/qidi-technology",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Warranty Policy / After-sales Support",
+    "url": "https://qidi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Warranty Policy / After-sales Support",
+    "url": "https://qidi3d.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "This guide separates the company names, origin evidence, current product availability, comparison points, and the practical warranty and support path.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "Qidi Warranty and Customer Support",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "QIDI’s U.S. warranty statement",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "A separate current FAQ gives a general one year printer warranty and a 30 day return window, but the detailed policy and the individual product should control. Read both with your purchase date and seller in mind.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "Choose the currently sold machine for its actual materials and workload. Keep model specific documentation and warranty terms close, because those details will matter after the first successful print.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "How long is the Qidi printer warranty?",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "The current U.S. FAQ gives a general one year term. Read the June 2026 warranty statement and your model’s sale conditions for the applicable coverage.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "QIDI Technology Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Subsidiaries | Craft.co",
+    "url": "https://craft.co/qidi-technology",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "QIDI、大型3Dプリンター「Plus5」を発表——より大きく、よりスマートに... — Aug 5, 2026 · Zhejiang Qidi Technology Co., Ltd.のプレスリリース（2026年8月5日 22時00分）QIDI、大型3Dプリンター「Plus5」を発表——より大きく、よりスマートに、より ...",
+    "url": "https://prtimes.jp/main/html/rd/p/000000002.000187775.html",
+    "pass": 3
+   },
+   {
+    "quote": "Who Makes Qidi 3D Printers in 2026: Company and Origin Guide — Nov 18, 2026 · QIDI Tech makes Qidi 3D printers; its U.S. store names Di Jia Technology Limited, while model specific regulatory filings identify Zhejiang Qidi Technology Co., Ltd. as manufacturer for certain printers.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "Qidi Technology - 2026 Company Profile, Team, Funding ...Qidi Technology - Financial Details - CrunchbaseQidi 2026 Company Profile: Valuation, Funding & Investors ...Qidi Technology - Crunchbase Company Profile & FundingZhejiang Qidi Technology CO. Ltd., Wenzhou, China - North DataQidi Tech 2026 Company Profile: Valuation, Funding ... — Sep 30, 2026 · Qidi Technology - About the company Qidi Techn",
+    "url": "https://tracxn.com/d/companies/qidi-technology/__UKgkoFsmzQB85zEVYsV12F6fVSYBydRxIGFnh4KH764",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Save my name, email, and website in this browser for the next time I comment.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   },
+   {
+    "quote": "Notify me via e-mail if anyone answers my comment.",
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://qidi3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://qidi3d.com/pages/about",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://qidi3d.com/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.qidi3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://unolaboratory.com/qidi-tech-fdm/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dlab.jp/blog/qidi-q3d-dual-nozzle-review",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/ByteDance",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.volza.com/company-profile/zhejiang-qidi-environmental-technology-co-ltd-31575826/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anthropic.com/news/opening-our-tokyo-office",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.qidi3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://qidi3d.com/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://qidi3d.com/ja/pages/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.qidi3d.com/pages/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Geely",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tzqidi.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/shorts/mfASoocezg8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://craft.co/qidi-technology",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/qidi-technology/__UKgkoFsmzQB85zEVYsV12F6fVSYBydRxIGFnh4KH764",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/qidi-technology-co/financial_details",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/507291-76",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Zhejiang Qidi Technology 日本 導入",
+   "results": [
+    "https://qidi3d.com/ja",
+    "https://jp.qidi3d.com/",
+    "https://unolaboratory.com/qidi-tech-fdm/",
+    "https://3dlab.jp/blog/qidi-q3d-dual-nozzle-review",
+    "https://prtimes.jp/main/html/rd/p/000000002.000187775.html",
+    "https://jp.qidi3d.com/products/qidi-q2",
+    "https://prtimes.jp/main/html/rd/p/000000004.000187775.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Zhejiang Qidi Technology 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://ja.wikipedia.org/wiki/ByteDance",
+    "https://www.volza.com/company-profile/zhejiang-qidi-environmental-technology-co-ltd-31575826/",
+    "https://www.anthropic.com/news/opening-our-tokyo-office",
+    "https://manuals.plus/m/ba030c05c2a38979b9202c3ad8a07aa2aca8613ac9fe621c10191020afda9ecd",
+    "https://www.maibotics.com/",
+    "https://assets.danfoss.com/documents/latest/243207/BC445553025788ja-000101.pdf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Zhejiang Qidi Technology Japan",
+   "results": [
+    "https://jp.qidi3d.com/",
+    "https://qidi3d.com/ja",
+    "https://qidi3d.com/ja/pages/about",
+    "https://jp.qidi3d.com/pages/about",
+    "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "https://www.solidyard.jp/SHOP/75622/243798/list.html",
+    "https://www.qidi3d.cn/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Zhejiang Qidi Technology manufacturing customer case study",
+   "results": [
+    "https://en.wikipedia.org/wiki/Geely",
+    "https://whomakethis.com/who-makes-qidi-3d-printers/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "http://www.tzqidi.com/en/",
+    "https://www.tandfonline.com/doi/full/10.1080/10242694.2025.2460458",
+    "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.1053105/full",
+    "https://digitaldefynd.com/IQ/ai-in-telecom-success-stories/",
+    "https://finance.yahoo.com/technology/articles/qidi-officially-launched-q3d-formnext-065600906.html?fr=sycsrp_catchall"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Zhejiang Qidi Technology white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.youtube.com/shorts/mfASoocezg8",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://dictionary.cambridge.org/us/dictionary/english/reseller",
+    "https://cloud.google.com/partners",
+    "https://www.qualys.com/partners",
+    "https://www.sap.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Zhejiang Qidi Technology founded funding employees revenue",
+   "results": [
+    "https://craft.co/qidi-technology",
+    "https://tracxn.com/d/companies/qidi-technology/__UKgkoFsmzQB85zEVYsV12F6fVSYBydRxIGFnh4KH764",
+    "https://www.crunchbase.com/organization/qidi-technology-co/financial_details",
+    "https://pitchbook.com/profiles/company/507291-76",
+    "https://www.crunchbase.com/organization/qidi-technology-co",
+    "https://www.northdata.com/Zhejiang+Qidi+Technology+CO·+Ltd·,+Wenzhou,+CN/Siren+902318518",
+    "https://pitchbook.com/profiles/company/606280-33"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Zhejiang Qidi Technology",
+   "results": [
+    "https://note.com/pentronic_lab/n/nd9ce4a6ea99a?hl=en",
+    "https://note.com/mono_marche/n/nac43e56210e1?hl=en",
+    "https://note.com/3d_fit/n/n6e4a7caafd49",
+    "https://note.com/mocchan/n/n93f82365b62b",
+    "https://note.com/p_bunseki/n/n4c5ca4098e5d",
+    "https://note.com/b_sky_lab/n/nd42f151f1ffc",
+    "https://note.com/pentronic_lab/n/nd9ce4a6ea99a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Zhejiang Qidi Technology",
+   "results": [
+    "https://x.com/QIDI_3dprinter",
+    "https://x.com/QidiTechnology",
+    "https://x.com/qidi111",
+    "https://x.com/",
+    "https://x.com/QIDI_Japan",
+    "https://x.com/krp_kouhou/status/2066866254443655226",
+    "https://x.com/InZhejiang"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Zhejiang Qidi Technology",
+   "results": [
+    "https://cn.linkedin.com/in/qidi-tech-223203103",
+    "https://www.linkedin.com/company/qidi-cn-technology-co-ltd",
+    "https://in.linkedin.com/company/ruian-qidi-technology-co-ltd",
+    "https://www.linkedin.com/in/qidi-py-440b4b448",
+    "https://cn.linkedin.com/in/jeff-xue-507734a3",
+    "https://sg.linkedin.com/in/佳佳-方-2a879639b",
+    "https://hk.linkedin.com/in/danieljiang2/zh-cn"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Zhejiang Qidi Technology",
+   "results": [
+    "https://www.facebook.com/QIDITECH/",
+    "https://www.facebook.com/QIDI3D/",
+    "https://www.facebook.com/Zhejiang-Qidi-Environmental-Technology-Co-Ltd-100835195441703/",
+    "https://www.facebook.com/groups/512839706277310/",
+    "https://www.facebook.com/groups/2848280385452058/",
+    "https://www.facebook.com/p/Ruian-Qidi-technology-100070868977178/",
+    "https://www.facebook.com/groups/1139086876197853/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Zhejiang Qidi Technology note 社長",
+   "results": [
+    "https://www.cnverify.com/company/Zhejiang-Qidi-Technology-Co-Ltd",
+    "https://cn.linkedin.com/in/qidi-tech-223203103",
+    "https://hs.bianmachaxun.com/qcc_company/details/732152",
+    "https://www.qcc.com/firm/8001f31c26e2b32a26524682a414af50.html",
+    "https://www.qcc.com/firm/18847c023031fb00943e97e549992e1a.html",
+    "https://aiqicha.baidu.com/company_detail_50803104022079?t=0",
+    "https://aiqicha.baidu.com/details/ugknowledge?id=32893085a0be97eceefe3c15525dbbcb"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Zhejiang Qidi Technology X 投稿",
+   "results": [
+    "https://www.qidi3d.cn/",
+    "https://manuals.plus/asin/B07TJG431N",
+    "https://qidi3d.com/",
+    "https://prtimes.jp/main/html/searchrlp/company_id/187775",
+    "https://manuals.plus/asin/B01HZ4HY9I",
+    "https://www.facebook.com/QIDITECH/",
+    "http://www.tzqidi.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

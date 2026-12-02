@@ -3101,6 +3101,11 @@
 ## Qualified AM GmbH（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「Additive Japan Corporation」（https://mga-net.com/members/qualifiedam/）
 
+## RHP-Technology GmbH（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
+- 「RHP-Technology GmbH - SEMICON Japan 2026」（https://portal2026.semiconjapan.org/co/rhp-technology-gmbh）
+- 「Austrian products in Japan (online stores)」（https://www.advantageaustria.org/jp/company/en/rhp-technology-gmbh）
+- 「Enjoy Austrian products available in Japan for your daily life.」（https://www.advantageaustria.org/jp/company/en/rhp-technology-gmbh）
+
 ## Roland DG EMEA NV（https://www.rolanddg.eu）
 - 「The Embassy of Japan in Lithuania」（https://www.rolanddg.eu/）
 
@@ -3110,6 +3115,9 @@
 
 ## SPEE3D Pty Ltd（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「If the information provided is held by us, we generally store the personal information that we collect in electronic databases. These databases are generally hosted in our dedicated data centres in Australia, USA, and Japan.」（https://www.spee3d.com/privacy-policy/）
+
+## Synera GmbH（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
+- 「Additive Japan Corporation」（https://mga-net.com/members/synera/）
 
 ## Tethon Corporation（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「Japanese Chemical Giant Teams with Tethon for Ceramic 3D Printing Resin | Tethon 3D」（https://tethon3d.com/news_stories/japanese-chemical-giant-teams-with-tethon-for-ceramic-3d-printing-resin/）
@@ -3124,6 +3132,10 @@
 ## JuggerBot 3D（https://juggerbot3d.com/）
 - 「Juggerbot 3D社がPVC対応の大型3Dプリンター「Tradesman Series P3-44 ASTRA」をリリース | CAD Japan.com（大塚商会）」（https://www.cadjapan.com/news/2024/d20241111_03.html）
 
+## AKSA CARBON（https://www.aksa-carbon.com/）
+- 「Expanded collaboration establishes Mitsubishi Chemical as a primary U.S. supplier of specialty carbon fiber materials, with technical and R&D support from its Japanese operations.」（https://www.compositesworld.com/news/dowaksa-to-continue-carbon-fiber-operations-under-new-name-aksa-carbon）
+- 「Operating in the chemicals, real estate, composites and energy sectors, the holding has 24 operational companies and 22 production facilities, four of which are abroad. With over 6,500 employees, Akkök Holding closely monitors international markets in the sectors it operates in and aims to align wit」（https://www.aksa-carbon.com/about-akkok-holding/）
+
 ## ALIGNED VISION（https://alignedvisiongroup.com/）
 - 「In Japan, where the population is shrinking, finding people to take on these roles is extremely difficult. It is said that it takes years of experience for a maintenance worker to become fully proficient. How to shorten this time is a challenge that every company is currently facing.」（https://note.com/mcmr/n/n02a4715987df?hl=en）
 
@@ -3135,12 +3147,22 @@
 - 「: 11/24 (Tue) 09:30 JST — Japan's November Purchasing Managers' Index preliminary report (au Jibun Bank)[*3]. 11/25 (Wed) 14:00 JST — Bank of Japan's underlying consumer price index[*4]. 11/25 (Wed) 22:30 JST — US October Personal Consumption Expenditures[*3]. 11/26 (Thu) — US markets closed for Tha」（https://note.com/tokyotickertape/n/n57a8e14c93fa?hl=en）
 - 「[*4] Bank of Japan (Source)」（https://note.com/tokyotickertape/n/n57a8e14c93fa?hl=en）
 
+## AUROS（https://www.auros.global/）
+- 「AUROS Technology - SEMICON Japan 2026」（https://portal2026.semiconjapan.org/co/auros-technology）
+
+## BOND-LAMINATES（）
+- 「Toray Industries, Inc., based in Tokyo, Japan, supplies fibre-reinforced materials for industries including medical,…」（https://textilesinside.com/manufacturers/bond-laminates-gmbh/）
+- 「Toray Industries is a Japanese materials group and one of the world’s largest producers of synthetic fibres, textiles and carbon fibre.」（https://textilesinside.com/manufacturers/bond-laminates-gmbh/）
+
 ## BOYTEK（https://boytek.com.tr/）
 - 「Boyrazoğlu Group is a worldwide exporter and offers all its products worldwide (Europe, America, Africa, Australia, Japan, Russia, Middle East, Central Asia)」（https://www.bcct.org.tr/bcct-member/boytek-tekstil-ve-dis-tic-ltd-sti）
 
 ## CARBOSCREEN（https://www.carboscreen.com/）
 - 「Zeon starts building bio-butadiene demo plant in Japan」（https://www.yushengmax.com/carboscreen-sensor-monitoring-for-complex-carbon-fibre-production.html）
 - 「Expanded collaboration establishes Mitsubishi Chemical as a primary U.S. supplier of specialty carbon fiber materials, with technical and R&D support from its Japanese operations.」（https://www.compositesworld.com/news/carboscreen-project-to-develop-multimodal-sensor-based-monitoring-of-carbon-fiber-production-process）
+
+## COMPOSYST GMBH（https://www.composyst.com/）
+- 「【世界が驚愕】もう浄化槽はいらない!? 日本の革命的な新技術！」（https://www.youtube.com/watch?v=RRCTf5jTu_c）
 
 ## DIAB（https://www.diabgroup.com/）
 - 「The Japan Diabetes Society | The Japan Diabetes Society」（https://www.jds.or.jp/modules/en/index.php?content_id=1）
@@ -3220,6 +3242,12 @@
 - 「TreeD Turns Japanese with High-Temp PLA and Biodegradable Flex Filaments - 3DPrint.com | Additive Manufacturing Business」（https://3dprint.com/126151/treed-pla-and-flex-filaments/）
 - 「TreeD Turns Japanese with High-Temp PLA and Biodegradable Flex Filaments」（https://3dprint.com/126151/treed-pla-and-flex-filaments/）
 
+## BETTERIAL Co., Ltd.（https://betterial.io/）
+- 「• サムコ（日本） ・ E-Sun Precision Industrial（台湾）」（https://www.nedo.go.jp/content/800024461.pdf）
+- 「Japan to end silicon solar panel subsidies, quadruple perovskite support for FY2027」（https://www.perovskite-info.com/betterial）
+- 「ORLIB and BETTERIAL joint presentation at the 67th Battery Symposium in Japan」（https://www.betterial.io/en/scholar/）
+- 「• Solaveni（ドイツ）（Saule子会社）」（https://www.nedo.go.jp/content/800024461.pdf）
+
 ## DUKSAN PURE CHEMICALS Co., Ltd.（https://duksan.kr/en/）
 - 「China,Hong Kong(China),Indonesia,Japan,Taiwan」（https://duksanchem.tradekorea.com/company.do）
 
@@ -3259,11 +3287,24 @@
 - 「Wir freuen uns, unseren neuen Handelsvertreter für die Länder Japan, Korea und Taiwan vorzustellen.」（https://www.loemi.com/neue-handelsvertretung-fuer-japan-korea-und-taiwan/）
 - 「wholly owned subsidiary of the GAW Group, Graz, Austria」（https://www.loemi.com/en/）
 
+## Northbridge New Material Technology (Suzhou) Co., Ltd.（https://www.kexcelled3d.com/）
+- 「Due to our outstanding products and services, we have established long and closed business relations with customers from European, North America, Japan and other Asia countries. We are also one of the suppliers for the top sales resellers from most popular B2B/B2C and C2C websites like Alibaba, Amaz」（https://www.made-in-china.com/showroom/northbridgesuzhou/）
+
 ## Polymaker B.V.（https://www.polymaker.com）
 - 「2026/06/25 (印刷日) | JA (日本語)」（https://polymaker.com/wp-content/uploads/Polymaker-HT-PLA-Pro-SDS-Japan-JA-2026-06-25-PL-XC-2026-JP-001.pdf）
 - 「2026/7/30 (印刷日) JA (日本語) 1/7」（https://polymaker.com/wp-content/uploads/Polymaker-PLA-JP-SDS-20260730.pdf）
 - 「2026/7/30 (印刷日) JA (日本語) 2/7」（https://polymaker.com/wp-content/uploads/Polymaker-PLA-JP-SDS-20260730.pdf）
 
+## Nikon Advanced Manufacturing Inc.（https://www.nikon.com/）
+- 「Global Network - Japan | Nikon」（https://www.nikon.com/network/japan.html）
+- 「Nikon Imaging Japan Inc.」（https://www.nikon.com/network/japan.html）
+- 「June 2027 (Europe and the US) *In Japan, release will follow sequentially after Europe and the US.」（https://www.nikon.com/company/news/2026/1118_01/）
+
 ## Heimann Sensor GmbH（https://www.heimannsensor.com）
 - 「Mie Pref 511-0911, Japan」（https://www.heimannsensor.com/sales）
 - 「Kuwana-Shi, Japan」（https://www.heimannsensor.com/sales）
+
+## BINC Industries France SAS（https://www.mmptechnology.com）
+- 「With over 19 years of real experience in finishing AM parts, the MMP TECHNOLOGY® is one of the most used finishing technologies by the biggest users of AM in the USA, Europe, India, and Japan.」（https://mmptechnology.com/industries/additive/）
+- 「4020-23, Wada, Matsumoto-shi, Nagano, 390-1242, Japan」（https://mmptechnology.com/about-us/）
+- 「BinC Industries has expanded through partnerships in Germany (First Surface), India (Infini Precision), Japan (Infini Japan), and China (Bridge Fine Works). Our joint ventures represent our commitment to global growth and superior products and services for customers.」（https://mmptechnology.com/about-us/）

@@ -1,0 +1,363 @@
+{
+ "name": "Dongguan Jiecheng Additive Technology Co., Ltd",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-02T10:11:45.589759+00:00",
+ "official_url": "http://www.dgadpm.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "DONGGUAN JIECHENG ADDITIVE TECHNOLOGY CO., LTD. — DONGGUAN JIECHENG ADDITIVE TECHNOLOGY CO., LTD. Products:FDM Filament,SLA 355nm 3D Printing Resin,DLP 405nm 3D Printing Resin",
+    "url": "https://jiecheng3d.en.alibaba.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Dongguan Jiecheng Additive Technology Co., Ltd | Exhibitor ... — Explore the AM Directory – your comprehensive resource for Additive Manufacturing and 3D Printing. Find suppliers, providers, products, and solutions year-round.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/dongguan-jiecheng-additive-technology-co-ltd.html",
+    "pass": 3
+   },
+   {
+    "quote": "Dongguan Jiecheng | China | Polymer Resins and Compounds — Dongguan Jiecheng Additive Technology Co., Ltd develops and produces FDM filaments, including PLA and PETG, and photopolymer resins for SLA, DLP, and LCD 3D printing. Based in Dongguan, China, it is a 3D-printing materials producer exporting to Hong Kong, Taiwan, South Korea, Southeast Asia, and other regions. 1",
+    "url": "https://www.matilogistics.com/supplier/dongguan-jiecheng-additive-technology-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Company Overview - DONGGUAN JIECHENG ADDITIVE TECHNOLOGY CO ... — DONGGUAN JIECHENG ADDITIVE TECHNOLOGY CO., LTD. Products:FDM Filament,SLA 355nm 3D Printing Resin,DLP 405nm 3D Printing Resin",
+    "url": "https://jiecheng3d.en.alibaba.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Dongguan Jiecheng Additive Technology Co., Ltd | Exhibitor ... — Address Dongguan Jiecheng Additive Technology Co., Ltd Guangdong Dongguan Dongkeng Town Dongkeng Technology Road Room 705, NO.195 523451 China Telephone +86 188 1971 9717",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/dongguan-jiecheng-additive-technology-co-ltd.html",
+    "pass": 3
+   },
+   {
+    "quote": "Dongguan Jiecheng Additive Technology Co., Ltd — Dongguan Jiecheng Additive Technology Co., Ltd develops and produces FDM filaments, including PLA and PETG, and photopolymer resins for SLA, DLP, and LCD 3D printing. Based in Dongguan, China, it is a 3D-printing materials producer exporting to Hong Kong, Taiwan, South Korea, Southeast Asia, and other regions. 1",
+    "url": "https://www.matilogistics.com/supplier/dongguan-jiecheng-additive-technology-co-ltd",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.dgadpm.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jiecheng3d.en.alibaba.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/dongguan-jiecheng-additive-technology-co-ltd.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matilogistics.com/supplier/dongguan-jiecheng-additive-technology-co-ltd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://dongguanjiecheng.en.made-in-china.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%AB%E3%83%BB%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jiecheng3d.en.alibaba.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jiecheng3d.en.alibaba.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dongguanjiecheng.en.made-in-china.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/dongguan-jiecheng-additive-technology-co-ltd.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matilogistics.com/supplier/dongguan-jiecheng-additive-technology-co-ltd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://jiecheng3d.en.alibaba.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/dongguan-jiecheng-additive-technology-co-ltd.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://link.springer.com/chapter/10.1007/978-3-031-20752-5_54",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jiecheng3d.en.alibaba.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/dongguan-jiecheng-additive-technology-co-ltd.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/ATL_(company)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://jiecheng3d.en.alibaba.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/dongguan-jiecheng-additive-technology-co-ltd.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dongguanjiecheng.en.made-in-china.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Dongguan Jiecheng Additive Technology Co., Ltd 日本 導入",
+   "results": [
+    "https://jiecheng3d.en.alibaba.com/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/dongguan-jiecheng-additive-technology-co-ltd.html",
+    "https://www.matilogistics.com/supplier/dongguan-jiecheng-additive-technology-co-ltd",
+    "https://dongguanjiecheng.en.made-in-china.com/",
+    "https://www.jichuan-chemical.com/",
+    "https://www.qcc.com/firm/465ac7c9da3c22d023d1d34c8051b956.html",
+    "https://www.qcc.com/firm/4744f3a5e00eb30578e74c9da67f6032.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dongguan Jiecheng Additive Technology Co., Ltd 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://ja.wikipedia.org/wiki/カーライル・グループ",
+    "https://jiecheng3d.en.alibaba.com/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/dongguan-jiecheng-additive-technology-co-ltd.html",
+    "https://www.linkedin.com/jobs/securityscorecard-日本法人-社長-jobs",
+    "https://www.matilogistics.com/supplier/dongguan-jiecheng-additive-technology-co-ltd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dongguan Jiecheng Additive Technology Co., Ltd Japan",
+   "results": [
+    "https://jiecheng3d.en.alibaba.com/",
+    "https://dongguanjiecheng.en.made-in-china.com/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/dongguan-jiecheng-additive-technology-co-ltd.html",
+    "https://www.matilogistics.com/supplier/dongguan-jiecheng-additive-technology-co-ltd",
+    "https://jichuangchemical.en.alibaba.com/",
+    "https://www.jichuan-chemical.com/",
+    "https://www.qcc.com/firm/465ac7c9da3c22d023d1d34c8051b956.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dongguan Jiecheng Additive Technology Co., Ltd manufacturing customer case study",
+   "results": [
+    "https://jiecheng3d.en.alibaba.com/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/dongguan-jiecheng-additive-technology-co-ltd.html",
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452",
+    "https://link.springer.com/chapter/10.1007/978-3-031-20752-5_54",
+    "https://www.researchgate.net/publication/374970124_Additive_Manufacturing_Applications_and_Case_Study_Examples",
+    "https://dongguanjiecheng.en.made-in-china.com/",
+    "https://www.researchgate.net/publication/332833671_Case_Study_Paper_on_Additive_Manufacturing_3D_Printing_Technology"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dongguan Jiecheng Additive Technology Co., Ltd white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://jiecheng3d.en.alibaba.com/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/dongguan-jiecheng-additive-technology-co-ltd.html",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://www.sap.com/partners/partner-program",
+    "https://www.salesforce.com/partners/become-a-partner/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dongguan Jiecheng Additive Technology Co., Ltd founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/ATL_(company)",
+    "https://jiecheng3d.en.alibaba.com/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/dongguan-jiecheng-additive-technology-co-ltd.html",
+    "https://dongguanjiecheng.en.made-in-china.com/",
+    "https://www.qcc.com/firm/465ac7c9da3c22d023d1d34c8051b956.html",
+    "https://www.qcc.com/firm/718c6dabd59aa6c9b0c66b43557ab93b.html",
+    "https://pitchbook.com/profiles"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Dongguan Jiecheng Additive Technology Co., Ltd",
+   "results": [
+    "https://note.com/yuki715",
+    "https://note.com/geoscience16",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/magic_sable5134/n/n29564e5a4cb8?hl=en",
+    "https://tales.note.com/menmennovel2/works",
+    "https://note.com/bee_plus0729/n/n9846662bfc7c",
+    "https://note.com/chokuzen_note/n/n446b6ac7d01d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Dongguan Jiecheng Additive Technology Co., Ltd",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Dongguan Jiecheng Additive Technology Co., Ltd",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Dongguan Jiecheng Additive Technology Co., Ltd",
+   "results": [
+    "https://www.facebook.com/people/Guangzhou-Jiecheng-Technology-Co-Ltd/61580628881862/",
+    "https://www.facebook.com/reel/1459522274603620/",
+    "https://www.facebook.com/www.xiecheng.cn/",
+    "https://www.facebook.com/jiechengfurnaces/",
+    "https://www.facebook.com/jieshenghardware100/",
+    "https://www.facebook.com/967857076419221/",
+    "https://www.facebook.com/fastsincerepackaging/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dongguan Jiecheng Additive Technology Co., Ltd note 社長",
+   "results": [
+    "https://jiecheng3d.en.alibaba.com/",
+    "https://dongguanjiecheng.en.made-in-china.com/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/dongguan-jiecheng-additive-technology-co-ltd.html",
+    "https://www.matilogistics.com/supplier/dongguan-jiecheng-additive-technology-co-ltd",
+    "https://jichuangchemical.en.alibaba.com/",
+    "https://www.qcc.com/firm/465ac7c9da3c22d023d1d34c8051b956.html",
+    "https://www.qcc.com/firm/4744f3a5e00eb30578e74c9da67f6032.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dongguan Jiecheng Additive Technology Co., Ltd X 投稿",
+   "results": [
+    "https://jiecheng3d.en.alibaba.com/",
+    "https://dongguanjiecheng.en.made-in-china.com/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/dongguan-jiecheng-additive-technology-co-ltd.html",
+    "https://www.matilogistics.com/supplier/dongguan-jiecheng-additive-technology-co-ltd",
+    "https://jiecheng3d.en.alibaba.com/productgrouplist-965491439/DLP_Resin.html",
+    "https://www.qcc.com/firm/4744f3a5e00eb30578e74c9da67f6032.html",
+    "https://www.qcc.com/firm/465ac7c9da3c22d023d1d34c8051b956.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

@@ -1,0 +1,1229 @@
+{
+ "name": "Nikon Advanced Manufacturing Inc.",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜FORMNEXT案件",
+ "researched_at": "2026-12-02T10:26:26.774922+00:00",
+ "official_url": "https://www.nikon.com/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/nikon-advanced-manufacturing-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/nikon-advanced-manufacturing-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "United States",
+    "url": "https://prospeo.io/c/nikon-advanced-manufacturing-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Nikon Announces Firmware Version 2.00 for the Nikon ZR, Enhancing Creative Capabilities and Workflows from Professional Filmmakers to Content Creators",
+    "url": "https://www.nikon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Launched \"MACHX\", New Series of Semi-large Metal 3D Printers",
+    "url": "https://www.nikon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "2Q of the Year Ending March 2027 Financial Results/Financial and Business Data/Financial Results of Presentation Material have been reported.",
+    "url": "https://www.nikon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Notice regarding rejection of password-protected ZIP files",
+    "url": "https://www.nikon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Company Profile Video and PDF",
+    "url": "https://www.nikon.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Intellectual Property",
+    "url": "https://www.nikon.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Message from the President",
+    "url": "https://www.nikon.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Financial Results and Presentation Materials",
+    "url": "https://www.nikon.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "RED & Nikon: Rethinking What's Possible in Video Production",
+    "url": "https://www.nikon.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "As the video production landscape continues to evolve, Nikon and RED came together to create Z CINEMA, a new series of cinema products. Discover the story behind Z CINEMA.",
+    "url": "https://www.nikon.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Nikon Report is prepared as an integrated report for a better understanding of Nikon‘s efforts to achieve medium- to long-term growth and corporate value improvements.",
+    "url": "https://www.nikon.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Nikon Announces Firmware Version 2.00 for the Nikon ZR, Enhancing Creative Capabilities and Workflows from Professional Filmmakers to Content Creators",
+    "url": "https://www.nikon.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Launched \"MACHX\", New Series of Semi-large Metal 3D Printers",
+    "url": "https://www.nikon.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "2Q of the Year Ending March 2027 Financial Results/Financial and Business Data/Financial Results of Presentation Material have been reported.",
+    "url": "https://www.nikon.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "We provide information",
+    "url": "https://www.nikon.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "on corporate activities and products.",
+    "url": "https://www.nikon.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Notice regarding rejection of password-protected ZIP files",
+    "url": "https://www.nikon.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Intellectual Property Initiatives",
+    "url": "https://www.nikon.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Social Media Accounts",
+    "url": "https://www.nikon.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Website Privacy Notice",
+    "url": "https://www.nikon.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Video Measuring Systems",
+    "url": "https://www.nikon.com/network/japan.html",
+    "pass": 1
+   },
+   {
+    "quote": "Computer Software Products & Solutions",
+    "url": "https://www.nikon.com/network/japan.html",
+    "pass": 1
+   },
+   {
+    "quote": "Can't find your products?",
+    "url": "https://www.nikon.com/network/japan.html",
+    "pass": 1
+   },
+   {
+    "quote": "Whether in manufacturing, advanced medicine, or R&D, Nikon products and solutions will support you in a wide range of situations.",
+    "url": "https://www.nikon.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "Search by product category",
+    "url": "https://www.nikon.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "Video Measuring Systems",
+    "url": "https://www.nikon.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "Metal AM 3D Printer (DED)",
+    "url": "https://www.nikon.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "Metal AM 3D Printer (L-PBF)",
+    "url": "https://www.nikon.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision Subtractive Processing",
+    "url": "https://www.nikon.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "Material Processing Solutions",
+    "url": "https://www.nikon.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "Can't find your product and service information?",
+    "url": "https://www.nikon.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "You can also view information on products and services from each country and region via the link below.",
+    "url": "https://www.nikon.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "Inquiries about products and services",
+    "url": "https://www.nikon.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "Notice regarding rejection of password-protected ZIP files",
+    "url": "https://www.nikon.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "Nikon Announces Firmware Version 2.00 for the Nikon ZR, Enhancing Creative Capabilities and Workflows from Professional Filmmakers to Content Creators | News | Nikon About Us",
+    "url": "https://www.nikon.com/company/news/2026/1124_01/",
+    "pass": 1
+   },
+   {
+    "quote": "Nikon will continue to enhance its products through firmware updates that address user needs, while also contributing to the development of imaging culture in the field of cinema.",
+    "url": "https://www.nikon.com/company/news/2026/1124_01/",
+    "pass": 1
+   },
+   {
+    "quote": "2. Improved operability for smooth shooting",
+    "url": "https://www.nikon.com/company/news/2026/1124_01/",
+    "pass": 1
+   },
+   {
+    "quote": "Focus peaking display is now supported even when a 3D LUT is applied during recording in R3D NE format, enabling more precise focus confirmation.",
+    "url": "https://www.nikon.com/company/news/2026/1124_01/",
+    "pass": 1
+   },
+   {
+    "quote": "Support for applying a 3D LUT to HDMI video output makes it possible to check a rendering close to the finished image, even on an external monitor.",
+    "url": "https://www.nikon.com/company/news/2026/1124_01/",
+    "pass": 1
+   },
+   {
+    "quote": "New processing suppresses frame-by-frame fluctuations in black level, reducing flicker that tends to occur in low-light conditions and in dark areas of the frame.",
+    "url": "https://www.nikon.com/company/news/2026/1124_01/",
+    "pass": 1
+   },
+   {
+    "quote": "Launched \"MACHX\", New Series of Semi-large Metal 3D Printers | News | Nikon About Us",
+    "url": "https://www.nikon.com/company/news/2026/1118_01/",
+    "pass": 1
+   },
+   {
+    "quote": "metal 3D printers, developed by its subsidiary Nikon SLM Solutions AG (hereinafter referred to as NSLM), in a phased release starting in June 2027.",
+    "url": "https://www.nikon.com/company/news/2026/1118_01/",
+    "pass": 1
+   },
+   {
+    "quote": "The MACHX series is a new product line developed to maximize productivity, featuring three models with different build sizes on a common platform. Targeting fields such as general industry, automotive, and aerospace, it supports the continuous production of metal parts.",
+    "url": "https://www.nikon.com/company/news/2026/1118_01/",
+    "pass": 1
+   },
+   {
+    "quote": "Nikon’s Vision is to be a key technology solutions company in a global society where humans and machines co-create seamlessly, and its current medium-term management plan designates large-format metal 3D printers as a key area of focus. Building on more than a century of applied optics technologies, Nikon will innovate manufacturing through digital manufacturing.",
+    "url": "https://www.nikon.com/company/news/2026/1118_01/",
+    "pass": 1
+   },
+   {
+    "quote": "In the field of metal additive manufacturing, improving the printing speed has been the main competitive factor until now. However, as its introduction into mass production processes progresses, manufacturers are increasingly prioritizing not only printing speed, but also production volume per unit area, stability, and the ability to expand equipment to meet production demands.",
+    "url": "https://www.nikon.com/company/news/2026/1118_01/",
+    "pass": 1
+   },
+   {
+    "quote": "To meet these needs, NSLM developed the MACHX series based on the concept of “throughput density”. This concept indicates how much production can be achieved per unit of equipment footprint.",
+    "url": "https://www.nikon.com/company/news/2026/1118_01/",
+    "pass": 1
+   },
+   {
+    "quote": "The MACHX series is designed to make efficient use of existing factory space while allowing for gradual expansion of equipment as production volume increases. By flexibly adding necessary functions and units, it contributes to continuous improvement of production capacity.",
+    "url": "https://www.nikon.com/company/news/2026/1118_01/",
+    "pass": 1
+   },
+   {
+    "quote": "Mass production applications in general industrial fields",
+    "url": "https://www.nikon.com/company/news/2026/1118_01/",
+    "pass": 1
+   },
+   {
+    "quote": "Because the platform, software, and processes are common across the three models, application parameters and other settings can be applied to other models as well.",
+    "url": "https://www.nikon.com/company/news/2026/1118_01/",
+    "pass": 1
+   },
+   {
+    "quote": "Printed Sample: Exhaust diffuser for microjet engine (MACHX 450C, Nickel718)",
+    "url": "https://www.nikon.com/company/news/2026/1118_01/",
+    "pass": 1
+   },
+   {
+    "quote": "Printed Sample: Heat exchangers (MACHX 450, AlSi10Mg)",
+    "url": "https://www.nikon.com/company/news/2026/1118_01/",
+    "pass": 1
+   },
+   {
+    "quote": "Can be scaled up in stages according to production demand.",
+    "url": "https://www.nikon.com/company/news/2026/1118_01/",
+    "pass": 1
+   },
+   {
+    "quote": "The MACHX series allows for gradual increases in the number of lasers, enhancements in laser output, automation features, and additional units to match increased production volume. Furthermore, its modular design allows for post-installation upgrades of lasers and monitoring functions.",
+    "url": "https://www.nikon.com/company/news/2026/1118_01/",
+    "pass": 1
+   },
+   {
+    "quote": "Because the interfaces for the automatic powder circulation and powder removal systems are standardized, multiple MACHX series units can be efficiently operated in a single powder removal system. In addition, a 230 L universal powder tank supports long-running continuous production.",
+    "url": "https://www.nikon.com/company/news/2026/1118_01/",
+    "pass": 1
+   },
+   {
+    "quote": "Achieves high productivity with limited installation space.",
+    "url": "https://www.nikon.com/company/news/2026/1118_01/",
+    "pass": 1
+   },
+   {
+    "quote": "The MACHX series is designed to maximize productivity with a compact footprint.",
+    "url": "https://www.nikon.com/company/news/2026/1118_01/",
+    "pass": 1
+   },
+   {
+    "quote": "The MACHX 450E offers a build volume of approximately 200 liters in an installation area of ​​approximately 13 m",
+    "url": "https://www.nikon.com/company/news/2026/1118_01/",
+    "pass": 1
+   },
+   {
+    "quote": ". This allows for efficient use of existing factory space, and when increasing production capacity, the system can be added without the need to expand or build a new factory.",
+    "url": "https://www.nikon.com/company/news/2026/1118_01/",
+    "pass": 1
+   },
+   {
+    "quote": "*2 Including the space required for delivery and installation using a crane or other equipment, approximately 42 m",
+    "url": "https://www.nikon.com/company/news/2026/1118_01/",
+    "pass": 1
+   },
+   {
+    "quote": "High-precision control of laser output up to a total of 8 kW.",
+    "url": "https://www.nikon.com/company/news/2026/1118_01/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Warning regarding suspicious emails imitating public relations notifications from Nikon",
+    "url": "https://www.nikon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Warning regarding suspicious emails imitating public relations notifications from Nikon",
+    "url": "https://www.nikon.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Warning regarding suspicious emails imitating public relations notifications from Nikon",
+    "url": "https://www.nikon.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/nikon-advanced-manufacturing-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Contract Cell Development and Manufacturing",
+    "url": "https://www.nikon.com/network/japan.html",
+    "pass": 1
+   },
+   {
+    "quote": "Observation & Examination (Industrial)",
+    "url": "https://www.nikon.com/network/japan.html",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Microscopy",
+    "url": "https://www.nikon.com/network/japan.html",
+    "pass": 1
+   },
+   {
+    "quote": "Whether in manufacturing, advanced medicine, or R&D, Nikon products and solutions will support you in a wide range of situations.",
+    "url": "https://www.nikon.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "Contract Cell Development and Manufacturing",
+    "url": "https://www.nikon.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "Observation & Examination (Industrial)",
+    "url": "https://www.nikon.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Microscopy",
+    "url": "https://www.nikon.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "The MACHX series is a new product line developed to maximize productivity, featuring three models with different build sizes on a common platform. Targeting fields such as general industry, automotive, and aerospace, it supports the continuous production of metal parts.",
+    "url": "https://www.nikon.com/company/news/2026/1118_01/",
+    "pass": 1
+   },
+   {
+    "quote": "Nikon’s Vision is to be a key technology solutions company in a global society where humans and machines co-create seamlessly, and its current medium-term management plan designates large-format metal 3D printers as a key area of focus. Building on more than a century of applied optics technologies, Nikon will innovate manufacturing through digital manufacturing.",
+    "url": "https://www.nikon.com/company/news/2026/1118_01/",
+    "pass": 1
+   },
+   {
+    "quote": "In the field of metal additive manufacturing, improving the printing speed has been the main competitive factor until now. However, as its introduction into mass production processes progresses, manufacturers are increasingly prioritizing not only printing speed, but also production volume per unit area, stability, and the ability to expand equipment to meet production demands.",
+    "url": "https://www.nikon.com/company/news/2026/1118_01/",
+    "pass": 1
+   },
+   {
+    "quote": "The MACHX series is designed to make efficient use of existing factory space while allowing for gradual expansion of equipment as production volume increases. By flexibly adding necessary functions and units, it contributes to continuous improvement of production capacity.",
+    "url": "https://www.nikon.com/company/news/2026/1118_01/",
+    "pass": 1
+   },
+   {
+    "quote": "Mass production applications in general industrial fields",
+    "url": "https://www.nikon.com/company/news/2026/1118_01/",
+    "pass": 1
+   },
+   {
+    "quote": "Long, flat parts such as automotive components.",
+    "url": "https://www.nikon.com/company/news/2026/1118_01/",
+    "pass": 1
+   },
+   {
+    "quote": ". This allows for efficient use of existing factory space, and when increasing production capacity, the system can be added without the need to expand or build a new factory.",
+    "url": "https://www.nikon.com/company/news/2026/1118_01/",
+    "pass": 1
+   },
+   {
+    "quote": "NSLM’s SLMX integrated manufacturing process system enables management of the MACHX series. SLMX integrates thermal control, simulation, layer state monitoring, and process management to ensure consistent quality and performance from the initial print run to the mass production phase.",
+    "url": "https://www.nikon.com/company/news/2026/1118_01/",
+    "pass": 1
+   },
+   {
+    "quote": "This contributes to the automation of visual inspection processes in manufacturing and helps ensure consistent quality control.",
+    "url": "https://www.nikon.com/company/news/2026/1116_01/",
+    "pass": 1
+   },
+   {
+    "quote": "By enabling both wide-angle and magnified imaging with a single camera, which traditionally required multiple cameras, the Dual Vision Camera is expected to reduce installation and operating costs. Its design also facilitates integration into automated inspection and robotic systems, supporting smart factory initiatives across a wide range of manufacturing environments.",
+    "url": "https://www.nikon.com/company/news/2026/1116_01/",
+    "pass": 1
+   },
+   {
+    "quote": "Inspection is an extremely important process for maintaining product quality in manufacturing. However, manufacturers face challenges such as reliance on manual visual inspection by skilled workers and labor shortages, increasing the need for highly accurate automated inspection.",
+    "url": "https://www.nikon.com/company/news/2026/1116_01/",
+    "pass": 1
+   },
+   {
+    "quote": "From small electronic components to medium- and large-sized workpieces such as automotive components and door panels, the camera can record fine scratches and defects in high detail, helping reduce missed defects and improve inspection quality.",
+    "url": "https://www.nikon.com/company/news/2026/1116_01/",
+    "pass": 1
+   },
+   {
+    "quote": "Supporting automated inspection and smart factories",
+    "url": "https://www.nikon.com/company/news/2026/1116_01/",
+    "pass": 1
+   },
+   {
+    "quote": "The camera is also designed for easy integration into automated inspection and robotic systems. By reducing reliance on manual visual inspection, it helps stabilize quality control, reduce labor requirements and maintenance workload, and support smart factory initiatives.",
+    "url": "https://www.nikon.com/company/news/2026/1116_01/",
+    "pass": 1
+   },
+   {
+    "quote": "Selected for NEDO's \"Research and Development Project of the Enhanced Infrastructures for Post-5G Information and Communication Systems / Development of Manufacturing Technologies for Advanced Semiconductors (Subsidy)\"",
+    "url": "https://www.nikon.com/company/news/",
+    "pass": 1
+   },
+   {
+    "quote": "Nikon CeLL Innovation to Provide End-to-End Solutions from Process Development to GCTP/GMP Manufacturing and Analytical Characterization of Human Mesenchymal Stem Cells and Extracellular Vesicles in Japan",
+    "url": "https://www.nikon.com/company/news/",
+    "pass": 1
+   },
+   {
+    "quote": "Selected for NEDO's \"Research and Development Project of the Enhanced Infrastructures for Post-5G Information and Communication Systems / Development of Manufacturing Technologies for Advanced Semiconductors (Subsidy)\"",
+    "url": "https://www.nikon.com/company/updates/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing | Technology | Nikon About Us",
+    "url": "https://www.nikon.com/company/technology/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "For example, our products range from semiconductor lithography systems with world-class precision measured in nanometers (1 nm = 1 millionth of a millimeter) to microscopes, industrial robots, cameras, and optical instruments for artificial satellites that view Earth from space, approximately 40,000 km in circumference. We meet all required precision levels.",
+    "url": "https://www.nikon.com/company/technology/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Nikon products sold overseas must maintain \"Nikon quality\" regardless of where they are made. To accurately meet customer needs in quality, price, and delivery time, we have implemented an optimized Engineering Chain Management (ECM) and Supply Chain Management (SCM) system across the entire Nikon Group, including our group companies, to ensure product quality. This supports Nikon's manufacturing.",
+    "url": "https://www.nikon.com/company/technology/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing involves planning, designing, prototyping, and producing products while applying elemental technologies obtained through parallel or advanced development.",
+    "url": "https://www.nikon.com/company/technology/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Overview of Nikon’s Manufacturing",
+    "url": "https://www.nikon.com/company/technology/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Activities",
+    "url": "https://www.nikon.com/company/technology/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "During the design stage, we hold discussions with the manufacturing site and the production technology department to gather feedback from a manufacturing and production design perspective.",
+    "url": "https://www.nikon.com/company/technology/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "We incorporate this feedback into the design to improve the quality of drawings, enabling manufacturing sites to produce products more easily and with low costs.",
+    "url": "https://www.nikon.com/company/technology/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Advancing Semiconductor Manufacturing Through Digital Lithography",
+    "url": "https://www.nikon.com/company/technology/stories/",
+    "pass": 1
+   },
+   {
+    "quote": "# Production & Manufacturing",
+    "url": "https://www.nikon.com/company/technology/stories/",
+    "pass": 1
+   },
+   {
+    "quote": "The further development of society through semiconductor manufacturing",
+    "url": "https://www.nikon.com/company/technology/stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing with light",
+    "url": "https://www.nikon.com/company/technology/stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing glass that grows like a lifeform",
+    "url": "https://www.nikon.com/company/technology/stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Advancing Monodzukuri (manufacturing) through synergetic innovation",
+    "url": "https://www.nikon.com/company/technology/stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing on a giant scale with extreme precision",
+    "url": "https://www.nikon.com/company/technology/stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Supporting manufacturing through highly precise, non-destructive inspection",
+    "url": "https://www.nikon.com/company/technology/stories/",
+    "pass": 1
+   },
+   {
+    "quote": "# Contract Cell Development & Manufacturing",
+    "url": "https://www.nikon.com/company/technology/stories/",
+    "pass": 1
+   },
+   {
+    "quote": "RED is a cinema camera manufacturer trusted on production sets around the world, including Hollywood productions, and has remained at the forefront of filmmaking. While Nikon had already begun developing cinema cameras of its own, RED's addition to the Group significantly accelerated Nikon's entry into the cinema market.",
+    "url": "https://www.nikon.com/company/technology/stories/2609_z_cinema/",
+    "pass": 1
+   },
+   {
+    "quote": "TOKYO - Nikon Corporation will open and commence operation of “S3S LAB”, a co-creation platform outfitted with a full suite of equipment necessary for developing flexible electronics within its Sagamihara Plant in Kanagawa prefecture on December 10, 2025. “S3S LAB” will house Nikon's proprietary, cutting-edge Roll-to-Roll (R2R)",
+    "url": "https://www.nikon.com/company/news/2025/1210_01/",
+    "pass": 1
+   },
+   {
+    "quote": "maskless lithography system, as well as peripheral equipment utilizing the film deposition and multilayer wiring formation technologies required for flexible device manufacturing. As a new base for innovation, it will provide strong solutions to customers' challenges, from research and development to commercialization.",
+    "url": "https://www.nikon.com/company/news/2025/1210_01/",
+    "pass": 1
+   },
+   {
+    "quote": "A manufacturing process in which roll-shaped substrates are continuously processed and rewound into rolls. Compared to the sheet processing method, it features superior continuity and high productivity.",
+    "url": "https://www.nikon.com/company/news/2025/1210_01/",
+    "pass": 1
+   },
+   {
+    "quote": "10-1, Asamizodai 1-chome, Minami-ku, Sagamihara, Kanagawa, Japan (within Nikon Sagamihara Plant)",
+    "url": "https://www.nikon.com/company/news/2025/1210_01/",
+    "pass": 1
+   },
+   {
+    "quote": "･Prototype manufacturing",
+    "url": "https://www.nikon.com/company/news/2025/1210_01/",
+    "pass": 1
+   },
+   {
+    "quote": "The lightweight and compact housing expands the range of workpieces that can be handled and the robot hands that can be used and allows for greater flexibility in sensor (camera) mounting positions, so now it is possible to build an agile vision tracking system in production lines with a wide range of workpieces.",
+    "url": "https://www.nikon.com/company/news/2025/1126_01/",
+    "pass": 1
+   },
+   {
+    "quote": "At production sites in various industries including the automotive industry, there is a need to respond to multiproduct variable-volume production. Additionally, with the current serious labor shortage, there is a strong demand for automation of simple tasks by robots that can perform tasks quickly and accurately.",
+    "url": "https://www.nikon.com/company/news/2025/1126_01/",
+    "pass": 1
+   },
+   {
+    "quote": "Especially in production lines that use conveyors and other transport equipment, there is a particularly high demand for automation and labor-saving for diversified workpiece picking and assembly operations.",
+    "url": "https://www.nikon.com/company/news/2025/1126_01/",
+    "pass": 1
+   },
+   {
+    "quote": "Lightweight and compact size have been achieved by adopting Nikon's LuFact ultra-compact industrial camera. The lightweight and compact housing expands the range of workpieces that can be handled and the robot hands that can be used. It will also be possible to use small, cost-effective robots without selecting an expensive and large high-load capacity robot.",
+    "url": "https://www.nikon.com/company/news/2025/1126_01/",
+    "pass": 1
+   },
+   {
+    "quote": "LuFact is Nikon's industrial camera that achieves both ultra-compactness and light weight by separating the sensor that takes photos and the unit that performs image processing.",
+    "url": "https://www.nikon.com/company/news/2025/1126_01/",
+    "pass": 1
+   },
+   {
+    "quote": "Applicable robot manufacturers",
+    "url": "https://www.nikon.com/company/news/2025/1126_01/",
+    "pass": 1
+   },
+   {
+    "quote": ", further improves productivity in manufacturing processes that require high illumination power.",
+    "url": "https://www.nikon.com/company/news/2025/1023_01/",
+    "pass": 1
+   },
+   {
+    "quote": "Nikon Advanced Manufacturing Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/nikon-advanced-manufacturing-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Nikon Advanced Manufacturing Revenue",
+    "url": "https://prospeo.io/c/nikon-advanced-manufacturing-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "General Manufacturing",
+    "url": "https://prospeo.io/c/nikon-advanced-manufacturing-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Nikon Advanced Manufacturing",
+    "url": "https://prospeo.io/c/nikon-advanced-manufacturing-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Nikon Advanced Manufacturing",
+    "url": "https://prospeo.io/c/nikon-advanced-manufacturing-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "- L-PBF Solutions: We offer high-value solutions through our Nikon SLM Solutions unit, the leading global provider of industrial-grade integrated metal additive manufacturing solutions.",
+    "url": "https://prospeo.io/c/nikon-advanced-manufacturing-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Global Network - Japan | Nikon",
+    "url": "https://www.nikon.com/network/japan.html",
+    "pass": 1
+   },
+   {
+    "quote": "Nikon Imaging Japan Inc.",
+    "url": "https://www.nikon.com/network/japan.html",
+    "pass": 1
+   },
+   {
+    "quote": "TOKYO - Nikon Corporation (Nikon) is pleased to announce the release",
+    "url": "https://www.nikon.com/company/news/2026/1124_01/",
+    "pass": 1
+   },
+   {
+    "quote": "June 2027 (Europe and the US) *In Japan, release will follow sequentially after Europe and the US.",
+    "url": "https://www.nikon.com/company/news/2026/1118_01/",
+    "pass": 1
+   },
+   {
+    "quote": "TOKYO - Nikon Corporation will release the “Dual Vision Camera,” a machine vision camera capable of simultaneously capturing wide-angle and magnified images with a single unit, in January 2027. The camera can optically magnify any specified area within its wide-angle field of view and capture high-resolution magnified images with a pixel resolution of up to 12 µm.",
+    "url": "https://www.nikon.com/company/news/2026/1116_01/",
+    "pass": 1
+   },
+   {
+    "quote": "Nikon Supports Relief Efforts for the 2026 Kumamoto Earthquake in Japan",
+    "url": "https://www.nikon.com/company/news/",
+    "pass": 1
+   },
+   {
+    "quote": "Nikon CeLL Innovation to Provide End-to-End Solutions from Process Development to GCTP/GMP Manufacturing and Analytical Characterization of Human Mesenchymal Stem Cells and Extracellular Vesicles in Japan",
+    "url": "https://www.nikon.com/company/news/",
+    "pass": 1
+   },
+   {
+    "quote": "Nikon's Spatial Omics Analysis Software Technology to be Utilized in Joint Research on Breast Cancer Metastasis Led by the University of Tokyo",
+    "url": "https://www.nikon.com/company/news/",
+    "pass": 1
+   },
+   {
+    "quote": "Nikon Supports Relief Efforts for the 2026 Kumamoto Earthquake in Japan",
+    "url": "https://www.nikon.com/company/updates/",
+    "pass": 1
+   },
+   {
+    "quote": "TOKYO - Nikon Corporation will open and commence operation of “S3S LAB”, a co-creation platform outfitted with a full suite of equipment necessary for developing flexible electronics within its Sagamihara Plant in Kanagawa prefecture on December 10, 2025. “S3S LAB” will house Nikon's proprietary, cutting-edge Roll-to-Roll (R2R)",
+    "url": "https://www.nikon.com/company/news/2025/1210_01/",
+    "pass": 1
+   },
+   {
+    "quote": "10-1, Asamizodai 1-chome, Minami-ku, Sagamihara, Kanagawa, Japan (within Nikon Sagamihara Plant)",
+    "url": "https://www.nikon.com/company/news/2025/1210_01/",
+    "pass": 1
+   },
+   {
+    "quote": "TOKYO - Nikon Corporation (Nikon) launched a new model of the robot vision system, that specializes in 2D vision tracking, enabling high-speed, flexible movement of robotic arms. By adopting Nikon's ultra-compact machine vision camera, LuFact, the sensor (camera) attached to the robot arm achieves a significant reduction in weight and size (weight: 25.5 g, size: 20 x 20 x 43.2 mm)",
+    "url": "https://www.nikon.com/company/news/2025/1126_01/",
+    "pass": 1
+   },
+   {
+    "quote": "TOKYO - Nikon Corporation (Nikon) will begin accepting orders for Gen 8 plate (2,290 mm × 2,620 mm) FPD lithography systems FX-88SL and FX-88SLD",
+    "url": "https://www.nikon.com/company/news/2025/1023_01/",
+    "pass": 1
+   },
+   {
+    "quote": "TOKYO - Nikon Corporation announces the launch of its latest ArF scanner, the NSR-S333F, which delivers industry-leading overlay accuracy",
+    "url": "https://www.nikon.com/company/news/2025/0925_01/",
+    "pass": 1
+   },
+   {
+    "quote": "Nikon Supports Relief Efforts for the 2026 Kumamoto Earthquake in Japan | News | Nikon About Us",
+    "url": "https://www.nikon.com/company/news/2026/0731_01/",
+    "pass": 1
+   },
+   {
+    "quote": "Nikon Supports Relief Efforts for the 2026 Kumamoto Earthquake in Japan",
+    "url": "https://www.nikon.com/company/news/2026/0731_01/",
+    "pass": 1
+   },
+   {
+    "quote": "Japanese Red Cross Society",
+    "url": "https://www.nikon.com/company/news/2026/0731_01/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Parts are assembled with high precision and inspected according to strict standards. All processes, from shipping to sales, are carried out within the group. To meet the world's highest standards of precision, production and inspection equipment for processing and assembly are developed and manufactured in-house as needed.",
+    "url": "https://www.nikon.com/company/technology/manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Nikon's proprietary technology for FPD lithography systems arranges multiple projection lenses in an array and precisely controls them to achieve the same effect as using a single giant lens. This enables patterning over a wider area in a single scan.",
+    "url": "https://www.nikon.com/company/news/2025/1210_01/",
+    "pass": 1
+   },
+   {
+    "quote": "Nikon's proprietary technology for FPD lithography systems arranges multiple projection lenses in an array and precisely controls them to achieve the same effect as using a single giant lens. This enables patterning over a wider area in a single scan.",
+    "url": "https://www.nikon.com/company/news/2025/1023_01/",
+    "pass": 1
+   },
+   {
+    "quote": "Nikon Advanced Manufacturing Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/nikon-advanced-manufacturing-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Nikon Advanced Manufacturing Revenue",
+    "url": "https://prospeo.io/c/nikon-advanced-manufacturing-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Nikon Advanced Manufacturing",
+    "url": "https://prospeo.io/c/nikon-advanced-manufacturing-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/nikon-advanced-manufacturing-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/nikon-advanced-manufacturing-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/nikon-advanced-manufacturing-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Nikon Advanced Manufacturing?",
+    "url": "https://prospeo.io/c/nikon-advanced-manufacturing-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Nikon Advanced Manufacturing generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/nikon-advanced-manufacturing-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/nikon-advanced-manufacturing-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/nikon-advanced-manufacturing-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Nikon Advanced Manufacturing have?",
+    "url": "https://prospeo.io/c/nikon-advanced-manufacturing-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/nikon-advanced-manufacturing-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Nikon Launches Nikon AM Technology Center Japan in Gyoda ... — Feb 4, 2025 · TOKYO - Nikon Corporation (Nikon) is pleased to announce the opening of its Nikon AM Technology Center Japan in Gyoda, Saitama Prefecture, which will be unveiled to invited guests at a Grand Opening ceremony on February 28, 2025. This facility marks another milestone in the Nikon Advanced Manufacturing plan to revolutioni",
+    "url": "https://www.nikon.com/company/news/2025/0204_01/",
+    "pass": 3
+   },
+   {
+    "quote": "Nikon Advanced Manufacturing Revenue, Funding & Valuation — Nikon Advanced Manufacturing has revenue of $1,796,655, estimated valuation of $5,800,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/nikon-advanced-manufacturing-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "[Nikon’s Vision for Manufacturing Innovation] Nikon is ...Metal AM... - Metal Additive Manufacturing magazine | FacebookFacebook - log in or sign upInside Nikon’s... - Metal Additive Manufacturing magazine ...Nikon Advanced... - Metal Additive Manufacturing magazine ...Nikon Manufacturing Relocation News - FacebookNikon Group - Facebook From the Nikon AM Technology Center Japan — a hub for advance",
+    "url": "https://www.facebook.com/NikonGroup/videos/nikons-vision-for-manufacturing-innovationnikon-is-currently-focusing-on-the-dev/1863260734331283/",
+    "pass": 3
+   },
+   {
+    "quote": "Inside Nikon’s... - Metal Additive Manufacturing magazine ... Jun 27, 2026 · Inside Nikon’s metal AM strategy, Part 2: Scaling industrial production in Long Beach 📍 Following our interview with Hamid Zarringhalam in the preceding article, Metal AM travelled to Nikon Advanced Manufacturing’s Long Beach, California facility to examine how the company’s defence-led strategy is being executed in pract",
+    "url": "https://www.facebook.com/metalAMmag/posts/inside-nikons-metal-am-strategy-part-2-scaling-industrial-production-in-long-bea/1634758801991292/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Nikon Advanced Manufacturing - LinkedIn Nikon Advanced Manufacturing | 6,372 followers on LinkedIn. Founded in July 2023, in California, USA, Nikon Advanced Manufacturing (AM) Inc. is the global headquarters of the Nikon Advanced ...",
+    "url": "https://www.linkedin.com/company/nikon-advanced-manufacturing",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.nikon.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikon.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikon.com/network/japan.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikon.com/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikon.com/company/news/2026/1124_01/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikon.com/company/news/2026/1118_01/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikon.com/company/news/2026/1116_01/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikon.com/company/ir/ir_library/result/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikon.com/company/news/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikon.com/company/updates/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikon.com/company/technology/manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikon.com/company/technology/stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikon.com/company/design/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikon.com/company/technology/stories/2609_z_cinema/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikon.com/company/news/2025/1211_01/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikon.com/company/news/2025/1210_01/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikon.com/company/news/2025/1126_01/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikon.com/company/news/2025/1023_01/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikon.com/company/news/2025/0925_01/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikon.com/company/news/2026/0731_01/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.nikon.com/company/technology/manufacturing/img/pic_index_01_large.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nikon.com/company/technology/manufacturing/img/pic_index_02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nikon.com/company/technology/manufacturing/img/pic_index_03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nikon.com/company/technology/manufacturing/img/pic_index_04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Nikon",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jp.nikon.com/company/corporate/businesses/digital-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jp.nikon.com/company/news/2025/0204_01/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E8%88%B9%E8%88%B6%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://distymap.com/distributors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ngpd.nikon.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Nikon",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jp.nikon.com/company/news/2025/0204_01/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/nikon-advanced-manufacturing-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://incfact.com/company/nikon-melville-ny/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://incfact.com/company/nikonprecision-belmont-ca/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://electroiq.com/stats/nikon-statistics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/NikonGroup/videos/nikons-vision-for-manufacturing-innovationnikon-is-currently-focusing-on-the-dev/1863260734331283/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/metalAMmag/posts/inside-nikons-metal-am-strategy-part-2-scaling-industrial-production-in-long-bea/1634758801991292/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/nikon-advanced-manufacturing",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Nikon Advanced Manufacturing 日本 導入",
+   "results": [
+    "https://en.wikipedia.org/wiki/Nikon",
+    "https://www.nikon.com/company/news/2025/0204_01/",
+    "https://www.jp.nikon.com/company/corporate/businesses/digital-manufacturing/",
+    "https://www.jp.nikon.com/company/news/2025/0204_01/",
+    "https://ngpd.nikon.com/",
+    "https://amcoe.org/japan/news-updates/nikon-am-technology-center-a-new-force-in-additive-manufacturing/",
+    "https://ngpd.nikon.com/material-processing/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nikon Advanced Manufacturing 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/船舶代理店",
+    "https://distymap.com/distributors",
+    "https://ngpd.nikon.com/en/",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://www.airliquide.com/group/japan",
+    "https://www.apl.com/local/japan/offices-contacts",
+    "https://prtimes.jp/main/html/rd/p/000000687.000032317.html",
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://en.wikipedia.org/wiki/Blackfoot_Confederacy",
+    "https://ja.wikipedia.org/wiki/LSグループ"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Nikon Advanced Manufacturing Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Nikon",
+    "https://www.nikon.com/company/news/2025/0204_01/",
+    "https://www.jp.nikon.com/company/news/2025/0204_01/",
+    "https://www.nikon.com/company/technology/manufacturing/",
+    "https://ngpd.nikon.com/en/",
+    "https://amsynergy.nikon.com/",
+    "https://ngpd.nikon.com/material-processing/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nikon Advanced Manufacturing manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Nikon Advanced Manufacturing white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Nikon Advanced Manufacturing founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/nikon-advanced-manufacturing-revenue",
+    "https://incfact.com/company/nikon-melville-ny/",
+    "https://incfact.com/company/nikonprecision-belmont-ca/",
+    "https://electroiq.com/stats/nikon-statistics/",
+    "https://companiesmarketcap.com/nikon/annual-reports/",
+    "https://www.crunchbase.com/organization/nikon-1159",
+    "https://compworth.com/company/nikon"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Nikon Advanced Manufacturing",
+   "results": [
+    "https://note.com/gov_stock_lab/n/nd426b31ce5e7?hl=en",
+    "https://note.com/sinjiro/n/n777b9f5532d7?hl=en",
+    "https://note.com/atom_/n/n22a83b3d5d3f?hl=en",
+    "https://note.com/resilience123/n/nefa7cb2f0798?hl=en",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/para7mii/n/n036af9e505b2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Nikon Advanced Manufacturing",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Nikon Advanced Manufacturing",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Nikon Advanced Manufacturing",
+   "results": [
+    "https://www.facebook.com/NikonGroup/videos/nikons-vision-for-manufacturing-innovationnikon-is-currently-focusing-on-the-dev/1863260734331283/",
+    "https://www.facebook.com/metalAMmag/posts/metal-am-sponsoredcontent-nikon-advanced-manufacturings-nikon-slm-solutions-and-/1711717154295456/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/metalAMmag/posts/inside-nikons-metal-am-strategy-part-2-scaling-industrial-production-in-long-bea/1634758801991292/",
+    "https://www.facebook.com/metalAMmag/posts/nikon-advanced-manufacturing-inc-has-announced-that-the-us-navy-maritime-industr/1374774364656405/",
+    "https://www.facebook.com/fb-answers/nikon-manufacturing-relocation-news/",
+    "https://www.facebook.com/NikonGroup/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nikon Advanced Manufacturing note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/Nikon",
+    "https://www.nikon.com/company/corporate/management/",
+    "https://nikon-slm-solutions.com/hamid-zarringhalam/",
+    "https://www.nikon.com/company/corporate/message/",
+    "https://www.tctmagazine.com/nikon-am-ceo-this-needs-to-be-a-billion-dollar-business/",
+    "https://www.jp.nikon.com/company/corporate/management/",
+    "https://www.jp.nikon.com/company/corporate/message/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nikon Advanced Manufacturing X 投稿",
+   "results": [
+    "https://en.wikipedia.org/wiki/Nikon",
+    "https://amsynergy.nikon.com/",
+    "https://www.linkedin.com/company/nikon-advanced-manufacturing",
+    "http://asdnews.com/news/defense/2026/10/22/nikon-advanced-manufacturing-announces-contract-with-dow-cota-tomahawk-production",
+    "https://www.linkedin.com/posts/nikon-advanced-manufacturing_nikonam-maritimeindustrialbase-defense-activity-7373434188236206080-9mCr",
+    "https://filamentfeed.com/article/nikon-am-dod-contract-two-meter-metal-printers-tomahawk-october-2026",
+    "https://www.voxelmatters.com/nikon-secures-u-s-defense-contract-for-tomahawk-mid-body-printing-systems/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部16頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部16頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部16頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部16頁・検索12回）"
+ }
+}

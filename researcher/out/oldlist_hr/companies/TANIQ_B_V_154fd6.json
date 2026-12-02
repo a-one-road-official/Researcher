@@ -1,0 +1,840 @@
+{
+ "name": "TANIQ B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜MANUFACTURING｜送付済み",
+ "researched_at": "2026-12-02T09:54:51.179716+00:00",
+ "official_url": "https://www.taniq.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Product Tooling & Materials",
+    "url": "https://www.taniq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Setting up Production",
+    "url": "https://www.taniq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "TANIQ is specialized in optimization and automation of design and production for reinforced rubber products. To develop the best technology and solutions for our customers we strongly believe in cooperation and participation. Therefore, we closely cooperate with our customers, suppliers and research institutes like Delft University of Technology.",
+    "url": "https://www.taniq.com/development-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Prof. ir. Adriaan Beukers",
+    "url": "https://www.taniq.com/development-partners",
+    "pass": 1
+   },
+   {
+    "quote": ", Head of Design and Production of Composite Structures,",
+    "url": "https://www.taniq.com/development-partners",
+    "pass": 1
+   },
+   {
+    "quote": ", President,",
+    "url": "https://www.taniq.com/development-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Software for Design & Manufacturing of reinforced rubber products",
+    "url": "https://www.taniq.com/rubber-design-software",
+    "pass": 1
+   },
+   {
+    "quote": "Designing of rubber products;",
+    "url": "https://www.taniq.com/rubber-design-software",
+    "pass": 1
+   },
+   {
+    "quote": "Generating winding programs (robotic and CNC);",
+    "url": "https://www.taniq.com/rubber-design-software",
+    "pass": 1
+   },
+   {
+    "quote": "Simulating of winding processes in digital twin environment.",
+    "url": "https://www.taniq.com/rubber-design-software",
+    "pass": 1
+   },
+   {
+    "quote": "Custom Software for Reinforced Rubber Products",
+    "url": "https://www.taniq.com/rubber-design-software",
+    "pass": 1
+   },
+   {
+    "quote": "custom software solutions for manufacturers of mandrel-built rubber products",
+    "url": "https://www.taniq.com/rubber-design-software",
+    "pass": 1
+   },
+   {
+    "quote": ", to optimize their product design and automate their production process. These custom software solutions have a Design Wizard guiding the user through the design process, requiring only parametric inputs.",
+    "url": "https://www.taniq.com/rubber-design-software",
+    "pass": 1
+   },
+   {
+    "quote": "Software for design and manufacturing of reinforced rubber products",
+    "url": "https://www.taniq.com/rubber-design-and-manufacturing-software",
+    "pass": 1
+   },
+   {
+    "quote": "TANIQ develops powerful winding software for reinforced rubber products since 2006. TANIQ uses this fully in-house developed software for their R&D projects and for making custom Client software. In the past 17 years, TANIQ has developed a large variety of reinforced rubber products, developing",
+    "url": "https://www.taniq.com/rubber-design-and-manufacturing-software",
+    "pass": 1
+   },
+   {
+    "quote": "unique expertise on design and automated winding of rubber products.",
+    "url": "https://www.taniq.com/rubber-design-and-manufacturing-software",
+    "pass": 1
+   },
+   {
+    "quote": "Using this expertise TANIQ develops custom automation solutions for their Clients, enabling them to make new products fast and efficiently without significant training. This is achieved by embedding all required design and manufacturing knowledge in systems, a combination of CAD/CAM software and",
+    "url": "https://www.taniq.com/rubber-design-and-manufacturing-software",
+    "pass": 1
+   },
+   {
+    "quote": "Capturing the design and manufacturing knowledge in custom software ensures that the manufacturers are less dependent on their skilled personnel. With TANIQ’s custom software, an engineer can be trained in one week to design and manufacture advanced products such as rubber expansion joints, pipe plugs or mining hoses.",
+    "url": "https://www.taniq.com/rubber-design-and-manufacturing-software",
+    "pass": 1
+   },
+   {
+    "quote": "Designing of reinforced rubber products using a ‘Design Wizard’;",
+    "url": "https://www.taniq.com/rubber-design-and-manufacturing-software",
+    "pass": 1
+   },
+   {
+    "quote": "Generating winding programs (robotic and CNC);",
+    "url": "https://www.taniq.com/rubber-design-and-manufacturing-software",
+    "pass": 1
+   },
+   {
+    "quote": "Simulating of winding processes in digital twin environment.",
+    "url": "https://www.taniq.com/rubber-design-and-manufacturing-software",
+    "pass": 1
+   },
+   {
+    "quote": "Designing rubber products made easy with a Design Wizard",
+    "url": "https://www.taniq.com/rubber-design-and-manufacturing-software",
+    "pass": 1
+   },
+   {
+    "quote": "An important part of the custom software is the Design Wizard, which guides the user through the design process for making their specific product requiring only parametric inputs. The advantage of using the Design Wizard is that the user, even without design or manufacturing experience, can design complicated products in only 15 minutes.",
+    "url": "https://www.taniq.com/rubber-design-and-manufacturing-software",
+    "pass": 1
+   },
+   {
+    "quote": "The design made with the software are directly uploaded to the winding equipment such that the products can be repeatedly made with the same high quality and consistency. Furthermore, the design can be imported in TANIQ’s",
+    "url": "https://www.taniq.com/rubber-design-and-manufacturing-software",
+    "pass": 1
+   },
+   {
+    "quote": "for analysis of the design for different load cases in a digital environment. Optimizing designs using FEA saves significant time and money for physical prototyping and testing. Before running the actual production on the winding equipment, the production programs can be simulated on a digital twin to check for reachability and collisions, or for improving production times.",
+    "url": "https://www.taniq.com/rubber-design-and-manufacturing-software",
+    "pass": 1
+   },
+   {
+    "quote": "You can improve your situation by capturing your design and manufacturing know-how in the software program. Embedded mathematical models and design rules guarantee good product designs, independent of the designer. The design will be automatically manufactured, significantly reducing the chance of deviation in product quality or consistency.",
+    "url": "https://www.taniq.com/rubber-design-and-manufacturing-software",
+    "pass": 1
+   },
+   {
+    "quote": "Explore more of our Software solutions for Rubber products",
+    "url": "https://www.taniq.com/rubber-design-and-manufacturing-software",
+    "pass": 1
+   },
+   {
+    "quote": "Automated production of reinforced rubber products",
+    "url": "https://www.taniq.com/scorpo-custom-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "To automate the production of reinforced rubber products, TANIQ has developed the Scorpo Robotic system platform. Research and developments has resulted in a reliable automation solution for various applications. A large variation of products can be manufactured with a single robotic system that is capable of automated placement of rubber, reinforcement material and wrapping tape.",
+    "url": "https://www.taniq.com/scorpo-custom-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "The overall design and operation of the robotic systems is identical from one robot cell to the other. However, because of the specific expertise and specialisms of different manufacturers in the industry, the systems can be customised per application and customer. Or completely custom systems can be developed. An overview is provided below.",
+    "url": "https://www.taniq.com/scorpo-custom-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "The Scorpo systems can be adapted as is, or customised to requirements. To provide an overview of the system:",
+    "url": "https://www.taniq.com/scorpo-custom-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Specialists in tailored solutions and development of your optimal product and automated production setup",
+    "url": "https://www.taniq.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "TANIQ - optimization and automation for reinforced rubber products",
+    "url": "https://www.taniq.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Typical applications are dredge hoses, expansion joints, elbow hoses, pipe-plugs, inflatable packers, lifting bags, etc. TANIQ offers a combination of design software and industrial robotics which provides the required flexibility for automation of mandrel-built reinforced rubber products.",
+    "url": "https://www.taniq.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "TANIQ currently works with manufacturers in Europe, the United States of America and Australia. TANIQ has its office and prototyping facility in Rotterdam, The Netherlands.",
+    "url": "https://www.taniq.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Our mission is to provide solutions to manufacturers of (mandrel-built) reinforced rubber products, which enable them to improve their products and stay competitive in a global market. To achieve this, we believe that smart and flexible automation is the future.",
+    "url": "https://www.taniq.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "The company is managed by its two directors, Sören Blomaard and Coen ten Herkel, who founded the company shortly after graduating from Delft University of Technology in 2006. TANIQ’s office and prototyping facility are located in Rotterdam, The Netherlands.",
+    "url": "https://www.taniq.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Contact our team and discuss your project requirements",
+    "url": "https://www.taniq.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Customer Interviews — TANIQ",
+    "url": "https://www.taniq.com/about/customer-interviews",
+    "pass": 1
+   },
+   {
+    "quote": "In these customer interview series we talk with our Clients about how they experience working with TANIQ.",
+    "url": "https://www.taniq.com/about/customer-interviews",
+    "pass": 1
+   },
+   {
+    "quote": "Interview with John Custers, CEO of Lansas",
+    "url": "https://www.taniq.com/about/customer-interviews",
+    "pass": 1
+   },
+   {
+    "quote": "Lansas develops and supplies high quality pipe-plugs and packer systems. In 2013 Lansas started their first development with TANIQ, which lead to an optimized plug design, automatically manufactured on robotic equipment. In this interview John Custers, CEO of Lansas, shares his experience on working with TANIQ .",
+    "url": "https://www.taniq.com/about/customer-interviews",
+    "pass": 1
+   },
+   {
+    "quote": "Interview with Steve McAlister, Board Member of Sepro Systems",
+    "url": "https://www.taniq.com/about/customer-interviews",
+    "pass": 1
+   },
+   {
+    "quote": "Sepro Systems is Canada’s largest supplier of mineral processing and aggregate equipment with offices worldwide. In this interview Steve McAlister, Board Member of Sepro Systems, tells more about his experience with working with TANIQ on the design of their new invention: a peristaltic pump hose having a nonsymmetric cross-section requiring 50% less sealing force.",
+    "url": "https://www.taniq.com/about/customer-interviews",
+    "pass": 1
+   },
+   {
+    "quote": "Interview with Enrico Gennasio, Alfagomma CEO Europe and The Americas",
+    "url": "https://www.taniq.com/about/customer-interviews",
+    "pass": 1
+   },
+   {
+    "quote": "Alfagomma is a global leading company in the field of design, manufacturing and distribution of hydraulic and industrial fluid handling systems. In this interview Mr. Enrico Gennasio, CEO Europe and The Americas, tells more about his experience with working with TANIQ on automation of the design and manufacturing of high-end rubber expansion joints for marine and naval industries.",
+    "url": "https://www.taniq.com/about/customer-interviews",
+    "pass": 1
+   },
+   {
+    "quote": "Product Tooling & Materials",
+    "url": "https://www.taniq.com/about-folder/",
+    "pass": 1
+   },
+   {
+    "quote": "Setting up Production",
+    "url": "https://www.taniq.com/about-folder/",
+    "pass": 1
+   },
+   {
+    "quote": "content you are seeking by",
+    "url": "https://www.taniq.com/about-folder/",
+    "pass": 1
+   },
+   {
+    "quote": "We believe the future of reinforced rubber product manufacturing is",
+    "url": "https://www.taniq.com/rubber-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "At TANIQ we take a unique approach: every product is designed",
+    "url": "https://www.taniq.com/rubber-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "specifically for automated production from the very beginning. This way our clients",
+    "url": "https://www.taniq.com/rubber-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "achieve stronger products, lower costs, and scalable production they can rely on.",
+    "url": "https://www.taniq.com/rubber-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Reinforced rubber products are still made by hand",
+    "url": "https://www.taniq.com/rubber-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "rubber is flexible and unpredictable, so it resists automation. As skilled workers",
+    "url": "https://www.taniq.com/rubber-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Redesign the product for automation",
+    "url": "https://www.taniq.com/rubber-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "A robot can't follow a manual process, so we redesign each product to be",
+    "url": "https://www.taniq.com/rubber-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "week of training, a 15-minute design, one operator.",
+    "url": "https://www.taniq.com/rubber-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Production that no longer depends on who is on the floor",
+    "url": "https://www.taniq.com/rubber-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "The same process runs order after order.",
+    "url": "https://www.taniq.com/rubber-solutions",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Rubber Parts Design & Manufacturing Software",
+    "url": "https://www.taniq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace Engineering at Delft University of Technology.",
+    "url": "https://www.taniq.com/development-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Software for Design & Manufacturing of reinforced rubber products",
+    "url": "https://www.taniq.com/rubber-design-software",
+    "pass": 1
+   },
+   {
+    "quote": "Rubber Design & Manufacturing Software",
+    "url": "https://www.taniq.com/rubber-design-software",
+    "pass": 1
+   },
+   {
+    "quote": "custom software solutions for manufacturers of mandrel-built rubber products",
+    "url": "https://www.taniq.com/rubber-design-software",
+    "pass": 1
+   },
+   {
+    "quote": "Rubber Parts Design & Manufacturing Software — TANIQ",
+    "url": "https://www.taniq.com/rubber-design-and-manufacturing-software",
+    "pass": 1
+   },
+   {
+    "quote": "Rubber Design & Manufacturing Software",
+    "url": "https://www.taniq.com/rubber-design-and-manufacturing-software",
+    "pass": 1
+   },
+   {
+    "quote": "Software for design and manufacturing of reinforced rubber products",
+    "url": "https://www.taniq.com/rubber-design-and-manufacturing-software",
+    "pass": 1
+   },
+   {
+    "quote": "Using this expertise TANIQ develops custom automation solutions for their Clients, enabling them to make new products fast and efficiently without significant training. This is achieved by embedding all required design and manufacturing knowledge in systems, a combination of CAD/CAM software and",
+    "url": "https://www.taniq.com/rubber-design-and-manufacturing-software",
+    "pass": 1
+   },
+   {
+    "quote": "Capturing the design and manufacturing knowledge in custom software ensures that the manufacturers are less dependent on their skilled personnel. With TANIQ’s custom software, an engineer can be trained in one week to design and manufacture advanced products such as rubber expansion joints, pipe plugs or mining hoses.",
+    "url": "https://www.taniq.com/rubber-design-and-manufacturing-software",
+    "pass": 1
+   },
+   {
+    "quote": "An important part of the custom software is the Design Wizard, which guides the user through the design process for making their specific product requiring only parametric inputs. The advantage of using the Design Wizard is that the user, even without design or manufacturing experience, can design complicated products in only 15 minutes.",
+    "url": "https://www.taniq.com/rubber-design-and-manufacturing-software",
+    "pass": 1
+   },
+   {
+    "quote": "You can improve your situation by capturing your design and manufacturing know-how in the software program. Embedded mathematical models and design rules guarantee good product designs, independent of the designer. The design will be automatically manufactured, significantly reducing the chance of deviation in product quality or consistency.",
+    "url": "https://www.taniq.com/rubber-design-and-manufacturing-software",
+    "pass": 1
+   },
+   {
+    "quote": "The overall design and operation of the robotic systems is identical from one robot cell to the other. However, because of the specific expertise and specialisms of different manufacturers in the industry, the systems can be customised per application and customer. Or completely custom systems can be developed. An overview is provided below.",
+    "url": "https://www.taniq.com/scorpo-custom-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Typical applications are dredge hoses, expansion joints, elbow hoses, pipe-plugs, inflatable packers, lifting bags, etc. TANIQ offers a combination of design software and industrial robotics which provides the required flexibility for automation of mandrel-built reinforced rubber products.",
+    "url": "https://www.taniq.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "TANIQ currently works with manufacturers in Europe, the United States of America and Australia. TANIQ has its office and prototyping facility in Rotterdam, The Netherlands.",
+    "url": "https://www.taniq.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Our mission is to provide solutions to manufacturers of (mandrel-built) reinforced rubber products, which enable them to improve their products and stay competitive in a global market. To achieve this, we believe that smart and flexible automation is the future.",
+    "url": "https://www.taniq.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Alfagomma is a global leading company in the field of design, manufacturing and distribution of hydraulic and industrial fluid handling systems. In this interview Mr. Enrico Gennasio, CEO Europe and The Americas, tells more about his experience with working with TANIQ on automation of the design and manufacturing of high-end rubber expansion joints for marine and naval industries.",
+    "url": "https://www.taniq.com/about/customer-interviews",
+    "pass": 1
+   },
+   {
+    "quote": "Rubber Parts Design & Manufacturing Software",
+    "url": "https://www.taniq.com/about-folder/",
+    "pass": 1
+   },
+   {
+    "quote": "We believe the future of reinforced rubber product manufacturing is",
+    "url": "https://www.taniq.com/rubber-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "manufacturing. Instead of relying on manual craftsmanship, we deliver",
+    "url": "https://www.taniq.com/rubber-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "and reinforcement, TANIQ helps manufacturers reduce material waste, shorten lead times",
+    "url": "https://www.taniq.com/rubber-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "From large-diameter dredging hoses to expansion joints and industrial seals, our",
+    "url": "https://www.taniq.com/rubber-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "TANIQ — Trusted By section",
+    "url": "https://www.taniq.com/rubber-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturers already building on TANIQ technology",
+    "url": "https://www.taniq.com/rubber-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "From global rubber groups to specialist manufacturers, our partners use",
+    "url": "https://www.taniq.com/rubber-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Hear directly from the manufacturers we have worked with on product",
+    "url": "https://www.taniq.com/rubber-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "“We were interested in manufacturing tailor-made rubber expansion joints according to our customers’ needs and requirements. TANIQ’s control modelling software and robotic technology perfectly fit the purpose.",
+    "url": "https://www.taniq.com/customer-testimonials",
+    "pass": 1
+   },
+   {
+    "quote": "Alfagomma (Italy) is the Global leading manufacturer of hydraulic and industrial fluid handling systems.",
+    "url": "https://www.taniq.com/customer-testimonials",
+    "pass": 1
+   },
+   {
+    "quote": "is an independent division of Continental AG, comprising 7 specialized operative business units. ContiTech is a specialist for rubber and plastics technology. With its high-tech products and systems, ContiTech is a development partner and original equipment manufacturer for the automotive industry and many other industries throughout the world.",
+    "url": "https://www.taniq.com/customer-testimonials",
+    "pass": 1
+   },
+   {
+    "quote": "SumiRiko Industry France, part of the Sumitomo Riko Group, manufactures and sells rubber anti-vibration solutions for railway, energy, water, military and all other industrial applications. SRK-INF’s high-quality DILATOFLEX® expansion joints are the preferred product in demanding applications worldwide, such as the power-, chemical- and nuclear industry.",
+    "url": "https://www.taniq.com/customer-testimonials",
+    "pass": 1
+   },
+   {
+    "quote": "GKN Fokker, part of GKN Aerospace, is a supplier of technologically advanced aircraft systems and components for the aviation and defense industry.",
+    "url": "https://www.taniq.com/customer-testimonials",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "An important part of the custom software is the Design Wizard, which guides the user through the design process for making their specific product requiring only parametric inputs. The advantage of using the Design Wizard is that the user, even without design or manufacturing experience, can design complicated products in only 15 minutes.",
+    "url": "https://www.taniq.com/rubber-design-and-manufacturing-software",
+    "pass": 1
+   },
+   {
+    "quote": "Capture your know-how in software and become less dependent on skilled employees",
+    "url": "https://www.taniq.com/rubber-design-and-manufacturing-software",
+    "pass": 1
+   },
+   {
+    "quote": "SumiRiko Industry France, part of the Sumitomo Riko Group, manufactures and sells rubber anti-vibration solutions for railway, energy, water, military and all other industrial applications. SRK-INF’s high-quality DILATOFLEX® expansion joints are the preferred product in demanding applications worldwide, such as the power-, chemical- and nuclear industry.",
+    "url": "https://www.taniq.com/customer-testimonials",
+    "pass": 1
+   },
+   {
+    "quote": "GKN Fokker, part of GKN Aerospace, is a supplier of technologically advanced aircraft systems and components for the aviation and defense industry.",
+    "url": "https://www.taniq.com/customer-testimonials",
+    "pass": 1
+   },
+   {
+    "quote": "For this company, Revenue numbers are only available to",
+    "url": "https://www.northdata.com/TANIQ+B%C2%B7V%C2%B7,+Rotterdam/KVK+27291266",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "If you put a company on your watch list, we'll notify you on your email",
+    "url": "https://www.northdata.com/TANIQ+B%C2%B7V%C2%B7,+Rotterdam/KVK+27291266",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Taniq 2026 Company Profile: Valuation, Funding & Investors ...TANIQ Stock Price, Funding, Valuation, Revenue & Financial ...Taniq B.V., Rotterdam, Netherlands, Kamer van Koophandel ...TANIQ - Products, Competitors, Financials, Employees ...TANIQ - Crunchbase Company Profile & FundingTANIQ - Reinforced Rubber & Composite AutomationTANIQ - Financial Details - Crunchbase — Information on valuation, f",
+    "url": "https://pitchbook.com/profiles/company/107968-42",
+    "pass": 3
+   },
+   {
+    "quote": "Taniq B.V., Rotterdam, Netherlands, Kamer van Koophandel ... — For this company, Revenue numbers are only available to our premium service subscribers. There are no publications matching your search. The data on this page is generated by a fully automated algorithm. It may have errors, and is provided on an \"as is\" basis with no guarantees of completeness, accuracy, usefulness or timeliness.",
+    "url": "https://www.northdata.com/TANIQ+B·V·,+Rotterdam/KVK+27291266",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Coen ten Herkel - Owner, Taniq b.v. | LinkedInTaniq brings more automation to the industry - LinkedIn#taniq #taniq #taniqwind #linkedin #taniq #abb #robotics # ...AmiT Chauhan - Taniq | LinkedIn#filamentwinding #robots #automation #composites | TANIQ Owner, Taniq b.v. · Ervaring: Taniq b.v. · Locatie: Den Haag · 500+ connecties op LinkedIn. Bekijk het profiel van Coen ten Herkel op LinkedIn, een p",
+    "url": "https://nl.linkedin.com/in/coen-ten-herkel-3949746",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.taniq.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taniq.com/development-partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taniq.com/rubber-design-software",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taniq.com/rubber-design-and-manufacturing-software",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taniq.com/scorpo-custom-solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taniq.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taniq.com/about/customer-interviews",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taniq.com/about-folder/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taniq.com/rubber-solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taniq.com/customer-testimonials",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://images.squarespace-cdn.com/content/v1/64870efce3960b1a159484b3/681ffec4-a151-48d2-bf51-372e6e796e7d/Rubber+Design+%26+Manufacturing+software",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://images.squarespace-cdn.com/content/v1/64870efce3960b1a159484b3/381bbccf-db52-428e-8654-680d7d6b4195/development-partners.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://seisan-navi.com/20260411-taniq/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/taniq",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://composites.taniq.com/customer-interviews-niar-atlas",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://composites.taniq.com/customer-interviews-blackwave",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tanium.com/partners/find-a-partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bidscube.com/blog/how-to-choose-white-label-reseller-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/107968-42",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/taniq/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northdata.com/TANIQ+B%C2%B7V%C2%B7,+Rotterdam/KVK+27291266",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/taniq",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nl.linkedin.com/in/coen-ten-herkel-3949746",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "TANIQ B.V. 日本 導入",
+   "results": [
+    "https://www.taniq.com/",
+    "https://seisan-navi.com/20260411-taniq/",
+    "https://jp.linkedin.com/company/taniq",
+    "https://www.taniq.com/about",
+    "https://composites.taniq.com/",
+    "https://composites.taniq.com/composite-engineering",
+    "https://www.youtube.com/watch?v=FaD6HuiW7oA"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TANIQ B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "TANIQ B.V. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "TANIQ B.V. manufacturing customer case study",
+   "results": [
+    "https://www.taniq.com/about/customer-interviews",
+    "https://www.taniq.com/customer-testimonials",
+    "https://composites.taniq.com/customer-interviews-niar-atlas",
+    "https://composites.taniq.com/customer-interviews-blackwave",
+    "https://taniq2.squarespace.com/s/TANIQ-FEA-case-study-Pipe-Plug2.pdf",
+    "https://www.vo.eu/klantcase/taniq/",
+    "https://www.tanium.com/customer-success-stories"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TANIQ B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.tanium.com/partners/find-a-partner",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://bidscube.com/blog/how-to-choose-white-label-reseller-program/",
+    "https://universallanguageservice.com/reseller-program/",
+    "https://www.paradisosolutions.com/lms-partnership-reseller-program",
+    "https://www.ipvanish.com/reseller/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TANIQ B.V. founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/107968-42",
+    "https://www.cbinsights.com/company/taniq/financials",
+    "https://www.northdata.com/TANIQ+B·V·,+Rotterdam/KVK+27291266",
+    "https://www.cbinsights.com/company/taniq",
+    "https://www.crunchbase.com/organization/taniq",
+    "https://www.crunchbase.com/organization/taniq/financial_details",
+    "https://www.taniq.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com TANIQ B.V.",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/seigo77",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/shin_yoshimura/n/n2e2873a61087",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/ngtlegal/n/n7cc5468f3ab1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com TANIQ B.V.",
+   "results": [
+    "https://x.com/KeenYaku35",
+    "https://x.com/taniq",
+    "https://x.com/officiallytaniq/status/1461093444340764673",
+    "https://x.com/Taniq98",
+    "https://x.com/taniq420",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com TANIQ B.V.",
+   "results": [
+    "https://nl.linkedin.com/company/taniq",
+    "https://www.linkedin.com/pub/dir/Taniq/+",
+    "https://nl.linkedin.com/in/coen-ten-herkel-3949746",
+    "https://www.linkedin.com/pulse/taniq-brings-more-automation-industry-soren-blomaard",
+    "https://pe.linkedin.com/posts/kucera-milos_taniq-taniq-taniqwind-activity-7219713463227461633-_MeG",
+    "https://in.linkedin.com/in/amit-chauhan-645a633a3",
+    "https://pe.linkedin.com/posts/taniq_filamentwinding-robots-automation-activity-7199036798893703169-S4B8"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com TANIQ B.V.",
+   "results": [
+    "https://www.facebook.com/TANIQROBOT/",
+    "https://www.facebook.com/taniqcorporation/",
+    "https://www.facebook.com/taniqcorporation/posts/106250281830721/",
+    "https://www.facebook.com/taniqsunbeds/",
+    "https://www.facebook.com/tidotaniq/",
+    "https://www.facebook.com/taniqcorporation/videos/new-polished-arrivals-are-now-available-at-taniq-corporation-visit-us-todaytaniq/1410835654414748/",
+    "https://www.facebook.com/p/TANIQ-Music-100075834564952/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TANIQ B.V. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.taniq.com/",
+    "https://www.taniq.com/about",
+    "https://rocketreach.co/taniq-management_b444a737fa817f26",
+    "https://nl.linkedin.com/in/coen-ten-herkel-3949746",
+    "https://composites.taniq.com/about",
+    "https://the-shashi.com/tse/5243/ceo/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TANIQ B.V. X 投稿",
+   "results": [
+    "https://x.com/Taniq16",
+    "https://www.taniq.com/",
+    "https://www.instagram.com/officiallytaniq/",
+    "https://www.instagram.com/taniq_x/",
+    "https://www.youtube.com/channel/UC2dRKVXFsbvDWKeDSADxBMA",
+    "https://x.com/sabotaniq/status/2085978879509016665",
+    "https://www.youtube.com/watch?v=7f4eqimSvdg"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式10頁／PDF・画像2件／外部13頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式10頁／PDF・画像2件／外部13頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式10頁／PDF・画像2件／外部13頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像2件／外部13頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式10頁／PDF・画像2件／外部13頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式10頁／PDF・画像2件／外部13頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式10頁／PDF・画像2件／外部13頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式10頁／PDF・画像2件／外部13頁・検索12回）"
+ }
+}

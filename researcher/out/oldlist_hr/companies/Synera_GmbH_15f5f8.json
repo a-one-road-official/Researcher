@@ -1,0 +1,423 @@
+{
+ "name": "Synera GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜DfAM/process software｜未接触",
+ "researched_at": "2026-12-02T10:10:22.876069+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturer & Service Provider",
+    "url": "https://mga-net.com/members/synera/",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Industrial Additive Manufacturing",
+    "url": "https://mga-net.com/members/synera/",
+    "pass": 3
+   },
+   {
+    "quote": "SKZ Industrial Co., Ltd",
+    "url": "https://mga-net.com/members/synera/",
+    "pass": 3
+   },
+   {
+    "quote": "Technische Universität Darmstadt – Additive Manufacturing Center",
+    "url": "https://mga-net.com/members/synera/",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Manufacturing comes with challenges – high initial investments, skilled workforce shortages, and legal complexities. We are here to help.",
+    "url": "https://mga-net.com/members/synera/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "Shorten the learning curves and lower production barriers",
+    "url": "https://mga-net.com/members/synera/",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Synera, formerly Elise, is a Bremen-based startup offering generative engineering software. It automates product development workflows using visual programming and integrates simulation tools for efficient design.",
+    "url": "https://mga-net.com/members/synera/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturer & Service Provider",
+    "url": "https://mga-net.com/members/synera/",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Manufacturing comes with challenges – high initial investments, skilled workforce shortages, and legal complexities. We are here to help.",
+    "url": "https://mga-net.com/members/synera/",
+    "pass": 3
+   },
+   {
+    "quote": "Shorten the learning curves and lower production barriers",
+    "url": "https://mga-net.com/members/synera/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Additive Japan Corporation",
+    "url": "https://mga-net.com/members/synera/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Synera GmbH — Synera, formerly Elise, is a Bremen-based startup offering generative engineering software. It automates product development workflows using visual programming and integrates simulation tools for efficient design.",
+    "url": "https://mga-net.com/members/synera/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://thebridge.jp/2026/04/synera-40m-series-b-ai-agents",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/products/siemens-industry-software-synera-by-synera/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.cadjapan.com/news/2025/d20250805_02.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.synera.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%AB%E3%83%A1%E3%83%83%E3%83%88",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.synera.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.synera.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://synera.global/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mga-net.com/members/synera/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/products/siemens-industry-software-synera-by-synera/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.synera.ai/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/synera/case-study/bmw-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.synera.ai/case-study/bmw-radiator-cover",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/synera",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/support/partners",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/synera/__3Dcl2VfxLzu8U-V9k8VNKkdy5POjNW2WHM0M9Kw6rM8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/327243-97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/synera-formerly-known-as-elise",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Synera_(formerly_known_as_ELISE)",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Synera GmbH 日本 導入",
+   "results": [
+    "https://thebridge.jp/2026/04/synera-40m-series-b-ai-agents",
+    "https://www.siemens.com/ja-jp/products/siemens-industry-software-synera-by-synera/",
+    "https://www.cadjapan.com/news/2025/d20250805_02.html",
+    "https://www.synera.ai/",
+    "https://news.3rd-in.co.jp/article/8c4633b6-7f5a-11ef-896e-9ca3ba083d71",
+    "https://synra.ne.jp/",
+    "https://prtimes.jp/main/html/rd/p/000000001.000120090.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Synera GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://ja.wikipedia.org/wiki/バルメット",
+    "https://www.synera.ai/",
+    "https://www.synera.ai/imprint",
+    "https://www.blackstone.com/jp/the-firm/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Synera GmbH Japan",
+   "results": [
+    "https://www.synera.ai/",
+    "https://synera.global/",
+    "https://mga-net.com/members/synera/",
+    "https://www.siemens.com/ja-jp/products/siemens-industry-software-synera-by-synera/",
+    "https://www.linkedin.com/company/syneragmbh",
+    "https://github.com/Synera-GmbH",
+    "https://www.synera.ai/about"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Synera GmbH manufacturing customer case study",
+   "results": [
+    "https://www.synera.ai/case-studies",
+    "https://www.casestudies.com/company/synera/case-study/bmw-customer-case-study",
+    "https://www.synera.ai/case-study/bmw-radiator-cover",
+    "https://www.casestudies.com/company/synera",
+    "https://synerasoltions.com/work",
+    "https://www.featuredcustomers.com/vendor/synera/case-studies",
+    "https://www.syneratech.com/works/finora-analytics"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Synera GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.autodesk.com/support/partners",
+    "https://partners.adobe.com/digitalexperience/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://sketchup.trimble.com/en/resellers"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Synera GmbH founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/synera/__3Dcl2VfxLzu8U-V9k8VNKkdy5POjNW2WHM0M9Kw6rM8",
+    "https://pitchbook.com/profiles/company/327243-97",
+    "https://compworth.com/company/synera-formerly-known-as-elise",
+    "https://growjo.com/company/Synera_(formerly_known_as_ELISE)",
+    "https://seedtable.com/companies/synera",
+    "https://www.aistartupseurope.com/synera",
+    "https://www.thecompanycheck.com/company/b/synera/3t1wa7pwk6mtqyfp6"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Synera GmbH",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/rapid_phlox5979/n/n88c4d6b678a4",
+    "https://note.com/fp_tax_note/n/n64645f20c992",
+    "https://note.com/suzukan01/n/n03dd42e7794c",
+    "https://note.com/math_translator/n/n5d2600a29405"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Synera GmbH",
+   "results": [
+    "https://x.com/Synera_rh",
+    "https://x.com/SincerelyEra",
+    "https://x.com/SincerelyEra/status/2111017862693535944",
+    "https://x.com/syneragard",
+    "https://x.com/syneramedia",
+    "https://x.com/oxsynera",
+    "https://x.com/synergitinc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Synera GmbH",
+   "results": [
+    "https://www.linkedin.com/company/syneragmbh",
+    "https://www.linkedin.com/products/syneragmbh-synera/",
+    "https://de.linkedin.com/company/syneragmbh",
+    "https://de.linkedin.com/in/markus-hollermann",
+    "https://www.linkedin.com/company/syneracompany",
+    "https://www.linkedin.com/products/syneragmbh-synera’s-ai-agent-solution/",
+    "https://www.linkedin.com/posts/syneragmbh_𝗢𝘂𝗿-𝗻𝗲𝘄-𝗵𝗼𝗺𝗲𝗽𝗮𝗴𝗲-𝗶𝘀-𝗹𝗶𝘃𝗲-activity-7533108342597005312-JT2r"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Synera GmbH",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Synera GmbH note 社長",
+   "results": [
+    "https://www.synera.ai/about",
+    "https://tracxn.com/d/companies/synera/__3Dcl2VfxLzu8U-V9k8VNKkdy5POjNW2WHM0M9Kw6rM8",
+    "https://www.theofficialboard.com/org-chart/synera-",
+    "https://www.linkedin.com/company/syneragmbh",
+    "https://www.synera.ai/",
+    "https://craft.co/synera/executives",
+    "https://www.cbinsights.com/company/synera/people"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Synera GmbH X 投稿",
+   "results": [
+    "https://x.com/Synera_rh",
+    "https://www.synera.ai/",
+    "https://www.linkedin.com/company/syneragmbh",
+    "https://www.synera.ai/contact",
+    "https://academy.synera.io/",
+    "https://www.linkedin.com/products/syneragmbh-synera/",
+    "https://x.com/oxsynera"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）"
+ }
+}

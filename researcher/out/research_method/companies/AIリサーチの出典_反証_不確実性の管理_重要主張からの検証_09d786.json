@@ -8,805 +8,195 @@
  ],
  "context": "裏取り",
  "kind": "market",
- "researched_at": "2026-11-11T08:45:36.739328+00:00",
+ "researched_at": "2026-12-02T09:50:56.310826+00:00",
  "evidence": {
-  "失敗・落とし穴": [
-   {
-    "quote": "接続役、MCP、共通契約、失敗時の停止条件、単一モデルと複数モデルを比較する判断基準まで整理します",
-    "url": "https://media.deskrex.ai/case-citation-research-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "事前リサーチ8ワークフロー、4役割スキルシフト、生存戦略4本、6落とし穴、EU AI Act 2026-08 まで、広告実務者向け完全ガイド",
-    "url": "https://media.deskrex.ai/case-citation-research-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "AIリサーチで失敗する原因は、プロンプトの不備ではなく「検証の仕組み（フロー）」の欠如にある",
-    "url": "https://zenn.dev/andyailab/articles/436444a75f05a0",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "抜け落ちは、間違いと違って画面に出てこないぶん厄介です",
-    "url": "https://zenn.dev/andyailab/articles/436444a75f05a0",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "コピーライター向けリサーチAI 5選（Snorbe/ChatGPT Deep Research/Perplexity Pro/Felo AI/NotebookLM）を、選び方7軸・6ワークフロー・4ペルソナ推奨・6落とし穴・2028展望まで完全解説",
-    "url": "https://media.deskrex.ai/case-citation-research-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "4 弁護士業務における生成A I 活用上の主な注意点 14頁",
-    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "注意喚起することで、利活用とのバランスを図るもの",
-    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "及する判例については、その内容を鵜呑みにすること",
-    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "個人向けのプランでは、適用がない点には注意が必要",
-    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "出力形式、制約条件 （してはいけないこと、又は注意",
-    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "み込ませる書籍によっては、書式やドラフト、注意",
-    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "4 弁護士業務における生成 A I 活用上の主な注意点",
-    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "本稿では、生成AI 活用上の主な注意点について、",
-    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ける生成 AI の利活用等に関する注意事項」 （会員限定",
-    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "れており（執筆者も経験したことがある） 、注意を要す",
-    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "3 日弁連AI 戦略WGによる注意事項＊26",
-    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "「弁護士業務における生成AIの利活用等に関する注意",
-    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "事項」＊27（以下「注意事項」ともいう）を取りまとめ、",
-    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "＊26：本稿の作成にあたっては、日弁連WGの注意事項の内容を参考にさせていただいているが、同資料が会員限定の非公開資料であることに鑑み、具",
-    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "同注意事項は日弁連の公式見解を示すものではな",
-    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "一人の実務者による運用の考え方を示す資料であり、人数とオンライン会議の利用を確認できる小規模チームの最近の失敗事例ではありません",
-    "url": "https://ofox.ai/ja/blog/ai-market-research-sourced-report/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "一方、一度取得に失敗したからといって、その情報が誤りだとは限りません",
-    "url": "https://ofox.ai/ja/blog/ai-market-research-sourced-report/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "矛盾は、どちらかが間違いとは限りません",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "AI時代には、仮説を速く作ることだけでなく、間違いに気づき、現実に合わせて修正する速度が重要であることを扱っています",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "この整理において最も注意すべきは、引用関係があるという事実を「元の研究への支持」と同一視してはいけない点です",
-    "url": "https://media.deskrex.ai/case-citation-research-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "対象集団や実験条件が異なる複数の追試を、「同じ再現結果が得られた」とひとまとめに扱わないように注意してください",
-    "url": "https://media.deskrex.ai/case-citation-research-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Transformerの自己注意が抱えるO(N^2)の計算コストを、SSM（状態空間モデル、例：Mamba）のO(N)でどう回避するか",
-    "url": "https://media.deskrex.ai/case-citation-research-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Hikvision、Predpol、Flock Safety、Abel Policeなど、警察の犯罪捜査や現場の業務効率化に革新をもたらす技術とは？プライバシーやバイアスの課題も議論します",
-    "url": "https://media.deskrex.ai/case-citation-research-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "導入判断では論文数より調査の失敗が減るかを見る",
-    "url": "https://note.com/gtminami/n/n0a5308378b21",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "どの主張をどの情報源で確かめるかを先に決める方が、AIリサーチの誤りを減らしやすい",
-    "url": "https://note.com/gtminami/n/n0a5308378b21",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "査読状況、撤回、研究デザイン、サンプル、バイアス、因果の妥当性、対象への適用可能性",
-    "url": "https://note.com/gtminami/n/n0a5308378b21",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "検索から検証までの失敗しやすい工程を、明示的に設計できたときです",
-    "url": "https://note.com/gtminami/n/n0a5308378b21",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "深い研究は、いきなり deep にすると高確率で失敗します",
-    "url": "https://note.com/tasty_dunlin998/n/nef86167fa436",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "失敗1：質問が広すぎて、調査が散る",
-    "url": "https://note.com/tasty_dunlin998/n/nef86167fa436",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "失敗2：出典はあるが、単一ソース依存になる",
-    "url": "https://note.com/tasty_dunlin998/n/nef86167fa436",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "失敗3：それっぽい文章で、検証不能になる",
-    "url": "https://note.com/tasty_dunlin998/n/nef86167fa436",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "再現可能な調査には、各段階の入力、出力、失敗条件、レビュー担当者が必要です",
-    "url": "https://openmax.com/ja-JP/resources/guides/ai-powered-research-assistant",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "格下げ、置換、注意表示",
-    "url": "https://openmax.com/ja-JP/resources/guides/ai-powered-research-assistant",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "情報源へアクセスできない、根拠基準がない、資格が必要、誤りの影響が大きい場合です",
-    "url": "https://openmax.com/ja-JP/resources/guides/ai-powered-research-assistant",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Verification takes time, and public evidence cannot resolve every claim. Original sources can be biased or incomplete, and a research result may not apply elsewhere. For medical, legal, financial, safety-critical or other high-stakes decisions, use qualified professionals and current governing sources.",
-    "url": "https://themetalearner.com/learn/ai-skills/verify-ai-explanations-sources/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "Googleが2012年に始めた背景から、GraphRAGとの組み合わせ、製薬・素材・知財での実例、2026年の最新動向と明日からできる一歩まで",
-    "url": "https://media.deskrex.ai/case-citation-research-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "生成AIに自由に動かせず「提案」だけさせ、ルールが監督・承認する仕組みで危険行動率0%を実現した最新事例と導入のポイントを解説します",
-    "url": "https://media.deskrex.ai/case-citation-research-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "信頼性の高い情報源から最適化された検索結果を提供し、様々な業界で活用されています",
-    "url": "https://media.deskrex.ai/case-citation-research-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "本記事では、Gensparkの機能、ユースケース、技術的背景、課題、そして将来の展望、さらに他のAIサービスとの比較まで解説します",
-    "url": "https://media.deskrex.ai/case-citation-research-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "電池業界のAI戦略事例｜CATL・LG・パナソニック・BYDの勝ち筋",
-    "url": "https://media.deskrex.ai/case-citation-research-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "AIのリサーチ結果は、書いてあることより「書いていないこと」のほうが怖い",
-    "url": "https://zenn.dev/andyailab/articles/436444a75f05a0",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "結果として、AIを使う前より時間がかかってしまう",
-    "url": "https://zenn.dev/andyailab/articles/436444a75f05a0",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "以下のAIが出力したリサーチ結果に含まれるすべての「数値データ」「固有名詞」「URL」について、情報の信憑性を監査してください",
-    "url": "https://zenn.dev/andyailab/articles/436444a75f05a0",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "https://example.com/report2025",
-    "url": "https://zenn.dev/andyailab/articles/436444a75f05a0",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "以下のテーブル形式で結果を出力してください",
-    "url": "https://zenn.dev/andyailab/articles/436444a75f05a0",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "🔧 中・上級者向け：実務エッジケース対策・例外処理・パラメータ最適化の深掘り",
-    "url": "https://zenn.dev/andyailab/articles/436444a75f05a0",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": ": 調査を始める前に、AIに「同じものを指す言い換え・業界の略語・英語の呼び方」を10個出させ、そのうち実在の検索結果がある語をすべて検索の対象に入れる",
-    "url": "https://zenn.dev/andyailab/articles/436444a75f05a0",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": ": 「国内の事例は見当たらない」と報告したら、クライアントがすぐに事例を見つけた",
-    "url": "https://zenn.dev/andyailab/articles/436444a75f05a0",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "電通AICO2の役割分担事例も",
-    "url": "https://media.deskrex.ai/case-citation-research-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "2026年7月24日にリリースされたClaude Opus 5と、Anthropic公式が公開した「Claude 5世代向けコンテキストエンジニアリング新ルール」を、Claude Codeシステムプロンプト80％削減の実例、残す3要素と削る4要素の判断基準、CLAUDE.mdを半分に減らす書き換え辞書7例、Fable 5との使い分けまで一気に整理します",
-    "url": "https://media.deskrex.ai/case-citation-research-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Label the rest as analysis, opinion, transition, or example. Analysis still needs honest reasoning, but it should not borrow false authority from a nearby citation. A claim inventory turns verification into a finite queue and prevents the most fluent paragraphs from escaping review.",
-    "url": "https://www.chatgrid.ai/blog/how-to-verify-ai-generated-research",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Public captioned video used as a reproducible example source alongside the NIST report.",
-    "url": "https://www.chatgrid.ai/blog/how-to-verify-ai-generated-research",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "3 弁護士業務における活用事例",
-    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "成AIによる誤情報が法廷に提出された事例として報",
-    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "道された最初の事例であり、また、連邦民事訴訟規則",
-    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "11 条による制裁金が課された最初の事例でもある",
-    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "「AI Hallucination Cases ＊3」という、裁判所による",
-    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "に依拠したと認定された事例を集めたデータベースに",
-    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "＊2：Mata v. Avianca, Inc. Case No. 22-cv-1461 (S.D.N.Y.)",
-    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "な お、上記AI Hallucination Casesに お い て は、",
-    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ない裁判例、書面、条文を生成した事例、②裁判例",
-    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "文言を引用した事例、③関連性がない裁判例や条文",
-    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "を引用した事例、④その後の判例や法改正で時代遅",
-    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "れになった裁判例や条文を引用した事例である",
-    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "例えば、個人情報保護法とその関連するガイドラ",
-    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "示した法令や判例が実在しないケースは依然として多",
-    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "クロスボーダー案 件や海 外の規 制 動 向（ 例えば、",
-    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "生成AIによる市場調査DX：メリット・デメリットから実践事例とリスクとは",
-    "url": "https://media.deskrex.ai/case-citation-research-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "データ収集・分析の自動化による時間短縮、リアルタイムインサイトによるマーケティング戦略の最適化、活用事例と効果、導入リスクと課題、戦略的アプローチなどのメリット・デメリットから市場調査の未来像を学びましょう",
-    "url": "https://media.deskrex.ai/case-citation-research-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "カタログ・特許・保守ログの実装レシピと2026年の最新事例を整理しました",
-    "url": "https://media.deskrex.ai/case-citation-research-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "レポートは実際の生成結果を基に要約・言い換えした編集版で、未編集の出力ではありません",
-    "url": "https://ofox.ai/ja/blog/ai-market-research-sourced-report/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ロシア語・英語の結果は同じ調査の翻訳で、各市場の独立調査ではありません",
-    "url": "https://ofox.ai/ja/blog/ai-market-research-sourced-report/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "誰の、どの仕事の、どの段階を調べ、結果を何の判断に使うかを決めます",
-    "url": "https://ofox.ai/ja/blog/ai-market-research-sourced-report/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "12件の出典は、検証済みの利用事例が12件あるという意味ではありません",
-    "url": "https://ofox.ai/ja/blog/ai-market-research-sourced-report/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "一人の実務者による運用の考え方を示す資料であり、人数とオンライン会議の利用を確認できる小規模チームの最近の失敗事例ではありません",
-    "url": "https://ofox.ai/ja/blog/ai-market-research-sourced-report/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "これは日付のある提供企業の発表として扱い、現在のOtterの全機能を調べた結果とはしていません",
-    "url": "https://ofox.ai/ja/blog/ai-market-research-sourced-report/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "否定的な結果や結論保留でも、確認範囲と未解決事項が分かれば成果物になります",
-    "url": "https://ofox.ai/ja/blog/ai-market-research-sourced-report/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ロシア語の成果物も日本語・英語の資料に基づいているため、ロシアの利用者を調査した結果とは説明できません",
-    "url": "https://ofox.ai/ja/blog/ai-market-research-sourced-report/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "URL数ではなく、重複を除いた独立性と関連性のある事例を数える",
-    "url": "https://ofox.ai/ja/blog/ai-market-research-sourced-report/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "AIの調査結果を、どこまで信じてよいのか？出典・反証・不確実性を管理する基本設計｜南翔伍 / AIコンパニオンとSNSの間くらいの「Jams」開発中",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "AIの調査結果を、どこまで信じてよいのか？出典・反証・不確実性を管理する基本設計",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "重要なのは、検索結果を大量に集めることでも、参考文献の数を増やすことでもありません",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "調査結果を誰が何に使うかで、確認密度を変える",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ただし、検索結果の要約やスニペットだけで確定せず、最終的には該当ページを開きます",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "エージェント型検索では、AIが検索結果を読み、",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Deep Researchは、複数ステップの探索、情報源の評価、質問の改善、結果の統合をまとめて進める用途に向いています",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "回答が検索結果ではなく、モデルの一般知識を混ぜていないか",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "研究結果を対象外へ一般化していないか確認する",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "研究や報告書には、肯定的な結果と同時に限定条件が書かれている場合があります",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "検索結果に含まれた資料だけを正確に引用していても、調査全体として偏っている可能性があります",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "同時に、研究結果には適用範囲があります",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "原因と結果まで確定するには、追加の設計や証拠が必要です",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "成功事例だけでは、成功条件を判断できません",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "別の原因でも同じ結果を説明できないか考える",
-    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "このとき、抽出する主張は曖昧なトピックではなく、「対象」「条件」「比較」「結果」を明確に含めて書くことが重要です",
-    "url": "https://media.deskrex.ai/case-citation-research-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、「材料Aは条件Bで寿命を20%延ばす」というように、具体的な条件と結果を記述します",
-    "url": "https://media.deskrex.ai/case-citation-research-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "研究対象、方法、主要結果、限界",
-    "url": "https://media.deskrex.ai/case-citation-research-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "同じ研究であっても、査読前のプレプリントと正式な出版版とでは、本文の条件や結果の数値が修正されている場合があります",
-    "url": "https://media.deskrex.ai/case-citation-research-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "抽出結果はあくまで手がかりとし、後工程で実際の論文本文と照らし合わせる前提で一覧を準備します",
-    "url": "https://media.deskrex.ai/case-citation-research-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "要約だけで引用の採否を判断せず、発表で用いる主張の根拠は必ず論文本文の方法や結果に戻って確認します",
-    "url": "https://media.deskrex.ai/case-citation-research-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "原文では、引用箇所の前後、研究条件、方法、結果を確かめます",
-    "url": "https://media.deskrex.ai/case-citation-research-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、「介入Bは症状を改善する」といった主張をする場合、自動生成された要約だけを読んで因果関係の表現を強めてはいけません",
-    "url": "https://media.deskrex.ai/case-citation-research-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "対象集団や実験条件が異なる複数の追試を、「同じ再現結果が得られた」とひとまとめに扱わないように注意してください",
-    "url": "https://media.deskrex.ai/case-citation-research-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "これらの状態確認の結果は、スライドの主張ごとに作成した",
-    "url": "https://media.deskrex.ai/case-citation-research-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "調査結果を実際の発表運用へ落とし込む際は、発表スライドの脚注を整えます",
-    "url": "https://media.deskrex.ai/case-citation-research-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "生成AI・AI×防犯スタートアップ11選：顔認識、犯罪予測、緊急通報の最新事例とは？",
-    "url": "https://media.deskrex.ai/case-citation-research-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "顔認識、犯罪予測、緊急通報など、AIを活用した防犯スタートアップ11社の最新事例を紹介",
-    "url": "https://media.deskrex.ai/case-citation-research-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "毎週、生成AIに関するビジネス活用の事例をお届けしています",
-    "url": "https://media.deskrex.ai/case-citation-research-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Firecrawlは、この流れを一つの検索結果へ押し込まず、役割の違う道具へ分けています",
-    "url": "https://note.com/gtminami/n/n0a5308378b21",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ここで大事なのは、検索結果を最終回答として扱わないことです",
-    "url": "https://note.com/gtminami/n/n0a5308378b21",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Firecrawlがローンチ時に公表した、研究検索の評価セットであるArXivQAの結果も、この観点で読む必要があります",
-    "url": "https://note.com/gtminami/n/n0a5308378b21",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "AIの調査結果を、出典、反証、不確実性まで追跡できる形にする基本設計は、こちらの記事で詳しく整理しています",
-    "url": "https://note.com/gtminami/n/n0a5308378b21",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "検索結果が増えても、あとから原典を探し直し、候補漏れを補い、引用の意味を確認し直す時間が変わらなければ、実務上の改善は小さい",
-    "url": "https://note.com/gtminami/n/n0a5308378b21",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "AIリサーチが強くなるのは、検索結果が増えたときではありません",
-    "url": "https://note.com/gtminami/n/n0a5308378b21",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "その結果を見て、必要な部分だけ",
-    "url": "https://note.com/tasty_dunlin998/n/nef86167fa436",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "- 各SubQに必要な証拠タイプを割当（一次情報/公式/統計/査読論文/レビュー/事例など）",
-    "url": "https://note.com/tasty_dunlin998/n/nef86167fa436",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "情報源マップと根拠表を作り、反証を確認した後で、人が承認する調査結果を書きます",
-    "url": "https://openmax.com/ja-JP/resources/guides/ai-powered-research-assistant",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "誰が結果を使い、何を決めるのか、今回扱わない範囲を明記します",
-    "url": "https://openmax.com/ja-JP/resources/guides/ai-powered-research-assistant",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "結果を止められないゲートは統制ではなく装飾です",
-    "url": "https://openmax.com/ja-JP/resources/guides/ai-powered-research-assistant",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "AIリサーチアシスタント：散在する検索結果を、追跡可能な根拠へ",
-    "url": "https://openmax.com/ja-JP/resources/solutions/ai-research-assistant",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "AIリサーチアシスタントは、問いを整理し、関連情報を見つけ、主張ごとの根拠を抽出し、矛盾する見解を比較したうえで、人が確認できる引用付きの調査結果を準備するソフトウェアです",
-    "url": "https://openmax.com/ja-JP/resources/solutions/ai-research-assistant",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "公式文書、課題管理、社内制約、再現可能な検証結果を比較し、結論の根拠を示します",
-    "url": "https://openmax.com/ja-JP/resources/solutions/ai-research-assistant",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "問いの整理、情報源の探索、根拠抽出、見解の比較を支援し、人が確認できる調査結果を準備するソフトウェアです",
-    "url": "https://openmax.com/ja-JP/resources/solutions/ai-research-assistant",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "A real source can still be used to support a bad conclusion. Recalculate numbers with a calculator or code that performs the calculation directly. Check units, denominators, currency, dates and whether a percentage describes an absolute or relative change. For a cause-and-effect claim, ask what else could explain the result, including how the people or cases were selected.",
-    "url": "https://themetalearner.com/learn/ai-skills/verify-ai-explanations-sources/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "For a procedure, try a small case you can undo. Run code in a safe environment with known inputs. For a learning plan, check whether the practice resembles what you need to do at the end.",
-    "url": "https://themetalearner.com/learn/ai-skills/verify-ai-explanations-sources/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "A worked case: three citations, no support for the broad claim",
-    "url": "https://themetalearner.com/learn/ai-skills/verify-ai-explanations-sources/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "For the final answer, keep the claim, opened source, supporting passage or calculation, scope, evidence date, unresolved issue and person responsible for the decision. Add the check you ran: another source, recalculation, counterexample or governing document.",
-    "url": "https://themetalearner.com/learn/ai-skills/verify-ai-explanations-sources/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "手順・やり方": [
+   {
+    "quote": "金融業界の市場・投資リサーチAIとは？仮説検証と原典確認の進め方 | DeskrexAIリサーチ",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "金融業界の市場・投資リサーチAIとは？仮説検証と原典確認の進め方",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "同通知は、モデルの信頼性、正確性、データの完全性、プライバシーを管理手順に含める考え方も示しています",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "管理方法は、AIという技術名だけで一律に決めず、利用場面と扱うデータに応じて変えます",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この手順でAIに任せるのは、資料間の定義差を候補として示し、競合する原因仮説を整理する作業です",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "AIのリスクや管理方法は、利用場面や導入方法によって変わります",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "対象企業の追加調査を続けるか判断する場面で手順を確認します",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "このように、AIで証拠を整理し、人が元の資料で正確性を確かめる運用を決めたら、次はこの手順を組織としてどう管理していくかという統制の話題へ入ります",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "顧客情報や未公表情報は、組織が承認した環境、アクセス権、入力手順の条件を満たす場合だけ扱います",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "扱う資料の制限と出力の確認手順を、組織のルールとして定めます",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "いきなり完成されたレポートを作らせず、支持、反証、未確認を分けた証拠台帳を作らせる手順を保ちます",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Crunchbaseの収録情報と資金調達額の読み方、AIで候補を抽出しながら企業発表・SEC・取引所資料で重要値を確認する方法を説明します",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "エネルギー業界のリサーチAI活用｜シナリオの前提を崩さない調査手順",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "建設・不動産業界のAIリサーチ｜取得判断を証拠で進める手順",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "共通手順と製品別設定の分け方、Claude CodeとCodexのCLI連携、WebアプリとAPIの料金差まで解説します",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "R&D新規テーマ探索を30分で｜AIで論点を洗う実演手順",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "教育・学術業界のリサーチAI｜文献を証拠へ変える手順 | DeskrexAIリサーチ",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "教育・学術業界のリサーチAI｜文献を証拠へ変える手順",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "教育や学術分野のリサーチAIは、論文の候補を集め、研究ごとの対象や方法を比べる作業を助けます",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "本稿の手順では、文献を証拠として採用する判断を研究者が担います",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "文献の対象者、方法、評価指標、限界を整理した証拠表をAIに作らせ、研究者自身が原文を読んで確かめます",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "まずは調査の目的を明確にするため、研究質問を検索語へ分解する手順に進みます",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "国内の文献や海外の教育研究など、目的に合わせてデータベースを使い分ける手順へ進みます",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "次は、この構造化した一覧表をAIへ渡し、表現の違う研究を意味で照合して証拠表や反証候補を作る手順へ進みます",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "集めた文献を規程に従ってどう読み解くか、原文と研究倫理を確認する手順へ進みます",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "原文を直接読み、対象者と方法を確認します",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "投稿物でAIを使った場合の開示方法は、ICMJEの勧告に加えて投稿先の最新規程を確認します",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "学生の学習補助で許される使い方と、研究者が査読中の原稿や未発表データを扱う際のルールは同じとは限りません",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "次は、教育施策の試行、追加調査、見送りをどう決定し、研究記録へ残すかの手順へ進みます",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "研究方法の質、授業での実行可能性、必要な承認も確認できた場合に、小規模試行を候補にします",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "本稿の手順では、AIは候補発見と証拠表の整理までを補助します",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "ナレッジグラフとは？GraphRAGとAI調査での使い方をやさしく解説",
     "url": "https://media.deskrex.ai/case-citation-research-2026/",
@@ -1546,7 +936,1061 @@
     "first_seen": "2026-11-05"
    }
   ],
+  "実例": [
+   {
+    "quote": "数値を推測で補わないよう指定し、結果は証拠台帳として出力させます",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "たとえば、販売数量が減っていることや原材料費が未確認であることを見つければ、利益率が改善しているという結果だけで追加調査へ進むことはありません",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "AIから結果を受け取った後は、数値と引用の正確性を人が確かめます",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "その結果をもとに、追加調査へ進むかを記録します",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "公的統計と企業の公表事例32件を照合し、件数と被害規模、侵入原因の確定・推定・未公表、委託先からの波及を整理します",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "毎週、生成AIに関するビジネス活用の事例をお届けしています",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "デスクリサーチ自動化完全マニュアル｜問い・収集・検証・更新をつなぐ デスクリサーチを自動化するとき、検索だけを速くしても、調査結果を意思決定へ渡せなければ業務は完了しません",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "全固体電池ケースで0分→10分→20分→30分の流れを実演し、三井化学・住友化学・旭化成の先行事例も紹介します",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "研究の質問を対象、介入、比較、結果の四つに分けます",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "主結果、限界、原文URL、確認状態も別の列にします",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "対象者、小テスト内容、実施回数と間隔が違う結果は統合しないでください",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "比較条件、評価指標、追跡期間が違う結果も統合しないでください",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "たとえばAIが「効果あり」と分類した研究でも、直後の短期テストだけを測った結果であれば、数週間後の学習定着を確かめる今回の目的には使えません",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "対象者や評価条件が近い研究で仮説を支持する結果を確認でき、重大な反証が残っていないかを検討します",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "確認済みの反証が残り、支持証拠だけでは試行の根拠が足りない場合や、結果が事前の教育目的に合わない場合に選びます",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "顧客サポート・医療診断・金融分析の成功事例と避けるべき4つの失敗ケースからAIエージェントの作り方を学びましょう",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "海外のFlox、日本のハタケホットケなど最新事例と、あなたの町で明日から実践できるDXロードマップを徹底解説します",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "毎週、生成AIに関するビジネス活用の事例をお届けしています",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Googleが2012年に始めた背景から、GraphRAGとの組み合わせ、製薬・素材・知財での実例、2026年の最新動向と明日からできる一歩まで",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "生成AIに自由に動かせず「提案」だけさせ、ルールが監督・承認する仕組みで危険行動率0%を実現した最新事例と導入のポイントを解説します",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "信頼性の高い情報源から最適化された検索結果を提供し、様々な業界で活用されています",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "本記事では、Gensparkの機能、ユースケース、技術的背景、課題、そして将来の展望、さらに他のAIサービスとの比較まで解説します",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "電池業界のAI戦略事例｜CATL・LG・パナソニック・BYDの勝ち筋",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "AIのリサーチ結果は、書いてあることより「書いていないこと」のほうが怖い",
+    "url": "https://zenn.dev/andyailab/articles/436444a75f05a0",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "結果として、AIを使う前より時間がかかってしまう",
+    "url": "https://zenn.dev/andyailab/articles/436444a75f05a0",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "以下のAIが出力したリサーチ結果に含まれるすべての「数値データ」「固有名詞」「URL」について、情報の信憑性を監査してください",
+    "url": "https://zenn.dev/andyailab/articles/436444a75f05a0",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "https://example.com/report2025",
+    "url": "https://zenn.dev/andyailab/articles/436444a75f05a0",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "以下のテーブル形式で結果を出力してください",
+    "url": "https://zenn.dev/andyailab/articles/436444a75f05a0",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "🔧 中・上級者向け：実務エッジケース対策・例外処理・パラメータ最適化の深掘り",
+    "url": "https://zenn.dev/andyailab/articles/436444a75f05a0",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": ": 調査を始める前に、AIに「同じものを指す言い換え・業界の略語・英語の呼び方」を10個出させ、そのうち実在の検索結果がある語をすべて検索の対象に入れる",
+    "url": "https://zenn.dev/andyailab/articles/436444a75f05a0",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": ": 「国内の事例は見当たらない」と報告したら、クライアントがすぐに事例を見つけた",
+    "url": "https://zenn.dev/andyailab/articles/436444a75f05a0",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "電通AICO2の役割分担事例も",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "2026年7月24日にリリースされたClaude Opus 5と、Anthropic公式が公開した「Claude 5世代向けコンテキストエンジニアリング新ルール」を、Claude Codeシステムプロンプト80％削減の実例、残す3要素と削る4要素の判断基準、CLAUDE.mdを半分に減らす書き換え辞書7例、Fable 5との使い分けまで一気に整理します",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Label the rest as analysis, opinion, transition, or example. Analysis still needs honest reasoning, but it should not borrow false authority from a nearby citation. A claim inventory turns verification into a finite queue and prevents the most fluent paragraphs from escaping review.",
+    "url": "https://www.chatgrid.ai/blog/how-to-verify-ai-generated-research",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Public captioned video used as a reproducible example source alongside the NIST report.",
+    "url": "https://www.chatgrid.ai/blog/how-to-verify-ai-generated-research",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "3 弁護士業務における活用事例",
+    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "成AIによる誤情報が法廷に提出された事例として報",
+    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "道された最初の事例であり、また、連邦民事訴訟規則",
+    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "11 条による制裁金が課された最初の事例でもある",
+    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "「AI Hallucination Cases ＊3」という、裁判所による",
+    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "に依拠したと認定された事例を集めたデータベースに",
+    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "＊2：Mata v. Avianca, Inc. Case No. 22-cv-1461 (S.D.N.Y.)",
+    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "な お、上記AI Hallucination Casesに お い て は、",
+    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ない裁判例、書面、条文を生成した事例、②裁判例",
+    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "文言を引用した事例、③関連性がない裁判例や条文",
+    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "を引用した事例、④その後の判例や法改正で時代遅",
+    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "れになった裁判例や条文を引用した事例である",
+    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "例えば、個人情報保護法とその関連するガイドラ",
+    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "示した法令や判例が実在しないケースは依然として多",
+    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "クロスボーダー案 件や海 外の規 制 動 向（ 例えば、",
+    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "生成AIによる市場調査DX：メリット・デメリットから実践事例とリスクとは",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "データ収集・分析の自動化による時間短縮、リアルタイムインサイトによるマーケティング戦略の最適化、活用事例と効果、導入リスクと課題、戦略的アプローチなどのメリット・デメリットから市場調査の未来像を学びましょう",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "カタログ・特許・保守ログの実装レシピと2026年の最新事例を整理しました",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "レポートは実際の生成結果を基に要約・言い換えした編集版で、未編集の出力ではありません",
+    "url": "https://ofox.ai/ja/blog/ai-market-research-sourced-report/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ロシア語・英語の結果は同じ調査の翻訳で、各市場の独立調査ではありません",
+    "url": "https://ofox.ai/ja/blog/ai-market-research-sourced-report/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "誰の、どの仕事の、どの段階を調べ、結果を何の判断に使うかを決めます",
+    "url": "https://ofox.ai/ja/blog/ai-market-research-sourced-report/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "12件の出典は、検証済みの利用事例が12件あるという意味ではありません",
+    "url": "https://ofox.ai/ja/blog/ai-market-research-sourced-report/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "一人の実務者による運用の考え方を示す資料であり、人数とオンライン会議の利用を確認できる小規模チームの最近の失敗事例ではありません",
+    "url": "https://ofox.ai/ja/blog/ai-market-research-sourced-report/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "これは日付のある提供企業の発表として扱い、現在のOtterの全機能を調べた結果とはしていません",
+    "url": "https://ofox.ai/ja/blog/ai-market-research-sourced-report/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "否定的な結果や結論保留でも、確認範囲と未解決事項が分かれば成果物になります",
+    "url": "https://ofox.ai/ja/blog/ai-market-research-sourced-report/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ロシア語の成果物も日本語・英語の資料に基づいているため、ロシアの利用者を調査した結果とは説明できません",
+    "url": "https://ofox.ai/ja/blog/ai-market-research-sourced-report/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "URL数ではなく、重複を除いた独立性と関連性のある事例を数える",
+    "url": "https://ofox.ai/ja/blog/ai-market-research-sourced-report/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "AIの調査結果を、どこまで信じてよいのか？出典・反証・不確実性を管理する基本設計｜南翔伍 / AIコンパニオンとSNSの間くらいの「Jams」開発中",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "AIの調査結果を、どこまで信じてよいのか？出典・反証・不確実性を管理する基本設計",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "重要なのは、検索結果を大量に集めることでも、参考文献の数を増やすことでもありません",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "調査結果を誰が何に使うかで、確認密度を変える",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ただし、検索結果の要約やスニペットだけで確定せず、最終的には該当ページを開きます",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "エージェント型検索では、AIが検索結果を読み、",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Deep Researchは、複数ステップの探索、情報源の評価、質問の改善、結果の統合をまとめて進める用途に向いています",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "回答が検索結果ではなく、モデルの一般知識を混ぜていないか",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "研究結果を対象外へ一般化していないか確認する",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "研究や報告書には、肯定的な結果と同時に限定条件が書かれている場合があります",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "検索結果に含まれた資料だけを正確に引用していても、調査全体として偏っている可能性があります",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "同時に、研究結果には適用範囲があります",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "原因と結果まで確定するには、追加の設計や証拠が必要です",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "成功事例だけでは、成功条件を判断できません",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "別の原因でも同じ結果を説明できないか考える",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "このとき、抽出する主張は曖昧なトピックではなく、「対象」「条件」「比較」「結果」を明確に含めて書くことが重要です",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、「材料Aは条件Bで寿命を20%延ばす」というように、具体的な条件と結果を記述します",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "研究対象、方法、主要結果、限界",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "同じ研究であっても、査読前のプレプリントと正式な出版版とでは、本文の条件や結果の数値が修正されている場合があります",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "抽出結果はあくまで手がかりとし、後工程で実際の論文本文と照らし合わせる前提で一覧を準備します",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "要約だけで引用の採否を判断せず、発表で用いる主張の根拠は必ず論文本文の方法や結果に戻って確認します",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "原文では、引用箇所の前後、研究条件、方法、結果を確かめます",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、「介入Bは症状を改善する」といった主張をする場合、自動生成された要約だけを読んで因果関係の表現を強めてはいけません",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "対象集団や実験条件が異なる複数の追試を、「同じ再現結果が得られた」とひとまとめに扱わないように注意してください",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "これらの状態確認の結果は、スライドの主張ごとに作成した",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "調査結果を実際の発表運用へ落とし込む際は、発表スライドの脚注を整えます",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "生成AI・AI×防犯スタートアップ11選：顔認識、犯罪予測、緊急通報の最新事例とは？",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "顔認識、犯罪予測、緊急通報など、AIを活用した防犯スタートアップ11社の最新事例を紹介",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "毎週、生成AIに関するビジネス活用の事例をお届けしています",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Firecrawlは、この流れを一つの検索結果へ押し込まず、役割の違う道具へ分けています",
+    "url": "https://note.com/gtminami/n/n0a5308378b21",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ここで大事なのは、検索結果を最終回答として扱わないことです",
+    "url": "https://note.com/gtminami/n/n0a5308378b21",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Firecrawlがローンチ時に公表した、研究検索の評価セットであるArXivQAの結果も、この観点で読む必要があります",
+    "url": "https://note.com/gtminami/n/n0a5308378b21",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "AIの調査結果を、出典、反証、不確実性まで追跡できる形にする基本設計は、こちらの記事で詳しく整理しています",
+    "url": "https://note.com/gtminami/n/n0a5308378b21",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "検索結果が増えても、あとから原典を探し直し、候補漏れを補い、引用の意味を確認し直す時間が変わらなければ、実務上の改善は小さい",
+    "url": "https://note.com/gtminami/n/n0a5308378b21",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "AIリサーチが強くなるのは、検索結果が増えたときではありません",
+    "url": "https://note.com/gtminami/n/n0a5308378b21",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "その結果を見て、必要な部分だけ",
+    "url": "https://note.com/tasty_dunlin998/n/nef86167fa436",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "- 各SubQに必要な証拠タイプを割当（一次情報/公式/統計/査読論文/レビュー/事例など）",
+    "url": "https://note.com/tasty_dunlin998/n/nef86167fa436",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "情報源マップと根拠表を作り、反証を確認した後で、人が承認する調査結果を書きます",
+    "url": "https://openmax.com/ja-JP/resources/guides/ai-powered-research-assistant",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "誰が結果を使い、何を決めるのか、今回扱わない範囲を明記します",
+    "url": "https://openmax.com/ja-JP/resources/guides/ai-powered-research-assistant",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "結果を止められないゲートは統制ではなく装飾です",
+    "url": "https://openmax.com/ja-JP/resources/guides/ai-powered-research-assistant",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "AIリサーチアシスタント：散在する検索結果を、追跡可能な根拠へ",
+    "url": "https://openmax.com/ja-JP/resources/solutions/ai-research-assistant",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "AIリサーチアシスタントは、問いを整理し、関連情報を見つけ、主張ごとの根拠を抽出し、矛盾する見解を比較したうえで、人が確認できる引用付きの調査結果を準備するソフトウェアです",
+    "url": "https://openmax.com/ja-JP/resources/solutions/ai-research-assistant",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "公式文書、課題管理、社内制約、再現可能な検証結果を比較し、結論の根拠を示します",
+    "url": "https://openmax.com/ja-JP/resources/solutions/ai-research-assistant",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "問いの整理、情報源の探索、根拠抽出、見解の比較を支援し、人が確認できる調査結果を準備するソフトウェアです",
+    "url": "https://openmax.com/ja-JP/resources/solutions/ai-research-assistant",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "A real source can still be used to support a bad conclusion. Recalculate numbers with a calculator or code that performs the calculation directly. Check units, denominators, currency, dates and whether a percentage describes an absolute or relative change. For a cause-and-effect claim, ask what else could explain the result, including how the people or cases were selected.",
+    "url": "https://themetalearner.com/learn/ai-skills/verify-ai-explanations-sources/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "For a procedure, try a small case you can undo. Run code in a safe environment with known inputs. For a learning plan, check whether the practice resembles what you need to do at the end.",
+    "url": "https://themetalearner.com/learn/ai-skills/verify-ai-explanations-sources/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "A worked case: three citations, no support for the broad claim",
+    "url": "https://themetalearner.com/learn/ai-skills/verify-ai-explanations-sources/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "For the final answer, keep the claim, opened source, supporting passage or calculation, scope, evidence date, unresolved issue and person responsible for the decision. Add the check you ran: another source, recalculation, counterexample or governing document.",
+    "url": "https://themetalearner.com/learn/ai-skills/verify-ai-explanations-sources/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "決算短信と決算説明会の資料で数値の対象期間が違うとき、AIにどちらかが誤りだと決めさせません",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "たとえば、抽出された数字が合っていても、前年同期と前四半期を取り違えていれば判断を誤ります",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "顧客サポート・医療診断・金融分析の成功事例と避けるべき4つの失敗ケースからAIエージェントの作り方を学びましょう",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "接続役、MCP、共通契約、失敗時の停止条件、単一モデルと複数モデルを比較する判断基準まで整理します",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "事前リサーチ8ワークフロー、4役割スキルシフト、生存戦略4本、6落とし穴、EU AI Act 2026-08 まで、広告実務者向け完全ガイド",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "AIリサーチで失敗する原因は、プロンプトの不備ではなく「検証の仕組み（フロー）」の欠如にある",
+    "url": "https://zenn.dev/andyailab/articles/436444a75f05a0",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "抜け落ちは、間違いと違って画面に出てこないぶん厄介です",
+    "url": "https://zenn.dev/andyailab/articles/436444a75f05a0",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "コピーライター向けリサーチAI 5選（Snorbe/ChatGPT Deep Research/Perplexity Pro/Felo AI/NotebookLM）を、選び方7軸・6ワークフロー・4ペルソナ推奨・6落とし穴・2028展望まで完全解説",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "4 弁護士業務における生成A I 活用上の主な注意点 14頁",
+    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "注意喚起することで、利活用とのバランスを図るもの",
+    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "及する判例については、その内容を鵜呑みにすること",
+    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "個人向けのプランでは、適用がない点には注意が必要",
+    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "出力形式、制約条件 （してはいけないこと、又は注意",
+    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "み込ませる書籍によっては、書式やドラフト、注意",
+    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "4 弁護士業務における生成 A I 活用上の主な注意点",
+    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "本稿では、生成AI 活用上の主な注意点について、",
+    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ける生成 AI の利活用等に関する注意事項」 （会員限定",
+    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "れており（執筆者も経験したことがある） 、注意を要す",
+    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "3 日弁連AI 戦略WGによる注意事項＊26",
+    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "「弁護士業務における生成AIの利活用等に関する注意",
+    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "事項」＊27（以下「注意事項」ともいう）を取りまとめ、",
+    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "＊26：本稿の作成にあたっては、日弁連WGの注意事項の内容を参考にさせていただいているが、同資料が会員限定の非公開資料であることに鑑み、具",
+    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "同注意事項は日弁連の公式見解を示すものではな",
+    "url": "https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "一人の実務者による運用の考え方を示す資料であり、人数とオンライン会議の利用を確認できる小規模チームの最近の失敗事例ではありません",
+    "url": "https://ofox.ai/ja/blog/ai-market-research-sourced-report/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "一方、一度取得に失敗したからといって、その情報が誤りだとは限りません",
+    "url": "https://ofox.ai/ja/blog/ai-market-research-sourced-report/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "矛盾は、どちらかが間違いとは限りません",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "AI時代には、仮説を速く作ることだけでなく、間違いに気づき、現実に合わせて修正する速度が重要であることを扱っています",
+    "url": "https://note.com/gtminami/n/n5d18b36d3acc",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "この整理において最も注意すべきは、引用関係があるという事実を「元の研究への支持」と同一視してはいけない点です",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "対象集団や実験条件が異なる複数の追試を、「同じ再現結果が得られた」とひとまとめに扱わないように注意してください",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Transformerの自己注意が抱えるO(N^2)の計算コストを、SSM（状態空間モデル、例：Mamba）のO(N)でどう回避するか",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Hikvision、Predpol、Flock Safety、Abel Policeなど、警察の犯罪捜査や現場の業務効率化に革新をもたらす技術とは？プライバシーやバイアスの課題も議論します",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "導入判断では論文数より調査の失敗が減るかを見る",
+    "url": "https://note.com/gtminami/n/n0a5308378b21",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "どの主張をどの情報源で確かめるかを先に決める方が、AIリサーチの誤りを減らしやすい",
+    "url": "https://note.com/gtminami/n/n0a5308378b21",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "査読状況、撤回、研究デザイン、サンプル、バイアス、因果の妥当性、対象への適用可能性",
+    "url": "https://note.com/gtminami/n/n0a5308378b21",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "検索から検証までの失敗しやすい工程を、明示的に設計できたときです",
+    "url": "https://note.com/gtminami/n/n0a5308378b21",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "深い研究は、いきなり deep にすると高確率で失敗します",
+    "url": "https://note.com/tasty_dunlin998/n/nef86167fa436",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "失敗1：質問が広すぎて、調査が散る",
+    "url": "https://note.com/tasty_dunlin998/n/nef86167fa436",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "失敗2：出典はあるが、単一ソース依存になる",
+    "url": "https://note.com/tasty_dunlin998/n/nef86167fa436",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "失敗3：それっぽい文章で、検証不能になる",
+    "url": "https://note.com/tasty_dunlin998/n/nef86167fa436",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "再現可能な調査には、各段階の入力、出力、失敗条件、レビュー担当者が必要です",
+    "url": "https://openmax.com/ja-JP/resources/guides/ai-powered-research-assistant",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "格下げ、置換、注意表示",
+    "url": "https://openmax.com/ja-JP/resources/guides/ai-powered-research-assistant",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "情報源へアクセスできない、根拠基準がない、資格が必要、誤りの影響が大きい場合です",
+    "url": "https://openmax.com/ja-JP/resources/guides/ai-powered-research-assistant",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Verification takes time, and public evidence cannot resolve every claim. Original sources can be biased or incomplete, and a research result may not apply elsewhere. For medical, legal, financial, safety-critical or other high-stakes decisions, use qualified professionals and current governing sources.",
+    "url": "https://themetalearner.com/learn/ai-skills/verify-ai-explanations-sources/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "一次情報の探し方": [
+   {
+    "quote": "決算発表の直後は、同じ企業について決算短信や説明会資料、ニュースが続けて公開されます",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "どの数値を採用してどんな結論を出すかは、人が必ず元の資料へ戻って確かめます",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Q2. 決算PDFだけを添付すれば分析できますか？",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "生成AIは、決算短信や有価証券報告書、決算説明会資料などを横断して質問に答えます",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "は、生成AIが大量の金融・市場データを分析し、提出書類や決算説明会から企業情報を得る用途を挙げています",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "最初の原典は、有価証券報告書などの法定開示です",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "決算短信や業績予想の修正、資本政策の直近の変化は、二次的なニュース記事より先に、TDnetの原文と開示時刻を確認します",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "決算短信と決算説明会の資料で数値の対象期間が違うとき、AIにどちらかが誤りだと決めさせません",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "AIに証拠を整理させる役割を決めたら、次は決算資料で仮説を検証します",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "PDFファイルだけでも文章は読めますが、表の数値を正確に扱う場合は、財務項目を機械が読める形にしたXBRLや表形式のCSVも一緒に用意します",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "PDFの表をそのまま読み取らせると、抽出を誤る場合があります",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "決算説明会資料12ページで対象製品と実施月を確認",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "決算短信のセグメント注記で前年同期と集計範囲を確認",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "有価証券報告書と次回説明会の質疑記録を追加確認",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "担当者は各行から元のPDFの該当ページへ戻り、AIが抜き出した数値と根拠文が原文に一致するかを確認します",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Q3. 論文PDFをそのままChatGPTへ添付してよいですか？",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "本稿の手順では、文献を証拠として採用する判断を研究者が担います",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "AIを使って関連する言葉の候補を出すことはできますが、最終的にどの検索語を採用し、どれを除外したかは人間が記録します",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "普段の文献調査であっても、検索した日付、使ったデータベース、検索式、採用や不採用の理由を残す考え方は有効です",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "不採用の理由を記録し、別の対象で再検討するときに前回の検索条件と判断理由を参照できるようにします",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "また、観点マトリクスを30秒・構造化レポートを10分で自動生成する機能があり、出典付きのレポートをMarkdown/PDF形式でエクスポートできます",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "外部統計と社内実績をAIで前提台帳と三シナリオへ整理し、経営陣が目標と資源配分を決める6段階を解説します",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "統計データや法律情報にドメインの指定が含まれているか",
     "url": "https://zenn.dev/andyailab/articles/436444a75f05a0",
@@ -1909,6 +2353,180 @@
    }
   ],
   "突き合わせ・推定": [
+   {
+    "quote": "金融業界の市場・投資リサーチAIとは？仮説検証と原典確認の進め方 | DeskrexAIリサーチ",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "金融業界の市場・投資リサーチAIとは？仮説検証と原典確認の進め方",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "AIが担うのは、開示資料から論点を拾い、事前の仮説を支持する証拠と反する証拠を並べるところまでです",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "AIには文書から証拠候補を整理させ、人は出力内容を元の資料と照合します",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この手順でAIに任せるのは、資料間の定義差を候補として示し、競合する原因仮説を整理する作業です",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "調査前の仮説に対して、支持する証拠、反する証拠、未確認の事項の三つに整理させます",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "AIが資料の間で矛盾を見つけた場合も、重要な調査対象になります",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "AIに証拠を整理させる役割を決めたら、次は決算資料で仮説を検証します",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "事前仮説は「値上げが売上増の中心で、営業利益率の改善が続く」です",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "検証に使う資料は、EDINETやTDnetから取得します",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "AIへの依頼文には、判断目的と仮説を明記します",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "確認項目は「仮説を支持」「仮説に反する」「未確認」の三つに分けさせます",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "仮説は「値上げが売上増の中心で、営業利益率の改善が続く」です",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "各項目を「仮説を支持」「仮説に反する」「未確認」に分けてください",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "CSVから複数四半期を再計算し、会社計画と一過性利益を照合",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "デスクリサーチ自動化完全マニュアル｜問い・収集・検証・更新をつなぐ デスクリサーチを自動化するとき、検索だけを速くしても、調査結果を意思決定へ渡せなければ業務は完了しません",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "証拠を見極めるためには、文献の候補を仮説の支持、反証、未確認へ分類します",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "出力の検証、著作権、個人情報や機密情報、利用サービスの設定も検討事項として示しています",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "次に、調査の基準となる事前仮説を立てます",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "今回の仮説は、同じ小テスト内容と実施回数で、実施間隔を空けた条件が集中して実施する条件より、数週間後の学習成果を改善することです",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "同時に、仮説を退ける反証条件と、自校への適用可否を判断できない条件を分けておきます",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "次は、この構造化した一覧表をAIへ渡し、表現の違う研究を意味で照合して証拠表や反証候補を作る手順へ進みます",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "依頼文には、判断の目的と事前仮説を書きます",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "仮説は「同じ小テスト内容と実施回数で、実施間隔を空けた条件が集中実施条件より数週間後の学習成果を改善する」です",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "各研究を「仮説を支持」「仮説に反する」「未確認」に分けてください",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "対象者や評価条件が近い研究で仮説を支持する結果を確認でき、重大な反証が残っていないかを検討します",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "リサーチAIを使った文献調査の成果物は、AIが書いた完成された結論ではなく、再検証できる研究記録です",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "検証と判断の責任者、確認した原文、未確認項目を記録し、後から判断過程を再点検できる状態にします",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "物流・運輸業界のリサーチAI｜遅延仮説を反証する判断手順",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
    {
     "quote": "AIリサーチで失敗する原因は、プロンプトの不備ではなく「検証の仕組み（フロー）」の欠如にある",
     "url": "https://zenn.dev/andyailab/articles/436444a75f05a0",
@@ -2419,117 +3037,7 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/tasty_dunlin998/n/nef86167fa436",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/gtminami/n/n0a5308378b21",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/gtminami/n/n36be855846e9",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/kagawatomo/n/n1b0beb0ed988",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/joshuajosh/n/nbb0f91976d68",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/kagawatomo/n/n802f5e82b9d1",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/misaki_ai_work/n/neea7430ebb34",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/ai_life_edit/n/n044ade2f5760",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/hirotsuchida/n/n15a4dd4f8502",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://zenn.dev/git_dungeon/articles/student-ai-2026-evidence-research",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/kobachou/n/n773c55a74747",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.codemajin.net/llm-refutability-gap/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://research.smeai.org/generative-agents-verifiability-validity-methodology/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.remio.ai/ja/post/openai-scientific-proofs-put-academic-verification-at-the-center-ja",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.jenova.ai/ja/resources/how-can-ai-locate-evidence-and-draft-reviewer-responses",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.mign.io/articles/58219/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.marketechlabo.com/ai/prevent-hallucinations/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.kiteworks.com/ja/regulatory-compliance/ai-governance-evidence-gap-2/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.researchgate.net/publication/415203628_What_Is_and_Is_Not_Problematic_about_Using_Generative_AI_in_Qualitative_Management_Research_A_Debate_Review_of_Key_Epistemological_Issues",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://jxiv.jst.go.jp/index.php/jxiv/preprint/download/4624/10225/9691",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://ofox.ai/ja/blog/ai-market-research-sourced-report/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://resources.rework.com/ja/libraries/ai-future-of-work/the-ai-productivity-paradox",
+    "url": "https://note.com/ai_scout_jp/n/n41718121f4ec",
     "status": "ok",
     "method": "http"
    },
@@ -2539,24 +3047,89 @@
     "method": "http"
    },
    {
-    "url": "https://www.fifthrow.com/blog/how-to-verify-ai-research",
+    "url": "https://note.com/sou_devnotes/n/n2f4082999ff8",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.reddit.com/r/AskScienceDiscussion/comments/1ui58wl/how_do_you_personally_check_whether_an/",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://libguides.northwestern.edu/ai-tools-research/evaluatingaigeneratedcontent",
+    "url": "https://note.com/taka_ai_research/n/n44ea329d4ae9",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.facebook.com/bloomberglaw1/posts/ai-answers-you-cant-verify-create-more-work-get-accurate-defensible-answers-from/1941745056824520/",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://note.com/ai_create_sho/n/nf49b623e4c24",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/good_clover8830/n/nae058d0cd52c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://zenn.dev/git_dungeon/articles/student-ai-2026-evidence-research",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.studioglobal.ai/ja/blog-post/fact-check-ai-answers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gizin.co.jp/ja/tips/2026-04-14-ai-citation-verification-only-5-of-24-accurate",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://radineer.asia/aisaas/blog/ai-cited-source-url-not-exist-verification-guide-2026/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://beekle.jp/column/ai-factcheck",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yamanaka-bengoshi.jp/2026/10/22/ai-fake-statistics-source-independence/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ichekai.com/knowledge/how-to-verify-ai-answers-with-sources",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://simpleresearch.ai/guides/verify-research-sources/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://guides.library.jhu.edu/evaluate/AISources",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://guides.pnw.edu/c.php?g=1549726&p=11622986",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://www.unr.edu/ai/students/ai-and-research/source-evaluation",
@@ -2564,7 +3137,7 @@
     "method": "http"
    },
    {
-    "url": "https://www.govtech.com/education/higher-ed/new-ai-tool-finds-sources-to-combat-unsupported-claims-in-writing",
+    "url": "https://discoverai.tools/articles/how-to-verify-ai-research-and-citations",
     "status": "ok",
     "method": "http"
    }
@@ -2574,171 +3147,131 @@
   {
    "query": "AIリサーチの出典・反証・不確実性の管理（重要主張からの検証） site:note.com",
    "results": [
-    "https://note.com/tasty_dunlin998/n/nef86167fa436",
-    "https://note.com/gtminami/n/n0a5308378b21",
-    "https://note.com/gtminami/n/n36be855846e9",
-    "https://note.com/kagawatomo/n/n1b0beb0ed988",
-    "https://note.com/joshuajosh/n/nbb0f91976d68",
-    "https://note.com/kagawatomo/n/n802f5e82b9d1",
-    "https://note.com/betaitohuman/n/na1a8f1e1209b",
-    "https://note.com/satoruhiguchi/n/nf22c5ca72683",
-    "https://note.com/aoyamacpa/n/n7baff5830f65",
-    "https://note.com/tasty_dunlin998/n/n1613b6b146d6"
+    "https://note.com/ai_scout_jp/n/n41718121f4ec",
+    "https://note.com/gtminami/n/n5d18b36d3acc",
+    "https://note.com/sou_devnotes/n/n2f4082999ff8",
+    "https://note.com/taka_ai_research/n/n44ea329d4ae9",
+    "https://note.com/ai_create_sho/n/nf49b623e4c24",
+    "https://note.com/good_clover8830/n/nae058d0cd52c",
+    "https://note.com/psychologist_ryo/n/nfab6cf22024d"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "AIリサーチの出典・反証・不確実性の管理（重要主張からの検証） note",
    "results": [
-    "https://note.com/tasty_dunlin998/n/nef86167fa436",
-    "https://note.com/misaki_ai_work/n/neea7430ebb34",
-    "https://note.com/ai_life_edit/n/n044ade2f5760",
-    "https://note.com/hirotsuchida/n/n15a4dd4f8502",
+    "https://note.com/gtminami/n/n5d18b36d3acc",
+    "https://note.com/ai_create_sho/n/nf49b623e4c24",
     "https://zenn.dev/git_dungeon/articles/student-ai-2026-evidence-research",
-    "https://note.com/gtminami/n/n0a5308378b21",
-    "https://note.com/kobachou/n/n773c55a74747",
-    "https://www.codemajin.net/llm-refutability-gap/",
-    "https://note.com/catshun_/n/nb3593c4c2c23",
-    "https://note.com/ai_scout_jp/n/n41718121f4ec"
+    "https://www.studioglobal.ai/ja/blog-post/fact-check-ai-answers",
+    "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "https://gizin.co.jp/ja/tips/2026-04-14-ai-citation-verification-only-5-of-24-accurate",
+    "https://media.deskrex.ai/case-citation-research-2026/"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 15
+   "n_hits": 7
   },
   {
    "query": "AIリサーチの出典・反証・不確実性の管理（重要主張からの検証） やり方",
    "results": [
-    "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "https://note.com/tasty_dunlin998/n/nef86167fa436",
-    "https://research.smeai.org/generative-agents-verifiability-validity-methodology/",
+    "https://note.com/gtminami/n/n5d18b36d3acc",
     "https://zenn.dev/git_dungeon/articles/student-ai-2026-evidence-research",
-    "https://www.remio.ai/ja/post/openai-scientific-proofs-put-academic-verification-at-the-center-ja",
-    "https://www.jenova.ai/ja/resources/how-can-ai-locate-evidence-and-draft-reviewer-responses",
-    "https://www.mign.io/articles/58219/",
-    "https://www.marketechlabo.com/ai/prevent-hallucinations/",
-    "https://www.codemajin.net/llm-refutability-gap/",
-    "https://openmax.com/ja-JP/resources/guides/ai-powered-research-assistant/index.html"
+    "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "https://media.deskrex.ai/case-citation-research-2026/",
+    "https://www.studioglobal.ai/ja/blog-post/fact-check-ai-answers",
+    "https://radineer.asia/aisaas/blog/ai-cited-source-url-not-exist-verification-guide-2026/",
+    "https://beekle.jp/column/ai-factcheck"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 15
+   "n_hits": 7
   },
   {
    "query": "AIリサーチの出典・反証・不確実性の管理（重要主張からの検証） 事例",
    "results": [
-    "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "https://www.remio.ai/ja/post/openai-scientific-proofs-put-academic-verification-at-the-center-ja",
-    "https://note.com/tasty_dunlin998/n/nef86167fa436",
-    "https://www.mign.io/articles/58219/",
-    "https://www.kiteworks.com/ja/regulatory-compliance/ai-governance-evidence-gap-2/",
-    "https://www.researchgate.net/publication/415203628_What_Is_and_Is_Not_Problematic_about_Using_Generative_AI_in_Qualitative_Management_Research_A_Debate_Review_of_Key_Epistemological_Issues",
-    "https://jxiv.jst.go.jp/index.php/jxiv/preprint/download/4624/10225/9691",
-    "https://ofox.ai/ja/blog/ai-market-research-sourced-report/",
-    "https://resources.rework.com/ja/libraries/ai-future-of-work/the-ai-productivity-paradox",
-    "https://note.com/gtminami/n/n5d18b36d3acc"
+    "https://note.com/gtminami/n/n5d18b36d3acc",
+    "https://note.com/ai_create_sho/n/nf49b623e4c24",
+    "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "https://zenn.dev/git_dungeon/articles/student-ai-2026-evidence-research",
+    "https://media.deskrex.ai/case-citation-research-2026/",
+    "https://gizin.co.jp/ja/tips/2026-04-14-ai-citation-verification-only-5-of-24-accurate",
+    "https://yamanaka-bengoshi.jp/2026/10/22/ai-fake-statistics-source-independence/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "verify AI research claims sources counterevidence uncertainty",
    "results": [
-    "https://www.fifthrow.com/blog/how-to-verify-ai-research",
-    "https://www.reddit.com/r/AskScienceDiscussion/comments/1ui58wl/how_do_you_personally_check_whether_an/",
-    "https://libguides.northwestern.edu/ai-tools-research/evaluatingaigeneratedcontent",
-    "https://www.facebook.com/bloomberglaw1/posts/ai-answers-you-cant-verify-create-more-work-get-accurate-defensible-answers-from/1941745056824520/",
-    "https://www.unr.edu/ai/students/ai-and-research/source-evaluation",
-    "https://www.govtech.com/education/higher-ed/new-ai-tool-finds-sources-to-combat-unsupported-claims-in-writing",
-    "https://aiupdateslab.com/guides/how-to-research-with-ai/",
-    "https://www.instagram.com/p/DdaXe3soK7-/",
+    "https://ichekai.com/knowledge/how-to-verify-ai-answers-with-sources",
     "https://simpleresearch.ai/guides/verify-research-sources/",
-    "https://ichekai.com/knowledge/how-to-verify-ai-answers-with-sources"
+    "https://guides.library.jhu.edu/evaluate/AISources",
+    "https://guides.pnw.edu/c.php?g=1549726&p=11622986",
+    "https://www.unr.edu/ai/students/ai-and-research/source-evaluation",
+    "https://discoverai.tools/articles/how-to-verify-ai-research-and-citations",
+    "https://guides.library.unr.edu/generative-ai/evaluation"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 15
+   "n_hits": 7
   },
   {
    "query": "site:note.com AIリサーチの出典・反証・不確実性の管理（重要主張からの検証）",
    "results": [
-    "https://note.com/tasty_dunlin998/n/nef86167fa436",
-    "https://note.com/gtminami/n/n0a5308378b21",
-    "https://note.com/gtminami/n/n36be855846e9",
-    "https://note.com/betaitohuman/n/na1a8f1e1209b",
-    "https://note.com/tasty_dunlin998/n/nf8c36bae5635",
-    "https://note.com/gtminami/n/nedec790e3e32",
-    "https://note.com/kagawatomo/n/nc0b3c20e64cb",
-    "https://note.com/aoyamacpa/n/n7baff5830f65",
-    "https://note.com/aoyamacpa/n/n61ae30204e43",
-    "https://note.com/gtminami/n/nd18f361e29ce"
+    "https://note.com/ai_scout_jp/n/n41718121f4ec",
+    "https://note.com/gtminami/n/n5d18b36d3acc",
+    "https://note.com/ai_create_sho/n/nf49b623e4c24",
+    "https://note.com/taka_ai_research/n/n44ea329d4ae9",
+    "https://note.com/good_clover8830/n/nae058d0cd52c",
+    "https://note.com/sou_devnotes/n/n2f4082999ff8",
+    "https://note.com/misaki_ai_work/n/neea7430ebb34"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "site:x.com AIリサーチの出典・反証・不確実性の管理（重要主張からの検証）",
    "results": [
-    "https://x.com/MakeAI_CEO/article/2084991158426755538",
-    "https://x.com/kimuai08/status/2081501550678253840",
-    "https://x.com/MakeAI_CEO/article/2087343694538264720",
-    "https://x.com/ai_ai_ailover/article/2076176093489377616",
-    "https://x.com/ai_ai_ailover/status/2091391854202011927",
-    "https://x.com/ai_ai_ailover/article/2092585684167172592",
-    "https://x.com/Nhazama/status/2102355298396598302",
+    "https://x.com/ai_no_kuchi/status/2119195720628724058",
     "https://x.com/ai_next_news/status/2094345950873674195",
+    "https://x.com/kokomama_ai/status/2088784863499579665",
+    "https://x.com/tk_ai_create/status/2102291809204662664",
+    "https://x.com/aooi_AI/status/2070662474026901961",
     "https://x.com/aooi_AI/status/2065590127624339574",
-    "https://x.com/aiconsultantlab/status/2087752297271140411"
+    "https://x.com/SLT_OFFICIAL_JP/status/2071764901736100154"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 13
+   "n_hits": 7
   },
   {
    "query": "site:linkedin.com AIリサーチの出典・反証・不確実性の管理（重要主張からの検証）",
-   "results": [
-    "https://jp.linkedin.com/pulse/who-checks-judge-research-agent-sarvex-jatasra-v58qc?tl=ja",
-    "https://jp.linkedin.com/pulse/navigating-cone-ai-uncertainty-oliver-cronk-mfvoe?tl=ja",
-    "https://jp.linkedin.com/pulse/using-ai-analyze-reports-evidence-based-claims-guide-finkenstadt-8xuve?tl=ja",
-    "https://jp.linkedin.com/pulse/enhanced-uncertainty-vectors-novel-approach-ai-alignment-harber-g56me?tl=ja",
-    "https://jp.linkedin.com/pulse/beyond-hype-why-we-must-verify-ai-claims-before-take-yuri-aq3se?tl=ja",
-    "https://jp.linkedin.com/pulse/youai-part-xx-navigating-uncertainty-risk-management-ai-pradeep-patel-hdlwc?tl=ja",
-    "https://jp.linkedin.com/pulse/understanding-uncertainty-model-risk-management-part-1-validmind?tl=ja",
-    "https://jp.linkedin.com/pulse/how-falsifiability-can-help-you-adopt-ai-successfully-puran-wgabc?tl=ja"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 8
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:facebook.com AIリサーチの出典・反証・不確実性の管理（重要主張からの検証）",
    "results": [
     "https://www.facebook.com/reel/1623498495557513/",
-    "https://www.facebook.com/WIRED.jp/posts/openaiとanthropicが計算機科学の重要な仮説を反証したと発表した証明が正しければ数多くの研究の前提が崩れることになる一方で諦められていた研究課題に再/1691897099631313/",
-    "https://www.facebook.com/groups/548266103946448/posts/1433566265416423/",
-    "https://www.facebook.com/GoogleCloudJapan/videos/ai-エージェントを業務に組み込む/1029779083136218/",
-    "https://www.facebook.com/GIGAZINE/posts/ai支援で作られたコラッツ予想の反証は無効leanのカーネルバグを突いていたことが判明/1502321291913673/",
+    "https://www.facebook.com/thomson.reuters.japan/videos/動画公開cocounselwestlaw-japan連携機能の紹介非効率なリサーチや根拠の不確かな生成aiへの依存が実務の足かせになっていませんかトムソンロイタ/1492815398903200/",
     "https://www.facebook.com/Journal.of.Digital.Narrative/videos/ai素養教育系列day-15pauseprobeprove使用-ai-前先查證-使用-ai-前先-pause-暫停probe-追問它的假設prove-用可靠來源/1830770684778844/",
-    "https://www.facebook.com/JapanInnovationReview/posts/2025年4月経済同友会企業のdx推進委員会は政策提言不確実性とai進化と適応の新時代へを発表したaiの急激な進化を俯瞰的に捉えながら企業政府個人がai時代にい/775989781621516/"
+    "https://www.facebook.com/legalscape/videos/aiリーガルリサーチならリーガルスケープ/28127159623630689/",
+    "https://www.facebook.com/groups/548266103946448/posts/1433576862082030/",
+    "https://www.facebook.com/events/インプレスグループインプレスホールディングス/web施策の成果を高めるaiリサーチ実践講座/1649079707231737/",
+    "https://www.facebook.com/WIRED.jp/posts/openaiとanthropicが計算機科学の重要な仮説を反証したと発表した証明が正しければ数多くの研究の前提が崩れることになる一方で諦められていた研究課題に再/1691897099631313/"
    ],
    "engines": [
     "ddgs:google"
@@ -2748,66 +3281,683 @@
   {
    "query": "AIリサーチの出典・反証・不確実性の管理（重要主張からの検証） note 社長",
    "results": [
-    "https://note.com/kobachou/n/n773c55a74747",
-    "https://note.com/omanyuk/n/n316325e4a04f",
-    "https://note.com/catshun_/n/nb3593c4c2c23",
-    "https://note.com/hirotsuchida/n/n15a4dd4f8502",
-    "https://note.com/rikaitechnology/n/na5c05821d4e6",
-    "https://crystal-method.com/blog/openai-ai-refutes-exponential-time-hypothesis-business-impact/",
-    "https://takafumikubota.jp/hp/note_ai.html",
-    "https://qazero.com/blog/ai-co-creation-acceptable-range/",
-    "https://note.com/ktakeda/n/n3616bc20bcbb",
-    "https://note.com/gtminami/n/n5d18b36d3acc"
+    "https://note.com/gtminami/n/n5d18b36d3acc",
+    "https://note.com/ai_create_sho/n/nf49b623e4c24",
+    "https://www.jstage.jst.go.jp/article/jasccorg/4/1/4_58/_article/-char/ja/",
+    "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "https://yamanaka-bengoshi.jp/2026/10/22/ai-fake-statistics-source-independence/",
+    "https://zenn.dev/git_dungeon/articles/student-ai-2026-evidence-research",
+    "https://www.studioglobal.ai/ja/blog-post/fact-check-ai-answers"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "AIリサーチの出典・反証・不確実性の管理（重要主張からの検証） X 投稿",
    "results": [
-    "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "https://x.com/MakeAI_CEO/article/2078449040761713138?lang=ar",
-    "https://note.com/igs_ai/n/n567a8ae43392",
-    "https://www.bbc.com/japanese/articles/c8r4y1lzyr94o",
-    "https://www.codemajin.net/llm-refutability-gap/",
-    "https://www.researchgate.net/publication/415203628_What_Is_and_Is_Not_Problematic_about_Using_Generative_AI_in_Qualitative_Management_Research_A_Debate_Review_of_Key_Epistemological_Issues",
-    "https://www.mign.io/articles/58219/",
-    "https://crystal-method.com/blog/openai-ai-refutes-exponential-time-hypothesis-business-impact/",
-    "https://gist.github.com/podhmo/fe795610a3f985b8f976dc4ce3677954",
-    "https://note.com/gtminami/n/n5d18b36d3acc"
+    "https://note.com/gtminami/n/n5d18b36d3acc",
+    "https://note.com/ai_create_sho/n/nf49b623e4c24",
+    "https://zenn.dev/git_dungeon/articles/student-ai-2026-evidence-research",
+    "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "https://www.studioglobal.ai/ja/blog-post/fact-check-ai-answers",
+    "https://booth.pm/ja/items/8915147",
+    "https://yamanaka-bengoshi.jp/2026/10/22/ai-fake-statistics-source-independence/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "verify AI research claims sources counterevidence uncertainty site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/keith-king-03a172128_the-elizabeth-holmes-story-continues-to-expose-activity-7520185142569635841-RjBd",
-    "https://www.linkedin.com/posts/jonathan-starr-b04032284_the-minimum-viable-scientific-record-activity-7511423525845405696-oQD3",
-    "https://www.linkedin.com/in/-asif-",
-    "https://www.linkedin.com/in/jiarong-he-030521210",
-    "https://www.linkedin.com/posts/peterslattery1_ai-epistemic-risks-emerging-mechanisms-activity-7476751560094531584-fZf0",
-    "https://www.linkedin.com/posts/dan-ciubotaru-8158a7282_as-a-mathematician-these-days-ignoring-ai-activity-7516061244051865601-L6C5",
-    "https://www.linkedin.com/pulse/how-remain-subject-configurable-ai-world-taylor-black-uekjc",
-    "https://www.linkedin.com/posts/boschee_why-does-a-bank-need-a-chief-scientist-activity-7476351766247313408-pKhr",
-    "https://www.linkedin.com/posts/stanfordhai_humans-and-ai-engage-in-meaningful-collaborations-activity-7515454016227647488-PuFh",
-    "https://www.linkedin.com/in/max-glockner/de"
+    "https://www.linkedin.com/top-content/artificial-intelligence/ai-evaluation-methods/how-to-verify-ai-research-findings/",
+    "https://www.linkedin.com/top-content/artificial-intelligence/ai-evaluation-methods/verify-ai-claims-with-sourced-citations/",
+    "https://www.linkedin.com/top-content/marketing/authenticity-in-digital-content/how-to-verify-digital-sources-in-research/",
+    "https://www.linkedin.com/top-content/artificial-intelligence/ai-evaluation-methods/how-to-fact-check-ai-outputs/",
+    "https://www.linkedin.com/top-content/artificial-intelligence/ai-evaluation-methods/how-to-verify-ai-summaries-against-research-papers/",
+    "https://kr.linkedin.com/pulse/ai-project-management-2026-what-evidence-actually-supports-nrk-oadaf?tl=ko",
+    "https://ae.linkedin.com/pulse/credible-ai-disasters-what-governments-should-fear-now-micah-gaudet-dx7qc?tl=ar"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 17
+   "n_hits": 7
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 26,
+ "new_this_run": {
+  "手順・やり方": [
+   {
+    "quote": "金融業界の市場・投資リサーチAIとは？仮説検証と原典確認の進め方 | DeskrexAIリサーチ",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "金融業界の市場・投資リサーチAIとは？仮説検証と原典確認の進め方",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "同通知は、モデルの信頼性、正確性、データの完全性、プライバシーを管理手順に含める考え方も示しています",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "管理方法は、AIという技術名だけで一律に決めず、利用場面と扱うデータに応じて変えます",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この手順でAIに任せるのは、資料間の定義差を候補として示し、競合する原因仮説を整理する作業です",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "AIのリスクや管理方法は、利用場面や導入方法によって変わります",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "対象企業の追加調査を続けるか判断する場面で手順を確認します",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "このように、AIで証拠を整理し、人が元の資料で正確性を確かめる運用を決めたら、次はこの手順を組織としてどう管理していくかという統制の話題へ入ります",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "顧客情報や未公表情報は、組織が承認した環境、アクセス権、入力手順の条件を満たす場合だけ扱います",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "扱う資料の制限と出力の確認手順を、組織のルールとして定めます",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "いきなり完成されたレポートを作らせず、支持、反証、未確認を分けた証拠台帳を作らせる手順を保ちます",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Crunchbaseの収録情報と資金調達額の読み方、AIで候補を抽出しながら企業発表・SEC・取引所資料で重要値を確認する方法を説明します",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "エネルギー業界のリサーチAI活用｜シナリオの前提を崩さない調査手順",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "建設・不動産業界のAIリサーチ｜取得判断を証拠で進める手順",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "共通手順と製品別設定の分け方、Claude CodeとCodexのCLI連携、WebアプリとAPIの料金差まで解説します",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "R&D新規テーマ探索を30分で｜AIで論点を洗う実演手順",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "教育・学術業界のリサーチAI｜文献を証拠へ変える手順 | DeskrexAIリサーチ",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "教育・学術業界のリサーチAI｜文献を証拠へ変える手順",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "教育や学術分野のリサーチAIは、論文の候補を集め、研究ごとの対象や方法を比べる作業を助けます",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "本稿の手順では、文献を証拠として採用する判断を研究者が担います",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "文献の対象者、方法、評価指標、限界を整理した証拠表をAIに作らせ、研究者自身が原文を読んで確かめます",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "まずは調査の目的を明確にするため、研究質問を検索語へ分解する手順に進みます",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "国内の文献や海外の教育研究など、目的に合わせてデータベースを使い分ける手順へ進みます",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "次は、この構造化した一覧表をAIへ渡し、表現の違う研究を意味で照合して証拠表や反証候補を作る手順へ進みます",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "集めた文献を規程に従ってどう読み解くか、原文と研究倫理を確認する手順へ進みます",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "原文を直接読み、対象者と方法を確認します",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "投稿物でAIを使った場合の開示方法は、ICMJEの勧告に加えて投稿先の最新規程を確認します",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "学生の学習補助で許される使い方と、研究者が査読中の原稿や未発表データを扱う際のルールは同じとは限りません",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "次は、教育施策の試行、追加調査、見送りをどう決定し、研究記録へ残すかの手順へ進みます",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "研究方法の質、授業での実行可能性、必要な承認も確認できた場合に、小規模試行を候補にします",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "本稿の手順では、AIは候補発見と証拠表の整理までを補助します",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "数値を推測で補わないよう指定し、結果は証拠台帳として出力させます",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "たとえば、販売数量が減っていることや原材料費が未確認であることを見つければ、利益率が改善しているという結果だけで追加調査へ進むことはありません",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "AIから結果を受け取った後は、数値と引用の正確性を人が確かめます",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "その結果をもとに、追加調査へ進むかを記録します",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "公的統計と企業の公表事例32件を照合し、件数と被害規模、侵入原因の確定・推定・未公表、委託先からの波及を整理します",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "毎週、生成AIに関するビジネス活用の事例をお届けしています",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "デスクリサーチ自動化完全マニュアル｜問い・収集・検証・更新をつなぐ デスクリサーチを自動化するとき、検索だけを速くしても、調査結果を意思決定へ渡せなければ業務は完了しません",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "全固体電池ケースで0分→10分→20分→30分の流れを実演し、三井化学・住友化学・旭化成の先行事例も紹介します",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "研究の質問を対象、介入、比較、結果の四つに分けます",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "主結果、限界、原文URL、確認状態も別の列にします",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "対象者、小テスト内容、実施回数と間隔が違う結果は統合しないでください",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "比較条件、評価指標、追跡期間が違う結果も統合しないでください",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "たとえばAIが「効果あり」と分類した研究でも、直後の短期テストだけを測った結果であれば、数週間後の学習定着を確かめる今回の目的には使えません",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "対象者や評価条件が近い研究で仮説を支持する結果を確認でき、重大な反証が残っていないかを検討します",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "確認済みの反証が残り、支持証拠だけでは試行の根拠が足りない場合や、結果が事前の教育目的に合わない場合に選びます",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "顧客サポート・医療診断・金融分析の成功事例と避けるべき4つの失敗ケースからAIエージェントの作り方を学びましょう",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "海外のFlox、日本のハタケホットケなど最新事例と、あなたの町で明日から実践できるDXロードマップを徹底解説します",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "毎週、生成AIに関するビジネス活用の事例をお届けしています",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "決算短信と決算説明会の資料で数値の対象期間が違うとき、AIにどちらかが誤りだと決めさせません",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "たとえば、抽出された数字が合っていても、前年同期と前四半期を取り違えていれば判断を誤ります",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "顧客サポート・医療診断・金融分析の成功事例と避けるべき4つの失敗ケースからAIエージェントの作り方を学びましょう",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "決算発表の直後は、同じ企業について決算短信や説明会資料、ニュースが続けて公開されます",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "どの数値を採用してどんな結論を出すかは、人が必ず元の資料へ戻って確かめます",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Q2. 決算PDFだけを添付すれば分析できますか？",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "生成AIは、決算短信や有価証券報告書、決算説明会資料などを横断して質問に答えます",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "は、生成AIが大量の金融・市場データを分析し、提出書類や決算説明会から企業情報を得る用途を挙げています",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "最初の原典は、有価証券報告書などの法定開示です",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "決算短信や業績予想の修正、資本政策の直近の変化は、二次的なニュース記事より先に、TDnetの原文と開示時刻を確認します",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "決算短信と決算説明会の資料で数値の対象期間が違うとき、AIにどちらかが誤りだと決めさせません",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "AIに証拠を整理させる役割を決めたら、次は決算資料で仮説を検証します",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "PDFファイルだけでも文章は読めますが、表の数値を正確に扱う場合は、財務項目を機械が読める形にしたXBRLや表形式のCSVも一緒に用意します",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "PDFの表をそのまま読み取らせると、抽出を誤る場合があります",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "決算説明会資料12ページで対象製品と実施月を確認",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "決算短信のセグメント注記で前年同期と集計範囲を確認",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "有価証券報告書と次回説明会の質疑記録を追加確認",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "担当者は各行から元のPDFの該当ページへ戻り、AIが抜き出した数値と根拠文が原文に一致するかを確認します",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Q3. 論文PDFをそのままChatGPTへ添付してよいですか？",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "本稿の手順では、文献を証拠として採用する判断を研究者が担います",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "AIを使って関連する言葉の候補を出すことはできますが、最終的にどの検索語を採用し、どれを除外したかは人間が記録します",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "普段の文献調査であっても、検索した日付、使ったデータベース、検索式、採用や不採用の理由を残す考え方は有効です",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "不採用の理由を記録し、別の対象で再検討するときに前回の検索条件と判断理由を参照できるようにします",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "また、観点マトリクスを30秒・構造化レポートを10分で自動生成する機能があり、出典付きのレポートをMarkdown/PDF形式でエクスポートできます",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "外部統計と社内実績をAIで前提台帳と三シナリオへ整理し、経営陣が目標と資源配分を決める6段階を解説します",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "金融業界の市場・投資リサーチAIとは？仮説検証と原典確認の進め方 | DeskrexAIリサーチ",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "金融業界の市場・投資リサーチAIとは？仮説検証と原典確認の進め方",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "AIが担うのは、開示資料から論点を拾い、事前の仮説を支持する証拠と反する証拠を並べるところまでです",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "AIには文書から証拠候補を整理させ、人は出力内容を元の資料と照合します",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "この手順でAIに任せるのは、資料間の定義差を候補として示し、競合する原因仮説を整理する作業です",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "調査前の仮説に対して、支持する証拠、反する証拠、未確認の事項の三つに整理させます",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "AIが資料の間で矛盾を見つけた場合も、重要な調査対象になります",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "AIに証拠を整理させる役割を決めたら、次は決算資料で仮説を検証します",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "事前仮説は「値上げが売上増の中心で、営業利益率の改善が続く」です",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "検証に使う資料は、EDINETやTDnetから取得します",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "AIへの依頼文には、判断目的と仮説を明記します",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "確認項目は「仮説を支持」「仮説に反する」「未確認」の三つに分けさせます",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "仮説は「値上げが売上増の中心で、営業利益率の改善が続く」です",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "各項目を「仮説を支持」「仮説に反する」「未確認」に分けてください",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "CSVから複数四半期を再計算し、会社計画と一過性利益を照合",
+    "url": "https://media.deskrex.ai/industry-finance-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "デスクリサーチ自動化完全マニュアル｜問い・収集・検証・更新をつなぐ デスクリサーチを自動化するとき、検索だけを速くしても、調査結果を意思決定へ渡せなければ業務は完了しません",
+    "url": "https://media.deskrex.ai/case-citation-research-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "証拠を見極めるためには、文献の候補を仮説の支持、反証、未確認へ分類します",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "出力の検証、著作権、個人情報や機密情報、利用サービスの設定も検討事項として示しています",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "次に、調査の基準となる事前仮説を立てます",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "今回の仮説は、同じ小テスト内容と実施回数で、実施間隔を空けた条件が集中して実施する条件より、数週間後の学習成果を改善することです",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "同時に、仮説を退ける反証条件と、自校への適用可否を判断できない条件を分けておきます",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "次は、この構造化した一覧表をAIへ渡し、表現の違う研究を意味で照合して証拠表や反証候補を作る手順へ進みます",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "依頼文には、判断の目的と事前仮説を書きます",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "仮説は「同じ小テスト内容と実施回数で、実施間隔を空けた条件が集中実施条件より数週間後の学習成果を改善する」です",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "各研究を「仮説を支持」「仮説に反する」「未確認」に分けてください",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "対象者や評価条件が近い研究で仮説を支持する結果を確認でき、重大な反証が残っていないかを検討します",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "リサーチAIを使った文献調査の成果物は、AIが書いた完成された結論ではなく、再検証できる研究記録です",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "検証と判断の責任者、確認した原文、未確認項目を記録し、後から判断過程を再点検できる状態にします",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "物流・運輸業界のリサーチAI｜遅延仮説を反証する判断手順",
+    "url": "https://media.deskrex.ai/industry-education-research-ai-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   }
+  ]
+ },
+ "runs": 27,
  "first_researched_at": "2026-11-05T00:51:00.157480+00:00"
 }

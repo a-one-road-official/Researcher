@@ -1,0 +1,1054 @@
+{
+ "name": "AUROS",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced materials / Composite ecosystem｜未接触",
+ "researched_at": "2026-12-02T10:00:32.818307+00:00",
+ "official_url": "https://www.auros.global/",
+ "identified_by": "search:ddgs:google:AUROS",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$7,000",
+    "url": "https://prospeo.io/c/auros-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$17,000,000",
+    "url": "https://prospeo.io/c/auros-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "United States",
+    "url": "https://prospeo.io/c/auros-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Auros is a global trading firm and liquidity provider.",
+    "url": "https://www.auros.global/",
+    "pass": 1
+   },
+   {
+    "quote": "Rooted in algorithmic precision and powered by advanced technology, Auros Trading has evolved from quantitative trading to become a global liquidity engine driving efficiency and depth across digital asset markets.",
+    "url": "https://www.auros.global/",
+    "pass": 1
+   },
+   {
+    "quote": "Auros Liquidity Solutions provides projects with end-to-end expertise -from venture funding and engineering support to token launch, liquidity strategy, and institutional market expansion.",
+    "url": "https://www.auros.global/",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced trading expertise and technology power Auros strategies, driving precision, resilience, and trust across evolving digital markets.",
+    "url": "https://www.auros.global/",
+    "pass": 1
+   },
+   {
+    "quote": "Our decentralized workforce provides clients round-the-clock support 24 hours a day, 7 days a week, 365 days a year.",
+    "url": "https://www.auros.global/",
+    "pass": 1
+   },
+   {
+    "quote": "“Auros has been a key partner since Pyth’s inception, providing top-tier trading data and expertise that were vital to our PYTH token launch and growth.”",
+    "url": "https://www.auros.global/",
+    "pass": 1
+   },
+   {
+    "quote": "In digital asset execution, the quoted spread is only a reference point. Execution quality is won or lost in the gap between quote and fill. Here’s where Aurora comes in.",
+    "url": "https://www.auros.global/",
+    "pass": 1
+   },
+   {
+    "quote": "Auros Liquidity Solutions provides projects with end-to-end expertise -from venture funding and engineering support to token launch, liquidity strategy, and institutional market expansion.",
+    "url": "https://www.auros.global/liquidity-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Explore how each division shapes the lifecycle of digital asset projects.",
+    "url": "https://www.auros.global/liquidity-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Providing technical guidance on product iteration, system integration, and infrastructure tooling to ensure resilient, long-term network success.",
+    "url": "https://www.auros.global/liquidity-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Guiding projects from idea to institutional scale",
+    "url": "https://www.auros.global/liquidity-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "From incubation to launch to long-term market expansion, ALS provides the critical expertise and infrastructure needed at every phase of a project’s journey. Each stage connects directly to one of our specialized divisions.",
+    "url": "https://www.auros.global/liquidity-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "What Auros Provides: Strategic market insight, token and business model validation, and high-level liquidity and listing guidance so founders can shape commercially viable and liquidity conscious products.",
+    "url": "https://www.auros.global/liquidity-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "What Auros Provides: Engineering input so that product, infrastructure, and future liquidity strategy are aligned before going live.",
+    "url": "https://www.auros.global/liquidity-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Launch is the moment the market starts paying attention.Auros designs and executes liquidity strategy, and advises on listings so that projects enter the market with depth, resilience, and a credible foundation for long-term trading.",
+    "url": "https://www.auros.global/liquidity-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Once live, Auros helps teams establish institutional-grade OTC strategies, so they can manage major liquidity events like token unlocks or approach treasury management with discipline and control.",
+    "url": "https://www.auros.global/liquidity-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Mature projects are focused on scale, new venues, and institutional trust.",
+    "url": "https://www.auros.global/liquidity-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Auros drives this phase with exchange relationship management, new listing support, cross-market liquidity provisioning, and institutional outreach, helping strong projects compound their presence across global markets.",
+    "url": "https://www.auros.global/liquidity-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Early involvement ensures aligned strategy, clear product direction, and faster execution cycles.",
+    "url": "https://www.auros.global/liquidity-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Market Making, OTC, Ventures, DeFi, and Engineering collaborate to provide end-to-end coverage at every stage.",
+    "url": "https://www.auros.global/liquidity-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Outcomes-driven approach",
+    "url": "https://www.auros.global/liquidity-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "At Auros, you’ll help build the systems that power the next generation of global markets. We work at the intersection of trading, engineering, and token design, offering real ownership and the chance to solve the problems that will shape the future of finance.",
+    "url": "https://www.auros.global/careers",
+    "pass": 1
+   },
+   {
+    "quote": "built on trust, precision, and autonomy.",
+    "url": "https://www.auros.global/careers",
+    "pass": 1
+   },
+   {
+    "quote": "At Auros, we operate with precision, autonomy, and long-term thinking.",
+    "url": "https://www.auros.global/careers",
+    "pass": 1
+   },
+   {
+    "quote": "You get real autonomy from day one - owning problems end-to-end and shipping work that hits production fast with precision.",
+    "url": "https://www.auros.global/careers",
+    "pass": 1
+   },
+   {
+    "quote": "The problems are complex and the stakes are high, but the culture is simple: be curious, be efficient, and focus on outcomes, not politics.",
+    "url": "https://www.auros.global/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Principal Security Engineer",
+    "url": "https://www.auros.global/careers",
+    "pass": 1
+   },
+   {
+    "quote": "What is the interview process like at Auros?",
+    "url": "https://www.auros.global/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Our process is fast, transparent, and focused on real capability. You’ll meet a mix of leaders and teammates who want to understand how you think, how you solve problems, and how you work with others. Expect practical discussions, assessments of your technical depth, as well as space to ask anything you want to know. We move quickly and always aim to give clear feedback.",
+    "url": "https://www.auros.global/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Since trading and tech are our biggest teams, we've provided more details about what to expect for those interviews",
+    "url": "https://www.auros.global/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Practical problem-solving:",
+    "url": "https://www.auros.global/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We’ll explore how you approach uncertainty, think under time pressure, and structure decisions.",
+    "url": "https://www.auros.global/careers",
+    "pass": 1
+   },
+   {
+    "quote": "These test speed, accuracy, and your ability to break down complex problems cleanly.",
+    "url": "https://www.auros.global/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We may walk through real trading situations to understand your judgment, risk awareness, and ability to prioritise.",
+    "url": "https://www.auros.global/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Yes — we embrace a global-first model for many roles. Some positions are fully remote, while others sit in one of our hub locations to support quick collaboration and real-time problem-solving. Each job description will outline whether the role is remote or office-based, and which time zone it operates in. We typically care far more about",
+    "url": "https://www.auros.global/careers",
+    "pass": 1
+   },
+   {
+    "quote": "What qualities does Auros look for in candidates?",
+    "url": "https://www.auros.global/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We look for people who thrive in complexity: curious thinkers, strong problem-solvers, and open-minded collaborators. Ownership matters here — we value individuals who can take responsibility for a problem, push it forward, and work openly with others. Technical depth, clear communication, and a willingness to dive into unfamiliar topics will go a long way.",
+    "url": "https://www.auros.global/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Do I need prior experience in crypto or digital assets?",
+    "url": "https://www.auros.global/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Prior experience is definitely a plus — but not essential for every role. What",
+    "url": "https://www.auros.global/careers",
+    "pass": 1
+   },
+   {
+    "quote": "essential is curiosity: you need to be genuinely interested in how digital markets work and willing to learn fast. For roles where crypto experience is a prerequisite, we’ll make that clear in the requirements.",
+    "url": "https://www.auros.global/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We learn by doing, and we move fast. You’ll work on challenging problems with teammates who are generous with knowledge and expect the same in return. We provide structured onboarding, regular feedback, and opportunities to rotate across projects and domains. If you’re curious and proactive, you’ll grow quickly, and your impact will grow with you.",
+    "url": "https://www.auros.global/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Email Protection | Cloudflare",
+    "url": "https://www.auros.global/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "The website from which you got to this page is protected by Cloudflare. Email addresses on that page have been hidden in order to keep them from being accessed by malicious bots.",
+    "url": "https://www.auros.global/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "If you have a website and are interested in protecting it in a similar way, you can",
+    "url": "https://www.auros.global/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "How does Cloudflare protect email addresses on website from spammers?",
+    "url": "https://www.auros.global/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "industry professionals",
+    "url": "https://www.auros.ai/company",
+    "pass": 3
+   },
+   {
+    "quote": "For almost twenty years, we've built the infrastructure enterprises use to understand real people — recruiting, verifying, and running studies at scale, so research and product teams , could make high-stake decisions with confidence.",
+    "url": "https://www.auros.ai/company",
+    "pass": 3
+   },
+   {
+    "quote": "As AI took on more of the work of building and evaluating itself, the same problem showed up in a new form: a model can generate an output, but it can't tell you if that output is right. That judgment still has to come from a person — the right person, verified for the work.",
+    "url": "https://www.auros.ai/company",
+    "pass": 3
+   },
+   {
+    "quote": "That's why we're launching Auros: the home of the human network behind UserTesting and User Interviews, and the foundation for how we help companies build trustworthy AI.",
+    "url": "https://www.auros.ai/company",
+    "pass": 3
+   },
+   {
+    "quote": "User Interviews Founded",
+    "url": "https://www.auros.ai/company",
+    "pass": 3
+   },
+   {
+    "quote": "Our values shape how we work, grow, and make a difference together. These principles guide us every day, whether we are supporting customers, collaborating with teammates, or building new experiences.",
+    "url": "https://www.auros.ai/company",
+    "pass": 3
+   },
+   {
+    "quote": "We follow through on promises to our customers and each other.",
+    "url": "https://www.auros.ai/company",
+    "pass": 3
+   },
+   {
+    "quote": "President, Global Field Operations",
+    "url": "https://www.auros.ai/company",
+    "pass": 3
+   },
+   {
+    "quote": "General Manager, AI Training / Former CEO & Cofounder, User Interviews",
+    "url": "https://www.auros.ai/company",
+    "pass": 3
+   },
+   {
+    "quote": "Senior Vice President, Product Management",
+    "url": "https://www.auros.ai/company",
+    "pass": 3
+   },
+   {
+    "quote": "See how direct feedback from users helps Adobe improve its iconic Photoshop product.",
+    "url": "https://www.auros.ai/company",
+    "pass": 3
+   },
+   {
+    "quote": "See how Burberry improved their app experience and their development of personalized content.",
+    "url": "https://www.auros.ai/company",
+    "pass": 3
+   },
+   {
+    "quote": "“With some platforms, you get volume but not the right people. It’s bloated, hard to trust, and expensive. With User Interviews, we launched the screener and immediately had perfect matches. It was honestly unbelievable.”",
+    "url": "https://www.auros.ai/company",
+    "pass": 3
+   },
+   {
+    "quote": "Steve Gleadall, Global Head of Digital Products & User Experience",
+    "url": "https://www.auros.ai/company",
+    "pass": 3
+   },
+   {
+    "quote": "We enable AI labs, agent builders, and enterprise teams to bring verified human judgment into the systems and experiences they build — delivering evidence-backed insight quickly and reliably.",
+    "url": "https://www.auros.ai/company",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Email Protection | Cloudflare",
+    "url": "https://www.auros.global/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "You are unable to access this email address",
+    "url": "https://www.auros.global/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "The website from which you got to this page is protected by Cloudflare. Email addresses on that page have been hidden in order to keep them from being accessed by malicious bots.",
+    "url": "https://www.auros.global/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "You must enable Javascript in your browser in order to decode the e-mail address",
+    "url": "https://www.auros.global/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "How does Cloudflare protect email addresses on website from spammers?",
+    "url": "https://www.auros.global/cdn-cgi/l/email-protection",
+    "pass": 1
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/auros-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "AUROS Technology - SEMICON Japan 2026",
+    "url": "https://portal2026.semiconjapan.org/co/auros-technology",
+    "pass": 3
+   },
+   {
+    "quote": "[사내소식] 2024 SEMICON JAPAN 참가",
+    "url": "https://www.aurostech.com/jpn/main/",
+    "pass": 3
+   },
+   {
+    "quote": "[사내소식] 2023 SEMICON JAPAN 참가",
+    "url": "https://www.aurostech.com/jpn/main/",
+    "pass": 3
+   },
+   {
+    "quote": "AUROS JAPAN Tokyo Office",
+    "url": "https://www.aurostech.com/eng/company/menu_05_12.html",
+    "pass": 3
+   },
+   {
+    "quote": "3-7-8, Koujimachi, Chiyoda-ku, Tokyo, Kojimachi, Yamaguchi Building 301 (Zip code: 102-0083)",
+    "url": "https://www.aurostech.com/eng/company/menu_05_12.html",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "[상장人터뷰] '반도체 오차 감별사' 오로스테크, IPO로 고성장 본격화",
+    "url": "https://www.aurostech.com/jpn/main/",
+    "pass": 3
+   },
+   {
+    "quote": "Arrow Right Streamline Icon: https://streamlinehq.com",
+    "url": "https://www.auros.ai/company",
+    "pass": 3
+   },
+   {
+    "quote": "Auros Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/auros-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Auros",
+    "url": "https://prospeo.io/c/auros-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/auros-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/auros-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/auros-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Auros?",
+    "url": "https://prospeo.io/c/auros-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Auros generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/auros-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/auros-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/auros-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Auros have?",
+    "url": "https://prospeo.io/c/auros-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/auros-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AUROS Technology - SEMICON Japan 2026 — AUROS Technologyの核心的価値である創造性と挑戦精神を基盤に、現在グローバル企業が支配する市場を切り拓き、世界中で認められる製品開発を通じて国内外の半導体産業に大きく貢献してまいります。",
+    "url": "https://portal2026.semiconjapan.org/co/auros-technology",
+    "pass": 3
+   },
+   {
+    "quote": "AUROS Technology 企業研究 | SemiMap — Nov 3, 2026 · AUROS Technologyを、立ち位置、収益、強みとリスク、待遇、勤務地と職種、これから、入口の7章で調べる企業研究です。 公式情報とIRの参照日を付けています。",
+    "url": "https://semimap.ai/site/semiconductor-company-research/auros-technology/",
+    "pass": 3
+   },
+   {
+    "quote": "Auros、11月26日に暗号資産取引業務を段階的に終了へ | Gate News — 6 days ago · 事情に詳しい情報筋によると、香港を拠点とする暗号資産マーケットメイカーのAurosは、2026年11月26日時点で事業の縮小を進めている。同社は閉鎖を公表しておらず、その理由や時期、財務への影響は依然として不明だ。 Aurosは以前、世界の暗号資産取引所の取引高の約4%を取り扱い、過去の ...",
+    "url": "https://www.gate.com/ja/news/detail/auros-winds-down-crypto-trading-operations-on-november-26-25890730",
+    "pass": 3
+   },
+   {
+    "quote": "(株)オーロステクノロジ — Auros people 新たな挑戦を通じて成長し、未来の夢を叶えるあなたが、オーロスの求める人材です。 募集中の求人情報 人材像 オーロステクノロジーが追求する人材像を紹介します。",
+    "url": "http://www.aurostech.com/jpn/main/",
+    "pass": 3
+   },
+   {
+    "quote": "(株)オーロステクノロジ — AUROS JAPAN Tokyo Office Address 東京都千代田区麹町3丁目7番8号麹町山口ビル301号 (〒102-0083) Contact Point Mobile：81353414121",
+    "url": "https://www.aurostech.com/jpn/company/menu_05_12.html",
+    "pass": 3
+   },
+   {
+    "quote": "AUROS Technology INC — AUROS JAPAN Tokyo Office Address 3-7-8, Koujimachi, Chiyoda-ku, Tokyo, Kojimachi, Yamaguchi Building 301 (Zip code: 102-0083) Contact Point Mobile：81353414121",
+    "url": "https://www.aurostech.com/eng/company/menu_05_12.html",
+    "pass": 3
+   },
+   {
+    "quote": "Auros | Making Digital Markets Liquid — “Auros is one of our most trusted liquidity partners, supporting ATH token launch success, treasury solutions, and other innovative strategies for ecosystem growth.”",
+    "url": "https://www.auros.global/",
+    "pass": 3
+   },
+   {
+    "quote": "About Auros — We enable AI labs, agent builders, and enterprise teams to bring verified human judgment into the systems and experiences they build — delivering evidence-backed insight quickly and reliably. We are builders and listeners who move fast, think deeply, and act with intention.",
+    "url": "https://www.auros.ai/company",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies — Auros — Auros needed to demonstrate its own content system before asking clients to trust it with their brands. We onboarded Auros as our first client — running the full system on our own brand from day one.",
+    "url": "https://auros.studio/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Amazon Web Services Case Study: Aurosi – Auros Secures On ... — Aurosi (Manufacturing) partnered with Amazon Web Services (IT Services and IT Consulting) to solve key challenges. \"Auros Secures On-Chain Trading by Using AWS Nitro Enclaves\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/amazonwebservices/case-study/auros-secures-on-chain-trading-by-using-aws-nitro-enclaves",
+    "pass": 3
+   },
+   {
+    "quote": "Auros Secures On-Chain Trading by Using AWS Nitro Enclaves — Auros builds solutions for trade executions in cryptocurrencies and other digital assets using blockchain technologies. To enhance the security of sensitive data during blockchain-based (on-chain) trades, Auros implemented AWS Nitro Enclaves.",
+    "url": "https://aws.amazon.com/solutions/case-studies/auros/",
+    "pass": 3
+   },
+   {
+    "quote": "Auros AI | Model-Based Cognition for Enterprise Solutions — Join AurosIQ for a focused session on how aerospace and energy organizations can establish a governed, reusable parameter framework to connect engineering requirements, supplier data, manufacturing, and quality records into a trusted digital thread while enabling more precise, AI-driven workflows.",
+    "url": "https://aurosiq.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "General Motors and auros: Past, present and future — Since the introduction of Auros in 2010 (best practices) and the many applications that have transitioned to the software we have seen a substantial increase in usage",
+    "url": "https://kaconference.org/wp-content/uploads/2020/10/General-Motors.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Auros Revenue, Funding & Valuation — Auros is an algorithmic trading and market making firm that delivers best-in-class liquidity for exchanges and token projects. Founded in 2019, we account for a significant proportion of global cryptocurrency volume.",
+    "url": "https://prospeo.io/c/auros-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "AUROS Group 2026 Company Profile: Valuation, Funding ...Auros — Company Profile | The Company CheckAuros - 2026 Company Profile, Funding & Competitors - TracxnHow Auros hit $3.1M revenue with a 56 person team in 2021.Auros Knowledge System – Revenue, Valuation & Top Competitors …ABOUT | AUROS Group — Information on valuation, funding, cap tables, investors, and executives for AUROS Group. Use the ",
+    "url": "https://pitchbook.com/profiles/company/471194-20",
+    "pass": 3
+   },
+   {
+    "quote": "Auros — Company Profile | The Company Check — Jul 28, 2026 · Auros has raised $17 million across 1 funding round from investors including Optiver, Trovio and Bit Digital. The company has 9 employees as of December 31, 2024. Auros offers products and services including Liquidity Provision Service and Market Making Partnership.",
+    "url": "https://www.thecompanycheck.com/company/b/auros/w8hwmit2lzm0y906u",
+    "pass": 3
+   },
+   {
+    "quote": "Auros - 2026 Company Profile, Funding & Competitors - TracxnHow Auros hit $3.1M revenue with a 56 person team in 2021.Auros Knowledge System – Revenue, Valuation & Top Competitors …ABOUT | AUROS Group — Mar 28, 2026 · Auros is a series B company based in Hong Kong (China), founded in 2019. It operates as an Algorithmic trading and market-making platform. Auros has raised $17M in funding from Vivie",
+    "url": "https://tracxn.com/d/companies/auros/__NpKwzcHOG1yt3cAzgkLTioMsao1bgNBCxeJELOE5mNA",
+    "pass": 3
+   },
+   {
+    "quote": "How Auros hit $3.1M revenue with a 56 person team in 2021. — When was Auros founded? Auros was founded in 2001. How much revenue does Auros generate? Auros generates $3.1M in revenue. Click for revenue growth graph. How much funding does Auros have? Auros raised $0. How many employees does Auros have? Auros has 56 employees. Where is Auros headquarters? Auros is headquartered at Bristol, United Ki",
+    "url": "https://getlatka.com/companies/auros/customers",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "AurosIQ makes AI practical and powerful for global leaders in the Automotive, Aerospace, Industrial Machinery, and Energy industries.",
+    "url": "https://aurosiq.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Join AurosIQ for a focused session on how aerospace and energy organizations can establish a governed, reusable parameter framework to connect engineering requirements, supplier data, manufacturing, and quality records into a trusted digital thread while enabling more precise, AI-driven workflows.",
+    "url": "https://aurosiq.ai/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Auros (@Auros_global) / X Auros is an algorithmic trading and market making firm that delivers best-in-class liquidity for exchanges and token projects.",
+    "url": "https://x.com/Auros_global",
+    "pass": 3
+   },
+   {
+    "quote": "Auros Royale (@AurosUEFN) / Posts / X We’ve seen a few questions lately about the Auros story and the ship that appears in our teasers, so we want to clarify this: No, we are NOT making a version or retelling of the original Fortnite storyline.",
+    "url": "https://x.com/AurosUEFN",
+    "pass": 3
+   },
+   {
+    "quote": "CryptoNinjas on X: \" Auros is winding down operations ... 🚨 Auros is winding down operations, removing a major market maker that once handled 4% of global exchange trades. 👉 Discover more at: https://t.co/gNNiIKIyt3 Auros operated as a Hong Kong-based cryptocurrency trading and market-making firm since 2019. The firm reported over $1.3 trillion in trading volume for 2025. Auros survived the ...",
+    "url": "https://x.com/crypto_ninjas/status/2126250244203802872",
+    "pass": 3
+   },
+   {
+    "quote": "Finance Culture on X: \" Crypto market maker Auros is ... 🚨 Crypto market maker Auros is reportedly shutting down its trading business, after once handling about 4% of global crypto volume - Auros is winding down its crypto trading and market-making operations, according to two people familiar with the situation - The firm once estimated it handled about 4% of global crypto exchange trading, and ..",
+    "url": "https://x.com/CultFinance_/status/2125938875860169150",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Auros - LinkedIn Auros is an algorithmic trading and market making firm that delivers best-in-class liquidity for exchanges and token projects. Founded in 2019, we account for a significant proportion of global...",
+    "url": "https://www.linkedin.com/company/aurosglobal",
+    "pass": 3
+   },
+   {
+    "quote": "Auros - LinkedIn The human network behind AI. About us Auros is the human network behind AI. Anything built for people needs a person to weigh in. Sometimes that's a few hundred shoppers reacting to a campaign.",
+    "url": "https://www.linkedin.com/company/auroshq",
+    "pass": 3
+   },
+   {
+    "quote": "Auros Oficial - LinkedIn Auros Oficial | 1004 seguidores en LinkedIn. Soluciones profesionales de copiado, impresión, administración de documentos y creación gráfica.",
+    "url": "https://co.linkedin.com/company/aurosoficial",
+    "pass": 3
+   },
+   {
+    "quote": "Brian Norman - Auros | LinkedInUserTesting by Auros - LinkedInJason Giles - VP of Customer Intelligence at Auros | LinkedInAuros - LinkedIn I believe that blockchain and AI technology will rapidly change how we live our lives and… · Experience: Auros · Location: Hong Kong · 500+ connections on LinkedIn. View Brian Norman’s profile... Enabling organizations to craft exceptional customer experiences",
+    "url": "https://hk.linkedin.com/in/brian-norman",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "AUROS | Bangkok - FacebookCommune d'AUROS | Auros - FacebookDouce Utopie | Auros - FacebookAURUS Joyería - FacebookTennis club Auros | Auros - FacebookAuros | Livonia MI - FacebookAmicale des Sapeurs-Pompiers d’AUROS | Auros - Facebook ในวันมหามงคลนี้ AUROS ขอเชิญชวนทุกท่านร่วมทำบุญ ตักบาตร ฟังธรรมเทศนา และเวียนเทียน เพื่อเป็นสิริมงคลแก่ชีวิตและครอบครัว ... Commune d'AUROS, Auros. 1,404 followers ",
+    "url": "https://www.facebook.com/aurosgroup/",
+    "pass": 3
+   },
+   {
+    "quote": "Commune d'AUROS | Auros - FacebookDouce Utopie | Auros - FacebookAURUS Joyería - FacebookTennis club Auros | Auros - FacebookAuros | Livonia MI - FacebookAmicale des Sapeurs-Pompiers d’AUROS | Auros - Facebook Commune d'AUROS, Auros. 1,404 followers · 173 talking about this. Page officielle de la commune d'Auros. Actualités, infos pratiques, vie communale,... Oct 16, 2026 · Ce samedi 10 octobre : ",
+    "url": "https://www.facebook.com/Auros.Actus/",
+    "pass": 3
+   },
+   {
+    "quote": "Douce Utopie | Auros - Facebook Oct 16, 2026 · Ce samedi 10 octobre : Dédicade de MIMO, BD Jeunesse, Avec MAZAN (dessinateur) et Isabelle DETHAN (scénariste)! À découvrir 🙂📖🦖🦕 et à partager 🙂 #MAZAN #isabelledethan #eidola #mimo #bdjeunesse #Auros #langon #bazas #laréole",
+    "url": "https://www.facebook.com/p/Douce-Utopie-61576406723893/",
+    "pass": 3
+   },
+   {
+    "quote": "AURUS Joyería - FacebookTennis club Auros | Auros - FacebookAuros | Livonia MI - FacebookAmicale des Sapeurs-Pompiers d’AUROS | Auros - Facebook AURUS Joyería. 48,865 followers · 503 talking about this · 3 were here. Aurus Joyería La mejor opción en compra y venta de oro. Aurus es oro Sep 1, 2026 · Le Tennis Club AUROS organise un TMC Messieurs 4 eme série le dimanche 21 Juin 2026, sur la journée.",
+    "url": "https://www.facebook.com/Aurusjoyeria/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.auros.global/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.auros.global/liquidity-solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.auros.global/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.auros.global/cdn-cgi/l/email-protection",
+    "status": "http_404",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://portal2026.semiconjapan.org/co/auros-technology",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://semimap.ai/site/semiconductor-company-research/auros-technology/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gate.com/ja/news/detail/auros-winds-down-crypto-trading-operations-on-november-26-25890730",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aurostech.com/jpn/main/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://taimen-eigyo.com/words/so-dairiten/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aurostech.com/eng/company/menu_05_12.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.auro-japan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.auros.ai/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://auros.studio/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/amazonwebservices/case-study/auros-secures-on-chain-trading-by-using-aws-nitro-enclaves",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/solutions/case-studies/auros/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aurosiq.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/auros-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/471194-20",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/auros/w8hwmit2lzm0y906u",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/auros/__NpKwzcHOG1yt3cAzgkLTioMsao1bgNBCxeJELOE5mNA",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Auros_global",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AurosUEFN",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/crypto_ninjas/status/2126250244203802872",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CultFinance_/status/2125938875860169150",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/aurosglobal",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/auroshq",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://co.linkedin.com/company/aurosoficial",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://hk.linkedin.com/in/brian-norman",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/aurosgroup/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Auros.Actus/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Douce-Utopie-61576406723893/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Aurusjoyeria/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Auros_global",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "AUROS",
+   "results": [
+    "https://grokipedia.com/page/auros",
+    "https://www.auros.global/",
+    "https://www.auros.ai/company",
+    "https://www.auros.ai/",
+    "https://sagesure.com/insurance-partners/auros/",
+    "https://www.auros.com.co/",
+    "https://www.usertesting.com/company/newsroom/press-releases/introducing-auros",
+    "https://www.aorus.com/",
+    "https://ja.wikipedia.org/wiki/AURORIZE"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "AUROS 日本 導入",
+   "results": [
+    "https://portal2026.semiconjapan.org/co/auros-technology",
+    "https://semimap.ai/site/semiconductor-company-research/auros-technology/",
+    "https://www.gate.com/ja/news/detail/auros-winds-down-crypto-trading-operations-on-november-26-25890730",
+    "http://www.aurostech.com/jpn/main/",
+    "https://www.aurostech.com/jpn/company/menu_05_12.html",
+    "https://bike-news.jp/post/474594",
+    "https://www.auros.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AUROS 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://taimen-eigyo.com/words/so-dairiten/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://x.com/AORUS_JP",
+    "https://ja.wikipedia.org/wiki/ニューバーガー・バーマン",
+    "https://ja.wikipedia.org/wiki/フィリップモリス",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "AUROS Japan",
+   "results": [
+    "https://www.aurostech.com/eng/company/menu_05_12.html",
+    "https://www.auros.global/",
+    "https://www.auro-japan.com/",
+    "https://www.auros.ai/company",
+    "http://www.aurostech.com/jpn/main/",
+    "https://www.auros.co.jp/",
+    "https://www.aorus.com/jp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AUROS manufacturing customer case study",
+   "results": [
+    "https://auros.studio/case-studies",
+    "https://www.casestudies.com/company/amazonwebservices/case-study/auros-secures-on-chain-trading-by-using-aws-nitro-enclaves",
+    "https://aws.amazon.com/solutions/case-studies/auros/",
+    "https://aurosiq.ai/",
+    "https://kaconference.org/wp-content/uploads/2020/10/General-Motors.pdf",
+    "https://kaconference.org/wp-content/uploads/2018/09/Kohler-Auros-Use-Case-Study.pdf",
+    "https://www.auros.ai/company"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AUROS white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://portal.reseller.flixbus.com/",
+    "https://www.teachable.com/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AUROS founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/auros-revenue",
+    "https://pitchbook.com/profiles/company/471194-20",
+    "https://www.thecompanycheck.com/company/b/auros/w8hwmit2lzm0y906u",
+    "https://tracxn.com/d/companies/auros/__NpKwzcHOG1yt3cAzgkLTioMsao1bgNBCxeJELOE5mNA",
+    "https://getlatka.com/companies/auros/customers",
+    "https://compworth.com/company/auros-knowledge-system",
+    "https://www.aurosgroup.com/team"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com AUROS",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com AUROS",
+   "results": [
+    "https://x.com/Auros_global",
+    "https://x.com/AurosUEFN",
+    "https://x.com/crypto_ninjas/status/2126250244203802872",
+    "https://x.com/CultFinance_/status/2125938875860169150",
+    "https://x.com/AurosDuo",
+    "https://x.com/AurosAcademia",
+    "https://x.com/Auros_global/article/2077209463090770220"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com AUROS",
+   "results": [
+    "https://www.linkedin.com/company/aurosglobal",
+    "https://www.linkedin.com/company/auroshq",
+    "https://co.linkedin.com/company/aurosoficial",
+    "https://hk.linkedin.com/in/brian-norman",
+    "https://uk.linkedin.com/company/usertesting-com",
+    "https://es.linkedin.com/in/jaygiles",
+    "https://www.linkedin.com/company/auros"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com AUROS",
+   "results": [
+    "https://www.facebook.com/aurosgroup/",
+    "https://www.facebook.com/Auros.Actus/",
+    "https://www.facebook.com/p/Douce-Utopie-61576406723893/",
+    "https://www.facebook.com/Aurusjoyeria/",
+    "https://www.facebook.com/p/Tennis-club-Auros-100046424636682/",
+    "https://www.facebook.com/AurosKS/",
+    "https://www.facebook.com/amicalespauros/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AUROS note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://finance.biggo.com/news/62774c9f-0e16-46a7-9851-869efc2e2251",
+    "https://www.auros.global/team",
+    "https://note.jp/n/ncc37a1d4aa0b"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AUROS X 投稿",
+   "results": [
+    "https://x.com/Auros_global",
+    "https://www.auros.global/",
+    "https://www.youtube.com/@auros81",
+    "https://www.coindesk.com/markets/2026/11/26/major-crypto-trading-firm-auros-is-winding-down-operations-sources",
+    "https://www.auros.global/insights/auros-launches-aurora-bringing-institutional-grade-execution-to-digital-asset-markets",
+    "https://www.instagram.com/auros_rx/",
+    "https://x.com/AUROS48/with_replies"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部36頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部36頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部36頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部36頁・検索13回）"
+ }
+}

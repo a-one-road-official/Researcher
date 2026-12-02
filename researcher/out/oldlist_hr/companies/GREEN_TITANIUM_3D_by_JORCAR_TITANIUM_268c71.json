@@ -1,0 +1,412 @@
+{
+ "name": "GREEN TITANIUM 3D by JORCAR TITANIUM",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-02T10:19:22.667817+00:00",
+ "official_url": "https://www.greentitanium3d.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Impresión 3D en titanio reciclado - Green Titanium 3D",
+    "url": "https://www.greentitanium3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sostenible · Precisa · Profesional",
+    "url": "https://www.greentitanium3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Transformamos subproducto de",
+    "url": "https://www.greentitanium3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "y certificado para impresión 3D, reduciendo impacto ambiental y fomentando la fabricación avanzada.",
+    "url": "https://www.greentitanium3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "La versatilidad de nuestro polvo de titanio reciclado, sumada a la precisión de la fabricación aditiva, nos permite dar respuesta a sectores donde el error no es una opción.",
+    "url": "https://www.greentitanium3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Producción de implantes totalmente seguros y biocompatibles, diseñados para reducir riesgos quirúrgicos y mejorar la integración en el paciente",
+    "url": "https://www.greentitanium3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Desarrollo de prototipos rápidos que permiten acelerar las fases de validación de ingeniería y reducir significativamente los costes de producción",
+    "url": "https://www.greentitanium3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trabajar con nuestro servicio de impresión 3D en titanio reciclado va más allá de la simple fabricación de piezas; es una apuesta por la",
+    "url": "https://www.greentitanium3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Materia prima premium diseñada para optimizar costes y rendimiento en procesos de fabricación avanzada",
+    "url": "https://www.greentitanium3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Projecte impulsat amb el suport del Programa de promoció Internacional d’ACCIÓ",
+    "url": "https://www.greentitanium3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Política de privacidad",
+    "url": "https://www.greentitanium3d.com/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Producción de implantes totalmente seguros y biocompatibles, diseñados para reducir riesgos quirúrgicos y mejorar la integración en el paciente",
+    "url": "https://www.greentitanium3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Reducción drástica de residuos y huella ambiental al reutilizar excedentes industriales",
+    "url": "https://www.greentitanium3d.com/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Desarrollo de prototipos rápidos que permiten acelerar las fases de validación de ingeniería y reducir significativamente los costes de producción",
+    "url": "https://www.greentitanium3d.com/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@greentitanium3d.com",
+    "url": "https://www.greentitanium3d.com/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Green Titanium 3D | From Recycled Titanium to Final 3D ...Jorcar TitaniumGreen Titanium 3d By Jorcar Titanium - Additive Manufacturing ...GREEN TITANIUM 3D by JORCAR TITANIUM - 金属3D打印粉末企业名录 | P... — May 10, 2026 · Explore the complete additive manufacturing process developed by JORCAR Titanium, where recycled titanium powder is transformed into high-precision industrial components using SLM 3D pri",
+    "url": "https://www.youtube.com/watch?v=2YlJGdfVask",
+    "pass": 3
+   },
+   {
+    "quote": "GREEN TITANIUM 3D by JORCAR TITANIUM | Exhibitor Formnext 2026 — The Sustainable Additive Manufacturing Division of JORCAR Titanium GREEN TITANIUM 3D is the additive manufacturing division of JORCAR Titanium, dedicated to developing sustainable, high-value titanium solutions through advanced 3D printing technologies. Built on more than 40 years of experience in titanium processing, GREEN TITANIUM ",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/jorcar-2009-sl.html",
+    "pass": 3
+   },
+   {
+    "quote": "Green Titanium 3D | From Recycled Titanium to Final 3D ...Recycled titanium for 3D printing - Green Titanium 3DJorcar TitaniumCERTIFICATES - Jorcar TitaniumGreen Titanium 3D | Titanium Powder Production ProcessGREEN TITANIUM 3D by JORCAR TITANIUM | Exhibitor Formnext 2026 — May 10, 2026 · Explore the complete additive manufacturing process developed by JORCAR Titanium, where recycled titanium powd",
+    "url": "https://www.youtube.com/watch?v=2YlJGdfVask",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.greentitanium3d.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jorcartitanium.com/en/3d-printing/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=2YlJGdfVask",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://jorcartitanium.com/en/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/jorcar-2009-sl.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.addimat.es/en/companies/members/jorcar-titanium-green-titanium-3d-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jorcartitanium.com/en/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=2YlJGdfVask",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=2YlJGdfVask",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://jorcartitanium.com/en/3d-printing/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/jorcar-2009-sl.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jorcartitanium.com/en/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.ampulse.online/company/green-titanium-3d-by-jorcar-titanium",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jorcartitanium.com/en/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://es.linkedin.com/company/jorcartitanium",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "GREEN TITANIUM 3D by JORCAR TITANIUM 日本 導入",
+   "results": [
+    "https://www.greentitanium3d.com/en/",
+    "https://www.greentitanium3d.com/en/recycled-titanium-3d-printing/",
+    "https://jorcartitanium.com/en/3d-printing/",
+    "https://www.youtube.com/watch?v=2YlJGdfVask",
+    "https://jorcartitanium.com/en/",
+    "https://bbs.fobshanghai.com/company/1nrp78965e86j27.html",
+    "https://www.powdersight.com/companies/exhibitor/1042"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GREEN TITANIUM 3D by JORCAR TITANIUM 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://jorcartitanium.com/en/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/jorcar-2009-sl.html",
+    "https://www.addimat.es/en/companies/members/jorcar-titanium-green-titanium-3d-2",
+    "https://jorcartitanium.com/en/3d-printing/",
+    "https://www.youtube.com/watch?v=2YlJGdfVask",
+    "https://www.youtube.com/watch?v=QX5IwFY5EdE"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GREEN TITANIUM 3D by JORCAR TITANIUM Japan",
+   "results": [
+    "https://www.greentitanium3d.com/en/",
+    "https://www.greentitanium3d.com/en/recycled-titanium-3d-printing/",
+    "https://jorcartitanium.com/en/",
+    "https://www.youtube.com/watch?v=2YlJGdfVask",
+    "https://jorcartitanium.com/en/3d-printing/",
+    "https://www.youtube.com/watch?v=QX5IwFY5EdE",
+    "https://www.addimat.es/en/companies/members/jorcar-titanium-green-titanium-3d-2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GREEN TITANIUM 3D by JORCAR TITANIUM manufacturing customer case study",
+   "results": [
+    "https://www.greentitanium3d.com/en/",
+    "https://www.youtube.com/watch?v=2YlJGdfVask",
+    "https://www.greentitanium3d.com/en/recycled-titanium-3d-printing/",
+    "https://jorcartitanium.com/en/3d-printing/",
+    "https://jorcartitanium.com/en/projects/",
+    "https://www.youtube.com/watch?v=QX5IwFY5EdE",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/jorcar-2009-sl.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GREEN TITANIUM 3D by JORCAR TITANIUM white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/jorcar-2009-sl.html",
+    "https://jorcartitanium.com/en/",
+    "https://aws.amazon.com/partners/programs/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://learn.g2.com/what-is-a-partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GREEN TITANIUM 3D by JORCAR TITANIUM founded funding employees revenue",
+   "results": [
+    "https://www.ampulse.online/company/green-titanium-3d-by-jorcar-titanium",
+    "https://www.greentitanium3d.com/en/recycled-titanium-3d-printing/",
+    "https://jorcartitanium.com/en/",
+    "https://es.linkedin.com/company/jorcartitanium",
+    "https://www.addimat.es/en/companies/members/jorcar-titanium-green-titanium-3d-2",
+    "https://www.lefigaro.fr/economie/du-recyclage-du-titane-a-l-impression-3d-le-modele-integre-de-jorcar-titanium-20260915",
+    "https://www.sec.gov/edgar/search/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com GREEN TITANIUM 3D by JORCAR TITANIUM",
+   "results": [
+    "https://note.com/muratamika2021",
+    "https://note.com/royal_vole835",
+    "https://note.com/pure_shrew6292/n/n99578aaae1ed",
+    "https://note.com/hatomuneotoko/n/naa4bf911c77e",
+    "https://note.com/basebowyer/n/nea46cf874b40",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/bright_llama373/n/nbe590eae464d"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com GREEN TITANIUM 3D by JORCAR TITANIUM",
+   "results": [
+    "https://x.com/DwanPiece/status/2090319680888250866",
+    "https://about.x.com/en",
+    "https://x.com/alois_tinotenda/status/1748925701468680232",
+    "https://x.com/The_Big_Green_",
+    "https://x.com/derspiegel/status/2126351499790066086",
+    "https://x.com/dazn_benl/status/2093442990848999563",
+    "https://x.com/TDavenport_NFL/status/2123151312934084792"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com GREEN TITANIUM 3D by JORCAR TITANIUM",
+   "results": [
+    "https://es.linkedin.com/posts/green-titanium-3d_greentitanium3d-jorcar-titanium-activity-7531991494044450816-wtu_",
+    "https://es.linkedin.com/posts/green-titanium-3d_es-un-placer-ver-cómo-los-conceptos-de-diseño-activity-7528007735590961152-7nCX",
+    "https://business.linkedin.com/br/pt/advertise/ads",
+    "https://fr.linkedin.com/company/ciefma",
+    "https://business.linkedin.com/de/de/advertise/ads/business-manager",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7453239046040084481/",
+    "https://www.linkedin.com/company/addimat/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com GREEN TITANIUM 3D by JORCAR TITANIUM",
+   "results": [
+    "https://www.facebook.com/p/Jorcar-Titanium-61579528834112/",
+    "https://www.facebook.com/profile.php/?id=61579528834112",
+    "https://www.facebook.com/kayami.garage/videos/titanium-green/1796018821062883/",
+    "https://www.facebook.com/JLC3DP/posts/-brand-new-metal-material-live-titanium-tc4-saves-engineers-tons-of-time-and-unl/122219043686115958/",
+    "https://www.facebook.com/titansofcnc/videos/3d-printing-a-titanium-part-created-by-artificial-intelligence/534562201599950/",
+    "https://www.facebook.com/titansofcnc/posts/3d-printing-a-titanium-part-created-by-artificial-intelligence/555090586190610/",
+    "https://www.facebook.com/Hockeytutorial/videos/who-are-vanquish-hockey-meet-3d-printed-titanium-hockey-equipment-hockey-3dprint/1783662322650934/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GREEN TITANIUM 3D by JORCAR TITANIUM note 社長",
+   "results": [
+    "https://www.greentitanium3d.com/en/",
+    "https://www.greentitanium3d.com/en/recycled-titanium-3d-printing/",
+    "https://www.ampulse.online/company/green-titanium-3d-by-jorcar-titanium",
+    "https://jorcartitanium.com/en/",
+    "https://jorcartitanium.com/",
+    "https://www.addimat.es/en/companies/members/jorcar-titanium-green-titanium-3d-2",
+    "https://www.youtube.com/watch?v=2YlJGdfVask"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GREEN TITANIUM 3D by JORCAR TITANIUM X 投稿",
+   "results": [
+    "https://www.greentitanium3d.com/en/",
+    "https://www.youtube.com/watch?v=2YlJGdfVask",
+    "https://www.greentitanium3d.com/en/recycled-titanium-3d-printing/",
+    "https://www.greentitanium3d.com/en/recycled-titanium-powder-3d-printing/",
+    "https://jorcartitanium.com/en/",
+    "https://jorcartitanium.com/impresion3d/",
+    "https://www.greentitanium3d.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）"
+ }
+}

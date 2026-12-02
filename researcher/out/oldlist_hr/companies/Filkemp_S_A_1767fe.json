@@ -1,0 +1,459 @@
+{
+ "name": "Filkemp S.A.",
+ "aliases": [],
+ "context": "旧営業リスト｜POLYMER_FEEDSTOCK｜未接触",
+ "researched_at": "2026-12-02T09:48:31.179854+00:00",
+ "official_url": "https://filkemp.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "FILKEMP - Competitiveness and excellence of products - Filkemp",
+    "url": "https://filkemp.com/",
+    "pass": 1
+   },
+   {
+    "quote": "holds a global leading position in the production of PET, PA6, PA610, PA612 and various combinations of",
+    "url": "https://filkemp.com/",
+    "pass": 1
+   },
+   {
+    "quote": ", which act as a base in the production of technical polymers for the paper industry, conveyor belts or industrial filtration, abrasive brushes, recreational and commercial fishing, tennis racket strings, mooring lines, agriculture and, most recently, filaments for 3D printing.",
+    "url": "https://filkemp.com/",
+    "pass": 1
+   },
+   {
+    "quote": "To offer excellent products targeted to meet the specific needs of the clients, with a flexible service and at competitive prices, whilst guaranteeing value creation and sustainability for Filkemp and its clients´ businesses in the long term.",
+    "url": "https://filkemp.com/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "The quality of the products and service, the satisfaction of the client and competitive prices are critical factors for Filkemp´s international success.",
+    "url": "https://filkemp.com/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "Innovation is Filkemp´s core strategy, demonstrated not solely in the development of new products and services, but also in the development of new organisational processes, new ways of responding to our clients´ needs and new ways to compete in the global market.",
+    "url": "https://filkemp.com/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "Filkemp is a people company. The management team emphasises the importance of team working and recognises that people are the backbone that enables Filkemp to achieve its innovation, production and sustainability objectives.",
+    "url": "https://filkemp.com/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "INTERNATIONAL PRESENCE",
+    "url": "https://filkemp.com/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "Filkemp is a company with production in Portugal and a global presence. The strategic and competitive location, 18 kms (11 miles) from the port of Lisbon, which has connections to the key international maritime routes and is at the entrance to Europe, is an important factor in its global recognition.",
+    "url": "https://filkemp.com/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "Filkemp is present in over 40 countries with more prominence, naturally in Europe representing 55% of the business; Asia has a slice of 25% and the Americas the balance of 20%.",
+    "url": "https://filkemp.com/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "Funded Projects - Filkemp",
+    "url": "https://filkemp.com/funded-projects/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": ", which act as a base in the production of technical polymers for the paper industry, conveyor belts or industrial filtration, abrasive brushes, recreational and commercial fishing, tennis racket strings, mooring lines, agriculture and, most recently, filaments for 3D printing.",
+    "url": "https://filkemp.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Installation of a photovoltaic plant at the Filkemp Factory",
+    "url": "https://filkemp.com/funded-projects/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://filkemp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://filkemp.com/aboutus/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://filkemp.com/funded-projects/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://news.sharelab.jp/3dp-news/plastic-materials/joto-bc-filkemp-241219/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000057.000020977.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dprinter.co.jp/product/basf/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://joto-bc.com/pln/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://insights.visiblealpha.com/login/?next=/company/8113_JP",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://and-pro.jp/company-info-38697/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.aokitech.co.jp/company_network_sales_agencies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/api/company/5010401189690/export",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://filament2print.com/en/brand/107-filkemp",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://3dfilkemp.com/about-us/?srsltid=AY6E962fwtZogGlH1v9XyAptHji-R1-oZQgqNXA0VX9UcnlhWb5Vd798",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963HnS6qR0OkHEae5AqPpuGKi8ks3dMk428iNj5Tu2mtSZXSf0yx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://markforged.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prototypingsolutions.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://filigran.io/press-releases/filigran-announces-a-new-58-million-funding-round-to-accelerate-its-growth-and-international-expansion",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dfilkemp.com/?srsltid=AY6E961317xCIF5JL9ETcWazQ0x-I1knpiaAV7TqCRQ2rVkzDGZpEF5t",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/608801-86",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Filament!",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Filkemp S.A. 日本 導入",
+   "results": [
+    "https://news.sharelab.jp/3dp-news/plastic-materials/joto-bc-filkemp-241219/",
+    "https://prtimes.jp/main/html/rd/p/000000057.000020977.html",
+    "https://3dprinter.co.jp/product/basf/",
+    "https://joto-bc.com/pln/",
+    "https://www.freudenberg.com/en/company/locations/freudenberg-in-japan",
+    "https://hpp.arkema.com/ja/markets-and-applications/3d-printing/partners/",
+    "https://monoist.itmedia.co.jp/mn/articles/2207/01/news001.html",
+    "https://www.krk.co.jp/filament/filament_cat/exhibition/",
+    "https://industria.co.jp/exhibit-at-the-smart-factory-japan-2024-february-2024-exhibition/",
+    "https://filkemp.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Filkemp S.A. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://insights.visiblealpha.com/company/8113_JP",
+    "https://and-pro.jp/company-info-38697/",
+    "https://www.aokitech.co.jp/company_network_sales_agencies",
+    "https://compalyze.co.jp/api/company/5010401189690/export",
+    "https://www.fudohsan.jp/company/11424",
+    "https://fuji-edi.e-show-buy.jp/edi/supplier/Sxsp000",
+    "https://www.yolo-japan.com/ja/work/company/5431",
+    "https://confit.atlas.jp/guide/event/jgs58/exhibitor/1070/list/ja?page=2&initial=&&lang=ja",
+    "https://ja.wikipedia.org/wiki/コダック",
+    "https://ja.wikipedia.org/wiki/フィリップモリス"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Filkemp S.A. Japan",
+   "results": [
+    "https://filkemp.com/",
+    "https://filament2print.com/en/brand/107-filkemp",
+    "https://3dfilkemp.com/about-us/?srsltid=AY6E962fwtZogGlH1v9XyAptHji-R1-oZQgqNXA0VX9UcnlhWb5Vd798",
+    "https://filkemp.com/aboutus/",
+    "https://www.freudenberg.com/en/company/locations/freudenberg-in-japan",
+    "https://br.linkedin.com/company/filkemp-s-a",
+    "https://www.youtube.com/watch?v=PWpQdl7rbRI",
+    "https://www.additive-x.com/shop/brands/filkemp.html?srsltid=AY6E9627mxciBeof_WIKhe5A7m-SmCgdyRbvIsm-HLcrzAXdNEREgmBI",
+    "https://3dfilkemp.com/?srsltid=AY6E960enucqQhRD2SIY1ZVrgUMSxLLPaQME3HFlNDiwe1NENKfPOWMf",
+    "https://interfishmarket.com/en/company.aspx?id=36672"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Filkemp S.A. manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963HnS6qR0OkHEae5AqPpuGKi8ks3dMk428iNj5Tu2mtSZXSf0yx",
+    "https://markforged.com/resources/case-studies",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://prototypingsolutions.com/case-studies/",
+    "https://www.creat3d.solutions/case-studies",
+    "https://filkemp.com/impressao-3d-2/",
+    "https://www.sculpteo.com/en/resources/customer-stories/",
+    "https://www.guidewheel.com/case-studies",
+    "https://www.3devo.com/case-studies",
+    "https://3dfilkemp.com/case-studies/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Filkemp S.A. white label OR reseller OR partner program",
+   "results": [
+    "https://filkemp.com/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://webinone.com/reseller-program",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://www.10comwebdevelopment.com/whitelabel-reseller-program",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://www.clixlogix.com/seo-reseller/",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Filkemp S.A. founded funding employees revenue",
+   "results": [
+    "https://filigran.io/press-releases/filigran-announces-a-new-58-million-funding-round-to-accelerate-its-growth-and-international-expansion",
+    "https://3dfilkemp.com/?srsltid=AY6E961317xCIF5JL9ETcWazQ0x-I1knpiaAV7TqCRQ2rVkzDGZpEF5t",
+    "https://pitchbook.com/profiles/company/608801-86",
+    "https://growjo.com/company/Filament!",
+    "https://tracxn.com/d/companies/natural-machines/__kNFDPLfQWLHJctcXWojAEP--5BgSvSgjdP_Jl_4DTmU",
+    "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2631575",
+    "https://vestbee.com/insights/articles/polysense-secures-10-7-m",
+    "https://www.konaequity.com/company/filtrek-4863983105/",
+    "https://www.genesisventures.co/portfolio/",
+    "https://rocketreach.co/filkemp-sa-profile_b45e7c55fc76f9fd"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "site:note.com Filkemp S.A.",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/quruli/n/n35d2b6cdc37a",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/keigosakatsume",
+    "https://note.com/hyosasa/n/nd36879962602",
+    "https://note.com/matsuda_mdfarm/n/n579f66efa982"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:x.com Filkemp S.A.",
+   "results": [
+    "https://x.com/sherdogdotcom",
+    "https://x.com/antoinejumel81/status/2111753531443270109",
+    "https://x.com/adamjahns/status/2126020659197198453",
+    "https://x.com/noah/status/211",
+    "https://x.com/schadjoe/status/2123095137949798762",
+    "https://x.com/ByRobertMurray/status/2126423613406691718",
+    "https://x.com/burritoprophet/status/2117798607000928272"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Filkemp S.A.",
+   "results": [
+    "https://br.linkedin.com/company/filkemp-s-a",
+    "https://pt.linkedin.com/in/anamartarolo",
+    "https://pt.linkedin.com/in/markus-kemper",
+    "https://www.linkedin.com/company/poliversal",
+    "https://pt.linkedin.com/jobs/view/fiel-de-armaz%C3%A9m-at-filkemp-s-a-4034146878",
+    "https://www.linkedin.com/pub/dir/Paula/Lam",
+    "https://ao.linkedin.com/in/zinedine-puri-0b6282268/en",
+    "https://www.linkedin.com/company/monofil-technik-gmbh",
+    "https://www.linkedin.com/pub/dir/Wolfgang/Kemper"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com Filkemp S.A.",
+   "results": [
+    "https://www.facebook.com/Europagesportugal/posts/descubra-a-filkemp-ind%C3%BAstria-de-filamentos-sa-na-europages-a-filkemp-%C3%A9-l%C3%ADder-eur/959237780942978/",
+    "https://www.facebook.com/3DFilkemp/",
+    "https://www.facebook.com/UCLVCU/photos/1316529297248950/",
+    "https://www.facebook.com/Filkemp-199379156755688/",
+    "https://www.facebook.com/Filkemp-SA-179501605395346/",
+    "https://www.facebook.com/p/Filkemp-100057487448429/",
+    "https://www.facebook.com/pages/filkemp/462637623833468/",
+    "https://www.facebook.com/Filkemp-SA-Industrie-Chemique-de-Portugal-107008038198117/",
+    "https://www.facebook.com/Filkemp3Dmasterpro/",
+    "https://www.facebook.com/FAN3Dprinting/posts/hoje-vamos-falar-sobre-a-filkemp-sa-uma-empresa-de-excelência-em-filamentos-para/1056137892631858/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Filkemp S.A. note 社長",
+   "results": [
+    "https://www.wired2fish.com/fishing-tips/afwhi-seas-relaunch-triple-fish-fishing-line",
+    "https://note.com/firstloop_tech/n/na2dcd07890f5",
+    "https://note.jp/n/n99e8b7430004?hl=en",
+    "https://biz.note.com/n/n2a6ec3a5ff25",
+    "https://www.youtube.com/watch?v=6cz4NR5yvwU",
+    "https://note.com/ryotafinatext",
+    "https://note.fabrica-hd.co.jp/",
+    "https://plus-note.jp/blog-vol-0/",
+    "https://business.nikkei.com/atcl/seminar/21nv/00065/092800002/",
+    "https://filkemp.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "Filkemp S.A. X 投稿",
+   "results": [
+    "https://filkemp.com/",
+    "https://3dfilkemp.com/?srsltid=AY6E963iY5zbZ-BBVWVc9GbxH8AwM2KTYKkaZ3CYUSUzG8mg6porz31Z",
+    "https://filament2print.com/en/brand/107-filkemp",
+    "https://simplyprint.io/filaments/filkemp",
+    "https://www.instagram.com/3dfilkemp/",
+    "https://www.additive-x.com/shop/brands/filkemp.html?srsltid=AY6E9635S3hE4cw7lMIHxqwh3mzjo33KHZogA2Gz1ijrmU1iE4AF5m2_",
+    "https://3dfilkemp.com/faqs/?srsltid=AY6E962sWAQDR2yI1yv5p5_r_D_M6YA_NWjaKQJpQu1ojomSYp3yhVZa",
+    "https://www.reddit.com/r/3Dprinting/comments/1hx17pe/fil_x_filament/",
+    "https://filkemp.com/contactos-2/",
+    "https://filkemp.com/aboutus/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部21頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部21頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部21頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部21頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部21頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部21頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部21頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部21頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部21頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部21頁・検索12回）"
+ }
+}

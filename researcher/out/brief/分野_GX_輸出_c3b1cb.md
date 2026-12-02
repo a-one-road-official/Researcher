@@ -1,58 +1,64 @@
 # 分野_GX_輸出（日本→海外（輸出）・顧客起点の3C＋PEST・事実のみ）
 
 ### 日本→海外（輸出）｜ペロブスカイト太陽電池（perovskite solar cell）
-- 取得：2026-12-01T07:37・調査9回目・読んだ頁80
+- 取得：2026-12-02T09:39・調査10回目・読んだ頁79
 - 痛み・損（深さの印）（2件）：
   - ［記事］2026-11-07「（銅・インジウム・ガリウム・セレン）などの薄膜太陽電池は、中国勢によるシリコン系太陽電池の急激な価格低下の前に競争力を失い、多くの企業が市場から撤退・倒産した苦い歴史があります」https://www.techno-producer.com/ai-report/psc_key-players-applications/
   - ［SNS］2026-12-01「ペロブスカイトを3年待つと最大52万5000円の機会損失？ メーカーの回答と「待たなくていい」理由」https://note.com/rikenenergy/n/n0809db2922de
-- 顧客（金を払う側）（74件）：
-  - ［一次］2026-11-08「（参考）シリコン太陽電池生産能力上位15工場」https://www.meti.go.jp/shingikai/energy_environment/perovskite_solar_cell/pdf/008_s01_00.pdf
-  - ［一次］2026-11-08「⚫ シリコン太陽電池では、年間10GW以上の生産能力を有する工場も多く存在している」https://www.meti.go.jp/shingikai/energy_environment/perovskite_solar_cell/pdf/008_s01_00.pdf
-  - ［一次］2026-11-08「⚫ ペロブスカイト太陽電池は、国内において開発が進められ、一部の企業では2025年度から事業」https://www.meti.go.jp/shingikai/energy_environment/perovskite_solar_cell/pdf/008_s01_00.pdf
-  - ［一次］2026-11-07「東京電力ホールディングスと積水化学工業が共同でペロブスカイトの導入を担当する」https://www.renewable-ei.org/pdfdownload/activities/REI_PerovskitePV_202510.pdf
-  - ［一次］2026-11-07「新築だけでなく既存の高層ビルでも、ペロブスカイト太陽電池を導入できるポテンシャルは大きい」https://www.renewable-ei.org/pdfdownload/activities/REI_PerovskitePV_202510.pdf
-- 顧客の顧客（発注元が求めること）（41件）：
+- 顧客（金を払う側）（78件）：
+  - ［一次］2026-12-02「本ガイドラインでは、ペロブスカイト太陽電池、カルコパイライト太陽電池（CIS太陽電池）、薄型結晶シリコン太陽電池などのフレキシブル太陽電池について、安全・信頼性を考慮した上で導入を進める観点から、太陽光発電設備の構造や電気に関する設計・施工の要求事項について、建築、電気などの各分野で注意すべき事項を文献などから取りまとめました」https://www.nedo.go.jp/news/press/AA5_101922.html
+  - ［一次］2026-12-02「これらによって、ペロブスカイト太陽電池などの社会実装に寄与し、太陽光発電の導入拡大における適地制約を克服し、2050年カーボンニュートラル実現を目指します」https://www.nedo.go.jp/news/press/AA5_101922.html
+  - ［一次］2026-12-02「2025年2月に閣議決定された第7次エネルギー基本計画において、2050年のカーボンニュートラルの実現に向けて、「再生可能エネルギーの主力電源化を徹底し、関係省庁や地方公共団体が連携して施策を強化することで、地域との共生と国民負担の抑制を図りながら最大限の導入を促す」https://www.nedo.go.jp/news/press/AA5_101922.html
+  - ［一次］2026-12-02「また、導入拡大にあたっては、イノベーションの加速とサプライチェーンの構築を戦略的に進め、国産再生可能エネルギーの普及拡大による技術自給率の向上を図るとともに、使用済み太陽光パネルへの対応等を講じていく」https://www.nedo.go.jp/news/press/AA5_101922.html
+  - ［一次］2026-12-02「特に、ペロブスカイト太陽電池は、グリーンイノベーション基金事業などを通じた官民連携した開発・実証が進んでおり、国内でも2030年までの早期にGW級の量産体制を構築するべく、量産化に向けた設備投資が開始しています」https://www.nedo.go.jp/news/press/AA5_101922.html
+- 顧客の顧客（発注元が求めること）（48件）：
+  - ［一次］2026-12-02「本ガイドラインでは、ペロブスカイト太陽電池、カルコパイライト太陽電池（CIS太陽電池）、薄型結晶シリコン太陽電池などのフレキシブル太陽電池について、安全・信頼性を考慮した上で導入を進める観点から、太陽光発電設備の構造や電気に関する設計・施工の要求事項について、建築、電気などの各分野で注意すべき事項を文献などから取りまとめました」https://www.nedo.go.jp/news/press/AA5_101922.html
+  - ［一次］2026-12-02「さらに、2022年2月のロシアによるウクライナ侵略以降、エネルギー安定供給の確保が世界的に大きな課題となる中、GX（グリーントランスフォーメーション）を通じて脱炭素、エネルギー安定供給、経済成長の三つを同時に実現するべく、2023年2月に「GX実現に向けた基本方針」が閣議決定され、改めて再生可能エネルギーの重要性が強調されています」https://www.nedo.go.jp/news/press/AA5_101922.html
+  - ［一次］2026-12-02「本ガイドラインはペロブスカイト太陽電池（PV）モジュールの発電性能評価、設計要求事項、安全要求事項及び製品ラベル等について規定したものです」https://www.jema-net.or.jp/engineering/solar/20260325.html
   - ［一次］2026-11-06「過去には太陽電池の受託生産（OEM生産）にも取り組み、この経験を太陽電池関」https://www.npcgroup.net/images/ir/pdf/plan_potential_20251128.pdf
   - ［一次］2026-11-04「（１）ペロブスカイト太陽電池の追加 （２）地域脱炭素化促進事業認定設備の追加」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/green_power/pdf/010_04_00.pdf
-  - ［記事］2026-12-01「今後は、次世代のペロブスカイト太陽電池の導入を促進するため、27年度予算の概算要求に前年度当初予算の4倍にあたる約280億円を盛り込む」https://www.asahi.com/articles/ASV8X20RCV8XUTFL00NM.html
-  - ［記事］2026-12-01「ペロブスカイト関連の補助金、概算要求で総額800億円超」https://project.nikkeibp.co.jp/ms/atcl/19/news/00001/05298/?ST=msb
-  - ［記事］2026-12-01「環境省が、経済産業省と国土交通省と連携して実施する「ペロブスカイト太陽電池の社会実装モデルの創出に向けた導入支援事業」では、令和8年度概算要求に50億円（令和7年度当初予算50億2000万円）を計上した」https://project.nikkeibp.co.jp/ms/atcl/19/news/00001/05298/?ST=msb
-- 顧客の競合（奪いに来る側）（74件）：
+- 顧客の競合（奪いに来る側）（76件）：
   - ［一次］2026-11-06「して使用され、主に中国・韓国の太陽電」https://www.npcgroup.net/images/ir/pdf/plan_potential_20251128.pdf
   - ［一次］2026-11-06「顧客となる企業は主に米国や日本の太陽電池メーカー」https://www.npcgroup.net/images/ir/pdf/plan_potential_20251128.pdf
   - ［一次］2026-11-06「米国太陽電池市場の規模：世界第2位（出所：National Renewable Energy Laboratory「Winter 2025 Solar Industry Update」）」https://www.npcgroup.net/images/ir/pdf/plan_potential_20251128.pdf
   - ［一次］2026-11-06「TERRA が積水化学工業と共同で、ソーラーシェアリングの架台にフィルム型ペロブスカイトを設置す」https://www.renewable-ei.org/pdfdownload/activities/REI_PerovskitePV_202510.pdf
   - ［一次］2026-11-06「写真 9 ソーラーシェアリング用の架台に設置したフィルム型ペロブスカイトの試作品」https://www.renewable-ei.org/pdfdownload/activities/REI_PerovskitePV_202510.pdf
-- 自社の競合（商社・代理店・仲介）（14件）：
+- 自社の競合（商社・代理店・仲介）（15件）：
   - ［一次］2026-11-04「Research and Public Relations Office, Commissioner’s Secretariat, ANRE」https://www.enecho.meti.go.jp/en/category/special/article/detail_196.html
+  - ［記事］2026-12-02「Iodine is already widely used in products ranging from antiseptic gargles and medical imaging agents to LCD screens and industrial catalysts. Its price on the international market has been climbing, and global demand is 」https://japan-forward.com/perovskite-solar-iodine-economic-security/
   - ［記事］2026-12-01「既存のシリコン型に発電層を重ねるタンデム型などのGCL製品を輸入販売するコシダテック（東京）には、国内から、シリコン型との比較で優位性を探るなどの問い合わせが相次いだ」https://www.sankei.com/article/20261109-NBW24H4HIZJHTGYU3O3DBOD3NE/
   - ［記事］2026-12-01「既存のシリコン型に発電層を重ねるタンデム型などのGCL製品を輸入販売するコシダテック（東京）には、国内から、シリコン型との比較で優位性を探るなどの問い合わせが相次いだ」https://japan-forward.com/ja/race-flexible-perovskite-solar-cells-mass-production/
   - ［記事］2026-12-01「販売会社や商社も、結晶シリコンとペロブスカイトを用途に応じて組み合わせる提案力が競争力になるだろう」https://solarjournal.jp/news/67839/
-  - ［記事］2026-11-11「弊社では企業・大学等の研究開発者様のお役に立てるようペロブスカイト太陽電池関連試薬の輸入販売に注力しております」https://www.ichimarutrading.co.jp/news/news_20250317_4.html
-- 政治（法・予算・規制）（67件）：
+- 政治（法・予算・規制）（72件）：
+  - ［一次］2026-12-02「2025年2月に閣議決定された第7次エネルギー基本計画において、2050年のカーボンニュートラルの実現に向けて、「再生可能エネルギーの主力電源化を徹底し、関係省庁や地方公共団体が連携して施策を強化することで、地域との共生と国民負担の抑制を図りながら最大限の導入を促す」https://www.nedo.go.jp/news/press/AA5_101922.html
+  - ［一次］2026-12-02「さらに、2022年2月のロシアによるウクライナ侵略以降、エネルギー安定供給の確保が世界的に大きな課題となる中、GX（グリーントランスフォーメーション）を通じて脱炭素、エネルギー安定供給、経済成長の三つを同時に実現するべく、2023年2月に「GX実現に向けた基本方針」が閣議決定され、改めて再生可能エネルギーの重要性が強調されています」https://www.nedo.go.jp/news/press/AA5_101922.html
+  - ［一次］2026-12-02「特に、ペロブスカイト太陽電池は、グリーンイノベーション基金事業などを通じた官民連携した開発・実証が進んでおり、国内でも2030年までの早期にGW級の量産体制を構築するべく、量産化に向けた設備投資が開始しています」https://www.nedo.go.jp/news/press/AA5_101922.html
+  - ［一次］2026-12-02「固定価格買取制度（FIT：Feed-in Tariff）は、太陽光などの再生可能エネルギーで発電した電気を、電力会社が国の定めた固定価格で一定期間買い取る制度です」https://www.nedo.go.jp/news/press/AA5_101922.html
   - ［一次］2026-11-06「1. 普及に向けた課題：コストと法規制 ................................ ................................ ................................ .... 24」https://www.renewable-ei.org/pdfdownload/activities/REI_PerovskitePV_202510.pdf
-  - ［一次］2026-11-06「●対策 3 ガイドライン整備と規制緩和 .......................................................................................................... 29」https://www.renewable-ei.org/pdfdownload/activities/REI_PerovskitePV_202510.pdf
-  - ［一次］2026-11-06「政府は第 7 次エネルギー基本計画（第 7 次エネ基）において、2040 年までにペロブスカイト太陽」https://www.renewable-ei.org/pdfdownload/activities/REI_PerovskitePV_202510.pdf
-  - ［一次］2026-11-06「第 3 章では、ペロブスカイト太陽電池の普及に向けた課題を整理し、政府や自治体が実施すべ」https://www.renewable-ei.org/pdfdownload/activities/REI_PerovskitePV_202510.pdf
-  - ［一次］2026-11-06「は防水シートとフィルム型ペロブスカイトを接着した状態で出荷する製品だが、 建築基準法の規制」https://www.renewable-ei.org/pdfdownload/activities/REI_PerovskitePV_202510.pdf
-- 経済（規模・価格・為替）（33件）：
+- 経済（規模・価格・為替）（39件）：
   - ［一次］2026-11-11「このため、経済産業省はNEDOに総額2兆円の基金を造成し、官民で野心的かつ具体的な目標を共有した上で、これに経営課題として取り組む企業などを研究開発・実証から社会実装まで10年間継続して支援するグリーンイノベーション基金事業（以下、本基金事業）を立ち上げました」https://www.nedo.go.jp/news/press/AA5_101885.html
   - ［一次］2026-11-06「政府も活用に向けた取り組みを後押ししており、「グリーンイノベーション（GI）基金」（令和2年度第3次補正予算にて国立研究開発法人新エネルギー・産業技術総合開発機構［NEDO］に造成した2兆円の基金）において、「次世代型太陽電池の開発プロジェクト」（498億円）を立ち上げ、2030年の社会実装を目指しています」https://www.enecho.meti.go.jp/about/special/johoteikyo/perovskite_solar_cell_02.html
   - ［一次］2026-11-06「そこで、2023年8月には産業構造審議会 グリーンイノベーションプロジェクト部会グリーン電力の普及促進等分野ワーキンググループにて、早期社会実装に向けた追加的取り組みとして、開発事業の予算を150億円積み増し、648億円とすることなどを決定しました」https://www.enecho.meti.go.jp/about/special/johoteikyo/perovskite_solar_cell_02.html
   - ［一次］2026-11-06「また、令和６年度予算案には、水電解装置、浮体式洋上風力発電設備などと合わせて、ペロブスカイト太陽電池のサプライチェーン構築に向けて、令和６年度548億円、国庫債務負担行為を含め総額4,212億円の「ＧＸサプライチェーン構築支援事業」が計上されています」https://www.enecho.meti.go.jp/about/special/johoteikyo/perovskite_solar_cell_02.html
   - ［一次］2026-11-04「ペロブスカイト太陽電池の社会実装モデルの創出に向けた導入支援事業 【50.2億円（新規）】（GX）」https://www.meti.go.jp/shingikai/energy_environment/perovskite_solar_cell/pdf/009_00_03.pdf
-- 社会（人・担い手）（11件）：
+- 社会（人・担い手）（12件）：
   - ［一次］2026-11-07「安全性認証や製品規格の標準化、サプライチェーンの確立、製造技術や施工人材の育成など業界共通の課題解決に取り組み、日本全体でペロブスカイト関連の産業競争力の強化につなげるものです」https://www.nef.or.jp/keyword/20260930.html
+  - ［記事］2026-12-02「日本企業としては、過去のシリコン太陽電池産業における技術流出や国際競争力喪失の反省を踏まえ、材料加工・成形および製造プロセスに関わるノウハウを競争力の源泉とするフィルム型ペロブスカイト太陽電池の特性を生かし、中国や米国が行うような「パワーサイエンス」、すなわち巨額予算と人材による強引な短期間での産業化に対抗していくことが重要といえます」https://chematels.com/article/cmir415hmrlhi07zpddwudi7n
   - ［記事］2026-12-01「ペロブスカイト太陽電池の課題として、研究開発・設置施工に関わる人材不足がリソース制約に挙げられています」https://digital-supporter.net/mirai-ai/17invest/perovskite.html
   - ［記事］2026-12-01「地域未来戦略には、建物単位の導入計画づくり、率先導入、施工人材の育成、地元企業のサプライチェーン参入支援を位置づけると、国の方向とそろいます」https://digital-supporter.net/mirai-ai/17invest/perovskite.html
   - ［記事］2026-12-01「不確実性としては、量産技術・設置施工技術の開発遅延や技術・人材の流出、海外企業の事業化動向や量産体制の立ち上がりの遅延、サプライチェーン上の中小企業のキャッシュフローの不安定性、不利益な標準化、多様な設置形態に対する過剰規制などが挙げられています」https://digital-supporter.net/mirai-ai/17invest/perovskite.html
-  - ［記事］2026-11-11「住宅メーカーや施工業者は人手不足に陥るほどの活況に沸く一方、太陽電池メーカーや部材加工会社は中国製との競争激化で事業を縮小するケースも出てきた」https://www.nikkei.com/article/DGKDZO51137870Z20C13A1TJ1000/
-- 技術（新しい技術・実証）（99件）：
-  - ［一次］2026-12-01「政府も活用に向けた取り組みを後押ししており、「グリーンイノベーション（GI）基金」（令和2年度第3次補正予算にて国立研究開発法人新エネルギー・産業技術総合開発機構［NEDO］に造成した2兆円の基金）において、「次世代型太陽電池の開発プロジェクト」（498億円）を立ち上げ、2030年の社会実装を目指しています」https://www.enecho.meti.go.jp/about/special/johoteikyo/perovskite_solar_cell_02.html
-  - ［一次］2026-11-08「２．次世代型太陽電池の位置づけ …P9」https://www.meti.go.jp/shingikai/energy_environment/perovskite_solar_cell/pdf/008_s01_00.pdf
-  - ［一次］2026-11-08「２．次世代型太陽電池の位置づけ」https://www.meti.go.jp/shingikai/energy_environment/perovskite_solar_cell/pdf/008_s01_00.pdf
-  - ［一次］2026-11-08「⚫ シリコン太陽電池以外の様々なタイプの太陽電池が開発されているが、特に、ペロブスカイト太」https://www.meti.go.jp/shingikai/energy_environment/perovskite_solar_cell/pdf/008_s01_00.pdf
-  - ［一次］2026-11-08「事業化を目指す動きが見られる等、社会実装が近い次世代型太陽電池として期待されている」https://www.meti.go.jp/shingikai/energy_environment/perovskite_solar_cell/pdf/008_s01_00.pdf
+- 技術（新しい技術・実証）（102件）：
+  - ［一次］2026-12-02「などさまざまな種類の太陽電池開発が行われています」https://www.nedo.go.jp/news/press/AA5_101922.html
+  - ［一次］2026-12-02「特に、ペロブスカイト太陽電池は、グリーンイノベーション基金事業などを通じた官民連携した開発・実証が進んでおり、国内でも2030年までの早期にGW級の量産体制を構築するべく、量産化に向けた設備投資が開始しています」https://www.nedo.go.jp/news/press/AA5_101922.html
+  - ［一次］2026-12-02「」において、国立研究開発法人産業技術総合研究所、一般社団法人構造耐力評価機構、一般社団法人太陽光発電協会が取りまとめた本ガイドラインを本日3月18日に公開しました」https://www.nedo.go.jp/news/press/AA5_101922.html
+  - ［一次］2026-12-02「※新聞、TVなどで弊機構の名称をご紹介いただく際は、“NEDO（国立研究開発法人新エネルギー・産業技術総合開発機構）”または“NEDO”のご使用をお願いいたします」https://www.nedo.go.jp/news/press/AA5_101922.html
+  - ［一次］2026-12-02「政府も技術開発に大きく力を入れているこの次世代型の太陽電池とはどのようなものか、2回に分けてご紹介します」https://www.enecho.meti.go.jp/about/special/johoteikyo/perovskite_solar_cell_01.html
+- SNS・note（X・検索結果の抜粋）（12件）：
+  - ［SNS］2026-11-11「軽く、曲がり、壁でも発電できる 次世代型太陽電池 #ペロブスカイト太... 軽く、曲がり、壁でも発電できる 次世代型太陽電池 #ペロブスカイト太陽電池 リコーは、複写機やインクジェットプリンターで培った印刷技術を活用し、その開発を進めています ️ 開発の狙いや可能性など インタビュー全文はこちら👇」https://x.com/ricoh/status/2029469512056107280
+  - ［SNS］2026-11-07「宮坂力教授が発明したペロブスカイト太陽電池の基礎特許を日本が海外... 東芝未来科学館の宮坂力教授が2009年にペロブスカイト太陽電池を発明し国内特許を取得したが、海外主要国への出願費用数千万円を大学や政府機関が負担せず、Oxford PVが基礎特許を固めTrina SolarやFirst Solarへライセンスした。」https://x.com/i/trending/2035749372399349876
+  - ［SNS］2026-11-06「もりした千里 on X: "ペロブスカイト太陽電池は薄くて軽くて曲げられ... また、さいたま市役所に設置されているタンデム型ペロブスカイト太陽電池は100% 国産と伺いました。 まだこれから耐久性やコスト等課題はありますが、 まず多くの方に知っていただくことが重要だと考えています。」https://x.com/ChiiChiiiii/status/2092104999421858191
+  - ［SNS］2026-11-05「宮坂力教授が発明したペロブスカイト太陽電池の基礎特許を日本が海外... 東芝未来科学館の宮坂力教授が2009年にペロブスカイト太陽電池を発明し国内特許を取得したが、海外主要国への出願費用数千万円を大学や政府機関が負担せず、Oxford PVが基礎特許を固めTrina SolarやFirst Solarへライセンスした。中国は関連特許33,000件超を取得し世界シェア76%を占め、日本政府は2025 ...」https://x.com/i/trending/2035749372399349876
+  - ［SNS］2026-11-05「日本発祥のペロブスカイト太陽電池、中国で100社超が量産へ 薄く曲がる次世代太陽電池が、中国で一気に量産体制を整えています。日本で生まれたこの技術を巡り、X上で日本の巻き返しを求める声が高まっています。 2009年に桐蔭横浜大学の宮坂力教授が発明したペロブスカイト太陽 ...」https://x.com/i/trending/2035274142103339447
 - SNS・note（LinkedIn・検索結果の抜粋）（21件）：
   - ［SNS］2026-11-11「株式会社エネコートテクノロジーズ | LinkedIn 株式会社エネコートテクノロジーズ | LinkedInのフォロワー数300人。 ペロブスカイト太陽電池で未来を創ります | ペロブスカイト太陽電池の部材とモジュールの製造・販売」https://jp.linkedin.com/company/株式会社エネコートテクノロジーズ
   - ［SNS］2026-11-11「Severin N. Habisreutinger - Perovskite PV Specialist | Solar ...Mustafa Haider - Ph.D. Perovskite Solar Cell, Research Expert ...Furqan Hassan (Ph.D.) 님 - Perovskite solar cells, Materials ...Dr. Rahul Kundara - PDF || P」https://uk.linkedin.com/in/severin-n-habisreutinger
@@ -65,98 +71,104 @@
   - ［一次］2026-11-10「20250107 Perovskite Solar Cell Business (1) — Japan’s Ministry of Economy, Trade and Industry announced details of the government’s target to build a 20GW perovskite solar cell supply system (equivalent to 20 nuclear pow」https://www.sekisuichemical.com/ir/presentations/event/__icsFiles/afieldfile/2025/01/07/20250107PVKe.pdf
   - ［一次］2026-11-08「第18回 解説記事：「ペロブスカイト太陽電池の社会実装に向けた動向」... — Sep 30, 2026 · ペロブスカイト太陽電池は、図2に示すように3種類のイオン（代表例 A：有機アンモニウム、B：鉛、X：ヨウ素）がABX3のペロブスカイト結晶構造で配列する材料を発電層に用いた太陽電池の総称で、日本発の技術です。」https://www.nef.or.jp/keyword/20260930.html
   - ［一次］2026-11-08「ペロブスカイト太陽電池（PSC）の動向と課題（前編） — 1. PSCとは (1) 太陽電池の種類とPSC 太陽電池は発電層に用いる材料によって大きく「シリコン系」、「化合物系」、「有機系」の3つに分けられ、PSCは有機系に位置付けられる有機と無機のハイブリッド型太陽電池である(図表 3)。」https://www.jkri.or.jp/wordpress/wp-content/uploads/2025/09/Rep200ishimaru.pdf
-- SNS・note（X・検索結果の抜粋）（12件）：
-  - ［SNS］2026-11-11「軽く、曲がり、壁でも発電できる 次世代型太陽電池 #ペロブスカイト太... 軽く、曲がり、壁でも発電できる 次世代型太陽電池 #ペロブスカイト太陽電池 リコーは、複写機やインクジェットプリンターで培った印刷技術を活用し、その開発を進めています ️ 開発の狙いや可能性など インタビュー全文はこちら👇」https://x.com/ricoh/status/2029469512056107280
-  - ［SNS］2026-11-07「宮坂力教授が発明したペロブスカイト太陽電池の基礎特許を日本が海外... 東芝未来科学館の宮坂力教授が2009年にペロブスカイト太陽電池を発明し国内特許を取得したが、海外主要国への出願費用数千万円を大学や政府機関が負担せず、Oxford PVが基礎特許を固めTrina SolarやFirst Solarへライセンスした。」https://x.com/i/trending/2035749372399349876
-  - ［SNS］2026-11-06「もりした千里 on X: "ペロブスカイト太陽電池は薄くて軽くて曲げられ... また、さいたま市役所に設置されているタンデム型ペロブスカイト太陽電池は100% 国産と伺いました。 まだこれから耐久性やコスト等課題はありますが、 まず多くの方に知っていただくことが重要だと考えています。」https://x.com/ChiiChiiiii/status/2092104999421858191
-  - ［SNS］2026-11-05「宮坂力教授が発明したペロブスカイト太陽電池の基礎特許を日本が海外... 東芝未来科学館の宮坂力教授が2009年にペロブスカイト太陽電池を発明し国内特許を取得したが、海外主要国への出願費用数千万円を大学や政府機関が負担せず、Oxford PVが基礎特許を固めTrina SolarやFirst Solarへライセンスした。中国は関連特許33,000件超を取得し世界シェア76%を占め、日本政府は2025 ...」https://x.com/i/trending/2035749372399349876
-  - ［SNS］2026-11-05「日本発祥のペロブスカイト太陽電池、中国で100社超が量産へ 薄く曲がる次世代太陽電池が、中国で一気に量産体制を整えています。日本で生まれたこの技術を巡り、X上で日本の巻き返しを求める声が高まっています。 2009年に桐蔭横浜大学の宮坂力教授が発明したペロブスカイト太陽 ...」https://x.com/i/trending/2035274142103339447
-- SNS・note（Facebook・検索結果の抜粋）（22件）：
-  - ［SNS］2026-12-01「おはようございます。 ペロブスカイト太陽電池 を ... - Facebook おはようございます。 ペロブスカイト太陽電池 を ... - Facebook Facebook https://www.facebook.com > toshihito.kumagai > posts」https://www.facebook.com/toshihito.kumagai/posts/%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%E3%83%9A%E3%83%AD%E3%83%96%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%88%E5%A4%AA%E9%99%BD%E9%9B%BB%E6%B1%A0%E3%82%92%E7%9C%8C%E6%9C%89%E6%96%BD%E8%A8%AD%E3%81%AB%E8%A8%AD%E7%BD%AE%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E4%B8%BB%E8%A6%81%E5%8E%9F%E6%96%99%E3%81%A7%E3%81%82%E3%82%8B%E3%83%A8%E3%82%A6%E7%B4%A0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E5%8D%83%E8%91%89%E7%9C%8C%E3%81%AF%E5%9B%BD%E5%86%85%E7%94%9F%E7%94%A3%E9%87%8F%E3%81%AE%E7%B4%848%E5%89%B2%E4%B8%96%E7%95%8C%E3%82%B7%E3%82%A7%E3%82%A2%E3%81%AE%E7%B4%845%E5%88%86%E3%81%AE1%E3%82%92%E5%8D%A0%E3%82%81%E3%81%A6%E3%81%8A%E3%82%8A%E3%83%9A%E3%83%AD%E3%83%96/29423746433934818/
-  - ［SNS］2026-11-11「\ペロブスカイト太陽電池の 実証実験ハウスに行ってミタ／ ~未来のエ...Dエナジー（再生可能エネルギー） | Kumamoto-shi Kumamoto積水化学が進めるフィルム型ペロブスカイト太陽電池の量産実証が、日...雨でも高効率で発電可能！ 「ペロブスカイト太陽電池」の仕組みを解説...美しい山を切り開いて シリコン型の太陽光パネルを並べるのではなく ...Seaforest - 120W ペロブスカイト太陽電池パネルの量産と販」https://www.facebook.com/energia.jp/videos/ペロブスカイト太陽電池の-実証実験ハウスに行ってミタ未来のエネルギーと地域交流の融合こんにちは中国電力株カーボンニュートラル推進本部の藤井です_当社はykk-a/878953414493353/
-  - ［SNS］2026-11-11「Dエナジー（再生可能エネルギー） | Kumamoto-shi Kumamoto積水化学が進めるフィルム型ペロブスカイト太陽電池の量産実証が、日...雨でも高効率で発電可能！ 「ペロブスカイト太陽電池」の仕組みを解説...美しい山を切り開いて シリコン型の太陽光パネルを並べるのではなく ...Seaforest - 120W ペロブスカイト太陽電池パネルの量産と販売を開始 ...【薄くて軽くて曲がるフィルム型の太陽光発電】従来 のソーラ」https://www.facebook.com/daitsu.energy/
-  - ［SNS］2026-11-11「美しい山を切り開いて シリコン型の太陽光パネルを並べるのではなく ...Seaforest - 120W ペロブスカイト太陽電池パネルの量産と販売を開始 ...【薄くて軽くて曲がるフィルム型の太陽光発電】従来 のソーラーパネル... Sep 30, 2025 · 美しい山を切り開いて シリコン型の太陽光パネルを並べるのではなく 日本が発明した 「ペロブスカイト太陽電池」を活用すべきです 技術で勝ってビジネスで負ける そんなもったいないこ」https://www.facebook.com/takaichisanae/videos/美しい山を切り開いてシリコン型の太陽光パネルを並べるのではなく日本が発明したペロブスカイト太陽電池を活用すべきです技術で勝ってビジネスで負けるそんなもったいない/2115561522305222/
-  - ［SNS］2026-11-11「積水化学が進めるフィルム型ペロブスカイト太陽電池の量産実証が、日... 23 hours ago · Video Transcript 石水科学が進める、フィルム型ベロブスカイト対応 電池の量産実証が 日本を最優根市場の照射にぺろぶスカイト決勝構造 の半導体材料を使う 次世代対応電池で従来の対応電池との決定的な違い はその薄さ フィルム型のため、これまで設置できなかった場所 にも貼り付けることが ...」https://www.facebook.com/hoangvinhvlogs/videos/積水化学が進めるフィルム型ペロブスカイト太陽電池の量産実証が日本を再エネ市場の勝者に世界に自慢したい日本せかジャパ当アカウントでは世界に誇る日本の技術や凄さを海/4081311055337468/
 - SNS・note（note・検索結果の抜粋）（13件）：
   - ［SNS］2026-11-11「ペロブスカイト太陽電池の主役は誰か──2025年版 技術・商業化マップと... Nov 2, 2025 · 太陽光発電のバリューチェーン──材料、製造、応用、展開──の各段階で、従来とは異なるアプローチが可能になる。 PSCsは既存のメガソーラーの代替にとどまらず、これまで太陽光発電が使えなかった場所でのエネルギー生成を実現する。」https://note.com/kimi11299696/n/nb03c22ce92f8
   - ［SNS］2026-11-11「ペロブスカイト太陽電池 ... - note（ノート） 2 days ago · 皆様、こんにちは。新規事業おじさん® ペロブスカイト太陽電池アドバイザー アート森でございます。 今回は、ペロブスカイト太陽電池の社会実装において、一つの大きな節目となる以下のニュースを取り上げます。 パナソニック、ガラス型ペロブスカイト太陽電池を発売 （EE Times Japan） https ...」https://note.com/fast_poppy8050/n/nc1c905e61359
   - ［SNS］2026-11-10「ペロブスカイト太陽電池 (PSC)とは何か～なぜ日本はペロブスカイト太... Dec 16, 2025 · また、主要原料のヨウ素は日本は世界第2位 の産出量（シェア約30％）をしてめており、ペロブスカイト太陽電池の発電層において主要となる原材料のヨウ素についてを自国生産できる事がエネルギーの安全保障※1・サプライチェーンの安定性※2を確保でる ...」https://note.com/human_macaw1926/n/n7a003aedeccb
   - ［SNS］2026-11-10「ペロブスカイト太陽電池：次世代エネルギーを拓く技術の全貌と製造プ... Jun 19, 2025 · こうした中、次世代の太陽光発電技術として「ペロブスカイト太陽電池（Perovskite Solar Cell, PSC）」が、単なる性能向上に留まらない、太陽エネルギー利用のあり方を根底から変えるパラダイムシフトとして急速に注目を集めている。」https://note.com/iem27265/n/n8aabfb740e5a
   - ［SNS］2026-11-10「日本発・次世代「ペロブスカイト太陽電池」が拓くエネルギー革命 Dec 7, 2025 · 全体の要約： 日本で開発が進む「ペロブスカイト太陽電池」は、薄く軽く柔軟で、従来困難だった壁面や窓、車体など多様な場所への設置を可能にする次世代エネルギー技術である。」https://note.com/yamada_kazuro/n/nf482934137b9
-- SNS・note（note・本文）（99件）：
+- SNS・note（Facebook・検索結果の抜粋）（22件）：
+  - ［SNS］2026-12-01「おはようございます。 ペロブスカイト太陽電池 を ... - Facebook おはようございます。 ペロブスカイト太陽電池 を ... - Facebook Facebook https://www.facebook.com > toshihito.kumagai > posts」https://www.facebook.com/toshihito.kumagai/posts/%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%E3%83%9A%E3%83%AD%E3%83%96%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%88%E5%A4%AA%E9%99%BD%E9%9B%BB%E6%B1%A0%E3%82%92%E7%9C%8C%E6%9C%89%E6%96%BD%E8%A8%AD%E3%81%AB%E8%A8%AD%E7%BD%AE%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E4%B8%BB%E8%A6%81%E5%8E%9F%E6%96%99%E3%81%A7%E3%81%82%E3%82%8B%E3%83%A8%E3%82%A6%E7%B4%A0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E5%8D%83%E8%91%89%E7%9C%8C%E3%81%AF%E5%9B%BD%E5%86%85%E7%94%9F%E7%94%A3%E9%87%8F%E3%81%AE%E7%B4%848%E5%89%B2%E4%B8%96%E7%95%8C%E3%82%B7%E3%82%A7%E3%82%A2%E3%81%AE%E7%B4%845%E5%88%86%E3%81%AE1%E3%82%92%E5%8D%A0%E3%82%81%E3%81%A6%E3%81%8A%E3%82%8A%E3%83%9A%E3%83%AD%E3%83%96/29423746433934818/
+  - ［SNS］2026-11-11「\ペロブスカイト太陽電池の 実証実験ハウスに行ってミタ／ ~未来のエ...Dエナジー（再生可能エネルギー） | Kumamoto-shi Kumamoto積水化学が進めるフィルム型ペロブスカイト太陽電池の量産実証が、日...雨でも高効率で発電可能！ 「ペロブスカイト太陽電池」の仕組みを解説...美しい山を切り開いて シリコン型の太陽光パネルを並べるのではなく ...Seaforest - 120W ペロブスカイト太陽電池パネルの量産と販」https://www.facebook.com/energia.jp/videos/ペロブスカイト太陽電池の-実証実験ハウスに行ってミタ未来のエネルギーと地域交流の融合こんにちは中国電力株カーボンニュートラル推進本部の藤井です_当社はykk-a/878953414493353/
+  - ［SNS］2026-11-11「Dエナジー（再生可能エネルギー） | Kumamoto-shi Kumamoto積水化学が進めるフィルム型ペロブスカイト太陽電池の量産実証が、日...雨でも高効率で発電可能！ 「ペロブスカイト太陽電池」の仕組みを解説...美しい山を切り開いて シリコン型の太陽光パネルを並べるのではなく ...Seaforest - 120W ペロブスカイト太陽電池パネルの量産と販売を開始 ...【薄くて軽くて曲がるフィルム型の太陽光発電】従来 のソーラ」https://www.facebook.com/daitsu.energy/
+  - ［SNS］2026-11-11「美しい山を切り開いて シリコン型の太陽光パネルを並べるのではなく ...Seaforest - 120W ペロブスカイト太陽電池パネルの量産と販売を開始 ...【薄くて軽くて曲がるフィルム型の太陽光発電】従来 のソーラーパネル... Sep 30, 2025 · 美しい山を切り開いて シリコン型の太陽光パネルを並べるのではなく 日本が発明した 「ペロブスカイト太陽電池」を活用すべきです 技術で勝ってビジネスで負ける そんなもったいないこ」https://www.facebook.com/takaichisanae/videos/美しい山を切り開いてシリコン型の太陽光パネルを並べるのではなく日本が発明したペロブスカイト太陽電池を活用すべきです技術で勝ってビジネスで負けるそんなもったいない/2115561522305222/
+  - ［SNS］2026-11-11「積水化学が進めるフィルム型ペロブスカイト太陽電池の量産実証が、日... 23 hours ago · Video Transcript 石水科学が進める、フィルム型ベロブスカイト対応 電池の量産実証が 日本を最優根市場の照射にぺろぶスカイト決勝構造 の半導体材料を使う 次世代対応電池で従来の対応電池との決定的な違い はその薄さ フィルム型のため、これまで設置できなかった場所 にも貼り付けることが ...」https://www.facebook.com/hoangvinhvlogs/videos/積水化学が進めるフィルム型ペロブスカイト太陽電池の量産実証が日本を再エネ市場の勝者に世界に自慢したい日本せかジャパ当アカウントでは世界に誇る日本の技術や凄さを海/4081311055337468/
+- SNS・note（note・本文）（101件）：
+  - ［SNS］2026-12-02「[ペロブスカイト量産元年] 「旧シャープ堺工場」の跡地から始まる静かな逆襲 ―― 2027年、日本の窓と壁が発電所に変わる日」https://note.com/tag/%E3%83%9A%E3%83%AD%E3%83%96%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%88%E5%A4%AA%E9%99%BD%E9%9B%BB%E6%B1%A0
+  - ［SNS］2026-12-02「老後が不安なので、株を始めました DAY214【再生可能エネルギー④ 薄くて曲がる太陽電池って、何？】」https://note.com/tag/%E3%83%9A%E3%83%AD%E3%83%96%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%88%E5%A4%AA%E9%99%BD%E9%9B%BB%E6%B1%A0
   - ［SNS］2026-12-01「ペロブスカイト太陽電池、全国販売へ 東京電力と積水化学の協業で、屋根の電気は「40円」から「12円」に近づくか」https://note.com/hirokimiyano/n/n744fed626cff
   - ［SNS］2026-12-01「東京電力ホールディングスと積水化学工業が、薄くて軽い次世代の太陽電池「ペロブスカイト太陽電池」の販売と施工を、全国で始めます。日本経済新聞が2026年12月1日に報じました。」https://note.com/hirokimiyano/n/n744fed626cff
   - ［SNS］2026-12-01「このニュースは「国産の新しい太陽電池が、いよいよ全国で買えるようになる」と読めます。それは間違いではありません。ただ、見落とされやすい点があります。今回の協業の中心にあるのは、電池そのものの性能ではなく「屋根の上の工事」です。」https://note.com/hirokimiyano/n/n744fed626cff
-  - ［SNS］2026-12-01「軽い太陽電池は、軽いというだけでは安くなりません。どう固定するか、誰が工事をするか、雨漏りしたら誰が責任を持つか。こうした地味な問題が片づかない限り、工場や倉庫の屋根には広がらないのです。」https://note.com/hirokimiyano/n/n744fed626cff
-  - ［SNS］2026-12-01「この記事では、公開資料の数字を使って、ペロブスカイトの電気が1キロワット時あたり約40円から約12円まで下がるには何が必要なのかを分解します。そのうえで、東京電力と積水化学それぞれの狙い、「原発20基分」という目標の実際の大きさ、中国勢との距離、そして自社の屋根に載せるかどうかを考える企業が確認すべきことまで整理します。」https://note.com/hirokimiyano/n/n744fed626cff
 ### 日本→海外（輸出）｜水電解装置（water electrolyzer）
-- 取得：2026-12-01T07:34・調査9回目・読んだ頁71
-- 痛み・損（深さの印）（12件）：
+- 取得：2026-12-02T09:39・調査10回目・読んだ頁72
+- 痛み・損（深さの印）（13件）：
   - ［一次］2026-11-07「倒産件数につきましては、民間信用調査会社のレポートによりますと、本年九月の倒産件数は七百二十件でございまして、一か月当たりの平均倒産件数で見ますと、コロナ禍の二〇二一年五百三件を底といたしまして、徐々に増加傾向ということになってございます」https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009821220231108002.htm
   - ［一次］2026-11-07「倒産に関して、今は平時に戻りつつあるということで、必ずしも絶対数が多いというわけではないんですけれども、トレンドとして、倒産は増えていて、失業率は減っていないということです」https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009821220231108002.htm
   - ［一次］2026-11-07「ということは、世の中の需要はあるにかかわらず倒産企業が一定増えているというと、やはり、産業の構造転換がうまくいっていなくて、業界ごとの需給のアンマッチが起きているんじゃないかなという、その証左だと思います」https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009821220231108002.htm
   - ［一次］2026-11-07「かつ、これまで倒産件数がコロナ禍で大幅に抑制されていたということは、政府融資がそもそも生産性の低い企業に対する延命措置になっていた可能性もあるし、案の定、債権の焦げつきが深刻化していますし、これからもっと深刻化するんじゃないかなと思っています」https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009821220231108002.htm
   - ［一次］2026-11-07「そうした中、多くのモラルハザードも生まれましたし、返済猶予後の倒産企業が生まれたように、必要以上な措置というのは決して企業のためになるとは言えないし、血税を投じているにかかわらず、中小企業施策が政府の目的とずれた方向に進んではいけないなというふうに思っています」https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009821220231108002.htm
-- 顧客（金を払う側）（36件）：
-  - ［一次］2026-12-01「型及びPEM型の装置の量産について、我が国でも、水電解装置やその部素材に強みを有する企業の大規模な製」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/030_03_00.pdf
-  - ［一次］2026-12-01「需要増大も見越し、日本の水電解装置メーカーの大型化・モジュール化の取組を支援することは重要」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/030_03_00.pdf
-  - ［一次］2026-12-01「⚫ そのため、日本の部素材メーカー等の要素技術の基礎研究だけでなく 、水電解装置への実装に向けた擦り合わせも」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/030_03_00.pdf
-  - ［一次］2026-12-01「⚫ 海外では、数十MW規模の水電解装置が稼働した例が出てきており、数百MW規模、GW規模の導入プロジェクトの」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/029_06_00.pdf
-  - ［一次］2026-12-01「➢ 第２回入札では、新たに水電解槽の総容量に対して中国からの調達を制限する要件を追加」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/029_06_00.pdf
-- 顧客の顧客（発注元が求めること）（53件）：
-  - ［一次］2026-12-01「大規模PEM型水電解装置の開発、熱需要の脱炭素化実証」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/030_03_00.pdf
-  - ［一次］2026-11-10「ﾗｲﾌｻｲｸﾙへの要求(例:10年)を実現するための電解装置の制御技術、運用技術、ﾒﾝ」https://www.nedo.go.jp/content/800021685.pdf
-  - ［一次］2026-11-10「発電部門 定置用燃料電池、小型タービンを中心に地域的に展開 大規模水素発電タービンの商用化（SCと一体） 電力の脱炭素化を支える調整力等として機能」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/001_04_00.pdf
-  - ［一次］2026-11-10「や、水電解装置と再エネ導入の更なる進展、純水素燃料電池の導入等により段階的に脱炭素化」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/001_04_00.pdf
-  - ［一次］2026-11-09「このテーマでは具体的な研究開発内容として、(1)水電解装置の大型化・モジュール化技術開発、(2)優れた新部材の装置への実装技術開発、(3)熱需要や産業プロセス等の脱炭素実証、の3つに取り組んでいます」https://green-innovation.nedo.go.jp/article/greenhydrogen/
-- 顧客の競合（奪いに来る側）（46件）：
+- 顧客（金を払う側）（43件）：
+  - ［一次］2026-12-02「日本でも、水電解装置の安全・安定稼働や、部素材の革新的な技術に強みをもつ企業が開発を進めています」https://www.enecho.meti.go.jp/about/special/johoteikyo/suisohou_01.html
+  - ［一次］2026-12-02「また、水素ステーションからパイプラインなどを通じて車両以外の近隣の水素需要に供給する取り組みも一部の企業でおこなわれており、今後は水素ステーションが供給拠点としてマルチ化していく可能性も見込まれています」https://www.enecho.meti.go.jp/about/special/johoteikyo/suisohou_01.html
+  - ［一次］2026-12-02「とくに製造業では、サプライチェーン全体でカーボンニュートラルに取り組むグローバル大企業が出現しており、日本のメーカーでも、工場を早期に脱炭素化することが喫緊の課題となっています」https://www.enecho.meti.go.jp/about/special/johoteikyo/suisohou_01.html
+  - ［一次］2026-12-02「たとえば、カーエアコンなどの自動車用熱機器製品やガソリンエンジン用燃料供給・噴射装置の製造をおこなうデンソー福島は、トヨタ自動車と共同で、工場内で再エネから水電解装置を使った水素を製造し、製造した水素を工場ガス炉内で活用する実証をおこなっています」https://www.enecho.meti.go.jp/about/special/johoteikyo/suisohou_01.html
+  - ［一次］2026-12-02「また、自社工場で製造した建物部材（プレキャストコンクリート）の販売やその部材を用いた集合住宅の建設などをおこなう大成ユーレックの川越工場では、工場を一つの地域に見立てたエネルギーシステムモデルを開発しています」https://www.enecho.meti.go.jp/about/special/johoteikyo/suisohou_01.html
+- 顧客の顧客（発注元が求めること）（59件）：
+  - ［一次］2026-12-02「とくに製造業では、サプライチェーン全体でカーボンニュートラルに取り組むグローバル大企業が出現しており、日本のメーカーでも、工場を早期に脱炭素化することが喫緊の課題となっています」https://www.enecho.meti.go.jp/about/special/johoteikyo/suisohou_01.html
+  - ［一次］2026-12-02「このように、水素社会の実現に向けて国内外でサプライチェーンの構築が進められているなかで、2024年5月、水素をエネルギーとして普及させ、活用を後押しする「脱炭素成長型経済構造への円滑な移行のための低炭素水素等の供給及び利用の促進に関する法律」（水素社会推進法）が新たに成立しました」https://www.enecho.meti.go.jp/about/special/johoteikyo/suisohou_01.html
+  - ［一次］2026-12-02「ライフサイクルへの要求(例:10年)を実現するための電解装置の制御技術、運用技術、メンテナンス技術の要素開発」https://www.nedo.go.jp/content/100956714.pdf
+  - ［一次］2026-12-02「背景・目的 2045年にスコットランドでカーボンニュートラルを実現する先駆けとして、グラスゴーで水素サプライチェーンを構築し、2030年までに英国初の脱炭素都市を目指す」https://www.env.go.jp/seisaku/list/ondanka_saisei/lowcarbon-h2-sc/PDF/2021-featured_overseas_trends.pdf
+  - ［一次］2026-12-02「水素は直接的に電力分野の脱炭素化に貢献するだけでなく、余剰電力等を水素に変換して貯蔵・利用することで、再生可能エネルギー等のゼロエミッション電源のポテンシャルを最大限活用することもできます」https://green-innovation.nedo.go.jp/project/hydrogen-production-water-electrolysis-utilizing/
+- 顧客の競合（奪いに来る側）（37件）：
   - ［一次］2026-12-01「 具体的には、海外機関等とも必要に応じ連携して欧州の運転環境の再現も可能としつつ、①大型水電解スタック（500kW」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/030_03_00.pdf
   - ［一次］2026-12-01「➢ 第２回入札では、新たに水電解槽の総容量に対して中国からの調達を制限する要件を追加」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/029_06_00.pdf
   - ［一次］2026-11-10「安価なｸﾘｰﾝ電力の有効利用、水電解装置の量産化と技」https://www.nedo.go.jp/content/800021685.pdf
   - ［一次］2026-11-10「・価格競争力のあるｱﾙｶﾘ水電解の大型装置が稼働、数10MW~100MW」https://www.nedo.go.jp/content/800021685.pdf
   - ［一次］2026-11-10「・将来の水電解装置の競争力確保に向け 、安価なｸﾘｰﾝ電力の確保を前提に、」https://www.nedo.go.jp/content/800021685.pdf
-- 自社の競合（商社・代理店・仲介）（13件）：
+- 自社の競合（商社・代理店・仲介）（14件）：
   - ［一次］2026-11-10「 カリフォルニア州公共事業委員会（California Public Utility Commission: CPUC）は、ネット・エネルギー・メータリン」https://www.meti.go.jp/meti_lib/report/2021FY/000336.pdf
   - ［一次］2026-11-10「（Offshore Petroleum Regulator for Environment & Decommissioning: OPRED）も検査権限を有する」https://www.meti.go.jp/meti_lib/report/2021FY/000336.pdf
   - ［一次］2026-11-10「【出所】European Commission” Factsheet: Net Zero Industry Act”に基づき当社作成 【出所】DOE ウェブサイト等に基づき当社作成」https://fc-cubic-event.jp/wp-sympo/wp-content/uploads/2025/03/Lecture9.pdf
   - ［一次］2026-11-07「資料でもお示しいただいておりますように、私ども、このインボイスの問題については、免税事業者に対して、課税事業者にならないと取引価格を引き下げるなどと一方的に通告をした場合には、独占禁止法上、優越的地位の濫用に該当するおそれがある、そういう問題がありますよということは、インボイスのＱアンドＡを公表してお示しをしているわけですけれども、今御指摘がありました優越的地位の濫用に該当するかどうかという点に関しては、信託取引であるとか仲介取引である」https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009821220231108002.htm
   - ［一次］2026-11-04「出所: H2Future HP、FCH JUプレスリリース「European Commission funds H2FUTURE Project 」（2017/02）」https://www.env.go.jp/seisaku/list/ondanka_saisei/lowcarbon-h2-sc/PDF/2021-featured_overseas_trends.pdf
-- 政治（法・予算・規制）（74件）：
+- 政治（法・予算・規制）（72件）：
+  - ［一次］2026-12-02「日本は世界に先がけて、水素に関する研究開発や実証実験をおこなってきており、2024年5月には、水素の社会実装を強力に推進していくための法律「水素社会推進法」が成立しました」https://www.enecho.meti.go.jp/about/special/johoteikyo/suisohou_01.html
+  - ［一次］2026-12-02「このように、水素社会の実現に向けて国内外でサプライチェーンの構築が進められているなかで、2024年5月、水素をエネルギーとして普及させ、活用を後押しする「脱炭素成長型経済構造への円滑な移行のための低炭素水素等の供給及び利用の促進に関する法律」（水素社会推進法）が新たに成立しました」https://www.enecho.meti.go.jp/about/special/johoteikyo/suisohou_01.html
   - ［一次］2026-12-01「水電解大型化実証（NEDOグリーンイノベーション基金事業）」https://fc-cubic-event.jp/wp-sympo/wp-content/uploads/2022/07/Kadai4.pdf
   - ［一次］2026-12-01「本スライドの一部はNEDO「グリーンイノベーション基金事業/再エネ等由来の電力を活用した水電解による水素製造プロ」https://fc-cubic-event.jp/wp-sympo/wp-content/uploads/2022/07/Kadai4.pdf
   - ［一次］2026-12-01「／総合調査研究／水電解装置に関連する法規制等の課題整理」https://www.nedo.go.jp/content/100963636.pdf
-  - ［一次］2026-12-01「な規制が求められるため、水電解による水素製造は、高圧ガスとならない 1MPa 未満での運用が想」https://www.nedo.go.jp/content/100963636.pdf
-  - ［一次］2026-12-01「水電解装置に係る必要な要件整備にあたっての標準化等の観点では、「グリーンイノベーション基金」https://www.nedo.go.jp/content/100963636.pdf
-- 経済（規模・価格・為替）（30件）：
+- 経済（規模・価格・為替）（29件）：
+  - ［一次］2026-12-02「この社会実装モデルの実現に向けて、本プロジェクトでは、国内での水素製造基盤の確立及び海外市場の獲得に向け、2030年までにアルカリ型水電解装置の設備コスト5.2万円/kW、固体高分子（PEM）型水電解装置の設備コスト6.5万円/kWを見通せる技術の実現、2032年までにSOECの設備コストを6.8万円/kWよりも下げることを見通せる技術の実現を目指します」https://green-innovation.nedo.go.jp/project/hydrogen-production-water-electrolysis-utilizing/
   - ［一次］2026-12-01「（334円/kg） （222円/kg） 2023年11月のLNG価格とのパリティ：21.6円/Nm3-H22022年平均LNG価格とのパリティ：27.7円/Nm3-H2」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/029_06_00.pdf
   - ［一次］2026-11-10「・価格競争力のあるｱﾙｶﾘ水電解の大型装置が稼働、数10MW~100MW」https://www.nedo.go.jp/content/800021685.pdf
   - ［一次］2026-11-10「・今回、豪州の実ﾃﾞｰﾀを参考に太陽光+系統からの電力調達により電力価格2.5円/kWh、設備利用率40％または電力価格3.0円/kWh、設備利用率70%、起動停止回数400回/年程度と」https://www.nedo.go.jp/content/800021685.pdf
   - ［一次］2026-11-10「*2 2040年目標値の前提として、電力価格：PV+系統で2.5円/kWh、設備利用率：40%または3.0円/kWh、設備利用率：70%の条件で水素製造ｺｽﾄ18円/Nm3を達成するための目標値を記載」https://www.nedo.go.jp/content/800021685.pdf
-  - ［一次］2026-11-10「 2030年までの10年間に世界で70GW（主要国等の導入目標の合算値）の水電解装置が導入された場合に、平均設備単価が5.85万円/kW（アルカ」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/001_04_00.pdf
 - 社会（人・担い手）（17件）：
   - ［一次］2026-11-10「低減する事業者や雇用者の義務等、大規模事故災害規則（Control of Major Accident Hazards Regulations 2015 ）に規定され」https://www.meti.go.jp/meti_lib/report/2021FY/000336.pdf
   - ［一次］2026-11-07「委員御指摘のとおり、経済の状況は、全体としては改善しつつある指標が多々ございますけれども、多くの中小企業におきましては、人手不足や物価高等の課題に直面しているものと認識しております」https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009821220231108002.htm
   - ［一次］2026-11-07「先般の大臣所信におかれましては、西村大臣から、今後も継続する構造的な人手不足、人口減少といった状況を乗り越え、持続的賃上げを実現する新しい時代の経済構造への転換、改革を図る必要がありますという状況認識といいますか御決意といいますかを述べられました」https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009821220231108002.htm
   - ［一次］2026-11-07「そのときにやはり実感いたしましたのは、私どもは京都府北部でございまして、織物業とか、特殊な伝統産業もあるわけでございますけれども、織物のみならず、建設業や観光業、また運送業など、もうありとあらゆる業界の方々が人手不足で悩んでいるというようなことをおっしゃっておりました」https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009821220231108002.htm
   - ［一次］2026-11-07「そこで、こういった厳しい人手不足という状況に対してどのように対応したらいいのかということなんですけれども、一つは、人が増えればいいわけですが、人口は急に増えないということでございますので、考えていくと、例えば、女性の就労環境をよりよくしてより働いていただける、活躍していただける場をつくるですとか、障害のある方でもその能力を生かせる職場を用意をして活躍をいただくとか、また、さらには、物理的に、外国の方に働く環境を整えて働いていただくという」https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009821220231108002.htm
-- 技術（新しい技術・実証）（51件）：
-  - ［一次］2026-12-01「◼ 1970年代 ：高温・高圧アルカリ水電解装置の開発に着手」https://fc-cubic-event.jp/wp-sympo/wp-content/uploads/2022/07/Kadai4.pdf
-  - ［一次］2026-12-01「◼ 1980年代 ：固体高分子(PEM)型水電解装置の開発に着手」https://fc-cubic-event.jp/wp-sympo/wp-content/uploads/2022/07/Kadai4.pdf
-  - ［一次］2026-12-01「日立造船の水電解装置開発・事業化の取り組み」https://fc-cubic-event.jp/wp-sympo/wp-content/uploads/2022/07/Kadai4.pdf
-  - ［一次］2026-12-01「水電解大型化実証（NEDOグリーンイノベーション基金事業）」https://fc-cubic-event.jp/wp-sympo/wp-content/uploads/2022/07/Kadai4.pdf
-  - ［一次］2026-12-01「５．「次世代型水電解装置（SOEC（固体酸化物形電解セル））の開発・実証」」https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/029_06_00.pdf
-- SNS・note（note・本文）（52件）：
+- 技術（新しい技術・実証）（48件）：
+  - ［一次］2026-12-02「日本は世界に先がけて、水素に関する研究開発や実証実験をおこなってきており、2024年5月には、水素の社会実装を強力に推進していくための法律「水素社会推進法」が成立しました」https://www.enecho.meti.go.jp/about/special/johoteikyo/suisohou_01.html
+  - ［一次］2026-12-02「加えて、国内の再生可能エネルギー（再エネ）などから作ることができるため、自給率の向上などにもつながることが期待される次世代のエネルギーでもあります」https://www.enecho.meti.go.jp/about/special/johoteikyo/suisohou_01.html
+  - ［一次］2026-12-02「日本でも、水電解装置の安全・安定稼働や、部素材の革新的な技術に強みをもつ企業が開発を進めています」https://www.enecho.meti.go.jp/about/special/johoteikyo/suisohou_01.html
+  - ［一次］2026-12-02「このうち、水素を液体にする液化水素については、オーストラリアに多く産出する褐炭から水素を製造し、液化基地で液化、それを日本の基地まで輸送する、という大規模海上輸送の実証試験を、2022年に世界で初めて成功させました」https://www.enecho.meti.go.jp/about/special/johoteikyo/suisohou_01.html
+  - ［一次］2026-12-02「また、トルエンと水素の化合物であるメチルシクロヘキサン（MCH）についても、ブルネイで産出する天然ガスから水素を製造し、水素化プラントでMCHに変換、それを日本の脱水素プラントで水素に変換し直す、という世界初の国際輸送実証を、2020年に完了しています」https://www.enecho.meti.go.jp/about/special/johoteikyo/suisohou_01.html
+- SNS・note（Facebook・検索結果の抜粋）（9件）：
+  - ［SNS］2026-11-11「有限会社 エスティテクノス - FacebookFacebook - log in or sign up寺岡精工 - 【電解次亜水生成装置「アクアライザー」】 食材の初発菌...潜水艦の中で酸素を作る主な仕組みは、「水の電気分解」です。 主な仕...ティッセンクルップ・ウーデ・クロリンエンジニアズ【ナリカインフォメーション】 中学校3 年生「水溶液とイオン」 電解... Nov 4, 2020 · 電解次亜水の生成技術を使った手洗い機や」https://www.facebook.com/st.technos.inc/
+  - ［SNS］2026-11-11「東京ガス グループ - \水素社会の実現へ、大きな一歩！／... | Facebo... Mar 3, 2026 · 「PEXEM®」開発の背景と今後の展望をご紹介しま す。 ※：水電解とは、電気を利用して水を水素と酸素に分 解する技術で、水電解装置は水素を製造するための装 置です。 触媒層付き電解質膜は水電解装置の心臓部に あたる最も重要な部品です。」https://www.facebook.com/tokyogas.jp/posts/水素社会の実現へ大きな一歩水電解用触媒層付き電解質膜pexemペクセムの量産受注体制を確立-東京ガス株式会社と株式会社screenホールディングスは両社が共同開/926543593066421/
+  - ［SNS］2026-11-09「有限会社 エスティテクノス - Facebook商品の購入はこちらから 気になる菌やウイルス…。 水道水と塩で簡単に...Mineyuki Fukuda - Facebookクーポンあります ↓ 腸活の第一歩はお水から！ みんな、お水ってどう... Nov 4, 2020 · 電解殺菌洗浄装置 低塩分濃度の食塩水から、薬品を全く使用せずに除菌 可能な電解水を生成する装置です。 ＊ 低濃度の塩水で効果が期待できますので塩害を最小限 に抑え」https://www.facebook.com/st.technos.inc/
+  - ［SNS］2026-11-06「有限会社 エスティテクノス - Facebookクーポンあります ↓ 腸活の第一歩はお水から！ みんな、お水ってどう...Mineyuki Fukuda - Facebook電力中央研究所 - ／ セミナー情報 第3回 DER＆グリッドセミナー 4月1...株式会社シュウワエンジニアリング | Takasaki-shi Gunma Nov 4, 2020 · 電解殺菌洗浄装置 低塩分濃度の食塩水から、薬品を全く使用せずに除菌 可能な電解」https://www.facebook.com/st.technos.inc/
+  - ［SNS］2026-11-06「電力中央研究所 - ／ セミナー情報 第3回 DER＆グリッドセミナー 4月1... Mar 27, 2025 · ／ セミナー情報 第3回 DER＆グリッドセミナー 4月17日（木）13:30～ ＠3×3Lab Future（東京都千代田区大手町） \ 『#DSR としての水電解装置の課題は何か？』をテーマに、外部講師による招待講演やパネルディスカッションを行います。 お申し込みはコチラ ...」https://www.facebook.com/criepi/photos/-セミナー情報-第３回-derグリッドセミナー4月17日木1330-３３lab-future東京都千代田区大手町-dsr-としての水電解装置の課題は何かをテーマ/961047589527380/
+- SNS・note（note・本文）（54件）：
+  - ［SNS］2026-12-02「Bloom Energyが水電解装置を発表」https://note.com/kutsumakura/n/nbd47626bed79
+  - ［SNS］2026-12-02「ブルーム・エナジー社（NYSE: BE）は本日、クリーンな水素を製造するための最もエネルギー効率の高い電解槽であり、現在市場に出回っている他の製品よりも15～45％効率が高い「ブルーム・エレクトロライザー」を発表しました。」https://note.com/kutsumakura/n/nbd47626bed79
   - ［SNS］2026-12-01「私は現在、産業労働局産業・エネルギー政策部新エネルギー推進課で、グリーン水素の製造・利活用に関する仕事を担当しています。」https://note.com/tokyo_tech/n/naf4ee4ecf431
   - ［SNS］2026-12-01「皆さんは「水素」と聞いて、何を思い浮かべるでしょうか。」https://note.com/tokyo_tech/n/naf4ee4ecf431
   - ［SNS］2026-12-01「燃料電池自動車や水素ステーションを思い浮かべる方もいれば、「名前はよく聞くけれど、実際にどのようにつくられ、使われているのかは分からない」という方も多いかもしれません。」https://note.com/tokyo_tech/n/naf4ee4ecf431
-  - ［SNS］2026-12-01「水素は利用するときにCO2を排出しないエネルギーです。新エネルギー推進課では、この水素を都内で実際に「つくる」「はこぶ」「つかう」ための取組を進めています。」https://note.com/tokyo_tech/n/naf4ee4ecf431
-  - ［SNS］2026-12-01「中でも、再生可能エネルギー由来の電力を使い、水を電気分解して製造する「グリーン水素」は、脱炭素化に向けた選択肢の一つとして注目されています。」https://note.com/tokyo_tech/n/naf4ee4ecf431
 - SNS・note（X・検索結果の抜粋）（7件）：
   - ［SNS］2026-11-10「豊田中央研究所（豊田中研） on X: "水電解装置内の水の動きをX線で可... 水電解装置内の水の動きをX線で可視化https://t.co/gD2vI5N2BC 運転中のPEM形水電解装置をX線で観察し、温度や電流密度によって水素極内部の水の動きが水素極内部の水の動きを明らかにしました。」https://x.com/ToyotaCRDL/status/2107663452408094900
   - ［SNS］2026-11-10「豊田中央研究所（豊田中研） (@ToyotaCRDL) / X 水電解装置内の水の動きをX線で可視化 tytlabs.co.jp/ja/news/news20… 運転中のPEM形水電解装置をX線で観察し、温度や電流密度によって水素極内部の水の動きが水素極内部の水の動きを明らかにしました。」https://x.com/toyotacrdl
   - ［SNS］2026-11-05「有限会社 デジタルリサーチ on X: "【オーストリアOMV、140MWグリーン... 【オーストリアOMV、140MWグリーン水素製造施設で独Siemens Energy製PEM水電解装置の据付けを開始】 2027年末から年最大23,000トンを生産し、22kmのパイプラインで製油所へ供給。 総投資額は約6億ユーロ（約1,110億円）。 https://t.co/jZnXsOKW3J #水素 #グリーン水素」https://x.com/FuelCellWeekly/status/2117807011719241995
   - ［SNS］2026-11-04「豊田中央研究所（豊田中研） on X: "水電解装置内の水の動きをX線で可... 水電解装置内の水の動きをX線で可視化 tytlabs.co.jp/ja/news/news20… 運転中のPEM形水電解装置をX線で観察し、温度や電流密度に ...」https://x.com/ToyotaCRDL/status/2107663452408094900
   - ［SNS］2026-11-04「日鉄物産は最先端の水電解装置＆技術を持つノルウェー・ハイスター社... 日鉄物産株式会社 公式広報アカウント (@nst_cc_official). 743 views. 日鉄物産は最先端の水電解装置＆技術を持つノルウェー・ハイスター社と世界最大級の水素展に共同出展します！」https://x.com/nst_cc_official/status/2031985960641315068
+- SNS・note（LinkedIn・検索結果の抜粋）（10件）：
+  - ［SNS］2026-11-11「アブドルハリム アシュラフ - Green Hydrogen | Alkaline, PEM & AEM ...シーメンス・エナジー、田村市に水電解装置／製造工程を脱炭素化 – | ...（株）神鋼環境ソリューション | LinkedInMelissa Lee - SCREEN SPE Singapore Pte. Ltd. | LinkedInKandai Yamashita - Investing in hard tech vent」https://jp.linkedin.com/in/ashraf-abdelhaleem/ja
+  - ［SNS］2026-11-11「シーメンス・エナジー、田村市に水電解装置／製造工程を脱炭素化 – | ... 下記の記事にあります通り、弊社シーメンスエナジーでは、山梨県企業局様を通じて田村市にあるヒメジ理化様工場向けの石英ガラス溶融プロセスでの水素利用向けとして、水電解装置を受注いたしました。」https://www.linkedin.com/posts/yasuhiko-otsuki-大築-康彦-44a778172_シーメンスエナジー田村市に水電解装置製造工程を脱炭素化-activity-7346840252839358465-ODFd
+  - ［SNS］2026-11-11「Jayashree S - Green Hydrogen, Electrochemistry, Material ...Dr. Peter Geskes – VP R&D and Product Management - Water ...Dr.-Ing. Julio C. Garcia-Navarro - LinkedIn Green Hydrogen, Electrochemistry, Material Science · Dev」https://in.linkedin.com/in/jayashree-s-a0893a92
+  - ［SNS］2026-11-10「アブドルハリム アシュラフ - Green Hydrogen | Alkaline, PEM & AEM ...トヨタが「水素製造システム」の完成を発表！ 自動車技術とプラント知...SCREEN SPE Singapore Pte. Ltd. | LinkedInSCREEN Holdings Co., Ltd. | LinkedInMelissa Lee - SCREEN SPE Singapore Pte. Ltd. | Link」https://jp.linkedin.com/in/ashraf-abdelhaleem/ja
+  - ［SNS］2026-11-10「PEM (Proton Exchange Membrane) Water Electrolysis Technology Dec 5, 2023 · The main components of the PEM water electrolyzer are the membrane electrode assembly (composed of membrane and anode and cathode electrode mater」https://www.linkedin.com/pulse/pem-proton-exchange-membrane-water-electrolysis-technology-guo-3ifhe
 - 検索結果の抜粋（44件）：
   - ［一次］2026-11-11「再エネ等由来の電力を活用した水電解による水素製造 | NEDO グリーン... — Nov 10, 2025 · 「大規模 PEM 型水電解装置の開発、熱需要の脱炭素化実証」では、長納期機器の影響により事業終了を2026年3月から12月に延長。 要素技術開発は概ね順調に推移し、2025年4月のステージゲート審査を通過。 2025年9月の実証開始に向けて準備が着実に進展。」https://green-innovation.nedo.go.jp/project/hydrogen-production-water-electrolysis-utilizing/progress/
   - ［一次］2026-11-10「NEDOエネルギー・地球環境分野成果報告会2026 発表No.：a-41 AEM型水... — 実用化・事業化に対する今後の課題 ・AEM型水電解装置については、性能、耐久性を向上させていく発展途上段階で今は事業化見通しは立っていないが、本事業のような実証を通じて、実績を積んでいくごとで、早期社会実装を実現したい。」https://www.nedo.go.jp/content/800060188.pdf
@@ -169,18 +181,6 @@
   - ［SNS］2026-11-10「水電解装置市場分析レポート：売上拡大、価格変動、需要予測2026-2032 May 26, 2026 · 水電解装置は近年、単なる水素生成装置から高度統合型エネルギーシステムへと進化している。 特にPEM型ではイリジウム使用量削減技術や膜電極接合体（MEA）の耐久性向上が重要課題となっており、触媒コスト低減が市場拡大の鍵を握っている。」https://note.com/yhresearch_news/n/n1a4a02c402ee
   - ［SNS］2026-11-10「水電解装置解説ー技術別ロードマップ｜まったり Aug 10, 2025 · スタックには膜、電極、触媒、セルフレーム、ガス拡散層などが含まれ、BOPには配管、ポンプ、冷却装置、電源装置、ガス分離装置、安全・制御系統が含まれる。 CAPEX削減のアプローチは、この二つの領域で異なる。」https://note.com/rocky0224/n/n78a74a2e0547
   - ［SNS］2026-11-10「AEM水電解装置の世界市場調査：需給動向と企業ランキング2026-2032 Mar 12, 2026 · 膜が水酸化物イオンを輸送することで、電極材料の自由度が高まり、貴金属依存の低減余地が生まれる一方、膜の耐久性、ガス透過、炭酸塩化、触媒活性、スタックの封止・圧損管理など、商用化で支配的となる課題が複合的に現れる。」https://note.com/qy_research/n/n8c5c67273525
-- SNS・note（LinkedIn・検索結果の抜粋）（10件）：
-  - ［SNS］2026-11-11「アブドルハリム アシュラフ - Green Hydrogen | Alkaline, PEM & AEM ...シーメンス・エナジー、田村市に水電解装置／製造工程を脱炭素化 – | ...（株）神鋼環境ソリューション | LinkedInMelissa Lee - SCREEN SPE Singapore Pte. Ltd. | LinkedInKandai Yamashita - Investing in hard tech vent」https://jp.linkedin.com/in/ashraf-abdelhaleem/ja
-  - ［SNS］2026-11-11「シーメンス・エナジー、田村市に水電解装置／製造工程を脱炭素化 – | ... 下記の記事にあります通り、弊社シーメンスエナジーでは、山梨県企業局様を通じて田村市にあるヒメジ理化様工場向けの石英ガラス溶融プロセスでの水素利用向けとして、水電解装置を受注いたしました。」https://www.linkedin.com/posts/yasuhiko-otsuki-大築-康彦-44a778172_シーメンスエナジー田村市に水電解装置製造工程を脱炭素化-activity-7346840252839358465-ODFd
-  - ［SNS］2026-11-11「Jayashree S - Green Hydrogen, Electrochemistry, Material ...Dr. Peter Geskes – VP R&D and Product Management - Water ...Dr.-Ing. Julio C. Garcia-Navarro - LinkedIn Green Hydrogen, Electrochemistry, Material Science · Dev」https://in.linkedin.com/in/jayashree-s-a0893a92
-  - ［SNS］2026-11-10「アブドルハリム アシュラフ - Green Hydrogen | Alkaline, PEM & AEM ...トヨタが「水素製造システム」の完成を発表！ 自動車技術とプラント知...SCREEN SPE Singapore Pte. Ltd. | LinkedInSCREEN Holdings Co., Ltd. | LinkedInMelissa Lee - SCREEN SPE Singapore Pte. Ltd. | Link」https://jp.linkedin.com/in/ashraf-abdelhaleem/ja
-  - ［SNS］2026-11-10「PEM (Proton Exchange Membrane) Water Electrolysis Technology Dec 5, 2023 · The main components of the PEM water electrolyzer are the membrane electrode assembly (composed of membrane and anode and cathode electrode mater」https://www.linkedin.com/pulse/pem-proton-exchange-membrane-water-electrolysis-technology-guo-3ifhe
-- SNS・note（Facebook・検索結果の抜粋）（9件）：
-  - ［SNS］2026-11-11「有限会社 エスティテクノス - FacebookFacebook - log in or sign up寺岡精工 - 【電解次亜水生成装置「アクアライザー」】 食材の初発菌...潜水艦の中で酸素を作る主な仕組みは、「水の電気分解」です。 主な仕...ティッセンクルップ・ウーデ・クロリンエンジニアズ【ナリカインフォメーション】 中学校3 年生「水溶液とイオン」 電解... Nov 4, 2020 · 電解次亜水の生成技術を使った手洗い機や」https://www.facebook.com/st.technos.inc/
-  - ［SNS］2026-11-11「東京ガス グループ - \水素社会の実現へ、大きな一歩！／... | Facebo... Mar 3, 2026 · 「PEXEM®」開発の背景と今後の展望をご紹介しま す。 ※：水電解とは、電気を利用して水を水素と酸素に分 解する技術で、水電解装置は水素を製造するための装 置です。 触媒層付き電解質膜は水電解装置の心臓部に あたる最も重要な部品です。」https://www.facebook.com/tokyogas.jp/posts/水素社会の実現へ大きな一歩水電解用触媒層付き電解質膜pexemペクセムの量産受注体制を確立-東京ガス株式会社と株式会社screenホールディングスは両社が共同開/926543593066421/
-  - ［SNS］2026-11-09「有限会社 エスティテクノス - Facebook商品の購入はこちらから 気になる菌やウイルス…。 水道水と塩で簡単に...Mineyuki Fukuda - Facebookクーポンあります ↓ 腸活の第一歩はお水から！ みんな、お水ってどう... Nov 4, 2020 · 電解殺菌洗浄装置 低塩分濃度の食塩水から、薬品を全く使用せずに除菌 可能な電解水を生成する装置です。 ＊ 低濃度の塩水で効果が期待できますので塩害を最小限 に抑え」https://www.facebook.com/st.technos.inc/
-  - ［SNS］2026-11-06「有限会社 エスティテクノス - Facebookクーポンあります ↓ 腸活の第一歩はお水から！ みんな、お水ってどう...Mineyuki Fukuda - Facebook電力中央研究所 - ／ セミナー情報 第3回 DER＆グリッドセミナー 4月1...株式会社シュウワエンジニアリング | Takasaki-shi Gunma Nov 4, 2020 · 電解殺菌洗浄装置 低塩分濃度の食塩水から、薬品を全く使用せずに除菌 可能な電解」https://www.facebook.com/st.technos.inc/
-  - ［SNS］2026-11-06「電力中央研究所 - ／ セミナー情報 第3回 DER＆グリッドセミナー 4月1... Mar 27, 2025 · ／ セミナー情報 第3回 DER＆グリッドセミナー 4月17日（木）13:30～ ＠3×3Lab Future（東京都千代田区大手町） \ 『#DSR としての水電解装置の課題は何か？』をテーマに、外部講師による招待講演やパネルディスカッションを行います。 お申し込みはコチラ ...」https://www.facebook.com/criepi/photos/-セミナー情報-第３回-derグリッドセミナー4月17日木1330-３３lab-future東京都千代田区大手町-dsr-としての水電解装置の課題は何かをテーマ/961047589527380/
 ### 日本→海外（輸出）｜グリーンアンモニア（green ammonia）
 - 取得：2026-12-02T08:07・調査10回目・読んだ頁75
 - 痛み・損（深さの印）（2件）：

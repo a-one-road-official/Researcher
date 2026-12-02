@@ -1,0 +1,457 @@
+{
+ "name": "PRONOMIC GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜AM service｜未接触",
+ "researched_at": "2026-12-02T09:43:12.489424+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Pronomic gears up in Europe – launching new brand | Pronomic",
+    "url": "https://www.pronomic.com/knowledge/2022/3i-is-now-called-pronomic-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "3i is now called Pronomic GmbH",
+    "url": "https://www.pronomic.com/knowledge/2022/3i-is-now-called-pronomic-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "The 3i Handhandungstechnik GmbH was renamed to Pronomic GmbH. For many years, 3i has already been a member of the Pronomic Group of companies and will present a wider range of lifting equipment solutions in the future.",
+    "url": "https://www.pronomic.com/knowledge/2022/3i-is-now-called-pronomic-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": ". For over 30 years, Pronomic has been a world leader in the development of new innovative lifting solutions for workplaces and has now merged its international sales companies under the Pronomic brand.",
+    "url": "https://www.pronomic.com/knowledge/2022/3i-is-now-called-pronomic-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Customer promise Smart moves for safe work",
+    "url": "https://www.pronomic.com/knowledge/2022/3i-is-now-called-pronomic-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Joakim Stannow, CEO, Pronomic AB,",
+    "url": "https://www.pronomic.com/knowledge/2022/3i-is-now-called-pronomic-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "joakim.stannow@pronomic.com",
+    "url": "https://www.pronomic.com/knowledge/2022/3i-is-now-called-pronomic-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Christine Ådland Holmström, Marketing and communication manager, Pronomic AB,",
+    "url": "https://www.pronomic.com/knowledge/2022/3i-is-now-called-pronomic-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "christine.holmstrom@pronomic.com",
+    "url": "https://www.pronomic.com/knowledge/2022/3i-is-now-called-pronomic-gmbh",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "3i is now called Pronomic GmbH — 3i is now called Pronomic GmbH Pronomic https://www.pronomic.com > ... > 2022",
+    "url": "https://www.pronomic.com/knowledge/2022/3i-is-now-called-pronomic-gmbh",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.pronomic.com/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pronomic.com/ja/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://uenocorp.co.jp/pronomic.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jpnext.co.jp/solution02-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pronomic.com/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pronomic.com/ja/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://and-pro.jp/company-info-40605/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://1cs.jp/hcs/csc/company/group/displayGroupSalon.do",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.pronomic.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://se.linkedin.com/company/pronomic-global",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.pronomic.com/knowledge/2022/3i-is-now-called-pronomic-gmbh",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.directindustry.com/prod/pronomic-ab-110615.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.pronomic.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.com/en/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E962FxTx_V1_QE8EjApw7HK9AjO4LLQrX3TpdOJzjlS1OYM71F21y",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pronomic.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ordertiger.com/online-ordering-white-label-reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wayfront.com/features/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pronomic.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pronomic.com/knowledge/2022/pronomic-gears-up-in-europe-launching-new-brand",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gaps.com/finance/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fi.co/benchmarks",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "PRONOMIC GmbH 日本 導入",
+   "results": [
+    "https://www.pronomic.com/ja",
+    "https://www.pronomic.com/ja/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81",
+    "https://uenocorp.co.jp/pronomic.html",
+    "https://www.jpnext.co.jp/solution02-2/",
+    "https://www.youtube.com/playlist?list=PLfJJkmxeK0WWIMOJQkUTsPyiFveOrLkAL",
+    "https://www.youtube.com/watch?v=LZrCDcpq5gI",
+    "https://www.youtube.com/watch?v=HWjcQzbUmTM",
+    "https://www.schneeberger.com/it/jp/news/news/details/positioning-and-motion-systems-according-to-custom-requirements/",
+    "https://www.pronomic.com/ja/%E8%A3%BD%E5%93%81%E7%B4%B9%E4%BB%8B/%E3%83%AA%E3%83%95%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%88%E3%83%AD%E3%83%AA%E3%83%BC",
+    "https://www.pronomic.com/ja/製品紹介"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "PRONOMIC GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.pronomic.com/ja",
+    "https://www.pronomic.com/ja/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81",
+    "https://and-pro.jp/company-info-40605/",
+    "https://1cs.jp/hcs/csc/company/group/displayGroupSalon.do",
+    "https://progressoj.co.jp/",
+    "https://www.yolo-japan.com/ja/work/company/5058",
+    "http://www.maxon.co.jp/distributor/distributors.html",
+    "https://www.fluoro.co.jp/contact/distributor-j.html",
+    "https://www.docomap.jp/en/sales-partners"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "PRONOMIC GmbH Japan",
+   "results": [
+    "https://www.pronomic.com/",
+    "https://se.linkedin.com/company/pronomic-global",
+    "https://www.pronomic.com/knowledge/2022/3i-is-now-called-pronomic-gmbh",
+    "https://www.directindustry.com/prod/pronomic-ab-110615.html",
+    "https://www.youtube.com/user/Pronomic/videos",
+    "https://www.sdia.se/pronomic/",
+    "https://www.roboryx.com/product/pronomic/16",
+    "https://www.pronomic.com/contact",
+    "https://www.youtube.com/watch?v=la0o7Cpts5U",
+    "https://www.pronomic.com/ja"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "PRONOMIC GmbH manufacturing customer case study",
+   "results": [
+    "https://www.pronomic.com/",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E962FxTx_V1_QE8EjApw7HK9AjO4LLQrX3TpdOJzjlS1OYM71F21y",
+    "https://www.makino.com/resources/content-library/case-study/archive/prince-industries-uses-flexible-manufacturing-system-to-quickly-bring-products-to-market-/624",
+    "https://www.xsens.com/resources/cases/case-study-production-process-optimization-in-order-to-increase-efficiency-and-to-reduce-workload",
+    "https://www.factory-twin.com/casestudies",
+    "https://proto3000.com/resources/case_studies/",
+    "https://se.linkedin.com/company/pronomic-global",
+    "https://www.pronomic.com/knowledge/customer-cases"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "PRONOMIC GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://www.pronomic.com/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.ordertiger.com/online-ordering-white-label-reseller-program",
+    "https://wayfront.com/features/resellers",
+    "https://www.fours.com/prm/partner-portal/",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://www.airstride.ai/platform/whitelabelling",
+    "https://journeybee.io/resources/top-100-reseller-programs",
+    "https://content.platfio.com/blog/software-reseller-programs-worth-joining-2026"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "PRONOMIC GmbH founded funding employees revenue",
+   "results": [
+    "https://www.pronomic.com/",
+    "https://www.pronomic.com/knowledge/2022/pronomic-gears-up-in-europe-launching-new-brand",
+    "https://gaps.com/finance/",
+    "https://fi.co/benchmarks",
+    "https://www.directindustry.com/soc/pronomic-ab-110615.html",
+    "https://sifted.eu/articles/germany-unicorns-profitable",
+    "https://rollupeurope.com/p/walking-away-from-a-6m-y-job-to-build-a-600m-revenue-holdco-our-take-on-r-ko-sweden-s-newest-unicorn",
+    "https://www.nordiccapital.com/portfolio-cases/investments/proglove/",
+    "https://en.wikipedia.org/wiki/Forcepoint",
+    "https://rocketreach.co/pronomic-profile_b6a53c81c87fab6b"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com PRONOMIC GmbH",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/kentabright/n/nb116f899a6ac",
+    "https://note.com/fond_clam2634/n/nc5d92c344f1d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com PRONOMIC GmbH",
+   "results": [
+    "https://x.com/",
+    "https://about.x.com/en",
+    "https://x.com/CKCapitalxx/status/2064037627213250654",
+    "https://x.com/AaronGleeman/status/2126765139332415872",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/JonHeyman/status/2127250762116010264",
+    "https://x.com/JonHeyman/status/2126895313323696261"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com PRONOMIC GmbH",
+   "results": [
+    "https://se.linkedin.com/company/pronomic-global",
+    "https://se.linkedin.com/in/mikael-berglund-6a4987b",
+    "https://de.linkedin.com/posts/pronomic-germany_flexibles-handling-schwer-greifbarer-lasten-activity-7432347242939916288-Au8E",
+    "https://de.linkedin.com/in/daut-qerkini-a73751ab",
+    "https://se.linkedin.com/showcase/pronomic-sverige/",
+    "https://de.linkedin.com/in/marion-hartung",
+    "https://de.linkedin.com/in/sabine-wimhoefer",
+    "https://se.linkedin.com/in/jonas-bolinder-5ba963139",
+    "https://de.linkedin.com/in/vadim-vekselman-3b0711128",
+    "https://www.linkedin.com/company/pronomic-global/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com PRONOMIC GmbH",
+   "results": [
+    "https://www.facebook.com/unitedbrandsdistribution/posts/linkin-park-beschallte-das-wembley-stadium-gef%C3%BCllt-mit-90000-zuschauern-mit-adam/1315265267268949/",
+    "https://www.facebook.com/MusikhausKirstein/videos/pronomic-la110la210-aktiv-line-array-s%C3%A4ulenanlage/207952730100425/",
+    "https://www.facebook.com/groups/455746691428599/",
+    "https://www.facebook.com/Lechgold.de/posts/lechgold-btr-19l-konzerttrompete-tradition-und-qualit%C3%A4t-vereint-diese-trompete-%C3%BC/969676441860984/",
+    "https://www.facebook.com/codaaudio.deutschland/videos/klang-l%C3%A4sst-sich-nicht-in-worte-fassen-am-besten-h%C3%B6rst-du-selbst-was-coda-audio/1716052279627124/",
+    "https://www.facebook.com/movomech/",
+    "https://www.facebook.com/Lechgold.de/posts/sch%C3%B6ne-gr%C3%BC%E1%BA%9Ee-aus-tschechien-senden-uns-die-musikkollegen-vladim%C3%ADr-tuba-und-pavel/877432167752079/",
+    "https://www.facebook.com/BWNNeumueller/posts/1813064845611626/",
+    "https://www.facebook.com/p/Pritec-Vaculyft-AB-100057135891819/",
+    "https://www.facebook.com/pages/Pronomic-GmbH/108097515480752/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "PRONOMIC GmbH note 社長",
+   "results": [
+    "https://note.com/noriokuriyama/n/nb616f2173cbb",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://firmendata.com/de/unternehmen/kassel/HRB19360/pronomic-gmbh",
+    "https://openregister.de/company/DE-HRB-D3201-4484",
+    "https://www.crunchbase.com/person/joakim-stannow",
+    "https://openregister.de/company/DE-HRB-M1607-19360",
+    "https://www.pronomic.com/knowledge/2022/3i-is-now-called-pronomic-gmbh",
+    "https://www.northdata.de/Viehmann,+Christian,+Kassel/5ny"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "PRONOMIC GmbH X 投稿",
+   "results": [
+    "https://www.pronomic.com/",
+    "https://www.youtube.com/user/Pronomic/videos",
+    "https://www.youtube.com/watch?v=FgtgZ01wW4U",
+    "https://www.pronomic.com/knowledge/2022/3i-is-now-called-pronomic-gmbh",
+    "https://www.roboryx.com/product/pronomic/16",
+    "https://www.sdia.se/pronomic/",
+    "https://www.youtube.com/watch?v=Si6Qs6kUH9Q",
+    "https://pdf.directindustry.com/pdf/pronomic-ab/pronomic-lift-drive/110615-520417.html",
+    "https://uenocorp.co.jp/pronomic.html",
+    "https://www.pronomic.eu/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）"
+ }
+}

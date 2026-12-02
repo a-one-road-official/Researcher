@@ -1513,54 +1513,57 @@
 ## AIリサーチの出典・反証・不確実性の管理（重要主張からの検証）（verify AI research claims sources counterevidence uncertainty）
 - 文脈：裏取り
 - 手順・やり方：
-  - 「ナレッジグラフとは？GraphRAGとAI調査での使い方をやさしく解説」（https://media.deskrex.ai/case-citation-research-2026/）
-  - 「AI検索エンジンGensparkの使い方とは？職種ごとの活用法やPerplexityなど他リサーチサービスとの徹底比較！」（https://media.deskrex.ai/case-citation-research-2026/）
-  - 「Claude Modsとは？使い方・作り方・導入手順を解説」（https://media.deskrex.ai/case-citation-research-2026/）
-  - 「Claude Modsの仕組みと導入手順、最小Modの作成・登録・テストを解説」（https://media.deskrex.ai/case-citation-research-2026/）
-  - 「学術論文の引用ネットワーク可視化を始める方法」（https://media.deskrex.ai/case-citation-research-2026/）
-  - 「AIから別のAIを呼び出す方法｜GPT・Claude・Gemini・GrokをAPIでつなぐ設計」（https://media.deskrex.ai/case-citation-research-2026/）
-  - 「普段使うAIから一工程だけ別AIへ渡す方法を解説します」（https://media.deskrex.ai/case-citation-research-2026/）
-  - 「CATL LFP $56/kWh、LG大型契約$9.3B解消、パナソニック4680、BYD垂直統合の中身を数字で読み解きます」（https://media.deskrex.ai/case-citation-research-2026/）
-  - 「同じ外貨調達案件でPoCを行う手順も示します」（https://media.deskrex.ai/case-citation-research-2026/）
-  - 「イシューツリーとは？AI調査で論点を分解する5つのコツ」（https://media.deskrex.ai/case-citation-research-2026/）
-  - 「AIリサーチの情報の抜け落ちを防ぐ確認チェックリストと手順」（https://zenn.dev/andyailab/articles/436444a75f05a0）
-  - 「この記事では、AIを使った副業のリサーチ業務で発生する情報の抜け落ちを防ぐための具体的な確認チェックリストと、構造化した手順を解説する」（https://zenn.dev/andyailab/articles/436444a75f05a0）
-  - 「ハルシネーションを見破るための逆引きファクトチェック手順」（https://zenn.dev/andyailab/articles/436444a75f05a0）
-  - 「AIに偏りの少ないリサーチを強制するための構造化プロンプトの設計方法」（https://zenn.dev/andyailab/articles/436444a75f05a0）
-  - 「AIがエラーを出したり途中で止まったりしたときの具体的なリカバリー手順」（https://zenn.dev/andyailab/articles/436444a75f05a0）
+  - 「金融業界の市場・投資リサーチAIとは？仮説検証と原典確認の進め方 | DeskrexAIリサーチ」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「金融業界の市場・投資リサーチAIとは？仮説検証と原典確認の進め方」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「同通知は、モデルの信頼性、正確性、データの完全性、プライバシーを管理手順に含める考え方も示しています」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「管理方法は、AIという技術名だけで一律に決めず、利用場面と扱うデータに応じて変えます」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「この手順でAIに任せるのは、資料間の定義差を候補として示し、競合する原因仮説を整理する作業です」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「AIのリスクや管理方法は、利用場面や導入方法によって変わります」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「対象企業の追加調査を続けるか判断する場面で手順を確認します」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「このように、AIで証拠を整理し、人が元の資料で正確性を確かめる運用を決めたら、次はこの手順を組織としてどう管理していくかという統制の話題へ入ります」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「顧客情報や未公表情報は、組織が承認した環境、アクセス権、入力手順の条件を満たす場合だけ扱います」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「扱う資料の制限と出力の確認手順を、組織のルールとして定めます」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「いきなり完成されたレポートを作らせず、支持、反証、未確認を分けた証拠台帳を作らせる手順を保ちます」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「Crunchbaseの収録情報と資金調達額の読み方、AIで候補を抽出しながら企業発表・SEC・取引所資料で重要値を確認する方法を説明します」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「エネルギー業界のリサーチAI活用｜シナリオの前提を崩さない調査手順」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「建設・不動産業界のAIリサーチ｜取得判断を証拠で進める手順」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「共通手順と製品別設定の分け方、Claude CodeとCodexのCLI連携、WebアプリとAPIの料金差まで解説します」（https://media.deskrex.ai/case-citation-research-2026/）
 - 突き合わせ・推定：
-  - 「AIリサーチで失敗する原因は、プロンプトの不備ではなく「検証の仕組み（フロー）」の欠如にある」（https://zenn.dev/andyailab/articles/436444a75f05a0）
-  - 「次章以降で、実際に手を動かして検証するための具体的な手順とプロンプト、チェックリストを公開する」（https://zenn.dev/andyailab/articles/436444a75f05a0）
-  - 「リサーチを「設計」「実行」「検証」「納品前」の4つのフェーズに分割する」（https://zenn.dev/andyailab/articles/436444a75f05a0）
-  - 「出力された数字やURLの信頼性をAI自身に検証させる」（https://zenn.dev/andyailab/articles/436444a75f05a0）
-  - 「AIを使ったリサーチ業務の成否は、AIの性能ではなく「人間側の検証プロセス」にかかっている」（https://zenn.dev/andyailab/articles/436444a75f05a0）
-  - 「架空のデータや検証できないURLが含まれている場合は、迷わず破棄して一次情報にあたる」（https://zenn.dev/andyailab/articles/436444a75f05a0）
-  - 「架空の企業分析を例に、説明を求める質問、比較条件と原典の照合、判断できない点を専門知識を持つ人へ引き継ぐ手順を紹介します」（https://media.deskrex.ai/case-citation-research-2026/）
-  - 「◦契約書等の文章の論理チェック・矛盾点指摘」（https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf）
-  - 「拠とどこが矛盾していると考えているのかをプロンプ」（https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf）
-  - 「客観的証拠と矛盾している、不合理である、経験則」（https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf）
-  - 「義規定と後段の条項で用語の使い方が矛盾していたり、」（https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf）
-  - 「AI に「論理的な矛盾点や、複数の」（https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf）
-  - 「もっともらしい製品アイデアを、検証済みの需要として扱わない」（https://ofox.ai/ja/blog/ai-market-research-sourced-report/）
-  - 「調査は公開資料による探索的な調査であり、代表性のあるアンケート、市場規模の推計、製品の推奨ではありません」（https://ofox.ai/ja/blog/ai-market-research-sourced-report/）
-  - 「少数の投稿だけで市場規模は推計できないため」（https://ofox.ai/ja/blog/ai-market-research-sourced-report/）
+  - 「金融業界の市場・投資リサーチAIとは？仮説検証と原典確認の進め方 | DeskrexAIリサーチ」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「金融業界の市場・投資リサーチAIとは？仮説検証と原典確認の進め方」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「AIが担うのは、開示資料から論点を拾い、事前の仮説を支持する証拠と反する証拠を並べるところまでです」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「AIには文書から証拠候補を整理させ、人は出力内容を元の資料と照合します」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「この手順でAIに任せるのは、資料間の定義差を候補として示し、競合する原因仮説を整理する作業です」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「調査前の仮説に対して、支持する証拠、反する証拠、未確認の事項の三つに整理させます」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「AIが資料の間で矛盾を見つけた場合も、重要な調査対象になります」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「AIに証拠を整理させる役割を決めたら、次は決算資料で仮説を検証します」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「事前仮説は「値上げが売上増の中心で、営業利益率の改善が続く」です」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「検証に使う資料は、EDINETやTDnetから取得します」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「AIへの依頼文には、判断目的と仮説を明記します」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「確認項目は「仮説を支持」「仮説に反する」「未確認」の三つに分けさせます」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「仮説は「値上げが売上増の中心で、営業利益率の改善が続く」です」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「各項目を「仮説を支持」「仮説に反する」「未確認」に分けてください」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「CSVから複数四半期を再計算し、会社計画と一過性利益を照合」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
 - 一次情報の探し方：
-  - 「統計データや法律情報にドメインの指定が含まれているか」（https://zenn.dev/andyailab/articles/436444a75f05a0）
-  - 「セグメント1：市場規模と主要プレイヤーの洗い出し（公的機関や業界団体の公式データを含むこと）」（https://zenn.dev/andyailab/articles/436444a75f05a0）
-  - 「ソースの確認方法（実際にアクセス可能なURL、または一次情報の名称）」（https://zenn.dev/andyailab/articles/436444a75f05a0）
-  - 「現象2：存在しないURLや架空の統計データが出力される（ハルシネーション）」（https://zenn.dev/andyailab/articles/436444a75f05a0）
-  - 「該当サイトのURLを直接読み込ませるのではなく、サイト内のテキストをコピーしてファイル（TXTやPDF）としてAIにアップロードする」（https://zenn.dev/andyailab/articles/436444a75f05a0）
-  - 「: 「無い」と書くときは、探した言葉・探した場所（検索エンジン・データベース・業界団体のサイト）・日付を必ず並べて書く」（https://zenn.dev/andyailab/articles/436444a75f05a0）
-  - 「10個出させ、実在する語を採用」（https://zenn.dev/andyailab/articles/436444a75f05a0）
-  - 「架空のデータや検証できないURLが含まれている場合は、迷わず破棄して一次情報にあたる」（https://zenn.dev/andyailab/articles/436444a75f05a0）
-  - 「送る版の選定、Officeの本文以外に残る情報、PDFの墨消しとサニタイズ、保存後の再確認と送信保留の判断を、公式資料に基づいて解説します」（https://media.deskrex.ai/case-citation-research-2026/）
-  - 「Primary sources for this section」（https://www.chatgrid.ai/blog/how-to-verify-ai-generated-research）
-  - 「Ask what would make the central conclusion wrong, narrower, or outdated. Search primary sources for exceptions, changed definitions, negative findings, and conditions excluded by the initial answer. AI can propose counterclaims, but each proposed challenge must enter the same verification process as a supporting claim.」（https://www.chatgrid.ai/blog/how-to-verify-ai-generated-research）
-  - 「These public primary sources ground the factual and methodological claims in this guide. Product behavior described for ChatGrid comes from the verified October 9, 2026 product-research gate; dynamic product facts should be rechecked on publication day.」（https://www.chatgrid.ai/blog/how-to-verify-ai-generated-research）
-  - 「Videos, PDFs, websites, and notes on one visual AI canvas」（https://www.chatgrid.ai/blog/how-to-verify-ai-generated-research）
-  - 「れは、ある単語の次にどのような単語が続くかを統計」（https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf）
-  - 「◦膨大な文書（PDF, Word など） をアップロード」（https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf）
+  - 「決算発表の直後は、同じ企業について決算短信や説明会資料、ニュースが続けて公開されます」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「どの数値を採用してどんな結論を出すかは、人が必ず元の資料へ戻って確かめます」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「Q2. 決算PDFだけを添付すれば分析できますか？」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「生成AIは、決算短信や有価証券報告書、決算説明会資料などを横断して質問に答えます」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「は、生成AIが大量の金融・市場データを分析し、提出書類や決算説明会から企業情報を得る用途を挙げています」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「最初の原典は、有価証券報告書などの法定開示です」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「決算短信や業績予想の修正、資本政策の直近の変化は、二次的なニュース記事より先に、TDnetの原文と開示時刻を確認します」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「決算短信と決算説明会の資料で数値の対象期間が違うとき、AIにどちらかが誤りだと決めさせません」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「AIに証拠を整理させる役割を決めたら、次は決算資料で仮説を検証します」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「PDFファイルだけでも文章は読めますが、表の数値を正確に扱う場合は、財務項目を機械が読める形にしたXBRLや表形式のCSVも一緒に用意します」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「PDFの表をそのまま読み取らせると、抽出を誤る場合があります」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「決算説明会資料12ページで対象製品と実施月を確認」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「決算短信のセグメント注記で前年同期と集計範囲を確認」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「有価証券報告書と次回説明会の質疑記録を追加確認」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「担当者は各行から元のPDFの該当ページへ戻り、AIが抜き出した数値と根拠文が原文に一致するかを確認します」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
 - 失敗・落とし穴：
+  - 「決算短信と決算説明会の資料で数値の対象期間が違うとき、AIにどちらかが誤りだと決めさせません」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「たとえば、抽出された数字が合っていても、前年同期と前四半期を取り違えていれば判断を誤ります」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「顧客サポート・医療診断・金融分析の成功事例と避けるべき4つの失敗ケースからAIエージェントの作り方を学びましょう」（https://media.deskrex.ai/industry-education-research-ai-2026/）
   - 「接続役、MCP、共通契約、失敗時の停止条件、単一モデルと複数モデルを比較する判断基準まで整理します」（https://media.deskrex.ai/case-citation-research-2026/）
   - 「事前リサーチ8ワークフロー、4役割スキルシフト、生存戦略4本、6落とし穴、EU AI Act 2026-08 まで、広告実務者向け完全ガイド」（https://media.deskrex.ai/case-citation-research-2026/）
   - 「AIリサーチで失敗する原因は、プロンプトの不備ではなく「検証の仕組み（フロー）」の欠如にある」（https://zenn.dev/andyailab/articles/436444a75f05a0）
@@ -1573,25 +1576,22 @@
   - 「出力形式、制約条件 （してはいけないこと、又は注意」（https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf）
   - 「み込ませる書籍によっては、書式やドラフト、注意」（https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf）
   - 「4 弁護士業務における生成 A I 活用上の主な注意点」（https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf）
-  - 「本稿では、生成AI 活用上の主な注意点について、」（https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf）
-  - 「ける生成 AI の利活用等に関する注意事項」 （会員限定」（https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf）
-  - 「れており（執筆者も経験したことがある） 、注意を要す」（https://www.toben.or.jp/message/libra/pdf/2026_0708/P02-18.pdf）
 - 実例：
-  - 「Googleが2012年に始めた背景から、GraphRAGとの組み合わせ、製薬・素材・知財での実例、2026年の最新動向と明日からできる一歩まで」（https://media.deskrex.ai/case-citation-research-2026/）
-  - 「生成AIに自由に動かせず「提案」だけさせ、ルールが監督・承認する仕組みで危険行動率0%を実現した最新事例と導入のポイントを解説します」（https://media.deskrex.ai/case-citation-research-2026/）
-  - 「信頼性の高い情報源から最適化された検索結果を提供し、様々な業界で活用されています」（https://media.deskrex.ai/case-citation-research-2026/）
-  - 「本記事では、Gensparkの機能、ユースケース、技術的背景、課題、そして将来の展望、さらに他のAIサービスとの比較まで解説します」（https://media.deskrex.ai/case-citation-research-2026/）
-  - 「電池業界のAI戦略事例｜CATL・LG・パナソニック・BYDの勝ち筋」（https://media.deskrex.ai/case-citation-research-2026/）
-  - 「AIのリサーチ結果は、書いてあることより「書いていないこと」のほうが怖い」（https://zenn.dev/andyailab/articles/436444a75f05a0）
-  - 「結果として、AIを使う前より時間がかかってしまう」（https://zenn.dev/andyailab/articles/436444a75f05a0）
-  - 「以下のAIが出力したリサーチ結果に含まれるすべての「数値データ」「固有名詞」「URL」について、情報の信憑性を監査してください」（https://zenn.dev/andyailab/articles/436444a75f05a0）
-  - 「https://example.com/report2025」（https://zenn.dev/andyailab/articles/436444a75f05a0）
-  - 「以下のテーブル形式で結果を出力してください」（https://zenn.dev/andyailab/articles/436444a75f05a0）
-  - 「🔧 中・上級者向け：実務エッジケース対策・例外処理・パラメータ最適化の深掘り」（https://zenn.dev/andyailab/articles/436444a75f05a0）
-  - 「: 調査を始める前に、AIに「同じものを指す言い換え・業界の略語・英語の呼び方」を10個出させ、そのうち実在の検索結果がある語をすべて検索の対象に入れる」（https://zenn.dev/andyailab/articles/436444a75f05a0）
-  - 「: 「国内の事例は見当たらない」と報告したら、クライアントがすぐに事例を見つけた」（https://zenn.dev/andyailab/articles/436444a75f05a0）
-  - 「電通AICO2の役割分担事例も」（https://media.deskrex.ai/case-citation-research-2026/）
-  - 「2026年7月24日にリリースされたClaude Opus 5と、Anthropic公式が公開した「Claude 5世代向けコンテキストエンジニアリング新ルール」を、Claude Codeシステムプロンプト80％削減の実例、残す3要素と削る4要素の判断基準、CLAUDE.mdを半分に減らす書き換え辞書7例、Fable 5との使い分けまで一気に整理します」（https://media.deskrex.ai/case-citation-research-2026/）
+  - 「数値を推測で補わないよう指定し、結果は証拠台帳として出力させます」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「たとえば、販売数量が減っていることや原材料費が未確認であることを見つければ、利益率が改善しているという結果だけで追加調査へ進むことはありません」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「AIから結果を受け取った後は、数値と引用の正確性を人が確かめます」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「その結果をもとに、追加調査へ進むかを記録します」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「公的統計と企業の公表事例32件を照合し、件数と被害規模、侵入原因の確定・推定・未公表、委託先からの波及を整理します」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「毎週、生成AIに関するビジネス活用の事例をお届けしています」（https://media.deskrex.ai/industry-finance-research-ai-2026/）
+  - 「デスクリサーチ自動化完全マニュアル｜問い・収集・検証・更新をつなぐ デスクリサーチを自動化するとき、検索だけを速くしても、調査結果を意思決定へ渡せなければ業務は完了しません」（https://media.deskrex.ai/case-citation-research-2026/）
+  - 「全固体電池ケースで0分→10分→20分→30分の流れを実演し、三井化学・住友化学・旭化成の先行事例も紹介します」（https://media.deskrex.ai/case-citation-research-2026/）
+  - 「研究の質問を対象、介入、比較、結果の四つに分けます」（https://media.deskrex.ai/industry-education-research-ai-2026/）
+  - 「主結果、限界、原文URL、確認状態も別の列にします」（https://media.deskrex.ai/industry-education-research-ai-2026/）
+  - 「対象者、小テスト内容、実施回数と間隔が違う結果は統合しないでください」（https://media.deskrex.ai/industry-education-research-ai-2026/）
+  - 「比較条件、評価指標、追跡期間が違う結果も統合しないでください」（https://media.deskrex.ai/industry-education-research-ai-2026/）
+  - 「たとえばAIが「効果あり」と分類した研究でも、直後の短期テストだけを測った結果であれば、数週間後の学習定着を確かめる今回の目的には使えません」（https://media.deskrex.ai/industry-education-research-ai-2026/）
+  - 「対象者や評価条件が近い研究で仮説を支持する結果を確認でき、重大な反証が残っていないかを検討します」（https://media.deskrex.ai/industry-education-research-ai-2026/）
+  - 「確認済みの反証が残り、支持証拠だけでは試行の根拠が足りない場合や、結果が事前の教育目的に合わない場合に選びます」（https://media.deskrex.ai/industry-education-research-ai-2026/）
 
 ## 情報機関の分析基準（ODNIの分析基準）を市場調査に使う（ODNI analytic standards applied business research）
 - 文脈：型
@@ -5171,40 +5171,56 @@
 ## 大学図書館・統計局の e-Stat の使い方の手引き（統計コード・ファイルとデータベース・注記・API）（e-Stat user guide university library statistics code database API）
 - 文脈：統計
 - 手順・やり方：
+  - 「でも、データで示す方法がわからない」」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「STEP 1」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「STEP 2」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「STEP 3」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「図: データを読む前に身につけたい統計リテラシー3ステップ」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「調査方法自体が歪みをもたらす（誘導尋問など）」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「e-Stat・RESAS・jSTAT MAPの特徴と使い方」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「e-Stat（政府統計の総合窓口）の使い方」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「RESAS（地域経済分析システム）の使い方」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「jSTAT MAP（地図で見る統計）の使い方」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「5つの典型パターンと対処法」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「NPOのデータ活用入門 — 小さな組織でも始められる実践ステップ」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
   - 「APIの使い方 | 政府統計の総合窓口(e-Stat)−API機能」（https://www.e-stat.go.jp/api/api-dev/how_to_use）
   - 「API機能の使用方法をサンプルコードを交えて紹介しています」（https://www.e-stat.go.jp/api/api-dev/how_to_use）
   - 「以下のサンプルではe-Stat-APIの使用方法と、統計データ取得APIから取得したデータをもとにグラフの表示を行います」（https://www.e-stat.go.jp/api/api-dev/how_to_use）
-  - 「政府統計の総合窓口(e-Stat)API 仕様／2. APIの利用方法／2.3. 統計データ取得」（https://www.e-stat.go.jp/api/api-dev/how_to_use）
-  - 「e-Statの使い方｜初めて統計表を探す5つの確認 – くらし制度ナビ」（https://blog.kurashiq.com/estat-first-search-guide/）
-  - 「この五つは統計値の意味を自動的に決める手順ではありません」（https://blog.kurashiq.com/estat-first-search-guide/）
-  - 「数値の定義や調査方法が分からない場合は、e-Statの調査概要だけで判断せず、所管府省の用語解説や調査方法の説明、最新の公表資料も確認してください」（https://blog.kurashiq.com/estat-first-search-guide/）
-  - 「総務省eStatで公開されている政府統計データを取得する方法は、下記の通りです」（https://qiita.com/faux/items/efc4c8981510b78dd560）
-  - 「この記事では、主に2つ目の方法（」（https://qiita.com/faux/items/efc4c8981510b78dd560）
-  - 「2.1 データ取得手順」（https://qiita.com/faux/items/efc4c8981510b78dd560）
-  - 「Step 1: eStat API のアプリケーションIDを取得する」（https://qiita.com/faux/items/efc4c8981510b78dd560）
-  - 「Step 2: HTTP GETをコールして、APIからレスポンス（データ）を受け取る」（https://qiita.com/faux/items/efc4c8981510b78dd560）
-  - 「APIの細かい使い方は、」（https://qiita.com/faux/items/efc4c8981510b78dd560）
-  - 「Request a HTTP GET method to the given url (for REST API)」（https://qiita.com/faux/items/efc4c8981510b78dd560）
-  - 「Request some HTTP GET methods to the given urls (for REST API)」（https://qiita.com/faux/items/efc4c8981510b78dd560）
+- 突き合わせ・推定：
+  - 「選択バイアス（特定の人だけ回答）・確証バイアス（自分の仮説に合うデータのみ見る）・生存バイアス（成功事例しか残らない）など、データが偏る構造を意識する」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「（国立社会保障・人口問題研究所）の「日本の地域別将来推計人口（令和5年推計）」では、2020年から2050年にかけての市区町村別人口を男女・5歳階級別に公表している」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「日本の地域別将来推計人口（令和5年推計）」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「参加者を無作為に介入群と対照群に分けて効果を検証する実験デザイン」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
 - 一次情報の探し方：
-  - 「APIの使い方 | 政府統計の総合窓口(e-Stat)−API機能」（https://www.e-stat.go.jp/api/api-dev/how_to_use）
-  - 「以下のサンプルではe-Stat-APIの使用方法と、統計データ取得APIから取得したデータをもとにグラフの表示を行います」（https://www.e-stat.go.jp/api/api-dev/how_to_use）
-  - 「http://api.e-stat.go.jp/rest/2.0/app/getStatsData?appId=<アプリケーションID>&statsDataId=C0020050213000&cdCat01=%23A03503」（https://www.e-stat.go.jp/api/api-dev/how_to_use）
-  - 「統計データ取得APIの場合は、次のリクエストURLとなります」（https://www.e-stat.go.jp/api/api-dev/how_to_use）
-  - 「http://api.e-stat.go.jp/rest/<バージョン>/app/getStatsData?<パラメータ群>」（https://www.e-stat.go.jp/api/api-dev/how_to_use）
-  - 「http://api.e-stat.go.jp/rest/<バージョン>/app/json/getStatsData?<パラメータ群>」（https://www.e-stat.go.jp/api/api-dev/how_to_use）
-  - 「統計データ取得APIのデータの種類については次のページを参照ください」（https://www.e-stat.go.jp/api/api-dev/how_to_use）
-  - 「政府統計の総合窓口(e-Stat)API 仕様／2. APIの利用方法／2.3. 統計データ取得」（https://www.e-stat.go.jp/api/api-dev/how_to_use）
-  - 「たとえば検索データ種別「社会・人口統計体系」の老年人口割合［65歳以上人口]のコードは、」（https://www.e-stat.go.jp/api/api-dev/how_to_use）
-  - 「政府統計の総合窓口（e-Stat）で公開されているAPIを使う際には、アプリケーションIDが必要です」（https://www.e-stat.go.jp/api/api-dev/how_to_use）
-  - 「アプリケーションIDの発行には政府統計の総合窓口（e-Stat）のユーザ登録が必要です」（https://www.e-stat.go.jp/api/api-dev/how_to_use）
-  - 「政府統計の総合窓口（e-Stat）ユーザ登録」（https://www.e-stat.go.jp/api/api-dev/how_to_use）
-  - 「東京都の社会・人口統計体系のデータの場合は、C0020050201300を指定します」（https://www.e-stat.go.jp/api/api-dev/how_to_use）
-  - 「社会・人口統計体系のデータには、多くの項目が存在します」（https://www.e-stat.go.jp/api/api-dev/how_to_use）
-  - 「統計データ取得APIのパラメータについては次のページを参照ください」（https://www.e-stat.go.jp/api/api-dev/how_to_use）
+  - 「社会課題をデータで語るための統計リテラシー入門: e-Stat・RESAS活用法 — 一般社団法人 社会構想デザイン機構」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「社会課題をデータで語るための統計リテラシー入門: e-Stat・RESAS活用法」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「NPO・市民団体がエビデンスに基づく活動・政策提言を行うために必要な統計リテラシーの基礎と、政府が無料で提供するe-Stat・RESAS・jSTAT MAPの実践的な活用法を解説する」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「相関と因果の区別・母集団と標本・バイアスの把握が統計リテラシーの三本柱」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「e-Stat・RESAS・jSTAT MAPはすべて無料で使える政府公式データポータルである」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「本記事は、統計の専門知識がなくても始められる「統計リテラシーの基本」と、日本政府が無料で公開する」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「まず覚えたい統計リテラシーの3つの基本」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「図: データを読む前に身につけたい統計リテラシー3ステップ」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「など）または傾向スコアマッチングのような統計的手法が必要になる」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「データの偏り（バイアス）は、統計の「正確さ」に対する最大の脅威だ」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「e-Stat・RESAS・jSTAT MAPの特徴と使い方」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「700統計以上」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「図: 無料で使える政府統計ツール3選の特徴比較」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「e-Stat（政府統計の総合窓口）の使い方」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「は、700以上の政府統計を一元的に検索・ダウンロードできるポータルサイトだ」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
 - 失敗・落とし穴：
+  - 「相関と因果の区別・母集団と標本・バイアスの把握が統計リテラシーの三本柱」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「選択バイアス（特定の人だけ回答）・確証バイアス（自分の仮説に合うデータのみ見る）・生存バイアス（成功事例しか残らない）など、データが偏る構造を意識する」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「例: 成功したNPOの事例集——廃業した団体は調査に残らない（生存バイアス）」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「データの偏り（バイアス）は、統計の「正確さ」に対する最大の脅威だ」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「「相関と因果を区別する」「誰に聞いた数字かを問う」「バイアスの構造を認識する」、この3つの習慣を持つだけで、データを読む力は大きく変わる」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
   - 「：検索入口、表示単位、ファイルとデータベース、公開更新日の注意」（https://blog.kurashiq.com/estat-first-search-guide/）
 - 実例：
+  - 「選択バイアス（特定の人だけ回答）・確証バイアス（自分の仮説に合うデータのみ見る）・生存バイアス（成功事例しか残らない）など、データが偏る構造を意識する」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「例: 成功したNPOの事例集——廃業した団体は調査に残らない（生存バイアス）」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「成功事例しか記録に残らない（廃業した団体は消える）」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「: ユニセフの国際比較データを活用したNPOによる政策提言の事例は、一次統計ではなく国際比較データを戦略的に使う手法として参考になる」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「が毎年実施するデータ活用表彰では、地方公共団体の優良事例が公開されている」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
+  - 「客観的なエビデンス（統計データ、研究結果等）に基づいて政策を立案・評価する手法」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
   - 「初めて使うときは、検索結果の名前だけで決めず、統計名、対象期間、単位、注記まで順に確認すると、目的の表を見つけやすくなります」（https://blog.kurashiq.com/estat-first-search-guide/）
   - 「最初は日常語で検索し、結果に表示される統計名と所管府省を確認してから絞り込みます」（https://blog.kurashiq.com/estat-first-search-guide/）
   - 「e-Statの検索結果は、同じキーワードでも表示する単位を切り替えられます」（https://blog.kurashiq.com/estat-first-search-guide/）
@@ -5214,8 +5230,6 @@
   - 「ケース1: 国勢調査(2015) 「人口等基本集計」のダウンロード」（https://qiita.com/faux/items/efc4c8981510b78dd560）
   - 「./example1.json」（https://qiita.com/faux/items/efc4c8981510b78dd560）
   - 「ケース2: 総務省 「社会・人口統計体系」のダウンロード」（https://qiita.com/faux/items/efc4c8981510b78dd560）
-  - 「参照したい政府統計に対して、一連の処理をすべてPythonスクリプトとして作成して、1つのパイプラインジョブにまとめれば、あとはスケジューラ(Airflow)を使って実行タイミングや実行結果のモニタリングを適切に設定すれば、APIからDWHへとデータを連携するためのバッチ処理が完成します．」（https://qiita.com/faux/items/efc4c8981510b78dd560）
-- 突き合わせ・推定：記載なし（読んだ29頁・検索12回）
 
 ## データジャーナリズムで因果を言う前の比べる相手（反事実・対照・交絡）と偶然の幅（小さい件数・誤差の範囲）の実務（data journalism counterfactual comparison confounding chance small counts margin of error guide）
 - 文脈：突き合わせ
@@ -8397,24 +8411,26 @@
 ## OSINT の証拠保全の失敗の型と登記での裏取り（osint.dev・Berkeley Protocol・Memento）（osint.dev evidence capture workflow mistakes Berkeley Protocol registry corroboration）
 - 文脈：一次情報の探し方
 - 手順・やり方：
-  - 「B. Methodological principles ....................13」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「III. LEGAL FRAMEWORK ................... 17」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「methods of fact-finding and analysis. One of the」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「prosecutors and counsel. If, however, unsound methods」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「or crime-based evidence. Common methodological」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「methodological principles and approaches to support」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「digital technologies and methodologies to expose」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「range of technical, legal and methodological experts,」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「and methods for uncovering, assessing, verifying」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「Methodology, Education and Training Section of」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「methodology, OHCHR and the Human Rights」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「also provides guidance on methodologies and」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「The Berkeley Protocol follows in the footsteps of」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「lawyers on how to recognize and document the」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「consistent methods, which both strengthen the」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
+  - 「How to run an OSINT investigation — Sixtyfour」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「How to run an OSINT investigation with Sixtyfour」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「That last pivot is the lead. The rest of the method is about how much weight it can bear.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「sets out how to weigh a shared value by the number of accounts that have it.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「What are the steps of an OSINT investigation?」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「Deciding whether separate records belong to the same person is an old statistical problem. How the method works, what each identifier is evidence of, the two errors that matter, and how to write a match down so someone else can check it.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「How to find out who owns a website」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「Most registration records now hide the owner. The pivots that still work, what each one is evidence of, and how to tell today's operator from a domain's earlier owners.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「How to investigate a phone number」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「Reports often arrive with nothing but a phone number. What it can prove, how to date it, and why today's holder may not be the one you want.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「How to investigate an email address」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「How to find out what companies someone owns」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「No single register lists every company a person owns, and many registries cannot be searched by a person's name at all. Where a person's companies show up on the record, how to tell two people with the same name apart, and why a name on a company's record is not always its owner.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「OSINT API: how to build open-source research into your tools」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「An OSINT API takes an identifier and returns what open sources say about it, with the source. The kinds a developer meets, and how we run OSINT lookups on Sixtyfour's research API: which endpoint fits which job, keys and credits, batches, webhooks, rate limits and how to store what comes back.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
 - 突き合わせ・推定：
+  - 「published by the CIA, Sherman Kent recalled a 1951 intelligence estimate that called an attack on Yugoslavia that year a "serious possibility". Kent meant odds of about 65 to 35 in favour of an attack. The State Department officials reading it had taken it to mean much lower odds, and when Kent asked the colleagues who had agreed the wording, their answers ran from about 20 to 80 up to 80 to 20.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
   - 「There are both pros and cons to using open source information as evidence in litigation. A significant pro is its ability to complement more traditional testimonial, physical and documentary evidence. Incorporating such digital data allows for triangulation and corroboration of survivors’ testimonies.」（https://ehrac.org.uk/en_gb/blog/qa-using-open-source-investigations-in-human-rights-litigation/）
 - 一次情報の探し方：
+  - 「Innsight is designed around this broader OSINT workflow. Its product documentation describes collection and analysis across surface, deep and dark web sources, social media and news sources, along with capabilities including link analysis, alerts, trends, sentiment, timelines, translation and individual or organisation profiling. 7. Innsight 7. Innsight」（https://innefu.com/common-osint-mistakes-that-waste-investigators-time/）
   - 「PDF Portable Document Format」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
   - 「p. E-7. Available at https://aspe.hhs.gov/system/files/pdf/77196/rpt_Disclosure.pdf. See also David E. Pozen, “The mosaic theory,」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
   - 「Documents/HRBodies/HRCouncil/CoIBurundi/TermsofreferenceCOIBurundiENGL.pdf.」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
@@ -8429,59 +8445,59 @@
   - 「p. E-7. Available at https://aspe.hhs.gov/system/files/pdf/77196/rpt_Disclosure.pdf. See also David E. Pozen, “The mosaic theory,」（https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf）
   - 「Documents/HRBodies/HRCouncil/CoIBurundi/TermsofreferenceCOIBurundiENGL.pdf.」（https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf）
   - 「Doc.3_Framework%20of%20Analysis%20for%20Atrocity%20Crimes_EN.pdf.」（https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf）
-  - 「pdf?x32994.」（https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf）
 - 失敗・落とし穴：
+  - 「2026 study of confirmation bias in police investigations」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「cites an earlier experiment in which participants told explicitly to try to falsify their first hypothesis showed less confirmation bias, while participants who only generated alternative hypotheses did not.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「13 Common OSINT Mistakes Investigators Should Avoid」（https://innefu.com/common-osint-mistakes-that-waste-investigators-time/）
+  - 「Common OSINT Mistakes That Waste Investigators’ Time」（https://innefu.com/common-osint-mistakes-that-waste-investigators-time/）
+  - 「The biggest OSINT mistakes usually happen when investigators」（https://innefu.com/common-osint-mistakes-that-waste-investigators-time/）
+  - 「These mistakes can turn a potentially useful investigation into hours of searching with very little reliable intelligence at the end.」（https://innefu.com/common-osint-mistakes-that-waste-investigators-time/）
+  - 「The bigger problem behind many OSINT mistakes: confirmation bias」（https://innefu.com/common-osint-mistakes-that-waste-investigators-time/）
+  - 「Several of the mistakes above have the same underlying problem. An investigator starts with an assumption, finds information that supports it and gradually stops asking whether another explanation is possible. Good OSINT requires the opposite mindset. Investigators should distinguish between:」（https://innefu.com/common-osint-mistakes-that-waste-investigators-time/）
+  - 「1. What is the biggest mistake investigators make in OSINT?」（https://innefu.com/common-osint-mistakes-that-waste-investigators-time/）
+  - 「One of the biggest mistakes is treating information discovered online as established fact before verifying its source, context, time, location and relevance. A disciplined investigation starts with a defined intelligence question and works systematically toward a supported finding.」（https://innefu.com/common-osint-mistakes-that-waste-investigators-time/）
   - 「and structural biases to affect their work and」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
   - 「Inherent biases in the Internet’s architecture」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
   - 「counterbalance such biases by applying」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
   - 「correct for their own biases, which may be」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
   - 「Oxford University Press, 2020) (discussing the ways in which the selection of search engines and search terms can bias the results of」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「of bias, see chap. II.C below on ethical principles and chap. V.B below on digital landscape assessment.」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「24 See, e.g., Forensic Science Regulator, Cognitive Bias Effects Relevant to Forensic Science Investigations, FSR-G-217 (Birmingham, United」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「Kingdom, 2015) (discussing various categories of cognitive bias that can negatively affect investigative quality, including expectation」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「bias, confirmation bias, anchoring, contextual bias, and role and reconstruction effects); Wayne A. Wallace, The Effect of Confirmation」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「Bias on Criminal Investigative Decision Making (Minneapolis, Walden University ScholarWorks, 2015) (explaining confirmation bias」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「excusing disconfirmatory evidence”); Michael Pittaro, “Implicit bias within the criminal justice system”, Psychology Today, 21 November」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「2018 (discussing biases that can influence criminal investigations generally and suggesting known debiasing techniques); Jon S. Byrd,」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「“Confirmation bias, ethics, and mistakes in forensics”, Forensic Pathways, 21 March 2020 (discussing various cognitive and ethical」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「chances of biased selection, interpretation and」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「biases in the data available online. All of」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
 - 実例：
-  - 「establishing facts in a case. Courts and investigative」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「manner, which is often the case in international」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「Stuart Casey-Maslen, Honorary Professor, Faculty」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「Stuart Casey-Maslen, University of Pretoria」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「may include, for example: content posted on」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「reports of the fact-finding mission were also relied upon in the case filed before the International Court of Justice by the Gambia against」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「investigation took place, for example, due to」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「in cases in which there is State cooperation,」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「example is information that can only be acquired」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「12 The dark web refers to that part of the Internet that can only be accessed through specialized software. The Tor browser is one example」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「be accessed, for example, on public websites,」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「source, examples include privileged, classified」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「such cases, while the information is observable」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「human rights cases, open source intelligence is」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「making functions – for example, to inform」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
+  - 「Sixtyfour, our research agent, runs the pivots from the identifiers you hold and returns every finding with its source. This guide follows one invented case from the first question to the write-up. Our guides to」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「before the searching starts, setting out the objectives, priorities, strategy and a timeline. In this case the scope covers both shops' identifiers. The buyers who complained, the operator's family and anything that would need contact with the seller are out. The time box is one afternoon.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「fenwray.optics@example.com」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「fenwrayoptics.example」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「In the case, four pivots matter.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「quillaperture@example.net」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「Sixtyfour runs pivots like these from each identifier you give it and returns each result with the page it came from. In this case it would find the March 2024 ad from the phone number.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「Dated, the case becomes a sequence: the ad in March 2024, quillaperture's listings from January to May 2026, the ban in May, the domain registered in August, the first Fenwray listing in September. The phone number appears under no other name anywhere in that period. That does not prove it never changed hands, and the report will say so.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「The case's findings, written that way:」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「Use a fixed set of likelihood words, say what range each one means, and give the evidence and assumptions behind every judgement. The US intelligence community's analytic standards, for example, tie "likely" to 55 to 80 percent and "very likely" to 80 to 95 percent, and keep statements of likelihood separate from statements of confidence.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「See how Sixtyfour researches a case from a single identifier, with a source behind every finding.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「For example, instead of asking:」（https://innefu.com/common-osint-mistakes-that-waste-investigators-time/）
+  - 「For example, if an image is claimed to show an incident in Delhi in October 2026, the investigator should not stop after determining that the image itself is genuine. The next questions are whether the location is actually Delhi, whether the image relates to the stated incident and whether its timing is consistent with the claim.」（https://innefu.com/common-osint-mistakes-that-waste-investigators-time/）
+  - 「For example, if an AI system suggests that two accounts are connected, the investigator should go back to the underlying sources and independently assess the evidence. Then independently inspect the underlying sources.」（https://innefu.com/common-osint-mistakes-that-waste-investigators-time/）
+  - 「A professional assessment does not become weaker because it acknowledges uncertainty. In many cases, clearly stating what cannot yet be established makes the overall assessment more credible.」（https://innefu.com/common-osint-mistakes-that-waste-investigators-time/）
 
 ## 会計期間と基準日のそろえ方（年度・暦年・決算期の違う数字を並べる前の点検）（fiscal year calendar year alignment comparing statistics company data）
 - 文脈：失敗
 - 手順・やり方：
-  - 「残高確認書の差異を毎期の調査で終わらせない、発送範囲の決め方と差異の原因を月次の照合に戻す手順」（https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/）
-  - 「図2 子会社の決算を使う場合の手順」（https://ipo-method.com/accounting/3393/）
-  - 「決算日を揃えるかどうかの判断、子会社の決算を使う場合の整理の手順づくり、親子間の残高照合表の様式、在外子会社の換算レートの整理まで通してお受けします」（https://ipo-method.com/accounting/3393/）
-  - 「上場準備では、申請期までにどちらの方法にするかを決め、毎期同じ方法で連結します」（https://ipo-method.com/accounting/3393/）
-  - 「どの方法でも、差の期間の損益をどう取り込むかと、注記の書き方を先に決めておきます」（https://ipo-method.com/accounting/3393/）
-  - 「連結財務諸表の用語、様式及び作成方法に関する規則（e-Gov法令検索）」（https://ipo-method.com/accounting/3393/）
-  - 「The Calendarization Framework」（https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29）
-  - 「Core Calendarization Methodologies」（https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29）
-  - 「2. Weighted Average Stub Period Methodology」（https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29）
-  - 「This methodology is particularly valuable when building forward multiples for private company valuations where quarterly data isn't available. The key limitation is that it assumes linear progression throughout the year, which may not hold for highly seasonal businesses.」（https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29）
-  - 「3. Quarterly Reconstruction Method」（https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29）
-  - 「The most precise but labor-intensive approach involves reconstructing quarterly results for each comparable company and then aggregating quarters to match your desired calendar period. This method is standard practice in bulge bracket investment banking and private equity deal teams.」（https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29）
-  - 「Inventory valuation methods (FIFO vs. LIFO) can create artificial timing differences during inflationary periods」（https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29）
-  - 「Assumptions and methodology notes」（https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29）
-  - 「Present methodology and results to senior team members before using in client deliverables」（https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29）
+  - 「つまり、変則期間は「12か月より短くする」方法と「12か月より長くする（最長18か月）」方法の両方がとれます」（https://ipo-method.com/accounting/11383/）
+  - 「ただし、決算期変更と同時に、たとえば減価償却方法や収益の認識時点を見直すなら、それは別個の会計方針の変更として扱い、注記が必要になります」（https://ipo-method.com/accounting/11383/）
+  - 「延長型（15か月）にしたときの会社法と税法の期間」（https://ipo-method.com/accounting/11383/）
+  - 「短縮型（12か月未満）の特徴」（https://ipo-method.com/accounting/11383/）
+  - 「3月決算から12月決算への変更で4〜12月の9か月とするのが典型です」（https://ipo-method.com/accounting/11383/）
+  - 「延長型（12か月超）の特徴」（https://ipo-method.com/accounting/11383/）
+  - 「3月決算から6月決算への変更で、4月から翌年6月までの15か月とする方法です」（https://ipo-method.com/accounting/11383/）
+  - 「短縮型（例：4〜12月の9か月）」（https://ipo-method.com/accounting/11383/）
+  - 「延長型（例：4月〜翌6月の15か月）」（https://ipo-method.com/accounting/11383/）
+  - 「図4 短縮型は移行が早く終わり、延長型は比較の年度が12か月を下回らない」（https://ipo-method.com/accounting/11383/）
+  - 「また、固定資産の減損の兆候のうち「営業活動から生ずる損益が継続してマイナス」の判定は、変則期間の損益をどう位置づけるか（年換算するか、直近12か月で見るか）を決めて、毎期一貫した方法で判定します」（https://ipo-method.com/accounting/11383/）
+  - 「年換算か直近12か月か、方法の一貫性」（https://ipo-method.com/accounting/11383/）
+  - 「短縮型の場合、会社法上の事業年度と税務上の事業年度は一致するため、変則期間の所得で法人税等を計算します」（https://ipo-method.com/accounting/11383/）
+  - 「延長型の場合は、会計上の15か月の中に税務上の事業年度末が1回あるため、12か月目に税務申告を行い、変則期末には残り3か月分の税金を計上します」（https://ipo-method.com/accounting/11383/）
+  - 「一見わかりやすい方法ですが、A社のように季節性がある会社では実態を歪めます」（https://ipo-method.com/accounting/11383/）
 - 突き合わせ・推定：
+  - 「定時株主総会の日程表｜決算日から3か月をどう逆算するか」（https://ipo-method.com/accounting/11383/）
   - 「残高確認書の差異を毎期の調査で終わらせない、発送範囲の決め方と差異の原因を月次の照合に戻す手順」（https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/）
   - 「実務では、親子間の債権債務の残高照合表を作るところから始めます」（https://ipo-method.com/accounting/3393/）
   - 「決算日を揃えるかどうかの判断、子会社の決算を使う場合の整理の手順づくり、親子間の残高照合表の様式、在外子会社の換算レートの整理まで通してお受けします」（https://ipo-method.com/accounting/3393/）
@@ -8496,24 +8512,26 @@
   - 「This approach ensures that all forward multiples reflect the same time horizon and similar levels of estimate uncertainty, creating true comparability.」（https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29）
   - 「Consensus estimates for forward periods」（https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29）
   - 「Validate that forward estimates align with consensus ranges」（https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29）
-  - 「強気論と弱気論を区別し、2026年10月19日までの企業発表・公的資料・調査会社推計・報道と、筆者独自の将来シナリオを混同しない」（https://note.com/kagawatomo/n/nfc3ca8f1e6ba）
 - 一次情報の探し方：
-  - 「決算日が異なる子会社の連結｜3か月ルールと仮決算・調整仕訳」（https://ipo-method.com/accounting/3393/）
-  - 「決算日が異なる子会社の連結｜3か月を超えると仮決算、判定表と調整仕訳」（https://ipo-method.com/accounting/3393/）
-  - 「原則は、子会社が連結決算日に正規の決算に準ずる合理的な手続により決算（いわゆる仮決算）を行うことです（企業会計基準第22号第16項）」（https://ipo-method.com/accounting/3393/）
-  - 「決算日の差異が3か月を超えない場合は、子会社の正規の決算を基礎として連結することもでき（同注4、連結財務諸表規則第12条）、その場合は連結会社間の取引に係る会計記録の重要な不一致を調整します」（https://ipo-method.com/accounting/3393/）
-  - 「親会社が3月決算なら、12月・1月・2月決算の子会社は子会社の決算を使える」（https://ipo-method.com/accounting/3393/）
-  - 「4月〜11月決算（差異が3か月を超える）なら3月末に仮決算が要る」（https://ipo-method.com/accounting/3393/）
-  - 「子会社の決算を使うときは、差異期間の親子間取引（未達の商品、送金など）を調整する」（https://ipo-method.com/accounting/3393/）
-  - 「有価証券報告書では、決算日が異なる子会社の内容と仮決算の有無を注記する（連結財務諸表規則第13条第4項）」（https://ipo-method.com/accounting/3393/）
-  - 「原則は、連結決算日に正規の決算に準ずる合理的な手続により決算を行うことです」（https://ipo-method.com/accounting/3393/）
-  - 「ただし、決算日の差異が3か月を超えない場合には、子会社の正規の決算を基礎として連結決算を行うことができます」（https://ipo-method.com/accounting/3393/）
-  - 「原則は連結決算日での決算であること（第16項）」（https://ipo-method.com/accounting/3393/）
-  - 「決算月ごとの判定表（親会社が3月決算の場合）」（https://ipo-method.com/accounting/3393/）
-  - 「連結決算日に正規の決算に準ずる合理的な手続」（https://ipo-method.com/accounting/3393/）
-  - 「子会社の正規の決算を基礎として連結決算を行」（https://ipo-method.com/accounting/3393/）
-  - 「決算日の差異が3か月を超えな」（https://ipo-method.com/accounting/3393/）
+  - 「自社が決算期を変更したときの会計と開示｜変則期間の財務諸表と比較情報」（https://ipo-method.com/accounting/11383/）
+  - 「グループの決算日をそろえたい、繁忙期と決算作業が重なるのを避けたい、親会社や海外の取引先の会計年度に合わせたい――こうした理由で決算期を変更すると、変更後の最初の事業年度は12か月ではない「変則期間」になります」（https://ipo-method.com/accounting/11383/）
+  - 「結論からいえば、決算期変更は会計方針の変更ではなく、同じ会計方針を短い（または長い）期間に当てはめる作業です」（https://ipo-method.com/accounting/11383/）
+  - 「本記事では、自社が決算期を変更したときの変則期間の財務諸表の作り方、期間按分が必要な項目、比較情報の扱いと補足の仕方を、3月決算から12月決算へ変える架空のA社の数値例で解説します」（https://ipo-method.com/accounting/11383/）
+  - 「決算期を変えると財務諸表の何が変わるのか？」（https://ipo-method.com/accounting/11383/）
+  - 「決算期（事業年度の末日）は、通常は定款で定めています」（https://ipo-method.com/accounting/11383/）
+  - 「そのため決算期を変えるには、株主総会の特別決議による定款変更が必要です（会社法第466条・第309条第2項第11号）」（https://ipo-method.com/accounting/11383/）
+  - 「決算期を変えると、変更後の最初の事業年度は、前の事業年度の末日の翌日から新しい決算日までの期間になります」（https://ipo-method.com/accounting/11383/）
+  - 「3月決算の会社が12月決算に変えるなら、4月1日から12月31日までの9か月がひとつの事業年度です」（https://ipo-method.com/accounting/11383/）
+  - 「決算期変更が影響する3つの領域」（https://ipo-method.com/accounting/11383/）
+  - 「3月決算から12月決算へ変えたときの期間」（https://ipo-method.com/accounting/11383/）
+  - 「決算期の変更は、会計処理の原則や手続を変えるものではありません」（https://ipo-method.com/accounting/11383/）
+  - 「ただし、決算期変更と同時に、たとえば減価償却方法や収益の認識時点を見直すなら、それは別個の会計方針の変更として扱い、注記が必要になります」（https://ipo-method.com/accounting/11383/）
+  - 「「決算期をそろえるついでに親会社の方針に合わせる」という場面では、どこまでが決算期変更で、どこからが会計方針の変更かを分けて整理することが大切です」（https://ipo-method.com/accounting/11383/）
+  - 「「○年4月1日以後開始する事業年度の期首から適用」のように開始日や終了日で適用時期が決まる基準は、変則期間をはさむことで、決算期を変えなかった場合や、はじめから新しい決算日だった場合と比べて、適用する年度が前後することがあります」（https://ipo-method.com/accounting/11383/）
 - 失敗・落とし穴：
+  - 「連結グループでは子会社の取込期間に注意する」（https://ipo-method.com/accounting/11383/）
+  - 「会計上の償却とは別に、税務上も変則事業年度の月数で償却限度額を計算する点に注意します」（https://ipo-method.com/accounting/11383/）
+  - 「連結グループでは子会社の取込期間の重複・欠落にも注意してください」（https://ipo-method.com/accounting/11383/）
   - 「連結決算日のレートを機械的に当てはめると誤りになります」（https://ipo-method.com/accounting/3393/）
   - 「Technical Considerations and Common Pitfalls」（https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29）
   - 「This creates a systematic bias where companies with fiscal years ending soon after the valuation date appear to trade at lower forward multiples (because "forward" is nearly complete and thus more certain), while companies with fiscal years ending well after the valuation date appear more expensive (because "forward" is mostly estimated and includes more uncertainty).」（https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29）
@@ -8526,10 +8544,8 @@
   - 「上限は州知事らの要求で設けられたもので、価格が「本来の需給で決まった水準」より低く抑えられている可能性にも注意したい」（https://note.com/kagawatomo/n/nfc3ca8f1e6ba）
   - 「提示された弱気予測には、OpenAIとAnthropicがOSS規制に失敗し、Googleが性能の高いGeminiを大幅に安く提供し、xAIがGrokのオープン化を進め、AI企業のARR成長が鈍化するという仮説が含まれる」（https://note.com/kagawatomo/n/nfc3ca8f1e6ba）
   - 「実務では確認、再試行、分岐、失敗からの復旧で品質を改善できる」（https://note.com/kagawatomo/n/nfc3ca8f1e6ba）
-  - 「それでも長期処理では失敗管理が重要になることを示す例だ」（https://note.com/kagawatomo/n/nfc3ca8f1e6ba）
-  - 「セキュリティと権限逸脱：業務操作に失敗すると損害が拡大」（https://note.com/kagawatomo/n/nfc3ca8f1e6ba）
-  - 「一方、OpenAI・Anthropicが法的にOSSを禁止しようとして失敗するという表現は対象法案や具体的な行為を示さない限り検証不能である」（https://note.com/kagawatomo/n/nfc3ca8f1e6ba）
 - 実例：
+  - 「会計方針の変更の注記の記載例｜5つの場面と上場会社の開示事例」（https://ipo-method.com/accounting/11383/）
   - 「①から③の結果、連結上の商品はP社の原価と同じ1,600万円（2,000万円－400万円）になり、この取引から生じる売上高と売上原価は残りません」（https://ipo-method.com/accounting/3393/）
   - 「Real-World Impact: The Retail Sector Example」（https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29）
   - 「Professional valuation practitioners employ three primary approaches, each with specific use cases:」（https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29）
@@ -8544,7 +8560,6 @@
   - 「IEAの「Energy and AI」（2025年4月）は、世界のデータセンター電力消費を2024年約415TWh、2030年の基本ケース約945TWhと推計した」（https://note.com/kagawatomo/n/nfc3ca8f1e6ba）
   - 「2026年7月14日に結果が出た2028/2029年度分も、域内全体で上限の325ドルに張り付き、確保量は138,318MWだった」（https://note.com/kagawatomo/n/nfc3ca8f1e6ba）
   - 「原油高によるインフレ、財政赤字に伴う国債増発、実質金利の上昇が重なった結果である」（https://note.com/kagawatomo/n/nfc3ca8f1e6ba）
-  - 「その結果、2030年末までに3.5兆ドル超のAIインフラ投資が減損リスクにさらされ、現在の投資ペースが続けば2032年までに4兆ドル超の資産価値が評価減の対象になり得るとした」（https://note.com/kagawatomo/n/nfc3ca8f1e6ba）
 
 ## 本文と定型文（メニュー・サイドバーの記事一覧・関連記事）を中身の手がかりで分ける抽出の方法と失敗の型（boilerplate removal main content extraction heuristics link density evaluation trafilatura readability）
 - 文脈：失敗
@@ -10817,22 +10832,30 @@
 ## 市場規模推計の実務でトップダウンとボトムアップを照合し仮置きを分ける note の書き手（ヘンザップ梅山など）（market sizing top-down bottom-up reconcile assumptions table）
 - 文脈：推定
 - 手順・やり方：
+  - 「The TAM, SAM, and SOM framework establishes three nested levels of market potential, targetable reach, and near-term market capture.」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
+  - 「To conduct a top-down assessment, an analyst starts with the largest relevant macroeconomic dataset. The analyst then applies successive filter percentages to isolate the target customer cohort. This method helps teams evaluate new product categories quickly before investing resources in micro-level research.」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
+  - 「Bottom-up market sizing estimates total market value by multiplying quantifiable micro-level units—such as prospective customer accounts or product volumes—by the average realized selling price. This method grounds forecasts in operational transaction mechanics, customer counts, and verifiable sales channel capacity.」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
+  - 「Analysts construct a bottom-up model using a four-step sequence:」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
+  - 「Both methodologies offer distinct strengths when applied properly. Top-down models highlight overall category growth and macroeconomic ceilings. Bottom-up models highlight operational bottlenecks, realistic customer acquisition rates, and production constraints.」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
+  - 「Technological adoption has accelerated how analysts gather inputs for both methods. By using advanced research workflows and analytical automation, research teams can extract secondary industry benchmarks and verify transactional unit volumes much faster than traditional manual workflows.」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
+  - 「Structuring market opportunities through the TAM, SAM, and SOM framework prevents organizations from confusing total industry revenue with immediate sales potential. Each tier represents a specific operational boundary that guides strategic decision-making.」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
+  - 「Primary research refines those secondary baseline figures by gathering real-world data directly from market participants. Analysts use several primary research methods:」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
+  - 「offered by IIPMR—provide systematic frameworks for combining primary data collection with quantitative market forecasting.」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
+  - 「When reconciling conflicting market sizing numbers, follow this systematic four-step troubleshooting workflow:」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
+  - 「Applying these reconciliation steps produces a defensible market size range that corporate leadership and procurement teams can trust for strategic resource allocation.」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
+  - 「will find that formal certification and structured methodology training provide a clear competitive edge during hiring and promotional evaluations.」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
+  - 「To master advanced research methodologies, spend analysis, and strategic sourcing tools, explore the industry-recognized」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
   - 「市場機会分析5つの実践手順でTAM/SAM/SOMを正しく算出し新規参入の失敗を防ぐ調査設計法｜Insight Journal」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
   - 「市場機会分析の中核を成すのがTAM/SAM/SOMという3層の市場規模フレームワークです」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
-  - 「市場機会分析の正しい進め方5ステップ」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
-  - 「ステップ1:市場セグメントの明確な定義」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
-  - 「ステップ2:TAM(全市場規模)の算出」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
-  - 「算出方法には主に2つのアプローチがあります」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
-  - 「ステップ3:SAM(実現可能市場)の算出」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
-  - 「ステップ4:SOM(獲得可能市場)の算出」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
-  - 「ステップ5:市場機会の総合評価と意思決定」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
-  - 「最終ステップでは、TAM/SAM/SOMの数値を統合し、投資対効果を評価します」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
-  - 「海外調査（グローバルリサーチ）とは？方法と失敗しない進め方を解説」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
-  - 「グローバル展開時に欠かせない海外調査の設計・実施方法を実務視点で解説」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
-  - 「インタビューフローの作り方｜プロの作成方法を完全解説」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
-  - 「市場規模推計・TAM/SAM/SOMの実務｜市場成長率と売上計画を根拠ある数字でつなぐ方法｜ヘンザップ梅山」（https://note.com/jgiajfid_5293/n/nfff6807ef5ed）
-  - 「市場規模推計・TAM/SAM/SOMの実務｜市場成長率と売上計画を根拠ある数字でつなぐ方法」（https://note.com/jgiajfid_5293/n/nfff6807ef5ed）
 - 突き合わせ・推定：
+  - 「Bottom-up market sizing estimates total market value by multiplying quantifiable micro-level units—such as prospective customer accounts or product volumes—by the average realized selling price. This method grounds forecasts in operational transaction mechanics, customer counts, and verifiable sales channel capacity.」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
+  - 「Overly optimistic revenue estimates driven by unverified filter percentages.」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
+  - 「How Do You Reconcile Discrepancies Between Top-Down and Bottom-Up Estimates?」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
+  - 「Analysts reconcile discrepancies between top-down and bottom-up models by isolating underlying variable differences, calibrating pricing definitions, and running sensitivity analyses. When estimates diverge, analysts triangulate data sources to identify unrealistic adoption assumptions and produce a balanced forecast range.」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
+  - 「In practical research scenarios, top-down and bottom-up figures rarely match on the first calculation. Top-down estimates often skew high because macro filters fail to capture operational friction. Conversely, bottom-up estimates often skew low because they miss secondary sales channels or emerging demand pockets.」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
+  - 「Top-down sizing relies on broad percentage filters that often underestimate operational friction, customer hesitation, and distribution bottlenecks. Bottom-up sizing calculates revenue from demonstrable customer accounts and confirmed sales capacity, producing more conservative figures.」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
+  - 「Top-down sizing is preferred during early-stage exploratory research when rapid preliminary estimates are required and detailed customer data is unavailable. It is also useful for cross-checking macroeconomic category ceilings against broader industry trends.」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
+  - 「The most common mistake is failing to apply realistic operational constraints when defining the Serviceable Obtainable Market (SOM). Analysts frequently overestimate sales capacity, ignore established competitor relationships, or assume unrealistic customer conversion speeds.」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
   - 「データに基づいた市場規模推定と、そこから導かれる売上予測があって初めて、意思決定者は投資判断を下せます」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
   - 「事前に適切な市場規模推定を行っていれば、参入判断自体を見直せたはずです」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
   - 「ボトムアップ方式では、潜在顧客数×平均購買単価×購買頻度という計算式で推定します」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
@@ -10840,15 +10863,8 @@
   - 「意思決定では、楽観シナリオ、標準シナリオ、悲観シナリオの3パターンを用意し、最悪の場合でも事業が成立するかを検証します」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
   - 「TAMの算出では、健康志向菓子市場全体が1200億円というトップダウンのデータと、ターゲット人口×購買頻度×単価で算出したボトムアップの数字を照合し、800億円と設定しました」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
   - 「結果、SAMは200億円と推定されました」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
-  - 「PMF検証を先行して実施していたことで、早期に方向転換できました」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
-  - 「アジャイルリサーチの考え方を取り入れ、仮説検証サイクルを素早く回すことで、市場機会の評価精度を継続的に改善できます」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
-  - 「新しいカテゴリーを創る場合は、潜在顧客数×平均購買単価×購買頻度で推定するボトムアップ方式が適しています」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
-  - 「市場規模推計・TAM/SAM/SOMの実務｜市場成長率と売上計画を根拠ある数字でつなぐ方法｜ヘンザップ梅山」（https://note.com/jgiajfid_5293/n/nfff6807ef5ed）
-  - 「市場規模推計・TAM/SAM/SOMの実務｜市場成長率と売上計画を根拠ある数字でつなぐ方法」（https://note.com/jgiajfid_5293/n/nfff6807ef5ed）
-  - 「・トップダウンとボトムアップで推計し、数字を照合する実務」（https://note.com/jgiajfid_5293/n/nfff6807ef5ed）
-  - 「・数値の根拠・仮定・未確認事項を残す市場規模推計表の作り方」（https://note.com/jgiajfid_5293/n/nfff6807ef5ed）
-  - 「仮想A社の企業情報、顧客比率、市場浸透率、売上シナリオ、推計係数はいずれも学習用の仮定です」（https://note.com/jgiajfid_5293/n/nfff6807ef5ed）
 - 一次情報の探し方：
+  - 「Secondary research establishes the foundation of any market model. Analysts gather verified data points from government statistical offices, financial regulatory filings, trade publications, and established industry reports. These sources provide macro unit counts, regional import and export volumes, and broad industry spending categories.」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
   - 「二つ目の失敗は、既存統計データの無批判な引用です」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
   - 「業界団体の発表する市場規模や調査会社のレポートをそのまま使用し、自社の事業特性に合わせた再計算を怠るパターンです」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
   - 「これらの統計は市場全体の動向把握には有用ですが、特定セグメントや新しい製品カテゴリーの機会評価には不十分です」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
@@ -10863,8 +10879,9 @@
   - 「ただし、統計値は丸められているため、掲載値から再計算した増減率には小さな差が生じることがあります」（https://note.com/jgiajfid_5293/n/nfff6807ef5ed）
   - 「実務では、①公的統計を選ぶ、②自社が扱わない範囲を除外する、③セグメント比率の根拠を集める、④集計の重複を確認する、⑤仮定値に範囲を持たせる、という手順で行います」（https://note.com/jgiajfid_5293/n/nfff6807ef5ed）
   - 「弱点は、最上位の統計が正しくても、途中で使う顧客比率や到達可能性が弱い仮定なら、結果全体が不確実になることです」（https://note.com/jgiajfid_5293/n/nfff6807ef5ed）
-  - 「「公的統計を使っているから推計が正しい」とは言えません」（https://note.com/jgiajfid_5293/n/nfff6807ef5ed）
 - 失敗・落とし穴：
+  - 「What is the most common mistake made in TAM SAM SOM calculations?」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
+  - 「The most common mistake is failing to apply realistic operational constraints when defining the Serviceable Obtainable Market (SOM). Analysts frequently overestimate sales capacity, ignore established competitor relationships, or assume unrealistic customer conversion speeds.」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
   - 「市場機会分析5つの実践手順でTAM/SAM/SOMを正しく算出し新規参入の失敗を防ぐ調査設計法｜Insight Journal」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
   - 「市場機会分析でよくある3つの失敗パターン」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
   - 「最も多い失敗は、TAMとSOMを混同した過大評価です」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
@@ -10878,9 +10895,11 @@
   - 「これを3年間ずっと続く確定予測として使うのは誤りです」（https://note.com/jgiajfid_5293/n/nfff6807ef5ed）
   - 「10．市場規模分析でよくある失敗」（https://note.com/jgiajfid_5293/n/nfff6807ef5ed）
   - 「失敗①：広い業界統計を自社TAMと呼んでしまう」（https://note.com/jgiajfid_5293/n/nfff6807ef5ed）
-  - 「失敗②：SAMやSOMの割合を経験や印象で決め、根拠を残さない」（https://note.com/jgiajfid_5293/n/nfff6807ef5ed）
-  - 「失敗④：前年の成長率を将来に機械的に延長する」（https://note.com/jgiajfid_5293/n/nfff6807ef5ed）
 - 実例：
+  - 「Analysts reconcile model discrepancies by isolating conversion assumptions and conducting sensitivity analyses across best-case, base-case, and worst-case scenarios.」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
+  - 「For example, consider an enterprise supply chain software tool designed for mid-market manufacturing companies. An analyst might start with total worldwide enterprise software spend. From there, the analyst applies percentage filters to isolate supply chain management software, mid-sized manufacturing organizations, and specific geographic territories.」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
+  - 「Serviceable Addressable Market represents the portion of the TAM that fits an organization's specific product features, geographic boundaries, compliance limitations, and distribution channels. For example, if software supports only English-speaking markets and mid-sized enterprises, SAM includes only businesses meeting those exact criteria.」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
+  - 「Build probabilistic sensitivity models: Rather than relying on a single static number, construct best-case, base-case, and worst-case scenarios by adjusting key variables across a standard range.」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
   - 「筆者がこれまで支援してきた企業の多くは、市場規模を過大評価したまま参入し、事業計画が破綻する事例を繰り返してきました」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
   - 「筆者が支援したある消費財メーカーでは、市場機会分析を実施せずに新カテゴリーに参入した結果、想定市場規模の5分の1しか存在せず、3年で撤退を余儀なくされました」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
   - 「理論上の全市場規模をそのまま自社の獲得可能市場として扱い、売上予測を立ててしまうケースが後を絶ちません」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
@@ -10892,10 +10911,6 @@
   - 「ある食品メーカーが健康志向の高まりを受けて、プロテイン入り菓子市場への参入を検討したケースを紹介します」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
   - 「結果、SAMは200億円と推定されました」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
   - 「で購買意向率30%を確認し、CLT調査で試食評価を実施した結果、味と食感の改良が必要と判明しました」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
-  - 「事前の市場機会分析が、現実的な計画立案と経営陣の承認獲得に貢献した事例です」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
-  - 「別の事例として、ある」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
-  - 「企業が中小企業向けCRMツール市場への参入を検討した際、市場機会分析の結果、参入を見送った判断も重要です」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
-  - 「市場機会分析の結果は、単なる数字の羅列ではなく、経営判断を支える戦略ストーリーとして提示する必要があります」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
 
 ## 官公データ（法人番号公表サイト・gBizINFO・適格請求書発行事業者公表サイト・EDINET）で企業リストを作り閉鎖・移転・重複を洗い直す手順（差分データ・鮮度の保ち方）-求人 -就活（government open data company list houjin bangou gBizINFO closed relocated duplicate cleanup）
 - 文脈：名寄せ
@@ -12026,65 +12041,78 @@
 ## 公的統計の質の低下の見分け方（回答率の低下・予算と人員の削減・公表の遅れや中止）（official statistics quality decline response rates budget cuts how to judge reliability）
 - 文脈：手法
 - 手順・やり方：
-  - 「また近年は、プライバシー意識の高まりや生活スタイルの多様化などを背景に、従来の方法だけでは回収率を維持しにくくなっているという実情もあります」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「社会調査のアプローチは、大きく次の2つの調査方法に分けられます」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「アンケート（質問紙調査）などで得られた情報を数値化し、統計学に基づいて分析する調査方法」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「インタビューやフィールドワークを通じて、個別の事象を深く掘り下げ、当事者の意図や背景を読み解く調査方法」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「＜関連コラム＞ 社会調査とは？定義や種類、方法、事例について紹介」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「この記事では、社会調査の基本的な定義から、具体的な調査方法や実際の事例について、分かりやすく解説します」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「＜無料ダウンロード＞ 学術調査におけるセルフ型／非セルフ型調査の違いと選び方」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「本資料では、学術調査におけるセルフ型と非セルフ型の違いを「質問紙設計支援の有無」や「倫理的配慮対応」などの観点から比較し、『非セルフ型調査のメリット』を見直し、【適切な調査実施方法の選び方】をわかりやすく整理しています」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「＜関連コラム＞ アンケートの回収率とは？計算方法や高めるポイントなどを紹介」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「今回は、アンケートの「回収率」に焦点を当て、その意味や正しい計算方法について解説します」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「＜関連コラム＞ サンプルサイズとは？計算方法やサイズの決め方など基本から解説」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「住民基本台帳などから無作為に抽出した対象者の自宅へ調査票を郵送し、返送を依頼する方法です」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「短期間で必要なサンプルサイズを確保したい場合には、非常に効率の良い方法と言えます」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「＜無料視聴＞ 学術調査の成果を左右する、“調査実施方法の選択”とは？セルフ型と非セルフ型の違いを徹底解説 お問い合わせ」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「本セミナーでは、セルフ型・非セルフ型調査の特性やメリット・デメリットを比較整理します」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
+  - 「その趣旨は、いわゆる分散型の統計機構の下で各省が独自に統計調」（https://nira.or.jp/paper/report0810.pdf）
+  - 「また、現行の統計行政は、よく知られているように分散型であり、各府省の統計部」（https://nira.or.jp/paper/report0810.pdf）
+  - 「また、各論の永濱利廣氏の論文にあるように、いわゆる分散型の統計行政で」（https://nira.or.jp/paper/report0810.pdf）
+  - 「つまり、日本では、中央レベルでは分散型の統計機構」（https://nira.or.jp/paper/report0810.pdf）
+  - 「集中型機構ともいえる＊2」（https://nira.or.jp/paper/report0810.pdf）
+  - 「一性を図るため、調査方法、分類基準、定義などについての調査を実施している」（https://nira.or.jp/paper/report0810.pdf）
+  - 「②加工統計の加工方法が公表されていること、③第三者が再現可能であること等が挙」（https://nira.or.jp/paper/report0810.pdf）
+  - 「がない、統計間で重複がみられるなど、分散型統計行政の弊害が大きくなっているた」（https://nira.or.jp/paper/report0810.pdf）
+  - 「JIPデータベースの作成方法は、深尾・宮川（2008）第 2章に詳しく書かれているので、」（https://nira.or.jp/paper/report0810.pdf）
+  - 「実質化方法 1990年価格の1970－80年実質値を1995年価格の1980年以降の実質値にリンクして推計 基準年次（1965,70,75,80,85年）の価格指数をリンクして1985年基準の価格指数系列を作成」（https://nira.or.jp/paper/report0810.pdf）
+  - 「推計方法 RAS法ベンチマーク・イヤー法 KEO-RAS法（ダブルベンチマーク）恒久棚卸法」（https://nira.or.jp/paper/report0810.pdf）
+  - 「データベースは、共通の計測方法の下での国際比較が可能となっている」（https://nira.or.jp/paper/report0810.pdf）
+  - 「方法が考えられるが、大きく粗資本ストックと純資本ストックに分けることができる」（https://nira.or.jp/paper/report0810.pdf）
+  - 「しているが、各物価指数が共通の方法で計測されているわけではない」（https://nira.or.jp/paper/report0810.pdf）
+  - 「常に有機的な活用方法を想定して統計を整備しているかどうか、という点である」（https://nira.or.jp/paper/report0810.pdf）
 - 突き合わせ・推定：
-  - 「学術調査（アカデミックリサーチ）は、理論の検証、新しい知見の発見、既存の知識の体系化などを目的とした、特定の学問分野における研究や調査活動のことを指します」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「客観的なデータに基づいて社会の「現在」を検証すること」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「本調査の前に、簡単なスクリーニング調査を実施し、調査対象となる条件を満たす人が母集団全体の中でどれくらいの割合で存在するのかを推定するプロセス」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「ChatGPTを調査設計・レポートに活用する検証セミナー」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「確かに、代表性の確保は調査の基本であり、市場規模の推計などを行う際には不可欠です」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「近年、手軽なセルフ型調査ツールが普及しており、仮説生成など多くの場面で活用されているケースも多いのではないでしょうか」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
+  - 「推計期間 1970、1973-2003年 1960-1995年」（https://nira.or.jp/paper/report0810.pdf）
+  - 「実質化方法 1990年価格の1970－80年実質値を1995年価格の1980年以降の実質値にリンクして推計 基準年次（1965,70,75,80,85年）の価格指数をリンクして1985年基準の価格指数系列を作成」（https://nira.or.jp/paper/report0810.pdf）
+  - 「推計期間 1970-2002年 1960-1992年」（https://nira.or.jp/paper/report0810.pdf）
+  - 「推計データ 労働者数、労働時間、賃金 労働者数、労働時間、賃金」（https://nira.or.jp/paper/report0810.pdf）
+  - 「推計期間 1970-2002年 1955-92年」（https://nira.or.jp/paper/report0810.pdf）
+  - 「『昭和45年国富調査』より推計」（https://nira.or.jp/paper/report0810.pdf）
+  - 「推計方法 RAS法ベンチマーク・イヤー法 KEO-RAS法（ダブルベンチマーク）恒久棚卸法」（https://nira.or.jp/paper/report0810.pdf）
+  - 「在まで 2つのヴァージョンがあり、データベースの延長推計を行っている」（https://nira.or.jp/paper/report0810.pdf）
+  - 「情報サービス産業の動向や受注ソフトウエア投資の推計は、」（https://nira.or.jp/paper/report0810.pdf）
+  - 「（1） 2002年推計見直しから積み残された“宿題”」（https://nira.or.jp/paper/report0810.pdf）
+  - 「GDP速報は2002年 8月に推計方法の抜本的な見直しを行った」（https://nira.or.jp/paper/report0810.pdf）
+  - 「い間、需要側統計（代表例は家計調査、法人企業統計季報） を中心に推計されてきたGDP」（https://nira.or.jp/paper/report0810.pdf）
+  - 「ているため、推計方法の見直しは確報との整合性も高めると考えられた」（https://nira.or.jp/paper/report0810.pdf）
+  - 「現行推計では、供給」（https://nira.or.jp/paper/report0810.pdf）
+  - 「側推計を組み合わせたことで「1ヵ月＋2週間」で公表できるようになった」（https://nira.or.jp/paper/report0810.pdf）
 - 一次情報の探し方：
-  - 「どれほど精密に調査設計を組み立てても、回答が十分に集まらなければ、統計的な信頼性を確保したり、社会の実態を的確にとらえたりすることは難しくなります」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「「①品質（国際規格を保有）、②調査体制、③統計界で最高の栄誉とされる“大内賞”を受賞した公的統計基盤整備委員会所属」という特徴的なサービスです」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「アンケート（質問紙調査）などで得られた情報を数値化し、統計学に基づいて分析する調査方法」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「この時、配布数にあたるサンプルサイズが10件しかなければ、統計的な誤差が大きくなる確率が高く、信頼に足るデータとは言えません」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「一般的には「サンプル数」と混同されがちですが、統計学的には次のように明確に使い分けられます」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「かつては調査員が対象者の自宅を直接訪ねる「訪問調査」が主流であり、公的調査などでは高い回収率を維持できていました」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「回収率の参考値として、政府が公表している統計データを見ると、実際の調査でどの程度の回答が得られているかが分かります」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「一般的な社会意識を問う調査において、公的機関が依頼しても「約半数の協力獲得が標準的」であることを示しています」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「外交という比較的関心が分かれるテーマでこの回収率を実現しているのは、国の公的な依頼という信頼性が大きく寄与していると考えています」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「日本国内に住むすべての人と世帯を対象とする「国勢調査」は、国の統計調査の中でも最大規模のものです」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「法律に基づく回答義務が課せられている公的調査で、郵送回答とインターネット回答の併用を実施しても、回収率は80％程度となっています」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「「はい／いいえ」や5段階評価など、一般的で分かりやすい形式を採用し、迷わず答えられる設計を心がけることが大切です」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「自分の意見が社会や組織の役に立つという貢献感は、特に公的調査や社会性の高いテーマにおいて、強い協力意欲を引き出します」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「特に公的機関や大学との共同調査である場合は、その事実を前面に出すことで、回答者の安心感は格段に高まります」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「「回答内容はすべて統計的に処理され、個人が特定されることはない」といった点をはっきりと言葉にしましょう」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
+  - 「戦後の統計体系の見直しに向けた作業が内閣府の統計委員会を中心に行われている」（https://nira.or.jp/paper/report0810.pdf）
+  - 「現在の統計体系は、戦後の混乱した日本経済を建て直し、国民生活の安定を確保する」（https://nira.or.jp/paper/report0810.pdf）
+  - 「こうした中で実施された 60年ぶりの今回の統計法の全面改訂は、 新たな時代にふさ」（https://nira.or.jp/paper/report0810.pdf）
+  - 「わしい統計の構築に向けた幕開けといえるものである」（https://nira.or.jp/paper/report0810.pdf）
+  - 「本年秋には、 「公的統計の整備」（https://nira.or.jp/paper/report0810.pdf）
+  - 「時代から取り残されつつある現在の統計体系を見直すには、多様なアクターが参加」（https://nira.or.jp/paper/report0810.pdf）
+  - 「われわれは、統計利用者の立場から、現在の統計の諸」（https://nira.or.jp/paper/report0810.pdf）
+  - 「問題、今後の課題について議論を重ね、今回、新たな時代にふさわしい統計改革につ」（https://nira.or.jp/paper/report0810.pdf）
+  - 「1. 統計の役割と最近の統計制度見直しの経緯」（https://nira.or.jp/paper/report0810.pdf）
+  - 「(1) 統計の目的」（https://nira.or.jp/paper/report0810.pdf）
+  - 「統計は現実に生じていることの実態を把握することが目的であるが、 その用途には、」（https://nira.or.jp/paper/report0810.pdf）
+  - 「(2) 統計制度見直しの経緯」（https://nira.or.jp/paper/report0810.pdf）
+  - 「今回の統計制度の見直しの議論は、当時、経済財政諮問会議民間議員であった吉川」（https://nira.or.jp/paper/report0810.pdf）
+  - 「洋氏（東京大学大学院経済学研究科教授）が、日本の抱える統計の問題を経済財政諮」（https://nira.or.jp/paper/report0810.pdf）
+  - 「は、行政改革の一つとして、農林水産統計に偏った要員配置等を含めて、既存の統計」（https://nira.or.jp/paper/report0810.pdf）
 - 失敗・落とし穴：
+  - 「価ではない自己評価形式となっており、評価にバイアスがかかりやすくなること、ま」（https://nira.or.jp/paper/report0810.pdf）
+  - 「で、時系列的に連続させるには注意が必要である」（https://nira.or.jp/paper/report0810.pdf）
+  - 「これら低回収率がもたらすバイアスならびにその補正については」（https://nira.or.jp/paper/report0810.pdf）
+  - 「correcting for unit nonresponse bias in surveys," Journal of Econometrics, vol. 136(1), pages」（https://nira.or.jp/paper/report0810.pdf）
   - 「Web調査（インターネット調査）とは？実施方法や注意点、費用について紹介」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
   - 「アンケートを作るにあたり、よくある失敗例と失敗しないための……」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
   - 「「回答した人」と「回答しなかった人」のあいだに、属性や意識の違いが存在するという非回答バイアスが生じるリスクが高まります」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
   - 「スクリーニング調査とは？注意点や設問例、メリット・デメリットを解説」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
 - 実例：
-  - 「社会調査とは、社会における様々な現象や問題について、客観的なデータを集め、その分析結果から社会実態への理解を深める活動です」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「こうして得られた客観的な分析結果は、より適切な意思決定を行う「地図」のような役割を果たします」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「＜関連コラム＞ 社会調査とは？定義や種類、方法、事例について紹介」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「この記事では、社会調査の基本的な定義から、具体的な調査方法や実際の事例について、分かりやすく解説します」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「社会調査やアンケート調査においては、調査結果の信頼性や分析の精度を左右する重要な基準として扱われます」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「例えば、1,000人にアンケートを配布し、500件の有効回答が得られた場合、回収率は50％となります」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「例えば、「社会問題への関心」をテーマに調査を行った際、関心の高い人ほど積極的に回答し、関心の低い人ほど調査に回答しない傾向があれば、結果は実態よりも「社会への関心が高い」方向に大きく偏ってしまいます」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「このような偏りが生じると、調査結果を」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「社会全体の傾向として一般化することが難しくなり、分析結果としての価値も大きく損なわれます」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「例えば、対象となる母集団が数万人規模の調査で、回収率が90％と非常に高かったとします」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「が高まり、やはり結果の妥当性には疑問が残ります」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「「数（サンプルサイズ）」と「質（回収率）」の両輪がそろってこそ、調査結果は社会の実態を的確にとらえた、価値ある分析資料となるのです」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「例えば、100人を対象にアンケート調査を1回実施した場合、サンプルサイズは「100」、サンプル数は「1」となります」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「調査結果などでよく見かける「n＝100」という表記の「n」は、このサンプルサイズを意味しています」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
-  - 「例えば、内閣府が実施している「国民生活に関する世論調査」の回収率」（https://www.asmarq.co.jp/column/column-cat/how_to/social_survey_response_rate/）
+  - 「や結果が異なることから、ともすれば論者が自分の主張にあう都合のよいデータを使」（https://nira.or.jp/paper/report0810.pdf）
+  - 「より投入された資源とその結果得られる政策の成果との因果関係について厳密に分析」（https://nira.or.jp/paper/report0810.pdf）
+  - 「我々が実施したアンケート調査結果でも、グローバル化の進展に伴い、」（https://nira.or.jp/paper/report0810.pdf）
+  - 「調査結果に影響を及ぼし、厳密にいうと前回の調査との比較は困難となっているはず」（https://nira.or.jp/paper/report0810.pdf）
+  - 「一次統計は、一般に、統計調査の結果から直接得られる統計で、調査の企」（https://nira.or.jp/paper/report0810.pdf）
+  - 「は、入札の結果委託先が変更されることによる統計の継続性、質の確保という観点か」（https://nira.or.jp/paper/report0810.pdf）
+  - 「＜参考＞ESPフォーキャスター＊3に対するアンケート調査結果（詳細は資料編を参照）」（https://nira.or.jp/paper/report0810.pdf）
+  - 「アンケートの結果から日本の統計の問題点が浮き彫りになった」（https://nira.or.jp/paper/report0810.pdf）
+  - 「図表 1 景気動向指標としての統計調査の評価結果」（https://nira.or.jp/paper/report0810.pdf）
+  - 「図表 2 構造把握指標としての統計調査の評価結果」（https://nira.or.jp/paper/report0810.pdf）
+  - 「例えば米国商務省の Bureau of Labor Statisticsでは、労働生」（https://nira.or.jp/paper/report0810.pdf）
+  - 「ただこうした研究でも、企業行動が市場構造に影響されるケース」（https://nira.or.jp/paper/report0810.pdf）
+  - 「複数の異業種をかかえる事例が増える可能性がある」（https://nira.or.jp/paper/report0810.pdf）
+  - 「社のアンケート結果に基づくロジット・モデル分析」内閣府経済社会総合研究所『経済分析』」（https://nira.or.jp/paper/report0810.pdf）
+  - 「な経済変動、景気動向を把握するための統計指標」という観点から3段階評価した結果＊２」（https://nira.or.jp/paper/report0810.pdf）
 
 ## 政府統計の Excel の表頭・表側の読み方と取り違えの点検（図表番号とファイル番号・行の見出しの照合）（reading government statistical spreadsheets row column headers verification data journalism）
 - 文脈：手法
@@ -15227,11 +15255,11 @@
 
 ## 外資系の日本法人・日本の会社の海外現地法人の探し方（外資系企業総覧・海外進出企業総覧・図書館の調べ方案内・A1の②の会社探し・4-108）（how to find foreign-affiliated companies in Japan and Japanese overseas subsidiaries directory research guide library）
 - 文脈：会社
-- 手順・やり方：記載なし（読んだ30頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
-- 実例：記載なし（読んだ30頁・検索12回）
+- 手順・やり方：記載なし（読んだ0頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ0頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ0頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ0頁・検索12回）
+- 実例：記載なし（読んだ0頁・検索12回）
 
 ## 規制当局の検査・届出の記録を調べ物に使う実務（検査記録・事故調査・化学物質の届出の集計・PRTR・労基署の公表・調査報道の書き手・IRE・4-109）（using regulatory inspection and filing records in investigative reporting IRE public records data）
 - 文脈：探し先
@@ -17246,38 +17274,42 @@
 ## 統計の改定の分析（速報と確報の差の平均・平均絶対改定・改定の偏りの検定・版の付いた時系列データベース・OECD 改定分析・4-128）（revision analysis mean revision mean absolute revision bias test real-time vintage database OECD）
 - 文脈：突き合わせ・推定
 - 手順・やり方：
+  - 「iii) The introduction of new methods and concepts: e.g. improvements in the estimation methods, changes in classifications, introduction of new definitions;」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「Eurostat (2014), “Memobust Handbook on Methodology of Modern Business Statistics”.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「and reliability as minimizing GDP revisions. SAs rely in one of the compilation methods described above」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「revisions should not be neglected. To that end. we follow the framework of Galvao (2017) to construct」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「3 we analyse the unconditional properties of data revisions . Section 4 outlines our theoretical framework」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「policy making purposes. In particular, we qualify methodological changes as revisions. For instance」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「ESA2010 methodology in September 2014 are both considered as data revisions.」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「period where the restrictions imposed on the movement of people aﬀected the traditional methods of data」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「and methodological notes that are available on their website. See for instance Eurostat: https://」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「Following Aruoba (2008) methodology, we start by assessing the statistical behaviour of revisions based」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「The ﬁrst step is to assess the ﬁrst statistical property, i.e. the desirability of total revisions mean to be」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「Analysis, Methods, and Applications in Macroeconomics and Finance, for comments and support. All remaining errors are our own.」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
   - 「statistics on how to interpret the results of a revision analys es for economic variable s」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
   - 「this document for other sophisticated / specific user methods.」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
   - 「aware of changes to compilation methods that may have occurred over time to the」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「3 The task-force has made recommendations on how to build a database of „real-time‟ data required for」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「the real-time dataset available to analyse. The reader is therefore referred to the guidelines on how to build」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「expect a non-zero mean revision, such as the impact of methodological or definitional changes which may」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「9. Removing the UK RPI to CPI methodological change」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
-  - 「13. Next steps」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
-  - 「with most other countries if the UK’s unique deflator methodological improvement is removed.」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
-  - 「methods used to compile the quarterly path, the differences between the quarters are no larger than for many other countries.」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
-  - 「after the reference period, or to publish a first estimate and then ignore any subsequent new data and any methodological」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
-  - 「assess the impact on UK revisions from removing the major UK methodological change of deflating using the Consumer」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
-  - 「draw conclusions and recommend next steps」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
-  - 「publication each year. Larger scale revisions to methodology and concepts vary by country, with some countries opening up」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
-  - 「the back history as and when required, while other countries had a more rigid policy of large scale methodological changes」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
 - 突き合わせ・推定：
-  - 「revision interval for say first published estimates of third quarter and fourth quarter data).」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「Lt: later estimate for reference period t」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「Pt: preliminary (earlier) estimate for reference period t」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「3.6 What is the average size of revision relative to the estimate itself?」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「3.7 Is the earlier published estimate a good or ‘efficient’ forecast of the later」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「interval (e.g. M3_P implies the revision between first published estimates (i.e. P) and」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「that on average earlier releases have been under -estimated (negative sign means over -」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「estimated). Revisions of opposite sign will have a tendency to cancel out, consequentially」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「exists in the earlier estimates. Four possible outcomes have been chosen to describe」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「7 One should be wary of concluding a bias exists for the earlier published estimate if the mean revision is」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「variable that follows a normal distribution with variance estimate as above, the t -critic」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「estimate and the sign of earlier estimate are the same.」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「acceleration / deceleration test. Tha t is, if the earlier estimate indicates that growth is」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「later estimate also signifies this.」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「of the size of the earlier estimates. Aside from the above issue, it is useful as a measure」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
+  - 「Given a particular indicator (that is, a time series) and two subsequent estimates of it, which both refer to the same period」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「is a a preliminary (or earlier) estimate and」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「a later (more recent) estimate of the indicator. This definition of revision is used when dealing with indicators measured in growth rates (period-on-period or year-on-year growth rates). Instead, when dealing with revisions to values in level, we define revisions in relative terms:」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「represents the point in time when the vintage that contained that particular estimate of the indicator was released, that is, when the indicator relative to time」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「was estimated. The real-time dataset is constructed as follows.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「, from the preliminary estimates to the latest (such information is useful to assess the reliability of the earlier estimates). Finally, when triangles are read along the main diagonal (or the first sub-diagonal, or the second sub-diagonal, …), they give the time series of the first (or second, or third, …) releases. To be more specific, assuming that」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「is the preliminary estimate of the indicator relative to time」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「It is easy to understand why it is called triangle, since the grey part of the table represents forecasts and not data that is actually available at the moment of its release. The first column collects the subsequent revisions that have been made to update the estimate of the indicator relative to time」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「Correlation between revision and earlier estimate (test if revisions are "noise").」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「is statistically significant, this implies that there was information available at the time of the first estimate which was not efficiently exploited and therefore the revisions can be interpreted as "noise".」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「Correlation between revision and earlier estimate (test if revisions are "news").」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「are the standard deviations of the latest and preliminary estimates, respectively, and」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「is the proportion of MSR which is not caused by systematic differences between earlier and later estimates.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
 - 一次情報の探し方：
+  - 「https://ec.europa.eu/eurostat/cros/system/files/Quality Aspects-02-T-Revisions of Economic Official Statistics v1.0.pdf」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「https://ec.europa.eu/eurostat/documents/4031688/8971242/KS-02-18-142-EN-N.pdf/e7f85f07-91db-4312-8118-f729c75878c7?t=1528447068000」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF.pdf/42d365e5-8a65-42f4-bc0b-aacb02c93cf7?t=1558683870000」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「PDF ISBN 978-92-899-6222-3 ISSN 1725-2806 doi:10.2866/706494 QB-AR-23-094-EN-N」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
   - 「http://www.oecd.org/dataoecd/44/36/40308976.pdf?contentId=40308977」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
   - 「http://www.oecd.org/dataoecd/20/26/34350524.pdf.」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
   - 「2005, Paris http://www.oecd.org/dataoecd/55/17/35010765.pdf.」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
@@ -17288,6 +17320,14 @@
   - 「http://www.oecd.org/dataoecd/47/15/40315408.pdf」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
   - 「ONS, UK. http://www.oecd.org/dataoecd/43/62/33779647.pdf」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
 - 失敗・落とし穴：
+  - 「The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「It indicates the average size of the revisions. However, unlike the mean revision, it does not provide an indication of the directional bias and it is therefore more stable.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「Finally, this correlation measure is used to assess wether there is bias in the revision process (that is, if the revision process is in some way predictable).」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「Is the average level of revision close to zero, or is there an indication that a possible bias exists in the earlier estimate?」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「properties (rationality tests), i.e. revisions should not be biased and therefore present a zero mean,」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「This indicates that the initial announcement is an unbiased estimate of the ﬁnal value. Second, we look at」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「initial announcement is biased in terms of size and then subsequently reduced in following releases for」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
   - 「revisions are more in one direction than another, suggesting possible bias in the earlier」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
   - 「the average size of the revisions, but it cannot provide an indication of directional bias」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
   - 「be of limited use (also called “average bias”).」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
@@ -17295,30 +17335,22 @@
   - 「7 One should be wary of concluding a bias exists for the earlier published estimate if the mean revision is」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
   - 「Root mean square revision: it essentially combines the degree of bias (i.e. mean revision)」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
   - 「Quartile deviation: if the bias is measured by the m edian, the quartile deviation is the fit」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「considering whether there is bias in the revision process (i.e. there may be some degree of」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「8. Testing GDP revisions for bias」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
-  - 「There is no statistically significant bias to the UK GDP revisions at 1 year, 2 years or 3 years after the initial estimates at the」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
-  - 「Our article showed that GDP revisions remain small and unbiased over the initial Blue Book revisions periods, and noted the」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
-  - 「test the GDP revisions for the UK and of all these countries for bias」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
-  - 「show the sign of revisions, it does not give an indication of any possible directional bias.」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
-  - 「While the magnitude and direction of revisions is important, it is also important to identify if there is a bias within a country’s」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
-  - 「Japan, Norway, Spain and Switzerland. Countries with some bias in some of their estimates at the 5% or 10% significance」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
 - 実例：
-  - 「example, a user may be interested in studying revision between first published data and」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「statistical agency publishing the data. For example, if reconciliation with annual data」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「3.5 In the case of growth rates, how often is the later published growth rate in the」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「data points of the time series. For example, 1994Q1 – 2007Q3 represents 55」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「% of positive revisions : it returns the number of cases revised upward as a proportion of」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「% of negative revisions: it returns the number of cases revised down ward as a proportion」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「% of zero revisions: it returns the number of cases with null revision as a proportion of」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「This is an extreme case of unreliability, although it may be that the change of a small」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「higher growth rates in the volume estimates of the statistic that is being deflated – in this case consumption, and hence the」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
-  - 「Canada is another example of the economic downturn becoming weaker through subsequent revisions. Initially their 4 quarter」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
-  - 「their revisions policy that the GDP numbers produced at the preliminary stage (45 days after the period in this case) and」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
-  - 「rather than a genuine improvement in revisions performance in most cases. Denmark, Finland, France, Italy, Portugal,」（https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/internationalcomparisonofgdprevisions/2016-04-28/pdf）
-  - 「For example, predictable revisions of U.S. industrial production led the Federal Reserve to」（https://www.philadelphiafed.org/-/media/frbp/assets/working-papers/2008/wp08-4.pdf）
-  - 「Generally, revisions improve the quality of the data. For example, the U.S. consumer price」（https://www.philadelphiafed.org/-/media/frbp/assets/working-papers/2008/wp08-4.pdf）
-  - 「For example, someone in November 1965 who looked up the values of real GDP would」（https://www.philadelphiafed.org/-/media/frbp/assets/working-papers/2008/wp08-4.pdf）
+  - 「(for example, a given month or quarter) a revision can be defined as」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「. However, most often, the real-time dataset is read diagonally, since this allows to build time series of revisions on which the descriptive analysis is carried out. For example, the main diagonal (in red) collects all the data series when it was first released, the first sub-diagonal (in orange) collects all the data series after it was revised once, and so on.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「As an example, the file below reports a revision triangle of the GDP series, and it has been published to demonstrate the reliability of the GDP estimates for the Euro area. The reported revision triangle is relative to the period 2017:Q4-2020:Q3. In particular, this example shows an application to the Quarter on Quarter percentage rates of changes of seasonally and calendar adjusted GDP.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「for example Garrat, Lee, Mise, and Shields (2008), Clements and Galv˜ ao(2012), Clements and Galv˜ ao」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「2Another strand in the literature on revisions focused on ﬁscal variables, see for example Asimakopoulos, Paredes, and」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「for forecasting, see for example Garrat, Lee, Mise, and Shields (2008), Clements and Galv˜ ao(2012),」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「4Another strand in the literature on revisions focused on ﬁscal variables, see for example Asimakopoulos, Paredes, and」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「possible.” In our case, then the hypothesis is that SAs dislike revisions to their ﬁrst GDP release, which」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「We ﬁnd that indeed this is the case for Germany, France, Italy and Spain. The new incoming data」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「The deﬁnition of “ﬁnal” data is not a trivial one and varies across the literature. For example Aruoba」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「France and net trade in Italy are also above 1. Property (P3) would be compromised in these cases.」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「in the next section that this is not the case anymore when one considers GDP expenditure components」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「example, Kishor and Koenig (2012) is proposing a Kalman Filter approach to a state space model with」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「GDP and its revisions. For example, at any given quarter t we have one new release for t − 3 quarter (the」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「time the one quarter ahead and four quarters ahead forecast. For example, we ﬁrst estimate our CV-VAR」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
 
 ## 2国間の貿易統計の食い違いの調べ方（ミラー統計・CIF/FOB の推計・時間差・相手国の付け方・中継貿易・UN Comtrade・各国統計局の比較の論文・4-128）（bilateral trade asymmetry reconciliation mirror statistics CIF FOB time lag partner attribution re-exports）
 - 文脈：突き合わせ・推定

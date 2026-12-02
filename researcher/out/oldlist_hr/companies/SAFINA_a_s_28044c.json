@@ -1,0 +1,381 @@
+{
+ "name": "SAFINA a.s.",
+ "aliases": [],
+ "context": "旧営業リスト｜Metal materials｜未接触",
+ "researched_at": "2026-12-02T09:55:09.283142+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "SAFINA, a.s. - LinkedIn SAFINA, a.s. is one of the leaders in the production of materials containing precious metals in Central and Eastern Europe. Main activities of the company include waste management and...",
+    "url": "https://www.linkedin.com/company/safinacz",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Safina | Cairo - FacebookSafina a.s. | Vestec - FacebookAlessandro Safina - FacebookSafina - FacebookSafina (@safina) • Facebook, Connect with friendsSafina online store - FacebookSafina - Facebook Jun 13, 2024 · Safina, Cairo. 2,139 followers · 3 were here. Safina Shipping Services is a leading provider of integrated maritime, cargo and logistics solution. Oct 30, 2024 · Safina přináší vám nejkrá",
+    "url": "https://www.facebook.com/safina.shipping/",
+    "pass": 3
+   },
+   {
+    "quote": "Safina a.s. | Vestec - FacebookAlessandro Safina - FacebookSafina - FacebookSafina (@safina) • Facebook, Connect with friendsSafina online store - FacebookSafina - Facebook Oct 30, 2024 · Safina přináší vám nejkrásnější a nejexkluzivnější materiály, abyste mohli vytvářet šperky, které zůstanou nezapomenutelným darem pro vaše blízké. Alessandro Safina (born 14 October 1963) is an Italian tenor know",
+    "url": "https://www.facebook.com/safinacz/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.safina.eu/news/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.safina.eu/about-safina/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/safina_giappone/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/CZ/Safina_AS_en_4899105.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E8%88%B9%E8%88%B6%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/CZ/Safina_AS_en_4899105.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.safina.eu/about-safina/company-policy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/safinacz",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.industryarena.com/safina",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/safina-as",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.safina3d.com/categories/case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.safina.eu/about-safina/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.safina3d.com/dfam/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sap.com/partners/partner-program.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.salesforce.com/partners/become-a-partner/?bc=OTH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/safinacz",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/safina.shipping/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/safinacz/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SAFINA a.s. 日本 導入",
+   "results": [
+    "https://www.safina.eu/news/",
+    "https://www.safina.eu/about-safina/",
+    "https://www.instagram.com/safina_giappone/",
+    "https://www.emis.com/php/company-profile/CZ/Safina_AS_en_4899105.html",
+    "https://jp.linkedin.com/company/safinacz",
+    "https://safinagiappone.com/",
+    "https://safinagiappone.com/nuova/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SAFINA a.s. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/船舶代理店",
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://ejje.weblio.jp/content/総代理店",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://www.issi.com/JP/japan-disti.shtml",
+    "https://ja.wikipedia.org/wiki/日本の外資系企業の一覧",
+    "https://ja.wikipedia.org/wiki/マッキンゼー・アンド・カンパニー",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "SAFINA a.s. Japan",
+   "results": [
+    "https://www.emis.com/php/company-profile/CZ/Safina_AS_en_4899105.html",
+    "https://www.safina.eu/about-safina/company-policy/",
+    "https://jp.linkedin.com/company/safinacz",
+    "https://en.industryarena.com/safina",
+    "https://www.bloomberg.com/profile/company/1613387D:CP",
+    "https://www.safina.eu/about-safina/",
+    "https://www.safina3d.com/about-us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SAFINA a.s. manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/customer/safina-as",
+    "https://www.safina3d.com/categories/case-study/",
+    "https://www.safina.eu/about-safina/",
+    "https://www.safina3d.com/dfam/",
+    "https://www.sas.com/en_us/customers.html",
+    "https://www.emeoutlookmag.com/company-profiles/279-safina",
+    "https://www.safina.eu/about-safina/company-policy/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SAFINA a.s. white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.sap.com/partners/partner-program.html",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/enroll-as-indirect-reseller",
+    "https://partners.adobe.com/digitalexperience/",
+    "https://reply.io/blog/best-saas-reseller-programs/",
+    "https://fitsmallbusiness.com/best-white-label-crm/",
+    "https://www.ongraph.com/white-label-software/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "SAFINA a.s. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com SAFINA a.s.",
+   "results": [
+    "https://note.com/kentabright",
+    "https://note.com/albinasafina54/n/n832a4d1b2d6d?hl=en",
+    "https://note.com/albinasafina54/n/ncffb24636f5a?hl=en",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/thomasnano/n/nf976333576bb",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/gentle_mole5600/n/naaa4274dd6c0"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SAFINA a.s.",
+   "results": [
+    "https://x.com/safinaplaza",
+    "https://x.com/carlsafina",
+    "https://x.com/safinaehussain1",
+    "https://x.com/Safina_AS",
+    "https://x.com/safinacenter",
+    "https://x.com/SafinaMBaig",
+    "https://x.com/_MANTA_1028"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SAFINA a.s.",
+   "results": [
+    "https://www.linkedin.com/company/safinacz",
+    "https://www.linkedin.com/company/safina",
+    "https://uk.linkedin.com/in/safina-a-11102a301",
+    "https://pk.linkedin.com/in/safina-allana-iqbal",
+    "https://uk.linkedin.com/in/safina-a-857013198",
+    "https://in.linkedin.com/company/safina-ventures",
+    "https://in.linkedin.com/in/safina-a-73a58215a"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SAFINA a.s.",
+   "results": [
+    "https://www.facebook.com/safina.shipping/",
+    "https://www.facebook.com/safinacz/",
+    "https://business.facebook.com/groups/22100027360/",
+    "https://www.facebook.com/safinaintll/",
+    "https://www.facebook.com/Safina+/",
+    "https://www.facebook.com/SafinaOnline/",
+    "https://www.facebook.com/safinaapp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SAFINA a.s. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.emis.com/php/company-profile/CZ/Safina_AS_en_4899105.html",
+    "https://www.safina.eu/about-safina/",
+    "https://www.safina.eu/about-safina/company-management/",
+    "https://rocketreach.co/safina-as-management_b5e855daf42e8752",
+    "https://www.cbinsights.com/company/safina/people",
+    "https://www.corporationwiki.com/p/1s46cc/safina-as"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SAFINA a.s. X 投稿",
+   "results": [
+    "https://x.com/Safinafina",
+    "https://www.instagram.com/x.safina/",
+    "https://x.com/safina518",
+    "https://x.com/Safina_AS",
+    "https://www.instagram.com/_safina.x/",
+    "https://x.com/Safinaanik",
+    "https://x.com/finafina2nd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部23頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部23頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部23頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部23頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部23頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部23頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部23頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部23頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部23頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部23頁・検索12回）"
+ }
+}

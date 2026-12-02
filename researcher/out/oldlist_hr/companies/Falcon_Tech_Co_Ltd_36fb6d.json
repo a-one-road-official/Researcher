@@ -1,0 +1,510 @@
+{
+ "name": "Falcon Tech Co Ltd",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜FORMNEXT案件",
+ "researched_at": "2026-12-02T10:06:58.658944+00:00",
+ "official_url": "https://en.falcontech.com.cn/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Metal 3D Printing",
+    "url": "https://en.falcontech.com.cn/",
+    "pass": 1
+   },
+   {
+    "quote": "From metal powder and process development to additive manufacturing, hot isostatic pressing,",
+    "url": "https://en.falcontech.com.cn/",
+    "pass": 1
+   },
+   {
+    "quote": "precision machining and inspection - turning complex designs into reliable parts.",
+    "url": "https://en.falcontech.com.cn/",
+    "pass": 1
+   },
+   {
+    "quote": "Hot Isostatic Pressing",
+    "url": "https://en.falcontech.com.cn/",
+    "pass": 1
+   },
+   {
+    "quote": "Metal 3D printing systems",
+    "url": "https://en.falcontech.com.cn/",
+    "pass": 1
+   },
+   {
+    "quote": "Hot Isostatic Pressing Services",
+    "url": "https://en.falcontech.com.cn/",
+    "pass": 1
+   },
+   {
+    "quote": "Hot isostatic pressing places a component in a sealed pressure vessel and applies equal pressure in all directions together with elevated temperature. Under this combined thermal and pressure field, the component can be sintered, densified or diffusion bonded.",
+    "url": "https://en.falcontech.com.cn/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision Casting Services",
+    "url": "https://en.falcontech.com.cn/",
+    "pass": 1
+   },
+   {
+    "quote": "The company operates three business divisions: Metal Additive Manufacturing Solutions, Hot Isostatic Pressing, and Precision Casting.",
+    "url": "https://en.falcontech.com.cn/",
+    "pass": 1
+   },
+   {
+    "quote": "Falcontech Showcases Metal 3D Printing at the 2026 Wuxi Commercial Space Conference",
+    "url": "https://en.falcontech.com.cn/",
+    "pass": 1
+   },
+   {
+    "quote": "Complete manufacturability analysis, parameter development, design optimization and process-route planning.",
+    "url": "https://en.falcontech.com.cn/",
+    "pass": 1
+   },
+   {
+    "quote": "Coordinate printing, heat treatment, machining and inspection to produce traceable validation results.",
+    "url": "https://en.falcontech.com.cn/",
+    "pass": 1
+   },
+   {
+    "quote": "Support prototypes, small batches and ongoing production through process control and quality management.",
+    "url": "https://en.falcontech.com.cn/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Falcontech | Metal Additive Manufacturing Solutions",
+    "url": "https://en.falcontech.com.cn/",
+    "pass": 1
+   },
+   {
+    "quote": "FALCONTECH / METAL ADDITIVE MANUFACTURING",
+    "url": "https://en.falcontech.com.cn/",
+    "pass": 1
+   },
+   {
+    "quote": "End-to-End Manufacturing Solutions",
+    "url": "https://en.falcontech.com.cn/",
+    "pass": 1
+   },
+   {
+    "quote": "From metal powder and process development to additive manufacturing, hot isostatic pressing,",
+    "url": "https://en.falcontech.com.cn/",
+    "pass": 1
+   },
+   {
+    "quote": "Metal Additive Manufacturing",
+    "url": "https://en.falcontech.com.cn/",
+    "pass": 1
+   },
+   {
+    "quote": "Metal Additive Manufacturing Services",
+    "url": "https://en.falcontech.com.cn/",
+    "pass": 1
+   },
+   {
+    "quote": "The team includes experienced specialists with deep backgrounds in aero-engine blade manufacturing. It develops blade tooling and can design complex blade wax-pattern dies and ceramic-core tooling for multi-vane, hollow and complex-surface blade structures.",
+    "url": "https://en.falcontech.com.cn/",
+    "pass": 1
+   },
+   {
+    "quote": "Metal Powders for Additive Manufacturing",
+    "url": "https://en.falcontech.com.cn/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Applications",
+    "url": "https://en.falcontech.com.cn/",
+    "pass": 1
+   },
+   {
+    "quote": "The company operates three business divisions: Metal Additive Manufacturing Solutions, Hot Isostatic Pressing, and Precision Casting.",
+    "url": "https://en.falcontech.com.cn/",
+    "pass": 1
+   },
+   {
+    "quote": "Connecting Innovation, Advancing Manufacturing | Falcontech at TCT Asia 2026",
+    "url": "https://en.falcontech.com.cn/",
+    "pass": 1
+   },
+   {
+    "quote": "Connecting the Aerospace Industry | Xinwu Commercial Space Salon Held at Falcontech",
+    "url": "https://en.falcontech.com.cn/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Validation",
+    "url": "https://en.falcontech.com.cn/",
+    "pass": 1
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Falcon Technology Ltd. | Hong Kong Hong Kong - Facebook Aug 9, 2019 · Falcon Technology Ltd., Hong Kong. 4 likes. Beauty in the design of our taps/faucets, heated towel rails, towel products and furniture is of utmost importance whilst maintaining the highest quality.",
+    "url": "https://www.facebook.com/FalconTechnologyLtd/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://en.falcontech.com.cn/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://en.falcontech.com.cn/falcon/hero-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://en.falcontech.com.cn/falcon/home-extras/product-am.jpg?v=20260806-1",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://en.falcontech.com.cn/falcon/real/optimized/powder-overview.jpg?v=20260807-1",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://en.falcontech.com.cn/falcon/news-origin/1082-cover-fd7a0f51.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.falcontechjp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fal.co.jp/works/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.fal.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://falcon-denshi.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Foxconn",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.foxtechfpv.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/securityscorecard-日本法人-社長-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://manuals.plus/m/1dc1babea0a075e423b3810955c5ca2b1a83d3c152ae06540078eb5b43dea44e",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.falcontechjp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.falcon_tech_limited_liability_company.501ae65e8eb071dd24ef70bc69d30d8c.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://falconjapan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://falconjapan.co.jp/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://scw-commerce-media.s3.amazonaws.com/downloads/case-studies/SCW-Case-Study-Falcon-Manufacturing.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.novastar.net/case-study/falcontech-a-journey-from-material-engineering-to-large-scale-metal-additive-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://falconindustries.com/about-us/success-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://falconups.com/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/510026-23",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://incfact.com/company/falcontechnologies-marylandheights-mo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/falcon-technologies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/falcontechnology/__LLyMknO7rGKc3f7fpOKBKOBZ_2onN707OVWjd-tICV4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/FalconTechnologyLtd/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Falcon Tech Co Ltd 日本 導入",
+   "results": [
+    "https://www.falcontechjp.com/",
+    "https://www.fal.co.jp/works/",
+    "https://www.fal.co.jp/",
+    "http://www.falcon-denshi.co.jp/",
+    "https://www.kk-falcon.co.jp/",
+    "https://faltec.co.jp/",
+    "https://www.kk-falcon.co.jp/business/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Falcon Tech Co Ltd 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Foxconn",
+    "https://www.foxtechfpv.com/",
+    "https://www.linkedin.com/jobs/securityscorecard-日本法人-社長-jobs",
+    "https://manuals.plus/m/1dc1babea0a075e423b3810955c5ca2b1a83d3c152ae06540078eb5b43dea44e",
+    "https://www.linkedin.com/pulse/understanding-true-economics-behind-high-end-shoichiro-tanaka-uch6c",
+    "https://www.anthropic.com/news/opening-our-tokyo-office",
+    "https://manuals.plus/m/ba030c05c2a38979b9202c3ad8a07aa2aca8613ac9fe621c10191020afda9ecd",
+    "https://distymap.com/distributors",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://www.digitalorigin.tw/global/ja/taiwan-distributor/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Falcon Tech Co Ltd Japan",
+   "results": [
+    "https://www.falcontechjp.com/",
+    "https://www.dnb.com/business-directory/company-profiles.falcon_tech_limited_liability_company.501ae65e8eb071dd24ef70bc69d30d8c.html",
+    "https://falconjapan.com/",
+    "https://falconjapan.co.jp/ja/",
+    "https://falconjapan.co.jp/company-profile/",
+    "https://www.bloomberg.com/profile/company/FAWVOZ:JP",
+    "https://www.kk-falcon.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Falcon Tech Co Ltd manufacturing customer case study",
+   "results": [
+    "https://scw-commerce-media.s3.amazonaws.com/downloads/case-studies/SCW-Case-Study-Falcon-Manufacturing.pdf",
+    "https://www.novastar.net/case-study/falcontech-a-journey-from-material-engineering-to-large-scale-metal-additive-manufacturing/",
+    "https://falconindustries.com/about-us/success-stories/",
+    "https://falconups.com/resources/case-studies/",
+    "https://www.falconplastics.com/capabilities/white-papers/",
+    "https://www.scribd.com/document/931536208/Case-Study-LP-Falcon-Die-Casting",
+    "https://falcontech.com.cn/en/about"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Falcon Tech Co Ltd white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.godaddy.com/en/reseller-program",
+    "https://www.t-mobile.com/business/partner-recruitment"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Falcon Tech Co Ltd founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/510026-23",
+    "https://incfact.com/company/falcontechnologies-marylandheights-mo/",
+    "https://compworth.com/company/falcon-technologies",
+    "https://tracxn.com/d/companies/falcontechnology/__LLyMknO7rGKc3f7fpOKBKOBZ_2onN707OVWjd-tICV4",
+    "https://stockanalysis.com/quote/nse/FALCONTECH/financials/",
+    "https://stockanalysis.com/quote/nse/FALCONTECH/revenue/",
+    "https://tracxn.com/d/companies/falconx/__WtUU61ZGUsBxEgjFVWUawb62jY0KCOrEyb7seLY5_uE"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Falcon Tech Co Ltd",
+   "results": [
+    "https://note.com/flaretech_it/n/na8028cc8ea1d",
+    "https://note.com/falcon_tech",
+    "https://note.com/dashboard",
+    "https://tales.note.com/menmennovel2/works",
+    "https://note.com/math_translator/n/n5d2600a29405",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/ddon8695/n/nfc6f6bc5af60"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Falcon Tech Co Ltd",
+   "results": [
+    "https://x.com/Falcontech45",
+    "https://x.com/Falcontech_LLC",
+    "https://x.com/the_falcontech",
+    "https://x.com/FalconTech4",
+    "https://x.com/falcontechstl",
+    "https://x.com/falcontechjax",
+    "https://x.com/FalconTech_"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Falcon Tech Co Ltd",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Falcon Tech Co Ltd",
+   "results": [
+    "https://www.facebook.com/FalconTechnologyLtd/",
+    "https://www.facebook.com/Falcontechco/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/groups/falcontech/",
+    "https://www.facebook.com/thefalcontech.com.cro/",
+    "https://www.facebook.com/falcontechnos/",
+    "https://www.facebook.com/falcontech22/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Falcon Tech Co Ltd note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://falcontech.com.cn/en/about",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/falcon-tech-co-ltd.html",
+    "https://www.cnverify.com/company/Falcontech-Co-Ltd",
+    "https://www.linkedin.com/company/falcontech-metal-3d-printing",
+    "https://www.falconnet.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Falcon Tech Co Ltd X 投稿",
+   "results": [
+    "https://x.com/Falcontech45",
+    "https://www.instagram.com/falcontechltd/",
+    "https://x.com/nihonfalcon",
+    "https://www.instagram.com/falcontechkh/",
+    "https://en.falcontech.com.cn/",
+    "https://falcontech.com.cn/en/about",
+    "https://falcontech.com.cn/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部25頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部25頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部25頁・検索12回）"
+ }
+}

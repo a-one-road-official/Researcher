@@ -8,7 +8,7 @@
  ],
  "context": "手法",
  "kind": "market",
- "researched_at": "2026-11-11T06:23:06.191763+00:00",
+ "researched_at": "2026-12-02T09:38:43.394606+00:00",
  "evidence": {
   "手順・やり方": [
    {
@@ -332,14 +332,6 @@
     "first_seen": "2026-11-07"
    }
   ],
-  "突き合わせ・推定": [
-   {
-    "quote": "Information Credibility: Triangulation",
-    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
   "実例": [
    {
     "quote": "support-example.example.com",
@@ -444,6 +436,14 @@
     "first_seen": "2026-11-07"
    }
   ],
+  "突き合わせ・推定": [
+   {
+    "quote": "Information Credibility: Triangulation",
+    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
   "一次情報の探し方": [
    {
     "quote": "Filing history and accounts consistent",
@@ -481,84 +481,154 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://ja.wikipedia.org/wiki/%E6%83%85%E5%A0%B1",
+    "url": "https://note.com/ocaml/n/n25a2c177afc3",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://kotobank.jp/word/%E6%83%85%E5%A0%B1-79825",
+    "url": "https://note.com/goldmist1959/n/n88276ab96488",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.weblio.jp/content/%E6%83%85%E5%A0%B1",
+    "url": "https://note.com/kangokenkyu/n/na46468549b97",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://imijiten.net/%E6%83%85%E5%A0%B1%E3%81%A8%E3%81%AF%EF%BC%9F%E6%84%8F%E5%91%B3%E3%80%81%E9%A1%9E%E8%AA%9E%E3%80%81%E4%BD%BF%E3%81%84%E6%96%B9%E3%83%BB%E4%BE%8B%E6%96%87%E3%82%92%E3%82%8F%E3%81%8B%E3%82%8A%E3%82%84/",
+    "url": "https://note.com/food_diet_fuwari/n/nfa7924b5721a",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://kokugo.jitenon.jp/word/p24525",
+    "url": "https://note.com/kensho_note/n/n80379e531cfb",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://biz.kddi.com/content/glossary/i/information/",
+    "url": "https://note.com/aoyamacpa/n/nc8ef58a5e67a",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://jisho.org/search/%E6%83%85%E5%A0%B1",
+    "url": "https://note.com/shore9999/n/ncbe0fb8eb5ca",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://pedia.3rd-in.co.jp/wiki/%E6%83%85%E5%A0%B1",
+    "url": "https://catill.bitbucket.io/CM/5_1_5_1.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://en.wiktionary.org/wiki/%E6%83%85%E5%A0%B1",
+    "url": "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ja.wiktionary.org/wiki/%E6%83%85%E5%A0%B1",
+    "url": "https://mita-js.minato-tky.ed.jp/json/blogs/saveLikeJson/1/13/14912",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nan.ac/solutions/23743",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://en.wikipedia.org/wiki/Admiralty",
+    "url": "https://futana-e.esnet.ed.jp/json/blogs/saveLikeJson/1/21/4606",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://prompt.or.jp/blog/page/9",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://en.wikipedia.org/wiki/Admiralty_(United_Kingdom)",
+    "url": "https://ja.exploratory.io/note/kanaugust/2825695731264545/note_content/note.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.admiralty.co.uk/",
+    "url": "https://cp.pfa.or.jp/benesse/about/assets/file/1_06_2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://academy.maritspace.com/academy/question/37?lang=ja",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://fss.admiralty.co.uk:443/",
+    "url": "https://www.mign.io/articles/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://it-trend.jp/api/article/manual_preparation_tool/758-15667/contents",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://udai.c-learning.jp/s/class/index/cn46310620",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://app.harutaka.jp/interview/questions/256870",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.sgk.ac.jp/news/assets/docs/PV160817-19.pdf",
+    "status": "network_error:ConnectTimeout",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.hackers.ac/lecture/iframe?location=1&subject_no=1&source=teacher&search_lec_lvl_cd=%EA%B8%B0%EB%B3%B8%2C%EC%A4%91%EA%B8%89&bigpart_yn=hide",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://www.merriam-webster.com/dictionary/admiralty",
+    "url": "https://www.naganokenshin.jp/img/solution/pdf_solution_04.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://eosgmbh.com/en/admiralty-code-for-the-verification-of-information/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/jessicastutzman_osint-opensourceintelligence-intelligenceanalysis-activity-7432120971609714688-IopK",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.sans.org/blog/enhance-your-cyber-threat-intelligence-with-the-admiralty-system",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.blockint.nl/intel-analysis/critical-review-of-the-admiralty-code/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pangearesearch.substack.com/p/the-admiralty-code-nato-6x6-system",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://www.admiralty.co.uk/charts",
+    "url": "https://apophis133.medium.com/the-admiralty-system-in-cti-bad6134c567f",
     "status": "ok",
-    "method": "http"
+    "method": "browser"
    }
   ]
  },
@@ -566,124 +636,129 @@
   {
    "query": "情報源の評価のアドミラルティ・コード（A〜F×1〜6）を実務で使う手順と失敗例 site:note.com",
    "results": [
-    "https://ja.wikipedia.org/wiki/情報",
-    "https://kotobank.jp/word/情報-79825",
-    "https://www.weblio.jp/content/情報",
-    "https://imijiten.net/情報とは？意味、類語、使い方・例文をわかりや/",
-    "https://kokugo.jitenon.jp/word/p24525",
-    "https://biz.kddi.com/content/glossary/i/information/",
-    "https://jisho.org/search/情報",
-    "https://pedia.3rd-in.co.jp/wiki/情報",
-    "https://en.wiktionary.org/wiki/情報",
-    "https://ja.wiktionary.org/wiki/情報"
+    "https://note.com/ocaml/n/n25a2c177afc3",
+    "https://note.com/goldmist1959/n/n88276ab96488",
+    "https://note.com/kangokenkyu/n/na46468549b97",
+    "https://note.com/food_diet_fuwari/n/nfa7924b5721a",
+    "https://note.com/kensho_note/n/n80379e531cfb",
+    "https://note.com/aoyamacpa/n/nc8ef58a5e67a",
+    "https://note.com/feriko_392/n/n75e9eee0d6f8",
+    "https://note.com/takamo8/n/n243b27184120"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 8
   },
   {
    "query": "情報源の評価のアドミラルティ・コード（A〜F×1〜6）を実務で使う手順と失敗例 note",
    "results": [
-    "https://ja.wikipedia.org/wiki/情報",
-    "https://kotobank.jp/word/情報-79825",
-    "https://www.weblio.jp/content/情報",
-    "https://imijiten.net/情報とは？意味、類語、使い方・例文をわかりや/",
-    "https://kokugo.jitenon.jp/word/p24525",
-    "https://biz.kddi.com/content/glossary/i/information/",
-    "https://jisho.org/search/情報",
-    "https://pedia.3rd-in.co.jp/wiki/情報",
-    "https://en.wiktionary.org/wiki/情報",
-    "https://ja.wiktionary.org/wiki/情報"
+    "https://note.com/shore9999/n/ncbe0fb8eb5ca",
+    "https://catill.bitbucket.io/CM/5_1_5_1.html",
+    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "https://mita-js.minato-tky.ed.jp/json/blogs/saveLikeJson/1/13/14912",
+    "https://nan.ac/solutions/23743",
+    "https://futana-e.esnet.ed.jp/json/blogs/saveLikeJson/1/21/4606",
+    "https://researchmap.jp/blogs/blog_entries/view/143851/cf29de114fa73c109536ac188d7e0345?lang=en",
+    "https://it-trend.jp/api/article/cms/34-15648/contents",
+    "https://en.wikipedia.org/wiki/Admiralty_code",
+    "https://qiita.com/etale_cohomology/items/0f5d415143cb209cc3d5"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 15
   },
   {
    "query": "情報源の評価のアドミラルティ・コード（A〜F×1〜6）を実務で使う手順と失敗例 やり方",
    "results": [
-    "https://ja.wikipedia.org/wiki/情報",
-    "https://kotobank.jp/word/情報-79825",
-    "https://www.weblio.jp/content/情報",
-    "https://imijiten.net/情報とは？意味、類語、使い方・例文をわかりや/",
-    "https://kokugo.jitenon.jp/word/p24525",
-    "https://biz.kddi.com/content/glossary/i/information/",
-    "https://jisho.org/search/情報",
-    "https://pedia.3rd-in.co.jp/wiki/情報",
-    "https://en.wiktionary.org/wiki/情報",
-    "https://ja.wiktionary.org/wiki/情報"
+    "https://prompt.or.jp/blog/page/9",
+    "https://ja.exploratory.io/note/kanaugust/2825695731264545/note_content/note.html",
+    "https://nan.ac/solutions/23743",
+    "https://cp.pfa.or.jp/benesse/about/assets/file/1_06_2.pdf",
+    "https://academy.maritspace.com/academy/question/37?lang=ja",
+    "https://www.mign.io/articles/",
+    "https://it-trend.jp/api/article/manual_preparation_tool/758-15667/contents",
+    "https://help.extlink.co.jp/books/a02ff/page/d947b/revisions/727",
+    "https://www.yashio-chuo-hoikuen.com/data_files/view/8210",
+    "https://en.wikipedia.org/wiki/Admiralty_code"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 16
   },
   {
    "query": "情報源の評価のアドミラルティ・コード（A〜F×1〜6）を実務で使う手順と失敗例 事例",
    "results": [
-    "https://ja.wikipedia.org/wiki/情報",
-    "https://kotobank.jp/word/情報-79825",
-    "https://www.weblio.jp/content/情報",
-    "https://imijiten.net/情報とは？意味、類語、使い方・例文をわかりや/",
-    "https://kokugo.jitenon.jp/word/p24525",
-    "https://biz.kddi.com/content/glossary/i/information/",
-    "https://jisho.org/search/情報",
-    "https://pedia.3rd-in.co.jp/wiki/情報",
-    "https://en.wiktionary.org/wiki/情報",
-    "https://ja.wiktionary.org/wiki/情報"
+    "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
+    "https://udai.c-learning.jp/s/class/index/cn46310620",
+    "https://app.harutaka.jp/interview/questions/256870",
+    "https://nan.ac/solutions/23743",
+    "https://www.sgk.ac.jp/news/assets/docs/PV160817-19.pdf",
+    "https://www.hackers.ac/site/lecture/lecture_201_champ_list.php?loc=1&no=1&level=%B1%E2%BA%BB,%C1%DF%B1%DE",
+    "https://www.naganokenshin.jp/img/solution/pdf_solution_04.pdf",
+    "https://researchmap.jp/weilintu/presentations/36260572/attachment_file.pdf",
+    "https://www.fcss.jp/lm/LecturerPages/DownLoad/ProcedureManualOutput",
+    "https://en.wikipedia.org/wiki/Admiralty_code"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 16
   },
   {
    "query": "admiralty code source grading practical OSINT analysts mistakes",
    "results": [
-    "https://en.wikipedia.org/wiki/Admiralty",
-    "https://en.wikipedia.org/wiki/Admiralty_(United_Kingdom)",
-    "https://www.admiralty.co.uk/",
-    "http://fss.admiralty.co.uk/",
-    "https://www.merriam-webster.com/dictionary/admiralty",
-    "https://www.admiralty.co.uk/charts",
-    "https://msi.admiralty.co.uk/",
-    "https://www.liveadmiraltyapts.com/",
-    "https://www.usmarshals.gov/what-we-do/service-of-process/civil-process/admiralty",
-    "https://msi.admiralty.co.uk/NoticesToMariners/Weekly"
+    "https://eosgmbh.com/en/admiralty-code-for-the-verification-of-information/",
+    "https://www.linkedin.com/posts/jessicastutzman_osint-opensourceintelligence-intelligenceanalysis-activity-7432120971609714688-IopK",
+    "https://www.sans.org/blog/enhance-your-cyber-threat-intelligence-with-the-admiralty-system",
+    "https://www.blockint.nl/intel-analysis/critical-review-of-the-admiralty-code/",
+    "https://pangearesearch.substack.com/p/the-admiralty-code-nato-6x6-system",
+    "https://apophis133.medium.com/the-admiralty-system-in-cti-bad6134c567f",
+    "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
+    "https://github.com/Hack23/riksdagsmonitor/blob/main/analysis/methodologies/osint-tradecraft-standards.md",
+    "https://www.dogesec.com/blog/representing_admiralty_codes_in_stix/",
+    "https://en.wikipedia.org/wiki/Admiralty_code"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 15
   },
   {
    "query": "site:note.com 情報源の評価のアドミラルティ・コード（A〜F×1〜6）を実務で使う手順と失敗例",
    "results": [
+    "https://note.com/ocaml/n/n25a2c177afc3",
+    "https://note.com/food_diet_fuwari/n/nfa7924b5721a",
     "https://note.com/kensho_note/n/n80379e531cfb",
-    "https://note.com/clean_broom590/n/nb8198d6f9107",
-    "https://note.com/feriko_392/n/n75e9eee0d6f8",
     "https://note.com/aoyamacpa/n/nc8ef58a5e67a",
-    "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
+    "https://note.com/feriko_392/n/n75e9eee0d6f8",
     "https://note.com/takamo8/n/n243b27184120",
+    "https://note.com/clean_broom590/n/nb8198d6f9107",
     "https://note.com/frank_marketing/n/ncf9ee3c182b0"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "site:x.com 情報源の評価のアドミラルティ・コード（A〜F×1〜6）を実務で使う手順と失敗例",
    "results": [
-    "https://note.com/kensho_note/n/n80379e531cfb",
-    "https://note.com/clean_broom590/n/nb8198d6f9107",
-    "https://note.com/feriko_392/n/n75e9eee0d6f8",
-    "https://note.com/aoyamacpa/n/nc8ef58a5e67a",
-    "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "https://note.com/takamo8/n/n243b27184120",
-    "https://note.com/frank_marketing/n/ncf9ee3c182b0"
+    "https://x.com/hashtag/アドミラルティ・コード",
+    "https://jf.x.com/images/media-preview/2106005528241422751",
+    "https://jf.x.com/images/media-preview/2122533549693976869",
+    "https://help.x.com/ja/using-x/qr-codes",
+    "https://x.com/hiroho150cm/status/2071730434191593486",
+    "https://x.com/broadmann/status/2059208301997621654",
+    "https://help.x.com/ja/resources/addressing-misleading-info"
    ],
    "engines": [
     "ddgs:google"
@@ -693,29 +768,29 @@
   {
    "query": "site:linkedin.com 情報源の評価のアドミラルティ・コード（A〜F×1〜6）を実務で使う手順と失敗例",
    "results": [
-    "https://note.com/kensho_note/n/n80379e531cfb",
-    "https://note.com/clean_broom590/n/nb8198d6f9107",
-    "https://note.com/feriko_392/n/n75e9eee0d6f8",
-    "https://note.com/aoyamacpa/n/nc8ef58a5e67a",
-    "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "https://note.com/takamo8/n/n243b27184120",
-    "https://note.com/frank_marketing/n/ncf9ee3c182b0"
+    "https://ca.linkedin.com/in/asaadelmoudi",
+    "https://jp.linkedin.com/pulse/source-credibility-theory-timeless-progress-from-navlakha-phd--gz08f?tl=ja",
+    "https://jp.linkedin.com/pulse/訪日外国人は日本旅行の何を参考にするのかsns動画ブログ口コミの最新導線を整理-susumu-shimoda-cozaf",
+    "https://www.linkedin.com/posts/株式会社技術トランスファーサービス_第１１１回知財実務オンライン弁理士サーチャーが明かす実務における特許調査の-activity-6978650850927783936-VOOZ",
+    "https://jp.linkedin.com/pulse/story-lead-time-land-asot-lewis-kennebrew-bchac?tl=ja",
+    "https://jp.linkedin.com/posts/tofukata_経営企画事業開発を自社で回す実務-activity-7508375051033870336-l1ip",
+    "https://jp.linkedin.com/pulse/data-behind-ai-understanding-where-artificial-gets-its-gaz-hall-fh9de?tl=ja"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
    "query": "site:facebook.com 情報源の評価のアドミラルティ・コード（A〜F×1〜6）を実務で使う手順と失敗例",
    "results": [
-    "https://note.com/kensho_note/n/n80379e531cfb",
-    "https://note.com/clean_broom590/n/nb8198d6f9107",
-    "https://note.com/feriko_392/n/n75e9eee0d6f8",
-    "https://note.com/aoyamacpa/n/nc8ef58a5e67a",
-    "https://note.com/shiny_magpie4504/n/n44e2b1fb4962",
-    "https://note.com/takamo8/n/n243b27184120",
-    "https://note.com/frank_marketing/n/ncf9ee3c182b0"
+    "https://www.facebook.com/excel.sozoku/posts/上場株式の評価明細書をエクセルで作成するシステムファイルが完成しました-単純なテンプレートですので無料で公開しております私のhpに無料版をアップしてありますので/2998721613507803/",
+    "https://www.facebook.com/jpn.et.net/",
+    "https://www.facebook.com/AIJGAKKAI.FB/posts/建築構造設計アンブレラコード部材検定と応答評価案の発行について/649370691190078/",
+    "https://www.facebook.com/takaaki.abe/",
+    "https://www.facebook.com/100063888799200/posts/トヨタフォークリフトのエラーコードf5-1-f5-4-お久しぶりでございます-今日はよくあるトヨタさんのエラーコードです-車両は使えてるけどエラーコードf5-1/722219633250990/",
+    "https://www.facebook.com/money.study.fp/posts/fp6分野の最新改正fp業務を発展させる集客it法律顧客の満足度を高めるテクニックなどfp業務で役立つ話題をたくさんお届けします-皆さんのご参加をお待ちしていま/359303802728359/",
+    "https://www.facebook.com/med.niigatauniv.resp/posts/先週の抄読会担当は木村先生でしたとりあげた論文は喘息コントロール不良患者における3剤併用療法テリルジーと2剤併用療法レルベアの有効性と安全性の比較-第3a相試験/2895297164092855/"
    ],
    "engines": [
     "ddgs:google"
@@ -725,63 +800,66 @@
   {
    "query": "情報源の評価のアドミラルティ・コード（A〜F×1〜6）を実務で使う手順と失敗例 note 社長",
    "results": [
-    "https://ja.wikipedia.org/wiki/情報",
-    "https://kotobank.jp/word/情報-79825",
-    "https://www.weblio.jp/content/情報",
-    "https://imijiten.net/情報とは？意味、類語、使い方・例文をわかりや/",
-    "https://kokugo.jitenon.jp/word/p24525",
-    "https://biz.kddi.com/content/glossary/i/information/",
-    "https://jisho.org/search/情報",
-    "https://pedia.3rd-in.co.jp/wiki/情報",
-    "https://en.wiktionary.org/wiki/情報",
-    "https://ja.wiktionary.org/wiki/情報"
+    "https://note.com/shore9999/n/ncbe0fb8eb5ca",
+    "https://note.com/kenji_tocho/n/n2c60480396d6",
+    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "https://researchmap.jp/blogs/blog_entries/view/143851/cf29de114fa73c109536ac188d7e0345?lang=en",
+    "https://it-trend.jp/api/article/cms/34-15648/contents",
+    "https://ikenplus.cfa.go.jp/api/file/6FJEJKZPY",
+    "https://prompt.or.jp/blog/page/9",
+    "https://www.uobei.info/recommend/?topics_id=4702",
+    "https://help.extlink.co.jp/books/a02ff/page/d947b/revisions/727",
+    "https://en.wikipedia.org/wiki/Admiralty_code"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 16
   },
   {
    "query": "情報源の評価のアドミラルティ・コード（A〜F×1〜6）を実務で使う手順と失敗例 X 投稿",
    "results": [
-    "https://ja.wikipedia.org/wiki/情報",
-    "https://kotobank.jp/word/情報-79825",
-    "https://www.weblio.jp/content/情報",
-    "https://imijiten.net/情報とは？意味、類語、使い方・例文をわかりや/",
-    "https://kokugo.jitenon.jp/word/p24525",
-    "https://biz.kddi.com/content/glossary/i/information/",
-    "https://jisho.org/search/情報",
-    "https://pedia.3rd-in.co.jp/wiki/情報",
-    "https://en.wiktionary.org/wiki/情報",
-    "https://ja.wiktionary.org/wiki/情報"
+    "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
+    "https://app.harutaka.jp/interview/questions/256870",
+    "https://springernature.sharepoint.com/:x:/s/Japan_TA-TA_HP/EU2v5LL49AFDmTqBhLkl-ugBoZ0mDTEj6i5LOJLkD4M2Nw",
+    "http://atoh.github.io/contents/entry2/entry.html",
+    "https://prompt.or.jp/blog/page/9",
+    "https://secure.freee.co.jp/manual_journals/generic_import_v2",
+    "https://www.hackers.ac/site/lecture/lecture_201_champ_list.php?loc=1&no=1&level=%B1%E2%BA%BB,%C1%DF%B1%DE",
+    "https://zenn.dev/aquaxis/books/fpga-guidebook00/viewer/chapter06",
+    "https://note.kogakuin.ac.jp/kogakuin/n/n92bee155823e",
+    "https://en.wikipedia.org/wiki/Admiralty_code"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 16
   },
   {
    "query": "admiralty code source grading practical OSINT analysts mistakes site:linkedin.com",
    "results": [
-    "https://en.wikipedia.org/wiki/Admiralty",
-    "https://en.wikipedia.org/wiki/Admiralty_(United_Kingdom)",
-    "https://www.admiralty.co.uk/",
-    "http://fss.admiralty.co.uk/",
-    "https://www.merriam-webster.com/dictionary/admiralty",
-    "https://www.admiralty.co.uk/charts",
-    "https://msi.admiralty.co.uk/",
-    "https://www.liveadmiraltyapts.com/",
-    "https://www.usmarshals.gov/what-we-do/service-of-process/civil-process/admiralty",
-    "https://msi.admiralty.co.uk/NoticesToMariners/Weekly"
+    "https://www.linkedin.com/in/doel-santos",
+    "https://uk.linkedin.com/in/adamgoss1",
+    "https://in.linkedin.com/in/anuja-chaudhari-a0897b130",
+    "https://uk.linkedin.com/in/polthill",
+    "https://www.linkedin.com/in/josephrharrison",
+    "https://www.linkedin.com/in/anthonykimery",
+    "https://www.linkedin.com/top-content/science/science-journalism-insights/evaluating-sources-in-science-reporting/",
+    "https://pk.linkedin.com/in/abdul-wahid022",
+    "https://de.linkedin.com/in/ahmed-nabil-al-eryani",
+    "https://www.linkedin.com/in/bardh-hasani-98953428b"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 17
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 8,
+ "runs": 9,
  "first_researched_at": "2026-11-07T14:58:24.107007+00:00"
 }
