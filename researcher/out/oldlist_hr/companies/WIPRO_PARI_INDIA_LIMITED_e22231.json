@@ -1,0 +1,495 @@
+{
+ "name": "WIPRO PARI INDIA LIMITED",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T20:13:32.580445+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Wipro PARI - LinkedIn India Wipro Infrastructure Engineering (WIN), a business of Wipro Enterprises (P) Limited, set up its automation business in 2018 as a solutions provider for Industrial Automation. It acquired Precision Automation & Robotics India Private Limited (PARI) in 2021 to become Wipro PARI. The organization is amongst the largest global automation companies with a strength of 1200+ e",
+    "url": "https://in.linkedin.com/company/wipropari",
+    "pass": 3
+   },
+   {
+    "quote": "Wipro PARI Inc. - LinkedIn India Wipro Infrastructure Engineering (WIN), a business of Wipro Enterprises (P) Limited, set up its automation business in 2018 as a solutions provider for Industrial Automation. It acquired Precision Automation & Robotics India Private Limited (PARI) in 2021 to become Wipro PARI. The organization is amongst the largest global automation companies with a strength of 12",
+    "url": "https://in.linkedin.com/company/pari-robotics-inc-",
+    "pass": 3
+   },
+   {
+    "quote": "Wipro PARI | LinkedIn Wipro Infrastructure Engineering (WIN), a business of Wipro Enterprises (P) Limited, set up its automation business in 2018 as a solutions provider for Industrial Automation. It acquired Precision Automation & Robotics India Private Limited (PARI) in 2021 to become Wipro PARI. The organization is amongst the largest global automation companies with a strength of 1200+ employe",
+    "url": "https://de.linkedin.com/company/wipropari",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A3%E3%83%97%E3%83%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://wipropari.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wipropari.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/wipropari",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://wipropari.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indiamart.com/precision-automation-robotics-india/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/6597636Z:IN",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wipro.com/en-IN/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A3%E3%83%97%E3%83%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://wipropari.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wipropari.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/pari-robotics-inc-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.wipro.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pwc.com/gx/en/services/deals/corporate-finance/value-case-studies/wipro-pari.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://itotcloud.in/wipro-pari/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.parmley-graham.co.uk/content/wp-content/uploads/2024/09/Siemens-SW-Wipro-PARI-Case-Study.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/124256-71",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/IN/Wipro_Pari_Private_Limited_en_2425260.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/legal-entities/india/wipro-pari-private-limited/__MI-V7Z0YOd4u6vmRrvjj6305kPEt4t75G9UT6GGxT04",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/pari-robotics/nhtwi60a57r45apyl",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://in.linkedin.com/company/wipropari",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/pari-robotics-inc-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/wipropari",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "WIPRO PARI INDIA LIMITED",
+   "results": [
+    "https://wipropari.com/",
+    "https://wipropari.com/about-us/",
+    "https://www.linkedin.com/company/wipropari",
+    "https://www.emis.com/php/company-profile/IN/Wipro_Pari_Private_Limited_en_2425260.html",
+    "https://tracxn.com/d/legal-entities/india/wipro-pari-private-limited/__MI-V7Z0YOd4u6vmRrvjj6305kPEt4t75G9UT6GGxT04",
+    "https://in.linkedin.com/company/wipropari",
+    "https://pitchbook.com/profiles/company/124256-71"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社WIPRO PARI INDIA LIMITED",
+   "results": [
+    "https://wipropari.com/",
+    "https://wipropari.com/about-us/",
+    "https://www.emis.com/php/company-profile/IN/Wipro_Pari_Private_Limited_en_2425260.html",
+    "https://pitchbook.com/profiles/company/124256-71",
+    "https://tracxn.com/d/legal-entities/india/wipro-pari-private-limited/__MI-V7Z0YOd4u6vmRrvjj6305kPEt4t75G9UT6GGxT04",
+    "https://www.bloomberg.com/profile/company/6597636Z:IN",
+    "https://www.indiamart.com/pari/aboutus.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WIPRO PARI INDIA LIMITED 株式会社",
+   "results": [
+    "https://wipropari.com/about-us/",
+    "https://wipropari.com/",
+    "https://pitchbook.com/profiles/company/124256-71",
+    "https://www.emis.com/php/company-profile/IN/Wipro_Pari_Private_Limited_en_2425260.html",
+    "https://tracxn.com/d/legal-entities/india/wipro-pari-private-limited/__MI-V7Z0YOd4u6vmRrvjj6305kPEt4t75G9UT6GGxT04",
+    "https://www.linkedin.com/company/wipropari",
+    "https://www.bloomberg.com/profile/company/6597636Z:IN"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＷＩＰＲＯ　ＰＡＲＩ　ＩＮＤＩＡ　ＬＩＭＩＴＥＤ",
+   "results": [
+    "https://wipropari.com/",
+    "https://wipropari.com/about-us/",
+    "https://in.linkedin.com/company/wipropari",
+    "https://www.facebook.com/WiproPARI/",
+    "https://www.linkedin.com/company/wipropari",
+    "https://www.bloomberg.com/profile/company/6597636Z:IN",
+    "https://in.linkedin.com/jobs/view/wipro-pari-pvt-ltd-at-wipro-pari-4473623045"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WIPROPARIINDIALIMITED",
+   "results": [
+    "https://wipropari.com/",
+    "https://mpt.wipropari.com/",
+    "https://wipropari.com/about-us/",
+    "https://www.facebook.com/WiproPARI/",
+    "https://webportal.wipropari.com/",
+    "https://www.linkedin.com/company/wipropari",
+    "https://www.indiamart.com/pa-robotics-india/aboutus.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WIPRO PARI INDIA LIMITED Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ウィプロ",
+    "https://wipropari.com/",
+    "https://wipropari.com/about-us/",
+    "https://jp.linkedin.com/company/pari-robotics-inc-",
+    "https://jp.linkedin.com/company/wipropari",
+    "https://www.wipro.com/en-JP/",
+    "https://www.wipro.com/ja-JP/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WIPRO PARI INDIA LIMITED 日本",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ウィプロ",
+    "https://wipropari.com/",
+    "https://wipropari.com/about-us/",
+    "https://jp.linkedin.com/company/wipropari",
+    "https://jp.linkedin.com/company/pari-robotics-inc-",
+    "https://www.wipro.com/en-JP/",
+    "https://www.wipro.com/ja-JP/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WIPRO PARI INDIA LIMITED K.K.",
+   "results": [
+    "https://wipropari.com/about-us/",
+    "https://wipropari.com/",
+    "https://www.emis.com/php/company-profile/IN/Wipro_Pari_Private_Limited_en_2425260.html",
+    "https://tracxn.com/d/legal-entities/india/wipro-pari-private-limited/__MI-V7Z0YOd4u6vmRrvjj6305kPEt4t75G9UT6GGxT04",
+    "https://pitchbook.com/profiles/company/124256-71",
+    "https://www.linkedin.com/company/wipropari",
+    "https://www.bloomberg.com/profile/company/6597636Z:IN"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WIPRO PARI INDIA LIMITED 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ウィプロ",
+    "https://wipropari.com/",
+    "https://wipropari.com/about-us/",
+    "https://jp.linkedin.com/company/wipropari",
+    "https://www.wipro.com/en-JP/",
+    "https://jp.linkedin.com/company/pari-robotics-inc-",
+    "https://www.wipro.com/ja-JP/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WIPRO PARI INDIA LIMITED 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://wipropari.com/about-us/",
+    "https://www.indiamart.com/precision-automation-robotics-india/",
+    "https://www.bloomberg.com/profile/company/6597636Z:IN",
+    "https://www.wipro.com/en-IN/overview/",
+    "https://webportal.wipropari.com/",
+    "https://www.thehindu.com/business/wipro-buys-automation-firm-pari/article33302162.ece",
+    "https://wipropari.com/careers/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WIPRO PARI INDIA LIMITED Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ウィプロ",
+    "https://wipropari.com/",
+    "https://wipropari.com/about-us/",
+    "https://jp.linkedin.com/company/pari-robotics-inc-",
+    "https://jp.linkedin.com/company/wipropari",
+    "https://www.wipro.com/en-JP/",
+    "https://www.wipro.com/ja-JP/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WIPRO PARI INDIA LIMITED manufacturing customer case study",
+   "results": [
+    "https://www.wipro.com/case-studies/",
+    "https://www.pwc.com/gx/en/services/deals/corporate-finance/value-case-studies/wipro-pari.html",
+    "https://itotcloud.in/wipro-pari/",
+    "https://www.parmley-graham.co.uk/content/wp-content/uploads/2024/09/Siemens-SW-Wipro-PARI-Case-Study.pdf",
+    "https://wipropari.com/",
+    "https://www.wipro.com/industries/process-and-industrial-manufacturing/case-study/",
+    "https://resources.sw.siemens.com/en-US/case-study-wipro-pari/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WIPRO PARI INDIA LIMITED white label OR reseller OR partner program",
+   "results": [
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.seoreseller.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.wipro.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WIPRO PARI INDIA LIMITED founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/124256-71",
+    "https://www.emis.com/php/company-profile/IN/Wipro_Pari_Private_Limited_en_2425260.html",
+    "https://tracxn.com/d/legal-entities/india/wipro-pari-private-limited/__MI-V7Z0YOd4u6vmRrvjj6305kPEt4t75G9UT6GGxT04",
+    "https://www.thecompanycheck.com/company/b/pari-robotics/nhtwi60a57r45apyl",
+    "https://prospeo.io/c/wipro-pari-revenue",
+    "https://www.thecompanycheck.com/company/wipro-pari-private-limited/U72200PN1990PTC057687",
+    "https://www.cbinsights.com/company/wipro-pari/financials"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com WIPRO PARI INDIA LIMITED",
+   "results": [
+    "https://note.com/tag/Muse+Spark",
+    "https://note.com/seigo77",
+    "https://note.com/tag/ブランド・ニュー・デイ",
+    "https://note.com/domonjo01/n/n9098a496c260",
+    "https://note.com/sikakusiken/n/n5a35f88034a3",
+    "https://note.com/zito_0528/n/n027b96d949da",
+    "https://note.com/quirky_slug9760/n/nf7c3b2fcd722"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com WIPRO PARI INDIA LIMITED",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com WIPRO PARI INDIA LIMITED",
+   "results": [
+    "https://in.linkedin.com/company/wipropari",
+    "https://www.linkedin.com/company/wipropari",
+    "https://in.linkedin.com/company/pari-robotics-inc-",
+    "https://de.linkedin.com/company/wipropari",
+    "https://www.linkedin.com/in/vtandon",
+    "https://in.linkedin.com/jobs/view/wipro-pari-pvt-ltd-at-wipro-pari-4473623045",
+    "https://in.linkedin.com/company/wipro-pari-gmbh"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com WIPRO PARI INDIA LIMITED",
+   "results": [
+    "https://www.facebook.com/WiproPARI/",
+    "https://www.facebook.com/Wipro-PARI-INDIA-PVT-LTD-235111036356717/",
+    "https://www.facebook.com/WiproPARI/posts/𝐀-𝐧𝐞𝐰-𝐦𝐢𝐥𝐞𝐬𝐭𝐨𝐧𝐞-𝐢𝐧-𝐨𝐮𝐫-𝐠𝐥𝐨𝐛𝐚𝐥-𝐠𝐫𝐨𝐰𝐭𝐡-𝐣𝐨𝐮𝐫𝐧𝐞𝐲we-are-proud-to-announce-the-inaugur/1507928928013812/",
+    "https://www.facebook.com/WiproPARI/posts/with-30-years-of-experience-and-a-large-installation-base-wipro-pari-offers-auto/4134917216538988/",
+    "https://www.facebook.com/WiproPARI/posts/as-we-celebrate-the-republic-of-india-wipro-pari-takes-pride-in-contributing-to-/1373364588136914/",
+    "https://www.facebook.com/WiproPARI/videos/wipro-pari/174660061003025/",
+    "https://www.facebook.com/fb-answers/wipro-pari-location-details/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WIPRO PARI INDIA LIMITED note 社長",
+   "results": [
+    "https://wipropari.com/about-us/",
+    "https://www.wipro.com/leadership/",
+    "https://www.linkedin.com/in/vtandon",
+    "https://wipropari.com/",
+    "https://www.wipro.com/leadership/srini-pallia/",
+    "https://www.cbinsights.com/company/wipro-pari/people",
+    "https://timesofindia.indiatimes.com/business/india-business/my-priority-is-to-future-proof-wipro-for-the-ai-era-pallia/articleshow/136305705.cms"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WIPRO PARI INDIA LIMITED X 投稿",
+   "results": [
+    "https://x.com/wipro",
+    "https://wipropari.com/",
+    "https://wipropari.com/about-us/",
+    "https://www.facebook.com/WiproPARI/",
+    "https://pitchbook.com/profiles/company/124256-71",
+    "https://webportal.wipropari.com/",
+    "https://www.wipro.com/leadership/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）"
+ }
+}

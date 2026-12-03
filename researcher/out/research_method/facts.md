@@ -7098,6 +7098,13 @@
 ## 調査の計画と報告の食い違い（指標の差し替え・事前登録との照合）を自分の調査で防ぐ方法（outcome switching pre-registration discrepancy detection research）
 - 文脈：失敗
 - 手順・やり方：
+  - 「statistics & research methods」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「The data are publicly available. Data, data dictionaries, analysis script and materials related to this study are publicly available on the Open Science Framework at」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「). Inter-rater agreement for all 4283 articles was Cohen’s k=0.72. We then used a snowball method and identified 33 additional articles that met our inclusion criteria, mostly through citations in studies by Li」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「We used the maximum-likelihood method for estimating the between-study heterogeneity (tau). We also performed meta-regressions to test whether article characteristics are associated with the proportion of studies with at least one primary or secondary outcome discrepancy.」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「Published methodological quality of randomized controlled trials does not reflect the actual quality assessed in protocols」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「Bad reporting does not mean bad methods for randomised trials: observational study of randomised controlled trials performed by the radiation therapy oncology group」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「Peer reviewed evaluation of registered end-points of randomised trials (the PRE-REPORT study): a stepped wedge, cluster-randomised trial」（https://bmjopen.bmj.com/content/13/10/e076264）
   - 「Open Science Framework (」（https://www.bmj.com/content/393/bmj-2025-087975）
   - 「The study sample was created, and analytical methods were prespecified in a registered protocol (」（https://www.bmj.com/content/393/bmj-2025-087975）
   - 「We retrieved the corresponding publications through a stepwise search (figure S1), starting with the registration number. If no match was found, additional searches used combinations of intervention terms, health conditions, and the principal investigator’s name.」（https://www.bmj.com/content/393/bmj-2025-087975）
@@ -7106,14 +7113,15 @@
   - 「Additionally, protocols should be made publicly available. Beyond promoting transparency, access to protocols that clearly outline the predefined methods facilitates study replication, informed risk of bias assessment, and evaluation of the external applicability of study findings in practice.」（https://www.bmj.com/content/393/bmj-2025-087975）
   - 「Lastly, editors and reviewers should not only evaluate the methods prespecified in the protocol, but also compare them to the submitted reports of results. Authors should be required to explain any major discrepancies.」（https://www.bmj.com/content/393/bmj-2025-087975）
   - 「Out of sight but not out of mind: how to search for unpublished clinical trial evidence」（https://www.bmj.com/content/393/bmj-2025-087975）
-  - 「Outcome reporting bias in trials: a methodological approach for assessment and adjustment in systematic reviews」（https://www.bmj.com/content/393/bmj-2025-087975）
-  - 「Open Science Framework (」（https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/）
-  - 「The study sample was created, and analytical methods were prespecified in a registered protocol (」（https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/）
-  - 「We retrieved the corresponding publications through a stepwise search (figure S1), starting with the registration number. If no match was found, additional searches used combinations of intervention terms, health conditions, and the principal investigator’s name.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/）
-  - 「This meta-epidemiological study analysed methodological rather than clinical data (ie, outcome reporting practices). No patients or members of the public were involved in setting the research question, selecting outcome measures, developing plans, analysing or interpreting the findings, or writing up the results.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/）
-  - 「Method of aggregation」（https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/）
-  - 「Additionally, 25 (20%) studies introduced a total of 35 new primary outcomes that had not been registered as primary or secondary. These new outcomes differed from the registered ones mainly in the measurement variable (28/35, 80%), followed by the time point (21/35, 60%), analysis metric (4/35, 11%), and method of aggregation (2/35, 6%).」（https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/）
 - 突き合わせ・推定：
+  - 「Many articles did not include information on whether discrepancies were disclosed, which version of a registration they compared publications to and whether the registration was prospective. Thus, our estimates represent discrepancies broadly, rather than our target of」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「For pooled estimates, we report both CIs and prediction intervals. Whereas researchers are likely more familiar with CIs, interpreting CIs can be unintuitive,」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「and their pooled-estimate does not incorporate uncertainty due to the between-article heterogeneity. If we assume that we could resample from our population, 95% of the resampled」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「would yield a 95% CI that contains the true value of the parameter being estimated (eg, proportion of articles with at least one primary outcome discrepancy). Alternatively, if we are interested in the results that would come from another」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「An estimated 29% to 37% (95% CI) of the population of studies contained at least one primary outcome discrepancy (」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「Meta-analytical estimates for the proportion of studies that contain various types of outcome discrepancies」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「An estimated 50% to 75% (95% CI) of the population of studies contained at least one secondary outcome discrepancy (」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「Meta-analytical estimates for the proportion of studies that contain various types of non-outcome discrepancies」（https://bmjopen.bmj.com/content/13/10/e076264）
   - 「We estimated that 60 events (ie, studies with outcome switching) were required for the logistic regression analysis to achieve 10 events per covariate. We conservatively assumed a 50% prevalence of outcome switching that produces the widest possible confidence interval and is close to the reported median prevalence of 54% observed in clinical trials,」（https://www.bmj.com/content/393/bmj-2025-087975）
   - 「and therefore targeted a sample of 120 registered studies with published results. Under this assumption, the sample size provides an upper bound of ±9% for the 95% confidence interval width for the estimated prevalence. We started with a convenience sample of studies with start dates in 2014-15 to allow sufficient time for publication, and expanded to 2016 to reach the target sample size.」（https://www.bmj.com/content/393/bmj-2025-087975）
   - 「We found a higher prevalence of outcome switching (48%) than reported in previous reviews of observational studies, and our estimate falls within the range reported for randomised controlled trials (10-68%).」（https://www.bmj.com/content/393/bmj-2025-087975）
@@ -7121,52 +7129,46 @@
   - 「For example, a study by Kirkham and colleagues found that among 81 systematic reviews with a single meta-analysis of randomised controlled trials, outcome reporting bias may have inflated treatment effect estimates by 20% or more in 19 reviews (23%).」（https://www.bmj.com/content/393/bmj-2025-087975）
   - 「Four high impact medical journal groups in 2024 published 63 systematic reviews of interventions that included observational studies, 33 of which relied exclusively on observational evidence. Of the remaining 30 reviews that included both observational studies and randomised controlled trials, 19 meta-analyses synthesised crude estimates from across designs.」（https://www.bmj.com/content/393/bmj-2025-087975）
   - 「Among the 64 studies classified as having consistent outcome reporting, 10 (16%) may have undetected discrepancies because of inadequately prespecified outcomes. We retained these studies to generate a conservative estimate of outcome switching. Similar challenges were also noted in studies of outcome switching in trials.」（https://www.bmj.com/content/393/bmj-2025-087975）
-  - 「We estimated that 60 events (ie, studies with outcome switching) were required for the logistic regression analysis to achieve 10 events per covariate. We conservatively assumed a 50% prevalence of outcome switching that produces the widest possible confidence interval and is close to the reported median prevalence of 54% observed in clinical trials,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/）
-  - 「and therefore targeted a sample of 120 registered studies with published results. Under this assumption, the sample size provides an upper bound of ±9% for the 95% confidence interval width for the estimated prevalence. We started with a convenience sample of studies with start dates in 2014-15 to allow sufficient time for publication, and expanded to 2016 to reach the target sample size.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/）
-  - 「We found a higher prevalence of outcome switching (48%) than reported in previous reviews of observational studies, and our estimate falls within the range reported for randomised controlled trials (10-68%).」（https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/）
-  - 「Nonetheless, caution is warranted when comparing estimates across studies using different criteria.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/）
-  - 「For example, a study by Kirkham and colleagues found that among 81 systematic reviews with a single meta-analysis of randomised controlled trials, outcome reporting bias may have inflated treatment effect estimates by 20% or more in 19 reviews (23%).」（https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/）
-  - 「Four high impact medical journal groups in 2024 published 63 systematic reviews of interventions that included observational studies, 33 of which relied exclusively on observational evidence. Of the remaining 30 reviews that included both observational studies and randomised controlled trials, 19 meta-analyses synthesised crude estimates from across designs.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/）
-  - 「Among the 64 studies classified as having consistent outcome reporting, 10 (16%) may have undetected discrepancies because of inadequately prespecified outcomes. We retained these studies to generate a conservative estimate of outcome switching. Similar challenges were also noted in studies of outcome switching in trials.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/）
-  - 「Both power and precision analyses require assumptions about the proportion of manuscripts with discrepancies in both the control and experimental group. For the control group, we assume a base-rate of 33% of manuscripts with at least one primary outcome discrepancy, which is the point estimate from a relevant meta-analysis [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC9326291/）
 - 一次情報の探し方：
+  - 「[bmjopen-2023-076264supp001.pdf]」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「Read the full text or download the PDF:」（https://bmjopen.bmj.com/content/13/10/e076264）
   - 「sonz087975.ww.pdf」（https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/）
   - 「(157.5KB, pdf)」（https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/）
   - 「PDF (418.3 KB)」（https://pmc.ncbi.nlm.nih.gov/articles/PMC9326291/）
   - 「[REPORTED — the project’s existence, timeframe, institutional home, and methodology are confirmed directly against the project’s own site; this page does not cite a specific discrepancy percentage or letter-publication count, since those weren’t independently re-verified this session — re-confirm the exact figures against a COMPare/BMJ primary source before citing a specific number.]」（https://casrai.org/guides/outcome-switching-and-selective-outcome-reporting）
   - 「PDF (1.5 MB)」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5569019/）
 - 失敗・落とし穴：
-  - 「Like randomised controlled trials, cohort studies of interventions should be guided by a protocol that prespecifies the main study outcomes. Changing these outcomes in the final publication, known as outcome switching, can reflect legitimate refinement; however, switching based on the direction or statistical significance of the findings introduces selective outcome reporting bias.」（https://www.bmj.com/content/393/bmj-2025-087975）
-  - 「If performed to highlight favourable results, outcome switching can introduce reporting bias that leads to research waste, a distorted evidence base, and misguided clinical decision making.」（https://www.bmj.com/content/393/bmj-2025-087975）
-  - 「For example, a study by Kirkham and colleagues found that among 81 systematic reviews with a single meta-analysis of randomised controlled trials, outcome reporting bias may have inflated treatment effect estimates by 20% or more in 19 reviews (23%).」（https://www.bmj.com/content/393/bmj-2025-087975）
-  - 「Additionally, protocols should be made publicly available. Beyond promoting transparency, access to protocols that clearly outline the predefined methods facilitates study replication, informed risk of bias assessment, and evaluation of the external applicability of study findings in practice.」（https://www.bmj.com/content/393/bmj-2025-087975）
-  - 「Outcome reporting bias should be evaluated using risk-of-bias assessment tools.」（https://www.bmj.com/content/393/bmj-2025-087975）
-  - 「When reporting bias is suspected, sensitivity analyses can be conducted for key outcomes to assess the robustness of conclusions to outcome reporting bias.」（https://www.bmj.com/content/393/bmj-2025-087975）
-  - 「Outcome switching is a potential source of bias whereby prespecified primary outcomes differ from those reported in publications of results, but its prevalence is unclear for cohort studies」（https://www.bmj.com/content/393/bmj-2025-087975）
-  - 「Catalogue of bias: selective outcome reporting bias」（https://www.bmj.com/content/393/bmj-2025-087975）
-  - 「Systematic reviews of observational studies frequently conclude based on meta-analyses of biased results: standards must be improved」（https://www.bmj.com/content/393/bmj-2025-087975）
-  - 「The impact of outcome reporting bias in randomised controlled trials on a cohort of systematic reviews」（https://www.bmj.com/content/393/bmj-2025-087975）
-  - 「ROBINS-I: a tool for assessing risk of bias in non-randomised studies of interventions」（https://www.bmj.com/content/393/bmj-2025-087975）
-  - 「Outcome reporting bias in trials: a methodological approach for assessment and adjustment in systematic reviews」（https://www.bmj.com/content/393/bmj-2025-087975）
-  - 「Like randomised controlled trials, cohort studies of interventions should be guided by a protocol that prespecifies the main study outcomes. Changing these outcomes in the final publication, known as outcome switching, can reflect legitimate refinement; however, switching based on the direction or statistical significance of the findings introduces selective outcome reporting bias.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/）
-  - 「If performed to highlight favourable results, outcome switching can introduce reporting bias that leads to research waste, a distorted evidence base, and misguided clinical decision making.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/）
-  - 「For example, a study by Kirkham and colleagues found that among 81 systematic reviews with a single meta-analysis of randomised controlled trials, outcome reporting bias may have inflated treatment effect estimates by 20% or more in 19 reviews (23%).」（https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/）
+  - 「In 2000, ClinicalTrials.gov and the ISRCTN Registry were launched with several aims, including aiding participant recruitment, facilitating knowledge synthesis and reducing duplication, publication bias and selective reporting.」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「We coded 10 types of outcome discrepancies and 10 types of non-outcome discrepancies . The degree to which the information in a registration is discrepant with the information in a publication can range widely. The associated concern about risk of bias can also range widely and often requires domain expertise to assess. We present two examples verbatim from the study by Calméjane」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「Whereas we did not perform a formal risk of bias assessment—because our review differed substantially from the purpose these tools were built for—we shed light on a few potential sources of bias with additional analyses that consider the funding source, statistical significance and the timing of registration of included」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「Systematic review of the empirical evidence of study publication bias and outcome reporting bias an updated review」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「Systematic review: outcome reporting bias is a problem in high impact factor neurology journals」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「Completeness and changes in registered data and reporting bias of randomized controlled trials in ICMJE journals after trial registration policy」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「Prospective registration and outcome-reporting bias in randomized controlled trials of Eczema treatments: a systematic review」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「Outcome reporting bias in randomized trials funded by the Canadian institutes of health research」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「Empirical evidence for outcome reporting bias in randomized clinical trials of Acupuncture: comparison of registered records and subsequent publications」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「Selective reporting bias due to discrepancies between registered and published outcomes in osteoarthritis trials」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「Reporting bias in drug trials submitted to the food and drug administration: review of publication and presentation」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「Evidence of selective reporting bias in hematology journals: a systematic review」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「The heart of the matter: outcome reporting bias and registration status in Cardio-Thoracic surgery」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「Trial registration as a safeguard against outcome reporting bias and spin? A case study of randomized controlled trials of Acupuncture」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「Bias in reporting of end points of efficacy and toxicity in randomized, clinical trials for women with breast cancer」（https://bmjopen.bmj.com/content/13/10/e076264）
 - 実例：
+  - 「, for examples. We use the term」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「commencing a study, or in some cases, before viewing the data or removing the blind. They are in contrast to」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「Examples of discrepancies」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「We coded 10 types of outcome discrepancies and 10 types of non-outcome discrepancies . The degree to which the information in a registration is discrepant with the information in a publication can range widely. The associated concern about risk of bias can also range widely and often requires domain expertise to assess. We present two examples verbatim from the study by Calméjane」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「in this box. Many more examples are available in the appendix of Calméjane」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「Trial registration as a safeguard against outcome reporting bias and spin? A case study of randomized controlled trials of Acupuncture」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「Advertising presented to you on this service can be based on limited data, such as the website or app you are using, your non-precise location, your device type or which content you are (or have been) interacting with (for example, to limit the number of times an ad is presented to you).」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「Content presented to you on this service can be based on limited data, such as the website or app you are using, your non-precise location, your device type, or which content you are (or have been) interacting with (for example, to limit the number of times a video or an article is presented to you).」（https://bmjopen.bmj.com/content/13/10/e076264）
+  - 「Your data can be used to monitor for and prevent unusual and possibly fraudulent activity (for example, regarding advertising, ad clicks by bots), and ensure systems and processes work properly and securely. It can also be used to correct any problems you, the publisher or the advertiser may encounter in the delivery of content and ads and in your interaction with them.」（https://bmjopen.bmj.com/content/13/10/e076264）
   - 「Previous meta-research involving observational studies has been limited to specific specialty areas, outcome types, or high impact journals, and often included retrospectively registered studies. For example, Baudart and colleagues found 114 (85.7%) of 133 observational studies adequately reported the registered outcomes; however, their analysis focused exclusively on harms.」（https://www.bmj.com/content/393/bmj-2025-087975）
   - 「For example, a study by Kirkham and colleagues found that among 81 systematic reviews with a single meta-analysis of randomised controlled trials, outcome reporting bias may have inflated treatment effect estimates by 20% or more in 19 reviews (23%).」（https://www.bmj.com/content/393/bmj-2025-087975）
   - 「Outcome pre-specification requires sufficient detail to guard against outcome switching in clinical trials: a case study」（https://www.bmj.com/content/393/bmj-2025-087975）
   - 「Advertising presented to you on this service can be based on limited data, such as the website or app you are using, your non-precise location, your device type or which content you are (or have been) interacting with (for example, to limit the number of times an ad is presented to you).」（https://www.bmj.com/content/393/bmj-2025-087975）
   - 「Content presented to you on this service can be based on limited data, such as the website or app you are using, your non-precise location, your device type, or which content you are (or have been) interacting with (for example, to limit the number of times a video or an article is presented to you).」（https://www.bmj.com/content/393/bmj-2025-087975）
   - 「Your data can be used to monitor for and prevent unusual and possibly fraudulent activity (for example, regarding advertising, ad clicks by bots), and ensure systems and processes work properly and securely. It can also be used to correct any problems you, the publisher or the advertiser may encounter in the delivery of content and ads and in your interaction with them.」（https://www.bmj.com/content/393/bmj-2025-087975）
-  - 「Examples in publication」（https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/）
-  - 「Previous meta-research involving observational studies has been limited to specific specialty areas, outcome types, or high impact journals, and often included retrospectively registered studies. For example, Baudart and colleagues found 114 (85.7%) of 133 observational studies adequately reported the registered outcomes; however, their analysis focused exclusively on harms.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/）
-  - 「For example, a study by Kirkham and colleagues found that among 81 systematic reviews with a single meta-analysis of randomised controlled trials, outcome reporting bias may have inflated treatment effect estimates by 20% or more in 19 reviews (23%).」（https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/）
-  - 「Kahan BC, Jairath V. Outcome pre-specification requires sufficient detail to guard against outcome switching in clinical trials: a case study. Trials」（https://pmc.ncbi.nlm.nih.gov/articles/PMC13213652/）
-  - 「]. For example, registration can mitigate or disclose activities that increase risk of bias, including selective reporting, outcome switching and data dredging.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC9326291/）
-  - 「matched in five cases were off by one category in seven cases, and off by two categories in one case for submitted manuscripts (Cohen's」（https://pmc.ncbi.nlm.nih.gov/articles/PMC9326291/）
-  - 「= 0.05). For published manuscripts, they matched in four cases and were off by one category in one case, and off by two categories in two cases (Cohen's」（https://pmc.ncbi.nlm.nih.gov/articles/PMC9326291/）
-  - 「when the published report and the trial’s own registry entry disagree on what was measured as primary or secondary, and the disagreement isn’t explained. Three patterns cover most real cases:」（https://casrai.org/guides/outcome-switching-and-selective-outcome-reporting）
-  - 「= 0.06). Twenty studies with major switching and 19 studies with minor switching were observed. Examples of major switches according to Chan」（https://pmc.ncbi.nlm.nih.gov/articles/PMC5569019/）
 
 ## OSINT の証拠保全（取得日時・ハッシュ・取り方・ページの変更の記録）の実務（OSINT evidence preservation chain of custody hashing web capture）
 - 文脈：記録
@@ -8035,28 +8037,47 @@
 ## 調査を狂わせる認知の偏りを手順で防ぐ（偏った検索語・反証を先に探す・前提の書き出し・悪魔の代弁者）OSINT Blog・イノベーション総合研究所のナレッジ（cognitive bias investigation workflow disconfirming evidence osintblog）
 - 文脈：偏り
 - 手順・やり方：
+  - 「This guide covers six biases that cause the most trouble in open-source investigations, the structured techniques that counter them, and how to fold those techniques into an ordinary workflow without slowing it to a crawl.」（https://osintblog.com/blog/cognitive-biases-investigations）
+  - 「, written for the CIA and now freely available, is a useful introduction to this problem. Its central point is still the right starting place: knowing about biases does not by itself protect you from them. You need methods.」（https://osintblog.com/blog/cognitive-biases-investigations）
+  - 「Log raw findings neutrally first and interpret them in a later step.」（https://osintblog.com/blog/cognitive-biases-investigations）
+  - 「On a small case these steps might add an hour. On a case where a wrong answer could damage a person's reputation or a client's decision, that hour is cheap.」（https://osintblog.com/blog/cognitive-biases-investigations）
+  - 「Put the method into practice」（https://osintblog.com/blog/cognitive-biases-investigations）
   - 「This guide covers six biases that cause the most trouble in open-source investigations, the structured techniques that counter them, and how to fold those techniques into an ordinary workflow without slowing it to a crawl.」（https://www.osintblog.com/blog/cognitive-biases-investigations）
   - 「, written for the CIA and now freely available, remains the best introduction to this problem. Its central point is still the right starting place: knowing about biases does not by itself protect you from them. You need methods.」（https://www.osintblog.com/blog/cognitive-biases-investigations）
   - 「Log raw findings neutrally first and interpret them in a later step.」（https://www.osintblog.com/blog/cognitive-biases-investigations）
   - 「On a small case these steps might add an hour. On a case where a wrong answer could damage a person's reputation or a client's decision, that hour is cheap.」（https://www.osintblog.com/blog/cognitive-biases-investigations）
   - 「Put the method into practice」（https://www.osintblog.com/blog/cognitive-biases-investigations）
 - 突き合わせ・推定：
+  - 「Anchoring is the pull of the first number, name or explanation you encounter. Later estimates drift towards it, even when it was arbitrary. A client who says "we think he moved about 200 thousand through those accounts" has given you an anchor. So has the first search result that names a suspect.」（https://osintblog.com/blog/cognitive-biases-investigations）
   - 「Anchoring is the pull of the first number, name or explanation you encounter. Later estimates drift towards it, even when it was arbitrary. A client who says "we think he moved about 200 thousand through those accounts" has given you an anchor. So has the first search result that names a suspect.」（https://www.osintblog.com/blog/cognitive-biases-investigations）
 - 一次情報の探し方：
+  - 「You then look for disconfirming evidence. The company filing gives a director's month and year of birth that does not match what the client knows. The congratulations post links to a business in a different sector. Your competing hypotheses matrix shows that most of your evidence fits all three hypotheses, and the only diagnostic item, the birth date, points away from the client's theory.」（https://osintblog.com/blog/cognitive-biases-investigations）
+  - 「a client suspects that two shops share an operator. Before searching, write what you would expect under common ownership and under use of a shared web-design template. A matching footer could fit both; an independently verified ownership filing would test a different proposition. Then record which observation would make you abandon your preferred explanation.」（https://osintblog.com/blog/cognitive-biases-investigations）
   - 「You then look for disconfirming evidence. The company filing gives a director's month and year of birth that does not match what the client knows. The congratulations post links to a business in a different sector. Your competing hypotheses matrix shows that most of your evidence fits all three hypotheses, and the only diagnostic item, the birth date, points away from the client's theory.」（https://www.osintblog.com/blog/cognitive-biases-investigations）
 - 失敗・落とし穴：
+  - 「Cognitive Biases That Derail Investigations | OSINT Blog」（https://osintblog.com/blog/cognitive-biases-investigations）
+  - 「Cognitive Biases That Derail Investigations」（https://osintblog.com/blog/cognitive-biases-investigations）
+  - 「Investigations can fail because evidence is missing, access is limited or reasoning is flawed. One avoidable reasoning failure is settling on an answer too early and interpreting later material only through that answer. This guide addresses that risk without claiming that bias explains most investigative failures.」（https://osintblog.com/blog/cognitive-biases-investigations）
+  - 「Cognitive biases are systematic patterns in how people judge and decide. They are not character flaws and they do not go away with experience or intelligence. Experienced analysts are often more confident, which can make some biases worse. The practical response is not to try harder to be objective. It is to build checks into your process so the biases have fewer places to hide.」（https://osintblog.com/blog/cognitive-biases-investigations）
+  - 「This guide covers six biases that cause the most trouble in open-source investigations, the structured techniques that counter them, and how to fold those techniques into an ordinary workflow without slowing it to a crawl.」（https://osintblog.com/blog/cognitive-biases-investigations）
+  - 「OSINT work has features that invite bias. Clients often arrive with a theory and a deadline. Search tools return results ranked by relevance to your query, so a biased query returns biased results. Online information is abundant, so you can almost always find something that supports a hypothesis. And much of the work is done alone, with nobody to ask the awkward question.」（https://osintblog.com/blog/cognitive-biases-investigations）
+  - 「, written for the CIA and now freely available, is a useful introduction to this problem. Its central point is still the right starting place: knowing about biases does not by itself protect you from them. You need methods.」（https://osintblog.com/blog/cognitive-biases-investigations）
+  - 「Six biases that derail investigations」（https://osintblog.com/blog/cognitive-biases-investigations）
+  - 「Confirmation bias is the tendency to seek, notice and give weight to information that supports what you already believe, and to discount what contradicts it. In practice it shows up in the queries you write. If you suspect that a company is a shell, you search for "shell company" indicators and find some. You are less likely to search for evidence of real operations.」（https://osintblog.com/blog/cognitive-biases-investigations）
+  - 「Limits and common mistakes」（https://osintblog.com/blog/cognitive-biases-investigations）
+  - 「A competing hypotheses matrix filled in after the conclusion is written only decorates the bias. Use the tools before you commit.」（https://osintblog.com/blog/cognitive-biases-investigations）
+  - 「Bias hunting in others only.」（https://osintblog.com/blog/cognitive-biases-investigations）
+  - 「for background. Structured checks make reasoning visible; they do not eliminate bias or validate weak evidence. Preserve both the initial prediction and the result so the exercise cannot be rewritten after the fact.」（https://osintblog.com/blog/cognitive-biases-investigations）
   - 「Cognitive Biases That Derail Investigations | OSINT Blog」（https://www.osintblog.com/blog/cognitive-biases-investigations）
   - 「Cognitive Biases That Derail Investigations」（https://www.osintblog.com/blog/cognitive-biases-investigations）
-  - 「Cognitive biases are systematic patterns in how people judge and decide. They are not character flaws and they do not go away with experience or intelligence. Experienced analysts are often more confident, which can make some biases worse. The practical response is not to try harder to be objective. It is to build checks into your process so the biases have fewer places to hide.」（https://www.osintblog.com/blog/cognitive-biases-investigations）
-  - 「This guide covers six biases that cause the most trouble in open-source investigations, the structured techniques that counter them, and how to fold those techniques into an ordinary workflow without slowing it to a crawl.」（https://www.osintblog.com/blog/cognitive-biases-investigations）
-  - 「OSINT work has features that invite bias. Clients often arrive with a theory and a deadline. Search tools return results ranked by relevance to your query, so a biased query returns biased results. Online information is abundant, so you can almost always find something that supports a hypothesis. And much of the work is done alone, with nobody to ask the awkward question.」（https://www.osintblog.com/blog/cognitive-biases-investigations）
-  - 「, written for the CIA and now freely available, remains the best introduction to this problem. Its central point is still the right starting place: knowing about biases does not by itself protect you from them. You need methods.」（https://www.osintblog.com/blog/cognitive-biases-investigations）
-  - 「Six biases that derail investigations」（https://www.osintblog.com/blog/cognitive-biases-investigations）
-  - 「Confirmation bias is the tendency to seek, notice and give weight to information that supports what you already believe, and to discount what contradicts it. In practice it shows up in the queries you write. If you suspect that a company is a shell, you search for "shell company" indicators and find some. You are less likely to search for evidence of real operations.」（https://www.osintblog.com/blog/cognitive-biases-investigations）
-  - 「Limits and common mistakes」（https://www.osintblog.com/blog/cognitive-biases-investigations）
-  - 「A competing hypotheses matrix filled in after the conclusion is written only decorates the bias. Use the tools before you commit.」（https://www.osintblog.com/blog/cognitive-biases-investigations）
-  - 「Bias hunting in others only.」（https://www.osintblog.com/blog/cognitive-biases-investigations）
 - 実例：
+  - 「The availability heuristic leads people to judge how likely something is by how easily examples come to mind. If you recently worked a case involving romance fraud, the next suspicious money transfer looks like romance fraud. Recent, vivid or well-publicized patterns crowd out duller but more common explanations.」（https://osintblog.com/blog/cognitive-biases-investigations）
+  - 「The intelligence community developed a family of structured analytic techniques to counter these problems. Several are simple enough to use on small commercial cases.」（https://osintblog.com/blog/cognitive-biases-investigations）
+  - 「The value is in writing them down. Assumptions that seem obvious in your head often look thin on paper. Typical examples in OSINT work include "this account is controlled by the person named in its profile", "the photo was taken where the caption says" and "the company's registered address is where it operates".」（https://osintblog.com/blog/cognitive-biases-investigations）
+  - 「Devil's advocacy assigns someone to argue against the prevailing view as strongly as possible. The role works best when it is formal and rotated, so arguing the other side is a job rather than a personal challenge. If you work alone, write the opposing case yourself in a separate note, and try to make it convincing.」（https://osintblog.com/blog/cognitive-biases-investigations）
+  - 「On a small case these steps might add an hour. On a case where a wrong answer could damage a person's reputation or a client's decision, that hour is cheap.」（https://osintblog.com/blog/cognitive-biases-investigations）
+  - 「A fictional worked example」（https://osintblog.com/blog/cognitive-biases-investigations）
+  - 「Assign devil's advocacy, or write the opposing case yourself.」（https://osintblog.com/blog/cognitive-biases-investigations）
   - 「The availability heuristic leads people to judge how likely something is by how easily examples come to mind. If you recently worked a case involving romance fraud, the next suspicious money transfer looks like romance fraud. Recent, vivid or well-publicized patterns crowd out duller but more common explanations.」（https://www.osintblog.com/blog/cognitive-biases-investigations）
   - 「The intelligence community developed a family of structured analytic techniques to counter these problems. Several are simple enough to use on small commercial cases.」（https://www.osintblog.com/blog/cognitive-biases-investigations）
   - 「The value is in writing them down. Assumptions that seem obvious in your head often look thin on paper. Typical examples in OSINT work include "this account is controlled by the person named in its profile", "the photo was taken where the caption says" and "the company's registered address is where it operates".」（https://www.osintblog.com/blog/cognitive-biases-investigations）
@@ -8066,11 +8087,11 @@
 
 ## 同じ資料の版・転載を独立の出どころに数えない方法（初版の公表日と改訂日と取得日を分ける・文献管理）deskrex・大学図書館の手引き（document version deduplication preprint published version citation independence library guide）
 - 文脈：突き合わせ・推定
-- 手順・やり方：記載なし（読んだ18頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ18頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ18頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ18頁・検索12回）
-- 実例：記載なし（読んだ18頁・検索12回）
+- 手順・やり方：記載なし（読んだ24頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ24頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ24頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ24頁・検索12回）
+- 実例：記載なし（読んだ24頁・検索12回）
 
 ## トライアンギュレーションの型（データ・調べ手・理論・方法）と、食い違ったときの解釈の手順（Denzin・混合研究法）（Denzin triangulation types between-method within-method divergent findings interpretation）
 - 文脈：突き合わせ
@@ -8229,42 +8250,47 @@
 ## 決算公告に損益計算書が載る会社の見分け方（株式会社か・EDINET提出か・大会社か・公告方法・当期純損益の付記）と非上場の売上の代わりの探し先（which companies publish income statement in kessan koukoku large company EDINET alternative sources）
 - 文脈：企業
 - 手順・やり方：
-  - 「やり方は、定款で決めた公告方法で変わります」（https://note.com/saborikeiri/n/n2c24f09b1125）
-  - 「まず定款を開いて、公告方法を確認するところから始めましょう」（https://note.com/saborikeiri/n/n2c24f09b1125）
-  - 「会社が使える公告方法は、会社法939条1項で次の3つと定められています」（https://note.com/saborikeiri/n/n2c24f09b1125）
-  - 「1. 官報に掲載する方法」（https://note.com/saborikeiri/n/n2c24f09b1125）
-  - 「2. 時事に関する事項を掲載する日刊新聞紙に掲載する方法」（https://note.com/saborikeiri/n/n2c24f09b1125）
-  - 「定款に定めがない会社の公告方法は、官報になります（939条4項）」（https://note.com/saborikeiri/n/n2c24f09b1125）
-  - 「自社の定款を開いて、「公告の方法」の条文を探してください」（https://note.com/saborikeiri/n/n2c24f09b1125）
-  - 「公告方法で、何を出すか変わる」（https://note.com/saborikeiri/n/n2c24f09b1125）
-  - 「電子公告を公告方法にしている会社は、貸借対照表の全文を、ウェブ上に載せることになります」（https://note.com/saborikeiri/n/n2c24f09b1125）
-  - 「公告の期間や手順は法務省令で細かく決まっているので、顧問の税理士・司法書士に確認してください」（https://note.com/saborikeiri/n/n2c24f09b1125）
-  - 「公告方法が官報・日刊紙でも、ネットで開示する方法がある」（https://note.com/saborikeiri/n/n2c24f09b1125）
-  - 「440条3項では、官報や日刊紙を公告方法とする会社は、貸借対照表の」（https://note.com/saborikeiri/n/n2c24f09b1125）
-  - 「内容である情報を、定時株主総会の終結の日後5年を経過する日までの間、継続して電磁的方法で、不特定多数の者が見られる状態に置く措置」（https://note.com/saborikeiri/n/n2c24f09b1125）
-  - 「会社計算規則147条では、この措置は、インターネットに接続された自動公衆送信装置を使う方法などで行うとされています」（https://note.com/saborikeiri/n/n2c24f09b1125）
-  - 「誰が、いつまでに、どの方法で公告するかのメモ」（https://note.com/saborikeiri/n/n2c24f09b1125）
+  - 「官報や日刊新聞紙を定めた会社は、URLを登記すれば、決算だけをホームページに載せる方法もあります」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「自社のホームページに掲載する方法、電子公告、官報、日刊新聞紙から、費用や手間に応じて選べます」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「決算公告3つの方法 選択シート」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「決算公告3つの方法 選択シートを無料で提供しています」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「「マネーフォワード クラウドERP」は、会社の成長に合わせて段階的に導入できるコンポーネント型ERPです」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「公告の方法は、電子公告、官報、日刊新聞紙のいずれかで、定款に定めます」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「官報や日刊新聞紙を定めている会社は、決算だけを自社のホームページで開示する方法も選べます」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「定款に公告方法の定めがない場合は、官報に掲載します（同条4項）」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「インターネットで計算書類を開示している会社とは、公告方法が官報または日刊新聞紙で、貸借対照表の内容を、定時株主総会の終結の日後5年を経過する日まで、不特定多数が閲覧できる状態にしている会社です」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「記載の範囲は、会社の規模、公告方法、公開会社かどうかによって変わります」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「決算公告は、ホームページで掲載する方法、電子公告、官報、日刊新聞紙の順に、費用を抑えやすい方法です」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「ただし、ホームページでの掲載は、公告方法が官報または日刊新聞紙の会社が決算だけを開示する方法で、URLの登記などが必要です」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「ホームページで掲載する方法は、公告方法を官報や日刊新聞紙のまま、貸借対照表の全文と注記を自社サイトなどに掲載する方法で、中小企業が費用を抑えやすい方法です」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「官報または日刊新聞紙を公告方法とする会社が、決算だけをインターネットで開示する方法です（会社法第440条3項）」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「電子公告は、公告方法そのものを電子公告に変更し、貸借対照表の全文と注記をホームページなどに掲載する方法です」（https://biz.moneyforward.com/erp/basic/2193/）
 - 突き合わせ・推定：
+  - 「2022年の調査では、商業登記簿で公告方法を官報としている株式会社（推計217万9,325社）のうち、実際に官報で決算公告したのは4万214社、1.8%でした」（https://biz.moneyforward.com/erp/basic/2193/）
   - 「重要な意思決定に用いる場合は、複数のデータベースで照合することをおすすめします」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
   - 「3月決算の逆算スケジュール、繁忙期5〜7月の注意点、2025年電子化後の掲載確認方法まで実務向けに解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
   - 「退職代行業者の行政データ検証やゲーム企業決算シーズン入りも」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
 - 一次情報の探し方：
-  - 「決算公告とは｜官報・電子公告・ホームページの違いと、経理が総会後にそろえるもの（会社法440条、2026年11月確認）｜さぼり経理のあい｜AIで経理・総務を時短」（https://note.com/saborikeiri/n/n2c24f09b1125）
-  - 「決算公告とは｜官報・電子公告・ホームページの違いと、経理が総会後にそろえるもの（会社法440条、2026年11月確認）」（https://note.com/saborikeiri/n/n2c24f09b1125）
-  - 「決算公告は、定時株主総会が終わったあと「遅滞なく」、貸借対照表（大会社は損益計算書も）を世の中に知らせる、会社法440条の決まりです」（https://note.com/saborikeiri/n/n2c24f09b1125）
-  - 「わたしは1年目、決算が終わって総会も終わると、ほっとして「決算公告」のことをすっかり忘れていました」（https://note.com/saborikeiri/n/n2c24f09b1125）
-  - 「公告するのは、決算書一式ではなく、」（https://note.com/saborikeiri/n/n2c24f09b1125）
-  - 「有価証券報告書を出す会社は、この条の対象外（440条4項）」（https://note.com/saborikeiri/n/n2c24f09b1125）
-  - 「1. 官報に掲載する方法」（https://note.com/saborikeiri/n/n2c24f09b1125）
-  - 「定款に定めがない会社の公告方法は、官報になります（939条4項）」（https://note.com/saborikeiri/n/n2c24f09b1125）
-  - 「公告方法が官報・日刊紙でも、ネットで開示する方法がある」（https://note.com/saborikeiri/n/n2c24f09b1125）
-  - 「440条3項では、官報や日刊紙を公告方法とする会社は、貸借対照表の」（https://note.com/saborikeiri/n/n2c24f09b1125）
-  - 「この措置をとる場合は、官報などへの公告（1項・2項）は不要になります」（https://note.com/saborikeiri/n/n2c24f09b1125）
-  - 「官報に載せる場合の申込みの方法や料金は、官報の案内で最新を確認してください」（https://note.com/saborikeiri/n/n2c24f09b1125）
-  - 「会社の決算数値や個人の情報をそのまま入れるのは避けて、数字は人が確かめてください」（https://note.com/saborikeiri/n/n2c24f09b1125）
-  - 「Q. 赤字の会社も、決算公告は必要？」（https://note.com/saborikeiri/n/n2c24f09b1125）
-  - 「株式会社であれば、原則として対象です（有価証券報告書を出す会社は除く）」（https://note.com/saborikeiri/n/n2c24f09b1125）
+  - 「会社法で義務付けられている決算公告とは？非上場の中小企業の対応も解説 | マネーフォワード クラウドERP」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「会社法で義務付けられている決算公告とは？非上場の中小企業の対応も解説」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「決算公告は、株式会社が定時株主総会の終結後、遅滞なく貸借対照表を公開する会社法上の義務です」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「官報、日刊新聞紙、電子公告のいずれかで掲載する」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「官報や日刊新聞紙を定めた会社は、URLを登記すれば、決算だけをホームページに載せる方法もあります」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「決算公告は、株式会社が貸借対照表を広く公開する会社法上の義務で、非上場の中小企業も対象です」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「自社のホームページに掲載する方法、電子公告、官報、日刊新聞紙から、費用や手間に応じて選べます」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「決算公告3つの方法 選択シート」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「決算公告3つの方法 選択シートを無料で提供しています」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「会社法に定められている決算公告の記載内容とは？」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「ホームページと電子公告は全文、官報と新聞は要旨」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「1. 決算書類をつくる」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「2. 決算書類のチェックと承認を受ける」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「3. 決算公告を出す」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「決算公告をしなかった場合の罰則とリスクは？」（https://biz.moneyforward.com/erp/basic/2193/）
 - 失敗・落とし穴：
+  - 「掲載には、申込から掲載までに時間がかかる点に注意が必要です」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「ホームページで決算公告を行いたいのですが、注意点があったら教えてください」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「著者・監修書に『一日も早く起業したい人が「やっておくべきこと・知っておくべきこと」』（明日香出版社）、『オールカラー 個人事業の始め方』『オールカラー 一番わかる会社設立と運営のしかた』（ともに西東社）、『相談件数No.1のプロが教える 失敗しない起業 55の法則』（日本能率協会マネジメントセンター）などがある」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「電子公告は、いっけん手間もコストも掛からず便利のように思われますが、電子公告には次の点に注意が必要です」（http://www.ipo-navi.com/closeup/company_law/public.html）
   - 「ページを作り直すときに消さないよう、注意しましょう」（https://note.com/saborikeiri/n/n2c24f09b1125）
   - 「決算公告の電子公告は何年間掲載？5年ルールと実務の注意点を解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
   - 「大会社の判定基準(資本金5億円・負債200億円)、注記の省略範囲、公告方法別の注意点を条文に沿って解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
@@ -8276,11 +8302,11 @@
   - 「合同会社は決算公告が不要？義務の有無・法的根拠・注意点を徹底解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-database/）
   - 「料金目安・貸借対照表の自動連携・大会社の注意点・マネーフォワードとの違いを解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
   - 「合併で消滅する会社の決算公告義務｜存続会社が引き継ぐ手続きと注意点」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
-  - 「代表取締役の変更で決算公告はどうなる？必要な対応と注意点を会社法から解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
-  - 「決算公告（電子公告）のURL変更に必要な登記手続き・費用・注意点」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
-  - 「定款変更・株主総会決議は不要な手続きの流れと注意点を解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
-  - 「決算公告の電子公告は何年間掲載？5年ルールと実務の注意点を解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
 - 実例：
+  - 「例外的に、次のケースに該当する会社は、決算公告が不要です」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「その結果、決算業務にかかる労力や時間の削減が期待できます」（https://biz.moneyforward.com/erp/basic/2193/）
+  - 「主要企業の官報公告事例と実務への影響を解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
+  - 「これらは旧商法でも公告が義務付けられていましたが、現実には守られていないケースがほとんどでした」（http://www.ipo-navi.com/closeup/company_law/public.html）
   - 「15.8万社調査で判明した債務超過企業の実態や、合併に伴う決算公告で話題のオリパ大手の事例を紹介」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
   - 「スターバックスの決算公告はなぜ官報にないのか｜2004年から続くWeb開示の実例」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
   - 「主要企業の官報公告事例と実務への影響を解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
@@ -8292,10 +8318,6 @@
   - 「決算公告ニュース:9/28〜10/4は法務専門誌「会社法務A2Z」10月号の会社法改正議論特集と、非上場の鹿島アントラーズ・エフ・シーが官報に決算公告を掲載した事例を取り上げます」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
   - 「定款変更が必要なケースと不要なケース、登記手続き、費用比較まで網羅」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-pl-gimu/）
   - 「Q1. 中小企業でも官報に損益計算書を掲載しなければならないケースはありますか？」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
-  - 「中堅企業でも増資を重ねた結果、5億円を超えるケースがあります」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
-  - 「個別の明細（例えば売上原価の内訳である期首棚卸高・当期仕入高・期末棚卸高など）は、要旨では省略可能です」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
-  - 「P/L要旨だけで10〜15行程度が追加されるため、合計30〜40行前後になるケースがあります」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
-  - 「変則決算でも公告が必要な理由と、変更年に公告が増えるケースを整理します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-soneki-keisansho/）
 - 検索結果の抜粋：
   - 「会社法での決算公告の義務・公告制度について弁護士が詳しく解説 | 経...会社法で義務付けられている決算公告とは？期限や方法、罰則を解説 | ...多くの中小企業において、官報で行う決算公告には何を記載するか | RS...大会社の決算公告【記載例】貸借対照表・損益計算書の要旨と電子公告 ...決算公告義務——知らないと過料も？中小企業が知っておくべきルール - ... — 「公告」とは、官報その他の方法により、特定の利害関係者に限らず広く会社の情報を公開することをいいます。会社法では、株式会社は定時株主総会の終結後遅滞なく、決算の公告を行わなければならないと定められています（会社法４４０条１項）。 これは、株主や債権者等に対し会社の計算書類を公告することにより、その内容を周知させ、不測の事態の回避や取引の安全を確保することを目的としています。残念なことに、現在、決算公告を行っていない中小」（https://www.kigyou-houmu.com/secret-4/）
 
@@ -11107,11 +11129,11 @@
 
 ## 相手国の言語と政府ドメイン・ファイル形式で一次文書を探す逆方向の検索と、専門の書き手を推薦リストでたどる方法（調査報道・OSINT・GIJN）-求人 -就活（find hidden documents foreign language government domain filetype reverse search find experts newsletter recommendations OSINT）
 - 文脈：一次情報の探し方
-- 手順・やり方：記載なし（読んだ21頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ21頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ21頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ21頁・検索12回）
-- 実例：記載なし（読んだ21頁・検索12回）
+- 手順・やり方：記載なし（読んだ20頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ20頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ20頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ20頁・検索12回）
+- 実例：記載なし（読んだ20頁・検索12回）
 
 ## 要約・翻訳の段で1件の事例が「複数」「相次ぐ」に広がる誇張と日付の混同を原文照合で見つける手順（別のモデル・人での照合）-求人 -就活（detect overgeneralization single case to multiple in summaries date confusion verify against original text）
 - 文脈：検証
@@ -11232,8 +11254,8 @@
   - 「is the volume case: 5 to 50 line items per document, merged header cells, subtotals, taxes and discounts, and a different layout per supplier. A company handling 500 invoices a month at an average of 15 line items is rebuilding roughly 7,500 rows a month by hand every time the extraction misses. Automating document work of this kind has been shown to」（https://parseur.com/blog/vision-ai-table-extraction）
   - 「put GPT-4o at 89.6% and a specialized computer-vision pipeline at 87.8% on table similarity, then noted it had deliberately excluded tables with spanning cells and projected rows. The hard cases were not in the test. Treat vendor accuracy claims as a starting point and measure on your own documents.」（https://parseur.com/blog/vision-ai-table-extraction）
   - 「To demonstrate the workflow on a genuinely table-centric document, consider the bank statement shown below. Its core is a transaction register with dated rows, separate withdrawal and deposit columns, and a running balance, along with a summary block of period totals. This is a representative example of the tabular structure that automation depends on and that flat extraction handles poorly.」（https://www.llamaindex.ai/blog/how-to-extract-tables-from-pdf）
-- 突き合わせ・推定：記載なし（読んだ19頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ19頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ0頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ0頁・検索12回）
 
 ## 複数の観測（出典・AI）を合わせても同じ偏りは消えない：役割の入れ替え検査と、検出はOR・採用は多数決の使い分け（multi-source cross-check shared bias role swap majority voting vs any-alarm rule）
 - 文脈：突き合わせ
@@ -15829,11 +15851,11 @@
 
 ## 出どころどうしの値が割れたときに平均せず赤信号にする実務（会社データの照合・人数の割れの閾値・期待される記録の欠け・確かさの帯で人の確認に回す・4-114）（firmographic data conflicting sources do not average red flag headcount discrepancy threshold expected missing data）
 - 文脈：検証
-- 手順・やり方：記載なし（読んだ23頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ23頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ23頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ23頁・検索12回）
-- 実例：記載なし（読んだ23頁・検索12回）
+- 手順・やり方：記載なし（読んだ30頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 実例：記載なし（読んだ30頁・検索12回）
 
 ## 会社データの販売元でない独立の書き手による従業員数・業種分類の精度の検証（業種の自動分類の一致率・小さい会社の欠け・論文や調査報道・4-114）（independent study accuracy of company industry classification and employee counts databases small firms coverage）
 - 文脈：探し先
@@ -15982,54 +16004,58 @@
 ## 市場規模の供給側と需要側の突き合わせの実務（生産＋輸入−輸出・見かけの消費・貿易統計の品目番号・在庫の扱い・4-115）（apparent consumption production plus imports minus exports market sizing method trade statistics）
 - 文脈：推定
 - 手順・やり方：
-  - 「■ AIサーバー・データセンター向けAIサーバーの大型基板、高多層基板、重量部品への対応に必要となる実装技術を分析しています」（https://note.com/wish11_11/store）
-  - 「・大型基板の搬送・支持・重量部品の装着・基板反りへの対応・隠れたはんだ接合部の検査・高密度実装への対応・電源基板の製造・ネットワーク関連基板・X線検査の適用・機能試験工程・新規ラインと既存設備の活用AIサーバーの完成品需要を、そのまま基板実装設備の需要とみなすのではなく、実際にどの企業がどの基板を製造し、どの工程を担当するのかという視点から分析しています」（https://note.com/wish11_11/store）
-  - 「・市場予測が成立する条件・設備投資の先行指標・成長分野と設備需要の関係・受注と売上の時間差・設備価格と製品構成の変化・技術的な参入障壁・既存設備との競合・新規設備と部分更新の比較・工場別の営業仮説・採用条件と評価方法・事業化を進める条件・事業化を保留する条件・市場予測を見直す条件独自見解については、その根拠、成立条件、別の解釈が成立する可能性、今後の確認事項を整理しています」（https://note.com/wish11_11/store）
-  - 「1．範囲と使い方2．企業・組織データ3．製品・機種データ4．装置仕様・性能条件5．過去実績原表6．年次予測7．予測明細8．市場起点9．世界市場金額の予測仮定10．日本の輸出実績11．日本の第4四半期試算・為替12．日本の輸出予測仮定13．用途別負荷予測仮定14．用途・顧客区分15．地域別分析16．企業間の公表関係17．設備投資案件18．投資採算入力19．投資採算結果20．採算比較事例21．規格・制度22．競合比較23．提案条件24．提案先候補25．営業・事業機会の判断26．予測モデルの感度分析27．市場監視指標28．独自見解対応表29．独自見解・分析データ30．出典台帳31．追加確認事項32．データ辞書と更新方法企業・機種・案件などを識別するIDや出典IDを利用することで、関連情報を参照できます」（https://note.com/wish11_11/store）
-  - 「【商品仕様】発行者：製造業サプライチェーン研究所商品名：世界SMT・基板実装設備市場 2027–2032調査基準日：2026年11月29日市場予測対象期間：2027～2032年対象地域：世界言語：日本語市場予測通貨：名目米ドル（USD）提供形式：ZIPファイルファイル容量：約3.34MB収録ファイル数：4ファイル・市場調査レポート本編PDF・事業部向け要約PDF・Excelデータモデル・PowerPoint説明資料提供方法：デジタルダウンロード販売形式：買い切り【ご購入前にご確認ください】本レポートは、公開資料、業界統計、企業の公式発表および製造業サプライチェーン研究所による条件付き試算・独自分析に基づいて制作しています」（https://note.com/wish11_11/store）
-  - 「1．PoL（負荷点）向け磁性部品2032年基準市場規模：約2億7,710万米ドルGPU・ASIC向け多相電源、パワーインダクタ、結合型インダクタ、TLVR用磁性部品、補償インダクタなどを対象とします」（https://note.com/wish11_11/store）
-  - 「第6章 製品仕様・電源方式・代替技術パワーインダクタ、結合型インダクタ、TLVR、補償インダクタ、トランス、チョークなどの製品技術を分析しています」（https://note.com/wish11_11/store）
-  - 「また、メーカーが公開するインダクタについて、型番、電気特性、測定条件、温度特性などの比較データを収録しています」（https://note.com/wish11_11/store）
-  - 「2．企業・製品・調査根拠データベースExcel（全18シート）・調査範囲・企業・組織・製品・対象・仕様・条件・メーカー仕様補足・仕様型番索引・過去開示・指標・採用・供給関係・地域・役割・案件・稼働・価格原表・採算計算・規格・知財・提案先・参入判断・分析論点と参照・未確認・反証・出典・辞書・更新履歴企業情報、製品情報、技術仕様、公開価格、採用・供給関係、需要指標、案件情報、調査出典などを整理しています」（https://note.com/wish11_11/store）
-  - 「3．購入者向け利用ガイドPDF（全3ページ）目的別の資料の利用方法、予測Excelの再計算手順、出典との照合方法、データ定義、利用時の注意事項を整理しています」（https://note.com/wish11_11/store）
-  - 「【このような企業におすすめします】・インダクタ、チョークコイル、トランスメーカー・フェライトコアメーカー・金属磁性粉末メーカー・軟磁性材料メーカー・磁性部品用材料メーカー・銅線、平角線、巻線材料メーカー・絶縁材料、封止樹脂メーカー・電源装置、DC/DCコンバータメーカー・パワーモジュールメーカー・パワー半導体メーカー・電子部品メーカー・プリント基板メーカー・EMS企業・磁性部品製造装置メーカー・成形機、巻線機、接合装置メーカー・電子部品検査・測定機器メーカー・電子部品・工業材料専門商社・AIサーバー関連市場への新規参入を検討している企業【部門別の活用方法】研究開発部門次世代AIサーバー向けインダクタ、高電流対応磁性部品、高周波対応磁性材料、低損失材料、高電圧対応トランスなどの研究開発テーマを検討するための参考資料として活用できます」（https://note.com/wish11_11/store）
-  - 「市場が拡大していても、部品点数の削減、電源モジュールへの内蔵化、電源方式の変更によって、従来型製品の需要が伸びない可能性があります」（https://note.com/wish11_11/store）
-  - 「一方で、新たな電源構造への対応によって、高電流、低損失、高耐熱、高絶縁、小型化に対応する部品や材料に事業機会が生まれる可能性もあります」（https://note.com/wish11_11/store）
-  - 「【商品仕様】商品名：世界AIサーバー用インダクタ・磁性部品市場 2027–2032発行者：製造業サプライチェーン研究所調査基準日：2026年11月28日市場予測期間：2027～2032年調査対象：世界市場収録言語：日本語市場予測通貨：米ドル（USD）販売価格：660,000円（税込）提供方法：デジタルダウンロード提供形式：ZIPファイル1点（約6.4MB）収録ファイル数：全6ファイル・本編市場調査レポートPDF：361ページ・調査要約PDF：10ページ・購入者向け利用ガイドPDF：3ページ・市場予測Excel：9シート・調査根拠データベースExcel：18シート・PowerPoint説明資料：18枚PDF合計：374ページExcel合計：27シート買い切り型のデジタル商品です」（https://note.com/wish11_11/store）
-  - 「ラックから出る熱のうち液冷で処理する分と、空調側に残る分を分けて考える手順も収録しています」（https://note.com/wish11_11/store）
+  - 「━━━━━━━━━━━━━━━━━━■ どの機種が伸び、どの国で売れるのか━━━━━━━━━━━━━━━━━━【主な調査対象機種】・標準マシニングセンタ、5軸加工機、大型門型加工機・CNC旋盤、自動旋盤、複合加工機・精密研削盤、放電加工機、歯車加工機・超精密加工機、金属レーザー加工機、金属成形機たとえば5軸加工機は、世界の工作機械本体生産額から機種別に配分した試算で、2026年の約69億米ドルから2032年の標準ケースで約102億米ドルになると見込んでいます」（https://note.com/wish11_11/store）
+  - 「━━━━━━━━━━━━━━━━━━■ 需要産業16分野と加工・設備需要への波及━━━━━━━━━━━━━━━━━━【主な調査対象分野】・防衛、民間航空宇宙・半導体製造装置・AIデータセンター、液冷・放熱関連部品・自動車・次世代EV・産業用ロボット、ヒューマノイドロボット・医療機器、原子力・発電設備、水素・再生可能エネルギー・造船・海洋、鉄道・建設機械・光通信・光学機器、電子部品・精密機器、金型半導体製造装置では、装置投資の公表値を起点に、フレーム、ステージ、真空・熱制御部品の加工・測定に需要が波及する条件を分析しています」（https://note.com/wish11_11/store）
+  - 「【自社の判断に使うシート】技術ロードマップ、参入評価、設備投資ROI、中古と保守、サプライチェーン、地域と事業戦略、一次資料、用語と算定方法、モデル照合」（https://note.com/wish11_11/store）
+  - 「━━━━━━━━━━━━━━━━━━■ 調査方法・注意事項━━━━━━━━━━━━━━━━━━公的統計、業界団体資料、企業の決算・製品情報、政府機関や企業の設備投資発表などを参照し、当研究所の分析・試算を加えています」（https://note.com/wish11_11/store）
+  - 「━━━━━━━━━━━━━━━━━━■ 企業規模別の需要分析━━━━━━━━━━━━━━━━━━2032年度の年間契約額・基準シナリオ大企業：504.0億円小規模以外の中小企業：225.8億円小規模事業者：23.1億円大企業向け高単価サービス、中小企業向け業務特化型サービス、小規模事業者向け低価格サービスなど、顧客層別の事業性を検討できます」（https://note.com/wish11_11/store）
+  - 「━━━━━━━━━━━━━━━━━━■ AI導入支援企業・サービス54件━━━━━━━━━━━━━━━━━━AI導入支援、システム構築、生成AIプラットフォーム、業務特化型AI、コンサルティング、運用支援などの企業・サービス情報を収録しています」（https://note.com/wish11_11/store）
+  - 「━━━━━━━━━━━━━━━━━━■ AI関連法規制・国際標準━━━━━━━━━━━━━━━━━━・日本のAI法・人工知能基本計画・AI事業者ガイドライン・個人情報保護関連制度・営業秘密の管理・EU AI Act・NIST AI Risk Management Framework・AI関連国際標準・AIシステムのリスク評価・運用ログ・監査・外部委託先との責任分担・システム停止・事故対応制度・標準関連データ46件を収録しています」（https://note.com/wish11_11/store）
+  - 「【具体的な活用方法】・AI関連の新規事業参入調査・競合企業と協業候補の比較・2027～2032年度の中期事業計画・業種別の法人営業戦略・AIサービスの価格設定・研究開発テーマの選定・AI導入の社内稟議・経営会議での市場分析報告購入後も、自社の条件をExcelに反映して独自の分析を進められることが特徴です」（https://note.com/wish11_11/store）
+  - 「1．本編市場調査レポートPDF379ページ2．経営要約PDF8ページ3．経営会議用資料PowerPoint16スライド4．市場予測・企業情報・分析データExcel23シート5．資料利用ガイドPDF1ページ商品形式：デジタルダウンロード販売価格：660,000円（税込）発行日：2026年11月30日使用言語：日本語━━━━━━━━━━━━━━━━━━■ 調査方法・注意事項━━━━━━━━━━━━━━━━━━公的統計、企業公開資料、公式サービス情報、技術資料、制度資料などに基づき、当研究所独自の分析・試算を加えています」（https://note.com/wish11_11/store）
+  - 「CDBエージェント（コンサル特化型転職支援）」（https://consul-data-bank.com/insight/11106/）
+  - 「フェルミ推定の解き方5ステップと、面接でそのまま話せる例題20問の回答例」（https://consul-data-bank.com/insight/11106/）
+  - 「頻出4パターン（存在数・フロー・売上・市場規模）と、難易度・想定時間つきの練習の進め方」（https://consul-data-bank.com/insight/11106/）
+  - 「就活・新卒選考の方は、「解き方5ステップ」と「基礎数値一覧」から順に読み進めるのがおすすめです」（https://consul-data-bank.com/insight/11106/）
+  - 「典型例が「ラーメン店の年商を推定してください」（https://consul-data-bank.com/insight/11106/）
+  - 「フェルミ推定の解き方5ステップ」（https://consul-data-bank.com/insight/11106/）
 - 突き合わせ・推定：
-  - 「https://the-supplier-jp.com/estimate/?utm_source=stores&utm_medium=referral&utm_campaign=corporate_quote&utm_content=store_guideストアでご注文いただいたダウンロード商品は、購入後の案内から取得できます」（https://note.com/wish11_11/store）
-  - 「出典や調査時点を示し、公開情報と分析・推計を区別しています」（https://note.com/wish11_11/store）
-  - 「・企業名・工場・拠点名・所在国・地域・製造用途・公表された設備投資内容・新設・増設・稼働などの案件段階・対象工程・設備・部材の提案仮説・次に確認すべき項目・参照元情報すでに設備が導入されている工場に対しても、保守、交換部品、消耗品、治具、フィーダー、検査工程の改善など、新たな営業機会を検討するための視点を収録しています」（https://note.com/wish11_11/store）
-  - 「なお、地域別分析は公開された工場情報、関連指標、事業環境を対象としており、地域別の市場金額を一律に推計したものではありません」（https://note.com/wish11_11/store）
-  - 「・市場予測が成立する条件・設備投資の先行指標・成長分野と設備需要の関係・受注と売上の時間差・設備価格と製品構成の変化・技術的な参入障壁・既存設備との競合・新規設備と部分更新の比較・工場別の営業仮説・採用条件と評価方法・事業化を進める条件・事業化を保留する条件・市場予測を見直す条件独自見解については、その根拠、成立条件、別の解釈が成立する可能性、今後の確認事項を整理しています」（https://note.com/wish11_11/store）
-  - 「公開情報と研究所による推計・分析を区別することで、購入企業が自社の調査や事業計画に活用しやすい構成としています」（https://note.com/wish11_11/store）
-  - 「技術発表、ラボ検証、商用サービス提供、設備稼働、部品採用を区別し、実際の商談や設計提案につなげるための確認事項を整理しています」（https://note.com/wish11_11/store）
-  - 「本編の分析内容と調査根拠を照合しながら、競合製品の比較、提案先候補の選定、製品開発テーマの検討、調達先の調査に活用できます」（https://note.com/wish11_11/store）
-  - 「3．購入者向け利用ガイドPDF（全3ページ）目的別の資料の利用方法、予測Excelの再計算手順、出典との照合方法、データ定義、利用時の注意事項を整理しています」（https://note.com/wish11_11/store）
-  - 「また、公開情報、第三者予測、独自推計、分析上の見解、未確認事項を区別し、調査結果を社内で検証・再利用できる構成としています」（https://note.com/wish11_11/store）
-  - 「【ご購入前にご確認ください】本レポートの市場予測は、調査基準日時点の公開情報、第三者推計、独自の分析および設定した前提条件に基づく試算です」（https://note.com/wish11_11/store）
-  - 「見積書の発行https://the-supplier-jp.com/estimate/法人購入のお問い合わせinfo@the-supplier-jp.com【市場予測で確認できること】世界の液対液CDU完成機の年間調達評価額は、基準ケースで2027年13.69億米ドル、2030年20.40億米ドル、2032年20.94億米ドル」（https://note.com/wish11_11/store）
-  - 「部材ごとの集計単位を確認して、自社の見積単位と照合できます」（https://note.com/wish11_11/store）
-  - 「https://the-supplier-jp.com/estimate/請求書払い・銀行振込をご希望の場合は、ページ下部の「このアイテムについて問い合わせる」からご相談ください」（https://note.com/wish11_11/store）
-  - 「■ 主な調査対象・参照資料・経済産業省 生産動態統計・電子情報技術産業協会（JEITA）・財務省 貿易統計・国際貿易統計・中国電子元件行業協会の市場推計を引用した公開資料・国際エネルギー機関（IEA）・村田製作所・ニチコン・NVIDIA・Open Compute Project（OCP）・Texas Instruments・NASA・国際電気標準会議（IEC）・EU関連規制資料・米連邦準備制度の為替統計公的統計、企業公表資料、技術資料、第三者推計、独自試算を区別し、数値の対象範囲や前提条件を確認できるようにしています」（https://note.com/wish11_11/store）
+  - 「https://the-supplier-jp.com/estimate/請求書払い・銀行振込をご希望の場合は、商品ページ下部のお問い合わせ窓口からご相談ください」（https://note.com/wish11_11/store）
+  - 「本レポートは、世界の工作機械本体市場を2027年から2032年まで予測し、機種別・国別・需要産業別のデータと、企業が公表した設備投資案件を照合できる法人向け調査資料です」（https://note.com/wish11_11/store）
+  - 「2026年は、主要生産地域の構成比と想定成長率をもとに、約901億米ドルと推計しました」（https://note.com/wish11_11/store）
+  - 「【主な収録項目】・案件ID、投資主体、事業名・国・地域、工場所在地、対象用途・計画発表、採択、着工などの時点・完工・稼働などの予定または実績・事業投資額、助成額等、通貨・設備需要につながる工程の仮説・企業発表・政府資料などの一次資料URL事業投資額は71件、助成額等は96件、完工・稼働などの時期は36件で掲載しています」（https://note.com/wish11_11/store）
+  - 「【自社の判断に使うシート】技術ロードマップ、参入評価、設備投資ROI、中古と保守、サプライチェーン、地域と事業戦略、一次資料、用語と算定方法、モデル照合」（https://note.com/wish11_11/store）
+  - 「公表情報、推計、分析、未確認事項を区別しています」（https://note.com/wish11_11/store）
+  - 「フェルミ推定とは？例題20問と解き方を回答付きで解説【コンサル面接対策】」（https://consul-data-bank.com/insight/11106/）
+  - 「フェルミ推定とは、正確なデータが手元にない数量を、論理的な分解と仮定の積み上げで概算する思考法です」（https://consul-data-bank.com/insight/11106/）
+  - 「フェルミ推定の解き方5ステップと、面接でそのまま話せる例題20問の回答例」（https://consul-data-bank.com/insight/11106/）
+  - 「コンサルファームへの転職を検討していて、ケース面接・フェルミ推定に不安がある」（https://consul-data-bank.com/insight/11106/）
+  - 「志望ファームでフェルミ推定が実際に出るのか知りたい」（https://consul-data-bank.com/insight/11106/）
+  - 「フェルミ推定とは?30秒でわかる基本」（https://consul-data-bank.com/insight/11106/）
+  - 「フェルミ推定は、この実務能力を短時間で確認できるため、選考の定番になっています」（https://consul-data-bank.com/insight/11106/）
+  - 「桁を間違えずに素早く計算し、結果を検証する力」（https://consul-data-bank.com/insight/11106/）
+  - 「フェルミ推定とケース面接は混同されがちですが、問われていることが異なります」（https://consul-data-bank.com/insight/11106/）
 - 一次情報の探し方：
-  - 「■ 法人購入・無料PDF見積書社内稟議や購買申請用の見積書は、対象商品を選び、会社名・担当者名を入力して発行できます」（https://note.com/wish11_11/store）
-  - 「https://seizougyousapuraiche.stores.jp/inquiry■ 調査方針企業の公式発表、IR資料、公的統計、業界団体資料などの公開情報を中心に収集・整理しています」（https://note.com/wish11_11/store）
-  - 「設備投資計画や企業情報は更新されるため、重要な取引・投資判断の前には最新の一次情報をご確認ください」（https://note.com/wish11_11/store）
-  - 「世界SMT・基板実装設備市場 2027–2032｜本編PDF358ページ＋Excel32シート＋PowerPoint【市場調査レポート】」（https://note.com/wish11_11/store）
-  - 「世界SMT・基板実装設備市場 2027–2032｜AIサーバー・車載・産業機器の需要予測・工場別設備投資・160機種比較｜本編PDF358ページ＋Excel32シート＋PowerPoint【市場調査レポート】2032年の世界SMT・基板実装設備市場は、主要5分類の基準ケースで約101.6億米ドル」（https://note.com/wish11_11/store）
-  - 「本レポートは、これらの疑問に対して、世界市場の予測、設備メーカーの製品比較、工場別設備投資案件、技術的な採用条件、調達構造、設備投資採算を一体化して分析した、製造業の事業部門向け市場調査資料です」（https://note.com/wish11_11/store）
-  - 「本編PDF358ページに加え、32シートで構成されるExcelデータモデル、事業部向け要約PDF、PowerPoint説明資料を収録しています」（https://note.com/wish11_11/store）
-  - 「・市場予測が成立する条件・設備投資の先行指標・成長分野と設備需要の関係・受注と売上の時間差・設備価格と製品構成の変化・技術的な参入障壁・既存設備との競合・新規設備と部分更新の比較・工場別の営業仮説・採用条件と評価方法・事業化を進める条件・事業化を保留する条件・市場予測を見直す条件独自見解については、その根拠、成立条件、別の解釈が成立する可能性、今後の確認事項を整理しています」（https://note.com/wish11_11/store）
-  - 「【本編PDF358ページの目次】事業部向け要約第1章 対象・定義・エビデンス第2章 供給統計と市場基準値第3章 用途別需要と先行指標第4章 基板実装工程・技術と検収第5章 装置選定・機種別比較第6章 競争と企業別比較第7章 工場投資と営業機会第8章 2027～2032年の条件別予測第9章 価格形成・商流・TCO第10章 地域別営業・参入条件第11章 規格・規制と採用プロセス第12章 事業部の判断・観測・再評価出典台帳【付属Excelデータモデル・全32シート】PDFの閲覧に加え、調査データを自社の分析や営業戦略の検討に活用できるExcelファイルを付属しています」（https://note.com/wish11_11/store）
-  - 「PDFだけでは難しいデータの抽出、比較、並べ替え、自社資料への整理などにも活用できます」（https://note.com/wish11_11/store）
-  - 「【571件の出典台帳を収録】政府機関、業界団体、企業の公式発表、決算資料、統合報告書、製品仕様資料、工場関連情報、規格発行主体などの公開資料を調査しています」（https://note.com/wish11_11/store）
-  - 「【事業部向け要約PDF・9ページ】358ページの本編をすべて読む時間がない方に向けて、主要な調査結果をまとめた要約資料を収録しています」（https://note.com/wish11_11/store）
-  - 「【商品仕様】発行者：製造業サプライチェーン研究所商品名：世界SMT・基板実装設備市場 2027–2032調査基準日：2026年11月29日市場予測対象期間：2027～2032年対象地域：世界言語：日本語市場予測通貨：名目米ドル（USD）提供形式：ZIPファイルファイル容量：約3.34MB収録ファイル数：4ファイル・市場調査レポート本編PDF・事業部向け要約PDF・Excelデータモデル・PowerPoint説明資料提供方法：デジタルダウンロード販売形式：買い切り【ご購入前にご確認ください】本レポートは、公開資料、業界統計、企業の公式発表および製造業サプライチェーン研究所による条件付き試算・独自分析に基づいて制作しています」（https://note.com/wish11_11/store）
-  - 「世界AIサーバー用インダクタ・磁性部品市場 2027–2032｜本編PDF361ページ＋Excel2冊＋PowerPoint【市場調査レポート】」（https://note.com/wish11_11/store）
-  - 「世界AIサーバー用インダクタ・磁性部品市場 2027–2032｜電源方式別需要予測・磁性材料・製造工程・主要企業・設計採用先｜本編PDF361ページ＋Excel2冊＋PowerPoint【市場調査レポート】2032年、世界のAIサーバー用インダクタ・磁性部品市場は、基準シナリオで約5億3,190万米ドルに達すると試算されます」（https://note.com/wish11_11/store）
+  - 「【主な収録項目】・工作機械のどこに採用されるか・供給企業と製品の例・新造機への採用条件・既設機の交換・保守需要・2032年までの需要指数・数量と単価から需要金額を試算する考え方たとえばボールねじは、2026年を100とした場合の2032年の需要指数を、標準130.7、強気150.9、弱気107.6と試算しています」（https://note.com/wish11_11/store）
+  - 「【公表統計・先行指標】世界実績、国別実績、貿易比較、日本機種数量、精密加工観測、市場先行指標、用途別先行統計」（https://note.com/wish11_11/store）
+  - 「【企業・案件データ】構成部品DB、ファナック決算、競合企業比較、主要メーカー等100件、企業公開財務、企業拠点、企業と営業先DB、世界設備投資DB、案件地域・進捗集計」（https://note.com/wish11_11/store）
+  - 「商品画像には、世界市場の予測グラフ、設備投資の個別案件、5軸加工機の予測表、ファナックの部門別売上、ボールねじの需要指数、営業先候補など、本編PDFとPowerPointから抜粋したサンプルを掲載しています」（https://note.com/wish11_11/store）
+  - 「【活用場面】・経営企画 2027～2032年の市場シナリオを中期計画に反映する・新規事業開発 液冷、半導体装置、既設機改造などの参入候補を比較する・製品企画 伸びが見込まれる機種と、設計採用に必要な仕様を確認する・営業・技術営業 設備投資案件から、対象工場と初回提案の切り口を選ぶ・生産技術 自動化、工程内測定、設備更新の導入条件を比較する・調達・購買 主要メーカー、供給企業、交換部品の候補を調べる━━━━━━━━━━━━━━━━━━■ 購入前によくあるご質問━━━━━━━━━━━━━━━━━━Q．どのような設備投資案件が掲載されていますか？A．工場の新設・増設、既存拠点の更新、政府支援対象の投資案件などを収録しています」（https://note.com/wish11_11/store）
+  - 「Q．出典を確認できますか？A．本編の参照資料・巻末出典一覧と、Excelの一次資料シートや各データベースから、参照した公的統計、業界団体資料、企業の公式発表などを確認できます」（https://note.com/wish11_11/store）
+  - 「Q．何がダウンロードできますか？A．本編PDF435ページ、経営要約PDF5ページ、Excel50シート、PowerPoint100スライドの4ファイルをZIP形式でお届けします」（https://note.com/wish11_11/store）
+  - 「━━━━━━━━━━━━━━━━━━■ 調査方法・注意事項━━━━━━━━━━━━━━━━━━公的統計、業界団体資料、企業の決算・製品情報、政府機関や企業の設備投資発表などを参照し、当研究所の分析・試算を加えています」（https://note.com/wish11_11/store）
+  - 「国内AI・IT市場2027–2032｜PDF379ページ＋Excel23シート＋PowerPoint【市場調査レポート】」（https://note.com/wish11_11/store）
+  - 「━━━━━━━━━━━━━━━━━━■ 本編PDF379ページの構成━━━━━━━━━━━━━━━━━━【A章】国内AIエージェント市場6～65ページ市場定義、導入実態、主要サービス、法人需要、価格、収益化条件」（https://note.com/wish11_11/store）
+  - 「━━━━━━━━━━━━━━━━━━■ 経営要約・経営会議用PowerPoint━━━━━━━━━━━━━━━━━━本編とは別に、経営要約PDF8ページとPowerPoint16スライドを収録しています」（https://note.com/wish11_11/store）
+  - 「━━━━━━━━━━━━━━━━━━■ 本レポートをおすすめする企業・部門━━━━━━━━━━━━━━━━━━【対象企業】・システムインテグレーター・AI開発企業・ITサービス企業・ソフトウェア・SaaS企業・製造業・半導体・電子部品メーカー・産業機器メーカー・セキュリティ関連企業・コンサルティング企業・総合商社・専門商社・金融機関・投資関連企業【対象部門】・経営企画・経営戦略・新規事業開発・事業企画・研究開発・製品企画・DX推進・情報システム・マーケティング・法人営業・技術営業・調達・購買・情報セキュリティ━━━━━━━━━━━━━━━━━━■ 66万円の本商品が提供する価値━━━━━━━━━━━━━━━━━━AI関連市場を自社で調査する場合、公的統計、企業発表、サービス情報、価格、導入事例、法規制などを個別に収集し、比較条件を整理する必要があります」（https://note.com/wish11_11/store）
+  - 「その後、HR部に所属し採用活動、採用に関する業務効率化、採用管理システム導入におけるPMを行い、企業規模の大幅な拡大に貢献」（https://consul-data-bank.com/insight/11106/）
+  - 「ファームによって異なる出題傾向・出題形式と、面接官が本当に見ているポイント（一次情報）」（https://consul-data-bank.com/insight/11106/）
+  - 「本記事は、国内最大級のコンサルタントプラットフォーム「コンサルデータバンク（CDB）」が、コンサル特化転職エージェント「CDBエージェント」の中途選考支援で得られた一次情報（出題傾向・候補者フィードバック）をもとに作成しています」（https://consul-data-bank.com/insight/11106/）
 - 失敗・落とし穴：
+  - 「━━━━━━━━━━━━━━━━━━■ 調査方法・注意事項━━━━━━━━━━━━━━━━━━公的統計、業界団体資料、企業の決算・製品情報、政府機関や企業の設備投資発表などを参照し、当研究所の分析・試算を加えています」（https://note.com/wish11_11/store）
+  - 「国内市場全体の売上高ではなく、契約額の重複にも注意が必要です」（https://note.com/wish11_11/store）
+  - 「1．本編市場調査レポートPDF379ページ2．経営要約PDF8ページ3．経営会議用資料PowerPoint16スライド4．市場予測・企業情報・分析データExcel23シート5．資料利用ガイドPDF1ページ商品形式：デジタルダウンロード販売価格：660,000円（税込）発行日：2026年11月30日使用言語：日本語━━━━━━━━━━━━━━━━━━■ 調査方法・注意事項━━━━━━━━━━━━━━━━━━公的統計、企業公開資料、公式サービス情報、技術資料、制度資料などに基づき、当研究所独自の分析・試算を加えています」（https://note.com/wish11_11/store）
+  - 「:桁に注意して概算する(きれいな丸め値を使う)」（https://consul-data-bank.com/insight/11106/）
   - 「・搭載速度・搭載精度・対応基板寸法・対応部品・基板搬送条件・検査対象・測定条件・適用用途・実機評価時の確認事項・公称性能を比較する際の注意点単純なカタログスペックの比較だけではなく、実際の量産条件で装置を評価する際の論点を整理しています」（https://note.com/wish11_11/store）
   - 「企業の売上や受注の公表値を利用する際には、半導体関連事業、装置事業、サービス事業などの集計範囲の違いにも注意しています」（https://note.com/wish11_11/store）
   - 「サーバー売上高、出荷台数、GPU搭載数、ラック数の違いにも注意して分析しています」（https://note.com/wish11_11/store）
@@ -16041,26 +16067,22 @@
   - 「失敗した試作の原線、端末部品、再評価工数を誰が負担するかも発注書で定める」（https://note.com/wish11_11/store）
   - 「容量、電圧、ケース、温度特性、DCバイアスなどを比較し、対象品番の評価・承認と供給を確認」（https://note.com/wish11_11/store）
   - 「アンケートを作るにあたり、よくある失敗例と失敗しないための……」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「相関係数とは？求め方や意味、見方、注意点などについて解説」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「まず「市場規模」に関わる基本的な部分から、ご自身で推計する際の具体的なアプローチである「トップダウン」「ボトムアップ」「フェルミ推定」などの算出方法、消費者調査を専門とする調査会社に依頼する推計方法、市場規模を調査する上での注意点などについて解説」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「実際にデータを利用する際は、調査対象が全数か抽出か、特定の規模制限があるかといった点に注意が必要です」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「ただし、これらのデータは基本的に会員企業の数値に基づいている点に注意が必要です」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
 - 実例：
-  - 「世界SMT・基板実装設備市場 2027–2032｜AIサーバー・車載・産業機器の需要予測・工場別設備投資・160機種比較｜本編PDF358ページ＋Excel32シート＋PowerPoint【市場調査レポート】2032年の世界SMT・基板実装設備市場は、主要5分類の基準ケースで約101.6億米ドル」（https://note.com/wish11_11/store）
-  - 「■ 基準ケース2027年：76.71億米ドル2028年：82.48億米ドル2029年：87.79億米ドル2030年：92.64億米ドル2031年：97.13億米ドル2032年：101.61億米ドル年平均成長率：5.8％■ 下振れケース2027年：71.84億米ドル2032年：77.78億米ドル年平均成長率：1.6％■ 上振れケース2027年：84.68億米ドル2032年：138.74億米ドル年平均成長率：10.4％AIサーバー関連の設備投資、既存ラインの更新、検査工程の高度化、設備発注の前倒しと反動などを考慮し、異なる条件下で市場規模がどのように変化するのかを分析しています」（https://note.com/wish11_11/store）
-  - 「・部品装着設備・検査設備・接合設備・印刷設備・その他の工程自動化設備基準ケースでは、2027年から2032年にかけて、部品装着設備市場が約7.62億米ドル、検査設備市場が約6.39億米ドル増加すると試算しています」（https://note.com/wish11_11/store）
-  - 「・品種切替時間の短縮・フィーダー交換・治具の共通化・段取り工数の削減・少量生産ラインの自動化・既存設備の延命・設備保守と更新・生産性改善2027年を100とした2032年の基板処理負荷指数は、基準ケースで以下のとおりです」（https://note.com/wish11_11/store）
-  - 「主な調査事例・富士プリント工業・東北タツミ・大日工業・デンソー・Wiwynn・Wistron・Hon Hai（鴻海精密工業）工場の設備投資情報を一覧化するだけではなく、営業活動に結び付けるための確認事項を整理しています」（https://note.com/wish11_11/store）
-  - 「1．範囲と使い方2．企業・組織データ3．製品・機種データ4．装置仕様・性能条件5．過去実績原表6．年次予測7．予測明細8．市場起点9．世界市場金額の予測仮定10．日本の輸出実績11．日本の第4四半期試算・為替12．日本の輸出予測仮定13．用途別負荷予測仮定14．用途・顧客区分15．地域別分析16．企業間の公表関係17．設備投資案件18．投資採算入力19．投資採算結果20．採算比較事例21．規格・制度22．競合比較23．提案条件24．提案先候補25．営業・事業機会の判断26．予測モデルの感度分析27．市場監視指標28．独自見解対応表29．独自見解・分析データ30．出典台帳31．追加確認事項32．データ辞書と更新方法企業・機種・案件などを識別するIDや出典IDを利用することで、関連情報を参照できます」（https://note.com/wish11_11/store）
-  - 「また、市場予測の入力条件を変更し、異なる成長率や投資条件による予測結果を検討できます」（https://note.com/wish11_11/store）
-  - 「調査結果の根拠を確認したい場合や、自社で追加調査を行う場合にも活用できます」（https://note.com/wish11_11/store）
-  - 「【事業部向け要約PDF・9ページ】358ページの本編をすべて読む時間がない方に向けて、主要な調査結果をまとめた要約資料を収録しています」（https://note.com/wish11_11/store）
-  - 「【PowerPoint説明資料・18枚】市場調査の結果を社内で共有するためのPowerPoint資料を収録しています」（https://note.com/wish11_11/store）
-  - 「第3章 公開実績・過去比較と2027年の基準AIサーバーの出荷動向、公開市場指標、企業開示、設備稼働事例などから、将来需要を予測するための基準を整理しています」（https://note.com/wish11_11/store）
-  - 「第13章 公表事例の比較と商流AIサーバー、クラウドサービス、データセンター、電源関連技術の公表事例を分析しています」（https://note.com/wish11_11/store）
-  - 「・NVIDIA・AMD・Microsoft・Amazon Web Services（AWS）・Meta・TDK・Coilcraft・Texas Instruments・Analog Devices・Monolithic Power Systems（MPS）・Rittal・さくらインターネット・Open Compute Project（OCP）AIサーバー関連企業の技術発表、製品仕様、電源構成、稼働事例などを確認し、磁性部品の需要や設計採用機会との関係を分析しています」（https://note.com/wish11_11/store）
-  - 「例えば、以下のような条件変更による市場予測を検討できます」（https://note.com/wish11_11/store）
-  - 「【会議・社内共有に活用できる付属資料】1．事業部門向け調査要約PDF（全10ページ）市場予測、電源方式、磁性材料、設計採用、需要動向、シナリオ分析など、調査結果の主要なポイントをまとめています」（https://note.com/wish11_11/store）
+  - 「━━━━━━━━━━━━━━━━━━■ どの機種が伸び、どの国で売れるのか━━━━━━━━━━━━━━━━━━【主な調査対象機種】・標準マシニングセンタ、5軸加工機、大型門型加工機・CNC旋盤、自動旋盤、複合加工機・精密研削盤、放電加工機、歯車加工機・超精密加工機、金属レーザー加工機、金属成形機たとえば5軸加工機は、世界の工作機械本体生産額から機種別に配分した試算で、2026年の約69億米ドルから2032年の標準ケースで約102億米ドルになると見込んでいます」（https://note.com/wish11_11/store）
+  - 「━━━━━━━━━━━━━━━━━━■ 業種別AI・IT投資計画━━━━━━━━━━━━━━━━━━2027年度の自社・自部門の予算を100とした場合の2032年度基準ケース」（https://note.com/wish11_11/store）
+  - 「━━━━━━━━━━━━━━━━━━■ 国内外のAI導入事例━━━━━━━━━━━━━━━━━━・トヨタの設計知識活用・野村グループの広告レビュー支援・アフラックの保険関連業務支援・デジタル庁のガバメントAI「源内」・Morgan Stanleyの情報検索支援・空研工業の図面検索・IPGの工場データ活用支援ほか関連事例を収録しています」（https://note.com/wish11_11/store）
+  - 「【試算条件】月間対象業務件数：6,000件利用定着率：70％正しい完了率：65％残存レビュー時間：2.5分初期投資額：450万円【試算結果】月間実現便益：約42.0万円月間定常費用：約26.7万円月間純便益：約15.3万円投資回収期間：約29.5カ月36カ月間の純便益：約99.1万円付属Excelで人件費、利用件数、完了率、確認時間、初期投資額、運用費用などを変更できます」（https://note.com/wish11_11/store）
+  - 「【D章】顧客事例と国際比較173～228ページ国内外の導入事例、活用範囲、導入効果、測定条件」（https://note.com/wish11_11/store）
+  - 「━━━━━━━━━━━━━━━━━━■ 本レポートをおすすめする企業・部門━━━━━━━━━━━━━━━━━━【対象企業】・システムインテグレーター・AI開発企業・ITサービス企業・ソフトウェア・SaaS企業・製造業・半導体・電子部品メーカー・産業機器メーカー・セキュリティ関連企業・コンサルティング企業・総合商社・専門商社・金融機関・投資関連企業【対象部門】・経営企画・経営戦略・新規事業開発・事業企画・研究開発・製品企画・DX推進・情報システム・マーケティング・法人営業・技術営業・調達・購買・情報セキュリティ━━━━━━━━━━━━━━━━━━■ 66万円の本商品が提供する価値━━━━━━━━━━━━━━━━━━AI関連市場を自社で調査する場合、公的統計、企業発表、サービス情報、価格、導入事例、法規制などを個別に収集し、比較条件を整理する必要があります」（https://note.com/wish11_11/store）
+  - 「コンサルファームへの転職を検討していて、ケース面接・フェルミ推定に不安がある」（https://consul-data-bank.com/insight/11106/）
+  - 「桁を間違えずに素早く計算し、結果を検証する力」（https://consul-data-bank.com/insight/11106/）
+  - 「CDBエージェントが支援した選考事例でも、評価の優先度は「①思考プロセス ②コミュニケーション ③数字の正確さ」の順で、数字の精度は最後です」（https://consul-data-bank.com/insight/11106/）
+  - 「フェルミ推定とケース面接は混同されがちですが、問われていることが異なります」（https://consul-data-bank.com/insight/11106/）
+  - 「フェルミ推定は「数量を概算する」問題で、ケース面接は「課題を分析し、打ち手を提案する」問題です」（https://consul-data-bank.com/insight/11106/）
+  - 「では、その売上を1.5倍にするには?」という二段階の出題で、フェルミ推定がそのままケース面接の入口になります」（https://consul-data-bank.com/insight/11106/）
+  - 「:結果を別の角度から確かめ、実感値と照らす」（https://consul-data-bank.com/insight/11106/）
+  - 「①の結果と桁が一致するので、3,000万〜3,300万本と答えます」（https://consul-data-bank.com/insight/11106/）
+  - 「CDBエージェントの選考支援でも、供給・需要の両面から検算できた候補者は、上位ファームのケース面接でも安定して評価されています」（https://consul-data-bank.com/insight/11106/）
 - 検索結果の抜粋：
   - 「Market Sizing for Remote Entry: TAM, SAM and SOM GuideHow to Calculate Apparent Consumption from Production ...Apparent Consumption Methodology - furnilytics.comMethodology for estimating market size and market forecastImport Share and Export Exposure Methodology - furnilytics.comWhat Is TAM SAM SOM: Methods & Data 2026 | VantaInsightsHow to Calculate Market Size: Step-by-Step (2026) — Nov 2, 2026」（https://www.efinancialmodels.com/market-sizing-for-remote-entry-tam-sam-and-som-guide/）
   - 「Market Sizing for Remote Entry: TAM, SAM and SOM GuideHow to Calculate Apparent Consumption from Production ...Methodology for estimating market size and market forecastApparent Consumption Methodology - furnilytics.comImport Share and Export Exposure Methodology - furnilytics.comDescription of the International Trade Statistical Programest-consumption – ARTIS Manual - GitHub Pages — Nov 2, 2026 ·」（https://www.efinancialmodels.com/market-sizing-for-remote-entry-tam-sam-and-som-guide/）

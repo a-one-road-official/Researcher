@@ -1,0 +1,568 @@
+{
+ "name": "Fabrex App SL",
+ "aliases": [],
+ "context": "旧営業リスト｜AM software｜未接触",
+ "researched_at": "2026-12-03T20:08:53.310265+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "Fabrex revolutionizes industry 4.0 with SaaS solutions in sales, production planning, and operations management, optimizing workflows and boosting efficiency for modern factories. It delivers a next-generation operating system for cloud manufacturing currently being used for additive manufacturing, metal, polymer and plastic production with 3D and AI capabilities.",
+    "url": "https://startupshub.catalonia.com/startup/lleida/fabrex/7060",
+    "pass": 3
+   },
+   {
+    "quote": "Additive manufacturing",
+    "url": "https://startupshub.catalonia.com/startup/lleida/fabrex/7060",
+    "pass": 3
+   },
+   {
+    "quote": "Development & Manufacturing,",
+    "url": "https://startupshub.catalonia.com/startup/lleida/fabrex/7060",
+    "pass": 3
+   },
+   {
+    "quote": "They develop your most innovative products. At Neurafy, they help you transform your ideas into real products, guiding you from the initial technological consultation to manufacturing, including the...",
+    "url": "https://startupshub.catalonia.com/startup/lleida/fabrex/7060",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "6. NO WARRANTIES",
+    "url": "https://www.fabrex.app/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "The Company expressly disclaims any warranty for the Service. The Service is provided 'As Is' without any express or implied warranty of any kind.",
+    "url": "https://www.fabrex.app/terms-and-conditions",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "A Business Services & Software, E-commerce & Marketplaces, Fintech & Insurtech, Greentech & Environment, Hardware, ICT & Electronics, Legaltech, Logistic Tech, Sustainable mobility, Contech & Proptech, Gov tech & Security startup included in the Barcelona & Catalonia Startup Hub",
+    "url": "https://startupshub.catalonia.com/startup/lleida/fabrex/7060",
+    "pass": 3
+   },
+   {
+    "quote": "Fabrex revolutionizes industry 4.0 with SaaS solutions in sales, production planning, and operations management, optimizing workflows and boosting efficiency for modern factories. It delivers a next-generation operating system for cloud manufacturing currently being used for additive manufacturing, metal, polymer and plastic production with 3D and AI capabilities.",
+    "url": "https://startupshub.catalonia.com/startup/lleida/fabrex/7060",
+    "pass": 3
+   },
+   {
+    "quote": "Contech & Proptech,",
+    "url": "https://startupshub.catalonia.com/startup/lleida/fabrex/7060",
+    "pass": 3
+   },
+   {
+    "quote": "Apparattum are an end-to-end consultancy and engineering for projects based on the Internet of Things (IoT). We implement complex highly scalable IoT projects at affordable prices and deal from the...",
+    "url": "https://startupshub.catalonia.com/startup/lleida/fabrex/7060",
+    "pass": 3
+   },
+   {
+    "quote": "They develop your most innovative products. At Neurafy, they help you transform your ideas into real products, guiding you from the initial technological consultation to manufacturing, including the...",
+    "url": "https://startupshub.catalonia.com/startup/lleida/fabrex/7060",
+    "pass": 3
+   },
+   {
+    "quote": "It is a Catalan Government project offering updated information on the Catalan startup ecosystem; gathering and consolidating data from internal databases as well as other local and international sources.",
+    "url": "https://startupshub.catalonia.com/startup/lleida/fabrex/7060",
+    "pass": 3
+   },
+   {
+    "quote": "You may not reverse engineer, decompile, or disassemble the Service, except and only to the extent that such activity is expressly permitted by applicable law notwithstanding this limitation.",
+    "url": "https://www.fabrex.app/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "You may not use the Service to transmit any viruses, worms, or malicious content.",
+    "url": "https://www.fabrex.app/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "You agree to keep your login information confidential and to provide accurate and truthful information when creating your account.",
+    "url": "https://www.fabrex.app/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "You are responsible for complying with all applicable data protection regulations for any personal data processed through the Service.",
+    "url": "https://www.fabrex.app/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "Without prejudice to any other rights, the Company may terminate this EULA if you fail to comply with the terms and conditions. Upon termination, you must cease all use of the Service and destroy all copies of any associated documentation.",
+    "url": "https://www.fabrex.app/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "The Company expressly disclaims any warranty for the Service. The Service is provided 'As Is' without any express or implied warranty of any kind.",
+    "url": "https://www.fabrex.app/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "The Company shall not be liable for any damages whatsoever (including, without limitation, damages for loss of business profits, business interruption, or loss of business information) arising out of the use of or inability to use the Service, even if the Company has been advised of the possibility of such damages.",
+    "url": "https://www.fabrex.app/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "This EULA is governed by the laws of the jurisdiction where the Company is established, without reference to its conflict of law principles.",
+    "url": "https://www.fabrex.app/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "If any provision of this EULA is held invalid or unenforceable, that provision shall be modified to reflect the parties' intention or eliminated to the minimum extent necessary so that the remainder of the EULA shall continue in full force and effect.",
+    "url": "https://www.fabrex.app/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "You grant the Company the right to use your name, logo, and trademarks (collectively, \"Client Marks\") to identify you as a client of the Company in promotional materials, including but not limited to use on the Company's website, in customer lists, in interviews, and other marketing or promotional materials.",
+    "url": "https://www.fabrex.app/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "The parties may work together to issue at least one mutual press release within ninety (90) days of signing this EULA, and any further joint publicity efforts shall be mutually agreed upon in writing; however, approval for such joint publicity efforts shall not be unreasonably withheld or delayed by either party.",
+    "url": "https://www.fabrex.app/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "Improvement of Services",
+    "url": "https://www.fabrex.app/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "You agree that the Company may collect, use, store, and process personal and non-personal data that you provide in connection with your use of the Service. The Company will use this data to improve the Service, develop new features, and enhance the overall service offered to you and other users.",
+    "url": "https://www.fabrex.app/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "The Company may also generate aggregated and anonymized data from your data. This aggregated data does not identify you personally and may be used for business analysis, operational and product improvement, promotional purposes, or for sharing with third parties to enhance the Service's ecosystem.",
+    "url": "https://www.fabrex.app/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "Compliance with Privacy Policy",
+    "url": "https://www.fabrex.app/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "All data will be collected, processed, and stored in accordance with the Company's",
+    "url": "https://www.fabrex.app/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": ", which describes in detail how the Company handles and protects your data.",
+    "url": "https://www.fabrex.app/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "By agreeing to this EULA, you provide your consent for the Company to use your data as described in this section and the",
+    "url": "https://www.fabrex.app/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "Fabrex uses Stripe for secure payment processing.",
+    "url": "https://www.fabrex.app/terms-and-conditions",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "fabrex app sl - Barcelona & Catalonia STARTUP HUB — fabrex app sl - Barcelona & Catalonia STARTUP HUB catalonia.com https://startupshub.catalonia.com > fa...",
+    "url": "https://startupshub.catalonia.com/startup/lleida/fabrex/7060",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.fabrex.app/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.addimat.es/en/companies/members/fabrex-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://startupshub.catalonia.com/startup/lleida/fabrex/7060",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fabrex.app/terms-and-conditions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fabrex.app/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elsa-jp.co.jp/products/detail/fabrex-software/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fabrex.app/sales-post-sales",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.famictech.com/ja/%E4%BC%9A%E7%A4%BE/%E4%BB%A3%E7%90%86%E5%BA%97%E3%81%BE%E3%81%9F%E3%81%AF%E5%86%8D%E8%B2%A9%E6%A5%AD%E8%80%85",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fabrex.app/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.addimat.es/en/companies/members/fabrex-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://es.linkedin.com/in/polguixe/en",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://gigaio.com/products/fabrex-system-overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fabrex.app/news/case-study-how-fabrex-smart-factory-solutions-transformed-addwerks-operations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.addimat.es/en/companies/members/fabrex-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/customer-stories/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flexwareinnovation.com/case-studies/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-saas-platforms-to-resell",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sellful.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fabrex.app/terms-and-conditions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/fabrica.ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fabrex.app/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.addimat.es/en/companies/members/fabrex-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.crunchbase.com/fintech/fazeshift-accounts-receivable-ai-finance-ops-startup-funding/",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Fabrex App SL 日本 導入",
+   "results": [
+    "https://www.fabrex.app/",
+    "https://www.addimat.es/en/companies/members/fabrex-2",
+    "https://startupshub.catalonia.com/startup/lleida/fabrex/7060",
+    "https://www.fabrex.app/terms-and-conditions",
+    "https://es.linkedin.com/in/polguixe/en",
+    "https://www.elsa-jp.co.jp/products/detail/fabrex-software/",
+    "https://www.valinux.co.jp/blog/entry/20210708",
+    "https://portal.brexa-tech.jp/node/5838",
+    "https://www.hcltech.com/ja-jp/node/808641",
+    "https://ja.wikipedia.org/wiki/SUBARU"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Fabrex App SL 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.fabrex.app/contact",
+    "https://www.elsa-jp.co.jp/products/detail/fabrex-software/",
+    "https://www.fabrex.app/sales-post-sales",
+    "https://www.famictech.com/ja/%E4%BC%9A%E7%A4%BE/%E4%BB%A3%E7%90%86%E5%BA%97%E3%81%BE%E3%81%9F%E3%81%AF%E5%86%8D%E8%B2%A9%E6%A5%AD%E8%80%85",
+    "https://www.zebra.com/jp/ja/partners/partner-application-locator/partner-details.html?id=0010H00002UlrIxQAJ&viewType=nav",
+    "https://www.te.com/ja/customer-support/authorized-distributors.html",
+    "https://www.makeshop.jp/main/plan/enterprise/agency-fee/",
+    "https://gmo-app.jp/partner/",
+    "https://digital-business.exa-corp.co.jp/solutions/portal.html",
+    "https://ja.wikipedia.org/wiki/キアゲン"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Fabrex App SL Japan",
+   "results": [
+    "https://www.fabrex.app/",
+    "https://www.addimat.es/en/companies/members/fabrex-2",
+    "https://es.linkedin.com/in/polguixe/en",
+    "https://gigaio.com/products/fabrex-system-overview/",
+    "https://www.fabrex.app/terms-and-conditions",
+    "https://www.elsa-jp.co.jp/products/detail/fabrex-software/",
+    "https://www.fideltech.com/",
+    "https://www.daifuku.com/",
+    "https://www.youtube.com/watch?v=kz7Q1zf20ig",
+    "https://www.dnb.com/business-directory/company-profiles.fabrex_app_sl.2e4768925e294a8a741a8a59484987fe.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Fabrex App SL manufacturing customer case study",
+   "results": [
+    "https://www.fabrex.app/news/case-study-how-fabrex-smart-factory-solutions-transformed-addwerks-operations",
+    "https://www.addimat.es/en/companies/members/fabrex-2",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://www.elisaindustriq.com/resources/customer-stories",
+    "https://www.factbird.com/resources/case-studies",
+    "https://fourjaw.com/tell-your-manufacturing-story",
+    "https://www.globalshopsolutions.com/manufacturing-case-studies",
+    "https://c3.ai/customers",
+    "https://www.fabrex.app/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Fabrex App SL white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-saas-platforms-to-resell",
+    "https://sellful.com/",
+    "https://www.fabrex.app/terms-and-conditions",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://www.makeitapp.com/en/reseller",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://suitedash.com/white-label-business-software/",
+    "https://content.platfio.com/blog/software-reseller-programs-worth-joining-2026",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Fabrex App SL founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/fabrica.ai",
+    "https://www.fabrex.app/",
+    "https://www.addimat.es/en/companies/members/fabrex-2",
+    "https://news.crunchbase.com/fintech/fazeshift-accounts-receivable-ai-finance-ops-startup-funding/",
+    "https://tracxn.com/d/companies/fabrex/__AeX3IapPNANoBH0jkSdnWo6yOw1CfI0kZrU8iZ2nrQk",
+    "https://bullfincher.io/",
+    "https://dealroom.co/news/",
+    "https://growjo.com/home/7",
+    "https://www.cbinsights.com/company/cloudfabrix/financials",
+    "https://www.crunchbase.com/organization/fabrex"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Fabrex App SL",
+   "results": [
+    "https://note.com/brave_raven4464",
+    "https://note.com/amatsuka65homare",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/dashboard",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/arafune/n/n6d730f4b90f7",
+    "https://note.com/beatangel/n/nbb5d33bc4341"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Fabrex App SL",
+   "results": [
+    "https://x.com/FabreX10",
+    "https://x.com/FabrexIsh",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/hashtag/FabreX?f=user",
+    "https://x.com/hashtag/FabreX?f=list",
+    "https://x.com/fabrex_p",
+    "https://help.x.com/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Fabrex App SL",
+   "results": [
+    "https://es.linkedin.com/company/fabrex-app",
+    "https://es.linkedin.com/in/polguixe/en",
+    "https://www.linkedin.com/pub/dir/Berta/Fern%C3%A1ndez+Fern%C3%A1ndez",
+    "https://es.linkedin.com/in/joseantonioregleroruiz",
+    "https://www.linkedin.com/pub/dir/Berta/Fern%C3%A1ndez+Fern%C3%A1ndez/es-0-Espa%C3%B1a",
+    "https://www.linkedin.com/pub/dir/Berta/Fernandez/es-0-Espa%C3%B1a",
+    "https://es.linkedin.com/in/christinarebel",
+    "https://www.linkedin.com/in/jesusbuenafuente",
+    "https://it.linkedin.com/in/alina-bisag",
+    "https://www.linkedin.com/company/fabrex-app/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com Fabrex App SL",
+   "results": [
+    "https://www.facebook.com/FabrexGM/",
+    "https://www.facebook.com/fabrexsa/about/",
+    "https://www.facebook.com/fabrex.sa/",
+    "https://www.facebook.com/FABREX.eirl/",
+    "https://www.facebook.com/fabrex.real/",
+    "https://www.facebook.com/pages/KJK-Fabrex/120695241345634/",
+    "https://www.facebook.com/fabrex.com.ar/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Fabrex App SL note 社長",
+   "results": [
+    "https://www.fabrex.app/",
+    "https://note.com/firebrand",
+    "https://note.com/start1721/all?sort=latest",
+    "https://note.com/sumzap2009/n/n93542ecc1568",
+    "https://note.com/miyasakago",
+    "https://hutzper.com/news/notice/n261025/",
+    "https://x.com/picapicapero",
+    "https://note.com/jpw_inc/n/nf8d8a98794bb",
+    "https://www.alpha-note.co.jp/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Fabrex App SL X 投稿",
+   "results": [
+    "https://www.fabrex.app/terms-and-conditions",
+    "https://gigaio.com/products/fabrex-system-overview/",
+    "https://www.addimat.es/en/companies/members/fabrex-2",
+    "https://www.fabrex.app/",
+    "https://es.linkedin.com/company/fabrex-app",
+    "https://www.fanxsaltlake.com/app/",
+    "https://www.elsa-jp.co.jp/products/detail/fabrex-software/",
+    "https://ifttt.com/applets/GTnzV98y-share-new-x-posts-to-threads-bluesky-and-mastodon",
+    "https://gigaio.com/products/fabrex-software/",
+    "https://x.com/FabrexIsh"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）"
+ }
+}

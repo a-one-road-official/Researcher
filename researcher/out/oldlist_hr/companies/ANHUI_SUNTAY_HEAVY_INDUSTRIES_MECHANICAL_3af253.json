@@ -1,0 +1,405 @@
+{
+ "name": "ANHUI SUNTAY HEAVY INDUSTRIES & MECHANICAL MANUFACTURE CO., LTD.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-03T20:22:47.073356+00:00",
+ "official_url": "https://www.suntaymachine.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Manufacturing & Processing Machinery",
+    "url": "https://suntaymachine.en.made-in-china.com/",
+    "pass": 3
+   },
+   {
+    "quote": "No. of Production Lines:",
+    "url": "https://suntaymachine.en.made-in-china.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Ever Annual Output of Main Products:",
+    "url": "https://suntaymachine.en.made-in-china.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Units Produced (Previous Year)",
+    "url": "https://suntaymachine.en.made-in-china.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Hotsale Factory Price HVAC Duct Making Machine Tdc Duct Flange Forming Machine",
+    "url": "https://suntaymachine.en.made-in-china.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Duplex Duct Tdf Flange Forming Machine with Double Side Tdf Roll Former Sized 35mm Fastest Production for Flange Joint Making",
+    "url": "https://suntaymachine.en.made-in-china.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Suntay Brand Auto Angle Iron Punching Machine CNC Hydraulic Angle Steel Cutting Production Line Form China",
+    "url": "https://suntaymachine.en.made-in-china.com/",
+    "pass": 3
+   },
+   {
+    "quote": "CNC Fiber Laser Cutting Machine, Press Brake, Shearing Machine, Ironworker, Bending Machine, Plasma Cutting Machine",
+    "url": "https://suntaymachine.en.made-in-china.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Pipe Production Line, Weld Bead Roller Machine, Bright Annealing Machine, Polishing Machine, Weld Tracking System, Offline Annealing Machine, Electric Control System, Roller Sets and Moulds",
+    "url": "https://suntaymachine.en.made-in-china.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Hydraulic Press Brake, Hydraulic Shearing Machine, Hydraulic Press, Duct Making Machine",
+    "url": "https://suntaymachine.en.made-in-china.com/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "U Shape Auto Duct Line 5 Super Auto Duct Line 5 Manufacturer, Hydraulic Seam Locker, Automatic Pittsburgh Locks Supplier - Anhui Suntay Heavy Industries & Mechanical Manufacture Co., Ltd.",
+    "url": "https://suntaymachine.en.made-in-china.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturers/Suppliers",
+    "url": "https://suntaymachine.en.made-in-china.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing & Processing Machinery",
+    "url": "https://suntaymachine.en.made-in-china.com/",
+    "pass": 3
+   },
+   {
+    "quote": "No. of Production Lines:",
+    "url": "https://suntaymachine.en.made-in-china.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Hotsale Factory Price HVAC Duct Making Machine Tdc Duct Flange Forming Machine",
+    "url": "https://suntaymachine.en.made-in-china.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Suntay Brand Auto Angle Iron Punching Machine CNC Hydraulic Angle Steel Cutting Production Line Form China",
+    "url": "https://suntaymachine.en.made-in-china.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturer/Factory & Trading Company",
+    "url": "https://suntaymachine.en.made-in-china.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Pipe Production Line, Weld Bead Roller Machine, Bright Annealing Machine, Polishing Machine, Weld Tracking System, Offline Annealing Machine, Electric Control System, Roller Sets and Moulds",
+    "url": "https://suntaymachine.en.made-in-china.com/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Anhui Suntay Heavy Industries & Mechanical Manufacture Co., Ltd. — Suntay places much value on quality, timely delivery and quick service. Holding the motto of \"Quality coming first, credit standing paramountcy\", we sincerely welcome the friends, both at home and abroad, for cooperation and mutual development.",
+    "url": "https://suntaymachine.en.made-in-china.com/",
+    "pass": 3
+   },
+   {
+    "quote": "U Shape Auto Duct Line 5 Super Auto Duct Line 5 Manufacturer ... — U Shape Auto Duct Line 5 Super Auto Duct Line 5 Supplier, Hydraulic Seam Locker, Automatic Pittsburgh Locks Manufacturers/ Suppliers - Anhui Suntay Heavy Industries & Mechanical Manufacture Co., Ltd.",
+    "url": "https://suntaymachine.en.made-in-china.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Anhui Suntay Heavy Industries & Mechanical Manufacture Co ... — Anhui Suntay Heavy Industries & Mechanical Manufacture Co., Ltd. is a China-based supplier and exporter of u shape auto duct line 5, super auto duct line 5 and related products. Source directly from global suppliers on TradeWheel.",
+    "url": "https://www.tradewheel.com/co/anhui-suntay-heavy-industries-mechanic-785260/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.suntaymachine.com",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://suntaymachine.en.made-in-china.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suntay.en.alibaba.com/factory.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suntay.en.alibaba.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suntay.en.alibaba.com/factory.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suntay.en.alibaba.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suppliers.alibaba.com/anhui-suntay-heavy-industries-mechanical-manufacture-co-ltd_3076185737",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suntay.en.alibaba.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suntaymachine.en.made-in-china.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suppliers.alibaba.com/anhui-suntay-heavy-industries-mechanical-manufacture-co-ltd_3076185737",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.suntayhvac.com/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://suppliers.alibaba.com/anhui-suntay-heavy-industries-mechanical-manufacture-co-ltd_3076185737",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suntay.en.alibaba.com/factory.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suppliers.alibaba.com/anhui-suntay-heavy-industries-mechanical-manufacture-co-ltd_3076185737",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suntay.en.alibaba.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suntaymachine.en.made-in-china.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.suntayhvac.com/about-us/company-history/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.suntayhvac.com/category/history/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tradewheel.com/co/anhui-suntay-heavy-industries-mechanic-785260/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tradewheel.com/co/anhui-suntay-heavy-industries-mechnica-1076691/",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ANHUI SUNTAY HEAVY INDUSTRIES & MECHANICAL MANUFACTURE CO., LTD. 日本 導入",
+   "results": [
+    "https://suntaymachine.en.made-in-china.com/",
+    "https://suntay.en.alibaba.com/factory.html",
+    "https://www.suntaymachine.com/",
+    "https://suntay.en.alibaba.com/",
+    "https://www.suntayhvac.com/about-us/company-history/",
+    "https://www.suntayhvac.com/about-us/",
+    "https://suppliers.alibaba.com/anhui-suntay-heavy-industries-mechanical-manufacture-co-ltd_3076185737"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ANHUI SUNTAY HEAVY INDUSTRIES & MECHANICAL MANUFACTURE CO., LTD. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://suntay.en.alibaba.com/factory.html",
+    "https://suntay.en.alibaba.com/",
+    "https://suppliers.alibaba.com/anhui-suntay-heavy-industries-mechanical-manufacture-co-ltd_3076185737",
+    "https://www.suntaymachine.com/",
+    "https://www.tendata.com/en/buyer/anhui-suntay-heavy-industries-mechanical-manufacture-co-ltd-CHN4113f97cf725d477465d98cdf5829332.html",
+    "https://www.cnverify.com/company/Anhui-Suntay-Heavy-Industries-Mechanical-Manufacture-Co-Ltd",
+    "https://www.suntayhvac.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ANHUI SUNTAY HEAVY INDUSTRIES & MECHANICAL MANUFACTURE CO., LTD. Japan",
+   "results": [
+    "https://suntay.en.alibaba.com/",
+    "https://suntaymachine.en.made-in-china.com/",
+    "https://suppliers.alibaba.com/anhui-suntay-heavy-industries-mechanical-manufacture-co-ltd_3076185737",
+    "https://www.suntaymachine.com/",
+    "https://www.suntayhvac.com/about-us/",
+    "https://www.maktekfuari.com/en/brand/anhui-suntay-heavy-industries-mechanical-manufacture-co-ltd",
+    "https://suntay.en.alibaba.com/factory.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ANHUI SUNTAY HEAVY INDUSTRIES & MECHANICAL MANUFACTURE CO., LTD. manufacturing customer case study",
+   "results": [
+    "https://www.suntaymachine.com/",
+    "https://www.suntayhvac.com/",
+    "https://suppliers.alibaba.com/anhui-suntay-heavy-industries-mechanical-manufacture-co-ltd_3076185737",
+    "https://www.suntaymachine.com/about-us/",
+    "https://www.suntayhvac.com/about-us/",
+    "https://suntaymachine.en.made-in-china.com/",
+    "https://suntay.en.alibaba.com/video.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ANHUI SUNTAY HEAVY INDUSTRIES & MECHANICAL MANUFACTURE CO., LTD. white label OR reseller OR partner program",
+   "results": [
+    "https://suntay.en.alibaba.com/factory.html",
+    "https://suppliers.alibaba.com/anhui-suntay-heavy-industries-mechanical-manufacture-co-ltd_3076185737",
+    "https://suntay.en.alibaba.com/",
+    "https://suntaymachine.en.made-in-china.com/",
+    "https://www.suntaymachine.com/",
+    "https://www.suntayhvac.com/",
+    "https://suntaymachine.en.made-in-china.com/product-list-1.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ANHUI SUNTAY HEAVY INDUSTRIES & MECHANICAL MANUFACTURE CO., LTD. founded funding employees revenue",
+   "results": [
+    "https://www.suntayhvac.com/about-us/company-history/",
+    "https://www.suntayhvac.com/category/history/",
+    "https://www.tradewheel.com/co/anhui-suntay-heavy-industries-mechanic-785260/",
+    "https://www.tradewheel.com/co/anhui-suntay-heavy-industries-mechnica-1076691/",
+    "https://suppliers.alibaba.com/anhui-suntay-heavy-industries-mechanical-manufacture-co-ltd_3076185737",
+    "https://www.tendata.com/en/buyer/anhui-suntay-heavy-industries-mechanical-manufacture-co-ltd-CHN4113f97cf725d477465d98cdf5829332.html",
+    "https://www.suntayhvac.com/operating/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ANHUI SUNTAY HEAVY INDUSTRIES & MECHANICAL MANUFACTURE CO., LTD.",
+   "results": [
+    "https://note.com/sankituushin/n/n507205484213?hl=en",
+    "https://note.com/cookie4869/n/nebbf7f78eb90",
+    "https://note.com/studiebob/n/n00d88eeac41b",
+    "https://note.com/kino9988/n/n4682c1b67c27",
+    "https://note.com/nice_pony7618/n/ne7ca5e10ec57",
+    "https://note.com/slowtrail/n/n31c5c19006e4",
+    "https://note.com/modern_ferret431/n/n4d73d91d318d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ANHUI SUNTAY HEAVY INDUSTRIES & MECHANICAL MANUFACTURE CO., LTD.",
+   "results": [
+    "https://x.com/sanximachinery",
+    "https://x.com/BloomCuration/status/2111719687893463497",
+    "https://jf.x.com/images/media-preview/2120958227940774385",
+    "https://jf.x.com/images/media-preview/2101044900531752965",
+    "https://x.com/hashtag/suntay",
+    "https://jf.x.com/images/media-preview/2101572208300789982",
+    "https://jf.x.com/images/media-preview/2105693024013467905"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ANHUI SUNTAY HEAVY INDUSTRIES & MECHANICAL MANUFACTURE CO., LTD.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com ANHUI SUNTAY HEAVY INDUSTRIES & MECHANICAL MANUFACTURE CO., LTD.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ANHUI SUNTAY HEAVY INDUSTRIES & MECHANICAL MANUFACTURE CO., LTD. note 社長",
+   "results": [
+    "https://www.cnverify.com/company/Anhui-Suntay-Heavy-Industries-Mechanical-Manufacture-Co-Ltd",
+    "https://suntaymachine.en.made-in-china.com/",
+    "https://suntay.en.alibaba.com/",
+    "https://www.suntayhvac.com/about-us/company-history/",
+    "https://hs.bianmachaxun.com/qcc_company/details/1076760",
+    "https://suntay.en.alibaba.com/factory.html",
+    "https://www.qcc.com/firm/3db23880092332ae94c97ee46480ad6e.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ANHUI SUNTAY HEAVY INDUSTRIES & MECHANICAL MANUFACTURE CO., LTD. X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）"
+ }
+}

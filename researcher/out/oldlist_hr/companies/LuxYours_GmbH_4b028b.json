@@ -1,0 +1,356 @@
+{
+ "name": "LuxYours GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜AM post-processing｜未接触",
+ "researched_at": "2026-12-03T20:48:08.592466+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "LuxYours 2026 Company Profile: Valuation, Funding & Investors ...Luxyours Gmbh - Crunchbase Company Profile & FundingLuxExperience B.V. (LUXE) Company Profile & DescriptionAnnual Revenue, Growth & Competitor Analysis Report for Lush ...Lush Company Profile - Office Locations, Competitors, Revenue ...LuxYours GmbH - fusionbase.comDieux - Crunchbase Company Profile & Funding — Information on valuati",
+    "url": "https://pitchbook.com/profiles/company/565643-26",
+    "pass": 3
+   },
+   {
+    "quote": "Luxyours Gmbh - Crunchbase Company Profile & Funding — Luxyours Gmbh is located in Planegg, Bayern, Germany. LuxYours develops vapor smoothing systems and services for finishing 3D-printed plastic components.",
+    "url": "https://www.crunchbase.com/organization/luxyours-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "LuxExperience B.V. (LUXE) Company Profile & DescriptionAnnual Revenue, Growth & Competitor Analysis Report for Lush ...Lush Company Profile - Office Locations, Competitors, Revenue ...LuxYours GmbH - fusionbase.comDieux - Crunchbase Company Profile & Funding — 6 days ago · Company profile for LuxExperience B.V. (LUXE) stock, with a description, list of executives, contact details and other key fac",
+    "url": "https://stockanalysis.com/stocks/luxe/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Annual Revenue, Growth & Competitor Analysis Report for Lush ...Lush Company Profile - Office Locations, Competitors, Revenue ...LuxYours GmbH - fusionbase.comDieux - Crunchbase Company Profile & Funding — Nov 23, 2026 · Company Report on Lush Cosmetics with Revenue, Growth, Competitors, & Trends See insights on Lush including office locations, competitors, revenue, financials, subsidiaries and mo",
+    "url": "https://incfact.com/company/lushcosmetics-philadelphia-pa/",
+    "pass": 3
+   },
+   {
+    "quote": "Lush Company Profile - Office Locations, Competitors, Revenue ...LuxYours GmbH - fusionbase.comDieux - Crunchbase Company Profile & Funding — See insights on Lush including office locations, competitors, revenue, financials, subsidiaries and more at Craft. Gesellschafter Eigentümer- und Gesellschafterstruktur des Unternehmens 4 Gesellschafter GmbH-Struktur 2 von 4 angezeigt Name Ort Betrag Anteil ",
+    "url": "https://craft.co/lush",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.luxyours.com/en/luxyours-e/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.luxyours.com/en/luxyours-e/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/luxyours",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000015.000104401.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/ServiceNow",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%AA%E3%83%83%E3%83%97%E3%83%A2%E3%83%AA%E3%82%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Lush_(company)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/North_America",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.luxyours.com/en/luxyours-e/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.luxyours.com/en/luxyours-e/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/luxyours",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.qualys.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/support/partners",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/565643-26",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/luxyours-gmbh",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/stocks/luxe/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://incfact.com/company/lushcosmetics-philadelphia-pa/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "LuxYours GmbH 日本 導入",
+   "results": [
+    "https://www.luxyours.com/en/luxyours-e/",
+    "https://www.luxyours.com/",
+    "https://jp.linkedin.com/company/luxyours",
+    "https://prtimes.jp/main/html/rd/p/000000015.000104401.html",
+    "https://www.wunderground.com/hourly/us/wa/moses-lake",
+    "https://www.homes.com/moses-lake-wa/mobile-homes-for-sale/",
+    "https://www.wunderground.com/severe/us/wa/moses-lake"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LuxYours GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ServiceNow",
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://ja.wikipedia.org/wiki/フィリップモリス",
+    "https://en.wikipedia.org/wiki/Lush_(company)",
+    "https://www.luxyours.com/en/luxyours-e/",
+    "https://www.houjin.info/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LuxYours GmbH Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "LuxYours GmbH manufacturing customer case study",
+   "results": [
+    "https://en.wikipedia.org/wiki/North_America",
+    "https://www.luxyours.com/en/luxyours-e/",
+    "https://www.luxyours.com/",
+    "https://www.linkedin.com/company/luxyours",
+    "https://pitchbook.com/profiles/company/565643-26",
+    "https://www.casestudies.com/",
+    "https://www.mordorintelligence.com/industry-reports/luxury-goods-market"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LuxYours GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.qualys.com/partners",
+    "https://www.autodesk.com/support/partners",
+    "https://www.youtube.com/creators/earn/youtube-partner-program/",
+    "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "https://www.facebook.com/business/marketing-partners/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LuxYours GmbH founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/565643-26",
+    "https://www.crunchbase.com/organization/luxyours-gmbh",
+    "https://stockanalysis.com/stocks/luxe/company/",
+    "https://incfact.com/company/lushcosmetics-philadelphia-pa/",
+    "https://craft.co/lush",
+    "https://fusionbase.com/de/data/organization/69df9a9548a6053c5353a165925cc93a/LuxYours+GmbH",
+    "https://www.crunchbase.com/organization/dieux"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com LuxYours GmbH",
+   "results": [
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/suzukan01/n/n03dd42e7794c",
+    "https://note.com/taida_reizi/n/nce434b91bd49"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com LuxYours GmbH",
+   "results": [
+    "https://x.com/tikitakaran",
+    "https://x.com/",
+    "https://x.com/CKCapitalxx/status/2064037627213250654",
+    "https://x.com/Barmakf/status/2127478904483123562",
+    "https://x.com/AbdulElSayed/status/2119810003364385227",
+    "https://x.com/beyoncegarden/status/2118038080372474019",
+    "https://x.com/wildstersxo/status/2113466760275886224"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com LuxYours GmbH",
+   "results": [
+    "https://www.linkedin.com/company/luxyours",
+    "https://www.linkedin.com/posts/luxyours_additivemanufacturing-3dprinting-vaporsmoothing-activity-7261753014611333120-SbI7",
+    "https://de.linkedin.com/in/florian-pfefferkorn-4893792b",
+    "https://de.linkedin.com/in/nithin-kumar-sambari-8998b8147",
+    "https://www.linkedin.com/in/tammy-nolan-16709284",
+    "https://www.linkedin.com/in/tom-legel-77163a18",
+    "https://www.linkedin.com/jobs/walmart-jobs-moses-lake-wa"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com LuxYours GmbH",
+   "results": [
+    "https://www.facebook.com/3dprintingzoom/posts/luxyours-a-manufacturer-of-post-processing-systems-for-3d-printed-parts-has-succ/3118627231583193/",
+    "https://www.facebook.com/p/luxyours-Events-61571813812592/",
+    "https://www.facebook.com/luxyoursevents/photos/",
+    "https://www.facebook.com/thetctmagazine/posts/luxyours-secures-german-patent-for-3dprinting-chemical-smoothing-process-httpsmy/10158672618500350/",
+    "https://www.facebook.com/61571813812592/posts/-fifa-world-cup-2026-final-screening-the-biggest-football-night-is-here-join-us-/122166521126727127/",
+    "https://www.facebook.com/luxyoursevents/videos/book-your-event-soon-/4153742684750879/",
+    "https://www.facebook.com/marketplace/113449922003415/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LuxYours GmbH note 社長",
+   "results": [
+    "https://pitchbook.com/profiles/company/565643-26",
+    "https://www.luxyours.com/",
+    "https://www.luxyours.com/en/luxyours-e/",
+    "https://rocketreach.co/florian-pfefferkorn-email_7474332",
+    "https://www.linkedin.com/company/luxyours",
+    "https://fusionbase.com/de/data/organization/69df9a9548a6053c5353a165925cc93a/LuxYours+GmbH",
+    "https://www.companyhouse.de/Florian-Pfefferkorn-Muenchen"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LuxYours GmbH X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）"
+ }
+}

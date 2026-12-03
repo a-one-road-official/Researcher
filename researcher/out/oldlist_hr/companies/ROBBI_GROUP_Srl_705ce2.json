@@ -1,4 +1,1040 @@
 {
  "name": "ROBBI GROUP Srl",
- "error": "UnicodeEncodeError: 'utf-8' codec can't encode character '\\ud83e' in position 363245: surrogates not allowed"
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-03T20:22:10.553169+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Robbi Macchine Utensili di alta precisione, affidabili e semplici da utlizzare",
+    "url": "https://robbigroup.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "An internal workshop produces most of the mechanical components",
+    "url": "https://robbigroup.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Conventional machines are very appreciated if you want to achieve high standards of precision, flexibility and fast set-up times.",
+    "url": "https://robbigroup.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Reliable and precise, extremely easy to handle for accurate processing.",
+    "url": "https://robbigroup.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Work processing is simple and intuitive",
+    "url": "https://robbigroup.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Suitable for medium or large production volumes.",
+    "url": "https://robbigroup.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "CNC grinding machines combine the ability to achieve high precision with flexibility of use.",
+    "url": "https://robbigroup.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "The software allows the operator to realize, in simple and intuitive way, a rectification cycle program of a complex particular.",
+    "url": "https://robbigroup.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Robbi Group does not produce only standard machines but, also, useful grinding machines for special processes",
+    "url": "https://robbigroup.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "12679 downloads",
+    "url": "https://robbigroup.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "17593 downloads",
+    "url": "https://robbigroup.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "15719 downloads",
+    "url": "https://robbigroup.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "11645 downloads",
+    "url": "https://robbigroup.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "17982 downloads",
+    "url": "https://robbigroup.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "10201 downloads",
+    "url": "https://robbigroup.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "13594 downloads",
+    "url": "https://robbigroup.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "8300 downloads",
+    "url": "https://robbigroup.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "12281 downloads",
+    "url": "https://robbigroup.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "9504 downloads",
+    "url": "https://robbigroup.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "17619 downloads",
+    "url": "https://robbigroup.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "8541 downloads",
+    "url": "https://robbigroup.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "GDPR Privacy Policy - Rettificatrici Robbi",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "Robbi Macchine Utensili di alta precisione, affidabili e semplici da utlizzare",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "Directive 2002/58/EC – on “personal data processing and protection of private life in the field of electronic communications”.",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (“General Data Protection Regulation”).",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "As a result of the consultation of this Website, data related to identified or identifiable persons may be processed.",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "Types of data processed",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "The information systems and the software procedures necessary for the functioning of this web site acquire, during their normal exercise, some personal data whose transfer is implicit in the employment of communication protocols on the Internet.",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "These data are used only to obtain anonymous statistic information on the employment of the web site and to control it works correctly and are cancelled immediately after the processing.",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "Data provided freely by the user",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "The optional, explicit and voluntary providing of personal data by the user to the contacts and in the registration forms present on this web site entails the subsequent acquisition of the data provided by the sender.",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "Such data will be processed by Robbi Group srl. mainly with electronic means, in order to follow up the user’s request (for example asking information, buying products and/or a registration).",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "Specific concise information notes will be progressively published or displayed in the pages of the web site prepared on purpose for particular services upon request.",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "Anonymisation is the process of converting personal data to anonymised data so that it does not identify you or any individual and will not allow you or any individual to be identified through its combination with other data. Aggregated data may be derived from your personal data but it is not considered personal data in law as this data does not directly or indirectly reveal your identity.",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "They are mainly used for the purpose of operating websites and making them operate more efficiently, as well as to provide information to the owners of the site.",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "These, not being deleted directly when the browser is closed, allow you to remember the choices made by the user on their site as well as to gather information about the pages of the site visited by the user, the frequency with which the site is visited and to identify the user navigation track, in order to improve the experience on this site.",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "Google will use this information for the purpose of evaluating your use of the website, compiling reports on website activity, and providing other services relating to website activity.",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "the Google Analytics privacy policy",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "http://www.google.com/intl/en/analytics/privacyoverview.html",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "Preserve user status on the different pages of the site",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "Save your preferred language on the website.",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "The purpose is to display relevant and engaging ads for the individual user and therefore the most valuable ads for publishers and third party advertisers.",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "Registers a unique ID that identifies the user’s device during return visits across websites that use the same ad network. The ID is used to allow targeted ads.",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "Registers a unique ID that is used by Google to keep statistics of how the visitor uses YouTube videos across different websites.",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "Tries to estimate the users’ bandwidth on pages with integrated YouTube videos.",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "Registers a unique ID to keep statistics of what videos from YouTube the user has seen./td>",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "Robbi Macchine Utensili di alta precisione, affidabili e semplici da utlizzare",
+    "url": "https://robbigroup.com/en/robbi-grinding-machines/",
+    "pass": 3
+   },
+   {
+    "quote": "Grinding machines and machine toos Robbi Group: high precision, reliables, easy to use",
+    "url": "https://robbigroup.com/en/robbi-grinding-machines/",
+    "pass": 3
+   },
+   {
+    "quote": "Design and manufacture precision machine tools, technologically advanced, reliable, safe, easy to use and “tailor-made” for each customer.",
+    "url": "https://robbigroup.com/en/robbi-grinding-machines/",
+    "pass": 3
+   },
+   {
+    "quote": "Robbi Group solve problems and honor its commitments",
+    "url": "https://robbigroup.com/en/robbi-grinding-machines/",
+    "pass": 3
+   },
+   {
+    "quote": "We listen to customers and team members to continually improve",
+    "url": "https://robbigroup.com/en/robbi-grinding-machines/",
+    "pass": 3
+   },
+   {
+    "quote": "The mechanical design engineer team focuses to understanding the customer’s production process",
+    "url": "https://robbigroup.com/en/robbi-grinding-machines/",
+    "pass": 3
+   },
+   {
+    "quote": "The software is designed, implemented and improved by an internal team",
+    "url": "https://robbigroup.com/en/robbi-grinding-machines/",
+    "pass": 3
+   },
+   {
+    "quote": "The project team control and test each machine",
+    "url": "https://robbigroup.com/en/robbi-grinding-machines/",
+    "pass": 3
+   },
+   {
+    "quote": "On request, Robbi Group grinds Customer’s workpieces to optimize the production cycle",
+    "url": "https://robbigroup.com/en/robbi-grinding-machines/",
+    "pass": 3
+   },
+   {
+    "quote": "Robbi Group perform the training on the job at the customer’s workshop",
+    "url": "https://robbigroup.com/en/robbi-grinding-machines/",
+    "pass": 3
+   },
+   {
+    "quote": "Sectors served and special projects",
+    "url": "https://robbigroup.com/en/robbi-grinding-machines/",
+    "pass": 3
+   },
+   {
+    "quote": "The company serves the aerospace, automotive, precision mechanics sectors and is the ideal partner in all sectors requiring a high precision grinding process.",
+    "url": "https://robbigroup.com/en/robbi-grinding-machines/",
+    "pass": 3
+   },
+   {
+    "quote": "Robbi Group has focused the efforts on product quality and has:",
+    "url": "https://robbigroup.com/en/robbi-grinding-machines/",
+    "pass": 3
+   },
+   {
+    "quote": "realized many special projects (among other, grinding wheel grinding machine for polycarbonate cylinders, high precision internal grinding with a granite base, …)",
+    "url": "https://robbigroup.com/en/robbi-grinding-machines/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrial Honing Machines",
+    "url": "https://robbigroup.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Honing Machines",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "Used by Google Analytics to limit the frequency of requests",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "Registers a unique ID that is used by Google to keep statistics of how the visitor uses YouTube videos across different websites.",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Honing Machines",
+    "url": "https://robbigroup.com/en/robbi-grinding-machines/",
+    "pass": 3
+   },
+   {
+    "quote": "Robbi Group is a leading worldwide manufacturer in 4 sectors:",
+    "url": "https://robbigroup.com/en/robbi-grinding-machines/",
+    "pass": 3
+   },
+   {
+    "quote": "The company serves the aerospace, automotive, precision mechanics sectors and is the ideal partner in all sectors requiring a high precision grinding process.",
+    "url": "https://robbigroup.com/en/robbi-grinding-machines/",
+    "pass": 3
+   },
+   {
+    "quote": "The assistance and installation operations are carried out by qualified technicians offering mechanical, electrical and programming solutions.",
+    "url": "https://robbigroup.com/en/robbi-grinding-machines/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Robbi Group Srl | Zimella - Facebook — Robbi Group Srl | Zimella - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/robbigroupsrl/",
+    "pass": 3
+   },
+   {
+    "quote": "Robbi Group Srl (@robbigroup) · Zimella - Instagram — Robbi Group Srl (@robbigroup) · Zimella - Instagram Instagram https://www.instagram.com > robbigr...",
+    "url": "https://www.instagram.com/robbigroup/",
+    "pass": 3
+   },
+   {
+    "quote": "Robbi Group srl | LinkedIn — Robbi Group srl | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/robbi-group-srl",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "The optional, explicit and voluntary providing of personal data by the user to the contacts and in the registration forms present on this web site entails the subsequent acquisition of the data provided by the sender.",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "Safari su iPhone, iPad, o iPod touch:",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "The personal data provided by the users who purchase our products used solely to carry out the service or performance required and are communicated to third parties only if it’s needed for such purpose (companies that take care of packaging or shipment).",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "b) the information must be shared with third parties in order to carry out the service required;",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "Great part of the mechanical components made by an internal workshop",
+    "url": "https://robbigroup.com/en/robbi-grinding-machines/",
+    "pass": 3
+   },
+   {
+    "quote": "The assistance and installation operations are carried out by qualified technicians offering mechanical, electrical and programming solutions.",
+    "url": "https://robbigroup.com/en/robbi-grinding-machines/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "For example, if you have previously agreed to us using your personal information for direct marketing purposes, you may change your mind at any time by writing to or emailing us at robbi@robbigroup.com",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "You can update and amend your data held by us if inaccurate or incomplete by emailing us at robbi@robbigroup.com.",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "If you would like to see the data we process on you, restrict the processing of your data or have it deleted you can contact us.",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "You can edit or remove your information from our marketing database by emailing, writing or calling us using the contact details above, specifying your name, the email or other address/ telephone number you used to register with us and, if referring to a web registration, your user name in the email.",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   },
+   {
+    "quote": "In addition, if you have provided us with your explicit consent to receive marketing communications via email, you will normally find an unsubscribe link at the bottom of the marketing emails you receive, which you can use to tell us if you no longer wish to receive marketing communications from that source.",
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Robbi Group srl (@RobbiSrl) / Posts / X Sep 19, 2018 · Robbi Group srl (@RobbiSrl) - Posts - Robbi has operated in the machine tool market since 1936 and specialise in the manufacture of tailor... | X (formerly Twitter)",
+    "url": "https://x.com/RobbiSrl",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Robbi Group srl | LinkedIn Robbi Group srl | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/robbi-group-srl",
+    "pass": 3
+   },
+   {
+    "quote": "Robbi Group srl | LinkedIn Robbi Group srl | LinkedIn LinkedIn Italia https://it.linkedin.com > robbi-group-srl",
+    "url": "https://it.linkedin.com/company/robbi-group-srl",
+    "pass": 3
+   },
+   {
+    "quote": "Roberto Migliorini - KPO presso Robbi Group srl - LinkedIn Roberto Migliorini - KPO presso Robbi Group srl - LinkedIn LinkedIn Italia https://it.linkedin.com > ...",
+    "url": "https://it.linkedin.com/in/roberto-migliorini-7b44a2111",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Robbi Group Srl | Zimella - Facebook Robbi Group Srl | Zimella - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/robbigroupsrl/",
+    "pass": 3
+   },
+   {
+    "quote": "Crankshaft grinding operation on our latest CNC grinder. Crankshaft grinding operation on our latest CNC grinder. Facebook https://www.facebook.com > ... > Robbi Group Srl > Videos",
+    "url": "https://www.facebook.com/robbigroupsrl/videos/crankshaft-grinding/490209992163448/",
+    "pass": 3
+   },
+   {
+    "quote": "Robbi Group bietet ein komplettes Sortiment an ... - Facebook Robbi Group bietet ein komplettes Sortiment an ... - Facebook Facebook https://www.facebook.com > ... > Robbi Group Srl > 视频",
+    "url": "https://www.facebook.com/robbigroupsrl/videos/omicron-mola-mobile/349644815776151/?locale=zh_CN",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://robbigroup.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/robbigroupsrl/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.instagram.com/robbigroup/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pdf.directindustry.com/pdf/robbi-group/line-boring-machines/84659-757338.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/robbigroupsrl/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/robbi-group-srl",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinetools.com/ja/brands/robbi",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/robbi-group-srl",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://robbigroup.com/en/robbi-grinding-machines/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/robbigroupsrl/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.directindustry.com/soc/robbi-group-84659.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://onrobot.com/en/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.metalfabgroup.com/workedwith/customer-success-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.protolabs.com/en-gb/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kawasakirobotics.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://robbigroup.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/in/robbie-robinson-b43385392",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kkr.com/about/our-people/robbie-brussell",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.worldbank.org/content/dam/meetings/external/annualmeeting/Participant-List.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.linkedin.com/company/robbi-group-srl",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/robbigroupsrl/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://robbigroup.com/en/robbi-grinding-machines/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ecomachinetools.com/tag/robbi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/RobbiSrl",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/robbi-group-srl",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/company/robbi-group-srl",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/in/roberto-migliorini-7b44a2111",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/robbigroupsrl/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/robbigroupsrl/videos/crankshaft-grinding/490209992163448/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/robbigroupsrl/videos/omicron-mola-mobile/349644815776151/?locale=zh_CN",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/robbigroupsrl/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ROBBI GROUP Srl",
+   "results": [
+    "https://robbigroup.com/en/",
+    "https://www.facebook.com/robbigroupsrl/",
+    "https://www.linkedin.com/company/robbi-group-srl",
+    "https://ecomachinetools.com/tag/robbi",
+    "https://b2bindustry.net/company_profile/robbi-group-s-r-l/",
+    "https://robbigroup.com/",
+    "https://robbigroup.com/robbi-contatti/",
+    "https://www.dnb.com/business-directory/company-profiles.robbi_group_srl.5a28fe8ba4da02792116df0ccca1368e.html",
+    "https://www.dnb.com/business-directory/company-profiles.robbi_group_srl.ddcb952bd6c13f46a9c091a70263d667.html",
+    "https://www.machinetools.com/en/companies/444062-robbi-group-srl"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "株式会社ROBBI GROUP Srl",
+   "results": [
+    "https://robbigroup.com/en/",
+    "https://www.facebook.com/robbigroupsrl/",
+    "https://www.linkedin.com/company/robbi-group-srl",
+    "https://ecomachinetools.com/tag/robbi",
+    "https://www.instagram.com/robbigroup/",
+    "https://www.directindustry.com/soc/robbi-group-84659.html",
+    "https://robbigroup.com/en/robbi-grinding-machines/",
+    "https://www.facebook.com/robbigroupsrl/videos/crankshaft-grinding/490209992163448/",
+    "http://engine-expert.com/en/equipment/robbi/",
+    "https://www.machinetools.com/en/companies/444062-robbi-group-srl"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ROBBI GROUP Srl 株式会社",
+   "results": [
+    "https://www.facebook.com/robbigroupsrl/",
+    "https://www.linkedin.com/company/robbi-group-srl",
+    "https://robbigroup.com/en/robbi-grinding-machines/",
+    "https://www.srl-group.co.jp/",
+    "https://www.instagram.com/robbigroup/",
+    "https://www.machinetools.com/ja/brands/robbi",
+    "https://www.hugp.com/company/group.html",
+    "https://pdf.directindustry.com/ja/pdf/robbi-group-84659.html",
+    "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "https://robbigroup.com/en/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ＲＯＢＢＩ　ＧＲＯＵＰ　Ｓｒｌ",
+   "results": [
+    "https://robbigroup.com/en/",
+    "https://www.facebook.com/robbigroupsrl/",
+    "https://www.linkedin.com/company/robbi-group-srl",
+    "https://ecomachinetools.com/tag/robbi",
+    "https://www.machinetools.com/en/companies/444062-robbi-group-srl",
+    "https://robbigroup.com/",
+    "https://robbigroup.com/robbi-contatti/",
+    "https://www.dnb.com/business-directory/company-profiles.robbi_group_srl.5a28fe8ba4da02792116df0ccca1368e.html",
+    "https://x.com/RobbiSrl",
+    "https://www.dnb.com/business-directory/company-profiles.robbi_group_srl.ddcb952bd6c13f46a9c091a70263d667.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "ROBBIGROUPSrl",
+   "results": [
+    "https://www.facebook.com/robbigroupsrl/",
+    "https://robbigroup.com/en/",
+    "https://www.linkedin.com/company/robbi-group-srl",
+    "https://www.instagram.com/robbigroup/",
+    "https://www.facebook.com/robbigroupsrl/videos/crankshaft-grinding/490209992163448/",
+    "https://robbigroup.com/en/robbi-grinding-machines/",
+    "https://www.business-humanrights.org/ja/%E4%BC%81%E6%A5%AD/robbi-group-srl/?companies=6277181",
+    "https://www.ufficiocamerale.it/2919/robbi-group-srl?srsltid=AY6E963wwBKSEls2dPhJfsXi53ENzGWIoj493XhfOfOF3W1KVKZkGejU",
+    "https://robbigroup.com/",
+    "https://www.dnb.com/business-directory/company-profiles.robbi_group_srl.5a28fe8ba4da02792116df0ccca1368e.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "ROBBI GROUP Srl Japan",
+   "results": [
+    "https://www.linkedin.com/company/robbi-group-srl",
+    "https://robbigroup.com/en/robbi-grinding-machines/",
+    "https://www.facebook.com/robbigroupsrl/",
+    "https://www.directindustry.com/soc/robbi-group-84659.html",
+    "https://ecomachinetools.com/tag/robbi",
+    "https://www.instagram.com/robbigroup/",
+    "https://visitors.emo-hannover.de/exhibitor/robbi/069124",
+    "http://engine-expert.com/en/equipment/robbi/",
+    "https://www.machinetools.com/en/brands/robbi",
+    "https://robbigroup.com/robbi-contatti/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ROBBI GROUP Srl 日本",
+   "results": [
+    "https://www.linkedin.com/company/robbi-group-srl",
+    "https://www.facebook.com/robbigroupsrl/",
+    "https://robbigroup.com/en/robbi-grinding-machines/",
+    "https://ecomachinetools.com/tag/robbi",
+    "https://www.instagram.com/robbigroup/",
+    "https://www.business-humanrights.org/ja/%E4%BC%81%E6%A5%AD/robbi-group-srl/?companies=6277181",
+    "http://engine-expert.com/en/equipment/robbi/",
+    "https://pdf.directindustry.com/pdf/robbi-group/line-boring-machines/84659-757338.html",
+    "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "https://robbigroup.com/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ROBBI GROUP Srl K.K.",
+   "results": [
+    "https://robbigroup.com/en/robbi-grinding-machines/",
+    "https://www.facebook.com/robbigroupsrl/",
+    "https://ecomachinetools.com/tag/robbi",
+    "https://pdf.directindustry.com/pdf/robbi-group/internal-grinding-machines/84659-757336.html",
+    "https://www.instagram.com/robbigroup/",
+    "https://www.facebook.com/robbigroupsrl/videos/crankshaft-grinding/490209992163448/",
+    "https://www.rk-int.com/news/unveiling-cutting-edge-technology-at-the-first-in-house-machine-tool-show-at-the-new-robbi-facility-nr-verona/",
+    "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "http://engine-expert.com/en/equipment/robbi/",
+    "https://robbigroup.com/robbi-contatti/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ROBBI GROUP Srl 日本 導入",
+   "results": [
+    "https://robbigroup.com/en/",
+    "https://www.facebook.com/robbigroupsrl/",
+    "https://www.instagram.com/robbigroup/",
+    "https://pdf.directindustry.com/pdf/robbi-group/line-boring-machines/84659-757338.html",
+    "https://www.business-humanrights.org/ja/%E4%BC%81%E6%A5%AD/robbi-group-srl/?companies=6277181",
+    "https://robbigroup.com/en/robbi-grinding-machines/",
+    "https://it.linkedin.com/company/robbi-group-srl",
+    "https://www.machinetools.com/ja/brands/robbi",
+    "https://www.youtube.com/watch?v=u8yTCH88Vpg",
+    "https://pdf.directindustry.com/ja/pdf/robbi-group-84659.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ROBBI GROUP Srl 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.facebook.com/robbigroupsrl/",
+    "https://www.linkedin.com/company/robbi-group-srl",
+    "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "https://www.machinetools.com/ja/brands/robbi",
+    "https://robbigroup.com/en/robbi-grinding-machines/",
+    "https://www.veronatechnology.it/impresa/robbi-group-srl",
+    "https://www.ufficiocamerale.it/2919/robbi-group-srl?srsltid=AY6E963yV30j01kZQOgz4ImmVugHaekGZasePjLnC4LSdf4WieHxj1sZ",
+    "http://www.ucimu.it/catalogo/imprese/v/robbi/",
+    "https://help.roboform.com/hc/ja/sections/206006748-%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97",
+    "https://ja.wikipedia.org/wiki/フィリップモリス"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ROBBI GROUP Srl Japan",
+   "results": [
+    "https://www.linkedin.com/company/robbi-group-srl",
+    "https://robbigroup.com/en/robbi-grinding-machines/",
+    "https://www.facebook.com/robbigroupsrl/",
+    "https://www.directindustry.com/soc/robbi-group-84659.html",
+    "https://ecomachinetools.com/tag/robbi",
+    "https://visitors.emo-hannover.de/exhibitor/robbi/069124",
+    "http://engine-expert.com/en/equipment/robbi/",
+    "https://www.instagram.com/robbigroup/",
+    "https://www.business-humanrights.org/ja/%E4%BC%81%E6%A5%AD/robbi-group-srl/?companies=6277181",
+    "https://robbigroup.com/robbi-contatti/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ROBBI GROUP Srl manufacturing customer case study",
+   "results": [
+    "https://onrobot.com/en/case-studies",
+    "https://www.metalfabgroup.com/workedwith/customer-success-case-studies",
+    "https://www.protolabs.com/en-gb/resources/case-studies/",
+    "https://kawasakirobotics.com/case-studies/",
+    "https://www.hubs.com/case-studies/",
+    "https://www.fanuc.eu/eu-en/case-studies",
+    "https://motioncontrolsrobotics.com/about/case-studies/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.universal-robots.com/case-stories/",
+    "https://robbigroup.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ROBBI GROUP Srl white label OR reseller OR partner program",
+   "results": [
+    "https://robbigroup.com/en/",
+    "https://www.linkedin.com/in/robbie-robinson-b43385392",
+    "https://www.kkr.com/about/our-people/robbie-brussell",
+    "https://www.worldbank.org/content/dam/meetings/external/annualmeeting/Participant-List.pdf",
+    "https://www.shepherdins.com/our-leaders/",
+    "https://www.linkedin.com/in/robbieallen"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "ROBBI GROUP Srl founded funding employees revenue",
+   "results": [
+    "https://www.linkedin.com/company/robbi-group-srl",
+    "https://www.facebook.com/robbigroupsrl/",
+    "https://robbigroup.com/en/robbi-grinding-machines/",
+    "https://ecomachinetools.com/tag/robbi",
+    "https://www.instagram.com/robbigroup/",
+    "https://www.directindustry.com/prod/robbi-group-84659.html",
+    "http://engine-expert.com/en/equipment/robbi/",
+    "https://multiples.vc/private-comps/robco",
+    "https://www.zippia.com/robroy-industries-careers-163414/revenue/",
+    "https://www.crunchbase.com/organization/robbi-group-srl"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:note.com ROBBI GROUP Srl",
+   "results": [
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/kentabright",
+    "https://note.com/dashboard",
+    "https://note.com/topic/language_learning",
+    "https://note.com/sakakishinichiro",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/dsm_niigata/n/n8640134d27c2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ROBBI GROUP Srl",
+   "results": [
+    "https://x.com/RobbiSrl",
+    "https://x.com/Robbirose",
+    "https://x.com/Robbieentgroup",
+    "https://x.com/simplyrobbi",
+    "https://x.com/RobbieGorgeous",
+    "https://x.com/robbi_fahey",
+    "https://help.x.com/en/using-x/download-the-x-app"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ROBBI GROUP Srl",
+   "results": [
+    "https://www.linkedin.com/company/robbi-group-srl",
+    "https://it.linkedin.com/company/robbi-group-srl",
+    "https://it.linkedin.com/in/riccardo-robbi-30a9145b",
+    "https://it.linkedin.com/in/roberto-migliorini-7b44a2111",
+    "https://it.linkedin.com/in/giuliano-ceccato-307335151",
+    "https://it.linkedin.com/in/daniele-roncato-68101231a",
+    "https://uk.linkedin.com/company/rkimachinetools",
+    "https://www.linkedin.com/company/az-spa",
+    "https://www.linkedin.com/company/ecotech-machine-tool",
+    "https://www.linkedin.com/posts/robbi-group-srl_engineering-cnc-siemens-activity-7166545743082577920-9Znk"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com ROBBI GROUP Srl",
+   "results": [
+    "https://www.facebook.com/robbigroupsrl/",
+    "https://www.facebook.com/robbigroupsrl/videos/crankshaft-grinding/490209992163448/",
+    "https://www.facebook.com/robbigroupsrl/videos/omicron-mola-mobile/349644815776151/?locale=zh_CN",
+    "https://www.facebook.com/multigrind/posts/grinddate-1804-2104223-the-countdown-is-on-together-with-simu-srl-kingsbury-cnc/652830300187613/",
+    "https://www.facebook.com/cdehmelllc/posts/scledum-crankshaft-grinder-rg270y-made-in-italy-with-tooling-cdehmelcom/1019481899973388/",
+    "https://www.facebook.com/tmb.maddalena/posts/grazioli-transversal-slide-rebuilding-tornitura-fresatura-manualmachining-machin/3556948371084395/?locale=ms_MY",
+    "https://www.facebook.com/robbigroupsrl/posts/al-mecspe-ci-siamo-tuttirobbi-rettifica-mecspe-fiera-exhibition/4560624394030876/",
+    "https://www.facebook.com/p/Dani-e-Robbi-100093050973878/",
+    "https://www.facebook.com/groups/cylindricalgrindingmachines/posts/895741575606238/",
+    "https://www.facebook.com/robbigroupsrl/about/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ROBBI GROUP Srl note 社長",
+   "results": [
+    "https://robbigroup.com/en/gdpr-privacy-policy/",
+    "https://note.com/regacyinnovation/m/m377bd3d1a04a",
+    "https://note.com/kabuberry_/n/na6be719e625b",
+    "https://note.com/noterobotpayment/n/n85498b66e133",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://ori.ox.ac.uk/people/robbie-shade",
+    "https://note.com/nikkankogyo/n/n402846e822a0",
+    "https://uk.linkedin.com/in/robnoble",
+    "https://www.youtube.com/watch?v=ST8esLMhqy0",
+    "https://robbigroup.com/robbi-contatti/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "ROBBI GROUP Srl X 投稿",
+   "results": [
+    "https://www.facebook.com/robbigroupsrl/",
+    "https://www.instagram.com/robbigroup/",
+    "https://robbigroup.com/",
+    "https://www.instagram.com/reel/C21YPkDJKYk/",
+    "https://it.linkedin.com/company/robbi-group-srl",
+    "https://x.com/Robbie_X_",
+    "https://www.instagram.com/reel/C4XEU44Jd4P/",
+    "https://robbiglobal.com/policies/privacy-policy",
+    "https://x.com/RobbiSrl",
+    "https://x.com/Robbiarti"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）"
+ }
 }

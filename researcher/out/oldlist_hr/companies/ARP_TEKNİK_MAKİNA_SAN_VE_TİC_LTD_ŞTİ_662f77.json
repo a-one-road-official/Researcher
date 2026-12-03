@@ -1,0 +1,337 @@
+{
+ "name": "ARP TEKNİK MAKİNA SAN. VE TİC. LTD.ŞTİ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T20:37:20.026016+00:00",
+ "official_url": "https://arpteknik.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "ALMÜ Präzisionswerkzeug",
+    "url": "https://arpteknik.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ARP Teknik Makina Sanayi ve Ticaret Ltd. Şti. is a specialized engineering company operating in the field of deep hole drilling technologies, delivering high-precision manufacturing solutions to the Turkish industry.",
+    "url": "https://www.maktekfuari.com/en/brand/arp-teknik-makina-san-ve-tic-ltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "Our product portfolio includes:",
+    "url": "https://www.maktekfuari.com/en/brand/arp-teknik-makina-san-ve-tic-ltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "We serve a wide range of industries including defense, automotive, hydraulic systems, and general machine manufacturing, providing not only product supply but also technical consulting and after-sales support.",
+    "url": "https://www.maktekfuari.com/en/brand/arp-teknik-makina-san-ve-tic-ltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/arp-teknik-makina-san-ve-tic-ltdsti",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ARP TEKNİK MAKİNA SAN. VE TİC. LTD.ŞTİ - maktekfuari.com — ARP Teknik Makina Sanayi ve Ticaret Ltd. Şti., derin delik delme teknolojileri alanında faaliyet gösteren ve Türkiye sanayisine yüksek hassasiyetli üretim çözümleri sunan uzman bir firmadır.",
+    "url": "https://www.maktekfuari.com/brand/arp-teknik-makina-san-ve-tic-ltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "ARP TEKNİK MAKİNA SAN. VE TİC. LTD.ŞTİ - maktekfuari.com — ARP Teknik Makina Sanayi ve Ticaret Ltd. Şti. is a specialized engineering company operating in the field of deep hole drilling technologies, delivering high-precision manufacturing solutions to the Turkish industry.",
+    "url": "https://www.maktekfuari.com/en/brand/arp-teknik-makina-san-ve-tic-ltdsti",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "ARP Teknik Makina Sanayi ve Ticaret Ltd. Şti. is a specialized engineering company operating in the field of deep hole drilling technologies, delivering high-precision manufacturing solutions to the Turkish industry.",
+    "url": "https://www.maktekfuari.com/en/brand/arp-teknik-makina-san-ve-tic-ltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "We serve a wide range of industries including defense, automotive, hydraulic systems, and general machine manufacturing, providing not only product supply but also technical consulting and after-sales support.",
+    "url": "https://www.maktekfuari.com/en/brand/arp-teknik-makina-san-ve-tic-ltdsti",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Koray ALP - ARP TEKNİK MAKİNA SAN. VE TİC. LTD. ŞTİ. | LinkedInARP TEKNİK MAKİNA SANAYİ VE TİCARET LTD. ŞTİ. | ARP TeknikARP TEKNİK MAKİNA SAN. VE TİC. LTD ŞTİ. Şirketimiz adına ...ARP TEKNİK MAKİNA SANAYİ VE TİC. | ARP Teknik - LinkedInParak Teknik Makina Oto.San.Tic.Ltd.Sti - LinkedIn IndiaTBT Tiefbohrtechnik - HANNOVER EMO 2025 | ARP Teknik#messe #amb #stuttgart | Koray ALP - LinkedIn Deutschla",
+    "url": "https://tr.linkedin.com/in/koray-alp-74980b145",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://arpteknik.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://arp-end.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.marketinsidedata.com/en/company/arp-teknik-makina/4a7dc580f34e5008a93e953fd3afa8af",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/arp-teknik-makina-san-ve-tic-ltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/arp-teknik-makina-san-ve-tic-ltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.endustri.io/firma/arp-teknik-makina/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carahsoft.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://devicepartner.microsoft.com/en-us/support",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.trumpia.com/partner-programs/whitelabel-reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marketinsidedata.com/en/company/arp-teknik-makina/4a7dc580f34e5008a93e953fd3afa8af",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tendata.com/en/supplier/arp-teknik-makina-sanayi-ve-ticaret-limited-sirketi-TURI2e8b1db5e81a1824f8c6bf0659f5dd5f.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arp-end.com/hakkimizda/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Teknik_Makina_Otomotiv_Imalat_San_Ve_Tic_Ltd_Sti_en_13501107.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/in/koray-alp-74980b145",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ARP TEKNİK MAKİNA SAN. VE TİC. LTD.ŞTİ 日本 導入",
+   "results": [
+    "https://arpteknik.com/bi̇ze-ulaşin",
+    "https://arp-end.com/",
+    "https://www.marketinsidedata.com/en/company/arp-teknik-makina/4a7dc580f34e5008a93e953fd3afa8af",
+    "https://www.maktekfuari.com/brand/arp-teknik-makina-san-ve-tic-ltdsti",
+    "https://www.maktekfuari.com/en/brand/arp-teknik-makina-san-ve-tic-ltdsti",
+    "https://www.endustri.io/firma/arp-teknik-makina/",
+    "https://arpteknik.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ARP TEKNİK MAKİNA SAN. VE TİC. LTD.ŞTİ 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ARP TEKNİK MAKİNA SAN. VE TİC. LTD.ŞTİ Japan",
+   "results": [
+    "https://arpteknik.com/",
+    "https://arpteknik.com/bi̇ze-ulaşin",
+    "https://www.maktekfuari.com/en/brand/arp-teknik-makina-san-ve-tic-ltdsti",
+    "https://www.endustri.io/firma/arp-teknik-makina/",
+    "https://www.arp.com.tr/",
+    "https://www.maktekfuari.com/brand/arp-teknik-makina-san-ve-tic-ltdsti",
+    "https://arp-end.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ARP TEKNİK MAKİNA SAN. VE TİC. LTD.ŞTİ manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ARP TEKNİK MAKİNA SAN. VE TİC. LTD.ŞTİ white label OR reseller OR partner program",
+   "results": [
+    "https://www.carahsoft.com/partners",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://devicepartner.microsoft.com/en-us/support",
+    "https://www.trumpia.com/partner-programs/whitelabel-reseller",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://devicepartner.microsoft.com/en-us/assets",
+    "https://buildfire.com/white-label-software-services-resell-make-money/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ARP TEKNİK MAKİNA SAN. VE TİC. LTD.ŞTİ founded funding employees revenue",
+   "results": [
+    "https://www.marketinsidedata.com/en/company/arp-teknik-makina/4a7dc580f34e5008a93e953fd3afa8af",
+    "https://www.tendata.com/en/supplier/arp-teknik-makina-sanayi-ve-ticaret-limited-sirketi-TURI2e8b1db5e81a1824f8c6bf0659f5dd5f.html",
+    "https://arp-end.com/hakkimizda/",
+    "https://www.emis.com/php/company-profile/TR/Teknik_Makina_Otomotiv_Imalat_San_Ve_Tic_Ltd_Sti_en_13501107.html",
+    "https://arpteknik.com/",
+    "https://www.emis.com/php/company-profile/TR/Aysan_Makina_Teknik_Hirdavat_San_Ve_Tic_Ltd_Sti_en_8685626.html",
+    "https://www.maktekfuari.com/en/brand/arp-teknik-makina-san-ve-tic-ltdsti"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ARP TEKNİK MAKİNA SAN. VE TİC. LTD.ŞTİ",
+   "results": [
+    "https://note.com/tag/工藤公康",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/amatsuka65homare",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/usanyon33/n/nee3b9347cbc3"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ARP TEKNİK MAKİNA SAN. VE TİC. LTD.ŞTİ",
+   "results": [
+    "https://x.com/yilmak_makina",
+    "https://x.com/agtteknikcom",
+    "https://jf.x.com/images/media-preview/2120673509731111297",
+    "https://x.com/ARP_LTD",
+    "https://x.com/neri_ltd",
+    "https://x.com/teknomak_makina",
+    "https://x.com/TeknikCizgi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ARP TEKNİK MAKİNA SAN. VE TİC. LTD.ŞTİ",
+   "results": [
+    "https://tr.linkedin.com/in/koray-alp-74980b145",
+    "https://www.linkedin.com/posts/arp-teknik_arp-tekni̇k-maki̇na-sanayi̇-ve-ti̇caret-ltd-activity-7246423748696788993-Dmkb",
+    "https://www.linkedin.com/posts/arp-teknik_arp-tekni̇k-maki̇na-san-ve-ti̇c-ltd-şti̇-şirketimiz-activity-7154092617130029056-TKQn",
+    "https://tr.linkedin.com/posts/arp-teknik_arp-tekni̇k-maki̇na-sanayi̇-ve-ti̇c-ltd-şti̇-activity-7248069707243659264-z01o",
+    "https://in.linkedin.com/company/parak-teknik-makina-oto-san-tic-ltd-şti-",
+    "https://de.linkedin.com/posts/arp-teknik_tbt-tiefbohrtechnik-hannover-emo-2025-activity-7376996844561747968-6PMS",
+    "https://de.linkedin.com/posts/koray-alp-74980b145_messe-amb-stuttgart-activity-6976794246141886464-nBHr"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ARP TEKNİK MAKİNA SAN. VE TİC. LTD.ŞTİ",
+   "results": [
+    "https://www.facebook.com/arpteknik/",
+    "https://www.facebook.com/arpteknoloji/",
+    "https://www.facebook.com/asteknikmakine/",
+    "https://www.facebook.com/arpplustr/",
+    "https://www.facebook.com/ArsanMakina/",
+    "https://www.facebook.com/ArpOtomotiv/",
+    "https://www.facebook.com/ARP-dokum-san-tic-ltd-şti-111360884509572/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ARP TEKNİK MAKİNA SAN. VE TİC. LTD.ŞTİ note 社長",
+   "results": [
+    "https://arpteknik.com/",
+    "https://arpteknik.com/bi̇ze-ulaşin",
+    "https://www.maktekfuari.com/en/brand/arp-teknik-makina-san-ve-tic-ltdsti",
+    "https://www.endustri.io/firma/arp-teknik-makina/",
+    "https://www.maktekfuari.com/brand/arp-teknik-makina-san-ve-tic-ltdsti",
+    "https://www.parakmakina.com/tr/kurumsal",
+    "https://arp-end.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ARP TEKNİK MAKİNA SAN. VE TİC. LTD.ŞTİ X 投稿",
+   "results": [
+    "https://arpteknik.com/bi̇ze-ulaşin",
+    "https://arp-end.com/",
+    "https://www.arp.com.tr/",
+    "https://arsanmakina.com/",
+    "https://www.marketinsidedata.com/en/company/arp-teknik-makina/4a7dc580f34e5008a93e953fd3afa8af",
+    "https://arpteknik.com/",
+    "https://alpteknik.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部14頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部14頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部14頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部14頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部14頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部14頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部14頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部14頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部14頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部14頁・検索12回）"
+ }
+}

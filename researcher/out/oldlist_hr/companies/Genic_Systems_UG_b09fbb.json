@@ -1,0 +1,363 @@
+{
+ "name": "Genic Systems UG",
+ "aliases": [],
+ "context": "旧営業リスト｜AM engineering｜未接触",
+ "researched_at": "2026-12-03T20:11:23.708448+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Genic Systems | LinkedIn Info Algorithmically driven design Genic is a computational engineering firm, focusing on automation and augmentation of design processes.",
+    "url": "https://de.linkedin.com/company/genic-systems",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "GENIC - FacebookLog Into FacebookFacebook - log in or sign upGenic - FacebookGenetic Systems - FacebookGenic Clothing - Facebook Sep 14, 2026 · As for the other content, we've got over 600 samples, around 60 Serum and Phase Plant presets and over 24 hours of juicy Genic production knowledge for your pickled brain! Log into Facebook to start sharing and connecting with your friends, family, and peo",
+    "url": "https://www.facebook.com/GENICDNB/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/GENIC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%83%8D%E3%83%B3%E3%83%86%E3%83%83%E3%82%AF",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.genicgr.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.genic.co/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%BC%E3%82%B5%E3%82%A4%E3%83%88%E3%83%BB%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%BC%E3%83%A1%E3%83%B3%E3%82%B9%E3%83%BB%E3%82%A8%E3%83%8A%E3%82%B8%E3%83%BC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Genetic_engineering",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.genic.co/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ampulse.online/company/genic-systems-ug-haftungsbeschrnkt",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.genetec.com/customer-stories",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/partners/programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Genesys_(company)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/kosdaq/123330/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/stocks/gnss/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/ginesys/lv5hzjp5pizyrjb10",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/company/genic-systems",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/GENICDNB/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Genic Systems UG 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/GENIC",
+    "https://ja.wikipedia.org/wiki/ジェネンテック",
+    "https://www.genicgr.com/",
+    "https://www.genic.co/",
+    "https://genic-web.com/tags/OM+SYSTEM",
+    "https://genicpress.com/2370035/",
+    "https://avex.jp/genic/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Genic Systems UG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/キーサイト・テクノロジー",
+    "https://ja.wikipedia.org/wiki/シーメンス・エナジー",
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://www.genesys.com/partners/partner-finder",
+    "https://www.genscript.com/en-US/service-customer/distributor",
+    "https://www.genic.co/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Genic Systems UG Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Genic Systems UG manufacturing customer case study",
+   "results": [
+    "https://en.wikipedia.org/wiki/Genetic_engineering",
+    "https://www.genic.co/",
+    "https://www.ampulse.online/company/genic-systems-ug-haftungsbeschrnkt",
+    "https://www.genetec.com/customer-stories",
+    "https://www.genesys.com/customer-stories",
+    "https://www.genesys.com/customer-stories/genesys",
+    "https://www.researchgate.net/publication/374904879_Simulation_and_Genetic_Algorithm-based_approach_for_multi-objective_optimization_of_production_planning_A_case_study_in_industry"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Genic Systems UG white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://aws.amazon.com/partners/programs/",
+    "https://www.sap.com/partners/partner-program",
+    "https://partners.salesforce.com/s/education/general/Partner_Program?language=en",
+    "https://www.salesforce.com/partners/become-a-partner/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Genic Systems UG founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Genesys_(company)",
+    "https://stockanalysis.com/quote/kosdaq/123330/revenue/",
+    "https://stockanalysis.com/stocks/gnss/revenue/",
+    "https://www.thecompanycheck.com/company/b/ginesys/lv5hzjp5pizyrjb10",
+    "https://www.crunchbase.com/organization/genic",
+    "https://craft.co/genic",
+    "https://seedtable.com/companies/genic"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Genic Systems UG",
+   "results": [
+    "https://note.com/brave_hosta352/n/n52df85ccb604?hl=en",
+    "https://note.com/brave_hosta352/n/n52df85ccb604",
+    "https://note.com/fab_kanano",
+    "https://note.com/seigo77",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/glossy_pika3109/n/n85e1eafab62a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Genic Systems UG",
+   "results": [
+    "https://x.com/eggllit/status/2121518292766466513",
+    "https://x.com/genic_web",
+    "https://x.com/Gamegenic_",
+    "https://x.com/NAGRC_DB",
+    "https://x.com/WAGMC_UG",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/WAGMC_UG/status/2061748007201034750"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Genic Systems UG",
+   "results": [
+    "https://de.linkedin.com/company/genic-systems",
+    "https://www.linkedin.com/company/genic",
+    "https://www.linkedin.com/company/genicfilm",
+    "https://in.linkedin.com/company/genic-technologies",
+    "https://sg.linkedin.com/company/genic-solutions-singapore",
+    "https://in.linkedin.com/company/genic-technologies-pvt-ltd",
+    "https://ug.linkedin.com/company/tgnsystemsltd"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Genic Systems UG",
+   "results": [
+    "https://www.facebook.com/p/Genesis-systems-company-Uganda-100063690994669/",
+    "https://www.facebook.com/GENICDNB/",
+    "https://secure.facebook.com/login/",
+    "https://lite.facebook.com/",
+    "https://www.facebook.com/mugisha.genic/",
+    "https://www.facebook.com/geneticsystems.ch/",
+    "https://www.facebook.com/GenicClothingCompany/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Genic Systems UG note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/GENIC",
+    "https://en.wikipedia.org/wiki/Gene-for-Gene_Interactions_in_Rust_Fungi",
+    "https://en.wikipedia.org/wiki/Genetic_engineering",
+    "https://www.genic.co/",
+    "https://rocketreach.co/genic-systems-profile_b6c06e10c797ae5e",
+    "https://www.genic.co/legal-notice",
+    "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2025.1654335/full"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Genic Systems UG X 投稿",
+   "results": [
+    "https://ja.wikipedia.org/wiki/GENIC",
+    "https://www.genic.co/",
+    "https://www.mdpi.com/journal/systems/instructions",
+    "https://www.instagram.com/genic_systems/",
+    "https://genic-web.com/",
+    "https://www.instagram.com/genic_mag/",
+    "https://teams.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）"
+ }
+}

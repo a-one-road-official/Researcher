@@ -1,0 +1,336 @@
+{
+ "name": "ALTAN MAKİNA HIR. SAN TİC A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T20:17:16.143007+00:00",
+ "official_url": "https://www.altan-makina.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Segmetal testere grubumuz ; PVD sistemi, kaplama prosesi menevişten daha düşük sıcaklıklarda yapıldığından dolayı HSS testerelerin yapısal özelliklerini bozmadan uygulanabilir.",
+    "url": "https://www.altan-makina.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Red Baron” PVD Kaplama testerenin yüzey sertliğini arttırıp ve sürtünme katsayısını düşürerek ömrünü arttırır. Çok sert çeliklerden prinç alaşımlarına kadar çok çeşitli malzemelerde kullanılabilir.",
+    "url": "https://www.altan-makina.com/",
+    "pass": 1
+   },
+   {
+    "quote": "TiALN [Titanyum Alüminyum Nitrür] PVD kaplaması paslanmaz ve sert çeliklerin, dökme demir; pirinç ve bakır gibi aşındırıcı malzemelerin kesiminde tavsiye edilir.Bu kaplama mikro sprey soğutma ile yapılan kesimlerde çok iyi performans sağlar.",
+    "url": "https://www.altan-makina.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/brand/altan-makina-hir-san-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/brand/altan-makina-hir-san-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/altan-makina-hir-san-tic-as",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ALTAN MAKİNA HIR. SAN TİC A.Ş. - maktekfuari.com — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/brand/altan-makina-hir-san-tic-as",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Altan Gezer - 3AR MAKİNA TEKNOLOJİ SAN.ve TİC. LTD. ŞTİ ...Altan Baştekin - CMS JANT VE MAKİNA SAN. A.Ş. | LinkedInErman Zeytinbaş – Altan Hidrolik Müh. San. ve Tic. A.Ş ...0 Altan Maki̇na Hir. San Ti̇c A.ş. jobs in United StatesAltan Hidrolik - LinkedIn Altan Gezer adlı kişinin profilini 1 milyar üyenin yer aldığı profesyonel bir topluluk olan LinkedIn‘de görüntüleyin. CMS JANT VE MAKİNA SAN. A.Ş",
+    "url": "https://tr.linkedin.com/in/altan-gezer-30597632",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.altan-makina.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.altanmakina.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.altanmakina.com/eng/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimuretir.com/en/company/altan-makina-hir-san-tic-a-s",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.altanmakina.com/eng/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/altan-makina-hir-san-tic-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.altanmakina.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.turkiyemfg.com/fabrikalar-rev/altan-maki%CC%87na",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hp.com/h41268/live/index.aspx?qid=33344",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aiproducts.com/dealer_login_request.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.channeltoolkit.com/program-builder/partner-types/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.altova.com/reseller-partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/altan-makina-dokum-profile_b47f98c8fc4b2627",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/altan-makina-dokum-as-profile_b47f98c8fc4b2627",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/altan-makina",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Altan_Makina_Dokum_Sanayi_Ticaret_AS_en_3863505.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/in/altan-gezer-30597632",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ALTAN MAKİNA HIR. SAN TİC A.Ş. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ALTAN MAKİNA HIR. SAN TİC A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ALTAN MAKİNA HIR. SAN TİC A.Ş. Japan",
+   "results": [
+    "https://www.altanmakina.com/",
+    "https://www.altanmakina.com/eng/",
+    "https://www.altan-makina.com/iletisim/",
+    "https://kimuretir.com/en/company/altan-makina-hir-san-tic-a-s",
+    "https://www.altandokum.com/en/about-us/",
+    "https://www.makinaturkiye.com/en/altanmakina/",
+    "https://www.altan-makina.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ALTAN MAKİNA HIR. SAN TİC A.Ş. manufacturing customer case study",
+   "results": [
+    "https://www.altanmakina.com/eng/",
+    "https://www.maktekfuari.com/en/brand/altan-makina-hir-san-tic-as",
+    "https://www.altanmakina.com/",
+    "https://www.turkiyemfg.com/fabrikalar-rev/altan-maki̇na",
+    "https://www.altandokum.com/en/about-us/",
+    "https://www.altan-makina.com/",
+    "https://www.altan-makina.com/kurumsal/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ALTAN MAKİNA HIR. SAN TİC A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://www.hp.com/h41268/live/index.aspx?qid=33344",
+    "https://aiproducts.com/dealer_login_request.html",
+    "https://www.channeltoolkit.com/program-builder/partner-types/",
+    "https://www.altova.com/reseller-partners",
+    "https://reseller.stanleyblackanddecker.com/",
+    "https://www.google.com/",
+    "https://retailers.bossrevolution.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ALTAN MAKİNA HIR. SAN TİC A.Ş. founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/altan-makina-dokum-profile_b47f98c8fc4b2627",
+    "https://rocketreach.co/altan-makina-dokum-as-profile_b47f98c8fc4b2627",
+    "https://www.crunchbase.com/organization/altan-makina",
+    "https://www.emis.com/php/company-profile/TR/Altan_Makina_Dokum_Sanayi_Ticaret_AS_en_3863505.html",
+    "https://www.emis.com/php/company-profile/TR/Altan_Makina_Hirdavat_AS_en_3329469.html",
+    "https://www.makinaturkiye.com/en/altanmakina/",
+    "https://www.datanyze.com/companies/altan-makina/356764070"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ALTAN MAKİNA HIR. SAN TİC A.Ş.",
+   "results": [
+    "https://note.com/brave_raven4464",
+    "https://note.com/amatsuka65homare",
+    "https://note.com/cosmosgirl/n/na24948b5b884",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/jinbaflow/n/nc8372b84e572",
+    "https://note.com/osirius3150/n/n706200ad5389",
+    "https://note.com/_r07_kenchikushi/n/n60336c52e5ed"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ALTAN MAKİNA HIR. SAN TİC A.Ş.",
+   "results": [
+    "https://x.com/_ahmetaltan",
+    "https://x.com/tisasarms/status/1999466534247575958",
+    "https://x.com/kalemakinacom",
+    "https://x.com/nurolmakina",
+    "https://x.com/altanhidrolik/status/2032008060147826698",
+    "https://x.com/uemek/status/1983479136128754058",
+    "https://x.com/altansancar21/status/2067018720803803165"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ALTAN MAKİNA HIR. SAN TİC A.Ş.",
+   "results": [
+    "https://www.linkedin.com/company/altan-makina-&-döküm/?originalSubdomain=tr",
+    "https://www.linkedin.com/company/atlantik-makina-sanayi-ve-ticaret-a-ş",
+    "https://tr.linkedin.com/in/altan-gezer-30597632",
+    "https://tr.linkedin.com/in/altan-baştekin-80145299",
+    "https://de.linkedin.com/in/erman-zeytinbaş-72bb71299",
+    "https://www.linkedin.com/jobs/altan-maki̇na-hir.-san-ti̇c-a.ş.-jobs",
+    "https://www.linkedin.com/company/altanhidrolik"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ALTAN MAKİNA HIR. SAN TİC A.Ş.",
+   "results": [
+    "https://www.facebook.com/malatyaaltuntas/",
+    "https://www.facebook.com/p/Altan-Makina-100070551962109/",
+    "https://www.facebook.com/altan-makina-1423193281239922/",
+    "https://www.facebook.com/altanhidrolikk/",
+    "https://www.facebook.com/altanmakine.net24/",
+    "https://www.facebook.com/ArsanMakina/",
+    "https://www.facebook.com/alkanmakinasanayii/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ALTAN MAKİNA HIR. SAN TİC A.Ş. note 社長",
+   "results": [
+    "https://www.altanmakina.com/",
+    "https://www.altan-makina.com/",
+    "https://www.altan-makina.com/iletisim/",
+    "https://altanmakina.com/iletisim.php?menu=iletisim",
+    "https://kimuretir.com/en/company/altan-makina-hir-san-tic-a-s",
+    "https://www.makinaturkiye.com/altanmakina/hakkimizda",
+    "https://www.altandokum.com/en/about-us/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ALTAN MAKİNA HIR. SAN TİC A.Ş. X 投稿",
+   "results": [
+    "https://www.altanmakina.com/",
+    "https://www.altan-makina.com/",
+    "https://www.altan-makina.com/iletisim/",
+    "https://altanmakina.com/iletisim.php?menu=iletisim",
+    "https://www.makinaturkiye.com/altanmakina/hakkimizda",
+    "https://www.altinmakina.net/",
+    "https://x.com/altanhidrolik/status/2032008060147826698"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）"
+ }
+}

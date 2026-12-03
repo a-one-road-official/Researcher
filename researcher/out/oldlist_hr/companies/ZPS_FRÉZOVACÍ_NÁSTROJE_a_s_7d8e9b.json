@@ -1,0 +1,768 @@
+{
+ "name": "ZPS - FRÉZOVACÍ NÁSTROJE a.s.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-03T20:48:27.615307+00:00",
+ "official_url": "https://www.zps-fn.cz/en/",
+ "identified_by": "given",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "Email",
+    "value": "info@zps-fn.cz (secretariat) sales@zps-fn.cz (sales) support@zps-fn.cz (technical support)",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Tools producer and supplier. | ZPS-FN a.s.",
+    "url": "https://www.zps-fn.cz/en/",
+    "pass": 1
+   },
+   {
+    "quote": "(function(a,l,b,c,r,s){_nQc=c,r=a.createElement(l),s=a.getElementsByTagName(l)[0];r.async=1;r.src=l.src=(\"https:\"==a.location.protocol?\"https://\":\"http://\")+b;s.parentNode.insertBefore(r,s);})(document,\"script\",\"serve.albacross.com/track.js\",\"89861715\");",
+    "url": "https://www.zps-fn.cz/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Major European manufacturer and distributor of professional metalworking tools",
+    "url": "https://www.zps-fn.cz/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Price increase for cemented carbide tools",
+    "url": "https://www.zps-fn.cz/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Service Spectrum: Represented in 9 categories",
+    "url": "https://en.industryarena.com/zps-fn",
+    "pass": 3
+   },
+   {
+    "quote": "{{ product.category_title_singular }}",
+    "url": "https://en.industryarena.com/zps-fn",
+    "pass": 3
+   },
+   {
+    "quote": "{{ product.categories }}",
+    "url": "https://en.industryarena.com/zps-fn",
+    "pass": 3
+   },
+   {
+    "quote": "{{ stripHTML(product.description) }}",
+    "url": "https://en.industryarena.com/zps-fn",
+    "pass": 3
+   },
+   {
+    "quote": "The tradition and history of our company's production dates back to the 1930s, when it was one of the parts of the Bata manufacturing concern, which operated machine shops with several thousand employees, including its own foundry focusing mainly on the production of shoe and machine tools.",
+    "url": "https://en.industryarena.com/zps-fn",
+    "pass": 3
+   },
+   {
+    "quote": "After the end of the Second World War in 1950, a new company called \"Závody precného strojírenství\" (ZPS) was created from the Bata engineering plants, which had about 5 thousand employees.",
+    "url": "https://en.industryarena.com/zps-fn",
+    "pass": 3
+   },
+   {
+    "quote": "After 1990, the company built its own network of customers and dealers both in the Czech Republic and abroad. An essential step was, of course, the transition to production according to DIN standards and the modernisation of machinery along with technological procedures for the production of milling and hardening.",
+    "url": "https://en.industryarena.com/zps-fn",
+    "pass": 3
+   },
+   {
+    "quote": "Long tradition and experience, high quality of products, dense sales network and favourable prices help to maintain a high market share on the domestic market and a constantly growing application in export, especially on European markets.",
+    "url": "https://en.industryarena.com/zps-fn",
+    "pass": 3
+   },
+   {
+    "quote": "Currently, ZPS - FRÉZOVACÍ NÁSTROJE a.s. is the largest Czech manufacturer and one of the most important producers of milling cutters made of high-speed steel on the European market. The range of products exceeds the European competition in this segment of tools.",
+    "url": "https://en.industryarena.com/zps-fn",
+    "pass": 3
+   },
+   {
+    "quote": "To get the whole functionality of IndustryArena Forum you need to login or register. This process is absolutely free.",
+    "url": "https://en.industryarena.com/zps-fn",
+    "pass": 3
+   },
+   {
+    "quote": "Company AI Visibility Profile",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "Zlín-based manufacturer of high-speed steel milling cutters and carbide tools for professional metal machining, also offering special tools made to order and heat treatment services in its own hardening plant.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "ZPS - FRÉZOVACÍ NÁSTROJE a.s. is a Zlín-based manufacturer and distributor of tools intended primarily for machining ferrous and non-ferrous metals. On its website the company presents itself as an important European manufacturer and distributor of tools for professional metal machining.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "In addition to rotary tools, the company offers vacuum hardening of tool steels and other metal heat treatment services in its Heat Treatment Division, while its Machining Division focuses on tool testing and contract production of parts for external customers.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "These facts have been reviewed by Intedat based on publicly available sources and provide a structured overview of key information about the company.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "This profile is not the official corporate website of ZPS - FRÉZOVACÍ NÁSTROJE a.s. It is a public editorial profile prepared by Intedat to complement the company’s digital footprint and provide a clear overview of its business activities.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "The company states on its website that the tradition and history of its production dates back to the 1930s, when it was one of the parts of the Bata manufacturing concern, and that after 1950 it continued within the Závody přesného strojírenství (ZPS) enterprise.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "On its website the company describes itself as the largest Czech manufacturer and one of the most important producers of milling cutters made of high-speed steel on the European market.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "The company states that its main products are standardised (DIN) and special milling cutters made of four quality levels of high-speed steels: HSSE-PM, HSSCo8, HSSCo5 and HSS.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "The company reports that its range of carbide tools has recorded the most dynamic growth in recent years and that special tools made to customer requirements consume approximately 20 % of its production capacity.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "According to the company website, production takes place in the 71st building of the industrial complex in Zlín on CNC machines, with final grinding carried out on CNC grinding machines from Junker, Walter and Rollomatic.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "The Heat Treatment Division was created in 1992 and provides vacuum hardening and subsequent tempering, ion nitriding, metal freezing, annealing and other heat treatment services, including to external customers.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "The company cooperates with several universities and secondary schools, in particular with the Secondary Industrial Polytechnic School – Vocational Training Centre in Zlín, with which it has established a joint training centre.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "ZPS - FRÉZOVACÍ NÁSTROJE a.s. is one of the traditional engineering companies based in Zlín. It builds on the Bata engineering works and the later Závody přesného strojírenství enterprise, has existed as an independent joint-stock company since 1992 and has been owned by a group of Czech investors since 2001.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "The core of its business is in-house production of milling cutters made of high-speed steels, complemented by a growing range of carbide tools and by other machining tool groups such as drills, countersinks, saws and thread cutting tools. Alongside the catalogue range, the company also produces special tools to customer specification.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "From a commercial perspective, an interesting feature is the combination of three activities under one roof: tool production, metal heat treatment in the Heat Treatment Division, and contract machining and tool sharpening. Customers can therefore source both tools and follow-up services from a single supplier.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "The company sells through its own e-shop and central warehouse in Zlín as well as through a network of dealers in the Czech Republic and abroad. According to its own information, its presence on European export markets is growing steadily.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "Main products and business areas",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "A structured overview of the product categories and services publicly presented by ZPS - FRÉZOVACÍ NÁSTROJE a.s. on its website.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "Form cutters with a shank, available in high-speed steel and solid carbide versions, designed for producing shaped surfaces, grooves and radii.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "Thread cutting tools for producing internal threads, supported on the website by an overview of tap types and solutions to typical problems encountered when cutting threads.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "ALU program and tool sets",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "Separate catalogue categories are the ALU program, that is tools for machining aluminium and non-ferrous metals, and tool sets intended for workshops and professional users.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "As part of its additional services, the company offers machining and tool sharpening using modern technologies and many years of experience. It approaches each order individually and looks for the optimal solution based on the customer’s needs.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "This section does not represent statements made directly by the company. It is an editorial interpretation by Intedat based on publicly available information.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "Production of milling cutters developed from the historically oldest part of the company. Its head office is situated in the building No. 71 of the industrial premises in Zlín.",
+    "url": "https://lemorn.pro/zps-fn",
+    "pass": 3
+   },
+   {
+    "quote": "Milling cutters made of standard high-speed steels such as HSS, HSSCo5, HSSCo8 and HSSE-PM are a subject of production. To improve a use value of our milling cutters, we offer the TiAlN universal coat as a standard part of our production range. The milling cutters comply with DIN and ČSN or potentially PN standards.",
+    "url": "https://lemorn.pro/zps-fn",
+    "pass": 3
+   },
+   {
+    "quote": "The production range includes a wide offer of not only shank milling cutters (plain, slotting, copying ones) but also cutters with Morse taper, steep taper, form cutters with both shank and hole, disk cutters and last but not the least, special customized milling cutters.",
+    "url": "https://lemorn.pro/zps-fn",
+    "pass": 3
+   },
+   {
+    "quote": "ZPS-FN product includes:",
+    "url": "https://lemorn.pro/zps-fn",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Major European manufacturer and distributor of professional metalworking tools",
+    "url": "https://www.zps-fn.cz/en/",
+    "pass": 1
+   },
+   {
+    "quote": "The tradition and history of our company's production dates back to the 1930s, when it was one of the parts of the Bata manufacturing concern, which operated machine shops with several thousand employees, including its own foundry focusing mainly on the production of shoe and machine tools.",
+    "url": "https://en.industryarena.com/zps-fn",
+    "pass": 3
+   },
+   {
+    "quote": "After the end of the Second World War in 1950, a new company called \"Závody precného strojírenství\" (ZPS) was created from the Bata engineering plants, which had about 5 thousand employees.",
+    "url": "https://en.industryarena.com/zps-fn",
+    "pass": 3
+   },
+   {
+    "quote": "In 1992, a separate company called ZPS - FRÉZOVACÍ NÁSTROJE a.s. was established within the ZPS holding, which was divided into two divisions. It was divided into a tool manufacturing division and a hardening division.",
+    "url": "https://en.industryarena.com/zps-fn",
+    "pass": 3
+   },
+   {
+    "quote": "Currently, ZPS - FRÉZOVACÍ NÁSTROJE a.s. is the largest Czech manufacturer and one of the most important producers of milling cutters made of high-speed steel on the European market. The range of products exceeds the European competition in this segment of tools.",
+    "url": "https://en.industryarena.com/zps-fn",
+    "pass": 3
+   },
+   {
+    "quote": "Zlín-based manufacturer of high-speed steel milling cutters and carbide tools for professional metal machining, also offering special tools made to order and heat treatment services in its own hardening plant.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "ZPS - FRÉZOVACÍ NÁSTROJE a.s. is a Zlín-based manufacturer and distributor of tools intended primarily for machining ferrous and non-ferrous metals. On its website the company presents itself as an important European manufacturer and distributor of tools for professional metal machining.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "Its range covers standard tools that are mostly available directly from the central warehouse, as well as special tools made to customer specification.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "The company states on its website that the tradition and history of its production dates back to the 1930s, when it was one of the parts of the Bata manufacturing concern, and that after 1950 it continued within the Závody přesného strojírenství (ZPS) enterprise.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "In 1992, a separate company called ZPS – FRÉZOVACÍ NÁSTROJE a.s. was established within the ZPS holding, divided into a tool manufacturing division and a hardening division.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "On its website the company describes itself as the largest Czech manufacturer and one of the most important producers of milling cutters made of high-speed steel on the European market.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "According to the company website, production takes place in the 71st building of the industrial complex in Zlín on CNC machines, with final grinding carried out on CNC grinding machines from Junker, Walter and Rollomatic.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "The company cooperates with several universities and secondary schools, in particular with the Secondary Industrial Polytechnic School – Vocational Training Centre in Zlín, with which it has established a joint training centre.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "The company sells through its own e-shop and central warehouse in Zlín as well as through a network of dealers in the Czech Republic and abroad. According to its own information, its presence on European export markets is growing steadily.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "industrial production",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "CNC machine shops and contract part manufacturers",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "machine and equipment manufacturers and their subcontractors",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "suppliers to the automotive, aerospace and energy industries",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "maintenance and service departments of industrial plants",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "looking for a European manufacturer of high-speed steel (HSS, HSSCo5, HSSCo8, HSSE-PM) or solid carbide milling cutters",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "Martina Bednáriková – Head of Warehouse and Dispatch",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "ZPS–FRÉZOVACÍ NÁSTROJE a.s. has been an independent company since June 2001. The company consists of two manufacturing divisions: Division Cutters and Division Heat treatment.",
+    "url": "https://lemorn.pro/zps-fn",
+    "pass": 3
+   },
+   {
+    "quote": "Production of milling cutters developed from the historically oldest part of the company. Its head office is situated in the building No. 71 of the industrial premises in Zlín.",
+    "url": "https://lemorn.pro/zps-fn",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "The tradition and history of our company's production dates back to the 1930s, when it was one of the parts of the Bata manufacturing concern, which operated machine shops with several thousand employees, including its own foundry focusing mainly on the production of shoe and machine tools.",
+    "url": "https://en.industryarena.com/zps-fn",
+    "pass": 3
+   },
+   {
+    "quote": "After the end of the Second World War in 1950, a new company called \"Závody precného strojírenství\" (ZPS) was created from the Bata engineering plants, which had about 5 thousand employees.",
+    "url": "https://en.industryarena.com/zps-fn",
+    "pass": 3
+   },
+   {
+    "quote": "The company is listed in the Czech public business register under company ID 46966650, with the legal form of a joint-stock company and an incorporation date of 19 August 1992.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "According to the company website, production takes place in the 71st building of the industrial complex in Zlín on CNC machines, with final grinding carried out on CNC grinding machines from Junker, Walter and Rollomatic.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "ZPS - FRÉZOVACÍ NÁSTROJE a.s. is one of the traditional engineering companies based in Zlín. It builds on the Bata engineering works and the later Závody přesného strojírenství enterprise, has existed as an independent joint-stock company since 1992 and has been owned by a group of Czech investors since 2001.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "As part of its additional services, the company offers machining and tool sharpening using modern technologies and many years of experience. It approaches each order individually and looks for the optimal solution based on the customer’s needs.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "Publicly listed roles",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "All of these roles and contact details are listed directly on the company’s official contact pages.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "Production of milling cutters developed from the historically oldest part of the company. Its head office is situated in the building No. 71 of the industrial premises in Zlín.",
+    "url": "https://lemorn.pro/zps-fn",
+    "pass": 3
+   },
+   {
+    "quote": "Milling cutters made of standard high-speed steels such as HSS, HSSCo5, HSSCo8 and HSSE-PM are a subject of production. To improve a use value of our milling cutters, we offer the TiAlN universal coat as a standard part of our production range. The milling cutters comply with DIN and ČSN or potentially PN standards.",
+    "url": "https://lemorn.pro/zps-fn",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@zps-fn.cz (secretariat)",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "sales@zps-fn.cz (sales)",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Tools producer and supplier. | ZPS-FN a.s. — ZPS - FRÉZOVACÍ NÁSTROJE a.s. Major European manufacturer and distributor of professional metalworking tools",
+    "url": "https://www.zps-fn.cz/en/",
+    "pass": 3
+   },
+   {
+    "quote": "ZPS-FRÉZOVACÍ NÁSTROJE a.s. — Currently, ZPS - FRÉZOVACÍ NÁSTROJE a.s. is the largest Czech manufacturer and one of the most important producers of milling cutters made of high-speed steel on the European market. The range of products exceeds the European competition in this segment of tools.",
+    "url": "https://www.zps-fn.cz/en/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "Home - ZPS – FRÉZOVACÍ NÁSTROJE — Currently, ZPS - FRÉZOVACÍ NÁSTROJE a.s. is the largest Czech manufacturer and one of the most important producers of milling cutters made of high-speed steel on the European market. The range of products exceeds the European competition in this segment of tools.",
+    "url": "https://en.industryarena.com/zps-fn",
+    "pass": 3
+   },
+   {
+    "quote": "ZPS - FRÉZOVACÍ NÁSTROJE a.s. - Intedat — Aug 31, 2026 · ZPS - FRÉZOVACÍ NÁSTROJE a.s. is a Zlín-based manufacturer and distributor of tools intended primarily for machining ferrous and non-ferrous metals. On its website the company presents itself as an important European manufacturer and distributor of tools for professional metal machining.",
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "ZPS-FRÉZOVACÍ NÁSTROJE a.s. — ZPS-FRÉZOVACÍ NÁSTROJE a.s. HISTORY The tradition and history of our company's production dates back to the 1930s, when it was one of the parts of the Bata manufacturing concern, which operated machine shops with several thousand employees, including its own foundry focusing mainly on the production of shoe and machine tools.",
+    "url": "https://www.zps-fn.cz/en/zps-frezovaci-nastroje-a-s/",
+    "pass": 3
+   },
+   {
+    "quote": "ZPS-FN - lemorn.pro — The subsidiary company ZPS-FRÉZOVACÍ NÁSTROJE a.s. (ZPS-FN) was established within ZPS a.s. ZPS–FRÉZOVACÍ NÁSTROJE a.s. has been an independent company since June 2001. The company consists of two manufacturing divisions: Division Cutters and Division Heat treatment.",
+    "url": "https://lemorn.pro/zps-fn",
+    "pass": 3
+   },
+   {
+    "quote": "ZPS-FRÉZOVACÍ NÁSTROJE a.s. Information - RocketReachZPS-FRÉZOVACÍ NÁSTROJE a.s.ZPS - Frézovací Nástroje, Zlin, CZ | Company InformationZPS - FRÉZOVACÍ NÁSTROJE a.s., Zlín – majitelé a vedení, IČO ... — ZPS-FRÉZOVACÍ NÁSTROJE a.s. is a Machinery Manufacturing company located in CZ with 17 employees. Find top employees, contact details and business statistics at RocketReach. ZPS-FRÉZOVACÍ NÁSTROJE ",
+    "url": "https://rocketreach.co/zps-frezovaci-nastroje-as-profile_b437561ec1fc99a4",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ZPS-FN.cz | Zlín - FacebookZPS - Frézovací nástroje a. s. - FacebookZPS-Frézovací nástroje - FacebookKARAT Software - ZPS-FRÉZOVACÍ NÁSTROJE modernizuje... | FacebookTAJMAC-ZPS, a.s. | Zlín - FacebookZPS-FN.cz - Naše nástroje mají široké využití a jeden z ...Naše nástroje mají široké využití a jeden z našich ... 3 days ago · Za každým kvalitním nástrojem stojí precizní práce, moderní technologie a",
+    "url": "https://www.facebook.com/zpsfn/",
+    "pass": 3
+   },
+   {
+    "quote": "ZPS - Frézovací nástroje a. s. - Facebook ZPS - Frézovací nástroje a. s.",
+    "url": "https://www.facebook.com/ZPS-Frézovací-nástroje-a-s-107337137972232/",
+    "pass": 3
+   },
+   {
+    "quote": "ZPS-FN.cz | Zlín - FacebookHome - ZPS – FRÉZOVACÍ NÁSTROJEZPS - FRÉZOVACÍ NÁSTROJE, a.s. - YouTubeZPS-FN - lemorn.proZPS - FRÉZOVACÍ NÁSTROJE a.s. - Intedat 3 days ago · Za každým kvalitním nástrojem stojí precizní práce, moderní technologie a roky zkušeností. ⚙️ V ZPS-FN toho ale umíme mnohem víc než jen vyrábět frézovací nástroje. ZPS – FRÉZOVACÍ NÁSTROJE Home - In 1992, a separate company calle",
+    "url": "https://www.facebook.com/zpsfn/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.zps-fn.cz/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zps-fn.cz/r/files/62518/content/main-page/iso9001.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%BC%E3%83%90%E3%83%BC%E3%83%99%E3%82%B9%E3%83%88%E3%83%BB%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E3%82%BA",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%AB_(%E4%BC%9A%E7%A4%BE)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.capgemini.com/jp-jp/about-us/overview-and-access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/zps-fn",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lemorn.pro/zps-fn",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.psprint.com/resources/reseller-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.namecheap.com/support/knowledgebase/article.aspx/754/63/do-you-have-a-domain-reseller-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zebra.com/ap/en/partners/which-partner-is-right/buy-from-authorized-zebra-reseller.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://revenuebase.ai/companies/profiles/zps-fn",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/CZ/Zps_-_Frezovaci_Nastroje_AS_en_4871899.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.cn/php/company-profile/CZ/Zps_-_Frezovaci_Nastroje_AS_en_4871899.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rocketreach.co/zps-frezovaci-nastroje-as-profile_b437561ec1fc99a4",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/zpsfn/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ZPS-Frézovací-nástroje-a-s-107337137972232/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/zpsfn/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ZPS - FRÉZOVACÍ NÁSTROJE a.s. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ZPS - FRÉZOVACÍ NÁSTROJE a.s. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ハーバーベスト・パートナーズ",
+    "https://ja.wikipedia.org/wiki/クロール_(会社)",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.capgemini.com/jp-jp/about-us/overview-and-access/",
+    "https://www.bms.com/jp/about-us/key-facts.html",
+    "https://www.americanexpress.com/ja-jp/company/",
+    "https://www.hpe.com/jp/ja/collaterals/collateral.a50011874jpn.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ZPS - FRÉZOVACÍ NÁSTROJE a.s. Japan",
+   "results": [
+    "https://www.zps-fn.cz/en/",
+    "https://www.zps-fn.cz/en/zps-frezovaci-nastroje-a-s/",
+    "https://en.industryarena.com/zps-fn",
+    "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "https://www.emis.com/php/company-profile/CZ/Zps_-_Frezovaci_Nastroje_AS_en_4871899.html",
+    "https://www.bloomberg.com/profile/company/7000205Z:CP",
+    "https://us.metoree.com/companies/149406/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ZPS - FRÉZOVACÍ NÁSTROJE a.s. manufacturing customer case study",
+   "results": [
+    "https://www.zps-fn.cz/en/zps-frezovaci-nastroje-a-s/",
+    "https://www.zps-fn.cz/en/",
+    "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "https://lemorn.pro/zps-fn",
+    "https://digilib.k.utb.cz/bitstream/handle/10563/31165/žídková_2015_dp.pdf",
+    "https://en.industryarena.com/zps-fn",
+    "https://www.katanamech.com/brand/zps"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ZPS - FRÉZOVACÍ NÁSTROJE a.s. white label OR reseller OR partner program",
+   "results": [
+    "https://www.psprint.com/resources/reseller-program/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.namecheap.com/support/knowledgebase/article.aspx/754/63/do-you-have-a-domain-reseller-program/",
+    "https://www.zebra.com/ap/en/partners/which-partner-is-right/buy-from-authorized-zebra-reseller.html",
+    "https://www.keysight.com/us/en/partners.html",
+    "https://www.google.com/",
+    "https://channelservices.cloud.google.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ZPS - FRÉZOVACÍ NÁSTROJE a.s. founded funding employees revenue",
+   "results": [
+    "https://revenuebase.ai/companies/profiles/zps-fn",
+    "https://www.emis.com/php/company-profile/CZ/Zps_-_Frezovaci_Nastroje_AS_en_4871899.html",
+    "https://www.emis.cn/php/company-profile/CZ/Zps_-_Frezovaci_Nastroje_AS_en_4871899.html",
+    "https://rocketreach.co/zps-frezovaci-nastroje-as-profile_b437561ec1fc99a4",
+    "https://www.zps-fn.cz/en/zps-frezovaci-nastroje-a-s/",
+    "https://www.infobel.com/en/czechrepublic/zps_frezovaci_nastroje/zlin/CZ101460889-576777510/businessdetails.aspx",
+    "https://ceskadata.cz/46966650"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ZPS - FRÉZOVACÍ NÁSTROJE a.s.",
+   "results": [
+    "https://note.com/kentabright",
+    "https://note.com/trend",
+    "https://note.com/ngtlegal/n/n7cc5468f3ab1",
+    "https://note.com/beloved_tomoka/n/n9527e4d70d99",
+    "https://note.com/chidaism/n/n1e3a1ee69802",
+    "https://note.com/large_canna6443/n/n89b239f0708a",
+    "https://note.com/grand_wren6791/n/n7fabb37a77ce"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ZPS - FRÉZOVACÍ NÁSTROJE a.s.",
+   "results": [
+    "https://jf.x.com/images/media-preview/2115407913393242185",
+    "https://x.com/GDubMLB/status/2120372845293523213",
+    "https://x.com/JHWeissmann/status/2127522874420273280",
+    "https://x.com/TheHateQuarter/status/2127106462044274777",
+    "https://x.com/finsquawk_/status/2102393178242548204",
+    "https://x.com/Feinsand/status/2127817110290395416",
+    "https://x.com/politico/status/2118875007325548975"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ZPS - FRÉZOVACÍ NÁSTROJE a.s.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com ZPS - FRÉZOVACÍ NÁSTROJE a.s.",
+   "results": [
+    "https://www.facebook.com/zpsfn/",
+    "https://www.facebook.com/ZPS-Frézovací-nástroje-a-s-107337137972232/",
+    "https://www.facebook.com/ZPS-Frézovací-nástroje-604494466265639/",
+    "https://www.facebook.com/karatsoftware/posts/zps-frézovací-nástroje-modernizuje-firemní-procesy-s-erp-systémem-karat-a-propoj/1613099000822981/",
+    "https://www.facebook.com/TAJMACZPS/",
+    "https://www.facebook.com/zpsfn/posts/naše-nástroje-mají-široké-využití-a-jeden-z-našich-spokojených-zákazníků-využívá/884474721302112/",
+    "https://www.facebook.com/zpsfn/videos/naše-nástroje-mají-široké-využití-a-jeden-z-našich-spokojených-zákazníků-využívá/1432237875213754/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ZPS - FRÉZOVACÍ NÁSTROJE a.s. note 社長",
+   "results": [
+    "https://www.zps-fn.cz/en/zps-frezovaci-nastroje-a-s/",
+    "https://www.zps-fn.cz/en/",
+    "https://rocketreach.co/zps-frezovaci-nastroje-as-management_b437561ec1fc99a4",
+    "https://ceskadata.cz/46966650",
+    "https://www.emis.com/php/company-profile/CZ/Zps_-_Frezovaci_Nastroje_AS_en_4871899.html",
+    "https://www.linkedin.com/company/zps-frézovací-nástroje-a.s.",
+    "https://en.industryarena.com/zps-fn"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ZPS - FRÉZOVACÍ NÁSTROJE a.s. X 投稿",
+   "results": [
+    "https://www.zps-fn.cz/en/zps-frezovaci-nastroje-a-s/",
+    "https://www.zps-fn.cz/en/",
+    "https://www.facebook.com/zpsfn/",
+    "https://en.industryarena.com/zps-fn",
+    "https://lemorn.pro/zps-fn",
+    "https://www.intedat.com/en/profile/zps-frezovaci-nastroje-a-s/",
+    "https://www.youtube.com/zpsfn"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）"
+ }
+}

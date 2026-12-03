@@ -3684,6 +3684,11 @@
 - 「㈱コーレンス（東京都港区、Ｔ・ノルティング社長）が日本国内での代理店となっている、Wafios AG (ワフィオス社、ドイツ）はスプリングコイリングマシンを中心にその他線材・パイプ加工機十数台を、Otto Bihler Maschinenfabrik GmbH & Co. KG（ビ……」（https://www.neji-bane.jp/news/20180409_09_02）
 - 「As the world’s leading system supplier for stamping and forming, welding and assembly technology, our family-owned company stands for almost 70 years of cutting-edge technology “Made in Germany”. More than 1,100 employees at home and abroad are committed to ensuring that our customers’ production pr」（https://www.bihler.com/about-us/）
 
+## AFC Hartmetall（https://www.mechcarbide.com/suppliers/arno-friedrichs-hartmetall-gmbh-co-kg/）
+- 「Global (Network in Europe, Japan, China, Southeast Asia, and India)」（https://www.mechcarbide.com/suppliers/arno-friedrichs-hartmetall-gmbh-co-kg/）
+- 「AFC Japan Corporation」（https://www.afcarbide.com/contact/partners/）
+- 「Kita-ku, Tokyo 114-0012 Japan」（https://www.afcarbide.com/contact/partners/）
+
 ## AMOB S.A.（https://amobgroup.com/）
 - 「Japan +81」（https://amobgroup.com/serie/tube-bending-machines）
 
@@ -3891,6 +3896,26 @@
 ## Uniz（https://www.uniz.com/eu_en）
 - 「UnizlabJapan - Spicule化粧品の発祥国韓国を代表するK-BEAUTYのグローバル先端研究所」（https://unizlab.com/）
 - 「Uniz Lab Japanへのアクセス方法をご案内いたします」（https://unizlab.com/）
+
+## WENZHOU HYSEM HYDRAULICS CO.,LTD（https://www.hysemhyd.com/）
+- 「Wenzhou Hysem Hydraulics Co.,Ltd. is located in China. We specialize in R&D and manufacturing of hydraulic components and drive motors. Our company is furnished with precision processing & testing equipment imported from Germany, Japan, USA: CNC lathes, CNC double surface grinding machines, automati」（https://www.maktekfuari.com/en/brand/wenzhou-hysem-hydraulics-coltd）
+- 「Wenzhou Hysem Hydraulics Co.,Ltd. is located in China. We specialize in R&D and manufacturing of hydraulic components and drive motors. Our company is furnished with precision processing & testing equipment imported from Germany, Japan, USA: CNC lathes, CNC double surface grinding machines, automati」（https://www.maktekfuari.com/en/product-detail/brand/wenzhou-hysem-hydraulics-coltd）
+
+## YAMAZAKİ MAZAK TURKEY MAKİNA LTD.ŞTİ.（）
+- 「Yamazaki Mazak Corporation was founded in 1919 in Nagoya, Japan. Now has over 8300 employees worldwide.」（https://www.maktekfuari.com/en/brand/yamazaki-mazak-turkey-makina-ltdsti）
+- 「Yamazaki Mazak has 11 existing manufacturing plants, with 5 in Japan as well as manufacturing operations in the United States, the United Kingdom, Singapore, India and China. Products include multi-tasking machines, CNC turning centres, vertical and horizontal machining centres, CNC laser cutting ma」（https://www.maktekfuari.com/en/brand/yamazaki-mazak-turkey-makina-ltdsti）
+- 「Yamazaki Mazak Corporation was founded in 1919 in Nagoya, Japan. Now has over 8300 employees worldwide.」（https://www.maktekfuari.com/en/brand/yamazaki-mazak-turkey-makina-ltdsti）
+
+## ZHEJIANG JINAOLAN MACHINE TOOL CO., LTD.（https://www.kinglanpress.com/）
+- 「Zhejiang Jinaolan Machine Tool Co., Ltd. was founded in 1983. We introduced new technology from Japan and Germany, also upgraded our」（https://www.kinglanpress.com/aboutus.html）
+- 「浙江省日本は 1983 年に建設され、日本とドイツの新技術を導入し、 2007 年には製品のアップグレードと会社の再編を行いました」（https://jp.made-in-china.com/co_zjkinglan/company_info.html）
+- 「ZheJiang JINAOLAN was built in 1983, we introduced new technology from Japan and Germany, also upgraded our products and restructured our company in 2007. Our new head quarters locate in the development zones of Wuyi in Jinhua, Zhejiang province.」（https://zjkinglan.en.made-in-china.com/）
+
+## ZOPO（https://zopo.com/）
+- 「なお、担当者によると「日本市場もいずれチャレンジしてみたい」とのこと」（https://weekly.ascii.jp/elem/000/001/543/1543560/）
+- 「日本では無名であっても、なかなかいい製品を作っているのです」（https://weekly.ascii.jp/elem/000/001/543/1543560/）
+- 「いつの日か日本で「ゾポの新製品買った？」なんて声が聞かれる日がくるようになるかもしれません」（https://weekly.ascii.jp/elem/000/001/543/1543560/）
+- 「上海ZOPO智能設備有限公司は、ZOPO智能設備有限公司（1928年設立の上海第七工作機械廠を前身とする）の子会社です」（https://www.shanghaizopo.com/ja/about-us/）
 
 ## Aura3D Technology Inc（https://aura3dofficial.com）
 - 「Company certification profile across FCC, KR KC, CMIIT, NCC, ANATEL, and Japan Giteki records.」（https://fccid.io/company/Aura3D-Technology-Inc）

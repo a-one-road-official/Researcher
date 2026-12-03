@@ -1,0 +1,229 @@
+{
+ "name": "EROĞLU MAKİNA SAN. TİC. A. Ş. HASSAS TUTUCU TAKIM FABRİKASI",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-03T20:31:46.556636+00:00",
+ "official_url": "https://www.eroglumakina.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Tutucu takımların üretiminde en önemli proseslerden biri olan ve daha önce tedarikçiler ile yürütüle ...",
+    "url": "https://www.eroglumakina.com/",
+    "pass": 1
+   },
+   {
+    "quote": "EROGLU MAKINA was founded by Nusret Eroglu in Konya in 1978. The production of precision tools began with one worker. Since the foundation of the company, we invested continuously in high technology, research and technological development as well as in new projects and qualified stuff.",
+    "url": "https://www.maktekfuari.com/en/brand/eroglu-makina-san-tic-a-s-hassas-tutucu-takim-fabrikasi",
+    "pass": 3
+   },
+   {
+    "quote": "At the production site BURSA the company EROGLU produces with its modern machinery and 300 skilled workers more than 6000 different items. With increasing quality, we have achieved a recognized brand status on the precision tool market worldwide.",
+    "url": "https://www.maktekfuari.com/en/brand/eroglu-makina-san-tic-a-s-hassas-tutucu-takim-fabrikasi",
+    "pass": 3
+   },
+   {
+    "quote": "Our strength: motivation, technology and precision, competitive prices as well as technical service and deliveries on a daily basis.",
+    "url": "https://www.maktekfuari.com/en/brand/eroglu-makina-san-tic-a-s-hassas-tutucu-takim-fabrikasi",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/eroglu-makina-san-tic-a-s-hassas-tutucu-takim-fabrikasi",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "EROĞLU MAKİNA SAN. TİC. A. Ş. HASSAS TUTUCU TAKIM FABRİKASI — EROGLU MAKINA was founded by Nusret Eroglu in Konya in 1978. The production of precision tools began with one worker. Since the foundation of the company, we invested continuously in high technology, research and technological development as well as in new projects and qualified stuff.",
+    "url": "https://www.maktekfuari.com/en/brand/eroglu-makina-san-tic-a-s-hassas-tutucu-takim-fabrikasi",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.eroglumakina.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/eroglu-makina-san-ve-tic-as-profile_b45f379efc6ae6ef",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/eroglumakina/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/eroglu-makina-san-tic-a-s-hassas-tutucu-takim-fabrikasi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://contactout.com/company/Eroglu-Makina-San-ve-Tic-AS-97442",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "EROĞLU MAKİNA SAN. TİC. A. Ş. HASSAS TUTUCU TAKIM FABRİKASI 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "EROĞLU MAKİNA SAN. TİC. A. Ş. HASSAS TUTUCU TAKIM FABRİKASI 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "EROĞLU MAKİNA SAN. TİC. A. Ş. HASSAS TUTUCU TAKIM FABRİKASI Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "EROĞLU MAKİNA SAN. TİC. A. Ş. HASSAS TUTUCU TAKIM FABRİKASI manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "EROĞLU MAKİNA SAN. TİC. A. Ş. HASSAS TUTUCU TAKIM FABRİKASI white label OR reseller OR partner program",
+   "results": [
+    "https://www.eroglumakina.com/",
+    "https://partner.vw.com/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.reseller.co.nz/",
+    "https://www.maktekfuari.com/en/brand/eroglu-makina-san-tic-a-s-hassas-tutucu-takim-fabrikasi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EROĞLU MAKİNA SAN. TİC. A. Ş. HASSAS TUTUCU TAKIM FABRİKASI founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/eroglu-makina-san-ve-tic-as-profile_b45f379efc6ae6ef",
+    "https://www.linkedin.com/company/eroglumakina/",
+    "https://www.maktekfuari.com/en/brand/eroglu-makina-san-tic-a-s-hassas-tutucu-takim-fabrikasi",
+    "https://contactout.com/company/Eroglu-Makina-San-ve-Tic-AS-97442",
+    "https://www.eroglumakina.com/",
+    "https://www.eroglumakina.com/tr/hakkimizda",
+    "https://contactout.com/company/Eroglu-Makina-San-ve-Tic-AS-97442/headquarters"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com EROĞLU MAKİNA SAN. TİC. A. Ş. HASSAS TUTUCU TAKIM FABRİKASI",
+   "results": [
+    "https://note.com/uirodet/n/n2b6763fae312",
+    "https://note.com/shinonagi_write/n/nbdc4ba285e9b",
+    "https://note.com/tamakake3/n/n8bfa10f72cb3",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/chidaism/n/n53a827cfbaeb",
+    "https://note.com/ddon8695/n/ne1f035212c47",
+    "https://note.com/shimizubashiclc/n/nf168619a5c8c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com EROĞLU MAKİNA SAN. TİC. A. Ş. HASSAS TUTUCU TAKIM FABRİKASI",
+   "results": [
+    "https://x.com/murateroglu94/status/2119749681941012796",
+    "https://jf.x.com/images/media-preview/2123756469946655082",
+    "https://x.com/tumamakina",
+    "https://x.com/MatriksBilanco/status/2053864242386739364",
+    "https://x.com/MatriksBilanco/status/2028493834993230148",
+    "https://x.com/__turiya/status/2119869045809852486",
+    "https://help.x.com/tr/rules-and-policies/media-settings"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com EROĞLU MAKİNA SAN. TİC. A. Ş. HASSAS TUTUCU TAKIM FABRİKASI",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com EROĞLU MAKİNA SAN. TİC. A. Ş. HASSAS TUTUCU TAKIM FABRİKASI",
+   "results": [
+    "https://www.facebook.com/eroglumakinabursa/",
+    "https://www.facebook.com/eroglumakinabursa/posts/973884469329434/",
+    "https://www.facebook.com/eroğlu-makina-san-tic-aş-219967028166206/",
+    "https://www.facebook.com/eroglumakinabursa/posts/eroğlu-makina-aş-güvenilir-çözüm-ortağınız-olarak-her-zaman-hizmetinizdedir/4652043014846876/",
+    "https://www.facebook.com/eroglumakinabursa/posts/1978-yılında-sn-nusret-eroglu-tarafından-kurulan-ve-bugün-bünyesinde-5-şirket-bu/10152094267512999/",
+    "https://www.facebook.com/eroglumakinabursa/posts/33-yılda-eroglu1-kişiden-300-kişiye-1-atölyeden-5-şirkete/10152094269542999/",
+    "https://www.facebook.com/metalmakinacom/posts/eroğlu-makina-san-ve-tic-aş-maktek-avrasya-fuarında-salon-11-stant-1128de-buluna/1071747488288620/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EROĞLU MAKİNA SAN. TİC. A. Ş. HASSAS TUTUCU TAKIM FABRİKASI note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "EROĞLU MAKİNA SAN. TİC. A. Ş. HASSAS TUTUCU TAKIM FABRİKASI X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）"
+ }
+}

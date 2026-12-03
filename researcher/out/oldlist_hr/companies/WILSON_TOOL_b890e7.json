@@ -1,0 +1,917 @@
+{
+ "name": "WILSON TOOL",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T20:52:43.612264+00:00",
+ "official_url": "https://wilsontool.com/",
+ "identified_by": "search:ddgs:google:WILSON TOOL",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$271,000",
+    "url": "https://prospeo.io/c/wilson-tool-international-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/wilson-tool-international-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "12912 Farnham Avenue, White Bear Lake, Minnesota 55110, US",
+    "url": "https://prospeo.io/c/wilson-tool-international-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "ウィルソンツール - Wilsontool | 株式会社インテックス",
+    "url": "https://intex.co.jp/wilsontool.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ウィルソンツール - Wilsontool | 株式会社インテックス — Wilson Wheelツールは、シートを垂直方向に打ち抜くのではなく、シートに沿って水平方向に回転し、パンチプレスでは不可能だと考えられていた生産を劇的に高速化し、成形形状を作成します。",
+    "url": "https://intex.co.jp/wilsontool.html",
+    "pass": 3
+   },
+   {
+    "quote": "Sheet Metal Tooling Solutions | Wilson Tool International — Watch this short video to learn how to change the gearbox of the B Station QuickTap® from Wilson Tool International.The QuickTap® tapping tool for the B Station gives manufacturers the fastest, most reliable tapping tool on the market.",
+    "url": "https://wilsontool.com/en-us",
+    "pass": 3
+   },
+   {
+    "quote": "Resources (Catalogs, Flyers, Videos & More) | Wilson Tool — Explore precision tooling solutions for punching, bending and stamping from Wilson Tool International, serving sheet metal fabricators worldwide.",
+    "url": "https://wilsontool.com/en-us/resources",
+    "pass": 3
+   },
+   {
+    "quote": "Sheet Metal Tooling Solutions | Wilson Tool International — Wilson Tool is a global leader in press brake and punch press tooling for the sheet metal fabrication industry. We design and manufacture tooling that helps fabricators improve productivity, part quality, and...",
+    "url": "https://wilsontool.com/en-us",
+    "pass": 3
+   },
+   {
+    "quote": "Wilson Tool | Case Study - clockwork.com — As AI conversations and experimentation surfaced across departments, Wilson Tool recognized the need for clarity, security, and alignment. The company wanted to move beyond ad hoc use of AI tools and build a shared, strategic foundation.",
+    "url": "https://www.clockwork.com/case-studies/wilson-tool-ai-readiness-diagnostic",
+    "pass": 3
+   },
+   {
+    "quote": "Wilson Tool International – Estimated Net Worth, Growth & Comp… — Discover Wilson Tool International's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/wilson-tool-international",
+    "pass": 3
+   },
+   {
+    "quote": "Wilson Tool International Information - RocketReachWilson Tool International Revenue, Growth & Competitor ProfileWilson Tool International Revenue, Funding & ValuationWilson Tool International - Overview, News & Similar ...Wilson Tool - Overview, News & Similar companies | ZoomInfo.comWilson Tool International: Revenue, Competitors, Alternatives — Wilson Tool International is a Machinery Manufactu",
+    "url": "https://rocketreach.co/wilson-tool-international-profile_b5c7b5a1f42e0d4f",
+    "pass": 3
+   },
+   {
+    "quote": "Wilson Tool International Revenue, Growth & Competitor ProfileWilson Tool International Revenue, Funding & ValuationWilson Tool International - Overview, News & Similar ...Wilson Tool - Overview, News & Similar companies | ZoomInfo.comWilson Tool International: Revenue, Competitors, Alternatives — Nov 23, 2026 · These companies are similar in business line and location to Wilson Tool International",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "Wilson Tool International Revenue, Funding & Valuation — Wilson Tool International has revenue of $120,000,000, estimated valuation of $384,000,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/wilson-tool-international-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Wilson Tool International - Overview, News & Similar ... — Aug 7, 2026 · With an annual revenue of $148.4M, Wilson Tool International maintains a competitive position against industry peers like Mate Precision Tooling and Tooling Tech Group. The company’s growth is supported by strategic investments, including a $5.0M debt funding round in 2020.",
+    "url": "https://www.zoominfo.com/c/wilson-tool-international-inc/116080689",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Empowering a manufacturing industry leader to move from AI exploration to a unified, strategic approach that balances innovation, governance, and people-centered adoption.",
+    "url": "https://www.clockwork.com/case-studies/wilson-tool-ai-readiness-diagnostic",
+    "pass": 3
+   },
+   {
+    "quote": "to demystify generative AI and show safe, practical uses.",
+    "url": "https://www.clockwork.com/case-studies/wilson-tool-ai-readiness-diagnostic",
+    "pass": 3
+   },
+   {
+    "quote": "Sparked “aha” moments around data readiness, governance, and enterprise decision-making.",
+    "url": "https://www.clockwork.com/case-studies/wilson-tool-ai-readiness-diagnostic",
+    "pass": 3
+   },
+   {
+    "quote": "150+ employee surveys and interviews",
+    "url": "https://www.clockwork.com/case-studies/wilson-tool-ai-readiness-diagnostic",
+    "pass": 3
+   },
+   {
+    "quote": "prioritize next steps.",
+    "url": "https://www.clockwork.com/case-studies/wilson-tool-ai-readiness-diagnostic",
+    "pass": 3
+   },
+   {
+    "quote": "training and adoption programs",
+    "url": "https://www.clockwork.com/case-studies/wilson-tool-ai-readiness-diagnostic",
+    "pass": 3
+   },
+   {
+    "quote": "Every project started with a conversation.",
+    "url": "https://www.clockwork.com/case-studies/wilson-tool-ai-readiness-diagnostic",
+    "pass": 3
+   },
+   {
+    "quote": "We’ve solved a lot of problems. Yours could be next.",
+    "url": "https://www.clockwork.com/case-studies/wilson-tool-ai-readiness-diagnostic",
+    "pass": 3
+   },
+   {
+    "quote": "Wilson Tool International Revenue, Growth & Competitor Profile",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "DBA WILSON TOOL ENTERPRISES, INC",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "Company Profile & Annual Report for Wilson Tool International",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "Access the complete profile.",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "Note: Revenues for privately held companies are statistical evaluations.",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "Wilson Tool International's Annual Report & Profile shows critical firmographic facts:",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "Details in Premium Report",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "Trademark applications show the products and services that Wilson Tool International is developing and marketing.",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "its existing business rather than expanding into new products and markets.",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "Trademarks may include brand names, product names, logos and slogans.",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "tooling for machine tools, namely, an in-machine tapping tool for punch press machines to create threads",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "machine tools, namely, deflection control and die holder for press brake machine and press brake tooling",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "Three dimensional (3D) printing services; additive manufacturing services for others",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "Competitive advantage comes from offering better pricing or superior products/service.",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "PRECISION METALS GROUP",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "PRECISION COMPONENTS & ASSEMBLIES",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "HEROLD PRECISION METALS",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "These companies are in the same general field as Wilson Tool International and are rapidly expanding. Companies may grow organically or through acquisition. In some cases apparently high growth rates may be caused by data that weren't available in previous years.",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "Fabrication, Press Brake Tooling, Partnership, Custom Tooling, Retainers, Bending Tooling, Punch And Die, Comprehensive Machine Tooling Solutions, Punch Press Tooling Solutions, Stamping Tooling Solutions, Stamping Tooling, Tool Accessories, Clamping Technology Systems, Crowning Sytems, Exacta Tooling Solutions, Impax Tooling Solutions, Multi-Tool, Punch Tooling, Tapping Tool",
+    "url": "https://prospeo.io/c/wilson-tool-international-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Wilson Tool International is the global leader in comprehensive tooling solutions, and the only provider of punching, bending and stamping tooling solutions. Wilson Tool International offers the most extensive line of tooling systems and accessories available. Here you will find updates, news, videos and ideas geared toward our punch press, press brake and stamping industry customers and partners.",
+    "url": "https://prospeo.io/c/wilson-tool-international-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/wilson-tool-international-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Microsoft Advertising",
+    "url": "https://prospeo.io/c/wilson-tool-international-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Wilson Tool International has approximately",
+    "url": "https://prospeo.io/c/wilson-tool-international-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/wilson-tool-international-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/wilson-tool-international-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/wilson-tool-international-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Wilson Tool | Case Study",
+    "url": "https://www.clockwork.com/case-studies/wilson-tool-ai-readiness-diagnostic",
+    "pass": 3
+   },
+   {
+    "quote": "Empowering a manufacturing industry leader to move from AI exploration to a unified, strategic approach that balances innovation, governance, and people-centered adoption.",
+    "url": "https://www.clockwork.com/case-studies/wilson-tool-ai-readiness-diagnostic",
+    "pass": 3
+   },
+   {
+    "quote": "Fortune 500 Manufacturer",
+    "url": "https://www.clockwork.com/case-studies/wilson-tool-ai-readiness-diagnostic",
+    "pass": 3
+   },
+   {
+    "quote": "332216 Saw Blade & Handtool Manufacturing",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "Wilson Tool International is classified as operating in the Saw Blade & Handtool Manufacturing industry, NAICS Code 332216.",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "Three dimensional (3D) printing services; additive manufacturing services for others",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "SPECIALTY MANUFACTURING",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "HARVEY VOGEL MANUFACTURING",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "These companies are in the same general field as Wilson Tool International and are rapidly expanding. Companies may grow organically or through acquisition. In some cases apparently high growth rates may be caused by data that weren't available in previous years.",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "Machinery Manufacturing",
+    "url": "https://prospeo.io/c/wilson-tool-international-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "to empower employees.",
+    "url": "https://www.clockwork.com/case-studies/wilson-tool-ai-readiness-diagnostic",
+    "pass": 3
+   },
+   {
+    "quote": "Fortune 500 Manufacturer",
+    "url": "https://www.clockwork.com/case-studies/wilson-tool-ai-readiness-diagnostic",
+    "pass": 3
+   },
+   {
+    "quote": "Annual Revenue, Growth & Competitor Analysis Report for Wilson Tool International - IncFact",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "Wilson Tool International Revenue, Growth & Competitor Profile",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "See Exact Annual Revenue",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "Note: Revenues for privately held companies are statistical evaluations.",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "What is the company's size? (Annual sales and employees)",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "Wilson Tool International's annual revenues are $100 - $500 million",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "(see exact revenue data)",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "Wilson Tool International Annual Revenue and Growth Rate",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "Note: Wilson Tool International's revenues are gauged from an analysis of company filings.",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "These are the largest companies by revenue. However, they may not have the largest market share in this industry if they have diversified into other business lines.",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "Warren, ME",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "While some companies compete with neighboring businesses for customers, other companies may compete to attract skilled employees.",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "These companies are in the same general field as Wilson Tool International and are rapidly expanding. Companies may grow organically or through acquisition. In some cases apparently high growth rates may be caused by data that weren't available in previous years.",
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "pass": 3
+   },
+   {
+    "quote": "Wilson Tool International Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/wilson-tool-international-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Wilson Tool International Revenue",
+    "url": "https://prospeo.io/c/wilson-tool-international-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Wilson Tool International",
+    "url": "https://prospeo.io/c/wilson-tool-international-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/wilson-tool-international-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/wilson-tool-international-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/wilson-tool-international-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Wilson Tool International?",
+    "url": "https://prospeo.io/c/wilson-tool-international-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Wilson Tool International generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/wilson-tool-international-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/wilson-tool-international-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/wilson-tool-international-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Wilson Tool International have?",
+    "url": "https://prospeo.io/c/wilson-tool-international-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/wilson-tool-international-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/wilson-tool-international-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Wilson Tool Careers (@wrkatWilsonTool) / Posts / X Aug 30, 2011 · Wilson Tool Careers (@wrkatWilsonTool) - Posts - Great career and internship opportunities available! Visit our website for current openings or email... | X (formerly Twitter)",
+    "url": "https://x.com/wrkatWilsonTool",
+    "pass": 3
+   },
+   {
+    "quote": "Wilson Wilson (@euboid) / X But after talking to dozens of our customers who want to consolidate tools, we had no choice but to build one of the best options on the market. Not only is it an absolute joy to use day-to-day, but it's built for agents.",
+    "url": "https://x.com/euboid",
+    "pass": 3
+   },
+   {
+    "quote": "Rob Wilson on X: \"$TRGP takes nearly two-thirds: $800MM+ of ... 1 day ago · Rob Wilson on X: \"$TRGP takes nearly two-thirds: $800MM+ of EBITDA growth in our Peer Comparison Tool. Why: its Permian G&P volumes ride its own Grand Prix NGL pipe to its Mont Belvieu fracs and Galena Park export dock.",
+    "url": "https://x.com/rleewilson21/status/2128152504097816994",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Wilson Tool International - LinkedIn Wilson Tool International is the global leader in comprehensive tooling solutions, and the only provider of punching, bending and stamping tooling solutions.",
+    "url": "https://www.linkedin.com/company/wilson-tool-international",
+    "pass": 3
+   },
+   {
+    "quote": "Wilson Tool International - LinkedIn Wilson Tool International offers the most extensive line of tooling systems and accessories available. Here you will find updates, news, videos and ideas geared toward our punch press, press...",
+    "url": "https://ca.linkedin.com/company/wilson-tool-international",
+    "pass": 3
+   },
+   {
+    "quote": "Wilson Tool International | LinkedIn Wilson Tool International offers the most extensive line of tooling systems and accessories available. Here you will find updates, news, videos and ideas geared toward our punch press, press...",
+    "url": "https://br.linkedin.com/company/wilson-tool-international",
+    "pass": 3
+   },
+   {
+    "quote": "Wilson Tool International | LinkedIn Wilson Tool International ofrece la línea más completa de sistemas de herramientas y accesorios disponibles. Aquí encontrará actualizaciones, noticias, videos e ideas dirigidas a nuestros...",
+    "url": "https://mx.linkedin.com/company/wilson-tool-international",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Wilson Tool International - USA | White Bear Lake MN - FacebookWilson And Sons Tool Company - FacebookWilson Tool Europe | Swindon Village - FacebookWilson Tool Employees - Past & Present | Facebook60 years of innovation. Generations of tooling advancements ...Watch the Wilson Wheel® rolling shear tool cut smooth, fast ...From our modest... - Wilson Tool International - USA | Facebook Oct 15, 2026",
+    "url": "https://www.facebook.com/wilsontoolUSA/",
+    "pass": 3
+   },
+   {
+    "quote": "Wilson And Sons Tool Company - FacebookWilson Tool Europe | Swindon Village - FacebookWilson Tool Employees - Past & Present | Facebook60 years of innovation. Generations of tooling advancements ...Watch the Wilson Wheel® rolling shear tool cut smooth, fast ...From our modest... - Wilson Tool International - USA | Facebook Oct 13, 2026 · You asked for raffles so here we go!!! Starting October 5 co",
+    "url": "https://www.facebook.com/WilsonTools/",
+    "pass": 3
+   },
+   {
+    "quote": "Wilson Tool Europe | Swindon Village - FacebookWilson Tool Employees - Past & Present | Facebook60 years of innovation. Generations of tooling advancements ...Watch the Wilson Wheel® rolling shear tool cut smooth, fast ...From our modest... - Wilson Tool International - USA | Facebook Oct 9, 2026 · Wilson Tool offers a solution with the Window Tool. With a gap to accommodate bends and a magnetic c",
+    "url": "https://www.facebook.com/wilsontooleurope/",
+    "pass": 3
+   },
+   {
+    "quote": "Wilson Tool Employees - Past & Present | Facebook This group is for Wilson Tool employees and their spouses, past and present. You need to be verified by a current membrr of the group so make sure you answer the three questions.",
+    "url": "https://www.facebook.com/groups/292387436005334/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://wilsontool.com/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://intex.co.jp/wilsontool.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.muratec.jp/sm/machining/punch/wilson.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yusaki.jp/WILSON-%E8%A3%BD%E5%93%81%E8%B2%A9%E5%A3%B2_%E6%97%A5%E6%9C%AC-151705?name=WILSON",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wilson.com/en-us/pages/international-sites",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.uniontool.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwatatool.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wilsonshopping.jp/collections/all",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nail.or.jp/nailevent/nailexpo26/t_wilson.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://data-link-plus.com/jp/corporation/8020001159850",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wilsonmfg.com/category/success-story/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.clockwork.com/case-studies/wilson-tool-ai-readiness-diagnostic",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fanucamerica.com/case-studies/wilson-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nexa3d.com/wp-content/uploads/2022/05/Wilson-Case-Study-Nexa3D.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.xtool.com/pages/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/wilson-tool-international",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rocketreach.co/wilson-tool-international-profile_b5c7b5a1f42e0d4f",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/wilson-tool-international-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/wrkatWilsonTool",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/euboid",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/rleewilson21/status/2128152504097816994",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/wilson-tool-international",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/wilson-tool-international",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://br.linkedin.com/company/wilson-tool-international",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mx.linkedin.com/company/wilson-tool-international",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/wilsontoolUSA/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/WilsonTools/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/wilsontooleurope/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/292387436005334/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/wrkatWilsonTool",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "WILSON TOOL",
+   "results": [
+    "https://wilsontool.com/en-us",
+    "https://wilsontool.com/en-gb",
+    "https://portal.wilsontool.com/",
+    "https://lewilson.com/",
+    "https://www.wilsonmfg.com/",
+    "https://www.youtube.com/channel/UC3cifS20nART0NFAhBNoNHQ",
+    "https://pdf.directindustry.com/pdf/wilson-tool-6091.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WILSON TOOL 日本 導入",
+   "results": [
+    "https://intex.co.jp/wilsontool.html",
+    "https://wilsontool.com/en-us",
+    "https://www.muratec.jp/sm/machining/punch/wilson.html",
+    "https://www.yusaki.jp/WILSON-製品販売_日本-151705?name=WILSON",
+    "https://www.wilsonshopping.jp/",
+    "https://www.wilsonshopping.jp/pages/contact",
+    "https://www.gibbscam.com/ja/customer-stories/wilson-tool-international"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WILSON TOOL 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://wilsontool.com/en-us/resources",
+    "https://www.wilson.com/en-us/pages/international-sites",
+    "https://www.uniontool.co.jp/",
+    "https://www.iwatatool.co.jp/",
+    "https://iwiss.co.jp/",
+    "https://customglove.wilson.jp/",
+    "https://jpmktg.winbond.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WILSON TOOL Japan",
+   "results": [
+    "https://www.wilsonshopping.jp/collections/all",
+    "https://wilsontool.com/en-us",
+    "https://www.nail.or.jp/nailevent/nailexpo26/t_wilson.html",
+    "https://data-link-plus.com/jp/corporation/8020001159850",
+    "https://intex.co.jp/wilsontool.html",
+    "https://www.wilsonshopping.jp/",
+    "http://wilson-japan.sub.jp/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WILSON TOOL manufacturing customer case study",
+   "results": [
+    "https://www.wilsonmfg.com/category/success-story/",
+    "https://www.clockwork.com/case-studies/wilson-tool-ai-readiness-diagnostic",
+    "https://www.fanucamerica.com/case-studies/wilson-manufacturing",
+    "https://nexa3d.com/wp-content/uploads/2022/05/Wilson-Case-Study-Nexa3D.pdf",
+    "https://global.wilsonlearning.com/customer_success/",
+    "https://www.wilsonmfg.com/advanced-equipment-from-the-ground-up/",
+    "https://www.goengineer.com/customer-stories/wilson-case"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WILSON TOOL white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.xtool.com/pages/reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.seoreseller.com/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.autodesk.com/support/partners",
+    "https://partner.vw.com/partner"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WILSON TOOL founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/wilson-tool-international",
+    "https://rocketreach.co/wilson-tool-international-profile_b5c7b5a1f42e0d4f",
+    "https://incfact.com/company/wilsontoolinternational-saintpaul-mn/",
+    "https://prospeo.io/c/wilson-tool-international-revenue",
+    "https://www.zoominfo.com/c/wilson-tool-international-inc/116080689",
+    "https://www.zoominfo.com/c/wilson-tool-corp/353966910",
+    "https://growjo.com/company/Wilson_Tool_International"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com WILSON TOOL",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/amatsuka65homare",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/yuugure0_0/n/n4206f473e528",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/arafune/n/n6d730f4b90f7",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com WILSON TOOL",
+   "results": [
+    "https://x.com/wrkatWilsonTool",
+    "https://x.com/euboid",
+    "https://x.com/rleewilson21/status/2128152504097816994",
+    "https://x.com/mtoolstec/status/2127572651812253815",
+    "https://x.com/mtoolstec/status/2122840394388115507",
+    "https://x.com/IcySon55",
+    "https://x.com/WilsonCombat"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com WILSON TOOL",
+   "results": [
+    "https://www.linkedin.com/company/wilson-tool-international",
+    "https://ca.linkedin.com/company/wilson-tool-international",
+    "https://br.linkedin.com/company/wilson-tool-international",
+    "https://mx.linkedin.com/company/wilson-tool-international",
+    "https://www.linkedin.com/in/paul-johnson-33ba6884",
+    "https://de.linkedin.com/company/wilson-tool-international",
+    "https://mx.linkedin.com/in/max-tatay-8453921b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com WILSON TOOL",
+   "results": [
+    "https://www.facebook.com/wilsontoolUSA/",
+    "https://www.facebook.com/WilsonTools/",
+    "https://www.facebook.com/wilsontooleurope/",
+    "https://www.facebook.com/groups/292387436005334/",
+    "https://www.facebook.com/wilsontoolUSA/videos/60-years-of-innovation-generations-of-tooling-advancements-six-decades-of-truste/1418436530321476/",
+    "https://www.facebook.com/wilsontoolUSA/videos/watch-the-wilson-wheel-rolling-shear-tool-cut-smooth-fast-curves-in-sheet-metal-/485802130820142/",
+    "https://www.facebook.com/wilsontoolUSA/posts/from-our-modest-beginnings-to-becoming-a-global-leader-in-tooling-solutions-our-/432164399569980/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WILSON TOOL note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://wilsontool.com/en-us/about/leadership",
+    "https://wilsontool.com/en-gb/about/leadership",
+    "https://www.theofficialboard.com/org-chart/wilson-tool-international",
+    "https://rocketreach.co/wilson-tool-international-management_b5c7b5a1f42e0d4f",
+    "https://people.equilar.com/bio/org/wilson-tool-international-inc/10570792",
+    "https://craft.co/wilson-tool-international/executives"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WILSON TOOL X 投稿",
+   "results": [
+    "https://wilsontool.com/en-us",
+    "https://x.com/wrkatWilsonTool",
+    "https://x.com/kongkongvip/status/2117611618469351546",
+    "https://wilsontool.com/en-us/resources",
+    "https://wilsontool.com/en-gb",
+    "https://wilsontool.com/en-us/resources/wt-style-tooling-solutions",
+    "https://wilsontool.com/en-us/my-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索13回）"
+ }
+}

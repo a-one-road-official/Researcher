@@ -1,0 +1,301 @@
+{
+ "name": "DURO MAKİNA KALIP SAN VE TİC LTD ŞTİ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-03T20:06:03.470523+00:00",
+ "official_url": "https://www.duromakina.com.tr/tr/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Duro Makina Kalip San Ve Tic Ltd Şti - Otomotiv Sanayi RehberiDURO MAKİNA KALIP SAN VE TİC LTD ŞTİ - SMTECH EurasiaDuro Makina Kalip San Ve Tic Ltd Şti — Istanbul | Otomotiv Sanayi — About the Company Sac işleme sektöründeki 15 yılı aşkın bilgi ve tecrübesi ile DURO MAKİNA’yı kuran Caner AKGÜL ve Murat DURAN, sektördeki tüm firmalara ihtiyaçları doğrultusunda başta abkant kalıpları olmak üzere, te",
+    "url": "https://www.otomotivsanayi.com/en/companies/duro-makina-kalip-san-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "DURO MAKİNA KALIP SAN VE TİC LTD ŞTİ - maktekfuari.com — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/brand/duro-makina-kalip-san-ve-tic-ltd-sti",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "The molding services required for the products companies want to manufacture are provided at minimal cost and provide the fastest and most accurate support for bending applications.",
+    "url": "https://www.maktekfuari.com/en/brand/duro-makina-kalip-san-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "Our company policy is customer satisfaction-focused, and the quality and meticulousness of our products are determined accordingly.",
+    "url": "https://www.maktekfuari.com/en/brand/duro-makina-kalip-san-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/duro-makina-kalip-san-ve-tic-ltd-sti",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "DuRo Abkant Kalıpları - FacebookDORMAK MAKİNA KALIP PLASTİK SAN.VE TİC.LTD.ŞTİ - FacebookAk Kalip Makina - FacebookFanarma Mak San Tic Ltd Şti | Ankara - FacebookEgesky Kalip Makina San Ve Tic Ltd Şti | Bornova - FacebookTRUVA Makina KALIP | Istanbul - FacebookDuRo - TEK BİR KALIP İÇİN BU KADAR DETAYI SİZE SUNAN ... Oct 17, 2026 · DuRo Abkant Kalıpları. 1,036 followers · 8 talking about this. 15 y",
+    "url": "https://www.facebook.com/duromakinakalip/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.duromakina.com.tr/tr/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.otomotivsanayi.com/en/firmalar/duro-makina-kalip-san-ve-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.otomotivsanayi.com/tr/firmalar/duro-makina-kalip-san-ve-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.duramakina.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.otomotivsanayi.com/en/firmalar/duro-makina-kalip-san-ve-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/duro-makina-kalip-san-ve-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.otomotivsanayi.com/en/firmalar/duro-makina-kalip-san-ve-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/partners/programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.otomotivsanayi.com/en/firmalar/duro-makina-kalip-san-ve-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makinaturkiye.com/duromakina",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.otomotivsanayi.com/tr/firmalar/duro-makina-kalip-san-ve-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://manuzone.com/companies/show/duro-makina-kalip-sanayi-ve-ticaret-limited-sirketi_nOGJeL6Kb2/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/duromakinakalip/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "DURO MAKİNA KALIP SAN VE TİC LTD ŞTİ 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DURO MAKİNA KALIP SAN VE TİC LTD ŞTİ 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.duromakina.com.tr/tr/iletisim",
+    "https://www.otomotivsanayi.com/en/companies/duro-makina-kalip-san-ve-tic-ltd-sti",
+    "https://www.duromakina.com.tr/tr",
+    "https://www.otomotivsanayi.com/tr/firmalar/duro-makina-kalip-san-ve-tic-ltd-sti",
+    "https://www.maktekfuari.com/en/brand/duro-makina-kalip-san-ve-tic-ltd-sti",
+    "https://www.dnb.com/business-directory/company-profiles.duro_makina_kalip_sanayi_ve_ticaret_limited_sirketi.eb4ea1d298944648475626ca0140dda7.html",
+    "https://maktekkonya.com/en/brand/duro-makina-kalip-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DURO MAKİNA KALIP SAN VE TİC LTD ŞTİ Japan",
+   "results": [
+    "https://www.duromakina.com.tr/tr",
+    "https://www.duromakina.com.tr/tr/iletisim",
+    "http://www.duramakina.com.tr/",
+    "https://www.otomotivsanayi.com/en/companies/duro-makina-kalip-san-ve-tic-ltd-sti",
+    "https://www.otomotivsanayi.com/tr/firmalar/duro-makina-kalip-san-ve-tic-ltd-sti",
+    "https://smtech-eurasia.com/en/brand/smtech-eurasia.com/en/brand/duro-makina-kalip-san-ve-tic-ltd-sti",
+    "https://www.duramakina.com/home.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DURO MAKİNA KALIP SAN VE TİC LTD ŞTİ manufacturing customer case study",
+   "results": [
+    "https://www.duromakina.com.tr/tr",
+    "https://www.duromakina.com.tr/tr/kurumsal",
+    "https://www.maktekfuari.com/en/brand/duro-makina-kalip-san-ve-tic-ltd-sti",
+    "https://www.otomotivsanayi.com/en/companies/duro-makina-kalip-san-ve-tic-ltd-sti",
+    "https://manuzone.com/companies/show/duro-makina-kalip-sanayi-ve-ticaret-limited-sirketi_nOGJeL6Kb2",
+    "https://www.otomotivsanayi.com/tr/firmalar/duro-makina-kalip-san-ve-tic-ltd-sti",
+    "https://en.abrams.wiki/Duro-Makina-Kalip-San-VE-Tic-Ltd/3-fOFw64XdOknWiBnl2xWZSw"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DURO MAKİNA KALIP SAN VE TİC LTD ŞTİ white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://aws.amazon.com/partners/programs/",
+    "https://partner.vw.com/partner",
+    "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m01/cisco-launches-new-cisco-360-partner-program-built-with-partners-for-the-ai-era.html",
+    "https://www.salesforce.com/partners/become-a-partner/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DURO MAKİNA KALIP SAN VE TİC LTD ŞTİ founded funding employees revenue",
+   "results": [
+    "https://www.otomotivsanayi.com/en/companies/duro-makina-kalip-san-ve-tic-ltd-sti",
+    "https://www.makinaturkiye.com/duromakina",
+    "https://www.otomotivsanayi.com/tr/firmalar/duro-makina-kalip-san-ve-tic-ltd-sti",
+    "https://manuzone.com/companies/show/duro-makina-kalip-sanayi-ve-ticaret-limited-sirketi_nOGJeL6Kb2/products",
+    "https://www.duromakina.com.tr/tr/kurumsal",
+    "https://www.volza.com/company-profile/duro-makina-kalip-sanayi-ve-ticaret-ltd-sirketi-98062876/",
+    "https://www.dnb.com/business-directory/company-profiles.duro_makina_kalip_sanayi_ve_ticaret_limited_sirketi.eb4ea1d298944648475626ca0140dda7.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com DURO MAKİNA KALIP SAN VE TİC LTD ŞTİ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com DURO MAKİNA KALIP SAN VE TİC LTD ŞTİ",
+   "results": [
+    "https://x.com/sgkalipmakina",
+    "https://x.com/CrommacG",
+    "https://jf.x.com/images/media-preview/2106653038161334580",
+    "https://x.com/tezerkalip",
+    "https://x.com/ARENAKALIP",
+    "https://x.com/ICM_Makina_LTD",
+    "https://x.com/mitakalip"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com DURO MAKİNA KALIP SAN VE TİC LTD ŞTİ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com DURO MAKİNA KALIP SAN VE TİC LTD ŞTİ",
+   "results": [
+    "https://www.facebook.com/duromakinakalip/",
+    "https://www.facebook.com/DORMAK-MAKİNA-KALIP-PLASTİK-SANVE-TİCLTDŞTİ-138498479559574/",
+    "https://www.facebook.com/akkalip.makina/",
+    "https://www.facebook.com/fanarma.makina.kalip/",
+    "https://www.facebook.com/p/Egesky-Kalip-Makina-San-Ve-Tic-Ltd-Şti-100063598392145/",
+    "https://www.facebook.com/truvamakinakalip/",
+    "https://www.facebook.com/duromakinakalip/photos/tek-bir-kalip-için-bu-kadar-detayi-size-sunan-kataloğumuzu-hala-bilgisayariniza-/1027041522754980/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DURO MAKİNA KALIP SAN VE TİC LTD ŞTİ note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DURO MAKİNA KALIP SAN VE TİC LTD ŞTİ X 投稿",
+   "results": [
+    "https://www.duromakina.com.tr/tr",
+    "https://www.duromakina.com.tr/tr/iletisim",
+    "https://www.importgenius.com/suppliers/duro-makina-kalip-san-ve-tic-ltd",
+    "https://www.importyeti.com/supplier/duro-makina-kalip-sanayi-ve-ticaret",
+    "https://en.52wmb.com/supplier/87381488",
+    "https://en.nbd.ltd/trader/info/UXH186934796",
+    "https://www.tendata.com/en/buyer/duro-makina-kalip-sanayi-ve-ticaret-limited-sirketi-TURI04f87fd17fba4c03e1c99b552783657a.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）"
+ }
+}

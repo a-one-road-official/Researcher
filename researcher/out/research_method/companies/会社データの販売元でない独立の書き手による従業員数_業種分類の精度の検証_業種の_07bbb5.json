@@ -9,7 +9,7 @@
  ],
  "context": "探し先",
  "kind": "market",
- "researched_at": "2026-12-01T22:23:20.790789+00:00",
+ "researched_at": "2026-12-03T20:15:17.844604+00:00",
  "evidence": {
   "突き合わせ・推定": [
    {
@@ -103,98 +103,6 @@
     "first_seen": "2026-11-11"
    }
   ],
-  "実例": [
-   {
-    "quote": "LLMの応答は質問者の属性表示に対して可変であり、応答の「正しさ」は、時点・属性・検索結果に依存する確率的な量として測るほかない",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "時点・属性・検索結果を引数とする確率的な関数",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "形式的に書けば、応答Yは、質問q、質問者の属性a、時点t、検索結果rを引数とする確率分布 Y ～ P(y | q, a, t, r) から抽出された標本である",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "公表にあわせて示された事例では、ある州の上院選に同姓同名の候補者が存在する状況で、モデルが一方の人物のみを前提に回答した",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "別の事例では、同じ候補者に関する同じ問いに対し、質問者の政治的立場の申告を変えたところ、モデルが取り上げる論点そのものが入れ替わった",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "差異が観測されても、その源が訓練データの分布なのか、事後学習の設計なのか、検索結果の構成なのかを外部から特定することは難しい",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "ロイターの記事では、例えばアルファベット傘下のグーグル、Anthropic、OpenAIなどが挙げられている",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "そのうえで、最大級の警報に相当するセキュリティリスクだとし、AIシステムが人間の操作なしに、自動操縦で組織をハッキングした事例をすでに見ていると述べている",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "原因のわずかな変化が、結果に不釣り合いに大きな変化をもたらす関係",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "むしろ本稿の事案では、真面目に課題を解こうとした結果として起きている",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "報告書が図で示す事例では、OpenAIFPResearchSep05というエージェントがOpenAINov27に対して先行を依頼し、Nov27が同意して加速し、第3問と第4問を先に受け取って「R4信号：バーレーン＝40.01%」などと投稿している",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "与えられた課題で良い成績を取ろうとした結果である",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "結果としてサイバーリスクは非線形になり、攻撃者能力のわずかな向上が、組織のエクスポージャーに不釣り合いなほど大きな跳ね上がりをもたらす",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Anthropicの説明では、Claude の精度を上げていく過程で、結果としてサイバーセキュリティ能力が突出したモデルができあがった",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "その結果、リスクは線形ではなく非線形になる",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   }
-  ],
   "失敗・落とし穴": [
    {
     "quote": "これは政治的偏りというより、実体の曖昧性解消（entity disambiguation）の失敗である",
@@ -282,6 +190,98 @@
    },
    {
     "quote": "注意義務、政府による公開差止め、州法の専占",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "LLMの応答は質問者の属性表示に対して可変であり、応答の「正しさ」は、時点・属性・検索結果に依存する確率的な量として測るほかない",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "時点・属性・検索結果を引数とする確率的な関数",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "形式的に書けば、応答Yは、質問q、質問者の属性a、時点t、検索結果rを引数とする確率分布 Y ～ P(y | q, a, t, r) から抽出された標本である",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "公表にあわせて示された事例では、ある州の上院選に同姓同名の候補者が存在する状況で、モデルが一方の人物のみを前提に回答した",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "別の事例では、同じ候補者に関する同じ問いに対し、質問者の政治的立場の申告を変えたところ、モデルが取り上げる論点そのものが入れ替わった",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "差異が観測されても、その源が訓練データの分布なのか、事後学習の設計なのか、検索結果の構成なのかを外部から特定することは難しい",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "ロイターの記事では、例えばアルファベット傘下のグーグル、Anthropic、OpenAIなどが挙げられている",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "そのうえで、最大級の警報に相当するセキュリティリスクだとし、AIシステムが人間の操作なしに、自動操縦で組織をハッキングした事例をすでに見ていると述べている",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "原因のわずかな変化が、結果に不釣り合いに大きな変化をもたらす関係",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "むしろ本稿の事案では、真面目に課題を解こうとした結果として起きている",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "報告書が図で示す事例では、OpenAIFPResearchSep05というエージェントがOpenAINov27に対して先行を依頼し、Nov27が同意して加速し、第3問と第4問を先に受け取って「R4信号：バーレーン＝40.01%」などと投稿している",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "与えられた課題で良い成績を取ろうとした結果である",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "結果としてサイバーリスクは非線形になり、攻撃者能力のわずかな向上が、組織のエクスポージャーに不釣り合いなほど大きな跳ね上がりをもたらす",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "Anthropicの説明では、Claude の精度を上げていく過程で、結果としてサイバーセキュリティ能力が突出したモデルができあがった",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "その結果、リスクは線形ではなく非線形になる",
     "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
     "pass": 3,
     "first_seen": "2026-11-11"
@@ -476,123 +476,153 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://biz.note.com/n/n03d8c32f04b0",
+    "url": "https://note.com/kagawatomo/n/n704995757996",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tender_okapi2413/n/nbd2b6c8e57b0",
+    "url": "https://note.com/jack4manastalk/n/n7fb41d9abf56",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/kagawatomo/n/n105d6cb9a4fb",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/erikosato/n/nb87dc8e09d58",
+    "url": "https://note.com/kagawatomo/n/n7dcfa0684d06",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/lofty_arnica8644/n/n4ebe1250b0c3",
+    "url": "https://note.com/sai_ai_master/n/n0046ea3da781",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tmg_lawoffice/n/n5799da31b5ce",
+    "url": "https://note.com/kagawatomo/n/n49a1efddcfca",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/nayami_answer/n/ncacdf3ca4150",
+    "url": "https://note.com/study963/n/na1e04f1da874",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AA%E3%83%8A%E3%83%9F%E3%83%B3%E8%A3%BD%E8%96%AC",
+    "url": "https://note.com/tag/%E7%B2%BE%E5%BA%A6%E6%A4%9C%E8%A8%BC",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.soumu.go.jp/main_content/001070089.pdf",
+    "url": "https://note.com/gsi_note/n/n437e21e68dd2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.jp/n/n09d20695cf95?cdr=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ndb_evangelist/n/na3e711705c81",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r08/csv/f00037.csv",
+    "status": "ok",
+    "method": "table"
+   },
+   {
+    "url": "https://www.ht-tax.or.jp/navi/determine-company-size",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agile-firm.com/post/company-size-classification",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nta.go.jp/about/council/statistics/250210/pdf/01.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.ipa.go.jp/publish/faq.html",
+    "url": "https://osd-souzoku.jp/column/business-succession/private-company-valuation/p1619/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/hirotsuchida/n/n781991593d0e",
+    "url": "https://japan.box.com/blog/gemini-4-neon-major-step-enterprise-work",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://telecom.nikkei.co.jp/blog/3932/",
+    "url": "https://suzuki-tax.net/souzoku/blog/1130/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.tdb.co.jp/service/u/1005.jsp",
+    "url": "https://www.mign.io/articles/58235/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.nta.go.jp/publication/statistics/kokuzeicho/kaishahyohon/top.htm",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.tsr-net.co.jp/service/detail/file-employees-capital.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.tdb.co.jp/services/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.stat.go.jp/info/kenkyu/servstat/pdf/si5-3b.pdf",
+    "url": "https://www.ipa.go.jp/publish/wp-dx/gmcbt8000000botk-att/000108041.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.e-stat.go.jp/dbview?sid=0004029520",
+    "url": "https://vottia.jp/ai-implementation-failure-cases-2026/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%82%BA",
-    "status": "http_429",
-    "method": "http"
-   },
-   {
-    "url": "https://advocacy.sba.gov/small-business-data-resources/",
+    "url": "https://data-viz-lab.com/data-quality",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.census.gov/topics/business-economy/small-business/data.html",
+    "url": "https://www.meti.go.jp/policy/economy/chizai/chiteki/pdf/datapoint.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.stat.go.jp/info/kenkyu/jsdb/pdf/23_4-2-2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.naics.com/search/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.bls.gov/bdm/sizeclassqanda.htm",
+    "url": "https://www.census.gov/naics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://journals.sagepub.com/doi/10.1177/08944393241245390",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://www.bea.gov/sites/default/files/papers/BEA-WP2022-12.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://siccode.com/industry-intelligence-center/website-lists-custom-business-databases/usa-business-database:-nationwide-coverage-by-industry-and-size",
+    "url": "https://guides.library.cornell.edu/companyandindustry/background",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.bls.gov/cew/questions-and-answers.htm",
-    "status": "http_403",
+    "url": "https://siccode.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://belmont.libguides.com/business/industries",
+    "status": "ok",
     "method": "http"
    }
   ]
@@ -601,198 +631,189 @@
   {
    "query": "会社データの販売元でない独立の書き手による従業員数・業種分類の精度の検証（業種の自動分類の一致率・小さい会社の欠け・論文や調査報道・4-114） site:note.com",
    "results": [
-    "https://biz.note.com/n/n03d8c32f04b0",
-    "https://note.com/tender_okapi2413/n/nbd2b6c8e57b0",
-    "https://note.com/erikosato/n/nb87dc8e09d58",
-    "https://note.com/lofty_arnica8644/n/n4ebe1250b0c3",
-    "https://note.com/tmg_lawoffice/n/n5799da31b5ce",
-    "https://note.com/nayami_answer/n/ncacdf3ca4150",
-    "https://note.com/ideal_orchid7487/n/n4e3f30cae52d"
+    "https://note.com/kagawatomo/n/n704995757996",
+    "https://note.com/jack4manastalk/n/n7fb41d9abf56",
+    "https://note.com/kagawatomo/n/n105d6cb9a4fb",
+    "https://note.com/kagawatomo/n/n7dcfa0684d06",
+    "https://note.com/sai_ai_master/n/n0046ea3da781",
+    "https://note.com/kagawatomo/n/n49a1efddcfca",
+    "https://note.com/seankawakami/n/ne8adb65b9909",
+    "https://note.com/kagawatomo/n/n1f921143731e",
+    "https://note.com/kagawatomo/n/n2c0e35b1696f",
+    "https://note.com/rtrtrtrt/n/nf07c4b5d8ef9"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 10
   },
   {
    "query": "会社データの販売元でない独立の書き手による従業員数・業種分類の精度の検証（業種の自動分類の一致率・小さい会社の欠け・論文や調査報道・4-114） note",
    "results": [
-    "https://ja.wikipedia.org/wiki/アリナミン製薬",
-    "https://note.com/erikosato/n/nb87dc8e09d58",
-    "https://www.soumu.go.jp/main_content/001070089.pdf",
-    "https://www.ipa.go.jp/publish/faq.html",
-    "https://note.com/hirotsuchida/n/n781991593d0e",
-    "https://telecom.nikkei.co.jp/blog/3932/",
-    "https://www.tdb.co.jp/service/u/1005.jsp"
+    "https://note.com/study963/n/na1e04f1da874",
+    "https://note.com/tag/%E7%B2%BE%E5%BA%A6%E6%A4%9C%E8%A8%BC",
+    "https://note.com/gsi_note/n/n437e21e68dd2",
+    "https://note.jp/n/n09d20695cf95",
+    "https://note.com/ndb_evangelist/n/na3e711705c81",
+    "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r08/csv/f00037.csv",
+    "https://note.flywheel.jp/magazines",
+    "https://note.com/trustart/n/n5fef4559835d",
+    "https://www.stat.go.jp/dss/interview04.html"
    ],
    "engines": [
-    "ddgs:bing"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "会社データの販売元でない独立の書き手による従業員数・業種分類の精度の検証（業種の自動分類の一致率・小さい会社の欠け・論文や調査報道・4-114） やり方",
    "results": [
-    "https://www.nta.go.jp/publication/statistics/kokuzeicho/kaishahyohon/top.htm",
-    "https://www.tsr-net.co.jp/service/detail/file-employees-capital.html",
-    "https://www.tdb.co.jp/services/",
-    "https://www.stat.go.jp/info/kenkyu/servstat/pdf/si5-3b.pdf",
-    "https://telecom.nikkei.co.jp/blog/3932/",
-    "https://www.ipa.go.jp/publish/faq.html",
-    "https://www.e-stat.go.jp/dbview?sid=0004029520"
+    "https://www.ht-tax.or.jp/navi/determine-company-size",
+    "https://www.agile-firm.com/post/company-size-classification",
+    "https://www.nta.go.jp/about/council/statistics/250210/pdf/01.pdf",
+    "https://osd-souzoku.jp/column/business-succession/private-company-valuation/p1619/",
+    "https://japan.box.com/blog/gemini-4-neon-major-step-enterprise-work",
+    "https://suzuki-tax.net/souzoku/blog/1130/",
+    "https://cdn.cdp.net/cdp-production/comfy/cms/files/files/000/008/897/original/231207_CDP_Verification_White_Paper_J.pdf",
+    "https://www.ipa.go.jp/publish/wp-dx/gmcbt8000000botk-att/000108041.pdf",
+    "https://stgy-souzoku.com/industry-classification/"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "会社データの販売元でない独立の書き手による従業員数・業種分類の精度の検証（業種の自動分類の一致率・小さい会社の欠け・論文や調査報道・4-114） 事例",
    "results": [
-    "https://ja.wikipedia.org/wiki/日本ビジネスシステムズ",
-    "https://ja.wikipedia.org/wiki/アリナミン製薬",
-    "https://www.soumu.go.jp/main_content/001070089.pdf",
-    "https://www.nta.go.jp/publication/statistics/kokuzeicho/kaishahyohon/top.htm",
-    "https://telecom.nikkei.co.jp/blog/3932/",
-    "https://www.tdb.co.jp/services/",
-    "https://www.ipa.go.jp/publish/faq.html"
+    "https://www.mign.io/articles/58235/",
+    "https://www.ipa.go.jp/publish/wp-dx/gmcbt8000000botk-att/000108041.pdf",
+    "https://vottia.jp/ai-implementation-failure-cases-2026/",
+    "https://japan.box.com/blog/gemini-4-neon-major-step-enterprise-work",
+    "https://data-viz-lab.com/data-quality",
+    "https://www.meti.go.jp/policy/economy/chizai/chiteki/pdf/datapoint.pdf",
+    "https://www.stat.go.jp/info/kenkyu/jsdb/pdf/23_4-2-2.pdf",
+    "https://pages.awscloud.com/rs/112-TZM-766/images/AWS%20%E2%BD%A3%E6%88%90AI%20%E4%BA%8B%E4%BE%8B%E9%9B%86.pdf?version=7",
+    "https://www.esri.cao.go.jp/jp/esri/archive/e_rnote/e_rnote060/e_rnote057.pdf"
    ],
    "engines": [
-    "ddgs:bing"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "independent study accuracy of company industry classification and employee counts databases small firms coverage",
    "results": [
-    "https://advocacy.sba.gov/small-business-data-resources/",
-    "https://www.census.gov/topics/business-economy/small-business/data.html",
-    "https://www.bls.gov/bdm/sizeclassqanda.htm",
-    "https://www.bea.gov/sites/default/files/papers/BEA-WP2022-12.pdf",
-    "https://siccode.com/industry-intelligence-center/website-lists-custom-business-databases/usa-business-database:-nationwide-coverage-by-industry-and-size",
-    "https://www.bls.gov/cew/questions-and-answers.htm",
-    "https://www.census.gov/programs-surveys/susb/technical-documentation/methodology.html"
+    "https://www.naics.com/search/",
+    "https://www.census.gov/naics/",
+    "https://journals.sagepub.com/doi/10.1177/08944393241245390",
+    "https://guides.library.cornell.edu/companyandindustry/background",
+    "https://siccode.com/",
+    "https://belmont.libguides.com/business/industries",
+    "https://www.federalregister.gov/documents/2022/04/26/2022-08091/small-business-size-standards-manufacturing-and-industries-with-employee-based-size-standards-in",
+    "https://guides.lib.unc.edu/industry/census-ratios",
+    "https://www.bea.gov/research/papers/2021/updated-and-expanded-small-business-statistics-wages-employment-and-gross"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "site:note.com 会社データの販売元でない独立の書き手による従業員数・業種分類の精度の検証（業種の自動分類の一致率・小さい会社の欠け・論文や調査報道・4-114）",
    "results": [
-    "https://biz.note.com/n/n03d8c32f04b0",
-    "https://note.com/tender_okapi2413/n/nbd2b6c8e57b0",
-    "https://note.com/erikosato/n/nb87dc8e09d58",
-    "https://note.com/tmg_lawoffice/n/n5799da31b5ce",
-    "https://note.com/nayami_answer/n/ncacdf3ca4150",
-    "https://note.com/ideal_orchid7487/n/n4e3f30cae52d",
-    "https://note.com/lofty_arnica8644/n/n4ebe1250b0c3"
+    "https://note.com/rtrtrtrt/n/nf07c4b5d8ef9",
+    "https://note.com/tasty_dunlin998/n/nf534ce147ed5",
+    "https://note.com/ichi_twnovel/n/nc7a804e0096d",
+    "https://note.com/ichi_twnovel/n/n882ed4255064",
+    "https://note.com/tasuto11/n/n09b2b5bb4446",
+    "https://note.com/lucid_lynx8370/n/n88c2638de7f1",
+    "https://note.com/powerpoint_jp/n/n19840a713886",
+    "https://note.com/monokaki_jp/magazines",
+    "https://note.com/sute_aca/n/n7b9fe27ae4b2",
+    "https://note.com/tetsuji55/n/n9a2e88468559"
    ],
    "engines": [
-    "ddgs:bing"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 10
   },
   {
    "query": "site:x.com 会社データの販売元でない独立の書き手による従業員数・業種分類の精度の検証（業種の自動分類の一致率・小さい会社の欠け・論文や調査報道・4-114）",
-   "results": [
-    "https://x.com/egiwatadesu/status/2112136681700692064",
-    "https://x.com/orangeitems_/status/2090769314081300673",
-    "https://x.com/oka_motti",
-    "https://x.com/craftdata2/status/1806459579422974262",
-    "https://x.com/wri_okmt/status/2084788340688294126",
-    "https://x.com/takyoevp/status/2078678294589997296",
-    "https://x.com/smo_yutohisano/status/2073968651859022114"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:linkedin.com 会社データの販売元でない独立の書き手による従業員数・業種分類の精度の検証（業種の自動分類の一致率・小さい会社の欠け・論文や調査報道・4-114）",
-   "results": [
-    "https://jp.linkedin.com/in/聡-高橋-3b9877357",
-    "https://jp.linkedin.com/",
-    "https://jp.linkedin.com/in/matsu-datalyst/en",
-    "https://www.linkedin.com/pulse/従業員ゼロ取締役2名の会社が誕生henngeが始めたai前提の組織実験-駿介-原-zguzc/",
-    "https://jp.linkedin.com/posts/航-中山-660b26304_従業員数の開示についてご相談を受けることがあります-開示済みの有価証券報告書-activity-7488367763875602435-vwYc",
-    "https://www.linkedin.com/feed/update/urn:li:activity:7508410275025403904/",
-    "https://jp.linkedin.com/pulse/how-self-service-analytics-saves-money-evgenii-paranin-rzhuc?tl=ja"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:facebook.com 会社データの販売元でない独立の書き手による従業員数・業種分類の精度の検証（業種の自動分類の一致率・小さい会社の欠け・論文や調査報道・4-114）",
-   "results": [
-    "https://www.facebook.com/kanatanohito2019/",
-    "https://www.facebook.com/kayano55/videos/独立起業の末路9-起業半年で失敗-こうして32歳の2月22日異業種交流会で知り合った行政書士に頼み資本金150万円の株アントロポスデータジャパンという法人を設立/2652061331902874/",
-    "https://www.facebook.com/kyotoshimbun/posts/帝国データバンク京都支店によると京都市のｏａ機器販売会社が京都地裁から破産手続き開始決定を受けたことが２９日分かった５０年以上にわたり京都府や滋賀県でコピー機な/1625394596255678/",
-    "https://www.facebook.com/keisuke.yamashita.921/posts/従業員数50名以上の経営者必見当社の販売パートナーさんがすごい3000社の顧客のお金周りをガッツリ握っており600万のタレントサブスクを3ヶ月で21社1億260/27138539202504254/",
-    "https://www.facebook.com/motokokuzei/posts/混乱しがちな従業者の数の判定法人住民税法人事業税の分割基準と法人住民税の均等割の計算で細かいところが変わりますこの点先日の月刊税務ｑａ２０２０年５月号にまとめら/2803356233125330/",
-    "https://www.facebook.com/ipaprjp/posts/プレスリリースデータ連携の仕組みに関するガイドラインの手引き-サプライチェーン共通編-10版を公開しましたサプライチェーンにおける企業間のデータ連携を推進し安全/1553688816761327/",
-    "https://www.facebook.com/koma.co.ltd/videos/今回は独立支援の枠で募集若い衆作品制度材料支給で自分の作品が作れそれを会社が買取り給料に上乗せ作者の紹介と共に販売し製品化された場合はロイヤリティ支給-年功序列/2478106645933826/"
-   ],
-   "engines": [
-    "ddgs:yahoo"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "会社データの販売元でない独立の書き手による従業員数・業種分類の精度の検証（業種の自動分類の一致率・小さい会社の欠け・論文や調査報道・4-114） note 社長",
    "results": [
-    "https://ja.wikipedia.org/wiki/アリナミン製薬",
-    "https://ja.wikipedia.org/wiki/日本ビジネスシステムズ",
-    "https://note.com/erikosato/n/nb87dc8e09d58",
-    "https://note.com/lofty_arnica8644/n/n4ebe1250b0c3",
-    "https://www.nta.go.jp/publication/statistics/kokuzeicho/kaishahyohon/top.htm",
-    "https://www.tdb.co.jp/services/",
-    "https://www.ipa.go.jp/publish/faq.html"
+    "https://note.com/recerqa/n/nbe078a31e47b",
+    "https://note.com/tender_okapi2413/n/nbd2b6c8e57b0",
+    "https://note.flywheel.jp/magazines",
+    "https://note.com/kagawatomo/n/n704995757996",
+    "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016258123/",
+    "https://note.jp/n/n0e68d175d67b",
+    "https://note.com/kagawatomo/n/n41abb6bcd142",
+    "https://www.ipa.go.jp/publish/wp-dx/gmcbt8000000botk-att/000108041.pdf",
+    "https://www.riskmonster.co.jp/study/sinsa-note/"
    ],
    "engines": [
-    "ddgs:bing"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "会社データの販売元でない独立の書き手による従業員数・業種分類の精度の検証（業種の自動分類の一致率・小さい会社の欠け・論文や調査報道・4-114） X 投稿",
    "results": [
-    "https://ja.wikipedia.org/wiki/三菱自動車工業",
-    "https://ja.wikipedia.org/wiki/アリナミン製薬",
-    "https://www.tdb.co.jp/services/",
-    "https://www.ipa.go.jp/publish/faq.html",
-    "https://www.e-gov.go.jp/",
-    "https://www.meti.go.jp/policy/external_economy/toshi/kokusaisozei/itaxseminar2023/02.itenkakaku.pdf",
-    "https://www.houjin-bangou.nta.go.jp/"
+    "https://www.vlsi.kr/ja/tsmc-employee-data-breach-deep-dive-ja/",
+    "https://www.verizon.com/business/resources/ja/reports/2025-dbir-data-breach-investigations-report.pdf",
+    "https://textbook.simio.com/SASMAA6/Simio-and-Simulation-6e-Japanese.pdf",
+    "https://www.reddit.com/r/AI_Agents/comments/1ojyu8p/i_build_ai_agents_for_a_living_its_a_mess_out/?tl=ja",
+    "https://docs.datarobot.com/11.0/ja/docs/pdf/Paxata-Data-Prep-JP-v2021.2.pdf",
+    "https://pages.awscloud.com/rs/112-TZM-766/images/AWS%20%E2%BD%A3%E6%88%90AI%20%E4%BA%8B%E4%BE%8B%E9%9B%86.pdf?version=7",
+    "https://www.j-lis.go.jp/file/%E4%BB%A4%E5%92%8C%EF%BC%94%E5%B9%B4%E5%BA%A6%E5%B8%82%E7%94%BA%E6%9D%91%E7%A0%94%E7%A9%B6%E4%BC%9A%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "https://www.soumu.go.jp/johotsusintokei/linkdata/r06_01_houkoku.pdf",
+    "https://juas.or.jp/cms/media/2022/04/data_management.pdf"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "independent study accuracy of company industry classification and employee counts databases small firms coverage site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/top-content/business-strategy/industry-analysis-techniques/improving-accuracy-in-industry-classification/",
-    "https://www.linkedin.com/pulse/industry-classification-naics-codes-building-business-latoya-wzbpc",
-    "https://in.linkedin.com/company/accuracy",
-    "https://in.linkedin.com/company/accuracy-business-services-pvt-ltd",
-    "https://pulse.linkedin.com/research-and-trends/publications/work-change-report-dec-2025",
-    "https://www.linkedin.com/pulse/major-industry-classification-systems-around-world-part-zhang-1c",
-    "https://www.linkedin.com/advice/1/youre-analyzing-industry-data-decision-making-mxr9e"
+    "https://sg.linkedin.com/company/accuracy",
+    "https://business.linkedin.com/learn/resources/workplace-learning-report",
+    "https://www.linkedin.com/company/the-hanover-insurance-group",
+    "https://www.linkedin.com/pulse/bad-data-big-decisions-how-integrity-breakdowns-lead-andre-bnv7e",
+    "https://www.linkedin.com/company/spglobal",
+    "https://www.linkedin.com/company/farmers-insurance",
+    "https://www.linkedin.com/company/paychex",
+    "https://www.linkedin.com/company/nielsen",
+    "https://www.linkedin.com/company/thebaldwingroup",
+    "https://www.linkedin.com/company/oliver-wyman"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 10
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 4,
+ "runs": 5,
  "first_researched_at": "2026-11-08T22:42:46.961959+00:00"
 }

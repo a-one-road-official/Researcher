@@ -8,11 +8,41 @@
  ],
  "context": "突き合わせ・推定",
  "kind": "market",
- "researched_at": "2026-12-01T22:23:00.462450+00:00",
+ "researched_at": "2026-12-03T20:33:35.897482+00:00",
  "evidence": {},
  "figures": {},
  "checked": {
   "pass3": [
+   {
+    "url": "https://note.com/fukuidharu/n/nca0390441108",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/lithe_macaw336/n/nb1551ee73c2a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gifted_myrtle243/n/n03ce99f0c6c0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/minarai_jiro/n/n022ff3b9e6f1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/akachan_dn/n/ndc1c9714c189",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/manual_meister/n/n07666e532168",
+    "status": "ok",
+    "method": "http"
+   },
    {
     "url": "https://contents.nii.ac.jp/sites/default/files/catill/2022-08/copyrightQA_1.pdf",
     "status": "ok",
@@ -44,24 +74,24 @@
     "method": "http"
    },
    {
-    "url": "https://www.lib.gifu-u.ac.jp/academic/caution.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://gapinc.service-now.com/erc?id=kb_article&sysparm_article=KB0115939",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
     "url": "https://www.jset.gr.jp/journal/instructions-for-authors/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://login.microsoftonline.com/b3865172-9887-4b3a-89ff-95a35b92f4c3/saml2?SAMLRequest=hVLLbtswEPwVgXeJEqknYTlwYxQxkIcRKT30UlAUFbOgSIVLJe3fV%2FGjSC%2FplZyd2ZnZ1dWvUQev0oGypkZJFKNAGmF7ZZ5r9NR%2BDUt0tV4BHzWZ2Gb2B%2FMoX2YJPlgGDbDTT41mZ5jloIAZPkpgXrBmc3fLSBSzyVlvhdUo2ABI5xepa2tgHqVrpHtVQj493tbo4P0EDGPFVT9FikdvHGTPo58TXh7wwjIoLfFxCfxOTvD%2BoWlx0zygYLuspAz3RxsXJm2flYlGJZwFO3hrtDIyEnbEHS3zLClIWJVlEaYd5WFZDUNYZZxmXUWGVFB89IaC3bZGP2g%2FJLRP00yUXVHQuOI56XMy9EWZ0KyXCwxgljsDnhtfIxKTPExIGCctIYxQluZRVhTfUbA%2Fp%2FFFmVPKn0XXnUDAbtp2H77bRcG3S1sLAJ27YUd197GUz4n5pQm0%2Fk%2FucFBdZ7X0hxX%2BqPX3Ku4X8t12b7USv4ON1vbt2knuZY28myXC6%2FPcv%2Fez%2FgM%3D&RelayState=e1s1",
+    "url": "https://login.microsoftonline.com/b3865172-9887-4b3a-89ff-95a35b92f4c3/saml2?SAMLRequest=hVLLbtswEPwVgXeJMvWwRFgO3BhFDORhREoPvRQUtYpZUKTCpZL276v4UaSX9ErOzuzM7Orq16CDV3CorKnIIopJAEbaTpnnijw1X8OCXK1XKAbNRr6Z%2FME8wssE6IN50CA%2F%2FVRkcoZbgQq5EQMg95LXm7tbzqKYj856K60mwQYRnJ%2Blrq3BaQBXg3tVEp4ebyty8H5ETqkSqhsjJaI3gdCJ6OdI5wc6s%2FRKAz0uQd%2FJGd0%2F1A2t6wcSbOeVlBH%2BaOPCpO2zMtGgpLNoe2%2BNVgYiaQfaJkWeLZYsLItiGaZtIsKi7PuwzESStSXrU5nQozcS7LYV%2BZFK0cm0KLtE5DlLW9nlTGYL6JeFkHEuZhjiBDuDXhhfERazPFywME4aFvMk5Ukc5Rn7ToL9OY0vypxS%2Fiy69gRCftM0%2B%2FDdLgm%2BXdqaAeTcDT%2Bqu4%2BlfE4sLk2Q9X9yx4NqW6vBH1b0o9bfq7ifyXfbvdVK%2Fg42Wtu3awfCQ0W8m4DQ9Xnu3%2FtZ%2FwE%3D&RelayState=e1s1",
     "status": "ok",
     "method": "browser"
+   },
+   {
+    "url": "https://www.lib.gifu-u.ac.jp/academic/caution.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nii-auth.atlassian.net/wiki/spaces/gakuninmappublic/pages/44532338",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/toshokan_working_team/r02_01/pdf/92478101_07.pdf",
@@ -69,22 +99,17 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.tais.ac.jp/common/doc/library_labo/library/guide/library_guide.pdf?date=2025",
+    "url": "https://www.projectcounter.org/wp-content/uploads/2021/03/JP_COUNTER-R5_Friendly-Guide-Librarians_20190509-Revised-Edition-1.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
+    "url": "https://libraryguides.missouri.edu/preprints",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://libraries.apu.edu/deduplicate",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://manuelgarcia.info/guides/research/guide/prevent-duplicate-references-reference-library",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://guides.lib.utexas.edu/systematicreviews/deduplication",
     "status": "ok",
     "method": "http"
    },
@@ -94,12 +119,17 @@
     "method": "http"
    },
    {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10789108/",
+    "url": "https://guides.lib.byu.edu/c.php?g=1534497&p=11501186",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://guides.lib.byu.edu/c.php?g=1534497&p=11501186",
+    "url": "https://uvu.libguides.com/systematic-review/deduplication",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://libguides.library.tmc.edu/Systematic_Reviews/Deduplication",
     "status": "ok",
     "method": "http"
    }
@@ -109,6 +139,22 @@
   {
    "query": "同じ資料の版・転載を独立の出どころに数えない方法（初版の公表日と改訂日と取得日を分ける・文献管理）deskrex・大学図書館の手引き site:note.com",
    "results": [
+    "https://note.com/fukuidharu/n/nca0390441108",
+    "https://note.com/lithe_macaw336/n/nb1551ee73c2a",
+    "https://note.com/gifted_myrtle243/n/n03ce99f0c6c0",
+    "https://note.com/minarai_jiro/n/n022ff3b9e6f1",
+    "https://note.com/akachan_dn/n/ndc1c9714c189",
+    "https://note.com/manual_meister/n/n07666e532168",
+    "https://note.com/5dogs/n/nff1b239b3809"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "同じ資料の版・転載を独立の出どころに数えない方法（初版の公表日と改訂日と取得日を分ける・文献管理）deskrex・大学図書館の手引き note",
+   "results": [
     "https://contents.nii.ac.jp/sites/default/files/catill/2022-08/copyrightQA_1.pdf",
     "https://www.janul.jp/sites/default/files/%E5%A4%A7%E5%AD%A6%E5%9B%B3%E6%9B%B8%E9%A4%A8%E9%96%93%E7%9B%B8%E4%BA%92%E5%88%A9%E7%94%A8%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB.pdf",
     "https://www.nul.nagoya-u.ac.jp/tokai/kensyu/kiso/2011/ILL_2011.pdf",
@@ -117,27 +163,7 @@
     "https://www.ngu.jp/library/guidance/sougoriyou/",
     "https://library.kanazawa-u.ac.jp/files/kitei/y-fuyokijyun.pdf",
     "https://www.dokkyo.ac.jp/library/guidance/use_require/sougo-riyou.html",
-    "https://www.jaspul.org/news/asset/docs/%E3%80%8C%E5%A4%A7%E5%AD%A6%E5%88%8A%E8%A1%8C%E3%81%AE%E5%AE%9A%E6%9C%9F%E5%88%8A%E8%A1%8C%E7%89%A9%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E8%91%97%E4%BD%9C%E6%A8%A9%E6%B3%95%E7%AC%AC31%E6%9D%A1%E7%AC%AC1%E9%A0%85%E7%AC%AC1%E5%8F%B7%E3%81%AE%E3%80%8C%E7%99%BA%E8%A1%8C%E5%BE%8C%E7%9B%B8%E5%BD%93%E6%9C%9F%E9%96%93%E3%80%8D%E3%81%AE%E6%89%B1%E3%81%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf",
-    "https://note.com/minarai_jiro/n/n022ff3b9e6f1"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "同じ資料の版・転載を独立の出どころに数えない方法（初版の公表日と改訂日と取得日を分ける・文献管理）deskrex・大学図書館の手引き note",
-   "results": [
-    "https://contents.nii.ac.jp/sites/default/files/catill/2022-08/copyrightQA_1.pdf",
-    "https://www.janul.jp/sites/default/files/%E5%A4%A7%E5%AD%A6%E5%9B%B3%E6%9B%B8%E9%A4%A8%E9%96%93%E7%9B%B8%E4%BA%92%E5%88%A9%E7%94%A8%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB.pdf",
-    "https://www.library.tohoku.ac.jp/tohokuchiku/fresh_manual03.1.pdf",
-    "https://www.lib.gifu-u.ac.jp/academic/caution.html",
-    "https://gapinc.service-now.com/erc?id=kb_article&sysparm_article=KB0115939",
-    "https://www.jset.gr.jp/journal/instructions-for-authors/",
-    "https://waseda-jp.libguides.com/47316645",
-    "https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/toshokan_working_team/r02_01/pdf/92478101_07.pdf",
-    "https://www.tais.ac.jp/common/doc/library_labo/library/guide/library_guide.pdf?date=2025"
+    "https://www.jaspul.org/news/asset/docs/%E3%80%8C%E5%A4%A7%E5%AD%A6%E5%88%8A%E8%A1%8C%E3%81%AE%E5%AE%9A%E6%9C%9F%E5%88%8A%E8%A1%8C%E7%89%A9%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E8%91%97%E4%BD%9C%E6%A8%A9%E6%B3%95%E7%AC%AC31%E6%9D%A1%E7%AC%AC1%E9%A0%85%E7%AC%AC1%E5%8F%B7%E3%81%AE%E3%80%8C%E7%99%BA%E8%A1%8C%E5%BE%8C%E7%9B%B8%E5%BD%93%E6%9C%9F%E9%96%93%E3%80%8D%E3%81%AE%E6%89%B1%E3%81%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf"
    ],
    "engines": [
     "yahoo_jp"
@@ -150,12 +176,12 @@
     "https://contents.nii.ac.jp/sites/default/files/catill/2022-08/copyrightQA_1.pdf",
     "https://www.janul.jp/sites/default/files/%E5%A4%A7%E5%AD%A6%E5%9B%B3%E6%9B%B8%E9%A4%A8%E9%96%93%E7%9B%B8%E4%BA%92%E5%88%A9%E7%94%A8%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB.pdf",
     "https://www.library.tohoku.ac.jp/tohokuchiku/fresh_manual03.1.pdf",
-    "https://www.lib.gifu-u.ac.jp/academic/caution.html",
-    "https://gapinc.service-now.com/erc?id=kb_article&sysparm_article=KB0115939",
     "https://www.jset.gr.jp/journal/instructions-for-authors/",
     "https://waseda-jp.libguides.com/47316645",
+    "https://www.lib.gifu-u.ac.jp/academic/caution.html",
+    "https://nii-auth.atlassian.net/wiki/spaces/gakuninmappublic/pages/44532338",
     "https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/toshokan_working_team/r02_01/pdf/92478101_07.pdf",
-    "https://www.tais.ac.jp/common/doc/library_labo/library/guide/library_guide.pdf?date=2025"
+    "https://www.projectcounter.org/wp-content/uploads/2021/03/JP_COUNTER-R5_Friendly-Guide-Librarians_20190509-Revised-Edition-1.pdf"
    ],
    "engines": [
     "yahoo_jp"
@@ -164,34 +190,22 @@
   },
   {
    "query": "同じ資料の版・転載を独立の出どころに数えない方法（初版の公表日と改訂日と取得日を分ける・文献管理）deskrex・大学図書館の手引き 事例",
-   "results": [
-    "https://contents.nii.ac.jp/sites/default/files/catill/2022-08/copyrightQA_1.pdf",
-    "https://www.janul.jp/sites/default/files/%E5%A4%A7%E5%AD%A6%E5%9B%B3%E6%9B%B8%E9%A4%A8%E9%96%93%E7%9B%B8%E4%BA%92%E5%88%A9%E7%94%A8%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB.pdf",
-    "https://www.library.tohoku.ac.jp/tohokuchiku/fresh_manual03.1.pdf",
-    "https://www.lib.gifu-u.ac.jp/academic/caution.html",
-    "https://gapinc.service-now.com/erc?id=kb_article&sysparm_article=KB0115939",
-    "https://www.jset.gr.jp/journal/instructions-for-authors/",
-    "https://waseda-jp.libguides.com/47316645",
-    "https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/toshokan_working_team/r02_01/pdf/92478101_07.pdf",
-    "https://www.tais.ac.jp/common/doc/library_labo/library/guide/library_guide.pdf?date=2025"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "document version deduplication preprint published version citation independence library guide",
    "results": [
+    "https://libraryguides.missouri.edu/preprints",
     "https://libraries.apu.edu/deduplicate",
-    "https://manuelgarcia.info/guides/research/guide/prevent-duplicate-references-reference-library",
-    "https://guides.lib.utexas.edu/systematicreviews/deduplication",
     "https://guides.lib.unc.edu/evidence-synthesis/citations",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10789108/",
     "https://guides.lib.byu.edu/c.php?g=1534497&p=11501186",
     "https://uvu.libguides.com/systematic-review/deduplication",
-    "https://www.crossref.org/documentation/principles-practices/best-practices/versioning/",
+    "https://libguides.library.tmc.edu/Systematic_Reviews/Deduplication",
     "https://libraryguides.mcgill.ca/knowledge-syntheses/deduplicating",
+    "https://evidenceexplained.com/content/citations-research-guides",
+    "https://ask.springshare.com/libguides/faq/824",
     "https://casrai.org/guides/preprint-version-numbering-citation-tracking"
    ],
    "engines": [
@@ -205,27 +219,27 @@
    "results": [
     "https://note.com/lithe_macaw336/n/nb1551ee73c2a",
     "https://note.com/fukuidharu/n/nca0390441108",
+    "https://note.com/gifted_myrtle243/n/n03ce99f0c6c0",
     "https://note.com/akachan_dn/n/ndc1c9714c189",
     "https://note.com/moritomokyan/n/n194bac433163",
-    "https://note.com/minarai_jiro/n/n022ff3b9e6f1",
-    "https://note.com/5dogs/n/nff1b239b3809",
-    "https://note.com/manual_meister/n/n07666e532168"
+    "https://note.com/sensou188/n/n018cbef4789c",
+    "https://note.com/minarai_jiro/n/n022ff3b9e6f1"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo"
    ],
    "n_hits": 7
   },
   {
    "query": "site:x.com 同じ資料の版・転載を独立の出どころに数えない方法（初版の公表日と改訂日と取得日を分ける・文献管理）deskrex・大学図書館の手引き",
    "results": [
-    "https://x.com/Sokichi_Hoshino/article/2070310116839297091",
     "https://x.com/SuguruKun_ai/status/2081243132923179021",
-    "https://x.com/LoveIdahoBurger/status/2090601385117233275",
+    "https://x.com/tsuntsun2914/status/2065335458033516717",
     "https://help.x.com/ja/rules-and-policies/copyright-policy",
     "https://help.x.com/ja/rules-and-policies/x-report-violation",
-    "https://x.com/i/status/2073595757140275442",
-    "https://x.com/tsuntsun2914/status/2065335458033516717"
+    "https://x.com/LoveIdahoBurger/status/2090601385117233275",
+    "https://x.com/Shincho_Bungei/status/2074779399669379467",
+    "https://x.com/parages/status/801771243657539584"
    ],
    "engines": [
     "ddgs:google"
@@ -236,15 +250,15 @@
    "query": "site:linkedin.com 同じ資料の版・転載を独立の出どころに数えない方法（初版の公表日と改訂日と取得日を分ける・文献管理）deskrex・大学図書館の手引き",
    "results": [
     "https://jp.linkedin.com/",
-    "https://www.linkedin.com/company/github",
-    "https://www.linkedin.com/help/linkedin/answer/a1337636?lang=ja-JP",
+    "https://www.linkedin.com/jobs/view/data-scientist-agentic-ai-at-bioscope-ai-4390847198",
     "https://jp.linkedin.com/learning/google-sheets-essential-traning/5018644",
-    "https://jp.linkedin.com/learning/excel-2013-data-analysis/522822",
+    "https://www.linkedin.com/posts/ゆう子-黒川-238425361_任せるよ-そう言われて作った資料が-翌朝少し変わって戻ってくる-タイトル-activity-7509250590066204673-FmSN",
     "https://jp.linkedin.com/learning/solidworks-2023-essential-training-assemblies-and-sketches/2648228",
-    "https://jp.linkedin.com/posts/suguru-sato-b46517297_登壇資料を作っていて事例カードを25本全部外しました図解も付けてそれなりに-activity-7514165261579587584-s77g"
+    "https://jp.linkedin.com/pulse/notebooklmにアップロードした資料の内容を確認する-憲孝-田村-6nvxc",
+    "https://jp.linkedin.com/learning/excel-2013-data-analysis/522822"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
@@ -252,15 +266,15 @@
    "query": "site:facebook.com 同じ資料の版・転載を独立の出どころに数えない方法（初版の公表日と改訂日と取得日を分ける・文献管理）deskrex・大学図書館の手引き",
    "results": [
     "https://www.facebook.com/JapanLungCancerSociety/posts/重要転載許諾申請がオンラインになりました2025年7月1日火より日本肺癌学会が発行する刊行物の転載許諾申請方法がオンライン申請に変更となりました以下の内容をご確/1045672987770866/",
+    "https://www.facebook.com/adachi.hanga/posts/浮世絵の初版しょはんと後版あとはんとは-アダチの初版へのこだわり-先日ご紹介した広重の猿若町夜の景この作品の満月にかかるあてなしぼかしで摺られた一筋の黒い雲は初/1709043655914249/",
     "https://www.facebook.com/elsevierjapan/posts/エルゼビアジャパンで出版している書籍オンライン商品などで使用している図版などの転載をご希望の方は以下のサイトにアクセスしてフォームにご記入をお願いいたしますht/2062316100452256/",
     "https://www.facebook.com/ShigotoTips/videos/一生懸命作った報告ほど伝わらないことがある考えたことを全部資料にして初版として出す背景から丁寧に説明する指摘された箇所を直してもまた別の確認が入る情報を増やして/1389833166398892/",
-    "https://www.facebook.com/adachi.hanga/posts/浮世絵の初版しょはんと後版あとはんとは-アダチの初版へのこだわり-先日ご紹介した広重の猿若町夜の景この作品の満月にかかるあてなしぼかしで摺られた一筋の黒い雲は初/1709043655914249/",
     "https://www.facebook.com/99specialist.examkaisetsu/posts/救急医学会より今後試験問題の転載をしないようにと言う文書が送られてきましたよって以後問題の解答は作れなくなりました以前の物も削除するように連絡があったのですが消/407321545166811/",
-    "https://www.facebook.com/kaiseisha.PR/posts/もっと知りたいエリックカール①原書のはらぺこあおむしの初版は実は日本で製作された本日から6月いっぱい毎週火曜日と金曜日にエリックカールさんとその作品について改め/3773533046090066/",
-    "https://www.facebook.com/keiohistory/posts/学問のすゝめ初編初版本は激レア本こちらの学問のすゝめは明治5年今から150年前に印刷された最初の版ですわずか20ページあまりでまだ珍しい金属活字を用いており日本/463442642440388/"
+    "https://www.facebook.com/concrew.jp/videos/建設業の名前のない現象図鑑-no26今回の現象は資料の二重管理現象同じ資料を複数の場所で管理してしまいどれが本物なのか分からなくなる現象です社内サーバークラウド/2268614480619084/",
+    "https://www.facebook.com/igcc.jp/posts/研究員からのレポート初版とか二版とか-こんにちはキバンゲリオンです今回は基板のお話しをします初版とか二版とか最初に言い出したのは誰なのかしら-駆け抜けてゆく消費/331961793906514/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
@@ -269,13 +283,13 @@
    "results": [
     "https://contents.nii.ac.jp/sites/default/files/catill/2022-08/copyrightQA_1.pdf",
     "https://www.janul.jp/sites/default/files/%E5%A4%A7%E5%AD%A6%E5%9B%B3%E6%9B%B8%E9%A4%A8%E9%96%93%E7%9B%B8%E4%BA%92%E5%88%A9%E7%94%A8%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB.pdf",
-    "https://www.nul.nagoya-u.ac.jp/tokai/kensyu/kiso/2011/ILL_2011.pdf",
     "https://www.library.tohoku.ac.jp/tohokuchiku/fresh_manual03.1.pdf",
-    "https://library.dokkyomed.ac.jp/%E8%91%97%E4%BD%9C%E6%A8%A9",
-    "https://www.ngu.jp/library/guidance/sougoriyou/",
-    "https://library.kanazawa-u.ac.jp/files/kitei/y-fuyokijyun.pdf",
-    "https://www.dokkyo.ac.jp/library/guidance/use_require/sougo-riyou.html",
-    "https://www.jaspul.org/news/asset/docs/%E3%80%8C%E5%A4%A7%E5%AD%A6%E5%88%8A%E8%A1%8C%E3%81%AE%E5%AE%9A%E6%9C%9F%E5%88%8A%E8%A1%8C%E7%89%A9%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E8%91%97%E4%BD%9C%E6%A8%A9%E6%B3%95%E7%AC%AC31%E6%9D%A1%E7%AC%AC1%E9%A0%85%E7%AC%AC1%E5%8F%B7%E3%81%AE%E3%80%8C%E7%99%BA%E8%A1%8C%E5%BE%8C%E7%9B%B8%E5%BD%93%E6%9C%9F%E9%96%93%E3%80%8D%E3%81%AE%E6%89%B1%E3%81%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf"
+    "https://www.jset.gr.jp/journal/instructions-for-authors/",
+    "https://waseda-jp.libguides.com/47316645",
+    "https://www.lib.gifu-u.ac.jp/academic/caution.html",
+    "https://nii-auth.atlassian.net/wiki/spaces/gakuninmappublic/pages/44532338",
+    "https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/toshokan_working_team/r02_01/pdf/92478101_07.pdf",
+    "https://www.projectcounter.org/wp-content/uploads/2021/03/JP_COUNTER-R5_Friendly-Guide-Librarians_20190509-Revised-Edition-1.pdf"
    ],
    "engines": [
     "yahoo_jp"
@@ -293,7 +307,7 @@
     "https://www.ngu.jp/library/guidance/sougoriyou/",
     "https://library.kanazawa-u.ac.jp/files/kitei/y-fuyokijyun.pdf",
     "https://www.dokkyo.ac.jp/library/guidance/use_require/sougo-riyou.html",
-    "https://www.jaspul.org/news/asset/docs/%E3%80%8C%E5%A4%A7%E5%AD%A6%E5%88%8A%E8%A1%8C%E3%81%AE%E5%AE%9A%E6%9C%9F%E5%88%8A%E8%A1%8C%E7%89%A9%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E8%91%97%E4%BD%9C%E6%A8%A9%E6%B3%95%E7%AC%AC31%E6%9D%A1%E7%AC%AC1%E9%A0%85%E7%AC%AC1%E5%8F%B7%E3%81%AE%E3%80%8C%E7%99%BA%E8%A1%8C%E5%BE%8C%E7%9B%B8%E5%BD%93%E6%9C%9F%E9%96%93%E3%80%8D%E3%81%AE%E6%89%B1%E3%81%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf"
+    "https://lib.ouj.ac.jp/image/PDF/libnaviplus_2020.pdf"
    ],
    "engines": [
     "yahoo_jp"
@@ -303,16 +317,16 @@
   {
    "query": "document version deduplication preprint published version citation independence library guide site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/company/library-ideas-llc",
+    "https://www.linkedin.com/company/independence-point-advisors",
     "https://www.linkedin.com/in/rogerschonfeld",
-    "https://www.linkedin.com/in/rldale",
-    "https://www.linkedin.com/in/gwenevans",
-    "https://www.linkedin.com/in/travis-hensley-315507204",
-    "https://www.linkedin.com/in/colleen-shogan-08bbb79",
-    "https://www.linkedin.com/in/michael-stratmoen-811a971a",
-    "https://www.linkedin.com/in/paigemazzoni",
-    "https://www.linkedin.com/in/patrick-hastings-3a7b81b4",
-    "https://www.linkedin.com/in/cassandra-berman-ph-d-99657918"
+    "https://www.linkedin.com/company/iom",
+    "https://ci.linkedin.com/in/rabah-arezki-40b14a66",
+    "https://www.linkedin.com/company/humana",
+    "https://au.linkedin.com/company/macquariegroup",
+    "https://www.linkedin.com/in/antoniomallia",
+    "https://www.linkedin.com/company/guide-labs",
+    "https://uk.linkedin.com/company/office-of-health-economics",
+    "https://uk.linkedin.com/in/niektax"
    ],
    "engines": [
     "yahoo_jp"
@@ -321,13 +335,13 @@
   }
  ],
  "missing": {
-  "手順・やり方": "記載なし（読んだ18頁・検索12回）",
-  "突き合わせ・推定": "記載なし（読んだ18頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ18頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ18頁・検索12回）",
-  "実例": "記載なし（読んだ18頁・検索12回）"
+  "手順・やり方": "記載なし（読んだ24頁・検索12回）",
+  "突き合わせ・推定": "記載なし（読んだ24頁・検索12回）",
+  "一次情報の探し方": "記載なし（読んだ24頁・検索12回）",
+  "失敗・落とし穴": "記載なし（読んだ24頁・検索12回）",
+  "実例": "記載なし（読んだ24頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 14,
+ "runs": 15,
  "first_researched_at": "2026-11-06T13:56:44.264451+00:00"
 }

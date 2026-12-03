@@ -8,124 +8,8 @@
  ],
  "context": "検証",
  "kind": "market",
- "researched_at": "2026-12-01T23:47:22.631087+00:00",
+ "researched_at": "2026-12-03T20:11:29.032307+00:00",
  "evidence": {
-  "実例": [
-   {
-    "quote": "ステップ3：検証結果を整理する",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "出典の確認結果を4段階で判断する方法",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "例えば、AIが次のように回答したとします",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "OpenAIの公式ヘルプでも、検索結果や引用には誤りや古い情報が含まれる可能性があり、元の情報源を開いて確認するよう案内しています（資料[2]）",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "例えば、AIが示したDOIを調べた結果、別タイトルの論文につながる場合は、参考文献情報に誤りがある可能性があります",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "実際のアプリや検証実験の結果ではありません",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "例えば「最大30％改善」と「平均30％改善」では意味が異なります",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "例えば、2026年4月に新制度が発表されたとしても、実際の開始日が同年10月である可能性があります",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "例えば、ある企業の新機能について調べるなら、公式発表、公式マニュアル、更新履歴などを確認します",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "検索結果が見つからない場合も、すぐに架空の論文と決めつけないようにしましょう",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "同じ公式ヘルプでは、検索結果や引用が不完全、古い、または誤っている場合があることも案内されています",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "例えば、出典を検索しても見つからなかっただけなら、原則としてCの「未確認」に分類します",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "日付、数値、料金、制度、研究結果、引用を抽出し、可能な範囲で一次資料と照合してください",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "例えば、AIが「あるサービスの月額料金は980円」と説明していた場合、企業のトップページを紹介するだけでは十分ではありません",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "統計やアンケート結果を使う場合、数値だけでなく、その数値が何を表しているのか確認します",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Our 4-class taxonomy represents a fundamental contribution to citation verification methodology, providing nuanced assessment beyond traditional binary approaches. The classification scheme follows a logical progression from fully supported to unsupported citations, with an uncertainty class capturing ambiguous cases where clear determination cannot be made. Figure",
-    "url": "https://arxiv.org/html/2511.16198v1",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Furthermore, the inclusion of an UNCERTAIN category acknowledges inherent limitations in automated analysis, providing transparent handling of ambiguous cases rather than forcing potentially incorrect binary decisions. This approach enhances system trustworthiness by explicitly flagging cases requiring human judgment whilst maintaining high confidence in clear-cut classifications.",
-    "url": "https://arxiv.org/html/2511.16198v1",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "We evaluated three fine-tuned Qwen3 models (1.7B, 4B, 8B parameters) using QLoRA techniques on a stratified test set of 112 examples. Models were assessed across both preprocessing and classification tasks, with preprocessing involving citation text cleaning and standardization, while classification represents the primary citation verification task.",
-    "url": "https://arxiv.org/html/2511.16198v1",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "The system’s ability to detect subtle citation issues through the PARTIALLY SUPPORTED category addresses a critical gap in existing verification approaches. These cases often require minor corrections that substantially improve citation accuracy without major manuscript revisions.",
-    "url": "https://arxiv.org/html/2511.16198v1",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
   "失敗・落とし穴": [
    {
     "quote": "特に注意したいのは、3つ目の「出典と説明が一致しない」問題です",
@@ -282,6 +166,44 @@
    {
     "quote": "元資料とAIの説明が矛盾している、数値が異なる、別資料を誤って引用しているなどの状態",
     "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "公的な認証制度や学術的な評価スコアではありません",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "統計やアンケート結果を使う場合、数値だけでなく、その数値が何を表しているのか確認します",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "AIを便利な情報整理の道具として活用しながら、重要な事実は公式資料や一次情報で確認しましょう",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Document processing begins with text extraction using PyMuPDF",
+    "url": "https://arxiv.org/html/2511.16198v1",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "PyMuPDF Documentation: https://github.com/pymupdf/PyMuPDF",
+    "url": "https://arxiv.org/html/2511.16198v1",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "for PDF files, followed by recursive text splitting into 512-character chunks with 50-character overlap. The chunking strategy employs hierarchical separators including paragraph breaks, sentences, punctuation, and whitespace to maintain semantic coherence whilst ensuring manageable sizes for retrieval operations.",
+    "url": "https://arxiv.org/html/2511.16198v1",
     "pass": 3,
     "first_seen": "2026-11-07"
    }
@@ -468,9 +390,87 @@
     "first_seen": "2026-11-07"
    }
   ],
-  "一次情報の探し方": [
+  "実例": [
    {
-    "quote": "公的な認証制度や学術的な評価スコアではありません",
+    "quote": "ステップ3：検証結果を整理する",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "出典の確認結果を4段階で判断する方法",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "例えば、AIが次のように回答したとします",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "OpenAIの公式ヘルプでも、検索結果や引用には誤りや古い情報が含まれる可能性があり、元の情報源を開いて確認するよう案内しています（資料[2]）",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "例えば、AIが示したDOIを調べた結果、別タイトルの論文につながる場合は、参考文献情報に誤りがある可能性があります",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "実際のアプリや検証実験の結果ではありません",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "例えば「最大30％改善」と「平均30％改善」では意味が異なります",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "例えば、2026年4月に新制度が発表されたとしても、実際の開始日が同年10月である可能性があります",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "例えば、ある企業の新機能について調べるなら、公式発表、公式マニュアル、更新履歴などを確認します",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "検索結果が見つからない場合も、すぐに架空の論文と決めつけないようにしましょう",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "同じ公式ヘルプでは、検索結果や引用が不完全、古い、または誤っている場合があることも案内されています",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "例えば、出典を検索しても見つからなかっただけなら、原則としてCの「未確認」に分類します",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "日付、数値、料金、制度、研究結果、引用を抽出し、可能な範囲で一次資料と照合してください",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "例えば、AIが「あるサービスの月額料金は980円」と説明していた場合、企業のトップページを紹介するだけでは十分ではありません",
     "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
     "pass": 3,
     "first_seen": "2026-11-07"
@@ -482,25 +482,25 @@
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "AIを便利な情報整理の道具として活用しながら、重要な事実は公式資料や一次情報で確認しましょう",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Document processing begins with text extraction using PyMuPDF",
+    "quote": "Our 4-class taxonomy represents a fundamental contribution to citation verification methodology, providing nuanced assessment beyond traditional binary approaches. The classification scheme follows a logical progression from fully supported to unsupported citations, with an uncertainty class capturing ambiguous cases where clear determination cannot be made. Figure",
     "url": "https://arxiv.org/html/2511.16198v1",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "PyMuPDF Documentation: https://github.com/pymupdf/PyMuPDF",
+    "quote": "Furthermore, the inclusion of an UNCERTAIN category acknowledges inherent limitations in automated analysis, providing transparent handling of ambiguous cases rather than forcing potentially incorrect binary decisions. This approach enhances system trustworthiness by explicitly flagging cases requiring human judgment whilst maintaining high confidence in clear-cut classifications.",
     "url": "https://arxiv.org/html/2511.16198v1",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "for PDF files, followed by recursive text splitting into 512-character chunks with 50-character overlap. The chunking strategy employs hierarchical separators including paragraph breaks, sentences, punctuation, and whitespace to maintain semantic coherence whilst ensuring manageable sizes for retrieval operations.",
+    "quote": "We evaluated three fine-tuned Qwen3 models (1.7B, 4B, 8B parameters) using QLoRA techniques on a stratified test set of 112 examples. Models were assessed across both preprocessing and classification tasks, with preprocessing involving citation text cleaning and standardization, while classification represents the primary citation verification task.",
+    "url": "https://arxiv.org/html/2511.16198v1",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "The system’s ability to detect subtle citation issues through the PARTIALLY SUPPORTED category addresses a critical gap in existing verification approaches. These cases often require minor corrections that substantially improve citation accuracy without major manuscript revisions.",
     "url": "https://arxiv.org/html/2511.16198v1",
     "pass": 3,
     "first_seen": "2026-11-07"
@@ -511,7 +511,17 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/stoyofuku/n/n1f0dadc33d63",
+    "url": "https://note.com/yatsuta81/n/n1f9b4f536217",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/aoao_ai/n/nab3ac1fa7a16",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/rapricco_log/n/nd390dab65f0f",
     "status": "ok",
     "method": "http"
    },
@@ -521,107 +531,37 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/ano_insight/n/n61fe97813b62",
+    "url": "https://note.com/mtta61124/n/n61612ba5dd1b",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/mtazawa/n/n7ba167271848",
+    "url": "https://note.com/moritomokyan/n/nfdb057c4b2a9",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/fukabori_lab/n/n23d958899b23",
+    "url": "https://note.com/noa_notexai/n/n195b6390aa09",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/dairynote/n/n5e7df45223b9",
+    "url": "https://note.com/ds_ai_life/n/n63109989bd08",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/noted_sedum279/n/n65516fae50f9",
+    "url": "https://netamemo.com/ai-source-check/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kumagallium/n/n576ff19a5765",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/copymonitor/n/n8c2d19ba1cc3",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/copymonitor/n/nf53b89ccf753",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://japan.mdpi.com/post/ai-citation",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/masuda441/n/n2cbb9c2d8626",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.reddit.com/r/Professors/comments/1mpr20e/checking_citations_and_references_to_counter_ai/?tl=ja",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://libguides.lib.miyazaki-u.ac.jp/pathfinder/AcademicWriting/GenerativeAI",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ibooks-japan.com/info5.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://paperpal.com/ja/tools/ai-for-research",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://kugspro.adm.kanazawa-u.ac.jp/?page_id=2365",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.koke.ai/ja/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://felician.libguides.com/APA7/AI",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://aisearch.similarweb.com/ja/ai-brand-visibility/citation-analysis/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://citetrue.com/ja",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://citely.ai/ja",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/joyful_whale4187/n/n37318681d655",
+    "url": "https://context.balubo.jp/articles/verifying-ai-generated-sources",
     "status": "ok",
     "method": "http"
    },
@@ -631,32 +571,67 @@
     "method": "http"
    },
    {
-    "url": "https://docs.consensus.app/use-cases/citation-verification",
+    "url": "https://citely.ai/ja/posts/how-to-check-if-an-ai-generated-citation-is-real-2026-guide",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.hsls.pitt.edu/ai-at-hsls/citation-integrity",
+    "url": "https://oowithai.com/articles/verify-ai-generated-quotes-and-sources/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://wordvice.com/blog/hallucinated-citations/",
+    "url": "https://ibooks-japan.com/info5.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://manusights.com/blog/what-citation-verification-catches",
+    "url": "https://young-bush.com/column/ai-article-citation/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://arxiv.org/html/2511.16198v1",
+    "url": "https://note.com/reportai_jp/n/n69fd86817c96",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.qedscience.com/blog/claim-verification-process",
+    "url": "https://note.com/copymonitor/n/nf53b89ccf753",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daigakusei.spring-online.jp/column/36/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dishaya.com/check/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atomiceval.com/guides/check-ai-citation-claim-support",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blog.researchpal.co/academic-research/how-to-check-if-research-supports-a-claim/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://citedash.ai/blog/how-verified-citations-work",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://groundy.com/articles/how-to-verify-ai-answer-citations-actually-support-the-claim/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://referenceverify.com/guide/how-to-verify-citations",
     "status": "ok",
     "method": "http"
    }
@@ -666,244 +641,202 @@
   {
    "query": "AIや他者が示した出典の確かめ方（一致・一部一致・未確認・不一致の振り分け・発表日と開始日・トップページを出典にしない） site:note.com",
    "results": [
-    "https://note.com/stoyofuku/n/n1f0dadc33d63",
+    "https://note.com/yatsuta81/n/n1f9b4f536217",
+    "https://note.com/aoao_ai/n/nab3ac1fa7a16",
+    "https://note.com/rapricco_log/n/nd390dab65f0f",
     "https://note.com/ai_teacherv/n/n7b9175e9faea",
-    "https://note.com/ano_insight/n/n61fe97813b62",
-    "https://note.com/mtazawa/n/n7ba167271848",
-    "https://note.com/fukabori_lab/n/n23d958899b23",
-    "https://note.com/dairynote/n/n5e7df45223b9",
-    "https://note.com/tsunobuchi/n/n9bb2512ea810",
-    "https://note.com/prizma/n/ne560da3ed5b0",
-    "https://note.com/copymonitor/n/nf53b89ccf753",
-    "https://note.com/burimiba/n/nf416b01b23b0"
+    "https://note.com/mtta61124/n/n61612ba5dd1b",
+    "https://note.com/moritomokyan/n/nfdb057c4b2a9",
+    "https://note.com/yuji_3/n/n2cc6cd806d36"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 10
+   "n_hits": 7
   },
   {
    "query": "AIや他者が示した出典の確かめ方（一致・一部一致・未確認・不一致の振り分け・発表日と開始日・トップページを出典にしない） note",
    "results": [
-    "https://note.com/noted_sedum279/n/n65516fae50f9",
-    "https://note.com/stoyofuku/n/n1f0dadc33d63",
-    "https://note.com/kumagallium/n/n576ff19a5765",
-    "https://note.com/copymonitor/n/n8c2d19ba1cc3",
-    "https://note.com/ano_insight/n/n61fe97813b62",
-    "https://note.com/copymonitor/n/nf53b89ccf753",
-    "https://japan.mdpi.com/post/ai-citation",
-    "https://note.com/masuda441/n/n2cbb9c2d8626",
-    "https://note.com/burimiba/n/n92977d2442e3",
-    "https://note.com/ds_ai_life/n/n63109989bd08"
+    "https://note.com/noa_notexai/n/n195b6390aa09",
+    "https://note.com/ds_ai_life/n/n63109989bd08",
+    "https://netamemo.com/ai-source-check/",
+    "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "https://context.balubo.jp/articles/verifying-ai-generated-sources",
+    "https://ai-kyokasho.com/articles/ai-textbook-a89.html",
+    "https://oowithai.com/articles/verify-ai-generated-quotes-and-sources/"
    ],
    "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "AIや他者が示した出典の確かめ方（一致・一部一致・未確認・不一致の振り分け・発表日と開始日・トップページを出典にしない） やり方",
    "results": [
-    "https://www.reddit.com/r/Professors/comments/1mpr20e/checking_citations_and_references_to_counter_ai/?tl=ja",
-    "https://japan.mdpi.com/post/ai-citation",
-    "https://www.youtube.com/watch?v=JC974Wv-vVg",
-    "https://libguides.lib.miyazaki-u.ac.jp/pathfinder/AcademicWriting/GenerativeAI",
-    "https://ibooks-japan.com/info5.html",
-    "https://paperpal.com/ja/tools/ai-for-research",
-    "https://kugspro.adm.kanazawa-u.ac.jp/?page_id=2365",
-    "https://www.koke.ai/ja/",
+    "https://ai-kyokasho.com/articles/ai-textbook-a89.html",
+    "https://note.com/rapricco_log/n/nd390dab65f0f",
+    "https://context.balubo.jp/articles/verifying-ai-generated-sources",
     "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "https://netamemo.com/ai-source-check/"
+    "https://citely.ai/ja/posts/how-to-check-if-an-ai-generated-citation-is-real-2026-guide",
+    "https://netamemo.com/ai-source-check/",
+    "https://oowithai.com/articles/verify-ai-generated-quotes-and-sources/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 15
+   "n_hits": 7
   },
   {
    "query": "AIや他者が示した出典の確かめ方（一致・一部一致・未確認・不一致の振り分け・発表日と開始日・トップページを出典にしない） 事例",
    "results": [
-    "https://japan.mdpi.com/post/ai-citation",
+    "https://netamemo.com/ai-source-check/",
+    "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
     "https://ibooks-japan.com/info5.html",
-    "https://felician.libguides.com/APA7/AI",
-    "https://aisearch.similarweb.com/ja/ai-brand-visibility/citation-analysis/",
-    "https://citetrue.com/ja",
-    "https://citely.ai/ja",
-    "https://note.com/joyful_whale4187/n/n37318681d655",
-    "https://www.youtube.com/watch?v=TrtLlvd4ZhM",
-    "https://ai-kyokasho.com/articles/ai-textbook-a89.html",
-    "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853"
+    "https://young-bush.com/column/ai-article-citation/",
+    "https://note.com/reportai_jp/n/n69fd86817c96",
+    "https://note.com/copymonitor/n/nf53b89ccf753",
+    "https://daigakusei.spring-online.jp/column/36/",
+    "https://context.balubo.jp/articles/verifying-ai-generated-sources",
+    "https://note.com/ds_ai_life/n/n63109989bd08",
+    "https://note.com/rapricco_log/n/nd390dab65f0f"
    ],
    "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:bing",
+    "ddgs:google"
    ],
-   "n_hits": 15
+   "n_hits": 12
   },
   {
    "query": "verifying cited sources claim support partial support unverified contradicted",
    "results": [
-    "https://docs.consensus.app/use-cases/citation-verification",
-    "https://www.hsls.pitt.edu/ai-at-hsls/citation-integrity",
-    "https://wordvice.com/blog/hallucinated-citations/",
-    "https://manusights.com/blog/what-citation-verification-catches",
-    "https://arxiv.org/html/2511.16198v1",
-    "https://www.qedscience.com/blog/claim-verification-process",
-    "https://litsource.net/verify",
-    "https://nhimg.org/glossary/citation-verification/",
-    "https://answerthis.io/blog/how-to-fact-check-ai-answers",
-    "https://referenceverify.com/guide/how-to-verify-citations"
+    "https://dishaya.com/check/",
+    "https://www.atomiceval.com/guides/check-ai-citation-claim-support",
+    "https://blog.researchpal.co/academic-research/how-to-check-if-research-supports-a-claim/",
+    "https://citedash.ai/blog/how-verified-citations-work",
+    "https://groundy.com/articles/how-to-verify-ai-answer-citations-actually-support-the-claim/",
+    "https://referenceverify.com/guide/how-to-verify-citations",
+    "https://community.submissionwriters.com/-71/how-do-you-verify-that-a-citation-exists-and-actually-supports-the-claim"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "site:note.com AIや他者が示した出典の確かめ方（一致・一部一致・未確認・不一致の振り分け・発表日と開始日・トップページを出典にしない）",
    "results": [
-    "https://note.com/stoyofuku/n/n1f0dadc33d63",
+    "https://note.com/yatsuta81/n/n1f9b4f536217",
+    "https://note.com/rapricco_log/n/nd390dab65f0f",
     "https://note.com/ai_teacherv/n/n7b9175e9faea",
-    "https://note.com/mtazawa/n/n7ba167271848",
-    "https://note.com/prizma/n/ne560da3ed5b0",
-    "https://note.com/copymonitor/n/nf53b89ccf753",
-    "https://note.com/fukabori_lab/n/n23d958899b23",
-    "https://note.com/burimiba/n/nf416b01b23b0",
-    "https://note.com/ano_insight/n/n61fe97813b62",
-    "https://note.com/naruhiko_007/n/n5ad8b8d68046",
-    "https://note.com/quirky_frog4014/n/nbf645fbec8f6"
+    "https://note.com/mtta61124/n/n61612ba5dd1b",
+    "https://note.com/aoao_ai/n/nab3ac1fa7a16",
+    "https://note.com/ai_shigoto_kata/n/n31d04cbf2889",
+    "https://note.com/moritomokyan/n/nfdb057c4b2a9"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "site:x.com AIや他者が示した出典の確かめ方（一致・一部一致・未確認・不一致の振り分け・発表日と開始日・トップページを出典にしない）",
    "results": [
-    "https://x.com/motoharusumi/article/2079328966280958200",
-    "https://x.com/ai_database/status/2098235742388723930",
-    "https://x.com/masahirochaen/status/2101312078627659898",
-    "https://x.com/shoei05",
-    "https://x.com/h_a_t_a_r_a_k_e/status/2124519329739989305",
-    "https://x.com/LangChainJP/status/2124171711050371446",
-    "https://x.com/teicalo_nishi/status/2121079611006287907",
-    "https://x.com/masahirochaen",
-    "https://x.com/endoh_taichi/status/2122348035225370845",
-    "https://x.com/shacho_meshi/status/2121604224265924729"
+    "https://x.com/rapricco_log/status/2119949036686115184",
+    "https://x.com/taiyakitaisi1/status/2125737717703360913",
+    "https://x.com/haginota/article/2123250896989823381",
+    "https://x.com/SLT_OFFICIAL_JP/status/2071764901736100154",
+    "https://x.com/Kohei127_/status/2109070512379019557",
+    "https://x.com/MDPI_Japan/status/2107645355060048259",
+    "https://x.com/metako_podcast/status/2124005923777835386"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "site:linkedin.com AIや他者が示した出典の確かめ方（一致・一部一致・未確認・不一致の振り分け・発表日と開始日・トップページを出典にしない）",
    "results": [
-    "https://jp.linkedin.com/pulse/pwc-got-caught-publishing-ai-reports-full-fake-lesson-kotlarczyk-gspee?tl=ja",
+    "https://jp.linkedin.com/pulse/how-properly-cite-ai-generated-content-apa-style-xavier-scott-mzrde?tl=ja",
     "https://jp.linkedin.com/pulse/battling-ai-hallucinations-can-we-trust-citations-gaburro-phd-ccc-vuenf?tl=ja",
-    "https://jp.linkedin.com/learning/generative-ai-passport-cert-prep-5-generative-ai-risk-prevention-ai-ethics-and-governance/30012307",
-    "https://jp.linkedin.com/pulse/ai-tools-detecting-plagiarism-understanding-types-dr-naureen-aleem-vfubf?tl=ja",
-    "https://jp.linkedin.com/learning/using-generative-ai-for-research-and-document-creation/13500086",
-    "https://jp.linkedin.com/pulse/attribution-ai-outputs-creative-commons-1ci5c?tl=ja",
-    "https://jp.linkedin.com/pulse/using-ai-analyze-reports-evidence-based-claims-guide-finkenstadt-8xuve?tl=ja",
-    "https://jp.linkedin.com/pulse/human-loop-vs-ai-running-wild-debbie-levitt-mba-cpic-acc-wyrhf?tl=ja",
-    "https://jp.linkedin.com/pulse/citation-trap-marketers-measuring-wrong-half-ai-santanu-bhattacharya-vorcf?tl=ja",
-    "https://jp.linkedin.com/pulse/ais-supply-chain-attack-knowledge-maor-chester-bxz8c?tl=ja"
+    "https://www.linkedin.com/pulse/suiteworld-2026のai機能日本のnetsuite環境でどこまで使えるか実機で確かめました-hidefumi-maoka-iybdc",
+    "https://jp.linkedin.com/pulse/aiは便利だが責任は人間にある-米国裁判所が示した生成ai時代の実務ルール-太一-遠藤-clf2c",
+    "https://jp.linkedin.com/pulse/notebooklmで出力された内容の参照元を確認する-憲孝-田村-vlsrc",
+    "https://jp.linkedin.com/pulse/chatgpt-grantwriters-prompts-appropriately-cite-richardson-mba-gpc-zxnie?tl=ja",
+    "https://jp.linkedin.com/learning/using-generative-ai-ethically-at-work-43501051/8779006?upsellOrderOrigin=spinml_mktg_gsub_ha_c_PREMIUM_C_GS_SM_CONVO_GLOBAL_EN_CUSTOMER_GS_FreeTrial_1470_ACCN_Convo_Sept-2022_V3"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "site:facebook.com AIや他者が示した出典の確かめ方（一致・一部一致・未確認・不一致の振り分け・発表日と開始日・トップページを出典にしない）",
    "results": [
-    "https://www.facebook.com/61578186101251/videos/%E3%81%9D%E3%81%AE%E5%86%99%E7%9C%9F%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%89%E3%81%AB%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%84%E3%81%84-%E7%94%9F%E6%88%90ai%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E3%82%89%E3%81%A9%E3%81%86%E6%9B%B8%E3%81%8F-%E6%95%99%E7%A7%91%E6%9B%B8%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E6%8E%A2%E7%A9%B6%E5%AD%A6%E7%BF%92%E3%82%B3%E3%83%B3%E3%82%AF%E3%83%BC%E3%83%AB%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%96%E3%81%AB%E5%BF%9C%E5%8B%9F%E3%81%99%E3%82%8B%E5%85%90%E7%AB%A5%E7%94%9F%E5%BE%92%E3%81%AE%E3%81%BF%E3%81%AA%E3%81%95%E3%82%93%E3%81%B8%E6%96%87%E7%AB%A0%E3%81%AE%E5%BC%95%E7%94%A8%E5%86%99%E7%9C%9F%E3%82%84%E5%9B%B3%E8%A1%A8%E7%94%9F%E6%88%90ai%E3%81%AE%E4%BD%BF/1455272536807833/",
-    "https://www.facebook.com/ibooks.japan/posts/chatgpt%E3%81%A7%E5%8D%92%E8%AB%96%E3%82%92%E6%9B%B8%E3%81%84%E3%81%A6%E3%83%90%E3%83%AC%E3%81%9F%E4%BA%8B%E4%BE%8B%E3%82%B1%E3%83%BC%E3%82%B91%E6%96%87%E4%BD%93%E7%9F%A5%E8%AD%98%E5%90%8C%E5%AE%9A%E3%81%AE%E4%B8%8D%E4%B8%80%E8%87%B4%E5%8F%A3%E9%A0%AD%E8%A9%A6%E5%95%8F%E3%81%A7%E7%A0%B4%E7%B6%BB-%E6%88%90%E7%B8%BE%E7%84%A1%E5%8A%B9%E5%8D%92%E6%A5%AD%E5%BB%B6%E6%9C%9F%E7%99%BA%E8%A6%9A%E3%81%AE%E7%AB%AF%E7%B7%92%E6%8C%87%E5%B0%8E%E6%95%99%E5%93%A1%E3%81%8C%E5%BD%93%E8%A9%B2%E5%AD%A6%E7%94%9F%E3%81%AE%E9%81%8E%E5%8E%BB%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%81%A8%E5%8D%92%E8%AB%96%E6%9C%AC%E6%96%87%E3%81%AE%E6%96%87%E4%BD%93%E8%AA%9E%E5%BD%99/1208941307915373/",
-    "https://www.facebook.com/kidera.yoshi/posts/%E4%B8%96%E7%95%8C%E3%81%AEai%E6%B4%BB%E7%94%A8%E8%87%AA%E5%B7%B1%E5%95%93%E7%99%BA2026%E5%B9%B410%E6%9C%8825%E6%97%A5%E7%89%88%E8%AA%BF%E6%9F%BB%E5%9F%BA%E6%BA%96%E4%B8%96%E7%95%8C%E3%81%AE%E5%A4%A7%E5%AD%A6%E7%A0%94%E7%A9%B6%E6%A9%9F%E9%96%A2%E5%AD%A6%E8%A1%93%E8%AA%8C%E3%81%8C%E7%99%BA%E8%A1%A8%E3%81%97%E3%81%9F%E4%B8%80%E6%AC%A1%E6%83%85%E5%A0%B1%E3%82%92%E4%B8%AD%E5%BF%83%E3%81%ABai%E3%82%92%E6%B4%BB%E7%94%A8%E3%81%97%E3%81%9F%E8%87%AA%E5%B7%B1%E6%88%90%E9%95%B7%E5%BC%B7%E3%81%BF%E3%81%AE%E7%99%BA%E8%A6%8B%E7%9B%AE%E6%A8%99%E8%A8%AD%E5%AE%9A%E8%BF%BD%E5%8A%A0%E8%B3%87%E6%BA%90%E3%81%AE%E7%8D%B2%E5%BE%97%E3%82%BB/10164607206529194/",
-    "https://www.facebook.com/horei.gis/videos/%E7%AC%AC%EF%BC%94%E5%9B%9E%E8%A1%8C%E6%94%BF%E6%9B%B8%E5%A3%AB%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E7%94%9F%E6%88%90ai%E5%85%A5%E9%96%80%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC/24578357315168036/",
-    "https://www.facebook.com/alhinc.jp/posts/ai%E3%81%AE%E7%9F%A5%E3%81%A3%E3%81%9F%E3%81%8B%E3%81%B6%E3%82%8A%E3%82%92%E9%98%B2%E3%81%90%E3%83%97%E3%83%AD%E3%83%B3%E3%83%97%E3%83%88%E5%AF%BE%E7%AD%96-ai%E3%81%8C%E3%82%82%E3%81%A3%E3%81%A8%E3%82%82%E3%82%89%E3%81%97%E3%81%84%E5%98%98%E3%82%92%E3%81%A4%E3%81%8F%E3%83%8F%E3%83%AB%E3%82%B7%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E7%8F%BE%E8%B1%A1-%E6%A5%AD%E5%8B%99%E3%81%A7%E4%BD%BF%E3%81%86%E3%81%A8%E3%81%8D%E3%81%AB%E5%A4%A7%E6%B4%BB%E8%BA%8D%E3%81%99%E3%82%8B%E8%B6%85%E5%AE%9F%E8%B7%B5%E7%9A%84%E3%81%AA%E5%AF%BE%E7%AD%96%E3%83%97%E3%83%AD%E3%83%B3%E3%83%97%E3%83%88%E3%82%92%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%BE%E3%81%99-%E5%AF%BE%E7%AD%96%E6%B8%A1/1795125668801894/",
-    "https://www.facebook.com/npacc.jp/posts/ai%E3%82%92%E7%A7%98%E6%9B%B8%E3%81%A8%E3%81%97%E3%81%A6%E4%BB%98%E3%81%8D%E5%90%88%E3%81%86%E7%A0%94%E7%A9%B6%E8%80%85%E5%AE%9F%E8%B7%B5%E8%80%85%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AEai%E6%B4%BB%E7%94%A8%E3%82%AC%E3%82%A4%E3%83%89ai%E3%82%92%E4%BD%95%E3%81%A7%E3%82%82%E7%9F%A5%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E5%B0%82%E9%96%80%E5%AE%B6%E3%81%A8%E3%81%97%E3%81%A6%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E5%80%8B%E4%BA%BA%E7%A7%98%E6%9B%B8%E3%81%A8%E3%81%97%E3%81%A6%E4%BD%8D%E7%BD%AE%E3%81%A5%E3%81%91%E3%82%8B%E3%81%A8ai%E3%81%A8%E3%81%AE%E4%BB%98%E3%81%8D%E5%90%88%E3%81%84%E6%96%B9%E3%81%8C%E3%81%9A%E3%81%A3%E3%81%A8%E8%A6%8B%E9%80%9A%E3%81%97%E3%82%84/2010289783606311/",
-    "https://www.facebook.com/groups/aiacademy.jp/posts/4630920807164083/",
-    "https://www.facebook.com/privacy/policy/?locale=ja_JP",
-    "https://www.facebook.com/junyanco/posts/digital-citizenship-meetup-02-%E8%A6%81%E7%B4%84-%E3%81%A4%E3%81%8F%E3%82%8B%E3%81%A4%E3%81%AA%E3%81%8C%E3%82%8B%E7%A4%BE%E4%BC%9A%E3%81%B8%E3%81%B2%E3%82%89%E3%81%8F-2026%E5%B9%B411%E6%9C%887%E6%97%A5%E5%9B%BD%E9%9A%9B%E5%A4%A7%E5%AD%A6glocom%E3%81%A7%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E3%81%9F%E6%9C%AC%E3%83%9F%E3%83%BC%E3%83%88%E3%82%A2%E3%83%83%E3%83%97/10227244392095202/",
-    "https://www.facebook.com/100041326936098/posts/ai%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88orcha%E3%81%8Cpivot%E3%81%AB%E5%87%BA%E6%BC%94%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9Fsales-marker%E3%81%8C%E6%8F%8F%E3%81%8Fai%E3%81%AE%E4%B8%96%E7%95%8C%E8%A6%B3%E3%81%9C%E3%81%B2%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%81%BE%E3%81%9Bpivot%E8%A6%96%E8%81%B4%E8%80%85%E9%99%90%E5%AE%9A%E3%81%AE%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3%E3%82%82%E3%81%82/1665293574858191/"
+    "https://www.facebook.com/huwrc/photos/引用参考文献ちゃんと書いている-他人のアイデアや言葉を使うときは必ず出典を明記️-本文ではカギカッコや注で示して最後に参考文献リストを忘れずに️-直接間接引用な/1176061944560302/",
+    "https://www.facebook.com/ibooks.japan/photos/chatgptで卒論を書いてバレた事例ケース1文体知識同定の不一致口頭試問で破綻-成績無効卒業延期発覚の端緒指導教員が当該学生の過去レポートと卒論本文の文体語彙/1208941167915387/",
+    "https://www.facebook.com/aikoudai/posts/aiが文章やアイデアを生み出す時代学ぶ私たちは何を確かめどう判断すればよいのでしょうか10月20日本学基礎教育センターの藤村敬次准教授がフィリピンマニラのサンベ/1559490059314847/",
+    "https://www.facebook.com/tenmon44/videos/次世代型講義天聞とaiの共同作業の講座天聞とaiが原資料を確かめ言葉と図象を比較しながら問いを深めていくその講義の様子を約5分の動画にまとめました資料のどこに何/1134463526204164/",
+    "https://www.facebook.com/tfutsu/posts/他者の本からの引用は出典を明記し-でくくるなど自分の文章と明確に区別されていて必要最小限で自分の伝えたいことがあってそれを補完する目的ならば無断で可能です学習の/2011830659054639/",
+    "https://www.facebook.com/gptslabo/videos/9000名突破記念live元木大介ai国王aiアーキテクト発売前夜4人で語る確かめる力/1827386938395541/",
+    "https://www.facebook.com/miki.aoki.16/posts/aiが示した判例自分の記憶にないと思ったらやはりありもしない判例だったよ知人の弁護士が話していました引用元は必ず確認を/39222495830729245/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "AIや他者が示した出典の確かめ方（一致・一部一致・未確認・不一致の振り分け・発表日と開始日・トップページを出典にしない） note 社長",
    "results": [
-    "https://note.com/kumagallium/n/n576ff19a5765",
-    "https://note.com/copymonitor/n/n8c2d19ba1cc3",
-    "https://fint.co.jp/blog/note-aio/",
-    "https://note.com/tabi_lifer/n/nca1e2833744d",
-    "https://note.com/copymonitor/n/nf53b89ccf753",
-    "https://note.com/burimiba/n/n92977d2442e3",
-    "https://note.com/toru_ai_side/n/nf3ee78c657d8",
-    "https://japan.mdpi.com/post/ai-citation",
+    "https://note.com/noa_notexai/n/n195b6390aa09",
     "https://note.com/rapricco_log/n/nd390dab65f0f",
-    "https://note.com/ds_ai_life/n/n63109989bd08"
+    "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "https://context.balubo.jp/articles/verifying-ai-generated-sources",
+    "https://ai.cotomu.jp/blog/ai-generated-source-verification",
+    "https://neologic.co.jp/guides/verify-ai-answers-and-citations",
+    "https://oowithai.com/articles/verify-ai-generated-quotes-and-sources/"
    ],
    "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 15
+   "n_hits": 7
   },
   {
    "query": "AIや他者が示した出典の確かめ方（一致・一部一致・未確認・不一致の振り分け・発表日と開始日・トップページを出典にしない） X 投稿",
    "results": [
-    "https://japan.mdpi.com/post/ai-citation",
-    "https://biz.moneyforward.com/ai/basic/378/",
-    "https://x.com/keitowebai/status/1759541282127704513",
-    "https://note.com/elyza/n/nc523b599f434",
-    "https://zenn.dev/discus0434/articles/6e5add61970786",
-    "https://ibooks-japan.com/info5.html",
-    "https://www.bunka.go.jp/seisaku/chosakuken/pdf/93903601_01.pdf",
-    "https://internet.watch.impress.co.jp/docs/yajiuma/2124042.html",
+    "https://note.com/rapricco_log/n/nd390dab65f0f",
     "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "https://netamemo.com/ai-source-check/"
+    "https://netamemo.com/ai-source-check/",
+    "https://context.balubo.jp/articles/verifying-ai-generated-sources",
+    "https://note.com/ai_teacherv/n/n7b9175e9faea",
+    "https://citely.ai/ja/posts/how-to-check-if-an-ai-generated-citation-is-real-2026-guide",
+    "https://ai-kyokasho.com/articles/ai-textbook-a89.html"
    ],
    "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 15
+   "n_hits": 7
   },
   {
    "query": "verifying cited sources claim support partial support unverified contradicted site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/dr-gunjan-chauhan-818839100_the-reference-citation-data-checker-skill-activity-7510934102775119872-9Lhd",
-    "https://www.linkedin.com/posts/iamkhanphd_breaking-claude-can-now-help-you-research-activity-7486406216626286592-JOpc",
-    "https://www.linkedin.com/posts/cmupadhyay_youre-in-a-senior-ai-interview-at-google-activity-7406951319095140352-q16I",
-    "https://www.linkedin.com/pulse/psychology-verification-why-intelligence-resists-what-martin-mehl-uwvqc",
-    "https://www.linkedin.com/posts/iamkhanphd_breaking-claude-can-now-research-like-a-activity-7489813725185748992-wagn",
-    "https://www.linkedin.com/posts/reviewerai_academicpublishing-research-peerreview-activity-7510373725708505088-uoAM",
-    "https://www.linkedin.com/posts/ggospodinov_author-correction-integrating-artificial-activity-7507839040381984768-Nu07",
-    "https://www.linkedin.com/pulse/software-integration-procurement-compare-exception-nasyrov-phd-m8gpe",
-    "https://www.linkedin.com/pulse/issue-73-how-spot-subtle-partially-wrong-when-you-remy-takang-i9doe",
-    "https://www.linkedin.com/posts/dr-k-v-n-rajesh_ai-looked-a-lot-less-intimidating-when-i-activity-7510777870567501825-aMiP"
+    "https://www.linkedin.com/posts/cloudprompt-ai_airesearch-groundedai-promptengineering-activity-7496793290948825088-59L_",
+    "https://www.linkedin.com/posts/withhammad_aiengineering-rag-activity-7512376151487524865-h7Sd",
+    "https://news.linkedin.com/2026/linkedin-launches-new-verification-features-to-build-professional-trust",
+    "https://www.linkedin.com/pulse/never-cite-source-ai-gives-you-without-verifying-brendal-aformeziem-yauge/",
+    "https://www.linkedin.com/posts/yuhan-jiang-aa9097b9_github-dtl-aiclaim-support-audit-research-integrity-activity-7518669957648269312-UW5K",
+    "https://pe.linkedin.com/feed/update/urn:li:activity:7340648690765692930/",
+    "https://www.linkedin.com/posts/dishaya_most-ai-gives-you-one-thing-an-answer-activity-7485015808356798464-1R8h"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 10
+   "n_hits": 7
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 11,
+ "runs": 12,
  "first_researched_at": "2026-11-07T03:50:19.026558+00:00"
 }

@@ -1,0 +1,444 @@
+{
+ "name": "YAMAZAKİ MAZAK TURKEY MAKİNA LTD.ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AUMS不適合",
+ "researched_at": "2026-12-03T20:57:39.748822+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Yamazaki Mazak has 11 existing manufacturing plants, with 5 in Japan as well as manufacturing operations in the United States, the United Kingdom, Singapore, India and China. Products include multi-tasking machines, CNC turning centres, vertical and horizontal machining centres, CNC laser cutting machines, flexible manufacturing systems (FMS), CAD/CAM products and factory management software.",
+    "url": "https://www.maktekfuari.com/en/brand/yamazaki-mazak-turkey-makina-ltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/yamazaki-mazak-turkey-makina-ltdsti",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Yamazaki Mazak has 11 existing manufacturing plants, with 5 in Japan as well as manufacturing operations in the United States, the United Kingdom, Singapore, India and China. Products include multi-tasking machines, CNC turning centres, vertical and horizontal machining centres, CNC laser cutting machines, flexible manufacturing systems (FMS), CAD/CAM products and factory management software.",
+    "url": "https://www.maktekfuari.com/en/brand/yamazaki-mazak-turkey-makina-ltdsti",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Yamazaki Mazak Corporation was founded in 1919 in Nagoya, Japan. Now has over 8300 employees worldwide.",
+    "url": "https://www.maktekfuari.com/en/brand/yamazaki-mazak-turkey-makina-ltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "Yamazaki Mazak has 11 existing manufacturing plants, with 5 in Japan as well as manufacturing operations in the United States, the United Kingdom, Singapore, India and China. Products include multi-tasking machines, CNC turning centres, vertical and horizontal machining centres, CNC laser cutting machines, flexible manufacturing systems (FMS), CAD/CAM products and factory management software.",
+    "url": "https://www.maktekfuari.com/en/brand/yamazaki-mazak-turkey-makina-ltdsti",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Yamazaki Mazak Corporation was founded in 1919 in Nagoya, Japan. Now has over 8300 employees worldwide.",
+    "url": "https://www.maktekfuari.com/en/brand/yamazaki-mazak-turkey-makina-ltdsti",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "YAMAZAKİ MAZAK TURKEY MAKİNA LTD.ŞTİ. - maktekfuari.com — Yamazaki Mazak has 11 existing manufacturing plants, with 5 in Japan as well as manufacturing operations in the United States, the United Kingdom, Singapore, India and China.",
+    "url": "https://www.maktekfuari.com/en/brand/yamazaki-mazak-turkey-makina-ltdsti",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.mazak.com/tr-tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mazak.com/tr-tr/hakkimizda/sirket-ana-sayfasi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Yamazaki_Mazak_Turkey_Makina_Ltd_Sti_en_3504650.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/yamazaki-mazak-turkey-makina-ltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mazak.com/tr-tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mazaka.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mazakagroup.com/urun-kategori/6074/mazaka-machine-turkey",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.turkishexporter.com.tr/en/companies/yamazaki-mazak-turkey-makina-ltd-sti-125690/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.autodesk.com/partners/overview",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nutanix.com/partners/find-a-partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sap.com/partners/partner-program.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.google.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Yamazaki_Mazak_Corporation",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Yamazaki_Mazak_Turkey_Makina_Ltd_Sti_en_3504650.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mazak.com/tr-tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mazak.com/tr-tr/hakkimizda/sirket-ana-sayfasi/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "YAMAZAKİ MAZAK TURKEY MAKİNA LTD.ŞTİ.",
+   "results": [
+    "https://www.mazak.com/tr-tr/",
+    "https://www.mazak.com/tr-tr/hakkimizda/sirket-ana-sayfasi/",
+    "https://www.emis.com/php/company-profile/TR/Yamazaki_Mazak_Turkey_Makina_Ltd_Sti_en_3504650.html",
+    "https://www.maktekfuari.com/en/brand/yamazaki-mazak-turkey-makina-ltdsti",
+    "https://www.mazakagroup.com/urun-kategori/6074/mazaka-machine-turkey",
+    "https://maktekkonya.com/katilimci-listesi/yamazaki-mazak-turkey-makina-ltdsti-165775-3264",
+    "https://www.maktekfuari.com/brand/yamazaki-mazak-turkey-makina-ltdsti"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社YAMAZAKİ MAZAK TURKEY MAKİNA LTD.ŞTİ.",
+   "results": [
+    "https://www.mazak.com/eu-en/about-us/support-bases/turkey/",
+    "https://www.emis.com/php/company-profile/TR/Yamazaki_Mazak_Turkey_Makina_Ltd_Sti_en_3504650.html",
+    "https://www.mazak.com/eu-en/contact/find-your-local-mazak/istanbul-office/",
+    "https://www.mazakagroup.com/urun-kategori/6074/mazaka-machine-turkey",
+    "https://www.turkishexporter.com.tr/en/companies/yamazaki-mazak-turkey-makina-ltd-sti-125690/",
+    "https://mazaka.com.tr/",
+    "https://maktekkonya.com/en/brand/yamazaki-mazak-turkey-makina-ltdsti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YAMAZAKİ MAZAK TURKEY MAKİNA LTD.ŞTİ. 株式会社",
+   "results": [
+    "https://www.mazak.com/tr-tr/",
+    "https://www.mazak.com/tr-tr/hakkimizda/sirket-ana-sayfasi/",
+    "https://www.emis.com/php/company-profile/TR/Yamazaki_Mazak_Turkey_Makina_Ltd_Sti_en_3504650.html",
+    "https://www.maktekfuari.com/en/brand/yamazaki-mazak-turkey-makina-ltdsti",
+    "https://maktekkonya.com/en/press-releases/brand/yamazaki-mazak-turkey-makina-ltdsti",
+    "https://mazaka.com.tr/",
+    "https://www.mazakagroup.com/urun-kategori/6074/mazaka-machine-turkey"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＹＡＭＡＺＡＫİ　ＭＡＺＡＫ　ＴＵＲＫＥＹ　ＭＡＫİＮＡ　ＬＴＤ．ŞＴİ．",
+   "results": [
+    "https://www.mazak.com/tr-tr/hakkimizda/sirket-ana-sayfasi/",
+    "https://www.mazak.com/tr-tr/",
+    "https://www.emis.com/php/company-profile/TR/Yamazaki_Mazak_Turkey_Makina_Ltd_Sti_en_3504650.html",
+    "https://www.mazakagroup.com/urun-kategori/6074/mazaka-machine-turkey",
+    "https://www.bulurum.com/details/05_eb53j52da650ddb6ka4417__ed3d2",
+    "https://www.turkishexporter.com.tr/en/companies/yamazaki-mazak-turkey-makina-ltd-sti-125690/",
+    "https://www.maktekfuari.com/en/brand/yamazaki-mazak-turkey-makina-ltdsti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YAMAZAKİMAZAKTURKEYMAKİNALTD.ŞTİ.",
+   "results": [
+    "https://gs.yandex.com.tr/search?text=yamazaki+mazak+turkey+makina+ltd.şti",
+    "https://www.bulurum.com/details/05_eb53j52da650ddb6ka4417__ed3d2",
+    "https://yandex.com.tr/maps/org/mazak_yamazaki_makina/1255428326/",
+    "https://www.mazak.com/jp-en/",
+    "https://www.enmak.com.tr/",
+    "https://www.yamac.com.tr/",
+    "https://www.aymakmakine.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YAMAZAKİ MAZAK TURKEY MAKİNA LTD.ŞTİ. Japan",
+   "results": [
+    "https://www.mazak.com/tr-tr/",
+    "https://www.mazak.com/tr-tr/hakkimizda/sirket-ana-sayfasi/",
+    "https://www.emis.com/php/company-profile/TR/Yamazaki_Mazak_Turkey_Makina_Ltd_Sti_en_3504650.html",
+    "https://www.maktekfuari.com/en/brand/yamazaki-mazak-turkey-makina-ltdsti",
+    "https://mazaka.com.tr/",
+    "https://www.mazakagroup.com/urun-kategori/6074/mazaka-machine-turkey",
+    "https://www.maktekfuari.com/brand/yamazaki-mazak-turkey-makina-ltdsti"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YAMAZAKİ MAZAK TURKEY MAKİNA LTD.ŞTİ. 日本",
+   "results": [
+    "https://www.mazak.com/tr-tr/hakkimizda/sirket-ana-sayfasi/",
+    "https://www.mazak.com/tr-tr/",
+    "https://www.emis.com/php/company-profile/TR/Yamazaki_Mazak_Turkey_Makina_Ltd_Sti_en_3504650.html",
+    "https://www.maktekfuari.com/en/brand/yamazaki-mazak-turkey-makina-ltdsti",
+    "https://mazaka.com.tr/",
+    "https://www.bulurum.com/details/05_eb53j52da650ddb6ka4417__ed3d2",
+    "https://www.turkishexporter.com.tr/en/companies/yamazaki-mazak-turkey-makina-ltd-sti-125690/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YAMAZAKİ MAZAK TURKEY MAKİNA LTD.ŞTİ. K.K.",
+   "results": [
+    "https://www.mazak.com/tr-tr/hakkimizda/sirket-ana-sayfasi/",
+    "https://www.mazak.com/tr-tr/",
+    "https://www.emis.com/php/company-profile/TR/Yamazaki_Mazak_Turkey_Makina_Ltd_Sti_en_3504650.html",
+    "https://www.mazakagroup.com/urun-kategori/6074/mazaka-machine-turkey",
+    "https://www.turkishexporter.com.tr/en/companies/yamazaki-mazak-turkey-makina-ltd-sti-125690/",
+    "https://www.bulurum.com/details/05_eb53j52da650ddb6ka4417__ed3d2",
+    "https://mazaka.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YAMAZAKİ MAZAK TURKEY MAKİNA LTD.ŞTİ. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "YAMAZAKİ MAZAK TURKEY MAKİNA LTD.ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "YAMAZAKİ MAZAK TURKEY MAKİNA LTD.ŞTİ. Japan",
+   "results": [
+    "https://www.mazak.com/tr-tr/",
+    "https://www.mazak.com/tr-tr/hakkimizda/sirket-ana-sayfasi/",
+    "https://www.emis.com/php/company-profile/TR/Yamazaki_Mazak_Turkey_Makina_Ltd_Sti_en_3504650.html",
+    "https://www.maktekfuari.com/en/brand/yamazaki-mazak-turkey-makina-ltdsti",
+    "https://mazaka.com.tr/",
+    "https://www.mazakagroup.com/urun-kategori/6074/mazaka-machine-turkey",
+    "https://www.maktekfuari.com/brand/yamazaki-mazak-turkey-makina-ltdsti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YAMAZAKİ MAZAK TURKEY MAKİNA LTD.ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://www.mazak.com/tr-tr/",
+    "https://mazaka.com.tr/",
+    "https://www.mazakagroup.com/urun-kategori/6074/mazaka-machine-turkey",
+    "https://www.turkishexporter.com.tr/en/companies/yamazaki-mazak-turkey-makina-ltd-sti-125690/",
+    "https://www.cybo.com/TR-biz/yamazaki-mazak-turkey",
+    "https://www.emis.com/php/company-profile/TR/Yamazaki_Mazak_Turkey_Makina_Ltd_Sti_en_3504650.html",
+    "https://www.mazak.com/eu-en/about-us/support-bases/turkey/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YAMAZAKİ MAZAK TURKEY MAKİNA LTD.ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://www.autodesk.com/partners/overview",
+    "https://www.nutanix.com/partners/find-a-partner",
+    "https://www.sap.com/partners/partner-program.html",
+    "https://www.google.com/",
+    "https://translate.google.com/",
+    "https://images.google.com/",
+    "https://maps.google.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YAMAZAKİ MAZAK TURKEY MAKİNA LTD.ŞTİ. founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Yamazaki_Mazak_Corporation",
+    "https://www.emis.com/php/company-profile/TR/Yamazaki_Mazak_Turkey_Makina_Ltd_Sti_en_3504650.html",
+    "https://www.mazak.com/tr-tr/",
+    "https://www.mazak.com/tr-tr/hakkimizda/sirket-ana-sayfasi/",
+    "https://rocketreach.co/yamazaki-mazak-turkey-profile_b58a6496f9a18901",
+    "https://rocketreach.co/mazak-turkiye-profile_b6b7c09ac85f55f1",
+    "https://maktekkonya.com/en/brand/yamazaki-mazak-turkey-makina-ltdsti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com YAMAZAKİ MAZAK TURKEY MAKİNA LTD.ŞTİ.",
+   "results": [
+    "https://note.com/thomasfa/n/n6bad1f7e9b13?hl=en",
+    "https://note.com/yuma_yamastro/n/n729ee27a2ecf?hl=en",
+    "https://note.com/careercompass_c/n/nd061245f1423?hl=en",
+    "https://note.com/tag/クレイフェイス",
+    "https://note.com/lemonberm/n/n81fa6a5b0d68",
+    "https://note.com/factoryscientist/n/n05617be56709?hl=en",
+    "https://note.com/aki_aoba/n/n9479f4d663fb"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com YAMAZAKİ MAZAK TURKEY MAKİNA LTD.ŞTİ.",
+   "results": [
+    "https://x.com/MazakEurope",
+    "https://x.com/cbdhage/status/2060252269388447985",
+    "https://jf.x.com/images/media-preview/2106241549138821514",
+    "https://x.com/Mazak_Japan",
+    "https://x.com/",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://help.x.com/en/using-x/download-the-x-app"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com YAMAZAKİ MAZAK TURKEY MAKİNA LTD.ŞTİ.",
+   "results": [
+    "https://www.linkedin.com/company/yamazaki-mazak-turkey",
+    "https://www.linkedin.com/company/mazak-europe-türkiye",
+    "https://tr.linkedin.com/in/cemcimen",
+    "https://tr.linkedin.com/in/gizem-eken",
+    "https://business.linkedin.com/br/pt/advertise/ads",
+    "https://www.linkedin.com/company/formmakine",
+    "https://uk.linkedin.com/in/charis-hickey-23808818"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com YAMAZAKİ MAZAK TURKEY MAKİNA LTD.ŞTİ.",
+   "results": [
+    "https://www.facebook.com/MazakEuropeTurkiye/",
+    "https://www.facebook.com/Yamazaki-Mazak-Turkey-453166361362868/",
+    "https://apps.facebook.com/marketplace/113449922003415/free/",
+    "https://www.facebook.com/MazakEurope/",
+    "https://www.facebook.com/groups/3174781856172113/permalink/4419473945036225/",
+    "https://www.facebook.com/metalmakinacom/posts/3141810965875684/",
+    "https://www.facebook.com/esmak1970/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YAMAZAKİ MAZAK TURKEY MAKİNA LTD.ŞTİ. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "YAMAZAKİ MAZAK TURKEY MAKİNA LTD.ŞTİ. X 投稿",
+   "results": [
+    "https://www.mazak.com/eu-en/contact/find-your-local-mazak/istanbul-office/",
+    "https://www.mazak.com/tr-tr/hakkimizda/teknoloji-merkezleri/turkiye/",
+    "https://gs.yandex.com.tr/search?text=yamazaki+mazak+turkey+makina+ltd.şti",
+    "https://www.emis.com/php/company-profile/TR/Yamazaki_Mazak_Turkey_Makina_Ltd_Sti_en_3504650.html",
+    "https://www.mazakagroup.com/urun-kategori/6074/mazaka-machine-turkey",
+    "https://mazaka.com.tr/",
+    "https://www.mazaka.eu/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）"
+ }
+}

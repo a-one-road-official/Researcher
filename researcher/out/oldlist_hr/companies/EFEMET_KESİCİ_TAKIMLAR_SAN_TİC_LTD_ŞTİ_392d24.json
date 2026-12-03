@@ -1,0 +1,240 @@
+{
+ "name": "EFEMET KESİCİ TAKIMLAR SAN.TİC.LTD.ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T20:10:45.537759+00:00",
+ "official_url": "https://efemet.com.tr/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/efemet-kesici-takimlar-santicltdsti",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "EFEMET KESİCİ TAKIMLAR SAN.TİC.LTD.ŞTİ. - maktekfuari.com — Efemet company was founded in 2008 by MSc. mechanical engineer Özgür İrfan. It is busy in the fields of metal cutting tools, tool holding and workholding systems. Initially our company worked as a distributor. Due to the investments the company continuously developed. With a great progress achieved within only a short time, it has brought",
+    "url": "https://www.maktekfuari.com/en/brand/efemet-kesici-takimlar-santicltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "EFEMET KESİCİ TAKIMLAR SAN.TİC.LTD.ŞTİ. - maktekfuari.com — Efemet 2008 yılında Makine Yüksek Mühendisi Özgür İrfan tarafından kurulmuştur. Kesici takımlar, takım tutucular ve parça bağlama sistemleri alanlarında faaliyet göstermektedir. Bölgesel distribütör olarak çalışmaya başlayan firma, yaptığı yatırımlar ile sürekli gelişmeyi prensip edinmiş, kısa sürede büyük bir atılımla, sektörün lider mar",
+    "url": "https://www.maktekfuari.com/katilimci-listesi/efemet-kesici-takimlar-santicltdsti-145377-3162",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://efemet.com.tr/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://efemet.com.tr/files/logos/1-1513101097.png",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://efemet.com.tr/files/logos/2-1513101123.png",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://efemet.com.tr/files/logos/3-1513101131.png",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://efemet.com.tr/files/logos/14-1730903136.png",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Efemet_Kesici_Takimlar_San_Ve_Tic_Ltd_Sti_en_3705456.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/efemet-kesici-takimlar-santicltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=VIg7Uox7nKg",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.tenable.com/partners/channel-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ekahau.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.namecheap.com/support/knowledgebase/article.aspx/754/63/do-you-have-a-domain-reseller-program/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "EFEMET KESİCİ TAKIMLAR SAN.TİC.LTD.ŞTİ. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "EFEMET KESİCİ TAKIMLAR SAN.TİC.LTD.ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "EFEMET KESİCİ TAKIMLAR SAN.TİC.LTD.ŞTİ. Japan",
+   "results": [
+    "https://efemet.com.tr/",
+    "https://efemet.com.tr/EN/hakkimizda",
+    "https://www.emis.com/php/company-profile/TR/Efemet_Kesici_Takimlar_San_Ve_Tic_Ltd_Sti_en_3705456.html",
+    "https://www.maktekfuari.com/en/brand/efemet-kesici-takimlar-santicltdsti",
+    "https://www.maktekfuari.com/katilimci-listesi/efemet-kesici-takimlar-santicltdsti-145377-3162",
+    "https://efeatv.com/EN/contact",
+    "https://efeatv.com/iletisim"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EFEMET KESİCİ TAKIMLAR SAN.TİC.LTD.ŞTİ. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "EFEMET KESİCİ TAKIMLAR SAN.TİC.LTD.ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://www.youtube.com/watch?v=VIg7Uox7nKg",
+    "https://www.tenable.com/partners/channel-partner-program",
+    "https://www.ekahau.com/partners/",
+    "https://www.namecheap.com/support/knowledgebase/article.aspx/754/63/do-you-have-a-domain-reseller-program/",
+    "https://www.google.com/",
+    "https://translate.google.com/",
+    "https://www.murray.senate.gov/senator-murray-launches-public-health-for-america-working-group-to-determine-what-comes-next-after-trump-rfk-jr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EFEMET KESİCİ TAKIMLAR SAN.TİC.LTD.ŞTİ. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com EFEMET KESİCİ TAKIMLAR SAN.TİC.LTD.ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com EFEMET KESİCİ TAKIMLAR SAN.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://x.com/TEKNKHIRD",
+    "https://x.com/TEKNKHIRD/status/1235997596835069952",
+    "https://x.com/kesicialetler",
+    "https://x.com/megatekkesici",
+    "https://x.com/teknomak_makina",
+    "https://x.com/davidlisnard/status/2127750826315731382",
+    "https://x.com/AriA1exander/status/2127799193402282492"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com EFEMET KESİCİ TAKIMLAR SAN.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://www.linkedin.com/company/efemet-kesi̇ci̇-takimlar-san-ve-ltd-şti̇",
+    "https://tr.linkedin.com/in/efemet-kesici-takimlar-san-ve-tic-ltd-şti-00a444298",
+    "https://tr.linkedin.com/in/esra-kazan-0305b4398",
+    "https://www.linkedin.com/pub/dir/Kesici/Ltd./tr-0-Türkiye",
+    "https://tr.linkedin.com/in/gökhan-kavaz-53a83b348",
+    "https://tr.linkedin.com/in/mert-pala-a451b3106",
+    "https://tr.linkedin.com/company/ekscut-kesi̇ci̇-takimlar-san-ve-ti̇c-ltd-şti̇"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com EFEMET KESİCİ TAKIMLAR SAN.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://www.facebook.com/people/Efemet-Kesici-Takımlar/61553347633468/",
+    "https://www.facebook.com/tgttools/",
+    "https://www.facebook.com/indeksmakina/",
+    "https://www.facebook.com/ektteknik/",
+    "https://www.facebook.com/groups/283187709032040/",
+    "https://www.facebook.com/altaskesicitakimlar/",
+    "https://www.facebook.com/netkesicitakimlar/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EFEMET KESİCİ TAKIMLAR SAN.TİC.LTD.ŞTİ. note 社長",
+   "results": [
+    "https://efemet.com.tr/",
+    "https://efemet.com.tr/iletisim",
+    "https://www.emis.com/php/company-profile/TR/Efemet_Kesici_Takimlar_San_Ve_Tic_Ltd_Sti_en_3705456.html",
+    "https://tr.linkedin.com/in/efemet-kesici-takimlar-san-ve-tic-ltd-şti-00a444298",
+    "https://www.linkedin.com/company/efemet-kesi̇ci̇-takimlar-san-ve-ltd-şti̇",
+    "https://efeatv.com/EN/contact",
+    "https://efeatv.com/iletisim"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EFEMET KESİCİ TAKIMLAR SAN.TİC.LTD.ŞTİ. X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部6頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部6頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部6頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部6頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部6頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部6頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部6頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部6頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部6頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部6頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部6頁・検索12回）"
+ }
+}
