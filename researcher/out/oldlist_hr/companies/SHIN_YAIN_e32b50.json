@@ -1,0 +1,570 @@
+{
+ "name": "SHIN YAIN",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T04:57:03.176323+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Shin Yain - CEO at Shin-Yain Industrial Co., Ltd. | LinkedIn⚙️ Let's Welcome Our Exhibitors｜SHIN-YAIN ... - LinkedIncrizel Cundangan - Shin-yain industrial co.ltd | LinkedIn40+ \"Thu Yain\" profiles | LinkedInloralie patriarca - Shin-yain | LinkedInShin Yamamoto - AI Strategist & Facilitator, CMIC Group /【公式 ....200+ \"Yain\" profiles | LinkedIn CEO at Shin-Yain Industrial Co., Ltd. · SYIC has 5 facto",
+    "url": "https://tw.linkedin.com/in/shin-yain-3b326935",
+    "pass": 3
+   },
+   {
+    "quote": "⚙️ Let's Welcome Our Exhibitors｜SHIN-YAIN ... - LinkedIn Exhibiting across iMT Taiwan and Subcon Taiwan Themed Zone, SHIN-YAIN brings together precision machining expertise and manufacturing applications, creating opportunities to connect with...",
+    "url": "https://www.linkedin.com/posts/taiwanindustryweek_lets-welcome-our-exhibitorsshin-yain-activity-7507989777296629760-gMMU",
+    "pass": 3
+   },
+   {
+    "quote": "crizel Cundangan - Shin-yain industrial co.ltd | LinkedIn Karanasan: Shin-yain industrial co.ltd · Edukasyon: Marcelo H. del Pilar National High School · Lokasyon: Bulacan · 4 koneksyon sa LinkedIn. Tingnan ang profile ni crizel Cundangan sa...",
+    "url": "https://ph.linkedin.com/in/crizel-cundangan-66366b354",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Shin Yain - Facebook Shin Yain is on Facebook. Join Facebook to connect with Shin Yain and others you may know. Facebook gives people the power to share and makes the world...",
+    "url": "https://www.facebook.com/shin.yain/",
+    "pass": 3
+   },
+   {
+    "quote": "SHIN YAIN - Facebook SHIN YAIN - Facebook ... SHIN YAIN",
+    "url": "https://www.facebook.com/SHIN-YAIN-146892635464246/",
+    "pass": 3
+   },
+   {
+    "quote": "Yain Shin Yain Shin - Facebook Yain Shin Yain Shin is on Facebook. Join Facebook to connect with Yain Shin Yain Shin and others you may know. Facebook gives people the power to share...",
+    "url": "https://www.facebook.com/yainshin.yainshin/",
+    "pass": 3
+   },
+   {
+    "quote": "Yain Shin - Facebook Yain Shin is on Facebook. Join Facebook to connect with Yain Shin and others you may know. Facebook gives people the power to share and makes the world...",
+    "url": "https://www.facebook.com/yain.shin.3/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "新new社員 (@shin_newsyain) / X 新new社員 492 posts 新new社員 @shin_newsyain DEKO pixiv→ pixiv.net/users/125203560 skeb→ skeb.jp/@shin_newsyain Joined February 2026 176 Following",
+    "url": "https://x.com/shin_newsyain",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://smp.syic.com/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.syic.com/product.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bizexpo.jp/companies/syic",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smp.syic.com/ja/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.syic.com/product.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.shein.com/all/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shine-san.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Shinya_(musician)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.syic.com/product.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.commerce.com.tw/modules.php?modules=company&action=company_inside&ID=A0004263",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinyadenim.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/resourcecentre/tw/details/Case-study-Boosting-automation-levels-How-SYIC-transformed-tool-holder-manufacturing-with-Renishaw-probing-solutions--146228?lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.appsruntheworld.com/customers-database/customers/view/shin-yain-industrial-taiwan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.syic.com/category-Accessories-B-c05-02.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smp.syic.com/en/product-application/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corpdigest.com/company/shein",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://6figr.com/company/shein",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prioridata.com/data/shein-revenue-statistics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corpdigest.com/company/shein/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tw.linkedin.com/in/shin-yain-3b326935",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/taiwanindustryweek_lets-welcome-our-exhibitorsshin-yain-activity-7507989777296629760-gMMU",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ph.linkedin.com/in/crizel-cundangan-66366b354",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/shin.yain/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SHIN-YAIN-146892635464246/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/yainshin.yainshin/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/yain.shin.3/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/shin_newsyain",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SHIN YAIN",
+   "results": [
+    "https://www.syic.com/product.html",
+    "https://www.manufacturers.com.tw/showroom-9444-3-1-0-23.php",
+    "https://smp.syic.com/en/",
+    "https://en.industryarena.com/shin-yain",
+    "https://smp.syic.com/ja/",
+    "https://www.findcompany.com.tw/心源工業股份有限公司",
+    "https://www.syic.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社SHIN YAIN",
+   "results": [
+    "https://www.manufacturers.com.tw/showroom-9444-3-2-0-3566.php",
+    "https://www.manufacturers.com.tw/showroom-9444-4-1-0-0.php",
+    "https://smp.syic.com/ja/",
+    "https://smp.syic.com/en/",
+    "https://www.syic.com/msg/syic-history.html",
+    "https://jp.shein.com/About-Us-a-117.html",
+    "https://www.shinwa-jpn.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHIN YAIN 株式会社",
+   "results": [
+    "https://smp.syic.com/en/",
+    "https://www.syic.com/product.html",
+    "https://smp.syic.com/ja/",
+    "https://www.syic.com/msg/syic-history.html",
+    "https://www.cens.com/cens/html/en/supplier/supplier_home_4934.html",
+    "https://www.shinwa-jpn.co.jp/",
+    "https://www.commerce.com.tw/modules.php?modules=company&action=company_inside&ID=A0004263"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＳＨＩＮ　ＹＡＩＮ",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Shinya",
+    "https://smp.syic.com/en/",
+    "https://www.syic.com/product.html",
+    "https://www.syic.com/",
+    "https://en.industryarena.com/shin-yain",
+    "https://smp.syic.com/en/product-application/technical-information/",
+    "https://www.cens.com/cens/html/en/supplier/supplier_home_4934.html",
+    "https://www.ezb2b.com/eng/c2117-shin-yain-industrial-co-ltd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "SHINYAIN",
+   "results": [
+    "https://www.twitch.tv/shinyain",
+    "https://play.google.com/store/apps/details?id=shinyainApp.gtgroup&hl=en-US",
+    "https://www.syic.com/product.html",
+    "https://www.twitch.tv/shinyatheninja",
+    "https://www.youtube.com/@shinyatheninja",
+    "https://www.syic.com/category-Accessories-B-c05-02.html",
+    "https://www.shinya.co/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHIN YAIN Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Shinya_(musician)",
+    "https://www.syic.com/product.html",
+    "https://www.commerce.com.tw/modules.php?modules=company&action=company_inside&ID=A0004263",
+    "https://www.shinyadenim.com/",
+    "https://smp.syic.com/ja/",
+    "https://smp.syic.com/en/",
+    "https://www.syic.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHIN YAIN 日本",
+   "results": [
+    "https://smp.syic.com/ja/",
+    "https://smp.syic.com/en/",
+    "https://www.cens.com/cens/html/en/supplier/supplier_home_4934.html",
+    "https://www.syic.com/",
+    "https://www.syic.com/product.html",
+    "https://jp.shein.com/home",
+    "https://jp.shein.com/Women"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHIN YAIN K.K.",
+   "results": [
+    "https://www.syic.com/category-Accessories-B-c05-02.html",
+    "https://www.manufacturers.com.tw/showroom-9444-3-1-0-23.php",
+    "https://www.machinecenter.com.tw/Cd_Show.asp?MidNo=M0001039",
+    "https://smp.syic.com/en/",
+    "https://en.industryarena.com/shin-yain",
+    "https://smp.syic.com/en/syic-profile/",
+    "https://www.syic.com/product.html",
+    "https://smp.syic.com/en/contact-us/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "SHIN YAIN 日本 導入",
+   "results": [
+    "https://smp.syic.com/ja/",
+    "https://www.syic.com/product.html",
+    "https://bizexpo.jp/companies/syic",
+    "https://smp.syic.com/ja/product/",
+    "https://www.syic.com/",
+    "https://www.muraki-ltd.co.jp/tool/news/2025112603.html",
+    "https://shain-ai.jp/case-study/",
+    "https://jp.shein.com/home"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "SHIN YAIN 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://www.syic.com/product.html",
+    "https://jp.shein.com/all/",
+    "https://www.shine-san.co.jp/",
+    "https://store.ainj.co.jp/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHIN YAIN Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Shinya_(musician)",
+    "https://www.syic.com/product.html",
+    "https://www.commerce.com.tw/modules.php?modules=company&action=company_inside&ID=A0004263",
+    "https://www.shinyadenim.com/",
+    "https://smp.syic.com/ja/",
+    "https://smp.syic.com/en/",
+    "https://www.syic.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHIN YAIN manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/resourcecentre/tw/details/Case-study-Boosting-automation-levels-How-SYIC-transformed-tool-holder-manufacturing-with-Renishaw-probing-solutions--146228?lang=en",
+    "https://www.appsruntheworld.com/customers-database/customers/view/shin-yain-industrial-taiwan",
+    "https://www.syic.com/category-Accessories-B-c05-02.html",
+    "https://smp.syic.com/en/product-application/",
+    "https://smp.syic.com/en/",
+    "https://www.renishaw.com/en/boosting-automation-levels-how-syic-transformed-tool-holder-manufacturing-with-renishaw-probing-solutions--50032",
+    "https://www.syic.com/product.html",
+    "https://smp.syic.com/en/syic-profile/syic-history/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "SHIN YAIN white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.seoreseller.com/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHIN YAIN founded funding employees revenue",
+   "results": [
+    "https://corpdigest.com/company/shein",
+    "https://6figr.com/company/shein",
+    "https://prioridata.com/data/shein-revenue-statistics/",
+    "https://corpdigest.com/company/shein/financials",
+    "https://pitchbook.com/profiles/company/467695-63",
+    "https://axis-intelligence.com/shein-statistics/",
+    "https://compworth.com/company/shein"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SHIN YAIN",
+   "results": [
+    "https://note.com/bmsr/n/n75487f5474ea?hl=en",
+    "https://note.com/athbase_seitai/n/n8f147439cc9c?hl=en",
+    "https://note.com/mameshiba_sensei/n/n187958d6ceb3?hl=en",
+    "https://note.com/ready_roses1661/n/nff70d718b05c?hl=en",
+    "https://note.com/rehatore_sports/n/n39f7967d22a7?hl=en",
+    "https://note.com/_yain/all",
+    "https://tales.note.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SHIN YAIN",
+   "results": [
+    "https://x.com/shin",
+    "https://x.com/Yain_MMD/status/2088047991181693013",
+    "https://x.com/SHIN_20161224",
+    "https://x.com/Yain_MMD/status/2111771304844218875",
+    "https://x.com/shin_newsyain/status/2128335122214826094",
+    "https://x.com/Yain_MMD/status/1662755455322685440",
+    "https://x.com/shynnairaa"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SHIN YAIN",
+   "results": [
+    "https://tw.linkedin.com/in/shin-yain-3b326935",
+    "https://www.linkedin.com/posts/taiwanindustryweek_lets-welcome-our-exhibitorsshin-yain-activity-7507989777296629760-gMMU",
+    "https://ph.linkedin.com/in/crizel-cundangan-66366b354",
+    "https://www.linkedin.com/pub/dir/Thu+Yain/+",
+    "https://ph.linkedin.com/in/loralie-patriarca-670b86359",
+    "https://jp.linkedin.com/in/shin-yamamoto-3b09786",
+    "https://www.linkedin.com/pub/dir/+/Yain"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SHIN YAIN",
+   "results": [
+    "https://www.facebook.com/shin.yain/",
+    "https://www.facebook.com/SHIN-YAIN-146892635464246/",
+    "https://www.facebook.com/yainshin.yainshin/",
+    "https://www.facebook.com/yain.shin.3/",
+    "https://www.facebook.com/shin.w.yain/",
+    "https://www.facebook.com/Shin-Yain-Industrial-Company-110015605517919/",
+    "https://www.facebook.com/shin.yain.7/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHIN YAIN note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/jin_ai_shacho",
+    "https://note.com/shinyashachou/n/n6814b425fbdf?hl=en",
+    "https://x.com/shachono_ainote",
+    "https://www.youtube.com/watch?v=16O80Ks5PBo",
+    "https://tw.linkedin.com/in/shin-yain-3b326935",
+    "https://www.syic.com/product.html",
+    "https://x.com/jin_ai_shacho/status/2127249987960782930",
+    "https://note.com/shinyashachou/n/n6814b425fbdf",
+    "https://x.com/koubuteiryusyu/status/2123571317475877079"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "SHIN YAIN X 投稿",
+   "results": [
+    "https://x.com/shin_newsyain",
+    "https://x.com/SHIN_YANAI",
+    "https://x.com/A11Coke/status/2109294189104267593",
+    "https://x.com/shin_hinanjo/status/2098884961604698441",
+    "https://x.com/shin08585/status/2090074126123970835",
+    "https://x.com/Shin_Feena/status/2122733932517237194",
+    "https://x.com/shin08585/status/2090300233670627409"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）"
+ }
+}

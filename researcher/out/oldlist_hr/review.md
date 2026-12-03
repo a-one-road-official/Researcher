@@ -3283,6 +3283,11 @@
 ## LANGZAUNER（https://langzauner.at/）
 - 「Langzauner 産業サービス | Machineryline 日本」（https://machineryline.jp/-/industrial-services/Langzauner--c3724tm12687）
 
+## LIBECO（https://www.libeco.com/）
+- 「本記事では、2026年最新春夏コレクション（2026SS）の新入荷のご案内とともに、リべコの世界観や、日本の「木の家」にリネンがもたらす極上の心地よさ、そして空間を格上げするコーディネート術をイメージが画像にてたっぷりとお届けします」（https://plusrogoba.jp/pick-up-brand-libeco-linen/）
+- 「リネンは1年を通して快適に使える、まさに日本の四季に最適な素材！」（https://plusrogoba.jp/pick-up-brand-libeco-linen/）
+- 「それを、日本の「木の家」に馴染むように上品にまとめるのが、＋ROGOBA流のセンスの見せ所です」（https://plusrogoba.jp/pick-up-brand-libeco-linen/）
+
 ## LITECON（https://liteconusa.com/）
 - 「From the Showa era to the mid-Heisei era, the entire Japanese society operated on the theory of lifetime employment and family-style management.」（https://note.com/harumaki0819/n/n8823688c0127?hl=en）
 
@@ -3290,6 +3295,12 @@
 - 「が出来ない場合は、日本では誰もガラス修理出来ませんので諦めて下さい」（https://www.topglass.co.jp/）
 - 「日本でNO.1です」（https://www.topglass.co.jp/）
 - 「日本一のトップガラスで早めにリペアしましょう」（https://www.topglass.co.jp/）
+
+## Victrex（https://www.victrexplc.com/）
+- 「日本市場における技術サービス強化に向けて技術センターを開設」（https://www.victrex.com/ja/about-us/about-victrex）
+- 「当社は英国に本社を置き、グローバルチームは主要マーケットのある欧州（ドイツ）、米国（ペンシルベニア州およびウィスコンシン州）、アジア（中国、香港、日本、韓国、台湾）に拠点を置いています」（https://www.victrex.com/ja/i-need-information/learn-about-victrex）
+- 「ビクトレックスは英国に本社を置き、英国、中国、日本に技術センターを、米国、ドイツ、韓国にオフィスを構えています」（https://www.victrex.com/ja/resources/faq）
+- 「Victrex plc ロンドン証券取引所に上場」（https://www.victrex.com/ja/about-us/about-victrex）
 
 ## UBE Corporation Europe（https://ube.es/）
 - 「Japan, Korea」（https://ube.es/ja/）
@@ -3452,6 +3463,9 @@
 ## Northbridge New Material Technology (Suzhou) Co., Ltd.（https://www.kexcelled3d.com/）
 - 「Due to our outstanding products and services, we have established long and closed business relations with customers from European, North America, Japan and other Asia countries. We are also one of the suppliers for the top sales resellers from most popular B2B/B2C and C2C websites like Alibaba, Amaz」（https://www.made-in-china.com/showroom/northbridgesuzhou/）
 
+## CR-3D（https://www.cr-3d.de）
+- 「CR-3D社が可動式3Dプリントシステム「FieldRACK Mobile」を発表 | CAD Japan.com（大塚商会）」（https://www.cadjapan.com/news/2026/d20260109_03.html）
+
 ## Wanhua Chemical Group Co.,Ltd（https://whchem.com）
 - 「Wanhua Chemical (Japan) Co., Ltd.」（https://en.whchem.com/comp/portalResGroupNewsNew/list.do?compId=portalResGroupNewsNew_list-15960962781874271&columnId=79&date=）
 - 「5F, CIRCLES Shiodome,2-9-1 Higashishimbashi,Minato-ku,Tokyo 105-0021 Japan」（https://en.whchem.com/comp/portalResGroupNewsNew/list.do?compId=portalResGroupNewsNew_list-15960962781874271&columnId=79&date=）
@@ -3461,6 +3475,10 @@
 - 「2026/06/25 (印刷日) | JA (日本語)」（https://polymaker.com/wp-content/uploads/Polymaker-HT-PLA-Pro-SDS-Japan-JA-2026-06-25-PL-XC-2026-JP-001.pdf）
 - 「2026/7/30 (印刷日) JA (日本語) 1/7」（https://polymaker.com/wp-content/uploads/Polymaker-PLA-JP-SDS-20260730.pdf）
 - 「2026/7/30 (印刷日) JA (日本語) 2/7」（https://polymaker.com/wp-content/uploads/Polymaker-PLA-JP-SDS-20260730.pdf）
+
+## Siemens AG（https://www.siemens.com）
+- 「Siemens Healthineers、社名・ブランド名を「Healthineers（ヘルシ二アーズ）」に変更 - Siemens Healthineers Japan」（https://www.siemens-healthineers.com/jp/press-room/press-releases/pr-20261106-healthineers）
+- 「2 to 3 days per week of mobile working is set as worldwide standard - for about 112,000 employees at 125 locations in 43 countries.」（https://www.siemens.com/ja-jp/company/jobs/）
 
 ## Nikon Advanced Manufacturing Inc.（https://www.nikon.com/）
 - 「Global Network - Japan | Nikon」（https://www.nikon.com/network/japan.html）
@@ -3563,6 +3581,13 @@
 - 「なんと、マーケティングテック業界でその名を轟かせた6senseの創業者、アマンダ・カーロー（Amanda Kahlow）氏が、全く新しいAIスタートアップ「1mind（ワンマインド）」を立ち上げ、その資金調達で3000万ドル（日本円で約45億円！）という巨額の資金を集めたことが発表されました」（https://note.com/2wd/n/ndc6af0813280）
 - 「そして、この壮大なビジョンを実現するために、「1mind」は3000万ドル（日本円で約45億円、1ドル150円換算）という巨額の資金を調達しました」（https://note.com/2wd/n/ndc6af0813280）
 - 「5,001–10,000 employees」（https://www.1mind.com/case-study/hubspot）
+
+## Otto Bihler Maschinenfabrik GmbH & Co. KG（https://www.bihler.de）
+- 「㈱コーレンス（東京都港区、Ｔ・ノルティング社長）が日本国内での代理店となっている、Wafios AG (ワフィオス社、ドイツ）はスプリングコイリングマシンを中心にその他線材・パイプ加工機十数台を、Otto Bihler Maschinenfabrik GmbH & Co. KG（ビ……」（https://www.neji-bane.jp/news/20180409_09_02）
+- 「As the world’s leading system supplier for stamping and forming, welding and assembly technology, our family-owned company stands for almost 70 years of cutting-edge technology “Made in Germany”. More than 1,100 employees at home and abroad are committed to ensuring that our customers’ production pr」（https://www.bihler.com/about-us/）
+
+## AMOB S.A.（https://amobgroup.com/）
+- 「Japan +81」（https://amobgroup.com/serie/tube-bending-machines）
 
 ## ANHUI PRIMACON INTELLIGENT EQUIPMENT CO.,LTD.（https://www.primaconcnc.com）
 - 「Introducing advanced technology from Germany and Japan, is committed to improving the quality of machine tools and high level of application, and we also offer automation integration services.」（https://www.primaconcnc.com/）
@@ -3692,6 +3717,10 @@
 - 「Web販売サービスでは、日本円で決済されます」（https://japanrailpass.net/purchase/price/）
 - 「日本国外の現地通貨における実勢価格は、引換証発行時のBSR(銀行売値)等により換算されます」（https://japanrailpass.net/purchase/price/）
 - 「日本へ来る前に下記の提携オフィスで引換証をお求めください」（https://japanrailpass.net/purchase/overseas/）
+
+## SILMAX（https://www.silmax.it/）
+- 「【LIVE】浅間山ライブカメラ 24時間｜群馬県嬬恋村 標高1,444m｜Mt. Asama Live Cam, Japan」（https://www.youtube.com/watch?v=WYB7gcEnLUU）
+- 「【世界が驚愕】もう浄化槽はいらない!? 日本の革命的な新技術！」（https://www.youtube.com/watch?v=WYB7gcEnLUU）
 
 ## Aura3D Technology Inc（https://aura3dofficial.com）
 - 「Company certification profile across FCC, KR KC, CMIIT, NCC, ANATEL, and Japan Giteki records.」（https://fccid.io/company/Aura3D-Technology-Inc）

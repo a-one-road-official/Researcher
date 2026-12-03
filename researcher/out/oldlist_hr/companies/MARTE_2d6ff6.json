@@ -1,0 +1,2010 @@
+{
+ "name": "MARTE",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced materials / Composite ecosystem｜未接触",
+ "researched_at": "2026-12-03T04:53:30.048237+00:00",
+ "official_url": "https://www.baseball-reference.com/",
+ "identified_by": "search:ddgs:yahoo:MARTE",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Our professional baseball register has stats from the",
+    "url": "https://www.baseball-reference.com/",
+    "pass": 1
+   },
+   {
+    "quote": "NL leads AL 384-336 (3355 runs to 3079)",
+    "url": "https://www.baseball-reference.com/",
+    "pass": 1
+   },
+   {
+    "quote": "All Major League Box Scores From 1898 to Present",
+    "url": "https://www.baseball-reference.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A daily recap of top performers, scores, fascinating statistical highlights, interesting tidbits from social media, and a lot more straight to your inbox!",
+    "url": "https://www.baseball-reference.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Women's Pro Baseball League Stats on BR",
+    "url": "https://www.baseball-reference.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sports Reference Team Grows with Six Engineering Hires",
+    "url": "https://www.baseball-reference.com/",
+    "pass": 1
+   },
+   {
+    "quote": "MLB Probable Pitchers",
+    "url": "https://www.baseball-reference.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Nippon Pro Baseball Stats",
+    "url": "https://www.baseball-reference.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We're Social...for Statheads",
+    "url": "https://www.baseball-reference.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Do you have a blog? Join our linker program.",
+    "url": "https://www.baseball-reference.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Watch our How-To Videos to Become a Stathead",
+    "url": "https://www.baseball-reference.com/",
+    "pass": 1
+   },
+   {
+    "quote": "All logos are the trademark & property of their owners and not Sports Reference LLC. We present them here for purely educational purposes.",
+    "url": "https://www.baseball-reference.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our reasoning for presenting offensive logos.",
+    "url": "https://www.baseball-reference.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The SPORTS REFERENCE, STATHEAD, IMMACULATE GRID, and IMMACULATE FOOTY trademarks are owned exclusively by Sports Reference LLC. Use without license or authorization is expressly prohibited.",
+    "url": "https://www.baseball-reference.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Win Expectancy, Run Expectancy, and Leverage Index calculations provided by Tom Tango of",
+    "url": "https://www.baseball-reference.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Total Zone Rating and initial framework for Wins above Replacement calculations provided by Sean Smith of",
+    "url": "https://www.baseball-reference.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Baseballprojection.com",
+    "url": "https://www.baseball-reference.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Full-year historical Major League statistics provided by Pete Palmer and Gary Gillette of",
+    "url": "https://www.baseball-reference.com/",
+    "pass": 1
+   },
+   {
+    "quote": "MLB Probable Pitchers",
+    "url": "https://www.baseball-reference.com/register/japanese-baseball-league-stats.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "Nippon Pro Baseball Stats",
+    "url": "https://www.baseball-reference.com/register/japanese-baseball-league-stats.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "We're Social...for Statheads",
+    "url": "https://www.baseball-reference.com/register/japanese-baseball-league-stats.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "Do you have a blog? Join our linker program.",
+    "url": "https://www.baseball-reference.com/register/japanese-baseball-league-stats.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "Watch our How-To Videos to Become a Stathead",
+    "url": "https://www.baseball-reference.com/register/japanese-baseball-league-stats.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "All logos are the trademark & property of their owners and not Sports Reference LLC. We present them here for purely educational purposes.",
+    "url": "https://www.baseball-reference.com/register/japanese-baseball-league-stats.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "Our reasoning for presenting offensive logos.",
+    "url": "https://www.baseball-reference.com/register/japanese-baseball-league-stats.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "The SPORTS REFERENCE, STATHEAD, IMMACULATE GRID, and IMMACULATE FOOTY trademarks are owned exclusively by Sports Reference LLC. Use without license or authorization is expressly prohibited.",
+    "url": "https://www.baseball-reference.com/register/japanese-baseball-league-stats.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "Win Expectancy, Run Expectancy, and Leverage Index calculations provided by Tom Tango of",
+    "url": "https://www.baseball-reference.com/register/japanese-baseball-league-stats.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "Total Zone Rating and initial framework for Wins above Replacement calculations provided by Sean Smith of",
+    "url": "https://www.baseball-reference.com/register/japanese-baseball-league-stats.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "Baseballprojection.com",
+    "url": "https://www.baseball-reference.com/register/japanese-baseball-league-stats.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "Full-year historical Major League statistics provided by Pete Palmer and Gary Gillette of",
+    "url": "https://www.baseball-reference.com/register/japanese-baseball-league-stats.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "Win Probability Added Glossary",
+    "url": "https://www.baseball-reference.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Backup of pre-2012 version:",
+    "url": "https://www.baseball-reference.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "MLB Probable Pitchers",
+    "url": "https://www.baseball-reference.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Nippon Pro Baseball Stats",
+    "url": "https://www.baseball-reference.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "We're Social...for Statheads",
+    "url": "https://www.baseball-reference.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Do you have a blog? Join our linker program.",
+    "url": "https://www.baseball-reference.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Watch our How-To Videos to Become a Stathead",
+    "url": "https://www.baseball-reference.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "All logos are the trademark & property of their owners and not Sports Reference LLC. We present them here for purely educational purposes.",
+    "url": "https://www.baseball-reference.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Our reasoning for presenting offensive logos.",
+    "url": "https://www.baseball-reference.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "The SPORTS REFERENCE, STATHEAD, IMMACULATE GRID, and IMMACULATE FOOTY trademarks are owned exclusively by Sports Reference LLC. Use without license or authorization is expressly prohibited.",
+    "url": "https://www.baseball-reference.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Win Expectancy, Run Expectancy, and Leverage Index calculations provided by Tom Tango of",
+    "url": "https://www.baseball-reference.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Total Zone Rating and initial framework for Wins above Replacement calculations provided by Sean Smith of",
+    "url": "https://www.baseball-reference.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Baseballprojection.com",
+    "url": "https://www.baseball-reference.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Full-year historical Major League statistics provided by Pete Palmer and Gary Gillette of",
+    "url": "https://www.baseball-reference.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "different than when the site first launched, so a comprehensive list",
+    "url": "https://www.baseball-reference.com/about/bat_glossary.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "useful than previously. So we have implemented a",
+    "url": "https://www.baseball-reference.com/about/bat_glossary.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "the sorted results, and provide another tooltip to bring the partial",
+    "url": "https://www.baseball-reference.com/about/bat_glossary.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "The CSV and PRE tooltips provide a means to get comma-separated",
+    "url": "https://www.baseball-reference.com/about/bat_glossary.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "values suitable for loading into excel and pre-formatted text that",
+    "url": "https://www.baseball-reference.com/about/bat_glossary.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "This value is calculated differently from the Total Baseball PRO+",
+    "url": "https://www.baseball-reference.com/about/bat_glossary.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "OPS+ = PRO+ = 100 * ( OBP/lgOBP + SLG/lgSLG - 1)/BPF",
+    "url": "https://www.baseball-reference.com/about/bat_glossary.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "PRO+ applies it to something other than runs.",
+    "url": "https://www.baseball-reference.com/about/bat_glossary.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "increase at the some proportion.",
+    "url": "https://www.baseball-reference.com/about/bat_glossary.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "MLB Probable Pitchers",
+    "url": "https://www.baseball-reference.com/about/bat_glossary.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "Nippon Pro Baseball Stats",
+    "url": "https://www.baseball-reference.com/about/bat_glossary.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "We're Social...for Statheads",
+    "url": "https://www.baseball-reference.com/about/bat_glossary.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "Do you have a blog? Join our linker program.",
+    "url": "https://www.baseball-reference.com/about/bat_glossary.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "Watch our How-To Videos to Become a Stathead",
+    "url": "https://www.baseball-reference.com/about/bat_glossary.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "All logos are the trademark & property of their owners and not Sports Reference LLC. We present them here for purely educational purposes.",
+    "url": "https://www.baseball-reference.com/about/bat_glossary.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "Our reasoning for presenting offensive logos.",
+    "url": "https://www.baseball-reference.com/about/bat_glossary.shtml",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "and connect with SR employees and like-minded sports fans!",
+    "url": "https://www.baseball-reference.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Gambling Revenue Policy",
+    "url": "https://www.baseball-reference.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Gambling Revenue Policy",
+    "url": "https://www.baseball-reference.com/register/japanese-baseball-league-stats.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "Gambling Revenue Policy",
+    "url": "https://www.baseball-reference.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "all the categories. You can quickly see what Barry Bonds' career",
+    "url": "https://www.baseball-reference.com/about/bat_glossary.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "Gambling Revenue Policy",
+    "url": "https://www.baseball-reference.com/about/bat_glossary.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "The pitchers are listed as follows. First any starters with more",
+    "url": "https://www.baseball-reference.com/about/pitch_glossary.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "listed. Next, we list the leader in saves (when more than 9) and then",
+    "url": "https://www.baseball-reference.com/about/pitch_glossary.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "Gambling Revenue Policy",
+    "url": "https://www.baseball-reference.com/about/pitch_glossary.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "can disagree on the best way to implement a particular part of the",
+    "url": "https://www.baseball-reference.com/about/war_explained.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "| 3 | Barry Bonds | bondsba01 | 1986 | 2007 | 12606 | 1134.1 | 43.8 | 174.8 | -125.1 | 352.3 | 1579.9 | 158.0 | 1213.0 | 45.0 | 190.9 | -129.0 | 347.0 | 1665.0 | 9.699995186 | 171.8 | -13.8 |",
+    "url": "https://www.baseball-reference.com/about/war_explained.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "| 1 | Warren Spahn | spahnwa01 | 1942 | 1965 | 2056 | -143.7 | -7.8 | 0.0 | 226.2 | 69.8 | 144.5 | 7.5 | -151.0 | -6.0 | 0.0 | 59.0 | 72.0 | -26.0 | 8.727302466 | -3.7 | 11.2 |",
+    "url": "https://www.baseball-reference.com/about/war_explained.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "| 12 | Warren Spahn | spahnwa01 | 1942 | 1965 | 5243.6669 | 750 | 665 | 2016 | 2375.835 | 38.650 | 934.983 | 86.0 | 44.0 | 2879.0 | 819.0 | 8.880594243 | 93.4 | -7.4 |",
+    "url": "https://www.baseball-reference.com/about/war_explained.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "| 14 | Larry Jackson | jacksla01 | 1955 | 1968 | 3262.6666 | 558 | 429 | 1405 | 1598.624 | 0.572 | 533.776 | 48.7 | 2.0 | 1927.0 | 520.0 | 8.476979721 | 55.6 | -6.9 |",
+    "url": "https://www.baseball-reference.com/about/war_explained.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "| 2 | Barry Bonds | 171.8 || Barry Bonds | 158.0 |",
+    "url": "https://www.baseball-reference.com/about/war_explained.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "| 11 | Warren Spahn | 93.4 || Christy Mathewson | 90.8 |",
+    "url": "https://www.baseball-reference.com/about/war_explained.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "| 14 | Christy Mathewson | 87.7 || Warren Spahn | 86.0 |",
+    "url": "https://www.baseball-reference.com/about/war_explained.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "| Barry Bonds | 171.8 || Cy Young | 160.8 |",
+    "url": "https://www.baseball-reference.com/about/war_explained.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "| Ty Cobb | 159.5 || Barry Bonds | 158.0 |",
+    "url": "https://www.baseball-reference.com/about/war_explained.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "Gambling Revenue Policy",
+    "url": "https://www.baseball-reference.com/about/war_explained.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "We have dramatically expanded our coverage of the Negro Leagues and historical Black major league players. A major part of this update is the Negro Leagues are now listed with the National League and American League as major leagues.",
+    "url": "https://www.baseball-reference.com/about/coverage.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "Gambling Revenue Policy",
+    "url": "https://www.baseball-reference.com/about/coverage.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "provided by Larry Lester, Wayne Stivers and Dick Clark of the Negro",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Tokyo&state=Tokyo&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Under the direction of Larry Lester, Wayne Stivers and Dick Clark,",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Tokyo&state=Tokyo&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Gambling Revenue Policy",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Tokyo&state=Tokyo&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "provided by Larry Lester, Wayne Stivers and Dick Clark of the Negro",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Osaka&state=Osaka&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Under the direction of Larry Lester, Wayne Stivers and Dick Clark,",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Osaka&state=Osaka&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Gambling Revenue Policy",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Osaka&state=Osaka&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "provided by Larry Lester, Wayne Stivers and Dick Clark of the Negro",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Nishinomiya&state=Hyogo&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Under the direction of Larry Lester, Wayne Stivers and Dick Clark,",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Nishinomiya&state=Hyogo&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Gambling Revenue Policy",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Nishinomiya&state=Hyogo&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "provided by Larry Lester, Wayne Stivers and Dick Clark of the Negro",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Nagoya&state=Aichi&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Under the direction of Larry Lester, Wayne Stivers and Dick Clark,",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Nagoya&state=Aichi&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Gambling Revenue Policy",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Nagoya&state=Aichi&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "provided by Larry Lester, Wayne Stivers and Dick Clark of the Negro",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Hiroshima&state=Hiroshima&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Under the direction of Larry Lester, Wayne Stivers and Dick Clark,",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Hiroshima&state=Hiroshima&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Gambling Revenue Policy",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Hiroshima&state=Hiroshima&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "provided by Larry Lester, Wayne Stivers and Dick Clark of the Negro",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Fukuoka&state=Fukuoka&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Under the direction of Larry Lester, Wayne Stivers and Dick Clark,",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Fukuoka&state=Fukuoka&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Gambling Revenue Policy",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Fukuoka&state=Fukuoka&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "provided by Larry Lester, Wayne Stivers and Dick Clark of the Negro",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Tokorozawa&state=Saitama&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Under the direction of Larry Lester, Wayne Stivers and Dick Clark,",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Tokorozawa&state=Saitama&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Gambling Revenue Policy",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Tokorozawa&state=Saitama&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "provided by Larry Lester, Wayne Stivers and Dick Clark of the Negro",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Yokohama&state=Kanagawa&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Under the direction of Larry Lester, Wayne Stivers and Dick Clark,",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Yokohama&state=Kanagawa&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Gambling Revenue Policy",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Yokohama&state=Kanagawa&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "provided by Larry Lester, Wayne Stivers and Dick Clark of the Negro",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Chiba&state=Chiba&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Under the direction of Larry Lester, Wayne Stivers and Dick Clark,",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Chiba&state=Chiba&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Gambling Revenue Policy",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Chiba&state=Chiba&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "provided by Larry Lester, Wayne Stivers and Dick Clark of the Negro",
+    "url": "https://www.baseball-reference.com/register/league.cgi?code=JPCL&class=Fgn",
+    "pass": 1
+   },
+   {
+    "quote": "Under the direction of Larry Lester, Wayne Stivers and Dick Clark,",
+    "url": "https://www.baseball-reference.com/register/league.cgi?code=JPCL&class=Fgn",
+    "pass": 1
+   },
+   {
+    "quote": "Gambling Revenue Policy",
+    "url": "https://www.baseball-reference.com/register/league.cgi?code=JPCL&class=Fgn",
+    "pass": 1
+   },
+   {
+    "quote": "provided by Larry Lester, Wayne Stivers and Dick Clark of the Negro",
+    "url": "https://www.baseball-reference.com/register/league.cgi?code=JPPL&class=Fgn",
+    "pass": 1
+   },
+   {
+    "quote": "Under the direction of Larry Lester, Wayne Stivers and Dick Clark,",
+    "url": "https://www.baseball-reference.com/register/league.cgi?code=JPPL&class=Fgn",
+    "pass": 1
+   },
+   {
+    "quote": "Gambling Revenue Policy",
+    "url": "https://www.baseball-reference.com/register/league.cgi?code=JPPL&class=Fgn",
+    "pass": 1
+   },
+   {
+    "quote": "provided by Larry Lester, Wayne Stivers and Dick Clark of the Negro",
+    "url": "https://www.baseball-reference.com/register/league.cgi?code=JPFL&class=Fgn",
+    "pass": 1
+   },
+   {
+    "quote": "Under the direction of Larry Lester, Wayne Stivers and Dick Clark,",
+    "url": "https://www.baseball-reference.com/register/league.cgi?code=JPFL&class=Fgn",
+    "pass": 1
+   },
+   {
+    "quote": "Gambling Revenue Policy",
+    "url": "https://www.baseball-reference.com/register/league.cgi?code=JPFL&class=Fgn",
+    "pass": 1
+   },
+   {
+    "quote": "This limited approach resulted in a narrow focus for their email marketing efforts, concentrating only on registered users. Unfortunately, this neglected the pivotal task of expanding their audience base. As a consequence, Via Marte’s",
+    "url": "https://segmentify.com/success-story/via-marte/",
+    "pass": 3
+   },
+   {
+    "quote": "Mont Marte Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/mont-marte-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Subscribe to our Free Email Newsletter",
+    "url": "https://www.baseball-reference.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Subscribe to our Free Email Newsletter",
+    "url": "https://www.baseball-reference.com/register/japanese-baseball-league-stats.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "Subscribe to our Free Email Newsletter",
+    "url": "https://www.baseball-reference.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "might work better in things like message boards and e-mails.",
+    "url": "https://www.baseball-reference.com/about/bat_glossary.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "Subscribe to our Free Email Newsletter",
+    "url": "https://www.baseball-reference.com/about/bat_glossary.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "might work better in things like message boards and e-mails.",
+    "url": "https://www.baseball-reference.com/about/pitch_glossary.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "Subscribe to our Free Email Newsletter",
+    "url": "https://www.baseball-reference.com/about/pitch_glossary.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "Subscribe to our Free Email Newsletter",
+    "url": "https://www.baseball-reference.com/about/war_explained.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "Subscribe to our Free Email Newsletter",
+    "url": "https://www.baseball-reference.com/about/coverage.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "Subscribe to our Free Email Newsletter",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Tokyo&state=Tokyo&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Subscribe to our Free Email Newsletter",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Osaka&state=Osaka&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Subscribe to our Free Email Newsletter",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Nishinomiya&state=Hyogo&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Subscribe to our Free Email Newsletter",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Nagoya&state=Aichi&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Subscribe to our Free Email Newsletter",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Hiroshima&state=Hiroshima&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Subscribe to our Free Email Newsletter",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Fukuoka&state=Fukuoka&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Subscribe to our Free Email Newsletter",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Tokorozawa&state=Saitama&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Subscribe to our Free Email Newsletter",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Yokohama&state=Kanagawa&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Subscribe to our Free Email Newsletter",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Chiba&state=Chiba&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Subscribe to our Free Email Newsletter",
+    "url": "https://www.baseball-reference.com/register/league.cgi?code=JPCL&class=Fgn",
+    "pass": 1
+   },
+   {
+    "quote": "Subscribe to our Free Email Newsletter",
+    "url": "https://www.baseball-reference.com/register/league.cgi?code=JPPL&class=Fgn",
+    "pass": 1
+   },
+   {
+    "quote": "Subscribe to our Free Email Newsletter",
+    "url": "https://www.baseball-reference.com/register/league.cgi?code=JPFL&class=Fgn",
+    "pass": 1
+   },
+   {
+    "quote": "75% Email CTR for Via Marte | Gamification Case Study",
+    "url": "https://segmentify.com/success-story/via-marte/",
+    "pass": 3
+   },
+   {
+    "quote": "Via Marte’s Gamification Journey to 75% Email CTR in 2 Weeks",
+    "url": "https://segmentify.com/success-story/via-marte/",
+    "pass": 3
+   },
+   {
+    "quote": "More than 8500 user emails were collected.",
+    "url": "https://segmentify.com/success-story/via-marte/",
+    "pass": 3
+   },
+   {
+    "quote": "Welcome emails generated 75% CTR in 2 weeks.",
+    "url": "https://segmentify.com/success-story/via-marte/",
+    "pass": 3
+   },
+   {
+    "quote": "This email collection campaign resulted in 32x ROI.",
+    "url": "https://segmentify.com/success-story/via-marte/",
+    "pass": 3
+   },
+   {
+    "quote": "Challenge: Lack of Email Collection Strategy",
+    "url": "https://segmentify.com/success-story/via-marte/",
+    "pass": 3
+   },
+   {
+    "quote": "email collection strategy",
+    "url": "https://segmentify.com/success-story/via-marte/",
+    "pass": 3
+   },
+   {
+    "quote": "This limited approach resulted in a narrow focus for their email marketing efforts, concentrating only on registered users. Unfortunately, this neglected the pivotal task of expanding their audience base. As a consequence, Via Marte’s",
+    "url": "https://segmentify.com/success-story/via-marte/",
+    "pass": 3
+   },
+   {
+    "quote": "Solution: Email Collection Sequence with Gamification",
+    "url": "https://segmentify.com/success-story/via-marte/",
+    "pass": 3
+   },
+   {
+    "quote": "Upon understanding Via Marte’s requirements, our team proposed a two-step engagement campaign strategically designed to establish a robust email collection system and effectively convert visitors.",
+    "url": "https://segmentify.com/success-story/via-marte/",
+    "pass": 3
+   },
+   {
+    "quote": "and email marketing transformed Via Marte’s approach!",
+    "url": "https://segmentify.com/success-story/via-marte/",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/mont-marte-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/vida-en-marte-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Japanese Baseball League Stats | Baseball-Reference.com",
+    "url": "https://www.baseball-reference.com/register/japanese-baseball-league-stats.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "Japanese Baseball League Stats",
+    "url": "https://www.baseball-reference.com/register/japanese-baseball-league-stats.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "2026 Japan Central",
+    "url": "https://www.baseball-reference.com/register/japanese-baseball-league-stats.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "2026 Japan Pacific",
+    "url": "https://www.baseball-reference.com/register/japanese-baseball-league-stats.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "2025 Japan Central",
+    "url": "https://www.baseball-reference.com/register/japanese-baseball-league-stats.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "2025 Japan Pacific",
+    "url": "https://www.baseball-reference.com/register/japanese-baseball-league-stats.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "2024 Japan Central",
+    "url": "https://www.baseball-reference.com/register/japanese-baseball-league-stats.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "2024 Japan Pacific",
+    "url": "https://www.baseball-reference.com/register/japanese-baseball-league-stats.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "2023 Japan Pacific",
+    "url": "https://www.baseball-reference.com/register/japanese-baseball-league-stats.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "2023 Japan Central",
+    "url": "https://www.baseball-reference.com/register/japanese-baseball-league-stats.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "2022 Japan Central",
+    "url": "https://www.baseball-reference.com/register/japanese-baseball-league-stats.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "2022 Japan Pacific",
+    "url": "https://www.baseball-reference.com/register/japanese-baseball-league-stats.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "2026 Japan Central League",
+    "url": "https://www.baseball-reference.com/register/japanese-baseball-league-stats.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "2026 Japan Pacific League",
+    "url": "https://www.baseball-reference.com/register/japanese-baseball-league-stats.shtml",
+    "pass": 1
+   },
+   {
+    "quote": "Tokyo, Japan Encyclopedia | Baseball-Reference.com",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Tokyo&state=Tokyo&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Tokyo, Japan",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Tokyo&state=Tokyo&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Japan Central League (Fgn)",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Tokyo&state=Tokyo&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Japan Pacific League (Fgn)",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Tokyo&state=Tokyo&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Japan Farm League (Fgn)",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Tokyo&state=Tokyo&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Tokyo, Japan Encyclopedia",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Tokyo&state=Tokyo&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "We list 35,000+ teams from Negro League, Japanese league,",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Tokyo&state=Tokyo&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Tokyo, Japan Table",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Tokyo&state=Tokyo&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Japanese Baseball League",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Tokyo&state=Tokyo&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Japanese Baseball League (Spring)",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Tokyo&state=Tokyo&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Japanese Baseball League (Fall)",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Tokyo&state=Tokyo&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Osaka, Japan Encyclopedia | Baseball-Reference.com",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Osaka&state=Osaka&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Osaka, Japan",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Osaka&state=Osaka&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Japan Central League (Fgn)",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Osaka&state=Osaka&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Japan Pacific League (Fgn)",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Osaka&state=Osaka&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Japan Farm League (Fgn)",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Osaka&state=Osaka&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Osaka, Japan Encyclopedia",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Osaka&state=Osaka&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "We list 35,000+ teams from Negro League, Japanese league,",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Osaka&state=Osaka&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Osaka, Japan Table",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Osaka&state=Osaka&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Osaka Kintetsu Buffaloes",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Osaka&state=Osaka&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Japanese Baseball League",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Osaka&state=Osaka&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Japanese Baseball League (Spring)",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Osaka&state=Osaka&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Japanese Baseball League (Fall)",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Osaka&state=Osaka&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Nishinomiya, Japan Encyclopedia | Baseball-Reference.com",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Nishinomiya&state=Hyogo&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Nishinomiya, Japan",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Nishinomiya&state=Hyogo&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Japan Central League (Fgn)",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Nishinomiya&state=Hyogo&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Japan Pacific League (Fgn)",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Nishinomiya&state=Hyogo&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Japan Farm League (Fgn)",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Nishinomiya&state=Hyogo&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Nishinomiya, Japan Encyclopedia",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Nishinomiya&state=Hyogo&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "We list 35,000+ teams from Negro League, Japanese league,",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Nishinomiya&state=Hyogo&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Nishinomiya, Japan Table",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Nishinomiya&state=Hyogo&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Japanese Baseball League",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Nishinomiya&state=Hyogo&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Nagoya, Japan Encyclopedia | Baseball-Reference.com",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Nagoya&state=Aichi&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Nagoya, Japan",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Nagoya&state=Aichi&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Japan Central League (Fgn)",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Nagoya&state=Aichi&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Japan Pacific League (Fgn)",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Nagoya&state=Aichi&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Japan Farm League (Fgn)",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Nagoya&state=Aichi&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Nagoya, Japan Encyclopedia",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Nagoya&state=Aichi&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "We list 35,000+ teams from Negro League, Japanese league,",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Nagoya&state=Aichi&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Nagoya, Japan Table",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Nagoya&state=Aichi&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Japanese Baseball League",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Nagoya&state=Aichi&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Japanese Baseball League (Fall)",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Nagoya&state=Aichi&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Japanese Baseball League (Spring)",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Nagoya&state=Aichi&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Hiroshima, Japan Encyclopedia | Baseball-Reference.com",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Hiroshima&state=Hiroshima&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Hiroshima, Japan",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Hiroshima&state=Hiroshima&country=JP",
+    "pass": 1
+   },
+   {
+    "quote": "Japan Central League (Fgn)",
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Hiroshima&state=Hiroshima&country=JP",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "MARTE｜マルテ公式通販 — MARTE各店舗では、真冬まで使えるニットアイテムをたっぷりとご用意しております。 寒空の空気から身を守り、暖かく包んでくれる柔らかなニットたち。 おすすめの7点をご紹介します。",
+    "url": "https://marte.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "MARTE（マルテ） | 日本・2016年創業・アパレル・洋服ブランド｜ファ... — Nov 5, 2026 · MARTEは日本のアパレル・洋服ブランドで、2016年創業。 MARTE（マルテ）は、2016年に東京で三好香織と野村仁美が立ち上げた、日本のレディース向けセレクトショップおよびオリジナルブランドです。",
+    "url": "https://szu.jp/brands/marte",
+    "pass": 3
+   },
+   {
+    "quote": "商品 – MARTE — MARTE各店舗では、真冬まで使えるニットアイテムをたっぷりとご用意しております。 寒空の空気から身を守り、暖かく包んでくれる柔らかなニットたち。 おすすめの7点をご紹介します。",
+    "url": "https://marte.jp/collections/all",
+    "pass": 3
+   },
+   {
+    "quote": "代官山に「MARTE」旗艦店オープン、異なる文化や時代が交差し、感性と... — May 8, 2026 · 株式会社フォティーノが運営するセレクトショップ「MARTE（マルテ）」は、2026年5月23日（土）代官山に新店舗「MARTE DAIKANYAMA」をオープンします。",
+    "url": "https://prtimes.jp/main/html/rd/p/000000025.000052091.html",
+    "pass": 3
+   },
+   {
+    "quote": "MARTE SHINJUKU (@marte_shinjuku) • Instagram photos and videos — 4,567 Followers, 7 Following, 1,080 Posts - MARTE SHINJUKU (@marte_shinjuku) on Instagram: \"📍LUMINE EST SHINJUKU 1F Mon–Fri 11:00–21:00 Sat・Sun・Holiday 10:30–21:00 ※DM対応不可 お問い合わせはお電話またはメールへ\"",
+    "url": "https://www.instagram.com/marte_shinjuku/",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese marten - Wikipedia — The Japanese marten (Martes melampus) is a marten species endemic to Japan. It is native to the forested regions of Honshu, Kyushu, Shikoku, and Tsushima, Japan.",
+    "url": "https://en.wikipedia.org/wiki/Japanese_marten",
+    "pass": 3
+   },
+   {
+    "quote": "MARTE｜マルテ公式通販 — MARTE（マルテ）は東京 代官山・新宿に店舗を構えるセレクトショップです。 「新たなる土地、未知なる感覚」がテーマ。 オケージョンドレスなどのオリジナルアイテム、アクセサリー、海外古着などを取り扱っています。",
+    "url": "https://marte.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "SHOP LIST｜店舗情報 – MARTE — 隠れ家のような”創造の空間”が広がる店内は必見です。 【MARTE SHINJUKU (新宿店) 】2022年9月にルミネエスト新宿 1階にオープン。 赤土色の非現実的な店内は「火星」をテーマに設計しました。",
+    "url": "https://marte.jp/pages/shop-list",
+    "pass": 3
+   },
+   {
+    "quote": "MARTE SHINJUKU (@marte_shinjuku) • Instagram photos and videosMARTE｜マルテの通販 - ZOZOTOWNJapanese marten - WikipediaMARTE (@marte_jp) • Instagram photos and videos — 4,567 Followers, 7 Following, 1,080 Posts - MARTE SHINJUKU (@marte_shinjuku) on Instagram: \"📍LUMINE EST SHINJUKU 1F Mon–Fri 11:00–21:00 Sat・Sun・Holiday 10:30–21:00 ※DM対応不可 お問い合わせはお電話またはメールへ\" MARTE｜マルテの通販サイトです。 ZOZOTOWNが運営。 即日配送（一部地域・一部商品）",
+    "url": "https://www.instagram.com/marte_shinjuku/",
+    "pass": 3
+   },
+   {
+    "quote": "MARTE｜マルテの通販 - ZOZOTOWN — MARTE｜マルテの通販サイトです。 ZOZOTOWNが運営。 即日配送（一部地域・一部商品）もご利用いただけます。",
+    "url": "https://zozo.jp/shop/marte/",
+    "pass": 3
+   },
+   {
+    "quote": "Via Marte Brazil: Precision and innovation in supply chain ... — Via Marte is a Brazilian women’s shoe manufacturer, founded in 1977. While the company is mainly focused on being delivering shoes to retail points of sale, they also have a direct-to-consumer e-commerce website.",
+    "url": "https://www.gs1.org/system/files/case-study-gs1-brazil_via-marte.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Via Marte Brazil: Precision and innovation in supply chain ... — Via Marte prides itself on offering an extensive variety of products and proves it by manufacturing more than 5.8 million pairs of shoes every year. They continuously innovate, with frequent new products thanks to their rapid design-to-shelf cycle.",
+    "url": "https://asset.gs1.org/system/files/case-study-gs1-brazil_via-marte.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Via Marte Brazil: Precision and innovation in supply chain ... — Via Marte’s extensive variety of products and very fast product renewal cycles made it challenging to efficiently manage operations and logistics. A consistent use of GS1 standards to identify individual products and their movements across the supply chain with high levels of data availability.",
+    "url": "https://www2.gs1.org/insights-events/case-studies/marte-brazil-precision-and-innovation-supply-chain-management",
+    "pass": 3
+   },
+   {
+    "quote": "75% Email CTR for Via Marte | Gamification Case Study — Mar 1, 2024 · Explore how the unison of gamification and email marketing transformed the email collection strategy for Via Marte.",
+    "url": "https://segmentify.com/success-story/via-marte/",
+    "pass": 3
+   },
+   {
+    "quote": "Component-based Models Going Generic : the MARTE Case-Study — In this case, reuse b oils do wn, in practice, to making a cop y of the comp onen t and man ually p erforming the required c hanges. This pro cedure, in addition to b eing error-prone, incurs in extra w ork - a that risks to b e rep eated an ytime giv en comp onen t cannot b e reused exactly as is.",
+    "url": "https://core.ac.uk/download/pdf/51218670.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Mont Marte Revenue, Funding & Valuation - prospeo.io — Mont Marte Global (MMGL) was established in 2009 as a joint venture company in China’s Anhui province. With 100+ employees, MMGL is fast growing and distributes products globally.",
+    "url": "https://prospeo.io/c/mont-marte-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Vida en Marte Revenue, Funding & Valuation - prospeo.io — Vida en Marte has revenue of $684,440, estimated valuation of $2,200,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/vida-en-marte-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Marte - Crunchbase Company Profile & Funding — The MARTE Orchestrator analyzes each problem's complexity, explainability requirements, and resource constraints, then routes it to the optimal engine, ensuring organizations never overpay for intelligence they don't need.",
+    "url": "https://www.crunchbase.com/organization/marte-ab95",
+    "pass": 3
+   },
+   {
+    "quote": "marte - Crunchbase Company Profile & Funding — Marte provides digital communication consulting, commercial training, strategic communication, and B2B prospecting services. Its work includes visual brand identity, web design, audiovisual content, and digital campaigns.",
+    "url": "https://www.crunchbase.com/organization/marte-1b6a",
+    "pass": 3
+   },
+   {
+    "quote": "Desserto - 2026 Company Profile, Team & Funding - Tracxn — Feb 12, 2026 · Desserto is a series A company based in Guadalajara (Mexico), founded in 2019 by Marte Cazarez Duarte and Adrian Lopez Velarde. It operates as a Developer of plant-based alternative leather fabric materials.",
+    "url": "https://tracxn.com/d/companies/desserto/__NZ3qzEk5IzANhU0-cONFKxFXSGvguPJeRQqyCvRhtfc",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "This shoe manufacturer has boosted consumer engagement and",
+    "url": "https://www.gs1.org/system/files/case-study-gs1-brazil_via-marte.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "GS1 case study",
+    "url": "https://www.gs1.org/system/files/case-study-gs1-brazil_via-marte.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Via Marte is a Brazilian women’s shoe manufacturer, founded",
+    "url": "https://www.gs1.org/system/files/case-study-gs1-brazil_via-marte.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "products and proves it by manufacturing more than 5.8",
+    "url": "https://www.gs1.org/system/files/case-study-gs1-brazil_via-marte.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "production at the factory to delivery at the store.",
+    "url": "https://www.gs1.org/system/files/case-study-gs1-brazil_via-marte.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Moreover, Via Marte also connected their factories",
+    "url": "https://www.gs1.org/system/files/case-study-gs1-brazil_via-marte.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "QR Codes powered by GS1 give manufacturers and retailers new ways to",
+    "url": "https://www.gs1.org/system/files/case-study-gs1-brazil_via-marte.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "and control over every facet of Via Marte’s manufacturing and transport",
+    "url": "https://www.gs1.org/system/files/case-study-gs1-brazil_via-marte.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the infrastructure of its three Brazilian factories, its global",
+    "url": "https://www.gs1.org/system/files/case-study-gs1-brazil_via-marte.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "This shoe manufacturer has boosted consumer engagement and",
+    "url": "https://asset.gs1.org/system/files/case-study-gs1-brazil_via-marte.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "GS1 case study",
+    "url": "https://asset.gs1.org/system/files/case-study-gs1-brazil_via-marte.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Via Marte is a Brazilian women’s shoe manufacturer, founded",
+    "url": "https://asset.gs1.org/system/files/case-study-gs1-brazil_via-marte.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "products and proves it by manufacturing more than 5.8",
+    "url": "https://asset.gs1.org/system/files/case-study-gs1-brazil_via-marte.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "production at the factory to delivery at the store.",
+    "url": "https://asset.gs1.org/system/files/case-study-gs1-brazil_via-marte.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Moreover, Via Marte also connected their factories",
+    "url": "https://asset.gs1.org/system/files/case-study-gs1-brazil_via-marte.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "QR Codes powered by GS1 give manufacturers and retailers new ways to",
+    "url": "https://asset.gs1.org/system/files/case-study-gs1-brazil_via-marte.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "and control over every facet of Via Marte’s manufacturing and transport",
+    "url": "https://asset.gs1.org/system/files/case-study-gs1-brazil_via-marte.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the infrastructure of its three Brazilian factories, its global",
+    "url": "https://asset.gs1.org/system/files/case-study-gs1-brazil_via-marte.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "This shoe manufacturer has boosted consumer engagement and almost entirely eliminated logistic errors thanks to real-time stock synchronisation",
+    "url": "https://www2.gs1.org/insights-events/case-studies/marte-brazil-precision-and-innovation-supply-chain-management",
+    "pass": 3
+   },
+   {
+    "quote": "75% Email CTR for Via Marte | Gamification Case Study",
+    "url": "https://segmentify.com/success-story/via-marte/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【Dragons】Yunior Marteを獲得｜福耳 - note（ノート） Feb 6, 2025 · 2/6日深夜に中日ドラゴンズがシアトル・マリナーズ傘下3Aに所属する右腕Yunior Marte (ジュニオール・マルテ)と契約を結んだとの報道が流れ、昼頃に正式に球団からリリース。",
+    "url": "https://note.com/happy_murre499/n/n0978d6eeba58",
+    "pass": 3
+   },
+   {
+    "quote": "【中日が獲得】ユニオル・マルテってどんな選手？｜Taroyt Feb 6, 2025 · 2025年2月6日、中日ドラゴンズがマリナーズ傘下のリリーフ投手、Yunior Marte（以下「マルテ」、公式ではジュニオル・マルテと表記されています）を獲得しました。",
+    "url": "https://note.com/trytbaseball/n/n3b2e68f678be",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【Dragons】Yunior Marteを獲得｜福耳",
+    "url": "https://note.com/happy_murre499/n/n0978d6eeba58",
+    "pass": 3
+   },
+   {
+    "quote": "【Dragons】Yunior Marteを獲得",
+    "url": "https://note.com/happy_murre499/n/n0978d6eeba58",
+    "pass": 3
+   },
+   {
+    "quote": "中日関連の記事を出すのは初めてですし、「セ・リーグにも贔屓がいたらセ・リーグの結果を追いやすくなるかな〜」ぐらいで応援していた中日なので、書くモチベもそこまでなかったのですが、昨年MLBで私が中心的に応援しているフィリーズで投げていた投手がたまたま加入するとの事でやる気が湧いてきたので書きます。",
+    "url": "https://note.com/happy_murre499/n/n0978d6eeba58",
+    "pass": 3
+   },
+   {
+    "quote": "2/6日深夜に中日ドラゴンズがシアトル・マリナーズ傘下3Aに所属する右腕Yunior Marte(ジュニオール・マルテ)と契約を結んだとの報道が流れ、昼頃に正式に球団からリリース。",
+    "url": "https://note.com/happy_murre499/n/n0978d6eeba58",
+    "pass": 3
+   },
+   {
+    "quote": "と高めで、最大2.2億。譲渡金もマリナーズに支払われます。102試合にMLBで登板していますが全てリリーフでの登板で、中日でもセットアッパー、クローザーとして起用予定。巨人に移籍した元クローザー",
+    "url": "https://note.com/happy_murre499/n/n0978d6eeba58",
+    "pass": 3
+   },
+   {
+    "quote": "https://full-count.jp/2025/02/06/post1697321/",
+    "url": "https://note.com/happy_murre499/n/n0978d6eeba58",
+    "pass": 3
+   },
+   {
+    "quote": "基本年俸の1.9億という年俸は球団内で見ても中田(3億)に次ぐ数字で球団外で見れば昨年西武所属のアブレイユが1.5億、オリックス所属のアンドレス・マチャドの獲得時の年俸が1.35億+‪α‬と他球団のクローザークラスの額を貰っており、マルテの期待度の高さが伺えます。更にいえばマチャド、アブレイユより実績面、成績でも劣るので球団内の評価も高いのでしょう。",
+    "url": "https://note.com/happy_murre499/n/n0978d6eeba58",
+    "pass": 3
+   },
+   {
+    "quote": "中日球団内の評価が高いと言うより昨年のマリナーズのブルペンfWARが30位中26位なことがでかい気がする(防御率は大分上位の9位だけど)、あと最低年俸以上の給料も用意しないといけなかったから引き上げられたって要素が強いかな?",
+    "url": "https://note.com/happy_murre499/n/n0978d6eeba58",
+    "pass": 3
+   },
+   {
+    "quote": "【中日が獲得】ユニオル・マルテってどんな選手？｜Taroyt",
+    "url": "https://note.com/trytbaseball/n/n3b2e68f678be",
+    "pass": 3
+   },
+   {
+    "quote": "【中日が獲得】ユニオル・マルテってどんな選手？",
+    "url": "https://note.com/trytbaseball/n/n3b2e68f678be",
+    "pass": 3
+   },
+   {
+    "quote": "こんにちは、Taroyt（たろいと）と申します。",
+    "url": "https://note.com/trytbaseball/n/n3b2e68f678be",
+    "pass": 3
+   },
+   {
+    "quote": "早いもので2025年も2月に突入し、各球団がキャンプイン。2025年シーズン開始まで残りわずかとなりました。",
+    "url": "https://note.com/trytbaseball/n/n3b2e68f678be",
+    "pass": 3
+   },
+   {
+    "quote": "選手をはじめとしたNPB戦士たちの新天地が決まり、市場が落ち着いたのも束の間、NPBの助っ人市場はまだ動きを見せています。",
+    "url": "https://note.com/trytbaseball/n/n3b2e68f678be",
+    "pass": 3
+   },
+   {
+    "quote": "2025年2月6日、中日ドラゴンズがマリナーズ傘下のリリーフ投手、",
+    "url": "https://note.com/trytbaseball/n/n3b2e68f678be",
+    "pass": 3
+   },
+   {
+    "quote": "ではジュニオル・マルテと表記されています）を獲得しました。マルテは昨季までフィリーズに在籍しており、MLBで投げる機会も多かったので、今回はマルテについての説明をしていきたいと思います。",
+    "url": "https://note.com/trytbaseball/n/n3b2e68f678be",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、まず中日の外国人事情について軽く説明したのち、マルテについて解説し、最後にマルテが活躍するためにいくつかの提案をしています。5～10分ほどで読めますので、最後まで読んでいただけると嬉しいです。",
+    "url": "https://note.com/trytbaseball/n/n3b2e68f678be",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "MARTE (@planetmarte_) / X 1 6 1K MARTE @planetmarte_ Sep 7 officially clocked out of labor day weekend. i’m music’d out, my legs are aching and my shower is seducing me right now in this uber but i am so incredibly stimulated by all the great music i witnessed",
+    "url": "https://x.com/planetmarte_",
+    "pass": 3
+   },
+   {
+    "quote": "Jo Marte (@j0_MartE) / X Upstate NY, I ️ my daughter Adrianna to deAth & I do this all for her! RIP CAPO iG: @j0_marte #PiscesGanG 7° ️🧊🇵🇷🇩🇴",
+    "url": "https://x.com/j0_MartE",
+    "pass": 3
+   },
+   {
+    "quote": "Reposts by marte ️⚧️ (@marte_gl6) / X 2M marte🏳️⚧️ reposted 💜linoleumе💜 @l1noleume Nov 10 #eimiko #GenshinImpact a belated trend View media View media 7 2.2K 29K 259K marte🏳️⚧️ reposted lulu 🍰 @luwucinka Nov 8 sandbina lovechild View media 11 62 1.2K marte🏳️⚧️ reposted Офедия 🕊 @ZazoUmnichka Jul 11, 2021 Дэд, я View media 3 ...",
+    "url": "https://x.com/marte_gl6/reposts",
+    "pass": 3
+   },
+   {
+    "quote": "Vivo En Marte (@VivoenMarte2) / X Le sacan los ojos a un cuazito: Integrantes del Cartel del Golfo Metros socios y aliados directos del Cartel de Jalisco Nueva Generación #CJNG levantan a un cuazito del hoy debilitado Cartel del Noreste/Zetas de #NuevoLaredo en la Ribereña esto en límites de #Tamaulipas y Show more No me quería ...",
+    "url": "https://x.com/VivoenMarte2",
+    "pass": 3
+   },
+   {
+    "quote": "MARTE (@planetmarte_) / X Mar 1, 2026 · 1 6 1K MARTE @planetmarte_ Sep 7 officially clocked out of labor day weekend. i’m music’d out, my legs are aching and my shower is seducing me right now in this uber but i am so incredibly stimulated by all the great music i witnessed",
+    "url": "https://x.com/planetmarte_",
+    "pass": 3
+   },
+   {
+    "quote": "MARTE (@marte_jp) / X DIDION POPUP STORE 2023.7.7 fri. - 8.20 sun. at MARTE HARAJUKU 今回のPOPUPでは限定ノベルティをご用意いただきました。 sahara 23A/Wの新作で使用した生地を用いてオリジナル巾着をご製作いただき、 DIDIONのアイテムを、合計4,000円 (税込)以上ご購入いただいたお客様に ...",
+    "url": "https://x.com/marte_jp",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Daniela Marte - Universidad Anáhuac de Cancún | LinkedIn Jul 3, 2026 · Experiencia: Universidad Anáhuac de Cancún · Educación: Universidad Anáhuac de Cancún · Ubicación: Cancún · 49 contactos en LinkedIn. Ver el perfil de Daniela Marte en LinkedIn, una red profesional de más de 1.000 millones de miembros.",
+    "url": "https://mx.linkedin.com/in/daniela-martecabral01",
+    "pass": 3
+   },
+   {
+    "quote": "Marte Borhaug - Morgan Stanley | LinkedInJerry Marte - me&u | LinkedInMarte Científica | LinkedInGenesis Marte - Grant Implementation Coordinator | LinkedIn Marte Borhaug is a portfolio manager and Head of ESG for the international equity team at… · Experience: Morgan Stanley · Location: London Area, United Kingdom · 500+ connections on LinkedIn. I like hearing how other companies handle it. AI in",
+    "url": "https://uk.linkedin.com/in/marteborhaug",
+    "pass": 3
+   },
+   {
+    "quote": "Jerry Marte - me&u | LinkedInMarte Científica | LinkedInGenesis Marte - Grant Implementation Coordinator | LinkedIn I like hearing how other companies handle it. AI in Data and Finance Analytics - https://medium.com/@jerrymartejr · Karanasan: me&u · Edukasyon: Cebu Institute of Technology · Lokasyon: Philippines... Marte Científica | 7.527 seguidores no LinkedIn. Tecnologia e precisão em equipamen",
+    "url": "https://ph.linkedin.com/in/jerry-marte",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Emmanuel Marte Profiles - Facebook View the profiles of people named Emmanuel Marte. Join Facebook to connect with Emmanuel Marte and others you may know. Facebook gives people the power...",
+    "url": "https://www.facebook.com/public/Emmanuel-Marte/",
+    "pass": 3
+   },
+   {
+    "quote": "Museo Marte | San Salvador - FacebookChristopher Marte - FacebookMarte Olsbu Røiseland - FacebookPapelería y Mercería Marte - FacebookRuivinha de Marte - FacebookCoss Marte (@coss.marte) • Facebook, Connect with friends ¡Una última noche para disfrutar de los Lunes Musicales en Museo MARTE! Este próximo lunes 26 de octubre despedimos la Temporada 2026 con La Sociedad de Música de Cámara de El Salv",
+    "url": "https://www.facebook.com/museomarte/",
+    "pass": 3
+   },
+   {
+    "quote": "Christopher Marte - FacebookMarte Olsbu Røiseland - FacebookPapelería y Mercería Marte - FacebookRuivinha de Marte - FacebookCoss Marte (@coss.marte) • Facebook, Connect with friends Nov 25, 2026 · Christopher Marte. 1,816 followers · 442 talking about this. Christopher Marte is proud to be representing District 1in the New York City Council as a... Sep 7, 2026 · Marte Olsbu Røiseland. 39,756 foll",
+    "url": "https://www.facebook.com/chrismartenyc/",
+    "pass": 3
+   },
+   {
+    "quote": "Marte Olsbu Røiseland - FacebookPapelería y Mercería Marte - FacebookRuivinha de Marte - FacebookCoss Marte (@coss.marte) • Facebook, Connect with friends Sep 7, 2026 · Marte Olsbu Røiseland. 39,756 followers · 4 talking about this. Marte Olsbu (b. 1990) is a Norwegian biathlete representing Froland IL. With 7 medals... Oct 31, 2026 · Papelería y Mercería Marte. 2,594 followers · 4 talking about t",
+    "url": "https://www.facebook.com/MarteOlsbuOfficial/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.baseball-reference.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baseball-reference.com/friv/trade-partners.cgi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.baseball-reference.com/register/japanese-baseball-league-stats.shtml",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baseball-reference.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baseball-reference.com/about/bat_glossary.shtml",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baseball-reference.com/about/pitch_glossary.shtml",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baseball-reference.com/about/war_explained.shtml",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baseball-reference.com/about/coverage.shtml",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Tokyo&state=Tokyo&country=JP",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Osaka&state=Osaka&country=JP",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Nishinomiya&state=Hyogo&country=JP",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Nagoya&state=Aichi&country=JP",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Hiroshima&state=Hiroshima&country=JP",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Fukuoka&state=Fukuoka&country=JP",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Tokorozawa&state=Saitama&country=JP",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Yokohama&state=Kanagawa&country=JP",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baseball-reference.com/register/team.cgi?city=Chiba&state=Chiba&country=JP",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baseball-reference.com/register/league.cgi?code=JPCL&class=Fgn",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baseball-reference.com/register/league.cgi?code=JPPL&class=Fgn",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baseball-reference.com/register/league.cgi?code=JPFL&class=Fgn",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.ssref.net/req/202611301/logos/br-logo.svg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cdn.ssref.net/req/202611091/logos/br-logo.svg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cdn.ssref.net/req/202606291/logos/sr-logo.svg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cdn.ssref.net/req/202606291/logos/sr-all-logo.svg",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://marte.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://szu.jp/brands/marte",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marte.jp/collections/all",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000025.000052091.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%BC%E3%83%AC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkhashi.com/blogs/detail/145/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Japanese_marten",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://marte.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marte.jp/pages/shop-list",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/marte_shinjuku/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.gs1.org/system/files/case-study-gs1-brazil_via-marte.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://asset.gs1.org/system/files/case-study-gs1-brazil_via-marte.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www2.gs1.org/insights-events/case-studies/marte-brazil-precision-and-innovation-supply-chain-management",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://segmentify.com/success-story/via-marte/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/mont-marte-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/vida-en-marte-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/marte-ab95",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/marte-1b6a",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/happy_murre499/n/n0978d6eeba58",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/trytbaseball/n/n3b2e68f678be",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/planetmarte_",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/j0_MartE",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/marte_gl6/reposts",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/VivoenMarte2",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mx.linkedin.com/in/daniela-martecabral01",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/marteborhaug",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ph.linkedin.com/in/jerry-marte",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/public/Emmanuel-Marte/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/museomarte/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/chrismartenyc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MarteOlsbuOfficial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/planetmarte_",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/marte_jp",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "MARTE",
+   "results": [
+    "https://grokipedia.com/page/alfonso_marte",
+    "https://en.wikipedia.org/wiki/Starling_Marte",
+    "https://es.wikipedia.org/wiki/Marte_(planeta)",
+    "https://en.wikipedia.org/wiki/Ketel_Marte",
+    "https://www.baseball-reference.com/players/m/martest01.shtml",
+    "https://www.mlb.com/player/starling-marte-516782",
+    "https://ciencia.nasa.gov/sistema-solar/marte/",
+    "https://burncitysports.com/2026/12/02/ketel-marte-trade-dbacks-forever-ins/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "MARTE 日本 導入",
+   "results": [
+    "https://marte.jp/",
+    "https://szu.jp/brands/marte",
+    "https://marte.jp/collections/all",
+    "https://prtimes.jp/main/html/rd/p/000000025.000052091.html",
+    "https://www.instagram.com/marte_shinjuku/",
+    "https://response.jp/article/2026/11/18/419189.html",
+    "https://marithe-jp.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MARTE 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/マーレ",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://www.jp.mahle.com/ja/mahle-in-japan/mahle-filter-systems/",
+    "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://taimen-eigyo.com/words/so-dairiten/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "MARTE Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Japanese_marten",
+    "https://marte.jp/",
+    "https://marte.jp/pages/shop-list",
+    "https://www.instagram.com/marte_shinjuku/",
+    "https://zozo.jp/shop/marte/",
+    "https://www.instagram.com/marte_jp/",
+    "https://marithe-jp.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MARTE manufacturing customer case study",
+   "results": [
+    "https://www.gs1.org/system/files/case-study-gs1-brazil_via-marte.pdf",
+    "https://asset.gs1.org/system/files/case-study-gs1-brazil_via-marte.pdf",
+    "https://www2.gs1.org/insights-events/case-studies/marte-brazil-precision-and-innovation-supply-chain-management",
+    "https://segmentify.com/success-story/via-marte/",
+    "https://core.ac.uk/download/pdf/51218670.pdf",
+    "https://link.springer.com/chapter/10.1007/978-3-642-33666-9_41",
+    "https://jvmarteportfolio.com/work/cc-source/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.infosys.com/industries/industrial-manufacturing/case-studies.html",
+    "https://www.rockwellautomation.com/en-us/company/news/case-studies.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "MARTE white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.wiz.io/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MARTE founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/mont-marte-revenue",
+    "https://prospeo.io/c/vida-en-marte-revenue",
+    "https://www.crunchbase.com/organization/marte-ab95",
+    "https://www.crunchbase.com/organization/marte-1b6a",
+    "https://tracxn.com/d/companies/desserto/__NZ3qzEk5IzANhU0-cONFKxFXSGvguPJeRQqyCvRhtfc",
+    "https://compworth.com/company/marlette-funding",
+    "https://compworth.com/company/marta"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com MARTE",
+   "results": [
+    "https://note.com/happy_murre499/n/n0978d6eeba58",
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/trytbaseball/n/n3b2e68f678be",
+    "https://note.com/b_umbraz/n/nde731a711311",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/suzukan01/n/n03dd42e7794c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com MARTE",
+   "results": [
+    "https://x.com/planetmarte_",
+    "https://x.com/j0_MartE",
+    "https://x.com/marte_gl6/reposts",
+    "https://x.com/VivoenMarte2",
+    "https://x.com/martegracia",
+    "https://x.com/AlexMarteReal",
+    "https://x.com/NASAMars"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com MARTE",
+   "results": [
+    "https://www.linkedin.com/company/marte-os",
+    "https://mx.linkedin.com/in/daniela-martecabral01",
+    "https://uk.linkedin.com/in/marteborhaug",
+    "https://ph.linkedin.com/in/jerry-marte",
+    "https://br.linkedin.com/company/marte-cientifica",
+    "https://do.linkedin.com/in/marte-genesis",
+    "https://www.linkedin.com/in/marté-w-a3a63b31"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com MARTE",
+   "results": [
+    "https://www.facebook.com/public/Emmanuel-Marte/",
+    "https://www.facebook.com/museomarte/",
+    "https://www.facebook.com/chrismartenyc/",
+    "https://www.facebook.com/MarteOlsbuOfficial/",
+    "https://www.facebook.com/MerceriaMarte/",
+    "https://www.facebook.com/ruivinhademarteam/",
+    "https://www.facebook.com/coss.marte/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MARTE note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://diamond.jp/articles/-/388572",
+    "https://mystorymark-gov.note.jp/n/n0b5571e25b8c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MARTE X 投稿",
+   "results": [
+    "https://x.com/planetmarte_",
+    "https://x.com/marte_jp",
+    "https://www.instagram.com/marte.__.x/",
+    "https://www.instagram.com/_marte.x/",
+    "https://linktr.ee/planetmarte",
+    "https://www.youtube.com/@martex_xo",
+    "https://www.youtube.com/@martex3828"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部39頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部39頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部39頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部39頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部39頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部39頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部39頁・検索13回）"
+ }
+}

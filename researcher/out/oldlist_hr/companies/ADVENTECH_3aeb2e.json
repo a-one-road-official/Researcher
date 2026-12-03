@@ -1,0 +1,939 @@
+{
+ "name": "ADVENTECH",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T04:28:25.461681+00:00",
+ "official_url": "https://www.adventech.net/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Proactive IT management, enterprise‑grade security, and scalable solutions that keep your business running without interruptions.",
+    "url": "https://www.adventech.net/",
+    "pass": 1
+   },
+   {
+    "quote": "contracts designed to provide consulting, remote support, fully managed hardware and more…",
+    "url": "https://www.adventech.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive IT solutions tailored to your business — from day-to-day support to advanced cybersecurity and compliance.",
+    "url": "https://www.adventech.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Keep your team productive and your business running smoothly with highly motivated and responsive support.",
+    "url": "https://www.adventech.net/",
+    "pass": 1
+   },
+   {
+    "quote": "We offer a robust data protection backup and disaster recovery plan that we customize to our, clients’ needs to protect their most important assets.",
+    "url": "https://www.adventech.net/",
+    "pass": 1
+   },
+   {
+    "quote": "24/7 Monitoring and Alerting to protect your business by prioritizing prevention, maintenance, and recovery.",
+    "url": "https://www.adventech.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Keep IT Projects on time and on budget with well-planned and managed implementation by experienced and dedicated Adventech Staff.",
+    "url": "https://www.adventech.net/",
+    "pass": 1
+   },
+   {
+    "quote": "helps alleviate the time and cost associated with providing the computer hardware neccessary to make your business run and employees happy.",
+    "url": "https://www.adventech.net/",
+    "pass": 1
+   },
+   {
+    "quote": "With industry leading prices and on-demand support and requests, you will never have to worry about the maintenance and replacement costs for new computers and peripherals.",
+    "url": "https://www.adventech.net/",
+    "pass": 1
+   },
+   {
+    "quote": "provide the hardware so",
+    "url": "https://www.adventech.net/",
+    "pass": 1
+   },
+   {
+    "quote": "03 — Proactive IT Management",
+    "url": "https://www.adventech.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Expertise in regulatory compliance, data protection, and cybersecurity frameworks",
+    "url": "https://www.adventech.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Ready to get started? Schedule a free assessment and see how AdvenTech can protect and grow your business",
+    "url": "https://www.adventech.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Certified • Experienced • Security‑Focused • Enterprise‑Ready",
+    "url": "https://www.adventech.net/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Productivity & Collaboration",
+    "url": "https://www.adventech.net/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Multi‑factor authentication and zero‑trust access that protect your workforce from unauthorized logins.",
+    "url": "https://www.adventech.net/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise networking hardware and security solutions that power resilient infrastructure.",
+    "url": "https://www.adventech.net/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive productivity suite connecting your team through secure, cloud‑based tools.",
+    "url": "https://www.adventech.net/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced endpoint protection and threat prevention to keep your devices and data secure.",
+    "url": "https://www.adventech.net/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Integrated backup, disaster recovery, and cyber protection for business continuity.",
+    "url": "https://www.adventech.net/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Reliable enterprise hardware designed for performance, scalability, and durability.",
+    "url": "https://www.adventech.net/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Delivering enterprise-grade solutions for your business.",
+    "url": "https://www.adventech.net/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Fast, friendly assistance that keeps your team productive.",
+    "url": "https://www.adventech.net/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Secure data protection with rapid restoration when it matters most.",
+    "url": "https://www.adventech.net/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Priority access to our",
+    "url": "https://www.adventech.net/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Proven solutions for your protection",
+    "url": "https://www.adventech.net/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Are you seeking a highly capable Managed Service Provider that delivers exceptional service and possesses deep expertise in providing technology solutions tailored to your organization's needs? If this resonates with you, let's connect and explore how we can assist you.",
+    "url": "https://www.adventech.net/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "03 — Proactive IT Management",
+    "url": "https://www.adventech.net/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Expertise in regulatory compliance, data protection, and cybersecurity frameworks",
+    "url": "https://www.adventech.net/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Ready to get started? Schedule a free assessment and see how AdvenTech can protect and grow your business",
+    "url": "https://www.adventech.net/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Healthcare organizations depend on secure, compliant systems that protect patient data and support critical workflows. AdvenTech delivers HIPAA‑aligned infrastructure, proactive monitoring, and rapid response to keep clinical operations running smoothly.",
+    "url": "https://www.adventech.net/industries",
+    "pass": 1
+   },
+   {
+    "quote": "We evaluate your EHR, practice‑management tools, imaging systems, and network infrastructure to identify performance issues, security risks, and workflow bottlenecks that impact patient care.",
+    "url": "https://www.adventech.net/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Compliance & Data Protection",
+    "url": "https://www.adventech.net/industries",
+    "pass": 1
+   },
+   {
+    "quote": "We improve the speed, stability, and reliability of clinical technology — reducing downtime, enhancing provider efficiency, and ensuring your systems support smooth patient encounters.",
+    "url": "https://www.adventech.net/industries",
+    "pass": 1
+   },
+   {
+    "quote": "We train clinical and administrative staff on secure workflows, device usage, and best practices to reduce errors, improve adoption, and keep your team confident with the tools they rely on.",
+    "url": "https://www.adventech.net/industries",
+    "pass": 1
+   },
+   {
+    "quote": "We ensure fast, reliable checkout experiences with optimized POS systems and secure payment processing.",
+    "url": "https://www.adventech.net/industries",
+    "pass": 1
+   },
+   {
+    "quote": "We optimize Wi‑Fi and network performance across dining areas, pro shops, offices, and outdoor spaces.",
+    "url": "https://www.adventech.net/industries",
+    "pass": 1
+   },
+   {
+    "quote": "We provide reliable connectivity and device support for tournaments, events, and high‑traffic days.",
+    "url": "https://www.adventech.net/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Schools rely on stable, secure technology to support learning, administration, and communication. AdvenTech ensures your campus stays connected and protected.",
+    "url": "https://www.adventech.net/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Student Data Privacy & Compliance",
+    "url": "https://www.adventech.net/industries",
+    "pass": 1
+   },
+   {
+    "quote": "We implement secure access controls, filtering, and monitoring to protect sensitive student information.",
+    "url": "https://www.adventech.net/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Legal IT Support & Confidential Data Protection",
+    "url": "https://www.adventech.net/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Law firms depend on secure, efficient technology to manage cases, communicate with clients, and store sensitive documents. AdvenTech protects your practice with confidentiality‑focused IT.",
+    "url": "https://www.adventech.net/industries",
+    "pass": 1
+   },
+   {
+    "quote": "We implement strict security controls to protect privileged communication and sensitive legal data.",
+    "url": "https://www.adventech.net/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Office & Professional Services IT Management",
+    "url": "https://www.adventech.net/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Professional offices rely on smooth communication, cloud access, and secure workflows. AdvenTech keeps your team productive and protected.",
+    "url": "https://www.adventech.net/industries",
+    "pass": 1
+   },
+   {
+    "quote": "We maintain desktops, laptops, printers, and shared devices for consistent daily performance.",
+    "url": "https://www.adventech.net/industries",
+    "pass": 1
+   },
+   {
+    "quote": "We ensure your communication platforms — Teams, VoIP, email — stay reliable and protected.",
+    "url": "https://www.adventech.net/industries",
+    "pass": 1
+   },
+   {
+    "quote": "We streamline repetitive tasks and optimize system performance to boost productivity across your organization.",
+    "url": "https://www.adventech.net/industries",
+    "pass": 1
+   },
+   {
+    "quote": "We understand the unique demands of different industries and tailor our IT approach to match their workflows, pressures, and technology needs.",
+    "url": "https://www.adventech.net/industries",
+    "pass": 1
+   },
+   {
+    "quote": "We prevent issues before they disrupt your operations with forward‑looking monitoring, maintenance, and system planning.",
+    "url": "https://www.adventech.net/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Your industry’s data, regulations, and security requirements are protected with strict controls, best practices, and continuous oversight.",
+    "url": "https://www.adventech.net/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive IT solutions tailored to your business — from day-to-day support to advanced cybersecurity and compliance.",
+    "url": "https://www.adventech.net/about",
+    "pass": 1
+   },
+   {
+    "quote": "Keep your team productive and your business running smoothly with highly motivated and responsive support.",
+    "url": "https://www.adventech.net/about",
+    "pass": 1
+   },
+   {
+    "quote": "We offer a robust data protection backup and disaster recovery plan that we customize to our, clients’ needs to protect their most important assets.",
+    "url": "https://www.adventech.net/about",
+    "pass": 1
+   },
+   {
+    "quote": "24/7 Monitoring and Alerting to protect your business by prioritizing prevention, maintenance, and recovery.",
+    "url": "https://www.adventech.net/about",
+    "pass": 1
+   },
+   {
+    "quote": "03 — Proactive IT Management",
+    "url": "https://www.adventech.net/about",
+    "pass": 1
+   },
+   {
+    "quote": "Expertise in regulatory compliance, data protection, and cybersecurity frameworks",
+    "url": "https://www.adventech.net/about",
+    "pass": 1
+   },
+   {
+    "quote": "Ready to get started? Schedule a free assessment and see how AdvenTech can protect and grow your business",
+    "url": "https://www.adventech.net/about",
+    "pass": 1
+   },
+   {
+    "quote": "ADVENTECH has approximately",
+    "url": "https://prospeo.io/c/adventech-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by businesses across Florida",
+    "url": "https://www.adventech.net/",
+    "pass": 1
+   },
+   {
+    "quote": "Top-tier platforms trusted by",
+    "url": "https://www.adventech.net/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Certified Technicians",
+    "url": "https://www.adventech.net/partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by businesses across Florida",
+    "url": "https://www.adventech.net/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Wastewater Treatment Plants, Industrial Waste Gases Treatment Plants, Industrial Wastewater Reuse",
+    "url": "https://prospeo.io/c/adventech-advanced-environmental-technologies-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "helps alleviate the time and cost associated with providing the computer hardware neccessary to make your business run and employees happy.",
+    "url": "https://www.adventech.net/",
+    "pass": 1
+   },
+   {
+    "quote": "ADVENTECH Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/adventech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At ADVENTECH",
+    "url": "https://prospeo.io/c/adventech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/adventech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/adventech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/adventech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of ADVENTECH?",
+    "url": "https://prospeo.io/c/adventech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ADVENTECH generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/adventech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/adventech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/adventech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does ADVENTECH have?",
+    "url": "https://prospeo.io/c/adventech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/adventech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ADVENTECH - Advanced Environmental Technologies Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/adventech-advanced-environmental-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ADVENTECH - Advanced Environmental Technologies Revenue",
+    "url": "https://prospeo.io/c/adventech-advanced-environmental-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At ADVENTECH - Advanced Environmental Technologies",
+    "url": "https://prospeo.io/c/adventech-advanced-environmental-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/adventech-advanced-environmental-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/adventech-advanced-environmental-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/adventech-advanced-environmental-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of ADVENTECH - Advanced Environmental Technologies?",
+    "url": "https://prospeo.io/c/adventech-advanced-environmental-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ADVENTECH - Advanced Environmental Technologies generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/adventech-advanced-environmental-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/adventech-advanced-environmental-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/adventech-advanced-environmental-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does ADVENTECH - Advanced Environmental Technologies have?",
+    "url": "https://prospeo.io/c/adventech-advanced-environmental-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/adventech-advanced-environmental-technologies-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "We ensure your communication platforms — Teams, VoIP, email — stay reliable and protected.",
+    "url": "https://www.adventech.net/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/adventech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/adventech-advanced-environmental-technologies-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ADVENTECH Revenue, Funding & Valuation - prospeo.io — ADVENTECH generates an estimated annual revenue of $171,110. This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/adventech-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Adventech – Competitor List & Expansion Signals – 2026 — Discover Adventech's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/adventech",
+    "pass": 3
+   },
+   {
+    "quote": "ADVENTECH - Advanced Environmental Technologies Revenue — ADVENTECH - Advanced Environmental Technologies was founded in 2008, making it 18 years old. The company has established itself as a significant player in its industry over this time.",
+    "url": "https://prospeo.io/c/adventech-advanced-environmental-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Advantech - 2026 Company Profile, Team, Funding ... - TracxnAdventech: Revenue, Competitors, AlternativesAdvantech Inc 2026 Company Profile: Valuation, Funding ... — Mar 19, 2026 · Advantech is a public company based in Bengaluru (India), founded in 1983 by Kc Liu. It operates as a Network equipment, automation, and embedded computing solutions provider. Adventech top competitors are Professional ",
+    "url": "https://tracxn.com/d/companies/advantech/__aDQ6rmsacTkgpgd9CskedIrmIHD1ZyvqE84X9GS6fwU",
+    "pass": 3
+   },
+   {
+    "quote": "Adventech: Revenue, Competitors, Alternatives — Adventech top competitors are Professional Security Systems, Nextek Incorporated and Adventech and they have annual revenue of $2.2M and 15 employees.",
+    "url": "https://growjo.com/company/Adventech",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Adventech LLC (@Adventech1) / Posts / X It's about time to introduce you to the incredibly valuable members of our team here at Adventech! Although they never seek the spotlight, these teammates are at the core of what we do here. #adventech #industrial #manufacturing #dreamteam",
+    "url": "https://x.com/Adventech1",
+    "pass": 3
+   },
+   {
+    "quote": "Adventech (@adventech_io) / Posts / X Adventech (@adventech_io) - Posts - Adventech.io Ministry - Glorify Ancient of Days using #tech | X (formerly Twitter)",
+    "url": "https://x.com/adventech_io",
+    "pass": 3
+   },
+   {
+    "quote": "Adventech Logística (@AdventechL) / X En Adventech Logística implementamos los mejores equipos de computo móvil para uso en entornos empresariales, industriales y hostiles. Contamos con un amplio catalogo que te invitamos a conocer en nuestra pagina web: adventech-logistica.com",
+    "url": "https://x.com/AdventechL",
+    "pass": 3
+   },
+   {
+    "quote": "Adventech (@adventech_io) / Posts / X Sep 6, 2016 · Adventech (@adventech_io) - Posts - Adventech.io Ministry - Glorify Ancient of Days using #tech | X (formerly Twitter)",
+    "url": "https://x.com/adventech_io",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "AdvenTech - LinkedIn AdvenTech | 15 followers on LinkedIn. At AdvenTech, we help businesses turn ideas into scalable digital products — without confusion, wasted budgets, or broken systems.",
+    "url": "https://www.linkedin.com/company/adventech-studio/",
+    "pass": 3
+   },
+   {
+    "quote": "Adventech LLC - LinkedIn Adventech is a technology-driven manufacturer of the MaxEff Electric dual circuit motor and is committed to developing innovative, efficient technologies and devices for 21st century industry. #...",
+    "url": "https://www.linkedin.com/company/adventech-inc-llc",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Adventech - Facebook Adventech. 1,907 followers · 1 talking about this. Adventech Adventech Ministry - Glorify the Ancient of Days using technology adventech.io",
+    "url": "https://www.facebook.com/adventech.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Adventech LLC - FacebookAdventech | Pretoria - FacebookAdventech | Zaventem - FacebookAdvantech - FacebookConstruction Adventech - FacebookAdventech Logística | Mexico City - Facebook Feb 5, 2023 · But there’s a big problem. Much of the energy created is wasted. Jennifer Trammell talks in depth with CEO Ron Ballman about how the team at Adventech LLC is tackling this issue by pioneering amazing ne",
+    "url": "https://www.facebook.com/adventech1/",
+    "pass": 3
+   },
+   {
+    "quote": "Adventech | Pretoria - FacebookAdventech | Zaventem - FacebookAdvantech - FacebookConstruction Adventech - FacebookAdventech Logística | Mexico City - Facebook Aug 9, 2026 · 📸 Instagram: @adventech_sa 💼 Facebook: Adventech South Africa#Adventech#CustomisedSolutions#QualityEngineering#TechnicalServices#TBi#KARO#IslandOfHealing#RopesCourseMaintenance Oct 21, 2026 · Adventech is de officiële Front Ru",
+    "url": "https://www.facebook.com/AdventechPTY/",
+    "pass": 3
+   },
+   {
+    "quote": "Adventech | Zaventem - FacebookAdvantech - FacebookConstruction Adventech - FacebookAdventech Logística | Mexico City - Facebook Oct 21, 2026 · Adventech is de officiële Front Runner dealer in België. Dakdragers, transportaccessoires, opbergsystemen, luifels, kampeeruitrusting… wij helpen je de juiste configuratie te kiezen voor jouw voertuig en avonturen. 🔧 En vooral: we installeren je uitrusting",
+    "url": "https://www.facebook.com/Adventech4x4/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.adventech.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adventech.net/partnerships",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adventech.net/industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adventech.net/about",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://images.squarespace-cdn.com/content/v1/6a4d01fce9fbfa3fee60a885/1783431690764-0V88DCEAYSW3EOI360A3/microsoft_365-logo_brandlogos.net_7vzle-512x512.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.advantech.com/ja-jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.advantech.com/ja-jp/solutions/industrial-and-edge-servers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.advantec-japan.co.jp/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2607/03/news065.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.advantest.com/en/about/offices/japan-offices/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.advantech.com/ja-jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.advantec-japan.co.jp/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.advantec.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/advantech/case-study/manufacturing-company-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://advantechplastics.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/advantech/case-study/cnc-machine-manufacturing-company-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.advantech.com/en-us/resources/case-study/explore-success-stories-for-smart-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/adventech-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/adventech",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/adventech-advanced-environmental-technologies-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/advantech/__aDQ6rmsacTkgpgd9CskedIrmIHD1ZyvqE84X9GS6fwU",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Adventech1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/adventech_io",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AdventechL",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/adventech-studio/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/adventech-inc-llc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/adventech.io/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/adventech1/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AdventechPTY/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Adventech4x4/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/adventech_io",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ADVENTECH 日本 導入",
+   "results": [
+    "https://www.advantech.com/ja-jp",
+    "https://www.advantech.com/ja-jp/solutions/industrial-and-edge-servers",
+    "https://www.advantec-japan.co.jp/",
+    "https://monoist.itmedia.co.jp/mn/articles/2607/03/news065.html",
+    "https://www2.advantech.co.jp/news/mail/110629Case/index.html",
+    "https://www.aiojisan.com/articles/advantech-physical-ai-edge-japan-manufacturing-strategy",
+    "https://monoist.itmedia.co.jp/mn/articles/2407/10/news009.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ADVENTECH 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ADVENTECH Japan",
+   "results": [
+    "https://www.advantest.com/en/about/offices/japan-offices/",
+    "https://www.advantech.com/ja-jp",
+    "https://www.advantec-japan.co.jp/",
+    "https://www.advantec.co.jp/en/",
+    "https://www.advantech.com/en-us",
+    "https://www2.advantech.co.jp/as/ICOM/top.htm",
+    "https://www.advantec.co.jp/en/company/advantec_group/advantec_toyo"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ADVENTECH manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/advantech/case-study/manufacturing-company-customer-case-study",
+    "https://advantechplastics.com/case-studies/",
+    "https://www.casestudies.com/company/advantech/case-study/cnc-machine-manufacturing-company-customer-case-study",
+    "https://www.advantech.com/en-us/resources/case-study/explore-success-stories-for-smart-manufacturing",
+    "https://www2.advantech.com/DMS/Library/CaseStudies/",
+    "https://www.advantech.com/emt/resources/case-study/powerful-solutions-for-industrial-equipment-manufacturing",
+    "https://www2.advantech.com/embedded-boards-design-in-services/com/casestudies.aspx"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ADVENTECH white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.vizrt.com/partner-program/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.superantispyware.com/reseller-program",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ADVENTECH founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/adventech-revenue",
+    "https://compworth.com/company/adventech",
+    "https://prospeo.io/c/adventech-advanced-environmental-technologies-revenue",
+    "https://tracxn.com/d/companies/advantech/__aDQ6rmsacTkgpgd9CskedIrmIHD1ZyvqE84X9GS6fwU",
+    "https://growjo.com/company/Adventech",
+    "https://pitchbook.com/profiles/company/262643-32",
+    "https://www.advantech.com/en-us/investor/annual-report"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ADVENTECH",
+   "results": [
+    "https://note.com/advantech_id/n/n665b95ebec4d",
+    "https://note.com/advantech_id",
+    "https://note.com/advantech_id/n/n1fa92e396806?hl=en",
+    "https://note.com/advantech_id/n/n9a3765bbc2f7",
+    "https://note.com/advantech_id/n/n9a3765bbc2f7?hl=en",
+    "https://note.com/advantech_id/n/n2ba56c2150b7",
+    "https://note.com/advantech_id/n/n509e412386ed"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ADVENTECH",
+   "results": [
+    "https://x.com/Adventech1",
+    "https://x.com/adventech_io",
+    "https://x.com/AdventechL",
+    "https://x.com/",
+    "https://x.com/momomo_us/status/2124130973109616819",
+    "https://x.com/HardwarePremium/status/2127466508670394479",
+    "https://x.com/Advantech_USA"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ADVENTECH",
+   "results": [
+    "https://www.linkedin.com/company/adventech-studio/",
+    "https://www.linkedin.com/company/adventech-inc-llc",
+    "https://in.linkedin.com/company/advantech",
+    "https://ca.linkedin.com/company/adventec-manufacturing-inc.",
+    "https://io.linkedin.com/company/adventech---advanced-environmental-technologies?trk=organization-update_share-update_actor-image",
+    "https://mx.linkedin.com/company/adventech-logistica",
+    "https://za.linkedin.com/company/adventuretechnology"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ADVENTECH",
+   "results": [
+    "https://www.facebook.com/adventech.io/",
+    "https://www.facebook.com/adventech1/",
+    "https://www.facebook.com/AdventechPTY/",
+    "https://www.facebook.com/Adventech4x4/",
+    "https://www.facebook.com/Advantech.Corp/",
+    "https://www.facebook.com/constructionadventech/",
+    "https://www.facebook.com/AdventechLogistica/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ADVENTECH note 社長",
+   "results": [
+    "https://www.facebook.com/advantech.atj/photos/1851027666261557/",
+    "https://note.com/advantech_id/n/n2ba56c2150b7",
+    "https://www.advantech.com/ja-jp/resources/news/hr20260528-0",
+    "https://note.com/advantech_id/n/nab0452bfd099",
+    "https://prtimes.jp/main/html/rd/p/000000225.000073476.html",
+    "https://www.automation-news.jp/2026/06/105301/",
+    "https://www.advantech.com/ja-jp/resources/news/hr20251030"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ADVENTECH X 投稿",
+   "results": [
+    "https://x.com/adventech_io",
+    "https://www.instagram.com/adventech4x4/",
+    "https://x.com/i/trending/2120565956866908282",
+    "https://x.com/AdvantechNCG",
+    "https://x.com/Advantech_USA",
+    "https://adventure-x.top/zh/portal",
+    "https://www.adventure-x.cn/zh/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部30頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部30頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部30頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部30頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部30頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部30頁・検索12回）"
+ }
+}

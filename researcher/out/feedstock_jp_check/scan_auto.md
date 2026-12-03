@@ -273,7 +273,7 @@
 - 独立の出どころ2か所以上が数字を持つ品目（突き合わせできる品目）：11件／数字のある品目 21件（52%）。残りは判定の一致を測る前に、別の出どころが同じ問いを扱っていない（選択の不一致）
   - www.indexpro.co.jp と www.3d-printer.jp：品目の重なり 1/1（100%）
   - www.indexpro.co.jp と investors.stratasys.com：品目の重なり 1/1（100%）
-  - investors.stratasys.com と www.3d-printer.jp：品目の重なり 1/1（100%）
+  - www.3d-printer.jp と investors.stratasys.com：品目の重なり 1/1（100%）
   - note.com と www.indexpro.co.jp：品目の重なり 1/7（14%）
   - note.com と www.3d-printer.jp：品目の重なり 1/7（14%）
 

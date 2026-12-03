@@ -1,0 +1,369 @@
+{
+ "name": "EDM TEKNİK MAKİNE SAN. VE TİC. LTD. ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T04:14:23.345112+00:00",
+ "official_url": "https://edmteknik.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "C681-880 SAPPHIRE HOLDER 135012681",
+    "url": "https://edmteknik.com/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://edmteknik.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://edmteknik.com/wp-content/uploads/2021/08/edm-gallery.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.seibudenki.com/seimitu/discharge-machine/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makino.eu/en-us/machine-technology/machining-process/edm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.edm-net.co.jp/eng/company/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mcmachinery.com/technology/edm/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/edmteknik/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.machining.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/edmteknik/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/edmteknik/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.instagram.com/edmteknik/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://twincityedm.com/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://genedge.org/impact/genedge-success-stories/electronic-design-and-manufacturing-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.edmva.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://onaedm.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/500-invitation-leaders",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machining.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ethercat.org/en/vendor_id_list.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/EDM_International",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mitsubishielectric-edm.eu/demand-for-edm-processes-results-in-strategic-decisions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/edm-inc/12435731",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thomasnet.com/articles/top-suppliers/edm-machine-manufacturers-suppliers/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "EDM TEKNİK MAKİNE SAN. VE TİC. LTD. ŞTİ. 日本 導入",
+   "results": [
+    "https://www.seibudenki.com/seimitu/discharge-machine/products/",
+    "https://www.makino.eu/en-us/machine-technology/machining-process/edm",
+    "https://www.edm-net.co.jp/eng/company/company.html",
+    "https://www.mcmachinery.com/technology/edm/",
+    "https://www.makino.com/en-us/makino-edm",
+    "https://www.teximp.com/products/edm",
+    "https://www.mitsubishielectric-edm.eu/from-garage-company-to-world-leader/",
+    "https://www.youtube.com/watch?v=RhZVdKZeYpc",
+    "https://www.dynamicinc.com/edm-machining",
+    "https://www.tendata.com/en/buyer/edm-teknik-makine-sanayi-ve-ticaret-limited-sirketi-TURI735b602fa1359decf21bda17f01285db.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "EDM TEKNİK MAKİNE SAN. VE TİC. LTD. ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://edmteknik.com/iletisim/",
+    "https://www.instagram.com/edmteknik/",
+    "https://www.machining.com/",
+    "https://www.facebook.com/edmteknik/",
+    "https://www.bulurum.com/details/1e2f14766a_c1ja_2654_4cecc473a4j",
+    "https://www.edm-net.co.jp/eng/company/company.html",
+    "https://www.sunrise-edm.com/",
+    "https://edm-technik.de/en/",
+    "https://www.neuar-edm.com/ja/page/index.html",
+    "https://ja.wikipedia.org/wiki/ナイアンティック"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "EDM TEKNİK MAKİNE SAN. VE TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "https://edmteknik.com/shop/",
+    "https://www.facebook.com/edmteknik/",
+    "https://edmteknik.com/",
+    "https://www.instagram.com/edmteknik/",
+    "https://www.ethercat.org/es/vendor_id_list.html",
+    "https://tr.linkedin.com/in/fevzi-arslan-8659a095",
+    "https://www.aluminium-exhibition.com/germany/en-gb/exhibitor-directory.html",
+    "https://www.worldmach.com/mastertech-edm-5040-cnc-dalma-erozyon-tezgaha.html",
+    "https://www.mitsubishielectric.com/dl/fa/document/catalog/service/kk001-en/kk001-c1503e-en_1812.pdf",
+    "https://maktekkonya.com/en/brand/edm-teknik-makine-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "EDM TEKNİK MAKİNE SAN. VE TİC. LTD. ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://twincityedm.com/resources/case-studies/",
+    "https://genedge.org/impact/genedge-success-stories/electronic-design-and-manufacturing-case-study/",
+    "https://www.edmva.com/case-studies/",
+    "https://onaedm.com/case-studies/",
+    "https://www.renishaw.com/en/precision-manufacturing-case-studies--39176?srsltid=AY6E9621g_mrscDBDkAuUWiiWzyas96SDJ-QLc9aT8voi6Y1SqfgX4dr",
+    "https://www.manufacturingtomorrow.com/article/2021/07/case-study-keselowski-advanced-manufacturing-kam/17285",
+    "https://us.mitsubishielectric.com/fa/en/resources/case-studies/",
+    "https://www.owensind.com/CaseStudies",
+    "https://dietechnology.com/case-studies/unmatched-accuracy-with-high-precision-wire-edm-machining/",
+    "https://maktekkonya.com/en/brand/edm-teknik-makine-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "EDM TEKNİK MAKİNE SAN. VE TİC. LTD. ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://edmteknik.com/",
+    "https://www.maktekfuari.com/en/500-invitation-leaders",
+    "https://www.machining.com/",
+    "https://www.ethercat.org/en/vendor_id_list.html",
+    "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.n-able.com/partnerships/reseller-program",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://arvani-media.com/blog/white-label-lead-generation-reseller-programs-best-partners-for-agencies-in-2026",
+    "https://www.novotec-edm.com/become-partner/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "EDM TEKNİK MAKİNE SAN. VE TİC. LTD. ŞTİ. founded funding employees revenue",
+   "results": [
+    "https://growjo.com/company/EDM_International",
+    "https://www.mitsubishielectric-edm.eu/demand-for-edm-processes-results-in-strategic-decisions/",
+    "https://www.zoominfo.com/c/edm-inc/12435731",
+    "https://www.thomasnet.com/articles/top-suppliers/edm-machine-manufacturers-suppliers/",
+    "https://www.linkedin.com/company/engineering-design-&-manufacturing/",
+    "https://tracxn.com/d/companies/edm/__SUuiQsb3L011VTmKuvLwBdo7xJXAmbI-O_08X69KtkU",
+    "https://www.edmtechnologies.net/about-us/",
+    "https://rocketreach.co/edm-zap-parts-inc-profile_b459f44cfc5d5f62",
+    "https://www.odoo.com/partners/edm-engineering-design-manufacturing-775700",
+    "https://kimuretir.com/en/company/edm-teknik-makine-san-ve-tic-ltd-sti-2"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com EDM TEKNİK MAKİNE SAN. VE TİC. LTD. ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com EDM TEKNİK MAKİNE SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://x.com/teknomak_makina",
+    "https://x.com/NeonMakine",
+    "https://jf.x.com/images/media-preview/2105130638525510047",
+    "https://x.com/yilmak_makina",
+    "https://x.com/TeknikCt",
+    "https://x.com/TeknikCizgi",
+    "https://help.x.com/zh-cn/using-x"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com EDM TEKNİK MAKİNE SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://tr.linkedin.com/in/fikret-eski-68971252",
+    "https://www.linkedin.com/company/istanbulmakinaofficial",
+    "https://tr.linkedin.com/company/%C3%B6zsan-ya%C4%9Flama-ci%CC%87hazlari-san-ti%CC%87c-ltd-%C5%9Fti%CC%87",
+    "https://tr.linkedin.com/company/ilaum",
+    "https://tr.linkedin.com/in/tarkan-ergen-a84457100",
+    "https://tr.linkedin.com/in/zekeriya-%C5%9F%C3%BCm%C3%BCr-89026ab8",
+    "https://www.linkedin.com/pub/dir/+/Nasuh",
+    "https://tr.linkedin.com/company/ss-teknik-a%C5%9F",
+    "https://tr.linkedin.com/company/istanbulmakinaofficial"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com EDM TEKNİK MAKİNE SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.facebook.com/edmteknik/?locale=tr_TR",
+    "https://www.facebook.com/edmteknik/posts/y%C3%BCksek-kalite-h%C4%B1zl%C4%B1-teslimatmanisada-accutex-al600-sa-tel-erezyon-tezgah%C4%B1m%C4%B1z%C4%B1n-k/662783678880074/",
+    "https://www.facebook.com/edmteknik/videos/accutex-telerezyon-235mm-al%C3%BCminyum-malzeme-030-mm-bak%C4%B1r-tel-ile-kesim-h%C4%B1z%C4%B1-%EF%B8%8F-edm/1224414317727587/",
+    "https://www.facebook.com/hbsistem/videos/f-tool-tel-erozyon-ba%C4%9Flama-aparatlar%C4%B1/1390062777747138/?locale=it_IT",
+    "https://www.facebook.com/hbsistem/videos/tel-erozyon-ba%C4%9Flama-seti/1534545913298823/",
+    "https://www.facebook.com/hbsistem/videos/t%C3%BCrkiyede-imalat%C4%B1n%C4%B1-yapt%C4%B1%C4%9F%C4%B1m%C4%B1z-maks-12-kg-i%C5%9F-par%C3%A7as%C4%B1-ba%C4%9Flanabilen-x-y-eksenlerin/481612652354134/",
+    "https://www.facebook.com/hbsistem/videos/tel-erozyonda-par%C3%A7a-s%C4%B1f%C4%B1rlama/438951880140175/",
+    "https://www.facebook.com/Teksermakina/videos/-panel-ebatlama-makinelerinde-ak%C4%B1ll%C4%B1-esnek-s%C4%B1k%C4%B1%C5%9Ft%C4%B1rma-sistemikdt-teksermakina-pa/752001944341335/",
+    "https://www.facebook.com/turcocity/?locale=tr_TR",
+    "https://www.facebook.com/elarmakinarecaiturk/videos/excellent-elar-cnc-dalma-erozyon05068169884/809521206066836/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "EDM TEKNİK MAKİNE SAN. VE TİC. LTD. ŞTİ. note 社長",
+   "results": [
+    "https://www.mitsubishielectric-edm.eu/from-garage-company-to-world-leader/",
+    "https://www.makino.eu/en-us/machine-technology/machining-process/edm",
+    "https://edmteknik.com/iletisim/",
+    "https://www.instagram.com/explore/locations/645824228934507/edm-teknik-makine/recent/",
+    "https://www.makino.com/en-us/makino-edm",
+    "https://edm-technik.de/en/",
+    "https://www.toyotanso.com/it/en/Products/application/edm.html",
+    "https://www.edm-net.co.jp/eng/company/company.html",
+    "https://www.facebook.com/edmteknik/",
+    "https://b2bhint.com/tr/company/tr/edm-teknik-makine-sanayi-ve-ticaret-limited-sirketi--814311-0"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "EDM TEKNİK MAKİNE SAN. VE TİC. LTD. ŞTİ. X 投稿",
+   "results": [
+    "https://www.facebook.com/edmteknik/",
+    "https://edm-technik.de/en/",
+    "https://www.instagram.com/edmteknik/",
+    "https://edmteknik.com/",
+    "https://edmtechnics.com/en/",
+    "https://www.dmic.com/capabilities/",
+    "https://www.techma.de/en/edm-machines/",
+    "https://edm-technik.de/en/edm-portable/",
+    "https://maktekkonya.com/en/brand/edm-teknik-makine-san-ve-tic-ltd-sti",
+    "https://kimuretir.com/en/company/edm-teknik-makine-san-ve-tic-ltd-sti-2"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）"
+ }
+}

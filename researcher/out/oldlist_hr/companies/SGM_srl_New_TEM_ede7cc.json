@@ -1,0 +1,338 @@
+{
+ "name": "SGM srl New TEM",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-03T04:42:37.351466+00:00",
+ "official_url": "https://www.new-tem.com/en/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "Manufacturers of Thermal Deburring Machinery and Industrial Washing Machines for Post Thermal Deburring Deoxidation.",
+    "url": "https://www.new-tem.com/en/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us for more information or to receive a personalized quote",
+    "url": "https://www.new-tem.com/en/",
+    "pass": 1
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/brand/sgm-srl-new-tem",
+    "pass": 3
+   },
+   {
+    "quote": "Representative Company",
+    "url": "https://www.maktekfuari.com/en/brand/sgm-srl-new-tem",
+    "pass": 3
+   },
+   {
+    "quote": "Go to Company Profile",
+    "url": "https://www.maktekfuari.com/en/brand/sgm-srl-new-tem",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/brand/sgm-srl-new-tem",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/sgm-srl-new-tem",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "SGM srl New TEM — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/brand/sgm-srl-new-tem",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Rosalba Vitale - CEO @ SGM srl⎪Integrated Systems for Thermal ...Rosalba Vitale on LinkedIn: #sgm #thermaldeburring #newtem # ...Here we are at our stand at the MECFOR Mechanics for ...SGM Magnetics S.P.A. - LinkedIn The SGM New-Tem Thermal Deburring machines, www.new-tem.com/it, and industrial washing machines are designed as integrated systems to meet the production needs of customers, with high",
+    "url": "https://it.linkedin.com/in/rosalba-vitale",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.new-tem.com/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://context.reverso.net/%E7%BF%BB%E8%A8%B3/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%8B%B1%E8%AA%9E/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://sgmarchjp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/sgm-srl-new-tem",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://community.b-china.cn/en/exhibition/info/13643",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/100093401982156/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/sgm-srl",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/sgm-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/sgm-srl-profile_b43046c8c1f53ce6",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://it.linkedin.com/in/rosalba-vitale",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SGM srl New TEM 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SGM srl New TEM 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://www.new-tem.com/en/",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://www.atlassian.com/ja/blog/atlassian-japan-launched",
+    "https://news.microsoft.com/source/asia/features/microsoft-names-miki-tsusaka-and-yang-hou-to-lead-its-business-across-asia/?lang=ja",
+    "https://www.n-denkei.co.jp/search/results/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SGM srl New TEM Japan",
+   "results": [
+    "https://www.new-tem.com/en/",
+    "https://www.new-tem.com/en/about-us/",
+    "https://sgmarchjp.com/",
+    "https://www.maktekfuari.com/en/brand/sgm-srl-new-tem",
+    "https://community.b-china.cn/en/exhibition/info/13643",
+    "https://community.b-china.cn/en/product/info/16482",
+    "https://sgmlight.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SGM srl New TEM manufacturing customer case study",
+   "results": [
+    "https://www.new-tem.com/en/",
+    "https://www.new-tem.com/en/about-us/",
+    "https://community.b-china.cn/en/exhibition/info/13643",
+    "https://www.facebook.com/100093401982156/",
+    "https://www.linkedin.com/company/sgm-thermal-deburring-machine",
+    "https://community.b-china.cn/en/product/info/16482",
+    "https://www.sgmcnc.com/customer-cases/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SGM srl New TEM white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.seoreseller.com/",
+    "https://www.shopify.com/partners",
+    "https://partner.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SGM srl New TEM founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/sgm-srl",
+    "https://www.new-tem.com/en/about-us/",
+    "https://prospeo.io/c/sgm-revenue",
+    "https://rocketreach.co/sgm-srl-profile_b43046c8c1f53ce6",
+    "https://www.new-tem.com/en/",
+    "https://pitchbook.com/profiles/company/447061-96",
+    "https://prospeo.io/c/sgm-project-revenue"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SGM srl New TEM",
+   "results": [
+    "https://note.com/tag/米中間選挙",
+    "https://note.com/kurashi_bouei/n/n66fa68506909",
+    "https://note.com/rioru_note/n/ncd0ae4dff5c2",
+    "https://note.com/asajuku_yobi/n/n59c37d4750a6",
+    "https://note.com/tsuda_michitaka/n/n6bbc96263e29",
+    "https://note.com/island777/n/n816bb5b7e9fc",
+    "https://note.com/umamusume_sui/n/nbaa80fbeea73"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SGM srl New TEM",
+   "results": [
+    "https://x.com/sgmnew",
+    "https://x.com/SgmNew/status/1268138356673843200",
+    "https://x.com/Sunderland_GM",
+    "https://x.com/sgm_usa",
+    "https://x.com/phyyyysics/status/2109309166082793573",
+    "https://x.com/sgmobile/status/2072365708571205897",
+    "https://x.com/sgmobile/status/2039487928183726296"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SGM srl New TEM",
+   "results": [
+    "https://www.linkedin.com/company/sgm-thermal-deburring-machine",
+    "https://www.linkedin.com/posts/sgm-thermal-deburring-machine_sgm-newtem-thermaldeburring-activity-6978274325795598337-4-nJ",
+    "https://it.linkedin.com/in/rosalba-vitale",
+    "https://in.linkedin.com/posts/rosalba-vitale_sgm-thermaldeburring-newtem-activity-7067408980662231041-HIGh",
+    "https://in.linkedin.com/company/sgmmagnetics",
+    "https://it.linkedin.com/posts/sgm-thermal-deburring-machine_sgm-thermaldeburring-innovation-activity-7008715593268801537-MYop",
+    "https://at.linkedin.com/posts/rosalba-vitale_sgm-thermaldeburring-newtem-activity-7067408980662231041-HIGh"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SGM srl New TEM",
+   "results": [
+    "https://www.facebook.com/p/SGM-New-Tem-100093401982156/",
+    "https://www.facebook.com/100093401982156/",
+    "https://www.facebook.com/sgmimpiantisrl/",
+    "https://www.facebook.com/sgmimpiantisrl/photos/𝐂𝐨𝐦𝐟𝐨𝐫𝐭-𝐞𝐝-𝐞𝐟𝐟𝐢𝐜𝐢𝐞𝐧𝐳𝐚-𝐢𝐥-𝐜𝐮𝐨𝐫𝐞-𝐭𝐞𝐜𝐧𝐨𝐥𝐨𝐠𝐢𝐜𝐨-𝐝𝐞𝐠𝐥𝐢-𝐢𝐦𝐩𝐢𝐚𝐧𝐭𝐢-ogni-impianto-termico-/1633036368623131/",
+    "https://www.facebook.com/sgmimpiantisrl/photos/𝐋𝐨𝐫𝐝𝐢𝐧𝐞-𝐭𝐞𝐜𝐧𝐢𝐜𝐨-𝐜𝐡𝐞-𝐠𝐚𝐫𝐚𝐧𝐭𝐢𝐬𝐜𝐞-𝐥𝐚-𝐩𝐞𝐫𝐟𝐨𝐫𝐦𝐚𝐧𝐜𝐞️-ogni-installazione-racconta-metod/1621655253094576/",
+    "https://www.facebook.com/NewTeamSG/",
+    "https://www.facebook.com/sgmtermoidraulicasrl/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SGM srl New TEM note 社長",
+   "results": [
+    "https://www.new-tem.com/en/contacts/",
+    "https://community.b-china.cn/en/exhibition/info/13643",
+    "https://it.linkedin.com/company/sgm-thermal-deburring-machine",
+    "https://www.maktekfuari.com/en/brand/sgm-srl-new-tem",
+    "https://it.linkedin.com/in/rosalba-vitale",
+    "https://rocketreach.co/sgm-srl-management_b43046c8c1f53ce6",
+    "https://www.new-tem.com/en/privacy-and-legal-notes/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SGM srl New TEM X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）"
+ }
+}

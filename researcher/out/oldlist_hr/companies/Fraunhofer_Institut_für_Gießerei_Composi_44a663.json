@@ -1,0 +1,481 @@
+{
+ "name": "Fraunhofer-Institut für Gießerei-, Composite- und Verarbeitungstechnik IGCV",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜FORMNEXT案件",
+ "researched_at": "2026-12-03T04:14:43.077785+00:00",
+ "official_url": "https://www.igcv.fraunhofer.de/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": ", welche Herausforderungen produzierende Unternehmen bewegen. Lösungsansätze bieten wir Ihnen beim kostenfreien Online-",
+    "url": "https://www.igcv.fraunhofer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Expertenforum Produktionsmanagement",
+    "url": "https://www.igcv.fraunhofer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "erarbeiten wir unkompliziert Potenziale und Maßnahmen für Digitalisierung, Wissensnutzung und KI in Ihrer Produktion. Finden Sie im 5-Minuten-Check heraus, wo Sie ansetzen können!",
+    "url": "https://www.igcv.fraunhofer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Prof. Dr.-Ing. Rüdiger Daub",
+    "url": "https://www.igcv.fraunhofer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Prof. Dr.-Ing. Klaus Drechsler",
+    "url": "https://www.igcv.fraunhofer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Prof. Dr.-Ing. Wolfram Volk",
+    "url": "https://www.igcv.fraunhofer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Video (5 min): Introducing Fraunhofer IGCV",
+    "url": "https://www.igcv.fraunhofer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "vernetzten Produktion",
+    "url": "https://www.igcv.fraunhofer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "The Fraunhofer IGCV stands for application-oriented research with a focus on engineering, production and multi-material solutions. The institute enables end-to-end innovations from materials engineering and component design to production engineering and the supply chain. The unique selling point lies in multidisciplinary solutions from the fields of foundry, composite and processing technology.",
+    "url": "https://www.bayern-innovativ.de/en/kompetenzen/competencies-technology-transfer/fraunhofer-igcv-trans/",
+    "pass": 3
+   },
+   {
+    "quote": "Intelligent networking of production",
+    "url": "https://www.bayern-innovativ.de/en/kompetenzen/competencies-technology-transfer/fraunhofer-igcv-trans/",
+    "pass": 3
+   },
+   {
+    "quote": "Flexibilization of production",
+    "url": "https://www.bayern-innovativ.de/en/kompetenzen/competencies-technology-transfer/fraunhofer-igcv-trans/",
+    "pass": 3
+   },
+   {
+    "quote": "Online process monitoring and quality-assured process chains",
+    "url": "https://www.bayern-innovativ.de/en/kompetenzen/competencies-technology-transfer/fraunhofer-igcv-trans/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@igcv.fraunhofer.de",
+    "url": "https://www.igcv.fraunhofer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Gerne senden wir Ihnen per E-Mail ausgewählte Informationen zu unseren Forschungstätigkeiten und unserem Leistungsangebot.",
+    "url": "https://www.igcv.fraunhofer.de/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Additive manufacturing",
+    "url": "https://www.bayern-innovativ.de/en/kompetenzen/competencies-technology-transfer/fraunhofer-igcv-trans/",
+    "pass": 3
+   },
+   {
+    "quote": "CFRP manufacturing technologies",
+    "url": "https://www.bayern-innovativ.de/en/kompetenzen/competencies-technology-transfer/fraunhofer-igcv-trans/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "3D-Netzwerk - Das Fraunhofer-Institut für Gießerei-,... Feb 27, 2021 · Das Fraunhofer-Institut für Gießerei-, Composite- und Verarbeitungstechnik IGCV ist neustes Mitglied im 3D-Netzwerk! Herzlich willkommen! 邏 3D Startup Campus NRW DIGITALHUB.DE...",
+    "url": "https://www.facebook.com/3DNetzwerk/posts/das-fraunhofer-institut-für-gießerei-composite-und-verarbeitungstechnik-igcv-ist/3666233890099187/",
+    "pass": 3
+   },
+   {
+    "quote": "Bedarfe und Herausforderungen identifizieren Prof. Dr ... Bedarfe und Herausforderungen identifizieren🔍 Prof. Dr. Martin Feistle vom Fraunhofer-Institut für Gießerei-, Composite- und Verarbeitungstechnik (IGCV)... | By Regio Augsburg Wirtschaft GmbH | My name is Martin Feistle, I am at Fraunhofer EGCV. Involved in strategy and business development, as the Fraunhoffer IGCV operates applied research",
+    "url": "https://www.facebook.com/regioaugsburgwirtschaft/videos/bedarfe-und-herausforderungen-identifizierenprof-dr-martin-feistle-vom-fraunhofe/632575346428081/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.igcv.fraunhofer.de/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.igcv.fraunhofer.de/content/dam/igcv/de/bilder/logos/igcv.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.youtube.com/c/FraunhoferIGCV",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.bayern-innovativ.de/en/kompetenzen/competencies-technology-transfer/fraunhofer-igcv-trans/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.foundry-planet.com/d/fraunhofer-igcv-is-driving-forward-multi-material-3d-printing-for-rocket-propulsion-systems/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://1cs.jp/hcs/csc/company/group/displayGroupSalon.do",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "http://www.fgi.co.jp/ja/wp-admin/*",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://compalyze.co.jp/api/company/8040001014715/export",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.yolo-japan.com/ja/login?callbackUrl=%2Fwork%2Fcompany%2F5058",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.bayern-innovativ.de/en/kompetenzen/competencies-technology-transfer/fraunhofer-igcv-trans/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.composites-united.com/international-cooperation-between-fraunhofer-igcv-and-innovative-composite-center-icc-sets-course-for-the-circular-composite-economy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/Fraunhofer-Institut_f%C3%BCr_Gie%C3%9Ferei-,_Composite-_und_Verarbeitungstechnik",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.foundry-planet.com/d/fraunhofer-igcv-is-driving-forward-multi-material-3d-printing-for-rocket-propulsion-systems/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://publica.fraunhofer.de/entities/publication/ddf0d765-fe95-44d1-bb39-b2afcb883970/details",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bayern-innovativ.de/en/kompetenzen/competencies-technology-transfer/fraunhofer-igcv-trans/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/c/FraunhoferIGCV",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.bayern-innovativ.de/en/kompetenzen/competencies-technology-transfer/fraunhofer-igcv-trans/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/c/FraunhoferIGCV",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://de.linkedin.com/company/fraunhofer-igcv",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.fraunhofer.de/en/about-fraunhofer.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bayern-innovativ.de/en/kompetenzen/competencies-technology-transfer/fraunhofer-igcv-trans/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Fraunhofer-Gesellschaft",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://baike.baidu.com/en/item/Fraunhofer%20Institute%20for%20Casting%2C%20Composite%20and%20Processing%20Technology/7087110",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/3DNetzwerk/posts/das-fraunhofer-institut-für-gießerei-composite-und-verarbeitungstechnik-igcv-ist/3666233890099187/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/regioaugsburgwirtschaft/videos/bedarfe-und-herausforderungen-identifizierenprof-dr-martin-feistle-vom-fraunhofe/632575346428081/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Fraunhofer-Institut für Gießerei-, Composite- und Verarbeitungstechnik IGCV 日本 導入",
+   "results": [
+    "https://www.youtube.com/c/FraunhoferIGCV",
+    "https://www.bayern-innovativ.de/en/kompetenzen/competencies-technology-transfer/fraunhofer-igcv-trans/",
+    "https://www.igcv.fraunhofer.de/de/ueber_uns.html",
+    "https://www.foundry-planet.com/d/fraunhofer-igcv-is-driving-forward-multi-material-3d-printing-for-rocket-propulsion-systems/",
+    "https://www.composites-united.com/international-cooperation-between-fraunhofer-igcv-and-innovative-composite-center-icc-sets-course-for-the-circular-composite-economy/",
+    "https://de.wikipedia.org/wiki/Fraunhofer-Institut_f%C3%BCr_Gie%C3%9Ferei-,_Composite-_und_Verarbeitungstechnik",
+    "https://de.linkedin.com/company/fraunhofer-igcv",
+    "https://www.igcv.fraunhofer.de/de/presse_downloads/pressemitteilungen/revolutionizing-afp-layup-tooling.html",
+    "https://www.avk-tv.de/fraunhofer-institut-fuer-giesserei-composite-und-verarbeitungstechnik-igcv/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Fraunhofer-Institut für Gießerei-, Composite- und Verarbeitungstechnik IGCV 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://1cs.jp/hcs/csc/company/group/displayGroupSalon.do",
+    "http://www.fgi.co.jp/ja/wp-admin/*",
+    "https://compalyze.co.jp/api/company/8040001014715/export",
+    "https://www.yolo-japan.com/ja/work/company/5058",
+    "https://confit.atlas.jp/guide/event/jgs58/exhibitor/1070/list/ja?page=2&initial=&&lang=ja",
+    "https://www.pvmarket.jp/facility/AG43160C11",
+    "http://www.jcbh.co.jp/index2.html",
+    "https://acs-l.jp/corp/acojapan/jimtof26.html",
+    "https://jobtalk.jp/company_archives/10771176",
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Fraunhofer-Institut für Gießerei-, Composite- und Verarbeitungstechnik IGCV Japan",
+   "results": [
+    "https://www.igcv.fraunhofer.de/de/presse_downloads/pressemitteilungen/fip-mirai-icc.html",
+    "https://www.bayern-innovativ.de/en/kompetenzen/competencies-technology-transfer/fraunhofer-igcv-trans/",
+    "https://www.composites-united.com/international-cooperation-between-fraunhofer-igcv-and-innovative-composite-center-icc-sets-course-for-the-circular-composite-economy/",
+    "https://de.wikipedia.org/wiki/Fraunhofer-Institut_f%C3%BCr_Gie%C3%9Ferei-,_Composite-_und_Verarbeitungstechnik",
+    "https://de.linkedin.com/company/fraunhofer-igcv",
+    "https://www.igcv.fraunhofer.de/de/forschung/referenzprojekte/MAI-OSAKA-composite-schluesseltechnologien-japan-korea.html",
+    "https://lightweightingatlas.com/en/map/view/1107/fraunhofer-institut-fuer-giesserei-composite-und-verarbeitungstechnik",
+    "https://www.youtube.com/c/FraunhoferIGCV",
+    "https://baike.baidu.com/en/item/Fraunhofer%20Institute%20for%20Casting%2C%20Composite%20and%20Processing%20Technology/7087110",
+    "https://de.wikipedia.org/wiki/Fraunhofer-Institut_für_Gießerei-,_Composite-_und_Verarbeitungstechnik"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Fraunhofer-Institut für Gießerei-, Composite- und Verarbeitungstechnik IGCV manufacturing customer case study",
+   "results": [
+    "https://www.foundry-planet.com/d/fraunhofer-igcv-is-driving-forward-multi-material-3d-printing-for-rocket-propulsion-systems/",
+    "https://publica.fraunhofer.de/entities/publication/ddf0d765-fe95-44d1-bb39-b2afcb883970/details",
+    "https://www.bayern-innovativ.de/en/kompetenzen/competencies-technology-transfer/fraunhofer-igcv-trans/",
+    "https://www.youtube.com/c/FraunhoferIGCV",
+    "https://baike.baidu.com/en/item/Fraunhofer%20Institute%20for%20Casting%2C%20Composite%20and%20Processing%20Technology/7087110",
+    "https://www.igcv.fraunhofer.de/en.html",
+    "https://www.youtube.com/watch?v=90hiK580DiA",
+    "https://www.researchgate.net/institution/Fraunhofer-Institute-for-Casting-Composite-and-Processing-Technology-IGCV",
+    "https://aru.figshare.com/articles/thesis/Industry_4_0_implementation_model_for_the_composite_manufacturing_industry_Case_for_UK/30234742/1/files/58362607.pdf",
+    "https://www.igcv.fraunhofer.de/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Fraunhofer-Institut für Gießerei-, Composite- und Verarbeitungstechnik IGCV white label OR reseller OR partner program",
+   "results": [
+    "https://www.bayern-innovativ.de/en/kompetenzen/competencies-technology-transfer/fraunhofer-igcv-trans/",
+    "https://www.youtube.com/c/FraunhoferIGCV",
+    "https://www.igcv.fraunhofer.de/en/contact.html",
+    "https://de.linkedin.com/company/fraunhofer-igcv",
+    "https://baike.baidu.com/en/item/Fraunhofer%20Institute%20for%20Casting%2C%20Composite%20and%20Processing%20Technology/7087110",
+    "https://de.wikipedia.org/wiki/Fraunhofer-Institut_f%C3%BCr_Gie%C3%9Ferei-,_Composite-_und_Verarbeitungstechnik",
+    "https://www.composites-united.com/das-gewuenschte-produkt-ist-bald-wieder-verfuegbar-fraunhofer-igcv-unterstuetzt-europa-bei-lieferengpaessen/",
+    "https://www.igcv.fraunhofer.de/",
+    "https://enlighten-ed.eu/partners/fraunhofer-igcv/",
+    "https://www.jstor.org/stable/24551078"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Fraunhofer-Institut für Gießerei-, Composite- und Verarbeitungstechnik IGCV founded funding employees revenue",
+   "results": [
+    "https://www.fraunhofer.de/en/about-fraunhofer.html",
+    "https://www.bayern-innovativ.de/en/kompetenzen/competencies-technology-transfer/fraunhofer-igcv-trans/",
+    "https://en.wikipedia.org/wiki/Fraunhofer-Gesellschaft",
+    "https://baike.baidu.com/en/item/Fraunhofer%20Institute%20for%20Casting%2C%20Composite%20and%20Processing%20Technology/7087110",
+    "https://www.bu.edu/fhcmi/includes/assets/publications/60_Years_of_Fraunhofer-Gesellschaft_tcm63-774.pdf",
+    "https://www.crunchbase.com/organization/fraunhofer-gesellschaft",
+    "https://site.unibo.it/fip-we/en/what-is-fip/fraunhofer-model.pdf/@@download/file/Fraunhofer%20model.pdf",
+    "https://de.linkedin.com/company/fraunhofer-igcv",
+    "https://www.igcv.fraunhofer.de/en/about_us/fraunhofer_igcv.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com Fraunhofer-Institut für Gießerei-, Composite- und Verarbeitungstechnik IGCV",
+   "results": [
+    "https://note.com/kentabright",
+    "https://note.com/seigo77",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/assist_you/n/n615e98a46902",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/quruli/n/n35d2b6cdc37a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Fraunhofer-Institut für Gießerei-, Composite- und Verarbeitungstechnik IGCV",
+   "results": [
+    "https://x.com/leap_71/status/2119350173738680698",
+    "https://x.com/leap_71/status/2046896732190199960",
+    "https://jf.x.com/images/media-preview/2108200695543537710",
+    "https://x.com/leap_71/status/2021948504479019129",
+    "https://x.com/leap_71/status/2080289813987750103",
+    "https://x.com/leap_71/status/2054472238850867510",
+    "https://help.x.com/zh-cn/using-x"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Fraunhofer-Institut für Gießerei-, Composite- und Verarbeitungstechnik IGCV",
+   "results": [
+    "https://de.linkedin.com/company/fraunhofer-igcv",
+    "https://de.linkedin.com/in/r%C3%BCdiger-daub-33356b77",
+    "https://de.linkedin.com/jobs/view/controller-in-im-bereich-projektcontrolling-m-w-d-at-fraunhofer-igcv-4472328681",
+    "https://de.linkedin.com/in/florian-steinlehner-1a5128248",
+    "https://de.linkedin.com/jobs/view/masterarbeit-evaluation-von-vision-language-models-f%C3%BCr-soziale-situationen-at-fraunhofer-igcv-4424241579?position=18&pageNum=0&refId=6BPV%2FAFkd40NciZHaggnpw%3D%3D&trackingId=CSmkPuyB2Spkes%2FdlZJFww%3D%3D",
+    "https://de.linkedin.com/jobs/view/abschlussarbeit-methodik-modellierung-simulation-energieflexibler-produktionsanlagen-at-fraunhofer-igcv-4432652021",
+    "https://de.linkedin.com/jobs/view/praktikum-zum-thema-battery-testing-batterien-entwickeln-testen-verbessern-at-fraunhofer-igcv-4495038950",
+    "https://de.linkedin.com/jobs/view/studienarbeit-bachelorarbeit-masterarbeit-vla-basierte-robotermanipulation-at-fraunhofer-igcv-4424228866",
+    "https://de.linkedin.com/in/saskia-hutschenreiter",
+    "https://de.linkedin.com/in/rüdiger-daub-33356b77"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Fraunhofer-Institut für Gießerei-, Composite- und Verarbeitungstechnik IGCV",
+   "results": [
+    "https://www.facebook.com/sav.deutschland/",
+    "https://www.facebook.com/silviamaria.tanoritapia/",
+    "https://www.facebook.com/3DNetzwerk/posts/das-fraunhofer-institut-für-gießerei-composite-und-verarbeitungstechnik-igcv-ist/3666233890099187/",
+    "https://www.facebook.com/regioaugsburgwirtschaft/videos/bedarfe-und-herausforderungen-identifizierenprof-dr-martin-feistle-vom-fraunhofe/632575346428081/",
+    "https://www.facebook.com/en.fraunhoferIPT/",
+    "https://www.facebook.com/fraunhoferde/videos/smarte-energielösung/371736427310552/",
+    "https://www.facebook.com/FraunhoferIZM/",
+    "https://www.facebook.com/fraunhoferde/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Fraunhofer-Institut für Gießerei-, Composite- und Verarbeitungstechnik IGCV note 社長",
+   "results": [
+    "https://www.bayern-innovativ.de/en/kompetenzen/competencies-technology-transfer/fraunhofer-igcv-trans/",
+    "https://www.igcv.fraunhofer.de/en.html",
+    "https://www.foundry-planet.com/d/fraunhofer-igcv-is-driving-forward-multi-material-3d-printing-for-rocket-propulsion-systems/",
+    "https://baike.baidu.com/ja/item/%E3%83%95%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%9B%E3%83%BC%E3%83%95%E3%82%A1%E3%83%BC%E9%8B%B3%E9%80%A0%E3%83%BB%E8%A4%87%E5%90%88%E6%9D%90%E6%96%99%E3%83%BB%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E7%A0%94%E7%A9%B6%E6%89%80/7087112",
+    "https://www.composites-united.com/international-cooperation-between-fraunhofer-igcv-and-innovative-composite-center-icc-sets-course-for-the-circular-composite-economy/",
+    "https://de.wikipedia.org/wiki/Fraunhofer-Institut_f%C3%BCr_Gie%C3%9Ferei-,_Composite-_und_Verarbeitungstechnik",
+    "https://www.youtube.com/watch?v=90hiK580DiA",
+    "https://www.igcv.fraunhofer.de/en/contact.html",
+    "https://enlighten-ed.eu/partners/fraunhofer-igcv/",
+    "https://de.wikipedia.org/wiki/Fraunhofer-Institut_für_Gießerei-,_Composite-_und_Verarbeitungstechnik"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Fraunhofer-Institut für Gießerei-, Composite- und Verarbeitungstechnik IGCV X 投稿",
+   "results": [
+    "https://www.youtube.com/c/FraunhoferIGCV",
+    "https://www.igcv.fraunhofer.de/en.html",
+    "https://www.foundry-planet.com/d/fraunhofer-igcv-is-driving-forward-multi-material-3d-printing-for-rocket-propulsion-systems/",
+    "https://www.instagram.com/fraunhofer.igcv/",
+    "https://www.composites-united.com/das-gewuenschte-produkt-ist-bald-wieder-verfuegbar-fraunhofer-igcv-unterstuetzt-europa-bei-lieferengpaessen/",
+    "https://www.igcv.fraunhofer.de/de/presse_downloads/pressemitteilungen/revolutionizing-afp-layup-tooling.html",
+    "https://www.youtube.com/watch?v=90hiK580DiA",
+    "https://www.guss.de/forschung/universitaeten-und-forschung/igcv",
+    "https://spp2183.de/projekt-4/",
+    "https://de.wikipedia.org/wiki/Fraunhofer-Institut_für_Gießerei-,_Composite-_und_Verarbeitungstechnik"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部23頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部23頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部23頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部23頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部23頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部23頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部23頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部23頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部23頁・検索12回）"
+ }
+}

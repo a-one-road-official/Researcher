@@ -1,0 +1,947 @@
+{
+ "name": "Otto Bihler Maschinenfabrik GmbH & Co. KG",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-03T04:11:13.173368+00:00",
+ "official_url": "https://www.bihler.de",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Safe successful production",
+    "url": "https://www.bihler.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Exhibitor's product categories",
+    "url": "https://ikatalog.bvv.cz/msv/otto-bihler-maschinenfabrik-gmbh-co-kg/_fda10466&fir=57391",
+    "pass": 3
+   },
+   {
+    "quote": "Product categorie: 11.02.99",
+    "url": "https://ikatalog.bvv.cz/msv/otto-bihler-maschinenfabrik-gmbh-co-kg/_fda10466&fir=57391",
+    "pass": 3
+   },
+   {
+    "quote": "Product categorie: 11.05.05",
+    "url": "https://ikatalog.bvv.cz/msv/otto-bihler-maschinenfabrik-gmbh-co-kg/_fda10466&fir=57391",
+    "pass": 3
+   },
+   {
+    "quote": "Product categorie: 11.05.99",
+    "url": "https://ikatalog.bvv.cz/msv/otto-bihler-maschinenfabrik-gmbh-co-kg/_fda10466&fir=57391",
+    "pass": 3
+   },
+   {
+    "quote": "Product categorie: 11.06.02",
+    "url": "https://ikatalog.bvv.cz/msv/otto-bihler-maschinenfabrik-gmbh-co-kg/_fda10466&fir=57391",
+    "pass": 3
+   },
+   {
+    "quote": "Product categorie: 13.04.99",
+    "url": "https://ikatalog.bvv.cz/msv/otto-bihler-maschinenfabrik-gmbh-co-kg/_fda10466&fir=57391",
+    "pass": 3
+   },
+   {
+    "quote": "BIHLER servo process unitの特徴",
+    "url": "https://www.itcmt.co.jp/products/2024/03/bmbimeric-modularseries-otto-bihler-maschinenfabrik-gmbh-co-kg.html",
+    "pass": 3
+   },
+   {
+    "quote": "Impressum -Bihler Planning Tool",
+    "url": "https://www.bihlerplanning.de/en/impressum",
+    "pass": 3
+   },
+   {
+    "quote": "Information provided in accordance with §5 of the German Telemedia Act (TMG):",
+    "url": "https://www.bihlerplanning.de/en/impressum",
+    "pass": 3
+   },
+   {
+    "quote": "Responsible for contents in accordance with § 55 para. 2 of the Interstate Broadcasting Treaty (RStV):",
+    "url": "https://www.bihlerplanning.de/en/impressum",
+    "pass": 3
+   },
+   {
+    "quote": "Head of Corporate Communications and Marketing",
+    "url": "https://www.bihlerplanning.de/en/impressum",
+    "pass": 3
+   },
+   {
+    "quote": "Our website contains links to external third-party websites over whose content we have no influence. Despite a careful examination of the contents of such websites, we accept no liability for the contents of external links. The operators of the said websites are exclusively responsible for the content of the linked websites.",
+    "url": "https://www.bihlerplanning.de/en/impressum",
+    "pass": 3
+   },
+   {
+    "quote": "stock-photo-doctor-cardiologist-measuring-blood-pressure-of-female-patient-in-hospital-office-health-care.jpg (bihler-managementsystem-arbeitsschutz.jpg) - © shutterstock.com",
+    "url": "https://www.bihlerplanning.de/en/impressum",
+    "pass": 3
+   },
+   {
+    "quote": "170109_Bachelor_SmvP.jpg (Studium-mit-vertiefter-Praxis-Grafik.jpg) - © hochschule dual",
+    "url": "https://www.bihlerplanning.de/en/impressum",
+    "pass": 3
+   },
+   {
+    "quote": ", according to Revelio Labs workforce intelligence data.",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Coverage: Global workforce,",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "active job postings in",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "see job openings & hiring trends",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Otto Bihler (Germany)'s workforce has declined",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Q4 before recovering. Its workforce is concentrated most in Western Europe (",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "), and Sales and Marketing (",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Otto Bihler (Germany)'s active job postings fell",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Sourced from Revelio Labs workforce data.",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Unlock hiring rate, attrition rate, and 12 additional workforce metrics for",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Otto Bihler (Germany)'s total workforce has grown from",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Western Europe accounts for the largest share of Otto Bihler (Germany)'s global workforce with approximately",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Drill into city-level data, hiring trends by region, and historic geographic shifts.",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Otto Bihler (Germany) Job Openings and Hiring Trends (2023-2026)",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "annual active job postings from",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Otto Bihler (Germany)'s hiring is slowing: active job postings fell",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Track new postings per month, role-level demand, and hiring velocity vs. peers.",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Revelio Labs tracks employee sentiment across Otto Bihler (Germany)'s workforce based on public professional data. Overall sentiment is neutral and has held steady year over year in",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Explore where the workforce is based",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "The average employee salary at Otto Bihler (Germany) is approximately",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "How many new job postings does Otto Bihler (Germany) open per year?",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "new job postings — about",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Track hiring trends by role",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Speak with a workforce expert about",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Servo Production & Assembly Systems",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Servo Processing Modules",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Servo Processing Units",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Apprenticeship Program",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Founded in 1976 in New Jersey, Bihler of America began as a distributor of precision manufacturing machines from Otto Bihler Maschinenfabrik in Germany. Over the decades, we have grown into a leading provider of high-speed precision solutions for stamping, welding, tapping, and multi-piece assembly production.",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Our success stems from a steadfast commitment to cutting-edge technology, innovative manufacturing processes, and stringent quality control. As an industry leader, we partner closely with our customers to deliver customized solutions that meet the evolving demands of modern manufacturing.",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Today, Bihler of America is proud to be a cornerstone of precision manufacturing in the U.S., delivering unparalleled expertise and solutions tailored to our customers’ needs. With a focus on advancing technology and empowering our team, we continue to set the standard for quality, innovation, and reliability in the industry.",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "As the world’s leading system supplier for stamping and forming, welding and assembly technology, our family-owned company stands for almost 70 years of cutting-edge technology “Made in Germany”. More than 1,100 employees at home and abroad are committed to ensuring that our customers’ production processes function flawlessly.",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Benefit from future-oriented Bihler technology, our high-quality products, tailor-made automation solutions as well as our world-class support. Rely on a strong partner and increase your competitive strength with us – now and in the future.",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Mission: Deliver defect-free products on time, every time",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Philosophy: Partners in Profitability",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Sales & New Projects Director",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Director of Sales & Marketing",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Certified Women’s Business Enterprise National Council",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "CUSTOMER-CENTRIC APPROACH",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Bihler supports a diverse range of industries and remains adaptable to the needs of countless others. By leveraging our broad cross-industry expertise, we deliver customized production and service solutions designed to meet the unique needs and challenges of every customer.",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "To ensure excellence in the consistent delivery of high-quality precision products and components, Bihler of America conducts continuous quality checks, including the following:",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Statistical Process Control utilizing WinSPC",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Set-up and In-process inspection performed by production machine operators",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Quality Management System (QMS) and Process Interaction integrated into a Plan-Do-Check-Act cycle",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Failure Mode and Effects Analysis, Control Plan, Process Flow, and Measurement System Analysis quality tools are employed",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Innovative Manufacturing Solutions",
+    "url": "https://www.bihler.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive - Electronics - Household - Medical technology ...",
+    "url": "https://www.bihler.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Assembling and industrial robots in flexible manufacturing systems",
+    "url": "https://ikatalog.bvv.cz/msv/otto-bihler-maschinenfabrik-gmbh-co-kg/_fda10466&fir=57391",
+    "pass": 3
+   },
+   {
+    "quote": "Flexible manufacturing systems - other",
+    "url": "https://ikatalog.bvv.cz/msv/otto-bihler-maschinenfabrik-gmbh-co-kg/_fda10466&fir=57391",
+    "pass": 3
+   },
+   {
+    "quote": "Our website contains links to external third-party websites over whose content we have no influence. Despite a careful examination of the contents of such websites, we accept no liability for the contents of external links. The operators of the said websites are exclusively responsible for the content of the linked websites.",
+    "url": "https://www.bihlerplanning.de/en/impressum",
+    "pass": 3
+   },
+   {
+    "quote": "Otto Bihler Maschinenfabrik GmbH & Co. KG is an Industrial Manufacturing company that employs",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Manufacturing",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Benteler Automotive Skultuna AB",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Contract Manufacturing",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Consulting Services",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced Contract Manufacturing",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Founded in 1976 in New Jersey, Bihler of America began as a distributor of precision manufacturing machines from Otto Bihler Maschinenfabrik in Germany. Over the decades, we have grown into a leading provider of high-speed precision solutions for stamping, welding, tapping, and multi-piece assembly production.",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Our success stems from a steadfast commitment to cutting-edge technology, innovative manufacturing processes, and stringent quality control. As an industry leader, we partner closely with our customers to deliver customized solutions that meet the evolving demands of modern manufacturing.",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Today, Bihler of America is proud to be a cornerstone of precision manufacturing in the U.S., delivering unparalleled expertise and solutions tailored to our customers’ needs. With a focus on advancing technology and empowering our team, we continue to set the standard for quality, innovation, and reliability in the industry.",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive Quality Standard: IATF 16949–Innospin",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive Manufacturing",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Electrical Manufacturing",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "E-Mobility Manufacturing",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Manufacturing",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Medical Device Manufacturing",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Set-up and In-process inspection performed by production machine operators",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Bihler of America brings unmatched expertise, advanced services and proven technologies to meet the demands of automated manufacturing. Partner with us and unlock the tools, knowledge and support needed to ensure your operations are efficient, seamless and built for success.",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "85 Industrial Drive, Bldg. B",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Otto Bihler Maschinenfabrik GmbH & Co . KG — Otto Bihler Maschinenfabrik GmbH & Co . KG Otto Bihler Maschinenfabrik GmbH & Co. KG https://www.bihler.de > ...",
+    "url": "https://www.bihler.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Otto Bihler Maschinenfabrik GmbH & Co . KG - Indeed — Otto Bihler Maschinenfabrik GmbH & Co . KG - Indeed Indeed https://www.indeed.com > cmp > Otto...",
+    "url": "https://www.indeed.com/cmp/Otto-Bihler-Maschinenfabrik-Gmbh-&-Co.-Kg-2",
+    "pass": 3
+   },
+   {
+    "quote": "Otto Bihler Maschinenfabrik GmbH & Co . KG - i-Katalog firem — Otto Bihler Maschinenfabrik GmbH & Co . KG - i-Katalog firem Veletrhy Brno, a.s. https://ikatalog.bvv.cz > msv > otto-bi...",
+    "url": "https://ikatalog.bvv.cz/msv/otto-bihler-maschinenfabrik-gmbh-co-kg/_fda10466&fir=57391",
+    "pass": 3
+   },
+   {
+    "quote": "HB 60E - Otto Bihler Maschinenfabrik GmbH & Co . KG — HB 60E - Otto Bihler Maschinenfabrik GmbH & Co . KG DirectIndustry https://pdf.directindustry.com > pdf",
+    "url": "https://pdf.directindustry.com/pdf/otto-bihler-maschinenfabrik-gmbh-co-kg/hb-60e/9212-569568.html",
+    "pass": 3
+   },
+   {
+    "quote": "Otto Bihler Maschinenfabrik GmbH & Co . KG - Bihler — Otto Bihler Maschinenfabrik GmbH & Co . KG - Bihler Otto Bihler Maschinenfabrik GmbH & Co. KG https://www.bihler.de > ...",
+    "url": "https://www.bihler.de/de/",
+    "pass": 3
+   },
+   {
+    "quote": "Otto Bihler Maschinenfabrik GmbH & Co . KG - LinkedIn — Otto Bihler Maschinenfabrik GmbH & Co . KG - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/otto-bihler-maschinenfabrik-gmbh-&-co.-kg",
+    "pass": 3
+   },
+   {
+    "quote": "Otto Bihler Maschinenfabrik GmbH & Co . KG , Halblech ... — Otto Bihler Maschinenfabrik GmbH & Co . KG , Halblech ... www.northdata.com https://www.northdata.com > Otto Bih...",
+    "url": "https://www.northdata.com/Otto%20Bihler%20Maschinenfabrik%20GmbH%20&%20Co%C2%B7%20KG,%20Halblech/Amtsgericht%20Kempten%20HRA%20325",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "㈱コーレンス（東京都港区、Ｔ・ノルティング社長）が日本国内での代理店となっている、Wafios AG (ワフィオス社、ドイツ）はスプリングコイリングマシンを中心にその他線材・パイプ加工機十数台を、Otto Bihler Maschinenfabrik GmbH & Co. KG（ビ……",
+    "url": "https://www.neji-bane.jp/news/20180409_09_02",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "stock-photo-business-people-shaking-hands-finishing-up-a-meeting (Bihler-Job-Karriere.jpg) - © shutterstock.com",
+    "url": "https://www.bihlerplanning.de/en/impressum",
+    "pass": 3
+   },
+   {
+    "quote": "Otto Bihler (Germany) Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "total employees worldwide as of",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "from 418 employees in 2023 to 402 in 2026",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "of total employees, followed by South Asia and North America.",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Otto Bihler (Germany) employees by region",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Otto Bihler (Germany) employees by department",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "globally. Employees in Western Europe receive the highest compensation.",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "employees, up from",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Where are Otto Bihler (Germany) employees located?",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Most Otto Bihler (Germany) employees are based in Western Europe (",
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "pass": 3
+   },
+   {
+    "quote": "As the world’s leading system supplier for stamping and forming, welding and assembly technology, our family-owned company stands for almost 70 years of cutting-edge technology “Made in Germany”. More than 1,100 employees at home and abroad are committed to ensuring that our customers’ production processes function flawlessly.",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Cross-training is performed within departments to ensure that employees are proficient in multiple areas, and that they understand all details & requirements throughout the production process",
+    "url": "https://www.bihler.com/about-us/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-Mail: info@bihler.de",
+    "url": "https://www.bihlerplanning.de/en/impressum",
+    "pass": 3
+   },
+   {
+    "quote": "E-Mail: pedro.gato@bihler.de",
+    "url": "https://www.bihlerplanning.de/en/impressum",
+    "pass": 3
+   },
+   {
+    "quote": "E-Mail: info@gal-digital.de",
+    "url": "https://www.bihlerplanning.de/en/impressum",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Bihler of America, Inc. (@BihlerofAmerica) / Posts / X Jun 19, 2019 · As an exclusive representative of Otto Bihler Maschinenfabrik GmbH & Co. KG of Germany, @BihlerofAmerica integrates German technology with American standards in #manufacturing.",
+    "url": "https://x.com/BihlerofAmerica",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Otto Bihler Maschinenfabrik GmbH & Co . KG - LinkedIn Otto Bihler Maschinenfabrik GmbH & Co . KG - LinkedIn LinkedIn https://de.linkedin.com > company",
+    "url": "https://de.linkedin.com/company/otto-bihler-maschinenfabrik-gmbh-&-co.-kg",
+    "pass": 3
+   },
+   {
+    "quote": "Heiko Weber – Otto Bihler Maschinenfabrik GmbH & Co . KG Heiko Weber – Otto Bihler Maschinenfabrik GmbH & Co . KG LinkedIn https://de.linkedin.com > weberh",
+    "url": "https://de.linkedin.com/in/weberh",
+    "pass": 3
+   },
+   {
+    "quote": "Thomas Grotz - Otto Bihler Maschinenfabrik GmbH & Co . KG Thomas Grotz - Otto Bihler Maschinenfabrik GmbH & Co . KG LinkedIn https://de.linkedin.com > ...",
+    "url": "https://de.linkedin.com/in/thomas-grotz-28183a204",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.bihler.de/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://de.wikipedia.org/wiki/Otto_Bihler_Maschinenfabrik",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indeed.com/cmp/Otto-Bihler-Maschinenfabrik-Gmbh-&-Co.-Kg-2",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ikatalog.bvv.cz/msv/otto-bihler-maschinenfabrik-gmbh-co-kg/_fda10466&fir=57391",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.itcmt.co.jp/products/2024/03/bmbimeric-modularseries-otto-bihler-maschinenfabrik-gmbh-co-kg.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.neji-bane.jp/news/20180409_09_02",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/otto-bihler-maschinenfabrik-gmbh-&-co.-kg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Otto_Bihler_Maschinenfabrik",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://blog.adobe.com/en/publish/2012/04/18/otto-bihler",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bihler.com/blog/innospin-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.superbindustries.com/sites/default/files/superb-inside/Superb%20Inside%20v1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:0d1e7d40dbdac634eaa37274cf9bc0c5ca8a51fb/siemens-plm-otto-bihler-configurator-cs-z8.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Otto_Bihler_Maschinenfabrik",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:0d1e7d40dbdac634eaa37274cf9bc0c5ca8a51fb/siemens-plm-otto-bihler-configurator-cs-z8.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.bihlerplanning.de/en/impressum",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Otto_Bihler_Maschinenfabrik",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bihler.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indeed.com/cmp/Otto-Bihler-Maschinenfabrik-Gmbh-&-Co.-Kg-2",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/BihlerofAmerica",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/otto-bihler-maschinenfabrik-gmbh-&-co.-kg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/weberh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/thomas-grotz-28183a204",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Otto Bihler Maschinenfabrik GmbH & Co. KG 日本 導入",
+   "results": [
+    "https://www.bihler.de/en/",
+    "https://de.wikipedia.org/wiki/Otto_Bihler_Maschinenfabrik",
+    "https://www.indeed.com/cmp/Otto-Bihler-Maschinenfabrik-Gmbh-&-Co.-Kg-2",
+    "https://ikatalog.bvv.cz/msv/otto-bihler-maschinenfabrik-gmbh-co-kg/_fda10466&fir=57391",
+    "https://pdf.directindustry.com/pdf/otto-bihler-maschinenfabrik-gmbh-co-kg/hb-60e/9212-569568.html",
+    "https://www.youtube.com/c/ottobihler",
+    "https://blog.adobe.com/en/publish/2012/04/18/otto-bihler",
+    "https://cloud.corferias.co/extranet/servicio/stand_virtual/archivos/PDF(8729).pdf",
+    "https://www.machinetools.com/en/companies/40711-otto-bihler-maschinenfabrik-gmbh-and-co-dot-kg/models",
+    "https://en.wikipedia.org/wiki/Otto_Bihler_Maschinenfabrik"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Otto Bihler Maschinenfabrik GmbH & Co. KG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.bihler.de/en/",
+    "https://www.itcmt.co.jp/products/2024/03/bmbimeric-modularseries-otto-bihler-maschinenfabrik-gmbh-co-kg.html",
+    "https://www.bihler.de/de/",
+    "https://www.neji-bane.jp/news/20180409_09_02/",
+    "https://www.itcmt.co.jp/products/Products/machinetools/import/Plastic-working/",
+    "https://www.databridgemarketresearch.com/jp/reports/global-pharmaceutical-packaging-testing-equipment-market",
+    "https://www.taiheiboeki.co.jp/main-manufacturers/",
+    "https://www.jmtia.gr.jp/directory/member/search_item1.php?classno=116&countryid=0&classid=1",
+    "https://www.directindustry.com/ja/seizomoto-kogyo-bunya/kiwado-117838.html",
+    "https://en.wikipedia.org/wiki/Otto_Bihler_Maschinenfabrik"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Otto Bihler Maschinenfabrik GmbH & Co. KG Japan",
+   "results": [
+    "https://www.bihler.de/en/",
+    "https://www.linkedin.com/company/otto-bihler-maschinenfabrik-gmbh-&-co.-kg",
+    "https://en.wikipedia.org/wiki/Otto_Bihler_Maschinenfabrik",
+    "https://blog.adobe.com/en/publish/2012/04/18/otto-bihler",
+    "https://www.indeed.com/cmp/Otto-Bihler-Maschinenfabrik-Gmbh-&-Co.-Kg-2",
+    "https://cloud.corferias.co/extranet/servicio/stand_virtual/archivos/PDF(8729).pdf",
+    "https://fusionbase.com/de/data/organization/abb5ffaa3b9d69f8671b0b9b208698ea/Otto+Bihler+Maschinenfabrik+GmbH+%26+Co.+KG",
+    "https://pdf.directindustry.com/pdf/otto-bihler-maschinenfabrik-gmbh-co-kg/brochure-bihler-leantool/9212-765705.html",
+    "https://www.youtube.com/c/ottobihler",
+    "https://www.bihler.de/de/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Otto Bihler Maschinenfabrik GmbH & Co. KG manufacturing customer case study",
+   "results": [
+    "https://www.bihler.com/blog/innospin-case-study/",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.superbindustries.com/sites/default/files/superb-inside/Superb%20Inside%20v1.pdf",
+    "https://assets.new.siemens.com/siemens/assets/api/uuid:0d1e7d40dbdac634eaa37274cf9bc0c5ca8a51fb/siemens-plm-otto-bihler-configurator-cs-z8.pdf",
+    "https://www.focusedonmachining.com/customer-case-studies",
+    "https://en.wikipedia.org/wiki/Otto_Bihler_Maschinenfabrik",
+    "https://umformtechnik.net/wire/Content/Reports/Bihler-Mechanical-engineering-at-its-best",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://appliedmfg.com/case-studies/",
+    "https://www.varindustries.de/images/phocadownload/NX/Anwenderberichte/case_study_otto_bihler.pdf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Otto Bihler Maschinenfabrik GmbH & Co. KG white label OR reseller OR partner program",
+   "results": [
+    "https://www.bihler.de/en/",
+    "https://en.wikipedia.org/wiki/Otto_Bihler_Maschinenfabrik",
+    "https://assets.new.siemens.com/siemens/assets/api/uuid:0d1e7d40dbdac634eaa37274cf9bc0c5ca8a51fb/siemens-plm-otto-bihler-configurator-cs-z8.pdf",
+    "https://www.bihlerplanning.de/en/impressum",
+    "https://sheetmetalindustries.com/complete-tooling-solutions-is-pleased-to-announce-we-are-now-the-uk-official-tooling-partner-for-bihler-gmbh/",
+    "https://www.bihler.com/about-us/",
+    "https://www.bvv.cz/en/msv/news/bihler-efficient-and-green-production-of-stamped-and-formed-parts",
+    "https://de.linkedin.com/in/pedro-gato-l%C3%B3pez-52933383",
+    "https://www.federnverband.de/mitglied/otto-bihlermaschinenfabrik-gmbh-co-kg/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Otto Bihler Maschinenfabrik GmbH & Co. KG founded funding employees revenue",
+   "results": [
+    "https://www.reveliolabs.com/companies/otto-bihler-germany/employees",
+    "https://en.wikipedia.org/wiki/Otto_Bihler_Maschinenfabrik",
+    "https://www.bihler.com/about-us/",
+    "https://www.indeed.com/cmp/Otto-Bihler-Maschinenfabrik-Gmbh-&-Co.-Kg-2",
+    "https://www.northdata.com/Otto%20Bihler%20Maschinenfabrik%20GmbH%20&%20Co%C2%B7%20KG,%20Halblech/Amtsgericht%20Kempten%20HRA%20325",
+    "https://www.linkedin.com/company/otto-bihler-maschinenfabrik-gmbh-&-co.-kg",
+    "https://cloud.corferias.co/extranet/servicio/stand_virtual/archivos/PDF(8729).pdf",
+    "https://bullfincher.io/",
+    "https://www.ottogroup.com/en/medien/newsroom/meldungen/otto-group_2024_25_financial-year.php",
+    "https://rocketreach.co/otto-bihler-maschinenfabrik-gmbh-co-kg-profile_b5c9271ef42e376d"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Otto Bihler Maschinenfabrik GmbH & Co. KG",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Otto Bihler Maschinenfabrik GmbH & Co. KG",
+   "results": [
+    "https://x.com/BihlerofAmerica",
+    "https://jf.x.com/images/media-preview/2126796956982706561",
+    "https://x.com/E_Boeminghaus/status/2054468356057497720",
+    "https://x.com/sportluftfilter",
+    "https://x.com/AndreasStrobl9",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/Joelsherman1/status/2126637584319172662"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Otto Bihler Maschinenfabrik GmbH & Co. KG",
+   "results": [
+    "https://de.linkedin.com/company/otto-bihler-maschinenfabrik-gmbh-&-co.-kg",
+    "https://de.linkedin.com/in/mathias-bihler-213617b4",
+    "https://de.linkedin.com/in/weberh",
+    "https://de.linkedin.com/in/thomas-grotz-28183a204",
+    "https://de.linkedin.com/in/hermann-schwarzenbach-a74b6412a",
+    "https://de.linkedin.com/in/stefan-gugel-2191242a1",
+    "https://www.linkedin.com/posts/otto-bihler-maschinenfabrik-gmbh-%26-co.-kg_bihler-bihlerfamily-bihlerteam-activity-6991702655630721024-dpxx",
+    "https://de.linkedin.com/in/hans-fischer-27b78966",
+    "https://de.linkedin.com/in/andreas-strobl-837a64190",
+    "https://www.linkedin.com/posts/otto-bihler-maschinenfabrik-gmbh-&-co.-kg_throwbackthursday-throwbackthursday-bihler-activity-6834031349058338816-S524"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:facebook.com Otto Bihler Maschinenfabrik GmbH & Co. KG",
+   "results": [
+    "https://www.facebook.com/p/Bihlerinside-61552631317961/",
+    "https://www.facebook.com/Stanztec.Messe/",
+    "https://www.facebook.com/Sanjitmoulds/",
+    "https://www.facebook.com/since1705/mentions/",
+    "https://www.facebook.com/p/Soluciones-en-Manufactura-JAEM-61567099877488/",
+    "https://www.facebook.com/praxis.martin.kayser/mentions/",
+    "https://www.facebook.com/sattlerbuam/",
+    "https://www.facebook.com/riedenamforggensee/",
+    "https://www.facebook.com/steuern.mit.berata/mentions/",
+    "https://www.facebook.com/Bihler-Otto-Maschinenfabrik-GmbH-Co-286133921826399/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Otto Bihler Maschinenfabrik GmbH & Co. KG note 社長",
+   "results": [
+    "https://www.bihler.de/en/corporate-management-bihler.html",
+    "https://en.wikipedia.org/wiki/Otto_Bihler_Maschinenfabrik",
+    "https://www.bihler.com/about-us/",
+    "https://www.bihler.de/en/magazine/article/two-worlds-one-alliance.html",
+    "https://www.bihler.de/en/imprint.html",
+    "https://www.bihler.de/files/bihler/images_EN/news/pressemitteilung-top100-en-bihler.pdf",
+    "https://www.bihler.de/en/",
+    "https://www.bihler.de/de/start70.html",
+    "https://wikitia.com/wiki/Otto_Bihler_Maschinenfabrik",
+    "https://robottoday.com/suppliers-discovery/otto-bihler-maschinenfabrik-gmbh-co-kg"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "Otto Bihler Maschinenfabrik GmbH & Co. KG X 投稿",
+   "results": [
+    "https://www.bihler.de/en/",
+    "https://www.indeed.com/cmp/Otto-Bihler-Maschinenfabrik-Gmbh-&-Co.-Kg-2",
+    "https://en.wikipedia.org/wiki/Otto_Bihler_Maschinenfabrik",
+    "https://www.youtube.com/c/ottobihler",
+    "https://de.linkedin.com/company/otto-bihler-maschinenfabrik-gmbh-&-co.-kg",
+    "https://cloud.corferias.co/extranet/servicio/stand_virtual/archivos/PDF(8729).pdf",
+    "https://www.itcmt.co.jp/products/2024/03/bmbimeric-modularseries-otto-bihler-maschinenfabrik-gmbh-co-kg.html",
+    "https://www.machinetools.com/ja/companies/40711-otto-bihler-maschinenfabrik-gmbh-and-co-dot-kg/models",
+    "https://www.xing.com/pages/ottobihlermaschinenfabrikgmbh-co-kg",
+    "https://www.bihler.de/de/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）"
+ }
+}

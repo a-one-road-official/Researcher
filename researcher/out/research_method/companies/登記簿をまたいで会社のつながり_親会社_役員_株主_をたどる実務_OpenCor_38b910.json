@@ -8,8 +8,60 @@
  ],
  "context": "裏取り",
  "kind": "market",
- "researched_at": "2026-12-01T11:14:48.002042+00:00",
+ "researched_at": "2026-12-03T04:11:10.126762+00:00",
  "evidence": {
+  "実例": [
+   {
+    "quote": "While OpenCorporates standardises much of the data, edge cases exist. Our extraction schema normalises fields across all 140+ jurisdictions, ensuring a consistent output format for your warehouse.",
+    "url": "https://dataflirt.com/scraper/opencorporates/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Provider shortlist by use case",
+    "url": "https://zephira.ai/8-opencorporates-alternatives-for-kyb-company-registry-lookup/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "The defaults below are editable examples, not vendor prices or measured performance. “Usable” means a company was matched and all fields required by your workflow were present. No input is sent to a server by this calculator.",
+    "url": "https://zephira.ai/8-opencorporates-alternatives-for-kyb-company-registry-lookup/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Example monthly model:",
+    "url": "https://zephira.ai/8-opencorporates-alternatives-for-kyb-company-registry-lookup/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Prepare a representative sample, ideally 50–100 companies across your actual countries and entity types. This is a practical starting point, not a statistically conclusive benchmark. Include difficult cases as well as easy ones: similar names, branches, inactive companies, holding structures and businesses with limited public filings.",
+    "url": "https://zephira.ai/8-opencorporates-alternatives-for-kyb-company-registry-lookup/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "Estimated automatically usable companies",
+    "url": "https://zephira.ai/8-opencorporates-alternatives-for-kyb-company-registry-lookup/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Estimated manual review workload",
+    "url": "https://zephira.ai/8-opencorporates-alternatives-for-kyb-company-registry-lookup/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Check whether your quote includes the required attempts, endpoints and consumption. This model does not predict that manual review will resolve every exception, and it does not estimate one-time integration cost.",
+    "url": "https://zephira.ai/8-opencorporates-alternatives-for-kyb-company-registry-lookup/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
   "手順・やり方": [
    {
     "quote": "Start with your countries, required fields and delivery method. Then test the same companies across your shortlist. A large headline database or a low API price tells you little about whether a record is usable in your actual KYB process.",
@@ -37,26 +89,6 @@
    },
    {
     "quote": "Tell us which companies, fields and delivery method matter to your workflow. Evaluate Zephira on usable records and documented evidence before deciding how to integrate it.",
-    "url": "https://zephira.ai/8-opencorporates-alternatives-for-kyb-company-registry-lookup/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "Estimated automatically usable companies",
-    "url": "https://zephira.ai/8-opencorporates-alternatives-for-kyb-company-registry-lookup/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Estimated manual review workload",
-    "url": "https://zephira.ai/8-opencorporates-alternatives-for-kyb-company-registry-lookup/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Check whether your quote includes the required attempts, endpoints and consumption. This model does not predict that manual review will resolve every exception, and it does not estimate one-time integration cost.",
     "url": "https://zephira.ai/8-opencorporates-alternatives-for-kyb-company-registry-lookup/",
     "pass": 3,
     "first_seen": "2026-11-08"
@@ -159,72 +191,105 @@
     "pass": 3,
     "first_seen": "2026-11-08"
    }
-  ],
-  "実例": [
-   {
-    "quote": "While OpenCorporates standardises much of the data, edge cases exist. Our extraction schema normalises fields across all 140+ jurisdictions, ensuring a consistent output format for your warehouse.",
-    "url": "https://dataflirt.com/scraper/opencorporates/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Provider shortlist by use case",
-    "url": "https://zephira.ai/8-opencorporates-alternatives-for-kyb-company-registry-lookup/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "The defaults below are editable examples, not vendor prices or measured performance. “Usable” means a company was matched and all fields required by your workflow were present. No input is sent to a server by this calculator.",
-    "url": "https://zephira.ai/8-opencorporates-alternatives-for-kyb-company-registry-lookup/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Example monthly model:",
-    "url": "https://zephira.ai/8-opencorporates-alternatives-for-kyb-company-registry-lookup/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Prepare a representative sample, ideally 50–100 companies across your actual countries and entity types. This is a practical starting point, not a statistically conclusive benchmark. Include difficult cases as well as easy ones: similar names, branches, inactive companies, holding structures and businesses with limited public filings.",
-    "url": "https://zephira.ai/8-opencorporates-alternatives-for-kyb-company-registry-lookup/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/cpa20240208/n/n20baf769c081",
+    "url": "https://www.japaneselawtranslation.go.jp/ja/laws/view/3317/ja",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.moj.go.jp/MINJI/minji92.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tutanet/n/n474971f6a3f3",
+    "url": "https://shiodome.co.jp/js/blog/4934",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tax6949/n/n656a9ab5c88e",
+    "url": "https://guide.toukibo.ai-con.lawyer/article/6frxUe8w",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.tdb.co.jp/report/biz-knowledge/qg_2vpwqy/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/g3pdubai/n/n00461ff5dbe8",
+    "url": "https://legal-script.com/article/tips/vol6",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/washow/n/nabefd51e4ea4",
+    "url": "https://www.fill-easy.com/guides/ja/company-register-guide",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/irwinandco/n/na2778257460a",
+    "url": "https://corporate.ai-con.lawyer/articles",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://www.nagashima.com/publications/publication8861/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://office-lso.com/venture-support/change/torishimariyaku-kainin-toki/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fundoor.com/newsletters/193",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sn-hoki.co.jp/data/pickup_hourei/onct/74465199321cdb7306c07ae5757f8c53.html?srsltid=AY6E960wCgjwWlYY3Qx-iGuozCicJZpkVGmEd3atforbKfRfhyATFab_",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moj.go.jp/MINJI/minji69.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://office-lso.com/venture-support/dd/kaisha-kiroku-dd/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kigyo-research-compass.com/corporate-registry-reading-guide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tsuji-shihoushoshi.jp/post/415",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://guide.toukibo.ai-con.lawyer/article/DOE9bqg9",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sn-hoki.co.jp/data/pickup_hourei/onct/74465199321cdb7306c07ae5757f8c53.html?srsltid=AY6E9617tKnKryi3dKIWgM31qw38lykJONqar8qJjhER_n-HTWc64rHg",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shiho-shoshi.or.jp/upload/32-.pdf",
+    "status": "ok",
+    "method": "pdf"
    },
    {
     "url": "https://opencorporates.com/",
@@ -232,27 +297,27 @@
     "method": "http"
    },
    {
-    "url": "https://opencorporates.com/registers",
+    "url": "https://app.snowflake.com/marketplace/listing/GZTDZM1AK5/opencorporates-company-data",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://dataharvest.eu/wp-content/uploads/2019/06/2019-05-Using-OpenCorporates-to-Investigate-Companies.pdf",
     "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://dataflirt.com/scraper/opencorporates/",
-    "status": "ok",
-    "method": "http"
+    "url": "https://x.com/opencorporates",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
-    "url": "https://aofirs.org/research-tool/opencorporates/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://vantageosint.com/tools/opencorporates",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://zephira.ai/global-company-registry-index-2026-ownership-shareholders-ubo-access-across-200-jurisdictions/",
+    "url": "https://bellingcat.gitbook.io/toolkit/more/all-tools/opencorporates",
     "status": "ok",
     "method": "http"
    }
@@ -262,79 +327,123 @@
   {
    "query": "登記簿をまたいで会社のつながり（親会社・役員・株主）をたどる実務（OpenCorporates・GIJN の企業記録の手引き・登記番号・届出の日付・住所の共有は根拠にしない） site:note.com",
    "results": [
-    "https://note.com/cpa20240208/n/n20baf769c081",
-    "https://note.com/tutanet/n/n474971f6a3f3",
-    "https://note.com/tax6949/n/n656a9ab5c88e",
-    "https://note.com/g3pdubai/n/n00461ff5dbe8",
-    "https://note.com/washow/n/nabefd51e4ea4",
-    "https://note.com/irwinandco/n/na2778257460a",
-    "https://note.com/tyousachuo/n/n2a9acfee3ed1"
+    "https://www.japaneselawtranslation.go.jp/ja/laws/view/3317/ja",
+    "https://www.moj.go.jp/MINJI/minji92.html",
+    "https://shiodome.co.jp/js/blog/4934",
+    "https://guide.toukibo.ai-con.lawyer/article/6frxUe8w",
+    "https://www.tdb.co.jp/report/biz-knowledge/qg_2vpwqy/",
+    "https://legal-script.com/article/tips/vol6",
+    "https://www.hashimoto-shihou.jp/%E6%B3%95%E5%BE%8B%E7%9B%B8%E8%AB%87%E5%AE%A4/%E6%B3%95%E4%BA%BA-%E5%95%86%E6%A5%AD%E7%99%BB%E8%A8%98/%E6%B3%95%E4%BA%BA03/",
+    "https://www.meigi-henkou.jp/16026419020895",
+    "https://xn--lcss68alvlysfomtekv.com/cpu/column/theme01/column10.html",
+    "https://note.com/cpa20240208/n/n20baf769c081"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "登記簿をまたいで会社のつながり（親会社・役員・株主）をたどる実務（OpenCorporates・GIJN の企業記録の手引き・登記番号・届出の日付・住所の共有は根拠にしない） note",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.fill-easy.com/guides/ja/company-register-guide",
+    "https://corporate.ai-con.lawyer/articles",
+    "https://www.nagashima.com/publications/publication8861/",
+    "https://www.moj.go.jp/MINJI/minji92.html",
+    "https://office-lso.com/venture-support/change/torishimariyaku-kainin-toki/",
+    "https://fundoor.com/newsletters/193",
+    "https://www.sn-hoki.co.jp/data/pickup_hourei/onct/74465199321cdb7306c07ae5757f8c53.html?srsltid=AY6E960wCgjwWlYY3Qx-iGuozCicJZpkVGmEd3atforbKfRfhyATFab_",
+    "https://shiodome.co.jp/js/blog/4934",
+    "https://corporate-a-lawoffice.com/companiesact915/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "登記簿をまたいで会社のつながり（親会社・役員・株主）をたどる実務（OpenCorporates・GIJN の企業記録の手引き・登記番号・届出の日付・住所の共有は根拠にしない） やり方",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.moj.go.jp/MINJI/minji69.html",
+    "https://office-lso.com/venture-support/dd/kaisha-kiroku-dd/",
+    "https://www.japaneselawtranslation.go.jp/ja/laws/view/3317/ja",
+    "https://www.tdb.co.jp/report/biz-knowledge/qg_2vpwqy/",
+    "https://kigyo-research-compass.com/corporate-registry-reading-guide/",
+    "https://shiodome.co.jp/js/blog/4934",
+    "https://legal-script.com/article/tips/vol6",
+    "https://tsuji-shihoushoshi.jp/post/415",
+    "https://guide.toukibo.ai-con.lawyer/article/DOE9bqg9"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "登記簿をまたいで会社のつながり（親会社・役員・株主）をたどる実務（OpenCorporates・GIJN の企業記録の手引き・登記番号・届出の日付・住所の共有は根拠にしない） 事例",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.fill-easy.com/guides/ja/company-register-guide",
+    "https://corporate.ai-con.lawyer/articles",
+    "https://www.nagashima.com/publications/publication8861/",
+    "https://www.moj.go.jp/MINJI/minji92.html",
+    "https://office-lso.com/venture-support/change/torishimariyaku-kainin-toki/",
+    "https://fundoor.com/newsletters/193",
+    "https://www.sn-hoki.co.jp/data/pickup_hourei/onct/74465199321cdb7306c07ae5757f8c53.html?srsltid=AY6E9617tKnKryi3dKIWgM31qw38lykJONqar8qJjhER_n-HTWc64rHg",
+    "https://shiodome.co.jp/js/blog/4934",
+    "https://www.shiho-shoshi.or.jp/upload/32-.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "tracing companies across corporate registries officers shareholders filing dates methodology OpenCorporates GIJN",
    "results": [
     "https://opencorporates.com/",
-    "https://opencorporates.com/registers",
-    "https://dataflirt.com/scraper/opencorporates/",
-    "https://aofirs.org/research-tool/opencorporates/",
-    "https://vantageosint.com/tools/opencorporates",
-    "https://zephira.ai/global-company-registry-index-2026-ownership-shareholders-ubo-access-across-200-jurisdictions/",
-    "https://gijn.org/resource/researching-corporations-and-their-owners/"
+    "https://app.snowflake.com/marketplace/listing/GZTDZM1AK5/opencorporates-company-data",
+    "https://dataharvest.eu/wp-content/uploads/2019/06/2019-05-Using-OpenCorporates-to-Investigate-Companies.pdf",
+    "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "https://x.com/opencorporates",
+    "https://bellingcat.gitbook.io/toolkit/more/all-tools/opencorporates",
+    "https://zephira.ai/8-opencorporates-alternatives-for-kyb-company-registry-lookup/",
+    "https://exposingtheinvisible.org/en/databases/opencorporates/",
+    "https://veridion.com/insights/articles/opencorporates-alternatives",
+    "https://opencorporates.com/registers"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 14
   },
   {
    "query": "site:note.com 登記簿をまたいで会社のつながり（親会社・役員・株主）をたどる実務（OpenCorporates・GIJN の企業記録の手引き・登記番号・届出の日付・住所の共有は根拠にしない）",
    "results": [
     "https://note.com/cpa20240208/n/n20baf769c081",
-    "https://note.com/tutanet/n/n474971f6a3f3",
     "https://note.com/tax6949/n/n656a9ab5c88e",
-    "https://note.com/houmu_graph/n/n4354837161c5",
+    "https://note.com/tutanet/n/n474971f6a3f3",
     "https://note.com/g3pdubai/n/n00461ff5dbe8",
     "https://note.com/washow/n/nabefd51e4ea4",
-    "https://note.com/tyousachuo/n/n2a9acfee3ed1"
+    "https://note.com/joshima_s/n/n650ff2dc4bb1",
+    "https://note.com/real_ram9758/n/nd99133da3b43"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
    "query": "site:x.com 登記簿をまたいで会社のつながり（親会社・役員・株主）をたどる実務（OpenCorporates・GIJN の企業記録の手引き・登記番号・届出の日付・住所の共有は根拠にしない）",
    "results": [
-    "https://x.com/kaijiwire/status/2092172147074662615",
-    "https://x.com/legalontech_jp/status/2120773589569876064",
     "https://x.com/GianMattya/status/2101932268944245032",
     "https://x.com/edinetdb/status/2102570655904625124",
-    "https://x.com/ownershiplens/status/2114326166870073655",
+    "https://x.com/kaijiwire/status/2092172147074662615",
     "https://x.com/ownershiplens",
-    "https://x.com/ownershiplens/status/2111781469156954429"
+    "https://x.com/ownershiplens/status/2111781469156954429",
+    "https://x.com/higepapablog/status/2126611808614027645",
+    "https://x.com/t_nagano_planet/status/2079047996873023773"
    ],
    "engines": [
     "ddgs:google"
@@ -345,12 +454,12 @@
    "query": "site:linkedin.com 登記簿をまたいで会社のつながり（親会社・役員・株主）をたどる実務（OpenCorporates・GIJN の企業記録の手引き・登記番号・届出の日付・住所の共有は根拠にしない）",
    "results": [
     "https://jp.linkedin.com/in/まり-片岡-524b20205",
-    "https://www.linkedin.com/help/learning/answer/a6289118?lang=ja-JP",
-    "https://www.linkedin.com/help/recruiter/answer/a540857?lang=ja-JP",
+    "https://www.linkedin.com/help/linkedin/answer/a541669?lang=ja",
+    "https://in.linkedin.com/school/transglobeedu/",
     "https://business.linkedin.com/ja-jp/marketing-solutions/linkedin-pages",
-    "https://es.linkedin.com/pulse/falla-en-icsoe-impide-consultar-y-descargar-acuses-fuentes-moises-s3lhc",
-    "https://jp.linkedin.com/posts/恵佑-熊谷-ab85aa315_株主総会終わりました-会社にとって必要な事柄はとにかく独立性かつ実効性がある第三者委員会-activity-7389196815310663680-rfjf",
-    "https://jp.linkedin.com/in/kaori-tokita0108"
+    "https://jp.linkedin.com/in/kaori-tokita0108",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7394906160140775425/",
+    "https://es.linkedin.com/pulse/falla-en-icsoe-impide-consultar-y-descargar-acuses-fuentes-moises-s3lhc"
    ],
    "engines": [
     "ddgs:google"
@@ -359,132 +468,81 @@
   },
   {
    "query": "site:facebook.com 登記簿をまたいで会社のつながり（親会社・役員・株主）をたどる実務（OpenCorporates・GIJN の企業記録の手引き・登記番号・届出の日付・住所の共有は根拠にしない）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.facebook.com/LegalLibraryJP/photos/新規書籍追加のお知らせ-リーガルライブラリーに三修社の書籍5冊を追加しました-概要-新規掲載書籍のご紹介-聴ける実用法律書-改訂新版-事業者必携-中小企業のた/1685183450072296/",
+    "https://www.facebook.com/tiuabe/videos/会社の登記簿はスマホで取れます必要なのはスマホクレジットカードメールアドレスだけ登記情報提供サービスの操作を3倍速で見せます調査のためならpdf1通330円で十/4545848422362267/",
+    "https://www.facebook.com/yosio.tomiyama.1/posts/沖縄タイムスの株主を知る資料はないでも法務局に行けば商業登記簿謄本が入手できる令和７年８月現在のものが手元にあるそこには役員に関する事項に何名かの取締役が記載さ/4180362095572459/",
+    "https://www.facebook.com/horei.gis/photos/gisサイトからのお知らせ-行政書士基礎知識シリーズ-行政書士業務と登記の読解力第7章を公開しました-7章-商業登記各論2-1株式会社の役員とは-2株式会社の社/1276014691061987/",
+    "https://www.facebook.com/sugiyamakaikei.jp/posts/株主リストの添付が義務化登記悪用の違法行為が後を絶たず-株主総会議事録を偽造して役員になりすまして役員変更登記をしたり本人承諾のない取締役就任登記をしたりして会/569956246545385/",
+    "https://www.facebook.com/tokyoaoyamashihoshoshi/posts/不動産登記における取締役の利益相反取引と印鑑証明書-会社法では取締役が自己又は第三者のために株式会社と取引をしようとするときには株主総会取締役会設置会社の場合は/2813483352306537/",
+    "https://www.facebook.com/4430.info/posts/不動産登記申請に添付する利益相反に関する議事録関係の質疑応答単なる羅列-取締役会の議事録の添付の要否登記研究６３２号-要旨-代表取締役を同じくする甲乙両会社が共/1873999412679386/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
   },
   {
    "query": "登記簿をまたいで会社のつながり（親会社・役員・株主）をたどる実務（OpenCorporates・GIJN の企業記録の手引き・登記番号・届出の日付・住所の共有は根拠にしない） note 社長",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.fill-easy.com/guides/ja/company-register-guide",
+    "https://corporate.ai-con.lawyer/articles",
+    "https://www.nagashima.com/publications/publication8861/",
+    "https://www.moj.go.jp/MINJI/minji92.html",
+    "https://office-lso.com/venture-support/change/torishimariyaku-kainin-toki/",
+    "https://fundoor.com/newsletters/193",
+    "https://www.sn-hoki.co.jp/data/pickup_hourei/onct/74465199321cdb7306c07ae5757f8c53.html?srsltid=AY6E961Ab1v_Rhtk6kUmfRlo9elkM38HZ64Q3ZSMwb3ZNwJy7NXBuYIE",
+    "https://shiodome.co.jp/js/blog/4934",
+    "https://www.shiho-shoshi.or.jp/upload/32-.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "登記簿をまたいで会社のつながり（親会社・役員・株主）をたどる実務（OpenCorporates・GIJN の企業記録の手引き・登記番号・届出の日付・住所の共有は根拠にしない） X 投稿",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.moj.go.jp/MINJI/minji69.html",
+    "https://office-lso.com/venture-support/dd/kaisha-kiroku-dd/",
+    "https://www.japaneselawtranslation.go.jp/ja/laws/view/3317/ja",
+    "https://www.tdb.co.jp/report/biz-knowledge/qg_2vpwqy/",
+    "https://kigyo-research-compass.com/corporate-registry-reading-guide/",
+    "https://shiodome.co.jp/js/blog/4934",
+    "https://legal-script.com/article/tips/vol6",
+    "https://tsuji-shihoushoshi.jp/post/415",
+    "https://guide.toukibo.ai-con.lawyer/article/DOE9bqg9"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "tracing companies across corporate registries officers shareholders filing dates methodology OpenCorporates GIJN site:linkedin.com",
    "results": [
+    "https://pt.linkedin.com/in/marynaslaston",
+    "https://uk.linkedin.com/in/logan-woodward-919597215",
+    "https://bj.linkedin.com/in/ariel-alinkan-629070147",
     "https://www.linkedin.com/company/opencorporates",
     "https://www.linkedin.com/pulse/due-diligence-201-practical-ubo-tactics-experts-cynthia-ugwu-fayte/",
-    "https://in.linkedin.com/posts/opencorporates_search-300-million-official-company-officer-activity-7009550960427474944-8m_y",
     "https://in.linkedin.com/company/global-database",
+    "https://in.linkedin.com/posts/opencorporates_search-300-million-official-company-officer-activity-7009550960427474944-8m_y",
     "https://uk.linkedin.com/in/cesar-sepulveda-447a0119",
-    "https://uk.linkedin.com/company/thecrf",
-    "https://news.linkedin.com/2026/LinkedIn-Top-Companies-2026"
+    "https://uk.linkedin.com/in/countculture",
+    "https://pk.linkedin.com/in/hafeez-u-59827a176"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 10
   }
  ],
  "missing": {
-  "失敗・落とし穴": "記載なし（読んだ12頁・検索12回）"
+  "失敗・落とし穴": "記載なし（読んだ25頁・検索12回）"
  },
- "new_this_run": {
-  "一次情報の探し方": [
-   {
-    "quote": "We extract company profiles, officer networks, filing histories, and jurisdictional metadata from OpenCorporates. Delivered as clean JSON, CSV, or Parquet to S3 or BigQuery.",
-    "url": "https://dataflirt.com/scraper/opencorporates/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"https://find-and-update.company-information.service.gov.uk/company/08209948/filing-history\"",
-    "url": "https://dataflirt.com/scraper/opencorporates/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Extracting registry data requires navigating 140+ jurisdictional formats. We standardise company profiles, officer networks, and filing histories into clean, queryable records.",
-    "url": "https://dataflirt.com/scraper/opencorporates/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Filing History Retrieval",
-    "url": "https://dataflirt.com/scraper/opencorporates/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Scrape document metadata, filing dates, and PDF URLs for annual returns, accounts, and incorporation certificates.",
-    "url": "https://dataflirt.com/scraper/opencorporates/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Underwriters monitor filing histories and company statuses to detect early warning signs of insolvency.",
-    "url": "https://dataflirt.com/scraper/opencorporates/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Filing history metadata",
-    "url": "https://dataflirt.com/scraper/opencorporates/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Dates, titles, and document URLs for corporate filings",
-    "url": "https://dataflirt.com/scraper/opencorporates/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Yes. We can configure pipelines to poll specific company URLs or jurisdiction feeds at defined intervals, extracting new filings, status changes, or officer appointments as they occur.",
-    "url": "https://dataflirt.com/scraper/opencorporates/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Do you extract actual PDF filings?",
-    "url": "https://dataflirt.com/scraper/opencorporates/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "We extract the metadata and the source URLs for the filings. If the source registry provides public PDFs without authentication, we can configure secondary pipelines to download and store those documents in your S3 bucket.",
-    "url": "https://dataflirt.com/scraper/opencorporates/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Aggregates official company registry data from jurisdictions worldwide, letting you look up entities, officers and links between companies from primary sources.",
-    "url": "https://vantageosint.com/tools/opencorporates",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Search filings from US public companies and funds.",
-    "url": "https://vantageosint.com/tools/opencorporates",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "While OpenCorporates standardises much of the data, edge cases exist. Our extraction schema normalises fields across all 140+ jurisdictions, ensuring a consistent output format for your warehouse.",
-    "url": "https://dataflirt.com/scraper/opencorporates/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ]
- },
- "runs": 5,
+ "new_this_run": {},
+ "runs": 6,
  "first_researched_at": "2026-11-08T12:59:20.078105+00:00"
 }

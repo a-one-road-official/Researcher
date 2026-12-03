@@ -1,0 +1,408 @@
+{
+ "name": "ONA",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T04:51:09.192738+00:00",
+ "official_url": "https://grokipedia.com/",
+ "identified_by": "search:ddgs:google:ONA",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2025",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "An open, comprehensive collection of all knowledge.",
+    "url": "https://grokipedia.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The United States of America is a constitutional federal republic founded on principles of individual liberty, limited government, separation of powers, and...",
+    "url": "https://grokipedia.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Select a book to present its cover, then select again to read. Use the arrow keys to browse, or Escape to put a book back.",
+    "url": "https://grokipedia.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Indian Premier League",
+    "url": "https://grokipedia.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Proposed by readers, checked against sources, approved by Grok.",
+    "url": "https://grokipedia.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Glass, producing",
+    "url": "https://grokipedia.com/",
+    "pass": 1
+   },
+   {
+    "quote": "reproduced that picture",
+    "url": "https://grokipedia.com/",
+    "pass": 1
+   },
+   {
+    "quote": "its promotional materials",
+    "url": "https://grokipedia.com/",
+    "pass": 1
+   },
+   {
+    "quote": "In December 2026, in a Section 301 investigation of Indonesia's structural excess capacity in manufacturing, USTR proposed tariffs of up to 18 percent on all Indonesian goods (or up to 25 percent if consultations and commitments prove unsatisfactory), with comments due January 5, 2027.",
+    "url": "https://grokipedia.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Powered by versions of the Grok AI model, it generates and reviews articles through AI processes described by its operators as fact-checking. Users cannot edit articles directly, and proposed changes are submitted for Grok to review. Its public counter has shown 6,092,140 articles since January 2026 and still showed that figure on 1 October 2026;",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "on 9 October 2026 the homepage counter showed 1,195,356 approved edits.",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "Observers and media reports have criticized it for factual inaccuracies, alleged political biases, and citations to low-credibility sources. Its operators describe the system as prioritizing truth-seeking and first-principles verification.",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "Prior to launch, as of October 23, 2025, a link to the upcoming Grokipedia had been added to Grok on the web, indicating its future availability.",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "Following its launch, Grokipedia rapidly expanded its content volume through continuous AI-driven generation. According to the site's public counters and contemporaneous reports, it grew from 885,279 articles in October 2025 to about 1.7 million by late December 2025,",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "Elon Musk announced the project the next day, quoting Sacks and writing: \"We are building Grokipedia @xAI. Will be a massive improvement over Wikipedia. Frankly, it is a necessary step towards the xAI goal of understanding the Universe.\"",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "On October 20, 2025, Musk postponed the v0.1 launch, writing that the team needed \"to do more work to purge out the propaganda.\"",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "In November 2025, Musk stated that once Grokipedia was \"good enough (long way to go)\", it would be renamed Encyclopedia Galactica as \"an open source distillation of all knowledge, including audio, images and video\".",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "xAI has published few technical details of the process; most descriptions of its steps come from the site's own help pages and from third-party commentary.",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "requests are shown as \"in review\" until they are approved or rejected.",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "Article Generation Process",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "Users can also suggest edits to current articles by highlighting text and submitting proposals that are reviewed by Grok, which may approve, reject, or implement them.",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "To propose a correction, a reader selects a passage and opens a \"Suggest edit\" form, which asks for the revised text, an explanation of the change and, optionally, source URLs. Grok then reviews the suggestion and approves or rejects it.",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "According to Lawfare, each suggestion moves through a visible queue. Suggestions begin as \"in review\", then become \"approved\" or \"rejected\" and finally \"implemented\". Every article carries a public log of suggestions and their outcomes.",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "The platform provides built-in AI-powered search functionality to query its article database.",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "A feature reads articles aloud in one of several selectable AI voices, including voices named Eve, Ara, Leo and Sal.",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "The featured and most-read slots are filled dynamically by an algorithmic process that surfaces high-readership or heavily queried entries rather than conferring a permanent editorial designation. The site does not publish a formal archive of featured articles.",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "Independent evidence of widespread use for these purposes is limited; available data include traffic estimates and citations in other AI systems. Similarweb estimated 6.7 million visits in June 2026.",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "Ahrefs data reported by the marketing site AEO Sherpa on 6 November 2026 showed tracked Grokipedia citations in Google AI Overviews falling from 5,525 on 1 September 2026 to 12 on 5 November 2026, and in Gemini from 6,490 to 135, while citations in Microsoft Copilot rose from 365,546 to 479,386.",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "Independent analyses of edit logs found that, before a halt, suggestions received a median decision in roughly three minutes. The system approved or implemented 76.5 percent of factual corrections, which comprised 97 percent of submissions.",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "Review of suggested edits stopped around late April 2026 and did not resume until late September 2026, interrupting coverage of later events. Subsequent activity has been uneven, with recent fact-checks on some high-profile pages but not others.",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "Elon Musk viewing the Grok AI on his phone, a primary interface for submitting user inputs to Grokipedia",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "User questions and queries submitted via the Grok app, X app, or website interfaces are converted by the system into structured encyclopedic overviews, new articles, or proposed edits to existing ones, according to platform documentation.",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "According to the site's content guidelines, Grok reviews suggestions for new articles against existing entries and may turn narrow or redundant proposals into edits to broader articles rather than creating separate pages, aiming to prevent",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "The operators also describe a verification process that classifies information as true, false, or partially supported and applies first-principles reasoning to resolve discrepancies. These descriptions have not been independently corroborated.",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "In December 2026, in a Section 301 investigation of Indonesia's structural excess capacity in manufacturing, USTR proposed tariffs of up to 18 percent on all Indonesian goods (or up to 25 percent if consultations and commitments prove unsatisfactory), with comments due January 5, 2027.",
+    "url": "https://grokipedia.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Powered by versions of the Grok AI model, it generates and reviews articles through AI processes described by its operators as fact-checking. Users cannot edit articles directly, and proposed changes are submitted for Grok to review. Its public counter has shown 6,092,140 articles since January 2026 and still showed that figure on 1 October 2026;",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "Observers and media reports have criticized it for factual inaccuracies, alleged political biases, and citations to low-credibility sources. Its operators describe the system as prioritizing truth-seeking and first-principles verification.",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "Operators position Grokipedia as generating synthesized encyclopedic entries from diverse queries for use in quick research and fact-checking.",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "The operators also describe a verification process that classifies information as true, false, or partially supported and applies first-principles reasoning to resolve discrepancies. These descriptions have not been independently corroborated.",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "Operators describe the system as oriented toward first-principles verification against external sources.",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "Musk has said the goal of Grokipedia is \"the truth, the whole truth and nothing but the truth,\" and operators describe the system as oriented toward truth-seeking and reduced human bias.",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Select a book to present its cover, then select again to read. Use the arrow keys to browse, or Escape to put a book back.",
+    "url": "https://grokipedia.com/",
+    "pass": 1
+   },
+   {
+    "quote": "company founded by Elon Musk—and serves as a competitor to Wikipedia. SpaceX acquired xAI in February 2026, and the combined company has since operated Grokipedia.",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "According to the site's own guidelines, Grok evaluates each submission and may fold redundant or narrow article suggestions into edits to existing entries;",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "According to Lawfare, each suggestion moves through a visible queue. Suggestions begin as \"in review\", then become \"approved\" or \"rejected\" and finally \"implemented\". Every article carries a public log of suggestions and their outcomes.",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "According to the site's content guidelines, Grok reviews suggestions for new articles against existing entries and may turn narrow or redundant proposals into edits to broader articles rather than creating separate pages, aiming to prevent",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "xAI asserts that the absence of open editing reduces human bias and vandalism. Critics point to compounding errors in closed feedback loops and reduced external scrutiny. A Lawfare analysis by Renée DiResta and Ronald Robertson, published in August 2026, examined 34,519 pages carrying 225,496 suggested edits.",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "In February 2026, artist Victoria Campbell used Grokipedia’s suggested edits to shape the entry about her as part of her art practice.",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "In his March 2026 essay Liquid History: Competitive Wiki Development, artist and theorist Iain Ball discussed Campbell’s biography as an example of “prompt-sculpting,” in which shaping an encyclopedia entry through prompts becomes part of the artwork.",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   },
+   {
+    "quote": "https://larrysanger.org/2025/10/grokipedia-a-first-look/",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Its AI unit was rebranded SpaceXAI in July 2026",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Users can sign in with an X account, email, Google or Apple.",
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://grokipedia.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://grokipedia.com/page/Grokipedia",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/ONE_JAPAN_KANSAI",
+    "status": "http_429",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ONA",
+   "results": [
+    "https://grokipedia.com/page/outstanding_natural_area"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 1
+  },
+  {
+   "query": "ONA 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ONA 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ONA Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ONE_JAPAN_KANSAI"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 1
+  },
+  {
+   "query": "ONA manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ONA white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ONA founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com ONA",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com ONA",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com ONA",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com ONA",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ONA note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ONA X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部1頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部1頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部1頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部1頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部1頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部1頁・検索13回）"
+ }
+}

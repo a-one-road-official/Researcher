@@ -1,0 +1,1581 @@
+{
+ "name": "Siemens AG",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜FORMNEXT案件",
+ "researched_at": "2026-12-03T04:46:56.319735+00:00",
+ "official_url": "https://www.siemens.com",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1847",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Munich and Berlin, Germany",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "~$280,418",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Deep in the Amazon, a cooperative partnered with Natura to extract essential oils from native plants. We brought a digital twin to their extraction process, cutting energy and water use while boosting income for the local community by 60%.",
+    "url": "https://www.siemens.com/ja-jp/",
+    "pass": 1
+   },
+   {
+    "quote": "Meet Fravebot. It monitors plant health, spots pests early and predicts harvests two weeks out. It learned how in a digital twin first.",
+    "url": "https://www.siemens.com/ja-jp/",
+    "pass": 1
+   },
+   {
+    "quote": "How industrial AI is transforming every step, from product design and engineering to production and operations.",
+    "url": "https://www.siemens.com/ja-jp/",
+    "pass": 1
+   },
+   {
+    "quote": "Software Improvement Group",
+    "url": "https://www.siemens.com/ja-jp/",
+    "pass": 1
+   },
+   {
+    "quote": "2003年以来、サント・アントニオ・ド・タウアのカンポ・リンポ協同組合（APROCAMP）は、ブラジルの多国籍でラテンアメリカを代表する美容・パーソナルケア企業であるNaturaにこれらの作物を供給してきました",
+    "url": "https://www.siemens.com/ja-jp/company/insights/success-stories/natura-digital-twin-amazon-agroindustry/",
+    "pass": 1
+   },
+   {
+    "quote": "Moiruプロジェクトには、エッセンシャルオイルの蒸留プロセスに高い効率を導入する以外に、APROCAMPコミュニティメンバー向けの自動化、計装、プロセス監視のtraining も含まれていました",
+    "url": "https://www.siemens.com/ja-jp/company/insights/success-stories/natura-digital-twin-amazon-agroindustry/",
+    "pass": 1
+   },
+   {
+    "quote": "The name, physical address, telephone number, and e-mail address of the Work claimant, along with the same information for you if you are acting as an authorized representative;",
+    "url": "https://www.siemens.com/ja-jp/company/customer-partner-terms/sw-terms/dmca/",
+    "pass": 1
+   },
+   {
+    "quote": "A statement under penalty of perjury that the information provided by you to SISW in your DMCA submission to SISW is accurate and that you are the owner of the Work or are authorized to act on behalf of the Work owner.",
+    "url": "https://www.siemens.com/ja-jp/company/customer-partner-terms/sw-terms/dmca/",
+    "pass": 1
+   },
+   {
+    "quote": "You must provide any necessary information in plain text. An electronic signature is acceptable.",
+    "url": "https://www.siemens.com/ja-jp/company/customer-partner-terms/sw-terms/dmca/",
+    "pass": 1
+   },
+   {
+    "quote": "If Work you uploaded has been removed by SISW in response to its receipt of a DMCA Notice as outlined above, and you believe the removal was inappropriate, you may submit a DMCA Counter Notice to SISW using the email address or physical address shown above.",
+    "url": "https://www.siemens.com/ja-jp/company/customer-partner-terms/sw-terms/dmca/",
+    "pass": 1
+   },
+   {
+    "quote": "address, along with the same information for you if you are acting as an authorized representative; and",
+    "url": "https://www.siemens.com/ja-jp/company/customer-partner-terms/sw-terms/dmca/",
+    "pass": 1
+   },
+   {
+    "quote": "A statement that you consent to the jurisdiction of the Federal District Court for the judicial district in which your address is located (or the Eastern District of Texas if you reside outside of the United States) and that you will accept service of process from the person who submitted the DMCA Notice or an agent of such person.",
+    "url": "https://www.siemens.com/ja-jp/company/customer-partner-terms/sw-terms/dmca/",
+    "pass": 1
+   },
+   {
+    "quote": "SISW reserves the right to terminate the account(s) of repeat infringers at its sole discretion. Users whose content is restored as a result of a DMCA Counter-Notice will not have the original DMCA Notice counted as a “strike” against them for repeat infringer purposes.",
+    "url": "https://www.siemens.com/ja-jp/company/customer-partner-terms/sw-terms/dmca/",
+    "pass": 1
+   },
+   {
+    "quote": "The information above is provided for general informational purposes only and is not intended as legal advice. If you have any questions about this information or your specific situation or rights, please seek legal advice from a legal professional.",
+    "url": "https://www.siemens.com/ja-jp/company/customer-partner-terms/sw-terms/dmca/",
+    "pass": 1
+   },
+   {
+    "quote": "Eigen Engineering Agentでは、スプレッドシートからの一括インポートを含め、ドライブ構成、デバイスのセットアップ、PROFINETトポロジーをすべてエージェントが処理できます",
+    "url": "https://www.siemens.com/ja-jp/company/insights/industrial-ai-changes-automation-engineers-work/",
+    "pass": 1
+   },
+   {
+    "quote": "Eigen Engineering Agent for Process Industries | Siemens",
+    "url": "https://www.siemens.com/en-us/products/process-control/simatic-pcs-7/eigen-engineering-agent-process-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Why Eigen Engineering Agent for Process Industries?",
+    "url": "https://www.siemens.com/en-us/products/process-control/simatic-pcs-7/eigen-engineering-agent-process-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Projects grown over decades",
+    "url": "https://www.siemens.com/en-us/products/process-control/simatic-pcs-7/eigen-engineering-agent-process-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Experienced engineers retire or move on, and their knowledge goes with them. New engineers need weeks on an existing project.",
+    "url": "https://www.siemens.com/en-us/products/process-control/simatic-pcs-7/eigen-engineering-agent-process-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "An AI agent that understands your DCS project and does the configuration work.",
+    "url": "https://www.siemens.com/en-us/products/process-control/simatic-pcs-7/eigen-engineering-agent-process-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Eigen Engineering Agent for Process Industries",
+    "url": "https://www.siemens.com/en-us/products/process-control/simatic-pcs-7/eigen-engineering-agent-process-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "simplifies working with complex DCS projects.",
+    "url": "https://www.siemens.com/en-us/products/process-control/simatic-pcs-7/eigen-engineering-agent-process-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Project understanding",
+    "url": "https://www.siemens.com/en-us/products/process-control/simatic-pcs-7/eigen-engineering-agent-process-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect the agent to a SIMATIC PCS 7 project and add the documents that belong to it, such as specifications, lists and descriptions",
+    "url": "https://www.siemens.com/en-us/products/process-control/simatic-pcs-7/eigen-engineering-agent-process-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Faster onboarding for new engineers and system integrators taking over a project",
+    "url": "https://www.siemens.com/en-us/products/process-control/simatic-pcs-7/eigen-engineering-agent-process-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Create and extend projects based on your standards",
+    "url": "https://www.siemens.com/en-us/products/process-control/simatic-pcs-7/eigen-engineering-agent-process-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "The agent instantiates the control modules, names them and sets their block properties",
+    "url": "https://www.siemens.com/en-us/products/process-control/simatic-pcs-7/eigen-engineering-agent-process-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Frees engineers on every project for the work that needs their expertise",
+    "url": "https://www.siemens.com/en-us/products/process-control/simatic-pcs-7/eigen-engineering-agent-process-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Bulk changes on existing projects",
+    "url": "https://www.siemens.com/en-us/products/process-control/simatic-pcs-7/eigen-engineering-agent-process-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Rename control modules and other objects across the project in one step, for example to a new tag convention",
+    "url": "https://www.siemens.com/en-us/products/process-control/simatic-pcs-7/eigen-engineering-agent-process-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Change block properties and parameter values for many instances at once",
+    "url": "https://www.siemens.com/en-us/products/process-control/simatic-pcs-7/eigen-engineering-agent-process-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Consistent results across the whole project, with fewer typing errors",
+    "url": "https://www.siemens.com/en-us/products/process-control/simatic-pcs-7/eigen-engineering-agent-process-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Late changes in a project can be absorbed quickly",
+    "url": "https://www.siemens.com/en-us/products/process-control/simatic-pcs-7/eigen-engineering-agent-process-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Project validation and optimization",
+    "url": "https://www.siemens.com/en-us/products/process-control/simatic-pcs-7/eigen-engineering-agent-process-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Validate the project against a document, such as a functional description or a device list, or against a question",
+    "url": "https://www.siemens.com/en-us/products/process-control/simatic-pcs-7/eigen-engineering-agent-process-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Get recommendations to clean up the project: unused or inconsistent objects, older code to adapt to a new standard, and a better structure",
+    "url": "https://www.siemens.com/en-us/products/process-control/simatic-pcs-7/eigen-engineering-agent-process-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Less manual cross checking between documents and the project",
+    "url": "https://www.siemens.com/en-us/products/process-control/simatic-pcs-7/eigen-engineering-agent-process-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Older projects become maintainable again and ready for extensions or migration",
+    "url": "https://www.siemens.com/en-us/products/process-control/simatic-pcs-7/eigen-engineering-agent-process-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "How to get the product",
+    "url": "https://www.siemens.com/en-us/products/process-control/simatic-pcs-7/eigen-engineering-agent-process-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "All details, including pricing and purchase, are available via",
+    "url": "https://www.siemens.com/en-us/products/process-control/simatic-pcs-7/eigen-engineering-agent-process-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Senseye Predictive Maintenance",
+    "url": "https://www.siemens.com/ja-jp/company/artificial-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "欧州最大級の乳業メーカーであるSachsenmilch社は、その多様な生産プラントのインフラにおいて、Senseye Predictive Maintenanceを導入しています",
+    "url": "https://www.siemens.com/ja-jp/company/artificial-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "Bluescopeは、Senseye Predictive Maintenanceを活用することで、メンテナンスの取り組みを刷新し、将来を見据えた体制を構築しています",
+    "url": "https://www.siemens.com/ja-jp/company/artificial-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "off the shelf product",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/avasis/",
+    "pass": 1
+   },
+   {
+    "quote": "printed circuit board",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/avasis/",
+    "pass": 1
+   },
+   {
+    "quote": "minimal marketable product",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/avasis/",
+    "pass": 1
+   },
+   {
+    "quote": "minimum viable product",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/avasis/",
+    "pass": 1
+   },
+   {
+    "quote": "process ind and drives",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/avasis/",
+    "pass": 1
+   },
+   {
+    "quote": "pumps fans and compressors",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/avasis/",
+    "pass": 1
+   },
+   {
+    "quote": "safe release training engineer",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/avasis/",
+    "pass": 1
+   },
+   {
+    "quote": "Siemens Direct Sourcing program is a contingent workforce talent community managed by HireGenics that connects temporary workers to temporary assignments across Siemens US and Canada.",
+    "url": "https://www.siemens.com/ja-jp/company/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "Contingent opportunities only - managed by HireGenics.",
+    "url": "https://www.siemens.com/ja-jp/company/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn about our application process, our guidelines for the use of AI in applications, and get access to useful tips that can guide you through the various steps.",
+    "url": "https://www.siemens.com/ja-jp/company/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how to create your individual growth journey through programs, initiatives and lifelong learning.",
+    "url": "https://www.siemens.com/ja-jp/company/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "Siemens Graduate Program",
+    "url": "https://www.siemens.com/ja-jp/company/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "In an international 2-year entry-level program with three assignments you build up in-depth knowledge and experience.",
+    "url": "https://www.siemens.com/ja-jp/company/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "Upload your CV to create a smart profile that matches your skills with the most relevant opportunities at Siemens.",
+    "url": "https://www.siemens.com/ja-jp/company/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "High-voltage engineering and major international projects",
+    "url": "https://www.siemens.com/ja-jp/company/history-heritage/",
+    "pass": 1
+   },
+   {
+    "quote": "The invention of the dynamo machine and the completion of large-scale, technologically demanding projects earned Siemens & Halske international acclaim.",
+    "url": "https://www.siemens.com/ja-jp/company/history-heritage/",
+    "pass": 1
+   },
+   {
+    "quote": "Siemens refocused its corporate structure in 1969, to take due account of its markets' increasing globalization and the challenges of technological progress.",
+    "url": "https://www.siemens.com/ja-jp/company/history-heritage/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "We’ve launched the Eigen Engineering Agent, purpose-built AI for industrial automation engineering. It moves AI beyond generating suggestions to executing engineering tasks end-to-end. Now available for more than 600,000 TIA Portal users.",
+    "url": "https://www.siemens.com/ja-jp/",
+    "pass": 1
+   },
+   {
+    "quote": "Deep in the Amazon, a cooperative partnered with Natura to extract essential oils from native plants. We brought a digital twin to their extraction process, cutting energy and water use while boosting income for the local community by 60%.",
+    "url": "https://www.siemens.com/ja-jp/",
+    "pass": 1
+   },
+   {
+    "quote": "Meet Fravebot. It monitors plant health, spots pests early and predicts harvests two weeks out. It learned how in a digital twin first.",
+    "url": "https://www.siemens.com/ja-jp/",
+    "pass": 1
+   },
+   {
+    "quote": "E-book: Industrial AI across the value chain",
+    "url": "https://www.siemens.com/ja-jp/",
+    "pass": 1
+   },
+   {
+    "quote": "How industrial AI is transforming every step, from product design and engineering to production and operations.",
+    "url": "https://www.siemens.com/ja-jp/",
+    "pass": 1
+   },
+   {
+    "quote": "Bringing physical AI to the factory floor",
+    "url": "https://www.siemens.com/ja-jp/",
+    "pass": 1
+   },
+   {
+    "quote": "We're partnering with Humanoid to deploy the HMND 01 Alpha robot in our Erlangen factory. Built on the NVIDIA physical AI stack, it completes autonomous logistics tasks across a full shift.",
+    "url": "https://www.siemens.com/ja-jp/",
+    "pass": 1
+   },
+   {
+    "quote": "The latest evolution of our Gridscale X platform brings AI-powered, agentic capabilities to PSS®E transmission planning to accelerate studies and expand team capacity for grid operators.",
+    "url": "https://www.siemens.com/ja-jp/",
+    "pass": 1
+   },
+   {
+    "quote": "このプロセスで作成されたデータはすべてIndustrial Edge によってローカルに記録されます",
+    "url": "https://www.siemens.com/ja-jp/company/insights/success-stories/natura-digital-twin-amazon-agroindustry/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial AI がエンジニアの働き方を変える10の方法",
+    "url": "https://www.siemens.com/ja-jp/company/insights/industrial-ai-changes-automation-engineers-work/",
+    "pass": 1
+   },
+   {
+    "quote": "Eigen Engineering Agentは、Industrial AI が助言をやめて行動を開始するとどうなるかを示しています",
+    "url": "https://www.siemens.com/ja-jp/company/insights/industrial-ai-changes-automation-engineers-work/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial AI ソリューションは、現実世界への影響というよりは概念実証のように感じられます",
+    "url": "https://www.siemens.com/ja-jp/company/insights/industrial-ai-changes-automation-engineers-work/",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、私たちのプロダクショングレードのIndustrial AI は、すでに世界規模で測定可能な利益をもたらしています",
+    "url": "https://www.siemens.com/ja-jp/company/insights/industrial-ai-changes-automation-engineers-work/",
+    "pass": 1
+   },
+   {
+    "quote": "これは、Industrial AI が画面から離れたときの様子です",
+    "url": "https://www.siemens.com/ja-jp/company/insights/industrial-ai-changes-automation-engineers-work/",
+    "pass": 1
+   },
+   {
+    "quote": "Eigen Engineering Agentは、現実の世界で機能するIndustrial AI です",
+    "url": "https://www.siemens.com/ja-jp/company/insights/industrial-ai-changes-automation-engineers-work/",
+    "pass": 1
+   },
+   {
+    "quote": "Extensions and modernization must not disturb the running plant or the validated state of the system.",
+    "url": "https://www.siemens.com/en-us/products/process-control/simatic-pcs-7/eigen-engineering-agent-process-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Your engineers make the decisions. The running plant stays untouched.",
+    "url": "https://www.siemens.com/en-us/products/process-control/simatic-pcs-7/eigen-engineering-agent-process-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Get started with the Industrial AI solution",
+    "url": "https://www.siemens.com/en-us/products/process-control/simatic-pcs-7/eigen-engineering-agent-process-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "This robust, flexibly adaptable process control system ensures optimal availability and maximum efficiency throughout your plant's entire lifecycle.",
+    "url": "https://www.siemens.com/en-us/products/process-control/simatic-pcs-7/eigen-engineering-agent-process-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Siemens Industrial Copilot は、バリューチェーン全体の人々を支援する当社の生成AIアシスタントです",
+    "url": "https://www.siemens.com/ja-jp/company/artificial-intelligence/",
+    "pass": 1
+   },
+   {
+    "quote": "aerospace and defense",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/avasis/",
+    "pass": 1
+   },
+   {
+    "quote": "plant design engineering",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/avasis/",
+    "pass": 1
+   },
+   {
+    "quote": "pumped hydro plant icon",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/avasis/",
+    "pass": 1
+   },
+   {
+    "quote": "Siemens is one of the top 10 software companies, #1 in industrial software",
+    "url": "https://www.siemens.com/ja-jp/company/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "The joint stock company expanded and established Siemensstadt – a new, rapidly growing industrial campus at the gates of Berlin.",
+    "url": "https://www.siemens.com/ja-jp/company/history-heritage/",
+    "pass": 1
+   },
+   {
+    "quote": "From more efficient factories, smarter buildings, grids, transportations and healthcare, the company creates technology with purpose adding real value for customers.",
+    "url": "https://www.siemens.com/ja-jp/company/history-heritage/",
+    "pass": 1
+   },
+   {
+    "quote": "Capacity to capability in U.S. pharma manufacturing",
+    "url": "https://www.siemens.com/ja-jp/company/insights/us-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Pharmaceutical | Manufacturing",
+    "url": "https://www.siemens.com/ja-jp/company/insights/us-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial AI and the next era of American growth",
+    "url": "https://www.siemens.com/ja-jp/company/insights/us-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial AI in manufacturing",
+    "url": "https://www.siemens.com/ja-jp/company/insights/us-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Digital Industries | Manufacturing",
+    "url": "https://www.siemens.com/ja-jp/company/insights/us-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "China is leading the world in e-mobility, driven by companies like CASMT, a provider of intelligent automation for the electric vehicle industry. In this business, speed is the name of the game, because auto manufacturers want solutions that can move from design to production in months rather than years – without compromising quality, reliability or safety.",
+    "url": "https://www.siemens.com/en-us/company/insights/success-stories/casmt-inspekto-eigen-engineering-agent/",
+    "pass": 1
+   },
+   {
+    "quote": "Felix Baer, Head of Autonomous Factory China , Siemens",
+    "url": "https://www.siemens.com/en-us/company/insights/success-stories/casmt-inspekto-eigen-engineering-agent/",
+    "pass": 1
+   },
+   {
+    "quote": "CASMT is a leading provider of intelligent automation and manufacturing solutions for the electric vehicle industry. The company focuses on AI-driven planning to deliver flexible production systems and comprehensive testing and assembly lines.",
+    "url": "https://www.siemens.com/en-us/company/insights/success-stories/casmt-inspekto-eigen-engineering-agent/",
+    "pass": 1
+   },
+   {
+    "quote": "AI system that inspects quality visually and autonomously directly on the production line",
+    "url": "https://www.siemens.com/en-us/company/insights/success-stories/casmt-inspekto-eigen-engineering-agent/",
+    "pass": 1
+   },
+   {
+    "quote": "Siemens AG is a German industrial technology powerhouse. It monetizes factory automation software (Digital Industries), grid/building infrastructure (Smart Infrastructure), high-speed rail (Mobility), and medical technology...",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens makes money by selling industrial hardware, software and long-term service to businesses and public operators. Digital Industries sells SIMATIC controllers, drives and the Xcelerator software portfolio (NX,…",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Technology",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "The Industrial Software Pivot (Digital Twin)",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "The Factory Automation Monopoly (Simatic)",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens matters because it sits inside the hidden machinery of modern economies: factories, grids, trains, hospitals, data centers and the software used to design and operate them.",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens wins when customers want one trusted industrial partner to connect hardware, engineering software, automation controls, energy systems and service over decades.",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "A telegraph workshop became one of the world's defining industrial technology companies.",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens makes money by selling industrial hardware, software and long-term service to businesses and public operators.",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens earns revenue from Digital Industries (automation hardware and industrial software), Smart Infrastructure (electrification, grid and building technology), Mobility (trains, signaling and service) and its consolidated stake in Siemens Healthineers. Group revenue was ~$89.2B (EUR78.9B) in fiscal 2025.",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "What is Siemens AG and what industrial technology solutions does it provide?",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens AG is a German industrial technology company providing factory automation, industrial software, building and grid technology and rail systems. Headquartered in Munich, it employed about 318,000 people as of September 30, 2025.",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Roland Busch is the President and Chief Executive Officer of Siemens AG, appointed in February 2021. Busch, a physicist with a doctorate from the University of Erlangen-Nuremberg, joined Siemens in 1994 and has spearheaded the company's transformation into a premier industrial software and digital enterprise leader.",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens operates four core industrial business segments: Digital Industries (factory automation, PLCs, industrial software), Smart Infrastructure (building automation, electrification, smart grids), Mobility (high-speed passenger trains, locomotives, rail automation), and Siemens Healthineers (publicly listed medical imaging and diagnostics subsidiary).",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Xcelerator is an open digital business platform comprising curated IoT-enabled hardware, industrial software, and digital services from Siemens and certified third parties. It provides standard APIs and a developer marketplace to accelerate digital transformation for industrial, building, and transportation clients.",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "What is Siemens' market leadership in Factory Automation and PLCs?",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens is the global market leader in programmable logic controllers (PLCs with SIMATIC S7), industrial automation software (TIA Portal), and CNC numerical controls (SINUMERIK), powering automated assembly lines for automotive, pharmaceutical, chemical, and food manufacturing worldwide.",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Mobility is a global leader in transport solutions, manufacturing the well-known ICE 4 and Velaro high-speed passenger trains, Mireo and Desiro regional trains, Vectron electric locomotives, and advanced computerized rail signaling systems (ETCS Level 2).",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "industrial-automation",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens AG: From Telegraphs to AI Factories, a 179-Year-Old Company Controlling the World's 'Front Lines'｜しゃもじ",
+    "url": "https://note.com/real_pony7045/n/n8a054baea63b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens AG: From Telegraphs to AI Factories, a 179-Year-Old Company Controlling the World's 'Front Lines'",
+    "url": "https://note.com/real_pony7045/n/n8a054baea63b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Germany's Siemens might seem a bit low-profile to the average consumer. It is not a company that sells smartphones, nor does it operate social media platforms. However, it supports a massive amount of the infrastructure behind society, including factory control equipment, building power management, railway signaling, power transmission facilities, and product design software.",
+    "url": "https://note.com/real_pony7045/n/n8a054baea63b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The current CEO is Roland Busch. He took office in 2021, and a five-year contract extension starting in April 2025 has also been approved. What he is promoting is transforming Siemens from a mere electrical and heavy machinery manufacturer into a technology company that sells hardware, industrial software, data, and AI as an integrated package.",
+    "url": "https://note.com/real_pony7045/n/n8a054baea63b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The common thread of the business is to deeply integrate into the customer's facilities and processes. Once introduced, switching to another manufacturer incurs significant costs such as design changes, re-verification, employee training, and downtime. Customers are not just buying cheap machines; they are buying factories and railways that do not stop. This is where Siemens' competitiveness lies.",
+    "url": "https://note.com/real_pony7045/n/n8a054baea63b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial AI is different from chatbots",
+    "url": "https://note.com/real_pony7045/n/n8a054baea63b?hl=en",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "The name, physical address, telephone number, and e-mail address of the Work claimant, along with the same information for you if you are acting as an authorized representative;",
+    "url": "https://www.siemens.com/ja-jp/company/customer-partner-terms/sw-terms/dmca/",
+    "pass": 1
+   },
+   {
+    "quote": "Once SISW receives your DMCA notice, you will receive an automated email acknowledging receipt of your notice. If SISW has questions about your notice, we will email you requesting more information. Once SISW receives the additional information from you, it will investigate your claim.",
+    "url": "https://www.siemens.com/ja-jp/company/customer-partner-terms/sw-terms/dmca/",
+    "pass": 1
+   },
+   {
+    "quote": "If Work you uploaded has been removed by SISW in response to its receipt of a DMCA Notice as outlined above, and you believe the removal was inappropriate, you may submit a DMCA Counter Notice to SISW using the email address or physical address shown above.",
+    "url": "https://www.siemens.com/ja-jp/company/customer-partner-terms/sw-terms/dmca/",
+    "pass": 1
+   },
+   {
+    "quote": "Your contact information, including name, physical address, telephone number, and email",
+    "url": "https://www.siemens.com/ja-jp/company/customer-partner-terms/sw-terms/dmca/",
+    "pass": 1
+   },
+   {
+    "quote": "The name, physical address, telephone number, and e-mail address of the Work claimant, along with the same information for you if you are acting as an authorized representative;",
+    "url": "https://www.siemens.com/en-us/company/customer-partner-terms/sw-terms/dmca/",
+    "pass": 1
+   },
+   {
+    "quote": "Once SISW receives your DMCA notice, you will receive an automated email acknowledging receipt of your notice. If SISW has questions about your notice, we will email you requesting more information. Once SISW receives the additional information from you, it will investigate your claim.",
+    "url": "https://www.siemens.com/en-us/company/customer-partner-terms/sw-terms/dmca/",
+    "pass": 1
+   },
+   {
+    "quote": "If Work you uploaded has been removed by SISW in response to its receipt of a DMCA Notice as outlined above, and you believe the removal was inappropriate, you may submit a DMCA Counter Notice to SISW using the email address or physical address shown above.",
+    "url": "https://www.siemens.com/en-us/company/customer-partner-terms/sw-terms/dmca/",
+    "pass": 1
+   },
+   {
+    "quote": "Your contact information, including name, physical address, telephone number, and email",
+    "url": "https://www.siemens.com/en-us/company/customer-partner-terms/sw-terms/dmca/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Removes the most repetitive part of SIMATIC PCS 7 engineering: creating hundreds of similar control modules by hand",
+    "url": "https://www.siemens.com/en-us/products/process-control/simatic-pcs-7/eigen-engineering-agent-process-industries/",
+    "pass": 1
+   },
+   {
+    "quote": "We believe that technology with purpose has the potential to solve the greatest challenges of our time. Our international team sets that work in motion, and as a part of it, you can unlock your own impactful future career.",
+    "url": "https://www.siemens.com/ja-jp/company/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "2 to 3 days per week of mobile working is set as worldwide standard - for about 112,000 employees at 125 locations in 43 countries.",
+    "url": "https://www.siemens.com/ja-jp/company/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "Employees that drive innovation",
+    "url": "https://www.siemens.com/ja-jp/company/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "Siemens turned its sights systematically to growth fields – a new corporate orientation and structure, carefully selected acquisitions and new innovation methods were to make the company fit for the future.",
+    "url": "https://www.siemens.com/ja-jp/company/history-heritage/",
+    "pass": 1
+   },
+   {
+    "quote": "The portraits are part of",
+    "url": "https://www.siemens.com/en-us/company/about/partnerships/arts-program/",
+    "pass": 1
+   },
+   {
+    "quote": "Quality assurance is also part of the EMB demo machine with",
+    "url": "https://www.siemens.com/en-us/company/insights/success-stories/casmt-inspekto-eigen-engineering-agent/",
+    "pass": 1
+   },
+   {
+    "quote": "Siemens: Founded 1847, ~$89.2B Revenue (FY2025)",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Company Profile: Revenue, Business Model & Strategy",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens AG reported FY2025 revenue of ~$89.2B (EUR78.9B) and net income of ~$11.8B (EUR10.4B). Roland Busch has been CEO since 2021. In Q3 FY2026 revenue rose 8% to ~$23.5B (EUR20.8B) with a record ~$149B (EUR132B) backlog.",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Cover Siemens revenue disclosures, business model, leadership, and competitive strategy.",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens financials & revenue",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Annual Revenue (FY2025)",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens AG was founded in 1847 in Berlin, Germany and reported ~$89.2B in annual revenue for fiscal year 2025. This was up 3.9% from FY2024. Net income was ~$10.9B, a net margin of 12.2%.",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue growth, FY2020 to FY2025",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "FY2025 revenue divided by 318,000 employees; headcount may use another date",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Annual revenue change",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens had ~$89.2B in revenue for fiscal year 2025. Data covers 6 fiscal years. Market capitalization stands at approximately $237B.",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens has completed 7 documented acquisitions. Explore the full acquisition history and strategic rationale behind each deal.",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens acquisitions →",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "The ONE Tech Company strategy focuses Siemens on automation, digitalization and electrification. Key moves include the roughly $10B Altair Engineering acquisition and the $5.1B Dotmatics deal in 2025 to deepen…",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens earns revenue from Digital Industries (automation hardware and industrial software), Smart Infrastructure (electrification, grid and building technology), Mobility (trains, signaling and service) and its consolidated stake in Siemens Healthineers. Group revenue was ~$89.2B (EUR78.9B) in fiscal 2025.",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens AG is publicly traded on Xetra under SIE and is mostly owned by institutional investors. The Siemens family remains a notable long-term shareholder with a low-single-digit percentage stake.",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens AG maintains dual corporate headquarters in Munich and Berlin, Germany. Its shares are listed on the Frankfurt Stock Exchange (Xetra: SIE) as a flagship DAX 40 constituent, with American Depositary Receipts (ADRs) trading over-the-counter in the United States (OTC: SIEGY).",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens operates four core industrial business segments: Digital Industries (factory automation, PLCs, industrial software), Smart Infrastructure (building automation, electrification, smart grids), Mobility (high-speed passenger trains, locomotives, rail automation), and Siemens Healthineers (publicly listed medical imaging and diagnostics subsidiary).",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "business model, revenue streams, and strategic moats in",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": ", official earnings releases, and verified press statements. Revenue figures are reviewed and updated periodically.",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "We use company filings, annual reports, company statements and press reports, with primary sources preferred where available. Each financial row shows its recorded source. Full-year figures are separated from annualized run-rates, partial periods and forecasts; unaudited figures carry a label. Source detail varies by company, so check the linked material when the reporting basis matters.",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue history and fiscal metrics",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "The data and narrative synthesized in this intelligence report were verified against primary sources:",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens AG 2025 revenue figure: Siemens Aktiengesellschaft (ETR:SIE) annual reports, as compiled by S&P Global (via StockAnalysis)",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "ただし、成長率だけでなく、AI機能がソフトウェアARR、顧客継続率、利益率にどう結び付くかを見る必要がある",
+    "url": "https://note.com/bright_crab2267/n/n015f4b7fad57",
+    "pass": 3
+   },
+   {
+    "quote": "市場が確認したいのは、AI製品の発表件数ではなく、ソフトウェアARR、Digital Industries利益率、フリーキャッシュフロー、ROCEである",
+    "url": "https://note.com/bright_crab2267/n/n015f4b7fad57",
+    "pass": 3
+   },
+   {
+    "quote": "Digital Industriesのソフトウェア売上・ARR・利益率",
+    "url": "https://note.com/bright_crab2267/n/n015f4b7fad57",
+    "pass": 3
+   },
+   {
+    "quote": "まず、シーメンスは1999年に半導体部門を「インフィニオン・テクノロジーズ（Infineon Technologies AG）」として分社化し、2000年に公開株式として上場させました",
+    "url": "https://note.com/better_equation/n/n018cd0a49f0e",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Siemens Healthineers、社名・ブランド名を「Healthineers（ヘルシ二アーズ）」に変更 - Siemens Healthineers Japan",
+    "url": "https://www.siemens-healthineers.com/jp/press-room/press-releases/pr-20261106-healthineers",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "シーメンス - Wikipedia — シーメンス （独: Siemens AG 、 発音: [ˈziːməns] [2]ズィーメンス 、1847年 - 現在）は、 ドイツ の バイエルン州 ミュンヘン にある 電機メーカー。 ジーメンス とも表記される [3]。 もともと 電信 、 電車 、 電子機器 の製造会社から発展し、現在では 情報通信 、 交通 、 防衛 、生産設備、 家電 ...",
+    "url": "https://ja.wikipedia.org/wiki/シーメンス",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Siemens AG achieves rapid IoT deployment and real ... — Siemens AG (Appliances, Electrical, and Electronics Manufacturing) partnered with Amazon Web Services (IT Services and IT Consulting) to solve key challenges. \"Siemens AG - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/amazonwebservices/case-study/siemens-ag-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Case Study Siemens AG | PDF | Risk | Siemens — This document contains statements related to our future business and financial performance and future events or developments involving Siemens that may constitute forward-looking statements.",
+    "url": "https://www.scribd.com/document/811328065/Customer-Case-Study-Siemens-AG",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens AG – Revenue, Valuation & Top Competitors – 2026 — Discover Siemens AG's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/siemens-ag",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens: Founded 1847, ~$89.2B Revenue (FY2025) — Oct 1, 2026 · Siemens AG key figures Siemens AG was founded in 1847 in Munich and Berlin, Germany and reported ~$89.2B in annual revenue for fiscal year 2025. This was up 3.9% from FY2024. Net income was ~$10.9B, a net margin of 12.2%.",
+    "url": "https://corpdigest.com/company/siemens",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Siemens AG: From Telegraphs to AI Factories, a 179-Year-Old ... Siemens AG: From Telegraphs to AI Factories, a 179-Year-Old Company Controlling the World's 'Front Lines'Germany's Siemens might seem a bit low-profile to the average consumer.",
+    "url": "https://note.com/real_pony7045/n/n8a054baea63b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "シーメンス企業分析レポート｜産業AI・デジタルツイン・電化を束ねる... Aug 2, 2026 · 本レポートは、公開情報をもとにシーメンスの事業構造・業績・競争優位・リスク要因を整理した分析資料です。特定銘柄の売買を推奨するものではありません。 作成日：2026年8月2日 対象企業：Siemens AG（ティッカー：SIE） 市場：Xetra／フランクフルト証券取引所 セクター：産業テクノロジー ...",
+    "url": "https://note.com/bright_crab2267/n/n015f4b7fad57",
+    "pass": 3
+   },
+   {
+    "quote": "2000年以降のシーメンスの経営戦略を紐解く｜Better Equation Researc... May 3, 2025 · シーメンス（Siemens AG）は2000年以降、事業ポートフォリオの大規模な改革を進め、買収（M&A）や事業売却、スピンオフ（会社分割）を戦略的に活用してきました。伝統的な総合電機メーカーであった同社は、「選択と集中」によって重点分野を定め、不採算・非中核事業を切り離す一方、成長 ...",
+    "url": "https://note.com/better_equation/n/n018cd0a49f0e",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Siemens AG: From Telegraphs to AI Factories, a 179-Year-Old Company Controlling the World's 'Front Lines'｜しゃもじ",
+    "url": "https://note.com/real_pony7045/n/n8a054baea63b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens AG: From Telegraphs to AI Factories, a 179-Year-Old Company Controlling the World's 'Front Lines'",
+    "url": "https://note.com/real_pony7045/n/n8a054baea63b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Germany's Siemens might seem a bit low-profile to the average consumer. It is not a company that sells smartphones, nor does it operate social media platforms. However, it supports a massive amount of the infrastructure behind society, including factory control equipment, building power management, railway signaling, power transmission facilities, and product design software.",
+    "url": "https://note.com/real_pony7045/n/n8a054baea63b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The banner Siemens currently holds is 'Industrial AI.' When people think of AI companies, they imagine chatbots or image generation. However, in factories, it is crucial to improve quality without stopping machines, save electricity, predict equipment failures, and quickly reflect design changes. Rather than flashy demos, the loss of even one minute of downtime on the factory floor is more signifi",
+    "url": "https://note.com/real_pony7045/n/n8a054baea63b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "1847, a small workshop in Berlin",
+    "url": "https://note.com/real_pony7045/n/n8a054baea63b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The company was founded on October 12, 1847. Werner von Siemens and precision mechanic Johann Georg Halske established the 'Siemens & Halske Telegraph Construction Firm' in Berlin to manufacture pointer telegraphs. There were only 10 employees. The pointer telegraph was a device that allowed people to send messages without knowing Morse code, lowering the barrier to communication at the time. Siem",
+    "url": "https://note.com/real_pony7045/n/n8a054baea63b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The company looked abroad early on. In 1848, it won a contract to build a long-distance telegraph line between Berlin and Frankfurt. In 1853, it received an order from the Russian government to build a telegraph network of approximately 9,000 kilometers. By winning large-scale overseas infrastructure projects, it handled not just the equipment, but also design, construction, and maintenance. The b",
+    "url": "https://note.com/real_pony7045/n/n8a054baea63b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "シーメンス企業分析レポート｜産業AI・デジタルツイン・電化を束ねる「現実世界のテクノロジー企業」｜企業を構造で読む｜AI企業分析レポート",
+    "url": "https://note.com/bright_crab2267/n/n015f4b7fad57",
+    "pass": 3
+   },
+   {
+    "quote": "シーメンス企業分析レポート｜産業AI・デジタルツイン・電化を束ねる「現実世界のテクノロジー企業」",
+    "url": "https://note.com/bright_crab2267/n/n015f4b7fad57",
+    "pass": 3
+   },
+   {
+    "quote": "本レポートは、公開情報をもとにシーメンスの事業構造・業績・競争優位・リスク要因を整理した分析資料です。特定銘柄の売買を推奨するものではありません。",
+    "url": "https://note.com/bright_crab2267/n/n015f4b7fad57",
+    "pass": 3
+   },
+   {
+    "quote": "：Siemens AG（ティッカー：SIE）",
+    "url": "https://note.com/bright_crab2267/n/n015f4b7fad57",
+    "pass": 3
+   },
+   {
+    "quote": "：産業テクノロジー、オートメーション、電化、鉄道、産業ソフトウェア",
+    "url": "https://note.com/bright_crab2267/n/n015f4b7fad57",
+    "pass": 3
+   },
+   {
+    "quote": "シーメンスは、工場の自動化機器を販売するだけの企業ではない。PLCやドライブ、産業制御といった現実世界のOT（Operational Technology）を起点に、設計・シミュレーション・デジタルツイン・産業AI・電力インフラ・鉄道までをつなぐ、世界有数の産業テクノロジー企業である。",
+    "url": "https://note.com/bright_crab2267/n/n015f4b7fad57",
+    "pass": 3
+   },
+   {
+    "quote": "2025年度は売上高789億ユーロ、純利益104億ユーロ、フリーキャッシュフロー108億ユーロと過去最高水準を記録した。2026年度上期もデジタル事業が19％成長し、受注残は1,240億ユーロに達した。一方、短期循環の影響を受けやすい工場自動化、中国需要、為替・関税、AltairとDotmaticsの大型買収統合は継続的な確認点になる。",
+    "url": "https://note.com/bright_crab2267/n/n015f4b7fad57",
+    "pass": 3
+   },
+   {
+    "quote": "シーメンスの本質は、現実の設備・工場・建物・鉄道から生まれるデータと、ソフトウェア、デジタルツイン、AIを一体化できる点にある。市場はすでにこの構造的成長を一定程度評価しており、今後は産業AIの話題性よりも、デジタル売上の継続成長と利益・キャッシュへの転換が重要になる。",
+    "url": "https://note.com/bright_crab2267/n/n015f4b7fad57",
+    "pass": 3
+   },
+   {
+    "quote": "2000年以降のシーメンスの経営戦略を紐解く｜Better Equation Research",
+    "url": "https://note.com/better_equation/n/n018cd0a49f0e",
+    "pass": 3
+   },
+   {
+    "quote": "2000年以降のシーメンスの経営戦略を紐解く",
+    "url": "https://note.com/better_equation/n/n018cd0a49f0e",
+    "pass": 3
+   },
+   {
+    "quote": "Better Equation Research",
+    "url": "https://note.com/better_equation/n/n018cd0a49f0e",
+    "pass": 3
+   },
+   {
+    "quote": "シーメンス（Siemens AG）は2000年以降、事業ポートフォリオの大規模な改革を進め、買収（M&A）や事業売却、スピンオフ（会社分割）を戦略的に活用してきました。伝統的な総合電機メーカーであった同社は、「選択と集中」によって重点分野を定め、不採算・非中核事業を切り離す一方、成長分野の技術や事業を積極的に取り込む方針へとかじを切りました。その結果、半導体、照明、家電、通信機器といった従来からの事業はシーメンス本体から離れ、代わって産業オートメーション、デジタル産業、スマートインフラ、ヘルスケア、鉄道などに経営資源を集中する姿へと変貌しています。本章では、2000年から2025年までの主要なM&Aトランザクションを年次順に振り返り、その背景や目的、取引額、業界への影響、そしてスピンオフ企業の現況について解説します。",
+    "url": "https://note.com/better_equation/n/n018cd0a49f0e",
+    "pass": 3
+   },
+   {
+    "quote": "年以降のシーメンスの経営戦略を紐解いてみた！",
+    "url": "https://note.com/better_equation/n/n018cd0a49f0e",
+    "pass": 3
+   },
+   {
+    "quote": "2000年代前半：非中核部門のスピンオフと買収による事業拡大",
+    "url": "https://note.com/better_equation/n/n018cd0a49f0e",
+    "pass": 3
+   },
+   {
+    "quote": "まず、シーメンスは1999年に半導体部門を「インフィニオン・テクノロジーズ（Infineon Technologies AG）」として分社化し、2000年に公開株式として上場させました。当時、半導体市場の変動が激しく、大規模投資が必要な分野を本体から切り離すことで、親会社の財務負担軽減と事業価値の最大化を図りました。インフィニオンは独立後、メモリ事業を分離（※2006年にキマンダ社を設立）するなど再編を経て、現在では自動車・産業向けのパワー半導体で世界有数のメーカーとなっています。",
+    "url": "https://note.com/better_equation/n/n018cd0a49f0e",
+    "pass": 3
+   },
+   {
+    "quote": "Atecs Mannesmann買収（2001年）",
+    "url": "https://note.com/better_equation/n/n018cd0a49f0e",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Siemens Press Office (@siemens_press) / X - x.com . @Siemens and @SiemensHealth donate €200,000 for earthquake victims in #Myanmar and #Thailand. Both companies have called on their employees to make donations, and every euro contributed will be matched as part of this donation drive. ⬇️ Siemens AG and Siemens Healthineers AG donate €200,000 for ea ...",
+    "url": "https://x.com/siemens_press",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens USA (@SiemensUSA) / X Siemens is recognized as a Leader in the Gartner® Magic Quadrant™ for PLM. Our clear vision for AI and the ability to execute on it is helping customers move faster across the product lifecycle. sie.ag/5Essge ...",
+    "url": "https://x.com/siemensUSA",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens España (@siemens_es) / X Canal oficial de Siemens en España. Desde 1895, impulsando la #innovación de 🇪🇸 💻 Política de Privacidad y Cookies: sie.ag/2CwUFr9",
+    "url": "https://x.com/siemens_es",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Press Office (@siemens_press) / X Siemens Press Office @siemens_press May 14, 2025 Tomorrow, we’ll share our financial results for Q2 FY 2025. 📰 Check out the agenda (all times CEST) ⬇ ️ 7:00 a.m. Earnings Release and Press Release ️ 8:00 a.m. Press Conference Call ️ 9:30 a.m. Analyst Call More information is available at: sie.ag/4em3Ez 00:00 2 13",
+    "url": "https://x.com/siemens_press",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Siemens - LinkedIn Siemens Automation Machinery Manufacturing About us Siemens AG (Berlin and Munich) is a leading technology company focused on industry, infrastructure, mobility, and healthcare.",
+    "url": "https://www.linkedin.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens | LinkedIn Siemens Fabricación de maquinaria de automatización Resumen Empleos Vida en la empresa Sobre nosotros Siemens AG (Berlin and Munich) is a leading technology company focused on industry, infrastructure, mobility, and healthcare. The company’s purpose is to create technology to transform the everyday, for everyone.",
+    "url": "https://mx.linkedin.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens - LinkedIn Siemens Automation Machinery Manufacturing About us Siemens AG (Berlin and Munich) is a leading technology company focused on industry, infrastructure, mobility, and healthcare. The company’s purpose is to create technology to transform the everyday, for everyone.",
+    "url": "https://ca.linkedin.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens | LinkedIn Siemens Herstellung von Automatisierungsanlagen Jobs anzeigen Folgen Übersicht Stellen Unternehmenskultur Info Siemens AG (Berlin and Munich) is a leading technology company focused on industry, infrastructure, mobility, and healthcare. The company’s purpose is to create technology to transform the everyday, for everyone.",
+    "url": "https://de.linkedin.com/company/siemens",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Siemens | Munich - FacebookSiemens - FacebookSiemens - FacebookSiemens - FacebookSiemens - FacebookSiemens - FacebookSiemens | Wien - Facebook 5 days ago · Siemens, Munich. 1,715,012 followers · 4,091 talking about this. A technology company focused on industry, infrastructure, mobility, and healthcare. Nov 23, 2026 · The right lender. 🤝 Siemens Financial Services’ clean energy financing helped tu",
+    "url": "https://www.facebook.com/Siemens/",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens - FacebookSiemens - FacebookSiemens - FacebookSiemens - FacebookSiemens - FacebookSiemens | Wien - Facebook Nov 23, 2026 · The right lender. 🤝 Siemens Financial Services’ clean energy financing helped turn a community’s vision into a major solar and battery storage project that’s helping power local homes and support an energy-independent future. Imagine a future where \"forever chemicals\" ",
+    "url": "https://www.facebook.com/siemensusa/",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens - FacebookSiemens - FacebookSiemens - FacebookSiemens - FacebookSiemens | Wien - Facebook Siemens. 1,712,944 followers · 4 talking about this. A technology company focused on industry, infrastructure, mobility, and healthcare. Mar 25, 2026 · Siemens in India plays a key role to develop the #industrialai operating system. Siemens combines #AI, #digitaltwins, and #automation in an industrial",
+    "url": "https://www.facebook.com/SiemensUKNews/",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens - FacebookSiemens - FacebookSiemens - FacebookSiemens | Wien - Facebook Mar 25, 2026 · Siemens in India plays a key role to develop the #industrialai operating system. Siemens combines #AI, #digitaltwins, and #automation in an industrial operating system through an expanded partnership with NVIDIA. Read more: https://sie.ag/zGKpn Three incredible days. Endless conversations. One shared vis",
+    "url": "https://www.facebook.com/SiemensInIndia/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.siemens.com/ja-jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/company/insights/success-stories/natura-digital-twin-amazon-agroindustry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/company/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/company/customer-partner-terms/sw-terms/dmca/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/company/insights/industrial-ai-changes-automation-engineers-work/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/products/process-control/simatic-pcs-7/eigen-engineering-agent-process-industries/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/company/insights/rajecek-fravebot-agriculture-monitoring-harvesting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/company/artificial-intelligence/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/ecosystem/avasis/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/company/insights/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/company/jobs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/company/history-heritage/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/company/about/partnerships/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/company/about/partnerships/arts-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/company/insights/us-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/company/insights/success-stories/casmt-inspekto-eigen-engineering-agent/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/company/customer-partner-terms/sw-terms/dmca/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/industries/data-centers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/industries/chemicals/hydrogen/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/industries/commercial-real-estate/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://images.sw.cdn.siemens.com/siemens-disw-assets/public/SqBcRcT3P3jMc49yDtAwP/en-US/us-manufacturing-1-billion-story--twitter-1200x600.jpg?auto=format%2Ccompress&w=640&h=360&fit=crop&crop=faces%2Cedges&q=60",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://assets.new.siemens.com/dam-asset/31d79d7d-b294-4d8b-ab42-b2dc896a0d7f/Growth-Summit-2026-banner-image.jpeg?auto=format%2Ccompress&w=640&h=360&fit=crop&crop=faces%2Cedges&q=60",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://assets.new.siemens.com/dam-asset/16e92695-9afa-4fbc-a22e-4ff0ae037736/Industrial-AI-in-manufacturing-banner-image.jpeg?auto=format%2Ccompress&w=640&h=360&fit=crop&crop=faces%2Cedges&q=60",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://assets.new.siemens.com/dam-asset/65e32fa3-eec9-44a2-a366-7e198370ac04/Proctor-Gamble-VIC-technology.jpg?auto=format%2Ccompress&w=640&h=360&fit=crop&crop=faces%2Cedges&q=60",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%BC%E3%83%A1%E3%83%B3%E3%82%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens-healthineers.com/jp/press-room/press-releases/pr-20261106-healthineers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%BC%E3%83%A1%E3%83%B3%E3%82%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/416/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=2623",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%BC%E3%83%A1%E3%83%B3%E3%82%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens-healthineers.com/jp/press-room/press-releases/pr-20261106-healthineers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/amazonwebservices/case-study/siemens-ag-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.scribd.com/document/811328065/Customer-Case-Study-Siemens-AG",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/siemens-ag",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/siemens/6kqxfd9uxp1u6cw8h",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://corpdigest.com/company/siemens",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/real_pony7045/n/n8a054baea63b?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/bright_crab2267/n/n015f4b7fad57",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/better_equation/n/n018cd0a49f0e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/siemens_press",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/siemensUSA",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/siemens_es",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/siemens",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mx.linkedin.com/company/siemens",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/siemens",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/siemens",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Siemens/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/siemensusa/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SiemensUKNews/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SiemensInIndia/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/siemens_press",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Siemens AG 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/シーメンス",
+    "https://www.siemens.com/ja-jp/company/about/",
+    "https://www.siemens.com/ja-jp/",
+    "https://www.siemens-healthineers.com/jp/press-room/press-releases/pr-20261106-healthineers",
+    "https://www.celonis.com/jp/solutions/stories/siemens",
+    "https://press.siemens.com/jp/ja/pressrelease/pr-20260416",
+    "https://press.siemens.com/jp/ja/pressrelease/pr-20260420-1"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Siemens AG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/シーメンス",
+    "https://metoree.com/companies/416/distributors/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=2623",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.siemens-healthineers.com/jp/corporate-info",
+    "https://www.omterra.com/jp/ja/home.html",
+    "https://www.nokia.com/ja_jp/about-us/data/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Siemens AG Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/シーメンス",
+    "https://www.siemens.com/ja-jp/",
+    "https://www.siemens.com/ja-jp/company/about/",
+    "https://www.siemens-healthineers.com/jp/press-room/press-releases/pr-20261106-healthineers",
+    "https://www.siemens-healthineers.com/jp",
+    "https://press.siemens.com/jp/en",
+    "https://www.omterra.com/jp/ja/home.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Siemens AG manufacturing customer case study",
+   "results": [
+    "https://www.siemens.com/en-us/company/software-case-studies/",
+    "https://www.siemens.com/en-us/company/insights/success-stories/",
+    "https://www.casestudies.com/company/amazonwebservices/case-study/siemens-ag-customer-case-study",
+    "https://www.scribd.com/document/811328065/Customer-Case-Study-Siemens-AG",
+    "https://blogs.sw.siemens.com/opcenter/category/customer-success-story/",
+    "https://medium.com/@21bt04122/case-study-siemens-ag-industry-optimizing-manufacturing-operations-with-big-data-and-iot-f951071f9323",
+    "https://community.xcelerator.siemens.com/public/blogs/forrester-case-study-how-siemens-reinvented-its-business-model-for-the-digital-age-2025-09-11"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Siemens AG white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://www.seoreseller.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.sap.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Siemens AG founded funding employees revenue",
+   "results": [
+    "https://www.siemens.com/en-us/company/investor-relations/financial-results/",
+    "https://compworth.com/company/siemens-ag",
+    "https://www.thecompanycheck.com/company/b/siemens/6kqxfd9uxp1u6cw8h",
+    "https://corpdigest.com/company/siemens",
+    "https://www.siemens.com/en-us/company/investor-relations/annual-reports/",
+    "https://tracxn.com/d/companies/siemens/__lsgNhPkGyNXFwnTj8QpY9tPF_kiIWApp5nGBQ9B8QnI",
+    "https://assets.new.siemens.com/siemens/assets/api/uuid:428ea18a-e7ab-4f93-a160-33908f1c3540/Siemens-Annual-Report-2025.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Siemens AG",
+   "results": [
+    "https://note.com/real_pony7045/n/n8a054baea63b?hl=en",
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/bright_crab2267/n/n015f4b7fad57",
+    "https://note.com/better_equation/n/n018cd0a49f0e",
+    "https://note.com/fasmcckd/n/nb9b332b80f02",
+    "https://note.com/better_equation/n/n887b90db6bd0",
+    "https://note.com/better_equation/n/n018cd0a49f0e?hl=ko"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Siemens AG",
+   "results": [
+    "https://x.com/Siemens",
+    "https://x.com/siemens_press",
+    "https://x.com/siemensUSA",
+    "https://x.com/siemens_es",
+    "https://x.com/siemensmobility",
+    "https://x.com/siemenssoftware",
+    "https://x.com/BuschRo"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Siemens AG",
+   "results": [
+    "https://www.linkedin.com/company/siemens",
+    "https://mx.linkedin.com/company/siemens",
+    "https://ca.linkedin.com/company/siemens",
+    "https://de.linkedin.com/company/siemens",
+    "https://jp.linkedin.com/company/siemens",
+    "https://www.linkedin.com/company/siemens/jobs/",
+    "https://za.linkedin.com/company/siemens"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Siemens AG",
+   "results": [
+    "https://www.facebook.com/Siemens/",
+    "https://www.facebook.com/siemensusa/",
+    "https://www.facebook.com/SiemensUKNews/",
+    "https://www.facebook.com/SiemensInIndia/",
+    "https://www.facebook.com/SiemensSEA/",
+    "https://www.facebook.com/SiemensSwitzerland/",
+    "https://www.facebook.com/siemens.oesterreich/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Siemens AG note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://en.wikipedia.org/wiki/Jim_Hagemann_Snabe",
+    "https://www.siemens.com/ja-jp/company/leadership/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://assets.new.siemens.com/siemens/assets/api/uuid:aca89e8d-af89-4248-a746-7118ae3bc5f0/BiographyRolandBuschJA.pdf",
+    "https://note.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Siemens AG X 投稿",
+   "results": [
+    "https://x.com/siemens_press",
+    "https://press.siemens.com/global/en/pressrelease/first-germany-siemens-and-rostocker-strassenbahn-ag-start-trial-operations-signaling-x",
+    "https://www.siemens.com/",
+    "https://news.siemens.com/en-us/siemens-intelligence-center-x/",
+    "https://x.com/Siemens",
+    "https://www.siemens.com/en-us/products/building-x/",
+    "https://www.ad.siemens.com.cn/club/bbs/Post_1040657_4_0_0_0_0_0__0.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部32頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部32頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部32頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部32頁・検索12回）"
+ }
+}

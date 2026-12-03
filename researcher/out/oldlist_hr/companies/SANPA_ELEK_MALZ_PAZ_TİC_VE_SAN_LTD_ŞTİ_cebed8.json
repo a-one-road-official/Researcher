@@ -1,0 +1,400 @@
+{
+ "name": "SANPA ELEK. MALZ PAZ TİC.VE SAN. LTD. ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T04:20:36.575025+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/sanpa-elek-malz-paz-ticve-san-ltd-sti",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "SANPA ELEK. MALZ PAZ TİC.VE SAN. LTD. ŞTİ. — SANPA LTD. STI. is the Türkiye representative of companies including BLM GROUP, OLIMPIA SRL, and GEM WELDING. In addition to representation services, we provide installation and technical support for the machines we supply.",
+    "url": "https://www.maktekfuari.com/en/brand/sanpa-elek-malz-paz-ticve-san-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "SANPA ELEK. MALZ PAZ TİC.VE SAN. LTD. ŞTİ. — Company Profile — SANPA ELEK. MALZ PAZ TİC.VE SAN. LTD. ŞTİ. in İstanbul: verified machines, processes, materials and certificates.",
+    "url": "https://kimuretir.com/en/company/sanpa-elek-malz-paz-tic-ve-san-ltd-sti-2",
+    "pass": 3
+   },
+   {
+    "quote": "SANPA ELEK. MALZ PAZ TİC.VE SAN. LTD. ŞTİ. — Firma Profili — SANPA ELEK. MALZ PAZ TİC.VE SAN. LTD. ŞTİ. (İstanbul): makine parkı, prosesler, malzemeler ve sertifikalar.",
+    "url": "https://kimuretir.com/tr/company/sanpa-elek-malz-paz-tic-ve-san-ltd-sti-2",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Yunus Ay - SANPA ELEKTRİKLİ MALZEMELER PAZ.TİC.VE SAN.LTD.ŞTİ ...Sanpa Elektrikli Malzemeler Ltd. - LinkedInSANPA ELEK. MALZ PAZ TİC.VE SAN. LTD. ŞTİ. — Firma ProfiliSANPA ELEK. MALZ PAZ TİC.VE SAN. LTD. ŞTİ. — Company Profile Forklift ehliyetim var, İş makineleri motorlu araçlar teknolojisi kalfalık ve ustalık belgesi bulunmaktadır. Mercedes-benz türk a.ş otobüs üretim fabrikasında 10 yıl hizmet ",
+    "url": "https://tr.linkedin.com/in/yunus-ay-a32444261",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.maktekfuari.com/en/brand/sanpa-elek-malz-paz-ticve-san-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sanpaelektronik.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimuretir.com/en/company/sanpa-elek-malz-paz-tic-ve-san-ltd-sti-2",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://kimuretir.com/tr/company/sanpa-elek-malz-paz-tic-ve-san-ltd-sti-2",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://sanpaelektronik.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimuretir.com/en/company/sanpa-elek-malz-paz-tic-ve-san-ltd-sti-2",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sanpaltd.com.tr/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://kimuretir.com/tr/company/sanpa-elek-malz-paz-tic-ve-san-ltd-sti-2",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.google.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://api.whatsapp.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rocketreach.co/answers/what-is-the-annual-revenue-of-sanpa-elektrikli-malzemeler-pazticve-sanltdsti_b6cc06e3c786e261",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://kimuretir.com/en/company/sanpa-elek-malz-paz-tic-ve-san-ltd-sti-2",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://companydata.com/company-revenue-lookup/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marketinsidedata.com/en/company/sanpa-elektrikli-malz/bd126881e22e755fa6c5b86a7aa465db",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/in/yunus-ay-a32444261",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SANPA ELEK. MALZ PAZ TİC.VE SAN. LTD. ŞTİ.",
+   "results": [
+    "https://sanpaelektronik.com/",
+    "https://kimuretir.com/en/company/sanpa-elek-malz-paz-tic-ve-san-ltd-sti-2",
+    "https://www.maktekfuari.com/en/brand/sanpa-elek-malz-paz-ticve-san-ltd-sti",
+    "https://www.sanpaltd.com.tr/",
+    "https://www.sanpaltd.com.tr/hakkimizda/",
+    "https://kimuretir.com/tr/company/sanpa-elek-malz-paz-tic-ve-san-ltd-sti-2",
+    "https://sanpaelektronik.com/iletisim/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社SANPA ELEK. MALZ PAZ TİC.VE SAN. LTD. ŞTİ.",
+   "results": [
+    "https://sanpaelektronik.com/",
+    "https://kimuretir.com/en/company/sanpa-elek-malz-paz-tic-ve-san-ltd-sti-2",
+    "https://www.maktekfuari.com/en/brand/sanpa-elek-malz-paz-ticve-san-ltd-sti",
+    "https://www.sanpaltd.com.tr/hakkimizda/",
+    "https://kimuretir.com/tr/company/sanpa-elek-malz-paz-tic-ve-san-ltd-sti-2",
+    "https://www.facebook.com/SanpaOnline/",
+    "https://sanpaelektronik.com/iletisim/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SANPA ELEK. MALZ PAZ TİC.VE SAN. LTD. ŞTİ. 株式会社",
+   "results": [
+    "https://sanpaelektronik.com/",
+    "https://kimuretir.com/en/company/sanpa-elek-malz-paz-tic-ve-san-ltd-sti-2",
+    "https://www.sanpaltd.com.tr/",
+    "https://www.maktekfuari.com/en/brand/sanpa-elek-malz-paz-ticve-san-ltd-sti",
+    "https://kimuretir.com/tr/company/sanpa-elek-malz-paz-tic-ve-san-ltd-sti-2",
+    "https://www.sanpaltd.com.tr/hakkimizda/",
+    "https://tubeandwireeurasia.com/en/product-detail/brand/sanpa-elek-malz-paz-ticve-san-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＳＡＮＰＡ　ＥＬＥＫ．　ＭＡＬＺ　ＰＡＺ　ＴİＣ．ＶＥ　ＳＡＮ．　ＬＴＤ．　ŞＴİ．",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SANPAELEK.MALZPAZTİC.VESAN.LTD.ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SANPA ELEK. MALZ PAZ TİC.VE SAN. LTD. ŞTİ. Japan",
+   "results": [
+    "https://sanpaelektronik.com/",
+    "https://kimuretir.com/en/company/sanpa-elek-malz-paz-tic-ve-san-ltd-sti-2",
+    "https://www.sanpaltd.com.tr/",
+    "https://kimuretir.com/tr/company/sanpa-elek-malz-paz-tic-ve-san-ltd-sti-2",
+    "https://www.marketinsidedata.com/en/company/sanpa-elektrikli-malz/bd126881e22e755fa6c5b86a7aa465db",
+    "https://www.sanpaltd.com.tr/hakkimizda/",
+    "https://sanpaelektronik.com/iletisim/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SANPA ELEK. MALZ PAZ TİC.VE SAN. LTD. ŞTİ. 日本",
+   "results": [
+    "https://sanpaelektronik.com/",
+    "https://www.sanpaltd.com.tr/",
+    "https://kimuretir.com/en/company/sanpa-elek-malz-paz-tic-ve-san-ltd-sti-2",
+    "https://kimuretir.com/tr/company/sanpa-elek-malz-paz-tic-ve-san-ltd-sti-2",
+    "https://www.maktekfuari.com/en/brand/sanpa-elek-malz-paz-ticve-san-ltd-sti",
+    "https://www.sanpaltd.com.tr/hakkimizda/",
+    "https://sanpaelektronik.com/iletisim/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SANPA ELEK. MALZ PAZ TİC.VE SAN. LTD. ŞTİ. K.K.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SANPA ELEK. MALZ PAZ TİC.VE SAN. LTD. ŞTİ. 日本 導入",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/sanpa-elek-malz-paz-ticve-san-ltd-sti",
+    "https://sanpaelektronik.com/",
+    "https://kimuretir.com/en/company/sanpa-elek-malz-paz-tic-ve-san-ltd-sti-2",
+    "https://kimuretir.com/tr/company/sanpa-elek-malz-paz-tic-ve-san-ltd-sti-2",
+    "https://www.sanpaltd.com.tr/hakkimizda/",
+    "https://www.maktekfuari.com/katilimci-listesi/sanpa-elek-malz-paz-ticve-san-ltd-sti-147371-3162",
+    "https://www.konmakfuari.com/katilimci-listesi/sanpa-elek-malz-paz-ticve-san-ltd-sti-148381-3156",
+    "https://tubeandwireeurasia.com/en/brand/sanpa-elek-malz-paz-ticve-san-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "SANPA ELEK. MALZ PAZ TİC.VE SAN. LTD. ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SANPA ELEK. MALZ PAZ TİC.VE SAN. LTD. ŞTİ. Japan",
+   "results": [
+    "https://sanpaelektronik.com/",
+    "https://kimuretir.com/en/company/sanpa-elek-malz-paz-tic-ve-san-ltd-sti-2",
+    "https://www.sanpaltd.com.tr/",
+    "https://kimuretir.com/tr/company/sanpa-elek-malz-paz-tic-ve-san-ltd-sti-2",
+    "https://www.marketinsidedata.com/en/company/sanpa-elektrikli-malz/bd126881e22e755fa6c5b86a7aa465db",
+    "https://www.sanpaltd.com.tr/hakkimizda/",
+    "https://sanpaelektronik.com/iletisim/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SANPA ELEK. MALZ PAZ TİC.VE SAN. LTD. ŞTİ. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SANPA ELEK. MALZ PAZ TİC.VE SAN. LTD. ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://partner.vw.com/",
+    "https://www.google.com/",
+    "https://wa.me/",
+    "https://stopandshop.com/",
+    "https://translate.google.com/",
+    "https://www.murray.senate.gov/senator-murray-launches-public-health-for-america-working-group-to-determine-what-comes-next-after-trump-rfk-jr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SANPA ELEK. MALZ PAZ TİC.VE SAN. LTD. ŞTİ. founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/answers/what-is-the-annual-revenue-of-sanpa-elektrikli-malzemeler-pazticve-sanltdsti_b6cc06e3c786e261",
+    "https://kimuretir.com/en/company/sanpa-elek-malz-paz-tic-ve-san-ltd-sti-2",
+    "https://companydata.com/company-revenue-lookup/",
+    "https://www.marketinsidedata.com/en/company/sanpa-elektrikli-malz/bd126881e22e755fa6c5b86a7aa465db",
+    "https://www.info-clipper.com/en/company/turkey/sanpa-elektrikli-malzemeler-pazarlama-ticaret-ve-sanayi-limited-sirketi.trdanoehq.html",
+    "https://www.signalhire.com/companies/sanpa-elektrikli-malzemeler-paz-tic-ve-san-ltd-sti",
+    "https://translate.google.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SANPA ELEK. MALZ PAZ TİC.VE SAN. LTD. ŞTİ.",
+   "results": [
+    "https://note.com/tag/手帳博",
+    "https://note.com/tag/ザ・ファーザー・ミスアドベンチャー・オブ・クリフ・ブース",
+    "https://note.com/nagi_cpa_tax/n/n2da5d7bf2698",
+    "https://note.com/tmg500/n/n4feb3787f0e8",
+    "https://note.com/salinger55/n/na7925494abf5",
+    "https://note.com/kazu_dailynote/n/n4524f1f5dd13",
+    "https://note.com/tazawamasami03/n/n7b056538f2da"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SANPA ELEK. MALZ PAZ TİC.VE SAN. LTD. ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com SANPA ELEK. MALZ PAZ TİC.VE SAN. LTD. ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com SANPA ELEK. MALZ PAZ TİC.VE SAN. LTD. ŞTİ.",
+   "results": [
+    "https://www.facebook.com/SanpaOnline/",
+    "https://www.facebook.com/ersanelektrikankara/",
+    "https://www.facebook.com/somelpa/",
+    "https://www.facebook.com/Sistem-Teknik-ElekPazSanTicve-LTDŞTİ-230790997073283/",
+    "https://www.facebook.com/emaelektrikas/",
+    "https://www.facebook.com/people/Mikro-Bilgisayar-PazElekSanVe-DışTiçLtdŞti/100068802056815/",
+    "https://www.facebook.com/mtkevcil/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SANPA ELEK. MALZ PAZ TİC.VE SAN. LTD. ŞTİ. note 社長",
+   "results": [
+    "https://sanpaelektronik.com/",
+    "https://tr.linkedin.com/in/yunus-ay-a32444261",
+    "https://www.linkedin.com/company/sanpa-elektrikli-malzemeler-ltd",
+    "https://kimuretir.com/tr/company/sanpa-elek-malz-paz-tic-ve-san-ltd-sti-2",
+    "https://kimuretir.com/en/company/sanpa-elek-malz-paz-tic-ve-san-ltd-sti-2",
+    "https://tr.linkedin.com/in/ferdinando-graziani-a1363b326",
+    "https://www.sanpaltd.com.tr/hakkimizda/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SANPA ELEK. MALZ PAZ TİC.VE SAN. LTD. ŞTİ. X 投稿",
+   "results": [
+    "https://sanpaelektronik.com/",
+    "https://kimuretir.com/tr/company/sanpa-elek-malz-paz-tic-ve-san-ltd-sti-2",
+    "https://kimuretir.com/en/company/sanpa-elek-malz-paz-tic-ve-san-ltd-sti-2",
+    "https://www.maktekfuari.com/en/brand/sanpa-elek-malz-paz-ticve-san-ltd-sti",
+    "https://tr.linkedin.com/company/sanpa-elektronik",
+    "https://sanpaelektronik.com/iletisim/",
+    "https://www.maktekfuari.com/en/katilimci-listesi/sanpa-elek-malz-paz-ticve-san-ltd-sti-126998-2991"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）"
+ }
+}

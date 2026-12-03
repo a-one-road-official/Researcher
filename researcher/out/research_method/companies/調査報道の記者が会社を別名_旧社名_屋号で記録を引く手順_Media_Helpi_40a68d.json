@@ -8,9 +8,45 @@
  ],
  "context": "同一性",
  "kind": "market",
- "researched_at": "2026-12-01T13:18:48.448002+00:00",
+ "researched_at": "2026-12-03T04:19:26.513976+00:00",
  "evidence": {
   "一次情報の探し方": [
+   {
+    "quote": "Investment company filings are also in EDGAR. SEC Form 497 is used by investment companies. A Statement of Additional Information (SAI) is a supplementary document to a mutual fund’s prospectus. For more detail, see the EDGAR",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "is Canada’s site for public company filings, which began in January 1997.",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Financial regulation – Filings or enforcement",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "<li>Financial regulation &ndash; Filings or enforcement</li>",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "<li><a href=\"http://test.irrp.org.ua/wp-content/uploads/2017/11/Follow-The-Money.pdf\">Follow the Money: A Digital Guide to Tracking Corruption</a> is a free 2017 handbook published by the International Center for Journalists.</li>",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "<li><a href=\"http://documents.worldbank.org/curated/en/642691468326709042/pdf/734340WP0Box370Company0Rev000Lo0Res.pdf\">Who&rsquo;s Running the Company?</a> is a guide to reporting on corporate governance, by the World Bank&rsquo;s Global Corporate Governance Forum and the International Center for Journalists. It&rsquo;s a wide-ranging 2012 report with many tips, examples and resources.</li>",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "Political sensitivity around corporate-state ties",
     "url": "https://projectosint.com/osint-chinese-companies-investigation-guide/",
@@ -66,7 +102,75 @@
     "first_seen": "2026-11-07"
    }
   ],
+  "突き合わせ・推定": [
+   {
+    "quote": "Cross-check ownership percentages. Contradictions often expose hidden layers.",
+    "url": "https://projectosint.com/osint-chinese-companies-investigation-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Methodological Discipline: Triangulation",
+    "url": "https://projectosint.com/osint-chinese-companies-investigation-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
   "手順・やり方": [
+   {
+    "quote": "Search for company officials and directors. Check out methods included in",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "There is enormous material online about how to research corporations and understand company finances.",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "How to Follow the Money: Tips for Cross-border Investigations",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "GIJN Webinar – How to Investigate Company Finances",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "GIJN Webinar – How to Investigate a Billion-Dollar Corporate Fraud",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "<li>Search for company officials and directors. Check out methods included in <a href=\"https://drive.google.com/file/d/19Pjd_LmktDg4XbiQhoKZEORUD8yNT0jj/view\">Finding Former Employees</a>, a presentation at the 2017 GIJN conference.</li>",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "<li><a href=\"https://gijn.org/2018/07/09/how-to-follow-the-money-tips-for-cross-border-investigations/\">How to Follow the Money: Tips for Cross-border Investigations</a> is a GIJN Q&amp;A with OCCRP editor Miranda Patrucic. It begins:</li>",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "<li><a href=\"https://www.youtube.com/watch?v=9_RmouX_Jvg\">GIJN Webinar &ndash; How to Investigate Company Finances</a></li>",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "<li><a href=\"https://www.youtube.com/watch?v=bUmVP3wUyj0\">GIJN Webinar &ndash; How to Investigate a Billion-Dollar Corporate Fraud</a></li>",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "International Research Guide: How to Find Experts and Hidden Documents on Any Topic",
     "url": "https://gijn.org/resource/guide/",
@@ -212,21 +316,49 @@
     "first_seen": "2026-11-07"
    }
   ],
-  "突き合わせ・推定": [
+  "実例": [
    {
-    "quote": "Cross-check ownership percentages. Contradictions often expose hidden layers.",
-    "url": "https://projectosint.com/osint-chinese-companies-investigation-guide/",
+    "quote": "for updates and examples of how the media uses OpenCorporates. Journalists, NGOs, academics and other public benefit users can apply for a free public-benefit API key.",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
     "pass": 3,
-    "first_seen": "2026-11-07"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "Methodological Discipline: Triangulation",
-    "url": "https://projectosint.com/osint-chinese-companies-investigation-guide/",
+    "quote": "is a search engine on corporate misconduct. It covers banking, consumer protection, false claims, environmental, wage & hour, unfair labor practice, health and safety, employment discrimination, price-fixing, bribery and other cases initiated by more than 40 federal regulatory agencies and all divisions of the Justice Department since 2000.",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
     "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
-  "実例": [
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "for research. Try the advanced search, where, for example, the menu allows users to choose between former and current employees (see Henk van Ess’ tips for",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "For example,",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ", for example, holds the electronic archives of the US federal court system, including the Supreme Court, appellate and district courts, and US bankruptcy courts.",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "is a guide to reporting on corporate governance, by the World Bank’s Global Corporate Governance Forum and the International Center for Journalists. It’s a wide-ranging 2012 report with many tips, examples and resources.",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "<li><a href=\"http://documents.worldbank.org/curated/en/642691468326709042/pdf/734340WP0Box370Company0Rev000Lo0Res.pdf\">Who&rsquo;s Running the Company?</a> is a guide to reporting on corporate governance, by the World Bank&rsquo;s Global Corporate Governance Forum and the International Center for Journalists. It&rsquo;s a wide-ranging 2012 report with many tips, examples and resources.</li>",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "The Global Investigative Journalism Casebook",
     "url": "https://gijn.org/stories/resources-a-guide-to-investigative-books-and-films/",
@@ -322,17 +454,17 @@
     "method": "http"
    },
    {
+    "url": "https://note.com/clean_duck544/n/n5b0d73f0048e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/pinpinkiri/n/n23e6ef2cb473",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/sore_shirabeta/n/n4a0e0f2eaf93",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/clean_duck544/n/n5b0d73f0048e",
+    "url": "https://note.com/hogakuyoridokoro/n/nb2c42a74be69",
     "status": "ok",
     "method": "http"
    },
@@ -347,89 +479,9 @@
     "method": "http"
    },
    {
-    "url": "https://gijn.org/ja/%E5%A0%B1%E5%91%8A/",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
-    "status": "http_403",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.stat.go.jp/info/mdm/pdf/part3.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.wcel.org/sites/default/files/publications/Making%20the%20News%20-%20A%20Guide%20to%20Using%20the%20Media_0.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://app.harutaka.jp/interview/questions/258658",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://digicoll.lib.berkeley.edu/record/312321/files/jan_19330911.pdf",
-    "status": "http_202",
-    "method": "pdf"
-   },
-   {
-    "url": "https://gijn.org/ja/",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://gapinc.service-now.com/erc?id=kb_article&sysparm_article=KB0115939",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://mediahelpingmedia.org/lessons/lesson-investigative-dossier/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://m28investigates.com/learning/resources/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.wipo.int/documents/d/office-japan/docs-ja-1021_ms.-ogawa-presentation.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://gijn.org/resource/guide/",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://catill.bitbucket.io/CM/5_1_2_1.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.jswa.jp/wp2/wp-content/uploads/gx/example/03_jirei.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.itkaigo.jp/mamoru/assignments",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
     "url": "https://rirekishiokun.com/media/resume-company-name-change/",
     "status": "ok",
     "method": "browser"
-   },
-   {
-    "url": "https://crd.ndl.go.jp/reference/entry/index.php?page=ref_view&id=1000285637",
-    "status": "ok",
-    "method": "http"
    },
    {
     "url": "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000040540000006/files/006.pdf",
@@ -437,32 +489,62 @@
     "method": "pdf"
    },
    {
+    "url": "https://crd.ndl.go.jp/reference/entry/index.php?page=ref_view&id=1000285637",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asahi.com/investigative-reporting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujitv.co.jp/spotlight/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gemini.google.com/?hl=ja",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E5%A0%B1%E9%81%93%E6%A9%9F%E9%96%A2",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nhk.or.jp/bunken/d/research/domestic/BUNA0000010590020001/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Global_Investigative_Journalism_Network",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
     "url": "https://mediahelpingmedia.org/investigative/compiling-an-investigative-journalism-dossier/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://gijn.org/stories/resources-a-guide-to-investigative-books-and-films-2/",
+    "url": "https://gijn.org/tag/corporate-records/",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://onlinejournalismblog.com/2023/12/18/how-to-investigate-companies-recommendations-from-graham-barrow/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ijnet.org/en/story/10-tips-investigating-corruption",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://unesdoc.unesco.org/ark:/48223/pf0000217636",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://mediahelpingmedia.org/investigative/how-to-investigate-official-documents/",
+    "url": "https://offshoreleaks.icij.org/pages/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://panamapapers.investigativecenters.org/panama-db/",
     "status": "ok",
     "method": "http"
    }
@@ -473,12 +555,78 @@
    "query": "調査報道の記者が会社を別名・旧社名・屋号で記録を引く手順（Media Helping Media の Don Ray の書き方・GIJN の会社記録の手引き） site:note.com",
    "results": [
     "https://note.com/houjinbase/n/n3453fdaa031d",
-    "https://note.com/pinpinkiri/n/n23e6ef2cb473",
-    "https://note.com/sore_shirabeta/n/n4a0e0f2eaf93",
     "https://note.com/clean_duck544/n/n5b0d73f0048e",
+    "https://note.com/pinpinkiri/n/n23e6ef2cb473",
+    "https://note.com/hogakuyoridokoro/n/nb2c42a74be69",
     "https://note.com/davide_tech/n/n05a7bc439eae",
     "https://note.com/legit_minnow1784/n/na06085e612de",
-    "https://note.com/hogakuyoridokoro/n/nb2c42a74be69"
+    "https://note.com/ai_answer/n/ne33dfb7c20bb"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "調査報道の記者が会社を別名・旧社名・屋号で記録を引く手順（Media Helping Media の Don Ray の書き方・GIJN の会社記録の手引き） note",
+   "results": [
+    "https://rirekishiokun.com/media/resume-company-name-change/",
+    "https://note.com/houjinbase/n/n3453fdaa031d",
+    "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000040540000006/files/006.pdf",
+    "https://crd.ndl.go.jp/reference/entry/index.php?page=ref_view&id=1000285637",
+    "https://note.com/pinpinkiri/n/n23e6ef2cb473",
+    "https://www.asahi.com/investigative-reporting/",
+    "https://www.fujitv.co.jp/spotlight/",
+    "https://gemini.google.com/?hl=ja"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "調査報道の記者が会社を別名・旧社名・屋号で記録を引く手順（Media Helping Media の Don Ray の書き方・GIJN の会社記録の手引き） やり方",
+   "results": [
+    "https://rirekishiokun.com/media/resume-company-name-change/",
+    "https://note.com/houjinbase/n/n3453fdaa031d",
+    "https://www.youtube.com/",
+    "https://crd.ndl.go.jp/reference/entry/index.php?page=ref_view&id=1000285637",
+    "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000040540000006/files/006.pdf",
+    "https://gemini.google.com/?hl=ja",
+    "https://www.asahi.com/investigative-reporting/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "調査報道の記者が会社を別名・旧社名・屋号で記録を引く手順（Media Helping Media の Don Ray の書き方・GIJN の会社記録の手引き） 事例",
+   "results": [
+    "https://ja.wikipedia.org/wiki/報道機関",
+    "https://rirekishiokun.com/media/resume-company-name-change/",
+    "https://crd.ndl.go.jp/reference/entry/index.php?page=ref_view&id=1000285637",
+    "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000040540000006/files/006.pdf",
+    "https://www.nhk.or.jp/bunken/d/research/domestic/BUNA0000010590020001/",
+    "https://www.asahi.com/investigative-reporting/",
+    "https://www.fujitv.co.jp/spotlight/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "investigative journalism company records former names aliases checklist Don Ray dossier GIJN corporate records",
+   "results": [
+    "https://en.wikipedia.org/wiki/Global_Investigative_Journalism_Network",
+    "https://mediahelpingmedia.org/investigative/compiling-an-investigative-journalism-dossier/",
+    "https://gijn.org/tag/corporate-records/",
+    "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "https://offshoreleaks.icij.org/pages/about",
+    "https://panamapapers.investigativecenters.org/panama-db/",
+    "https://vault.fbi.gov/search"
    ],
    "engines": [
     "ddgs:google"
@@ -486,101 +634,31 @@
    "n_hits": 7
   },
   {
-   "query": "調査報道の記者が会社を別名・旧社名・屋号で記録を引く手順（Media Helping Media の Don Ray の書き方・GIJN の会社記録の手引き） note",
-   "results": [
-    "https://gijn.org/ja/%E5%A0%B1%E5%91%8A/",
-    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
-    "https://www.stat.go.jp/info/mdm/pdf/part3.pdf",
-    "https://www.youtube.com/watch?v=srRZUXgLXR4",
-    "https://www.wcel.org/sites/default/files/publications/Making%20the%20News%20-%20A%20Guide%20to%20Using%20the%20Media_0.pdf",
-    "https://app.harutaka.jp/interview/questions/258658",
-    "https://digicoll.lib.berkeley.edu/record/312321/files/jan_19330911.pdf",
-    "https://plus.sugumail.com/usr/yashio/doc/1404543",
-    "https://catill.bitbucket.io/CM/5_1_2_1.html",
-    "https://note.com/houjinbase/n/n3453fdaa031d"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "調査報道の記者が会社を別名・旧社名・屋号で記録を引く手順（Media Helping Media の Don Ray の書き方・GIJN の会社記録の手引き） やり方",
-   "results": [
-    "https://gijn.org/ja/",
-    "https://www.youtube.com/watch?v=dIHHPWCiqys",
-    "https://gapinc.service-now.com/erc?id=kb_article&sysparm_article=KB0115939",
-    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
-    "https://mediahelpingmedia.org/lessons/lesson-investigative-dossier/",
-    "https://www.stat.go.jp/info/mdm/pdf/part3.pdf",
-    "https://m28investigates.com/learning/resources/",
-    "https://www.wipo.int/documents/d/office-japan/docs-ja-1021_ms.-ogawa-presentation.pdf",
-    "https://gijn.org/resource/guide/",
-    "https://rirekishiokun.com/media/resume-company-name-change/"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "調査報道の記者が会社を別名・旧社名・屋号で記録を引く手順（Media Helping Media の Don Ray の書き方・GIJN の会社記録の手引き） 事例",
-   "results": [
-    "https://gijn.org/ja/",
-    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
-    "https://www.stat.go.jp/info/mdm/pdf/part3.pdf",
-    "https://www.youtube.com/watch?v=EC2Y9T3BdYk",
-    "https://app.harutaka.jp/interview/questions/258658",
-    "https://digicoll.lib.berkeley.edu/record/312321/files/jan_19330911.pdf",
-    "https://catill.bitbucket.io/CM/5_1_2_1.html",
-    "https://www.jswa.jp/wp2/wp-content/uploads/gx/example/03_jirei.pdf",
-    "https://www.itkaigo.jp/mamoru/assignments",
-    "https://rirekishiokun.com/media/resume-company-name-change/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "investigative journalism company records former names aliases checklist Don Ray dossier GIJN corporate records",
-   "results": [
-    "https://mediahelpingmedia.org/investigative/compiling-an-investigative-journalism-dossier/",
-    "https://gijn.org/stories/resources-a-guide-to-investigative-books-and-films-2/",
-    "https://onlinejournalismblog.com/2023/12/18/how-to-investigate-companies-recommendations-from-graham-barrow/",
-    "https://ijnet.org/en/story/10-tips-investigating-corruption",
-    "https://unesdoc.unesco.org/ark:/48223/pf0000217636",
-    "https://mediahelpingmedia.org/investigative/how-to-investigate-official-documents/",
-    "https://mediahelpingmedia.org/lessons/lesson-investigative-dossier/",
-    "https://mediahelpingmedia.org/author/donray/",
-    "https://en.wikipedia.org/wiki/Global_Investigative_Journalism_Network",
-    "https://en.wikipedia.org/wiki/Panama_Papers"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
    "query": "site:note.com 調査報道の記者が会社を別名・旧社名・屋号で記録を引く手順（Media Helping Media の Don Ray の書き方・GIJN の会社記録の手引き）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://note.com/eytn_1a5zb7x/n/n39d452828ac0",
+    "https://note.com/houjinbase/n/n3453fdaa031d",
+    "https://note.com/pinpinkiri/n/n23e6ef2cb473",
+    "https://note.com/clean_duck544/n/n5b0d73f0048e",
+    "https://note.com/davide_tech/n/n05a7bc439eae",
+    "https://note.com/sore_shirabeta/n/n4a0e0f2eaf93",
+    "https://note.com/yomitaina/n/n3c8e9e58bc28"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
   },
   {
    "query": "site:x.com 調査報道の記者が会社を別名・旧社名・屋号で記録を引く手順（Media Helping Media の Don Ray の書き方・GIJN の会社記録の手引き）",
    "results": [
-    "https://x.com/tokudanewriter",
+    "https://x.com/Cima_1993/status/2103381834038133195",
     "https://x.com/HayakawaYukio/status/2057248750121480479",
     "https://x.com/tarareba722/status/2082992243846394075",
-    "https://x.com/notname3334/status/2084992347046285798",
-    "https://x.com/Cima_1993/status/2103381834038133195",
-    "https://x.com/shingo_fukumoto/status/2094443278125138104",
-    "https://x.com/masayukitakada"
+    "https://x.com/Tokyo_of_Tokyo/status/1897121977904849417",
+    "https://x.com/tarareba722/status/2083112551869563286",
+    "https://x.com/masayukitakada",
+    "https://x.com/shingo_fukumoto/status/2094443278125138104"
    ],
    "engines": [
     "ddgs:google"
@@ -590,12 +668,12 @@
   {
    "query": "site:linkedin.com 調査報道の記者が会社を別名・旧社名・屋号で記録を引く手順（Media Helping Media の Don Ray の書き方・GIJN の会社記録の手引き）",
    "results": [
-    "https://jp.linkedin.com/in/敬之-古瀬-7a9081151",
     "https://jp.linkedin.com/in/大城-岡嶋-571535245",
+    "https://jp.linkedin.com/in/敬之-古瀬-7a9081151",
     "https://jp.linkedin.com/in/陽二朗-鏑木-b461a6228",
     "https://jp.linkedin.com/posts/mitsubishi-materials-hardmetal-corporation_社名変更のお知らせ-平素より格別のご愛顧を賜り厚く御礼申し上げます-このたび-activity-7323212100716105728-9qsi",
-    "https://www.linkedin.com/posts/啓-仲手川-108968234_当社の社名と某宗教団体関連団体が同じ名称ということでちょっと手間がかかる対応を行-activity-6986232608770703360-NkoS",
     "https://www.linkedin.com/posts/kenjiasada_17日土曜日日本記者クラブ土曜記者ゼミ調査報道でジャーナリスト記者向けに-activity-7012433755495694336-Pzqj",
+    "https://www.linkedin.com/posts/啓-仲手川-108968234_当社の社名と某宗教団体関連団体が同じ名称ということでちょっと手間がかかる対応を行-activity-6986232608770703360-NkoS",
     "https://jp.linkedin.com/pulse/osint-tools-investigative-journalists-vijay-gupta--jbhvc?tl=ja"
    ],
    "engines": [
@@ -607,12 +685,12 @@
    "query": "site:facebook.com 調査報道の記者が会社を別名・旧社名・屋号で記録を引く手順（Media Helping Media の Don Ray の書き方・GIJN の会社記録の手引き）",
    "results": [
     "https://www.facebook.com/hunterinvestigate/",
-    "https://www.facebook.com/rkbnews/videos/ｒ調査班がスタートrkbの記者がテーマに沿って深掘り取材するr調査班がスタートしました取材のきっかけとなる情報を幅広く募ります調査報道/390018685849271/",
     "https://www.facebook.com/nikkeiinvestigation/",
-    "https://www.facebook.com/100037504568899/posts/tbs報道特集でデマ流したコネクトエネルギー合同会社もうあちこちで指摘されているけどコンサル業なんだってねそれよりも会社hpのブログおよそ企業のものとは思えない/1604283277498476/",
-    "https://www.facebook.com/cyfirma.jp/photos/社名変更のお知らせ本日2019年7月1日を持ちましてantuit株式会社はサイファーマ株式会社-に社名を変更致しました今後もcyfirma-サイバー脅威インテリ/383207368986375/",
+    "https://www.facebook.com/rkbnews/videos/ｒ調査班がスタートrkbの記者がテーマに沿って深掘り取材するr調査班がスタートしました取材のきっかけとなる情報を幅広く募ります調査報道/390018685849271/",
+    "https://www.facebook.com/hiroki.okajima.16/",
     "https://www.facebook.com/fukuda212noriko/posts/昨日は記者会見でした株式会社scoグループへの社名変更コーポレートロゴの変更などを弊社社長の玉井から記者のみなさんにご説明させていただきました受付業務から司会取/447118991006705/",
-    "https://www.facebook.com/100002627702917/posts/報道実務家フォーラムの調査報道大賞スペシャル2025に来ています今年の調査報道の優れた8つに作品について取材を担当した記者から話を聞きました-オールドメディアが/24968825409455038/"
+    "https://www.facebook.com/100037504568899/posts/tbs報道特集でデマ流したコネクトエネルギー合同会社もうあちこちで指摘されているけどコンサル業なんだってねそれよりも会社hpのブログおよそ企業のものとは思えない/1604283277498476/",
+    "https://www.facebook.com/koushitsunomado/videos/同じホテルで両陛下の倍の宿代167万円の秋篠宮ご夫妻一方雨の中の提灯に窓から応えた両陛下-宮内庁が公表した契約の記録と当日の報道から-倍のお金でも買えない物があ/1499104495657897/"
    ],
    "engines": [
     "ddgs:google"
@@ -622,38 +700,35 @@
   {
    "query": "調査報道の記者が会社を別名・旧社名・屋号で記録を引く手順（Media Helping Media の Don Ray の書き方・GIJN の会社記録の手引き） note 社長",
    "results": [
-    "https://gijn.org/ja/",
-    "https://waseda-jp.libguides.com/47316939",
-    "https://niemanreports.org/app/uploads/2025/09/Winter-1978_150.pdf",
-    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
-    "https://www.stat.go.jp/info/mdm/pdf/part3.pdf",
-    "https://www.youtube.com/watch?v=srRZUXgLXR4",
-    "https://app.harutaka.jp/interview/questions/258658",
-    "https://digicoll.lib.berkeley.edu/record/312321/files/jan_19330911.pdf",
-    "https://note.com/hasshinkaigi/n/n4cbcf959707e",
-    "https://rirekishiokun.com/media/resume-company-name-change/"
+    "https://rirekishiokun.com/media/resume-company-name-change/",
+    "https://note.com/houjinbase/n/n3453fdaa031d",
+    "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000040540000006/files/006.pdf",
+    "https://crd.ndl.go.jp/reference/entry/index.php?page=ref_view&id=1000285637",
+    "https://note.com/clean_duck544/n/n5b0d73f0048e",
+    "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000010590060005/files/090605.pdf",
+    "https://keep.google.com/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "調査報道の記者が会社を別名・旧社名・屋号で記録を引く手順（Media Helping Media の Don Ray の書き方・GIJN の会社記録の手引き） X 投稿",
    "results": [
-    "https://www.youtube.com/watch?v=srRZUXgLXR4",
-    "http://jcej.info/lib/?doc=handbook",
-    "https://www.hcltech.com/ja-jp/tags/media-and-entertainment?content_group=8204",
-    "https://www.jams.media/submission-guidelines/",
-    "https://www.v-pr.net/prlab/know-how/media-relations/",
-    "https://www.nikkei.com/article/DGXNASDZ2601W_W4A620C1H56A00/",
-    "https://cir.nii.ac.jp/crid/1521980705592326912",
-    "https://www.scout.or.jp/wp-content/uploads/2019/11/skill-78.houdou_points.pdf",
-    "https://note.com/hasshinkaigi/n/n4cbcf959707e"
+    "https://ja.wikipedia.org/wiki/報道機関",
+    "https://rirekishiokun.com/media/resume-company-name-change/",
+    "https://note.com/houjinbase/n/n3453fdaa031d",
+    "https://crd.ndl.go.jp/reference/entry/index.php?page=ref_view&id=1000285637",
+    "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000040540000006/files/006.pdf",
+    "https://www.asahi.com/investigative-reporting/",
+    "https://www.fujitv.co.jp/spotlight/",
+    "https://gemini.google.com/?hl=ja",
+    "https://x.com/"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:bing",
+    "ddgs:google"
    ],
    "n_hits": 9
   },
@@ -663,60 +738,160 @@
     "https://www.linkedin.com/in/donraymedia",
     "https://www.linkedin.com/company/global-investigative-journalism-network",
     "https://ca.linkedin.com/company/investigative-journalism-foundation",
-    "https://uk.linkedin.com/company/centre-for-investigative-journalism",
     "https://in.linkedin.com/company/the-bureau-of-investigative-journalism",
-    "https://za.linkedin.com/company/amabhungane-news",
-    "https://id.linkedin.com/pulse/gijns-substack-how-investigated-global-investigative-journalism-ne-hinae?tl=id"
+    "https://uk.linkedin.com/in/laurajaynedixon",
+    "https://be.linkedin.com/showcase/gijn-en-français/",
+    "https://ch.linkedin.com/showcase/gijn-en-français/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   }
  ],
  "missing": {
-  "失敗・落とし穴": "記載なし（読んだ30頁・検索12回）"
+  "失敗・落とし穴": "記載なし（読んだ20頁・検索12回）"
  },
  "new_this_run": {
+  "一次情報の探し方": [
+   {
+    "quote": "Investment company filings are also in EDGAR. SEC Form 497 is used by investment companies. A Statement of Additional Information (SAI) is a supplementary document to a mutual fund’s prospectus. For more detail, see the EDGAR",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "is Canada’s site for public company filings, which began in January 1997.",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Financial regulation – Filings or enforcement",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "<li>Financial regulation &ndash; Filings or enforcement</li>",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "<li><a href=\"http://test.irrp.org.ua/wp-content/uploads/2017/11/Follow-The-Money.pdf\">Follow the Money: A Digital Guide to Tracking Corruption</a> is a free 2017 handbook published by the International Center for Journalists.</li>",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "<li><a href=\"http://documents.worldbank.org/curated/en/642691468326709042/pdf/734340WP0Box370Company0Rev000Lo0Res.pdf\">Who&rsquo;s Running the Company?</a> is a guide to reporting on corporate governance, by the World Bank&rsquo;s Global Corporate Governance Forum and the International Center for Journalists. It&rsquo;s a wide-ranging 2012 report with many tips, examples and resources.</li>",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
   "手順・やり方": [
    {
-    "quote": "International Research Guide: How to Find Experts and Hidden Documents on Any Topic",
-    "url": "https://gijn.org/resource/guide/",
+    "quote": "Search for company officials and directors. Check out methods included in",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "A step-by-step guide to investigating online across the world, including how to find material from dead government links, and tracking down material in languages that you do not speak.",
-    "url": "https://gijn.org/resource/guide/",
+    "quote": "There is enormous material online about how to research corporations and understand company finances.",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "This reporting guide helps investigative journalists understand some of the nitty-gritty of the technology underlying AI and to give them a framework through which they can examine it.",
-    "url": "https://gijn.org/resource/guide/",
+    "quote": "How to Follow the Money: Tips for Cross-border Investigations",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "This guide introduces journalists to valuable information sources for China-focused investigations and demonstrates practical methods for accessing and utilizing key reporting tools.",
-    "url": "https://gijn.org/resource/guide/",
+    "quote": "GIJN Webinar – How to Investigate Company Finances",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "This guide offers reporting best practices, key resources as well as what questions to ask when investigating methane emissions from landfills and how to reduce them.",
-    "url": "https://gijn.org/resource/guide/",
+    "quote": "GIJN Webinar – How to Investigate a Billion-Dollar Corporate Fraud",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "Online research expert Henk van Ess has created a seven-chapter guide that offers reporters step-by-step instructions on how to use social media search to perform investigations of people and subjects and he’s also created a detailed tutorial on using facial recognition technology and best practices for putting these tools together in verifying claims online.",
-    "url": "https://gijn.org/resource/guide/",
+    "quote": "<li>Search for company officials and directors. Check out methods included in <a href=\"https://drive.google.com/file/d/19Pjd_LmktDg4XbiQhoKZEORUD8yNT0jj/view\">Finding Former Employees</a>, a presentation at the 2017 GIJN conference.</li>",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "<li><a href=\"https://gijn.org/2018/07/09/how-to-follow-the-money-tips-for-cross-border-investigations/\">How to Follow the Money: Tips for Cross-border Investigations</a> is a GIJN Q&amp;A with OCCRP editor Miranda Patrucic. It begins:</li>",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "<li><a href=\"https://www.youtube.com/watch?v=9_RmouX_Jvg\">GIJN Webinar &ndash; How to Investigate Company Finances</a></li>",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "<li><a href=\"https://www.youtube.com/watch?v=bUmVP3wUyj0\">GIJN Webinar &ndash; How to Investigate a Billion-Dollar Corporate Fraud</a></li>",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "for updates and examples of how the media uses OpenCorporates. Journalists, NGOs, academics and other public benefit users can apply for a free public-benefit API key.",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "is a search engine on corporate misconduct. It covers banking, consumer protection, false claims, environmental, wage & hour, unfair labor practice, health and safety, employment discrimination, price-fixing, bribery and other cases initiated by more than 40 federal regulatory agencies and all divisions of the Justice Department since 2000.",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "for research. Try the advanced search, where, for example, the menu allows users to choose between former and current employees (see Henk van Ess’ tips for",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "For example,",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ", for example, holds the electronic archives of the US federal court system, including the Supreme Court, appellate and district courts, and US bankruptcy courts.",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "is a guide to reporting on corporate governance, by the World Bank’s Global Corporate Governance Forum and the International Center for Journalists. It’s a wide-ranging 2012 report with many tips, examples and resources.",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "<li><a href=\"http://documents.worldbank.org/curated/en/642691468326709042/pdf/734340WP0Box370Company0Rev000Lo0Res.pdf\">Who&rsquo;s Running the Company?</a> is a guide to reporting on corporate governance, by the World Bank&rsquo;s Global Corporate Governance Forum and the International Center for Journalists. It&rsquo;s a wide-ranging 2012 report with many tips, examples and resources.</li>",
+    "url": "https://gijn.org/resource/researching-corporations-and-their-owners/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
    }
   ]
  },
- "runs": 9,
+ "runs": 10,
  "first_researched_at": "2026-11-07T12:28:52.620342+00:00"
 }

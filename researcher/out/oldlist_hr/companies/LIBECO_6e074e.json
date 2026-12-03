@@ -1,0 +1,834 @@
+{
+ "name": "LIBECO",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced materials / Composite ecosystem｜未接触",
+ "researched_at": "2026-12-03T04:41:48.220717+00:00",
+ "official_url": "https://www.libeco.com/",
+ "identified_by": "search:ddgs:google:LIBECO",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1858",
+    "url": "https://craft.co/libeco",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "HQ",
+    "value": "Meulebeke, BE | view all locations",
+    "url": "https://craft.co/libeco",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "In onze weverij combineren we vakkennis en nieuwe technologieën voor de creatie van weefsels en afgewerkte producten met een hoge toegevoegde waarde en een uniek design.",
+    "url": "https://www.libeco.com/nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Al meer dan 160 jaar ontwikkelen wij onze expertise in vlas. Professionelen kunnen bij ons terecht voor linnen weefsels voor diverse toepassingen en voor afgewerkte producten in linnen.",
+    "url": "https://www.libeco.com/nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Authentiek Belgisch linnen in uw restaurant, hotel of wellness? Wij denken mee met u en ontwikkelen een uniek product voor uw zaak.",
+    "url": "https://www.libeco.com/nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Onze eigen collectie afgewerkte producten in authentiek Belgisch linnen: bedlinnen, interieurdecoratie & accessoires.",
+    "url": "https://www.libeco.com/nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Een natuurlijke grondstof vraagt een duurzame aanpak. Wij houden onze productie bewust lokaal en onze ecologische voetafdruk klein.",
+    "url": "https://www.libeco.com/nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Wij werken exclusief met West-Europees vlas en hoogkwalitatief garen dat bijna uitsluitend in Europa wordt aangekocht. Libeco heeft een hechte band met de volledige keten van landbouw tot veredeling. Dit verzekert een doorgedreven kennis en een stabiele prijs.",
+    "url": "https://www.libeco.com/nl/",
+    "pass": 1
+   },
+   {
+    "quote": "Half a century of empowering productivity in the textiles and plastics industry.",
+    "url": "https://bmsvision.com/testimonials/libeco",
+    "pass": 3
+   },
+   {
+    "quote": "Introducing our Online Training Academy",
+    "url": "https://bmsvision.com/testimonials/libeco",
+    "pass": 3
+   },
+   {
+    "quote": "Learn at your own pace, anytime, anywhere, thanks to BMSvision's Online Training Academy.",
+    "url": "https://bmsvision.com/testimonials/libeco",
+    "pass": 3
+   },
+   {
+    "quote": "New EnergyMaster feature: BI reporting for clear and comprehensible energy data",
+    "url": "https://bmsvision.com/testimonials/libeco",
+    "pass": 3
+   },
+   {
+    "quote": "Connect by BMSvision: a user-friendly cloud-based platform designed to streamline your production process.",
+    "url": "https://bmsvision.com/testimonials/libeco",
+    "pass": 3
+   },
+   {
+    "quote": "To improve the user experience on this site we use",
+    "url": "https://www.close-the-loop.be/en/case/167/libeco-lagae/247",
+    "pass": 3
+   },
+   {
+    "quote": "Libeco Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Subsidiaries | Craft.co",
+    "url": "https://craft.co/libeco",
+    "pass": 3
+   },
+   {
+    "quote": "Libeco is a company that produces fabrics for industrial applications. It offers apparel and accessories, household linen, curtains, clothing, technical textiles, and other products. The company also specializes in washing, bleaching, dyeing, and quality control solutions.",
+    "url": "https://craft.co/libeco",
+    "pass": 3
+   },
+   {
+    "quote": "Share price data provided by IEX",
+    "url": "https://craft.co/libeco",
+    "pass": 3
+   },
+   {
+    "quote": "Ever since I read the note article written by our representative director, Mr. Morita (",
+    "url": "https://note.com/hiro_ccfp/n/n586e6658c1e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Please forgive me for any lack of polish, as I haven't proofread this.",
+    "url": "https://note.com/hiro_ccfp/n/n586e6658c1e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Many of you are probably wondering, \"What kind of activities do you actually do?\"",
+    "url": "https://note.com/hiro_ccfp/n/n586e6658c1e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This is a place to build horizontal connections and support each other's projects and outreach.",
+    "url": "https://note.com/hiro_ccfp/n/n586e6658c1e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "You can just leave it to the facilitator, so there's absolutely no need to feel pressured!",
+    "url": "https://note.com/hiro_ccfp/n/n586e6658c1e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "There's time for everyone to give a free presentation for about 5 minutes each, but at first, I was nervous, thinking, \"I don't have any impressive topics to consult everyone about!\"",
+    "url": "https://note.com/hiro_ccfp/n/n586e6658c1e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I pride myself on having the most trivial consultations in Libeco...",
+    "url": "https://note.com/hiro_ccfp/n/n586e6658c1e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The three directors provide learning opportunities broken down into \"Philosophy x Theory x Practice.\"",
+    "url": "https://note.com/hiro_ccfp/n/n586e6658c1e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "But because I had to present them here, I started looking for \"things I was able to do,\" and my self-esteem definitely went up.",
+    "url": "https://note.com/hiro_ccfp/n/n586e6658c1e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I feel that by being conscious of output, my knowledge retention and my ability to digest and communicate things myself have improved significantly.",
+    "url": "https://note.com/hiro_ccfp/n/n586e6658c1e8?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "〒158-0094 東京都世田谷区玉川3-12-11 1F",
+    "url": "https://www.libeco.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "本記事では、2026年最新春夏コレクション（2026SS）の新入荷のご案内とともに、リべコの世界観や、日本の「木の家」にリネンがもたらす極上の心地よさ、そして空間を格上げするコーディネート術をイメージが画像にてたっぷりとお届けします",
+    "url": "https://plusrogoba.jp/pick-up-brand-libeco-linen/",
+    "pass": 3
+   },
+   {
+    "quote": "リネンは1年を通して快適に使える、まさに日本の四季に最適な素材！",
+    "url": "https://plusrogoba.jp/pick-up-brand-libeco-linen/",
+    "pass": 3
+   },
+   {
+    "quote": "それを、日本の「木の家」に馴染むように上品にまとめるのが、＋ROGOBA流のセンスの見せ所です",
+    "url": "https://plusrogoba.jp/pick-up-brand-libeco-linen/",
+    "pass": 3
+   },
+   {
+    "quote": "フランスのリネンを使った日本製のベッドリネンで、これはこれでオススメです",
+    "url": "https://indoor-jinji.com/libeco/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "LIBECO｜リベコ — LIBECO (リベコ)はベルギーリネンのリーディングカンパニー、リベコ社のハウスホールドリネンのブランドです。ピュアリネンの贅沢さと快適さをリーズナブルな価格でお届けするために、また、何世代にもわたって大事に受け継がれてきた価値と高い品質を次世代に伝えていくために、リベコは ...",
+    "url": "https://www.libeco.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "【LIBECO】 リベコのリネンで整える、ナチュラルな暮らし - +ROGOBAプ... — Jun 6, 2026 · ＋ROGOBAが、大切にご提案し続けているのが、ベルギーの老舗リネンブランド【LIBECO（リベコ）】のリネンです。 LIBECOのリネンは、もともとは、オーダーカーテン用のリネンファブリックとして出会ったのが始まりでした。",
+    "url": "https://plusrogoba.jp/pick-up-brand-libeco-linen/",
+    "pass": 3
+   },
+   {
+    "quote": "LIBECO (リベコ)｜肌触りが良いお洒落なベルギー製高級ベッドリネン ... — Dec 17, 2022 · Envelope online shop 160年余りの歴史をもつ、ベルギーリネンのハウスホールドリネンのブランド。 毎日の暮らしの中のリネンを、LIBECOで見つけてください。",
+    "url": "https://indoor-jinji.com/libeco/",
+    "pass": 3
+   },
+   {
+    "quote": "LIBECO – Envelope - エンベロープオンラインショップ — 毎日の暮らしの中のリネンを、LIBECOで見つけてください。 LIBECOの製品にはすべて、ヨーロッパリネンの連盟（CELC）の厳しい基準をクリアしたリネンの証「マスターズオブリネン」の商標が与えられています。",
+    "url": "https://envelope.co.jp/collections/libeco",
+    "pass": 3
+   },
+   {
+    "quote": "Libeco 【リベコ】カテゴリー一覧 | P&C オンラインショップ — P&Cオンラインショップでは、Libeco社から直輸入した上質なリネン生地を豊富に取り揃えており、カーテンやソファの張地、ブランケットやタオルなど多様な用途にご利用いただけます。 高級感と機能性を兼ね備えたリネンで、お部屋に洗練された雰囲気を。",
+    "url": "https://pennywise-online.tokyo/category/item/libeco/",
+    "pass": 3
+   },
+   {
+    "quote": "LIBECO｜リベコ — リベコの試みはデザインや品質の向上だけにとどまりません。 リベコはリネン生産のすべての過程において、常に環境への負担の最も少ない方法を採用してきました。 毎日の暮らしの中のリネンを、LIBECOで見つけてください。",
+    "url": "https://www.libeco.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Libeco is the ultimate destination for Belgian Linen of the ... — Libeco is the ultimate destination for Belgian Linen of the highest quality. At our weaving mill, we combine new technologies with professional skill to create fabrics and finished products with high added value and unique design.",
+    "url": "https://www.libeco.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Libeco All Items 【リベコ全商品】カテゴリー一覧 | P&C オンライン... — Nov 15, 2026 · リベコ テーブルナプキン「ROWAN／ローウェン」 ベルギーリネンのリーディングカンパニー、リベコ・ラガエ社が展開するLIBECO HOME。 何 […] ベルギーリネンのリーディングカンパニー、リベコ・ラガエ社のハウスホーリングブランドの厚手ブランケット・マルチカバー。 何世代にもわたってリネンを追 […] LIBECO HOME｜Belgian Towel – Harlan Stripe サイズ：37×57cm（両サイド フリンジ付き） ベルギーリ […] ベルギーリネンのリーディングカンパニー、リベコ・ラガエ社のハウスホーリングブランド。 何世代にもわたってリネンを追求し高い品質を次世代に伝え続けて […]",
+    "url": "https://pennywise-online.tokyo/category/item/libeco/libeco-all-items/",
+    "pass": 3
+   },
+   {
+    "quote": "Customer story: linen manufacturer Libeco uses MES to ... — Customer story: Libeco, Belgian linen manufacturer Asia's leading business platform for textile machinery.",
+    "url": "https://bmsvision.com/testimonials/libeco",
+    "pass": 3
+   },
+   {
+    "quote": "Libeco-Lagae - Case - Close The Loop — Libeco-Lagae teams up with French farmers from the Seine-et-Marne region, who have been focusing on biological flax cultivation for years. The result of that collaboration, the Libeco Organic collection, is made entirely from organic cotton and consequently earned a GOTS-certificate.",
+    "url": "https://www.close-the-loop.be/en/case/167/libeco-lagae/247",
+    "pass": 3
+   },
+   {
+    "quote": "Libeco Home — Company Profile | The Company Check — The company has 1 employees as of December 31, 2015. Libeco Home offers products and services including The Belgian Towel, Bed Linen, Table Linen, and Kitchen Linen.",
+    "url": "https://www.thecompanycheck.com/company/b/libeco-home/798334131ae3470f8",
+    "pass": 3
+   },
+   {
+    "quote": "Libeco Company Profile - Office Locations, Competitors ...Libeco (Environmental Services (B2B)) 2026 Company Profile ...Libeco Information - RocketReachLibeco - Crunchbase Company Profile & FundingLibeco — Funding, Investors & Signals 2026 - Bounce WatchLibeco N.V., Tielt, Belgium - North Data — Libeco is a company that produces fabrics for industrial applications. It offers apparel and accessorie",
+    "url": "https://craft.co/libeco",
+    "pass": 3
+   },
+   {
+    "quote": "Libeco (Environmental Services (B2B)) 2026 Company Profile ... — Information on valuation, funding, cap tables, investors, and executives for Libeco (Environmental Services (B2B)). Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/865587-97",
+    "pass": 3
+   },
+   {
+    "quote": "Libeco Information - RocketReach — 42 people are employed at Libeco. Libeco is a Textile Manufacturing company located in BE with $23.7 million in revenue and 75 employees. Find top employees, contact details and business statistics at RocketReach.",
+    "url": "https://rocketreach.co/libeco-profile_b5dba761f42e5270",
+    "pass": 3
+   },
+   {
+    "quote": "Libeco - Crunchbase Company Profile & Funding — Libeco Home manufactures finished linen products for the home such as bed linens, table linens, kitchen linens, and interior decoration.",
+    "url": "https://www.crunchbase.com/organization/libeco",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Customer story: linen manufacturer Libeco uses MES to… | BMSvision",
+    "url": "https://bmsvision.com/testimonials/libeco",
+    "pass": 3
+   },
+   {
+    "quote": "Customer story: Libeco, Belgian linen manufacturer",
+    "url": "https://bmsvision.com/testimonials/libeco",
+    "pass": 3
+   },
+   {
+    "quote": "Driving digitalization, efficiency, and Smart Manufacturing across textiles and carpets.",
+    "url": "https://bmsvision.com/testimonials/libeco",
+    "pass": 3
+   },
+   {
+    "quote": "Connect with the future of manufacturing: discover BMSvision at K 2025.",
+    "url": "https://bmsvision.com/testimonials/libeco",
+    "pass": 3
+   },
+   {
+    "quote": "Celebrating 50 years of innovation in Manufacturing Execution Systems",
+    "url": "https://bmsvision.com/testimonials/libeco",
+    "pass": 3
+   },
+   {
+    "quote": "Libeco is a company that produces fabrics for industrial applications. It offers apparel and accessories, household linen, curtains, clothing, technical textiles, and other products. The company also specializes in washing, bleaching, dyeing, and quality control solutions.",
+    "url": "https://craft.co/libeco",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing & Industrial",
+    "url": "https://craft.co/libeco",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://craft.co/libeco",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Libeco Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Subsidiaries | Craft.co",
+    "url": "https://craft.co/libeco",
+    "pass": 3
+   },
+   {
+    "quote": "Today, I would like to talk about the community I am a part of, the \"Liberal Consulting Association\" (commonly known as Libeco).",
+    "url": "https://note.com/hiro_ccfp/n/n586e6658c1e8?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "9 Reasons Why I'm Glad I Joined \"Libeco.\" - note（ノート） Jan 11, 2026 · So, inspired by Mr. Morita's article, I've decided to passionately write down my own \"reasons for recommending Libeco\" from a participant's perspective. Please forgive me for any lack of polish, as I haven't proofread this.",
+    "url": "https://note.com/hiro_ccfp/n/n586e6658c1e8?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "9 Reasons Why I'm Glad I Joined \"Libeco.\"｜ひろさん｜介護×キャリアの専門家",
+    "url": "https://note.com/hiro_ccfp/n/n586e6658c1e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "9 Reasons Why I'm Glad I Joined \"Libeco.\"",
+    "url": "https://note.com/hiro_ccfp/n/n586e6658c1e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Today, I would like to talk about the community I am a part of, the \"Liberal Consulting Association\" (commonly known as Libeco).",
+    "url": "https://note.com/hiro_ccfp/n/n586e6658c1e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Ever since I read the note article written by our representative director, Mr. Morita (",
+    "url": "https://note.com/hiro_ccfp/n/n586e6658c1e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "https://note.com/moritsn38",
+    "url": "https://note.com/hiro_ccfp/n/n586e6658c1e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ") the other day, my love for Libeco has been unstoppable (lol).",
+    "url": "https://note.com/hiro_ccfp/n/n586e6658c1e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "So, inspired by Mr. Morita's article, I've decided to passionately write down my own \"reasons for recommending Libeco\" from a participant's perspective.",
+    "url": "https://note.com/hiro_ccfp/n/n586e6658c1e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Please forgive me for any lack of polish, as I haven't proofread this.",
+    "url": "https://note.com/hiro_ccfp/n/n586e6658c1e8?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Libeco Belgian Linen (@LibecoLinen) / X Libeco, established 1858, is one of the leading linen weaving companies in Europe. Belgian craftsmanship and quality is key to make the finest linen.",
+    "url": "https://x.com/LibecoLinen",
+    "pass": 3
+   },
+   {
+    "quote": "libeco (@libeco) / X Former student Communication and Multimedia Design @ Hogeschool van Amsterdam. Not interested in any marketing, SEO and iFanboy spammers. Netherlands libeco.nl Joined September 2008 203Following 21Followers Mention Follow RepliesRepostsRepostsMediaMedia",
+    "url": "https://x.com/libeco",
+    "pass": 3
+   },
+   {
+    "quote": "Libeco Home (@LibecoHome) / Posts / X Libeco Home (@LibecoHome) - Posts - | X (formerly Twitter) Libeco Home LibecoHome Joined: Nov 10, 2015 0 0 12",
+    "url": "https://x.com/LibecoHome",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Libeco - LinkedIn Libeco is the largest flax mill in Belgium and is ranked among the top three linen manufacturers in Europe. The family business is located in Meulebeke and was founded in 1858.",
+    "url": "https://www.linkedin.com/company/libeco-lagae-nv",
+    "pass": 3
+   },
+   {
+    "quote": "Libeco - LinkedIn Libeco is the largest flax mill in Belgium and is ranked among the top three linen manufacturers in Europe. The family business is located in Meulebeke and was founded in 1858.",
+    "url": "https://be.linkedin.com/company/libeco-lagae-nv",
+    "pass": 3
+   },
+   {
+    "quote": "Libeco-Lagae | LinkedIn About us Website http://www.libeco.com/en/home.aspx External link for Libeco-Lagae Industry Textile Manufacturing",
+    "url": "https://www.linkedin.com/company/libeco-lagae",
+    "pass": 3
+   },
+   {
+    "quote": "Lieven Ostyn - Libeco | LinkedInangela Libeco - Maui Jim Sunglasses | LinkedInLibeco is een ambitieuze West-Vlaamse linnenweverij met een ...Didier Dejaegher - Libeco | LinkedIn Experience: Libeco · Education: Institut d'Enseignement Supérieur de Namur · Location: Bruges Metropolitan Area · 352 connections on LinkedIn. View Lieven Ostyn’s profile on LinkedIn, a... Karanasan: Maui Jim Sunglasses · ",
+    "url": "https://be.linkedin.com/in/lieven-ostyn-24917012",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Libeco | Meulebeke - FacebookFacebookLibeco - Visit us until Thursday 21 May at Interwoven!...Libeco - Libeco Home update: we have recently restyled our ...LIBECO - FacebookLibeco - Only one way to High Point Market! Our showroom ...LIBECO, l’élégance du lin à l’état pur. Il y a des pièces ... Since 1858, Libeco has been dedicated to the art of Belgian linen. For more than 165 years, passion, expe",
+    "url": "https://www.facebook.com/LibecoBelgianLinen/",
+    "pass": 3
+   },
+   {
+    "quote": "FacebookLibeco - Visit us until Thursday 21 May at Interwoven!...Libeco - Libeco Home update: we have recently restyled our ...LIBECO - FacebookLibeco - Only one way to High Point Market! Our showroom ...LIBECO, l’élégance du lin à l’état pur. Il y a des pièces ... When this happens, it's usually because the owner only shared it with a small group of people, changed who can see it or it's been del",
+    "url": "https://www.facebook.com/libeco/",
+    "pass": 3
+   },
+   {
+    "quote": "Libeco - Visit us until Thursday 21 May at Interwoven!... May 19, 2026 · Libeco 3d · Public Discover Libeco Home Fall/Winter 2026. Inspired by a modern farmhouse aesthetic, this season brings together deep racing green, timeless black and a subtle tomboy touch. A collection designed to mix, match and inspire. Discover more and follow @libeco_home on Instagram. Maxime Van Hauwaert and 38 others 39 ",
+    "url": "https://www.facebook.com/LibecoBelgianLinen/photos/1332427862227945/",
+    "pass": 3
+   },
+   {
+    "quote": "Libeco - Libeco Home update: we have recently restyled our ... Jun 4, 2013 · We’re delighted to welcome them on board and look forward to everything we’ll achieve together. At Libeco, we confidently invest in the future of our weaving mill. This year, we replaced our older projectile looms with 6 new high-performance rapier looms: 𝟯 𝗣𝗶𝗰𝗮𝗻𝗼𝗹 and 𝟯 𝗗𝗼𝗿𝗻𝗶𝗲𝗿.",
+    "url": "https://www.facebook.com/LibecoBelgianLinen/posts/libeco-home-update-we-have-recently-restyled-our-logos-you-can-find-the-new-libe/494443323956185/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.libeco.com/nl/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.libeco.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://plusrogoba.jp/pick-up-brand-libeco-linen/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://indoor-jinji.com/libeco/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://envelope.co.jp/collections/libeco",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koaglobal.com/corporate/offices/distributors1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.libeco.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://envelope.co.jp/collections/libeco",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pennywise-online.tokyo/category/item/libeco/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bmsvision.com/testimonials/libeco",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.close-the-loop.be/en/case/167/libeco-lagae/247",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Luceco_Case_Study.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/libeco-home/798334131ae3470f8",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://craft.co/libeco",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/865587-97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/libeco-profile_b5dba761f42e5270",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hiro_ccfp/n/n586e6658c1e8?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/LibecoLinen",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/libeco",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/LibecoHome",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/libeco-lagae-nv",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://be.linkedin.com/company/libeco-lagae-nv",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/libeco-lagae",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://be.linkedin.com/in/lieven-ostyn-24917012",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/LibecoBelgianLinen/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/libeco/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/LibecoBelgianLinen/photos/1332427862227945/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/LibecoBelgianLinen/posts/libeco-home-update-we-have-recently-restyled-our-logos-you-can-find-the-new-libe/494443323956185/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/libeco",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/LibecoHome",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "LIBECO",
+   "results": [
+    "https://en.wikipedia.org/wiki/Libeco",
+    "https://grokipedia.com/page/libeco",
+    "https://www.libeco.com/en/",
+    "https://www.libecohomestores.com/",
+    "https://www.libeco.com/en/products/libeco-home",
+    "https://www.libecohomestores.eu/en/home",
+    "https://www.libecohomestores.com/bed-linen/collections",
+    "https://en.libeco.kr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "LIBECO 日本 導入",
+   "results": [
+    "https://www.libeco.jp/",
+    "https://plusrogoba.jp/pick-up-brand-libeco-linen/",
+    "https://indoor-jinji.com/libeco/",
+    "https://envelope.co.jp/collections/libeco",
+    "https://pennywise-online.tokyo/category/item/libeco/",
+    "https://www.takisada-nagoya.jp/section3/product/3-l741-harris-tweed/",
+    "https://tlbhome.com/blogs/news/20261015"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LIBECO 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.n-denkei.co.jp/search/results/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LIBECO Japan",
+   "results": [
+    "https://www.libeco.jp/",
+    "https://www.libeco.com/en/",
+    "https://envelope.co.jp/collections/libeco",
+    "https://pennywise-online.tokyo/category/item/libeco/",
+    "https://pennywise-online.tokyo/category/item/libeco/libeco-all-items/",
+    "https://en.libeco.kr/",
+    "https://www.farfetch.com/jp/shopping/women/designer-libeco/items.aspx"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LIBECO manufacturing customer case study",
+   "results": [
+    "https://bmsvision.com/testimonials/libeco",
+    "https://www.close-the-loop.be/en/case/167/libeco-lagae/247",
+    "https://www.libeco.com/en/",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Luceco_Case_Study.pdf",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://en.libeco.kr/industries/",
+    "https://www.libeco.com/en/about-linen"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LIBECO white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.teachable.com/partners",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LIBECO founded funding employees revenue",
+   "results": [
+    "https://www.thecompanycheck.com/company/b/libeco-home/798334131ae3470f8",
+    "https://craft.co/libeco",
+    "https://pitchbook.com/profiles/company/865587-97",
+    "https://rocketreach.co/libeco-profile_b5dba761f42e5270",
+    "https://www.crunchbase.com/organization/libeco",
+    "https://www.bouncewatch.com/company/libeco",
+    "https://www.northdata.com/Libeco+N·V·,+Tielt/KBO+0405.577.982"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com LIBECO",
+   "results": [
+    "https://note.com/hiro_ccfp/n/n586e6658c1e8?hl=en",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/luciferlove",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://tales.note.com/",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com LIBECO",
+   "results": [
+    "https://x.com/LibecoLinen",
+    "https://x.com/libeco",
+    "https://x.com/LibecoHome",
+    "https://x.com/",
+    "https://x.com/EppoTjuchem/status/2127148960976666658",
+    "https://x.com/X",
+    "https://x.com/jessesingal/status/2126001388484268365"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com LIBECO",
+   "results": [
+    "https://www.linkedin.com/company/libeco-lagae-nv",
+    "https://be.linkedin.com/company/libeco-lagae-nv",
+    "https://www.linkedin.com/company/libeco-lagae",
+    "https://be.linkedin.com/in/lieven-ostyn-24917012",
+    "https://ph.linkedin.com/in/angela-libeco-5b27ab396",
+    "https://nl.linkedin.com/posts/business-vlaanderen_linnenweverij-libeco-onder-handen-genomen-activity-7247964088478175232-RJN4",
+    "https://be.linkedin.com/in/didier-dejaegher-21203210"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com LIBECO",
+   "results": [
+    "https://www.facebook.com/LibecoBelgianLinen/",
+    "https://www.facebook.com/libeco/",
+    "https://www.facebook.com/LibecoBelgianLinen/photos/1332427862227945/",
+    "https://www.facebook.com/LibecoBelgianLinen/posts/libeco-home-update-we-have-recently-restyled-our-logos-you-can-find-the-new-libe/494443323956185/",
+    "https://www.facebook.com/groups/libeco/",
+    "https://www.facebook.com/LibecoBelgianLinen/posts/only-one-way-to-high-point-market-our-showroom-is-almost-ready-for-your-visit-bu/990196777714168/",
+    "https://www.facebook.com/reel/2375669156501888/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LIBECO note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://diamond.jp/articles/-/388572",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/",
+    "https://note.jp/n/n51b6ea4b0bd6"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LIBECO X 投稿",
+   "results": [
+    "https://x.com/libeco",
+    "https://x.com/LibecoHome",
+    "https://www.instagram.com/popular/libeco/",
+    "https://en.libeco.kr/",
+    "https://www.libeco.com/en/",
+    "https://en.libeco.kr/libeco/",
+    "https://www.libecohomestores.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索13回）"
+ }
+}

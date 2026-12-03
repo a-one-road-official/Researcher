@@ -1,0 +1,1202 @@
+{
+ "name": "IPCO",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced materials / Composite ecosystem｜未接触",
+ "researched_at": "2026-12-03T04:28:01.721962+00:00",
+ "official_url": "https://www.ipco.com/",
+ "identified_by": "search:yahoo_jp:IPCO",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1969",
+    "url": "https://lightsource.ai/m/suppliers/ipco",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue",
+    "value": "$100-250M (estimated)",
+    "url": "https://lightsource.ai/m/suppliers/ipco",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "ScatterProスキャッタリングシステム",
+    "url": "https://www.ipco.com/jp",
+    "pass": 1
+   },
+   {
+    "quote": "IPCOのScatterProは、粉体、粒体、繊維、チップから、リサイクル廃棄物や流動性の低い粉体まで、さまざまな素材を効率的かつ正確に、コストを抑えて散布するために、幅広いソルーションを提供します",
+    "url": "https://www.ipco.com/jp",
+    "pass": 1
+   },
+   {
+    "quote": "IPCOのProFormおよびProRelease噴霧システムは、様々な業界において離型剤の塗布を最適化するように設計されており、より清潔なベルト、優れた製品品質、そしてコスト削減を実現します",
+    "url": "https://www.ipco.com/jp",
+    "pass": 1
+   },
+   {
+    "quote": "IPCO ThermoPressは、スチールベルト、PTFEベルト、またはその両方を組み合わせたベルトを選択できる世界で唯一のダブルベルトプレスであり、異なるプロセスを1つの連続システムに組み合わせるモジュールオプションを備えています",
+    "url": "https://www.ipco.com/jp",
+    "pass": 1
+   },
+   {
+    "quote": "ThermoPress CB (コンビプレス)",
+    "url": "https://www.ipco.com/jp",
+    "pass": 1
+   },
+   {
+    "quote": "ThermoPress SB - スチールベルトプレス",
+    "url": "https://www.ipco.com/jp",
+    "pass": 1
+   },
+   {
+    "quote": "ScatterProスキャッタリングシステム",
+    "url": "https://www.ipco.com/jp/industries",
+    "pass": 1
+   },
+   {
+    "quote": "IPCOのScatterProは、粉体、粒体、繊維、チップから、リサイクル廃棄物や流動性の低い粉体まで、さまざまな素材を効率的かつ正確に、コストを抑えて散布するために、幅広いソルーションを提供します",
+    "url": "https://www.ipco.com/jp/industries",
+    "pass": 1
+   },
+   {
+    "quote": "IPCOのProFormおよびProRelease噴霧システムは、様々な業界において離型剤の塗布を最適化するように設計されており、より清潔なベルト、優れた製品品質、そしてコスト削減を実現します",
+    "url": "https://www.ipco.com/jp/industries",
+    "pass": 1
+   },
+   {
+    "quote": "IPCO ThermoPressは、スチールベルト、PTFEベルト、またはその両方を組み合わせたベルトを選択できる世界で唯一のダブルベルトプレスであり、異なるプロセスを1つの連続システムに組み合わせるモジュールオプションを備えています",
+    "url": "https://www.ipco.com/jp/industries",
+    "pass": 1
+   },
+   {
+    "quote": "ThermoPress CB (コンビプレス)",
+    "url": "https://www.ipco.com/jp/industries",
+    "pass": 1
+   },
+   {
+    "quote": "ThermoPress SB - スチールベルトプレス",
+    "url": "https://www.ipco.com/jp/industries",
+    "pass": 1
+   },
+   {
+    "quote": "ScatterProスキャッタリングシステム",
+    "url": "https://www.ipco.com/jp/industries/aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "IPCOのScatterProは、粉体、粒体、繊維、チップから、リサイクル廃棄物や流動性の低い粉体まで、さまざまな素材を効率的かつ正確に、コストを抑えて散布するために、幅広いソルーションを提供します",
+    "url": "https://www.ipco.com/jp/industries/aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "IPCOのProFormおよびProRelease噴霧システムは、様々な業界において離型剤の塗布を最適化するように設計されており、より清潔なベルト、優れた製品品質、そしてコスト削減を実現します",
+    "url": "https://www.ipco.com/jp/industries/aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "IPCO ThermoPressは、スチールベルト、PTFEベルト、またはその両方を組み合わせたベルトを選択できる世界で唯一のダブルベルトプレスであり、異なるプロセスを1つの連続システムに組み合わせるモジュールオプションを備えています",
+    "url": "https://www.ipco.com/jp/industries/aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "ThermoPress CB (コンビプレス)",
+    "url": "https://www.ipco.com/jp/industries/aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "ThermoPress SB - スチールベルトプレス",
+    "url": "https://www.ipco.com/jp/industries/aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "ThermoPressシリーズのダブルベルトプレス機はモジュール設計を採用しているため、加圧、加熱、冷却といった異なるプロセス工程を単一の連続的なプロセスおよび機械に組み込むことができ、各工程を正確に制御可能です",
+    "url": "https://www.ipco.com/jp/industries/aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、ThermoPressの信頼性が安定した生産を実現します",
+    "url": "https://www.ipco.com/jp/industries/aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "IPCOのThermoPressダブルベルトプレスとスキャッタリングソルーションは、自動車や建設といった多様かつ要求の厳しい業界の専門メーカー向け熱可塑性複合材料製造プロセスにおいて、極めて重要な役割を果たしています",
+    "url": "https://www.ipco.com/jp/industries/aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "幅広い温度・圧力範囲に対応する、多用途なThermoPressシステム",
+    "url": "https://www.ipco.com/jp/industries/aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "ScatterProスキャッタリングシステム",
+    "url": "https://www.ipco.com/jp/industries/cosmetics",
+    "pass": 1
+   },
+   {
+    "quote": "IPCOのScatterProは、粉体、粒体、繊維、チップから、リサイクル廃棄物や流動性の低い粉体まで、さまざまな素材を効率的かつ正確に、コストを抑えて散布するために、幅広いソルーションを提供します",
+    "url": "https://www.ipco.com/jp/industries/cosmetics",
+    "pass": 1
+   },
+   {
+    "quote": "IPCOのProFormおよびProRelease噴霧システムは、様々な業界において離型剤の塗布を最適化するように設計されており、より清潔なベルト、優れた製品品質、そしてコスト削減を実現します",
+    "url": "https://www.ipco.com/jp/industries/cosmetics",
+    "pass": 1
+   },
+   {
+    "quote": "IPCO ThermoPressは、スチールベルト、PTFEベルト、またはその両方を組み合わせたベルトを選択できる世界で唯一のダブルベルトプレスであり、異なるプロセスを1つの連続システムに組み合わせるモジュールオプションを備えています",
+    "url": "https://www.ipco.com/jp/industries/cosmetics",
+    "pass": 1
+   },
+   {
+    "quote": "ThermoPress CB (コンビプレス)",
+    "url": "https://www.ipco.com/jp/industries/cosmetics",
+    "pass": 1
+   },
+   {
+    "quote": "ThermoPress SB - スチールベルトプレス",
+    "url": "https://www.ipco.com/jp/industries/cosmetics",
+    "pass": 1
+   },
+   {
+    "quote": "Thermopress SB - スチールベルトプレスによるフィルムラミネーション",
+    "url": "https://www.ipco.com/jp/industries/electronics",
+    "pass": 1
+   },
+   {
+    "quote": "IPCO Thermopress SBダブルベルトプレスによるフィルムまたはシートのラミネート",
+    "url": "https://www.ipco.com/jp/industries/electronics",
+    "pass": 1
+   },
+   {
+    "quote": "IPCO Thermopress SB - スチールベルトプレスは、高品質な熱硬化性/熱可塑性複合材料を製造するために設計されています",
+    "url": "https://www.ipco.com/jp/industries/electronics",
+    "pass": 1
+   },
+   {
+    "quote": "ScatterProスキャッタリングシステム",
+    "url": "https://www.ipco.com/jp/industries/fashion",
+    "pass": 1
+   },
+   {
+    "quote": "IPCOのScatterProは、粉体、粒体、繊維、チップから、リサイクル廃棄物や流動性の低い粉体まで、さまざまな素材を効率的かつ正確に、コストを抑えて散布するために、幅広いソルーションを提供します",
+    "url": "https://www.ipco.com/jp/industries/fashion",
+    "pass": 1
+   },
+   {
+    "quote": "IPCOのProFormおよびProRelease噴霧システムは、様々な業界において離型剤の塗布を最適化するように設計されており、より清潔なベルト、優れた製品品質、そしてコスト削減を実現します",
+    "url": "https://www.ipco.com/jp/industries/fashion",
+    "pass": 1
+   },
+   {
+    "quote": "IPCO ThermoPressは、スチールベルト、PTFEベルト、またはその両方を組み合わせたベルトを選択できる世界で唯一のダブルベルトプレスであり、異なるプロセスを1つの連続システムに組み合わせるモジュールオプションを備えています",
+    "url": "https://www.ipco.com/jp/industries/fashion",
+    "pass": 1
+   },
+   {
+    "quote": "ThermoPress CB (コンビプレス)",
+    "url": "https://www.ipco.com/jp/industries/fashion",
+    "pass": 1
+   },
+   {
+    "quote": "ThermoPress SB - スチールベルトプレス",
+    "url": "https://www.ipco.com/jp/industries/fashion",
+    "pass": 1
+   },
+   {
+    "quote": "IPCOのThermoPress 1台で、バイオレザーのクライアントが高い生産目標を達成しました",
+    "url": "https://www.ipco.com/jp/industries/fashion",
+    "pass": 1
+   },
+   {
+    "quote": "ScatterProスキャッタリングシステム",
+    "url": "https://www.ipco.com/jp/industries/pulp-and-paper",
+    "pass": 1
+   },
+   {
+    "quote": "IPCOのScatterProは、粉体、粒体、繊維、チップから、リサイクル廃棄物や流動性の低い粉体まで、さまざまな素材を効率的かつ正確に、コストを抑えて散布するために、幅広いソルーションを提供します",
+    "url": "https://www.ipco.com/jp/industries/pulp-and-paper",
+    "pass": 1
+   },
+   {
+    "quote": "IPCOのProFormおよびProRelease噴霧システムは、様々な業界において離型剤の塗布を最適化するように設計されており、より清潔なベルト、優れた製品品質、そしてコスト削減を実現します",
+    "url": "https://www.ipco.com/jp/industries/pulp-and-paper",
+    "pass": 1
+   },
+   {
+    "quote": "IPCO ThermoPressは、スチールベルト、PTFEベルト、またはその両方を組み合わせたベルトを選択できる世界で唯一のダブルベルトプレスであり、異なるプロセスを1つの連続システムに組み合わせるモジュールオプションを備えています",
+    "url": "https://www.ipco.com/jp/industries/pulp-and-paper",
+    "pass": 1
+   },
+   {
+    "quote": "ThermoPress CB (コンビプレス)",
+    "url": "https://www.ipco.com/jp/industries/pulp-and-paper",
+    "pass": 1
+   },
+   {
+    "quote": "ThermoPress SB - スチールベルトプレス",
+    "url": "https://www.ipco.com/jp/industries/pulp-and-paper",
+    "pass": 1
+   },
+   {
+    "quote": "ScatterProスキャッタリングシステム",
+    "url": "https://www.ipco.com/jp/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "IPCOのScatterProは、粉体、粒体、繊維、チップから、リサイクル廃棄物や流動性の低い粉体まで、さまざまな素材を効率的かつ正確に、コストを抑えて散布するために、幅広いソルーションを提供します",
+    "url": "https://www.ipco.com/jp/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "IPCOのProFormおよびProRelease噴霧システムは、様々な業界において離型剤の塗布を最適化するように設計されており、より清潔なベルト、優れた製品品質、そしてコスト削減を実現します",
+    "url": "https://www.ipco.com/jp/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "IPCO ThermoPressは、スチールベルト、PTFEベルト、またはその両方を組み合わせたベルトを選択できる世界で唯一のダブルベルトプレスであり、異なるプロセスを1つの連続システムに組み合わせるモジュールオプションを備えています",
+    "url": "https://www.ipco.com/jp/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "ThermoPress CB (コンビプレス)",
+    "url": "https://www.ipco.com/jp/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "ThermoPress SB - スチールベルトプレス",
+    "url": "https://www.ipco.com/jp/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "ScatterProスキャッタリングシステム",
+    "url": "https://www.ipco.com/jp/industries/packaging-and-printing",
+    "pass": 1
+   },
+   {
+    "quote": "IPCOのScatterProは、粉体、粒体、繊維、チップから、リサイクル廃棄物や流動性の低い粉体まで、さまざまな素材を効率的かつ正確に、コストを抑えて散布するために、幅広いソルーションを提供します",
+    "url": "https://www.ipco.com/jp/industries/packaging-and-printing",
+    "pass": 1
+   },
+   {
+    "quote": "IPCOのProFormおよびProRelease噴霧システムは、様々な業界において離型剤の塗布を最適化するように設計されており、より清潔なベルト、優れた製品品質、そしてコスト削減を実現します",
+    "url": "https://www.ipco.com/jp/industries/packaging-and-printing",
+    "pass": 1
+   },
+   {
+    "quote": "IPCO ThermoPressは、スチールベルト、PTFEベルト、またはその両方を組み合わせたベルトを選択できる世界で唯一のダブルベルトプレスであり、異なるプロセスを1つの連続システムに組み合わせるモジュールオプションを備えています",
+    "url": "https://www.ipco.com/jp/industries/packaging-and-printing",
+    "pass": 1
+   },
+   {
+    "quote": "ThermoPress CB (コンビプレス)",
+    "url": "https://www.ipco.com/jp/industries/packaging-and-printing",
+    "pass": 1
+   },
+   {
+    "quote": "ThermoPress SB - スチールベルトプレス",
+    "url": "https://www.ipco.com/jp/industries/packaging-and-printing",
+    "pass": 1
+   },
+   {
+    "quote": "ScatterProスキャッタリングシステム",
+    "url": "https://www.ipco.com/jp/industries/personal-care",
+    "pass": 1
+   },
+   {
+    "quote": "IPCOのScatterProは、粉体、粒体、繊維、チップから、リサイクル廃棄物や流動性の低い粉体まで、さまざまな素材を効率的かつ正確に、コストを抑えて散布するために、幅広いソルーションを提供します",
+    "url": "https://www.ipco.com/jp/industries/personal-care",
+    "pass": 1
+   },
+   {
+    "quote": "IPCOのProFormおよびProRelease噴霧システムは、様々な業界において離型剤の塗布を最適化するように設計されており、より清潔なベルト、優れた製品品質、そしてコスト削減を実現します",
+    "url": "https://www.ipco.com/jp/industries/personal-care",
+    "pass": 1
+   },
+   {
+    "quote": "IPCO ThermoPressは、スチールベルト、PTFEベルト、またはその両方を組み合わせたベルトを選択できる世界で唯一のダブルベルトプレスであり、異なるプロセスを1つの連続システムに組み合わせるモジュールオプションを備えています",
+    "url": "https://www.ipco.com/jp/industries/personal-care",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "当社はOEMと緊密に連携し、各乾燥システムがお客様の正確な要件を満たすようにします",
+    "url": "https://www.ipco.com/jp/solutions/drying-systems",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "スウェーデンに本社を持つIPCO ABの日本法人です",
+    "url": "https://www.ipros.com/company/detail/200368/",
+    "pass": 3
+   },
+   {
+    "quote": "IPCO株式会社 | 日本食品機械工業会 FOOMA",
+    "url": "https://www.fooma.or.jp/introduce/ipco%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/",
+    "pass": 3
+   },
+   {
+    "quote": "界で120年の実績をもつスウェーデン企業で、日本でも60年の歴史",
+    "url": "https://www.fooma.or.jp/introduce/ipco%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/",
+    "pass": 3
+   },
+   {
+    "quote": "スウェーデンに本社を持つIPCO ABの日本法人です",
+    "url": "https://mono.ipros.com/company/detail/200368/",
+    "pass": 3
+   },
+   {
+    "quote": "所在地 ： 〒162-0805 東京都新宿区矢来町3番地（塗料報知新聞社内）",
+    "url": "https://www.ipco.or.jp/aboutipco",
+    "pass": 3
+   },
+   {
+    "quote": "2007年に日本工業塗装協同組合連合会と日本塗装機械工業会により発足した工業塗装高度化協議会は、6年余りの活動を展開するなかで、取り組む対象がVOC削減のみならず、国が認める“塗装”のサポーティングインダストリー指定への働きかけや種々の環境問題等へも広がっていきました",
+    "url": "https://www.ipco.or.jp/aboutipco",
+    "pass": 3
+   },
+   {
+    "quote": "プロセスシステム／「ＩＰＣＯ」に社名変更／５月１日付 | 日刊鉄鋼新聞 Japan Metal Daily",
+    "url": "https://www.japanmetaldaily.com/articles/-/44264",
+    "pass": 3
+   },
+   {
+    "quote": "同社は２０１７年にサンドビック（スウェーデン）から独立したＩＰＣＯ（同）の日本法人",
+    "url": "https://www.japanmetaldaily.com/articles/-/44264",
+    "pass": 3
+   },
+   {
+    "quote": "日本製鉄／金属腐食原因微生物の特定技術開発／日鉄テクノロジーがサービス提供",
+    "url": "https://www.japanmetaldaily.com/articles/-/44264",
+    "pass": 3
+   },
+   {
+    "quote": "日本製鉄の業績動向／岩井尚彦上席常務執行役員（ＣＦＯ）／通期実力事業利...",
+    "url": "https://www.japanmetaldaily.com/articles/-/44264",
+    "pass": 3
+   },
+   {
+    "quote": "日本製鉄・君津の厚板ミル／圧延工程が火災で停止／「来年３月の完全復旧が...",
+    "url": "https://www.japanmetaldaily.com/articles/-/44264",
+    "pass": 3
+   },
+   {
+    "quote": "日本製鉄・人事異動内示（１２月１日付）／上海事務所長に介川氏／金久保氏...",
+    "url": "https://www.japanmetaldaily.com/articles/-/44264",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "製造プロセス向け産業機器およびスチールベルト - IPCO — 製造プロセス向け産業機器およびスチールベルト - IPCO IPCO https://www.ipco.com > ...",
+    "url": "https://www.ipco.com/jp",
+    "pass": 3
+   },
+   {
+    "quote": "IPCO | 企業情報 - イプロス — IPCO | 企業情報 - イプロス 製造業向け情報検索サイト イプロスものづくり https://www.ipros.com > その他",
+    "url": "https://www.ipros.com/company/detail/200368/",
+    "pass": 3
+   },
+   {
+    "quote": "IPCO 株式会社 | 日本 食品機械工業会 FOOMA — IPCO 株式会社 | 日本 食品機械工業会 FOOMA 日本食品機械工業会 FOOMA https://www.fooma.or.jp > 日食工とは [会員名簿]",
+    "url": "https://www.fooma.or.jp/introduce/ipco%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/",
+    "pass": 3
+   },
+   {
+    "quote": "IPCO 株式会社（兵庫県）の会社概要・役員 | Compalyze — IPCO 株式会社（兵庫県）の会社概要・役員 | Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 機械・設備",
+    "url": "https://compalyze.co.jp/company/7140001106701",
+    "pass": 3
+   },
+   {
+    "quote": "プロセスシステム／「 IPCO 」に社名変更／5月1日付 — プロセスシステム／「 IPCO 」に社名変更／5月1日付 日刊鉄鋼新聞 Japan Metal Daily https://www.japanmetaldaily.com > 鉄鋼",
+    "url": "https://www.japanmetaldaily.com/articles/-/44264",
+    "pass": 3
+   },
+   {
+    "quote": "IPCO | 企業情報 - イプロス ものづくり — IPCO | 企業情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 鉄/非鉄金属",
+    "url": "https://mono.ipros.com/company/detail/200368/",
+    "pass": 3
+   },
+   {
+    "quote": "IPCO とは — IPCO とは ipco.or.jp https://www.ipco.or.jp > aboutipco",
+    "url": "https://www.ipco.or.jp/aboutipco",
+    "pass": 3
+   },
+   {
+    "quote": "IPCO 株式会社 - CareerCross — IPCO 株式会社 - CareerCross キャリアクロス https://www.careercross.com > company > detail-520191",
+    "url": "https://www.careercross.com/company/detail-520191",
+    "pass": 3
+   },
+   {
+    "quote": "IPCO - LinkedIn — IPCO - LinkedIn LinkedIn https://www.linkedin.com > ipco-ab",
+    "url": "https://www.linkedin.com/company/ipco-ab/",
+    "pass": 3
+   },
+   {
+    "quote": "Ipco (@ipcoab) - Facebook — Ipco (@ipcoab) - Facebook Facebook https://www.facebook.com > ipcoab",
+    "url": "https://www.facebook.com/ipcoab/",
+    "pass": 3
+   },
+   {
+    "quote": "IPCO : Industrial equipment and steel belts for production ... — IPCO : Industrial equipment and steel belts for production ... IPCO https://www.ipco.com",
+    "url": "https://www.ipco.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Ipco — Castings & Forgings - LightSource — Ipco — Castings & Forgings - LightSource LightSource https://lightsource.ai > suppliers > ipco",
+    "url": "https://lightsource.ai/m/suppliers/ipco",
+    "pass": 3
+   },
+   {
+    "quote": "About IPCO — About IPCO IPCO https://www.ipco.com > about",
+    "url": "https://www.ipco.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "Should You Move Software IP Into an IPCo ? - Standard Ledger — Should You Move Software IP Into an IPCo ? - Standard Ledger Standard Ledger https://www.standardledger.co > article",
+    "url": "https://www.standardledger.co/article/should-you-move-your-software-ip-into-a-separate-company/",
+    "pass": 3
+   },
+   {
+    "quote": "Ipco - Overview, News & Similar companies | ZoomInfo.com — Ipco - Overview, News & Similar companies | ZoomInfo.com ZoomInfo https://www.zoominfo.com > ipco-llc",
+    "url": "https://www.zoominfo.com/c/ipco-llc/408575543",
+    "pass": 3
+   },
+   {
+    "quote": "International Petroleum Corporation ( IPCO .ST) - Yahoo Finance — International Petroleum Corporation ( IPCO .ST) - Yahoo Finance Yahoo Finance https://finance.yahoo.com > IPCO.ST",
+    "url": "https://finance.yahoo.com/quote/IPCO.ST/key-statistics/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "IPCOとは「International Promoting Council of Industrial Coating」の略称で、和名は「一般社団法人 国際工業塗装高度化推進会議（略称: 国際塗装会議）」です",
+    "url": "https://www.ipco.or.jp/aboutipco",
+    "pass": 3
+   },
+   {
+    "quote": "IPCO = International Promoting Council of Industrial Coating",
+    "url": "https://www.ipco.or.jp/aboutipco",
+    "pass": 3
+   },
+   {
+    "quote": "No customs trade data is available for IPCO, but a recent development was reported on 2026-08-04 when a battery-manufacturing platform for dry-electrode and solid-state production was covered by Chemical Engineering Online.",
+    "url": "https://lightsource.ai/m/suppliers/ipco",
+    "pass": 3
+   },
+   {
+    "quote": "Ipco is associated with the following certifications in public sources. Confirm the certified scope for the specific plant producing your part:",
+    "url": "https://lightsource.ai/m/suppliers/ipco",
+    "pass": 3
+   },
+   {
+    "quote": "No customs trade data is available for IPCO, but a recent development was reported on 2026-08-04 when a battery-manufacturing platform for dry-electrode and solid-state production was covered by Chemical Engineering Online. US customs bill-of-lading records list 235 inbound shipments across 16 foreign suppliers, with top origins including Belgium · Sweden · Germany · Netherlands.",
+    "url": "https://lightsource.ai/m/suppliers/ipco",
+    "pass": 3
+   },
+   {
+    "quote": "Battery-manufacturing platform for dry-electrode and solid-state | Page 1",
+    "url": "https://lightsource.ai/m/suppliers/ipco",
+    "pass": 3
+   },
+   {
+    "quote": "Ipco lists ISO 14001 · ISO 45001 · ISO 9001 on its website. Confirm the certified scope for the specific plant producing your part.",
+    "url": "https://lightsource.ai/m/suppliers/ipco",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Ipco has an estimated 500-1,000 employees, with revenue in the $100-250M range (estimated).",
+    "url": "https://lightsource.ai/m/suppliers/ipco",
+    "pass": 3
+   },
+   {
+    "quote": "This profile is part of a public-data sample of the full LightSource directory. Book a demo to see the full LightSource marketplace and supplier discovery platform — 1M+ credible suppliers, with AI-run sourcing events.",
+    "url": "https://lightsource.ai/m/suppliers/ipco",
+    "pass": 3
+   },
+   {
+    "quote": "An IPCo (IP company) sits alongside your operating company (OpCo), with both owned by a holding company (TopCo) above them. If you’ve read our guide to",
+    "url": "https://www.standardledger.co/article/should-you-move-your-software-ip-into-a-separate-company/",
+    "pass": 3
+   },
+   {
+    "quote": "runs the business – staff, contracts, revenue, commercial risk",
+    "url": "https://www.standardledger.co/article/should-you-move-your-software-ip-into-a-separate-company/",
+    "pass": 3
+   },
+   {
+    "quote": "The result is that your most valuable asset sits one step removed from the entity carrying all the trading exposure. If OpCo ever faces a serious legal or financial problem, the IP isn’t caught up in it.",
+    "url": "https://www.standardledger.co/article/should-you-move-your-software-ip-into-a-separate-company/",
+    "pass": 3
+   },
+   {
+    "quote": "OpCo carries the day-to-day risk – customer contracts, employment obligations, supplier relationships. Keeping the IP in a separate entity means it isn’t exposed to those liabilities. For a software business where the product",
+    "url": "https://www.standardledger.co/article/should-you-move-your-software-ip-into-a-separate-company/",
+    "pass": 3
+   },
+   {
+    "quote": "Royalties paid from OpCo to IPCo are deductible. Provided the arrangement is commercially genuine, consistently maintained and properly documented, this can create meaningful tax efficiencies as the business scales.",
+    "url": "https://www.standardledger.co/article/should-you-move-your-software-ip-into-a-separate-company/",
+    "pass": 3
+   },
+   {
+    "quote": "Here’s the catch. When you transfer IP between related entities, the ATO requires it to happen at arm’s length – meaning the price must reflect what an unrelated buyer would pay. In the early stages, before the software generates meaningful revenue, that value is modest. The transfer is straightforward and the CGT exposure is low.",
+    "url": "https://www.standardledger.co/article/should-you-move-your-software-ip-into-a-separate-company/",
+    "pass": 3
+   },
+   {
+    "quote": "As the business scales, the embedded value of the software rises with it. By the time you have material ARR and a growing customer base, transferring the IP may crystallise a significant capital gains tax liability and require an independent valuation. What was a clean exercise at year one becomes an expensive and complex one at year four.",
+    "url": "https://www.standardledger.co/article/should-you-move-your-software-ip-into-a-separate-company/",
+    "pass": 3
+   },
+   {
+    "quote": "For most software founders, the right window sits somewhere between first meaningful recurring revenue and the point where the software becomes clearly central to the business’s value.",
+    "url": "https://www.standardledger.co/article/should-you-move-your-software-ip-into-a-separate-company/",
+    "pass": 3
+   },
+   {
+    "quote": "OpCo is starting to carry real commercial risk and the software is worth protecting from it",
+    "url": "https://www.standardledger.co/article/should-you-move-your-software-ip-into-a-separate-company/",
+    "pass": 3
+   },
+   {
+    "quote": "We work with software founders across Australia at every stage – from first revenue through to raise-ready – and we can help you work out whether now is the right time to restructure, and what it’ll actually cost you to do it.",
+    "url": "https://www.standardledger.co/article/should-you-move-your-software-ip-into-a-separate-company/",
+    "pass": 3
+   },
+   {
+    "quote": ". Royalties paid from the operating company to the IPCo are deductible, which can create tax efficiencies provided the arrangement is commercially genuine and consistently maintained.",
+    "url": "https://www.standardledger.co/article/should-you-move-your-software-ip-into-a-separate-company/",
+    "pass": 3
+   },
+   {
+    "quote": "Registering for GST is only compulsory at $75,000, but registering earlier can put cash back in a pre-revenue startup's account. Here's when it pays, when it doesn't, and what it commits you to.",
+    "url": "https://www.standardledger.co/article/should-you-move-your-software-ip-into-a-separate-company/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "IPCO (@IPCOffice) / X IPCO (@IPCOffice) / X X https://x.com > IPCOffice",
+    "url": "https://x.com/IPCOffice",
+    "pass": 3
+   },
+   {
+    "quote": "$ IPCO .TO - Search / X $ IPCO .TO - Search / X X https://x.com > search > q=$IPCO.TO",
+    "url": "https://x.com/search?q=%24IPCO.TO&src=typeahead_click",
+    "pass": 3
+   },
+   {
+    "quote": "IPCO on X IPCO on X X https://x.com > @IPCOffice",
+    "url": "https://x.com/IPCOffice/status/969200441685921793?ref_src=twsrc%5Etfw",
+    "pass": 3
+   },
+   {
+    "quote": "Indigenous Police Chiefs of Ontario (@IPCOunified) / X Indigenous Police Chiefs of Ontario (@IPCOunified) / X X https://x.com > IPCOunified",
+    "url": "https://x.com/IPCOunified",
+    "pass": 3
+   },
+   {
+    "quote": "IPCO (@IPCO_Assoc) / X IPCOカンファレンス3 盛況のなか閉会いたしました。 来場いただいた皆さま、ご協賛、ご協力いただいた皆さま、本当にありがとうございます。 5年前を超えるお客さまと熱気！ ここから工業塗装は変わります！",
+    "url": "https://x.com/IPCO_Assoc",
+    "pass": 3
+   },
+   {
+    "quote": "IPCO (@IPCOffice) / X IPCO is building closer links with the academic community. Dr Andrew Defty recently shared his research into joined-up oversight - examining how different bodies scrutinise the UK's intelligence agencies.",
+    "url": "https://x.com/IPCOffice",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "IPCO - LinkedIn IPCO - LinkedIn LinkedIn https://www.linkedin.com > ipco-ab",
+    "url": "https://www.linkedin.com/company/ipco-ab/",
+    "pass": 3
+   },
+   {
+    "quote": "IPCO AB - LinkedIn IPCO AB - LinkedIn LinkedIn Sverige https://se.linkedin.com > ipco-ab",
+    "url": "https://se.linkedin.com/company/ipco-ab",
+    "pass": 3
+   },
+   {
+    "quote": "Guardian- IPCO , Inc. | LinkedIn Guardian- IPCO , Inc. | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/guardian-ipco-inc-",
+    "pass": 3
+   },
+   {
+    "quote": "Phil Koppenhofer - IPCO AB - LinkedIn Phil Koppenhofer - IPCO AB - LinkedIn LinkedIn https://www.linkedin.com > phil-kop...",
+    "url": "https://www.linkedin.com/in/phil-koppenhofer-27987410",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Ipco - FacebookIndigenous Police Chiefs of Ontario - FacebookIndustrial Power Corporation | Fountain Inn SC - FacebookIPCO Group | Abu Dhabi - Facebookالمروجون الدوليون للتسويق وتنظيم المعارض IPCo | Amman𝗡𝗲𝘄 𝘃𝗶𝗱𝗲𝗼 𝗹𝗮𝘂𝗻𝗰𝗵 We’re proud to present Collaborati...IPCO - Facebook 1 day ago · Stop by to discover IPCO’s high-performance chocolate forming solutions, including the Rotoform HP rotary drop dep",
+    "url": "https://www.facebook.com/ipcoab/",
+    "pass": 3
+   },
+   {
+    "quote": "Indigenous Police Chiefs of Ontario - Facebook This team offers formal, voluntary, and confidential emotional and practical support to both sworn and civilian IPCO service members, delivered through a trauma-informed approach.",
+    "url": "https://www.facebook.com/IPCOunified/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Power Corporation | Fountain Inn SC - FacebookIPCO Group | Abu Dhabi - Facebookالمروجون الدوليون للتسويق وتنظيم المعارض IPCo | Amman𝗡𝗲𝘄 𝘃𝗶𝗱𝗲𝗼 𝗹𝗮𝘂𝗻𝗰𝗵 We’re proud to present Collaborati...IPCO - Facebook Jul 14, 2026 · Did you know that we have a quarterly meeting for everyone that is a part of the IPCO team? We share a meal, spend time together and cover important topics so everyone stay",
+    "url": "https://www.facebook.com/IPCOSC/",
+    "pass": 3
+   },
+   {
+    "quote": "IPCO Group | Abu Dhabi - Facebookالمروجون الدوليون للتسويق وتنظيم المعارض IPCo | Amman𝗡𝗲𝘄 𝘃𝗶𝗱𝗲𝗼 𝗹𝗮𝘂𝗻𝗰𝗵 We’re proud to present Collaborati...IPCO - Facebook Oct 8, 2026 · IPCO General Contracting handles Mechanical, Electrical & Plumbing works — from design & build to site survey, maintenance, and fit-out. Let's build your next project. Sep 8, 2026 · المروجون الدوليون للتسويق وتنظيم المعارض IPCo, A",
+    "url": "https://www.facebook.com/ipcogroup/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ipco.com/jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipco.com/jp/industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipco.com/jp/industries/aerospace",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipco.com/jp/industries/cosmetics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipco.com/jp/industries/defense",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipco.com/jp/industries/electronics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipco.com/jp/industries/fashion",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipco.com/jp/industries/pulp-and-paper",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipco.com/jp/industries/healthcare",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipco.com/jp/industries/packaging-and-printing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipco.com/jp/industries/personal-care",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipco.com/jp/industries/powder-coating",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipco.com/jp/industries/recycling",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipco.com/jp/industries/automotive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipco.com/jp/industries/automotive/composites",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipco.com/jp/industries/automotive/battery-components",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipco.com/jp/solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipco.com/jp/solutions/drum-granulation-systems",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipco.com/jp/solutions/material-handling",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipco.com/jp/solutions/drying-systems",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://images.ctfassets.net/zm6rm253oftn/FfdyVrYtqh2JxgMeu5Q5p/4fd35aa3da500e199b7e2f120311d021/IPCO-industries-paper-shutterstock-steel-belts-for-manufacturing-paper-and-board-202303.jpg?fm=webp&w=3840&q=75",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.ipros.com/company/detail/200368/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fooma.or.jp/introduce/ipco%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/7140001106701",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/200368/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipco.or.jp/aboutipco",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japanmetaldaily.com/articles/-/44264",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/ipco-ab/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://compalyze.co.jp/company/7140001106701",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fooma.or.jp/introduce/ipco%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/ipcoab/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/ipco-ab/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/partner-program/white-label/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eco-fyle.com/white-label-reseller-partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lightsource.ai/m/suppliers/ipco",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.standardledger.co/article/should-you-move-your-software-ip-into-a-separate-company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/ipco-llc/408575543",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/IPCOffice",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/search?q=%24IPCO.TO&src=typeahead_click",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/IPCOffice/status/969200441685921793?ref_src=twsrc%5Etfw",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/IPCOunified",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/ipco-ab/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://se.linkedin.com/company/ipco-ab",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/guardian-ipco-inc-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/phil-koppenhofer-27987410",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ipcoab/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/IPCOunified/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/IPCOSC/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ipcogroup/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/IPCO_Assoc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/IPCOffice",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "IPCO",
+   "results": [
+    "https://www.ipco.com/",
+    "https://ipcosc.com/",
+    "https://www.linkedin.com/company/ipco-ab/",
+    "https://www.nasdaq.com/european-market-activity/shares/ipco?id=TX2356586",
+    "https://finance.yahoo.com/quote/IPCO.TO/",
+    "https://www.morningstar.com/stocks/xtse/ipco/quote",
+    "https://www.facebook.com/ipcoab/",
+    "https://grokipedia.com/page/Ipconfig",
+    "https://ieor.columbia.edu/ipco2027",
+    "https://www.ipco.com/solutions/steel-belts"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "IPCO 日本 導入",
+   "results": [
+    "https://www.ipco.com/jp",
+    "https://www.ipros.com/company/detail/200368/",
+    "https://www.fooma.or.jp/introduce/ipco%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/",
+    "https://compalyze.co.jp/company/7140001106701",
+    "https://www.japanmetaldaily.com/articles/-/44264",
+    "https://www.ipco.com/jp/stories/case-studies",
+    "https://baike.baidu.com/ja/item/IPCO/7034606",
+    "https://www.material-expo.jp/tokyo/ja-jp/search/2026mwt0930/directory/details.ipco%20kk.org-56e49ae9-3c0e-4821-b4e5-1b15646af4e2.html",
+    "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3015994441/",
+    "https://www.ipco.com/jp/stories"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "IPCO 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.ipco.com/jp",
+    "https://mono.ipros.com/company/detail/200368/",
+    "https://www.ipco.or.jp/aboutipco",
+    "https://www.japanmetaldaily.com/articles/-/44264",
+    "https://www.careercross.com/company/detail-520191",
+    "https://www.fooma.or.jp/introduce/ipco%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/",
+    "https://compalyze.co.jp/company/7140001106701",
+    "https://doda.jp/DodaFront/View/Company/j_id__10182767028/",
+    "https://ja.wikipedia.org/wiki/国際刑事警察機構",
+    "https://kathalo.com/kathalog/import-business/1027/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "IPCO Japan",
+   "results": [
+    "https://www.ipco.com/jp",
+    "https://www.linkedin.com/company/ipco-ab/",
+    "https://compalyze.co.jp/company/7140001106701",
+    "https://www.fooma.or.jp/introduce/ipco%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/",
+    "https://www.facebook.com/ipcoab/",
+    "https://mono.ipros.com/company/detail/200368/",
+    "https://metoree.com/companies/20935/",
+    "https://www.careercross.com/company/detail-520191",
+    "https://www.r-agent.com/company/b8603/",
+    "https://ja.wikipedia.org/wiki/IPU-JAPAN"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "IPCO manufacturing customer case study",
+   "results": [
+    "https://www.facebook.com/ipcoab/",
+    "https://www.linkedin.com/company/ipco-ab/",
+    "https://www.ipco.com/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://otcindustrial.com/case-studies",
+    "https://www.epicor.com/en/blog/technology-and-data/manufacturing-case-study/",
+    "https://www.nti-group.com/home/insights/case-studies/",
+    "https://www.diva-portal.org/smash/get/diva2:1779357/FULLTEXT01.pdf",
+    "https://www.factbird.com/resources/case-studies",
+    "https://www.ipco.com/stories/case-studies"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "IPCO white label OR reseller OR partner program",
+   "results": [
+    "https://viirtue.com/partner-program/white-label/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://eco-fyle.com/white-label-reseller-partner-program/",
+    "https://webinone.com/reseller-program",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://intandem.vcita.com/blog/partners/different-types-of-white-label-partnerships",
+    "https://arvani-media.com/blog/white-label-lead-generation-reseller-programs-best-partners-for-agencies-in-2026",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://www.whitelabelcomm.com/white-label-partner-program/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "IPCO founded funding employees revenue",
+   "results": [
+    "https://lightsource.ai/m/suppliers/ipco",
+    "https://www.ipco.com/about",
+    "https://www.standardledger.co/article/should-you-move-your-software-ip-into-a-separate-company/",
+    "https://www.zoominfo.com/c/ipco-llc/408575543",
+    "https://finance.yahoo.com/quote/IPCO.ST/key-statistics/",
+    "https://www.linkedin.com/company/ipco-ab/",
+    "https://www.ril.com/sites/default/files/2024-08/IPCO-Holdings-LLP.pdf",
+    "https://companiesmarketcap.com/international-petroleum/revenue/",
+    "https://stockanalysis.com/quote/tsx/IPCO/statistics/",
+    "https://compworth.com/company/ipco"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com IPCO",
+   "results": [
+    "https://note.com/dapper_squid9109/n/na42cc915a625?hl=en",
+    "https://note.com/dapper_squid9109/n/n0c03d757f919?hl=en",
+    "https://note.com/dapper_squid9109/n/n0286e4977234?hl=en",
+    "https://note.com/dapper_squid9109/n/n9776f5aabf38?hl=en",
+    "https://note.com/dapper_squid9109/n/nc63218c2a3ee",
+    "https://note.com/dapper_squid9109/n/n128638817ed6?hl=en",
+    "https://note.com/dapper_squid9109/n/n6d9febdaa407?hl=en",
+    "https://note.com/dapper_squid9109/n/n8678b0875258?hl=en",
+    "https://note.com/akihisa_shiozaki/n/ne9fe51b164b5?hl=en",
+    "https://note.com/dashboard"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com IPCO",
+   "results": [
+    "https://x.com/IPCOffice",
+    "https://x.com/search?q=%24IPCO.TO&src=typeahead_click",
+    "https://x.com/IPCOffice/status/969200441685921793?ref_src=twsrc%5Etfw",
+    "https://x.com/IPCOunified",
+    "https://x.com/Will_I_amLundin",
+    "https://x.com/IPCO_Assoc",
+    "https://x.com/InstitutoPCO",
+    "https://x.com/VanIsleInvestor/status/2127609711378010245",
+    "https://x.com/tommacinnis/status/2127791787444261014",
+    "https://x.com/ImplanColima"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:linkedin.com IPCO",
+   "results": [
+    "https://www.linkedin.com/company/ipco-ab/",
+    "https://se.linkedin.com/company/ipco-ab",
+    "https://www.linkedin.com/company/guardian-ipco-inc-",
+    "https://www.linkedin.com/in/phil-koppenhofer-27987410",
+    "https://www.linkedin.com/company/ipco-developments-ltd-ipco-hotels-ltd",
+    "https://tw.linkedin.com/company/ipco-ab?trk=recent-update_content",
+    "https://ae.linkedin.com/company/ipco-group",
+    "https://www.linkedin.com/company/ipco-industrial-power-corporation",
+    "https://www.linkedin.com/in/robert-stivale-03719527",
+    "https://www.linkedin.com/company/ipco-group"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com IPCO",
+   "results": [
+    "https://www.facebook.com/ipcoab/",
+    "https://www.facebook.com/IPCOunified/",
+    "https://www.facebook.com/IPCOSC/",
+    "https://www.facebook.com/ipcogroup/",
+    "https://www.facebook.com/IpcoJOR/",
+    "https://www.facebook.com/ipcoab/videos/𝗡𝗲𝘄-𝘃𝗶𝗱𝗲𝗼-𝗹𝗮𝘂𝗻𝗰𝗵were-proud-to-present-collaboration-meets-innovation-a-look-into/835329929008058/",
+    "https://www.facebook.com/p/IPCO-61557645625478/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IPCO note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://ipco.com/jp/about-japan/会社概要/",
+    "https://note.com/sadaaki",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "IPCO X 投稿",
+   "results": [
+    "https://x.com/IPCO_Assoc",
+    "https://x.com/IPCOffice",
+    "https://ieor.columbia.edu/ipco2027",
+    "https://ieor.columbia.edu/ipco2027/ipco-2027-call-papers",
+    "https://ipco-co.com/Manuscript.html",
+    "https://www.ipco.com/jp",
+    "https://www.ipco.com/zh"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部33頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部33頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部33頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部33頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部33頁・検索13回）"
+ }
+}

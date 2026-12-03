@@ -1,0 +1,630 @@
+{
+ "name": "CR-3D",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜FORMNEXT案件",
+ "researched_at": "2026-12-03T04:26:32.846561+00:00",
+ "official_url": "https://www.cr-3d.de",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/cr-3d-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/cr-3d-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Saliterstraße, 25, Cham, 93413, DE",
+    "url": "https://prospeo.io/c/cr-3d-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Die erste Produktionszelle.",
+    "url": "https://www.cr3d.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Als Produktionsinfrastruktur.",
+    "url": "https://www.cr3d.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Filamente für höchste Ansprüche.",
+    "url": "https://www.cr3d.de/",
+    "pass": 1
+   },
+   {
+    "quote": "„CR-3D entwickelt und produziert 3D-Drucker, Filamente und den eigenen Slicer SliCR-3D – 100 % Made in Germany.“",
+    "url": "https://www.cr3d.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Maschinen, Materialien, Software, Prozesse – alles unter einem Dach.",
+    "url": "https://www.cr3d.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Filamente aus eigener Produktion",
+    "url": "https://www.cr3d.de/",
+    "pass": 1
+   },
+   {
+    "quote": "SliCR-3D – Prozesse im Griff",
+    "url": "https://www.cr3d.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Mit SliCR-3D starten Sie direkt durch: Vorgefertigte Profile für unsere Drucker und Filamente liefern sofort die passenden Einstellungen. So sparen Sie Zeit, vermeiden Fehler und drucken auf Anhieb erfolgreich. Durch die Vollintegration unserer Drucker in den SliCR-3D verfügen Sie über eine übersichtliche Kommandozentrale Ihrer Druckerflotte!",
+    "url": "https://www.cr3d.de/",
+    "pass": 1
+   },
+   {
+    "quote": "CR-3D ist Ihr Partner für ganzheitliche 3D-Drucklösungen. Wir entwickeln und produzieren",
+    "url": "https://www.cr3d.de/",
+    "pass": 1
+   },
+   {
+    "quote": ". Unser Anspruch ist es, keine einfachen Drucker zu bauen, sondern Werkzeugmaschinen für die additive Fertigung.",
+    "url": "https://www.cr3d.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Parallel dazu produzieren wir unsere eigenen",
+    "url": "https://www.cr3d.de/",
+    "pass": 1
+   },
+   {
+    "quote": ". In unserer Extrusion entstehen hochwertige Materialien mit konstantem Durchmesser und definierter Rezeptur. Ob ESD, faserverstärkt, flammhemmend oder biobasiert – CR-3D liefert Filamente, die perfekt auf unsere Maschinen abgestimmt sind. Damit sichern wir höchste Prozessstabilität und Wiederholgenauigkeit für unsere Kunden.",
+    "url": "https://www.cr3d.de/",
+    "pass": 1
+   },
+   {
+    "quote": ". Dank zahlreicher vorgefertigter Profile für Maschinen und Filamente starten Anwender sofort ohne aufwendige Einstellungen. Materialauswahl, Düsendurchmesser und Prozessparameter sind bereits optimiert. So sparen Sie Zeit, vermeiden Fehldrucke und profitieren von einem Workflow, der exakt auf unsere Hardware abgestimmt ist.",
+    "url": "https://www.cr3d.de/",
+    "pass": 1
+   },
+   {
+    "quote": "unterscheidet uns von vielen Wettbewerbern und ist deutschlandweit einzigartig. Von der Idee bis zum fertigen Bauteil bieten wir alles aus einer Hand – entwickelt und produziert in unserer eigenen Factory in Cham, Bayern.",
+    "url": "https://www.cr3d.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Hochleistungs-Filamente aus eigener Produktion",
+    "url": "https://www.cr3d.de/",
+    "pass": 1
+   },
+   {
+    "quote": "PP GF15 UL V-0 ist Polypropylen mit 15 % Glasfaser und halogenfreiem Flammschutz nach UL 94 V-0: steif, mit 1,16 g/cm³ der Leichte der ...",
+    "url": "https://www.cr3d.de/",
+    "pass": 1
+   },
+   {
+    "quote": "PETG UL V-0 ist flammgeschütztes PETG nach UL 94 V-0, in fünf Farben, für den offenen oder geschlossenen Bauraum und der preiswerteste der Materiallinie ...",
+    "url": "https://www.cr3d.de/",
+    "pass": 1
+   },
+   {
+    "quote": "PP GF25 ist Polypropylen mit 25 % Glasfaser: steif, leicht mit 1,07 g/cm³, chemikalien- und UV-beständig. Eigenschaften, chemische Beständigkeit und Verarbeitung im Überblick.",
+    "url": "https://www.cr3d.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Über 200 Gäste, drei Keynotes, zwölf Pitches und eine Weltpremiere: Beim Industrial 3D-Printing 2026 in Cham haben wir zehn Jahre CR-3D gefeiert – und ...",
+    "url": "https://www.cr3d.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Am 25. Juni 2026 öffnet CR-3D in Cham seine Türen – zum Industrial 3D-Printing Fachtreffen, und zu einem besonderen Anlass: dem 10-jährigen Bestehen des ...",
+    "url": "https://www.cr3d.de/",
+    "pass": 1
+   },
+   {
+    "quote": "20. April 2026",
+    "url": "https://www.cr3d.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Das Ingenieurbüro Christian Reil bietet mit seiner Marke CR-3D innovative 3D-Drucksysteme und professionelle Materialien für die additive Fertigung",
+    "url": "https://prospeo.io/c/cr-3d-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/cr-3d-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Covey Rise Properties",
+    "url": "https://prospeo.io/c/cr-3d-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "CR-3D has approximately",
+    "url": "https://prospeo.io/c/cr-3d-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/cr-3d-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/cr-3d-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/cr-3d-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "unterscheidet uns von vielen Wettbewerbern und ist deutschlandweit einzigartig. Von der Idee bis zum fertigen Bauteil bieten wir alles aus einer Hand – entwickelt und produziert in unserer eigenen Factory in Cham, Bayern.",
+    "url": "https://www.cr3d.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Über 200 Gäste, drei Keynotes, zwölf Pitches und eine Weltpremiere: Beim Industrial 3D-Printing 2026 in Cham haben wir zehn Jahre CR-3D gefeiert – und ...",
+    "url": "https://www.cr3d.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Am 25. Juni 2026 öffnet CR-3D in Cham seine Türen – zum Industrial 3D-Printing Fachtreffen, und zu einem besonderen Anlass: dem 10-jährigen Bestehen des ...",
+    "url": "https://www.cr3d.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Machinery Manufacturing",
+    "url": "https://prospeo.io/c/cr-3d-revenue",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "White-Label Filamente und 3D-Drucker",
+    "url": "https://www.cr3d.de/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "CR-3D社が可動式3Dプリントシステム「FieldRACK Mobile」を発表 | CAD Japan.com（大塚商会）",
+    "url": "https://www.cadjapan.com/news/2026/d20260109_03.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "CR-3D社が可動式3Dプリントシステム「FieldRACK Mobile」を発表 — Jan 7, 2026 · 2026年 1月 9日 CR-3D社 2026年1月7日 ドイツの3Dプリント技術開発企業であるCR-3D社が、可動式の産業用3Dプリントシステム「FieldRACK Mobile」を発表した。このシステムは、堅牢な産業用プリンターと、完全に移動可能な自己完結型の生産プラットフォームを組み合わせたもので、従来の機械では稼働 ...",
+    "url": "https://www.cadjapan.com/news/2026/d20260109_03.html",
+    "pass": 3
+   },
+   {
+    "quote": "CR-3D Revenue, Funding & Valuation - prospeo.io — CR-3D has revenue of $171,110, estimated valuation of $547,552. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/cr-3d-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "CR-3D Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/cr-3d-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "CR-3D Revenue",
+    "url": "https://prospeo.io/c/cr-3d-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At CR-3D",
+    "url": "https://prospeo.io/c/cr-3d-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/cr-3d-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/cr-3d-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/cr-3d-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of CR-3D?",
+    "url": "https://prospeo.io/c/cr-3d-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "CR-3D generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/cr-3d-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/cr-3d-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/cr-3d-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does CR-3D have?",
+    "url": "https://prospeo.io/c/cr-3d-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/cr-3d-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/cr-3d-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "CR-3D | LinkedIn CR-3D | 1,526 followers on LinkedIn. High Performance 3D-Printing Solutions | Professionelle 3D-Drucksysteme und Filamente aus Deutschland (Bayern) | Das Ingenieurbüro Christian Reil bietet mit ...",
+    "url": "https://www.linkedin.com/company/cr-3d",
+    "pass": 3
+   },
+   {
+    "quote": "Christian Reil – CEO | CR-3D | Pionier für industrielle 3D ...My CR3D - LinkedInChristian Ramirez - CR.3DStudio. | LinkedInKonstantin K. – CR-3D | Digital Marketing & Systems ...MELVIN CR - 3D Artist | LinkedIn CEO | CR-3D | Pionier für industrielle 3D-Drucklösungen | Made in Germany · Sie stellen bereits Prototypen oder eigene Produkte mit 3D Druck her? Oder ist das eher ein Zukunftsprojekt, weil",
+    "url": "https://de.linkedin.com/in/christian-reil-70017620a",
+    "pass": 3
+   },
+   {
+    "quote": "Christian Ramirez - CR.3DStudio. | LinkedInKonstantin K. – CR-3D | Digital Marketing & Systems ...MELVIN CR - 3D Artist | LinkedIn Experiencia: CR.3DStudio. · Educación: Universidad de San Buenaventura Medellín · Ubicación: Medellín · 12 contactos en LinkedIn. Ver el perfil de Christian Ramirez en LinkedIn, una red profesional de más de 1.000 millones de miembros. CR-3D | Digital Marketing & Syste",
+    "url": "https://co.linkedin.com/in/cr3dstudio",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "CR-3D | Cham - FacebookCR-3D Virtual Tours | Tamarindo - Facebookcr 3d innovation in 3d - FacebookCR-3D - Official Group | Facebook3d Squadron “Thunder Squadron” SFRG; 3d U.S. Cavalry RegimentCR-3D - Videos | FacebookCaisson Service Battery, Field Artillery Squadron, 3d Cavalry ... Nov 23, 2026 · CR-3D, Cham. 12,113 followers · 453 talking about this · 53 were here. Hersteller von 3D-Drucksystemen",
+    "url": "https://www.facebook.com/cr3d.official/",
+    "pass": 3
+   },
+   {
+    "quote": "CR-3D Virtual Tours | Tamarindo - Facebookcr 3d innovation in 3d - FacebookCR-3D - Official Group | Facebook3d Squadron “Thunder Squadron” SFRG; 3d U.S. Cavalry RegimentCR-3D - Videos | FacebookCaisson Service Battery, Field Artillery Squadron, 3d Cavalry ... CR-3D Virtual Tours, Tamarindo. 528 likes · 2 talking about this. We have been working in Photography, Video and Real Estate for more than 2",
+    "url": "https://www.facebook.com/CR3DVirtualTours/",
+    "pass": 3
+   },
+   {
+    "quote": "CR-3D - Official Group | Facebook Dies ist die offizielle Gruppe von CR-3D. Hier gibt es Neuigkeiten über unsere Filamente, unser High Performance Zubehör und 3D-Drucker.",
+    "url": "https://www.facebook.com/groups/cr3dofficial/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.cr3d.de/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.cadjapan.com/news/2026/d20260109_03.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blog.met3dp.com/ja/blog/dental-cobalt-chrome-3d-printing-in-2026-complete-lab-implementation-guide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://crc3d3.jp/update/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000021.000134538.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://store.creality.com/jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://store.creality.com/jp/products/cr-scan-raptor-3d-scaner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://crdg.jp/en/games/cg/coyote3d/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://crc3d3.jp/update/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.creat3d.solutions/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.creat3d.solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://crmining.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/cr-3d-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/creative-3d-technologies-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/creality-3d/m1s123vqm2aydhr7m",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/carbon/__-v6nRCRKFiXBSZ9r8T0Bxs_SgQB8tsOJwvSerV-AytI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/cr-3d",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/christian-reil-70017620a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://co.linkedin.com/in/cr3dstudio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/cr3d.official/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CR3DVirtualTours/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/cr3dofficial/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "CR-3D 日本 導入",
+   "results": [
+    "https://www.cadjapan.com/news/2026/d20260109_03.html",
+    "https://blog.met3dp.com/ja/blog/dental-cobalt-chrome-3d-printing-in-2026-complete-lab-implementation-guide/",
+    "https://crc3d3.jp/update/",
+    "https://prtimes.jp/main/html/rd/p/000000021.000134538.html",
+    "https://blog.met3dp.com/ja/blog/cobalt-chrome-metal-3d-printing-in-2026-industrial-and-medical-parts-guide/",
+    "https://3druck.com/ja/プリンターと製品/cシリーズ-cr-3d-3dプリンター-1399924/",
+    "https://idarts.co.jp/3dp/cr-3d-fieldrack-mobile/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CR-3D 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "CR-3D Japan",
+   "results": [
+    "https://store.creality.com/jp",
+    "https://store.creality.com/jp/products/cr-scan-raptor-3d-scaner",
+    "https://crdg.jp/en/games/cg/coyote3d/",
+    "https://crc3d3.jp/update/",
+    "https://www.creality.com/jp/products/creality-cr-30-3d-printer",
+    "https://www.creality.com/jp",
+    "https://www.amazon.co.jp/Creality-CR-Scan-60fps高速スキャンスピード-3Dプリント用スキャナー-24bitフルカラースキャン/dp/B0GT7LMC1L"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CR-3D manufacturing customer case study",
+   "results": [
+    "https://www.creat3d.solutions/case-studies",
+    "https://www.creat3d.solutions/",
+    "https://crmining.com/case-studies/",
+    "https://support.stratasys.com/en/resources/case-studies",
+    "https://markforged.com/resources/case-studies/",
+    "https://www.alveo3d.com/en/cr-3d-built-for-industry-trusted-for-reliability/",
+    "https://www.cr3d.de/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CR-3D white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "CR-3D founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/cr-3d-revenue",
+    "https://prospeo.io/c/creative-3d-technologies-revenue",
+    "https://www.thecompanycheck.com/company/b/creality-3d/m1s123vqm2aydhr7m",
+    "https://tracxn.com/d/companies/carbon/__-v6nRCRKFiXBSZ9r8T0Bxs_SgQB8tsOJwvSerV-AytI",
+    "https://compworth.com/company/crsystemsinccom",
+    "https://compworth.com/company/crandr",
+    "https://www.crunchbase.com/organization/cr-3d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com CR-3D",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/hima_1130toro/n/n4194e80f2b33?hl=en",
+    "https://note.com/semiconnavi/n/nc6ef463ca466",
+    "https://note.com/sanchai2022/n/n434d89597123",
+    "https://note.com/ysk1025/n/n40c9baaa14c0",
+    "https://note.com/kagakudojin_edit/n/nc8efca7dbe39",
+    "https://note.com/sunstella_3d/n/n6de736a0418a"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com CR-3D",
+   "results": [
+    "https://x.com/Cr3d__",
+    "https://x.com/Cr3d_",
+    "https://x.com/peachyeunie/status/2127319316240769500",
+    "https://x.com/Cr3d__/with_replies",
+    "https://x.com/80Level/status/2084572749284970831",
+    "https://x.com/ceroA_cr/status/2121518787287773488",
+    "https://x.com/Pablo_CR3D"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com CR-3D",
+   "results": [
+    "https://www.linkedin.com/company/cr-3d",
+    "https://de.linkedin.com/in/christian-reil-70017620a",
+    "https://fr.linkedin.com/company/my-cr3d",
+    "https://co.linkedin.com/in/cr3dstudio",
+    "https://in.linkedin.com/in/melvin-cr-aa52a2287",
+    "https://www.linkedin.com/company/cr-3d-virtual-tours",
+    "https://de.linkedin.com/in/konstantin-k-0810b014a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com CR-3D",
+   "results": [
+    "https://www.facebook.com/cr3d.official/",
+    "https://www.facebook.com/CR3DVirtualTours/",
+    "https://www.facebook.com/c.r.3d2023/",
+    "https://www.facebook.com/groups/cr3dofficial/",
+    "https://www.facebook.com/Thunder3CR/",
+    "https://www.facebook.com/watch/cr3d.official/",
+    "https://www.facebook.com/CaissonSVCBTRY/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CR-3D note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://www.wantedly.com/companies/noteinc/members"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CR-3D X 投稿",
+   "results": [
+    "https://x.com/kiss_staff/status/2127033767265227228",
+    "https://crc3d3.jp/update/",
+    "https://x.com/Botan_cr/status/2087031481646612685",
+    "https://www.cr3d.de/",
+    "https://erra.hatenablog.com/entry/2026/11/27/182349",
+    "https://3dprintingindustry.com/news/cr-3d-adds-direct-pellet-extrusion-with-p65x-technical-specifications-and-pricing-257585/",
+    "https://clayworld3d.hatenablog.com/entry/2026/11/30/194825"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）"
+ }
+}

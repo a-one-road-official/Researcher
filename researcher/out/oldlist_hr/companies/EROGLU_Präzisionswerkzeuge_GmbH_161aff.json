@@ -1,0 +1,901 @@
+{
+ "name": "EROGLU Präzisionswerkzeuge GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T04:26:06.204325+00:00",
+ "official_url": "https://www.eroglu.de/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Eroglu Präzisionswerkzeuge",
+    "url": "https://www.eroglu.de/",
+    "pass": 1
+   },
+   {
+    "quote": "EROGLU Präzision Weltweiter Vertrieb von Mössingen",
+    "url": "https://www.eroglu.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Die Eroglu Präzisionswerkzeuge GmbH fertigt Präzisionswerkzeuge in der eigenen integrierte ...",
+    "url": "https://www.eroglu.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Eroglu Precision Holder Tool Systems",
+    "url": "https://www.eroglumakina.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Eroglu Präzisionswerkzeuge GmbH manufactures precision tools in its own integrated heat treatme ...",
+    "url": "https://www.eroglumakina.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Eroglu Präzisionswerkzeuge GmbH manufactures precision tools in its own integrated heat treatment plant. All production processes comply with the highest technical standards.",
+    "url": "https://www.eroglumakina.com/en/news",
+    "pass": 3
+   },
+   {
+    "quote": "Eroglu Precision Holder Tool Systems",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "Production processes are optimized.",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "Start of production of clamping heads and chucks.",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "A production project for polygon shafts is started.",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "EROGLU Präzisionswerkzeuge GmbH in Mössingen starts production.",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "ER Multimodular tool is included in the production program.",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "After being awarded the \"Großer Preis des Mittelstandes\" by the Oskar Patzelt Foundation in 2007, EROGLU additionally receives the \"Ehrenplakette\".",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "ERTEM-EROGLU training centre reaches 44th place.",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "The foundation of EROGLU Präzisionswerkzeugfertig GmbH lays the foundations for future production in Mössingen.",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "Acquisition of the company's own hardening plant in Bursa. Thus, the production in Bursa expands to 15.000qm, on a total area of 65.000m².",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "EROGLU is awarded with the \"Großer Preis des Mittelstandes\" by the Oskar Patzelt Foundation.",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "Planning of the production of driven tools.",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "EROGLU is honoured as a finalist in the 'Großer Preis des Mittelstandes' competition for small and medium-sized businesses organised in Germany by the Oskar Patzelt Foundation.",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "Expansion of customer service and technical training",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "Within the company structure the department for \"Research and Development\" is established and joint projects with universities are started. This results in the product group \"Hi-Tech\".",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "The sales department in Germany moves into its own premises. The company building covers 2000 m² on an area of 6000 m².",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "DIN 69893 (HSK) is added to the program.",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "EROGLU Takim is founded in Bursa to provide services to customers in the Turkish market, and is responsible for sales in Turkey.",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "The company EROGLU Präzisionswerkzeuge GmbH is founded in Mössingen, Germany. The number of employees of the company group now amounts to 45.",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "The production of tool holders according to DIN 69880 (VDI 3425) is started. The technical training centre ERTEM-EROGLU is founded.",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "Through close cooperation with Uludag University and the technical colleges, EROGLU is able to train its technicians in-house. The trained students are taken over and a qualified and professional staff is formed.",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "The production range is extended by the manufacture of tools according to DIN 69871 and JIS B 6339 (MAS 403 BT).",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "The production range is extended by the manufacture of precision tools according to DIN 69871 and JIS B 6339 (MAS 403 BT). The number of employees increases to 10.",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "Start of production of SPM quick-action chucks and pressure collets according to DIN 6343.",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "EROGLU Makina starts production in Konya on an area of only 75m² with 2 machines and 1 employee.",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "NUSRET EROGLU Präzisionswerkzeuge GmbH, Mössingen: Balance sheet, shareholders | Implisense",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "NUSRET EROGLU Präzisionswerkzeuge GmbH",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "Medium-sized enterprise",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "Available in the full profile",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "In this company's full profile: email address, phone number, revenue estimate, multi-year financial figures, and 5 more. A free account opens 20 full profiles to start with and 5 every month.",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "Vertrieb der Erzeugnisse der Firma Eroglu Präzisions Werkzeugfabrik mit dem Sitz in 16120 Bursa, Türkei, der Handel mit Werkzeugen und Maschinen aller Art sowie die Fertigung von Präzisionswerkzeugen aller Art",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "Stability assessment in the full profile",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "Financial figures, signals and the complete history are in the full profile.",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "The current printout from the commercial register as a PDF: name, seat, purpose, capital, representation and procuration as registered.",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "Shareholder list of NUSRET EROGLU Präzisionswerkzeuge GmbH",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "Balance sheet: NUSRET EROGLU Präzisionswerkzeuge GmbH",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, result, equity and the multi-year history are in the full profile.",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "A revenue estimate is on file for this company, in the full profile.",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "Four dimensions from hard data: age, financials, register events, compliance. The ratings themselves are in the full profile.",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "AI-powered research across press, social media and job postings from the last six months.",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with a similar profile",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "7 more similar companies in the full profile",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "3 more companies nearby in the full profile",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "Ready-made tasks for your AI assistant, with this company already filled in. The assistant reads the public profile and works from there, for a weekly check or your CRM.",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "Check the company NUSRET EROGLU Präzisionswerkzeuge GmbH using its Implisense profile: https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "Repeat this check every Monday and report only what has changed since the previous check.",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "Three ways to access this company's data programmatically:",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "company_profile(name=\"NUSRET EROGLU Präzisionswerkzeuge GmbH\")",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "Plus opens every profile",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "Every company profile in full, without spending Implicents on it, plus wider search reach, unlimited lists and the enriched export.",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "NUSRET EROGLU Präzisionswerkzeuge GmbH, Mössingen, Germany, District Court of Stuttgart HRB 728156: Network, Financial information",
+    "url": "https://www.northdata.com/NUSRET+EROGLU+Pr%C3%A4zisionswerkzeuge+GmbH,+M%C3%B6ssingen/Amtsgericht+Stuttgart+HRB+728156",
+    "pass": 3
+   },
+   {
+    "quote": "Power search is only available to our premium service subscribers.",
+    "url": "https://www.northdata.com/NUSRET+EROGLU+Pr%C3%A4zisionswerkzeuge+GmbH,+M%C3%B6ssingen/Amtsgericht+Stuttgart+HRB+728156",
+    "pass": 3
+   },
+   {
+    "quote": "Learn more about the North Data Premium Service",
+    "url": "https://www.northdata.com/NUSRET+EROGLU+Pr%C3%A4zisionswerkzeuge+GmbH,+M%C3%B6ssingen/Amtsgericht+Stuttgart+HRB+728156",
+    "pass": 3
+   },
+   {
+    "quote": "NUSRET EROGLU Präzisionswerkzeuge GmbH, Mössingen, Germany",
+    "url": "https://www.northdata.com/NUSRET+EROGLU+Pr%C3%A4zisionswerkzeuge+GmbH,+M%C3%B6ssingen/Amtsgericht+Stuttgart+HRB+728156",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "„The transformation in the automotive industry goes ahead quickly“, this was one of the ...",
+    "url": "https://www.eroglumakina.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "The transformation in the automotive industry goes ahead quickly",
+    "url": "https://www.eroglumakina.com/en/news",
+    "pass": 3
+   },
+   {
+    "quote": "“, this was one of the major statements of the yet ending exhibition EMO in Hannover. In the automotive sector all exhibitors could see a significant decreasing in the order incoming.",
+    "url": "https://www.eroglumakina.com/en/news",
+    "pass": 3
+   },
+   {
+    "quote": "Eroglu Präzisionswerkzeuge GmbH manufactures precision tools in its own integrated heat treatment plant. All production processes comply with the highest technical standards.",
+    "url": "https://www.eroglumakina.com/en/news",
+    "pass": 3
+   },
+   {
+    "quote": "Acquisition of the company's own hardening plant in Bursa. Thus, the production in Bursa expands to 15.000qm, on a total area of 65.000m².",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "Through close cooperation with Uludag University and the technical colleges, EROGLU is able to train its technicians in-house. The trained students are taken over and a qualified and professional staff is formed.",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "EROGLU moves to Bursa, one of the most important industrial locations in Turkey.",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Eroglu Precision Holder Tool Systems — Eroglu Präzisionswerkzeuge GmbH manufactures precision tools in its own integrated heat treatme ... » All News Slightly optimistic forecast for EROGLU „The transformation in the automotive industry goes ahead quickly“, this was one of the ... » All News Everything under one roof",
+    "url": "https://www.eroglu.de/en",
+    "pass": 3
+   },
+   {
+    "quote": "Eroglu Precision Holder Tool Systems — » All News Everything under one roof Eroglu Präzisionswerkzeuge GmbH manufactures precision tools in its own integrated heat treatme ... » All News Slightly optimistic forecast for EROGLU „The transformation in the automotive industry goes ahead quickly“, this was one of the ... » All News 1 2",
+    "url": "https://www.eroglumakina.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "www.eroglu.pl — Eroglu Präzisionswerkzeuge GmbH manufactures precision tools in its own integrated heat treatme ... » All News Slightly optimistic forecast for EROGLU „The transformation in the automotive industry goes ahead quickly“, this was one of the ... » All News Everything under one roof",
+    "url": "http://www.eroglu.pl/",
+    "pass": 3
+   },
+   {
+    "quote": "EROGLU Präzisionswerkzeuge GmbH — EROGLU Makina San. ve Tic. A.Ş. Demirci Mh. Demirci Yolu Cad. 18 - 16270 Bursa TURKEY Phone : +90 444 72 88 Fax : +90 224 494 13 93 info@eroglumakina.com",
+    "url": "https://www.eroglumakina.com/en/our-affiliates/4/",
+    "pass": 3
+   },
+   {
+    "quote": "Eroglu Precision Holder Tool Systems — Eroglu Precision Holder Tool Systems Eroglu Präzisionswerkzeuge GmbH manufactures precision tools in its own integrated heat treatme ... » All News Slightly optimistic forecast for EROGLU „The transformation in the automotive industry goes ahead quickly“, this was one of the ... » All News Everything under one roof Eroglu Präzisionswerkzeuge GmbH manufactures",
+    "url": "https://www.eroglu.de/en",
+    "pass": 3
+   },
+   {
+    "quote": "Eroglu Precision Holder Tool Systems — Eroglu Precision Holder Tool Systems Slightly optimistic forecast for EROGLU „The transformation in the automotive industry goes ahead quickly“, this was one of the ... » All News Everything under one roof Eroglu Präzisionswerkzeuge GmbH manufactures precision tools in its own integrated heat treatme ... » All News Slightly optimistic forecast for EROGLU „The",
+    "url": "https://www.eroglumakina.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "Eroglu Präzisionswerkzeuge — Die Eroglu Präzisionswerkzeuge GmbH fertigt Präzisionswerkzeuge in der eigenen integrierte ... » News Vorsichtig optimistischer Ausblick für EROGLU „Die Transformation in der Automobilindustrie schreitet zügig voran“, dies war eine ... » News EROGLU Präzision Weltweiter Vertrieb von Mössingen Wer einen modernen und zuverlässigen Partner in Sachen Werkzeugaufnahmen such",
+    "url": "https://www.eroglu.de/",
+    "pass": 3
+   },
+   {
+    "quote": "News & Media - eroglumakina.com — Eroglu Präzisionswerkzeuge GmbH manufactures precision tools in its own integrated heat treatment plant. All production processes comply with the highest technical standards.",
+    "url": "https://www.eroglumakina.com/en/news",
+    "pass": 3
+   },
+   {
+    "quote": "EROGLU Präzisionswerkzeuge GmbH - LinkedIn — EROGLU Präzisionswerkzeuge GmbH | 6 followers on LinkedIn.",
+    "url": "https://www.linkedin.com/company/eroglu-präzisionswerkzeuge-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "EROGLU Präzisionswerkzeuge GmbH — EROGLU Präzisionswerkzeuge GmbH Corporate About Us News & Media News Videos Human Resources Career Job Application Form Exhibitions Imprint Awards Certificate Vision and Mission History",
+    "url": "https://www.eroglumakina.com/en/our-affiliates/4/",
+    "pass": 3
+   },
+   {
+    "quote": "Eroglu Präzisionswerkzeuge — „Die Transformation in der Automobilindustrie schreitet zügig voran“, dies war eine ... Wer einen modernen und zuverlässigen Partner in Sachen Werkzeugaufnahmen sucht, der wird im baden ... Die Eroglu Präzisionswerkzeuge GmbH fertigt Präzisionswerkzeuge in der eigenen integrierte ...",
+    "url": "https://www.eroglu.de/",
+    "pass": 3
+   },
+   {
+    "quote": "Eroglu Precision Holder Tool Systems — Eroglu Präzisionswerkzeuge GmbH manufactures precision tools in its own integrated heat treatme ... „The transformation in the automotive industry goes ahead quickly“, this was one of the ...",
+    "url": "https://www.eroglu.de/en",
+    "pass": 3
+   },
+   {
+    "quote": "www.eroglu.pl — Eroglu Präzisionswerkzeuge GmbH manufactures precision tools in its own integrated heat treatme ... „The transformation in the automotive industry goes ahead quickly“, this was one of the ... Demirci Mh. Demirci Yolu Cad. 18 - 16270.",
+    "url": "http://www.eroglu.pl/",
+    "pass": 3
+   },
+   {
+    "quote": "Eroglu Precision Holder Tool Systems — 1997 The company EROGLU Präzisionswerkzeuge GmbH is founded in Mössingen, Germany. The number of employees of the company group now amounts to 45.",
+    "url": "https://www.eroglu.de/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "Eroglu Precision Holder Tool Systems — About Us The company was founded in 1978 by Mr. Nusret Eroglu. Today the EROGLU Group comprises 5 companies. EROGLU Präzisionswerkzeuge GmbH produces clamping systems for CNC-controlled metalworking machines. As the market leader in Turkey, EROGLU is also becoming increasingly important in Europe.",
+    "url": "https://www.eroglu.de/en/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "NUSRET EROGLU Präzisionswerkzeuge GmbH - ImplisenseNUSRET EROGLU Präzisionswerkzeuge GmbH, Mössingen, GermanyEroglu Precision Holder Tool SystemsNUSRET EROGLU Präzisionswerkzeuge GmbH Company Profile ...EROGLU - Crunchbase Company Profile & Funding — The key figures on balance sheet total, revenue, profit and number of employees were generated by a fully automatic extraction from published annual ",
+    "url": "https://implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen-DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "NUSRET EROGLU Präzisionswerkzeuge GmbH, Mössingen, Germany — Distribution of the products of the company Eroglu Präzisions Werkzeugfabrik based in 16120 Bursa, Turkey, the trade in tools and machines of all kinds as well as the production of precision tools of all kinds. For this company, Earnings numbers are only available to our premium service subscribers.",
+    "url": "https://www.northdata.com/NUSRET+EROGLU+Präzisionswerkzeuge+GmbH,+Mössingen/Amtsgericht+Stuttgart+HRB+728156",
+    "pass": 3
+   },
+   {
+    "quote": "Eroglu Precision Holder Tool Systems — Eroglu Präzisionswerkzeuge GmbH manufactures precision tools in its own integrated heat treatme ... „The transformation in the automotive industry goes ahead quickly“, this was one of the ...",
+    "url": "https://www.eroglumakina.com/en",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "The number of employees rises to 300 and the number of trainees in the technical department is increased.",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "Acquisition of the company's own hardening plant in Bursa. Thus, the production in Bursa expands to 15.000qm, on a total area of 65.000m².",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "The number of employees worldwide rises to 150.",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "The total number of employees in the group rises to 130.",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "The total number of employees exceeds 100 for the first time.",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "The number of employees in the group is now 85.",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "The number of employees in the group rises to 65.",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "The company EROGLU Präzisionswerkzeuge GmbH is founded in Mössingen, Germany. The number of employees of the company group now amounts to 45.",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "The number of employees rises to 30.",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "The name EROGLU becomes a registered trademark in Turkey. Through quality and trustworthiness an increasing number of exports can be handled. EROGLU is also recognized as a brand in Europe. The number of employees rises to 25.",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "The production range is extended by the manufacture of precision tools according to DIN 69871 and JIS B 6339 (MAS 403 BT). The number of employees increases to 10.",
+    "url": "https://www.eroglumakina.com/en/history",
+    "pass": 3
+   },
+   {
+    "quote": "In this company's full profile: email address, phone number, revenue estimate, multi-year financial figures, and 5 more. A free account opens 20 full profiles to start with and 5 every month.",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, result, equity and the multi-year history are in the full profile.",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "A revenue estimate is on file for this company, in the full profile.",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, result and equity across every available year",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "For this company, Revenue numbers are only available to",
+    "url": "https://www.northdata.com/NUSRET+EROGLU+Pr%C3%A4zisionswerkzeuge+GmbH,+M%C3%B6ssingen/Amtsgericht+Stuttgart+HRB+728156",
+    "pass": 3
+   },
+   {
+    "quote": "For this company, Employees numbers are only available to",
+    "url": "https://www.northdata.com/NUSRET+EROGLU+Pr%C3%A4zisionswerkzeuge+GmbH,+M%C3%B6ssingen/Amtsgericht+Stuttgart+HRB+728156",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "In this company's full profile: email address, phone number, revenue estimate, multi-year financial figures, and 5 more. A free account opens 20 full profiles to start with and 5 every month.",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "AI-powered research for publicly available contacts: name, role, phone, email, LinkedIn.",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "The tasks work without an account; the assistant then sees only the public information. With a free account you connect Implisense directly to Claude or ChatGPT, and it also gets e-mail, VAT ID and financials. 100 Implicents to start.",
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "pass": 3
+   },
+   {
+    "quote": "If you put a company on your watch list, we'll notify you on your email",
+    "url": "https://www.northdata.com/NUSRET+EROGLU+Pr%C3%A4zisionswerkzeuge+GmbH,+M%C3%B6ssingen/Amtsgericht+Stuttgart+HRB+728156",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "EROGLU Präzisionswerkzeuge GmbH - LinkedIn EROGLU Präzisionswerkzeuge GmbH | 6 followers on LinkedIn.",
+    "url": "https://www.linkedin.com/company/eroglu-präzisionswerkzeuge-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Beitrag von NUSRET EROGLU Präzisionswerkzeuge GmbH Beitrag von NUSRET EROGLU Präzisionswerkzeuge GmbH NUSRET EROGLU Präzisionswerkzeuge GmbH 25 Follower:innen 1 Monat Diesen Beitrag melden",
+    "url": "https://de.linkedin.com/posts/eroglugmbh_mit-unserer-ingenieurskompetenz-von-der-türkei-activity-7504088004664213504-tuk8",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "NUSRET EROGLU Präzisionswerkzeuge GmbH | MössingenDear connections... - NUSRET EROGLU Präzisionswerkzeuge GmbH ...EMS Eroğlu - FacebookEMO Hannover.... - NUSRET EROGLU Präzisionswerkzeuge GmbH13.-17.09.2022... - NUSRET EROGLU Präzisionswerkzeuge GmbH ...Eroglu Ind Heating Boilers - FacebookEroğlu Makina A.Ş. | Bursa - Facebook Dec 31, 2025 · NUSRET EROGLU Präzisionswerkzeuge GmbH, Mössingen. 31 li",
+    "url": "https://www.facebook.com/nusreteroglugmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Dear connections... - NUSRET EROGLU Präzisionswerkzeuge GmbH ... Aug 3, 2025 · Eroglu präsentiert sich auf der AMB Stuttgart und der MAKTEK Eurasia Istanbul mit innovativen Lösungen und neuesten Produkten. Besuchen Sie uns und entdecken Sie unsere Technologien und Lösungen rund um Präzisionswerkzeuge und Werkzeughaltersysteme. Wir freuen uns auf Ihren Besuch in Stuttgart und Istanbul! Ilyas Pülat ",
+    "url": "https://www.facebook.com/nusreteroglugmbh/posts/dear-connections-and-industry-professionals-we-are-excited-to-announce-our-parti/1199143825562992/",
+    "pass": 3
+   },
+   {
+    "quote": "EMO Hannover.... - NUSRET EROGLU Präzisionswerkzeuge GmbH EMO Hannover. Halle 5 Stand B45 SjZ0dotNX.com Photos from NUSRET EROGLU Präzisionswerkzeuge GmbH's post GrVGRmP5lkN5nZyJwijrhgSeEebcMUq78vBlc2UpbaB6 depsSotnro6ua509fme169m1ggmei49Mt5rtfgg9n22L4aho8ar414a011c All reactions: 5 Like Comment",
+    "url": "https://www.facebook.com/nusreteroglugmbh/posts/755412838246225/",
+    "pass": 3
+   },
+   {
+    "quote": "13.-17.09.2022... - NUSRET EROGLU Präzisionswerkzeuge GmbH ... Sep 13, 2022 · NUSRET EROGLU Präzisionswerkzeuge GmbH Sep 25 ⏳ Only two days left at EMO Hannover 2025! It has been an amazing week so far, and we are still here to welcome you at our booth. 📅 September 22 – 26, 2025 📍 Hall 3, Stand H14 If you haven’t visited us yet, the last two days are the perfect chance to meet our team, explore ..",
+    "url": "https://www.facebook.com/nusreteroglugmbh/posts/1526132574507577/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.eroglu.de/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.eroglumakina.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.eroglu.pl/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.eroglumakina.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eroglumakina.com/en/news",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eroglumakina.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.eroglu.pl/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.eroglu.pl/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.eroglumakina.com/en/history",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://app.implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen--DEUQJC746976",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northdata.com/NUSRET+EROGLU+Pr%C3%A4zisionswerkzeuge+GmbH,+M%C3%B6ssingen/Amtsgericht+Stuttgart+HRB+728156",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/eroglu-präzisionswerkzeuge-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/posts/eroglugmbh_mit-unserer-ingenieurskompetenz-von-der-türkei-activity-7504088004664213504-tuk8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nusreteroglugmbh/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nusreteroglugmbh/posts/dear-connections-and-industry-professionals-we-are-excited-to-announce-our-parti/1199143825562992/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nusreteroglugmbh/posts/755412838246225/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nusreteroglugmbh/posts/1526132574507577/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "EROGLU Präzisionswerkzeuge GmbH 日本 導入",
+   "results": [
+    "https://www.eroglu.de/",
+    "https://www.eroglu.de/en",
+    "https://www.eroglumakina.com/en",
+    "http://www.eroglu.pl/",
+    "https://www.eroglumakina.com/en/our-affiliates/4/",
+    "https://eliftrading.com/brands/eroglu-prazisionswerkzeuge-gmbh/",
+    "http://elbjp.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EROGLU Präzisionswerkzeuge GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.eroglu.de/en",
+    "https://www.eroglumakina.com/en",
+    "https://www.eroglu.de/",
+    "https://www.eroglumakina.com/en/news",
+    "https://www.linkedin.com/company/eroglu-präzisionswerkzeuge-gmbh",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.capgemini.com/jp-jp/about-us/overview-and-access/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EROGLU Präzisionswerkzeuge GmbH Japan",
+   "results": [
+    "https://www.eroglu.de/",
+    "https://www.eroglu.de/en",
+    "https://www.eroglumakina.com/en",
+    "http://www.eroglu.pl/",
+    "https://www.eroglumakina.com/en/our-affiliates/4/",
+    "https://www.dnb.com/business-directory/company-profiles.nusret_eroglu_präzisionswerkzeuge_gmbh.84ea9896cf1db1b99e4589bba4cb12a7.html",
+    "https://eliftrading.com/brands/eroglu-prazisionswerkzeuge-gmbh/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EROGLU Präzisionswerkzeuge GmbH manufacturing customer case study",
+   "results": [
+    "https://www.eroglu.de/",
+    "https://www.eroglu.de/en",
+    "http://www.eroglu.pl/",
+    "https://www.eroglumakina.com/en/history",
+    "https://www.eroglumanufacturingstudio.com/en/design/",
+    "https://en.industryarena.com/eroglu",
+    "https://eliftrading.com/brands/eroglu-prazisionswerkzeuge-gmbh/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EROGLU Präzisionswerkzeuge GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partner.vw.com/partner",
+    "https://medium.com/membership"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EROGLU Präzisionswerkzeuge GmbH founded funding employees revenue",
+   "results": [
+    "https://www.eroglu.de/en/history",
+    "https://www.eroglu.de/en/about-us",
+    "https://implisense.com/en/companies/nusret-eroglu-praezisionswerkzeuge-gmbh-moessingen-DEUQJC746976",
+    "https://www.northdata.com/NUSRET+EROGLU+Präzisionswerkzeuge+GmbH,+Mössingen/Amtsgericht+Stuttgart+HRB+728156",
+    "https://www.eroglumakina.com/en",
+    "https://www.dnb.com/business-directory/company-profiles.nusret_eroglu_präzisionswerkzeuge_gmbh.84ea9896cf1db1b99e4589bba4cb12a7.html",
+    "https://www.crunchbase.com/organization/eroglu"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com EROGLU Präzisionswerkzeuge GmbH",
+   "results": [
+    "https://note.com/diparururun",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com EROGLU Präzisionswerkzeuge GmbH",
+   "results": [
+    "https://x.com/",
+    "https://x.com/geldeki",
+    "https://x.com/yavuz_eroglu",
+    "https://x.com/engineroglu_fw",
+    "https://x.com/CenkEroglu",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://help.x.com/zh-cn/using-x"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com EROGLU Präzisionswerkzeuge GmbH",
+   "results": [
+    "https://www.linkedin.com/company/eroglu-präzisionswerkzeuge-gmbh",
+    "https://de.linkedin.com/posts/eroglugmbh_mit-unserer-ingenieurskompetenz-von-der-türkei-activity-7504088004664213504-tuk8",
+    "https://www.linkedin.com/company/erogluholding/",
+    "https://www.linkedin.com/company/eroglumakina/",
+    "https://de.linkedin.com/posts/eroglugmbh_treffen-sie-uns-diesen-september-auf-zwei-activity-7503740360129474561-aKHy",
+    "https://de.linkedin.com/posts/eroglugmbh_zwei-messen-viele-wertvolle-begegnungen-activity-7512833155788210177-8gtM",
+    "https://tr.linkedin.com/company/eroglugiyim"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com EROGLU Präzisionswerkzeuge GmbH",
+   "results": [
+    "https://www.facebook.com/nusreteroglugmbh/",
+    "https://www.facebook.com/nusreteroglugmbh/posts/dear-connections-and-industry-professionals-we-are-excited-to-announce-our-parti/1199143825562992/",
+    "https://www.facebook.com/nusreteroglugmbh/posts/755412838246225/",
+    "https://www.facebook.com/nusreteroglugmbh/posts/1526132574507577/",
+    "https://www.facebook.com/erogluisiboilers/",
+    "https://www.facebook.com/eroglumakinabursa/mentions/",
+    "https://www.facebook.com/EMS.Eroglu/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EROGLU Präzisionswerkzeuge GmbH note 社長",
+   "results": [
+    "https://www.eroglu.de/",
+    "https://www.eroglu.de/en",
+    "https://www.eroglumakina.com/en",
+    "https://www.dnb.com/business-directory/company-profiles.nusret_eroglu_präzisionswerkzeuge_gmbh.84ea9896cf1db1b99e4589bba4cb12a7.html",
+    "http://www.eroglu.pl/",
+    "https://www.eroglumakina.com/en/imprint",
+    "https://www.linkedin.com/company/eroglu-präzisionswerkzeuge-gmbh"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EROGLU Präzisionswerkzeuge GmbH X 投稿",
+   "results": [
+    "https://www.eroglu.de/",
+    "https://www.eroglu.de/en",
+    "https://www.eroglumakina.com/en",
+    "https://www.eroglumakina.com/en/our-affiliates/4/",
+    "http://www.eroglu.pl/",
+    "https://eliftrading.com/brands/eroglu-prazisionswerkzeuge-gmbh/",
+    "https://x.com/yavuz_eroglu/status/2127685071771496510"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）"
+ }
+}

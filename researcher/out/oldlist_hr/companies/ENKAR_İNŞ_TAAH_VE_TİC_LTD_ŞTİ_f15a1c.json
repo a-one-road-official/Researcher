@@ -1,0 +1,300 @@
+{
+ "name": "ENKAR İNŞ. TAAH. VE TİC. LTD. ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T04:19:14.176953+00:00",
+ "official_url": "http://www.enkar.com.tr/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Tam sentetik hidrolik, dişli, kompresör, türbin, halat ve motor yağları ile gresler",
+    "url": "http://www.enkar.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Get free promotions every month!",
+    "url": "http://www.enkar.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/brand/enkar-ins-taah-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/brand/enkar-ins-taah-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/enkar-ins-taah-ve-tic-ltd-sti",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Enkar Ltd Sti had been founded in 1990 and have been dealing with Industrial oil filtration systems since 1995.",
+    "url": "https://www.maktekfuari.com/en/brand/enkar-ins-taah-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Vacuum Cleaner",
+    "url": "https://www.maktekfuari.com/en/brand/enkar-ins-taah-ve-tic-ltd-sti",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ENKAR İNŞ. TAAH. VE TİC. LTD. ŞTİ. - maktekfuari.com — Enkar Ltd Sti had been founded in 1990 and have been dealing with Industrial oil filtration systems since 1995. -Hydraulic, gearoil, turbine oil filtration systems -Coolant mixer, filtration and cleaning systems -Oil mist seperators",
+    "url": "https://www.maktekfuari.com/en/brand/enkar-ins-taah-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "ENKAR İNŞ. TAAH. VE TİC. LTD. ŞTİ. — Türkiye | FirmaPanel — ENKAR İNŞ. TAAH. VE TİC. LTD. ŞTİ. Turkiyaning Anqarasida joylashgan Enkar İNŞ. Taah. ve, biz sanoat xaridorlariga filtratsiya va suyuqlik boshqarish tizimlari bilan yordam beramiz.",
+    "url": "https://firmapanel.com/uz/vendors/enkar-ins-taah-ve-tic-ltd-sti-nn4aeN",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.enkar.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.enkar.com.tr/aboutus.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%AB%E3%83%BB%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%BB%E3%83%90%E3%83%BC%E3%83%9E%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/in/mustafa-haluk-gülek-98188394",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://enkar.com.tr/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/enkar-ins-taah-ve-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ostim.org.tr/firmalar/enkar-ltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.endustri.io/firma/enkar/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tr.linkedin.com/in/mustafa-haluk-gülek-98188394",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ENKAR İNŞ. TAAH. VE TİC. LTD. ŞTİ. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ENKAR İNŞ. TAAH. VE TİC. LTD. ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/カーライル・グループ",
+    "https://ja.wikipedia.org/wiki/ニューバーガー・バーマン",
+    "https://tr.linkedin.com/in/mustafa-haluk-gülek-98188394",
+    "https://enkar.com.tr/contact.html",
+    "https://www.maktekfuari.com/en/brand/enkar-ins-taah-ve-tic-ltd-sti",
+    "https://www.maktekfuari.com/katilimci-listesi/enkar-ins-taah-ve-tic-ltd-sti-145264-3162",
+    "https://news.microsoft.com/source/asia/features/microsoft-names-miki-tsusaka-and-yang-hou-to-lead-its-business-across-asia/?lang=ja"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ENKAR İNŞ. TAAH. VE TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "http://www.enkar.com.tr/contact.html",
+    "https://www.maktekfuari.com/en/brand/enkar-ins-taah-ve-tic-ltd-sti",
+    "https://www.ostim.org.tr/firmalar/enkar-ltdsti",
+    "https://www.endustri.io/firma/enkar/",
+    "https://firmapanel.com/uz/vendors/enkar-ins-taah-ve-tic-ltd-sti-nn4aeN",
+    "http://www.enkar.com.tr/",
+    "https://enkalojistik.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ENKAR İNŞ. TAAH. VE TİC. LTD. ŞTİ. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ENKAR İNŞ. TAAH. VE TİC. LTD. ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://tr.linkedin.com/in/mustafa-haluk-gülek-98188394",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://aws.amazon.com/partners/programs/",
+    "https://enkar.com.tr/contact.html",
+    "https://www.maktekfuari.com/en/brand/enkar-ins-taah-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ENKAR İNŞ. TAAH. VE TİC. LTD. ŞTİ. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com ENKAR İNŞ. TAAH. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/tag/南田南弁護士は天才肌",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/whiteknight2036/n/nbfb77ef5a3c2",
+    "https://note.com/chikama_teppei/n/nd5b65fb5e514",
+    "https://note.com/kino9988/n/nbee02b5f8294"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ENKAR İNŞ. TAAH. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://x.com/YolcubalM",
+    "https://about.x.com/en",
+    "https://jf.x.com/images/media-preview/2119761902398210121",
+    "https://x.com/BerkayIns",
+    "https://x.com/EnkarTerrin",
+    "https://x.com/GCO_insaat",
+    "https://x.com/insaatMuhendis"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ENKAR İNŞ. TAAH. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://tr.linkedin.com/in/mustafa-haluk-gülek-98188394",
+    "https://tr.linkedin.com/in/enkar-ltd-şti-858ba1174",
+    "https://www.linkedin.com/pub/dir/Mustafa/Gülek",
+    "https://www.linkedin.com/company/enkainsaat",
+    "https://www.linkedin.com/posts/mustafa-haluk-gülek-98188394_renklendikçe-güzelleşiyor-makinalarımız-activity-6478660066458243072-vaDb",
+    "https://tr.linkedin.com/in/enkar-yapı-94b664ba",
+    "https://in.linkedin.com/company/akin-tekstil-as"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ENKAR İNŞ. TAAH. VE TİC. LTD. ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ENKAR İNŞ. TAAH. VE TİC. LTD. ŞTİ. note 社長",
+   "results": [
+    "http://www.enkar.com.tr/contact.html",
+    "https://www.maktekfuari.com/brand/enkar-ins-taah-ve-tic-ltd-sti",
+    "https://www.maktekfuari.com/en/brand/enkar-ins-taah-ve-tic-ltd-sti",
+    "https://www.endustri.io/firma/enkar/",
+    "http://www.enkar.com.tr/",
+    "https://en-kar.com/",
+    "https://www.enka.com/tr/hakkimizda/sirket-profili/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ENKAR İNŞ. TAAH. VE TİC. LTD. ŞTİ. X 投稿",
+   "results": [
+    "http://www.enkar.com.tr/contact.html",
+    "https://www.maktekfuari.com/en/brand/enkar-ins-taah-ve-tic-ltd-sti",
+    "https://www.maktekfuari.com/brand/enkar-ins-taah-ve-tic-ltd-sti",
+    "https://www.endustri.io/firma/enkar/",
+    "https://www.tendata.com/en/buyer/enkar-insaat-taahhutve-tic-ltd-sti-TURI1bcb883564f509a1b52fdb7caafe2da8.html",
+    "http://www.enkar.com.tr/",
+    "https://en-kar.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部11頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部11頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部11頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部11頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部11頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部11頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部11頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部11頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部11頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部11頁・検索12回）"
+ }
+}

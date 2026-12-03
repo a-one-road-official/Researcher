@@ -1,0 +1,931 @@
+{
+ "name": "FEHLMANN AG MASCHINENFABRIK",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T04:39:57.331256+00:00",
+ "official_url": "https://www.fehlmann.com/de/",
+ "identified_by": "given",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "Email",
+    "value": ":",
+    "url": "https://www.siams.ch/exhibitor/Fehlmann-AG-Maschinenfabrik/138",
+    "pass": 3
+   },
+   {
+    "label": "Contact",
+    "value": "mail@fehlmann.com, Phone +41 62 769 11 11",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "PICOMAX® 550 PRO",
+    "url": "https://www.fehlmann.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "PICOMAX® 550 PRO Automation",
+    "url": "https://www.fehlmann.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Konzept, Konstruktion, Fabrikation, Inbetriebnahme, Service und Schulung – FEHLMANN vereint die ganze Wertschöpfung unter einem Dach. Für Sie als Kunde bedeutet dies: Fräsmaschinen von höchster Präzision, die mit durchdachter Ergonomie, sprichwörtlicher Zuverlässigkeit und kompakter Bauweise überzeugen. Qualität ist unsere Leidenschaft.",
+    "url": "https://www.fehlmann.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "09. April 2026",
+    "url": "https://www.fehlmann.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Your Precision Advantage.®",
+    "url": "https://en.industryarena.com/fehlmann",
+    "pass": 3
+   },
+   {
+    "quote": "6 Product highlights",
+    "url": "https://en.industryarena.com/fehlmann",
+    "pass": 3
+   },
+   {
+    "quote": "FEHLMANN 5-axis machining center PICOMAX® 550 / 550 PRO",
+    "url": "https://en.industryarena.com/fehlmann",
+    "pass": 3
+   },
+   {
+    "quote": "Apr 21, 2026 to Apr 24, 2026",
+    "url": "https://en.industryarena.com/fehlmann",
+    "pass": 3
+   },
+   {
+    "quote": "The INTERTOOL is Austria’s only trade fair for manufacturing technology in the metal processing sector. It focuses on machine tools and precision tools for separating and forming work piece processing, as well as fixtures and fittings, techniques, technologies and systems along the entire process chain.",
+    "url": "https://en.industryarena.com/fehlmann",
+    "pass": 3
+   },
+   {
+    "quote": "A product has been added",
+    "url": "https://en.industryarena.com/fehlmann",
+    "pass": 3
+   },
+   {
+    "quote": "Versatile and economical – one machine for two processes",
+    "url": "https://en.industryarena.com/fehlmann",
+    "pass": 3
+   },
+   {
+    "quote": "The decision whether to use hard milling or coordinate grinding requires the evaluation of costs, machining time and desired precision.",
+    "url": "https://en.industryarena.com/fehlmann",
+    "pass": 3
+   },
+   {
+    "quote": "FEHLMANN solves this question with the new VERSA 945/943 with a coordinate grinding function - both processes are perfectly combined on one machine. You can decide case-by-case and with great flexibility how to achieve the desired surfaces most economically.",
+    "url": "https://en.industryarena.com/fehlmann",
+    "pass": 3
+   },
+   {
+    "quote": "FEHLMANN solves this question with the new VERSA 745 / 743 with a coordinate grinding function - both processes are perfectly combined on one machine. You can decide case-by-case and with great flexibility how to achieve the desired surfaces most economically.",
+    "url": "https://en.industryarena.com/fehlmann",
+    "pass": 3
+   },
+   {
+    "quote": "To get the whole functionality of IndustryArena Forum you need to login or register. This process is absolutely free.",
+    "url": "https://en.industryarena.com/fehlmann",
+    "pass": 3
+   },
+   {
+    "quote": "Tuesday, April 21, 2026",
+    "url": "https://www.siams.ch/exhibitor/Fehlmann-AG-Maschinenfabrik/138",
+    "pass": 3
+   },
+   {
+    "quote": "Wednesday, April 22, 2026",
+    "url": "https://www.siams.ch/exhibitor/Fehlmann-AG-Maschinenfabrik/138",
+    "pass": 3
+   },
+   {
+    "quote": "Thursday, April 23, 2026",
+    "url": "https://www.siams.ch/exhibitor/Fehlmann-AG-Maschinenfabrik/138",
+    "pass": 3
+   },
+   {
+    "quote": "Friday, April 24th, 2026",
+    "url": "https://www.siams.ch/exhibitor/Fehlmann-AG-Maschinenfabrik/138",
+    "pass": 3
+   },
+   {
+    "quote": "Fabrikationsprogramm_2503_DE.pdf",
+    "url": "https://www.siams.ch/exhibitor/Fehlmann-AG-Maschinenfabrik/138",
+    "pass": 3
+   },
+   {
+    "quote": "Programme_de_fabrication_FEHLMANN_2503.pdf",
+    "url": "https://www.siams.ch/exhibitor/Fehlmann-AG-Maschinenfabrik/138",
+    "pass": 3
+   },
+   {
+    "quote": "FEHLMANN presents the new generation of the PICOMAX 56 with a Heidenhain control from the TNC7 family at SIAMS 2026 in Moutier",
+    "url": "https://www.siams.ch/exhibitor/Fehlmann-AG-Maschinenfabrik/138",
+    "pass": 3
+   },
+   {
+    "quote": "Seon, Switzerland – Fehlmann AG Maschinenfabrik is presenting the latest generation of its proven PICOMAX 56 series at SIAMS 2026 in Moutier. The focus is on integrating the established FEHLMANN functions TOP and MILL into the modern Heidenhain TNC7 control family – implemented in a redesigned machine concept.",
+    "url": "https://www.siams.ch/exhibitor/Fehlmann-AG-Maschinenfabrik/138",
+    "pass": 3
+   },
+   {
+    "quote": "FEHLMANN AG is a finalist for the Prix SVC Aargau Solothurn 2026",
+    "url": "https://www.siams.ch/exhibitor/Fehlmann-AG-Maschinenfabrik/138",
+    "pass": 3
+   },
+   {
+    "quote": "FEHLMANN AG is one of the five finalists for the Prix SVC Aargau Solothurn 2026. An independent jury of experts selected Fehlmann for this prestigious award - out of around 100 SMEs that were evaluated.",
+    "url": "https://www.siams.ch/exhibitor/Fehlmann-AG-Maschinenfabrik/138",
+    "pass": 3
+   },
+   {
+    "quote": "PICOMAX® 550 PRO",
+    "url": "https://www.siams.ch/exhibitor/Fehlmann-AG-Maschinenfabrik/138",
+    "pass": 3
+   },
+   {
+    "quote": "Machining center in proven, robust portal design for milling and grinding operations. Dual-usage precision: to save both time and money...",
+    "url": "https://www.siams.ch/exhibitor/Fehlmann-AG-Maschinenfabrik/138",
+    "pass": 3
+   },
+   {
+    "quote": "VERSA® 745 Highest level of precision and dynamics",
+    "url": "https://www.siams.ch/exhibitor/Fehlmann-AG-Maschinenfabrik/138",
+    "pass": 3
+   },
+   {
+    "quote": "For 5-sided and 5-axis machining - with the VERSA 745, workpieces up to Ø 500 mm can be precisely machined in 5 axes.",
+    "url": "https://www.siams.ch/exhibitor/Fehlmann-AG-Maschinenfabrik/138",
+    "pass": 3
+   },
+   {
+    "quote": "Milling and grinding center unites economy and precision",
+    "url": "https://www.siams.ch/exhibitor/Fehlmann-AG-Maschinenfabrik/138",
+    "pass": 3
+   },
+   {
+    "quote": "precise production and, therefore, high process reliability continue to increase.",
+    "url": "https://www.siams.ch/exhibitor/Fehlmann-AG-Maschinenfabrik/138",
+    "pass": 3
+   },
+   {
+    "quote": "TOP Machine Increases Motivation and Appreciation",
+    "url": "https://www.siams.ch/exhibitor/Fehlmann-AG-Maschinenfabrik/138",
+    "pass": 3
+   },
+   {
+    "quote": "Parts production, standard and micro mechanics - Trimos SA",
+    "url": "https://www.siams.ch/exhibitor/Fehlmann-AG-Maschinenfabrik/138",
+    "pass": 3
+   },
+   {
+    "quote": "Parts production, standard and micro mechanics - Märkische Schraubenfabrik",
+    "url": "https://www.siams.ch/exhibitor/Fehlmann-AG-Maschinenfabrik/138",
+    "pass": 3
+   },
+   {
+    "quote": "The requirements for economical and precise production and, therefore, high process reliability continue to increase. In this context, Fehlmann AG is presenting a concept that combines milling, hard milling and coordinate grinding in one machining center. This is a concept that impresses through economy, precision and simple programming.",
+    "url": "https://www.siams.ch/exhibitor/Fehlmann-AG-Maschinenfabrik/138",
+    "pass": 3
+   },
+   {
+    "quote": "Supplier & Product Research",
+    "url": "https://en.industryarena.com/fehlmann/aboutus",
+    "pass": 3
+   },
+   {
+    "quote": "Search Among 500,000 Products",
+    "url": "https://en.industryarena.com/fehlmann/aboutus",
+    "pass": 3
+   },
+   {
+    "quote": "Podcasts, Interviews & Success Stories",
+    "url": "https://en.industryarena.com/fehlmann/aboutus",
+    "pass": 3
+   },
+   {
+    "quote": "Book Your Video Production Now",
+    "url": "https://en.industryarena.com/fehlmann/aboutus",
+    "pass": 3
+   },
+   {
+    "quote": "Advertise with Our Best Price Guarantee",
+    "url": "https://en.industryarena.com/fehlmann/aboutus",
+    "pass": 3
+   },
+   {
+    "quote": "Interested in our services? Explore our Media Kit to discover our advertising opportunities.",
+    "url": "https://en.industryarena.com/fehlmann/aboutus",
+    "pass": 3
+   },
+   {
+    "quote": "Your Precision Advantage.®",
+    "url": "https://en.industryarena.com/fehlmann/aboutus",
+    "pass": 3
+   },
+   {
+    "quote": "Customer service is carried out by trained and specialized staff from our main works in Seon/Switzerland, our offices in Germany and PRC China, as well as by local representatives.",
+    "url": "https://en.industryarena.com/fehlmann/aboutus",
+    "pass": 3
+   },
+   {
+    "quote": "We place great importance in the practical efficiency of our products. The focus of our efforts are to be found in the premium-grade, precise workpiece of our customers, as well as in the speed and handiness of machine operation. The well-balanced spectrum of products ranges from simple manual drilling and milling machines to high-performance machining centers and HSC-milling machines.",
+    "url": "https://en.industryarena.com/fehlmann/aboutus",
+    "pass": 3
+   },
+   {
+    "quote": "14 Products / 14 categories",
+    "url": "https://en.industryarena.com/fehlmann/aboutus",
+    "pass": 3
+   },
+   {
+    "quote": "FEHLMANN 5-axis machining center PICOMAX® 550 / 550 PRO",
+    "url": "https://en.industryarena.com/fehlmann/aboutus",
+    "pass": 3
+   },
+   {
+    "quote": "To get the whole functionality of IndustryArena Forum you need to login or register. This process is absolutely free.",
+    "url": "https://en.industryarena.com/fehlmann/aboutus",
+    "pass": 3
+   },
+   {
+    "quote": "The controller within the meaning of Art. 4(7) GDPR is: IndustryArena GmbH, Schneiderstr. 6, 40764 Langenfeld, Germany.",
+    "url": "https://en.industryarena.com/fehlmann/aboutus",
+    "pass": 3
+   },
+   {
+    "quote": "You may reach our data protection officer under",
+    "url": "https://en.industryarena.com/fehlmann/aboutus",
+    "pass": 3
+   },
+   {
+    "quote": "Purpose of processing",
+    "url": "https://en.industryarena.com/fehlmann/aboutus",
+    "pass": 3
+   },
+   {
+    "quote": "We process your personal data concerning the use of the contact form and the communication with the company of the newsroom as well as the transmission of your data to this company in accordance to Art. 6 (1a) GDPR. This constitutes a legitimate interest for us in accordance to Art. 6 (1f) GDPR.",
+    "url": "https://en.industryarena.com/fehlmann/aboutus",
+    "pass": 3
+   },
+   {
+    "quote": "Personal data will only be transmitted to third parties if this is necessary for the aforementioned purposes or if another legal basis exists. If necessary, we conclude the corresponding data protection agreements with third parties, in particular pursuant to Art. 28 GDPR.",
+    "url": "https://en.industryarena.com/fehlmann/aboutus",
+    "pass": 3
+   },
+   {
+    "quote": "Your data will be transmitted to the company of the newsroom for further processing. The period of storing is the duration of the processing of your request by the respective company.",
+    "url": "https://en.industryarena.com/fehlmann/aboutus",
+    "pass": 3
+   },
+   {
+    "quote": "São Tomé and Príncipe",
+    "url": "https://en.industryarena.com/fehlmann/aboutus",
+    "pass": 3
+   },
+   {
+    "quote": "Precision machine tools – innovative, process-oriented, future-oriented",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Interview with Frank Fehlmann",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "■Optimal manufacturing processes",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "er re-orientation, namely towards the then-emerging international precision",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "using FEHLMANN machines drives us and makes us proud on a daily ba -",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "sules, or making injection molds for the production of PET bottle bl anks, to",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "FEHLMANN AG Maschinenfabrik — Apr 9, 2026 · Conception, construction, production, start-up, service and training – FEHLMANN incorporates all of these values under one roof. For you, as the customer, this adds up to highly precise milling machines that are convincing due to their well-thought out ergonomics, compelling reliability and compact construction.",
+    "url": "https://www.fehlmann.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "FEHLMANN AG Maschinenfabrik — Aug 17, 2026 · FEHLMANN VERSA ® und PICOMAX ® Fräsmaschinen Konzept, Konstruktion, Fabrikation, Inbetriebnahme, Service und Schulung – FEHLMANN vereint die ganze Wertschöpfung unter einem Dach.",
+    "url": "https://www.fehlmann.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Home - Fehlmann AG Maschinenfabrik - IndustryArena — FEHLMANN solves this question with the new VERSA 945/943 with a coordinate grinding function - both processes are perfectly combined on one machine. You can decide case-by-case and with great flexibility how to achieve the desired surfaces most economically.",
+    "url": "https://en.industryarena.com/fehlmann",
+    "pass": 3
+   },
+   {
+    "quote": "Home - Fehlmann AG Maschinenfabrik - IndustryArena — Fehlmann AG Maschinenfabrik Home - Fehlmann - precision drilling and milling machines",
+    "url": "https://en.industryarena.com/fehlmann",
+    "pass": 3
+   },
+   {
+    "quote": "Fehlmann AG Maschinenfabrik - SIAMS — Exhibitor details < Back Fehlmann AG Maschinenfabrik Birren 1 CH-5703 Seon www.fehlmann.com Halle 1.1 | A24",
+    "url": "https://www.siams.ch/exhibitor/Fehlmann-AG-Maschinenfabrik/138",
+    "pass": 3
+   },
+   {
+    "quote": "FEHLMANN AG Maschinenfabrik — Aug 17, 2026 · Vom Konzept bis zur Inbetriebnahme, Service und Schulung – alles unter einem Dach. CNC-Bearbeitungszentren und Fräsmaschinen von höchster Präzision, die mit durchdachter Ergonomie, Zuverlässigkeit und kompakter Bauweise überzeugen.",
+    "url": "https://www.fehlmann.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Home - Fehlmann AG Maschinenfabrik - IndustryArena — FEHLMANN solves this question with the new VERSA 745 / 743 with a coordinate grinding function - both processes are perfectly combined on one machine. You can decide case-by-case and with great flexibility how to achieve the desired surfaces most economically.",
+    "url": "https://en.industryarena.com/fehlmann",
+    "pass": 3
+   },
+   {
+    "quote": "About us - Fehlmann AG Maschinenfabrik — Fehlmann AG, a family-owned company, develops and manufactures precision machine tools for drilling and milling purposes. Since its founding in 1930, the company has supplied over 12'000 machines worldwide.",
+    "url": "https://en.industryarena.com/fehlmann/aboutus",
+    "pass": 3
+   },
+   {
+    "quote": "Fegema - FEHLMANN AG Maschinenfabrik — Fehlmann AG Maschinenfabrik Birren 1 CH-5703 Seon Schweiz Tel: +41 62 769 11 11 Fax: +41 62 769 11 90 mail@fehlmann.com",
+    "url": "https://fegema.com/",
+    "pass": 3
+   },
+   {
+    "quote": "FEHLMANN AG Maschinenfabrik — Apr 9, 2026 · Highest precision CNC machining centers and milling machines, with well thought-out ergonomics, reliability and compact design - convince yourself...",
+    "url": "https://www.fehlmann.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "FEHLMANN AG Maschinenfabrik — Apr 9, 2026 · For you, as the customer, this adds up to highly precise milling machines that are convincing due to their well-thought out ergonomics, compelling reliability and compact construction.",
+    "url": "https://www.fehlmann.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "FEHLMANN AG Maschinenfabrik — Aug 17, 2026 · Konzept, Konstruktion, Fabrikation, Inbetriebnahme, Service und Schulung – FEHLMANN vereint die ganze Wertschöpfung unter einem Dach. Für Sie als Kunde bedeutet dies: Fräsmaschinen von höchster Präzision, die mit durchdachter Ergonomie, sprichwörtlicher Zuverlässigkeit und kompakter Bauweise überzeugen.",
+    "url": "https://www.fehlmann.com/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "The INTERTOOL is Austria’s only trade fair for manufacturing technology in the metal processing sector. It focuses on machine tools and precision tools for separating and forming work piece processing, as well as fixtures and fittings, techniques, technologies and systems along the entire process chain.",
+    "url": "https://en.industryarena.com/fehlmann",
+    "pass": 3
+   },
+   {
+    "quote": "Mold and tool manufacturing - RICOSTA Schuhfabriken GmbH",
+    "url": "https://www.siams.ch/exhibitor/Fehlmann-AG-Maschinenfabrik/138",
+    "pass": 3
+   },
+   {
+    "quote": "Take advantage of a digital showroom and secure here your spot at the year-round virtual trade show for the manufacturing industry",
+    "url": "https://en.industryarena.com/fehlmann/aboutus",
+    "pass": 3
+   },
+   {
+    "quote": "■Optimal manufacturing processes",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "glance: in the food industry, manufacturing machines for ﬁlling coff ee cap -",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturing of pocket knife components; in the watchmaking industry for",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "contract manufacturers in the automotive, aircraft and electronics i ndustries,",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "e.g. for the production of microchip manufacturing machines, pla stic injection",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "of the Swiss MEM industry. The new INNOTEQ industrial trade fair will repla ce",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the machine industry and equipment manufacturing, such as a",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The machine manufacturers from",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturing of precise drilling and milling components for precision mechanics",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "New buildings in Seon: more space for efﬁcient manufacturing",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "dated. All of these elements were easily integrated into the new factory.",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "in mold and tool production, as well as in parts manufacturing, Fehlmann AG",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "our young, future FEHLMANN technicians ourselves, on the latest",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "brings considerable expertise to the manufacturing of machine tools.",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "shows how the machine tool manufacturer has developed over",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "What are the innovation drives in machine tool manufacturing?",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "are in close contact with our production technicians. Here",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "tool manufacturing in the canton of Neuchâtel. Precision",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "■ Innovations and trends for demanding manufacturing processes in precision",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "in machine tool manufacturing, which, as the Asians say, is th e «mother ma -",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "inﬂuence mechanical engineering and industrial ma -",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "and produce them. Manufacturers must understand",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Today, when comparing machine tool manufacturers within the same categ ory, the",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "us for the machine operators to have a clear view of",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "This parts manufacturing is mostly concerned with pilot series of connect ors.",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Customer service is carried out by trained and specialized staff from our main works in Seon/Switzerland, our offices in Germany and PRC China, as well as by local representatives.",
+    "url": "https://en.industryarena.com/fehlmann/aboutus",
+    "pass": 3
+   },
+   {
+    "quote": "Fehlmann’s business idea was to carry out contract",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "you. Thanks to our customers, employees and partners.",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Contract work, repairs and prototypes were carried out in the",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "and allowed work to be carried out much more efﬁciently.",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ultra-modern machine builder, with 200 employees world-wide.",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "for success is a motivated and competent team of employees th at",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Seengen. In the beginning, contract work was carried out.",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "employees who perform loyally and at an optimal level.",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "and all FEHLMANN employees for their great commitment over the years. We",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The health and safety of our customers, business partners and employees is o ur highest priority. To guarantee this, we are in strict compli-",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing is also carried out here using FEHLMANN machining centers,",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "For Thomas Gloor, however, this was still part of the benchmark:",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "a fact that only dry milling with air cooling is carried out in Schinznach. Thi s is",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "etc. are also entered in a clearly arranged job table.",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "{{ errors.first('email') }}",
+    "url": "https://en.industryarena.com/fehlmann/aboutus",
+    "pass": 3
+   },
+   {
+    "quote": "Then simply send us an email at mail@fehlmann.com. We are inte-",
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Fehlmann AG Maschinenfabrik - Facebook Fehlmann AG Maschinenfabrik",
+    "url": "https://www.facebook.com/pages/Fehlmann-AG-Maschinenfabrik/159354960744563/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Frank Fehlmann – CEO bei Fehlmann AG | LinkedInFrank Fehlmann - CEO at FEHLMANN Machine Tool Works | LinkedInFehlmann AG Management Team | Org Chart - RocketReachFrank Fehlmann - CEO @ Fehlmann - Crunchbase Person ProfileFrank Fehlmann | EMO Hannover Sehen Sie sich das Profil von Frank Fehlmann auf LinkedIn, einer professionellen Community mit mehr als 1 Milliarde Mitgliedern, an. View Frank Fehlm",
+    "url": "https://ch.linkedin.com/in/frank-fehlmann-04aa8612a",
+    "pass": 3
+   },
+   {
+    "quote": "Frank Fehlmann - CEO at FEHLMANN Machine Tool Works | LinkedInFehlmann AG Management Team | Org Chart - RocketReachFrank Fehlmann - CEO @ Fehlmann - Crunchbase Person ProfileFrank Fehlmann | EMO Hannover View Frank Fehlmann’s profile on LinkedIn, a professional community of 1 billion members. Fehlmann AG employs 97 employees. The Fehlmann AG management team includes Frank Fehlmann (CEO), Bea Kueng",
+    "url": "https://ch.linkedin.com/in/frank-fehlmann-04aa8612a/en",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.fehlmann.com/de/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jp.linkedin.com/company/fehlmann",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.machinio.jp/fehlmann/fukugou-kousakukikai",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/fehlmann",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siams.ch/exhibitor/Fehlmann-AG-Maschinenfabrik/138",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/fehlmann",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/fehlmann/aboutus",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fegema.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fmsmanufacturing.com/de/fehlmann-ag",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.fmsmanufacturing.com/fehlmann-ag",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/fehlmann-ag/405156643",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/fehlmann",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/pages/Fehlmann-AG-Maschinenfabrik/159354960744563/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ch.linkedin.com/in/frank-fehlmann-04aa8612a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ch.linkedin.com/in/frank-fehlmann-04aa8612a/en",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "FEHLMANN AG MASCHINENFABRIK 日本 導入",
+   "results": [
+    "https://www.fehlmann.com/en/",
+    "https://www.fehlmann.com/",
+    "https://jp.linkedin.com/company/fehlmann",
+    "https://www.machinio.jp/fehlmann/fukugou-kousakukikai",
+    "https://en.industryarena.com/fehlmann",
+    "https://www.swiss-machining.ch/company/fehlmann-ag/",
+    "https://www.youtube.com/@fehlmannag"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FEHLMANN AG MASCHINENFABRIK 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.fehlmann.com/en/",
+    "https://en.industryarena.com/fehlmann",
+    "https://www.siams.ch/exhibitor/Fehlmann-AG-Maschinenfabrik/138",
+    "https://www.fehlmann.com/",
+    "https://www.maktekfuari.com/en/brand/fehlmann-ag-maschinenfabrik",
+    "https://fiama-us.com/",
+    "https://www.fehrer.com/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FEHLMANN AG MASCHINENFABRIK Japan",
+   "results": [
+    "https://en.industryarena.com/fehlmann",
+    "https://en.industryarena.com/fehlmann/aboutus",
+    "https://fegema.com/",
+    "https://www.fmsmanufacturing.com/de/fehlmann-ag",
+    "https://www.fehlmann.com/en/",
+    "https://www.fehlmann.com/",
+    "https://www.maktekfuari.com/en/brand/fehlmann-ag-maschinenfabrik"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FEHLMANN AG MASCHINENFABRIK manufacturing customer case study",
+   "results": [
+    "https://www.fehlmann.com/en/company/media/customer-reports",
+    "https://www.fehlmann.com/en/",
+    "https://www.swiss-machining.ch/wp-content/uploads/FEHLMANN_customer_magazine_REPORT_90-Jahre.pdf",
+    "https://www.fmsmanufacturing.com/fehlmann-ag",
+    "https://en.industryarena.com/fehlmann",
+    "https://pdf.directindustry.com/pdf/fehlmann/fehlmann-report-13/33328-1125634.html",
+    "https://www.youtube.com/watch?v=oz3Do95frz4"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FEHLMANN AG MASCHINENFABRIK white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/enroll-as-indirect-reseller",
+    "https://medium.com/membership"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FEHLMANN AG MASCHINENFABRIK founded funding employees revenue",
+   "results": [
+    "https://www.fehlmann.com/en/",
+    "https://www.zoominfo.com/c/fehlmann-ag/405156643",
+    "https://www.fehlmann.com/",
+    "https://www.cbinsights.com/company/fehlmann",
+    "https://www.crunchbase.com/organization/fehlmann",
+    "https://www.bouncewatch.com/explore/startup/fehlmann",
+    "https://pitchbook.com/profiles/company/227017-90"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com FEHLMANN AG MASCHINENFABRIK",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/veedbingo",
+    "https://note.com/kentabright",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com FEHLMANN AG MASCHINENFABRIK",
+   "results": [
+    "https://x.com/",
+    "https://x.com/SamMcDowell11/status/2121319694351110387",
+    "https://x.com/hoIysaintwest/status/2113008540629774789",
+    "https://x.com/jeffzrebiec/status/2126398320713011651",
+    "https://x.com/the0nlygirl/status/2116306683760898367",
+    "https://x.com/DDuggan21/status/2123844362782306707",
+    "https://x.com/0liviajulianna/status/2117868783704363407"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com FEHLMANN AG MASCHINENFABRIK",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com FEHLMANN AG MASCHINENFABRIK",
+   "results": [
+    "https://www.facebook.com/pages/Fehlmann-AG/288961581149224/",
+    "https://www.facebook.com/pages/Fehlmann-AG-Maschinenfabrik/159354960744563/",
+    "https://www.facebook.com/pages/Fehlmann+AG/165158930165697/",
+    "https://www.facebook.com/p/Fehlmann-AG-61561156936263/",
+    "https://www.facebook.com/Fehlmann-AG-101541520596602/",
+    "https://www.facebook.com/p/Fehlmann-AG-Seon-100065430762008/",
+    "https://www.facebook.com/Schreinerei.Fehlmann.AG/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FEHLMANN AG MASCHINENFABRIK note 社長",
+   "results": [
+    "https://www.fehlmann.com/",
+    "https://www.fehlmann.com/en/",
+    "https://ch.linkedin.com/in/frank-fehlmann-04aa8612a",
+    "https://ch.linkedin.com/in/frank-fehlmann-04aa8612a/en",
+    "https://rocketreach.co/fehlmann-ag-management_b45c608ffc6ecfee",
+    "https://www.crunchbase.com/person/frank-fehlmann",
+    "https://emo-hannover.de/person/frank-fehlmann"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FEHLMANN AG MASCHINENFABRIK X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）"
+ }
+}

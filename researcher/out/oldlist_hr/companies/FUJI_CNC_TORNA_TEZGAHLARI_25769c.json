@@ -1,0 +1,534 @@
+{
+ "name": "FUJI CNC TORNA TEZGAHLARI",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AUMS不適合",
+ "researched_at": "2026-12-03T04:11:38.498839+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.fuji.co.jp/en/product/mt/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujimachine.com/machines.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji.co.jp/en/product/mt/lineup/vn.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://meredithmachinery.com/fuji-cnc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujimachine.com/machines.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji.co.jp/en/product/mt/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.fuji-kikai.co.jp/english/lineup/related_machines/spinning/index.html",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/1106/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.fuji.co.jp/en/product/mt/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujimachine.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji.co.jp/en/product/mt/lineup/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=nildKfj7R5Y",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.focusedonmachining.com/customer-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.okuma.com/knowledge-center/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/machine-builder-case-studies--47747?srsltid=AY6E9637wEhlvwz6W3vrBJnShHcCsvfzToytvJ-3V4qq7ZH2wpr8tncK",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.india.fujielectric.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujimachine.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hillarymachinery.com/brands/fuji-machine-america",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji.co.jp/en/product/mt/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujiamerica.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujimachine.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/fuji-machine-america-corp/45370596",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fuji.co.jp/en/ir/library/pdf/2022-09-30_AR2022_E.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/fuji-corp-machinery/employees",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "FUJI CNC TORNA TEZGAHLARI",
+   "results": [
+    "https://epsiloncnc.com/",
+    "https://www.fujimachine.com/fuji-machine-tnw4000.html",
+    "https://www.fuji.co.jp/en/product/mt/",
+    "https://www.machinetools.com/tr/companies/148857-fuji-machine-mfg-co-dot-ltd/models",
+    "https://www.youtube.com/watch?v=lU7VDPrXLGc",
+    "https://www.fuji.co.jp/en/",
+    "https://www.exapro.biz.tr/fuji-tnw35-tr-p250213358/",
+    "https://epsiloncnc.com/urunler/cnc-torna-tezgahlari/csd-300iir/",
+    "https://epsiloncnc.com/urunler/cnc-torna-tezgahlari/fuji-acuflex/",
+    "https://www.sanayiden.com/cnc-torna-tezgahlari-c-35"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "株式会社FUJI CNC TORNA TEZGAHLARI",
+   "results": [
+    "https://www.fuji.co.jp/product/mt/lineup/",
+    "https://www.fujimachine.com/",
+    "https://www.fujimetalforming.com/",
+    "https://www.fujitools.com/",
+    "http://www.fuji-kikai.co.jp/english/lineup/related_machines/spinning/index.html",
+    "https://hillarymachinery.com/brands/fuji-machine-america",
+    "https://www.fuji.co.jp/en/product/mt/",
+    "https://www.fujimachine.com/machines.html",
+    "https://www.machinetools.com/tr/for-sale/brand/fuji",
+    "https://epsiloncnc.com/urunler/cnc-torna-tezgahlari/csd-300iir/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "FUJI CNC TORNA TEZGAHLARI 株式会社",
+   "results": [
+    "https://www.fuji.co.jp/product/mt/lineup/",
+    "https://www.fujimachine.com/",
+    "https://www.cnc-m.com/list/fuji.html",
+    "https://www.fuji.co.jp/product/mt/",
+    "https://www.fujitools.com/ja-jp",
+    "https://www.fuji-machinery.com/",
+    "https://fuji-sys.com/english/",
+    "https://fuji-sangyou.com/products/",
+    "https://www.fujiworld.com/en/",
+    "https://www.maktekfuari.com/en/brand/fuji-cnc-torna-tezgahlari"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ＦＵＪＩ　ＣＮＣ　ＴＯＲＮＡ　ＴＥＺＧＡＨＬＡＲＩ",
+   "results": [
+    "https://epsiloncnc.com/",
+    "https://www.fujimachine.com/fuji-machine-tnw4000.html",
+    "https://www.fuji.co.jp/en/product/mt/",
+    "https://www.machinetools.com/tr/companies/148857-fuji-machine-mfg-co-dot-ltd/models",
+    "https://www.youtube.com/watch?v=lU7VDPrXLGc",
+    "https://www.fuji.co.jp/en/product/mt/lineup/tn.html",
+    "https://hillarymachinery.com/brands/fuji-machine-america",
+    "https://www.maktekfuari.com/en/brand/fuji-cnc-torna-tezgahlari",
+    "https://epsiloncnc.com/urunler/cnc-torna-tezgahlari/csd-300iir/",
+    "https://www.maktekfuari.com/brand/fuji-cnc-torna-tezgahlari"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "FUJICNCTORNATEZGAHLARI",
+   "results": [
+    "https://www.providence.org/doctors/neurology/or/portland/ghazaleh-jafari-1821258468",
+    "https://providers.cghmc.com/JazielChaviraFNP-C/WP-24RdkNDrB4O7A-2BctNnEJ63Yw-3D-3D-24qiXw8VLx-2FkRr-2FCZjnXMynUIzskMQGy-2FG311agmFNs-2BU-3D",
+    "https://www.sfpcoms.com/meet-us/gary-j-funari-dmd/",
+    "https://www.carolinaeasthealth.com/provider-directory/providers/michael-m-fujimagari/",
+    "https://truecare.org/provider/jhaleh-kousari-cwhnp/",
+    "https://mqa-internet.doh.state.fl.us/MQASearchServices/HealthCareProviders/PractitionerProfilePrintFriendly?LicInd=638608&ProCde=1711",
+    "https://www.horizonhealthcare.org/medical-services/",
+    "https://content.civicplus.com/api/assets/bc415501-5fa2-4f2c-8665-ae601e5efb7b",
+    "https://connector.hrsa.gov/connector/site-profile/61518EAF-2AF9-4054-8497-11CAEFA1E3FC"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "FUJI CNC TORNA TEZGAHLARI Japan",
+   "results": [
+    "https://www.fuji.co.jp/en/product/mt/",
+    "https://www.fujimachine.com/",
+    "https://www.fuji.co.jp/en/",
+    "https://www.youtube.com/watch?v=nildKfj7R5Y",
+    "https://www.machinetools.com/en/companies/148857-fuji-machine-mfg-co-dot-ltd/models",
+    "https://www.fuji.co.jp/en/product/mt/lineup/",
+    "https://www.youtube.com/watch?v=OI4Tg7tgjn4",
+    "https://meredithmachinery.com/fuji-cnc/",
+    "https://smt.fuji.co.jp/en/office/",
+    "https://epsiloncnc.com/urunler/cnc-torna-tezgahlari/csd-300iir/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "FUJI CNC TORNA TEZGAHLARI 日本",
+   "results": [
+    "https://www.fuji.co.jp/en/product/mt/",
+    "https://www.fujimachine.com/",
+    "https://www.fuji.co.jp/en/product/mt/lineup/",
+    "https://www.youtube.com/watch?v=nildKfj7R5Y",
+    "https://www.fuji.co.jp/en/",
+    "https://www.youtube.com/watch?v=OI4Tg7tgjn4",
+    "https://www.fuji-machinery.com/",
+    "https://www.fuji.co.jp/en/product/mt/lineup/vn.html",
+    "http://www.fuji-kikai.co.jp/english/process/12_spinning/index.html",
+    "https://www.maktekfuari.com/en/brand/fuji-cnc-torna-tezgahlari"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "FUJI CNC TORNA TEZGAHLARI K.K.",
+   "results": [
+    "https://www.fujimachine.com/machines.html",
+    "https://www.fujimachine.com/",
+    "https://www.fuji.co.jp/en/",
+    "https://hillarymachinery.com/brands/fuji-machine-america",
+    "https://www.youtube.com/watch?v=lU7VDPrXLGc",
+    "https://www.machinetools.com/en/for-sale/brand/fuji",
+    "https://www.youtube.com/watch?v=vxvsR_1kE1I",
+    "https://www.fuji.co.jp/en/product/mt/lineup/",
+    "https://www.youtube.com/watch?v=3FfwTzoNyNg",
+    "https://epsiloncnc.com/urunler/cnc-torna-tezgahlari/csd-300iir/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "FUJI CNC TORNA TEZGAHLARI 日本 導入",
+   "results": [
+    "https://www.fuji.co.jp/en/product/mt/",
+    "https://www.fujimachine.com/machines.html",
+    "https://www.fuji.co.jp/en/product/mt/lineup/vn.html",
+    "https://meredithmachinery.com/fuji-cnc/",
+    "https://www.youtube.com/watch?v=vxvsR_1kE1I",
+    "https://www.fuji.co.jp/en/product/mt/lineup/",
+    "https://www.fuji.co.jp/en/product/mt/lineup/tn.html",
+    "http://www.fuji-kikai.co.jp/english/process/12_spinning/index.html",
+    "https://www.youtube.com/watch?v=-3Di1IsHujs"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "FUJI CNC TORNA TEZGAHLARI 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.fujimachine.com/machines.html",
+    "https://www.fuji.co.jp/en/product/mt/",
+    "http://www.fuji-kikai.co.jp/english/lineup/related_machines/spinning/index.html",
+    "https://metoree.com/companies/1106/distributors/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1457",
+    "https://www.fujicorp.co.jp/en/equipment/nc/",
+    "https://www.fujimetalforming.com/",
+    "https://www.fujiworld.com/en/facility/",
+    "https://fuji-sangyou.com/",
+    "https://en.wikipedia.org/wiki/Fujitsu"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "FUJI CNC TORNA TEZGAHLARI Japan",
+   "results": [
+    "https://www.fuji.co.jp/en/product/mt/",
+    "https://www.fujimachine.com/",
+    "https://www.fuji.co.jp/en/product/mt/lineup/",
+    "https://www.youtube.com/watch?v=nildKfj7R5Y",
+    "https://www.machinetools.com/en/companies/148857-fuji-machine-mfg-co-dot-ltd/models",
+    "https://meredithmachinery.com/fuji-cnc/",
+    "https://www.youtube.com/watch?v=OI4Tg7tgjn4",
+    "https://www.fuji.co.jp/en/product/mt/showroom.html",
+    "https://mtdcnc.com/product-reviews/mtdcnc/fuji-multitasking-machine-combining-the-machining-and-robot-experience/",
+    "https://epsiloncnc.com/urunler/cnc-torna-tezgahlari/csd-300iir/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "FUJI CNC TORNA TEZGAHLARI manufacturing customer case study",
+   "results": [
+    "https://www.focusedonmachining.com/customer-case-studies",
+    "https://www.okuma.com/knowledge-center/case-studies",
+    "https://www.renishaw.com/en/machine-builder-case-studies--47747?srsltid=AY6E9637wEhlvwz6W3vrBJnShHcCsvfzToytvJ-3V4qq7ZH2wpr8tncK",
+    "https://www.india.fujielectric.com/resources/case-studies",
+    "https://www.fujimachine.com/",
+    "https://www.cnc.works/benefits-of-cnc-manufacturing",
+    "https://www.fanuc.eu/eu-en/case-studies",
+    "https://www.designhawkllc.com/case-studies",
+    "https://www.mitutoyo.com/webfoo/wp-content/uploads/MitutoyoStory01_20240305_E_0523.pdf",
+    "https://www.fuji.co.jp/en/product/mt/case/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "FUJI CNC TORNA TEZGAHLARI white label OR reseller OR partner program",
+   "results": [
+    "https://www.fujimachine.com/",
+    "https://hillarymachinery.com/brands/fuji-machine-america",
+    "https://www.fuji.co.jp/en/product/mt/",
+    "https://www.fujiamerica.com/",
+    "https://www.youtube.com/watch?v=vxvsR_1kE1I",
+    "https://www.techspex.com/builders/fuji(2483)",
+    "https://www.machinetools.com/tr/companies/148857-fuji-machine-mfg-co-dot-ltd/models",
+    "https://rw.linkedin.com/company/fujicorporation?trk=products_seo_search",
+    "https://www.cnc24.com/become-a-partner/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "FUJI CNC TORNA TEZGAHLARI founded funding employees revenue",
+   "results": [
+    "https://www.fujimachine.com/",
+    "https://www.zoominfo.com/c/fuji-machine-america-corp/45370596",
+    "https://www.fuji.co.jp/en/ir/library/pdf/2022-09-30_AR2022_E.pdf",
+    "https://www.reveliolabs.com/companies/fuji-corp-machinery/employees",
+    "https://pmtmidwest.com/fuji-machine/",
+    "https://www.youtube.com/watch?v=nildKfj7R5Y",
+    "https://finance.yahoo.com/quote/FMMFF/",
+    "https://growjo.com/company/Fuji_America_Corporation",
+    "https://pitchbook.com/profiles/company/169913-98",
+    "https://corpdigest.com/company/fanuc"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com FUJI CNC TORNA TEZGAHLARI",
+   "results": [
+    "https://note.com/tag/mentor",
+    "https://note.com/tag/LoL",
+    "https://note.com/tag/オデュッセイア",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/aya_2020/n/n1c83aeaf04d5",
+    "https://note.com/unmetempathy0111/n/nc00e8abad42a",
+    "https://note.com/fond_clam2634/n/nc5d92c344f1d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com FUJI CNC TORNA TEZGAHLARI",
+   "results": [
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/Cardinals/status/1672987517052755969",
+    "https://x.com/paygoddesslilly/status/2115668034924781701",
+    "https://x.com/Herve_Morin/status/2111367730666303981",
+    "https://x.com/JonHeyman/status/2127240787188691448",
+    "https://x.com/jndkgrf/status/2109956612924575979"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com FUJI CNC TORNA TEZGAHLARI",
+   "results": [
+    "https://tr.linkedin.com/company/epsiloncncmakina",
+    "https://www.linkedin.com/company/integral-takim-tezgahlari",
+    "https://tr.linkedin.com/in/fatih-can-477b4657",
+    "https://tr.linkedin.com/in/erim-ergin-nal%C4%B1nc%C4%B1-01290b13a",
+    "https://tr.linkedin.com/in/fatih-demir-8b5447367",
+    "https://tr.linkedin.com/in/tarik-torman-22774b56",
+    "https://tr.linkedin.com/in/h%C3%BCseyin-b-ab6748209",
+    "https://tr.linkedin.com/pulse/t%C3%BCrkiye-kal%C4%B1p-sekt%C3%B6r%C3%BC-pazarlar%C4%B1n%C4%B1-%C3%A7ine-kapt%C4%B1r%C4%B1yor-tkareengineering-ttg0f",
+    "https://tr.linkedin.com/in/onur-oral-4666318b"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com FUJI CNC TORNA TEZGAHLARI",
+   "results": [
+    "https://www.facebook.com/unitecmakina/",
+    "https://www.facebook.com/unitecmakina/videos/20012022-k/986840252187330/",
+    "https://www.facebook.com/gunsanelectric/videos/zil-butonu-ba%C4%9Flant%C4%B1s%C4%B1-nas%C4%B1l-yap%C4%B1l%C4%B1r-cevap-bu-videoda-akl%C4%B1mayatang%C3%BCnsan/758389722196850/?locale=ms_MY",
+    "https://www.facebook.com/unitecmakina/posts/849029693888739/",
+    "https://www.facebook.com/unitecmakina/videos/tn-ii/561995898948620/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/unitecmakina/posts/696930835765293/",
+    "https://www.facebook.com/unitecmakina/videos/fuji-csd300-ii/626153375802518/",
+    "https://www.facebook.com/unitecmakina/posts/fujiden-yeni-csd-300ii-çift-milli-cnc-torna-tezgahı-hızlı-seri-ve-kaliteliçift-i/668205811971129/",
+    "https://www.facebook.com/unitecmakina/videos/unitec-fuji-k/258581489739903/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "FUJI CNC TORNA TEZGAHLARI note 社長",
+   "results": [
+    "https://www.fuji.co.jp/en/product/mt/",
+    "https://www.fuji.co.jp/en/product/mt/lineup/tn.html",
+    "https://www.youtube.com/watch?v=vxvsR_1kE1I",
+    "https://www.fujimachine.com/aboutus.html",
+    "https://www.fuji.co.jp/en/product/mt/lineup/",
+    "https://www.youtube.com/watch?v=nildKfj7R5Y",
+    "https://www.fujicorporation.com/bs/companyprofile_move.html",
+    "https://www.fujitools.com/en/company/our-story",
+    "https://note.com/famous_daisy3271/n/n03b1b410a505"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "FUJI CNC TORNA TEZGAHLARI X 投稿",
+   "results": [
+    "https://www.instagram.com/reel/DVqoHIEFQWO/",
+    "https://www.maktekfuari.com/en/brand/fuji-cnc-torna-tezgahlari",
+    "https://epsiloncnc.com/urunler/cnc-torna-tezgahlari/csd-300iir/",
+    "https://www.maktekfuari.com/brand/fuji-cnc-torna-tezgahlari",
+    "https://epsiloncnc.com/urunler/cnc-torna-tezgahlari/fuji-acuflex/",
+    "https://www.slideshare.net/slideshow/cnc-torna-tezgahlari/15620746",
+    "https://www.youtube.com/watch?v=ATO7tdcQR2o",
+    "https://x.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

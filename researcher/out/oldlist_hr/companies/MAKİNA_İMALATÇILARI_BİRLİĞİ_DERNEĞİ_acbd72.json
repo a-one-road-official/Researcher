@@ -1,0 +1,568 @@
+{
+ "name": "MAKİNA İMALATÇILARI BİRLİĞİ DERNEĞİ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T04:47:06.273595+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Amaçlarına ulaşılmasını sağlamak için gerektiğinde, geziler, bilimsel çalışmalar yapmak, arşiv oluşturmak, plan ve proje yapmak veya yaptırmak, bunlar için yarışmalar açmak, sonucu uygulamak, derneğin hizmet ve faaliyetleri ile ilgili olarak makul ölçüde gayrimenkul edinmek ve ihtiyacından fazlasını satmak,",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   },
+   {
+    "quote": "Uluslararası faaliyette bulunmak, yurt dışındaki dernek veya kuruluşlara üye olmak ve bu kuruluşlarla proje bazında ortak çalışmalar yapmak veya yardımlaşmak,",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   },
+   {
+    "quote": "Amacın gerçekleştirilmesi için gerek görülmesi halinde, 5072 sayılı Dernek ve Vakıfların Kamu Kurum ve Kuruluşları ile İlişkilerine Dair Kanun hükümleri saklı kalmak üzere, kamu kurum ve kuruluşları ile görev alanlarına giren konularda ortak projeler yürütmek,",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   },
+   {
+    "quote": "Üyelerine kalifiye işçi, teknisyen ve uzman yönetici yetiştirilmesi, makinelerde kullanılan bileşen, yedek parça, yazılım ve benzeri yardımcı makine yan sanayi mamullerinde sevk ve idare, prodüktivite, beşeri münasebetler ve iş emniyeti ile ilgili konularda bilimsel ve yönlendirici çalışmalar yapmak,",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   },
+   {
+    "quote": "Dernek Tüzüğü’ne ve Dernek organlarının karar ve prensiplerine uymak, desteklemek ve yardımcı olmak,",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Yurt içi ve yurt dışı imalat hizmetlerinden en fazla randıman almak, tanıtım yapmak ve geçerli teknolojinin uygulamasını sağlamak üzere gerekli yayınlarda bulunmak, toplantılar, kurslar seminerler, konferanslar, kongreler, yarışma, fuar ve sergiler düzenlemek veya bu tür düzenlemeler yapan kuruluşlarla işbirliği yapmak,",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   },
+   {
+    "quote": "Ülkemizin yabancı ülkelerle yapacağı makina imalatı ile ilgili ekonomik ve teknik toplantılar için seyahatlere katılmak ve görüş bildirmek,",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   },
+   {
+    "quote": "Üyeleri arasında beşeri münasebetlerin geliştirilmesi ve devam ettirilmesi için yemekli toplantılar, konser, balo, tiyatro, sergi, spor, gezi ve eğlenceli etkinlikler vb. düzenlemek veya üyelerinin bu tür etkinliklerden yararlanmalarını sağlamak,",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   },
+   {
+    "quote": "Fahri Üyeler Genel Kurul’da toplantı ve müzakerelere katılabilmekle birlikte oy kullanamazlar, herhangi bir giriş ödentisi ve yıllık ödenti ödemezler.",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   },
+   {
+    "quote": "Genel kurul 3 yılda bir Nisan ayı içerisinde Yönetim Kurulunca belirlenecek gün, yer ve saatte toplanır. Genel Kurul toplantıya Yönetim Kurulunca çağrılır.",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   },
+   {
+    "quote": "Yönetim Kurulu’nun istifalar nedeniyle salt çoğunluğun altına düşmesi veya başkanlığın boşalması, olağan genel kurul toplantısına üç aydan fazla bir süre kala olmuş ise; Genel Kurul, tüzüğün ilgili maddesine göre bir ay içinde olağanüstü toplantıya çağrılır.",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   },
+   {
+    "quote": "Birinci toplantı da çoğunluk sağlanamadığı takdirde ikinci toplantının arasında bırakılacak zaman 7 (yedi) günden az, 60 (altmış) günden fazla olamaz.",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   },
+   {
+    "quote": "Toplantı çoğunluk sağlanamaması dışında başka bir sebeple geri bırakılırsa sebebi de belirtilerek tutanağa geçirilir. Yeniden alınacak olan Yönetim Kurulu Kararı ile üyelere duyurulur.",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   },
+   {
+    "quote": "İkinci toplantının geri bırakma tarihinden itibaren en geç 6 (altı) ay içinde yapılması zorunludur. Üyeler ikinci toplantıya birinci paragrafta belirtilen esaslara göre yeniden çağırılır",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   },
+   {
+    "quote": "Genel Kurul Toplantısı bir defadan fazla geri bırakılamaz.",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   },
+   {
+    "quote": "Bütün üyelerin gelmeksizin yazılı katılımıyla alınan kararlar ile Dernek üyelerinin tamamının Kanun’da yazılı çağrı usulüne uymaksızın bir araya gelerek aldığı kararlar geçerlidir. Bu şekilde karar alınması, olağan toplantı yerine geçmez.",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   },
+   {
+    "quote": "Madde:18: Genel Kurul Toplantı Yeri:",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   },
+   {
+    "quote": "Genel kurul toplantıları Yönetim Kurulunun tespit edeceği yerde yapılır.",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   },
+   {
+    "quote": "Madde – 19: Genel Kurul Toplantısı Yeter Sayısı:",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   },
+   {
+    "quote": "Madde – 20: Genel Kurul Toplantısının Yapılış Usulü:",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   },
+   {
+    "quote": "Dernek Genel Kurul toplantıları; ilgili Yönetim Kurulu Kararı’nda belirtilen, gün, saat ve yerde yapılır. Genel Kurul’a katılacak olan üyeler Yönetim Kurulunca düzenlenen üye isim listesindeki adları karşısına imza atarak, toplantı yerine girerler. Kimlik belgesini göstermeyenler, belirtilen listeyi imzalamayanlar ile genel kurula katılma hakkı bulunmayan üyeler toplantı yerine alınmazlar.",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   },
+   {
+    "quote": "Toplantı yeter sayı sağlanamaması halinde de yönetim kurulunca bir tutanak düzenlenir ve Tüzüğün 17. Maddesine göre ikinci toplantı yapılır.",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   },
+   {
+    "quote": "Tüzüğün 19.Maddesi’nde belirtilen çoğunluk sağlanmışsa, durum bir tutanakla tespit edilir ve toplantı, Yönetim Kurulu Başkanı tarafından veya görevlendireceği Yönetim Kurulu Üyesi tarafından açılır.",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   },
+   {
+    "quote": "Açılıştan sonra toplantıyı idare etmek üzere bir Genel Kurul Başkanı, yeteri kadar Başkan Yardımcısı ve Kâtip seçilir.",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   },
+   {
+    "quote": "Toplantının yönetimi, Genel Kurul Başkanı’na aittir. Kâtipler, toplantı tutanağını düzenler ve Başkan ile birlikte imza ederler. Toplantı sonunda tutanak ve diğer belgeler, Yönetim Kurulu Başkanı’na teslim edilir. Yönetim Kurulu Başkanı bu belgelerin korunmasından ve yeni seçilen Yönetim Kurulu’na 7 (yedi) gün içinde teslim edilmesinden sorumludur.",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   },
+   {
+    "quote": "Genel Kurul’da her üyenin bir oy hakkı vardır. Üye firma temsilcisi oyunu şahsen kullanmak zorundadır. Fahri Üyeler Genel Kurul Toplantıları’na katılabilir; ancak oy kullanamazlar.",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   },
+   {
+    "quote": "Madde – 21: Genel Kurul Toplantısında Görüşülecek Konular:",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   },
+   {
+    "quote": "Olağan Genel Kurul Toplantısı’nda yalnız gündemde yer alan maddeler görüşülür ve karara bağlanır. Ancak, Olağan Genel Kurul Toplantısı’nda hazır bulunan üyelerin en az 1/10’i tarafından görüşülmesi istenen maddelerin gündeme alınması da zorunludur.",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   },
+   {
+    "quote": "Olağanüstü Genel Kurul toplantılarında ise, sadece toplantıyı gerektiren konu veya konular görüşülür. Gündeme yeni maddeler eklenemez. Ancak toplantıda hazır bulunan üyelerin 1/10’u tarafından görüşülmesi istenen maddelerin gündeme alınması zorunludur.",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   },
+   {
+    "quote": "Yönetim Kurulu seçimini izleyen ilk toplantıda; kendi arasında görev bölümü yaparak üç Başkan Yardımcısı ve bir Sayman seçer.",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Üyelerin ayrı ayrı yapacakları etüd-müracaat ve takipleri firma seviyesinde yürütmek yerine toplu olarak sektör seviyesinde ele alıp, zaman ve masraf tasarrufu sağlayarak firma ve sektör faaliyetlerinde verimlilik ve etkinlik sağlamada çaba göstermek,",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   },
+   {
+    "quote": "Üyelerin ayrı ayrı yapmak zorunda oldukları etüt, müracaat ve takipleri firma seviyesinde yürütmek yerine, toplu olarak sektör seviyesinde ele alıp zaman tasarrufu sağlamak adına firma ve sektör faaliyetlerinde verimlilik ve etkinlik sağlamaya yönelik çaba göstermek,",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   },
+   {
+    "quote": "Kira sözleşmesi yapmak, dernek lehine rehin ipotek veya aynı haklar tesis ettirmek,",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Tüzük - MİB - Makina İmalatçıları Birliği — MAKİNA İMALATÇILARI BİRLİĞİ DERNEĞİ TÜZÜĞÜ Madde – 1: Derneğin Adı: Derneğin Adı: Makina İmalatçıları Birliği Derneğidir. Derneğin kısa adı “MİB” olarak anılacaktır. Madde – 2: Derneğin Merkezi: Derneğin merkezi Ankara’dadır.…",
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mib.org.tr/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mib.org.tr/uyelik/tuzuk/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.imas.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imder.org.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mib.org.tr/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mib.org.tr/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/makine-imalatcilari-dernegi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimuretir.com/en/company/makina-imalatcilari-birligi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mib.org.tr/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mib.org.tr/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/makine-imalatcilari-dernegi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makinebirlik.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "MAKİNA İMALATÇILARI BİRLİĞİ DERNEĞİ",
+   "results": [
+    "https://mib.org.tr/",
+    "https://mib.org.tr/en/",
+    "https://www.maktekfuari.com/makine-imalatcilari-dernegi",
+    "https://www.maktekfuari.com/brand/makina-imalatcilari-birligi-dernegi",
+    "https://www.makinebirlik.com/",
+    "https://www.makfed.org/TR,53/uyeler.html",
+    "https://imder.org.tr/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社MAKİNA İMALATÇILARI BİRLİĞİ DERNEĞİ",
+   "results": [
+    "https://mib.org.tr/",
+    "https://mib.org.tr/?lang",
+    "https://kimuretir.com/en/company/makina-imalatcilari-birligi",
+    "https://www.maktekfuari.com/makine-imalatcilari-dernegi",
+    "https://www.dogrurehber.net/directory/dernek-dizini/makina-imalatcilari-birligi-dernegi/",
+    "https://maktekkonya.com/en/brand/makina-imalatcilari-birligi-dernegi",
+    "https://www.makfed.org/TR,53/uyeler.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MAKİNA İMALATÇILARI BİRLİĞİ DERNEĞİ 株式会社",
+   "results": [
+    "https://mib.org.tr/",
+    "https://mib.org.tr/?lang",
+    "https://www.maktekfuari.com/makine-imalatcilari-dernegi",
+    "https://samib.org.tr/",
+    "https://manisamakim.com/",
+    "https://www.makinebirlik.com/en",
+    "https://imder.org.tr/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＭＡＫİＮＡ　İＭＡＬＡＴÇＩＬＡＲＩ　ＢİＲＬİĞİ　ＤＥＲＮＥĞİ",
+   "results": [
+    "https://mib.org.tr/",
+    "https://mib.org.tr/en/",
+    "https://www.makfed.org/TR,53/uyeler.html",
+    "https://www.makinebirlik.com/",
+    "https://imder.org.tr/",
+    "https://www.maktekfuari.com/makine-imalatcilari-dernegi",
+    "https://www.maktekfuari.com/brand/makina-imalatcilari-birligi-dernegi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MAKİNAİMALATÇILARIBİRLİĞİDERNEĞİ",
+   "results": [
+    "https://mib.org.tr/",
+    "https://www.amd.org.tr/",
+    "https://www.facebook.com/makinaimalatdonatim/",
+    "https://www.instagram.com/p/DgN1STPhyic/",
+    "https://makina.mmo.org.tr/",
+    "https://www.makinebirlik.com/",
+    "https://www.turkishmachinery.org.tr/Tr/SonrakiHaber/2078"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MAKİNA İMALATÇILARI BİRLİĞİ DERNEĞİ Japan",
+   "results": [
+    "https://mib.org.tr/",
+    "https://mib.org.tr/en/",
+    "https://www.maktekfuari.com/makine-imalatcilari-dernegi",
+    "https://kimuretir.com/en/company/makina-imalatcilari-birligi",
+    "https://www.makinebirlik.com/en",
+    "https://www.makinebirlik.com/",
+    "https://imder.org.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MAKİNA İMALATÇILARI BİRLİĞİ DERNEĞİ 日本",
+   "results": [
+    "https://mib.org.tr/",
+    "https://mib.org.tr/en/",
+    "https://www.maktekfuari.com/makine-imalatcilari-dernegi",
+    "https://kimuretir.com/en/company/makina-imalatcilari-birligi",
+    "https://x.com/miborgtr",
+    "https://www.makinebirlik.com/en",
+    "https://imder.org.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MAKİNA İMALATÇILARI BİRLİĞİ DERNEĞİ K.K.",
+   "results": [
+    "https://mib.org.tr/",
+    "https://mib.org.tr/en/",
+    "https://samib.org.tr/",
+    "https://www.maktekfuari.com/makine-imalatcilari-dernegi",
+    "https://imder.org.tr/",
+    "https://isder.org.tr/",
+    "https://imder.org.tr/uyelerimiz/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MAKİNA İMALATÇILARI BİRLİĞİ DERNEĞİ 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MAKİNA İMALATÇILARI BİRLİĞİ DERNEĞİ 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://mib.org.tr/",
+    "https://mib.org.tr/uyelik/tuzuk/",
+    "https://www.imas.com.tr/",
+    "https://imder.org.tr/",
+    "https://www.brmagazacilik.com.tr/",
+    "https://www.makfed.org/TR,53/uyeler.html",
+    "https://imder.org.tr/en/home-page/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MAKİNA İMALATÇILARI BİRLİĞİ DERNEĞİ Japan",
+   "results": [
+    "https://mib.org.tr/",
+    "https://mib.org.tr/en/",
+    "https://www.maktekfuari.com/makine-imalatcilari-dernegi",
+    "https://kimuretir.com/en/company/makina-imalatcilari-birligi",
+    "https://www.makinebirlik.com/en",
+    "https://www.makinebirlik.com/",
+    "https://imder.org.tr/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MAKİNA İMALATÇILARI BİRLİĞİ DERNEĞİ manufacturing customer case study",
+   "results": [
+    "https://mib.org.tr/",
+    "https://mib.org.tr/en/",
+    "https://www.maktekfuari.com/makine-imalatcilari-dernegi",
+    "https://www.makinebirlik.com/",
+    "https://www.makinebirlik.com/Tr/Hakkimizda",
+    "https://imder.org.tr/en/home-page/",
+    "https://en.industryarena.com/miborgtr"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MAKİNA İMALATÇILARI BİRLİĞİ DERNEĞİ white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://creators.riotgames.com/en-us",
+    "https://partner.vw.com/partner"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MAKİNA İMALATÇILARI BİRLİĞİ DERNEĞİ founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com MAKİNA İMALATÇILARI BİRLİĞİ DERNEĞİ",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/kentabright",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/amatsuka65homare",
+    "https://note.com/topic/language_learning",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com MAKİNA İMALATÇILARI BİRLİĞİ DERNEĞİ",
+   "results": [
+    "https://x.com/miborgtr",
+    "https://x.com/miborgtr/status/1525840926383431680",
+    "https://x.com/miborgtr/status/1220270666257240064",
+    "https://x.com/mobilyaimalatci",
+    "https://x.com/erdemercan54/status/1973691535301435711",
+    "https://x.com/iscigucbirligi",
+    "https://x.com/DenizliValiligi/status/2128118789132648490"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com MAKİNA İMALATÇILARI BİRLİĞİ DERNEĞİ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com MAKİNA İMALATÇILARI BİRLİĞİ DERNEĞİ",
+   "results": [
+    "https://www.facebook.com/immbofficial/",
+    "https://www.facebook.com/miborgtr/",
+    "https://www.facebook.com/samibdernegiofficial/",
+    "https://www.facebook.com/groups/1049869188847087/",
+    "https://www.facebook.com/makinaimalatdonatim/",
+    "https://www.facebook.com/IMDER/",
+    "https://www.facebook.com/groups/297530943632344/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MAKİNA İMALATÇILARI BİRLİĞİ DERNEĞİ note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MAKİNA İMALATÇILARI BİRLİĞİ DERNEĞİ X 投稿",
+   "results": [
+    "https://mib.org.tr/",
+    "https://mib.org.tr/en/",
+    "https://x.com/miborgtr",
+    "https://www.maktekfuari.com/makine-imalatcilari-dernegi",
+    "https://samib.org.tr/",
+    "https://www.makinebirlik.com/en",
+    "https://www.makinebirlik.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）"
+ }
+}

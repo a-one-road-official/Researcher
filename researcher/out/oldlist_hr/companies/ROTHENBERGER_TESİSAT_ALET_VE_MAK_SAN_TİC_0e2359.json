@@ -1,0 +1,554 @@
+{
+ "name": "ROTHENBERGER TESİSAT ALET VE MAK.SAN.TİC.LTD.ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T04:11:53.925461+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "ROTHENBERGER TESİSAT ALET ve MAK . SAN . TİC . LTD . ŞTİ . — ROTHENBERGER TESİSAT ALET ve MAK . SAN . TİC . LTD . ŞTİ . Sosiad https://sosiad.org.tr > rothenberger-tes...",
+    "url": "https://sosiad.org.tr/rothenberger-tesisat-alet-ve-mak-san-tic-ltd-sti/",
+    "pass": 3
+   },
+   {
+    "quote": "ROTHENBERGER TESİSAT ALET VE MAK . SAN . TİC . LTD . ŞTİ . — ROTHENBERGER TESİSAT ALET VE MAK . SAN . TİC . LTD . ŞTİ . ISIB MEMBERS https://members.isib.org.tr > company",
+    "url": "https://members.isib.org.tr/company/rothenberger-tesisat-alet-ve-maksanticltdsti",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "ISIB MEMBERS: Discover Turkish HVAC-R Companies and Products",
+    "url": "https://members.isib.org.tr/company/rothenberger-tesisat-alet-ve-maksanticltdsti",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://rothenberger.com/us-en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sosiad.org.tr/rothenberger-tesisat-alet-ve-mak-san-tic-ltd-sti/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/rothenbergertr/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://rothenberger-holding.com/en/tools-environmental-technology",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rothenberger.com/us-en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sosiad.org.tr/rothenberger-tesisat-alet-ve-mak-san-tic-ltd-sti/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://members.isib.org.tr/company/rothenberger-tesisat-alet-ve-maksanticltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rothenberger-holding.com/en/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rothenberger.com/us-en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/rothenberger-gruppe",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.rothenberger-industrial.com/en/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rothenberger-holding.com/en/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://otcindustrial.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rockwellautomation.com/en-us/company/news/case-studies.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://onrobot.com/en/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rittal.com/us-en_US/Solutions/Case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rothenberger.com/us-en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sosiad.org.tr/rothenberger-tesisat-alet-ve-mak-san-tic-ltd-sti/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rothenberger-industrial.com/en/service/partner-dealer/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rothenberger-holding.com/en/trade",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corporate.rothenberger.com/au-en/company/about-us/rothenberger-group/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/rothenberger-usa---inc/43958430",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://leadiq.com/c/rothenberger-werkzeuge-gmbh/5a1d7e1e240000240057f024",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rothenberger-industrial.com/en/company/press-news/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ROTHENBERGER TESİSAT ALET VE MAK.SAN.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://rothenberger.com/us-en/",
+    "https://rothenberger.com/tr-tr/",
+    "https://sosiad.org.tr/rothenberger-tesisat-alet-ve-mak-san-tic-ltd-sti/",
+    "https://tr.linkedin.com/company/rothenberger-t%C3%BCrkiye",
+    "https://www.tendata.com/en/buyer/rothenberger-tesisatalet-ve-mak-san-tic-ltd-sti-TURI23be49d233ef297e852b2ece0cdf3e29.html",
+    "https://rothenberger.com/tr-tr/contact",
+    "https://hisiad.org.tr/el-aletleri/",
+    "https://www.tesisathirdavat.com/",
+    "https://mukellef.info/1490043452",
+    "https://rothenberger.com/tr-tr/imprint"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "株式会社ROTHENBERGER TESİSAT ALET VE MAK.SAN.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://rothenberger.com/us-en/",
+    "https://sosiad.org.tr/rothenberger-tesisat-alet-ve-mak-san-tic-ltd-sti/",
+    "https://members.isib.org.tr/company/rothenberger-tesisat-alet-ve-maksanticltdsti",
+    "https://rothenberger-holding.com/en/company",
+    "https://en.rothenbergerchina.com/",
+    "https://www.rothenberger-industrial.com/en/",
+    "https://rothenberger.com/tr-tr/imprint",
+    "https://www.facebook.com/rothenbergertr/?locale=tr_TR",
+    "https://tr.linkedin.com/company/rothenberger-t%C3%BCrkiye",
+    "https://www.dnb.com/business-directory/company-profiles.rothenberger_tesisat_alet_ve_makinalari_sanayi_ve_ticaret_limited_sirketi.6c5038adc58114ae5605f01d6d005162.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ROTHENBERGER TESİSAT ALET VE MAK.SAN.TİC.LTD.ŞTİ. 株式会社",
+   "results": [
+    "https://rothenberger.com/us-en/",
+    "https://international.rothenberger.com/jp-ja/",
+    "https://www.rothenberger-industrial.com/en/company/about-us/",
+    "https://www.youtube.com/c/rothenberger",
+    "https://rothenberger-holding.com/en/business-units",
+    "https://www.tesisathirdavat.com/",
+    "https://www.misterworker.com/en/rothenberger?srsltid=AY6E961W1BZP_iASewg6vX5XAxrzPpn0ulks3zmIypql1MVbSV7BwyFO",
+    "https://www.linkedin.com/company/rothenberger-gruppe",
+    "https://sosiad.org.tr/rothenberger-tesisat-alet-ve-mak-san-tic-ltd-sti/",
+    "https://rothenberger.com/tr-tr/imprint"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ＲＯＴＨＥＮＢＥＲＧＥＲ　ＴＥＳİＳＡＴ　ＡＬＥＴ　ＶＥ　ＭＡＫ．ＳＡＮ．ＴİＣ．ＬＴＤ．ŞＴİ．",
+   "results": [
+    "https://rothenberger.com/tr-tr/",
+    "https://rothenberger.com/tr-tr/contact",
+    "https://sosiad.org.tr/rothenberger-tesisat-alet-ve-mak-san-tic-ltd-sti/",
+    "https://tr.linkedin.com/company/rothenberger-t%C3%BCrkiye",
+    "https://rothenberger.com/us-en/",
+    "https://in.kompass.com/c/rothenberger-tesisat-alet-ve-makinalari-sanayi-ticaret-ltd-sti/tr033500/",
+    "https://www.exportgenius.in/company/rothenberger-tesisatalet-ve/bbd4abf43d4b5ab8a1b4e9639a4524b4",
+    "https://www.facebook.com/rothenbergertr/",
+    "https://www.instagram.com/rothenbergerturkiye/",
+    "https://rothenberger.com/tr-tr/imprint"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ROTHENBERGERTESİSATALETVEMAK.SAN.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://rothenberger.com/us-en/",
+    "https://rothenberger.com/tr-tr/",
+    "https://sosiad.org.tr/rothenberger-tesisat-alet-ve-mak-san-tic-ltd-sti/",
+    "https://www.tendata.com/en/buyer/rothenberger-tesisatalet-ve-mak-san-tic-ltd-sti-TURI23be49d233ef297e852b2ece0cdf3e29.html",
+    "https://tr.linkedin.com/company/rothenberger-t%C3%BCrkiye",
+    "https://rothenberger.com/tr-tr/contact",
+    "https://hisiad.org.tr/el-aletleri/",
+    "https://manuals.plus/m/669e56582034cc522bcc6ad9819e9324007de9c439571a46522ef82e7519be1e.pdf",
+    "https://www.tesisathirdavat.com/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ROTHENBERGER TESİSAT ALET VE MAK.SAN.TİC.LTD.ŞTİ. Japan",
+   "results": [
+    "https://rothenberger.com/us-en/",
+    "https://www.linkedin.com/company/rothenberger-gruppe",
+    "https://rothenberger-holding.com/en/company",
+    "https://www.rothenberger-industrial.com/en/company/rothenberger-group/",
+    "https://sosiad.org.tr/rothenberger-tesisat-alet-ve-mak-san-tic-ltd-sti/",
+    "https://rothenberger.com/tr-tr/",
+    "https://www.facebook.com/rothenbergerMYS/",
+    "http://setalvad.com/product/rothenberger/intro.pdf",
+    "https://en.rothenbergerchina.com/products/R250CG_R355CG_R630CG/",
+    "https://rothenberger.com/tr-tr/imprint"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ROTHENBERGER TESİSAT ALET VE MAK.SAN.TİC.LTD.ŞTİ. 日本",
+   "results": [
+    "https://rothenberger.com/us-en/",
+    "https://rothenberger-holding.com/en/company",
+    "https://www.rothenberger-industrial.com/en/company/about-us/",
+    "https://rothenberger.com/tr-tr/imprint",
+    "https://sosiad.org.tr/rothenberger-tesisat-alet-ve-mak-san-tic-ltd-sti/",
+    "https://de.linkedin.com/company/rothenberger-gruppe",
+    "https://nt-rt.ru/en/brand/2239",
+    "https://www.rothenbergermarket.com/",
+    "https://www.facebook.com/rothenbergertr/?locale=sv_SE",
+    "https://rothenberger.com/tr-tr/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ROTHENBERGER TESİSAT ALET VE MAK.SAN.TİC.LTD.ŞTİ. K.K.",
+   "results": [
+    "https://rothenberger.com/us-en/",
+    "https://sosiad.org.tr/rothenberger-tesisat-alet-ve-mak-san-tic-ltd-sti/",
+    "https://rothenberger.com/tr-tr/",
+    "https://www.rothenberger-industrial.com/en/",
+    "https://rothenberger-holding.com/en/tools-environmental-technology",
+    "https://tr.linkedin.com/company/rothenberger-t%C3%BCrkiye",
+    "https://exportgenius.in/company/rothenberger-tesisatalet-ve/bbd4abf43d4b5ab8a1b4e9639a4524b4",
+    "https://www.facebook.com/rothenbergertr/",
+    "https://www.tesisathirdavat.com/",
+    "https://rothenberger.com/tr-tr/imprint"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ROTHENBERGER TESİSAT ALET VE MAK.SAN.TİC.LTD.ŞTİ. 日本 導入",
+   "results": [
+    "https://rothenberger.com/us-en/",
+    "https://sosiad.org.tr/rothenberger-tesisat-alet-ve-mak-san-tic-ltd-sti/",
+    "https://www.facebook.com/rothenbergertr/?locale=ja_JP",
+    "https://rothenberger-holding.com/en/tools-environmental-technology",
+    "https://www.rothenberger-industrial.com/en/know/all-application-areas/",
+    "https://rothenberger.com/tr-tr/contact",
+    "https://tr.linkedin.com/company/rothenberger-t%C3%BCrkiye",
+    "https://www.tesisatmarket.com/rothenberger-tesisat-alet-ve-makineleri-san-tic-ltd-sti",
+    "https://www.rothenbergermarket.com/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ROTHENBERGER TESİSAT ALET VE MAK.SAN.TİC.LTD.ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://rothenberger.com/us-en/",
+    "https://sosiad.org.tr/rothenberger-tesisat-alet-ve-mak-san-tic-ltd-sti/",
+    "https://members.isib.org.tr/company/rothenberger-tesisat-alet-ve-maksanticltdsti",
+    "https://rothenberger-holding.com/en/company",
+    "https://www.rothenberger-industrial.com/en/service/partner-dealer/",
+    "https://www.pakkens.com/ja/dealers",
+    "https://rothenberger.com/tr-tr/",
+    "https://www.facebook.com/rothenbergerMYS/",
+    "https://www.wt-park.com/2019/exhibitor/detail.php-l=jp&company=7869.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ROTHENBERGER TESİSAT ALET VE MAK.SAN.TİC.LTD.ŞTİ. Japan",
+   "results": [
+    "https://rothenberger.com/us-en/",
+    "https://www.linkedin.com/company/rothenberger-gruppe",
+    "https://www.rothenberger-industrial.com/en/contact/",
+    "https://rothenberger-holding.com/en/company",
+    "https://sosiad.org.tr/rothenberger-tesisat-alet-ve-mak-san-tic-ltd-sti/",
+    "https://rothenberger.com/tr-tr/",
+    "https://www.facebook.com/rothenbergertr/?locale=sv_SE",
+    "https://www.rothenbergermarket.com/",
+    "https://www.tesisatmarket.com/rothenberger-tesisat-alet-ve-makineleri-san-tic-ltd-sti",
+    "https://rothenberger.com/tr-tr/imprint"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ROTHENBERGER TESİSAT ALET VE MAK.SAN.TİC.LTD.ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://otcindustrial.com/case-studies",
+    "https://www.rockwellautomation.com/en-us/company/news/case-studies.html",
+    "https://onrobot.com/en/case-studies",
+    "https://www.rittal.com/us-en_US/Solutions/Case-studies",
+    "https://etechgroup.com/case-studies/",
+    "https://www.tungstenautomation.com/case-studies",
+    "https://industrialrobotics.com/case-studies/",
+    "https://www.ptc.com/en/case-studies/rockwell-automation?srsltid=AY6E963Bn-VR5seXqe4FC4Catm_RwJZNUcgYj4eSeC8C0q8NDNbsBpUt",
+    "https://appliedmfg.com/case-studies/",
+    "https://rothenberger.com/tr-tr/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "ROTHENBERGER TESİSAT ALET VE MAK.SAN.TİC.LTD.ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://rothenberger.com/us-en/",
+    "https://sosiad.org.tr/rothenberger-tesisat-alet-ve-mak-san-tic-ltd-sti/",
+    "https://www.rothenberger-industrial.com/en/service/partner-dealer/",
+    "https://rothenberger-holding.com/en/trade",
+    "https://www.mysortimo.de/en/company/partners/rothenberger",
+    "https://tr.linkedin.com/company/rothenberger-t%C3%BCrkiye",
+    "https://rothenberger.com/tr-tr/",
+    "https://www.rothenbergermarket.com/",
+    "https://www.schneeberger.com/en/company/about-us/partnerprogramm/",
+    "https://pdf.wondershare.com/partners/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ROTHENBERGER TESİSAT ALET VE MAK.SAN.TİC.LTD.ŞTİ. founded funding employees revenue",
+   "results": [
+    "https://corporate.rothenberger.com/au-en/company/about-us/rothenberger-group/",
+    "https://www.zoominfo.com/c/rothenberger-usa---inc/43958430",
+    "https://leadiq.com/c/rothenberger-werkzeuge-gmbh/5a1d7e1e240000240057f024",
+    "https://www.rothenberger-industrial.com/en/company/press-news/",
+    "https://pitchbook.com/profiles/company/57613-15",
+    "https://www.linkedin.com/company/rothenberger-gruppe",
+    "https://rothenberger-holding.com/files/uploads/documents/2020_Rothenberger_Broschure_EN.pdf",
+    "https://manuals.plus/m/f40d08448b9d3a486abed259351ba20798ec11b4613a82ee86b80c2da1178038.pdf",
+    "https://rothenberger-holding.com/files/Brosch%C3%BCren%202023/Screen_FactSheet_2023_EN.pdf",
+    "https://rothenberger.com/tr-tr/imprint"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com ROTHENBERGER TESİSAT ALET VE MAK.SAN.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://note.com/tag/病能探偵",
+    "https://note.com/sainokunimansion/n/n441b2026a9b5",
+    "https://note.com/tcg_finance_a/n/ne210ce6e7ae2",
+    "https://note.com/support_clinic/n/nc2df6fa8720c",
+    "https://note.com/dprk_football/n/n02259182d2d2",
+    "https://note.com/tanaka_public/n/nc11e79a0ae97",
+    "https://note.com/draft_candidate/n/n970d2bbf0e0f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ROTHENBERGER TESİSAT ALET VE MAK.SAN.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://jf.x.com/images/media-preview/2121848515911413821",
+    "https://x.com/semak_makina06",
+    "https://x.com/FrancysRomero/status/2127069212070084938",
+    "https://x.com/CBSNews/status/2108328557550182559",
+    "https://x.com/gazetory/status/2060104072074502266",
+    "https://x.com/normAL219/status/2089725870059487469",
+    "https://x.com/jocelynseip/status/2118260591680983528"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ROTHENBERGER TESİSAT ALET VE MAK.SAN.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://tr.linkedin.com/company/rothenberger-t%C3%BCrkiye",
+    "https://tr.linkedin.com/in/cengiz-bozkurt-a3a9a1191",
+    "https://tr.linkedin.com/directory/companies/r-1",
+    "https://tr.linkedin.com/in/h%C3%BCseyin-bulgurcu-a70275a9",
+    "https://tr.linkedin.com/company/rothenberger-türkiye",
+    "https://www.linkedin.com/company/rotazincir",
+    "https://www.linkedin.com/pub/dir/Yalçın+/Kırabalı",
+    "https://tr.linkedin.com/company/rota-mekanik-tesisat-malzemeleri",
+    "https://et.linkedin.com/in/fertuna-tilaye-73b1a73a8",
+    "https://in.linkedin.com/company/rothenberger-india"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:facebook.com ROTHENBERGER TESİSAT ALET VE MAK.SAN.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://www.facebook.com/rothenbergertr/?locale=tr_TR",
+    "https://www.facebook.com/rothenbergertr/",
+    "https://www.facebook.com/Rothenberger-İstanbul-107459634082500/",
+    "https://www.facebook.com/Rothenberger-İstanbul-107459634082500/photos/107475754080888/",
+    "https://www.facebook.com/Rothenberger.yalcin/posts/rothenberger-alet-ve-makine-dünyasına-hoş-geldiniz/1654337964773695/",
+    "https://www.facebook.com/Rothenberger.yalcin/videos/400948291180638/",
+    "https://www.facebook.com/Rothenberger.yalcin/videos/4istanbul-iç-tesisat-buluşmasındayız/1597654250693313/",
+    "https://www.facebook.com/rothenbergertr/videos/rocut-110-160-plastik-boru-kesme-ve-pah-açma-aletipimaş-kesmek-hiç-bu-kadar-kola/892825077440406/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "ROTHENBERGER TESİSAT ALET VE MAK.SAN.TİC.LTD.ŞTİ. note 社長",
+   "results": [
+    "https://rothenberger.com/tr-tr/imprint",
+    "https://www.linkedin.com/company/rothenberger-gruppe",
+    "https://www.rothenberger-industrial.com/en/company/about-us/",
+    "https://rothenberger-holding.com/en/company",
+    "https://www.youtube.com/watch?v=vh9hvPM3lLo",
+    "https://rothenberger.com/us-en/",
+    "https://sosiad.org.tr/rothenberger-tesisat-alet-ve-mak-san-tic-ltd-sti/",
+    "https://leadiq.com/c/rothenberger-werkzeuge-gmbh/5a1d7e1e240000240057f024",
+    "https://www.zoominfo.com/c/rothenberger-usa---inc/43958430"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ROTHENBERGER TESİSAT ALET VE MAK.SAN.TİC.LTD.ŞTİ. X 投稿",
+   "results": [
+    "https://rothenberger.com/us-en/",
+    "https://www.youtube.com/shorts/gfYAvHCUhes",
+    "https://www.facebook.com/rothenberger/",
+    "https://www.facebook.com/rothenberger/videos/30-years-of-press-technology-revolution-double-the-benefits-now-30-years-of-inno/1090583570321887/",
+    "https://www.linkedin.com/company/rothenberger-gruppe",
+    "https://www.rothenberger-industrial.com/en/contact/",
+    "https://en.rothenbergerchina.com/",
+    "https://sosiad.org.tr/rothenberger-tesisat-alet-ve-mak-san-tic-ltd-sti/",
+    "https://www.facebook.com/RothenbergerUSA/videos/how-easy-is-the-romax-nano-to-use-this-powerful-32-kn-press-tool-weighs-just-5-l/1420931963545763/",
+    "https://rothenberger.com/tr-tr/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

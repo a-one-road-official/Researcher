@@ -440,6 +440,8 @@
   - 「この図鑑の使い方：10本読めば銘柄の見え方が変わるロードマップ｜日本個別株デューデリジェンスセンター」（https://note.com/tatsuya_sabato/n/na08c7463d0fc）
   - 「この図鑑の使い方：10本読めば銘柄の見え方が変わるロードマップ」（https://note.com/tatsuya_sabato/n/na08c7463d0fc）
 - 突き合わせ・推定：
+  - 「情報収集では、複数の情報源を突き合わせて偏りを避けることも大切です」（https://work-strategy.com/gyoukai-kenkyu/）
+  - 「複数の視点を突き合わせ、自分の目で判断する姿勢が欠かせません」（https://work-strategy.com/gyoukai-kenkyu/）
   - 「整理表ができたら、出典と内容を照合します」（https://note.com/clean_hound9453/n/n810825ede847）
   - 「とし、人間による照合後にのみ」（https://note.com/clean_hound9453/n/n810825ede847）
   - 「実際の業界研究では、この表の各情報に一次情報の出典と対象年度を付け、元資料との照合後に確認状態を記録します」（https://note.com/clean_hound9453/n/n810825ede847）
@@ -453,8 +455,6 @@
   - 「確認できた事実、自分の仮説、まだ分からないことを分け、次に確かめる問いを1つ残す」（https://note.com/tatsuya_sabato/n/na9bc92107c20）
   - 「経営方針や事業内容、社風など企業により様々な特徴がありますが、企業選びの軸を明確にすることでブレや矛盾がなく説得力のある志望動機を書くことができます」（https://unistyleinc.com/techniques/1404）
   - 「論理矛盾が起こらない志望動機を書くためには、必ず大枠の論理、志望動機で言えば「どんな仕事をしたいのか」という大きな枠から整理して、徐々に「この業界・この企業で働きたい」という小さな枠に落とし込むことが重要になります」（https://unistyleinc.com/techniques/1404）
-  - 「多くの創業者が、事業アイデアを思いついた段階で「自分のサービスを誰が買うか」を十分に検証しないまま走り始めてしまいます」（https://www.speranzapt.com/insight/articles/startup-market-research-ai.html）
-  - 「AIの分析はあくまで「仮説」——現実の顧客の声で検証することが不可欠です」（https://www.speranzapt.com/insight/articles/startup-market-research-ai.html）
 - 一次情報の探し方：
   - 「それぞれ「業界名＋統計」「業界名＋市場動向」などで検索する」（https://note.com/clean_hound9453/n/n810825ede847）
   - 「官公庁や業界団体の公式資料を1つずつ探す」（https://note.com/clean_hound9453/n/n810825ede847）
@@ -472,6 +472,9 @@
   - 「5. 異なる統計分類を比較していないか」（https://note.com/clean_hound9453/n/n810825ede847）
   - 「以下の設定はすべて創作であり、実在する統計・市場予測・企業情報ではありません」（https://note.com/clean_hound9453/n/n810825ede847）
 - 失敗・落とし穴：
+  - 「一つの意見を鵜呑みにせず、良い面と悪い面の両方を見る癖をつけましょう」（https://work-strategy.com/gyoukai-kenkyu/）
+  - 「華やかなイメージや知名度だけで判断すると、入社後のギャップにつながりやすいので注意が必要です」（https://work-strategy.com/gyoukai-kenkyu/）
+  - 「業界研究では、いくつかの落とし穴があります」（https://work-strategy.com/gyoukai-kenkyu/）
   - 「6．AIで業界研究をするときの注意点」（https://note.com/clean_hound9453/n/n810825ede847）
   - 「便利なChatGPTですが、業界研究では次の点に注意しましょう」（https://note.com/clean_hound9453/n/n810825ede847）
   - 「また、対象地域、年度、統計分類、名目値・実質値、実績値・予測値の違いにも注意が必要です」（https://note.com/clean_hound9453/n/n810825ede847）
@@ -484,10 +487,9 @@
   - 「しかし、どんな熟練の冒険者でも、思わぬ罠に足を取られることがあります」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
   - 「この最終章では、多くの就活生が陥りがちな「業界研究の罠」と、その具体的な対策について解説します」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
   - 「罠1: 完璧主義の罠 -「100点」を目指さない勇気-」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
-  - 「真面目で優秀なあなたほど、この罠にハマりやすい傾向があります」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
-  - 「罠2: 木を見て森を見ずの罠 -「企業研究」が目的になっていないか？-」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
-  - 「これも、よくある罠の一つです」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
 - 実例：
+  - 「一つは、知名度やイメージだけで業界を選び、実態とのギャップに後で苦しむケース」（https://work-strategy.com/gyoukai-kenkyu/）
+  - 「もう一つは、情報を集めることが目的化してしまい、いつまでも選考に進めないケースです」（https://work-strategy.com/gyoukai-kenkyu/）
   - 「例えば、ある業界では市場規模を調べ、別の業界では平均年収を調べていても、比較するのは難しいですよね」（https://note.com/clean_hound9453/n/n810825ede847）
   - 「ただし、検索結果の要約だけで判断せず、元資料まで確認しましょう」（https://note.com/clean_hound9453/n/n810825ede847）
   - 「・企業の事例を業界全体の特徴としていないか」（https://note.com/clean_hound9453/n/n810825ede847）
@@ -501,8 +503,6 @@
   - 「例えば、以下のようなものです」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
   - 「例えば、「成長」と「挑戦」を重視するなら、IT業界のベンチャー企業や、変化の激しいコンサルティング業界が候補に挙がるかもしれません」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
   - 「例えば、トヨタ自動車は「メーカー」」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
-  - 「例えば、IT業界にとっての「追い風」はDX（デジタルトランスフォーメーション）の加速かもしれません」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
-  - 「例えば、興味のある業界の企業の公式アカウントや、そこで働く著名な人のアカウントをフォローしてみましょう」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
 - 検索結果の抜粋：
   - 「業界研究のやり方｜業界の絞り方と企業研究との違い | 就活Pass — この記事でわかること 1 業界研究と企業研究は、見ている距離が違う 2 何のために業界研究をするのか 3 業界研究の手順 — 俯瞰してから、一つに潜る 4 業界研究ノートの項目 早見表 5 情報源の選び方 — 一次情報から確かめる 6 調べたことを、比較できる ...」（https://www.shupass.jp/guides/gyokai-kenkyu-yarikata）
   - 「市場・業界の調べ方——AIで業界構造と参入機会を把握する | Speranza P... — Apr 16, 2026 · 市場調査をAIで効率化する具体的な方法を、中小企業診断士が解説します。ChatGPT・Claudeとの対話で業界規模・競合構造・顧客層・参入障壁など5つの要素を整理し、1〜2日で市場全体像を把握。大手が手を出しにくい参入機会（ニッチ）の見つけ方や、統計データで補完する方法、よくある ...」（https://www.speranzapt.com/insight/articles/startup-market-research-ai.html）
@@ -2231,6 +2231,8 @@
 ## 決算公告・官報から中小企業の実力を読む（純資産・当期純利益の推移）（reading Japanese public financial notices small companies net assets net income）
 - 文脈：決算公告
 - 手順・やり方：
+  - 「会社の公告とは？決算公告・合併公告など4種類と公告方法を解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
+  - 「公告と広告の違い、官報・新聞・電子公告の方法、違反時の法的責任までわかりやすく解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
   - 「大型トラックのタイヤ脱落事故に関する欠陥隠蔽が再発覚」（https://note.com/ib_pe_hf/n/n91f16945e33e）
   - 「上表の通り、国内PEで4社以上をロールアップしたのはエンデバーのUNICONとJ-STARのJステップの2件だけで、残りは単体の事業承継か非公開化」（https://note.com/ib_pe_hf/n/n91f16945e33e）
   - 「人手不足倒産は2025年に113件で、労働集約型の工種（とび、解体、塗装・防水）で急増している」（https://note.com/ib_pe_hf/n/n91f16945e33e）
@@ -2244,8 +2246,6 @@
   - 「方法A：企業のホームページで探す（電子公告）」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
   - 「方法C：信用調査データベースで探す（有料）」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
   - 「一方、非上場企業には同等の開示義務はなく、外部から財務の全容を知る方法は限られています」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
-  - 「就活で使いたい企業の決算公告を探す方法は3つあります」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
-  - 「官報に掲載された決算公告は、以下の手順で無料検索できます」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
 - 突き合わせ・推定：
   - 「安東氏の“2.5倍”と整合する単価で、2005年11月の株価300円台と矛盾しない」（https://note.com/ib_pe_hf/n/n91f16945e33e）
   - 「決算公告の官報掲載期限｜いつまでに申し込めばいい？逆算スケジュール完全ガイド」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
@@ -2279,6 +2279,7 @@
   - 「会社法上、決算公告の内容は会社の規模によって異なります」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
   - 「就活で使う前に、決算公告の「射程」を正確に把握しておくことが重要です」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
 - 失敗・落とし穴：
+  - 「官報決算公告のタイミングを完全解説｜定時総会後の申込スケジュールと注意点」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
   - 「100%を下回っていたら、短期的な資金繰りに注意が必要です」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
   - 「同じ30%でも、業種によって「良好」にも「要注意」にもなります」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
   - 「一方で、純資産がマイナス（債務超過）のスタートアップは、追加調達に失敗した場合に即座に経営危機となるリスクがあります」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
@@ -2293,7 +2294,6 @@
   - 「代表取締役の変更で決算公告はどうなる？必要な対応と注意点を会社法から解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
   - 「見落としがちなポイントですが、単位を確認せずに数字を読むと100倍・1,000倍の誤解につながるため注意が必要です」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
   - 「官報のスペース制約上、詳細な数値はすべて記載されているわけではない点に注意が必要です」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
-  - 「合同会社は決算公告が不要？義務の有無・法的根拠・注意点を徹底解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
 - 実例：
   - 「ただし連続買収まで進めた事例はまだ少なく、最も多くの会社を買っているのはファンドではなく地場の事業会社」（https://note.com/ib_pe_hf/n/n91f16945e33e）
   - 「官報の過去分は有料データベース（官報情報検索サービスの有料会員）でしか閲覧できない場合もありますが、直近の公告は無料で見られるケースがあります」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
@@ -2554,6 +2554,12 @@
 ## デスクリサーチの自動化と引用の検証（DeskrexAI・Grata）（desk research automation citation verification private company revenue estimation）
 - 文脈：探し先
 - 手順・やり方：
+  - 「規制動向調査のやり方｜確定度で分ける一次ソースと、条項を落とさないAIの使い方」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
+  - 「EU AI法Article 113の改正で動いた適用日、e-Gov法令API・CELEX・Federal Register APIの使い方までまとめました」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
+  - 「リサーチクエスチョンとは？AI調査で問いを設計する5ステップ」（https://media.deskrex.ai/how-to-conference-survey-2026/）
+  - 「TLDRを入口に使い、論文原文へ戻る調査手順を説明します」（https://media.deskrex.ai/how-to-conference-survey-2026/）
+  - 「既存資料から研修スライドをAIで作る方法｜台本と配置を先に確認する」（https://media.deskrex.ai/how-to-conference-survey-2026/）
+  - 「既存の営業メモから新人向け研修スライドを作る手順を紹介」（https://media.deskrex.ai/how-to-conference-survey-2026/）
   - 「AIのスキルをチームに配るには？ClaudeとChatGPTのチームプランで「プラグインにして配布」する方法と論点」（https://media.deskrex.ai/）
   - 「両社の組織配布の方法、GitHubを正本にして両製品へ配る可能性、承認と安全の論点、3段階の進め方を整理します」（https://media.deskrex.ai/）
   - 「AIを使った自社サービスを外販するとき、推論の費用は誰が持つ？クレジット課金と、顧客のChatGPT・ClaudeからMCPで使ってもらう方法」（https://media.deskrex.ai/）
@@ -2563,13 +2569,8 @@
   - 「規制動向調査のやり方｜確定度で分ける一次ソースと、条項を落とさないAIの使い方」（https://media.deskrex.ai/）
   - 「競合カタログ分析のやり方｜公開商品情報を比較表にする6ステップ」（https://media.deskrex.ai/）
   - 「印刷物の校正をAIにどこまで任せる？文字校正とチラシのデザイン校正で分ける確認手順」（https://media.deskrex.ai/）
-  - 「投資先候補のスタートアップ調査｜公開情報でロングリストを作る5ステップ」（https://media.deskrex.ai/）
-  - 「M&Aターゲットスクリーニング｜公開情報で候補台帳を作る6ステップ」（https://media.deskrex.ai/）
-  - 「マルチエージェントとは？｜LLM協調の5類型を実務例で見分ける」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
-  - 「Anthropicが単一Opus 4を90.2%上回った実測データと15倍トークンコストのトレードオフ、Orchestrator-Worker/Sequential/Parallel/Debate/Swarmの5類型、LangGraph・CrewAI・AutoGen・OpenAI Agents SDK・MetaGPT・Claude Code sub-agentの選び方まで、R&D・DX担当が明日から判断できる形で整理します」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
-  - 「How to Find Business Phone Numbers」（https://cufinder.io/blog/find-private-company-revenue/）
-  - 「会話からルールやスキルを自動生成するには？CodexとClaude Codeで残す手順」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
 - 突き合わせ・推定：
+  - 「一次ソースを確定度で3つに分け、公布日ではなく施行日から逆算し、条項はサブ条項を全部列挙してから判定する」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
   - 「AI Skillは論文から作る？現場の判断から作る？材料の選び方と検証」（https://media.deskrex.ai/）
   - 「論点設計を、判断・問い・仮説・証拠・反証の関係から説明します」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
   - 「AI Skillは論文から作る？現場の判断から作る？材料の選び方と検証」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
@@ -2584,8 +2585,9 @@
   - 「デスクリサーチ自動化完全マニュアル｜問い・収集・検証・更新をつなぐ デスクリサーチを自動化するとき、検索だけを速くしても、調査結果を意思決定へ渡せなければ業務は完了しません」（https://media.deskrex.ai/tag/%E8%AA%BF%E6%9F%BB%E8%87%AA%E5%8B%95%E5%8C%96/）
   - 「デスクリサーチ自動化完全マニュアル｜問い・収集・検証・更新をつなぐ | DeskrexAIリサーチ」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
   - 「デスクリサーチ自動化完全マニュアル｜問い・収集・検証・更新をつなぐ」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
-  - 「前工程で固定した判断課題と完了条件を満たすには、実際の調査プロセスを「収集」「検証」「統合」「更新」という4つの工程に分割し、前の作業から得られた成果を次の判断材料として滞りなく渡していく必要があります」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
 - 一次情報の探し方：
+  - 「化学業界の特許マップ作成｜AIで30分で叩き台を作る」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
+  - 「化学R&Dの特許マップは用途・材料・構造の3軸で読み解き、J-PlatPat×AIで30分の叩き台が現実的です」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
   - 「J-PlatPatとは？AI特許調査で検索語と原文確認を分ける方法」（https://media.deskrex.ai/）
   - 「情報漏洩はなぜ相次ぐのか？企業の被害・原因・ローカルAIの関与を統計から読む」（https://media.deskrex.ai/）
   - 「SessionEndでの受付、別処理でのAI生成、候補の保存と人による採用を、架空会話で試したサンプルとともに説明します」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
@@ -2599,9 +2601,8 @@
   - 「市場の白地と特許の白地の違い、ナレッジグラフ型AI調査エージェントで白地を見つける手順、R&D企画・新規事業・知財の職種別実例、2026年のトレンド、月曜日から試せる3つの一歩まで」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
   - 「2026年に増えすぎたAIモデルを『タスクの変数量 × 推論深度』の2軸で整理し、企業のAI推進担当・エンジニア・非エンジニアの3層それぞれの使い分けを一次情報ベースで解説します」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
   - 「外部統計と社内実績をAIで前提台帳と三シナリオへ整理し、経営陣が目標と資源配分を決める6段階を解説します」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
-  - 「Statistaとは？AI調査で統計データを使う確認手順」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
-  - 「AIリサーチエージェントの市場規模を、世界（Grand View 10.9B USD）、日本（IDC 2029年6.9兆円）、Deep Research・特許AI・論文AI・市場調査AIのカテゴリ別、資金調達、業界別導入率、2030年予測の5軸で一次ソースURL付きで整理します」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
 - 失敗・落とし穴：
+  - 「出願人・分類・用途・課題×解決手段・引用・構造の6タイプ、INPIT事例、マークッシュの落とし穴、化学メーカーの実例まで実務目線で整理した完全ガイド」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
   - 「Transformerの自己注意が抱えるO(N^2)の計算コストを、SSM（状態空間モデル、例：Mamba）のO(N)でどう回避するか」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
   - 「2025年時点におけるAIエージェントとAGI（汎用人工知能）の違いとは？OpenAIやDeepMindなど専門家が描くAGIへの進化ロードマップや定義、経営者が知るべき投資判断、先駆者企業の成功と失敗事例まで」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
   - 「エージェントスウォームの仕組み、公開実装、向く仕事、失敗要因、導入前の比較方法を解説します」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
@@ -2616,8 +2617,8 @@
   - 「自動取得に失敗した場合は、手動で書誌情報の親項目を作成し、そこにPDFを紐付ける経路もあります」（https://media.deskrex.ai/ai-search-compare-own-research-library-2026/）
   - 「ここで注意したいのは、「元のフォルダにある全ファイル」「ノートに追加した資料」「AIとの会話で選択した資料」「AIの回答で実際に引用された資料」は、一致するとは限らない集合であるという点です」（https://media.deskrex.ai/ai-search-compare-own-research-library-2026/）
   - 「そのため、大量の論文を分けて保存した場合、一つのノートで得られた回答を「手持ちの全資料に対する調査結果」として扱わないよう注意してください」（https://media.deskrex.ai/ai-search-compare-own-research-library-2026/）
-  - 「AIが生成した候補のリストや比較メモをそのまま調査の実績として鵜呑みにせず、AIの出力はあくまで探索の補助として、人が監督することが求められます」（https://media.deskrex.ai/ai-search-compare-own-research-library-2026/）
 - 実例：
+  - 「出願人・分類・用途・課題×解決手段・引用・構造の6タイプ、INPIT事例、マークッシュの落とし穴、化学メーカーの実例まで実務目線で整理した完全ガイド」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
   - 「この事例から、Deskrexを使うことで、」（https://note.com/deskrex/n/nb8db55cfdf8f）
   - 「毎週、生成AIに関するビジネス活用の事例をお届けしています」（https://media.deskrex.ai/）
   - 「Hermes Agentの使い方とユースケース6選を実機で解説」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
@@ -2632,7 +2633,6 @@
   - 「What Is Lookalike Modeling? Techniques, Steps, and Examples」（https://cufinder.io/blog/find-private-company-revenue/）
   - 「過去の対象物と実際に返したフィードバックを10組並べて傾向を抽出し、SKILL.mdに落とす7ステップを、提案書・コードレビュー・契約書・スライド・論文査読の5事例で解説します」（https://media.deskrex.ai/ai-search-compare-own-research-library-2026/）
   - 「新規事業テーマ探索・顧客課題深掘り・意思決定の3ユースケース別に、実物テンプレとそのまま使えるAIプロンプトを公開します」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
-  - 「市場の白地と特許の白地の違い、ナレッジグラフ型AI調査エージェントで白地を見つける手順、R&D企画・新規事業・知財の職種別実例、2026年のトレンド、月曜日から試せる3つの一歩まで」（https://media.deskrex.ai/desk-research-automation-complete-2026/）
 
 ## 情報機関の手法を企業調査に（代理観測・倫理の線・裁判記録）（everprogress note）（intelligence tradecraft applied to business research alternative data proxy observation ethics）
 - 文脈：分析の型
@@ -6939,38 +6939,39 @@
 ## 市場の定義・範囲がずれた数字の照合（合算・含む・除く・狭義と広義）の実務（market definition scope mismatch reconcile figures）
 - 文脈：突き合わせ
 - 手順・やり方：
-  - 「市場規模の調べ方ー情報源・算出方法・活用法を解説｜インティメート・マージャーのData Driven NOTE」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「市場規模の調べ方ー情報源・算出方法・活用法を解説」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「市場規模を調べるときは、定義、情報源の選び方、公開データを調べる5ステップ、データがない場合のトップダウン・ボトムアップ・フェルミ推定、TAM・SAM・SOMへの落とし込み方を確認します」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「数値を引用するときは、発表主体、調査時点、対象範囲、集計方法を記録してください」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「ただし、各社が独自の市場定義や推計方法を使っているため、数字だけを比較しないでください」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「購入前に、対象カテゴリー、地域、期間、推計方法、更新頻度、利用・転載条件を確認します」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「公表された市場規模を調べる5ステップ」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「Step1：市場の定義と調査目的を1文にする」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「Step2：キーワードと類義語を洗い出す」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「Step3：公的統計・業界資料・民間レポートを調べる」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「Step4：数字の定義と調査範囲をそろえる」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「Step5：複数ソースをクロスチェックする」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「トップダウンは、上位概念の市場規模に、対象地域、顧客属性、利用率などの条件を掛け合わせる方法です」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「ボトムアップは、現場に近いデータを積み上げる方法です」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「フェルミ推定は、直接の統計がない数字を、入手できる情報と仮定に分解して概算する方法です」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
+  - 「市場の数字を見つけたら、調査主体、調査期間、対象範囲、算出方法を確認します」（https://note.com/komon_ai/n/nd10301bcb581）
+  - 「試算する場合は、仮定と計算方法を見える位置に置き、現実の見込みと区別します」（https://note.com/komon_ai/n/nd10301bcb581）
+  - 「公開資料だけでは分からない顧客の困りごとは、インタビューや実際の販売データなど、別の方法で確かめる必要があります」（https://note.com/komon_ai/n/nd10301bcb581）
+  - 「Gensparkで調査資料を作成する方法を見る」（https://note.com/komon_ai/n/nd10301bcb581）
+  - 「実在市場の数値や予測売上を示す記事ではなく、調査と確認の進め方です」（https://note.com/komon_ai/n/nd10301bcb581）
+  - 「A trading journal P&L mismatch usually means the journal and broker are comparing different executions, reporting periods, costs or accounting methods. It can also reveal missing or duplicated records. Start with the same account, currency and completed trade, then reconcile fills and fees before changing the journal’s totals.」（https://blog.pickmytrade.io/trading-journal-pl-mismatch-reconcile-broker-results/）
+  - 「Step 1: Define the trading journal P&L mismatch」（https://blog.pickmytrade.io/trading-journal-pl-mismatch-reconcile-broker-results/）
+  - 「Step 2: Build a common execution ledger」（https://blog.pickmytrade.io/trading-journal-pl-mismatch-reconcile-broker-results/）
+  - 「Step 3: Find missing, duplicated or incorrectly grouped fills」（https://blog.pickmytrade.io/trading-journal-pl-mismatch-reconcile-broker-results/）
+  - 「Step 4: Recalculate gross P&L from matched fills」（https://blog.pickmytrade.io/trading-journal-pl-mismatch-reconcile-broker-results/）
+  - 「Step 5: Reconcile fees without subtracting them twice」（https://blog.pickmytrade.io/trading-journal-pl-mismatch-reconcile-broker-results/）
+  - 「Step 6: Align dates, session boundaries and time zones」（https://blog.pickmytrade.io/trading-journal-pl-mismatch-reconcile-broker-results/）
+  - 「Step 7: Separate open P&L, currency translation and account adjustments」（https://blog.pickmytrade.io/trading-journal-pl-mismatch-reconcile-broker-results/）
+  - 「Step 8: Is the remaining issue accounting or execution?」（https://blog.pickmytrade.io/trading-journal-pl-mismatch-reconcile-broker-results/）
+  - 「This step-by-step guide for pickmytrade.io shows how to identify the difference without guessing. The figures use invented prices and costs to explain the calculations, not customer records or broker fee quotes. If positions or working orders also look wrong, check the broker state immediately; an accounting exercise should not delay attention to unintended exposure.」（https://blog.pickmytrade.io/trading-journal-pl-mismatch-reconcile-broker-results/）
 - 突き合わせ・推定：
+  - 「市場調査にAIを使うなら、調べる範囲を決め、集めた数字を元の資料へ照合してからレポートにします」（https://note.com/komon_ai/n/nd10301bcb581）
+  - 「企業の発表、行政統計、調査会社の推計は、それぞれ性質が違います」（https://note.com/komon_ai/n/nd10301bcb581）
+  - 「例えば、数値ごとに「事実」「推計」「作成者の仮説」を分けてから、構成を作ります」（https://note.com/komon_ai/n/nd10301bcb581）
+  - 「見た目を整える段階で、推計が確定値のような文章へ変わっていないかも見ます」（https://note.com/komon_ai/n/nd10301bcb581）
+  - 「調査で残った疑問を、次の検証へつなげる」（https://note.com/komon_ai/n/nd10301bcb581）
+  - 「Separate trading costs from optional journal expenses such as subscriptions or evaluation fees. A journal’s business-expense view may deduct amounts that are not part of a broker’s trade P&L. Establish the intended comparison, and use actual charge records rather than a generic per-trade estimate when reconciling final net results.」（https://blog.pickmytrade.io/trading-journal-pl-mismatch-reconcile-broker-results/）
+  - 「Should I add estimated slippage to broker-fill P&L?」（https://blog.pickmytrade.io/trading-journal-pl-mismatch-reconcile-broker-results/）
+  - 「Actual execution prices already include their effect on the trade result. Subtracting an estimated slippage allowance again can double count it. Keep benchmark-versus-fill analysis separate from realized P&L reconciliation, and distinguish modeled backtest costs from costs and prices documented in an actual account.」（https://blog.pickmytrade.io/trading-journal-pl-mismatch-reconcile-broker-results/）
+  - 「Triangulation tests a hypothesis across independent evidence; it does not make every source equally authoritative.」（https://sellersgpt.com/knowledge/how-to-reconcile-conflicting-market-data-without-inventing-certainty/）
+  - 「Illustrative example. All products, values, calculations, and conclusions below are fictional. They do not represent a SellersGPT customer or a market estimate. An industrial supplier finds three estimates for a North American replacement-component market:」（https://sellersgpt.com/knowledge/how-to-reconcile-conflicting-market-data-without-inventing-certainty/）
   - 「市場規模を調べるときは、定義、情報源の選び方、公開データを調べる5ステップ、データがない場合のトップダウン・ボトムアップ・フェルミ推定、TAM・SAM・SOMへの落とし込み方を確認します」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
   - 「ただし、各社が独自の市場定義や推計方法を使っているため、数字だけを比較しないでください」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
   - 「購入前に、対象カテゴリー、地域、期間、推計方法、更新頻度、利用・転載条件を確認します」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
   - 「一次調査は、市場規模そのものを直接測るだけでなく、ボトムアップ推計に使う「対象者の割合」「利用頻度」「1回あたりの支出」などの前提を得るためにも使えます」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
   - 「AIリサーチは、公開情報の探索、仮説の整理、対象者の関心の把握を効率化する選択肢です」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「どのデータを参照しているか、推定値と実測値が区別されているか、結果を検証できるかを確認してください」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「Step5：複数ソースをクロスチェックする」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「その場合は、計算式と仮定を明示して推計します」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「上位概念の市場規模 × 対象地域比率 × 対象顧客比率 × 利用率 ＝ 対象市場の推計規模」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「対象顧客数 × 利用率 × 1回あたりの単価 × 年間利用回数 ＝ 年間市場規模の推計」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「実際の調査では、顧客数、利用率、単価、頻度それぞれの根拠と、値が変わった場合の推計レンジを示します」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「出典・対象年・単位・実測値／推定値／仮定の区分」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「特定企業の売上高と市場シェアが確認できる場合は、次の考え方で市場全体を推計できます」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「企業の対象事業売上高 ÷ 市場シェア ＝ 市場規模の推計」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「フェルミ推定は、直接の統計がない数字を、入手できる情報と仮定に分解して概算する方法です」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
 - 一次情報の探し方：
+  - 「企業の発表、行政統計、調査会社の推計は、それぞれ性質が違います」（https://note.com/komon_ai/n/nd10301bcb581）
   - 「しかし、検索して見つけた資料によって市場規模の数字が違ったり、そもそも細分化された市場の統計が見つからなかったりすることがあります」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
   - 「最初に確認したいのは、政府統計や各省庁の白書です」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
   - 「: 政府統計をキーワード、分野、作成機関などから探せます」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
@@ -6985,7 +6986,6 @@
   - 「まず公的資料で市場の土台となる数字を確認し、業界団体・企業資料・民間レポートで細かなカテゴリーや企業情報を補います」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
   - 「会員企業だけの統計を業界全体の数字として扱っていないか」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
   - 「最終報告では、採用値だけを見せるのではなく、なぜその資料を採用したのかを説明します」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「公的統計を使う場合は、資料名・統計表番号・対象年・URLを記録します」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
 - 失敗・落とし穴：
   - 「TAM・SAM・SOMを売上目標へ移すときの注意」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
   - 「デスクリサーチの方法ー6ステップと情報源・注意点を解説」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
@@ -7003,21 +7003,21 @@
   - 「最も多い失敗が、」（https://crex-consulting.com/column/research/market-size-comparison-by-industry/）
   - 「定義範囲のぶれは、2〜3倍の数字のずれを生む根の深い失敗です」（https://crex-consulting.com/column/research/market-size-comparison-by-industry/）
 - 実例：
+  - 「検索結果の要約を、そのまま事業判断の根拠にしないようにします」（https://note.com/komon_ai/n/nd10301bcb581）
+  - 「例えば「オンライン教育の市場規模」だけでは、国、対象年、教育の種類によって違う数字が集まります」（https://note.com/komon_ai/n/nd10301bcb581）
+  - 「数字が見つからないことも、調査結果です」（https://note.com/komon_ai/n/nd10301bcb581）
+  - 「例えば、数値ごとに「事実」「推計」「作成者の仮説」を分けてから、構成を作ります」（https://note.com/komon_ai/n/nd10301bcb581）
+  - 「Gensparkの調査結果を資料へまとめる機能を見る」（https://note.com/komon_ai/n/nd10301bcb581）
+  - 「For a hypothetical cost-free example, buy one share at $100 before the current reporting day. Yesterday’s closing mark is $104, and you sell today at $110. The full closed-trade gross profit is $10, while the price change from yesterday’s mark to today’s sale is $6. The earlier $4 belongs to an earlier period, not a missing fill.」（https://blog.pickmytrade.io/trading-journal-pl-mismatch-reconcile-broker-results/）
+  - 「This example illustrates the time-scope difference, not every component of a broker’s MTM report. Compare the same statement section and its included costs. Do not add the $10 lifetime result to the $6 period movement: those figures overlap. Preserve the original purchase, opening-period mark and actual exit records.」（https://blog.pickmytrade.io/trading-journal-pl-mismatch-reconcile-broker-results/）
+  - 「One share remains open. At the illustrated $110 mark, its unrealized gross profit is $0 under FIFO or $5 under average cost; realized plus unrealized gross profit totals $10 in either calculation. The example excludes costs, corporate actions and tax adjustments. Match the journal to the actual report’s method rather than choosing whichever produces a preferred realized result.」（https://blog.pickmytrade.io/trading-journal-pl-mismatch-reconcile-broker-results/）
+  - 「, for example, describes commissions being netted for cost-basis and realized P&L purposes. Inspect the field definition before applying another deduction.」（https://blog.pickmytrade.io/trading-journal-pl-mismatch-reconcile-broker-results/）
+  - 「For example, an execution at 00:30 UTC on January 15, 2026 is 19:30 on January 14 in New York, which is on standard time on that date. Importing one timestamp as UTC and another as local time changes the apparent trade date. Retain the original zone and normalized timestamp so the correction can be checked rather than guessed from a screenshot.」（https://blog.pickmytrade.io/trading-journal-pl-mismatch-reconcile-broker-results/）
+  - 「Do not use a generic equity-change formula without accounting for the report’s method. For example, adding today’s realized P&L to the full lifetime unrealized P&L can mix time scopes. A period reconciliation may need the change in unrealized P&L, alongside other specified adjustments. Use consistent opening and closing snapshots.」（https://blog.pickmytrade.io/trading-journal-pl-mismatch-reconcile-broker-results/）
+  - 「For support, identify the exact unresolved difference: one missing execution, a quantity mismatch, a cost discrepancy or a period-allocation difference. Send the smallest reproducible example with original exports and settings through a private channel. Remove tokens, passwords and sensitive billing details; retain the references needed to find the trade.」（https://blog.pickmytrade.io/trading-journal-pl-mismatch-reconcile-broker-results/）
+  - 「Send the smallest reproducible case to the provider responsible for the unexplained stage. Keep original exports and a record of settings and corrections. If an issue spans providers, identify which fields already match and which do not. This avoids treating an import calculation problem as an execution incident, or the reverse.」（https://blog.pickmytrade.io/trading-journal-pl-mismatch-reconcile-broker-results/）
   - 「でチャット感覚で市場調査を効率化した事例を見てみてください」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
   - 「どのデータを参照しているか、推定値と実測値が区別されているか、結果を検証できるかを確認してください」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「この作業をすると、検索結果だけでなく、官公庁統計や業界団体の資料も探しやすくなります」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「フェルミ推定では、結果の数字だけでなく、「なぜこの変数を置いたのか」「仮定を変えると結果がどう変わるのか」を示します」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「「企業売上高÷市場シェア」で市場規模を求める方法とは別に、ここでは別の方法で算出した結果を検算します」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「そのため、出力を市場規模の根拠として使うには、情報源の確認や事実検証が必要となり、結局時間がかかってしまうというケースがよくあります」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「中堅企業従業員と生成AI・リスキリング関連キーワード群を掛け合わせた抽出条件と結果」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「抽出結果は、次のとおりです」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「この結果から、中堅企業従業員のセグメントでは、DMP全体と比べて生成AI・リスキリング関連キーワードの出現頻度が高い傾向が示されました」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「4. 実証結果から分かることと、追加確認が必要なこと」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「個人受講モデルと企業一括導入モデルでは、推計結果が大きく変わる」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「の結果は、公開統計や実測値の代わりではありません」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「を使って市場調査を進めた活用事例を、導入事例集でご覧いただけます」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=03bb56b09ec9f643cbeac68246554cd8）
-  - 「例えば「国内の家庭向け製品の年間小売販売額」と「国内メーカーの出荷額」は別の範囲です」（https://teikoku-no1.jp/industry-research）
-  - 「例えば単価上昇によって販売金額が増えても、販売数量まで増えたとはいえません」（https://teikoku-no1.jp/industry-research）
 
 ## 名寄せ・照合の精度をまとまり単位の抜き取りで測る方法（件数に比例した抜き取り・ペア単位の精度の偏り）（entity resolution evaluation cluster sampling precision bias）
 - 文脈：突き合わせ
@@ -10135,11 +10135,11 @@
 
 ## 食い違う市場調査の推計を方法・標本数・調査対象・出資者の開示で振り分ける実務（調査概要の読み方・開示しない推計の扱い・HR Fraternity ほか）（reconciling conflicting market research estimates methodology disclosure sample size sponsor bias）
 - 文脈：裏取り
-- 手順・やり方：記載なし（読んだ30頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
-- 実例：記載なし（読んだ30頁・検索12回）
+- 手順・やり方：記載なし（読んだ17頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ17頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ17頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ17頁・検索12回）
+- 実例：記載なし（読んだ17頁・検索12回）
 
 ## 業種・会社の比較で平均並みの幅（標準誤差・95%の幅）を引いて高い・低いを決める報道の実務（Journalist's Resource・データ報道の手引き）（data journalism making the call close comparisons standard error confidence interval ranking）
 - 文脈：突き合わせ
@@ -11020,11 +11020,11 @@
 
 ## AIや他人が示した番号・統計・引用を原本で1件ずつ照合する手順（存在しない統計・番号は実在するが中身が違う・調べた範囲の記録）-求人 -就活（verify AI cited statistics identifiers against original source checklist scope record）
 - 文脈：検証
-- 手順・やり方：記載なし（読んだ15頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ15頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ15頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ15頁・検索12回）
-- 実例：記載なし（読んだ15頁・検索12回）
+- 手順・やり方：記載なし（読んだ19頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ19頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ19頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ19頁・検索12回）
+- 実例：記載なし（読んだ19頁・検索12回）
 
 ## 名寄せの前の標準化の実務（異体字・機種依存文字・表記ゆれ辞書・標準化してから照合・法人番号では事業所・拠点を区別できない粒度の違い）-求人 -就活（entity resolution standardization before matching variant kanji normalization establishment vs legal entity granularity）
 - 文脈：名寄せ
@@ -11773,25 +11773,31 @@
 ## 調査報道の記者が会社を別名・旧社名・屋号で記録を引く手順（Media Helping Media の Don Ray の書き方・GIJN の会社記録の手引き）（investigative journalism company records former names aliases checklist Don Ray dossier GIJN corporate records）
 - 文脈：同一性
 - 手順・やり方：
+  - 「Search for company officials and directors. Check out methods included in」（https://gijn.org/resource/researching-corporations-and-their-owners/）
+  - 「There is enormous material online about how to research corporations and understand company finances.」（https://gijn.org/resource/researching-corporations-and-their-owners/）
+  - 「How to Follow the Money: Tips for Cross-border Investigations」（https://gijn.org/resource/researching-corporations-and-their-owners/）
+  - 「GIJN Webinar – How to Investigate Company Finances」（https://gijn.org/resource/researching-corporations-and-their-owners/）
+  - 「GIJN Webinar – How to Investigate a Billion-Dollar Corporate Fraud」（https://gijn.org/resource/researching-corporations-and-their-owners/）
+  - 「<li>Search for company officials and directors. Check out methods included in <a href="https://drive.google.com/file/d/19Pjd_LmktDg4XbiQhoKZEORUD8yNT0jj/view">Finding Former Employees</a>, a presentation at the 2017 GIJN conference.</li>」（https://gijn.org/resource/researching-corporations-and-their-owners/）
+  - 「<li><a href="https://gijn.org/2018/07/09/how-to-follow-the-money-tips-for-cross-border-investigations/">How to Follow the Money: Tips for Cross-border Investigations</a> is a GIJN Q&amp;A with OCCRP editor Miranda Patrucic. It begins:</li>」（https://gijn.org/resource/researching-corporations-and-their-owners/）
+  - 「<li><a href="https://www.youtube.com/watch?v=9_RmouX_Jvg">GIJN Webinar &ndash; How to Investigate Company Finances</a></li>」（https://gijn.org/resource/researching-corporations-and-their-owners/）
+  - 「<li><a href="https://www.youtube.com/watch?v=bUmVP3wUyj0">GIJN Webinar &ndash; How to Investigate a Billion-Dollar Corporate Fraud</a></li>」（https://gijn.org/resource/researching-corporations-and-their-owners/）
   - 「International Research Guide: How to Find Experts and Hidden Documents on Any Topic」（https://gijn.org/resource/guide/）
   - 「A step-by-step guide to investigating online across the world, including how to find material from dead government links, and tracking down material in languages that you do not speak.」（https://gijn.org/resource/guide/）
   - 「This reporting guide helps investigative journalists understand some of the nitty-gritty of the technology underlying AI and to give them a framework through which they can examine it.」（https://gijn.org/resource/guide/）
   - 「This guide introduces journalists to valuable information sources for China-focused investigations and demonstrates practical methods for accessing and utilizing key reporting tools.」（https://gijn.org/resource/guide/）
   - 「This guide offers reporting best practices, key resources as well as what questions to ask when investigating methane emissions from landfills and how to reduce them.」（https://gijn.org/resource/guide/）
   - 「Online research expert Henk van Ess has created a seven-chapter guide that offers reporters step-by-step instructions on how to use social media search to perform investigations of people and subjects and he’s also created a detailed tutorial on using facial recognition technology and best practices for putting these tools together in verifying claims online.」（https://gijn.org/resource/guide/）
-  - 「Stephen Doig, Knight Chair of Journalism, Arizona State University (US), recommends:」（https://gijn.org/stories/resources-a-guide-to-investigative-books-and-films/）
-  - 「by Phil Meyer (1972): a call for reporters to use social science methods, which touched off the data journalism revolution. Still a valuable and useful read.」（https://gijn.org/stories/resources-a-guide-to-investigative-books-and-films/）
-  - 「Stephen Grey, Reuters journalist and author (UK), recommends:」（https://gijn.org/stories/resources-a-guide-to-investigative-books-and-films/）
-  - 「(2000), a film by Steven Soderbergh starring Julia Roberts, does a brilliant job of showing how to build source relationships with dreadfully victimized people – and thus to attract other sources who know how they were victimized. There is more tradecraft in this film than in」（https://gijn.org/stories/resources-a-guide-to-investigative-books-and-films/）
-  - 「Knowing the Vietnam literature as I do, let me add one indispensable volume to (Stephen Grey’s) very fine choice of three great books on that war:」（https://gijn.org/stories/resources-a-guide-to-investigative-books-and-films/）
-  - 「over the past 15 years. These are works chosen by fellow investigative journalists in large part for their impressive methodology and intensive research. I’ve listed below books which may have a more international appeal. You can see」（https://gijn.org/stories/resources-a-guide-to-investigative-books-and-films/）
-  - 「OSINT Chinese Companies: How to Investigate Corporate Networks Beyond the Great Firewall」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
-  - 「Practical OSINT Workflow: Step-by-Step」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
-  - 「Step 1: Identify Core Entity」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
 - 突き合わせ・推定：
   - 「Cross-check ownership percentages. Contradictions often expose hidden layers.」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
   - 「Methodological Discipline: Triangulation」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
 - 一次情報の探し方：
+  - 「Investment company filings are also in EDGAR. SEC Form 497 is used by investment companies. A Statement of Additional Information (SAI) is a supplementary document to a mutual fund’s prospectus. For more detail, see the EDGAR」（https://gijn.org/resource/researching-corporations-and-their-owners/）
+  - 「is Canada’s site for public company filings, which began in January 1997.」（https://gijn.org/resource/researching-corporations-and-their-owners/）
+  - 「Financial regulation – Filings or enforcement」（https://gijn.org/resource/researching-corporations-and-their-owners/）
+  - 「<li>Financial regulation &ndash; Filings or enforcement</li>」（https://gijn.org/resource/researching-corporations-and-their-owners/）
+  - 「<li><a href="http://test.irrp.org.ua/wp-content/uploads/2017/11/Follow-The-Money.pdf">Follow the Money: A Digital Guide to Tracking Corruption</a> is a free 2017 handbook published by the International Center for Journalists.</li>」（https://gijn.org/resource/researching-corporations-and-their-owners/）
+  - 「<li><a href="http://documents.worldbank.org/curated/en/642691468326709042/pdf/734340WP0Box370Company0Rev000Lo0Res.pdf">Who&rsquo;s Running the Company?</a> is a guide to reporting on corporate governance, by the World Bank&rsquo;s Global Corporate Governance Forum and the International Center for Journalists. It&rsquo;s a wide-ranging 2012 report with many tips, examples and resources.</li>」（https://gijn.org/resource/researching-corporations-and-their-owners/）
   - 「Political sensitivity around corporate-state ties」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
   - 「These are not marketing claims. They are legal filings.」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
   - 「Name-matching errors occur. Duplicate individuals appear. Always verify with original filings.」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
@@ -11802,6 +11808,13 @@
   - 「Massive public filing infrastructure」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
   - 「If a Shanghai Stock Exchange filing conflicts with Qichacha data, check:」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
 - 実例：
+  - 「for updates and examples of how the media uses OpenCorporates. Journalists, NGOs, academics and other public benefit users can apply for a free public-benefit API key.」（https://gijn.org/resource/researching-corporations-and-their-owners/）
+  - 「is a search engine on corporate misconduct. It covers banking, consumer protection, false claims, environmental, wage & hour, unfair labor practice, health and safety, employment discrimination, price-fixing, bribery and other cases initiated by more than 40 federal regulatory agencies and all divisions of the Justice Department since 2000.」（https://gijn.org/resource/researching-corporations-and-their-owners/）
+  - 「for research. Try the advanced search, where, for example, the menu allows users to choose between former and current employees (see Henk van Ess’ tips for」（https://gijn.org/resource/researching-corporations-and-their-owners/）
+  - 「For example,」（https://gijn.org/resource/researching-corporations-and-their-owners/）
+  - 「, for example, holds the electronic archives of the US federal court system, including the Supreme Court, appellate and district courts, and US bankruptcy courts.」（https://gijn.org/resource/researching-corporations-and-their-owners/）
+  - 「is a guide to reporting on corporate governance, by the World Bank’s Global Corporate Governance Forum and the International Center for Journalists. It’s a wide-ranging 2012 report with many tips, examples and resources.」（https://gijn.org/resource/researching-corporations-and-their-owners/）
+  - 「<li><a href="http://documents.worldbank.org/curated/en/642691468326709042/pdf/734340WP0Box370Company0Rev000Lo0Res.pdf">Who&rsquo;s Running the Company?</a> is a guide to reporting on corporate governance, by the World Bank&rsquo;s Global Corporate Governance Forum and the International Center for Journalists. It&rsquo;s a wide-ranging 2012 report with many tips, examples and resources.</li>」（https://gijn.org/resource/researching-corporations-and-their-owners/）
   - 「The Global Investigative Journalism Casebook」（https://gijn.org/stories/resources-a-guide-to-investigative-books-and-films/）
   - 「Anatomy of Injustice: A Murder Case Gone Wrong」（https://gijn.org/stories/resources-a-guide-to-investigative-books-and-films/）
   - 「(1988) offers a classic example of telling the big story of a war by focussing on the tale of one man’s contribution, Col John Vann.」（https://gijn.org/stories/resources-a-guide-to-investigative-books-and-films/）
@@ -11810,13 +11823,7 @@
   - 「(2012), which makes the case for the importance of undercover reporting. See also the astonishing companion database of hundreds of undercover stories that she created and made available at New York University:」（https://gijn.org/stories/resources-a-guide-to-investigative-books-and-films/）
   - 「by anthropologist Oscar Lewis (1961). A classic example of scientific field work and close observation.」（https://gijn.org/stories/resources-a-guide-to-investigative-books-and-films/）
   - 「is an example of his craftsmanship. I think he’s the single best environmental investigative reporter around. He set the standard for a generation after him (in which I count myself), showing that environmental reporting is not for treehuggers or the fainthearted.」（https://gijn.org/stories/resources-a-guide-to-investigative-books-and-films/）
-  - 「<i>Anatomy of Injustice: A Murder Case Gone Wrong</i>, by Ray Bonner (2012),an unmissable look at the US death penalty system by one of the greats.</p><p>On War:<br>」（https://gijn.org/stories/resources-a-guide-to-investigative-books-and-films/）
-  - 「- Neil Sheehan,&nbsp;<i>A Bright Shining Lie</i>&nbsp;(1988) offers a classic example of telling the big story of a war by focussing on the tale of one man's contribution, Col John Vann.<br>」（https://gijn.org/stories/resources-a-guide-to-investigative-books-and-films/）
-  - 「Sensitive cases vanished. Registration became stricter. Search results were capped. Still, corporate disputes, contract conflicts, and enforcement actions remain searchable.」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
-  - 「The guide warns that cases can disappear without notice .」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
-  - 「Following the Waste Back to Italy: An OSINT Case Study from Croatia」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
-  - 「AI-Designed Viral Genomes: What the First Functional Phage Case Changes」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ20頁・検索12回）
 
 ## 統計の利用上の注意を数字の前に読む手順（抽出推計か全数か・付加価値の算式・消費税の込み抜き・秘匿の扱い・都道府県の統計課の解説）（how to read statistical survey methodology notes before using numbers sampling estimation suppression tax inclusive）
 - 文脈：裏取り
@@ -15094,7 +15101,7 @@
   - 「The defaults below are editable examples, not vendor prices or measured performance. “Usable” means a company was matched and all fields required by your workflow were present. No input is sent to a server by this calculator.」（https://zephira.ai/8-opencorporates-alternatives-for-kyb-company-registry-lookup/）
   - 「Example monthly model:」（https://zephira.ai/8-opencorporates-alternatives-for-kyb-company-registry-lookup/）
   - 「Prepare a representative sample, ideally 50–100 companies across your actual countries and entity types. This is a practical starting point, not a statistically conclusive benchmark. Include difficult cases as well as easy ones: similar names, branches, inactive companies, holding structures and businesses with limited public filings.」（https://zephira.ai/8-opencorporates-alternatives-for-kyb-company-registry-lookup/）
-- 失敗・落とし穴：記載なし（読んだ12頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ25頁・検索12回）
 
 ## 統計委員会・総務省の諮問と答申の資料（統計の変更・中止・包摂で何が変わったか・抽出か全数か・名簿の替わり目）（Statistics Commission Japan consultation report survey change discontinuation sampling frame）
 - 文脈：統計の読み方
