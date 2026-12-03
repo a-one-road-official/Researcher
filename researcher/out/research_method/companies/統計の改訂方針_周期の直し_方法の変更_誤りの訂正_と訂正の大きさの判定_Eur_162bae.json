@@ -8,8 +8,618 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-12-01T19:19:45.570024+00:00",
+ "researched_at": "2026-12-03T13:38:57.243756+00:00",
  "evidence": {
+  "失敗・落とし穴": [
+   {
+    "quote": "components in order to avoid a distorted or biased estimation of them. However, outliers should remain",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": " Bias in the seasonally adjusted data, especially where calendar and other non -linear effects are",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "I found mistake(s) in the text",
+    "url": "https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/-/ks-gq-18-001",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "最新のものとは異なる場合がありますのでご注意ください",
+    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【検索のご注意】 会場での検索の際は，ギャラリー，ギャルリー等の文字は省略してください",
+    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "\"日本製薬団体連合会安全対策情報部会に参加している製薬企業が製造販売または輸入している医療用医薬品の、注意事項等情報改訂に関する情報（改訂内容及び参考文献等）です",
+    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "一般用医薬品や要指導医薬品の販売名などから、添付文書（使用上の注意）などを検索できます",
+    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "医療用医薬品の販売名や成分名などから、添付文書（使用上の注意）や患者向医薬品ガイド、インタビューフォーム、リスク管理計画などを検索できます",
+    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "医療機器の販売名や一般的名称などから、添付文書（使用上の注意）などを検索できます",
+    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "副作用、服用量、特別な注意事項などが含まれます",
+    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "\"We work to provide platforms for engaging and balanced discourse. Our editorial voice is unbiased and to the point, representing the voice of the nation. We're the country's trusted guide to what matters most.\"(About us->[USA TODAY])",
+    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ペットフードとして、ペットフード関係法令、各種申請・届出・報告手続き、Ｑ＆Ａ・注意喚起等、ほかを掲載",
+    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "\"消費者保護、安全の確保、消費者啓発を目的として、消費者行政に関する施策や、消費者問題に関する注意喚起等の情報を発信しています",
+    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "\"Articles, interviews and data trends that provide an unbiased understanding of public opinion and human behavior to leaders and those who advise them.\"(meta name=\"description\")",
+    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "\"不完全で誤りも含んでいるだろうことを承知のうえで、まず国公立大学の個人文庫一覧として閲覧できる本ページを手始めに、これからも引き続き私立大学そのほかの文庫情報を加えたりしながら、どこまでアップデートできるだろうか、というのがとりあえずのご挨拶",
+    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "\"LITALICO発達ナビは、ASD（自閉スペクトラム症）やADHD（注意欠如多動症）、LD・SLD（限局性学習症）などの発達障害や知的障害（知的発達症）、ダウン症がある子どもの保護者や支援者向けポータルサイトです",
+    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "\"科学技術分野の 事故や 失敗の 知識と 教訓\"(meta name=\"description\")",
+    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "\"【天気予報精度No.1】最新の気象情報ならウェザーニュース！雨雲レーダーや台風、地震、注意報・警報、アメダス、天気図など気象や防災に役立つ情報、気象予報士解説のお天気ニュースを随時更新中",
+    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "revisions and to limit them to the case of importan t errors. When significant mistakes occur, the",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "communication of the mistake should be frank and th e revised data should be published at the",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Bias or unusual behaviour in the revision process of preliminary data might reveal some problems",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "I found mistake(s) in the text",
+    "url": "https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/-/ks-gq-21-021",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "important errors. When significant mistakes occur, the communication of the mistake should",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Bias or unusual behaviour in the revision process of preliminary data might reveal some problems in the",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "bias in price indexes is entirely based on economic theory.",
+    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "alternative A. It could also be seen as th e target for a limited number of cases when specific data",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "adjustment can generate misleading results, for example over -smoothing or residual seasonality,",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Movements due to exceptionally strong or weak seasonal influences, for example extreme weather",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "random disruptions and unusual movem ents with real -world interpretations, for example strikes or large",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "“news” in the time series, for example turning points in the trend, the business cycle or the irregular",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "comparability at ESS level. For example, in National Accounts a domain spec ific seasonal adjustment",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "example for base statistics and derived ones, in order to assess the degree of com parability between them;",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "process. This could be the case when changes could enhance accuracy and/or reduce the statistical burden",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "cases should be combined as far as possible.",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Relevance is measurable qualitatively through consultation with users, for example the perc eption of",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "software choice. For example, if they are not embedded in the seasonal adjustment software, they should",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Timeliness and punctuality are measurable quantitatively relative to publication timetables. For example,",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": ",in the case of mass production of seasonally adjusted time series, run -times of processes may limit the",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "systems, for example in the case of concurrent adjustment where settings are reviewed annually by",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Outliers are a clear example of data that could greatly affect the quality of the seasonal estimate.",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "目次: 図書館(名簿、統計、特別コレクション、レファレンス事例・パスファインダー)、図書館情報学(書誌・索引、分類・件名、図書館関係用語・情報)",
+    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "参加館の質問・回答サービスの事例、調べ方、コレクション情報など調査に役立つ情報を公開しています",
+    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "検索結果からJST内外の良質な一次情報等へ案内します",
+    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "内容: 若手社員の有効な活用方法とは？―若手プロジェクトの効果とマネジメント―、多様性・複雑性が高い営業プロセスの標準化―企業A営業部門の事例分析―、デザインイノベーションと技術イノベーションの相互作用とそのマネジメント―デザインと技術の開発順序に応じた製品開発パターンの比較―、How MNEs deal with bribe requests from local government: The role of local sourcing and new analytical method to estimate its causal effect on subsidiary performance、創造/革新行動における操り人形仮説、ほか",
+    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "検索結果は、検索結果一覧のみです",
+    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "検索結果から『大日本史料』及び「史料稿本」の画像を見ることができます",
+    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "国勢調査では、年齢別の人口、家族構成、働いている人や日本に住んでいる外国人などの結果を提供しています",
+    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "\"各府省や国内外の機関等が実施した統計調査の結果や業務報告などに基づく統計情報を、各種の総合統計書として編集・刊行するとともに、当ホームページで提供しています",
+    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "\"労働力調査は、我が国の15歳以上人口について、就業時間・産業・職業等の就業状況、失業・求職の状況など、月々の就業・失業の状態を把握することにより、就業者数、完全失業者数、完全失業率などの景気判断や雇用対策等の基礎資料となる結果を提供する調査です",
+    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "\"厚生労働省で実施している主な統計調査や業務統計について、その調査内容、調査対象、調査周期、公表予定、実施担当部局及び集計結果表等の搭載場所等をみることができます",
+    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "\"[..]「健康危機管理支援ライブラリー」は、健康危機管理情報、健康危機管理事態発生時の情報、健康危機事例のデータベース、バイオテロ関連疾患の臨床診断や検査方法の情報、CBRNEテロ発生時における医療従事者・現場対応者向けの情報等から構成されています",
+    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "OECD生徒の学習到達度調査（PISA）の調査結果",
+    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ピックアップコンテンツの内容:プロジェクト研究、全国学力・学習状況調査、学習指導要領実施状況調査、各教科等の指導資料・事例集、ほか",
+    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "\"公教育データ・プラットフォームとは文部科学省や国立教育政策研究所等が実施した教育分野の自治体・学校等の状況に関する調査データや研究成果・取組事例を集約するプラットフォームです",
+    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "病院を始めとする医療機関の機能を学術的観点から中立的な立場で評価し、その結果明らかとなった問題点の改善を支援する第三者機関です",
+    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "the missing values are estimated. Since it is gener ally the case that the estimated values do not",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "and \"practice to be avoided\", following the success ful example of the ESS guidelines on seasonal",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "for users. More details, practical examples and ref erences are included in the ESS handbook on",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "in line with relevant improvements in the productio n process. This could be the case when",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Some examples are the adoption of a new classificat ion or changes in international",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "In case of an update of the weights of an index series, the new index using updated weights is",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "revisions and to limit them to the case of importan t errors. When significant mistakes occur, the",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "be removed whenever necessary. In this case, the re ason for the removal should be posted. When",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "example, the magnitude of the correction could be c ompared to the magnitude of expected",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "In the case of significant errors detected with del ay (referring to past or sometimes even far past",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "relevant figures, released as soon as possible with a pre-announcement. In the case of past errors",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "possible. In case of significant errors affecting past data a decision is taken based upon the",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "should be mentioned. A draft example of a harmonised template is presented in annex.",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "similar economic conditions – for example for compa rable phases of business cycle, seasonal and",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "• Finally, it is possible to focus on the diagonals l ooking for example to the differences",
+    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "The ESS Handbook for Quality and Metadata reports is recognised as an ESS standard and included in the catalogue of ESS standards, thus representing a visible component of the ESS standardisation process. Based on SIMS V2.0, the handbook includes revised guidelines, many examples of existing reports, new material on administrative data, big data, multi-source processes, and other information.",
+    "url": "https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/-/ks-gq-21-021",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "values are estimated. Since it is generally the case that the estimated values do not correspond precisely to",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "avoided\", following the successful example of the ESS guidelines on seasonal adjustment.",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "with relevant improvements in the production process. This could be the case when changes could",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "components for a given regional coverage. For example, the production index for the manufacturing",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "examples are the adoption of a new classification or changes in international statistical standards",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "according to new standards, classifications, source data etc. in order to avoid breaks. In case of an update",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "necessary. In this case, the reason for the removal should be posted. When erroneous data appear in",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "of the error should be assessed using prior empirical knowledge of revisions. For example, the magnitude",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "In the case of significant errors detected with delay (referring to past or sometimes even far past data), the",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "released as soon as possible with a pre-announcemen t. In the case of past errors affecting several",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "case of significant errors affecting past data a decision is taken based upon the relevance of the data and",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "reoccurrence. When feasible, causes and reasons for th e error should be mentioned. A draft example of a",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "economic conditions – for example for comparable ph ases of business cycle, seasonal and calendar",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "⎯ Finally, it is possible to focus on the diagonals lo oking for example to the differences between the",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Non-scheduled revisions should be reduced over time to the case of errors and unforeseeable",
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "The Handbook includes many additional examples of reports. The focus has been on including real",
+    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "examples rather than artificial ones. Thus, while many examples are complete and well written, there",
+    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "4.8 Special cases ......................................................................................................................... 38",
+    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "S.01 Example ................................................................................................................................... 50",
+    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "S.02 Example ................................................................................................................................... 52",
+    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "S.03.1-3 Example ............................................................................................................................. 54",
+    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "S.03.4-6 Examples ........................................................................................................................... 56",
+    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "S.03.7-9 Example ............................................................................................................................. 58",
+    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "S.04 Example ................................................................................................................................... 59",
+    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "S.05 Example ................................................................................................................................... 60",
+    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "S.06 Examples ................................................................................................................................. 62",
+    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "S.07.1 Examples .............................................................................................................................. 67",
+    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "S.07.2 Examples .............................................................................................................................. 69",
+    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "S.08 Examples ................................................................................................................................. 72",
+    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "S.09 Example ................................................................................................................................... 73",
+    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
   "手順・やり方": [
    {
     "quote": "System (ESS) is an essential step towards a better harmonisation and comparability of infra -annual",
@@ -644,158 +1254,6 @@
     "first_seen": "2026-11-06"
    }
   ],
-  "失敗・落とし穴": [
-   {
-    "quote": "components in order to avoid a distorted or biased estimation of them. However, outliers should remain",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": " Bias in the seasonally adjusted data, especially where calendar and other non -linear effects are",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "I found mistake(s) in the text",
-    "url": "https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/-/ks-gq-18-001",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "最新のものとは異なる場合がありますのでご注意ください",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "【検索のご注意】 会場での検索の際は，ギャラリー，ギャルリー等の文字は省略してください",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"日本製薬団体連合会安全対策情報部会に参加している製薬企業が製造販売または輸入している医療用医薬品の、注意事項等情報改訂に関する情報（改訂内容及び参考文献等）です",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "一般用医薬品や要指導医薬品の販売名などから、添付文書（使用上の注意）などを検索できます",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "医療用医薬品の販売名や成分名などから、添付文書（使用上の注意）や患者向医薬品ガイド、インタビューフォーム、リスク管理計画などを検索できます",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "医療機器の販売名や一般的名称などから、添付文書（使用上の注意）などを検索できます",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "副作用、服用量、特別な注意事項などが含まれます",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"We work to provide platforms for engaging and balanced discourse. Our editorial voice is unbiased and to the point, representing the voice of the nation. We're the country's trusted guide to what matters most.\"(About us->[USA TODAY])",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ペットフードとして、ペットフード関係法令、各種申請・届出・報告手続き、Ｑ＆Ａ・注意喚起等、ほかを掲載",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"消費者保護、安全の確保、消費者啓発を目的として、消費者行政に関する施策や、消費者問題に関する注意喚起等の情報を発信しています",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"Articles, interviews and data trends that provide an unbiased understanding of public opinion and human behavior to leaders and those who advise them.\"(meta name=\"description\")",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"不完全で誤りも含んでいるだろうことを承知のうえで、まず国公立大学の個人文庫一覧として閲覧できる本ページを手始めに、これからも引き続き私立大学そのほかの文庫情報を加えたりしながら、どこまでアップデートできるだろうか、というのがとりあえずのご挨拶",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"LITALICO発達ナビは、ASD（自閉スペクトラム症）やADHD（注意欠如多動症）、LD・SLD（限局性学習症）などの発達障害や知的障害（知的発達症）、ダウン症がある子どもの保護者や支援者向けポータルサイトです",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"科学技術分野の 事故や 失敗の 知識と 教訓\"(meta name=\"description\")",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"【天気予報精度No.1】最新の気象情報ならウェザーニュース！雨雲レーダーや台風、地震、注意報・警報、アメダス、天気図など気象や防災に役立つ情報、気象予報士解説のお天気ニュースを随時更新中",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "revisions and to limit them to the case of importan t errors. When significant mistakes occur, the",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "communication of the mistake should be frank and th e revised data should be published at the",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Bias or unusual behaviour in the revision process of preliminary data might reveal some problems",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "I found mistake(s) in the text",
-    "url": "https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/-/ks-gq-21-021",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "important errors. When significant mistakes occur, the communication of the mistake should",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Bias or unusual behaviour in the revision process of preliminary data might reveal some problems in the",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "bias in price indexes is entirely based on economic theory.",
-    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
   "突き合わせ・推定": [
    {
     "quote": "calendar effects can be properly explained, identified and estimated. Where none of these effects",
@@ -1163,489 +1621,11 @@
     "pass": 3,
     "first_seen": "2026-11-06"
    }
-  ],
-  "実例": [
-   {
-    "quote": "alternative A. It could also be seen as th e target for a limited number of cases when specific data",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "adjustment can generate misleading results, for example over -smoothing or residual seasonality,",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Movements due to exceptionally strong or weak seasonal influences, for example extreme weather",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "random disruptions and unusual movem ents with real -world interpretations, for example strikes or large",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "“news” in the time series, for example turning points in the trend, the business cycle or the irregular",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "comparability at ESS level. For example, in National Accounts a domain spec ific seasonal adjustment",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "example for base statistics and derived ones, in order to assess the degree of com parability between them;",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "process. This could be the case when changes could enhance accuracy and/or reduce the statistical burden",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "cases should be combined as far as possible.",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Relevance is measurable qualitatively through consultation with users, for example the perc eption of",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "software choice. For example, if they are not embedded in the seasonal adjustment software, they should",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Timeliness and punctuality are measurable quantitatively relative to publication timetables. For example,",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": ",in the case of mass production of seasonally adjusted time series, run -times of processes may limit the",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "systems, for example in the case of concurrent adjustment where settings are reviewed annually by",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Outliers are a clear example of data that could greatly affect the quality of the seasonal estimate.",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "目次: 図書館(名簿、統計、特別コレクション、レファレンス事例・パスファインダー)、図書館情報学(書誌・索引、分類・件名、図書館関係用語・情報)",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "参加館の質問・回答サービスの事例、調べ方、コレクション情報など調査に役立つ情報を公開しています",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "検索結果からJST内外の良質な一次情報等へ案内します",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "内容: 若手社員の有効な活用方法とは？―若手プロジェクトの効果とマネジメント―、多様性・複雑性が高い営業プロセスの標準化―企業A営業部門の事例分析―、デザインイノベーションと技術イノベーションの相互作用とそのマネジメント―デザインと技術の開発順序に応じた製品開発パターンの比較―、How MNEs deal with bribe requests from local government: The role of local sourcing and new analytical method to estimate its causal effect on subsidiary performance、創造/革新行動における操り人形仮説、ほか",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "検索結果は、検索結果一覧のみです",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "検索結果から『大日本史料』及び「史料稿本」の画像を見ることができます",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "国勢調査では、年齢別の人口、家族構成、働いている人や日本に住んでいる外国人などの結果を提供しています",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"各府省や国内外の機関等が実施した統計調査の結果や業務報告などに基づく統計情報を、各種の総合統計書として編集・刊行するとともに、当ホームページで提供しています",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"労働力調査は、我が国の15歳以上人口について、就業時間・産業・職業等の就業状況、失業・求職の状況など、月々の就業・失業の状態を把握することにより、就業者数、完全失業者数、完全失業率などの景気判断や雇用対策等の基礎資料となる結果を提供する調査です",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"厚生労働省で実施している主な統計調査や業務統計について、その調査内容、調査対象、調査周期、公表予定、実施担当部局及び集計結果表等の搭載場所等をみることができます",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"[..]「健康危機管理支援ライブラリー」は、健康危機管理情報、健康危機管理事態発生時の情報、健康危機事例のデータベース、バイオテロ関連疾患の臨床診断や検査方法の情報、CBRNEテロ発生時における医療従事者・現場対応者向けの情報等から構成されています",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "OECD生徒の学習到達度調査（PISA）の調査結果",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ピックアップコンテンツの内容:プロジェクト研究、全国学力・学習状況調査、学習指導要領実施状況調査、各教科等の指導資料・事例集、ほか",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"公教育データ・プラットフォームとは文部科学省や国立教育政策研究所等が実施した教育分野の自治体・学校等の状況に関する調査データや研究成果・取組事例を集約するプラットフォームです",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "病院を始めとする医療機関の機能を学術的観点から中立的な立場で評価し、その結果明らかとなった問題点の改善を支援する第三者機関です",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "the missing values are estimated. Since it is gener ally the case that the estimated values do not",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "and \"practice to be avoided\", following the success ful example of the ESS guidelines on seasonal",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "for users. More details, practical examples and ref erences are included in the ESS handbook on",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "in line with relevant improvements in the productio n process. This could be the case when",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Some examples are the adoption of a new classificat ion or changes in international",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "In case of an update of the weights of an index series, the new index using updated weights is",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "revisions and to limit them to the case of importan t errors. When significant mistakes occur, the",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "be removed whenever necessary. In this case, the re ason for the removal should be posted. When",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "example, the magnitude of the correction could be c ompared to the magnitude of expected",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "In the case of significant errors detected with del ay (referring to past or sometimes even far past",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "relevant figures, released as soon as possible with a pre-announcement. In the case of past errors",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "possible. In case of significant errors affecting past data a decision is taken based upon the",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "should be mentioned. A draft example of a harmonised template is presented in annex.",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "similar economic conditions – for example for compa rable phases of business cycle, seasonal and",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "• Finally, it is possible to focus on the diagonals l ooking for example to the differences",
-    "url": "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "The ESS Handbook for Quality and Metadata reports is recognised as an ESS standard and included in the catalogue of ESS standards, thus representing a visible component of the ESS standardisation process. Based on SIMS V2.0, the handbook includes revised guidelines, many examples of existing reports, new material on administrative data, big data, multi-source processes, and other information.",
-    "url": "https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/-/ks-gq-21-021",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "values are estimated. Since it is generally the case that the estimated values do not correspond precisely to",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "avoided\", following the successful example of the ESS guidelines on seasonal adjustment.",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "with relevant improvements in the production process. This could be the case when changes could",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "components for a given regional coverage. For example, the production index for the manufacturing",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "examples are the adoption of a new classification or changes in international statistical standards",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "according to new standards, classifications, source data etc. in order to avoid breaks. In case of an update",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "necessary. In this case, the reason for the removal should be posted. When erroneous data appear in",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "of the error should be assessed using prior empirical knowledge of revisions. For example, the magnitude",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "In the case of significant errors detected with delay (referring to past or sometimes even far past data), the",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "released as soon as possible with a pre-announcemen t. In the case of past errors affecting several",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "case of significant errors affecting past data a decision is taken based upon the relevance of the data and",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "reoccurrence. When feasible, causes and reasons for th e error should be mentioned. A draft example of a",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "economic conditions – for example for comparable ph ases of business cycle, seasonal and calendar",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "⎯ Finally, it is possible to focus on the diagonals lo oking for example to the differences between the",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Non-scheduled revisions should be reduced over time to the case of errors and unforeseeable",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "The Handbook includes many additional examples of reports. The focus has been on including real",
-    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "examples rather than artificial ones. Thus, while many examples are complete and well written, there",
-    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "4.8 Special cases ......................................................................................................................... 38",
-    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "S.01 Example ................................................................................................................................... 50",
-    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "S.02 Example ................................................................................................................................... 52",
-    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "S.03.1-3 Example ............................................................................................................................. 54",
-    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "S.03.4-6 Examples ........................................................................................................................... 56",
-    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "S.03.7-9 Example ............................................................................................................................. 58",
-    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "S.04 Example ................................................................................................................................... 59",
-    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "S.05 Example ................................................................................................................................... 60",
-    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "S.06 Examples ................................................................................................................................. 62",
-    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "S.07.1 Examples .............................................................................................................................. 67",
-    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "S.07.2 Examples .............................................................................................................................. 69",
-    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "S.08 Examples ................................................................................................................................. 72",
-    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "S.09 Example ................................................................................................................................... 73",
-    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
-   {
-    "url": "https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/w/ks-gq-24-012",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://ec.europa.eu/eurostat/data/data-revision-policy",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/-/ks-gq-18-001",
-    "status": "ok",
-    "method": "http"
-   },
    {
     "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
     "status": "ok",
@@ -1653,6 +1633,26 @@
    },
    {
     "url": "https://www.doppelnotes.com/?page_id=49",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/nanto_econ/n/n60ab8f0b4c97",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/todobuono/n/n5a514ba6467a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/statistics_ai/n/n5c3557fcb50a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/nora_fas/n/n88356a93703d",
     "status": "ok",
     "method": "http"
    },
@@ -1667,9 +1667,9 @@
     "method": "http"
    },
    {
-    "url": "https://www.stat.go.jp/training/2kenkyu/pdf/ihou/66/kobayashi.pdf",
-    "status": "ok",
-    "method": "pdf"
+    "url": "https://jscvs.or.jp/wp-content/uploads/2021/02/20210227.pdf",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
     "url": "https://www.pmda.go.jp/int-activities/int-harmony/ich/0031.html",
@@ -1677,12 +1677,22 @@
     "method": "http"
    },
    {
+    "url": "https://www.stat.go.jp/training/2kenkyu/pdf/ihou/66/kobayashi.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.meti.go.jp/statistics/tyo/iip/riyou-4.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
     "url": "https://unece.org/sites/default/files/2024-04/4_1%20Harmonized%20EY%20revision%20practices_Eurostat_C2.pdf",
     "status": "http_403",
     "method": "pdf"
    },
    {
-    "url": "https://www.okiyaku.or.jp/item/7f705442-2eeb-11f1-89a8-000c296aacf7/original/%25E7%25AC%25AC%25EF%25BC%2597%25E5%259B%259E%25E3%2580%2580%25E8%2596%25AC%25E8%258D%2589%25E5%25AD%25A6+H25.3-4.pdf",
+    "url": "https://www.okiyaku.or.jp/item/7f704cba-2eeb-11f1-89a8-000c296aacf7/original/%25E7%25AC%25AC%25EF%25BC%2596%25E5%259B%259E%25E3%2580%2580%25E8%2596%25AC%25E8%258D%2589%25E5%25AD%25A6+H25.1-2.pdf",
     "status": "robots_disallowed",
     "method": ""
    },
@@ -1692,27 +1702,12 @@
     "method": ""
    },
    {
-    "url": "https://researchmap.jp/akira_ishida/presentations/46033632/attachment_file.pdf",
-    "status": "http_403",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.jsph.jp/member/docs/magazine/2018/9/65-9_525.pdf",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
     "url": "https://www.soumu.go.jp/main_content/000656998.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.soumu.go.jp/main_content/000900564.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.mhlw.go.jp/content/10700000/001012453.pdf",
+    "url": "https://www.soumu.go.jp/main_content/000900563.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -1722,17 +1717,32 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.maff.go.jp/j/pr/annual/attach/pdf/r01mokuzi-16.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.esri.cao.go.jp/jp/esri/about/statistical_reform/main.html",
+    "url": "https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/w/ks-gq-24-012",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.mext.go.jp/content/20260327-mxt_chousa01-000048552_12.pdf",
+    "url": "https://ec.europa.eu/eurostat/data/data-revision-policy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/-/ks-gq-18-001",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mhlw.go.jp/content/10700000/001012453.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.maff.go.jp/j/pr/annual/attach/pdf/r01mokuzi-16.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -1742,9 +1752,19 @@
     "method": "pdf"
    },
    {
+    "url": "https://stats.je/revisions-policy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://www.medr.cymru/wp-content/uploads/2024/11/Revisions-and-corrections-to-statistics-policy-English.pdf",
     "status": "ok",
     "method": "pdf"
+   },
+   {
+    "url": "https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/revisions/guidetostatisticalrevisions",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://www.stat.gov.mk/pdf/revizii/Annex_en.pdf",
@@ -1752,18 +1772,8 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.gov.scot/publications/producing-official-statistics/pages/revisions-and-corrections/",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.gov.uk/government/publications/standards-for-official-statistics-published-by-desnz/statistics-revisions-policy",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
-    "status": "ok",
+    "url": "https://www.destatis.de/EN/Methods/Quality/PrinciplesGoverningRevisions_of_Published.pdf?__blob=publicationFile",
+    "status": "http_403",
     "method": "pdf"
    }
   ]
@@ -1772,34 +1782,38 @@
   {
    "query": "統計の改訂方針（周期の直し・方法の変更・誤りの訂正）と訂正の大きさの判定（Eurostat・ESS の改訂方針の手引き・各国統計局の改訂方針） site:note.com",
    "results": [
-    "https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/w/ks-gq-24-012",
-    "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "https://ec.europa.eu/eurostat/data/data-revision-policy",
-    "https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/-/ks-gq-18-001",
     "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "https://www.doppelnotes.com/?page_id=49"
+    "https://www.doppelnotes.com/?page_id=49",
+    "https://note.com/nanto_econ/n/n60ab8f0b4c97",
+    "https://note.com/todobuono/n/n5a514ba6467a",
+    "https://note.com/statistics_ai/n/n5c3557fcb50a",
+    "https://note.com/nora_fas/n/n88356a93703d",
+    "https://note.com/saborikeiri/n/n2c7ec1bdef66",
+    "https://note.com/genial_moraea172/n/ndee0524fd179",
+    "https://note.com/ifrslabo/n/n52c599e11257"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 6
+   "n_hits": 9
   },
   {
    "query": "統計の改訂方針（周期の直し・方法の変更・誤りの訂正）と訂正の大きさの判定（Eurostat・ESS の改訂方針の手引き・各国統計局の改訂方針） note",
    "results": [
     "https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/-/ks-gq-15-001",
     "https://www.eurofins.com/ja-jp/biopharma-services/biopharma-product-testing/qc-testing/pharmacopoeia-updates/",
-    "https://www.stat.go.jp/training/2kenkyu/pdf/ihou/66/kobayashi.pdf",
+    "https://jscvs.or.jp/wp-content/uploads/2021/02/20210227.pdf",
     "https://www.pmda.go.jp/int-activities/int-harmony/ich/0031.html",
+    "https://www.stat.go.jp/training/2kenkyu/pdf/ihou/66/kobayashi.pdf",
+    "https://www.meti.go.jp/statistics/tyo/iip/riyou-4.pdf",
     "https://unece.org/sites/default/files/2024-04/4_1%20Harmonized%20EY%20revision%20practices_Eurostat_C2.pdf",
-    "https://www.okiyaku.or.jp/item/7f705442-2eeb-11f1-89a8-000c296aacf7/original/%25E7%25AC%25AC%25EF%25BC%2597%25E5%259B%259E%25E3%2580%2580%25E8%2596%25AC%25E8%258D%2589%25E5%25AD%25A6+H25.3-4.pdf",
+    "https://www.okiyaku.or.jp/item/7f704cba-2eeb-11f1-89a8-000c296aacf7/original/%25E7%25AC%25AC%25EF%25BC%2596%25E5%259B%259E%25E3%2580%2580%25E8%2596%25AC%25E8%258D%2589%25E5%25AD%25A6+H25.1-2.pdf",
     "https://warp.ndl.go.jp/web/20210703201054/www.data.jma.go.jp/suishin/oshirase/pdf/20190318.pdf",
-    "https://researchmap.jp/akira_ishida/presentations/46033632/attachment_file.pdf",
-    "https://www.jsph.jp/member/docs/magazine/2018/9/65-9_525.pdf",
     "https://www.soumu.go.jp/main_content/000656998.pdf"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -1809,13 +1823,13 @@
    "results": [
     "https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/-/ks-gq-15-001",
     "https://www.eurofins.com/ja-jp/biopharma-services/biopharma-product-testing/qc-testing/pharmacopoeia-updates/",
-    "https://www.stat.go.jp/training/2kenkyu/pdf/ihou/66/kobayashi.pdf",
+    "https://jscvs.or.jp/wp-content/uploads/2021/02/20210227.pdf",
     "https://www.pmda.go.jp/int-activities/int-harmony/ich/0031.html",
+    "https://www.stat.go.jp/training/2kenkyu/pdf/ihou/66/kobayashi.pdf",
+    "https://www.meti.go.jp/statistics/tyo/iip/riyou-4.pdf",
     "https://unece.org/sites/default/files/2024-04/4_1%20Harmonized%20EY%20revision%20practices_Eurostat_C2.pdf",
-    "https://www.okiyaku.or.jp/item/7f705442-2eeb-11f1-89a8-000c296aacf7/original/%25E7%25AC%25AC%25EF%25BC%2597%25E5%259B%259E%25E3%2580%2580%25E8%2596%25AC%25E8%258D%2589%25E5%25AD%25A6+H25.3-4.pdf",
+    "https://www.okiyaku.or.jp/item/7f704cba-2eeb-11f1-89a8-000c296aacf7/original/%25E7%25AC%25AC%25EF%25BC%2596%25E5%259B%259E%25E3%2580%2580%25E8%2596%25AC%25E8%258D%2589%25E5%25AD%25A6+H25.1-2.pdf",
     "https://warp.ndl.go.jp/web/20210703201054/www.data.jma.go.jp/suishin/oshirase/pdf/20190318.pdf",
-    "https://researchmap.jp/akira_ishida/presentations/46033632/attachment_file.pdf",
-    "https://www.jsph.jp/member/docs/magazine/2018/9/65-9_525.pdf",
     "https://www.soumu.go.jp/main_content/000656998.pdf"
    ],
    "engines": [
@@ -1827,42 +1841,40 @@
   {
    "query": "統計の改訂方針（周期の直し・方法の変更・誤りの訂正）と訂正の大きさの判定（Eurostat・ESS の改訂方針の手引き・各国統計局の改訂方針） 事例",
    "results": [
+    "https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/w/ks-gq-24-012",
+    "https://ec.europa.eu/eurostat/data/data-revision-policy",
+    "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
     "https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/-/ks-gq-15-001",
-    "https://www.eurofins.com/ja-jp/biopharma-services/biopharma-product-testing/qc-testing/pharmacopoeia-updates/",
-    "https://www.stat.go.jp/training/2kenkyu/pdf/ihou/66/kobayashi.pdf",
-    "https://www.pmda.go.jp/int-activities/int-harmony/ich/0031.html",
-    "https://unece.org/sites/default/files/2024-04/4_1%20Harmonized%20EY%20revision%20practices_Eurostat_C2.pdf",
-    "https://www.okiyaku.or.jp/item/7f705442-2eeb-11f1-89a8-000c296aacf7/original/%25E7%25AC%25AC%25EF%25BC%2597%25E5%259B%259E%25E3%2580%2580%25E8%2596%25AC%25E8%258D%2589%25E5%25AD%25A6+H25.3-4.pdf",
-    "https://warp.ndl.go.jp/web/20210703201054/www.data.jma.go.jp/suishin/oshirase/pdf/20190318.pdf",
-    "https://researchmap.jp/akira_ishida/presentations/46033632/attachment_file.pdf",
-    "https://www.jsph.jp/member/docs/magazine/2018/9/65-9_525.pdf",
-    "https://www.soumu.go.jp/main_content/000656998.pdf"
+    "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/-/ks-gq-18-001",
+    "https://www.doppelnotes.com/?page_id=49",
+    "https://www.soumu.go.jp/main_content/000656998.pdf",
+    "https://www.soumu.go.jp/main_content/000900563.pdf",
+    "https://www.mhlw.go.jp/content/10700000/001012453.pdf"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 14
   },
   {
    "query": "statistical revision policy guidelines error correction magnitude routine methodological revisions ESS handbook",
    "results": [
     "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF",
+    "https://stats.je/revisions-policy/",
     "https://www.medr.cymru/wp-content/uploads/2024/11/Revisions-and-corrections-to-statistics-policy-English.pdf",
+    "https://www.ons.gov.uk/methodology/methodologytopicsandstatisticalconcepts/revisions/guidetostatisticalrevisions",
     "https://www.stat.gov.mk/pdf/revizii/Annex_en.pdf",
-    "https://www.gov.scot/publications/producing-official-statistics/pages/revisions-and-corrections/",
-    "https://www.gov.uk/government/publications/standards-for-official-statistics-published-by-desnz/statistics-revisions-policy",
-    "https://bhas.gov.ba/data/Dokumenti/Kvalitet/ESS_2020_EN.pdf",
-    "https://www.stat.si/StatWeb/File/DocSysFile/5299/General_ME_Revision_of_statistical_data.pdf",
-    "https://nces.ed.gov/fcsm/pdf/OMB_Standards_Guidelines_Statistical_Surveys.pdf",
-    "https://www.efta.int/sites/default/files/images/publications/Seasonal%20adjustment_publ_2020.pdf",
-    "https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS+guidelines+on+revision+policy.pdf"
+    "https://www.destatis.de/EN/Methods/Quality/PrinciplesGoverningRevisions_of_Published.pdf?__blob=publicationFile",
+    "https://www.statice.is/about-statistics-iceland/statistics-iceland-policies/revision-policy/",
+    "https://www.bom.mu/sites/default/files/ess_revision_policy.pdf",
+    "https://www.gov.uk/government/publications/standards-for-official-statistics-published-by-desnz/statistics-revisions-policy"
    ],
    "engines": [
-    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 14
+   "n_hits": 9
   },
   {
    "query": "site:note.com 統計の改訂方針（周期の直し・方法の変更・誤りの訂正）と訂正の大きさの判定（Eurostat・ESS の改訂方針の手引き・各国統計局の改訂方針）",
@@ -1870,13 +1882,13 @@
     "https://note.com/nk_advisory/n/nfffe0f88daa9",
     "https://note.com/biznote_shun/n/n3b4d80621928",
     "https://note.com/genial_moraea172/n/n340df494417d",
-    "https://note.com/bookkeeping_1/n/n37b025edf235",
     "https://note.com/nora_fas/n/n88356a93703d",
     "https://note.com/genial_moraea172/n/ndee0524fd179",
-    "https://note.com/nanto_econ/n/n60ab8f0b4c97"
+    "https://note.com/nanto_econ/n/n60ab8f0b4c97",
+    "https://note.com/todobuono/n/n5a514ba6467a"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
@@ -1884,12 +1896,12 @@
    "query": "site:x.com 統計の改訂方針（周期の直し・方法の変更・誤りの訂正）と訂正の大きさの判定（Eurostat・ESS の改訂方針の手引き・各国統計局の改訂方針）",
    "results": [
     "https://x.com/jambutter27/status/2100016947077550166",
+    "https://x.com/jpx_JQuants/status/2113141325042483670",
     "https://x.com/i/trending/2100208332284059965",
     "https://help.x.com/ja/rules-and-policies/update-privacy-policy",
-    "https://x.com/jpx_JQuants/status/2113141325042483670",
     "https://x.com/smo_yutohisano/status/2075165578747342927",
-    "https://x.com/i/trending/2064818660812652878",
-    "https://x.com/cucqle/status/2102329557298684136"
+    "https://x.com/isashinichi/status/2064535690948571426",
+    "https://x.com/i/trending/2064818660812652878"
    ],
    "engines": [
     "ddgs:google"
@@ -1898,33 +1910,23 @@
   },
   {
    "query": "site:linkedin.com 統計の改訂方針（周期の直し・方法の変更・誤りの訂正）と訂正の大きさの判定（Eurostat・ESS の改訂方針の手引き・各国統計局の改訂方針）",
-   "results": [
-    "https://jp.linkedin.com/pulse/introduction-error-detection-correction-1-parity-simon-southwell?tl=ja",
-    "https://jp.linkedin.com/learning/cert-prep-network-for-fundamental-information-technology-engineer-examination/4222179",
-    "https://www.linkedin.com/posts/protiviti-japan_blog-グローバル内部監査基準を理解すると題し2025年に施行されるグローバル-activity-7200758356381220864-oC2t",
-    "https://www.linkedin.com/in/renee-swan-b6bb843",
-    "https://jp.linkedin.com/pulse/電子取引データの訂正及び削除の防止に関する事務処理規程サンプル-shinichiro-yamashita-6jsyc",
-    "https://jp.linkedin.com/pulse/how-statistics-helps-data-science-malathy-saranya?tl=ja",
-    "https://jp.linkedin.com/posts/fujitsuofficial_量子コンピュータの誤り耐性量子計算を解説エラー訂正とエラー緩和の最新トレンドを紐解-activity-7202126688967680002-LxwB"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:facebook.com 統計の改訂方針（周期の直し・方法の変更・誤りの訂正）と訂正の大きさの判定（Eurostat・ESS の改訂方針の手引き・各国統計局の改訂方針）",
    "results": [
     "https://www.facebook.com/mikio.tasaka/posts/28788733450790040/",
     "https://www.facebook.com/yukihito.oguchi/posts/また基幹統計の誤りgdpの算出にも使われておりその影響は極めて大きいのに公表されず公表した統計には同じ業者の受注実績を二重計上したものが含まれていた建設業の受注/4643166735760449/",
-    "https://www.facebook.com/RodoShimbun/posts/厚労省は度重なる統計調査の誤りなどを是正するため統計調査改革の方向性を示した厚生労働省統計改革ビジョン2019工程表を明らかにしましたすべての統計が真に統計ユー/2527978487278006/",
     "https://www.facebook.com/FPCHUH/posts/医療観察法統計資料が5年ぶりに改訂され2025年版が刊行されました主に医療観察法入院医療に関する資料となります最後の第5部医療観察法支援者研修動画ライブラリー研/1050122920956553/",
+    "https://www.facebook.com/RodoShimbun/posts/厚労省は度重なる統計調査の誤りなどを是正するため統計調査改革の方向性を示した厚生労働省統計改革ビジョン2019工程表を明らかにしましたすべての統計が真に統計ユー/2527978487278006/",
     "https://www.facebook.com/nichibun.g/posts/訂正のご案内令和7年度用の小学校中学校高等学校教科書に訂正がございますご迷惑をおかけいたしますことを深くお詫び申し上げます教科書指導書等の訂正のご案内-小学社会/1317790150361583/",
-    "https://www.facebook.com/NewtonScience/photos/ニュートン新書-悪い統計学-データ分析の落とし穴発売-現代はあらゆる分野で評価指標が用いられそれによって目標が定められたり決定がなされたりしていますしかし評価指/565126318750873/",
-    "https://www.facebook.com/mextjapan/posts/学習指導要領の改訂に向けた基本的な方向性学校では学習指導要領をもとに学習の目標や内容を定めており学習指導要領はおよそ10年に一度改訂されています令和6年12月の/1346812897481854/"
+    "https://www.facebook.com/toukei.kentei/posts/東京図書株式会社より統計調査士に対応したテキストの改訂版が2024年4月に刊行されます改訂版では公的統計および統計調査に関する変更を反映し公的統計に関する記述を/928510505734997/",
+    "https://www.facebook.com/fukujinkyou/posts/-ckd-mbd診療ガイドライン-2025年改訂版-改訂内容のご紹介-今回の改訂ではこの10年以上で進歩した透析医療の現状をふまえ内容が整理更新されました-新し/905109261847054/"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
@@ -1933,13 +1935,13 @@
    "results": [
     "https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/-/ks-gq-15-001",
     "https://www.eurofins.com/ja-jp/biopharma-services/biopharma-product-testing/qc-testing/pharmacopoeia-updates/",
-    "https://www.stat.go.jp/training/2kenkyu/pdf/ihou/66/kobayashi.pdf",
+    "https://jscvs.or.jp/wp-content/uploads/2021/02/20210227.pdf",
     "https://www.pmda.go.jp/int-activities/int-harmony/ich/0031.html",
+    "https://www.stat.go.jp/training/2kenkyu/pdf/ihou/66/kobayashi.pdf",
+    "https://www.meti.go.jp/statistics/tyo/iip/riyou-4.pdf",
     "https://unece.org/sites/default/files/2024-04/4_1%20Harmonized%20EY%20revision%20practices_Eurostat_C2.pdf",
-    "https://www.okiyaku.or.jp/item/7f705442-2eeb-11f1-89a8-000c296aacf7/original/%25E7%25AC%25AC%25EF%25BC%2597%25E5%259B%259E%25E3%2580%2580%25E8%2596%25AC%25E8%258D%2589%25E5%25AD%25A6+H25.3-4.pdf",
+    "https://www.okiyaku.or.jp/item/7f704cba-2eeb-11f1-89a8-000c296aacf7/original/%25E7%25AC%25AC%25EF%25BC%2596%25E5%259B%259E%25E3%2580%2580%25E8%2596%25AC%25E8%258D%2589%25E5%25AD%25A6+H25.1-2.pdf",
     "https://warp.ndl.go.jp/web/20210703201054/www.data.jma.go.jp/suishin/oshirase/pdf/20190318.pdf",
-    "https://researchmap.jp/akira_ishida/presentations/46033632/attachment_file.pdf",
-    "https://www.jsph.jp/member/docs/magazine/2018/9/65-9_525.pdf",
     "https://www.soumu.go.jp/main_content/000656998.pdf"
    ],
    "engines": [
@@ -1951,22 +1953,21 @@
   {
    "query": "統計の改訂方針（周期の直し・方法の変更・誤りの訂正）と訂正の大きさの判定（Eurostat・ESS の改訂方針の手引き・各国統計局の改訂方針） X 投稿",
    "results": [
-    "https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/-/ks-gq-15-001",
-    "https://www.eurofins.com/ja-jp/biopharma-services/biopharma-product-testing/qc-testing/pharmacopoeia-updates/",
-    "https://www.stat.go.jp/training/2kenkyu/pdf/ihou/66/kobayashi.pdf",
-    "https://www.pmda.go.jp/int-activities/int-harmony/ich/0031.html",
-    "https://unece.org/sites/default/files/2024-04/4_1%20Harmonized%20EY%20revision%20practices_Eurostat_C2.pdf",
-    "https://www.okiyaku.or.jp/item/7f705442-2eeb-11f1-89a8-000c296aacf7/original/%25E7%25AC%25AC%25EF%25BC%2597%25E5%259B%259E%25E3%2580%2580%25E8%2596%25AC%25E8%258D%2589%25E5%25AD%25A6+H25.3-4.pdf",
-    "https://warp.ndl.go.jp/web/20210703201054/www.data.jma.go.jp/suishin/oshirase/pdf/20190318.pdf",
-    "https://researchmap.jp/akira_ishida/presentations/46033632/attachment_file.pdf",
-    "https://www.jsph.jp/member/docs/magazine/2018/9/65-9_525.pdf",
-    "https://www.soumu.go.jp/main_content/000656998.pdf"
+    "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
+    "https://www.doppelnotes.com/?page_id=49",
+    "https://www.soumu.go.jp/main_content/000656998.pdf",
+    "https://www.soumu.go.jp/main_content/000900563.pdf",
+    "https://www.mhlw.go.jp/content/10700000/001012453.pdf",
+    "https://www.stat.go.jp/data/guide/pdf/guideline.pdf",
+    "https://www.maff.go.jp/j/pr/annual/attach/pdf/r01mokuzi-16.pdf",
+    "https://www.esri.cao.go.jp/jp/esri/about/statistical_reform/main.html",
+    "https://www.mext.go.jp/content/20260327-mxt_chousa01-000048552_12.pdf"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
   },
   {
    "query": "statistical revision policy guidelines error correction magnitude routine methodological revisions ESS handbook site:linkedin.com",
@@ -1975,775 +1976,20 @@
     "https://www.linkedin.com/advice/3/your-statistical-methodology-faces-major-revision-demands-xorrc",
     "https://www.linkedin.com/posts/kpmg-financial-reporting-view-frv-_handbook-accounting-changes-and-error-corrections-activity-7136466563502624768-lFkt",
     "https://hk.linkedin.com/posts/quant-machinelearning-statistics-activity-7061884879734493184-_kyp",
-    "https://pe.linkedin.com/pulse/major-revision-vs-minor-understanding-differences-nvurc",
     "https://pe.linkedin.com/pulse/what-evm-error-vector-magnitude-ravi-shekhar-4zfec",
     "https://es.linkedin.com/pulse/customs-topic-el-cálculo-del-margen-de-error-y-en-yáñez-porcayo-7dxqc",
+    "https://it.linkedin.com/posts/istat_istat-sistan-sistemastatisticonazionale-activity-7407091482530304000-A99D",
     "https://et.linkedin.com/in/beker-shale-phd"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 8
   }
  ],
  "missing": {},
- "new_this_run": {
-  "手順・やり方": [
-   {
-    "quote": "System (ESS) is an essential step towards a better harmonisation and comparability of infra -annual",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "implementation issues in a friendly and easy to read framework, thereby addressing both experts and non -",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "experts in seasonal adjustment. They meet the requirement of principle 7 (Sound Methodology) of the",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "documentation of all seasonal adjustment steps and the dissemination of seasonal adjustment practices by",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "better describes the different steps in seasonal adjustment. Finally the spe cification of alternatives has",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Methodology, Corporate statistical and IT services National accounts, prices and key indicators",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "1.6. Quality framework for seasonal adjustment .............................................................................. 13",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "3.1. Choice of seasonal adjustment method ...................................................................................... 26",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "The guidelines provide a consistent framework for seasonal adjustment, taking advantage of similarities",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "others, the framework for seasonal adjustment remains the same: only the level of detail in the ana lysis",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "(B) The acceptable alternative should be used as an intermediate step towards the achievement of",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "11. The recommended seasonal adjustment methods are parametric methods based on signal",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "extraction like Seats (Gomez and Maravall, 1996) and semi -parametric methods based on a set",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "policies, when and on the basis of which methods to perform seasonal adjustment, the need for",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "including at least when and on the base of which methods to perform seasonal adju stment, the need",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Research and methodology (CROS)",
-    "url": "https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/-/ks-gq-18-001",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"国立情報学研究所は、情報学という新しい研究分野での「未来価値創成」を目指すわが国唯一の学術総合研究所として、ネットワーク、ソフトウェア、コンテンツなどの情報関連分野の新しい理論・方法論から応用展開までの研究開発を総合的に推進しています",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "世界トップレベルの研究開発を行うネットワーク型研究所として、未来共創イノベーションを先導します",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"120年もの間、慶應義塾そして社会とともに歩んできた『三田評論』は、慶應義塾出身者にとどまらない豊富な執筆陣による幅広い知見、時宜に適した社会的な諸問題も取り上げる多彩なテーマにより、他には見られない、大学が発行するユニークな小型総合誌として好評を得ています",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "内容: 若手社員の有効な活用方法とは？―若手プロジェクトの効果とマネジメント―、多様性・複雑性が高い営業プロセスの標準化―企業A営業部門の事例分析―、デザインイノベーションと技術イノベーションの相互作用とそのマネジメント―デザインと技術の開発順序に応じた製品開発パターンの比較―、How MNEs deal with bribe requests from local government: The role of local sourcing and new analytical method to estimate its causal effect on subsidiary performance、創造/革新行動における操り人形仮説、ほか",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "1～18帖の貼り込み資料単位の検索ができるほか、多様な関連データを活用し、様々な展示方法やデータ公開について試行的に取り組んでいます",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "「東京大学総合研究資料館収蔵日本縄文時代人骨型録」を元に\"アップグレードしながら、電算データベース化を実行することとした",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"MIDOH（データ繋留型編纂支援・資源化データベース）は、編年史料の編纂支援と資源化を目的としたデータベースです",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"家計調査は，一定の統計上の抽出方法に基づき選定された全国約9千世帯の方々を対象として，家計の収入・支出，貯蓄・負債などを毎月調査しています",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Find UN Documents - How to Find UN Documents - Research Guides at United Nations Dag Hammarskjöld Library",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"Below are video tutorials that provide a brief introduction to select research centers and to common researcher tasks, such as how to request materials using the Library's online catalog. For information on upcoming (in-person and online) courses and workshops on various topics, see the Library's Services webpage. Recordings of select past courses are also available online.\"",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"The z39.50 service allows searching library catalogs in a machine to machine method. The Library of Congress is the maintenance agency for the Z39.50 protocol.\"(meta name=\"description\")",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"[..]「健康危機管理支援ライブラリー」は、健康危機管理情報、健康危機管理事態発生時の情報、健康危機事例のデータベース、バイオテロ関連疾患の臨床診断や検査方法の情報、CBRNEテロ発生時における医療従事者・現場対応者向けの情報等から構成されています",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"(各サービスのご利用方法→J-PlatPatとは)",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"医学中央雑誌刊行会は、日本の医学用語の標準化を目的として、医学中央雑誌刊行会が著作権を有する「医学用語シソーラス」を、本「シソーラスブラウザ」により、通常の利用方法（シソーラスブラウザ自体による検索・表示機能による非機械的利用）で閲覧することを許諾します",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "新型コロナウイルス感染症（COVID-19） 関連文献",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "344 予算．決算",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "350 統計",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "351 日本の統計",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "352 アジアの統計",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "353 ヨーロッパの統計",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "354 アフリカの統計",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "355 北アメリカの統計",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "357 オセアニア．両極地方の統計",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "358 人口統計．国勢調査",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "417 確率論．数理統計学",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"1883(明治16)年7月2日から1952(昭和27)年4月30日までの官報を収録しています",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "目次: 図書館(名簿、統計、特別コレクション、レファレンス事例・パスファインダー)、図書館情報学(書誌・索引、分類・件名、図書館関係用語・情報)",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"(meta name=\"description\"); 内容: EU（欧州連合）-統計、海外に関する統計、国際連合-主要統計、人口に関する統計ほか",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"J-GLOBAL 科学技術総合リンクセンターは、国立研究開発法人科学技術振興機構（JST）が運営する、無料で研究者、文献、特許などの科学技術・医学薬学等の二次情報を閲覧できる検索サービスです",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "検索結果からJST内外の良質な一次情報等へ案内します",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "components in order to avoid a distorted or biased estimation of them. However, outliers should remain",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": " Bias in the seasonally adjusted data, especially where calendar and other non -linear effects are",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "I found mistake(s) in the text",
-    "url": "https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/-/ks-gq-18-001",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "最新のものとは異なる場合がありますのでご注意ください",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "【検索のご注意】 会場での検索の際は，ギャラリー，ギャルリー等の文字は省略してください",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"日本製薬団体連合会安全対策情報部会に参加している製薬企業が製造販売または輸入している医療用医薬品の、注意事項等情報改訂に関する情報（改訂内容及び参考文献等）です",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "一般用医薬品や要指導医薬品の販売名などから、添付文書（使用上の注意）などを検索できます",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "医療用医薬品の販売名や成分名などから、添付文書（使用上の注意）や患者向医薬品ガイド、インタビューフォーム、リスク管理計画などを検索できます",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "医療機器の販売名や一般的名称などから、添付文書（使用上の注意）などを検索できます",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "副作用、服用量、特別な注意事項などが含まれます",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"We work to provide platforms for engaging and balanced discourse. Our editorial voice is unbiased and to the point, representing the voice of the nation. We're the country's trusted guide to what matters most.\"(About us->[USA TODAY])",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ペットフードとして、ペットフード関係法令、各種申請・届出・報告手続き、Ｑ＆Ａ・注意喚起等、ほかを掲載",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"消費者保護、安全の確保、消費者啓発を目的として、消費者行政に関する施策や、消費者問題に関する注意喚起等の情報を発信しています",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"Articles, interviews and data trends that provide an unbiased understanding of public opinion and human behavior to leaders and those who advise them.\"(meta name=\"description\")",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"不完全で誤りも含んでいるだろうことを承知のうえで、まず国公立大学の個人文庫一覧として閲覧できる本ページを手始めに、これからも引き続き私立大学そのほかの文庫情報を加えたりしながら、どこまでアップデートできるだろうか、というのがとりあえずのご挨拶",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"LITALICO発達ナビは、ASD（自閉スペクトラム症）やADHD（注意欠如多動症）、LD・SLD（限局性学習症）などの発達障害や知的障害（知的発達症）、ダウン症がある子どもの保護者や支援者向けポータルサイトです",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"科学技術分野の 事故や 失敗の 知識と 教訓\"(meta name=\"description\")",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"【天気予報精度No.1】最新の気象情報ならウェザーニュース！雨雲レーダーや台風、地震、注意報・警報、アメダス、天気図など気象や防災に役立つ情報、気象予報士解説のお天気ニュースを随時更新中",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "calendar effects can be properly explained, identified and estimated. Where none of these effects",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "can be identified and estimated, unadjusted and calendar/seasonally adjusted series are identical.",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "5. The use of regARIMA models is recommended to estimate and remove outliers before",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Most seasonal adjustment methods and software estimate the seasonal component using linear procedures",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Outliers are a clear example of data that could greatly affect the quality of the seasonal estimate.",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "adjustment should include good estimates of the calendar effects, as these also will improve forecasts of",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "the unadjusted data and lead to more stable estimates of the seasonal component.",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "seasonal part of the effect. This partial effect can be estimated by centring the calendar regressor, i.e.",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "available, if it does, it is an indication that the method’s estimates are not reliable.",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": " Proportional working day adjustment - in this case, the effects of working days are estimated by",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": " Regression-based adjustment - in this case, the effect of the calendar is estimated in a regression",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "framework. Within the regression approach, the effect can be estimated by using a correction for the",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "national and religious holiday effects, check of plausibility of effects (sign and size of estimated",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "be estimated in two different ways: either directly by estimating the calendar effects using the quarterly",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "daily. In monthly or quarterly time series calendar day influences can only be estimated.",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "内容: 若手社員の有効な活用方法とは？―若手プロジェクトの効果とマネジメント―、多様性・複雑性が高い営業プロセスの標準化―企業A営業部門の事例分析―、デザインイノベーションと技術イノベーションの相互作用とそのマネジメント―デザインと技術の開発順序に応じた製品開発パターンの比較―、How MNEs deal with bribe requests from local government: The role of local sourcing and new analytical method to estimate its causal effect on subsidiary performance、創造/革新行動における操り人形仮説、ほか",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "分野別一覧として、国勢調査、経済センサス、人口推計、労働力調査、等の関連資料を掲載",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"The 2024 Revision of World Population Prospects is the twenty-eighth edition of official United Nations population estimates and projections that have been prepared by the Population Division of the Department of Economic and Social Affairs of the United Nations Secretariat.\"",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "主要統計データとして、東京都の人口（推計）、都民のくらしむき（東京都生計分析調査）ほかを掲載",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"この画像意匠公報検索支援ツールは、画像を含む意匠について、より簡便かつターゲットを絞った調査を可能とすることを目的として提供するものであり、利用者が支援ツールに入力した画像と操作画像等が表れる蓄積イメージとを、イメージマッチング技術を用いて機械的に照合し、形や色が近いと評価された順に蓄積イメージを自動的に並べ替えて表示することで、操作画像等の画像の調査効率が高まります",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"東京都立大学（2004年4月現在）の牧野標本館に所蔵される標本（推定約2700点）のほぼ8割にあたる2325点について整理し、それら全ての標本画像と共にデータベースとしてまとめました",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"『長期経済統計』（大川一司・篠原三代平・梅村又次監修，東洋経済新報社，1965-1988）は、近代日本経済の歴史統計を、経済活動の諸分野にわたって推計、加工などもして体系的に集成した一連の統計書です",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "内容:社会保障費用統計、将来推計人口・世帯数、社会保障・人口問題基本調査、ほか",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "内容: 日本の将来推計人口（全国）、日本の地域別将来推計人口（都道府県・市区町村）、日本の世帯数将来推計(全国)、日本の世帯数将来推計(都道府県)、ほか",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "内容: 多目的コホート研究、次世代多目的コホート研究、科学的根拠に基づくがんリスク評価とがん予防ガイドライン提言に関する研究、日本人におけるがんの原因の寄与度推計（JAPAN PAF プロジェクト）、日本分子疫学コンソーシアム（J-CGE）、電子化医療情報を活用した疾患横断的コホート研究情報基盤整備事業（6NCコホート連携事業）、国立がん研究センターのがん検診受診者を対象とした研究、東京胃がん検診追跡調査、アジアコホート連合、サンパウロ日系人研究、国際共同プロジェクトへの参加、内分泌かく乱化学物質の健康影響に関する研究、平鹿胃がん予防研究、胃がんエコロジカル研究、長野県の低がん死亡率と農作物との関連についての疫学研究、肺がんの原因究明と新治療法開発のためのデータベース構築、ほか",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "承認医薬品データファイル中のエラーや矛盾を防ぐために私達は極力努力してます",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "推定公開保留期間3年",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "災害史の内容:歴史災害の教訓報告書・体験集、阪神・淡路大震災の総括・検証に係る調査、阪神・淡路大震災教訓情報資料集、ほか",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"(meta name=\"description\") ; インターネットの技術として、IETFとRFC、IRR、DNS、RPKI、ENUM、ドメイン名の国際化、VoIP/SIP相互接続検証タスクフォースなどの解説を掲載",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "推定公開保留期間1年",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "alternative A. It could also be seen as th e target for a limited number of cases when specific data",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "adjustment can generate misleading results, for example over -smoothing or residual seasonality,",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Movements due to exceptionally strong or weak seasonal influences, for example extreme weather",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "random disruptions and unusual movem ents with real -world interpretations, for example strikes or large",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "“news” in the time series, for example turning points in the trend, the business cycle or the irregular",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "comparability at ESS level. For example, in National Accounts a domain spec ific seasonal adjustment",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "example for base statistics and derived ones, in order to assess the degree of com parability between them;",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "process. This could be the case when changes could enhance accuracy and/or reduce the statistical burden",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "cases should be combined as far as possible.",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Relevance is measurable qualitatively through consultation with users, for example the perc eption of",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "software choice. For example, if they are not embedded in the seasonal adjustment software, they should",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Timeliness and punctuality are measurable quantitatively relative to publication timetables. For example,",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": ",in the case of mass production of seasonally adjusted time series, run -times of processes may limit the",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "systems, for example in the case of concurrent adjustment where settings are reviewed annually by",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Outliers are a clear example of data that could greatly affect the quality of the seasonal estimate.",
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/6830795/KS-GQ-15-001-EN-N.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "目次: 図書館(名簿、統計、特別コレクション、レファレンス事例・パスファインダー)、図書館情報学(書誌・索引、分類・件名、図書館関係用語・情報)",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "参加館の質問・回答サービスの事例、調べ方、コレクション情報など調査に役立つ情報を公開しています",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "検索結果からJST内外の良質な一次情報等へ案内します",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "内容: 若手社員の有効な活用方法とは？―若手プロジェクトの効果とマネジメント―、多様性・複雑性が高い営業プロセスの標準化―企業A営業部門の事例分析―、デザインイノベーションと技術イノベーションの相互作用とそのマネジメント―デザインと技術の開発順序に応じた製品開発パターンの比較―、How MNEs deal with bribe requests from local government: The role of local sourcing and new analytical method to estimate its causal effect on subsidiary performance、創造/革新行動における操り人形仮説、ほか",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "検索結果は、検索結果一覧のみです",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "検索結果から『大日本史料』及び「史料稿本」の画像を見ることができます",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "国勢調査では、年齢別の人口、家族構成、働いている人や日本に住んでいる外国人などの結果を提供しています",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"各府省や国内外の機関等が実施した統計調査の結果や業務報告などに基づく統計情報を、各種の総合統計書として編集・刊行するとともに、当ホームページで提供しています",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"労働力調査は、我が国の15歳以上人口について、就業時間・産業・職業等の就業状況、失業・求職の状況など、月々の就業・失業の状態を把握することにより、就業者数、完全失業者数、完全失業率などの景気判断や雇用対策等の基礎資料となる結果を提供する調査です",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"厚生労働省で実施している主な統計調査や業務統計について、その調査内容、調査対象、調査周期、公表予定、実施担当部局及び集計結果表等の搭載場所等をみることができます",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"[..]「健康危機管理支援ライブラリー」は、健康危機管理情報、健康危機管理事態発生時の情報、健康危機事例のデータベース、バイオテロ関連疾患の臨床診断や検査方法の情報、CBRNEテロ発生時における医療従事者・現場対応者向けの情報等から構成されています",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "OECD生徒の学習到達度調査（PISA）の調査結果",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ピックアップコンテンツの内容:プロジェクト研究、全国学力・学習状況調査、学習指導要領実施状況調査、各教科等の指導資料・事例集、ほか",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "\"公教育データ・プラットフォームとは文部科学省や国立教育政策研究所等が実施した教育分野の自治体・学校等の状況に関する調査データや研究成果・取組事例を集約するプラットフォームです",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "病院を始めとする医療機関の機能を学術的観点から中立的な立場で評価し、その結果明らかとなった問題点の改善を支援する第三者機関です",
-    "url": "https://shinji50.sakura.ne.jp/resource/conv.cgi?ndc=.",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ]
- },
- "runs": 12,
+ "new_this_run": {},
+ "runs": 13,
  "first_researched_at": "2026-11-06T22:00:26.609353+00:00"
 }

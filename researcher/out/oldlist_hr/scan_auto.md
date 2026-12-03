@@ -6,17 +6,17 @@
 
 - 判定の正解例の点検（4-38）：19／19件が期待どおり
 - 正解例の照合（4-47）：TP 10・混入FP 0・落としFN 0／精度 1.0・再現率 1.0・F1 1.0
-- 出どころの記録が欠けた数字：0件／8636件（URLか取得日が無い）
-- 一次の割合（4-90）：引用の件数で 61/8636（1%）／品目で 22/1967（1%）
-- 1つの言語だけの品目（4-91・3件以上）：739／1967品目：11X、36ZERO Vision、3D Spark GmbH、3D Systems、7Learnings、A-TECH SOLUTION CO.,LTD.、ACCURE Battery Intelligence、ACT Co., Ltd.ほか。別の言語の別名で取り直すまで「見つからない」を言い切らない
+- 出どころの記録が欠けた数字：0件／8647件（URLか取得日が無い）
+- 一次の割合（4-90）：引用の件数で 61/8647（1%）／品目で 22/1974（1%）
+- 1つの言語だけの品目（4-91・3件以上）：739／1974品目：11X、36ZERO Vision、3D Spark GmbH、3D Systems、7Learnings、A-TECH SOLUTION CO.,LTD.、ACCURE Battery Intelligence、ACT Co., Ltd.ほか。別の言語の別名で取り直すまで「見つからない」を言い切らない
 - 図・グラフの見出しに見える引用（4-91）：4件。図の写しは載せず、元の表・本文の数字だけを使う
 - 桁の感覚の外れで外した人数（1,000万人超・4-31）：12件
-- 要確認（文脈不明か年が無い）：8517件／8636件。この数字は結論に使う前に引用の本文で確かめる
-- 除外の点検（規則ごとに外した数字の件数・4-39）：見出し・題名・検索結果の抜粋（4-5） 2340件、生のIPアドレス・スパムのURL（4-109） 229件、規模区分の境目（4-5） 62件、金額の階級の境目（4-40） 33件、分位の名前（上位・下位10%・4-81） 33件、疑問文の中の数字（4-61） 27件、1あたりの分母の1（4-5） 12件、一覧・目次のページの題名の行（4-60） 4件、0以下の金額 2件、求人サイトの検索結果ページ（4-31） 2件
+- 要確認（文脈不明か年が無い）：8528件／8647件。この数字は結論に使う前に引用の本文で確かめる
+- 除外の点検（規則ごとに外した数字の件数・4-39）：見出し・題名・検索結果の抜粋（4-5） 2343件、生のIPアドレス・スパムのURL（4-109） 229件、規模区分の境目（4-5） 62件、金額の階級の境目（4-40） 33件、分位の名前（上位・下位10%・4-81） 33件、疑問文の中の数字（4-61） 27件、1あたりの分母の1（4-5） 12件、一覧・目次のページの題名の行（4-60） 4件、0以下の金額 2件、求人サイトの検索結果ページ（4-31） 2件
 - 短すぎる引用（12字未満・メニューや表の切れ端の疑い・4-39）から取った数字：19件。結論に使う前に本文で確かめる
-- 目で確かめる抜き取り（品目ごと・件数に比例・4-50）：Albedo（4件）、Photoroom（17件）、Exa（5件）。この品目の引用は全件を本文と照らす
+- 目で確かめる抜き取り（品目ごと・件数に比例・4-50）：ALAN HARPER（1件）、Photoroom（17件）、Exa（5件）。この品目の引用は全件を本文と照らす
   - ⚠ 翻訳・要約・又聞きの型の引用から取った数字 42件（例：Testrigor）：元の一次と見比べるまで採る値・裏付けにしない（4-55）
-  - ⚠ 出典がサイトの入口（トップページ）の数字 1224件（例：alembic.com）：数字が載った個別のページで取り直すまで裏付けに数えない（4-72）
+  - ⚠ 出典がサイトの入口（トップページ）の数字 1230件（例：alembic.com）：数字が載った個別のページで取り直すまで裏付けに数えない（4-72）
   - ⚠ 小数4桁以上の数字 3件（例：Zetwerk）：測った値でなく推計・計算の出力の疑い。【推定】側で読み、出どころの算出方法を確かめる（4-73）
   - ⚠ 推計された件数（社・件・事業所）1件（例：Partnerstack）：一覧・名簿から数えた数ではないので、件数の事実の欄に入れず【推定】で読む（4-74）
   - ⚠ 売上の値が1年分しかない品目 11件（例：Avanzare Innovacion Tecnologica S.L.）：1年で伸び・規模を書かず、決算公告・有価証券報告書で複数年を取る（4-92）
@@ -27,20 +27,20 @@
   - ⚠ 表を平たくした文の疑い（数字6つ以上・かなほぼ無し）290件（例：Prefixbox）：列・行の見出しとの対応が崩れている恐れ。表のファイル・原文の表で列を確かめるまで採る値にしない（4-76）
   - ⚠ SNS申告の社員数 1件（例：Chatbase）：本人の申告で、退職者・外注・同名の別会社・子会社の合算を含む。製造業は載らない人が多い。頭数の一次にせず、登記・開示・採用ページの人数と幅で並べる（4-78）
   - ⚠ 求人の件数 3件（例：Island）：複数媒体・複数地域の重複と常時募集の再掲を含む空席の在庫。人数・伸びの事実にせず、重複を除いた件数の推移としてだけ読む（4-78）
-  - ⚠ 母数の書かれていない割合 7597件（例：Confidotech）：何件で計算した割合か分からない。母数を原表で確かめるまで向き・比較の根拠にしない（4-78）
+  - ⚠ 母数の書かれていない割合 7608件（例：Confidotech）：何件で計算した割合か分からない。母数を原表で確かめるまで向き・比較の根拠にしない（4-78）
   - 推定の3本目の切り口（物理の足跡：床面積・拠点数・設備台数）の材料がある品目 3（例：Fluxauto）：人数×1人あたり・人件費からの逆算と並べ、幅の確かめに使う（4-84）
   - PDF から取った値 151件のうち、引用にページの手がかりが無いもの 151件：結論に使う値は原本のページと単位の行を scan.md に書き添える（4-86）
-  - ⚠ 値が1か所・1回の取得だけの品目 1245件／1967品目（例：Abnormal）：最初に見つけた出どころで止まった疑い（満足化）。2か所目を探す品目として inputs に戻す（4-86）
+  - ⚠ 値が1か所・1回の取得だけの品目 1251件／1974品目（例：Abnormal）：最初に見つけた出どころで止まった疑い（満足化）。2か所目を探す品目として inputs に戻す（4-86）
   - 調査の割合（%）の引用 37件のうち、n・回答数・回収率が書かれていないもの 37件（例：HENGERDA NEW MATERIALS (FUJIAN) CO., LTD.）：答えた会社の中の割合としか書かない。主題に関心のある先ほど答える偏り（人手不足の調査なら困っている先が多めに答える）の向きを添える（4-87）
   - 出資・持株の割合の引用がある品目 1件のうち、違う割合が並ぶもの 1件（例：DMG MORI EMEA Holding GmbH）：時点の違いか、間に別の会社（中間の持株会社）が挟まる疑い。登記・有報・本国の届出で持分の連なりを確かめるまで支配の向きを書かない（4-87）
   - 集約サイトと届出の原本が並ぶ品目 0件／集約サイトだけの品目 4件（例：Zoominfo）：集約サイトだけの値は名の照合違いがありうる。届出の原本で取り直すまで【一次で確認】にしない（4-87）
-  - 引用の機械検証（4-56）：値の原文の数字が引用の中に見えない行 0件／8636件。161字目より後ろの値で引用を値の前後の窓にした行 1981件
+  - 引用の機械検証（4-56）：値の原文の数字が引用の中に見えない行 0件／8647件。161字目より後ろの値で引用を値の前後の窓にした行 1983件
   - ⚠ 書き手の仮置き（「仮に」「と仮定」など）から取った数字 3件：実測・統計でないので、向き・裏付け・採る値に入れない（4-56）
   - 検索語の向きの片寄り（4-56）：一方の向きの語だけで探している品目 0件／8229件
   - 前提を置いた問いの形の品目（4-62）：0件／8229件
   - 検索語の数字のこだま（4-63）：数字を入れた品目 0件／8229件、そのうち検索語の数字と同じ値を拾った品目 0件
-  - 取得の記録の連鎖（4-55）：b6f2d9973654（前回 515592e8c208 から変わった：足された・消えた・書き換えられた行がある）
-- 鍵の欠け率（照合の前の棚卸し・4-42）：年 8346/8636件（97%）、規模区分 8636/8636件（100%）、文脈 6292/8636件（73%）、取得日 0/8636件（0%）
+  - 取得の記録の連鎖（4-55）：f2ea6c2d2a3a（前回 b6f2d9973654 から変わった：足された・消えた・書き換えられた行がある）
+- 鍵の欠け率（照合の前の棚卸し・4-42）：年 8357/8647件（97%）、規模区分 8647/8647件（100%）、文脈 6303/8647件（73%）、取得日 0/8647件（0%）
 
 ## +90 3D Digital Factory
 
@@ -218,6 +218,14 @@
   - ⚠ 時点が揃わない裏付け（4-44）：年の無い値2件。同じ年どうしで一致を見るまで、出典を付けて言い切らない（「〇〇によると」で書く）
   - ⚠ 一次1件のうち1件が統計の概要・報道発表のページから、表から0件：同じ数字を統計の表（xlsx・csv・e-Stat の表）で取り直す（4-41）
   - 採る値（規則：予測除外→一次優先→全国優先→確報優先→最新年→中央値）：35%（年不明年・1件・出典1か所）
+
+## ADDITIVE METAL INDUSTRY (AMI) SAS
+- 【未確認】 SNS・note（note・本文）［不明］（%）：2件・一次0件・出典1か所（調査会社は1つに束ねる）・予測値0件、幅 25〜36（食い違い1.4倍）
+  - 書き方（4-23）：「note.comによると」と出どころを文中に名指しする（1か所だけ）／格付け（4-28・出どころA〜F×情報1〜6）：C6
+  - 数字の種類（4-51・届出／言明／報道／推定）：届出0・言明0・報道2・推定0。届出0件：「〇〇によると」で書き、確かめた値のように書かない
+  - 採る値（規則：予測除外→一次優先→全国優先→確報優先→最新年→中央値）：30.5%（年不明年・2件・出典1か所）
+  - 【推定】保守側の値（低い側に寄せる・低確度）：25%
+  - 中間帯（中央値の1.2〜3倍・機械で決めない）：1件。本文で定義・年・地域を確かめる（4-40）
 
 ## ADDITIVE MONITORING, INC.
 - 【未確認】 採用・広告の製品［不明］（%）：2件・一次0件・出典1か所（調査会社は1つに束ねる）・予測値0件、幅 70〜90（食い違い1.3倍）
@@ -6699,6 +6707,14 @@
   - 採る値（規則：予測除外→一次優先→全国優先→確報優先→最新年→中央値）：9.7%（年不明年・2件・出典1か所）
   - 【推定】保守側の値（低い側に寄せる・低確度）：9.7%
 
+## JINN FA MACHINE INDUSTRIAL CO., LTD.
+- 【未確認】 採用・広告の製品［不明］（%）：2件・一次0件・出典2か所（調査会社は1つに束ねる）・予測値0件、幅 99.7〜99.7（食い違い1.0倍）
+  - 書き方（4-23）：出どころを名指しし【未確認】と書く。結論の根拠にしない／格付け（4-28・出どころA〜F×情報1〜6）：F6
+  - 数字の種類（4-51・届出／言明／報道／推定）：届出0・言明2・報道0・推定0。届出0件：「〇〇によると」で書き、確かめた値のように書かない
+  - ⚠ 写しの疑い（一次でない別々の出どころが同じ値をぴったり持つ。1件に束ねて数えた）：99.7%が2か所。元（統計・開示・調査）までたどる
+  - 採る値（規則：予測除外→一次優先→全国優先→確報優先→最新年→中央値）：99.7%（年不明年・2件・出典2か所）
+  - 【推定】保守側の値（低い側に寄せる・低確度）：99.7%
+
 ## JUSUNG
 - 【未確認】 採用・広告の製品［売上・決算］（%）：3件・一次0件・出典1か所（調査会社は1つに束ねる）・予測値0件、幅 64.6〜85.4（食い違い1.3倍）
   - 書き方（4-23）：「www.ronanwrites.comによると」と出どころを文中に名指しする（1か所だけ）／格付け（4-28・出どころA〜F×情報1〜6）：F6
@@ -9062,6 +9078,8 @@
 
 ## Nobufil GmbH
 
+## Nodi LLC
+
 ## Nofraud
 - 【未確認】 規模・親会社［売上・決算］（%）：9件・一次0件・出典1か所（調査会社は1つに束ねる）・予測値0件、幅 1.6〜92（食い違い57.5倍）
   - 書き方（4-23）：「wyllo.aiによると」と出どころを文中に名指しする（1か所だけ）／格付け（4-28・出どころA〜F×情報1〜6）：F6
@@ -9325,6 +9343,8 @@
 ## ONEKEY
 
 ## OPEN MIND Technologies AG
+
+## OQTON 3DXPERT
 
 ## OTOPIQ Security
 - 【未確認】 製造業の実績［不明］（%）：2件・一次0件・出典1か所（調査会社は1つに束ねる）・予測値0件、幅 44〜60（食い違い1.4倍）
@@ -11841,6 +11861,13 @@
   - 採る値（規則：予測除外→一次優先→全国優先→確報優先→最新年→中央値）：60%（年不明年・2件・出典1か所）
   - 【推定】保守側の値（低い側に寄せる・低確度）：60%
 
+## SICHUAN RONGGE PRECISION TOOLS CO., LTD
+- 【未確認】 採用・広告の製品［不明］（%）：2件・一次0件・出典1か所（調査会社は1つに束ねる）・予測値0件、幅 100〜100（食い違い1.0倍）
+  - 書き方（4-23）：「www.ronggeprecisiontools.comによると」と出どころを文中に名指しする（1か所だけ）／格付け（4-28・出どころA〜F×情報1〜6）：F6
+  - 数字の種類（4-51・届出／言明／報道／推定）：届出0・言明2・報道0・推定0。届出0件：「〇〇によると」で書き、確かめた値のように書かない
+  - 採る値（規則：予測除外→一次優先→全国優先→確報優先→最新年→中央値）：100%（年不明年・2件・出典1か所）
+  - 【推定】保守側の値（低い側に寄せる・低確度）：100%
+
 ## SIGA
 
 ## SMART MACHINE TOOL
@@ -12422,6 +12449,13 @@
   - 【推定】中ほど半分の幅（第1〜第3四分位）：44〜49.5、中央値 48
 
 ## Shield-IoT
+
+## Shining 3D Technology GmbH
+- 【未確認】 製造業の実績［不明］（%）：2件・一次0件・出典1か所（調査会社は1つに束ねる）・予測値0件、幅 60〜60（食い違い1.0倍）
+  - 書き方（4-23）：「www.shining3d.comによると」と出どころを文中に名指しする（1か所だけ）／格付け（4-28・出どころA〜F×情報1〜6）：F6
+  - 数字の種類（4-51・届出／言明／報道／推定）：届出0・言明2・報道0・推定0。届出0件：「〇〇によると」で書き、確かめた値のように書かない
+  - 採る値（規則：予測除外→一次優先→全国優先→確報優先→最新年→中央値）：60%（年不明年・2件・出典1か所）
+  - 【推定】保守側の値（低い側に寄せる・低確度）：60%
 
 ## Shinkei
 - 【未確認】 採用・広告の製品［不明］（%）：2件・一次0件・出典1か所（調査会社は1つに束ねる）・予測値0件、幅 70〜90（食い違い1.3倍）
@@ -13356,6 +13390,8 @@
   - 【推定】保守側の値（低い側に寄せる・低確度）：49%
 
 ## TANIQ B.V.
+
+## TBT Tiefbohrtechnik GmbH + Co
 
 ## TCR Composites
 - 【未確認】 採用・広告の製品［不明］（%）：2件・一次0件・出典1か所（調査会社は1つに束ねる）・予測値0件、幅 2〜3（食い違い1.5倍）
@@ -16877,17 +16913,10 @@
 - 試算値・推計値として事実の向きから外した数字：3件
 
 ## 前回からの変化（採る値・確度・年。4-38）
-- 新しく出た：1Up｜SNS・note（note・本文）［不明］（人） 1.5（年不明年）【未確認】
-- 新しく出た：1Up｜採用・広告の製品［不明］（%） 90（年不明年）【未確認】
-- 新しく出た：Agentz｜採用・広告の製品［不明］（%） 60（年不明年）【未確認】
-- 新しく出た：Alison｜採用・広告の製品［不明］（%） 25（年不明年）【未確認】
-- 新しく出た：Alison｜規模・親会社［不明］（%） 27.5（年不明年）【未確認】
-- 新しく出た：HANSUNG TECH｜採用・広告の製品［不明］（台） 2（年不明年）【未確認】
-- 新しく出た：HENGERDA NEW MATERIALS (FUJIAN) CO., LTD.｜SNS・note（note・本文）［市場規模］（%） 6.5（年不明年）【未確認】
-- 新しく出た：Malvern Panalytical GmbH｜採用・広告の製品［不明］（%） 2.05（年不明年）【未確認】
-- 新しく出た：SHANDONG PENGWO LASER TECHNOLOGY CO.,LTD｜採用・広告の製品［不明］（%） 50（年不明年）【未確認】
-- 新しく出た：SHIMADA｜採用・広告の製品［不明］（%） 62.5（年不明年）【未確認】
-- 新しく出た：SMART MACHINE TOOL｜採用・広告の製品［不明］（%） 13.5（年不明年）【未確認】
+- 新しく出た：ADDITIVE METAL INDUSTRY (AMI) SAS｜SNS・note（note・本文）［不明］（%） 30.5（年不明年）【未確認】
+- 新しく出た：JINN FA MACHINE INDUSTRIAL CO., LTD.｜採用・広告の製品［不明］（%） 99.7（年不明年）【未確認】
+- 新しく出た：SICHUAN RONGGE PRECISION TOOLS CO., LTD｜採用・広告の製品［不明］（%） 100（年不明年）【未確認】
+- 新しく出た：Shining 3D Technology GmbH｜製造業の実績［不明］（%） 60（年不明年）【未確認】
 
 ## 同じ文の中の割り出し（総額÷人数・4-39）
 （なし）
@@ -16936,11 +16965,11 @@
   - Tulip
 - 延べ・二重計上・重複に触れた引用のある品目：1件（延べの数を実数・頭数の欄に入れない。合計と内訳を同じ欄で足さない）
   - Perfectcorp
-- 独立の出どころ2か所以上が数字を持つ品目（突き合わせできる品目）：698件／数字のある品目 1947件（36%）。残りは判定の一致を測る前に、別の出どころが同じ問いを扱っていない（選択の不一致）
-  - note.com と www.casestudies.com：品目の重なり 21/372（6%）
-  - note.com と en.wikipedia.org：品目の重なり 10/337（3%）
+- 独立の出どころ2か所以上が数字を持つ品目（突き合わせできる品目）：699件／数字のある品目 1954件（36%）。残りは判定の一致を測る前に、別の出どころが同じ問いを扱っていない（選択の不一致）
+  - note.com と www.casestudies.com：品目の重なり 21/373（6%）
+  - note.com と en.wikipedia.org：品目の重なり 10/338（3%）
   - www.casestudies.com と en.wikipedia.org：品目の重なり 3/133（2%）
-  - note.com と 調査会社：品目の重なり 7/329（2%）
+  - note.com と 調査会社：品目の重なり 7/330（2%）
   - www.casestudies.com と startupintros.com：品目の重なり 2/114（2%）
 
 ## 出どころが1か所だけの欄（裏が薄い。穴埋めの検索の対象・4-23）
@@ -16962,6 +16991,7 @@
 - ACCURE Battery Intelligence｜採用・広告の製品［不明］
 - ACT Co., Ltd.｜採用・広告の製品［不明］
 - ACT Co., Ltd.｜連絡先［不明］
+- ADDITIVE METAL INDUSTRY (AMI) SAS｜SNS・note（note・本文）［不明］
 - ADDITIVE MONITORING, INC.｜採用・広告の製品［不明］
 - AIRBORNE｜採用・広告の製品［市場規模］
 - AIT Goehner GmbH｜採用・広告の製品［不明］
@@ -18068,6 +18098,7 @@
 - SHANDONG PENGWO LASER TECHNOLOGY CO.,LTD｜採用・広告の製品［不明］
 - SHIMADA｜採用・広告の製品［不明］
 - SHINING 3D｜製造業の実績［不明］
+- SICHUAN RONGGE PRECISION TOOLS CO., LTD｜採用・広告の製品［不明］
 - SMART MACHINE TOOL｜採用・広告の製品［不明］
 - SPARETECH｜採用・広告の製品［不明］
 - SPREAD AI｜採用・広告の製品［不明］
@@ -18122,6 +18153,7 @@
 - Shenzhen TwoTrees Technology Co.,Ltd.｜規模・親会社［不明］
 - Shepherdinsurance｜採用・広告の製品［不明］
 - Shepherdinsurance｜規模・親会社［不明］
+- Shining 3D Technology GmbH｜製造業の実績［不明］
 - Shinkei｜採用・広告の製品［不明］
 - Shipoway｜規模・親会社［売上・決算］
 - Shipoway｜採用・広告の製品［不明］
@@ -18550,6 +18582,7 @@
 - AMOB S.A.
 - AMPOWER GmbH & Co. KG
 - AMPTECH
+- AMPlify Expertise FlexKapG
 - AMSIS GmbH
 - ANAGLYPH LTD
 - ANDREAS MAIER GmbH & Co. KG
@@ -18569,6 +18602,7 @@
 - APSARA TECHNOLOGIES
 - ARAB BASALT
 - ARGOMATIC
+- ARI MAKİNA TAKIM TEZGAHLARI SAN.VE TİC.LTD.ŞTİ.
 - ARIX CNC MACHINES CO., LTD.
 - ARKU MASCHINENBAU GMBH
 - ARMADA YAZILIM A.Ş.
@@ -18591,6 +18625,7 @@
 - AUROS
 - AUTHENTISE LTD
 - AUTOMATOR
+- AVABIS DANIŞMANLIK VE TİC. LTD. ŞTİ.
 - AVENCO ROBOTIK VE OTOMASYON SANAYI VE TICARET LIMITED SIRKETI
 - AVIACOMP
 - AVIOCHEM
@@ -18617,6 +18652,7 @@
 - Additive Assurance Pty Ltd
 - Additive Center
 - Additive Flow
+- Additive Innovation & Manufacturing Sweden AB
 - Additive Manufacturing Austria (AM-Austria) E.V.  Verein zur Förderung der Additiven Fertigung
 - Additive Manufacturing CRC Limited
 - Additive Manufacturing Users Group, Inc.
@@ -18661,6 +18697,7 @@
 - Amenli
 - AmiSter S.A.
 - Amtechnologies
+- Anabolic Mechanics
 - Andium
 - Andromedasurgical
 - Anecdotes
@@ -18686,6 +18723,7 @@
 - Artisan
 - Asociacion Centro Tecnologico Ceit
 - Assemblyhoa
+- Assfalg GmbH
 - Astrix
 - Ati Motors
 - Ati Robotics 🇮🇳🇺🇸
@@ -18711,6 +18749,7 @@
 - BAQ GmbH Automatisierung & QS
 - BARIŞ POLİMER SAN. İTH. İHR. END. VE TİC. LTD. ŞTİ.
 - BARLOAD MACHINE CO.,LTD.
+- BARTEKNİK MAKİNA SERVİS & SERVİS ÇUBUK SÜRÜCÜ SİSTEMLERİ SAN. TİC. LTD. ŞTİ.
 - BARUFFALDI
 - BAYAB INDUSTRIE
 - BAYKAL MAKİNA SAN. VE TİC. A. Ş.
@@ -18719,8 +18758,10 @@
 - BBGFecomaterials
 - BCODEAUTOMATION
 - BDF DIGITAL
+- BEHRINGER EISELE
 - BEKA-MAK MAKİNA SANAYİ VE TİC. A. Ş.
 - BENDEL Werkzeuge GmbH & Co. KG
+- BERGAMINI Srl
 - BERK GAZ KİMYA ENERJİ SAN. TİC.LTD.ŞTİ
 - BERND SIGMUND GMBH
 - BERNDORF
@@ -18729,12 +18770,14 @@
 - BETTER PRECISION TOOLS CO.,LTD
 - BETTERIAL Co., Ltd.
 - BFT BURZONI
+- BIEL MAKİNE SANAYİ VE TİCARET A.Ş.
 - BIRLIK TICARET
 - BISON BİAL S.A
 - BITREZ
 - BLASER SWİSSLUBE
 - BLUM NOVOTEST GMBH
 - BODOR LASER TURKEY MAKİNA TİCARET LİMİTED ŞİRKETİ
+- BOEHLERİT SERT METAL VE TAKIM SAN. VE TİC. A.Ş.
 - BOND-LAMINATES
 - BONETTI
 - BONİTA TURİZM VE İNŞAAT A.Ş.
@@ -18797,6 +18840,7 @@
 - BÜLENT SAĞBİLGE HMC LAZER SERVİS
 - BİEM LASER MAKİNA VE OTOMASYON SAN. TİC. LTD. ŞTİ.
 - BİLGİNOĞLU ENDÜSTRİ MALZ. SAN. TİC. A.Ş.
+- BİLOL METAL İŞLEME MERKEZİ SAN. VE TİC. LTD.ŞTİ.
 - BİMAKSAN CNC TAKIM TEZGAHLARI .SAN VE TİC. LTD. ŞTİ.
 - C-Ask
 - C. CRAMER & CO. GMBH
@@ -19134,6 +19178,7 @@
 - FEHLMANN AG MASCHINENFABRIK
 - FELM
 - FFG DMC
+- FGF Technology B.V.
 - FIBERMAX LTD
 - FIBERTECH GROUP
 - FIBRECOAT
@@ -19144,6 +19189,7 @@
 - FMB MASCHINENBAUGESELLSCHAFT GMBH UND CO.KG
 - FORBA MAKİNA SAN. TİC. LTD. ŞTİ.
 - FORCE ONE MACHINERY CO., LTD.
+- FORM MAKİNE CNC TAKIM TEZG SAN VE TİC LTD ŞTİ
 - FORMIC Transportsysteme
 - FOSHAN HUIBAISHENG LASER TECHNOLOGY CO. LTD.
 - FRANCE ADDITIVE - FILIERE IMPRESSION 3D
@@ -19198,6 +19244,7 @@
 - Fraunhofer-Institut für Lasertechnik ILT
 - Fraunhofer-Institut für Produktions- anlagen und Konstruktionstechnik IPK
 - Fraunhofer-Institut für Werkstoff- und Strahltechnik IWS
+- Fraunhofer-Institut für Werkzeugmaschine und Umformtechnik IWU Kompetenzfeld Additive Fertigung
 - Freemelt AB
 - Freightquip
 - Freterium
@@ -19212,6 +19259,7 @@
 - GAVAZZI TESSUTI
 - GBN Systems GmbH
 - GBZ Mannheim GmbH & Co. KG
+- GDS MAKİNA TUTUCU SİSTEMLERİ SAN. VE TİC. LTD. ŞTİ.
 - GE.FIM
 - GEFERTEC GmbH
 - GELİŞİM ELEKTROMEKANİK LTD. ŞTİ.
@@ -19219,6 +19267,7 @@
 - GENESİS KALIP APARAT MÜHENDİSLİK SAN. VE TİC. LTD.ŞTİ.
 - GENTEC ELECTRO-OPTİCS, İNC
 - GEO Nation Co. Ltd
+- GEOMOK CO., LTD.
 - GESKO CNC TAKIM TEZGAHLARI SANAYI VE TICARET LIMITED SIRKETI
 - GF Casting Solutions Novazzano SA
 - GFIR
@@ -19226,6 +19275,7 @@
 - GFS Gravity Srl
 - GILARDONI S.p.A
 - GKN Powder Metallurgy GmbH
+- GNN CNC TAKIM TEZGAHLARI SAN. LTD. ŞTİ.
 - GOD BM
 - GPA AUTOMATION
 - GRAFE GmbH & Co. KG
@@ -19242,6 +19292,7 @@
 - GTV Verschleißschutz GmbH
 - GUANGDONG HUASHENG NANOTECHNOLOGY CO., LTD.
 - GUNNAR AG
+- GUOHONG MAKİNA EKİPMANLARI İMALAT LİMİTED ŞİRKETİ
 - GUZTEC POLYMERS SRL
 - GYSL Abrasives Company
 - Gangrou Chuangxiang (Huizhou) Technology Co., Ltd
@@ -19297,20 +19348,24 @@
 - Grenzebach Additive Solutions GmbH
 - Grepdata
 - GrindoSonic BV
+- Grip Perfect
 - Gränges Powder Metallurgy SAS
 - Guangdong Youhui Technology Co., Ltd.
 - Guangzhou Seal Laser Rapid Prototype Co., Ltd.
 - GÖKHAN METAL TEKNİK HIRDAVAT TİC. VE SAN. LTD. ŞTİ.
 - GÜNEY TALAŞLI İMALAT MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ
+- GÜRİŞ İŞ MAKİNALARI END. A.Ş.
 - H3X
 - HAEDO
 - HAEJEON INDUSTRIAL Co., LTD.
 - HAGE Sondermaschinenbau GmbH
 - HAIDLMEIR
 - HAIMER DIŞ TİC. LTD. ŞTİ.
+- HAIWEI TURKEY MAKİNE DIŞ TİC. LTD. ŞTİ.
 - HAN ELEKTRONİK VE MEKANİK SANAYİ İÇ VE DIŞ TİC. LTD. ŞTİ.
 - HAN SONG
 - HANGUK MOLD CO., LTD.
+- HANKO MAKİNA SAN. VE TİC.LTD.ŞTİ.
 - HARLİNGEN TOOLS
 - HARTECH
 - HBS TECH.,CO.
@@ -19353,6 +19408,7 @@
 - Happyrobot
 - Harmonic
 - Harperinsure
+- Hartmetall-Werkzeugfabrik Paul Horn GmbH
 - Haut
 - Headmade Materials GmbH
 - Healthsherpa
@@ -19455,6 +19511,7 @@
 - J. Schneeberger Maschinen AG
 - JIANGSU BOSHANG INDUSTRIAL EQUIPMENT CO., LTD.
 - JIANGSU CHENGUANG CNC MACHINE TOOL
+- JIANGSU GRINDING DOCTOR ABRASIVES CO., LTD.
 - JIANGSU SAMMLITE MACHINERY CO.,LTD.
 - JINHAP CO,.LTD
 - JINSAN TECHWIN
@@ -19463,6 +19520,7 @@
 - JOBS S.p.A.
 - JOEN LIH MACHINERY CO. LTD.
 - JS CHEM CORPORATION
+- JULIA UTENSILI SRL
 - Jalman Precision Co.,Ltd.
 - Jiangmen Xingsheng Precision Manufacturing Co., Ltd.
 - Jiangsu Global Laser Box Digital Technology Co., Ltd.
@@ -19485,6 +19543,7 @@
 - KAON POLYMER
 - KAR METAL MAKİNE SANAYİ VE TİCARET ANONİM ŞİRKETİ
 - KAR-TES KESİCİ TAKIMLAR SAN.VE TİC.LTD.ŞTİ.
+- KB Prüftechnik GmbH
 - KELO Robotics
 - KELİTE CNC TEKNOLOJİLERİ İTH. İHR. VE SAN. TİC. LTD. ŞTİ.
 - KEN ICHI MACHINE CO., LTD.
@@ -19502,6 +19561,7 @@
 - KSB SE & Co. KGaA
 - KVS Ltd.
 - Kandou AI
+- Kangshuo
 - Kassow Robots
 - Kernalbio
 - Keycard
@@ -20004,12 +20064,16 @@
 - SBO Precision Technology
 - SCHAUMBURG MAKİNE TEKNOLOJİLERİ İMALATI İÇ VE DIŞ TİC. LTD.ŞTİ.
 - SCIGRIP
+- SECKLER AG
 - SEKTÖREL TANITIM GRUBU REKLAMCILIK VE TİC. LTD. ŞTİ.
 - SEOIL ELECTRONICS
 - SEON Technologies Kft.
+- SEZGİN LAZER MAKİNE SAN. VE TİC. LTD. ŞTİ.
 - SEZGİNLER MAKİNA SAN. VE TİC. A. Ş.
 - SGM srl New TEM
+- SHANDONG OUNUOWEI NUMERICAL CONTROL TOOLS CO.,LTD
 - SHD Composites
+- SHIJIAZHUANG ANJIE ELECTRIC CO.,LTD.
 - SHIN YAIN
 - SIERA.AI
 - SILMAX
@@ -20019,11 +20083,16 @@
 - SKA MAKİNA OTOM. İTH. İHR. SAN. VE TİC. LTD. ŞTİ.
 - SMARTES TEKNOLOJİ YAZILIM DANIŞMANLIK SANAYİ VE TİCARET ANONİM ŞİRKETİ
 - SMOX Smart Logistics
+- SMP Technik
 - SMS group GmbH
+- SOLİDCUT KESİCİ TAKIMLAR HIRDAVAT SAN. VE TİC. LTD. ŞTİ.
 - SONOTEC GmbH
+- SORALUCE
 - SP AERO
 - SPECTRO Analytical Instruments GmbH
+- SRK OTOMOTİV YAN SAN. VE TİC. A.Ş.
 - STIRTEC
+- SUHNER SCHWEIZ AG.
 - SUPER PLUS TECH
 - SWANCOR ROBOTECH
 - SYNAOS
@@ -20041,6 +20110,7 @@
 - Scantech Digital GmbH
 - Schaeffler Sondermaschinenbau AG & Co. KG
 - Schaeffler Special Machinery
+- Schaublin SA
 - Schlenk Metallic Pigments GmbH
 - Schmid & Wezel GmbH
 - Schreck GmbH
@@ -20134,6 +20204,7 @@
 - Superior Intelligent Manufacturing ( Shenzhen) Limited
 - Superkalam
 - Sustainable Steel Region - On demand 2033
+- Suzhou Han\\\\ s Songu Intelligent Equipment Co.,Ltd
 - Svara
 - Sweet
 - Sweet Security
@@ -20146,10 +20217,14 @@
 - Synatics GmbH
 - Synera
 - Synera GmbH
+- SİNTEK MÜHENDİSLİK MAK. SAN. VE TİC. LTD. ŞTİ.
+- T.Ş.T. LİFT AMORTİSÖR OTOM. YED. PAR. SAN. TİC. LTD. ŞTİ.
+- TAIZHOU KELITE TOOLS CO.,LTD.
 - TANIOBIS GmbH
 - TARTLER GmbH
 - TB Carbon co, Ltd.
 - TCN - Techniques Chimiques Nouvelles
+- TEKNİK DÖKÜM KAPLAMA MALZEMELERİ SANAYİ VE TİCARET ANONİM ŞİRKETİ
 - TERRA Engineering, Ltd.
 - TEXMER GmbH
 - TOOLSPRESS
@@ -20306,6 +20381,7 @@
 - Wuhan Easymfg Technology Co., Ltd
 - Wuhan Luojia Intelligent Technology Co. , Ltd
 - Wuhu R3D Technology Co., LTD.
+- Wuxi Aliz 3D Technology Co., Ltd
 - Wuxi Ubest New Materials Technology Co. , Ltd
 - WÖHR Autoparksysteme
 - X3DMedia Ltd.
@@ -20386,9 +20462,11 @@
 - xBeam / NVO Chervona Hvylia
 - xolo GmbH
 - xpanner.com
+- İBRAHİM ÜMİT MAKİNA SAN. TİC. LTD. ŞTİ.
 - İDEAL MAKİNA END. ÜRÜN. SAN. VE TİC. A.Ş.
 - İHSAN KOÇAK MAKİNA SANAYİ VE TİCARET A.Ş.
 - İMAŞ MAKİNE SAN. A.Ş.
+- İNOVASYON CNC MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ
 - İZTES TESTERE VE MAKİNA SAN.TİC.LTD.ŞTİ
 - İĞREK MAKİNA SANAYİ VE TİC. A. Ş.
 - ⭐️Divergent3D
@@ -20439,7 +20517,7 @@
 
 ## 時間の三角測量（4-95・機械）
 - 同じ品目・年・単位・文脈で、別の取得日の値が1割超ずれた欄：0件（取り直しで変わった。版・ページの差し替え・別の表の混入を本文で確かめるまで、どちらも採らない）
-- すべての引用が1つの取得日に固まった品目：1967件／1967件（時を変えた取り直しが無い。結論に効く品目から次の回で取り直す）
+- すべての引用が1つの取得日に固まった品目：1974件／1974件（時を変えた取り直しが無い。結論に効く品目から次の回で取り直す）
 
 ## 二重の選別の疑い（4-95・機械）
 - 調査の回答の値で平均・1人あたりを語る品目：0件。標本は「答えた先かつ残った先」。四分位の幅が狭くても中心が上にずれうるので、全数の統計（経済センサス・工業統計）の同じ欄と並べるまで向き・水準の根拠にしない
@@ -20452,7 +20530,7 @@
 - 1つの品目に別々の13桁の法人番号が2つ以上ある品目：0件（同名の別法人・グループ会社の疑い。本店所在地・法人種別で1つに決めるまで数字を足さない）
 
 ## 同じ出どころの中の複数の値（4-96・機械）
-- 同じホスト・品目・年・単位で別の値が2つ以上ある品目：1118件。scan.md で、どの値を採ったかの規則（表の値・通年・確報・低い側・4-21）を1行で書く
+- 同じホスト・品目・年・単位で別の値が2つ以上ある品目：1119件。scan.md で、どの値を採ったかの規則（表の値・通年・確報・低い側・4-21）を1行で書く
   - 11X
   - 1Mind
   - 1Up
@@ -20464,10 +20542,10 @@
   - A-TECH SOLUTION CO.,LTD.
   - ACCURE Battery Intelligence
   - ACT Co., Ltd.
+  - ADDITIVE METAL INDUSTRY (AMI) SAS
   - ADDITIVE MONITORING, INC.
   - AIRBORNE
   - AKSA CARBON
-  - ALLIX Co., Ltd.
 
 ## ストックとフロー・重み付きの回収率（4-97・機械）
 - 売上・総額・市場規模の金額で、期間も年も書かれていないもの：28件（22品目）。何か月分の量か（フロー）、ある時点の残高か（ストック）が分からないので、年間の値と同じ欄で比べない（4-94 を補う）
@@ -20597,7 +20675,7 @@
   - Autoflow：1件
   - Conversenow：1件
   - Windsor：1件
-- 元社員・退職者・OB の証言の引用：1005件。辞めた経緯（良い別れか悪い別れか）で見方が偏り、今の中の事実とは時点も違うので【言明】にとどめ、時点を添える（4-46・4-94）
+- 元社員・退職者・OB の証言の引用：1007件。辞めた経緯（良い別れか悪い別れか）で見方が偏り、今の中の事実とは時点も違うので【言明】にとどめ、時点を添える（4-46・4-94）
   - Alembic：A Fortune 500 B2B technology leader expanded its s
   - Alembic：See how a Fortune 500 technology company used Alem
   - Evocon：At the heart of our company is a supportive, engag
@@ -20637,8 +20715,8 @@
   - Qualified（%・7件・平均÷中央値 21.0・最小 8・最大 4109）
   - CES（社・8件・平均÷中央値 18.8・最小 9・最大 4100）
 - 刊行終了の年鑑・名簿（帝国データバンク会社年鑑・全国企業あれこれランキングは2025年で終了ほか）を出典にした引用：0件、うち2026年以降の値：0件。最新版として扱わず、2026年以降の値はどこからの写しかを先に疑う
-- 今回捨てた引用の理由の内訳：2744件・10種。捨てた情報は新しい事実が出たら見直す（多い理由から、正しい数字まで捨てていないかを正解例で点検・4-38・4-47）
-  - 見出し・題名・検索結果の抜粋（4-5）：2340件
+- 今回捨てた引用の理由の内訳：2747件・10種。捨てた情報は新しい事実が出たら見直す（多い理由から、正しい数字まで捨てていないかを正解例で点検・4-38・4-47）
+  - 見出し・題名・検索結果の抜粋（4-5）：2343件
   - 生のIPアドレス・スパムのURL（4-109）：229件
   - 規模区分の境目（4-5）：62件
   - 金額の階級の境目（4-40）：33件
@@ -20808,7 +20886,7 @@
 ## 直しの偏り・相手国の付け方・最古の掲載・強い語の裏（4-128・機械）
 - 同じ欄・同じ年に速報と確報・改定がそろう組：0組（確報で上に直った 0組・下に直った 0組）。偏りの判定には3組以上で片側が他方の2倍＋1以上を要する（4-128）
 - 貿易の数字の行：87件のうち、相手国の付け方（輸入は原産国・輸出は最終仕向国など）の語がある行：0件、輸送の時間差の語がある行：0件。2国の数字を突き合わせる前に、①食い違いを総額に対する割合で測り ②CIF/FOB・時間差（年末の船便は翌年に入る）・相手国の付け方・範囲の順で元を調べる（4-117・4-127・4-128）
-- 同じ品目で同じ値が2ホスト以上に出る組：190組。取得日のいちばん古いホストを元の候補として先に本文で確かめる（取得日は掲載日ではないので、元と決めるのは公開日を本文で見てから・4-24・4-128）
+- 同じ品目で同じ値が2ホスト以上に出る組：191組。取得日のいちばん古いホストを元の候補として先に本文で確かめる（取得日は掲載日ではないので、元と決めるのは公開日を本文で見てから・4-24・4-128）
   - Botika：90.0% → 最古 botika.com（2026-12-01）／3ホスト
   - Cybord：100.0% → 最古 cybord.ai（2026-11-11）／3ホスト
   - Boldvoice：100.0% → 最古 boldvoice.com（2026-12-01）／3ホスト

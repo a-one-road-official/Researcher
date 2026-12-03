@@ -9,7 +9,7 @@
  ],
  "context": "検証",
  "kind": "market",
- "researched_at": "2026-12-01T19:19:12.900766+00:00",
+ "researched_at": "2026-12-03T13:32:00.765019+00:00",
  "evidence": {
   "実例": [
    {
@@ -39,22 +39,17 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/jpss4691/n/n82677ad30b36",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/dr_a_1/n/n692152ed028e",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/jpss4691/n/n4369071dc5aa",
+    "url": "https://note.com/jpss4691/n/n82677ad30b36",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/houkago_shikaku/n/n027958a5fba8",
+    "url": "https://note.com/jpss4691/n/n4369071dc5aa",
     "status": "ok",
     "method": "http"
    },
@@ -69,17 +64,22 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/eisei_ai_channel/n/n1eb5b346c26d",
+    "url": "https://note.com/pe_safety/n/nce3ba82e4f58",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://fufumumu-design.com/eisei1-suuji/",
+    "url": "https://yutaroulabs.com/blog/biyoshi-magirawashii-suji/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/quiet_flea3113/n/nb8469798e0c5",
+    "url": "https://note.com/narumi_ai/n/n7b7367c428e7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/apt_oriole1681/n/nacba427d5e78",
     "status": "ok",
     "method": "http"
    },
@@ -87,11 +87,6 @@
     "url": "https://anzeninfo.mhlw.go.jp/yougo/yougo24_1.html",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://portal.humy.ai/ja/ai/library/tutor/details/1fc9ff43-2ae5-42f0-a152-73cbd7755351",
-    "status": "ok",
-    "method": "browser"
    },
    {
     "url": "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
@@ -109,6 +104,11 @@
     "method": "http"
    },
    {
+    "url": "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000007/7612/000246336.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
     "url": "https://imm.or.jp/program/docs/anzen.pdf",
     "status": "ok",
     "method": "pdf"
@@ -119,19 +119,19 @@
     "method": "http"
    },
    {
-    "url": "https://www2.ebase-jp.com/ebase_conference_partner/DispDetail_Case_eB_BOOK.do?itemID=t000100000356&volumeName=00018",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.nishi.or.jp/shisei/seisaku/tabunkakyosei/nia/Publications.files/web13e.pdf",
-    "status": "http_404",
-    "method": "pdf"
-   },
-   {
     "url": "https://www.mlit.go.jp/totikensangyo/const/content/001603865.pdf",
     "status": "ok",
     "method": "pdf"
+   },
+   {
+    "url": "https://cp.pfa.or.jp/benesse/about/assets/file/1_02_2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://note.com/quiet_flea3113/n/nb8469798e0c5",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://www.city.mihara.hiroshima.jp/uploaded/attachment/143684.pdf",
@@ -149,12 +149,12 @@
     "method": "browser"
    },
    {
-    "url": "https://www.nasw.org/article/statistics-journalism-handle-care",
+    "url": "https://rss.org.uk/resources/resources-for-journalists/online-courses-for-journalists/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://rss.org.uk/resources/resources-for-journalists/online-courses-for-journalists/",
+    "url": "https://www.nasw.org/article/statistics-journalism-handle-care",
     "status": "ok",
     "method": "http"
    },
@@ -182,16 +182,16 @@
     "https://note.com/shikaku100_lab/n/n8192efe55db6",
     "https://note.com/cool_boar7891/n/nbcb053765785",
     "https://note.com/jpss4691/n/nd9a48c275d69",
-    "https://note.com/jpss4691/n/n82677ad30b36",
     "https://note.com/dr_a_1/n/n692152ed028e",
+    "https://note.com/jpss4691/n/n82677ad30b36",
     "https://note.com/jpss4691/n/n4369071dc5aa",
     "https://note.com/jpss4691/n/n63d4e38ebf05",
-    "https://note.com/jpss4691/n/n66f754375f36",
     "https://note.com/jpss4691/n/nd1a4bd6c0700",
-    "https://note.com/jpss4691/n/n9176c720f7e6"
+    "https://note.com/jpss4691/n/n9176c720f7e6",
+    "https://note.com/jpss4691/n/nc04ac1e66e3f"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -199,15 +199,15 @@
   {
    "query": "数字の衛生の経験則の全文（英国王立統計学会 Getstats・David Walker の12の経験則の解説・平均の種類・誤差・一定の人数あたり・4-113） note",
    "results": [
-    "https://note.com/houkago_shikaku/n/n027958a5fba8",
     "https://note.com/ideal_zephyr3268/n/n566632c42a8c",
     "https://note.com/eager_mint4793/n/n6b37681c33c9",
-    "https://note.com/eisei_ai_channel/n/n1eb5b346c26d",
-    "https://fufumumu-design.com/eisei1-suuji/",
-    "https://note.com/quiet_flea3113/n/nb8469798e0c5",
-    "https://note.com/study_room358/n/n87141aaedd4a",
-    "https://note.com/ideal_zephyr3268/n/ndb21df588f40",
-    "https://note.com/chokuzen_note/n/n8a687d2338d4",
+    "https://note.com/shikaku100_lab/n/n8192efe55db6",
+    "https://note.com/pe_safety/n/nce3ba82e4f58",
+    "https://yutaroulabs.com/blog/biyoshi-magirawashii-suji/",
+    "https://note.com/narumi_ai/n/n7b7367c428e7",
+    "https://note.com/apt_oriole1681/n/nacba427d5e78",
+    "https://www.nishi.or.jp/kosodate/kyoiku/shakaikyoiku/ibashozukuri/ibasyo_kaisainaiyou.files/0809naruohigashi.pdf",
+    "https://www.mhlw.go.jp/content/000539604.pdf",
     "https://note.com/quiet_flea3113/n/n8d60c6fd3159"
    ],
    "engines": [
@@ -220,18 +220,18 @@
    "query": "数字の衛生の経験則の全文（英国王立統計学会 Getstats・David Walker の12の経験則の解説・平均の種類・誤差・一定の人数あたり・4-113） やり方",
    "results": [
     "https://anzeninfo.mhlw.go.jp/yougo/yougo24_1.html",
-    "https://portal.humy.ai/ja/ai/library/tutor/details/1fc9ff43-2ae5-42f0-a152-73cbd7755351",
     "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
     "https://lawzilla.jp/law/347M50002000032",
     "https://www.bizwalk.or.jp/leaflet_3.html",
+    "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000007/7612/000246336.pdf",
     "https://imm.or.jp/program/docs/anzen.pdf",
     "https://laws.e-gov.go.jp/law/323M40000100023/",
     "https://www.mlit.go.jp/totikensangyo/const/content/001603865.pdf",
-    "https://www.ukaru-ai.com/guide/eisei-hitsuyou-kanki",
-    "https://soumujinji-room.com/anzen-eisei-iinkai-unei/"
+    "https://eiseiwork.jp/eiseikanrisha-kankei-hourei-study/",
+    "https://note.com/ideal_zephyr3268/n/nd256b51fbce3"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -241,54 +241,54 @@
    "results": [
     "https://anzeninfo.mhlw.go.jp/yougo/yougo24_1.html",
     "https://rakupasu.com/column/heinrich-law",
-    "https://www2.ebase-jp.com/ebase_conference_partner/DispDetail_Case_eB_BOOK.do?volumeName=00018&itemID=t000100000356",
-    "https://www.nishi.or.jp/shisei/seisaku/tabunkakyosei/nia/Publications.files/web13e.pdf",
     "https://www.mlit.go.jp/totikensangyo/const/content/001603865.pdf",
+    "https://cp.pfa.or.jp/benesse/about/assets/file/1_02_2.pdf",
+    "https://note.com/quiet_flea3113/n/nb8469798e0c5",
     "https://www.city.mihara.hiroshima.jp/uploaded/attachment/143684.pdf",
     "https://www.issoh.co.jp/column/details/4566/",
     "https://www.fc-soft.jp/media/useful_info/a93",
-    "https://ja.wikipedia.org/wiki/ハインリッヒの法則",
-    "https://eisei-goukaku.com/health-supervisor-trick-question-practice-examples/"
+    "https://www.jcma.or.jp/wp-content/uploads/2010/03/06-shiryou.pdf",
+    "https://eiseiwork.jp/eiseikanrisha-kankei-hourei-study/"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 16
   },
   {
    "query": "Getstats number hygiene rules explained in full Royal Statistical Society journalists",
    "results": [
     "https://dr.lib.iastate.edu/server/api/core/bitstreams/2a4e633c-395e-48d5-b83d-18d416c8173e/content",
-    "https://www.nasw.org/article/statistics-journalism-handle-care",
     "https://rss.org.uk/resources/resources-for-journalists/online-courses-for-journalists/",
+    "https://www.youtube.com/watch?v=_qioPxHuk0U",
+    "https://www.nasw.org/article/statistics-journalism-handle-care",
     "https://osr.statisticsauthority.gov.uk/publications/statistical-literacy-research/pages/6/",
     "https://journalistsresource.org/wp-content/uploads/2015/03/CIJ_Statistics_for_Journalists_26_05_11.pdf",
     "https://statslaw.wordpress.com/",
     "https://sciencemediacentre.es/en/short-guide-statistics-journalists-how-open-black-box-scientific-study",
     "https://blogs.acu.edu/reporting/files/2012/11/Working_with_Numbers_and_Statistics.pdf",
-    "https://www.ukjournohub.com/data-journalism/statistics-for-journalists",
     "https://www.journalism.co.uk/getstats-12-number-hygiene-rules-journalists/"
    ],
    "engines": [
     "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 16
   },
   {
    "query": "site:note.com 数字の衛生の経験則の全文（英国王立統計学会 Getstats・David Walker の12の経験則の解説・平均の種類・誤差・一定の人数あたり・4-113）",
    "results": [
     "https://note.com/shikaku100_lab/n/n8192efe55db6",
     "https://note.com/cool_boar7891/n/nbcb053765785",
-    "https://note.com/jpss4691/n/nbe2abaf06811",
-    "https://note.com/jpss4691/n/ne64ad0ecd4ae",
     "https://note.com/jpss4691/n/nd9a48c275d69",
-    "https://note.com/jpss4691/n/n82677ad30b36",
     "https://note.com/dr_a_1/n/n692152ed028e",
-    "https://note.com/jpss4691/n/n66f754375f36",
+    "https://note.com/jpss4691/n/nbe2abaf06811",
+    "https://note.com/jpss4691/n/n82677ad30b36",
     "https://note.com/jpss4691/n/n4369071dc5aa",
-    "https://note.com/jpss4691/n/nd1a4bd6c0700"
+    "https://note.com/jpss4691/n/nd1a4bd6c0700",
+    "https://note.com/jpss4691/n/n91dbbee86f47",
+    "https://note.com/jpss4691/n/n63d4e38ebf05"
    ],
    "engines": [
     "ddgs:google",
@@ -300,15 +300,15 @@
    "query": "site:x.com 数字の衛生の経験則の全文（英国王立統計学会 Getstats・David Walker の12の経験則の解説・平均の種類・誤差・一定の人数あたり・4-113）",
    "results": [
     "https://x.com/lecsyaroushi/all",
-    "https://x.com/miyakomx",
     "https://x.com/columbus_ceo/status/2048586830506033280",
+    "https://x.com/miyakomx",
+    "https://x.com/masaki_kobashi",
     "https://x.com/waterfall27fly",
+    "https://x.com/miosharoshi",
+    "https://x.com/fanfanstepp",
     "https://x.com/nerimarima1",
     "https://x.com/mklaoshi",
-    "https://x.com/AkitsuMizuho/with_replies",
-    "https://x.com/ugotii",
-    "https://x.com/rudobico",
-    "https://x.com/kayamakoto"
+    "https://x.com/AkitsuMizuho/with_replies"
    ],
    "engines": [
     "ddgs:google",
@@ -319,76 +319,49 @@
   {
    "query": "site:linkedin.com 数字の衛生の経験則の全文（英国王立統計学会 Getstats・David Walker の12の経験則の解説・平均の種類・誤差・一定の人数あたり・4-113）",
    "results": [
-    "https://jp.linkedin.com/in/%E5%81%A5%E5%8F%B8-%E4%B8%89%E6%B2%A2-52485b393",
+    "https://jp.linkedin.com/in/kss-uchiyama",
     "https://jp.linkedin.com/in/shogo-takasuka",
     "https://jp.linkedin.com/in/manu-otero990",
-    "https://jp.linkedin.com/in/%E5%A4%A7%E6%A8%B9-daiju-dobashi-%E5%9C%9F%E6%A9%8B-30365295",
-    "https://jp.linkedin.com/in/kss-uchiyama",
     "https://jp.linkedin.com/in/%E6%94%BF%E6%98%8E-%E9%95%B7%E5%9D%82-a4b4ab2a7",
-    "https://jp.linkedin.com/in/%E6%86%B2%E4%B8%80-gohara-san-%E5%90%88%E5%8E%9F-9451461ab",
-    "https://pt.linkedin.com/in/joanauve",
-    "https://br.linkedin.com/in/carlos-kubrusly-3ab8aa20",
-    "https://in.linkedin.com/in/sneha-koppula-5426a0126"
+    "https://jp.linkedin.com/in/%E6%86%B2%E4%B8%80-gohara-san-%E5%90%88%E5%8E%9F-9451461ab"
    ],
    "engines": [
-    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 13
+   "n_hits": 5
   },
   {
    "query": "site:facebook.com 数字の衛生の経験則の全文（英国王立統計学会 Getstats・David Walker の12の経験則の解説・平均の種類・誤差・一定の人数あたり・4-113）",
    "results": [
     "https://www.facebook.com/junsasakimd/posts/%E8%AA%A4%E5%9A%A5%E6%80%A7%E8%82%BA%E7%82%8E%E3%81%AE1%E5%B9%B4%E7%94%9F%E5%AD%98%E7%8E%87%E3%81%AF50-%E5%85%A5%E9%99%A2%E3%81%97%E3%81%A6%E3%82%821530%E3%81%AE%E6%96%B9%E3%81%8C1%E3%81%8B%E6%9C%88%E4%BB%A5%E5%86%85%E3%81%AB%E4%BA%A1%E3%81%8F%E3%81%AA%E3%82%89%E3%82%8C%E3%81%AA%E3%82%93%E3%81%A8%E3%81%8B%E9%80%80%E9%99%A2%E3%81%A7%E3%81%8D%E3%81%A6%E3%82%821%E5%B9%B4%E4%BB%A5%E5%86%85%E3%81%AE%E5%86%8D%E7%99%BA%E3%83%AA%E3%82%B9%E3%82%AF%E3%81%AF3050%E7%A8%8B%E5%BA%A6-%E3%81%93%E3%82%8C%E3%81%AF%E5%A4%9A%E3%81%8F%E3%81%AE%E5%A0%B4%E5%90%88%E7%AA%81%E7%84%B6%E3%81%AE%E4%B8%8D%E9%81%8B%E3%81%AA/26924840080468508/",
-    "https://www.facebook.com/ihope.international/",
     "https://www.facebook.com/tampon.tw/posts/%E4%BE%86%E8%A8%AA%E5%87%B1%E5%A8%9C%E7%94%9F%E7%90%86%E7%94%A8%E5%93%81%E5%8D%9A%E7%89%A9%E9%A4%A8%E5%B0%B1%E9%80%81%E5%A5%BD%E7%A6%AE-%E6%9C%80%E5%A4%9A%E7%9A%84%E4%BE%86%E8%87%AA%E4%B8%96%E7%95%8C%E7%9A%84%E5%A4%9A%E5%85%83%E7%94%9F%E7%90%86%E7%94%A8%E5%93%81%E9%83%BD%E5%9C%A8%E9%80%99%E8%A3%A1%E5%90%84%E7%A8%AE%E5%A5%B3%E6%80%A7%E7%A7%91%E6%8A%80%E5%95%86%E5%93%81%E8%BA%AB%E9%AB%94%E6%A8%A1%E5%9E%8B-%E5%8F%83%E8%A7%80%E6%80%A7%E5%B9%B3%E4%B8%8D%E5%B0%8F%E5%AE%A4%E5%8A%A0%E5%85%A5%E5%87%B1%E5%A8%9C%E5%AE%98%E6%96%B9line%E5%A5%BD%E5%8F%8B%E5%8F%AA%E9%9C%803%E6%AD%A5%E9%A9%9F%E5%B0%B1%E9%80%81%E5%87%B1%E5%A8%9C%E6%97%A5%E7%94%A8%E8%A1%9B%E7%94%9F%E6%A3%89/1009711764528079/",
-    "https://www.facebook.com/p/%E6%98%AD%E5%92%8C%E5%A4%A7%E5%AD%A6%E3%82%B9%E3%83%88%E3%83%AC%E3%82%B9%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E7%A0%94%E7%A9%B6%E6%89%80-61553611167056/",
-    "https://www.facebook.com/p/%E9%82%A3%E9%A0%88%E3%81%BE%E3%81%A1%E3%81%A5%E3%81%8F%E3%82%8A%E5%BA%83%E5%A0%B4%E3%83%95%E3%83%AC%E3%82%B0%E3%83%A9%E3%83%B3%E3%82%B9%E3%83%95%E3%83%AA%E3%83%BC%E5%AE%9F%E8%A1%8C%E5%A7%94%E5%93%A1%E4%BC%9A-100085021218538/",
-    "https://graph.facebook.com/v2.8/10216511579321587/picture/",
+    "https://graph.facebook.com/v2.8/3496113563839670/picture/",
     "https://www.facebook.com/meribrown01/",
-    "https://www.facebook.com/jyonaneikan.jp/",
+    "https://www.facebook.com/msc.cruises.japan/posts/衛生安全対策を数字でご紹介致します対策の詳細は弊社ウェブサイトでご案内しておりますhttpsbitly3jwk0mu-aworldofdiscovery-msc/3539448812801931/",
+    "https://www.facebook.com/suzukigakuen/posts/厚木総合専門学校調理学科衛生的な手洗い検査実験数字が出るのでドキドキ/4833858270066284/",
     "https://www.facebook.com/vesljuui/posts/数字で見る牛床衛生牛の寝床の衛生と病気の発生は密接に関係しています日頃何気なく目にしている環境を数字で表してみましょう新鮮な糞便には10万個gほどの細菌が存在す/1369464286725805/",
-    "https://www.facebook.com/msc.cruises.japan/posts/衛生安全対策を数字でご紹介致します対策の詳細は弊社ウェブサイトでご案内しておりますhttpsbitly3jwk0mu-aworldofdiscovery-msc/3539448812801931/"
+    "https://www.facebook.com/temst.mori/posts/数字で会話している会社ほどムダが少ない経験則/3384524328294871/",
+    "https://www.facebook.com/sasakikankyo/posts/2876150039287429/"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 12
+   "n_hits": 9
   },
   {
    "query": "数字の衛生の経験則の全文（英国王立統計学会 Getstats・David Walker の12の経験則の解説・平均の種類・誤差・一定の人数あたり・4-113） note 社長",
    "results": [
-    "https://note.com/ideal_zephyr3268/n/n566632c42a8c",
-    "https://note.com/pe_safety/n/nce3ba82e4f58",
     "https://note.com/quiet_flea3113/n/nb8469798e0c5",
+    "https://note.com/pe_safety/n/nce3ba82e4f58",
     "https://www.rodo.co.jp/periodical/note/",
     "https://note.com/ccnataisaku/n/na426f10caa97",
-    "https://www.flierinc.com/summary/1307",
     "https://note.com/sr_story/n/n468d61fc7c6b",
-    "https://e123.jp/shokucho-worknote/",
-    "https://note.com/hr_sharoushi/n/n99280dded1c3",
+    "https://www.flierinc.com/summary/1307",
+    "https://note.com/shikaku100_lab/n/n8192efe55db6",
+    "https://note.com/apt_oriole1681/n/nacba427d5e78",
+    "https://diamond.jp/articles/-/132676?page=3",
     "https://note.com/keiri_keiei/n/nb0cb70001259"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "数字の衛生の経験則の全文（英国王立統計学会 Getstats・David Walker の12の経験則の解説・平均の種類・誤差・一定の人数あたり・4-113） X 投稿",
-   "results": [
-    "https://x.com/Yusuke_OYAMA_/status/1990358212638658938",
-    "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
-    "https://www.nishi.or.jp/shisei/seisaku/tabunkakyosei/nia/Publications.files/web13e.pdf",
-    "https://www.murc.jp/wp-json/wp/v2/column_reports/94236",
-    "https://www.johas.go.jp/wp-content/uploads/2026/10/126.pdf",
-    "https://www.campaignjapan.com/article/x-%E6%9C%89%E5%AE%B3%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84%E3%81%AE%E6%AF%94%E7%8E%87%E3%82%92%E7%99%BA%E8%A1%A8/498646",
-    "https://www.reddit.com/r/science/comments/1fjvxq/new_research_shows_that_asking_for_a_precise/?tl=ja",
-    "https://www.mhlw.go.jp/content/10800000/001547202.pdf",
-    "https://web.mit.edu/babel/src/skk-6.32/SKK-JISYO.L?utm_source=chatgpt.com",
-    "https://x.com/chunchun_gcu/status/2099839213499990270"
    ],
    "engines": [
     "ddgs:bing",
@@ -397,20 +370,30 @@
    "n_hits": 16
   },
   {
-   "query": "Getstats number hygiene rules explained in full Royal Statistical Society journalists site:linkedin.com",
+   "query": "数字の衛生の経験則の全文（英国王立統計学会 Getstats・David Walker の12の経験則の解説・平均の種類・誤差・一定の人数あたり・4-113） X 投稿",
    "results": [
-    "https://www.linkedin.com/posts/data-visualisations-numberhygiene-activity-7213822342999801856-2Dwg",
-    "https://uk.linkedin.com/in/rss-data-ethics-and-governance-section-443831295",
-    "https://www.linkedin.com/pulse/research-skills-how-practice-good-stat-hygiene-primostats-3qs3e",
-    "https://in.linkedin.com/company/royal-society-of-tropical-medicine-and-hygiene",
-    "https://pe.linkedin.com/pulse/hygiene-matters-guide-practices-production-premises-food-ali-hasan-lnocf",
-    "https://uk.linkedin.com/company/royal-statistical-society",
-    "https://es.linkedin.com/posts/economic-and-social-research-council_royal-statistical-society-are-accepting-entries-activity-7026864389857103873-OZCD"
+    "https://note.com/fslab_/n/n52c2b481ecf1",
+    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "https://x.com/telopdesignlab/status/2001066810821546322",
+    "https://researchmap.jp/blogs/blog_entries/view/76981/5f49fc7e5ed8b96ccbd521d5099f2093",
+    "https://web.hh-online.jp/upload/920791.webm",
+    "https://k5.net-research.jp/e/1346034/index.php",
+    "https://www.reddit.com/r/science/comments/1fjvxq/new_research_shows_that_asking_for_a_precise/?tl=ja",
+    "http://twitter.com/404hzl",
+    "https://www.johas.go.jp/wp-content/uploads/2026/10/126.pdf",
+    "https://x.com/chunchun_gcu/status/2099839213499990270"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
+  },
+  {
+   "query": "Getstats number hygiene rules explained in full Royal Statistical Society journalists site:linkedin.com",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   }
  ],
  "missing": {
@@ -419,16 +402,7 @@
   "一次情報の探し方": "記載なし（読んだ30頁・検索12回）",
   "失敗・落とし穴": "記載なし（読んだ30頁・検索12回）"
  },
- "new_this_run": {
-  "実例": [
-   {
-    "quote": ". Many of the programmes may no longer be active and it may be beneficial to gain further information about these in particular. For example, insight into why these programmes ended, and aspects of them that were successful or unsuccessful could increase the efficacy of future action. Furthermore,",
-    "url": "https://osr.statisticsauthority.gov.uk/publications/statistical-literacy-research/pages/6/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ]
- },
- "runs": 4,
+ "new_this_run": {},
+ "runs": 5,
  "first_researched_at": "2026-11-08T21:47:55.658169+00:00"
 }

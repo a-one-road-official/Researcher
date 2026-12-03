@@ -1,0 +1,400 @@
+{
+ "name": "HANKO MAKİNA SAN. VE TİC.LTD.ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T14:41:10.923223+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "HANKO MAKİNA SAN. VE TİC.LTD.ŞTİ. - maktekfuari.com — HANKO LTD. has 5 Mechanical and 2 Electronic Engineer to give support to customers about the solutions 5Axis machines and CAD CAM Systems. Sales and after sales support is very important for our philosophy. We are distributing 5 axis milling machines brand names as CMS, KERN, REMACONTROL.",
+    "url": "https://www.maktekfuari.com/en/brand/hanko-makina-san-ve-ticltdsti",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.hankoltd.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hankoltd.com/hakkimizda/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kompozit.org.tr/en/member/hanko-makina-ve-san-tic-ltd-sti/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.haksanmakina.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hankoltd.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hankoltd.com/iletisim/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kompozit.org.tr/en/member/hanko-makina-ve-san-tic-ltd-sti/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hankarmakina.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hankoltd.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hankoltd.com/iletisim/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kompozit.org.tr/en/member/hanko-makina-ve-san-tic-ltd-sti/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.haksanmakina.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.godaddy.com/reseller-program",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hackerone.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hp.com/h41268/live/index.aspx?qid=33344",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HANKO MAKİNA SAN. VE TİC.LTD.ŞTİ.",
+   "results": [
+    "https://www.hankoltd.com/",
+    "https://www.hankoltd.com/iletisim/",
+    "https://kompozit.org.tr/en/member/hanko-makina-ve-san-tic-ltd-sti/",
+    "https://www.maktekfuari.com/en/brand/hanko-makina-san-ve-ticltdsti",
+    "https://www.maktekfuari.com/brand/hanko-makina-san-ve-ticltdsti",
+    "https://www.turkish-manufacturers.com/companies/hanko-makina-ve-sanayi-tic-ltd-sti_16398.html",
+    "https://www.haksanmakina.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社HANKO MAKİNA SAN. VE TİC.LTD.ŞTİ.",
+   "results": [
+    "https://www.hankoltd.com/",
+    "https://www.hankoltd.com/iletisim/",
+    "https://kompozit.org.tr/en/member/hanko-makina-ve-san-tic-ltd-sti/",
+    "https://www.turkish-manufacturers.com/companies/hanko-makina-ve-sanayi-tic-ltd-sti_16398.html",
+    "https://www.maktekfuari.com/en/brand/hanko-makina-san-ve-ticltdsti",
+    "https://www.haksanmakina.com.tr/",
+    "https://www.hankarmakina.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HANKO MAKİNA SAN. VE TİC.LTD.ŞTİ. 株式会社",
+   "results": [
+    "https://www.hankoltd.com/",
+    "https://www.hankoltd.com/iletisim/",
+    "https://kompozit.org.tr/en/member/hanko-makina-ve-san-tic-ltd-sti/",
+    "https://www.turkish-manufacturers.com/companies/hanko-makina-ve-sanayi-tic-ltd-sti_16398.html",
+    "https://www.maktekfuari.com/en/brand/hanko-makina-san-ve-ticltdsti",
+    "https://www.haksanmakina.com.tr/",
+    "https://www.hankarmakina.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＨＡＮＫＯ　ＭＡＫİＮＡ　ＳＡＮ．　ＶＥ　ＴİＣ．ＬＴＤ．ŞＴİ．",
+   "results": [
+    "https://www.hankoltd.com/",
+    "https://www.hankoltd.com/iletisim/",
+    "https://www.maktekfuari.com/en/brand/hanko-makina-san-ve-ticltdsti",
+    "https://kompozit.org.tr/en/member/hanko-makina-ve-san-tic-ltd-sti/",
+    "https://www.maktekfuari.com/brand/hanko-makina-san-ve-ticltdsti",
+    "https://www.haksanmakina.com.tr/",
+    "https://www.turkish-manufacturers.com/companies/hanko-makina-ve-sanayi-tic-ltd-sti_16398.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HANKOMAKİNASAN.VETİC.LTD.ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "HANKO MAKİNA SAN. VE TİC.LTD.ŞTİ. Japan",
+   "results": [
+    "https://www.hankoltd.com/",
+    "https://www.hankoltd.com/iletisim/",
+    "https://kompozit.org.tr/en/member/hanko-makina-ve-san-tic-ltd-sti/",
+    "https://www.hankarmakina.com/",
+    "https://www.turkish-manufacturers.com/companies/hanko-makina-ve-sanayi-tic-ltd-sti_16398.html",
+    "https://www.maktekfuari.com/en/brand/hanko-makina-san-ve-ticltdsti",
+    "https://www.haksanmakina.com.tr/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HANKO MAKİNA SAN. VE TİC.LTD.ŞTİ. 日本",
+   "results": [
+    "https://www.hankoltd.com/",
+    "https://www.hankoltd.com/iletisim/",
+    "https://kompozit.org.tr/en/member/hanko-makina-ve-san-tic-ltd-sti/",
+    "https://www.turkish-manufacturers.com/companies/hanko-makina-ve-sanayi-tic-ltd-sti_16398.html",
+    "https://www.haksanmakina.com.tr/",
+    "https://www.maktekfuari.com/en/brand/hanko-makina-san-ve-ticltdsti",
+    "https://www.turkishexporter.com.tr/tr/firmalar/hanko-makina-ve-sanayi-tic-ltd-sti-16398/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HANKO MAKİNA SAN. VE TİC.LTD.ŞTİ. K.K.",
+   "results": [
+    "https://www.hankoltd.com/",
+    "https://www.hankoltd.com/iletisim/",
+    "https://kompozit.org.tr/en/member/hanko-makina-ve-san-tic-ltd-sti/",
+    "https://www.turkish-manufacturers.com/companies/hanko-makina-ve-sanayi-tic-ltd-sti_16398.html",
+    "https://www.haksanmakina.com.tr/",
+    "https://www.maktekfuari.com/en/brand/hanko-makina-san-ve-ticltdsti",
+    "https://www.hankarmakina.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HANKO MAKİNA SAN. VE TİC.LTD.ŞTİ. 日本 導入",
+   "results": [
+    "https://www.hankoltd.com/",
+    "https://www.hankoltd.com/hakkimizda/",
+    "https://kompozit.org.tr/en/member/hanko-makina-ve-san-tic-ltd-sti/",
+    "https://www.haksanmakina.com.tr/",
+    "https://www.turkish-manufacturers.com/companies/hanko-makina-ve-sanayi-tic-ltd-sti_16398.html",
+    "https://www.turkishexporter.com.tr/tr/firmalar/hanko-makina-ve-sanayi-tic-ltd-sti-16398/",
+    "https://www.hankarmakina.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HANKO MAKİNA SAN. VE TİC.LTD.ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "HANKO MAKİNA SAN. VE TİC.LTD.ŞTİ. Japan",
+   "results": [
+    "https://www.hankoltd.com/",
+    "https://www.hankoltd.com/iletisim/",
+    "https://kompozit.org.tr/en/member/hanko-makina-ve-san-tic-ltd-sti/",
+    "https://www.hankarmakina.com/",
+    "https://www.turkish-manufacturers.com/companies/hanko-makina-ve-sanayi-tic-ltd-sti_16398.html",
+    "https://www.maktekfuari.com/en/brand/hanko-makina-san-ve-ticltdsti",
+    "https://www.haksanmakina.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HANKO MAKİNA SAN. VE TİC.LTD.ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://www.hankoltd.com/",
+    "https://www.hankoltd.com/iletisim/",
+    "https://kompozit.org.tr/en/member/hanko-makina-ve-san-tic-ltd-sti/",
+    "https://www.haksanmakina.com.tr/",
+    "https://www.maktekfuari.com/en/brand/hanko-makina-san-ve-ticltdsti",
+    "https://www.maktekfuari.com/brand/hanko-makina-san-ve-ticltdsti",
+    "https://www.hankarmakina.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HANKO MAKİNA SAN. VE TİC.LTD.ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://www.godaddy.com/reseller-program",
+    "https://www.hackerone.com/partners",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://www.hp.com/h41268/live/index.aspx?qid=33344",
+    "https://www.fortinet.com/partners/partner-locator",
+    "https://dor.wa.gov/businesses",
+    "https://channelservices.cloud.google.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HANKO MAKİNA SAN. VE TİC.LTD.ŞTİ. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com HANKO MAKİNA SAN. VE TİC.LTD.ŞTİ.",
+   "results": [
+    "https://note.com/hankoyasan21/n/nd9335e46af74?hl=en",
+    "https://note.com/province/n/n10a52e4c3189",
+    "https://note.com/tomoya_joat/n/nf26b02c646cb",
+    "https://note.com/g3geregere/n/ne6c7be82f721",
+    "https://note.com/tag/ザ・ファーザー・ミスアドベンチャー・オブ・クリフ・ブース",
+    "https://note.com/ddon8695/n/nfc6f6bc5af60",
+    "https://note.com/lofty_laelia5757/n/n8f949b6d9e47"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com HANKO MAKİNA SAN. VE TİC.LTD.ŞTİ.",
+   "results": [
+    "https://x.com/hanko_io",
+    "https://x.com/MSTSankoMakina/with_replies",
+    "https://x.com/hankoacademy",
+    "https://x.com/neri_ltd",
+    "https://x.com/ozka_makina",
+    "https://x.com/hanko_world/status/2122913824642564440",
+    "https://x.com/SankoHolding"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com HANKO MAKİNA SAN. VE TİC.LTD.ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com HANKO MAKİNA SAN. VE TİC.LTD.ŞTİ.",
+   "results": [
+    "https://www.facebook.com/haksanmakina/",
+    "https://www.facebook.com/kurabiyemakinesi/",
+    "https://www.facebook.com/eskinmakina/",
+    "https://www.facebook.com/Sanko-Makina-San-ve-Tic-AŞ-132405426773090/",
+    "https://www.facebook.com/kurabiyemakinesi/videos/haskan-makina-/1097471472921806/",
+    "https://www.facebook.com/GUNESMAKINALTD/",
+    "https://www.facebook.com/hazermakina/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HANKO MAKİNA SAN. VE TİC.LTD.ŞTİ. note 社長",
+   "results": [
+    "https://www.hankoltd.com/",
+    "https://www.hankoltd.com/hakkimizda/",
+    "https://kompozit.org.tr/en/member/hanko-makina-ve-san-tic-ltd-sti/",
+    "https://www.turkish-manufacturers.com/companies/hanko-makina-ve-sanayi-tic-ltd-sti_16398.html",
+    "https://www.haksanmakina.com.tr/",
+    "https://www.maktekfuari.com/en/brand/hanko-makina-san-ve-ticltdsti",
+    "https://www.hankarmakina.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HANKO MAKİNA SAN. VE TİC.LTD.ŞTİ. X 投稿",
+   "results": [
+    "https://www.hankoltd.com/",
+    "https://www.hankoltd.com/iletisim/",
+    "https://kompozit.org.tr/en/member/hanko-makina-ve-san-tic-ltd-sti/",
+    "https://www.turkishexporter.com.tr/tr/firmalar/hanko-makina-ve-sanayi-tic-ltd-sti-16398/",
+    "https://www.turkish-manufacturers.com/companies/hanko-makina-ve-sanayi-tic-ltd-sti_16398.html",
+    "https://www.hankarmakina.com/",
+    "https://www.haksanmakina.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）"
+ }
+}

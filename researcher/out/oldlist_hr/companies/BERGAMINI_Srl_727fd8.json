@@ -1,0 +1,156 @@
+{
+ "name": "BERGAMINI Srl",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-03T14:10:17.907499+00:00",
+ "official_url": "https://www.bergamini.it/it/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Costituita esclusivamente da specialisti, da grandi esperienze, da persone che amano il prodotto.",
+    "url": "https://www.bergamini.it/it/",
+    "pass": 1
+   },
+   {
+    "quote": "La soluzione ad ogni problema di rettifica piana, geometrica e sagomata.",
+    "url": "https://www.bergamini.it/it/",
+    "pass": 1
+   },
+   {
+    "quote": "Cura personalmente la vendita e l'assistenza delle proprie macchine in Italia.",
+    "url": "https://www.bergamini.it/it/",
+    "pass": 1
+   },
+   {
+    "quote": "Vasta gamma di accessori per risolvere praticamente tutti i problemi di rettifica.",
+    "url": "https://www.bergamini.it/it/",
+    "pass": 1
+   },
+   {
+    "quote": "Rettificatrice tangenziale per piani di elevata precisione e facilità d'uso.",
+    "url": "https://www.bergamini.it/it/",
+    "pass": 1
+   },
+   {
+    "quote": "Scopri un mondo di servizi dedicati ai nostri clienti: manuali, ricambi, accessori, revisione programmata.",
+    "url": "https://www.bergamini.it/it/",
+    "pass": 1
+   },
+   {
+    "quote": "Saremo presenti alla fiera EMO Hannover",
+    "url": "https://www.bergamini.it/it/",
+    "pass": 1
+   },
+   {
+    "quote": "La Bergamini presente a BI-MU MILANO",
+    "url": "https://www.bergamini.it/it/",
+    "pass": 1
+   },
+   {
+    "quote": "Saremo presenti al PADIGLIONE 15/1° - STAND C12, dove esporremo le nostre rettificatrici \"BERMI 500 matic\", \"BERMI 500C\" Con asse...",
+    "url": "https://www.bergamini.it/it/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.bergamini.it/it/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": []
+ },
+ "search_log": [
+  {
+   "query": "BERGAMINI Srl 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BERGAMINI Srl 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BERGAMINI Srl Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BERGAMINI Srl manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BERGAMINI Srl white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BERGAMINI Srl founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com BERGAMINI Srl",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com BERGAMINI Srl",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com BERGAMINI Srl",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com BERGAMINI Srl",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BERGAMINI Srl note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BERGAMINI Srl X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部0頁・検索12回）"
+ }
+}

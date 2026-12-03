@@ -9,9 +9,789 @@
  ],
  "context": "裏取り",
  "kind": "market",
- "researched_at": "2026-12-01T19:18:45.331632+00:00",
+ "researched_at": "2026-12-03T13:37:06.161346+00:00",
  "evidence": {
+  "手順・やり方": [
+   {
+    "quote": "２ 秘匿処理方法",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "本稿では、 平成 28 年経済センサス‐活動調査で実施した秘匿処理方法を紹介し、その結果を分",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "秘匿処理の大まかな手順としては、はじめに、統計表において対象数が１又は２であるセルの",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "次秘匿したセルの数値が同様の方法で算出できてしまう場合、２次秘匿セルのための秘匿も行い、",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "6 経済センサスの集計方法は大きく分けて、「企業等に関する集計」と「事業所に関する集計」の２通りがある",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "(2)秘匿処理の手順",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "◇ ： 単独事業所を除きネットワーク型産業及びその上位分類の対象数を「-」とする",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "案した個々の結果表を単一表に組み替える方法を実施した",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "現行の経済センサスの機械処理による秘匿処理方法では、上述したように秘匿箇所の過剰が生",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "海外に目を向けてみると、米国では、統計表の秘匿処理方法に非表示法（cell suppression）及び",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "手法や技術、方法論を追求している",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "欧州連合統計局(Eurostat)では、統計表の秘匿処理方法に関して、次の考えを示している",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "表の秘匿処理方法において、よく利用される方法として、非表示法、区分合併法、端数処理法、",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "しかし、この方法は一部の大企業にとって",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "全体の統計表の秘匿処理方法は次のようなものである",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "統計調査の方法にはどのようなものがありますか",
+    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Ａ：標本調査の場合の抽出方法には、無作為抽出法と有意抽出法の二つがあります",
+    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "無作為抽出法は、選択者の意志が入らないように全くの偶然に任せて、つまり、くじ引きの原理で、標本を抽出する方法です",
+    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "一方、有意抽出法は、標本を選ぶ際に、「典型的」あるいは「代表的」と思われるものを作為的に抽出する方法です",
+    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "しかし、この方法では、何が代表的であるか、その選択基準が主観的になるため、調査結果が母集団を代表しているかどうかの客観的な保証はありません",
+    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Ａ：統計資料や、統計表をみる際に、特有の使い方をする記号がいくつかあります",
+    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "消費支出は、いわゆる生活費のことで、日常の生活をする上で必要な商品やサ－ビスを購入して、実際に支払った金額であり、支出の内訳は「用途分類」と「品目分類」の二つの方法により分類されます",
+    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "なお、用途分類とは、世帯で購入した商品及びサービスをその世帯で使うか、それとも他の世帯に贈るかという使用目的によって分類する方法をいい、品目分類とは、世帯で購入した商品及びサービスを使用目的にかかわらず、同じ商品は同じ項目に分類する方法をいいます",
+    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "統計表における機械判読可能なデータ作成に関する表記方法について",
+    "url": "https://www.soumu.go.jp/main_content/000723697.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ただし、 各府省において、 必要に応じ、 本表示方法によらない表記方法のも",
+    "url": "https://www.soumu.go.jp/main_content/000723697.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "また、Python 等でデータを読み込む際は、１つの列は単⼀のデータの型（整数、⼩数、⽂字列と",
+    "url": "https://www.soumu.go.jp/main_content/000723697.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "国勢調査データのクレンジング手順｜秘匿値・表記ゆれの実務対応 - DATA VIZ LAB｜データビズラボ",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "国勢調査データのクレンジング手順｜秘匿値・表記ゆれの実務対応",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "本記事では、国勢調査データを分析可能な状態へ整える6つのSTEPを実務目線で解説します",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "国勢調査データのクレンジングを進める6つのSTEP",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "STEP1 利用目的と必要な集計単位の確定",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "STEP2 元データの構造把握とヘッダー・階層の整形",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "STEP3 表記の標準化：全角半角・数値型・文字コード",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "STEP4 欠測・秘匿値・不詳の処理方針の決定",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "STEP5 地域コードによる名寄せと他データとの結合",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "STEP6 総数との突合による検証と加工履歴の記録",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "統計表をExcelやCSVでダウンロードする方法、データベース形式の統計表から必要な項目だけを絞り込んで出力する方法、そしてAPIで直接取得する方法に分かれます",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "更新のたびに取り込む仕組みを作るならAPI、一度きりの分析ならCSVというように、運用の継続期間を基準に選ぶ方法が確実です",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "APIを使う場合は、e-Statの利用登録を済ませてアプリケーションIDを発行する手順が入ります",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "補完する場合は、補完した旨と方法を必ず記録し、補完前の値を別列で保持してください",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Power Queryの「列のピボット解除」、pandasのmelt関数、Tableau Prepの「ピボット」ステップのいずれでも同じ結果を得られます",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "センサスの結果表をよく見ると、 各所に数値ではなくXの記号を見つけることができる",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "区分や産業分類などの細分化された結果表情報（メタ情報）や公開している企業情報等により該",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "回答した結果、企業情報が漏れてしまうケースを懸念し、調査回答に躊躇する企業も少なからず",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "公表の数か月前から準備をし、結果数値の入った統計表が製表された直後から秘匿処理を行い、",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "過少秘匿になっている箇所がないか検証した上で結果を公表している",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "本稿では、 平成 28 年経済センサス‐活動調査で実施した秘匿処理方法を紹介し、その結果を分",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "27 年に行政管理庁長官が統計審議会に諮問した結果決定されたもので、 その後、10 余年間の情勢",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "たこと、またその事務量の増大が、集計結果の早期公表の要望の妨げになることをあげている",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "具体例をあげると、例えば、表２のような統計表がある場合、１次秘匿箇所は事業所数が１及",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "後者については、例えば、３つの事業所が対象数である売上",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "秘 匿処理は、 「秘匿処理用結果表の構成」 （表３－１及び３－２）に記載している処理順",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ある結果表の秘匿処理前に他表の秘匿処理で秘匿が決定した集計値については、",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "その秘匿結果を反映した上で結果表の秘匿処理を行い、この処理順で新たな秘匿が発生し",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "事業所数と企業等数の両方を集計する結果表では、企業等数を秘匿処理の対象数とする",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ま ず始めに、公表する結果表と基本的に同じ様式8で、集計事項の結果数値を対象数に限",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "全数調査は調査対象全体をもれなく調査するものですが、標本調査は調査対象の一部を選んで調査を行って、その結果から全体の様子を知ろうとするものです",
+    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "全数調査は、人口を調査する国勢調査のように誤差のあることを許されない数字が要求される場合や、詳細で精確な調査結果が要求される場合などに用いられます",
+    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "一方、標本調査は、全数調査と比べて、調査経費が少なくて済み、集計に要する時間が短くて済むことなどから、調査結果が早期に利用できる利点を持っています",
+    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "しかし、この方法では、何が代表的であるか、その選択基準が主観的になるため、調査結果が母集団を代表しているかどうかの客観的な保証はありません",
+    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "経緯度法により、方形の小地域区分を用いて、国勢調査、事業所・企業統計調査などの基本的な結果データを編成した地域情報です",
+    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "地域メッシュは、市町村合併等による行政区画の影響を受けないため、結果についての時系列比較も可能です",
+    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Ａ：統計調査を行うにあたって、大変重要な点のひとつに「調査の結果知られた申告者の秘密に属する事項を保護すること」があります",
+    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "調査結果を公表する際に、集計対象が1つまたは2つになった時など、結果表から個々の値が推測されるような場合に、「秘匿数」として「ｘ」で表します",
+    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "」のほか、国勢調査結果を基に、毎月の住民基本台帳による転入・転出・出生・死亡数及び外国人登録者数を加減して算出した推計値を「",
+    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "なお、集計結果は「産業別統計表」、「品目別統計表」、「地域別統計表」として、公表されています",
+    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "売上⾦額と費⽤総額が１セルに⼊⼒されているため、例えば、売上⾦額に占める費⽤総額の割合を",
+    "url": "https://www.soumu.go.jp/main_content/000723697.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "集計した結果がゼロ、表章桁未満 0",
+    "url": "https://www.soumu.go.jp/main_content/000723697.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "国勢調査の集計結果は、総務省統計局が",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ダウンロードしたCSVは、文字コードがShift_JISになっているケースが多数です",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "を、単なる空欄や0と同一視すると、集計結果は静かに壊れます",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "業務データであれば平均値や中央値で埋める判断も許容されますが、公的統計では原データに存在しない値を分析者が作り出す行為そのものが、結果の解釈を難しくします",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Power Queryの「列のピボット解除」、pandasのmelt関数、Tableau Prepの「ピボット」ステップのいずれでも同じ結果を得られます",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "点検結果はスプレッドシートへ調査年別で記録し、比較可能と判断した根拠まで残しておくと、レビュー時の説明が容易です",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "担当者が異動した時点で、分析そのものが止まってしまう事例も少なくありません",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "初回の実装には市区町村単位で3人日から5人日程度かかりますが、2回目以降の更新は1時間以内に短縮できるケースが大半です",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "世帯数が少ない区分では該当する値が公表されないため、詳細な属性ほど空白が目立つ結果になるのです",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "確認結果は表ごとにメモへ残し、読み込み処理の引数として外出ししておくと保守が楽になります",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "分類の結果は符号ごとの件数として集計し、全体に占める割合を把握してから方針を決めてください",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "記録の粒度は、担当者以外が同じ結果を再現できるかどうかを基準に決めてください",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "再現できない加工は分析結果の信頼性を担保できないため、成果物としては未完成の状態です",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "いずれも、発生してから直すより設計段階で防ぐほうが、結果として工数を抑えられるのです",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "いずれも作業中には気づきにくく、分析結果が出てから違和感として現れる種類の誤りです",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "なお、従来の活動調査等結果は、当時の消費税率であり、現行の税率（10％）と異な",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_kakuho_ryu.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "公開情報等を基に、補足訂正を行った上で結果表として集計した",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_kakuho_ryu.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "その他の結果表章における注意点（四捨五入、秘匿処理等）",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_kakuho_ryu.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "・ 産業分類別の結果では、回答内容の不備等により産業分類の格付が十分に行えなかっ",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_kakuho_ryu.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "・ 「X」は、集計対象となる事業所（企業等）の数が１又は２であるため、集計結果をそ",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_kakuho_ryu.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "集計結果の時系列比較を行う際は、十分に留意が必要である",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_kakuho_ryu.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "過少秘匿になっている箇所がないか検証した上で結果を公表している",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "計との差し引きにより、お互い懇意にしている事業所には推計できてしまう",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "能性があるが、その推計値は公式な数値ではなく、また真値から大きく乖離している可能性があ",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "当該セルに該当する事業所の売上金額等の数値が不当に正確に推計できてしまうセルのこ",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "表する統計表の当該セルに属する事業所の売上金額をどの程度まで推計できるかを秘匿基準",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "額の誤差がp (p < q) ％以内で推計可能なとき、このセルは秘匿対象となるのである",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "」のほか、国勢調査結果を基に、毎月の住民基本台帳による転入・転出・出生・死亡数及び外国人登録者数を加減して算出した推計値を「",
+    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Ａ：国立社会保障・人口問題研究所で、最新の国勢調査による男女・年齢別人口を基準人口として、県や市町村の「将来推計人口」を推計、公表しています",
+    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "計算したい場合、修正前の場合、「（）」内の数字を分離してから、割り算を⾏う必要が⽣じる",
+    "url": "https://www.soumu.go.jp/main_content/000723697.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "国勢調査のデータは無償で公開されており、商圏分析や需要推計、行政計画の立案まで幅広い用途に使えます",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "STEP6 総数との突合による検証と加工履歴の記録",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "BtoB企業：市場規模推計での按分処理の設計",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "分析者が値を作れば、その値は元の統計と切り離された独自の推計になるのです",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "自社の店舗マスタや顧客住所と国勢調査データを突き合わせる場面では、住所文字列そのものをキーにした結合が失敗しがちです",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "記録がないまま比較表を提出すると、数字の妥当性を問われた際に再検証からやり直すことになります",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "商圏を半径500メートル単位で見たいのか、市区町村単位の傾向がつかめれば足りるのかを、分析目的から逆算して決めてください",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "加工が終わったデータは、必ず元の統計表の総数と突き合わせます",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "検証と並んで欠かせないのが、加工履歴の記録です",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "細かい側を粗い側へ合わせる方向であれば情報の欠落は起きませんが、逆方向の按分は推計値を作る行為になります",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "按分を行う場合は、按分の根拠と手法を記録し、推計値であることを明示してください",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "経年で比較する際は、公表資料の区分定義を調査年ごとに突き合わせ、一致する範囲でのみ比較する方針を立てます",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "公表されている市町村合併の履歴や都道府県別の変更一覧を突き合わせ、旧コードと新コードの対応表を作る流れになります",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "残差で埋めた値には推計であることを示すフラグを立て、元の値と区別できる状態を維持します",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "増減率を計算する前に、対象地域のコードが両年で同一かを機械的に照合する処理を入れます",
+    "url": "https://data-viz-lab.com/census-data",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "・ 調査票の未回答項目や回答内容の矛盾などについては、内容を精査し、平成28年経済",
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_kakuho_ryu.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
   "一次情報の探し方": [
+   {
+    "quote": "統計研究彙報 第76号 2019年３月 (115-134)",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "握する統計であり、基礎調査と活動調査の２調査から成り立っている",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "また、基礎調査は活動調査の名簿を作成するための統計という側面も併せ持っ",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "する意識の高まりから、企業サイドは自社の企業情報の開示には慎重になっており、統計調査に",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "統計調査は、個々の企業情報が他者に漏れないことを前提に情報を提供してもらって",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "統計調査の信頼性が揺らぎ、調査回答拒否につながりかねない",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "そのため、統計表の秘匿処理は",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "公表の数か月前から準備をし、結果数値の入った統計表が製表された直後から秘匿処理を行い、",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "所統計調査3にまで遡る",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "事業所統計調査では経理項目以外に従業者数も秘匿の対象としていた時",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "期があったが、 昭和 42 年に当時の総理府統計局長から行政管理庁統計基準局長あてに従業者数の",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "秘匿を今後講じないこととしたいと申請があり、それを行政管理庁統計基準局長が承認するとい",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "27 年に行政管理庁長官が統計審議会に諮問した結果決定されたもので、 その後、10 余年間の情勢",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "推移をみると、社会的、経済的事情も大きく変わり、統計に対する一般の理解の程度が格段に進",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "1 本稿の作成に当たっては、松本正博氏（独立行政法人統計センター） 、関野秀峰氏（総務省統計局）及び経済センサス",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "統計調査の方法にはどのようなものがありますか",
     "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
@@ -361,122 +1141,6 @@
     "first_seen": "2026-11-07"
    }
   ],
-  "突き合わせ・推定": [
-   {
-    "quote": "」のほか、国勢調査結果を基に、毎月の住民基本台帳による転入・転出・出生・死亡数及び外国人登録者数を加減して算出した推計値を「",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Ａ：国立社会保障・人口問題研究所で、最新の国勢調査による男女・年齢別人口を基準人口として、県や市町村の「将来推計人口」を推計、公表しています",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "計算したい場合、修正前の場合、「（）」内の数字を分離してから、割り算を⾏う必要が⽣じる",
-    "url": "https://www.soumu.go.jp/main_content/000723697.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "国勢調査のデータは無償で公開されており、商圏分析や需要推計、行政計画の立案まで幅広い用途に使えます",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "STEP6 総数との突合による検証と加工履歴の記録",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "BtoB企業：市場規模推計での按分処理の設計",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "分析者が値を作れば、その値は元の統計と切り離された独自の推計になるのです",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "自社の店舗マスタや顧客住所と国勢調査データを突き合わせる場面では、住所文字列そのものをキーにした結合が失敗しがちです",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "記録がないまま比較表を提出すると、数字の妥当性を問われた際に再検証からやり直すことになります",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "商圏を半径500メートル単位で見たいのか、市区町村単位の傾向がつかめれば足りるのかを、分析目的から逆算して決めてください",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "加工が終わったデータは、必ず元の統計表の総数と突き合わせます",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "検証と並んで欠かせないのが、加工履歴の記録です",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "細かい側を粗い側へ合わせる方向であれば情報の欠落は起きませんが、逆方向の按分は推計値を作る行為になります",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "按分を行う場合は、按分の根拠と手法を記録し、推計値であることを明示してください",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "経年で比較する際は、公表資料の区分定義を調査年ごとに突き合わせ、一致する範囲でのみ比較する方針を立てます",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "公表されている市町村合併の履歴や都道府県別の変更一覧を突き合わせ、旧コードと新コードの対応表を作る流れになります",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "残差で埋めた値には推計であることを示すフラグを立て、元の値と区別できる状態を維持します",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "増減率を計算する前に、対象地域のコードが両年で同一かを機械的に照合する処理を入れます",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "・ 調査票の未回答項目や回答内容の矛盾などについては、内容を精査し、平成28年経済",
-    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_kakuho_ryu.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
   "失敗・落とし穴": [
    {
     "quote": "少人数の地域で値が「X」と秘匿されていたり、市区町村合併で地域コードが年次ごとに変わっていたりと、統計制度そのものに由来する落とし穴が随所にあります",
@@ -575,364 +1239,6 @@
     "first_seen": "2026-11-07"
    }
   ],
-  "実例": [
-   {
-    "quote": "全数調査は調査対象全体をもれなく調査するものですが、標本調査は調査対象の一部を選んで調査を行って、その結果から全体の様子を知ろうとするものです",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "全数調査は、人口を調査する国勢調査のように誤差のあることを許されない数字が要求される場合や、詳細で精確な調査結果が要求される場合などに用いられます",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "一方、標本調査は、全数調査と比べて、調査経費が少なくて済み、集計に要する時間が短くて済むことなどから、調査結果が早期に利用できる利点を持っています",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "しかし、この方法では、何が代表的であるか、その選択基準が主観的になるため、調査結果が母集団を代表しているかどうかの客観的な保証はありません",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "経緯度法により、方形の小地域区分を用いて、国勢調査、事業所・企業統計調査などの基本的な結果データを編成した地域情報です",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "地域メッシュは、市町村合併等による行政区画の影響を受けないため、結果についての時系列比較も可能です",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Ａ：統計調査を行うにあたって、大変重要な点のひとつに「調査の結果知られた申告者の秘密に属する事項を保護すること」があります",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "調査結果を公表する際に、集計対象が1つまたは2つになった時など、結果表から個々の値が推測されるような場合に、「秘匿数」として「ｘ」で表します",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "」のほか、国勢調査結果を基に、毎月の住民基本台帳による転入・転出・出生・死亡数及び外国人登録者数を加減して算出した推計値を「",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "なお、集計結果は「産業別統計表」、「品目別統計表」、「地域別統計表」として、公表されています",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "売上⾦額と費⽤総額が１セルに⼊⼒されているため、例えば、売上⾦額に占める費⽤総額の割合を",
-    "url": "https://www.soumu.go.jp/main_content/000723697.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "集計した結果がゼロ、表章桁未満 0",
-    "url": "https://www.soumu.go.jp/main_content/000723697.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "国勢調査の集計結果は、総務省統計局が",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ダウンロードしたCSVは、文字コードがShift_JISになっているケースが多数です",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "を、単なる空欄や0と同一視すると、集計結果は静かに壊れます",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "業務データであれば平均値や中央値で埋める判断も許容されますが、公的統計では原データに存在しない値を分析者が作り出す行為そのものが、結果の解釈を難しくします",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Power Queryの「列のピボット解除」、pandasのmelt関数、Tableau Prepの「ピボット」ステップのいずれでも同じ結果を得られます",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "点検結果はスプレッドシートへ調査年別で記録し、比較可能と判断した根拠まで残しておくと、レビュー時の説明が容易です",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "担当者が異動した時点で、分析そのものが止まってしまう事例も少なくありません",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "初回の実装には市区町村単位で3人日から5人日程度かかりますが、2回目以降の更新は1時間以内に短縮できるケースが大半です",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "世帯数が少ない区分では該当する値が公表されないため、詳細な属性ほど空白が目立つ結果になるのです",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "確認結果は表ごとにメモへ残し、読み込み処理の引数として外出ししておくと保守が楽になります",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "分類の結果は符号ごとの件数として集計し、全体に占める割合を把握してから方針を決めてください",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "記録の粒度は、担当者以外が同じ結果を再現できるかどうかを基準に決めてください",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "再現できない加工は分析結果の信頼性を担保できないため、成果物としては未完成の状態です",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "いずれも、発生してから直すより設計段階で防ぐほうが、結果として工数を抑えられるのです",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "いずれも作業中には気づきにくく、分析結果が出てから違和感として現れる種類の誤りです",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "なお、従来の活動調査等結果は、当時の消費税率であり、現行の税率（10％）と異な",
-    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_kakuho_ryu.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "公開情報等を基に、補足訂正を行った上で結果表として集計した",
-    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_kakuho_ryu.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "その他の結果表章における注意点（四捨五入、秘匿処理等）",
-    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_kakuho_ryu.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "・ 産業分類別の結果では、回答内容の不備等により産業分類の格付が十分に行えなかっ",
-    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_kakuho_ryu.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "・ 「X」は、集計対象となる事業所（企業等）の数が１又は２であるため、集計結果をそ",
-    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_kakuho_ryu.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "集計結果の時系列比較を行う際は、十分に留意が必要である",
-    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_kakuho_ryu.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "統計調査の方法にはどのようなものがありますか",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Ａ：標本調査の場合の抽出方法には、無作為抽出法と有意抽出法の二つがあります",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "無作為抽出法は、選択者の意志が入らないように全くの偶然に任せて、つまり、くじ引きの原理で、標本を抽出する方法です",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "一方、有意抽出法は、標本を選ぶ際に、「典型的」あるいは「代表的」と思われるものを作為的に抽出する方法です",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "しかし、この方法では、何が代表的であるか、その選択基準が主観的になるため、調査結果が母集団を代表しているかどうかの客観的な保証はありません",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Ａ：統計資料や、統計表をみる際に、特有の使い方をする記号がいくつかあります",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "消費支出は、いわゆる生活費のことで、日常の生活をする上で必要な商品やサ－ビスを購入して、実際に支払った金額であり、支出の内訳は「用途分類」と「品目分類」の二つの方法により分類されます",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "なお、用途分類とは、世帯で購入した商品及びサービスをその世帯で使うか、それとも他の世帯に贈るかという使用目的によって分類する方法をいい、品目分類とは、世帯で購入した商品及びサービスを使用目的にかかわらず、同じ商品は同じ項目に分類する方法をいいます",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "統計表における機械判読可能なデータ作成に関する表記方法について",
-    "url": "https://www.soumu.go.jp/main_content/000723697.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ただし、 各府省において、 必要に応じ、 本表示方法によらない表記方法のも",
-    "url": "https://www.soumu.go.jp/main_content/000723697.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "また、Python 等でデータを読み込む際は、１つの列は単⼀のデータの型（整数、⼩数、⽂字列と",
-    "url": "https://www.soumu.go.jp/main_content/000723697.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "国勢調査データのクレンジング手順｜秘匿値・表記ゆれの実務対応 - DATA VIZ LAB｜データビズラボ",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "国勢調査データのクレンジング手順｜秘匿値・表記ゆれの実務対応",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "本記事では、国勢調査データを分析可能な状態へ整える6つのSTEPを実務目線で解説します",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "国勢調査データのクレンジングを進める6つのSTEP",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "STEP1 利用目的と必要な集計単位の確定",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "STEP2 元データの構造把握とヘッダー・階層の整形",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "STEP3 表記の標準化：全角半角・数値型・文字コード",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "STEP4 欠測・秘匿値・不詳の処理方針の決定",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "STEP5 地域コードによる名寄せと他データとの結合",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "STEP6 総数との突合による検証と加工履歴の記録",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "統計表をExcelやCSVでダウンロードする方法、データベース形式の統計表から必要な項目だけを絞り込んで出力する方法、そしてAPIで直接取得する方法に分かれます",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "更新のたびに取り込む仕組みを作るならAPI、一度きりの分析ならCSVというように、運用の継続期間を基準に選ぶ方法が確実です",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "APIを使う場合は、e-Statの利用登録を済ませてアプリケーションIDを発行する手順が入ります",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "補完する場合は、補完した旨と方法を必ず記録し、補完前の値を別列で保持してください",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Power Queryの「列のピボット解除」、pandasのmelt関数、Tableau Prepの「ピボット」ステップのいずれでも同じ結果を得られます",
-    "url": "https://data-viz-lab.com/census-data",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
   "検索結果の抜粋": [
    {
     "quote": "統計局ホームページ/日本の統計－利用上の注意統計データの利用上の注意 | 政府統計の総合窓口令和3年経済センサス-活動調査 統計表利用上の注意統計表の利用上の注意 - 総務省e-Statや公的統計を使う前に:調査の定義・対象・時期を確認する読み方...統計表を見る上での注意 - 政府統計の総合窓口 — 表番号 統計表の表番号は、各章ごとの通し番号とし「章番号-統計表番号」となっています。 年次 注記のない限り、年次は暦年、年度は会計年度を示しています。 説明・注釈 統計表に関する説明及び注釈については、数字又はアルファベットを付して脚注に示しています。 See full list on stat.go.jp 数値 原則として単位未満で四捨五入しています。このため、合計と内訳の計は必ずしも一致しません。 統計表の記号 - 皆無又は定義上該当数値がないもの … 数値が得られないもの x 数値が",
@@ -952,9 +1258,34 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://www.stat.go.jp/",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://www.soumu.go.jp/main_content/000338829.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_kakuho_ryu.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sdc4society.org/article/4492/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://login.microsoftonline.com/b3865172-9887-4b3a-89ff-95a35b92f4c3/saml2?SAMLRequest=hVJNb9wgFPwriLuNjeMvtN5om1XVldJmFTs55FIBxlkqDC4PJ%2B2%2Fr7MfVXpJrzBv5s3MW13%2FGg16UR60sw1O4wQjZaXrtX1u8EP3Oarw9XoFfDR0Yps5HOy9%2BjkrCGgZtMBOPw2evWWOgwZm%2BaiABcnazddbRuOETd4FJ53BaAOgfFikbpyFeVS%2BVf5FS%2FVwf9vgQwgTMEI01%2F0Uax6%2FclA9j39MZHkgC8ugjSLHJcgbOSX7u7YjbXuH0XZZSVsejjYuTMY9axuPWnoHbgjOGm1VLN1IRFYVeVrSqK6qMroSGY%2BqehiiOudZLmo6XMmMHL1htNs2%2BHudiLyXg8yquuzTIuFCiCGvy2royzwp%2BgUGMKudhcBtaDBNaBGlNEqyLs1YVjJaxHVKnzDan9P4pO0p5Y%2BiEycQsC9dt4%2Fe7GL0eGlrAeBzN%2Byo7t%2BX8jExvzSB1%2F%2FJHQ5aCGdUOKzIe62%2FV%2FFtId9t985o%2BRttjHGvN17xoBoc%2FKwwWZ%2Fn%2Fr2f9R8%3D&RelayState=e1s1",
+    "status": "ok",
+    "method": "browser"
    },
    {
     "url": "https://www.esri.cao.go.jp/jp/sna/data/reference1/pdf/sakusei_houhou2020_202511.pdf",
@@ -962,9 +1293,34 @@
     "method": "pdf"
    },
    {
+    "url": "https://www.e-stat.go.jp/notice-use-of-statical-data",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/data/kakei/notes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://www.soumu.go.jp/main_content/000339465.pdf",
     "status": "ok",
     "method": "pdf"
+   },
+   {
+    "url": "https://www.pref.saitama.lg.jp/a0206/toukeifaq/q1-5.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pref.aichi.jp/soshiki/toukei/0000079670.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.customs.go.jp/toukei/sankou/howto/riyou.htm",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
@@ -977,43 +1333,23 @@
     "method": "http"
    },
    {
-    "url": "https://www.mof.go.jp/tax_policy/summary/consumption/d04.htm",
+    "url": "https://www.stat.go.jp/data/nihon/index2-1.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "url": "https://www.mhlw.go.jp/toukei/list/71-23rc.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.sdc4society.org/article/4492/",
+    "url": "https://www.mhlw.go.jp/toukei/list/71-29c.html",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://www.soumu.go.jp/main_content/000338829.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.ism.ac.jp/editsec/toukei/pdf/57-2-305.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://login.microsoftonline.com/b3865172-9887-4b3a-89ff-95a35b92f4c3/saml2?SAMLRequest=hVLLbtswEPwVgneJetiyRFgO3BhFDORhREoPvRSUtIxZUKTCpZL276vIdpFeUoCn5e7Mzsyur371mryCQ2VNSeMwogRMaztlnkv6VH8Ncnq1WaPodTLw7eiP5hFeRkBPpkGD%2FPRT0tEZbgUq5Eb0gNy3vNre3fIkjPjgrLet1ZRsEcH5ieraGhx7cBW4V9XC0%2BNtSY%2FeD8gZU0J1Q6hE%2BCYQOhH%2BHNhUYBOKVBrYvAR7B0%2FY4aGqWVU9ULKbVlJG%2BFnGBUnbZ2XCXrXOopXeGq0MhK3tWZPm2TJeJUGR56tg0aQiyAspg2Ip0mVTJHLRpmzWRsl%2BV9IfBaSLlQRYik7KLmujOG4y2RVd0cho0U227RFH2Bv0wviSJlGSBXESRHEdF3x%2BYZxF3yk5nN34oszJ5c%2Bsa05NyG%2Fq%2BhC8y6Xk2yWtqYGes%2BEzu%2FsYyufA4pIE3fzHdzyqprEa%2FHHNPnL9vYr7CXy%2FO1it2t9kq7V9u3YgPJTUuxEo25zn%2Fr2fzR8%3D&RelayState=e1s1",
-    "status": "ok",
-    "method": "browser"
    },
    {
     "url": "https://www.nta.go.jp/about/organization/tokyo/statistics/h21/pdf/00.pdf",
     "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.esri.cao.go.jp/jp/sna/data/reference1/pdf/kaisetsu_20251126.pdf",
-    "status": "http_404",
     "method": "pdf"
    },
    {
@@ -1022,29 +1358,9 @@
     "method": "http"
    },
    {
-    "url": "https://www.stat.go.jp/data/nihon/index2-1.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.stat.go.jp/data/kakei/notes.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.e-stat.go.jp/notice-use-of-statical-data",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_kakuho_ryu.pdf",
+    "url": "https://www.nstac.go.jp/sys/files/static/services/pdf/sankousiryou2610.pdf",
     "status": "ok",
     "method": "pdf"
-   },
-   {
-    "url": "https://www.mhlw.go.jp/toukei/list/71-23rc.html",
-    "status": "ok",
-    "method": "http"
    },
    {
     "url": "https://www.mhlw.go.jp/toukei/list/23-22b.html",
@@ -1057,32 +1373,32 @@
     "method": "pdf"
    },
    {
-    "url": "https://stats.oarc.ucla.edu/r/seminars/survey-data-analysis-with-r/",
+    "url": "https://veridatainsights.com/step-by-step-survey-methodology-a-researchers-guide/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://sesricdiag.blob.core.windows.net/oicstatcom/SURVEY_Survey_Methods_and_Sampling_EN.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://home.ubalt.edu/ntsbarsh/stat-data/surveys.htm",
+    "url": "https://conveo.ai/insights/survey-data-analysis",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www150.statcan.gc.ca/n1/pub/12-587-x/12-587-x2003001-eng.pdf",
-    "status": "http_403",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.qgso.qld.gov.au/issues/696/assessing-survey-data.pdf",
+    "url": "https://imotions.com/blog/insights/how-to-analyze-survey-data-a-comprehensive-guide/",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    },
    {
-    "url": "https://ir.wfu.edu/large-survey/how-do-i-analyze-my-survey-results/",
+    "url": "https://measuringu.com/interpret-responses/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.surveymonkey.com/learn/research-and-analysis/guide-to-survey-statistics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://guides.libraries.psu.edu/c.php?g=895259&p=11534566",
     "status": "ok",
     "method": "http"
    }
@@ -1092,15 +1408,15 @@
   {
    "query": "統計の利用上の注意を数字の前に読む手順（抽出推計か全数か・付加価値の算式・消費税の込み抜き・秘匿の扱い・都道府県の統計課の解説） site:note.com",
    "results": [
-    "https://www.stat.go.jp/",
-    "https://www.esri.cao.go.jp/jp/sna/data/reference1/pdf/sakusei_houhou2020_202511.pdf",
-    "https://www.soumu.go.jp/main_content/000339465.pdf",
-    "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
-    "https://data-viz-lab.com/census-data",
-    "https://www.mof.go.jp/tax_policy/summary/consumption/d04.htm",
-    "https://www.pref.yamanashi.jp/toukei_2/etc/caution.htm",
-    "https://www.nta.go.jp/publication/pamph/shohi_kojin/pdf/02-4.pdf",
-    "https://www.kanagata-kenpo.or.jp/UploadedFiles/kenshin/ke-03-a.pdf",
+    "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "https://www.soumu.go.jp/main_content/000338829.pdf",
+    "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_kakuho_ryu.pdf",
+    "https://www.sdc4society.org/article/4492/",
+    "https://waseda-jp.libguides.com/47316951",
+    "https://www.nta.go.jp/about/organization/tokyo/statistics/h21/pdf/00.pdf",
+    "https://www.nli-research.co.jp/report/detail/id=42591?site=nli",
+    "https://www.nstac.go.jp/sys/files/static/services/pdf/sankousiryou2610.pdf",
     "https://note.com/aiworknote_jp/n/na88f6ff78258"
    ],
    "engines": [
@@ -1112,79 +1428,80 @@
   {
    "query": "統計の利用上の注意を数字の前に読む手順（抽出推計か全数か・付加価値の算式・消費税の込み抜き・秘匿の扱い・都道府県の統計課の解説） note",
    "results": [
-    "https://www.stat.go.jp/",
-    "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
-    "https://www.sdc4society.org/article/4492/",
-    "https://www.soumu.go.jp/main_content/000338829.pdf",
-    "https://www.ism.ac.jp/editsec/toukei/pdf/57-2-305.pdf",
-    "https://waseda-jp.libguides.com/47316951",
-    "https://www.nta.go.jp/about/organization/tokyo/statistics/h21/pdf/00.pdf",
-    "https://www.esri.cao.go.jp/jp/sna/data/reference1/pdf/kaisetsu_20251126.pdf",
-    "https://www.nli-research.co.jp/report/detail/id=42591?site=nli",
+    "https://www.esri.cao.go.jp/jp/sna/data/reference1/pdf/sakusei_houhou2020_202511.pdf",
+    "https://www.e-stat.go.jp/notice-use-of-statical-data",
+    "https://www.stat.go.jp/data/kakei/notes.html",
+    "https://www.soumu.go.jp/main_content/000339465.pdf",
+    "https://www.pref.saitama.lg.jp/a0206/toukeifaq/q1-5.html",
+    "https://www.pref.aichi.jp/soshiki/toukei/0000079670.html",
+    "https://www.customs.go.jp/toukei/sankou/howto/riyou.htm",
+    "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "https://data-viz-lab.com/census-data",
     "https://www.stat.go.jp/data/nihon/index2-1.html"
    ],
    "engines": [
+    "ddgs:bing",
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 15
   },
   {
    "query": "統計の利用上の注意を数字の前に読む手順（抽出推計か全数か・付加価値の算式・消費税の込み抜き・秘匿の扱い・都道府県の統計課の解説） やり方",
    "results": [
-    "https://www.stat.go.jp/",
-    "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
-    "https://www.sdc4society.org/article/4492/",
-    "https://www.soumu.go.jp/main_content/000338829.pdf",
-    "https://www.ism.ac.jp/editsec/toukei/pdf/57-2-305.pdf",
-    "https://waseda-jp.libguides.com/47316951",
-    "https://www.nta.go.jp/about/organization/tokyo/statistics/h21/pdf/00.pdf",
-    "https://www.esri.cao.go.jp/jp/sna/data/reference1/pdf/kaisetsu_20251126.pdf",
-    "https://www.nli-research.co.jp/report/detail/id=42591?site=nli",
+    "https://www.esri.cao.go.jp/jp/sna/data/reference1/pdf/sakusei_houhou2020_202511.pdf",
+    "https://www.e-stat.go.jp/notice-use-of-statical-data",
+    "https://www.stat.go.jp/data/kakei/notes.html",
+    "https://www.soumu.go.jp/main_content/000339465.pdf",
+    "https://www.pref.saitama.lg.jp/a0206/toukeifaq/q1-5.html",
+    "https://www.pref.aichi.jp/soshiki/toukei/0000079670.html",
+    "https://www.customs.go.jp/toukei/sankou/howto/riyou.htm",
+    "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "https://data-viz-lab.com/census-data",
     "https://www.stat.go.jp/data/nihon/index2-1.html"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 14
   },
   {
    "query": "統計の利用上の注意を数字の前に読む手順（抽出推計か全数か・付加価値の算式・消費税の込み抜き・秘匿の扱い・都道府県の統計課の解説） 事例",
    "results": [
-    "https://www.stat.go.jp/",
+    "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
-    "https://www.sdc4society.org/article/4492/",
     "https://www.soumu.go.jp/main_content/000338829.pdf",
-    "https://www.ism.ac.jp/editsec/toukei/pdf/57-2-305.pdf",
+    "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_kakuho_ryu.pdf",
+    "https://www.sdc4society.org/article/4492/",
     "https://waseda-jp.libguides.com/47316951",
     "https://www.nta.go.jp/about/organization/tokyo/statistics/h21/pdf/00.pdf",
-    "https://www.esri.cao.go.jp/jp/sna/data/reference1/pdf/kaisetsu_20251126.pdf",
     "https://www.nli-research.co.jp/report/detail/id=42591?site=nli",
+    "https://www.nstac.go.jp/sys/files/static/services/pdf/sankousiryou2610.pdf",
     "https://www.stat.go.jp/data/nihon/index2-1.html"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 15
   },
   {
    "query": "how to read statistical survey methodology notes before using numbers sampling estimation suppression tax inclusive",
    "results": [
-    "https://stats.oarc.ucla.edu/r/seminars/survey-data-analysis-with-r/",
-    "https://sesricdiag.blob.core.windows.net/oicstatcom/SURVEY_Survey_Methods_and_Sampling_EN.pdf",
-    "https://home.ubalt.edu/ntsbarsh/stat-data/surveys.htm",
-    "https://www150.statcan.gc.ca/n1/pub/12-587-x/12-587-x2003001-eng.pdf",
-    "https://www.qgso.qld.gov.au/issues/696/assessing-survey-data.pdf",
-    "https://ir.wfu.edu/large-survey/how-do-i-analyze-my-survey-results/",
-    "https://unstats.un.org/unsd/hhsurveys/finalpublication/ch19fin3.pdf",
-    "https://www.samhsa.gov/data/sites/default/files/standards_stat_surveys.pdf",
-    "https://measuringu.com/should-you-report-numbers-with-small-n/",
+    "https://veridatainsights.com/step-by-step-survey-methodology-a-researchers-guide/",
+    "https://conveo.ai/insights/survey-data-analysis",
+    "https://imotions.com/blog/insights/how-to-analyze-survey-data-a-comprehensive-guide/",
+    "https://measuringu.com/interpret-responses/",
+    "https://www.surveymonkey.com/learn/research-and-analysis/guide-to-survey-statistics/",
+    "https://guides.libraries.psu.edu/c.php?g=895259&p=11534566",
+    "https://pulseairesearch.com/pulse-shift/blogs/1221/survey_data_analysis_methods_the_complete_reference",
+    "https://experience.arcgis.com/experience/4a604476bba9483fa1ee9c7693442912",
+    "https://support.sas.com/documentation/onlinedoc/stat/930/introsamp.pdf",
     "https://arxiv.org/pdf/2401.07625"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -1194,11 +1511,11 @@
    "results": [
     "https://note.com/aiworknote_jp/n/na88f6ff78258",
     "https://note.com/kenko2024/n/na7db5c406f98",
+    "https://note.com/biostat_lab/m/md2537e253f1d",
+    "https://note.com/biostat_lab/n/nc11eb53a1734",
     "https://note.com/koelab/n/n64df2afcaf36",
     "https://note.com/fancy_shrew2220/n/n2eb04bc4fcd5",
-    "https://note.com/varukyrie/n/nd0b2ed677638",
-    "https://note.com/sun_r_lab/n/n9e639092f52c",
-    "https://note.com/biostat_lab/m/md2537e253f1d"
+    "https://note.com/biostat_lab/n/n8c63637d1292"
    ],
    "engines": [
     "ddgs:google"
@@ -1209,15 +1526,15 @@
    "query": "site:x.com 統計の利用上の注意を数字の前に読む手順（抽出推計か全数か・付加価値の算式・消費税の込み抜き・秘匿の扱い・都道府県の統計課の解説）",
    "results": [
     "https://jf.x.com/images/media-preview/2096203073471570315",
-    "https://jf.x.com/images/media-preview/2105732357257109873",
+    "https://jf.x.com/images/media-preview/2105130638525510047",
     "https://x.com/tokei389950/status/2021183837301243967",
     "https://x.com/tokei389950/status/2078257680465240424",
     "https://help.x.com/ja/rules-and-policies/x-rules-and-best-practices",
     "https://help.x.com/ja/rules-and-policies/twitter-rules",
-    "https://x.com/suuji_lab/status/2122231280448450933"
+    "https://x.com/mainichi_kotoba/status/2085307704914927889"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo"
    ],
    "n_hits": 7
   },
@@ -1226,14 +1543,14 @@
    "results": [
     "https://jp.linkedin.com/posts/katsushi-tamagawa_国はなぜ数えるのか-戸籍度量衡統計で読む数字の出所-activity-7505103851054886912-NW7k",
     "https://jp.linkedin.com/learning/cert-prep-corporate-activities-for-it-passport-31669299/8729025",
-    "https://www.linkedin.com/posts/michio-okazaki-911495153_数字はひとり歩きする-その意味は数字や統計データが文脈から切り離されて誤解-activity-7132190054835224576-QOmO",
     "https://www.linkedin.com/pulse/ラブホテル10回の統計学不貞認定を数字で読み解く-michio-okazaki-f0kyc/",
+    "https://www.linkedin.com/posts/michio-okazaki-911495153_数字はひとり歩きする-その意味は数字や統計データが文脈から切り離されて誤解-activity-7132190054835224576-QOmO",
     "https://jp.linkedin.com/pulse/定量化力数字で見立てる力新規事業の数字は読むから置くへ-真人-水谷-az3kc",
-    "https://jp.linkedin.com/pulse/データ分析の本質数字の独り歩きを防ぐには-michio-okazaki-m8vfc",
-    "https://jp.linkedin.com/pulse/from-numbers-narratives-biostatisticians-guide-yogita-kolekar-thoke-bwiif?tl=ja"
+    "https://jp.linkedin.com/pulse/from-numbers-narratives-biostatisticians-guide-yogita-kolekar-thoke-bwiif?tl=ja",
+    "https://jp.linkedin.com/pulse/データ分析の本質数字の独り歩きを防ぐには-michio-okazaki-m8vfc"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
@@ -1241,69 +1558,73 @@
    "query": "site:facebook.com 統計の利用上の注意を数字の前に読む手順（抽出推計か全数か・付加価値の算式・消費税の込み抜き・秘匿の扱い・都道府県の統計課の解説）",
    "results": [
     "https://www.facebook.com/100057139163656/posts/抽出統計用語集統計web-標本調査を行うために母集団から標本を選び出すこと-個体の選び方の違いで確率抽出法と非確率抽出法の二つに大きく分けられる統計学-サンプリ/4889213431148297/",
+    "https://www.facebook.com/sophia.globalcitizen/videos/統計学をつかって身近なものの数字を読み解いてみませんか文系初心者の人にもわかりやすく進めていきますデータに対するまなざしを育てたいすべての方におすすめです公開講/1954136348774645/",
     "https://www.facebook.com/toukeigaku.sensei/videos/httpswwwdataminingjps01オンライン講座数字データ情報に振り回されないはじめの一歩セミナー-星の数とはどういう数の特徴があるのかを正しく理解/2127344991197305/",
-    "https://www.facebook.com/personalbrains/photos/本日6月27日はメディアリテラシーの日ですtoppointではこれまでにニュースの数字をどう読むか-統計にだまされないための22章やナンバーセンス-ビッグデータ/756043043436748/",
-    "https://www.facebook.com/yamaguchikiyoshi/posts/最近政府の社会人口統計体系からデータを抽出してエクセルで弄るのが趣味になりつつある/25110240131915649/",
     "https://www.facebook.com/stat.japan/posts/総務省統計局からのお知らせ明日への統計2025を統計局ホームページに掲載しました統計調査の結果をグラフや図を用いてわかりやすく説明しています日本の社会経済の今の/1111615271002500/",
     "https://www.facebook.com/koh.iwasaki/posts/世論調査は既に意味が無いと思う無論統計というものを多少齧ったものとしてごく少数のサンプルでも抽出法が適切なら全体を表現出来ることは知っているしかし現状全体を表現/26967837532869703/",
-    "https://www.facebook.com/rikkenminshu/videos/データは単なる数字ではなく一人ひとりの人生に関わる情報です病歴や障害信仰犯罪歴などの要配慮個人情報個人情報保護法改正案について郡山りょう議員が本人同意の原則や人/2080306929247811/"
+    "https://www.facebook.com/personalbrains/photos/本日6月27日はメディアリテラシーの日ですtoppointではこれまでにニュースの数字をどう読むか-統計にだまされないための22章やナンバーセンス-ビッグデータ/756043043436748/",
+    "https://www.facebook.com/kazunori.shiomi.7/videos/米が足りないその一言の前に私たちは何を見ればよいのでしょうか10月18日は統計の日明治時代の府県物産表には米や麦だけでなく木蝋など地域の暮らしや産業を支えた品目/2788499724884875/",
+    "https://www.facebook.com/yamaguchikiyoshi/posts/最近政府の社会人口統計体系からデータを抽出してエクセルで弄るのが趣味になりつつある/25110240131915649/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "ddgs:google"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "統計の利用上の注意を数字の前に読む手順（抽出推計か全数か・付加価値の算式・消費税の込み抜き・秘匿の扱い・都道府県の統計課の解説） note 社長",
    "results": [
     "https://www.stat.go.jp/",
-    "https://www.esri.cao.go.jp/jp/sna/data/reference1/pdf/sakusei_houhou2020_202511.pdf",
-    "https://www.soumu.go.jp/main_content/000339465.pdf",
-    "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
-    "https://data-viz-lab.com/census-data",
-    "https://www.mof.go.jp/tax_policy/summary/consumption/d04.htm",
-    "https://www.pref.yamanashi.jp/toukei_2/etc/caution.htm",
-    "https://www.nta.go.jp/publication/pamph/shohi_kojin/pdf/02-4.pdf",
-    "https://www.kanagata-kenpo.or.jp/UploadedFiles/kenshin/ke-03-a.pdf"
+    "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "https://www.soumu.go.jp/main_content/000338829.pdf",
+    "https://www.sdc4society.org/article/4492/",
+    "https://www.meti.go.jp/statistics/tyo/census/r3result/pdf/r03_kakuho_ryu.pdf",
+    "https://waseda-jp.libguides.com/47316951",
+    "https://www.nta.go.jp/about/organization/tokyo/statistics/h21/pdf/00.pdf",
+    "https://www.nli-research.co.jp/report/detail/id=42591?site=nli",
+    "https://www.esri.cao.go.jp/jp/sna/data/reference1/h27benchmark/pdf/kaisetsu_q_20250428.pdf",
+    "https://www.stat.go.jp/data/nihon/index2-1.html"
    ],
    "engines": [
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 15
   },
   {
    "query": "統計の利用上の注意を数字の前に読む手順（抽出推計か全数か・付加価値の算式・消費税の込み抜き・秘匿の扱い・都道府県の統計課の解説） X 投稿",
    "results": [
-    "https://www.stat.go.jp/",
-    "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
-    "https://www.sdc4society.org/article/4492/",
-    "https://www.soumu.go.jp/main_content/000338829.pdf",
-    "https://www.ism.ac.jp/editsec/toukei/pdf/57-2-305.pdf",
-    "https://waseda-jp.libguides.com/47316951",
-    "https://www.nta.go.jp/about/organization/tokyo/statistics/h21/pdf/00.pdf",
-    "https://www.esri.cao.go.jp/jp/sna/data/reference1/pdf/kaisetsu_20251126.pdf",
-    "https://www.nli-research.co.jp/report/detail/id=42591?site=nli",
+    "https://www.esri.cao.go.jp/jp/sna/data/reference1/pdf/sakusei_houhou2020_202511.pdf",
+    "https://www.e-stat.go.jp/notice-use-of-statical-data",
+    "https://www.stat.go.jp/data/kakei/notes.html",
+    "https://www.soumu.go.jp/main_content/000339465.pdf",
+    "https://www.pref.saitama.lg.jp/a0206/toukeifaq/q1-5.html",
+    "https://www.pref.aichi.jp/soshiki/toukei/0000079670.html",
+    "https://www.customs.go.jp/toukei/sankou/howto/riyou.htm",
+    "https://www.meti.go.jp/statistics/toppage/topics/maruwakari/yougo.html",
+    "https://data-viz-lab.com/census-data",
     "https://www.stat.go.jp/data/nihon/index2-1.html"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 14
   },
   {
    "query": "how to read statistical survey methodology notes before using numbers sampling estimation suppression tax inclusive site:linkedin.com",
    "results": [
+    "https://www.linkedin.com/in/kevin-schulman-behavioral-science-fundraising",
     "https://www.linkedin.com/in/amara-e-ezeamama-phd-575a2043",
+    "https://www.linkedin.com/in/brent-l-moore-cep-193b0318",
     "https://www.linkedin.com/in/zhu-yunhua",
     "https://www.linkedin.com/posts/charlesmartin14_%F0%9D%97%94-%F0%9D%97%A6%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B4%F0%9D%97%B9%F0%9D%97%B2-%F0%9D%97%A1%F0%9D%97%B2%F0%9D%98%82%F0%9D%97%BF%F0%9D%97%BC%F0%9D%97%BB-%F0%9D%97%9C%F0%9D%98%80-%F0%9D%97%A6%F0%9D%98%82%F0%9D%97%B3%F0%9D%97%B3%F0%9D%97%B6%F0%9D%97%B0%F0%9D%97%B6%F0%9D%97%B2%F0%9D%97%BB%F0%9D%98%81-activity-7460065896577937408-XsAg",
-    "https://www.linkedin.com/in/brent-l-moore-cep-193b0318",
-    "https://au.linkedin.com/in/doureige-jurdi-ph-d-9988514",
     "https://www.linkedin.com/in/jiechen-xu",
+    "https://au.linkedin.com/in/doureige-jurdi-ph-d-9988514",
     "https://www.linkedin.com/in/viktoriya-babenko",
-    "https://il.linkedin.com/in/talgalili",
     "https://www.linkedin.com/in/abhijit-mitra-1167a557",
-    "https://www.linkedin.com/in/manel-silva-0a23a32a"
+    "https://il.linkedin.com/in/talgalili"
    ],
    "engines": [
     "ddgs:google",
@@ -1314,225 +1635,321 @@
  ],
  "missing": {},
  "new_this_run": {
-  "一次情報の探し方": [
+  "手順・やり方": [
    {
-    "quote": "統計調査の方法にはどのようなものがありますか",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "２ 秘匿処理方法",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "統計調査の対象者は、どのようにして決めるのですか",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "本稿では、 平成 28 年経済センサス‐活動調査で実施した秘匿処理方法を紹介し、その結果を分",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "統計資料に記載されている記号の意味を知りたい",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "秘匿処理の大まかな手順としては、はじめに、統計表において対象数が１又は２であるセルの",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "Ａ：統計調査には、全数調査と標本調査があります",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "次秘匿したセルの数値が同様の方法で算出できてしまう場合、２次秘匿セルのための秘匿も行い、",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "Ａ：統計資料や、統計表をみる際に、特有の使い方をする記号がいくつかあります",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "6 経済センサスの集計方法は大きく分けて、「企業等に関する集計」と「事業所に関する集計」の２通りがある",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "Ａ：地域メッシュ統計は、地域開発や防災計画などのために必要とされる、市区町村の区域よりも小さい小地域別統計の一つです",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "(2)秘匿処理の手順",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "経緯度法により、方形の小地域区分を用いて、国勢調査、事業所・企業統計調査などの基本的な結果データを編成した地域情報です",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "◇ ： 単独事業所を除きネットワーク型産業及びその上位分類の対象数を「-」とする",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "地形、自然環境、行政地域、道路・鉄道、公共施設、文化財などの位置・範囲を数値化して統計データと併せて表示すると、より効果的です",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "案した個々の結果表を単一表に組み替える方法を実施した",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "Ａ：統計調査を行うにあたって、大変重要な点のひとつに「調査の結果知られた申告者の秘密に属する事項を保護すること」があります",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "現行の経済センサスの機械処理による秘匿処理方法では、上述したように秘匿箇所の過剰が生",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "このことは、統計法第14条にも規定されています",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "海外に目を向けてみると、米国では、統計表の秘匿処理方法に非表示法（cell suppression）及び",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "Ａ：分野別に山口県の統計データを調べる場合には、「",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "手法や技術、方法論を追求している",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "」で、発行周期別に統計データを調べる場合には、「",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "欧州連合統計局(Eurostat)では、統計表の秘匿処理方法に関して、次の考えを示している",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "」で統計分析課が所管している統計データを月報、年報、周期別に検索することができます",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "表の秘匿処理方法において、よく利用される方法として、非表示法、区分合併法、端数処理法、",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "また、統計白書ともいうべき「",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "しかし、この方法は一部の大企業にとって",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "」で資料名を入力して検索すると、統計分析課の「統計資料室」に所蔵されている統計書が検索できますし、新しい統計書が「統計資料室」に所蔵されているか調べる場合には、「",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "全体の統計表の秘匿処理方法は次のようなものである",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "」のほか、国勢調査結果を基に、毎月の住民基本台帳による転入・転出・出生・死亡数及び外国人登録者数を加減して算出した推計値を「",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Ａ：国立社会保障・人口問題研究所で、最新の国勢調査による男女・年齢別人口を基準人口として、県や市町村の「将来推計人口」を推計、公表しています",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    }
   ],
   "実例": [
    {
-    "quote": "全数調査は調査対象全体をもれなく調査するものですが、標本調査は調査対象の一部を選んで調査を行って、その結果から全体の様子を知ろうとするものです",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "センサスの結果表をよく見ると、 各所に数値ではなくXの記号を見つけることができる",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "全数調査は、人口を調査する国勢調査のように誤差のあることを許されない数字が要求される場合や、詳細で精確な調査結果が要求される場合などに用いられます",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "区分や産業分類などの細分化された結果表情報（メタ情報）や公開している企業情報等により該",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "一方、標本調査は、全数調査と比べて、調査経費が少なくて済み、集計に要する時間が短くて済むことなどから、調査結果が早期に利用できる利点を持っています",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "回答した結果、企業情報が漏れてしまうケースを懸念し、調査回答に躊躇する企業も少なからず",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "しかし、この方法では、何が代表的であるか、その選択基準が主観的になるため、調査結果が母集団を代表しているかどうかの客観的な保証はありません",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "公表の数か月前から準備をし、結果数値の入った統計表が製表された直後から秘匿処理を行い、",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "経緯度法により、方形の小地域区分を用いて、国勢調査、事業所・企業統計調査などの基本的な結果データを編成した地域情報です",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "過少秘匿になっている箇所がないか検証した上で結果を公表している",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "地域メッシュは、市町村合併等による行政区画の影響を受けないため、結果についての時系列比較も可能です",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "本稿では、 平成 28 年経済センサス‐活動調査で実施した秘匿処理方法を紹介し、その結果を分",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "Ａ：統計調査を行うにあたって、大変重要な点のひとつに「調査の結果知られた申告者の秘密に属する事項を保護すること」があります",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "27 年に行政管理庁長官が統計審議会に諮問した結果決定されたもので、 その後、10 余年間の情勢",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "調査結果を公表する際に、集計対象が1つまたは2つになった時など、結果表から個々の値が推測されるような場合に、「秘匿数」として「ｘ」で表します",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "たこと、またその事務量の増大が、集計結果の早期公表の要望の妨げになることをあげている",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "」のほか、国勢調査結果を基に、毎月の住民基本台帳による転入・転出・出生・死亡数及び外国人登録者数を加減して算出した推計値を「",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "具体例をあげると、例えば、表２のような統計表がある場合、１次秘匿箇所は事業所数が１及",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "なお、集計結果は「産業別統計表」、「品目別統計表」、「地域別統計表」として、公表されています",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "後者については、例えば、３つの事業所が対象数である売上",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "秘 匿処理は、 「秘匿処理用結果表の構成」 （表３－１及び３－２）に記載している処理順",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ある結果表の秘匿処理前に他表の秘匿処理で秘匿が決定した集計値については、",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "その秘匿結果を反映した上で結果表の秘匿処理を行い、この処理順で新たな秘匿が発生し",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "事業所数と企業等数の両方を集計する結果表では、企業等数を秘匿処理の対象数とする",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ま ず始めに、公表する結果表と基本的に同じ様式8で、集計事項の結果数値を対象数に限",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
    }
   ],
-  "手順・やり方": [
+  "突き合わせ・推定": [
    {
-    "quote": "統計調査の方法にはどのようなものがありますか",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "過少秘匿になっている箇所がないか検証した上で結果を公表している",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "Ａ：標本調査の場合の抽出方法には、無作為抽出法と有意抽出法の二つがあります",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "計との差し引きにより、お互い懇意にしている事業所には推計できてしまう",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "無作為抽出法は、選択者の意志が入らないように全くの偶然に任せて、つまり、くじ引きの原理で、標本を抽出する方法です",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "能性があるが、その推計値は公式な数値ではなく、また真値から大きく乖離している可能性があ",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "一方、有意抽出法は、標本を選ぶ際に、「典型的」あるいは「代表的」と思われるものを作為的に抽出する方法です",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "当該セルに該当する事業所の売上金額等の数値が不当に正確に推計できてしまうセルのこ",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "しかし、この方法では、何が代表的であるか、その選択基準が主観的になるため、調査結果が母集団を代表しているかどうかの客観的な保証はありません",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "表する統計表の当該セルに属する事業所の売上金額をどの程度まで推計できるかを秘匿基準",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "Ａ：統計資料や、統計表をみる際に、特有の使い方をする記号がいくつかあります",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "額の誤差がp (p < q) ％以内で推計可能なとき、このセルは秘匿対象となるのである",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "統計研究彙報 第76号 2019年３月 (115-134)",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "消費支出は、いわゆる生活費のことで、日常の生活をする上で必要な商品やサ－ビスを購入して、実際に支払った金額であり、支出の内訳は「用途分類」と「品目分類」の二つの方法により分類されます",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "握する統計であり、基礎調査と活動調査の２調査から成り立っている",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "なお、用途分類とは、世帯で購入した商品及びサービスをその世帯で使うか、それとも他の世帯に贈るかという使用目的によって分類する方法をいい、品目分類とは、世帯で購入した商品及びサービスを使用目的にかかわらず、同じ商品は同じ項目に分類する方法をいいます",
-    "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html",
+    "quote": "また、基礎調査は活動調査の名簿を作成するための統計という側面も併せ持っ",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "する意識の高まりから、企業サイドは自社の企業情報の開示には慎重になっており、統計調査に",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "統計調査は、個々の企業情報が他者に漏れないことを前提に情報を提供してもらって",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "統計調査の信頼性が揺らぎ、調査回答拒否につながりかねない",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "そのため、統計表の秘匿処理は",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "公表の数か月前から準備をし、結果数値の入った統計表が製表された直後から秘匿処理を行い、",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "所統計調査3にまで遡る",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "事業所統計調査では経理項目以外に従業者数も秘匿の対象としていた時",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "期があったが、 昭和 42 年に当時の総理府統計局長から行政管理庁統計基準局長あてに従業者数の",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "秘匿を今後講じないこととしたいと申請があり、それを行政管理庁統計基準局長が承認するとい",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "27 年に行政管理庁長官が統計審議会に諮問した結果決定されたもので、 その後、10 余年間の情勢",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "推移をみると、社会的、経済的事情も大きく変わり、統計に対する一般の理解の程度が格段に進",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "1 本稿の作成に当たっては、松本正博氏（独立行政法人統計センター） 、関野秀峰氏（総務省統計局）及び経済センサス",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
    }
   ]
  },
- "runs": 9,
+ "runs": 10,
  "first_researched_at": "2026-11-07T13:01:36.359258+00:00"
 }

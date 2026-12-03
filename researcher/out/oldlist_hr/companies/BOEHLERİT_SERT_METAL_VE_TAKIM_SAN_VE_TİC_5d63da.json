@@ -1,0 +1,122 @@
+{
+ "name": "BOEHLERİT SERT METAL VE TAKIM SAN. VE TİC. A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Materials / Process Technology｜未接触",
+ "researched_at": "2026-12-03T14:23:21.552431+00:00",
+ "official_url": "https://www.boehlerit.com.tr/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Modern yüksek performanslı takımlar, proses güvenliği ve verimli üretim için tasarlanmıştır.",
+    "url": "https://www.boehlerit.com.tr/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.boehlerit.com.tr/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.boehlerit.com.tr/uploads/boehLogoson_a6dbe1b5-ced3-4efc-8f2b-8486b34344a2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": []
+ },
+ "search_log": [
+  {
+   "query": "BOEHLERİT SERT METAL VE TAKIM SAN. VE TİC. A.Ş. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BOEHLERİT SERT METAL VE TAKIM SAN. VE TİC. A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BOEHLERİT SERT METAL VE TAKIM SAN. VE TİC. A.Ş. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BOEHLERİT SERT METAL VE TAKIM SAN. VE TİC. A.Ş. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BOEHLERİT SERT METAL VE TAKIM SAN. VE TİC. A.Ş. white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BOEHLERİT SERT METAL VE TAKIM SAN. VE TİC. A.Ş. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com BOEHLERİT SERT METAL VE TAKIM SAN. VE TİC. A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com BOEHLERİT SERT METAL VE TAKIM SAN. VE TİC. A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com BOEHLERİT SERT METAL VE TAKIM SAN. VE TİC. A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com BOEHLERİT SERT METAL VE TAKIM SAN. VE TİC. A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BOEHLERİT SERT METAL VE TAKIM SAN. VE TİC. A.Ş. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BOEHLERİT SERT METAL VE TAKIM SAN. VE TİC. A.Ş. X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部0頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部0頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部0頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部0頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部0頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部0頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部0頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部0頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部0頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部0頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部0頁・検索12回）"
+ }
+}

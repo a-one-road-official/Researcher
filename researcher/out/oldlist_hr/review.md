@@ -3500,10 +3500,19 @@
 - 「5F, CIRCLES Shiodome,2-9-1 Higashishimbashi,Minato-ku,Tokyo 105-0021 Japan」（https://en.whchem.com/comp/portalResGroupNewsNew/list.do?compId=portalResGroupNewsNew_list-15960962781874271&columnId=79&date=）
 - 「Companies listed on the Shanghai Stock Exchange」（https://en.wikipedia.org/wiki/Wanhua_Chemical_Group）
 
+## Nodi LLC（https://nodi3d.com）
+- 「: Cabinet Office / JETRO (Japan External Trade Organization)」（https://nodi3d.com/news/jetro-gsap-2026/）
+- 「Companies selected for the FY2026 Global Startup Acceleration Program (GSAP) announced (JETRO, Japanese)」（https://nodi3d.com/news/jetro-gsap-2026/）
+
 ## Polymaker B.V.（https://www.polymaker.com）
 - 「2026/06/25 (印刷日) | JA (日本語)」（https://polymaker.com/wp-content/uploads/Polymaker-HT-PLA-Pro-SDS-Japan-JA-2026-06-25-PL-XC-2026-JP-001.pdf）
 - 「2026/7/30 (印刷日) JA (日本語) 1/7」（https://polymaker.com/wp-content/uploads/Polymaker-PLA-JP-SDS-20260730.pdf）
 - 「2026/7/30 (印刷日) JA (日本語) 2/7」（https://polymaker.com/wp-content/uploads/Polymaker-PLA-JP-SDS-20260730.pdf）
+
+## Shining 3D Technology GmbH（https://www.shining3d.com）
+- 「SHINING 3D employs over 1,300 professionals worldwide. With global presence in Germany, the USA, Japan, Spain and China, SHINING 3D serves and supports customers in over 100 countries. The company's mission is to provide 3D vision technology that improves efficiency, enhances quality, and optimizes 」（https://www.shining3d.com/about-us）
+- 「Tokyo, Japan」（https://www.shining3d.com/about-us）
+- 「Tradepia Odaiba 10F, 2-3-1 Daiba, Minato-ku, Tokyo, Japan」（https://www.shining3d.com/about-us）
 
 ## Siemens AG（https://www.siemens.com）
 - 「Siemens Healthineers、社名・ブランド名を「Healthineers（ヘルシ二アーズ）」に変更 - Siemens Healthineers Japan」（https://www.siemens-healthineers.com/jp/press-room/press-releases/pr-20261106-healthineers）
@@ -3523,6 +3532,11 @@
 - 「Mie Pref 511-0911, Japan」（https://www.heimannsensor.com/sales）
 - 「Kuwana-Shi, Japan」（https://www.heimannsensor.com/sales）
 
+## OQTON 3DXPERT（https://oqton.com/）
+- 「3DXpert supports the following languages: English, German, Chinese, Korean, Japanese.」（https://oqton.com/3dxpert/）
+- 「最低動作環境はWindows 10 Professional・16GB RAM・4GBのGPUとされ、Windows向けのソフトで処理性能の高いPCが要る／提供元のサイトに日本語の製品ページや国内の販売窓口の記載はなく、国内では3D Systemsの金属3Dプリンターとあわせた導入が中心になる」（https://manufacture.it-trend.jp/slicer-software/oqton-3dxpert/）
+- 「Q.3DXpertは日本語で使えますか？」（https://manufacture.it-trend.jp/slicer-software/oqton-3dxpert/）
+
 ## ELEMENT MATERIALS TECHNOLOGY GROUP LIMITED（https://www.element.com）
 - 「MIC Certification for Japan – Japan Radio Law | Element」（https://www.element.com/connected-technologies/product-certification-and-approvals/japan-radio-law-and-mic-certification）
 - 「MIC Certification for Japan Radio Law」（https://www.element.com/connected-technologies/product-certification-and-approvals/japan-radio-law-and-mic-certification）
@@ -3538,6 +3552,11 @@
 - 「TCT Japan 2026」（https://addupsolutions.com/company/partners/）
 - 「TCT Japan 2026」（https://addupsolutions.com/company/）
 - 「Part of the Fives Group」（https://addupsolutions.com/）
+
+## Wuxi Aliz 3D Technology Co., Ltd（https://www.longshanplas.com）
+- 「Since 2012, 8 fully automatic production lines have been put into operation. The No.9 production line is under construction. All equipments are imported from Germany, Japan and other foreign countries.」（https://longshanplas.com/ABOUT-US/why-choose-us/）
+- 「Japan Kubota loss-in-weight feeder 35sets」（https://longshanplas.com/ABOUT-US/why-choose-us/）
+- 「Differential scanning calorimeter (SHIMADU, Japan)」（https://longshanplas.com/ABOUT-US/why-choose-us/）
 
 ## FOLLOW-ME! Technology GmbH（https://www.follow-me-tech.com）
 - 「FOLLOW-ME! Techology GmbH was founded in 2007. This has since become the FOLLOW-ME! Technology Group with 6 subsidiaries worldwide, four in Asia (China, Korea, Japan, Asia Pacific), in North America and in Italy. The head office is located in Munich, Germany.」（https://www.follow-me-tech.com/company/）
@@ -3732,6 +3751,9 @@
 ## GREENLEAF CORPORATION（https://greenleafcorporation.com/）
 - 「6728033 — Japan」（https://www.greenleafcorporation.com/intellectual-property.php）
 
+## Grip Perfect（https://www.gripkorea.com/）
+- 「Characteristics: The surface is moist and has a sticky feel that clings to the hand. This is the most popular type in Japan.」（https://note.com/pickleball/n/n774c372651ba?hl=en）
+
 ## GUANGDONG JSWAY CNC MACHINE TOOL CO., LTD（https://www.jswaymachinetool.com/）
 - 「来用日本原装NSK-P4色精密移杜宙承 m SLR RAVAPRASSH, CRB」（https://irrorwxhlolplq5m-static.micyjz.com/cloud/pnBpkKjpljSRmlqkpmqljm/IMG_7477_kantuwang.jpg）
 - 「Most of the major standard parts of CNC lathe machine use Taiwan brands, Japanese brands, and domestic brands. Such as screw guide HIWIN, PMI, THK. NSK for bearings, YASKAWA for servo motors, and Inovance. Control system uses SYNTEC, LNC, KND.」（https://www.jsway-cnc.com/）
@@ -3818,6 +3840,10 @@
 ## SAMYOUNG FITTING CO., LTD.（https://syf30.gobizkorea.com/）
 - 「Registered by IHI Corporation in Japan」（https://www.syf30.co.kr/page/page_en.php?mid=12）
 - 「Registered KUBOTA Corporation in Japan」（https://www.syf30.co.kr/page/page_en.php?mid=12）
+
+## SICHUAN RONGGE PRECISION TOOLS CO., LTD（https://www.ronggeprecisiontools.com/）
+- 「Established in November 2025, Sichuan Rongge CNC Cutting Tools Manufacturing Factory is backed by over 20 years of OEM manufacturing experience in the CNC cutting tool industry. Our team has served leading brands in Japan, South Korea, Europe, and the United States.」（https://www.ronggeprecisiontools.com/about/）
+- 「automated production lines, we are a long-term OEM partner fortop-tier brands from Japan, South Korea, Europe, and the UnitedStates.」（https://www.maktekfuari.com/en/product-detail/brand/sichuan-rongge-precision-tools-co-ltd）
 
 ## SILMAX（https://www.silmax.it/）
 - 「【LIVE】浅間山ライブカメラ 24時間｜群馬県嬬恋村 標高1,444m｜Mt. Asama Live Cam, Japan」（https://www.youtube.com/watch?v=WYB7gcEnLUU）

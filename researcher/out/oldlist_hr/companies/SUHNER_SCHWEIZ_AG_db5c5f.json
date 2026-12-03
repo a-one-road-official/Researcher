@@ -1,0 +1,469 @@
+{
+ "name": "SUHNER SCHWEIZ AG.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T13:45:00.167459+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Suhner AG Bremgarten - LinkedIn Schweiz Info Website http://www.suhner-ag.ch/ Branche Maschinenbau Größe 2–10 Beschäftigte Hauptsitz Bremgarten, Aargau",
+    "url": "https://ch.linkedin.com/company/suhner-ag-bremgarten",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.suhner.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.suhner.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toolholders.suhner-machining.com/jp/services/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mrf.co.jp/topics/hubersuhner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.suhner.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.suhner.com/en/about-suhner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://context.reverso.net/%E7%BF%BB%E8%A8%B3/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%8B%B1%E8%AA%9E/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.suhner.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.suhner.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.suhner-ag.ch/en/International/Asia",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suhner-ag.ch/en/Company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.suhner.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.opal-holding.com/en/project/hubersuhner-ag-en/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/huber-suhner_customer_story.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.isonet.ch/fallstudien_pdf/EN/isonet_Case-Study_HS.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.t-mobile.com/business/partner-recruitment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/suhner-group-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/suhner-r-profile_b5ac4cbef6ed7110",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://financialfilings.com/filings/hubersuhner-ag/annual-report/2026/69129240/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/swx/HUBN/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ch.linkedin.com/company/suhner-ag-bremgarten",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SUHNER SCHWEIZ AG.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Huber_+_Suhner",
+    "https://www.suhner.com/",
+    "https://www.suhner-ag.ch/de/",
+    "https://www.suhner.com/en",
+    "https://suhner-ag.ch/en/Contact",
+    "https://robotic-grinding.suhner.com/en/contact/",
+    "https://www.azom.com/suppliers.aspx?SupplierID=492"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社SUHNER SCHWEIZ AG.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Huber_+_Suhner",
+    "https://ranq.ch/en/companies/suhner-schweiz-ag",
+    "https://www.suhner-ag.ch/de/",
+    "https://www.suhner-machining.com/en/contact/",
+    "https://www.suhner.com/en",
+    "https://www.suhner.com/",
+    "https://suhner-ag.ch/en/Company"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SUHNER SCHWEIZ AG. 株式会社",
+   "results": [
+    "https://www.suhner.com/",
+    "https://www.suhner.com/en",
+    "https://suhner-ag.ch/en/Contact",
+    "https://www.suhner-ag.ch/de/",
+    "https://www.dnb.com/business-directory/company-profiles.suhner_schweiz_ag.2a9118b3a8fe597986e6f9729394aa83.html",
+    "https://interfishmarket.com/en/company.aspx?id=71576",
+    "https://www.suhner-machining.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＳＵＨＮＥＲ　ＳＣＨＷＥＩＺ　ＡＧ．",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SUHNERSCHWEIZAG.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SUHNER SCHWEIZ AG. Japan",
+   "results": [
+    "https://www.suhner.com/en",
+    "https://www.suhner.com/",
+    "https://www.suhner-ag.ch/en/International/Asia",
+    "https://suhner-ag.ch/en/Company",
+    "https://interfishmarket.com/en/company.aspx?id=71576",
+    "https://pdf.directindustry.com/ja/pdf/suhner-schweiz-ag-66196.html",
+    "https://toolholders.suhner-machining.com/jp/services/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SUHNER SCHWEIZ AG. 日本",
+   "results": [
+    "https://www.suhner.com/en",
+    "https://www.suhner.com/",
+    "https://www.suhner-ag.ch/en",
+    "https://toolholders.suhner-machining.com/jp/services/",
+    "https://suhner-ag.ch/en/Contact",
+    "https://pdf.directindustry.com/ja/pdf/suhner-schweiz-ag-66196.html",
+    "https://www.suhner-machining.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SUHNER SCHWEIZ AG. K.K.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Huber_+_Suhner",
+    "https://www.suhner.com/",
+    "https://www.suhner.com/en",
+    "https://www.suhner-ag.ch/de/",
+    "https://suhner-ag.ch/en/Company",
+    "https://robotic-grinding.suhner.com/kontakt/",
+    "https://www.suhner-abrasive.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SUHNER SCHWEIZ AG. 日本 導入",
+   "results": [
+    "https://www.suhner.com/en",
+    "https://www.suhner.com/",
+    "https://toolholders.suhner-machining.com/jp/services/",
+    "https://www.mrf.co.jp/topics/hubersuhner/",
+    "https://pdf.directindustry.com/ja/pdf/suhner-schweiz-ag-66196.html",
+    "https://www.suhner-ag.ch/",
+    "https://news.mynavi.jp/techplus/article/20260903-4911045/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SUHNER SCHWEIZ AG. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.suhner.com/en",
+    "https://www.suhner.com/en/about-suhner/",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://news.microsoft.com/source/asia/features/microsoft-names-miki-tsusaka-and-yang-hou-to-lead-its-business-across-asia/?lang=ja",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://ja.wikipedia.org/wiki/船舶代理店",
+    "https://ja.wikipedia.org/wiki/日本の法人の種類の一覧",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=4068"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "SUHNER SCHWEIZ AG. Japan",
+   "results": [
+    "https://www.suhner.com/en",
+    "https://www.suhner.com/",
+    "https://www.suhner-ag.ch/en/International/Asia",
+    "https://suhner-ag.ch/en/Company",
+    "https://interfishmarket.com/en/company.aspx?id=71576",
+    "https://pdf.directindustry.com/ja/pdf/suhner-schweiz-ag-66196.html",
+    "https://toolholders.suhner-machining.com/jp/services/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SUHNER SCHWEIZ AG. manufacturing customer case study",
+   "results": [
+    "https://www.suhner.com/en",
+    "https://www.opal-holding.com/en/project/hubersuhner-ag-en/",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/huber-suhner_customer_story.pdf",
+    "https://www.isonet.ch/fallstudien_pdf/EN/isonet_Case-Study_HS.pdf",
+    "https://www.casestudies.com/customer/hubersuhner",
+    "https://www.suhner.com/",
+    "https://www.suhner-ag.ch/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SUHNER SCHWEIZ AG. white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "https://partner.vw.com/",
+    "https://www.broadcom.com/how-to-buy"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SUHNER SCHWEIZ AG. founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/suhner-group-revenue",
+    "https://rocketreach.co/suhner-r-profile_b5ac4cbef6ed7110",
+    "https://financialfilings.com/filings/hubersuhner-ag/annual-report/2026/69129240/",
+    "https://stockanalysis.com/quote/swx/HUBN/revenue/",
+    "https://www.zoominfo.com/c/suhner-ag/427086796",
+    "https://incfact.com/company/suhnermanufacturing-rome-ga/",
+    "https://www.pappers.ch/en/company/suhner-schweiz-ag-265263238"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SUHNER SCHWEIZ AG.",
+   "results": [
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/amatsuka65homare",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/dandy_rat9445/n/n7857f8158d51",
+    "https://note.com/nekonote_ai_lab/n/n52607456e848"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SUHNER SCHWEIZ AG.",
+   "results": [
+    "https://jf.x.com/images/media-preview/2104750766326153447",
+    "https://x.com/Phantasmaliagon/status/2107158778802208822",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/sarkodie/status/2118680400491110468",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/GurpreetGK/status/1142485254327816192",
+    "https://x.com/ThaisEscufon/status/2111554699077845224"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SUHNER SCHWEIZ AG.",
+   "results": [
+    "https://ch.linkedin.com/company/suhner-group",
+    "https://www.linkedin.com/company/suhner-group",
+    "https://ch.linkedin.com/company/suhner-ag-bremgarten",
+    "https://fr.linkedin.com/company/suhner-group",
+    "https://www.linkedin.com/company/suhner-liegenschaften-ag",
+    "https://de.linkedin.com/company/hubersuhner",
+    "https://ca.linkedin.com/company/hubersuhner"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SUHNER SCHWEIZ AG.",
+   "results": [
+    "https://www.facebook.com/suhnergroupag/",
+    "https://www.facebook.com/Suhner-Schweiz-AG-107829401905051/",
+    "https://www.facebook.com/people/Suhner-Liegenschaften-AG/61579707569207/",
+    "https://www.facebook.com/Suhner-AG-163482517022678/",
+    "https://www.facebook.com/suhnerabrasive/photos/",
+    "https://www.facebook.com/nuber-suhner-schweiz-197128310377471/",
+    "https://www.facebook.com/suhnergroupag/posts/-a-look-back-at-the-suhner-export-meeting-2026-last-week-we-welcomed-internation/1607475391358079/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SUHNER SCHWEIZ AG. note 社長",
+   "results": [
+    "https://www.suhner.com/",
+    "https://www.suhner.com/en",
+    "https://www.suhner-ag.ch/",
+    "https://rocketreach.co/suhner-r-management_b5ac4cbef6ed7110",
+    "https://suhner-ag.ch/en/Contact",
+    "https://www.pappers.ch/de/company/suhner-schweiz-ag-CHE265263238",
+    "https://www.pappers.ch/de/company/suhner-group-ag-101903276"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SUHNER SCHWEIZ AG. X 投稿",
+   "results": [
+    "https://www.suhner-ag.ch/",
+    "https://www.suhner.com/",
+    "https://suhner-ag.ch/en/Contact",
+    "https://www.suhner.com/en",
+    "https://www.suhner-abrasive.com/",
+    "https://www.suhner-events.com/",
+    "https://robotic-grinding.suhner.com/kontakt/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）"
+ }
+}

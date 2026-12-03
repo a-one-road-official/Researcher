@@ -513,22 +513,28 @@
 ## 有価証券報告書・決算資料から稼ぎ方を読み解く方法（read annual reports business model analysis）
 - 文脈：企業
 - 手順・やり方：
-  - 「その経験から、特に力がついたと感じる3つの方法を紹介します」（https://note.com/shin863/n/n909c2ba898a1）
-  - 「好きな商品をつくっている会社や、普段から利用しているサービスの会社など、興味を持てる企業から調べてみるのも一つの方法です」（https://note.com/shin863/n/n909c2ba898a1）
-  - 「ぜひ自分にあったやり方を模索してみてください」（https://note.com/shin863/n/n909c2ba898a1）
-  - 「【05】商社の企業研究はここまでやれ！統合報告書・決算資料から企業の本質を読み解く方法（ワークシート付き）｜あぺいろごん｜総合商社で働く人」（https://note.com/apeirogon/n/n5906f5516044）
-  - 「【05】商社の企業研究はここまでやれ！統合報告書・決算資料から企業の本質を読み解く方法（ワークシート付き）」（https://note.com/apeirogon/n/n5906f5516044）
-  - 「3. ROE・ROIC・キャッシュフローを使って、会社の「稼ぐ効率」と「お金の使い方」を説明できる」（https://note.com/apeirogon/n/n5906f5516044）
-  - 「PART 1 企業研究の手順（11項目）」（https://note.com/apeirogon/n/n5906f5516044）
-  - 「・ 7ステップの全体像と所要時間（図2）」（https://note.com/apeirogon/n/n5906f5516044）
-  - 「それが、有価証券報告書を使いこなすいちばんのコツです」（https://note.com/olp2017/n/ne86a3fa45995）
-  - 「松井証券でNISAを始める方法｜口座開設から積立設定まで解説」（https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/）
-  - 「【日本株】有価証券報告書の読み方｜7つの重要項目とEDINET・TDnetの使い方 - 資産2,000万超の航海図｜端くれ投資家の奮闘記」（https://www.kensinhan.com/entry/2026/10/23/223812）
-  - 「EDINETとTDnetの違いと使い方｜どちらで、何が見られるか」（https://www.kensinhan.com/entry/2026/10/23/223812）
-  - 「この記事では、有価証券報告書・決算短信・半期報告書の違い、EDINETとTDnetの使い方、3分・10分・30分の読み方、有価証券報告書で見る7つの項目、数字を拾うときの計算式、チェックリスト10問まで、順番に解説します」（https://www.kensinhan.com/entry/2026/10/23/223812）
-  - 「この記事は、特定の銘柄を勧めるものではなく、一次情報を読むための、手順の整理です」（https://www.kensinhan.com/entry/2026/10/23/223812）
-  - 「Money Lifehack「適時開示情報をTDnetと通知サービスで確認する方法」：」（https://www.kensinhan.com/entry/2026/10/23/223812）
+  - 「大学生がIR資料をAIで読み解く方法｜Sasuke Lab」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
+  - 「この記事では、IR資料AI・有価証券報告書AIをどう使えば企業研究の負担が減るのか、実際にやっている方法をそのまま公開します」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
+  - 「4. 実際に使っている企業研究AIの3ステップ」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
+  - 「ステップ1：資料をAIに読み込ませる」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
+  - 「ステップ2：財務数字の意味を分析する」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
+  - 「ステップ3：複数企業を比較する」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
+  - 「実際のやり方:企業研究AIの使い方3ステップ」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
+  - 「ここからは、私が実際に使っているステップです」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
+  - 「ChatGPTでもClaudeでも、やり方は基本的に同じです」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
+  - 「ステップ1:読みたい章をそのまま貼る」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
+  - 「ステップ2:財務数字の意味を聞く」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
+  - 「そんなときは、数字だけでなく背景ごと聞くのがコツです」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
+  - 「ステップ3:複数企業を比較表にしてもらう」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
+  - 「就活を通じて企業分析・業界研究の効率化にAIを活用する方法を模索中」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
+  - 「4. 分析を実務に活かすためのフレームワーク」（https://note.com/cheeky_stilt7317/n/n0cf742f298ae）
 - 突き合わせ・推定：
+  - 「家賃保証市場の成長と信用コストを検証した記事」（https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/）
+  - 「投資仮説を検証｜社会・制度・技術の変化を数字で確かめる」（https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/）
+  - 「新興国の空調普及で関連市場は伸びる？エアコン需要・普及率・電力需要から検証」（https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/）
+  - 「AI普及で電力設備需要はどこまで増える？データセンターと送配電投資から検証」（https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/）
+  - 「日本の外食の海外進出で厨房設備・省人化需要は伸びる？日本食レストラン数と人手不足から検証」（https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/）
+  - 「家賃保証市場は本当に成長市場なのか？利用率・家賃上昇・更新収入から検証」（https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/）
   - 「4. 競合と同じ物差しで比べ、強み・課題・仮説を自分の言葉で書ける」（https://note.com/apeirogon/n/n5906f5516044）
   - 「・ 事実・解釈・仮説を分けてまとめる（図10）」（https://note.com/apeirogon/n/n5906f5516044）
   - 「会社自身の説明を読み、自分なりの仮説を持つ」（https://note.com/olp2017/n/ne86a3fa45995）
@@ -538,29 +544,28 @@
   - 「3 Vodafone estimates for the quarter ended 31 March 2015.」（https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf）
   - 「生成AIの出力には誤りが含まれる可能性があるため、必ず一次資料での検証を前提としてお読みください」（https://note.com/irshukatsu/n/nec2070d76e3c）
   - 「手順4：出力を一次資料で検証する」（https://note.com/irshukatsu/n/nec2070d76e3c）
-  - 「添付した企業資料と照らして、①事実誤認がないか ②資料の記載と矛盾する箇所がないか、を指摘してください」（https://note.com/irshukatsu/n/nec2070d76e3c）
-  - 「出力された数字を、元のPDFで検証」（https://note.com/irshukatsu/n/nec2070d76e3c）
-  - 「：プロンプト⑤（中計とのギャップ）とプロンプト③（セグメント）を実行し、同様に検証」（https://note.com/irshukatsu/n/nec2070d76e3c）
-  - 「正しい使い方は、AIの分析を「仮説」として持ち、商談の中で確認する」（https://note.com/f_bby__shota/n/nee46643ea909）
-  - 「AIの分析を仮説として持ち、自分の言葉で顧客に確認する」（https://note.com/f_bby__shota/n/nee46643ea909）
-  - 「数百ページの有報の中から必要な情報を正確に拾い上げ、「どこに書いてあったか」を提示しながら答えてくれるため、重要な判断の場面でも回答の信頼性を自分で検証できます」（https://inuiwan.com/archives/3282）
 - 一次情報の探し方：
-  - 「ビジネスライターとして力をつけたい、企業や経済についてもっと深く理解できるようになりたいという方におすすめしたいのが、企業の有価証券報告書や決算書、中期経営計画などの開示資料を読むことです」（https://note.com/shin863/n/n909c2ba898a1）
-  - 「会社勤めの方なら、自社の有価証券報告書を読んでみましょう」（https://note.com/shin863/n/n909c2ba898a1）
-  - 「取引先や競合先の決算書を読んで、どの事業が伸びているのか、どんな分野に投資しようとしているのかを把握しておくと、商談の際にも一歩踏み込んだ話ができるかもしれません」（https://note.com/shin863/n/n909c2ba898a1）
-  - 「僕は経済ライターとして企業を取材していますが、実際に有価証券報告書や決算説明資料などから記事の企画を立てることがよくあります」（https://note.com/shin863/n/n909c2ba898a1）
-  - 「決算発表が近づくと、もう血眼ですw」（https://note.com/shin863/n/n909c2ba898a1）
-  - 「そんなふうに祈るような気持ちで決算発表を待つこともあります」（https://note.com/shin863/n/n909c2ba898a1）
-  - 「【05】商社の企業研究はここまでやれ！統合報告書・決算資料から企業の本質を読み解く方法（ワークシート付き）｜あぺいろごん｜総合商社で働く人」（https://note.com/apeirogon/n/n5906f5516044）
-  - 「【05】商社の企業研究はここまでやれ！統合報告書・決算資料から企業の本質を読み解く方法（ワークシート付き）」（https://note.com/apeirogon/n/n5906f5516044）
-  - 「もし説明できないなら、あなたはまだ商社の決算を読めていません」（https://note.com/apeirogon/n/n5906f5516044）
-  - 「そして、その状態で書いた志望動機は、どうしても採用ページの言葉をなぞったものになりがちです」（https://note.com/apeirogon/n/n5906f5516044）
-  - 「採用ページを読むほど事業の幅広さに圧倒され、「いろいろやっている会社」という理解で止まってしまいます」（https://note.com/apeirogon/n/n5906f5516044）
-  - 「各社の採用メッセージには、似た言葉が並びます」（https://note.com/apeirogon/n/n5906f5516044）
-  - 「採用ページだけでは分からない5つのこと」（https://note.com/apeirogon/n/n5906f5516044）
-  - 「採用ページは、学生に会社の魅力を伝えるための資料です」（https://note.com/apeirogon/n/n5906f5516044）
-  - 「いちばん分厚い有価証券報告書から読み始めないこと」（https://note.com/apeirogon/n/n5906f5516044）
+  - 「有価証券報告書を開いて、3時間かけて読み込んだ」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
+  - 「この記事では、IR資料AI・有価証券報告書AIをどう使えば企業研究の負担が減るのか、実際にやっている方法をそのまま公開します」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
+  - 「1. なぜ企業研究で有価証券報告書を読むのか」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
+  - 「2. IR資料・有価証券報告書とは何か」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
+  - 「決算説明資料やプレゼン資料など、図やグラフが多く比較的読みやすい」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
+  - 「・有価証券報告書(有報):金融庁への法定開示書類」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
+  - 「どちらも「その企業の中身」を知るための一次情報という点は共通しています」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
+  - 「有価証券報告書AIの一番地味だけどありがたい使い道かもしれません」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
+  - 「有報はEDINETや企業サイトのIRページからPDFで入手できます」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
+  - 「IR資料や有価証券報告書は、正直しんどい読み物です」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
+  - 「はじめに：なぜ「決算資料」を読み解く必要があるのか」（https://note.com/cheeky_stilt7317/n/n0cf742f298ae）
+  - 「「企業の将来性をどう見極めるべきか」――この問いに対する答えは、実は公開されている一次情報の中にすべて詰まっています」（https://note.com/cheeky_stilt7317/n/n0cf742f298ae）
+  - 「多くの人がニュースサイトの要約で済ませてしまいがちですが、本当に実務レベルで企業を分析するには、IR資料（決算説明資料）と有価証券報告書の両輪を理解することが不可欠です」（https://note.com/cheeky_stilt7317/n/n0cf742f298ae）
+  - 「本記事では、IR資料の「定性的なストーリー」と有価証券報告書の「定量的な裏付け」をどう組み合わせ、ビジネスの現場で使える分析を行うか、その勘所を解説します」（https://note.com/cheeky_stilt7317/n/n0cf742f298ae）
+  - 「1. IR資料（決算説明資料）：企業の「意志」を読み解く」（https://note.com/cheeky_stilt7317/n/n0cf742f298ae）
 - 失敗・落とし穴：
+  - 「5. AIで企業分析するときの注意点」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
+  - 「・AIの出力を鵜呑みにしない:もっともらしく聞こえても、事実と異なる場合があります」（https://note.com/sasuke_log161/n/na3ccf84bcd4b）
+  - 「「失敗しない企業分析」資料の読み方完全ガイド｜でとりたす」（https://note.com/cheeky_stilt7317/n/n0cf742f298ae）
+  - 「「失敗しない企業分析」資料の読み方完全ガイド」（https://note.com/cheeky_stilt7317/n/n0cf742f298ae）
+  - 「その理由と、まとめサイトを就活で使うときの2つの落とし穴（持株会社の数字・更新の遅れ）、自分で比較表を作る」（https://irshukatsu.com/guide）
   - 「ただ、ひとつ注意点があります」（https://note.com/shin863/n/n909c2ba898a1）
   - 「メーカー向けの読み方をそのまま当てはめると、商社の本当の姿を見誤ります」（https://note.com/apeirogon/n/n5906f5516044）
   - 「業界や会社の規模、年齢の構成が違う会社の平均年間給与を、単純に比べるのは注意が必要です」（https://note.com/olp2017/n/ne86a3fa45995）
@@ -571,12 +576,14 @@
   - 「損切り・暴落・資金管理・信用取引・投資規律まで、2020年からの成功も失敗も、判断の検証とともに記録しています」（https://www.kensinhan.com/entry/2026/10/23/223812）
   - 「15年超の投資歴（2020年から全記録を公開中）からの成功と失敗を、1本で見渡せます」（https://www.kensinhan.com/entry/2026/10/23/223812）
   - 「AIの要約を使うときの注意｜原本で数字を確認する」（https://www.kensinhan.com/entry/2026/10/23/223812）
-  - 「便利ですが、数字の誤りや、読み落としがあり得ます」（https://www.kensinhan.com/entry/2026/10/23/223812）
-  - 「オルカンだけでいい？メリット・注意点をわかりやすく解説」（https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/）
-  - 「オルカンだけでいい？メリット・注意点をわかりやすく解説「オルカンだけで十分なの？」「S&P500も買った方がいい？」「分散のために他の商品も必要？」という疑問を持っている方は多いはずです」（https://growth-insight.net/%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E6%9C%89%E5%A0%B1%EF%BC%89%E3%81%A8%E3%81%AF%EF%BC%9F%E8%A6%8B%E6%96%B9%E3%83%BB%E8%AA%AD%E3%81%BF%E6%96%B9%E3%82%92%E3%82%8F/）
-  - 「また、投資家目線で見た場合に、キャッシュリッチ企業がなぜダメなのか？などについても書かれております」（https://kaikei-shop.net/contents108/）
-  - 「注意点として、企業側が作成しているものなので、自社にとって不利なことは基本的には記載されておりません」（https://kaikei-shop.net/contents108/）
 - 実例：
+  - 「抽象的な表現が多い場合は、具体的な数値目標が未達であるケースが少なくありません」（https://note.com/cheeky_stilt7317/n/n0cf742f298ae）
+  - 「例えば、あるSaaS企業の分析を行うとします」（https://note.com/cheeky_stilt7317/n/n0cf742f298ae）
+  - 「Teamsのチャットに、有価証券報告書を読めるメンバーを1人足す（TeamsでEDINET DBを使っている方の実例から）」（https://edinetdb.jp/blog/how-to-read-yuho）
+  - 「スクリーニングを「毎週月曜8時に」とMuseに頼んだら、翌朝7時58分に結果が届いた（Muse × EDINET DB 3：証券・ファンド・M&A）」（https://edinetdb.jp/blog/how-to-read-yuho）
+  - 「上から3つだけ読む理由、失礼にならない変換の型、実例の質問文、避けるべき聞き方まで」（https://irshukatsu.com/guide）
+  - 「「最大人員会社の状況」に事業会社の平均年間給与が載る仕組みと手順を、銀行・証券・テレビの実例（」（https://irshukatsu.com/guide）
+  - 「売上ではなく利益とセグメント別従業員数を見る理由、1人あたり利益で配属先の価値が変わること、実例と面接での使い方ま」（https://irshukatsu.com/guide）
   - 「5. 企業研究の結果を、自分の経験と結びついた志望動機に変換できる」（https://note.com/apeirogon/n/n5906f5516044）
   - 「PART 2 実践ケーススタディ：伊藤忠商事の企業研究を実演」（https://note.com/apeirogon/n/n5906f5516044）
   - 「：監査の結果について、監査人が意見を書いた報告書」（https://note.com/olp2017/n/ne86a3fa45995）
@@ -585,14 +592,9 @@
   - 「：企業の重要な出来事（合併や買収、役員の異動、株主総会の議決権行使結果など）が、起きたときに、提出されます」（https://www.kensinhan.com/entry/2026/10/23/223812）
   - 「SEC Filings API Use Cases for Banks」（https://www.quantillium.com/blog/how-to-read-an-annual-report）
   - 「Explore SEC filings API use cases for banks, including credit risk, counterparty monitoring, M&A due diligence, filing alerts, and investment research.」（https://www.quantillium.com/blog/how-to-read-an-annual-report）
-  - 「Financial Ratio Analysis: Types, Formulas & Examples」（https://www.quantillium.com/blog/how-to-read-an-annual-report）
-  - 「Financial ratio analysis helps you evaluate a company's financial health. Understand different types, key formulas, calculations, and practical examples.」（https://www.quantillium.com/blog/how-to-read-an-annual-report）
-  - 「Profit and Loss Statement: Meaning, Example & How to Read It」（https://www.quantillium.com/blog/how-to-read-an-annual-report）
-  - 「Appendix A: Vodafone Group Plc 2015, a good example 25」（https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf）
-  - 「good reporting example.」（https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf）
-  - 「and post-change business models in the year of change may be helpful in some cases.」（https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf）
-  - 「together with illustrative examples of reporting favoured」（https://www.nedaglobal.com/assets/files/FRC-Lab-Business-model-disclosure.pdf）
 - 検索結果の抜粋：
+  - 「Master the Art of Reading Annual Reports - InvestopediaHow to Quickly & Effectively Read an Annual ReportHow to Effectively Read a Company’s Annual ReportA Structured Approach to Annual Report AnalysisHow to Read an Annual Report: Investor Reading MapHow to read an annual report? A complete guide for investors12.1: Reading and Interpreting Annual Reports - Business ... — Feb 20, 2026 · Learn how t」（https://www.investopedia.com/articles/basics/10/efficiently-read-annual-report.asp）
+  - 「How to Effectively Read a Company’s Annual ReportA Structured Approach to Annual Report AnalysisHow to Read an Annual Report: Investor Reading MapHow to read an annual report? A complete guide for investors12.1: Reading and Interpreting Annual Reports - Business ... — Apr 19, 2024 · Learn how to read a company's annual report effectively. This guide covers key sections and insights to assess the b」（https://www.efinancialmodels.com/how-to-read-a-companys-annual-report/）
   - 「How to Effectively Read a Company’s Annual ReportA Structured Approach to Annual Report AnalysisHow to Read an Annual Report: Beginner Investor GuideMaster the Art of Reading Annual Reports - InvestopediaHow to Read a Company's Annual Report (10-K) as an Investor — Apr 19, 2024 · Learn how to read a company's annual report effectively. This guide covers key sections and insights to assess the busi」（https://www.efinancialmodels.com/how-to-read-a-companys-annual-report/）
   - 「How to Read Financial Statements: A Beginner’s GuideAnnual report - WikipediaMcDonald’s Business Model (2026) | How McDonald’s Makes Money2025 ANNUAL REPORT - Marriott InternationalOur Annual Reports | Diageo — A balance sheetconveys the “book value” of a company. It allows you to see what resources it has available and how they were financed as of a specific date. It shows its assets, liabilities」（https://online.hbs.edu/blog/post/how-to-read-financial-statements）
   - 「How to Effectively Read a Company’s Annual ReportHow to Read an Annual Report: Investor Reading MapHow to Read an Annual Report: A Beginner's GuideA Structured Approach to Annual Report AnalysisMaster the Art of Reading Annual Reports - InvestopediaHow to Read an Annual Report Like an Equity Research AnalystHow to Read an Annual Report: Beginner Investor Guide — Apr 19, 2024 · Learn how to read a 」（https://www.efinancialmodels.com/how-to-read-a-companys-annual-report/）
@@ -606,11 +608,12 @@
   - 「Master the Art of Reading Annual Reports - InvestopediaA Structured Approach to Annual Report AnalysisHow to Read an Annual Report: Beginner Investor GuideHow to Quickly & Effectively Read an Annual Report — Feb 20, 2026 · Where to Start A good way to start reading an annual report or 10-K is by looking at Item 1. This section helps you understand the company’s business model and the industry it o」（https://www.investopedia.com/articles/basics/10/efficiently-read-annual-report.asp）
   - 「Master the Art of Reading Annual Reports - InvestopediaHow to Effectively Read a Company’s Annual ReportHow to Read an Annual Report: A Beginner's GuideA Structured Approach to Annual Report AnalysisHow to Quickly & Effectively Read an Annual ReportHow to Read an Annual Report: Beginner Investor Guide — Feb 20, 2026 · Where to Start A good way to start reading an annual report or 10-K is by lookin」（https://www.investopedia.com/articles/basics/10/efficiently-read-annual-report.asp）
   - 「How to Effectively Read a Company’s Annual ReportHow to Read an Annual Report: A Beginner's GuideA Structured Approach to Annual Report AnalysisHow to Quickly & Effectively Read an Annual ReportHow to Read an Annual Report: Beginner Investor Guide — Apr 19, 2024 · Learn how to read a company's annual report effectively. This guide covers key sections and insights to assess the business performance」（https://www.efinancialmodels.com/how-to-read-a-companys-annual-report/）
-  - 「How to Effectively Read a Company’s Annual ReportHow to Read an Annual Report: Investor Reading MapHow to Read an Annual Report: A Beginner's GuideA Structured Approach to Annual Report AnalysisHow to Read an Annual Report Like an Equity Research AnalystHow to Read an Annual Report: Beginner Investor GuideHow to Read Company Annual Reports: A Practical Workflow — Apr 19, 2024 · Learn how to read a」（https://www.efinancialmodels.com/how-to-read-a-companys-annual-report/）
 
 ## 1人あたり売上・労働生産性で会社の能力を比べる方法（revenue per employee benchmark analysis）
 - 文脈：能力
 - 手順・やり方：
+  - 「Further analysis identifies operational inefficiencies in contract management and sales operations. After improving revenue operations using frameworks such as」（https://www.hyperbots.com/glossary/revenue-per-employee-benchmark）
+  - 「Prospect List Filters: How to Build a List That Fits」（https://bizminer.com/revenue-per-employee-benchmarks/）
   - 「Quality assurance (QA) is a proactive set of processes that prevents defects by standardizing operations. Learn QA methods, metrics, and how equipment reliability connects to product quality.」（https://tractian.com/en/glossary/revenue-per-employee）
   - 「Range is the span of values a sensor or instrument can measure or operate within. Learn measurement range, operating range, resolution trade-offs, and how to select the right sensor range.」（https://tractian.com/en/glossary/revenue-per-employee）
   - 「Local Industry Opportunity Assessment: How to Run One」（https://bizminer.com/revenue-per-employee-benchmarks/）
@@ -624,8 +627,6 @@
   - 「Proactive maintenance eliminates root causes of equipment failure before symptoms appear. Learn core techniques, how it compares to preventive and predictive strategies, and how to implement it.」（https://tractian.com/en/glossary/revenue-per-employee）
   - 「Pressure testing pressurises a vessel, pipe, or system above operating pressure to verify structural integrity and detect leaks. Covers hydrostatic, pneumatic, and leak test methods.」（https://tractian.com/en/glossary/revenue-per-employee）
   - 「Process reliability is the probability that a production process performs its intended function consistently without interruption. Learn key metrics, improvement methods, and how it differs from asset reliability.」（https://tractian.com/en/glossary/revenue-per-employee）
-  - 「平均付加価値率は、業種によって大きく異なり、付加価値率は必ずしも企業の収益性と比例しませんが、付加価値率を高めることは収益性を向上させる方法の一つになります」（https://note.com/yajirushi_works/n/nacbfd931b027）
-  - 「付加価値の計算方法」（https://note.com/yajirushi_works/n/nacbfd931b027）
 - 突き合わせ・推定：
   - 「経営効率を飛躍的に向上させる一人当たり売上高を向上させるには、ヒト×テクノロジー×経営戦略の掛け算の上に成り立つということになると思います」（https://d-pops-group.co.jp/column/revenue-per-employee/）
   - 「その為に必要なものが、ヒト×テクノロジー×経営戦略の掛け算であると、ディ・ポップスグループは考えます」（https://d-pops-group.co.jp/column/revenue-per-employee/）
@@ -3849,8 +3850,8 @@
   - 「‘, for example, or, in the wake of the collapse of Carillion」（https://onlinejournalismblog.com/2020/03/04/how-to-find-stories-in-company-accounts-and-only-three-of-them-involve-numbers/）
   - 「, for example, highlight (in a」（https://onlinejournalismblog.com/2020/03/04/how-to-find-stories-in-company-accounts-and-only-three-of-them-involve-numbers/）
   - 「, for example, includes a whole ‘」（https://onlinejournalismblog.com/2020/03/04/how-to-find-stories-in-company-accounts-and-only-three-of-them-involve-numbers/）
-- 突き合わせ・推定：記載なし（読んだ18頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ18頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
 
 ## 統計の調査年と実績年・裾切り・臨時雇用者で数字がずれる点の実務の解説（survey year vs reference year statistics pitfalls Japan census）
 - 文脈：一次情報の探し方
@@ -7314,6 +7315,8 @@
   - 「Form 433-F cannot be used for Offer-in-Compromise cases or for cases designated as Abusive Tax Avoidance Transactions (ATAT).」（https://www.irs.gov/irm/part5/irm_05-015-001）
   - 「Substantiation can consist of credible verbal communication or written documentation received from the taxpayer. Both types of substantiation should be thoroughly documented in the case history.」（https://www.irs.gov/irm/part5/irm_05-015-001）
   - 「Taxpayer's income dropped significantly from the prior year and taxpayer explains that he went through a divorce and is no longer claiming two incomes. Verbal substantiation supporting the drop in income should be documented in the case history.」（https://www.irs.gov/irm/part5/irm_05-015-001）
+- 検索結果の抜粋：
+  - 「How to Find Competitor Revenue: 10 Sources and How Wrong Each ... — If the two methods disagree by more than roughly a factor of two, one of your assumptions is wrong and it is usually the customer count. 6Label the confidence on every figure.Mark each number Filed, Stated or Estimated.」（https://www.flares.tech/sources/competitor-revenue）
 
 ## 統計の版の三角形（real-time dataset）で改訂の雑音とニュースを見分ける方法（Eurostat の改訂分析・平均改訂のt検定）（revision triangle real-time dataset noise versus news test mean revision t-test Eurostat）
 - 文脈：手順・やり方
@@ -11109,71 +11112,72 @@
 ## 決算公告を公告の方法（官報・日刊新聞・電子公告）から探す手順と、電子公告の掲載期間・官報だけの検索の網羅の穴（登記の公告をする方法の欄を先に見る）-求人 -就活（find company financial statement public notice by publication method electronic public notice Japan coverage gap）
 - 文脈：method
 - 手順・やり方：
-  - 「公告方法の変更登記とは？決算公告の公開範囲で比べる官報・日刊新聞紙・電子公告と、手続・費用｜大阪の司法書士法人LSO」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
-  - 「公告方法の変更登記とは？決算公告の公開範囲で比べる官報・日刊新聞紙・電子公告と、手続・費用」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
-  - 「公告方法の変更登記は、会社が決算などを広く知らせる方法（官報・日刊新聞紙・電子公告）を変えたときに、法務局に登記されている内容を新しい方法に改める登記です」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
-  - 「公告方法は会社が定款（会社の基本ルール）で定め、定めがなければ官報になります（」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
-  - 「3つの方法のどれを選ぶかで、毎年の決算公告で貸借対照表がどこまで公開されるかが変わります」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
-  - 「公告方法を変えるには、株主総会の特別決議（通常の決議より出席や賛成の要件が重い決議）で定款を変更し、変わった日から2週間以内に変更登記を申請します（」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
-  - 「1．公告方法の変更登記とは？定款で定めた公告方法を変えたときの登記」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
-  - 「公告方法の変更登記は、」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
-  - 「で定めた公告方法を変えたときに、登記されている公告方法を新しいものに改める登記です」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
-  - 「まずは、公告方法がどのように定められるのかを、会社法939条で確認してみましょう」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
-  - 「会社法939条（会社の公告方法）〔抜粋〕」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
-  - 「1 会社は、公告方法として、」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
-  - 「次に掲げる方法のいずれかを定款で定めることができる」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
-  - 「二 時事に関する事項を掲載する日刊新聞紙に掲載する方法」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
-  - 「3 会社又は外国会社が第一項第三号に掲げる方法を公告方法とする旨を定める場合には、」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
+  - 「会社の公告方法を変更したい！官報・電子公告の違いと変更登記、決算公告の注意点｜大志法務事務所」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「会社の公告方法を変更したい！官報・電子公告の違いと変更登記、決算公告の注意点」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「はじめに――会社の「公告方法」はホームページのお知らせとは違う」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「会社の登記事項証明書を確認すると、「公告をする方法」という欄があることをご存じでしょうか」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「しかし、会社が資本金を減らす、合併する、決算内容を公表するなどの場面では、この公告方法が実際の手続に関係します」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「今回は、一般的な株式会社を念頭に、官報・新聞・電子公告の基本、公告方法の変更手順、変更登記、決算公告との関係を整理します」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「公告とは、会社が一定の情報を不特定多数の利害関係人に知らせるため、法律上決められた方法で公表することです」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「自社サイトの新着情報、SNSへの投稿、取引先へのメールは、会社の広報として有益でも、それだけで会社法上の公告方法を満たすとは限りません」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「「どの法律に基づき、何を公告するのか」を決めてから方法を確認することが重要です」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「2 公告方法は官報・日刊新聞紙・電子公告の三つ」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「会社法第939条第1項は、会社が定款で選ぶ公告方法として、①官報に掲載する方法、②時事に関する事項を掲載する日刊新聞紙に掲載する方法、③電子公告を定めています」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「どれでもよいという意味ではなく、定款で選んだ方法が原則となるため、現にどれを採用しているかの確認が出発点です」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「日刊新聞紙による方法を選ぶ場合には、定款上の新聞の特定や掲載条件を確認する必要があります」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「電子公告は、インターネットを利用し、不特定多数の人が公告内容を閲覧できる状態に置く方法です」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「定款に公告方法の定めがない会社では、会社法第939条第4項により官報による方法となります」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
 - 突き合わせ・推定：
   - 「特に、効力発生日が決まっている手続では、公告開始日、公告終了日、異議申述期間、登記申請予定日を逆算して管理します」（https://corporate-a-lawoffice.com/companiesact940/）
   - 「合併や解散の手続きに入る前に、総勘定元帳、買掛金・未払金の補助簿、借入金一覧、契約台帳、係争案件などを照合し、債権者名、住所、債権の内容および金額を一覧にしておく必要があります」（https://www.koueki.jp/blog/ippan-shadan-koukoku-houhou/）
 - 一次情報の探し方：
-  - 「公告方法の変更登記とは？決算公告の公開範囲で比べる官報・日刊新聞紙・電子公告と、手続・費用｜大阪の司法書士法人LSO」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
-  - 「公告方法の変更登記とは？決算公告の公開範囲で比べる官報・日刊新聞紙・電子公告と、手続・費用」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
-  - 「公告方法の変更登記は、会社が決算などを広く知らせる方法（官報・日刊新聞紙・電子公告）を変えたときに、法務局に登記されている内容を新しい方法に改める登記です」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
-  - 「公告方法は会社が定款（会社の基本ルール）で定め、定めがなければ官報になります（」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
-  - 「また、登記事項でもあるため、変えたときは変更登記が必要です」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
-  - 「3つの方法のどれを選ぶかで、毎年の決算公告で貸借対照表がどこまで公開されるかが変わります」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
-  - 「電子公告では貸借対照表の全文を5年間掲載し続け、官報・日刊新聞紙では要旨の公告で足ります（」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
-  - 「官報は令和7年（2025年）4月から電子化され、官報に載せた決算公告も、インターネットで閲覧できる形で発行されています」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
-  - 「公告方法を変えるには、株主総会の特別決議（通常の決議より出席や賛成の要件が重い決議）で定款を変更し、変わった日から2週間以内に変更登記を申請します（」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
-  - 「1．公告方法の変更登記とは？定款で定めた公告方法を変えたときの登記」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
-  - 「公告方法の変更登記は、」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
-  - 「で定めた公告方法を変えたときに、登記されている公告方法を新しいものに改める登記です」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
-  - 「「第一項第一号の方法」は官報に掲載する方法のことです」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
-  - 「条文のとおり、定款に公告方法の定めがない会社の公告方法は、官報になります（4項）」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
-  - 「決算公告を除き、電子公告で公告をするときは、調査機関による電子公告調査を受ける必要があり、その費用もかかります（」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
+  - 「会社の公告方法を変更したい！官報・電子公告の違いと変更登記、決算公告の注意点｜大志法務事務所」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「会社の公告方法を変更したい！官報・電子公告の違いと変更登記、決算公告の注意点」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「会社の登記事項証明書を確認すると、「公告をする方法」という欄があることをご存じでしょうか」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「しかし、会社が資本金を減らす、合併する、決算内容を公表するなどの場面では、この公告方法が実際の手続に関係します」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「「会社のホームページがあるのだから、官報の代わりにそこへ掲載すればよいのでは」と考えたくなりますが、会社法上の公告は任意のお知らせと同じではありません」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「公告の種類、会社の定款、登記事項、法定期間、必要な調査の有無を区別しなければ、せっかく掲載しても法定公告として扱えないおそれがあります」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「今回は、一般的な株式会社を念頭に、官報・新聞・電子公告の基本、公告方法の変更手順、変更登記、決算公告との関係を整理します」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「例えば株式会社の決算公告は、会社の計算情報を知らせるための制度です」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「2 公告方法は官報・日刊新聞紙・電子公告の三つ」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「会社法第939条第1項は、会社が定款で選ぶ公告方法として、①官報に掲載する方法、②時事に関する事項を掲載する日刊新聞紙に掲載する方法、③電子公告を定めています」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「どれでもよいという意味ではなく、定款で選んだ方法が原則となるため、現にどれを採用しているかの確認が出発点です」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「官報は国の法令公布や各種公告を掲載する媒体で、法定公告の実務で広く使われます」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「定款に公告方法の定めがない会社では、会社法第939条第4項により官報による方法となります」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「3 官報から電子公告へ変更すると何が変わるか」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「官報を公告方法としている会社が電子公告へ変更すると、原則として、法定公告をインターネット上で行う運用になります」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
 - 失敗・落とし穴：
+  - 「会社の公告方法を変更したい！官報・電子公告の違いと変更登記、決算公告の注意点｜大志法務事務所」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「会社の公告方法を変更したい！官報・電子公告の違いと変更登記、決算公告の注意点」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「官報公告が必要な手続が残る点にも注意が必要です」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「13 減資を予定している会社が注意したいこと」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「15 ホームページ改修・ドメイン変更時の落とし穴」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「この区別が曖昧だと、定款変更が必要かという最初の判断を誤ります」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「会社の資本金を減らしたい！減資の手続と債権者保護、変更登記の注意点」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「「決算公告って本当にやらなきゃダメ？」と疑問を持つ中小企業の経営者に向けて、3つの公告方法の費用・手続き・メリットを完全ガイドします」（https://ayusawa-partners.jp/column/kessan-koukoku-gimu）
+  - 「ただし、引当金がある場合はその記載が漏れがちなので注意してください」（https://ayusawa-partners.jp/column/kessan-koukoku-gimu）
+  - 「失敗②：電子公告のURLを変更して登記を忘れる」（https://ayusawa-partners.jp/column/kessan-koukoku-gimu）
+  - 「失敗③：5年間の継続掲載を維持できていない」（https://ayusawa-partners.jp/column/kessan-koukoku-gimu）
+  - 「失敗④：貸借対照表の「全文」と「要旨」を間違える」（https://ayusawa-partners.jp/column/kessan-koukoku-gimu）
   - 「また、例えば公告方法を官報から日刊新聞紙に変える場合は、次の点にも注意が必要です」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
   - 「決算公告を電子公告に変更する定款変更の手順｜費用・書類・注意点まとめ」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-denshi-koukoku/）
   - 「株主総会の特別決議から登記完了まで全手順と費用（登録免許税3万円）・注意点を完全解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-denshi-koukoku/）
-  - 「公益社団法人の決算公告と一般社団法人の違いは？二重開示義務と過料50万円に注意」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-denshi-koukoku/）
-  - 「しかし、5年間の継続掲載が求められるため、ウェブサイトの更新、ドメイン変更、CMS移行、過年度公告ページの削除などに注意が必要です」（https://corporate-a-lawoffice.com/companiesact940/）
-  - 「外国会社の登記とは｜日本進出（継続取引）に必要な手続と注意点」（https://corporate-a-lawoffice.com/companiesact940/）
-  - 「掲載の中断防止と財務情報の開示範囲に注意する」（https://www.koueki.jp/blog/ippan-shadan-koukoku-houhou/）
-  - 「決算公告を電子公告で行う方法｜費用・手順・注意点を徹底解説【2026年版】 | 電子決算公告ドットコムMagazine」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-denshi-koukoku/）
-  - 「決算公告を電子公告で行う方法｜費用・手順・注意点を徹底解説【2026年版】」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-denshi-koukoku/）
-  - 「この記事では、決算公告を電子公告で実施するための具体的な手続き・費用・注意点を網羅的に解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-denshi-koukoku/）
-  - 「電子公告で決算公告を行うデメリット・注意点」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-denshi-koukoku/）
-  - 「Q6: 掲載する貸借対照表は「要旨」ではダメですか？」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-denshi-koukoku/）
-  - 「メリットが多い電子公告ですが、以下の点に注意が必要です」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-denshi-koukoku/）
-  - 「実際にこの制度を利用している企業の担当者からは「サーバーのメンテナンスや移転の際にURLが変わらないよう注意が必要」「年度ごとにページが増えていくので整理が大変」といった声が聞かれます」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-denshi-koukoku/）
-  - 「注意点は「全文掲載」「5年間継続」「URL登記（3万円）」の3つ」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-denshi-koukoku/）
 - 実例：
+  - 「例えば株式会社の決算公告は、会社の計算情報を知らせるための制度です」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「例えば担当者が退職してサイトの管理権限が分からなくなったり、契約更新を忘れてドメインが停止したりすると、法定手続に影響し得ます」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「公告の種類に応じて会社法第940条などの規定があり、例えば決算公告と、債権者が異議を述べるための公告とでは、求められる期間の考え方が異なります」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「例えば、会計担当者から「決算公告のPDFを載せたい」と相談を受けた総務担当者が、すぐに公告方法の変更議案を作ると、必要のない手続を進めてしまう可能性があります」（https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html）
+  - 「設立時に税理士から説明を受けていないケースや、顧問税理士が対応していないケースも珍しくありません」（https://ayusawa-partners.jp/column/kessan-koukoku-gimu）
+  - 「実務上、中小企業がこの方法を選択するケースはほぼありません」（https://ayusawa-partners.jp/column/kessan-koukoku-gimu）
+  - 「これまで過料が実際に適用されるケースは極めて稀でした」（https://ayusawa-partners.jp/column/kessan-koukoku-gimu）
+  - 「登記懈怠として過料の通知が届く可能性（役員変更登記の懈怠と同時に指摘されるケースも）」（https://ayusawa-partners.jp/column/kessan-koukoku-gimu）
+  - 「問題は「官報で公告する義務がある」ことを認識しないまま、何年も決算公告をしていないケースです」（https://ayusawa-partners.jp/column/kessan-koukoku-gimu）
+  - 「電子公告の場合、サーバーの移転やホームページの閉鎖で過去の公告が消えてしまうケースがあります」（https://ayusawa-partners.jp/column/kessan-koukoku-gimu）
+  - 「顧問先で実際にあったケースですが、合併手続きの際に法務局から「過去の決算公告の履歴を確認できない」と指摘され、合併スケジュールが遅延したことがあります」（https://ayusawa-partners.jp/column/kessan-koukoku-gimu）
   - 「また、例えば公告方法を官報から日刊新聞紙に変える場合は、次の点にも注意が必要です」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
   - 「定款を変更すると登記が必要？必要・不要なケース」（https://office-lso.com/venture-support/change/koukoku-houhou-henko-toki/）
   - 「15.8万社調査で判明した債務超過企業の実態や、合併に伴う決算公告で話題のオリパ大手の事例を紹介」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-denshi-koukoku/）
   - 「電子公告調査が必要か、調査機関に何を依頼するか、調査結果をどう使うか」（https://corporate-a-lawoffice.com/companiesact940/）
-  - 「また、電子公告調査機関の調査結果通知は、商業・法人登記の申請書に「公告をしたことを証する書面」として添付できるとされています」（https://corporate-a-lawoffice.com/companiesact940/）
-  - 「サーバログ、監視ログ、スクリーンショット、調査結果通知を保存しているか」（https://corporate-a-lawoffice.com/companiesact940/）
-  - 「例えば、北海道新聞の法定広告料金は、2026年7月時点で1段×1cm当たり、全道版が税別43,000円、札幌本社版が税別29,100円、函館版が税別9,800円です」（https://www.koueki.jp/blog/ippan-shadan-koukoku-houhou/）
-  - 「例えば、自宅マンションの一室を事務所にしている場合、オートロックの外側に掲示できるか、管理規約や管理者の承諾を確認しなければなりません」（https://www.koueki.jp/blog/ippan-shadan-koukoku-houhou/）
-  - 「例えば、借入先の金融機関、代金をまだ支払っていない仕入先や業務委託先、未払賃金がある従業員などが該当します」（https://www.koueki.jp/blog/ippan-shadan-koukoku-houhou/）
-  - 「多くの解説記事では「電子公告」を一括りにしていますが、実は決算公告だけを電子公告にするケースと、合併公告や資本減少公告なども含めてすべてを電子公告にするケースでは、要件が大きく異なります」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-denshi-koukoku/）
-  - 「必要になるケースの判定基準、会社法789条・799条の根拠、官報費用の目安から申込期限までを一括で確認できます」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-denshi-koukoku/）
-  - 「掲載内容によって料金は異なりますが、例えば決算公告の場合、一般的には7万円程度の費用がかかります」（https://www.yayoi-kk.co.jp/kigyo/oyakudachi/kokoku/）
-  - 「会社を設立したとき、定款に「当会社の公告は、官報に掲載してする」と書いた──多くの中小企業がこのパターンで、その後ずっと見直さないまま、というケースがよくあります」（https://note.com/real_ram9758/n/n015e975a7128?hl=en）
-  - 「https://www.example.co.jp/koukoku/」（https://note.com/real_ram9758/n/n015e975a7128?hl=en）
 
 ## 表のPDF・HTMLを文に平たくしたときの列ずれを見つけて直す方法（表の抜き出しの検証・列と見出しの対応・RAGの表の扱い）-求人 -就活（detect column misalignment when flattening tables from PDF HTML table extraction validation）
 - 文脈：method
@@ -11833,22 +11837,28 @@
 ## 統計の利用上の注意を数字の前に読む手順（抽出推計か全数か・付加価値の算式・消費税の込み抜き・秘匿の扱い・都道府県の統計課の解説）（how to read statistical survey methodology notes before using numbers sampling estimation suppression tax inclusive）
 - 文脈：裏取り
 - 手順・やり方：
-  - 「統計調査の方法にはどのようなものがありますか」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「Ａ：標本調査の場合の抽出方法には、無作為抽出法と有意抽出法の二つがあります」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「無作為抽出法は、選択者の意志が入らないように全くの偶然に任せて、つまり、くじ引きの原理で、標本を抽出する方法です」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「一方、有意抽出法は、標本を選ぶ際に、「典型的」あるいは「代表的」と思われるものを作為的に抽出する方法です」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「しかし、この方法では、何が代表的であるか、その選択基準が主観的になるため、調査結果が母集団を代表しているかどうかの客観的な保証はありません」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「Ａ：統計資料や、統計表をみる際に、特有の使い方をする記号がいくつかあります」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「消費支出は、いわゆる生活費のことで、日常の生活をする上で必要な商品やサ－ビスを購入して、実際に支払った金額であり、支出の内訳は「用途分類」と「品目分類」の二つの方法により分類されます」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「なお、用途分類とは、世帯で購入した商品及びサービスをその世帯で使うか、それとも他の世帯に贈るかという使用目的によって分類する方法をいい、品目分類とは、世帯で購入した商品及びサービスを使用目的にかかわらず、同じ商品は同じ項目に分類する方法をいいます」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「統計表における機械判読可能なデータ作成に関する表記方法について」（https://www.soumu.go.jp/main_content/000723697.pdf）
-  - 「ただし、 各府省において、 必要に応じ、 本表示方法によらない表記方法のも」（https://www.soumu.go.jp/main_content/000723697.pdf）
-  - 「また、Python 等でデータを読み込む際は、１つの列は単⼀のデータの型（整数、⼩数、⽂字列と」（https://www.soumu.go.jp/main_content/000723697.pdf）
-  - 「国勢調査データのクレンジング手順｜秘匿値・表記ゆれの実務対応 - DATA VIZ LAB｜データビズラボ」（https://data-viz-lab.com/census-data）
-  - 「国勢調査データのクレンジング手順｜秘匿値・表記ゆれの実務対応」（https://data-viz-lab.com/census-data）
-  - 「本記事では、国勢調査データを分析可能な状態へ整える6つのSTEPを実務目線で解説します」（https://data-viz-lab.com/census-data）
-  - 「国勢調査データのクレンジングを進める6つのSTEP」（https://data-viz-lab.com/census-data）
+  - 「２ 秘匿処理方法」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「本稿では、 平成 28 年経済センサス‐活動調査で実施した秘匿処理方法を紹介し、その結果を分」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「秘匿処理の大まかな手順としては、はじめに、統計表において対象数が１又は２であるセルの」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「次秘匿したセルの数値が同様の方法で算出できてしまう場合、２次秘匿セルのための秘匿も行い、」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「6 経済センサスの集計方法は大きく分けて、「企業等に関する集計」と「事業所に関する集計」の２通りがある」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「(2)秘匿処理の手順」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「◇ ： 単独事業所を除きネットワーク型産業及びその上位分類の対象数を「-」とする」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「案した個々の結果表を単一表に組み替える方法を実施した」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「現行の経済センサスの機械処理による秘匿処理方法では、上述したように秘匿箇所の過剰が生」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「海外に目を向けてみると、米国では、統計表の秘匿処理方法に非表示法（cell suppression）及び」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「手法や技術、方法論を追求している」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「欧州連合統計局(Eurostat)では、統計表の秘匿処理方法に関して、次の考えを示している」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「表の秘匿処理方法において、よく利用される方法として、非表示法、区分合併法、端数処理法、」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「しかし、この方法は一部の大企業にとって」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「全体の統計表の秘匿処理方法は次のようなものである」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
 - 突き合わせ・推定：
+  - 「過少秘匿になっている箇所がないか検証した上で結果を公表している」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「計との差し引きにより、お互い懇意にしている事業所には推計できてしまう」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「能性があるが、その推計値は公式な数値ではなく、また真値から大きく乖離している可能性があ」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「当該セルに該当する事業所の売上金額等の数値が不当に正確に推計できてしまうセルのこ」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「表する統計表の当該セルに属する事業所の売上金額をどの程度まで推計できるかを秘匿基準」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「額の誤差がp (p < q) ％以内で推計可能なとき、このセルは秘匿対象となるのである」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
   - 「」のほか、国勢調査結果を基に、毎月の住民基本台帳による転入・転出・出生・死亡数及び外国人登録者数を加減して算出した推計値を「」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
   - 「Ａ：国立社会保障・人口問題研究所で、最新の国勢調査による男女・年齢別人口を基準人口として、県や市町村の「将来推計人口」を推計、公表しています」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
   - 「計算したい場合、修正前の場合、「（）」内の数字を分離してから、割り算を⾏う必要が⽣じる」（https://www.soumu.go.jp/main_content/000723697.pdf）
@@ -11858,28 +11868,22 @@
   - 「分析者が値を作れば、その値は元の統計と切り離された独自の推計になるのです」（https://data-viz-lab.com/census-data）
   - 「自社の店舗マスタや顧客住所と国勢調査データを突き合わせる場面では、住所文字列そのものをキーにした結合が失敗しがちです」（https://data-viz-lab.com/census-data）
   - 「記録がないまま比較表を提出すると、数字の妥当性を問われた際に再検証からやり直すことになります」（https://data-viz-lab.com/census-data）
-  - 「商圏を半径500メートル単位で見たいのか、市区町村単位の傾向がつかめれば足りるのかを、分析目的から逆算して決めてください」（https://data-viz-lab.com/census-data）
-  - 「加工が終わったデータは、必ず元の統計表の総数と突き合わせます」（https://data-viz-lab.com/census-data）
-  - 「検証と並んで欠かせないのが、加工履歴の記録です」（https://data-viz-lab.com/census-data）
-  - 「細かい側を粗い側へ合わせる方向であれば情報の欠落は起きませんが、逆方向の按分は推計値を作る行為になります」（https://data-viz-lab.com/census-data）
-  - 「按分を行う場合は、按分の根拠と手法を記録し、推計値であることを明示してください」（https://data-viz-lab.com/census-data）
-  - 「経年で比較する際は、公表資料の区分定義を調査年ごとに突き合わせ、一致する範囲でのみ比較する方針を立てます」（https://data-viz-lab.com/census-data）
 - 一次情報の探し方：
-  - 「統計調査の方法にはどのようなものがありますか」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「統計調査の対象者は、どのようにして決めるのですか」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「統計資料に記載されている記号の意味を知りたい」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「Ａ：統計調査には、全数調査と標本調査があります」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「Ａ：統計資料や、統計表をみる際に、特有の使い方をする記号がいくつかあります」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「Ａ：地域メッシュ統計は、地域開発や防災計画などのために必要とされる、市区町村の区域よりも小さい小地域別統計の一つです」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「経緯度法により、方形の小地域区分を用いて、国勢調査、事業所・企業統計調査などの基本的な結果データを編成した地域情報です」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「地形、自然環境、行政地域、道路・鉄道、公共施設、文化財などの位置・範囲を数値化して統計データと併せて表示すると、より効果的です」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「Ａ：統計調査を行うにあたって、大変重要な点のひとつに「調査の結果知られた申告者の秘密に属する事項を保護すること」があります」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「このことは、統計法第14条にも規定されています」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「Ａ：分野別に山口県の統計データを調べる場合には、「」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「」で、発行周期別に統計データを調べる場合には、「」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「」で統計分析課が所管している統計データを月報、年報、周期別に検索することができます」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「また、統計白書ともいうべき「」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「」で資料名を入力して検索すると、統計分析課の「統計資料室」に所蔵されている統計書が検索できますし、新しい統計書が「統計資料室」に所蔵されているか調べる場合には、「」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
+  - 「統計研究彙報 第76号 2019年３月 (115-134)」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「握する統計であり、基礎調査と活動調査の２調査から成り立っている」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「また、基礎調査は活動調査の名簿を作成するための統計という側面も併せ持っ」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「する意識の高まりから、企業サイドは自社の企業情報の開示には慎重になっており、統計調査に」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「統計調査は、個々の企業情報が他者に漏れないことを前提に情報を提供してもらって」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「統計調査の信頼性が揺らぎ、調査回答拒否につながりかねない」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「そのため、統計表の秘匿処理は」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「公表の数か月前から準備をし、結果数値の入った統計表が製表された直後から秘匿処理を行い、」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「所統計調査3にまで遡る」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「事業所統計調査では経理項目以外に従業者数も秘匿の対象としていた時」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「期があったが、 昭和 42 年に当時の総理府統計局長から行政管理庁統計基準局長あてに従業者数の」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「秘匿を今後講じないこととしたいと申請があり、それを行政管理庁統計基準局長が承認するとい」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「27 年に行政管理庁長官が統計審議会に諮問した結果決定されたもので、 その後、10 余年間の情勢」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「推移をみると、社会的、経済的事情も大きく変わり、統計に対する一般の理解の程度が格段に進」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「1 本稿の作成に当たっては、松本正博氏（独立行政法人統計センター） 、関野秀峰氏（総務省統計局）及び経済センサス」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
 - 失敗・落とし穴：
   - 「少人数の地域で値が「X」と秘匿されていたり、市区町村合併で地域コードが年次ごとに変わっていたりと、統計制度そのものに由来する落とし穴が随所にあります」（https://data-viz-lab.com/census-data）
   - 「国勢調査データのクレンジングでよくある失敗パターン」（https://data-viz-lab.com/census-data）
@@ -11897,21 +11901,21 @@
   - 「最も頻度が高い失敗が、伏せられた値を0として集計してしまうケースです」（https://data-viz-lab.com/census-data）
   - 「順序を守るだけで、失敗パターンの大半は回避できます」（https://data-viz-lab.com/census-data）
 - 実例：
-  - 「全数調査は調査対象全体をもれなく調査するものですが、標本調査は調査対象の一部を選んで調査を行って、その結果から全体の様子を知ろうとするものです」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「全数調査は、人口を調査する国勢調査のように誤差のあることを許されない数字が要求される場合や、詳細で精確な調査結果が要求される場合などに用いられます」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「一方、標本調査は、全数調査と比べて、調査経費が少なくて済み、集計に要する時間が短くて済むことなどから、調査結果が早期に利用できる利点を持っています」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「しかし、この方法では、何が代表的であるか、その選択基準が主観的になるため、調査結果が母集団を代表しているかどうかの客観的な保証はありません」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「経緯度法により、方形の小地域区分を用いて、国勢調査、事業所・企業統計調査などの基本的な結果データを編成した地域情報です」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「地域メッシュは、市町村合併等による行政区画の影響を受けないため、結果についての時系列比較も可能です」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「Ａ：統計調査を行うにあたって、大変重要な点のひとつに「調査の結果知られた申告者の秘密に属する事項を保護すること」があります」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「調査結果を公表する際に、集計対象が1つまたは2つになった時など、結果表から個々の値が推測されるような場合に、「秘匿数」として「ｘ」で表します」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「」のほか、国勢調査結果を基に、毎月の住民基本台帳による転入・転出・出生・死亡数及び外国人登録者数を加減して算出した推計値を「」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「なお、集計結果は「産業別統計表」、「品目別統計表」、「地域別統計表」として、公表されています」（https://www.pref.yamaguchi.lg.jp/soshiki/22/15365.html）
-  - 「売上⾦額と費⽤総額が１セルに⼊⼒されているため、例えば、売上⾦額に占める費⽤総額の割合を」（https://www.soumu.go.jp/main_content/000723697.pdf）
-  - 「集計した結果がゼロ、表章桁未満 0」（https://www.soumu.go.jp/main_content/000723697.pdf）
-  - 「国勢調査の集計結果は、総務省統計局が」（https://data-viz-lab.com/census-data）
-  - 「ダウンロードしたCSVは、文字コードがShift_JISになっているケースが多数です」（https://data-viz-lab.com/census-data）
-  - 「を、単なる空欄や0と同一視すると、集計結果は静かに壊れます」（https://data-viz-lab.com/census-data）
+  - 「センサスの結果表をよく見ると、 各所に数値ではなくXの記号を見つけることができる」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「区分や産業分類などの細分化された結果表情報（メタ情報）や公開している企業情報等により該」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「回答した結果、企業情報が漏れてしまうケースを懸念し、調査回答に躊躇する企業も少なからず」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「公表の数か月前から準備をし、結果数値の入った統計表が製表された直後から秘匿処理を行い、」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「過少秘匿になっている箇所がないか検証した上で結果を公表している」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「本稿では、 平成 28 年経済センサス‐活動調査で実施した秘匿処理方法を紹介し、その結果を分」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「27 年に行政管理庁長官が統計審議会に諮問した結果決定されたもので、 その後、10 余年間の情勢」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「たこと、またその事務量の増大が、集計結果の早期公表の要望の妨げになることをあげている」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「具体例をあげると、例えば、表２のような統計表がある場合、１次秘匿箇所は事業所数が１及」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「後者については、例えば、３つの事業所が対象数である売上」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「秘 匿処理は、 「秘匿処理用結果表の構成」 （表３－１及び３－２）に記載している処理順」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「ある結果表の秘匿処理前に他表の秘匿処理で秘匿が決定した集計値については、」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「その秘匿結果を反映した上で結果表の秘匿処理を行い、この処理順で新たな秘匿が発生し」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「事業所数と企業等数の両方を集計する結果表では、企業等数を秘匿処理の対象数とする」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
+  - 「ま ず始めに、公表する結果表と基本的に同じ様式8で、集計事項の結果数値を対象数に限」（https://www.stat.go.jp/training/2kenkyu/ihou/76/pdf/2-2-768.pdf）
 - 検索結果の抜粋：
   - 「統計局ホームページ/日本の統計－利用上の注意統計データの利用上の注意 | 政府統計の総合窓口令和3年経済センサス-活動調査 統計表利用上の注意統計表の利用上の注意 - 総務省e-Statや公的統計を使う前に:調査の定義・対象・時期を確認する読み方...統計表を見る上での注意 - 政府統計の総合窓口 — 表番号 統計表の表番号は、各章ごとの通し番号とし「章番号-統計表番号」となっています。 年次 注記のない限り、年次は暦年、年度は会計年度を示しています。 説明・注釈 統計表に関する説明及び注釈については、数字又はアルファベットを付して脚注に示しています。 See full list on stat.go.jp 数値 原則として単位未満で四捨五入しています。このため、合計と内訳の計は必ずしも一致しません。 統計表の記号 - 皆無又は定義上該当数値がないもの … 数値が得られないもの x 数値が」（https://www.stat.go.jp/data/nihon/index2-1.html）
   - 「統計局ホームページ/日本の統計－利用上の注意統計データの利用上の注意 | 政府統計の総合窓口令和3年経済センサス-活動調査 統計表利用上の注意e-Statや公的統計を使う前に:調査の定義・対象・時期を確認する読み方...統計表の利用上の注意 - 総務省統計表を見る上での注意 - 政府統計の総合窓口 — 表番号 統計表の表番号は、各章ごとの通し番号とし「章番号-統計表番号」となっています。 年次 注記のない限り、年次は暦年、年度は会計年度を示しています。 説明・注釈 統計表に関する説明及び注釈については、数字又はアルファベットを付して脚注に示しています。 See full list on stat.go.jp 数値 原則として単位未満で四捨五入しています。このため、合計と内訳の計は必ずしも一致しません。 統計表の記号 - 皆無又は定義上該当数値がないもの … 数値が得られないもの x 数値が」（https://www.stat.go.jp/data/nihon/index2-1.html）
@@ -13500,8 +13504,8 @@
   - 「Journalists, human rights workers and others are constantly making use of open data, user-generated content and other open source information to produce critically important investigations of everything from conflict zones to human rights abuse cases and international corruption.」（https://datajournalism.com/read/handbook/verification-2/1-the-opportunity-for-using-open-source-information-and-user-generated-content-in-investigative-work）
   - 「It’s all thanks to open source information and user-generated content. As chapters and case studies in this Handbook detail, this same material is being used by investigative journalists in Africa and by groups such as Amnesty International and WITNESS to expose fraud, document war crimes and to help the wrongly accused defend themselves in court.」（https://datajournalism.com/read/handbook/verification-2/1-the-opportunity-for-using-open-source-information-and-user-generated-content-in-investigative-work）
   - 「This companion to the original Verification Handbook offers detailed guidance and illustrative case studies to help journalists, human rights workers and others verify and use open source information and user-generated content in service of investigative projects.」（https://datajournalism.com/read/handbook/verification-2/1-the-opportunity-for-using-open-source-information-and-user-generated-content-in-investigative-work）
-- 突き合わせ・推定：記載なし（読んだ29頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ29頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ26頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ26頁・検索12回）
 
 ## AIで作った業界分析・訂正の窓口の無い記事の見分け方と扱い（生成物を一次で取り直す）（how to identify AI-generated research reports and handle sources without corrections policy）
 - 文脈：突き合わせ

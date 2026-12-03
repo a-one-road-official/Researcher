@@ -8,48 +8,43 @@
  ],
  "context": "検証",
  "kind": "market",
- "researched_at": "2026-12-01T17:39:57.954957+00:00",
+ "researched_at": "2026-12-03T13:32:18.589448+00:00",
  "evidence": {},
  "figures": {},
  "checked": {
   "pass3": [
-   {
-    "url": "https://translate.google.com/?hl=ja&sl=de&tl=ja&op=translate",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://coplus-one.jp/chatgpt-yoyaku/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/witty_ixora1236/n/ncecb9c0484d4",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://book.st-hakky.com/purpose/improving-agent-productivity-with-summary-ai",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.aviationwire.jp/archives/327416",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://github.com/pfnet-research/pfgen-bench/blob/main/result/line-corporation/japanese-large-lm-3.6b/35ef4d4/README.md",
-    "status": "http_429",
-    "method": "http"
-   },
    {
     "url": "https://ism-tech.jp/aiLabDetail/C/MZfRyLWWM5T2tLssEXUD",
     "status": "ok",
     "method": "http"
    },
    {
+    "url": "https://route-zero.com/recruit/route/6418/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ose_yosshy/n/nb58ae67dfbd7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://languise.com/column/ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://debono.co.jp/media/ai-usecase/patent-translation-check/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://comemo.nikkei.com/n/n6c46a4bbf954?gs=a774603439950841c30491ed98163492",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://coplus-one.jp/chatgpt-honyaku/",
     "status": "ok",
     "method": "http"
    },
@@ -74,13 +69,8 @@
     "method": "http"
    },
    {
-    "url": "https://route-zero.com/recruit/route/6418/",
+    "url": "https://translate.google.com/?hl=ja",
     "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://debono.co.jp/media/ai-usecase/patent-translation-check/",
-    "status": "http_403",
     "method": "http"
    },
    {
@@ -89,12 +79,22 @@
     "method": "http"
    },
    {
-    "url": "https://comemo.nikkei.com/n/n6c46a4bbf954?gs=3e743c8388ea028f55fcc718730d8c20",
+    "url": "https://portal.humy.ai/ja/ai/library/tutor/details/34ff05fd-22a6-5db5-9c1b-021d508bd9ef",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ai-best-search.com/categories/summarization-translation",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://translate.google.com/?hl=ja&langpair=en%7Cja",
+    "url": "https://claude-media.com/articles/claude-translation-accuracy-business-documents",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aiikyoku.com/usecases/ronbun-honyaku/",
     "status": "ok",
     "method": "http"
    },
@@ -119,14 +119,14 @@
     "method": ""
    },
    {
-    "url": "https://www.confident-ai.com/blog/a-step-by-step-guide-to-evaluating-an-llm-text-summarization-task",
+    "url": "https://www.amazon.science/blog/how-to-produce-factually-accurate-automatic-text-summaries",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.amazon.science/blog/how-to-produce-factually-accurate-automatic-text-summaries",
+    "url": "https://aclanthology.org/2025.findings-acl.1305.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
    }
   ]
  },
@@ -134,15 +134,15 @@
   {
    "query": "要約・翻訳の段で1件の事例が「複数」「相次ぐ」に広がる誇張と日付の混同を原文照合で見つける手順（別のモデル・人での照合）-求人 -就活 site:note.com",
    "results": [
-    "https://translate.google.com/?hl=ja&sl=de&tl=ja&op=translate",
-    "https://coplus-one.jp/chatgpt-yoyaku/",
-    "https://note.com/witty_ixora1236/n/ncecb9c0484d4",
-    "https://book.st-hakky.com/purpose/improving-agent-productivity-with-summary-ai",
-    "https://www.aviationwire.jp/archives/327416",
-    "https://github.com/pfnet-research/pfgen-bench/blob/main/result/line-corporation/japanese-large-lm-3.6b/35ef4d4/README.md",
-    "https://anagraft.com/column/articleID=2029/",
-    "https://blog.speakerdeck.com/2024-most-viewed-decks-of-the-year/",
-    "https://hayaron.kyukyodo.work/yakusya_by_ai"
+    "https://ism-tech.jp/aiLabDetail/C/MZfRyLWWM5T2tLssEXUD",
+    "https://route-zero.com/recruit/route/6418/",
+    "https://note.com/ose_yosshy/n/nb58ae67dfbd7",
+    "https://languise.com/column/ai",
+    "https://debono.co.jp/media/ai-usecase/patent-translation-check/",
+    "https://comemo.nikkei.com/n/n6c46a4bbf954",
+    "https://openai.com/ja-JP/index/descript/",
+    "https://crystal-method.com/blog/chatgpt-translation/",
+    "https://www.nai.co.jp/blog-ai-translation-0908/"
    ],
    "engines": [
     "yahoo_jp"
@@ -153,14 +153,14 @@
    "query": "要約・翻訳の段で1件の事例が「複数」「相次ぐ」に広がる誇張と日付の混同を原文照合で見つける手順（別のモデル・人での照合）-求人 -就活 note",
    "results": [
     "https://ism-tech.jp/aiLabDetail/C/MZfRyLWWM5T2tLssEXUD",
-    "https://coplus-one.jp/chatgpt-yoyaku/",
+    "https://coplus-one.jp/chatgpt-honyaku/",
     "https://languise.com/column/ai",
     "https://www.keihi.com/column/64312/",
     "https://crystal-method.com/blog/chatgpt-translation/",
     "https://debono.co.jp/media/ai-usecase/overseas-report-translate-consolidate/",
     "https://www.nai.co.jp/blog-ai-translation-0908/",
-    "https://backlog.com/ja/blog/backlog-ai-assistant-usage-8/",
-    "https://translate.google.com/?hl=ja"
+    "https://translate.google.com/?hl=ja",
+    "https://backlog.com/ja/blog/backlog-ai-assistant-usage-8/"
    ],
    "engines": [
     "yahoo_jp"
@@ -171,14 +171,14 @@
    "query": "要約・翻訳の段で1件の事例が「複数」「相次ぐ」に広がる誇張と日付の混同を原文照合で見つける手順（別のモデル・人での照合）-求人 -就活 やり方",
    "results": [
     "https://ism-tech.jp/aiLabDetail/C/MZfRyLWWM5T2tLssEXUD",
-    "https://route-zero.com/recruit/route/6418/",
+    "https://note.com/ose_yosshy/n/nb58ae67dfbd7",
     "https://languise.com/column/ai",
+    "https://comemo.nikkei.com/n/n6c46a4bbf954",
     "https://debono.co.jp/media/ai-usecase/patent-translation-check/",
     "https://openai.com/ja-JP/index/descript/",
-    "https://comemo.nikkei.com/n/n6c46a4bbf954",
+    "https://www.nai.co.jp/blog-ai-translation-0908/",
     "https://crystal-method.com/blog/chatgpt-translation/",
-    "https://translate.google.com/?hl=ja&langpair=en%7Cja",
-    "https://www.nai.co.jp/blog-ai-translation-0908/"
+    "https://portal.humy.ai/ja/ai/library/tutor/details/34ff05fd-22a6-5db5-9c1b-021d508bd9ef"
    ],
    "engines": [
     "yahoo_jp"
@@ -189,14 +189,14 @@
    "query": "要約・翻訳の段で1件の事例が「複数」「相次ぐ」に広がる誇張と日付の混同を原文照合で見つける手順（別のモデル・人での照合）-求人 -就活 事例",
    "results": [
     "https://ism-tech.jp/aiLabDetail/C/MZfRyLWWM5T2tLssEXUD",
-    "https://route-zero.com/recruit/route/6418/",
     "https://languise.com/column/ai",
-    "https://debono.co.jp/media/ai-usecase/patent-translation-check/",
-    "https://openai.com/ja-JP/index/descript/",
-    "https://comemo.nikkei.com/n/n6c46a4bbf954",
+    "https://debono.co.jp/media/ai-usecase/overseas-report-translate-consolidate/",
     "https://crystal-method.com/blog/chatgpt-translation/",
-    "https://translate.google.com/?hl=ja&langpair=en%7Cja",
-    "https://www.nai.co.jp/blog-ai-translation-0908/"
+    "https://ai-best-search.com/categories/summarization-translation",
+    "https://translate.google.com/?hl=ja",
+    "https://comemo.nikkei.com/n/n6c46a4bbf954",
+    "https://claude-media.com/articles/claude-translation-accuracy-business-documents",
+    "https://aiikyoku.com/usecases/ronbun-honyaku/"
    ],
    "engines": [
     "yahoo_jp"
@@ -210,11 +210,11 @@
     "https://royalsocietypublishing.org/rsos/article/12/4/241776/235656/Generalization-bias-in-large-language-model",
     "https://arxiv.org/html/2410.13961v1",
     "https://link.springer.com/article/10.1007/s10579-026-09938-4",
-    "https://www.confident-ai.com/blog/a-step-by-step-guide-to-evaluating-an-llm-text-summarization-task",
     "https://www.amazon.science/blog/how-to-produce-factually-accurate-automatic-text-summaries",
     "https://aclanthology.org/2025.findings-acl.1305.pdf",
     "https://www.researchgate.net/publication/391321786_Generalization_bias_in_large_language_model_summarization_of_scientific_research",
     "https://medium.com/data-science/how-to-evaluate-llm-summarization-18a040c3905d",
+    "https://direct.mit.edu/coli/article/50/4/1211/123791/Exceptions-Instantiations-and-Overgeneralization",
     "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing"
    ],
    "engines": [
@@ -227,10 +227,10 @@
    "query": "site:note.com 要約・翻訳の段で1件の事例が「複数」「相次ぐ」に広がる誇張と日付の混同を原文照合で見つける手順（別のモデル・人での照合）-求人 -就活",
    "results": [
     "https://note.com/fujikawa/n/n89d4a8b209fe",
-    "https://note.com/ichi_twnovel/n/nc7a804e0096d",
-    "https://note.com/ichi_twnovel/n/n40d2bf551f0f",
     "https://note.com/ichi_twnovel/n/n882ed4255064",
+    "https://note.com/ichi_twnovel/n/nc7a804e0096d",
     "https://note.com/fujikawa/n/ndc76efd63377",
+    "https://note.com/ichi_twnovel/n/n40d2bf551f0f",
     "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
     "https://note.com/sute_aca/n/n7b9fe27ae4b2",
     "https://note.com/the_ai_times/n/n9e55d8b19a2f",
@@ -244,17 +244,9 @@
   },
   {
    "query": "site:x.com 要約・翻訳の段で1件の事例が「複数」「相次ぐ」に広がる誇張と日付の混同を原文照合で見つける手順（別のモデル・人での照合）-求人 -就活",
-   "results": [
-    "https://x.com/fujikawa/status/2120648894078153008",
-    "https://x.com/fujikawa/status/2124998030852243870",
-    "https://x.com/iidatetsunari/status/2095768343340855372",
-    "https://x.com/VFXcreat",
-    "https://x.com/MegumiTakeda4"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 5
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:linkedin.com 要約・翻訳の段で1件の事例が「複数」「相次ぐ」に広がる誇張と日付の混同を原文照合で見つける手順（別のモデル・人での照合）-求人 -就活",
@@ -276,13 +268,13 @@
    "query": "要約・翻訳の段で1件の事例が「複数」「相次ぐ」に広がる誇張と日付の混同を原文照合で見つける手順（別のモデル・人での照合）-求人 -就活 note 社長",
    "results": [
     "https://ism-tech.jp/aiLabDetail/C/MZfRyLWWM5T2tLssEXUD",
-    "https://coplus-one.jp/chatgpt-yoyaku/",
     "https://languise.com/column/ai",
-    "https://www.keihi.com/column/64312/",
-    "https://crystal-method.com/blog/chatgpt-translation/",
     "https://debono.co.jp/media/ai-usecase/overseas-report-translate-consolidate/",
-    "https://www.nai.co.jp/blog-ai-translation-0908/",
+    "https://crystal-method.com/blog/chatgpt-translation/",
+    "https://www.keihi.com/column/64312/",
+    "https://ai-best-search.com/categories/summarization-translation",
     "https://backlog.com/ja/blog/backlog-ai-assistant-usage-8/",
+    "https://comemo.nikkei.com/n/n6c46a4bbf954",
     "https://translate.google.com/?hl=ja"
    ],
    "engines": [
@@ -294,14 +286,14 @@
    "query": "要約・翻訳の段で1件の事例が「複数」「相次ぐ」に広がる誇張と日付の混同を原文照合で見つける手順（別のモデル・人での照合）-求人 -就活 X 投稿",
    "results": [
     "https://ism-tech.jp/aiLabDetail/C/MZfRyLWWM5T2tLssEXUD",
-    "https://coplus-one.jp/chatgpt-yoyaku/",
+    "https://route-zero.com/recruit/route/6418/",
+    "https://note.com/ose_yosshy/n/nb58ae67dfbd7",
     "https://languise.com/column/ai",
-    "https://www.keihi.com/column/64312/",
+    "https://debono.co.jp/media/ai-usecase/patent-translation-check/",
+    "https://comemo.nikkei.com/n/n6c46a4bbf954",
+    "https://openai.com/ja-JP/index/descript/",
     "https://crystal-method.com/blog/chatgpt-translation/",
-    "https://debono.co.jp/media/ai-usecase/overseas-report-translate-consolidate/",
-    "https://www.nai.co.jp/blog-ai-translation-0908/",
-    "https://backlog.com/ja/blog/backlog-ai-assistant-usage-8/",
-    "https://translate.google.com/?hl=ja"
+    "https://www.nai.co.jp/blog-ai-translation-0908/"
    ],
    "engines": [
     "yahoo_jp"
@@ -317,9 +309,9 @@
     "https://ca.linkedin.com/in/claire-gao",
     "https://www.linkedin.com/pulse/ai-over-generalizes-why-matters-mario-dibenedetto-nwcye",
     "https://www.linkedin.com/pulse/always-trap-why-your-ai-ignores-nuance-how-fix-ysquare-technology-odh9c",
-    "https://www.linkedin.com/pulse/rouge-score-key-metric-evaluating-text-summarisation-models-qirwc",
     "https://www.linkedin.com/pulse/demystifying-ai-hallucinations-detection-mitigation-strategies-rnoic",
-    "https://www.linkedin.com/top-content/artificial-intelligence/ai-limitations-overview/understanding-ai-limitations-in-research/",
+    "https://www.linkedin.com/pulse/rouge-score-key-metric-evaluating-text-summarisation-models-qirwc",
+    "https://www.linkedin.com/advice/0/how-can-you-evaluate-quality-machine-generated-icrif",
     "https://www.linkedin.com/pulse/when-prompt-design-fails-science-closer-look-llm-research-postma-k8vme"
    ],
    "engines": [
@@ -337,6 +329,6 @@
   "実例": "記載なし（読んだ23頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 10,
+ "runs": 11,
  "first_researched_at": "2026-11-07T07:57:45.424481+00:00"
 }

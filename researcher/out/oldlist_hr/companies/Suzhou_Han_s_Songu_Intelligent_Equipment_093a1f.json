@@ -1,0 +1,493 @@
+{
+ "name": "Suzhou Han\\\\\\\\ s Songu Intelligent Equipment Co.,Ltd",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T13:53:14.727792+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/brand/suzhou-han-s-songu-intelligent-equipment-coltd",
+    "pass": 3
+   },
+   {
+    "quote": "Representative Company",
+    "url": "https://www.maktekfuari.com/en/brand/suzhou-han-s-songu-intelligent-equipment-coltd",
+    "pass": 3
+   },
+   {
+    "quote": "Go to Company Profile",
+    "url": "https://www.maktekfuari.com/en/brand/suzhou-han-s-songu-intelligent-equipment-coltd",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/brand/suzhou-han-s-songu-intelligent-equipment-coltd",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/suzhou-han-s-songu-intelligent-equipment-coltd",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Suzhou Han\\\\\\\\ s Songu Intelligent Equipment Co.,Ltd — Suzhou Han\\\\\\\\ s Songu Intelligent Equipment Co.,Ltd Representative Company China",
+    "url": "https://www.maktekfuari.com/en/brand/suzhou-han-s-songu-intelligent-equipment-coltd",
+    "pass": 3
+   },
+   {
+    "quote": "Suzhou Songu Intelligent Equipment Co., Ltd. - cnverify.comSuzhou Han\\\\\\\\ s Songu Intelligent Equipment Co.,LtdHan's LaserHome - SONGU LASER - Suzhou Songu Intelligent Equipment Co., Ltd. — Oct 13, 2017 · R&D、 Production、 Sales of intelligent laser cutting equipment、 Intelligent laser welding equipment、 Industrial robot automation equipment、3D Laser printing equipment、 Development of supporting pr",
+    "url": "https://www.cnverify.com/company/Suzhou-Songu-Intelligent-Equipment-Co-Ltd",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.songulaser.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.songulaser.com/Service1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hanslaser.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/suzhou-han-s-songu-intelligent-equipment-coltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3%E9%9B%BB%E5%AD%90%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.msh-systems.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.songulaser.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.songulaser.com/Service1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cnverify.com/company/Suzhou-Songu-Intelligent-Equipment-Co-Ltd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hanslaser.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.songulaser.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.songulaser.com/Service1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hanslaser.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.songulaser.es/en/home/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.partnerfinder.automation.siemens.com/s/siemens-partner-finder?language=en_US",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.huawei.com/eplusmeta/en/web/worldwide.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://automation.honeywell.com/us/en/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cnverify.com/company/Suzhou-Songu-Intelligent-Equipment-Co-Ltd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://lasercut-group.com/history.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/songulaser",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinetools.com/en/companies/562735-suzhou-songu-intelligent-equipment-co-dot-ltd",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Suzhou Han\\\\\\\\ s Songu Intelligent Equipment Co.,Ltd",
+   "results": [
+    "https://www.songulaser.com/",
+    "https://www.songulaser.com/Service1/",
+    "https://www.cnverify.com/company/Suzhou-Songu-Intelligent-Equipment-Co-Ltd",
+    "https://www.maktekfuari.com/en/brand/suzhou-han-s-songu-intelligent-equipment-coltd",
+    "https://hyprecise.com/index/index.html",
+    "https://hyprecise.com/index/about.html",
+    "https://www.hanssongu.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Suzhou Han\\\\\\\\ s Songu Intelligent Equipment Co.,Ltd",
+   "results": [
+    "https://www.songulaser.com/",
+    "https://www.cnverify.com/company/Suzhou-Songu-Intelligent-Equipment-Co-Ltd",
+    "https://www.songulaser.com/Service1/",
+    "https://www.maktekfuari.com/en/brand/suzhou-han-s-songu-intelligent-equipment-coltd",
+    "https://hyprecise.com/index/index.html",
+    "https://hyprecise.com/index/about.html",
+    "https://www.htsm.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Suzhou Han\\\\\\\\ s Songu Intelligent Equipment Co.,Ltd 株式会社",
+   "results": [
+    "https://www.songulaser.com/",
+    "https://www.cnverify.com/company/Suzhou-Songu-Intelligent-Equipment-Co-Ltd",
+    "https://www.songulaser.com/Service1/",
+    "https://www.maktekfuari.com/en/brand/suzhou-han-s-songu-intelligent-equipment-coltd",
+    "https://www.hanslaser.net/",
+    "https://hyprecise.com/index/index.html",
+    "https://hyprecise.com/index/about.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｓｕｚｈｏｕ　Ｈａｎ＼＼＼＼　ｓ　Ｓｏｎｇｕ　Ｉｎｔｅｌｌｉｇｅｎｔ　Ｅｑｕｉｐｍｅｎｔ　Ｃｏ．，Ｌｔｄ",
+   "results": [
+    "https://hyprecise.com/index/index.html",
+    "https://www.songulaser.com/",
+    "https://hyprecise.com/index/about.html",
+    "https://www.cnverify.com/company/Suzhou-Songu-Intelligent-Equipment-Co-Ltd",
+    "https://www.songulaser.com/Service1/",
+    "https://www.facebook.com/LaserSONGU/",
+    "https://www.songulaser.es/en/home/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SuzhouHan\\\\\\\\sSonguIntelligentEquipmentCo.,Ltd",
+   "results": [
+    "https://www.cnverify.com/company/Suzhou-Songu-Intelligent-Equipment-Co-Ltd",
+    "https://www.machinetools.com/en/companies/562735-suzhou-songu-intelligent-equipment-co-dot-ltd",
+    "https://trsmakinakalip.com/profil/181/suzhou-han-s-songu-intelligent-equipment-co-ltd",
+    "https://www.maktekfuari.com/en/brand/suzhou-han-s-songu-intelligent-equipment-coltd",
+    "https://hyprecise.com/index/index.html",
+    "https://hyprecise.com/index/about.html",
+    "https://cn.panjiva.com/Hans-Songu-Intelligent-Equipment-Co/79596768"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Suzhou Han\\\\\\\\ s Songu Intelligent Equipment Co.,Ltd Japan",
+   "results": [
+    "https://www.songulaser.com/",
+    "https://www.songulaser.com/Service1/",
+    "https://en.industryarena.com/songulaser",
+    "https://www.hanslaser.net/",
+    "https://www.maktekfuari.com/en/brand/suzhou-han-s-songu-intelligent-equipment-coltd",
+    "https://hyprecise.com/index/index.html",
+    "https://hyprecise.com/index/about.html",
+    "https://www.cnverify.com/company/Suzhou-Songu-Intelligent-Equipment-Co-Ltd"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Suzhou Han\\\\\\\\ s Songu Intelligent Equipment Co.,Ltd 日本",
+   "results": [
+    "https://www.songulaser.com/",
+    "https://www.cnverify.com/company/Suzhou-Songu-Intelligent-Equipment-Co-Ltd",
+    "https://www.songulaser.com/Service1/",
+    "https://www.hanslaser.net/",
+    "https://www.maktekfuari.com/en/brand/suzhou-han-s-songu-intelligent-equipment-coltd",
+    "https://jp.hanslaser.net/",
+    "https://hyprecise.com/index/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Suzhou Han\\\\\\\\ s Songu Intelligent Equipment Co.,Ltd K.K.",
+   "results": [
+    "https://www.songulaser.com/",
+    "https://www.cnverify.com/company/Suzhou-Songu-Intelligent-Equipment-Co-Ltd",
+    "https://www.songulaser.com/Service1/",
+    "https://www.dnb.com/business-directory/company-profiles.taiwan_hans_songu_intelligent_equipment_co_ltd.296842a85814b631261de56f1fca3d38.html",
+    "https://www.songulaser.es/en/home/",
+    "https://hyprecise.com/index/index.html",
+    "https://hyprecise.com/index/about.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Suzhou Han\\\\\\\\ s Songu Intelligent Equipment Co.,Ltd 日本 導入",
+   "results": [
+    "https://www.songulaser.com/",
+    "https://www.songulaser.com/Service1/",
+    "https://www.hanslaser.net/",
+    "https://www.maktekfuari.com/en/brand/suzhou-han-s-songu-intelligent-equipment-coltd",
+    "https://www.dnb.com/business-directory/company-profiles.taiwan_hans_songu_intelligent_equipment_co_ltd.296842a85814b631261de56f1fca3d38.html",
+    "https://jp.hanslaser.net/",
+    "https://hyprecise.com/index/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Suzhou Han\\\\\\\\ s Songu Intelligent Equipment Co.,Ltd 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://ja.wikipedia.org/wiki/サムスン電子ジャパン",
+    "https://www.msh-systems.com/partners/",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.supermicro.com/en/about/sitemap",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Suzhou Han\\\\\\\\ s Songu Intelligent Equipment Co.,Ltd Japan",
+   "results": [
+    "https://www.songulaser.com/",
+    "https://www.songulaser.com/Service1/",
+    "https://www.cnverify.com/company/Suzhou-Songu-Intelligent-Equipment-Co-Ltd",
+    "https://www.hanslaser.net/",
+    "https://en.industryarena.com/songulaser",
+    "https://www.maktekfuari.com/en/brand/suzhou-han-s-songu-intelligent-equipment-coltd",
+    "https://hyprecise.com/index/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Suzhou Han\\\\\\\\ s Songu Intelligent Equipment Co.,Ltd manufacturing customer case study",
+   "results": [
+    "https://www.songulaser.com/",
+    "https://www.songulaser.com/Service1/",
+    "https://www.hanslaser.net/",
+    "https://www.songulaser.es/en/home/",
+    "https://www.scribd.com/document/697405268/SONGU-WIND-Series-Introduction",
+    "https://hyprecise.com/index/index.html",
+    "https://hyprecise.com/index/about.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Suzhou Han\\\\\\\\ s Songu Intelligent Equipment Co.,Ltd white label OR reseller OR partner program",
+   "results": [
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://www.partnerfinder.automation.siemens.com/s/siemens-partner-finder?language=en_US",
+    "https://partner.huawei.com/eplusmeta/en/web/worldwide.html",
+    "https://automation.honeywell.com/us/en/partners",
+    "https://www.google.com/",
+    "https://translate.google.com/",
+    "https://maps.google.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Suzhou Han\\\\\\\\ s Songu Intelligent Equipment Co.,Ltd founded funding employees revenue",
+   "results": [
+    "https://www.cnverify.com/company/Suzhou-Songu-Intelligent-Equipment-Co-Ltd",
+    "https://lasercut-group.com/history.html",
+    "https://en.industryarena.com/songulaser",
+    "https://www.machinetools.com/en/companies/562735-suzhou-songu-intelligent-equipment-co-dot-ltd",
+    "https://www.dnb.com/business-directory/company-profiles.taiwan_hans_songu_intelligent_equipment_co_ltd.296842a85814b631261de56f1fca3d38.html",
+    "https://hyprecise.com/index/about.html",
+    "https://hyprecise.com/index/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Suzhou Han\\\\\\\\ s Songu Intelligent Equipment Co.,Ltd",
+   "results": [
+    "https://note.com/tag/COMITIA156",
+    "https://note.com/hiyori__ai_/n/n4b9465029a67",
+    "https://note.com/regal_emu9690/n/n14d0ac07ba8c",
+    "https://note.com/madodannetsu/n/n5e393bc9bb89",
+    "https://note.com/dorahuttofan/n/n97016f2c8c2f",
+    "https://note.com/365medical_tokyo/n/ne3c998de6231",
+    "https://note.com/norea_break/n/nba8e2fa1f6d1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Suzhou Han\\\\\\\\ s Songu Intelligent Equipment Co.,Ltd",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Suzhou Han\\\\\\\\ s Songu Intelligent Equipment Co.,Ltd",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Suzhou Han\\\\\\\\ s Songu Intelligent Equipment Co.,Ltd",
+   "results": [
+    "https://www.facebook.com/LaserSONGU/",
+    "https://www.facebook.com/iteschina/videos/suzhou-hans-songu-intelligent-equipment-coltda-subsidiary-of-shenzhen-hans-laser/664682284305561/",
+    "https://www.facebook.com/Hans-Songu-Intelligent-Equipment-Co-Ltd-114834786829329/",
+    "https://www.facebook.com/songulaser.hans/",
+    "https://www.facebook.com/LaserSONGU/videos/at-the-customers-site-engineers-debugged-our-machine-hytube12052d-to-cut-200mm20/4667137486844129/",
+    "https://www.facebook.com/HansLaserSME/",
+    "https://www.facebook.com/hansymlaser/photos/hans-yueming-laser-group-subsidiarysongu-laser-shines-in-milanwe-are-excited-to-/1259787266156380/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Suzhou Han\\\\\\\\ s Songu Intelligent Equipment Co.,Ltd note 社長",
+   "results": [
+    "https://www.cnverify.com/company/Suzhou-Songu-Intelligent-Equipment-Co-Ltd",
+    "https://www.songulaser.com/",
+    "https://www.dnb.com/business-directory/company-profiles.taiwan_hans_songu_intelligent_equipment_co_ltd.296842a85814b631261de56f1fca3d38.html",
+    "https://www.machinetools.com/en/companies/562735-suzhou-songu-intelligent-equipment-co-dot-ltd",
+    "https://www.maktekfuari.com/en/brand/suzhou-han-s-songu-intelligent-equipment-coltd",
+    "https://hyprecise.com/index/index.html",
+    "https://hyprecise.com/index/about.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Suzhou Han\\\\\\\\ s Songu Intelligent Equipment Co.,Ltd X 投稿",
+   "results": [
+    "https://www.songulaser.com/",
+    "https://pages.wuaimao.com/company/songulaser.com",
+    "https://www.songulaser.com/Service1/",
+    "https://www.hanslaser.net/",
+    "https://www.cnverify.com/company/Suzhou-Songu-Intelligent-Equipment-Co-Ltd",
+    "https://hyprecise.com/index/index.html",
+    "https://hyprecise.com/index/about.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

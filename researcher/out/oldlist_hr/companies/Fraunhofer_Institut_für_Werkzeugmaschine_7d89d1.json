@@ -1,0 +1,627 @@
+{
+ "name": "Fraunhofer-Institut für Werkzeugmaschine und Umformtechnik IWU Kompetenzfeld Additive Fertigung",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜FORMNEXT案件",
+ "researched_at": "2026-12-03T13:40:47.140023+00:00",
+ "official_url": "https://www.additiv.fraunhofer.de",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Für ganzheitliche Produktionsabläufe ist es wichtig, alle am Produktlebenslauf beteiligten Prozesse und Technologien genau zu analysieren und die Produktionsabläufe optimal aufeinander abzustimmen.",
+    "url": "https://www.additiv.fraunhofer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Nach dem Vorbild der Natur entwickeln Forscher Ideen und Produkte, die gezielt an verschiedenste Umweltbedingungen angepasst werden können.",
+    "url": "https://www.additiv.fraunhofer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Um die Zuverlässigkeit und Formgenauigkeit aller generativ hergestellten Produkte zu verbessern, entwickeln wir individuelle Sicherungssysteme für Ihren gesamten Produktentstehungsprozess.",
+    "url": "https://www.additiv.fraunhofer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Die additive Fertigung ist auf das Engste mit der digitalen Steuerung des Fertigungsprozesses verknüpft: Bauteile werden direkt anhand einer digitalen Repräsentation gefertigt.",
+    "url": "https://www.additiv.fraunhofer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Pressemitteilung formnext 2026",
+    "url": "https://www.additiv.fraunhofer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Pressemitteilung rapid.tech 3D 2026",
+    "url": "https://www.additiv.fraunhofer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Fraunhofer ADDITIV mit einem vielfältigen Programm auf der rapid.tech 3D.",
+    "url": "https://www.additiv.fraunhofer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "rapid.tech 3D eXzellenzpreis",
+    "url": "https://www.additiv.fraunhofer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Am 6. Mai 2026 wird im Rahmen der rapid.tech 3D erstmals der Exzellenzpreis vergeben.",
+    "url": "https://www.additiv.fraunhofer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Presseinformationen der Fraunhofer-Gesellschaft",
+    "url": "https://www.additiv.fraunhofer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "In der zivilen Verteidigung muss Logistik unter widrigen Bedingungen geplant, koordiniert und durchgeführt werden. Im Projekt Lokab adressieren Fraunhofer-Forschende die Planung und Koordination logistischer Prozesse bei stark beeinträchtigter Infrastruktur. Mithilfe von Reinforcement Learning erzeugen sie automatisierte Lösungsstrategien.",
+    "url": "https://www.additiv.fraunhofer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Profil des Kompetenzfeldes",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "Projektbeispiele zum Forschungsthema WERKSTOFFE",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "Prozessentwicklung für die additive Multimaterialfertigung",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "Vergleich 3D-Druck und Metallspritzguss (MIM)",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "Prozessketten und Folgeverfahren",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "Projektbeispiele zum Forschungsthema TECHNOLOGIE",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "Geometrie- und anwendungsangepasste LPBF-Prozessführung",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "bioxXprint – Der Bio-Schaum-Drucker für gradierte Strukturen",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "DONE 3D: Präzise Hochfrequenzbauteile durch 3D-Lithografie",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "Sensorbasierte Prozessregelung im Laser Powder Bed Fusion",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "MMAM-Flow/Multi-material AM of advanced flow probes",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "MADE-3D - Multi-Material Design using 3D Printing",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "AluWireLMP | Liquid Metal Printing von Aluminiumlegierungen",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "Projektbeispiele zum Forschungsthema ENGINEERING",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "Cerimprint - Auslegung für functionally graded materials",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "EDA-Projekt \"AMALIA\" - Auslegung zellulärer Strukturen",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "Produkte und Prozesse",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "Projektbeispiele zum Forschungsthema QUALITÄT",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "Prozess Monitoring zur Fehlererkennung bei additiver Fertigung",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "Projektbeispiele zum Forschungsthema SIMULATION",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "VITAMINE_5G: VR-Umgebung zur dezentralen Prozessüberwachung",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "ProFeX - Prozesskette für Fertigung hochkomplexer Turbinenbauteile",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "In dem abgeschlossenen Projekt »Bionic manufacturing« (01RB0906A) wurde eine Software entwickelt, die Leichtbaukonstruktionen durch eine interne Strukturierung des Bauteils erstellt.",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "Navigation und Social Media",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "https://www.linkedin.com/company/additive-manufacturing-meets-medicine-ammm",
+    "url": "https://www.additiv.fraunhofer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Die 6. Fraunhofer DDMC fand am 12./13. März 2025 in Berlin statt, die nächste Konferenz ist für das Jahr 2027 geplant. Abstracteinreichungen sind bis Ende Mai 2026 herzlich willkommen.",
+    "url": "https://www.additiv.fraunhofer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "In der zivilen Verteidigung muss Logistik unter widrigen Bedingungen geplant, koordiniert und durchgeführt werden. Im Projekt Lokab adressieren Fraunhofer-Forschende die Planung und Koordination logistischer Prozesse bei stark beeinträchtigter Infrastruktur. Mithilfe von Reinforcement Learning erzeugen sie automatisierte Lösungsstrategien.",
+    "url": "https://www.additiv.fraunhofer.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Herstellung resorbierbarer Implantate mittels LPBF",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "Toolchain zur Herstellung von dentalen Implantaten",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "MUGETO® - Hüftimplantat mit integrierten Funktionen",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "AktiLoc - Integration von Aktorik/Sensorik in Implantate",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "Bionic Manufacturing (BMBF, 01RB0906A)",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "In dem abgeschlossenen Projekt »Bionic manufacturing« (01RB0906A) wurde eine Software entwickelt, die Leichtbaukonstruktionen durch eine interne Strukturierung des Bauteils erstellt.",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "T. Ziegler, R. Jaeger, C. Koplin, A design, mechanical rating, and load adaptation method for cellular components for additive manufacturing, Int. J. Adv. Manuf. Technol. (2016), p. 1-10",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "Fraunhofer-Gesellschaft - Bionic Manufacturing",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   },
+   {
+    "quote": "Online im Internet; URL: https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.additiv.fraunhofer.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing/jcr:content/contentPar/sectioncomponent/sectionParsys/textwithasset/imageComponent/image.img.4col.large.jpg/1770629151805/IWM-cellular-loop.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.additiv.fraunhofer.de/de/forschungsthemen/software-und-simulation/bionic-manufacturing/jcr:content/contentPar/sectioncomponent/sectionParsys/textwithasset/imageComponent/image.img.jpg/1770629151805/IWM-cellular-loop.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/fraunhofer-institut-fuer-werkzeugmaschine-und-umformtechnik-iwu-kompetenzfeld-additive-fertigung.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/fraunhofer-institute-machine-tools-and-forming-technology-fraunhofer-iwu",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.clustercollaboration.eu/content/fraunhofer-institute-machine-tools-and-forming-technology-fraunhofer-iwu",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000002.000191002.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000005.000188254.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.einnews.com/pr_news/946679954/safr-safr",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwu.fraunhofer.de/en.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Fraunhofer_Competence_Field_Additive_Manufacturing",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwu.fraunhofer.de/de/presse-und-medien/presseinformationen/2026-fraunhofer-kompetenzfeld-additive-fertigung-mit-starkem-programm-auf-der-rapidtech-3D.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/fraunhofer-institute-machine-tools-and-forming-technology-fraunhofer-iwu",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://publica.fraunhofer.de/entities/publication/e148673a-9e15-4917-a4a3-07eb3dcf9dae",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwu.fraunhofer.de/en.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwf-research.com/en/application/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/Fraunhofer_Kompetenzfeld_Additive_Fertigung",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/fraunhofer-institut-fuer-werkzeugmaschine-und-umformtechnik-iwu-kompetenzfeld-additive-fertigung.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwu.fraunhofer.de/en.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Fraunhofer_Competence_Field_Additive_Manufacturing",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://cooperants.de/en/partner/fraunhofer-institut-fuer-werkzeugmaschinen-und-umformtechnik-iwu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/fraunhofer-institut-fuer-werkzeugmaschine-und-umformtechnik-iwu-kompetenzfeld-additive-fertigung.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Fraunhofer_Competence_Field_Additive_Manufacturing",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwu.fraunhofer.de/en.html?ref=tctmagazine.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/fraunhofer-institute-machine-tools-and-forming-technology-fraunhofer-iwu",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Fraunhofer-Institut für Werkzeugmaschine und Umformtechnik IWU Kompetenzfeld Additive Fertigung 日本 導入",
+   "results": [
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/fraunhofer-institut-fuer-werkzeugmaschine-und-umformtechnik-iwu-kompetenzfeld-additive-fertigung.html",
+    "https://www.additiv.fraunhofer.de/",
+    "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/fraunhofer-institute-machine-tools-and-forming-technology-fraunhofer-iwu",
+    "http://www.clustercollaboration.eu/content/fraunhofer-institute-machine-tools-and-forming-technology-fraunhofer-iwu",
+    "https://de.wikipedia.org/wiki/Fraunhofer_Kompetenzfeld_Additive_Fertigung",
+    "https://www.iwu.fraunhofer.de/en/research/range-of-services/Competence-from-A-to-Z/additive-manufacturing-technologies.html",
+    "https://www.fdwf.de/news/gefoerdertes-forschungsprojekt-ewam.html",
+    "https://3druck.com/en/research/fraunhofer-iwu-optimizes-toolmaking-with-additive-manufacturing-and-topology-analysis-01150614/",
+    "https://energy-saxony.net/mitglieder/fraunhofer-institut-fuer-werkzeugmaschinen-und-umformtechnik-iwu/",
+    "https://www.iwu.fraunhofer.de/en.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Fraunhofer-Institut für Werkzeugmaschine und Umformtechnik IWU Kompetenzfeld Additive Fertigung 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://prtimes.jp/main/html/rd/p/000000002.000191002.html",
+    "https://prtimes.jp/main/html/rd/p/000000005.000188254.html",
+    "https://www.einnews.com/pr_news/946679954/safr-safr",
+    "https://jp.linkedin.com/in/hxiao",
+    "https://jp.linkedin.com/in/藝仁-劉-388159185",
+    "https://www.linkedin.com/in/melissa-chan8",
+    "https://ja.wikipedia.org/wiki/船舶代理店",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/fraunhofer-institut-fuer-werkzeugmaschine-und-umformtechnik-iwu-kompetenzfeld-additive-fertigung.html",
+    "https://www.additiv.fraunhofer.de/de/kontakt.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Fraunhofer-Institut für Werkzeugmaschine und Umformtechnik IWU Kompetenzfeld Additive Fertigung Japan",
+   "results": [
+    "https://www.iwu.fraunhofer.de/en.html",
+    "https://en.wikipedia.org/wiki/Fraunhofer_Competence_Field_Additive_Manufacturing",
+    "https://www.iwu.fraunhofer.de/de/presse-und-medien/presseinformationen/2026-fraunhofer-kompetenzfeld-additive-fertigung-mit-starkem-programm-auf-der-rapidtech-3D.html",
+    "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/fraunhofer-institute-machine-tools-and-forming-technology-fraunhofer-iwu",
+    "https://de.linkedin.com/company/fraunhofer-kompetenzfeld-additive-fertigung",
+    "http://www.clustercollaboration.eu/content/fraunhofer-institute-machine-tools-and-forming-technology-fraunhofer-iwu",
+    "https://idw-online.de/de/news869652",
+    "https://3druck.com/en/research/fraunhofer-iwu-optimizes-toolmaking-with-additive-manufacturing-and-topology-analysis-01150614/",
+    "https://de.wikipedia.org/wiki/Fraunhofer_Kompetenzfeld_Additive_Fertigung",
+    "https://www.iwu.fraunhofer.de/en/research/range-of-services/Competence-from-A-to-Z/additive-manufacturing-technologies.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Fraunhofer-Institut für Werkzeugmaschine und Umformtechnik IWU Kompetenzfeld Additive Fertigung manufacturing customer case study",
+   "results": [
+    "https://publica.fraunhofer.de/entities/publication/e148673a-9e15-4917-a4a3-07eb3dcf9dae",
+    "https://www.iwu.fraunhofer.de/en.html",
+    "https://www.iwf-research.com/en/application/",
+    "https://de.wikipedia.org/wiki/Fraunhofer_Kompetenzfeld_Additive_Fertigung",
+    "https://www.fraunhofer.org/en/media/publications-and-annual-reports1.html",
+    "https://www.linkedin.com/posts/fraunhofer-ipk_additive-manufacturing-made-by-fraunhofer-activity-7526200160062717953-aZdx",
+    "https://doi.org/10.4018%2F979-8-3373-0533-2.ch017",
+    "https://www.leistungszentrum-smart-production-materials.de/start.html?page_n271=4",
+    "https://www.youtube.com/watch?v=Vdv89Q_aYr0",
+    "https://www.iwu.fraunhofer.de/en/research/range-of-services/Competence-from-A-to-Z/additive-manufacturing-technologies.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Fraunhofer-Institut für Werkzeugmaschine und Umformtechnik IWU Kompetenzfeld Additive Fertigung white label OR reseller OR partner program",
+   "results": [
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/fraunhofer-institut-fuer-werkzeugmaschine-und-umformtechnik-iwu-kompetenzfeld-additive-fertigung.html",
+    "https://www.iwu.fraunhofer.de/en.html",
+    "https://en.wikipedia.org/wiki/Fraunhofer_Competence_Field_Additive_Manufacturing",
+    "https://cooperants.de/en/partner/fraunhofer-institut-fuer-werkzeugmaschinen-und-umformtechnik-iwu/",
+    "https://www.leistungszentrum-smart-production-materials.de/",
+    "https://www.additiv.fraunhofer.de/",
+    "https://www.lzh.de/en/event/ipdam",
+    "https://idw-online.de/de/attachmentdata122616",
+    "https://www.iwf-research.com/en/services/additive-manufacturing/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Fraunhofer-Institut für Werkzeugmaschine und Umformtechnik IWU Kompetenzfeld Additive Fertigung founded funding employees revenue",
+   "results": [
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/fraunhofer-institut-fuer-werkzeugmaschine-und-umformtechnik-iwu-kompetenzfeld-additive-fertigung.html",
+    "https://en.wikipedia.org/wiki/Fraunhofer_Competence_Field_Additive_Manufacturing",
+    "https://www.iwu.fraunhofer.de/en.html?ref=tctmagazine.com",
+    "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/fraunhofer-institute-machine-tools-and-forming-technology-fraunhofer-iwu",
+    "http://www.clustercollaboration.eu/content/fraunhofer-institute-machine-tools-and-forming-technology-fraunhofer-iwu",
+    "https://cooperants.de/en/partner/fraunhofer-institut-fuer-werkzeugmaschinen-und-umformtechnik-iwu/",
+    "https://www.fraunhofer.org/en/startpage/profile.html",
+    "https://www.fraunhofer.de/en/about-fraunhofer.html",
+    "https://www.musp.it/sites/default/files/fhg__putz.pdf",
+    "https://www.iwu.fraunhofer.de/en/research/range-of-services/Competence-from-A-to-Z/additive-manufacturing-technologies.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com Fraunhofer-Institut für Werkzeugmaschine und Umformtechnik IWU Kompetenzfeld Additive Fertigung",
+   "results": [
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/natty_toucan386/n/n3d69611e6959?hl=en",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/planetary_gear/n/necb564c234b7"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Fraunhofer-Institut für Werkzeugmaschine und Umformtechnik IWU Kompetenzfeld Additive Fertigung",
+   "results": [
+    "https://x.com/Fraunhofer_IWU",
+    "https://x.com/leap_71/status/2080289813987750103",
+    "https://x.com/fraunhofer_edu",
+    "https://x.com/UMFORMtechnik",
+    "https://jf.x.com/images/media-preview/2101627335388840136",
+    "https://x.com/futureAM_FhG",
+    "https://x.com/JesseRogersESPN/status/2126779497932579082"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Fraunhofer-Institut für Werkzeugmaschine und Umformtechnik IWU Kompetenzfeld Additive Fertigung",
+   "results": [
+    "https://de.linkedin.com/company/fraunhoferiwu",
+    "https://www.linkedin.com/company/fraunhofer-kompetenzfeld-additive-fertigung/",
+    "https://de.linkedin.com/posts/fraunhoferiwu_fraunhoferiwu-additivefertigung-leichtbau-activity-7462398072665497600-q0wk",
+    "https://www.linkedin.com/posts/fraunhofer-kompetenzfeld-additive-fertigung_prototype-parts-pbf-printed-and-finished-activity-6892106697024901120-JcEX",
+    "https://pe.linkedin.com/posts/fraunhofer-kompetenzfeld-additive-fertigung_research-additivemanufacturing-fraunhofer-activity-7127764604557934592-rZnu",
+    "https://de.linkedin.com/in/bernhard-mueller-99061743",
+    "https://www.linkedin.com/posts/am-innovation-hub-iwu_additivemanufacturing-3dprinting-fraunhoferiwu-activity-7455605990533693440-h_6G"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Fraunhofer-Institut für Werkzeugmaschine und Umformtechnik IWU Kompetenzfeld Additive Fertigung",
+   "results": [
+    "https://www.facebook.com/FraunhoferIWU/posts/futuream-next-generation-additive-manufacturing-technology-ready-for-industrial-/1645633632269796/",
+    "https://www.facebook.com/FraunhoferIWU/",
+    "https://www.facebook.com/FraunhoferIWU/posts/iwunews-der-3d-druck-liegt-im-trend-schließlich-bietet-er-als-additive-fertigung/1928763603956796/",
+    "https://www.facebook.com/FraunhoferIWU/posts/2008706199295869/",
+    "https://www.facebook.com/pages/Fraunhofer-IWU/247129798657236/",
+    "https://www.facebook.com/FraunhoferIWU/posts/458751662922804/",
+    "https://www.facebook.com/fraunhofeript/posts/vom-7-bis-10-november-zeigen-wir-euch-auf-der-formnext-2023-in-frankfurt-gemeins/834911655308580/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Fraunhofer-Institut für Werkzeugmaschine und Umformtechnik IWU Kompetenzfeld Additive Fertigung note 社長",
+   "results": [
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/fraunhofer-institut-fuer-werkzeugmaschine-und-umformtechnik-iwu-kompetenzfeld-additive-fertigung.html",
+    "https://www.iwu.fraunhofer.de/en.html",
+    "https://de.wikipedia.org/wiki/Fraunhofer_Kompetenzfeld_Additive_Fertigung",
+    "http://www.clustercollaboration.eu/content/fraunhofer-institute-machine-tools-and-forming-technology-fraunhofer-iwu",
+    "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/fraunhofer-institute-machine-tools-and-forming-technology-fraunhofer-iwu",
+    "https://www.additiv.fraunhofer.de/",
+    "https://3druck.com/en/research/fraunhofer-iwu-optimizes-toolmaking-with-additive-manufacturing-and-topology-analysis-01150614/",
+    "https://www.fdwf.de/news/gefoerdertes-forschungsprojekt-ewam.html",
+    "https://www.ddmc-fraunhofer.de/en/contact.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Fraunhofer-Institut für Werkzeugmaschine und Umformtechnik IWU Kompetenzfeld Additive Fertigung X 投稿",
+   "results": [
+    "https://www.iwu.fraunhofer.de/en.html",
+    "https://3dprintingindustry.com/news/fraunhofer-additiv-unveils-new-way-to-build-function-into-3d-printed-parts-257155/",
+    "https://www.ipt.fraunhofer.de/en/technologies/additive-manufacturing.html",
+    "https://en.wikipedia.org/wiki/Fraunhofer_Competence_Field_Additive_Manufacturing",
+    "https://www.iwu.fraunhofer.de/en/research/range-of-services/Competence-from-A-to-Z/additive-manufacturing-technologies.html",
+    "https://www.additiv.fraunhofer.de/en.html",
+    "https://www.iof.fraunhofer.de/en/competences/diamond-based-ultra-precision-processing/additive-manufacturing-research-reports.html",
+    "https://www.produktion.fraunhofer.de/en/research/futuretopics/Additive_Manufacturing_and_Industrial_3D_Printing.html",
+    "https://www.iwu.fraunhofer.de/en/press/2025-fraunhofer-iwu-experts-present-new-materials-for-additive-manufacturing-at-their-self-printed-booth.html",
+    "https://de.wikipedia.org/wiki/Fraunhofer_Kompetenzfeld_Additive_Fertigung"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部23頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部23頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部23頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部23頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部23頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部23頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部23頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部23頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部23頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部23頁・検索12回）"
+ }
+}

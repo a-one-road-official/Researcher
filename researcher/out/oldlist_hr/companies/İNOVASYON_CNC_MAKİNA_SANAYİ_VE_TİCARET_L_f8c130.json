@@ -1,0 +1,523 @@
+{
+ "name": "İNOVASYON CNC MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T14:06:53.980953+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "DONGGUAN BAOKE PRECISION MACHINERY CO LTD.",
+    "url": "https://www.maktekfuari.com/en/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "İNOVASYON CNC MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ — İnovasyon CNC Makina serves as the distributor for the Baofeng brand in Türkiye.",
+    "url": "https://www.maktekfuari.com/en/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "İNOVASYON CNC MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ — Founded with 20 years of experience in machinery and technical service, Innovation is a pioneer in price and performance in CNC machinery and machine tools.",
+    "url": "https://maktekkonya.com/en/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "İNOVASYON CNC MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ ... — Using NBD Trade Data can help the users comprehensively analyze the main trade regions of İNOVASYON CNC MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ , check the customs import and export records of this company in NBD Trade Data System till now, master the upstream and downstream procurers and suppliers of this company, find its new ...",
+    "url": "https://en.nbd.ltd/trader/info/NBDX1H139627896",
+    "pass": 3
+   },
+   {
+    "quote": "İNOVASYON CNC MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ ... — NBD Trade Data System is updated once every three days. At present, the latest trade data of this company have been updated until 2024-09-18. Recent customs import and export records of İNOVASYON CNC MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ are as follows:",
+    "url": "https://en.nbd.ltd/trader/info/NBDX1H139627896",
+    "pass": 3
+   },
+   {
+    "quote": "İNOVASYON CNC MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ — 20 Yıllık Makine ve teknik servis tecrübesiyle kurulmuş olan İnovasyon CNC makina takım tezgahları konusunda fiyat ve performans konusunda öncülük etmektedir.",
+    "url": "https://maktekkonya.com/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Ekrem Işık - İnovasyon CNC Makina San. ve Tic. Ltd.Şti ...Inovasyon CNC Teknolojileri - ÜrünlerHakkımızda - İnovasyon CNC Teknolojileriİnovasyon Cnc İş İlanları - Kariyer.netİnovasyon CNC | Istanbul - FacebookİNOVASYON CNC MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ Deneyim: İnovasyon CNC Makina San. ve Tic. Ltd.Şti. · Konum: Türkiye · 500+ bağlantı LinkedIn‘de. Ekrem Işık adlı kişinin profilini 1 mi",
+    "url": "https://tr.linkedin.com/in/ekrem-işık-42337116b",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.inovasyoncnc.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://inovasyoncnc.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://maktekkonya.com/en/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%BB%E3%83%90%E3%83%BC%E3%83%9E%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.netapp.com/ja/company/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://news.microsoft.com/source/asia/features/microsoft-names-miki-tsusaka-and-yang-hou-to-lead-its-business-across-asia/?lang=ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inovasyoncnc.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inovasyoncnc.com/en/products?sayfa=3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eyminovasyon.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://maktekkonya.com/en/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inovasyoncnc.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://maktekkonya.com/en/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "http://inovasyoncnc.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/company/i̇novasyoncnc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "http://inovasyoncnc.com/en/corporate/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://maktekkonya.com/en/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://en.nbd.ltd/trader/info/NBDX1H139627896",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/in/ekrem-işık-42337116b",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "İNOVASYON CNC MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://www.inovasyoncnc.com/",
+    "https://inovasyoncnc.com/urunler",
+    "https://www.eyminovasyon.com.tr/",
+    "https://maktekkonya.com/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.facebook.com/inovasyoncnc/",
+    "https://maktekkonya.com/en/exhibitor-list/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi-163167-3264",
+    "https://www.sahaistanbul.org.tr/en/firma/bicaksan-makina-takim-sanayi-ve-ticaret-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社İNOVASYON CNC MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://www.inovasyoncnc.com/",
+    "https://inovasyoncnc.com/en",
+    "https://inoksen.com/",
+    "https://www.eyminovasyon.com.tr/",
+    "https://www.facebook.com/inovasyoncnc/",
+    "https://maktekkonya.com/en/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://maktekkonya.com/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İNOVASYON CNC MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ 株式会社",
+   "results": [
+    "https://www.inovasyoncnc.com/",
+    "http://inovasyoncnc.com/en",
+    "https://www.eyminovasyon.com.tr/",
+    "https://www.facebook.com/inovasyoncnc/",
+    "https://maktekkonya.com/en/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.ifatek.com.tr/",
+    "https://www.innovas.com.tr/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İＮＯＶＡＳＹＯＮ　ＣＮＣ　ＭＡＫİＮＡ　ＳＡＮＡＹİ　ＶＥ　ＴİＣＡＲＥＴ　ＬİＭİＴＥＤ　ŞİＲＫＥＴİ",
+   "results": [
+    "https://www.inovasyoncnc.com/",
+    "https://inovasyoncnc.com/urunler",
+    "https://www.kes-tech.com/",
+    "https://www.maktekfuari.com/en/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://maktekkonya.com/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.eyminovasyon.com.tr/",
+    "https://maktekkonya.com/en/exhibitor-list/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi-163167-3264"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İNOVASYONCNCMAKİNASANAYİVETİCARETLİMİTEDŞİRKETİ",
+   "results": [
+    "https://tubitak.gov.tr/en",
+    "https://trois.tarimorman.gov.tr/",
+    "https://www.inovasyonraporu.com/",
+    "https://etbis.ticaret.gov.tr/tr",
+    "https://www.titck.gov.tr/faaliyetalanlari/ilac",
+    "https://ticaret.gov.tr/turkiyede-sirket-kurmak",
+    "https://www.turkiye.gov.tr/gtb-ticari-isletme-ve-sirket-sorgulama"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İNOVASYON CNC MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ Japan",
+   "results": [
+    "https://www.inovasyoncnc.com/",
+    "https://inovasyoncnc.com/en/products?sayfa=3",
+    "https://www.eyminovasyon.com.tr/",
+    "https://maktekkonya.com/en/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://en.nbd.ltd/trader/info/NBDX1H139627896",
+    "https://www.linkedin.com/company/i̇novasyoncnc",
+    "https://www.maktekfuari.com/product-detail/baofeng-cnc"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İNOVASYON CNC MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ 日本",
+   "results": [
+    "https://www.inovasyoncnc.com/",
+    "https://inovasyoncnc.com/en/products",
+    "https://maktekkonya.com/en/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.eyminovasyon.com.tr/",
+    "https://www.maktekfuari.com/en/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.facebook.com/inovasyoncnc/",
+    "https://kimuretir.com/de/company/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İNOVASYON CNC MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ K.K.",
+   "results": [
+    "https://www.inovasyoncnc.com/",
+    "http://inovasyoncnc.com/en",
+    "https://www.eyminovasyon.com.tr/",
+    "https://maktekkonya.com/en/press-releases/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.kes-tech.com/",
+    "https://www.facebook.com/inovasyoncnc/",
+    "https://tr.linkedin.com/company/i̇novasyoncnc"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İNOVASYON CNC MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ 日本 導入",
+   "results": [
+    "https://www.inovasyoncnc.com/",
+    "http://inovasyoncnc.com/en",
+    "https://www.maktekfuari.com/en/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://maktekkonya.com/en/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://en.nbd.ltd/trader/info/NBDX1H139627896",
+    "https://maktekkonya.com/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.facebook.com/inovasyoncnc/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İNOVASYON CNC MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ニューバーガー・バーマン",
+    "https://www.netapp.com/ja/company/",
+    "https://news.microsoft.com/source/asia/features/microsoft-names-miki-tsusaka-and-yang-hou-to-lead-its-business-across-asia/?lang=ja",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki",
+    "https://www.capgemini.com/jp-jp/about-us/overview-and-access/",
+    "https://www.marriott.com/ja/marriott/aboutmarriott.mi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İNOVASYON CNC MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ Japan",
+   "results": [
+    "https://www.inovasyoncnc.com/",
+    "https://inovasyoncnc.com/en/products?sayfa=3",
+    "https://www.eyminovasyon.com.tr/",
+    "https://maktekkonya.com/en/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://en.nbd.ltd/trader/info/NBDX1H139627896",
+    "https://www.linkedin.com/company/i̇novasyoncnc",
+    "https://www.maktekfuari.com/product-detail/baofeng-cnc"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İNOVASYON CNC MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ manufacturing customer case study",
+   "results": [
+    "https://www.inovasyoncnc.com/",
+    "https://maktekkonya.com/en/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "http://inovasyoncnc.com/en",
+    "https://www.maktekfuari.com/en/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://maktekkonya.com/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.eyminovasyon.com.tr/",
+    "https://tr.linkedin.com/company/i̇novasyoncnc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İNOVASYON CNC MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.superantispyware.com/reseller-program",
+    "https://www.reseller.co.nz/",
+    "https://partner.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İNOVASYON CNC MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ founded funding employees revenue",
+   "results": [
+    "https://www.linkedin.com/company/i̇novasyoncnc",
+    "http://inovasyoncnc.com/en/corporate/about-us",
+    "https://maktekkonya.com/en/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://en.nbd.ltd/trader/info/NBDX1H139627896",
+    "https://www.signalhire.com/companies/inovasyon-cnc",
+    "https://www.dnb.com/business-directory/company-profiles.inovasyon_makina_endustri_sanayi_ve_dis_ticaret_limited_sirketi.76aa34ef7f80b2dccc0bed0005b559bb.html",
+    "https://www.info-clipper.com/en/company/search/turkey.tr.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com İNOVASYON CNC MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/closedalpha/n/n88be599390ae",
+    "https://note.com/tiyu/n/nf9fff74208ab"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com İNOVASYON CNC MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://x.com/inovasyoncnc",
+    "https://x.com/KurutluVe",
+    "https://jf.x.com/images/media-preview/2105130638525510047",
+    "https://x.com/yasakli57/status/2116288487645438272",
+    "https://x.com/TCSanayi/status/2111361932418760798",
+    "https://help.x.com/zh-cn/using-x",
+    "https://help.x.com/en/using-x/download-the-x-app"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com İNOVASYON CNC MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com İNOVASYON CNC MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://www.facebook.com/inovasyoncnc/",
+    "https://www.facebook.com/enoxmakina/",
+    "https://www.facebook.com/IsikInovasyonMakinaOtomotivSanVeTicLtdSti/",
+    "https://www.facebook.com/inovasyoncnc/posts/inovasyon-ihtiyaçtan-doğar/304563444333710/",
+    "https://www.facebook.com/inovasyoncnc/videos/2710580959094881/",
+    "https://www.facebook.com/Kestechmakine/",
+    "https://www.facebook.com/inovasyoncnc/videos/inovasyon-cncden-bir-başarı-dahaileri-seviye-işleme-kapasitesi-ve-mükemmel-mekan/9181503885278958/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İNOVASYON CNC MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ note 社長",
+   "results": [
+    "https://tr.linkedin.com/company/i̇novasyoncnc",
+    "https://tr.linkedin.com/in/ekrem-işık-42337116b",
+    "https://www.inovasyoncnc.com/",
+    "https://www.inovasyoncnc.com/hakkimizda/",
+    "https://www.kariyer.net/firma-profil/inovasyon-cnc-288971-332260",
+    "https://www.facebook.com/inovasyoncnc/",
+    "https://maktekkonya.com/en/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İNOVASYON CNC MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ X 投稿",
+   "results": [
+    "https://www.inovasyoncnc.com/",
+    "https://www.inovasyoncnc.com/iletisim/",
+    "https://en.nbd.ltd/trader/info/NBDX1H139627896",
+    "https://tr.linkedin.com/company/i̇novasyoncnc",
+    "https://maktekkonya.com/en/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.maktekfuari.com/en/brand/inovasyon-cnc-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.facebook.com/inovasyoncnc/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）"
+ }
+}

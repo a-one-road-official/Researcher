@@ -1,0 +1,617 @@
+{
+ "name": "Nodi LLC",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜FORMNEXT案件",
+ "researched_at": "2026-12-03T13:38:05.730640+00:00",
+ "official_url": "https://nodi3d.com",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：July 16, 2025",
+    "url": "https://nodi3d.com/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "〒152-0003 C 01, 6-6-8 Himonya, Meguro-ku, Tokyo",
+    "url": "https://nodi3d.com/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Nodi - Node-based Geometry Design Tool & Production-Ready Standalone CAD Engine",
+    "url": "https://nodi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "— and a Production-Ready standalone CAD Engine",
+    "url": "https://nodi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Measure your product’s physical properties in real time,",
+    "url": "https://nodi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Just pick inlet and outlet faces to start. Evaluate pressure drop, velocity fields, and conjugate heat transfer.",
+    "url": "https://nodi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Use the geometry engine and solvers behind Nodi as an SDK library. Model with implicits and B-Rep, analyze without meshing, and build it into the engineering tools and production lines you already run.",
+    "url": "https://nodi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "# fold the 4 arms into arm 0 to print one at a time",
+    "url": "https://nodi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Nodi Hands-on Seminar at the Industrial Technology Institute, Miyagi Prefectural Government",
+    "url": "https://nodi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We verified the accuracy of Nodi's structural, thermal, fluid, and thermal-fluid analysis by comparing eight problems against analytical or standard theoretical solutions. At sufficient resolution, the error is below 0.5% in all eight.",
+    "url": "https://nodi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Metal 3D Printing a Heat Exchanger Modeled from Scratch in Nodi",
+    "url": "https://nodi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We modeled a heat exchanger from scratch in Nodi and 3D printed it. Here are the lessons we learned while fixing the geometry for printing, from overhangs and wall thickness control to powder removal and islands.",
+    "url": "https://nodi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Introducing AI-assisted modeling in the Nodi desktop app. Drive your Nodi node graph directly from Claude Code, Cursor, or Codex — with no MCP server configuration. This article covers modeling from images, generating Expressions, and running analysis on the result.",
+    "url": "https://nodi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We address manufacturing through software, flexibly tackling domain-specific challenges and supporting the whole path from design to final product.",
+    "url": "https://nodi3d.com/capabilities/mdd/",
+    "pass": 1
+   },
+   {
+    "quote": "Optimized toolpath generation for large-scale 3D printers. Generate continuous toolpaths adapted to the surface geometry of the input shape.",
+    "url": "https://nodi3d.com/capabilities/mdd/",
+    "pass": 1
+   },
+   {
+    "quote": "Apply patterns to 3D model surfaces and experiment with prototype texture designs.",
+    "url": "https://nodi3d.com/capabilities/mdd/",
+    "pass": 1
+   },
+   {
+    "quote": "Pre-detect issues in 3D print data to streamline workflows and reduce defect rates.",
+    "url": "https://nodi3d.com/capabilities/mdd/",
+    "pass": 1
+   },
+   {
+    "quote": "Implicit modeling defines shapes smoothly through mathematical equations, resolving 3D printing-specific issues such as mesh defects and thin walls. Complex shapes like lattices, TPMS, and internal structures can be freely edited while being optimized for lightweight and high strength, reducing fabrication errors and streamlining the manufacturing process.",
+    "url": "https://nodi3d.com/capabilities/mdd/",
+    "pass": 1
+   },
+   {
+    "quote": ": Global Startup Acceleration Program (GSAP)",
+    "url": "https://nodi3d.com/news/jetro-gsap-2026/",
+    "pass": 1
+   },
+   {
+    "quote": ": Lectures, workshops, and 1-on-1 mentoring on strategy, marketing, and fundraising; on-site networking; and demo days for investors and overseas companies",
+    "url": "https://nodi3d.com/news/jetro-gsap-2026/",
+    "pass": 1
+   },
+   {
+    "quote": "Companies selected for the FY2026 Global Startup Acceleration Program (GSAP) announced (JETRO, Japanese)",
+    "url": "https://nodi3d.com/news/jetro-gsap-2026/",
+    "pass": 1
+   },
+   {
+    "quote": "Nodi is developing design and simulation tools that combine B-Rep modeling and Implicit modeling for manufacturing fields such as metal 3D printing (metal additive manufacturing). Taking this selection as an opportunity, we will leverage the support and networks of local accelerators to further accelerate our business development and product commercialization in the U.S. and other global markets.",
+    "url": "https://nodi3d.com/news/jetro-gsap-2026/",
+    "pass": 1
+   },
+   {
+    "quote": "— In an integrated environment combining a B-Rep modeler and an Implicit modeler, you can model complex geometries flexibly without compromising on form to the very end",
+    "url": "https://nodi3d.com/news/jetro-gsap-2026/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Use the geometry engine and solvers behind Nodi as an SDK library. Model with implicits and B-Rep, analyze without meshing, and build it into the engineering tools and production lines you already run.",
+    "url": "https://nodi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing-Ready Data",
+    "url": "https://nodi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Nodi Hands-on Seminar at the Industrial Technology Institute, Miyagi Prefectural Government",
+    "url": "https://nodi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Nodi Selected for JETRO's \"GSAP ManufacturingTech & HardTech Course\"",
+    "url": "https://nodi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Driven Design",
+    "url": "https://nodi3d.com/capabilities/mdd/",
+    "pass": 1
+   },
+   {
+    "quote": "We address manufacturing through software, flexibly tackling domain-specific challenges and supporting the whole path from design to final product.",
+    "url": "https://nodi3d.com/capabilities/mdd/",
+    "pass": 1
+   },
+   {
+    "quote": "Implicit modeling defines shapes smoothly through mathematical equations, resolving 3D printing-specific issues such as mesh defects and thin walls. Complex shapes like lattices, TPMS, and internal structures can be freely edited while being optimized for lightweight and high strength, reducing fabrication errors and streamlining the manufacturing process.",
+    "url": "https://nodi3d.com/capabilities/mdd/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Driven Design",
+    "url": "https://nodi3d.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Nodi Selected for JETRO's \"GSAP ManufacturingTech & HardTech Course\" | Nodi News",
+    "url": "https://nodi3d.com/news/jetro-gsap-2026/",
+    "pass": 1
+   },
+   {
+    "quote": ": ManufacturingTech & HardTech Course (in partnership with the U.S. Centrepolis Accelerator)",
+    "url": "https://nodi3d.com/news/jetro-gsap-2026/",
+    "pass": 1
+   },
+   {
+    "quote": "Nodi is developing design and simulation tools that combine B-Rep modeling and Implicit modeling for manufacturing fields such as metal 3D printing (metal additive manufacturing). Taking this selection as an opportunity, we will leverage the support and networks of local accelerators to further accelerate our business development and product commercialization in the U.S. and other global markets.",
+    "url": "https://nodi3d.com/news/jetro-gsap-2026/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Our CEO Masatatsu Nakamura to Speak at CDFAM Tokyo 2026",
+    "url": "https://nodi3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "C 01, 6-6-8 Himonya, Meguro-ku, Tokyo",
+    "url": "https://nodi3d.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": ": Cabinet Office / JETRO (Japan External Trade Organization)",
+    "url": "https://nodi3d.com/news/jetro-gsap-2026/",
+    "pass": 1
+   },
+   {
+    "quote": "Companies selected for the FY2026 Global Startup Acceleration Program (GSAP) announced (JETRO, Japanese)",
+    "url": "https://nodi3d.com/news/jetro-gsap-2026/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Nodi LLC | Exhibitor Formnext 2026 — Nodi LLC | Exhibitor Formnext 2026 Formnext https://formnext.mesago.com > nodi-llc",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/nodi-llc.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Linda Graves - Co Founder at Nodi Solutions, LLC | LinkedIn Linda Graves - Co Founder at Nodi Solutions, LLC | LinkedIn LinkedIn https://www.linkedin.com > linda-gra...",
+    "url": "https://www.linkedin.com/in/linda-graves-42874940",
+    "pass": 3
+   },
+   {
+    "quote": "Emily Fannon - Co Founder at Nodi Solutions, LLC | LinkedIn Emily Fannon - Co Founder at Nodi Solutions, LLC | LinkedIn LinkedIn https://www.linkedin.com > emily-fan...",
+    "url": "https://www.linkedin.com/in/emily-fannon-00114524",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://nodi3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nodi3d.com/capabilities/mdd/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nodi3d.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nodi3d.com/news/jetro-gsap-2026/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://nodi3d.com/images/news/jetro-gsap-2026/JETRO_OGP.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://x.com/mattatz",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/nodi3d",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "http://www.nodisolutions.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://app.nodi.global/login",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nodi.dk/agents",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/nodi-llc.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nodisolutions.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/nodi/__QGK_TXeWCC0EoBKCexMGbQvSAA_pePudFOkHOPW88NU",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cdfam.com/nodi-tko-26/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flexwareinnovation.com/case-studies/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://nulogy.com/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indx.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nodisolutions.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://netrouting.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/in/linda-graves-42874940",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://govtribe.com/vendors/nodi-solutions-llc-785h8",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nodisolutions.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/865735-75",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/in/linda-graves-42874940",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/emily-fannon-00114524",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Nodi LLC 日本 導入",
+   "results": [
+    "https://nodi3d.com/news/jetro-gsap-2026/",
+    "https://x.com/mattatz",
+    "https://nodi3d.com/news/nagaoka-university-nodi-adoption/",
+    "https://jp.linkedin.com/company/nodi3d",
+    "https://prtimes.jp/main/html/rd/p/000000318.000040239.html",
+    "https://monoist.itmedia.co.jp/mn/articles/2602/13/news020.html",
+    "https://en-stem.co.jp/news/c1om484uja",
+    "https://compalyze.co.jp/company/3011003022168",
+    "https://global.honda/en/newsroom/news/2026/c260716eng.html",
+    "https://nodi3d.com/ja/company/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Nodi LLC 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://nodi3d.com/company/",
+    "http://www.nodisolutions.com/",
+    "https://nodi.global/login",
+    "https://nodi.dk/agents",
+    "https://jp.linkedin.com/company/nodi3d",
+    "https://nodicoffee.com/pages/contact2?srsltid=AY6E961PfATdw0VVKxFezsks7D52Fa2O81j-pvECSNuaMc_KxPeOYjrW",
+    "https://prtimes.jp/main/html/searchrlp/company_id/176417",
+    "https://www.nodi.eu/about-nodi/",
+    "https://getnodi.me/ja"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Nodi LLC Japan",
+   "results": [
+    "https://nodi3d.com/company/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/nodi-llc.html",
+    "http://www.nodisolutions.com/",
+    "https://tracxn.com/d/companies/nodi/__QGK_TXeWCC0EoBKCexMGbQvSAA_pePudFOkHOPW88NU",
+    "https://nodi3d.com/news/jetro-gsap-2026/",
+    "https://cdfam.com/nodi-tko-26/",
+    "https://www.nec.com/en/press/202607/global_20260716_01.html",
+    "https://japanreprapfestival.com/sponsors/nodi",
+    "https://x.com/mattatz",
+    "https://nodi3d.com/ja/company/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Nodi LLC manufacturing customer case study",
+   "results": [
+    "https://cdfam.com/nodi-tko-26/",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://nulogy.com/resources/case-studies/",
+    "https://indx.com/case-studies",
+    "https://www.neotech.com/case-studies/",
+    "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "https://oden.io/case-studies/",
+    "https://www.creat3d.solutions/case-studies",
+    "https://harmoni.io/case-studies/",
+    "https://nodi3d.com/whitepaper/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Nodi LLC white label OR reseller OR partner program",
+   "results": [
+    "https://webinone.com/reseller-program",
+    "http://www.nodisolutions.com/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://netrouting.com/partners/",
+    "https://www.wirediq.com/partners/white-label-program/",
+    "https://www.novisign.com/partners/",
+    "https://www.intermedia.com/resellers",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://simvoly.com/website-reseller",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Nodi LLC founded funding employees revenue",
+   "results": [
+    "https://www.linkedin.com/in/linda-graves-42874940",
+    "https://govtribe.com/vendors/nodi-solutions-llc-785h8",
+    "http://www.nodisolutions.com/",
+    "https://pitchbook.com/profiles/company/865735-75",
+    "https://www.glassdoor.com/Overview/Working-at-Nodi-Solutions-EI_IE2266456.11,25.htm",
+    "https://www.govciooutlook.com/nodi-solutions",
+    "https://www.sec.gov/Archives/edgar/data/1748441/000149315226020807/partii.htm",
+    "https://tracxn.com/d/companies/nodi/__UkWkL1sNSdx70KYZl0Cm_cvfJ6FjliGd4R_bVCUBsXo",
+    "https://getlatka.com/companies/onna",
+    "https://compworth.com/company/nodi-solutions"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Nodi LLC",
+   "results": [
+    "https://note.com/hito_horobe/n/n8fedf9a73133",
+    "https://note.com/hexcapbolt/n/n0b82df10f4b5?hl=en",
+    "https://note.com/hexcapbolt/n/n0b82df10f4b5",
+    "https://note.com/disconosuke/n/n72700a3890c8",
+    "https://note.com/hexcapbolt/n/n8a91238ed679",
+    "https://note.com/ipusiro/n/nc92ad555b463",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/suzukan01/n/n03dd42e7794c"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com Nodi LLC",
+   "results": [
+    "https://x.com/i/trending/2063140598765478041",
+    "https://x.com/nodi_macro",
+    "https://x.com/Ediwriter/status/2120075373543137339",
+    "https://x.com/stanislasrig/status/2112464384417055138",
+    "https://x.com/EppoTjuchem/status/2127148960976666658",
+    "https://x.com/X",
+    "https://x.com/paygoddesslilly/status/2115668034924781701"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Nodi LLC",
+   "results": [
+    "https://www.linkedin.com/company/nodi-solutions",
+    "https://www.linkedin.com/in/linda-graves-42874940",
+    "https://www.linkedin.com/in/emily-fannon-00114524",
+    "https://www.linkedin.com/posts/nodi-solutions_nodisolutions-oasisplus-nexusjv-activity-7244006245400023040-Ynak",
+    "https://www.linkedin.com/company/nodi-global",
+    "https://www.linkedin.com/in/daniel-caicedo-maldonado",
+    "https://www.linkedin.com/in/madelyn-lockshine",
+    "https://www.linkedin.com/in/nodi-khudoyberdieva",
+    "https://www.linkedin.com/in/mark-lunsford-41bb3840",
+    "https://hk.linkedin.com/company/nodi-coffee"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Nodi LLC",
+   "results": [
+    "https://www.facebook.com/nadia.nodi.571878/",
+    "https://www.facebook.com/ArkoMukhaerjee/videos/ochena-nodi-is-my-very-favourite-original-from-my-recent-compositions-44-tickets/35703570199289049/",
+    "https://www.facebook.com/Kong.USA.LLC/videos/gin-pole-trimmer-or-knots-do-you-use-a-fishing-pole-in-the-movement-of-loads-or/1293671092313671/",
+    "https://www.facebook.com/nodichowdhuryy/videos/get-ready-to-be-spellbound-by-the-stunning-shades-of-nior-velveteen-matte-lipsti/1394862297836459/",
+    "https://www.facebook.com/vinylinmyblood/videos/vinyl-asylum-850-statler-blvd-suite-110-staunton-va-the-valleys-1-record-store-p/1885196669097282/",
+    "https://www.facebook.com/yeoldtattooshoppe/posts/pomegranate-bunny-drawn-up-by-our-apprentice-kadeinks-this-design-is-available-t/931173731774091/",
+    "https://www.facebook.com/ShadyAcresMarketLLC/posts/if-youve-been-in-the-store-youve-seen-beautiful-wood-wall-art-created-by-fallen/122135488035103661/",
+    "https://www.facebook.com/dcmxtools/videos/beat-the-heat-anywhere-this-summer-with-the-hessaire-portable-evaporative-cooler/1238493577969201/",
+    "https://www.facebook.com/p/Nodine-Electric-LLC-100076592490155/",
+    "https://www.facebook.com/nodimusicbd/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Nodi LLC note 社長",
+   "results": [
+    "https://nodi3d.com/company/",
+    "https://www.linkedin.com/in/daniel-caicedo-maldonado",
+    "https://x.com/sadaaki",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/notion_dx",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Nodi LLC X 投稿",
+   "results": [
+    "https://nodi3d.com/ja/",
+    "https://qiita.com/TaichiEndoh/items/8262176e4c3298b11d0b",
+    "https://nodi3d.com/company/",
+    "https://nodi.theshop.jp/",
+    "https://article.auone.jp/30e7c0a4-a4a2-43ce-a385-87916493011b",
+    "https://fabcafe.com/jp/magazine/nagoya/melt-3doden-report/",
+    "https://news.livedoor.com/article/detail/32161428/",
+    "https://data-x.jp/blog/n8n_xtwitter_google-sheets_autopost/",
+    "https://www.youtube.com/watch?v=7O9p7Xg9ozQ"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部22頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部22頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部22頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部22頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部22頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部22頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部22頁・検索12回）"
+ }
+}

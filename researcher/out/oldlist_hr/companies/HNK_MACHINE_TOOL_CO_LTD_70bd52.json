@@ -1,0 +1,496 @@
+{
+ "name": "HNK MACHINE TOOL CO.LTD.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T13:52:33.706256+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "HNK Machine Tool Company 2026 Profile: Stock Performance ...HNK MACHINE TOOL CO.,LTD. (101680) — revenue, profit and ...HNK Machine Tool Company Description - Stock Analysis101680.KR | HNK Machine Tool Co. Ltd. Company Profile ...HNK MACHINE TOOL CO.,LTD. Revenue Breakdown – KRX:101680 ... — Dec 31, 2023 · Information on stock, financials, earnings, subsidiaries, investors, and executives for HNK ",
+    "url": "https://pitchbook.com/profiles/company/164766-70",
+    "pass": 3
+   },
+   {
+    "quote": "HNK Machine Tool Company Description - Stock Analysis101680.KR | HNK Machine Tool Co. Ltd. Company Profile ...HNK MACHINE TOOL CO.,LTD. Revenue Breakdown – KRX:101680 ... — 3 days ago · The company was founded in 1960 and is headquartered in Haman-myeon, South Korea. Company profile for HNK Machine Tool Co., Ltd. (KOSDAQ:101680) with a description, list of executives, contact details and other key",
+    "url": "https://stockanalysis.com/quote/kosdaq/101680/company/",
+    "pass": 3
+   },
+   {
+    "quote": "101680.KR | HNK Machine Tool Co. Ltd. Company Profile ... — Company profile for HNK Machine Tool Co. Ltd. including key executives, insider trading, ownership, revenue and average growth rates. View detailed 101680.KR description & address.",
+    "url": "https://www.wsj.com/market-data/quotes/KR/101680/company-people",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://en.hnkkorea.com/main/main.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pdf.directindustry.com/ja/pdf/hnk-machine-tool-37396.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://machinetoolsnw.com/hnk/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Hnk_Machine_Tool_CoLtd_en_3306208.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://en.hnkkorea.com/sub01/02_01.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://machinetoolsnw.com/hnk/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Hnk_Machine_Tool_CoLtd_en_3306208.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://hanmachine.com/eng/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://en.hnkkorea.com/main/main.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://machinetoolsnw.com/hnk/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "http://hanmachine.com/eng/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hankookamerica.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/whitespace-marketing/case-study/hnk-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://en.hnkkorea.com/main/main.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://machinetoolsnw.com/hnk/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "http://hanmachine.com/eng/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://devicepartner.microsoft.com/en-us/support",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://automation.honeywell.com/us/en/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Hnk_Machine_Tool_CoLtd_en_3306208.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/kosdaq/101680/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/164766-70",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/kosdaq/101680/company/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HNK MACHINE TOOL CO.LTD.",
+   "results": [
+    "http://en.hnkkorea.com/",
+    "https://www.komachine.com/en/companies/hnk-machine-tool",
+    "https://www.wardhitech.co.uk/hnk",
+    "https://www.facebook.com/HNKKOREA/",
+    "http://www.hanmachine.com/eng/",
+    "https://www.machinetools.com/en/companies/268273-hnk-machine-tool-co-dot-ltd-hankuk-precision-machine-co-dot-ltd",
+    "http://en.hnkkorea.com/main/main.php",
+    "https://machinetoolsnw.com/hnk/",
+    "https://www.emis.com/php/company-profile/KR/Hnk_Machine_Tool_CoLtd_en_3306208.html",
+    "https://motec-cnc.com/wp-content/uploads/2023/08/HNK-GENERAL-CATALOGUE-MOTEC-min.pdf"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "株式会社HNK MACHINE TOOL CO.LTD.",
+   "results": [
+    "http://en.hnkkorea.com/",
+    "https://www.komachine.com/en/companies/hnk-machine-tool",
+    "https://www.facebook.com/HNKKOREA/",
+    "https://www.machinetools.com/en/companies/268273-hnk-machine-tool-co-dot-ltd-hankuk-precision-machine-co-dot-ltd",
+    "https://jp.investing.com/equities/hnk-machine-tool-co-ltd-company-profile",
+    "https://www.wardhitech.co.uk/hnk",
+    "http://www.hanmachine.com/eng/",
+    "https://adaptivecncsolutions.com/wp-content/uploads/2022/07/HNK-NT-VTC-Series.pdf",
+    "https://www.youtube.com/watch?v=8u375ZXnah4",
+    "http://en.hnkkorea.com/main/main.php"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "HNK MACHINE TOOL CO.LTD. 株式会社",
+   "results": [
+    "http://en.hnkkorea.com/",
+    "https://jp.investing.com/equities/hnk-machine-tool-co-ltd-company-profile",
+    "https://www.facebook.com/HNKKOREA/",
+    "https://www.komachine.com/en/companies/hnk-machine-tool",
+    "https://www.smartmachinetool.com/products/hnk-hb-series/",
+    "https://www.machinetools.com/en/companies/268273-hnk-machine-tool-co-dot-ltd-hankuk-precision-machine-co-dot-ltd",
+    "https://www.wardhitech.co.uk/hnk",
+    "https://www.directindustry.com/ja/prod/hnk-machine-tool-37396.html",
+    "http://www.hanmachine.com/eng/",
+    "http://en.hnkkorea.com/main/main.php"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ＨＮＫ　ＭＡＣＨＩＮＥ　ＴＯＯＬ　ＣＯ．ＬＴＤ．",
+   "results": [
+    "http://en.hnkkorea.com/",
+    "https://www.komachine.com/en/companies/hnk-machine-tool",
+    "https://www.machinetools.com/en/companies/268273-hnk-machine-tool-co-dot-ltd-hankuk-precision-machine-co-dot-ltd",
+    "https://www.facebook.com/HNKKOREA/",
+    "https://www.wardhitech.co.uk/hnk",
+    "http://www.hanmachine.com/eng/",
+    "https://stockanalysis.com/quote/kosdaq/101680/",
+    "http://en.hnkkorea.com/main/main.php",
+    "https://www.emis.com/php/company-profile/KR/Hnk_Machine_Tool_CoLtd_en_3306208.html",
+    "https://hankookamerica.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "HNKMACHINETOOLCO.LTD.",
+   "results": [
+    "http://en.hnkkorea.com/main/main.php",
+    "http://hanmachine.com/eng/",
+    "https://www.emis.com/php/company-profile/KR/Hnk_Machine_Tool_CoLtd_en_3306208.html",
+    "https://motec-cnc.com/wp-content/uploads/2023/08/HNK-GENERAL-CATALOGUE-MOTEC-min.pdf",
+    "https://www.facebook.com/HNKKOREA/",
+    "https://www.komachine.com/en/companies/hnk-machine-tool",
+    "https://machinetoolsnw.com/hnk/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HNK MACHINE TOOL CO.LTD. Japan",
+   "results": [
+    "http://en.hnkkorea.com/main/main.php",
+    "https://machinetoolsnw.com/hnk/",
+    "http://hanmachine.com/eng/",
+    "https://hankookamerica.com/",
+    "https://www.emis.com/php/company-profile/KR/Hnk_Machine_Tool_CoLtd_en_3306208.html",
+    "https://motec-cnc.com/wp-content/uploads/2023/08/HNK-GENERAL-CATALOGUE-MOTEC-min.pdf",
+    "https://www.snkc.co.jp/en/products"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HNK MACHINE TOOL CO.LTD. 日本",
+   "results": [
+    "http://en.hnkkorea.com/main/main.php",
+    "https://www.emis.com/php/company-profile/KR/Hnk_Machine_Tool_CoLtd_en_3306208.html",
+    "https://machinetoolsnw.com/hnk/",
+    "https://pdf.directindustry.com/ja/pdf/hnk-machine-tool-37396.html",
+    "https://www.komachine.com/en/companies/hnk-machine-tool",
+    "https://jp.investing.com/equities/hnk-machine-tool-co-ltd-company-profile",
+    "https://motec-cnc.com/wp-content/uploads/2023/08/HNK-GENERAL-CATALOGUE-MOTEC-min.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HNK MACHINE TOOL CO.LTD. K.K.",
+   "results": [
+    "http://en.hnkkorea.com/main/main.php",
+    "https://www.emis.com/php/company-profile/KR/Hnk_Machine_Tool_CoLtd_en_3306208.html",
+    "https://www.komachine.com/en/companies/hnk-machine-tool",
+    "https://machinetoolsnw.com/hnk/",
+    "https://stockanalysis.com/quote/kosdaq/101680/company/",
+    "https://machinetoolindex.com/manufacturers/hnk",
+    "http://hanmachine.com/eng/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HNK MACHINE TOOL CO.LTD. 日本 導入",
+   "results": [
+    "http://en.hnkkorea.com/main/main.php",
+    "https://pdf.directindustry.com/ja/pdf/hnk-machine-tool-37396.html",
+    "https://machinetoolsnw.com/hnk/",
+    "https://www.emis.com/php/company-profile/KR/Hnk_Machine_Tool_CoLtd_en_3306208.html",
+    "https://hankookamerica.com/",
+    "https://www.komachine.com/en/companies/hnk-machine-tool",
+    "http://hanmachine.com/eng/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HNK MACHINE TOOL CO.LTD. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "http://en.hnkkorea.com/sub01/02_01.php",
+    "https://machinetoolsnw.com/hnk/",
+    "https://www.emis.com/php/company-profile/KR/Hnk_Machine_Tool_CoLtd_en_3306208.html",
+    "http://hanmachine.com/eng/",
+    "https://motec-cnc.com/wp-content/uploads/2023/08/HNK-GENERAL-CATALOGUE-MOTEC-min.pdf",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1812",
+    "https://garisanmt.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HNK MACHINE TOOL CO.LTD. Japan",
+   "results": [
+    "http://en.hnkkorea.com/main/main.php",
+    "https://machinetoolsnw.com/hnk/",
+    "http://hanmachine.com/eng/",
+    "https://hankookamerica.com/",
+    "https://www.emis.com/php/company-profile/KR/Hnk_Machine_Tool_CoLtd_en_3306208.html",
+    "https://motec-cnc.com/wp-content/uploads/2023/08/HNK-GENERAL-CATALOGUE-MOTEC-min.pdf",
+    "https://www.snkc.co.jp/en/products"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HNK MACHINE TOOL CO.LTD. manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/whitespace-marketing/case-study/hnk-customer-case-study",
+    "http://en.hnkkorea.com/main/main.php",
+    "https://machinetoolsnw.com/hnk/",
+    "http://hanmachine.com/eng/",
+    "https://www.komachine.com/en/companies/hnk-machine-tool",
+    "https://www.practicalmachinist.com/forum/threads/hnk-machine-tools-opinions.119960/",
+    "http://garisanmt.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HNK MACHINE TOOL CO.LTD. white label OR reseller OR partner program",
+   "results": [
+    "https://devicepartner.microsoft.com/en-us/support",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://automation.honeywell.com/us/en/partners",
+    "https://devicepartner.microsoft.com/en-us/assets",
+    "https://www.godaddy.com/become-a-partner",
+    "https://www.google.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HNK MACHINE TOOL CO.LTD. founded funding employees revenue",
+   "results": [
+    "https://www.emis.com/php/company-profile/KR/Hnk_Machine_Tool_CoLtd_en_3306208.html",
+    "https://stockanalysis.com/quote/kosdaq/101680/revenue/",
+    "https://pitchbook.com/profiles/company/164766-70",
+    "https://stockanalysis.com/quote/kosdaq/101680/company/",
+    "https://www.wsj.com/market-data/quotes/KR/101680/company-people",
+    "https://www.tradingview.com/symbols/KRX-101680/financials-revenue/",
+    "https://seoulmarkets.com/company/hnk-machine-tool"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com HNK MACHINE TOOL CO.LTD.",
+   "results": [
+    "https://note.com/tag/クレヨン",
+    "https://note.com/keirimanx/n/nb43889bf90da",
+    "https://note.com/agile_allium1218/n/n4010e496f745",
+    "https://note.com/draft_bancho/n/n3bc0227529fd",
+    "https://note.com/lonelypachinker/n/n6d3c55899efe",
+    "https://note.com/mallmeguri/n/n998c756877aa",
+    "https://note.com/hunter_5160/n/n4bc967f0f570"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com HNK MACHINE TOOL CO.LTD.",
+   "results": [
+    "https://x.com/hnkkorea",
+    "https://x.com/ironcladm",
+    "https://jf.x.com/images/media-preview/2124654162529104244",
+    "https://jf.x.com/images/media-preview/2093358881351335955",
+    "https://x.com/HNKUncensored/status/2032305751507513372",
+    "https://x.com/hnkmedia_",
+    "https://x.com/HNKUncensored/status/2095946691488731349"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com HNK MACHINE TOOL CO.LTD.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com HNK MACHINE TOOL CO.LTD.",
+   "results": [
+    "https://www.facebook.com/HNKKOREA/",
+    "https://www.facebook.com/HNK-Machine-Tool-172152592824341/",
+    "https://www.facebook.com/HNKKOREA/menu/",
+    "https://www.facebook.com/HNKKOREA/posts/its-our-pleasure-to-be-on-facebook-from-now-on/278071958917235/",
+    "https://www.facebook.com/HNKKOREA/photos/the-time-for-shipbuilding-industry-is-coming-up-hpm-planomiller-hnk-hnkmachineto/2404917346232675/",
+    "https://www.facebook.com/HNKKOREA/videos/our-machines-in-the-actual-workshops/2105103749558130/",
+    "https://www.facebook.com/HNKKOREA/videos/a-crankshaft-lathe-with-pin-turner/2598520393556167/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HNK MACHINE TOOL CO.LTD. note 社長",
+   "results": [
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=118350",
+    "http://en.hnkkorea.com/main/main.php",
+    "https://www.wsj.com/market-data/quotes/KR/XKRX/101680/company-people",
+    "https://www.morningstar.com/stocks/xkrx/101680/executive",
+    "https://www.bloomberg.com/profile/person/16413723",
+    "https://craft.co/hnk-machine-tool/executives",
+    "https://www.marketscreener.com/quote/stock/HNK-MACHINE-TOOL-CO-LTD-120964134/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HNK MACHINE TOOL CO.LTD. X 投稿",
+   "results": [
+    "http://en.hnkkorea.com/main/main.php",
+    "http://hanmachine.com/eng/",
+    "https://www.facebook.com/HNKKOREA/",
+    "https://www.komachine.com/en/companies/hnk-machine-tool",
+    "https://financialfilings.com/companies/hnk-machine-tool-coltd/2026/",
+    "https://hankookamerica.com/",
+    "https://hnk-tools.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

@@ -1,0 +1,495 @@
+{
+ "name": "SİNTEK MÜHENDİSLİK MAK. SAN. VE TİC. LTD. ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T14:46:04.739879+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Sintek Mühendislik, established in 2002 in İstanbul is the distributor of RÖHM clamping tools and BENZ angle heads. The motto of Sintek Mühendislik, is to extend value to its customers without any compromise form quality. Sintek Mühendislik collaborates with regional agents in Bursa, İzmir, and Eskişehir.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/sintek-muhendislik-mak-san-ve-tic-ltd-sti-127208-2991",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/sintek-muhendislik-mak-san-ve-tic-ltd-sti-127208-2991",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "SİNTEK MÜHENDİSLİK MAK. SAN. VE TİC. LTD. ŞTİ. — Sintek Mühendislik, established in 2002 in İstanbul is the distributor of RÖHM clamping tools and BENZ angle heads. The motto of Sintek Mühendislik, is to extend value to its customers without any compromise form quality.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/sintek-muhendislik-mak-san-ve-tic-ltd-sti-127208-2991",
+    "pass": 3
+   },
+   {
+    "quote": "SİNTEK MÜHENDİSLİK MAK. SAN. VE TİC. LTD. ŞTİ. — CNC takım tezgahlarında kullanılan bağlama sistemleri alanında dünyanın önde gelen firmalarından RÖHM ve BENZ firmalarının Türkiye temsilciliğini yapmakta olan Sintek Mühendislik, 2002 yılında İstanbul’da kurulmuştur. Çalışmalarını, kaliteden ödün vermeden müşterilerine değer sunmak felsefesiyle sürdüren Sintek ...",
+    "url": "https://www.maktekfuari.com/product-detail/brand/sintek-muhendislik-mak-san-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "SİNTEK Information - RocketReachSintek - Overview, News & Similar companies | ZoomInfo.comSintek Mühendislik - Products, Competitors, Financials ...Sintek - Crunchbase Company Profile & FundingSintek Group - Crunchbase Company Profile & FundingSintek Insaat Endustriyel Tesisler A.S. (Turkiye) - EMISSİNTEK MÜHENDİSLİK MAK. SAN. VE TİC. LTD. ŞTİ. — SİNTEK is a Construction, and Architecture, Enginee",
+    "url": "https://rocketreach.co/sintek-profile_b40388fcfc0ede62",
+    "pass": 3
+   },
+   {
+    "quote": "Sintek Group - Crunchbase Company Profile & FundingSintek Insaat Endustriyel Tesisler A.S. (Turkiye) - EMISSİNTEK MÜHENDİSLİK MAK. SAN. VE TİC. LTD. ŞTİ. — Sintek Group is an engineering and consulting services company that solves project development issues. Nov 2, 2026 · Sintek Insaat Endustriyel Tesisler A.S. currently employs 1,500 (2026) people. In its most recent financial highlights, the com",
+    "url": "https://www.crunchbase.com/organization/sintek-group",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.sintekmuhendislik.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sintek.com.tr/Home/IndexEn",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sintek.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/sintek-muhendislik-mak-san-ve-tic-ltd-sti-127208-2991",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sintekmuhendislik.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sintek.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sintekmuhendislik.com/default.asp?P=0&L=1&K=0&K1=2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/sintek-muhendislik-mak-san-ve-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sintekmuhendislik.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sintek.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sintekmuhendislik.com/kurumsal_1_2.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sintekindustrial.com/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bing.com/aclick?ld=e8DqsREh9_09GauV5344fq8zVUCUx90NoTy0zd0uVhAlva9ODZxAYdXaipCZPUaHjnw6cI-cnCMtExvh__ibWz1F21Pzkvwike-VadDH7uRKEaNdv9LL2T76x6qaxNAoOOidmNC4JkfSSxPZLfV8tujuVQvC3pU1uUwJali7_2jR9hvidwc0hmaOEzSpE-3ZUyJnyzTw&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2Zkc19hX2NpZCUzZDY2MTYwNzcyMyUyNmRzX2FfY2FpZCUzZDI0NDE5MDI2MjU4JTI2ZHNfYV9hZ2lkJTNkMjAxMTc1ODk5MDY2JTI2ZHNfYV9saWQlM2Rrd2QtMzAzNjIyNTUzMDEyJTI2JTI2ZHNfZV9hZGlkJTNkODIwNTE0OTk1ODUwMTAlMjZkc19lX3RhcmdldF9pZCUzZGt3ZC04MjA1MzI1MzkwMTU4NCUyNiUyNmRzX2VfbmV0d29yayUzZG8lMjZkc191cmxfdiUzZDIlMjZkc19kZXN0X3VybCUzZGh0dHBzJTNhJTJmJTJmbW9uaXRvci5wcGNwcm90ZWN0LmNvbSUyZnYzLjAlMmZ0ZW1wbGF0ZSUzZmFjY2lkJTNkMTU2ODYlMjZrdyUzZGNvbnN1bWVyJTI1MjBiZWhhdmlvciUyNTIwYW5hbHlzaXMlMjZtdCUzZHAlMjZudyUzZG8lMjZjcG4lM2Q2NTA5NzkyODQlMjZkZXZpJTNkYyUyNmRldm0lM2QlMjZsb2NwJTNkNDg3OTIlMjZsb2NpJTNkJTI2cGwlM2QlMjZjciUzZCUyNmFkcCUzZCUyNnNhZHQlM2QlMjZ1cmwlM2RodHRwcyUzYSUyZiUyZnd3dy50eXBlZm9ybS5jb20lMmZ0cnklMmZyZXNlYXJjaC1mbG93JTJmY3VzdG9tZXItcmVzZWFyY2glM2ZnY2xpZCUzZDJiMGIyZGY0YWI4MjE5NGM5MDE4NDZlNTJhMjRhMTVlJTI2Z2Nsc3JjJTNkM3AuZHMlMjYlMjZ0Zl9jYW1wYWlnbiUzZFVTX0NBLUdlbmVyaWMtUmVzZWFyY2gtRW5nbGlzaC1EZXNrdG9wXzY1MDk3OTI4NCUyNnRmX3NvdXJjZSUzZGJpbmclMjZ0Zl9tZWRpdW0lM2RwYWlkJTI2dGZfY29udGVudCUzZDEzMTI4MTk5NzQ2ODMzNDRfJTI2dGZfdGVybSUzZGNvbnN1bWVyJTI1MjBiZWhhdmlvciUyNTIwYW5hbHlzaXMlMjZ0Zl9kdiUzZGMlMjZ0Zl9tYXRjaHR5cGUlM2RwJTI2dGZfYWRwb3NpdGlvbiUzZCUyNnRmX2xvY2F0aW9uJTNkNDg3OTIlMjZtc2Nsa2lkJTNkMmIwYjJkZjRhYjgyMTk0YzkwMTg0NmU1MmEyNGExNWU&rlid=2b0b2df4ab82194c901846e52a24a15e",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.sintekmuhendislik.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sintek.com.tr/Home/IndexEn",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/sintek-muhendislik-mak-san-ve-tic-ltd-sti-127208-2991",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/partners/programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/sintek-profile_b40388fcfc0ede62",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/sintek-co-ltd/430244911",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/sintek-muhendislik",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/sintek-e212",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SİNTEK MÜHENDİSLİK MAK. SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.sintekmuhendislik.com/",
+    "https://www.sintek.com.tr/",
+    "https://www.sintekindustrial.com/",
+    "https://www.sintek.com.tr/Home/IndexEn",
+    "https://sintek.net/",
+    "https://www.maktekfuari.com/en/exhibitor-list/sintek-muhendislik-mak-san-ve-tic-ltd-sti-127208-2991",
+    "https://sintek.net/muhendislik/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社SİNTEK MÜHENDİSLİK MAK. SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.sintekmuhendislik.com/",
+    "https://www.sintek.com.tr/",
+    "https://www.sintek.com.tr/Home/IndexEn",
+    "https://www.sintekindustrial.com/",
+    "https://sintek.net/",
+    "https://sintek.net/muhendislik/",
+    "https://www.maktekfuari.com/en/product-detail/brand/sintek-muhendislik-mak-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SİNTEK MÜHENDİSLİK MAK. SAN. VE TİC. LTD. ŞTİ. 株式会社",
+   "results": [
+    "https://www.sintekmuhendislik.com/",
+    "https://www.sintek.com.tr/",
+    "https://www.sintekmuhendislik.com/kurumsal_1_2.htm",
+    "https://www.sintekindustrial.com/",
+    "https://www.sintek.com.tr/Home/IndexEn",
+    "https://sintek.net/",
+    "https://suntekmak.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＳİＮＴＥＫ　ＭÜＨＥＮＤİＳＬİＫ　ＭＡＫ．　ＳＡＮ．　ＶＥ　ＴİＣ．　ＬＴＤ．　ŞＴİ．",
+   "results": [
+    "https://www.sintekmuhendislik.com/",
+    "https://www.sintek.com.tr/",
+    "https://www.sintek.com.tr/Home/IndexEn",
+    "https://www.sintekindustrial.com/",
+    "https://www.maktekfuari.com/brand/sintek-muhendislik-mak-san-ve-tic-ltd-sti",
+    "https://sintek.net/",
+    "https://www.maktekfuari.com/en/exhibitor-list/sintek-muhendislik-mak-san-ve-tic-ltd-sti-127208-2991"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SİNTEKMÜHENDİSLİKMAK.SAN.VETİC.LTD.ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SİNTEK MÜHENDİSLİK MAK. SAN. VE TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "https://www.sintekmuhendislik.com/",
+    "https://www.sintek.com.tr/",
+    "https://www.sintekmuhendislik.com/kurumsal_1_2.htm",
+    "https://www.sintekindustrial.com/",
+    "https://www.sintek.com.tr/Home/IndexEn",
+    "https://sintek.net/",
+    "https://sintek.net/muhendislik/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SİNTEK MÜHENDİSLİK MAK. SAN. VE TİC. LTD. ŞTİ. 日本",
+   "results": [
+    "https://www.sintekmuhendislik.com/",
+    "https://www.sintek.com.tr/",
+    "https://www.sintekindustrial.com/",
+    "https://www.sintek.com.tr/Home/IndexEn",
+    "https://sintek.net/",
+    "https://sintek.net/muhendislik/",
+    "https://www.sintekhi.com.tr/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SİNTEK MÜHENDİSLİK MAK. SAN. VE TİC. LTD. ŞTİ. K.K.",
+   "results": [
+    "https://www.sintekmuhendislik.com/",
+    "https://www.sintek.com.tr/",
+    "https://www.sintek.com.tr/Home/IndexEn",
+    "https://www.sintekindustrial.com/",
+    "https://sintek.net/",
+    "https://sintek.net/muhendislik/",
+    "https://www.sintekhi.com.tr/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SİNTEK MÜHENDİSLİK MAK. SAN. VE TİC. LTD. ŞTİ. 日本 導入",
+   "results": [
+    "https://www.sintekmuhendislik.com/",
+    "https://www.sintek.com.tr/Home/IndexEn",
+    "https://www.sintek.com.tr/",
+    "https://www.maktekfuari.com/en/exhibitor-list/sintek-muhendislik-mak-san-ve-tic-ltd-sti-127208-2991",
+    "https://www.cbinsights.com/company/sintek-muhendislik",
+    "https://www.sintekmuhendislik.com/kurumsal_1_2.htm",
+    "https://en.nbd.ltd/trader/info/I9NBD203501897"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SİNTEK MÜHENDİSLİK MAK. SAN. VE TİC. LTD. ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.sintekmuhendislik.com/",
+    "https://www.sintek.com.tr/",
+    "https://www.sintekmuhendislik.com/default.asp?P=0&L=1&K=0&K1=2",
+    "https://www.maktekfuari.com/brand/sintek-muhendislik-mak-san-ve-tic-ltd-sti",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://news.microsoft.com/ja-jp/leadership/",
+    "https://www.capgemini.com/jp-jp/about-us/overview-and-access/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SİNTEK MÜHENDİSLİK MAK. SAN. VE TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "https://www.sintekmuhendislik.com/",
+    "https://www.sintek.com.tr/",
+    "https://www.sintekmuhendislik.com/kurumsal_1_2.htm",
+    "https://www.sintekindustrial.com/",
+    "https://www.sintek.com.tr/Home/IndexEn",
+    "https://sintek.net/",
+    "https://sintek.net/muhendislik/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SİNTEK MÜHENDİSLİK MAK. SAN. VE TİC. LTD. ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://www.bing.com/aclick?ld=e8DqsREh9_09GauV5344fq8zVUCUx90NoTy0zd0uVhAlva9ODZxAYdXaipCZPUaHjnw6cI-cnCMtExvh__ibWz1F21Pzkvwike-VadDH7uRKEaNdv9LL2T76x6qaxNAoOOidmNC4JkfSSxPZLfV8tujuVQvC3pU1uUwJali7_2jR9hvidwc0hmaOEzSpE-3ZUyJnyzTw&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2Zkc19hX2NpZCUzZDY2MTYwNzcyMyUyNmRzX2FfY2FpZCUzZDI0NDE5MDI2MjU4JTI2ZHNfYV9hZ2lkJTNkMjAxMTc1ODk5MDY2JTI2ZHNfYV9saWQlM2Rrd2QtMzAzNjIyNTUzMDEyJTI2JTI2ZHNfZV9hZGlkJTNkODIwNTE0OTk1ODUwMTAlMjZkc19lX3RhcmdldF9pZCUzZGt3ZC04MjA1MzI1MzkwMTU4NCUyNiUyNmRzX2VfbmV0d29yayUzZG8lMjZkc191cmxfdiUzZDIlMjZkc19kZXN0X3VybCUzZGh0dHBzJTNhJTJmJTJmbW9uaXRvci5wcGNwcm90ZWN0LmNvbSUyZnYzLjAlMmZ0ZW1wbGF0ZSUzZmFjY2lkJTNkMTU2ODYlMjZrdyUzZGNvbnN1bWVyJTI1MjBiZWhhdmlvciUyNTIwYW5hbHlzaXMlMjZtdCUzZHAlMjZudyUzZG8lMjZjcG4lM2Q2NTA5NzkyODQlMjZkZXZpJTNkYyUyNmRldm0lM2QlMjZsb2NwJTNkNDg3OTIlMjZsb2NpJTNkJTI2cGwlM2QlMjZjciUzZCUyNmFkcCUzZCUyNnNhZHQlM2QlMjZ1cmwlM2RodHRwcyUzYSUyZiUyZnd3dy50eXBlZm9ybS5jb20lMmZ0cnklMmZyZXNlYXJjaC1mbG93JTJmY3VzdG9tZXItcmVzZWFyY2glM2ZnY2xpZCUzZDJiMGIyZGY0YWI4MjE5NGM5MDE4NDZlNTJhMjRhMTVlJTI2Z2Nsc3JjJTNkM3AuZHMlMjYlMjZ0Zl9jYW1wYWlnbiUzZFVTX0NBLUdlbmVyaWMtUmVzZWFyY2gtRW5nbGlzaC1EZXNrdG9wXzY1MDk3OTI4NCUyNnRmX3NvdXJjZSUzZGJpbmclMjZ0Zl9tZWRpdW0lM2RwYWlkJTI2dGZfY29udGVudCUzZDEzMTI4MTk5NzQ2ODMzNDRfJTI2dGZfdGVybSUzZGNvbnN1bWVyJTI1MjBiZWhhdmlvciUyNTIwYW5hbHlzaXMlMjZ0Zl9kdiUzZGMlMjZ0Zl9tYXRjaHR5cGUlM2RwJTI2dGZfYWRwb3NpdGlvbiUzZCUyNnRmX2xvY2F0aW9uJTNkNDg3OTIlMjZtc2Nsa2lkJTNkMmIwYjJkZjRhYjgyMTk0YzkwMTg0NmU1MmEyNGExNWU&rlid=2b0b2df4ab82194c901846e52a24a15e",
+    "https://www.sintekmuhendislik.com/",
+    "https://www.sintek.com.tr/Home/IndexEn",
+    "https://www.maktekfuari.com/en/exhibitor-list/sintek-muhendislik-mak-san-ve-tic-ltd-sti-127208-2991",
+    "https://www.maktekfuari.com/product-detail/brand/sintek-muhendislik-mak-san-ve-tic-ltd-sti",
+    "https://tr.linkedin.com/company/sintek-mühendislik-makina",
+    "https://www.cbinsights.com/company/sintek-muhendislik",
+    "https://www.sintek.com.tr/Page/GetPage?pageUrl=projeler",
+    "https://www.bing.com/aclick?ld=e8a27-UUU48kkZIWxEFDBXDDVUCUy7D-2rHiNc411TUB07MubkG6NbCzbE9Jrs4yRWw_8DtOqR21ofvfxUzO8ENVl-6yUhN4priFVR7r0C-NBWhP5jH4xyZ32ikR7_TiO0qsv-090Sg31SoF3z7uo8rSHiC2ASDpYvcQQWeug7d-MaCARULaBfP2KnoXEflIyKrsxoFg&u=aHR0cHMlM2ElMmYlMmZ3d3cuZWNpc29sdXRpb25zLmNvbSUyZmZsZXgtbGFuZGluZyUyZmxwLW1mZy1lcnAtZmVhdHVyZXMlMmYlM2Z1dG1fc291cmNlJTNkQmluZy1BZHMlMjZ1dG1fbWVkaXVtJTNkcHBjJTI2dXRtX2NhbXBhaWduJTNkMjVRMS1NRkctUk9XLVNDTS1CaW5nLU5BLU0xLU5vbkJyYW5kLVNlYXJjaC1BbGwlMjZ1dG1fdGVybSUzZG1hbnVmYWN0dXJpbmclMjUyMHNvbHV0aW9ucyUyNnV0bV9jb250ZW50JTNkQTElMjZ1dG1fdGFjdGljJTNkcGFpZC1zZWFyY2glMjZtc2Nsa2lkJTNkNGNlZTNhZDY2YWJmMWUyZGU1YmU1MWM3ZWIxMTI5YjQ&rlid=4cee3ad66abf1e2de5be51c7eb1129b4"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "SİNTEK MÜHENDİSLİK MAK. SAN. VE TİC. LTD. ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://aws.amazon.com/partners/programs/",
+    "https://partner.vw.com/partner",
+    "https://www.delltechnologies.com/partner/en-in/partner/partner.htm",
+    "https://whogohost.com/domains/domain-reseller/",
+    "https://www.bing.com/aclick?ld=e8as1hQY_ClZX9uFHSSqVI_zVUCUwLZXeMzp-VFvf2VLqwI63mGX1iOO8JSK3-v4_cyXl_w5XcQgw51Hb-LtZqT6tx3vowCRF0lBkUYPFEnI8ZKxu0cXu5k2IUZCVvlfkUZOYsXWSoAc597nkSsMZgyqFHeyevnkgnjIGjnYQqN8Y21i6BhFLIrYab2PoXyZzR3aI1_A&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2ZsaWQlM2Q0MzcwMDA3MzA1MTQyMjc4NyUyNmRzX3Nfa3dnaWQlM2Q1ODcwMDAwODAzMDQwNzkxNyUyNmRzX2FfY2lkJTNkODg5MjIwMjg2JTI2ZHNfYV9jYWlkJTNkMTgzNTYxNTQ2NDYlMjZkc19hX2FnaWQlM2QxNDUyMTI4Njc1OTAlMjZkc19hX2xpZCUzZGt3ZC0zMDk1MTk4MjQwOTElMjYlMjZkc19lX2FkaWQlM2Q3ODY4Mzk5OTgxNDQyMCUyNmRzX2VfdGFyZ2V0X2lkJTNka3dkLTc4Njg0MTkzNjI2Njc4JTNhbG9jLTE5MCUyNiUyNmRzX2VfbmV0d29yayUzZG8lMjZkc191cmxfdiUzZDIlMjZkc19kZXN0X3VybCUzZGh0dHBzJTNhJTJmJTJmd3d3LmRuYi5jb20lMmZlbi11cyUyZnByb2R1Y3RzJTJmdHJ5JTJmZG5iLWhvb3ZlcnMtZnJlZS10cmlhbC1idXNpbmVzcy1kYXRhYmFzZS5odG1sJTNmdXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkU01TX1NlYXJjaF9BTUVSX1VTX01pY3Jvc29mdF9TTVNfTkJfWF9MZWFkLUdlbl9UZXh0JTI2dXRtX2NvbnRlbnQlM2RIb292ZXJzJTJiJTI1N0MlMmJDT1JFJTI2dXRtX3Rlcm0lM2RkYXRhYmFzZSUyNTIwY29tcGFuaWVzJTI2bnclM2RvJTI2bXQlM2RwJTI2Y2FtcGFpZ25pZCUzZDQ0NDA0NzI2NiUyNmFkZ3JvdXBpZCUzZDEyNTg5NDE0NDYwODcwODclMjZjcmVhdGl2ZWlkJTNkJTI2Z2NsaWQlM2Q3YzBmMWNkM2ZhODAxM2MwZGQ4MTc3YzI3YjQwMjEyNSUyNmdjbHNyYyUzZDNwLmRzJTI2JTI2bXNjbGtpZCUzZDdjMGYxY2QzZmE4MDEzYzBkZDgxNzdjMjdiNDAyMTI1JTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkU01TX1NlYXJjaF9BTUVSX1VTX01pY3Jvc29mdF9TTVNfTkJfWF9MZWFkLUdlbl9UZXh0JTI2dXRtX3Rlcm0lM2RkYXRhYmFzZSUyNTIwY29tcGFuaWVzJTI2dXRtX2NvbnRlbnQlM2RIb292ZXJzJTI1MjAlMjU3QyUyNTIwQ09SRQ&rlid=7c0f1cd3fa8013c0dd8177c27b402125"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "SİNTEK MÜHENDİSLİK MAK. SAN. VE TİC. LTD. ŞTİ. founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/sintek-profile_b40388fcfc0ede62",
+    "https://www.zoominfo.com/c/sintek-co-ltd/430244911",
+    "https://www.cbinsights.com/company/sintek-muhendislik",
+    "https://www.crunchbase.com/organization/sintek-e212",
+    "https://www.crunchbase.com/organization/sintek-group",
+    "https://www.emis.com/php/company-profile/TR/Sintek_Insaat_Endustriyel_Tesisler_AS_en_3316708.html",
+    "https://www.maktekfuari.com/en/exhibitor-list/sintek-muhendislik-mak-san-ve-tic-ltd-sti-127208-2991"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SİNTEK MÜHENDİSLİK MAK. SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/drp_japan2026/n/n4b5501e6069d",
+    "https://note.com/seodoa_academy/n/n712556632de7",
+    "https://note.com/chikama_teppei/n/nd5b65fb5e514",
+    "https://note.com/machi_honya/n/ncaf04362908b",
+    "https://note.com/writer_oki/n/n75fe8ca06df2",
+    "https://note.com/shinkainoai/n/nf52e6be381d4"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SİNTEK MÜHENDİSLİK MAK. SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://x.com/Sintekgroup",
+    "https://x.com/ytumakmuhbolumu",
+    "https://jf.x.com/images/media-preview/2124751049135399268",
+    "https://x.com/teknomak_makina",
+    "https://x.com/leaked_jp",
+    "https://x.com/Adams_Steve/status/2117335268311101763",
+    "https://x.com/jocelynseip/status/2118260591680983528",
+    "https://x.com/VincAsr",
+    "https://x.com/indesinc",
+    "https://x.com/Sintekgroup/status/1961753236852892030"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:linkedin.com SİNTEK MÜHENDİSLİK MAK. SAN. VE TİC. LTD. ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com SİNTEK MÜHENDİSLİK MAK. SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.facebook.com/Sintekgroup/",
+    "https://www.facebook.com/sintekteknikmakinasanayivedisticltdsti/",
+    "https://www.facebook.com/setekmuh/",
+    "https://www.facebook.com/p/Sis-Tek-Sistem-Muhendislik-Teknoloji-Tic-ve-San-A-S-100057497948215/",
+    "https://www.facebook.com/suntekmakina/",
+    "https://www.facebook.com/kontekmuh/",
+    "https://www.facebook.com/intekendustriyel/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SİNTEK MÜHENDİSLİK MAK. SAN. VE TİC. LTD. ŞTİ. note 社長",
+   "results": [
+    "https://www.sintekmuhendislik.com/",
+    "https://www.sintek.com.tr/Home/IndexEn",
+    "https://tr.linkedin.com/in/mehmet-çamaş-66829991",
+    "https://www.sintek.com.tr/",
+    "https://tr.linkedin.com/in/mahmut-tekin-697b50b1",
+    "https://www.maktekfuari.com/en/exhibitor-list/sintek-muhendislik-mak-san-ve-tic-ltd-sti-127208-2991",
+    "https://www.sintekmuhendislik.com/company_2_2.htm"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SİNTEK MÜHENDİSLİK MAK. SAN. VE TİC. LTD. ŞTİ. X 投稿",
+   "results": [
+    "https://www.sintekmuhendislik.com/",
+    "https://x.com/Sintekgroup",
+    "https://www.sintek.com.tr/",
+    "https://www.sintek.com.tr/Home/IndexEn",
+    "https://www.maktekfuari.com/en/exhibitor-list/sintek-muhendislik-mak-san-ve-tic-ltd-sti-127208-2991",
+    "https://www.sintekmuhendislik.com/kurumsal_1_2.htm",
+    "https://tr.linkedin.com/company/sintek-mühendislik-makina"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

@@ -1,0 +1,325 @@
+{
+ "name": "JULIA UTENSILI SRL",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-03T14:33:26.518289+00:00",
+ "official_url": "https://www.juliautensili.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Julia Utensili Srl - LinkedIn 日本 — Julia Utensili Srl was founded in 1978 in Tarcento (Udine) by three partners with extensive knowledge and experience of circular saws blades for metal cutting and thanks to a capillar...",
+    "url": "https://jp.linkedin.com/company/julia-utensili-spa",
+    "pass": 3
+   },
+   {
+    "quote": "JULIA USA - Specialists in circular saws blades for metal cutting — Julia USA Corp. is the US branch of the Italian HQ of Julia Utensili srl. Julia represents the Italian craftmanship with a global corporate structure and 40 years of solid business in the circular saw’s blades market.",
+    "url": "https://www.juliausa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Contacts - Julia Utensili — JULIA UTENSILI SRL Strada Statale 13 km 147,5 33017 Tarcento UD ITALIA P.I. IT 05298690289 tel. +39 0432 784723 fax +39 0432 784725 web: www.julia.it",
+    "url": "https://www.juliautensili.com/contacts/",
+    "pass": 3
+   },
+   {
+    "quote": "Home | Julia Utensili — Julia Utensili SRL was founded in 1978 in Tarcento (Udine) by three partners with extensive knowledge and experience of circular saws blades for metal cutting and thanks to a capillar distribution network, is present in every country of the world.",
+    "url": "https://www.juliautensili.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Home | Julia Utensili — Julia Utensili SRL was founded in 1978 in Tarcento (Udine) by three partners with extensive knowledge and experience of circular saws blades for metal cutting and thanks to a capillar distribution network, is present in every country of the world.",
+    "url": "https://www.juliautensili.com/it/",
+    "pass": 3
+   },
+   {
+    "quote": "Julia Utensili | Company Profile | Papnews — Julia Utensili SRL specializes in the production of high-performance circular knives for tissue converting. With over 40 years of experience, we use selected materials, advanced heat treatments, and precision grinding to ensure clean, durable, and stable cuts even at high speeds.",
+    "url": "https://www.papnews.com/julia-utensili/",
+    "pass": 3
+   },
+   {
+    "quote": "Julia Utensili Srl | LinkedIn — Julia Utensili Srl was founded in 1978 in Tarcento (Udine) by three partners with extensive knowledge and experience of circular saws blades for metal cutting and thanks to a capillar...",
+    "url": "https://jp.linkedin.com/company/julia-utensili-spa",
+    "pass": 3
+   },
+   {
+    "quote": "Julia Utensili Srl - LinkedIn — Julia Utensili Srl was founded in 1978 in Tarcento (Udine) by three partners with extensive knowledge and experience of circular saws blades for metal cutting and thanks to a capillar...",
+    "url": "https://www.linkedin.com/company/julia-utensili-spa",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Julia Utensili srl - Facebook Jul 3, 2021 · Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/Julia-Utensili-srl-112409917765562/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.juliautensili.com/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jp.linkedin.com/company/julia-utensili-spa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.juliausa.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.papnews.com/julia-utensili/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/julia-utensili-spa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.juliausa.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ilnordest.it/economia/imprese/julia-utensili-e-stark-dalle-seghe-circolari-ai-coltelli-per-il-taglio-della-carta-igienica-iyjwg2yu",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/Julia-Utensili-srl-112409917765562/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "JULIA UTENSILI SRL 日本 導入",
+   "results": [
+    "https://www.juliautensili.com/",
+    "https://www.juliautensili.com/zh-hans/",
+    "https://jp.linkedin.com/company/julia-utensili-spa",
+    "https://www.juliausa.com/",
+    "https://www.ilnordest.it/economia/imprese/julia-utensili-e-stark-dalle-seghe-circolari-ai-coltelli-per-il-taglio-della-carta-igienica-iyjwg2yu",
+    "https://www.linkedin.com/company/julia-utensili-spa",
+    "https://www.juliacorp.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JULIA UTENSILI SRL 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://www.juliautensili.com/contacts/",
+    "https://www.juliautensili.com/products/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://news.microsoft.com/ja-jp/leadership/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JULIA UTENSILI SRL Japan",
+   "results": [
+    "https://www.juliautensili.com/",
+    "https://www.juliautensili.com/it/",
+    "https://www.papnews.com/julia-utensili/",
+    "https://jp.linkedin.com/company/julia-utensili-spa",
+    "https://www.linkedin.com/company/julia-utensili-spa",
+    "https://www.dnb.com/business-directory/company-profiles.julia_utensili_srl.79bd0c6665dbfcb3835b41aef8cbc6d8.html",
+    "https://www.juliacorp.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JULIA UTENSILI SRL manufacturing customer case study",
+   "results": [
+    "https://www.juliautensili.com/",
+    "https://www.juliautensili.com/it/",
+    "https://www.juliausa.com/",
+    "https://www.ilnordest.it/economia/imprese/julia-utensili-e-stark-dalle-seghe-circolari-ai-coltelli-per-il-taglio-della-carta-igienica-iyjwg2yu",
+    "https://matchory.com/supplier/julia-utensili-spa",
+    "https://www.linkedin.com/company/julia-utensili-spa",
+    "https://www.tissuemag.com/insight/circular-knives-for-the-cutting-of-toilet-paper-rolls-and-cardboard/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JULIA UTENSILI SRL white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partner.vw.com/partner",
+    "https://www.shopify.com/partners",
+    "https://partners.target.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JULIA UTENSILI SRL founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com JULIA UTENSILI SRL",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/dashboard",
+    "https://note.com/kentabright",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/cocoa369/n/nd7c786c96918"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com JULIA UTENSILI SRL",
+   "results": [
+    "https://x.com/pastajulia",
+    "https://x.com/julialanguage",
+    "https://x.com/JK_Kender",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/dbacksprospectz/status/2123822816084758849",
+    "https://x.com/iuliatica"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com JULIA UTENSILI SRL",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com JULIA UTENSILI SRL",
+   "results": [
+    "https://www.facebook.com/Julia-Utensili-srl-112409917765562/",
+    "https://www.facebook.com/Julia-Utensili-spa-768597589838706/",
+    "https://www.facebook.com/Julia-Utensili-SpA-439981462787959/",
+    "https://www.facebook.com/julia-utensili-167085906663715/",
+    "https://www.facebook.com/public/Julia-Srl/",
+    "https://www.facebook.com/yu.julia.116229/",
+    "https://www.facebook.com/JuliaServiceAP/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JULIA UTENSILI SRL note 社長",
+   "results": [
+    "https://www.juliautensili.com/",
+    "https://rocketreach.co/julia-utensili-srl-management_b44c212ffd8e52c7",
+    "https://www.juliautensili.com/it/",
+    "https://www.papnews.com/julia-utensili/",
+    "https://www.linkedin.com/company/julia-utensili-spa",
+    "https://jp.linkedin.com/company/julia-utensili-spa",
+    "https://www.dnb.com/business-directory/company-profiles.julia_utensili_srl.79bd0c6665dbfcb3835b41aef8cbc6d8.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JULIA UTENSILI SRL X 投稿",
+   "results": [
+    "https://www.juliautensili.com/",
+    "https://www.papnews.com/julia-utensili/",
+    "https://www.juliautensili.com/zh-hans/",
+    "https://www.juliausa.com/",
+    "https://foreign.mingluji.com/JULIA_UTENSILI,_Srl",
+    "https://www.linkedin.com/company/julia-utensili-spa",
+    "https://orionmarkets.io/company/?id=379615"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）"
+ }
+}

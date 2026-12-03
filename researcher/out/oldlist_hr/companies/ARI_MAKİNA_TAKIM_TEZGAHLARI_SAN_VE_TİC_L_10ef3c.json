@@ -1,0 +1,352 @@
+{
+ "name": "ARI MAKİNA TAKIM TEZGAHLARI SAN.VE TİC.LTD.ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T13:49:37.081448+00:00",
+ "official_url": "https://arimakinaltd.com.tr/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "連絡先": [
+   {
+    "quote": "info@arimakinaltd.com.tr",
+    "url": "https://arimakinaltd.com.tr/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://arimakinaltd.com.tr/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.arimakina.net/Home",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ariltd.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/ari-makina-in%C5%9F.san.-ve-tic.ltd.%C5%9Fti",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://arimakina.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arimakina.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arimakina.com.tr/iletisim.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/ari-makina-in",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.arimakina.net/Iletisim",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arimakina.net/Home",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arimakina.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/ari-makina-in",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://yandex.com.tr/maps/org/ari_makina/1072811866/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.mib.org.tr/wp-content/uploads/2020/07/MI%CC%87B-U%CC%88ye-Katalog%CC%86u.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.clustercollaboration.eu/sites/default/files/profile-article/directory.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://huggingface.co/api/resolve-cache/models/dbmdz/bert-base-turkish-128k-uncased/3fcfd3ff3e0b55775ff2a11e186b63e187bf1a25/vocab.txt?download=true&etag=%2244e756dfda61c2643108d7675d4ce23cb1d36a81%22",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.worldmaterial.com/brand%20lists%20mno.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arimakina.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arimakina.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/ari-makina-in%C5%9F.san.-ve-tic.ltd.%C5%9Fti",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.ccm-comork.com/en/distributor.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lu.linkedin.com/company/ari-makina-in%C5%9F.san.-ve-tic.ltd.%C5%9Fti",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.arimakina.net/Home",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arimakina.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aricimakina.com/corporate.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ARI MAKİNA TAKIM TEZGAHLARI SAN.VE TİC.LTD.ŞTİ. 日本 導入",
+   "results": [
+    "https://www.arimakina.net/Home",
+    "https://ariltd.com/",
+    "https://tr.linkedin.com/company/ari-makina-in%C5%9F.san.-ve-tic.ltd.%C5%9Fti",
+    "https://arimakina.com/en/",
+    "https://yandex.com.tr/maps/org/ari_makina/1072811866/",
+    "https://www.youtube.com/watch?v=LlpWv-nwy9k",
+    "https://www.aricimakina.com/corporate.html",
+    "https://www.tendata.com/en/buyer/ari-makine-sanayi-ve-ticaret-limited-sirketi-TURIbd1942893d6b8f508a23ef7d60b30b91.html",
+    "https://integralteknoloji.com/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ARI MAKİNA TAKIM TEZGAHLARI SAN.VE TİC.LTD.ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.arimakina.net/",
+    "https://www.arimakina.com.tr/iletisim.html",
+    "https://tr.linkedin.com/company/ari-makina-in",
+    "https://www.arimakina.net/Iletisim",
+    "https://www.topturn.com/exec/msg.php?mid=99&cid=99&lg=T",
+    "https://www.aokitech.co.jp/company_network_sales_agencies",
+    "https://www.aricimakina.com/iletisim.html",
+    "https://www.wt-park.com/2019/exhibitor/detail.php-l=jp&company=7981.html",
+    "https://www.arishowroom.com/ari-makina-tr?page=3"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ARI MAKİNA TAKIM TEZGAHLARI SAN.VE TİC.LTD.ŞTİ. Japan",
+   "results": [
+    "https://www.arimakina.net/Home",
+    "https://www.arimakina.com.tr/",
+    "https://tr.linkedin.com/company/ari-makina-in",
+    "https://yandex.com.tr/maps/org/ari_makina/1072811866/",
+    "https://www.facebook.com/p/Ari-Makina-ith-ihr-As-61594605083073/",
+    "https://www.turkishexporter.com.tr/en/companies/ari-makina-as-127625/",
+    "https://ariltd.com/",
+    "https://www.instagram.com/arimakinaofficial/",
+    "https://www.arimakina.net/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ARI MAKİNA TAKIM TEZGAHLARI SAN.VE TİC.LTD.ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://www.mib.org.tr/wp-content/uploads/2020/07/MI%CC%87B-U%CC%88ye-Katalog%CC%86u.pdf",
+    "https://www.clustercollaboration.eu/sites/default/files/profile-article/directory.pdf",
+    "https://huggingface.co/dbmdz/bert-base-turkish-128k-uncased/resolve/main/vocab.txt?download=true",
+    "http://www.worldmaterial.com/brand%20lists%20mno.htm"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 4
+  },
+  {
+   "query": "ARI MAKİNA TAKIM TEZGAHLARI SAN.VE TİC.LTD.ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://www.arimakina.net/",
+    "https://www.arimakina.com.tr/",
+    "https://tr.linkedin.com/company/ari-makina-in%C5%9F.san.-ve-tic.ltd.%C5%9Fti",
+    "https://www.ccm-comork.com/en/distributor.html",
+    "https://uye.tiad.org/members",
+    "https://ariltd.com/",
+    "https://partnersmak.com/",
+    "https://www.aricimakina.com/corporate.html",
+    "https://aris-makina.com/en"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ARI MAKİNA TAKIM TEZGAHLARI SAN.VE TİC.LTD.ŞTİ. founded funding employees revenue",
+   "results": [
+    "https://lu.linkedin.com/company/ari-makina-in%C5%9F.san.-ve-tic.ltd.%C5%9Fti",
+    "https://www.arimakina.net/Home",
+    "https://arimakina.com/en/",
+    "https://www.aricimakina.com/corporate.html",
+    "https://ariltd.com/",
+    "https://www.turkishexporter.com.tr/en/companies/ari-makina-as-127625/",
+    "https://rocketreach.co/ari-makina-management_b6ab9533c8635e0b",
+    "https://aris-makina.com/en",
+    "https://www.facebook.com/arimakina.sm/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com ARI MAKİNA TAKIM TEZGAHLARI SAN.VE TİC.LTD.ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com ARI MAKİNA TAKIM TEZGAHLARI SAN.VE TİC.LTD.ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com ARI MAKİNA TAKIM TEZGAHLARI SAN.VE TİC.LTD.ŞTİ.",
+   "results": [
+    "https://tr.linkedin.com/company/ari-makina-in%C5%9F.san.-ve-tic.ltd.%C5%9Fti",
+    "https://tr.linkedin.com/in/onur-ari-57a544287",
+    "https://tr.linkedin.com/in/fuat-akkavak-2974901a3",
+    "https://tr.linkedin.com/in/muhterem-sanko-92430295",
+    "https://tr.linkedin.com/in/hasan-h%C3%BCseyin-dik%C3%A7al-4a7946199",
+    "https://tr.linkedin.com/in/santek-makina-1360b0236",
+    "https://tr.linkedin.com/in/mesut-akt%C3%BCrk-773489192",
+    "https://tr.linkedin.com/in/dmr-makina-7619b9170",
+    "https://tr.linkedin.com/in/%C3%B6mer-tophan-8a559669"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com ARI MAKİNA TAKIM TEZGAHLARI SAN.VE TİC.LTD.ŞTİ.",
+   "results": [
+    "https://www.facebook.com/akbalmak/",
+    "https://www.facebook.com/p/%C5%9Eahsan-i%C3%A7-ve-D%C4%B1%C5%9F-Ticaret-San-ve-Tic-Ltd-%C5%9Eti-100063748050099/",
+    "https://www.facebook.com/aktifmakinacnc/posts/-42lik-quicktech-c-eksenli-cnc-otomat-torna-2008-model-mitsubishi-m70-kontrol-%C3%BCn/392232274659475/",
+    "https://www.facebook.com/bktmakina/",
+    "https://www.facebook.com/Kestechmakine/videos/borudan-%C3%A7iftli-olarak-z-rot-par%C3%A7as%C4%B1n%C4%B1-i%C5%9Fleme/3481369965256159/",
+    "https://www.facebook.com/tezmaksanakademi/videos/talent-swap-program%C4%B1n%C4%B1n-geri-d%C3%B6n%C3%BC%C5%9Fleriyle-yine-bir-araday%C4%B1zbu-seferde-d%C4%B1%C5%9F-ticare/6532936593411369/",
+    "https://www.facebook.com/tezmaksanakademi/videos/8-mart-d%C3%BCnya-kad%C4%B1nlar-g%C3%BCn%C3%BCne-%C3%B6zel-vermi%C5%9F-oldu%C4%9Fumuz-cnc-torna-operat%C3%B6r-e%C4%9Fitimimiz/1647525695350218/",
+    "https://www.facebook.com/ikincielcnc/photos/1849936438619789/",
+    "https://www.facebook.com/tezmaksanakademi/videos/hurco-vm-20i-plus-cnc-3-eksen-i%C5%9Fleme-merkezi-hurco-3-eksen-modelleri-%C3%BCr%C3%BCn-detayl/658743074461757/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ARI MAKİNA TAKIM TEZGAHLARI SAN.VE TİC.LTD.ŞTİ. note 社長",
+   "results": [
+    "https://www.arimakina.net/Home",
+    "https://ariltd.com/",
+    "https://tr.linkedin.com/company/ari-makina-in%C5%9F.san.-ve-tic.ltd.%C5%9Fti",
+    "https://arimakina.com/en/about-us/",
+    "https://www.aricimakina.com/corporate.html",
+    "https://uye.tiad.org/members",
+    "https://yandex.com.tr/maps/org/ari_makina/1072811866/",
+    "https://makinatakim.com.tr/en/corporate/managerial-staff/",
+    "https://www.aymakina.net/hakk%C4%B1m%C4%B1zda"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ARI MAKİNA TAKIM TEZGAHLARI SAN.VE TİC.LTD.ŞTİ. X 投稿",
+   "results": [
+    "https://www.maktekfuari.com/brand/ari-makina-takim-tezgahlari-sanve-ticltdsti",
+    "https://www.arimakina.net/Iletisim",
+    "https://yandex.com.tr/maps/org/ari_makina/1072811866/",
+    "https://www.youtube.com/watch?v=N5WY1cuhywU",
+    "https://ariltd.com/about",
+    "https://www.arimakina.com.tr/",
+    "https://tr.linkedin.com/company/ari-makina-in%C5%9F.san.-ve-tic.ltd.%C5%9Fti",
+    "https://www.arixcnc.com/news/",
+    "https://www.facebook.com/arimakina.sm/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

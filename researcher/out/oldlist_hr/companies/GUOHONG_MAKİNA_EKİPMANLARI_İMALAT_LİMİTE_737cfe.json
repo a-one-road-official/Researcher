@@ -1,0 +1,386 @@
+{
+ "name": "GUOHONG MAKİNA EKİPMANLARI İMALAT LİMİTED ŞİRKETİ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T14:18:52.874812+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "GUOHONG MAKİNA EKİPMANLARI İMALAT LİMİTED ŞİRKETİ — Oct 13, 2026 · GUOHONG MAKİNA EKİPMANLARI İMALAT LİMİTED ŞİRKETİ - Metal İşleme Makineleri - Karatay, Konya. Metal işleme ve yan sanayi firmalarını, ürünlerini ve satın alm...",
+    "url": "https://machineer.com.tr/tr/firmalar/guohong-makina-ekipmanlari-imalat",
+    "pass": 3
+   },
+   {
+    "quote": "GUOHONG MAKİNA EKİPMANLARI İMALAT LİMİTED ŞİRKETİ — Guohong Laser Technology, based in Hebei, China, is a leading company that manufactures high-performance laser cutting machines and excels in metal cutting technology.",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/guohong-makina-ekipmanlari-imalat-limited-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "GUOHONG MAKİNA EKİPMANLARI İMALAT LİMİTED ŞİRKETİ — Guohong Lazer Teknoloji, Hebei, Çin merkezli bir firma olup, yüksek performanslı lazer kesim makineleri üreten ve metal kesim teknolojisinde lider bir şirkettir.",
+    "url": "https://maktekkonya.com/katilimci-listesi/guohong-makina-ekipmanlari-imalat-limited-sirketi-163261-3264",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/guohong-makina-ekipmanlari-imalat-limited-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/guohong-makina-ekipmanlari-imalat-limited-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/guohong-makina-ekipmanlari-imalat-limited-sirketi",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.guohonglaser.com.tr/tr/Anasayfa/Hakkimizda",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wxgh.com.cn/en/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://maktekkonya.com/en/exhibitor-list/guohong-makina-ekipmanlari-imalat-limited-sirketi-163261-3264",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/guohong-makina-ekipmanlari-imalat-limited-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guohonglaser.com/tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guohonglaser.com.tr/tr/Anasayfa/Hakkimizda",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guohonglaser.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guohonglaser.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/guohong-makina-ekipmanlari-imalat-limited-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guohonglaser.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guohonglaser.com/tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://maktekkonya.com/katilimci-listesi/guohong-makina-ekipmanlari-imalat-limited-sirketi-163261-3264",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dictionary.cambridge.org/dictionary/english/reseller",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "GUOHONG MAKİNA EKİPMANLARI İMALAT LİMİTED ŞİRKETİ",
+   "results": [
+    "https://www.guohonglaser.com/tr/",
+    "https://www.guohonglaser.com/",
+    "https://machineer.com.tr/tr/firmalar/guohong-makina-ekipmanlari-imalat",
+    "https://www.guohonglaser.com.tr/tr/Anasayfa/Hakkimizda",
+    "https://maktekkonya.com/katilimci-listesi/guohong-makina-ekipmanlari-imalat-limited-sirketi-163261-3264",
+    "https://www.guohonglaser.com.tr/",
+    "https://smtech-eurasia.com/brand/smtech-eurasia.com/brand/guohong-makina-ekipmanlari-imalat-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社GUOHONG MAKİNA EKİPMANLARI İMALAT LİMİTED ŞİRKETİ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "GUOHONG MAKİNA EKİPMANLARI İMALAT LİMİTED ŞİRKETİ 株式会社",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ＧＵＯＨＯＮＧ　ＭＡＫİＮＡ　ＥＫİＰＭＡＮＬＡＲＩ　İＭＡＬＡＴ　ＬİＭİＴＥＤ　ŞİＲＫＥＴİ",
+   "results": [
+    "https://www.guohonglaser.com/tr/",
+    "https://www.guohonglaser.com/",
+    "https://maktekkonya.com/katilimci-listesi/guohong-makina-ekipmanlari-imalat-limited-sirketi-163261-3264",
+    "https://maktekkonya.com/en/exhibitor-list/guohong-makina-ekipmanlari-imalat-limited-sirketi-163261-3264",
+    "https://www.guohonglaser.com.tr/tr/Anasayfa/Hakkimizda",
+    "https://machineer.com.tr/en/firmalar/guohong-makina-ekipmanlari-imalat",
+    "https://www.guohonglaser.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GUOHONGMAKİNAEKİPMANLARIİMALATLİMİTEDŞİRKETİ",
+   "results": [
+    "https://www.guowang.com/",
+    "https://ahgh.en.alibaba.com/",
+    "https://www.holdmac.com/",
+    "https://www.giihg.group/about-us/",
+    "https://eureka-machinery.com/",
+    "https://chinavalidate.com/tr/articles/china-company-registration-and-trademarks",
+    "https://www.facebook.com/61591641298509/videos/1680445223738926/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GUOHONG MAKİNA EKİPMANLARI İMALAT LİMİTED ŞİRKETİ Japan",
+   "results": [
+    "https://www.guohonglaser.com/tr/",
+    "https://www.guohonglaser.com.tr/tr/Anasayfa/Hakkimizda",
+    "https://www.guohonglaser.com/",
+    "https://www.guohonglaser.com.tr/",
+    "https://machineer.com.tr/tr/firmalar/guohong-makina-ekipmanlari-imalat",
+    "https://www.maktekfuari.com/en/brand/guohong-makina-ekipmanlari-imalat-limited-sirketi",
+    "https://smtech-eurasia.com/brand/smtech-eurasia.com/brand/guohong-makina-ekipmanlari-imalat-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GUOHONG MAKİNA EKİPMANLARI İMALAT LİMİTED ŞİRKETİ 日本",
+   "results": [
+    "https://www.guohonglaser.com/tr/",
+    "https://www.guohonglaser.com/",
+    "https://machineer.com.tr/tr/firmalar/guohong-makina-ekipmanlari-imalat",
+    "https://www.maktekfuari.com/en/brand/guohong-makina-ekipmanlari-imalat-limited-sirketi",
+    "https://www.guohonglaser.com.tr/",
+    "https://www.guohonglaser.com.tr/tr/Anasayfa/Hakkimizda",
+    "https://smtech-eurasia.com/brand/smtech-eurasia.com/brand/guohong-makina-ekipmanlari-imalat-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GUOHONG MAKİNA EKİPMANLARI İMALAT LİMİTED ŞİRKETİ K.K.",
+   "results": [
+    "https://www.guohonglaser.com/tr/",
+    "https://www.guohonglaser.com.tr/",
+    "https://www.maktekfuari.com/en/brand/guohong-makina-ekipmanlari-imalat-limited-sirketi",
+    "https://www.guohonglaser.com/",
+    "https://www.guohonglaser.com.tr/tr/Anasayfa/Hakkimizda",
+    "https://machineer.com.tr/tr/firmalar/guohong-makina-ekipmanlari-imalat",
+    "https://maktekkonya.com/katilimci-listesi/guohong-makina-ekipmanlari-imalat-limited-sirketi-163261-3264"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GUOHONG MAKİNA EKİPMANLARI İMALAT LİMİTED ŞİRKETİ 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "GUOHONG MAKİNA EKİPMANLARI İMALAT LİMİTED ŞİRKETİ 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.guohonglaser.com.tr/tr/Anasayfa/Hakkimizda",
+    "https://www.wxgh.com.cn/en/about-us",
+    "https://maktekkonya.com/en/exhibitor-list/guohong-makina-ekipmanlari-imalat-limited-sirketi-163261-3264",
+    "https://www.maktekfuari.com/brand/guohong-makina-ekipmanlari-imalat-limited-sirketi",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.maktekfuari.com/en/brand/guohong-makina-ekipmanlari-imalat-limited-sirketi",
+    "https://smtech-eurasia.com/brand/smtech-eurasia.com/brand/guohong-makina-ekipmanlari-imalat-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GUOHONG MAKİNA EKİPMANLARI İMALAT LİMİTED ŞİRKETİ Japan",
+   "results": [
+    "https://www.guohonglaser.com/tr/",
+    "https://www.guohonglaser.com.tr/tr/Anasayfa/Hakkimizda",
+    "https://www.guohonglaser.com/",
+    "https://www.guohonglaser.com.tr/",
+    "https://machineer.com.tr/tr/firmalar/guohong-makina-ekipmanlari-imalat",
+    "https://www.maktekfuari.com/en/brand/guohong-makina-ekipmanlari-imalat-limited-sirketi",
+    "https://smtech-eurasia.com/brand/smtech-eurasia.com/brand/guohong-makina-ekipmanlari-imalat-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GUOHONG MAKİNA EKİPMANLARI İMALAT LİMİTED ŞİRKETİ manufacturing customer case study",
+   "results": [
+    "https://www.maktekfuari.com/en/product-detail/brand/guohong-makina-ekipmanlari-imalat-limited-sirketi",
+    "https://www.guohonglaser.com.tr/",
+    "https://www.guohonglaser.com/tr/",
+    "https://maktekkonya.com/katilimci-listesi/guohong-makina-ekipmanlari-imalat-limited-sirketi-163261-3264",
+    "https://machineer.com.tr/tr/firmalar/guohong-makina-ekipmanlari-imalat",
+    "https://www.guohonglaser.com.tr/tr/Anasayfa/Hakkimizda",
+    "https://smtech-eurasia.com/brand/smtech-eurasia.com/brand/guohong-makina-ekipmanlari-imalat-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GUOHONG MAKİNA EKİPMANLARI İMALAT LİMİTED ŞİRKETİ white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://dictionary.cambridge.org/dictionary/english/reseller",
+    "https://www.youtube.com/creators/earn/youtube-partner-program/",
+    "https://www.reseller.co.nz/business-directory/",
+    "https://medium.com/membership"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GUOHONG MAKİNA EKİPMANLARI İMALAT LİMİTED ŞİRKETİ founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com GUOHONG MAKİNA EKİPMANLARI İMALAT LİMİTED ŞİRKETİ",
+   "results": [
+    "https://note.com/kentabright",
+    "https://note.com/cisdem/n/n65d96688d551",
+    "https://note.com/thomasnano/n/nf976333576bb",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/taida_reizi/n/ncf7255a9db72",
+    "https://note.com/win_horse_logic/n/n388905a867b5",
+    "https://note.com/daikidomon/n/nda4c7c33c74f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com GUOHONG MAKİNA EKİPMANLARI İMALAT LİMİTED ŞİRKETİ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com GUOHONG MAKİNA EKİPMANLARI İMALAT LİMİTED ŞİRKETİ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com GUOHONG MAKİNA EKİPMANLARI İMALAT LİMİTED ŞİRKETİ",
+   "results": [
+    "https://www.facebook.com/p/Guohong-Laser-61585535796515/",
+    "https://www.facebook.com/845706378635521/",
+    "https://www.facebook.com/guohonglaser/",
+    "https://www.facebook.com/GUNESMAKINALTD/",
+    "https://www.facebook.com/guohong003/",
+    "https://www.facebook.com/pages/Ssm+boyasiz+göçük+ekipmanlari+imalat+sanayi+ve+ticaret+limited+şirketi/107717188455078/",
+    "https://www.facebook.com/gencomakina/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GUOHONG MAKİNA EKİPMANLARI İMALAT LİMİTED ŞİRKETİ note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "GUOHONG MAKİNA EKİPMANLARI İMALAT LİMİTED ŞİRKETİ X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）"
+ }
+}

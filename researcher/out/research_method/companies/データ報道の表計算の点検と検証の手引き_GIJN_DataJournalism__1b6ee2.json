@@ -8,7 +8,7 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-12-01T19:16:05.648978+00:00",
+ "researched_at": "2026-12-03T13:34:07.963730+00:00",
  "evidence": {
   "実例": [
    {
@@ -189,7 +189,7 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/domonjo01/n/n7b6775deeeca",
+    "url": "https://note.com/yosatonet/n/ne02cbf66600a",
     "status": "ok",
     "method": "http"
    },
@@ -199,7 +199,12 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/yosatonet/n/ne02cbf66600a",
+    "url": "https://note.com/arima_planning/n/n0ab5b6e24474",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/domonjo01/n/n7b6775deeeca",
     "status": "ok",
     "method": "http"
    },
@@ -209,17 +214,7 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/arima_planning/n/n0ab5b6e24474",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/aiutipia_neo/n/n95330478cb55",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ethosrisk.com/blog/osint-best-practices/",
+    "url": "https://note.com/narumi_ai/n/n92c935c67d6d",
     "status": "ok",
     "method": "http"
    },
@@ -229,52 +224,7 @@
     "method": "http"
    },
    {
-    "url": "https://ja.exploratory.io/note/kanaugust/2825695731264545/note_content/note.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://nii-auth.atlassian.net/wiki/spaces/meatmailniiacjp/pages/36274344",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.largitdata.com/ja/knowledge/ai-assisted-osint-briefing/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.meti.go.jp/policy/netsecurity/wg3/kensyou_tebiki_r6kaitei.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.crowdstrike.com/ja-jp/cybersecurity-101/threat-intelligence/open-source-intelligence-osint/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.trendmicro.com/ja_jp/what-is/threat-detection/open-source-intelligence-osint.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://product.sct.co.jp/blog/security/what-is-osint",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.octoparse.jp/blog/what-is-osint",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://codebook.machinarecord.com/cyber-intelligence/osint/15117/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://scientia-security.github.io/translation/2019-OSINT-Guide.html",
+    "url": "https://note.com/hwtnv/n/n0ad7dbf32718",
     "status": "ok",
     "method": "http"
    },
@@ -289,9 +239,39 @@
     "method": "http"
    },
    {
-    "url": "https://spectee.co.jp/report/osint_changes_the_world_of_newsreporting_disasterprevention/",
+    "url": "https://codebook.machinarecord.com/cyber-intelligence/osint/15117/",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://scientia-security.github.io/translation/2019-OSINT-Guide.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://product.sct.co.jp/blog/security/what-is-osint",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fokfn%2Fopendatahandbook%2Fedit%2Fmaster%2Fglossary%2Fja%2Fterms%2Fdata-journalism%2Findex.md",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipa.go.jp/jinzai/ics/core_human_resource/final_project/2024/f55m8k0000003510-att/f55m8k000000358r.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://tools.osintnewsletter.com/submission-guide",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://i-intelligence.eu/uploads/public-documents/OSINT_Handbook_2020.pdf",
+    "status": "ok",
+    "method": "pdf"
    },
    {
     "url": "https://hwdream.com/about_osint/",
@@ -304,6 +284,11 @@
     "method": "pdf"
    },
    {
+    "url": "https://www.mediatechnology.jp/entry/AllofOSINT",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://mediahelpingmedia.org/advanced/open-source-intelligence-osint-in-journalism/",
     "status": "ok",
     "method": "http"
@@ -314,9 +299,14 @@
     "method": "http"
    },
    {
-    "url": "https://gijn.org/resource/fact-checking-verification/",
+    "url": "https://gijn.org/stories/investigating-with-databases-verifying-data-quality/",
     "status": "http_403",
     "method": "http"
+   },
+   {
+    "url": "https://verificationhandbook.com/downloads/verification.handbook.pdf",
+    "status": "ok",
+    "method": "pdf"
    },
    {
     "url": "https://www.adaptivesecurity.com/blog/social-media-osint",
@@ -324,12 +314,7 @@
     "method": "http"
    },
    {
-    "url": "https://library.oapen.org/bitstream/handle/20.500.12657/47509/9789048542079.pdf",
-    "status": "http_403",
-    "method": "pdf"
-   },
-   {
-    "url": "https://journaliststoolbox.ai/ai-driven-data-tools/",
+    "url": "https://researchguides.journalism.cuny.edu/factchecking-verification/UGC-verification",
     "status": "ok",
     "method": "http"
    }
@@ -339,13 +324,13 @@
   {
    "query": "データ報道の表計算の点検と検証の手引き（GIJN・DataJournalism.com・ethosrisk の OSINT の実務。前回 WebFetch 不達の本文を取る） site:note.com",
    "results": [
-    "https://note.com/domonjo01/n/n7b6775deeeca",
-    "https://note.com/kazukio/n/nf178e4d3f085",
     "https://note.com/yosatonet/n/ne02cbf66600a",
-    "https://note.com/tsubasatada/n/n78f386a76b0f",
+    "https://note.com/kazukio/n/nf178e4d3f085",
     "https://note.com/arima_planning/n/n0ab5b6e24474",
-    "https://note.com/aiutipia_neo/n/n95330478cb55",
-    "https://note.com/hkinami/n/na4fa35cc22d2"
+    "https://note.com/domonjo01/n/n7b6775deeeca",
+    "https://note.com/tsubasatada/n/n78f386a76b0f",
+    "https://note.com/narumi_ai/n/n92c935c67d6d",
+    "https://note.com/clean_broom590/n/n49ea7629e4c4"
    ],
    "engines": [
     "ddgs:google"
@@ -355,15 +340,15 @@
   {
    "query": "データ報道の表計算の点検と検証の手引き（GIJN・DataJournalism.com・ethosrisk の OSINT の実務。前回 WebFetch 不達の本文を取る） note",
    "results": [
-    "https://ethosrisk.com/blog/osint-best-practices/",
     "https://www.tisi.jp/special/security-diagnosis-column-019/",
-    "https://ja.exploratory.io/note/kanaugust/2825695731264545/note_content/note.html",
-    "https://www.youtube.com/watch?v=lr-4eNnBKNA",
-    "https://nii-auth.atlassian.net/wiki/spaces/meatmailniiacjp/pages/36274344",
-    "https://www.largitdata.com/ja/knowledge/ai-assisted-osint-briefing/",
-    "https://www.meti.go.jp/policy/netsecurity/wg3/kensyou_tebiki_r6kaitei.pdf",
-    "https://www.crowdstrike.com/ja-jp/cybersecurity-101/threat-intelligence/open-source-intelligence-osint/",
-    "https://www.trendmicro.com/ja_jp/what-is/threat-detection/open-source-intelligence-osint.html"
+    "https://note.com/hwtnv/n/n0ad7dbf32718",
+    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
+    "https://www.sun-denshi.co.jp/df/shadowdragon-news/shadowdragon-news-982/",
+    "https://codebook.machinarecord.com/cyber-intelligence/osint/15117/",
+    "https://scientia-security.github.io/translation/2019-OSINT-Guide.html",
+    "https://product.sct.co.jp/blog/security/what-is-osint",
+    "https://note.com/kazukio/n/n6d006d6486c3",
+    "https://sector035.nl/articles/2021-42"
    ],
    "engines": [
     "yahoo_jp"
@@ -373,15 +358,15 @@
   {
    "query": "データ報道の表計算の点検と検証の手引き（GIJN・DataJournalism.com・ethosrisk の OSINT の実務。前回 WebFetch 不達の本文を取る） やり方",
    "results": [
-    "https://www.tisi.jp/special/security-diagnosis-column-019/",
-    "https://www.crowdstrike.com/ja-jp/cybersecurity-101/threat-intelligence/open-source-intelligence-osint/",
-    "https://www.trendmicro.com/ja_jp/what-is/threat-detection/open-source-intelligence-osint.html",
+    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
     "https://product.sct.co.jp/blog/security/what-is-osint",
-    "https://www.octoparse.jp/blog/what-is-osint",
+    "https://github.com/okfn/opendatahandbook/edit/master/glossary/ja/terms/data-journalism/index.md",
     "https://codebook.machinarecord.com/cyber-intelligence/osint/15117/",
     "https://scientia-security.github.io/translation/2019-OSINT-Guide.html",
-    "https://ja.exploratory.io/note/kanaugust/2825695731264545/note_content/note.html",
-    "https://www.ibm.com/jp-ja/think/topics/osint"
+    "https://www.ipa.go.jp/jinzai/ics/core_human_resource/final_project/2024/f55m8k0000003510-att/f55m8k000000358r.pdf",
+    "https://tools.osintnewsletter.com/submission-guide",
+    "https://i-intelligence.eu/uploads/public-documents/OSINT_Handbook_2020.pdf",
+    "https://hwdream.com/about_osint/"
    ],
    "engines": [
     "yahoo_jp"
@@ -396,10 +381,10 @@
     "https://codebook.machinarecord.com/cyber-intelligence/osint/15117/",
     "https://product.sct.co.jp/blog/security/what-is-osint",
     "https://www.sun-denshi.co.jp/df/shadowdragon-news/shadowdragon-news-982/",
-    "https://spectee.co.jp/report/osint_changes_the_world_of_newsreporting_disasterprevention/",
     "https://scientia-security.github.io/translation/2019-OSINT-Guide.html",
     "https://hwdream.com/about_osint/",
-    "https://www.meti.go.jp/policy/netsecurity/wg3/2_bessatsu1_20210419.pdf"
+    "https://www.meti.go.jp/policy/netsecurity/wg3/2_bessatsu1_20210419.pdf",
+    "https://www.mediatechnology.jp/entry/AllofOSINT"
    ],
    "engines": [
     "yahoo_jp"
@@ -411,14 +396,14 @@
    "results": [
     "https://mediahelpingmedia.org/advanced/open-source-intelligence-osint-in-journalism/",
     "https://www.publicmediaalliance.org/tools/fact-checking-investigative-journalism/",
-    "https://gijn.org/resource/fact-checking-verification/",
+    "https://gijn.org/stories/investigating-with-databases-verifying-data-quality/",
+    "https://verificationhandbook.com/downloads/verification.handbook.pdf",
     "https://www.adaptivesecurity.com/blog/social-media-osint",
+    "https://researchguides.journalism.cuny.edu/factchecking-verification/UGC-verification",
+    "https://nationalpress.org/topic/osint-basics-any-journalist-can-use-now/",
     "https://library.oapen.org/bitstream/handle/20.500.12657/47509/9789048542079.pdf",
-    "https://journaliststoolbox.ai/ai-driven-data-tools/",
-    "https://www.kbridge.org/wp-content/uploads/2018/04/Guide-3-Best-Practices-for-Data-Journalism-by-Kuang-Keng.pdf",
-    "https://misinforeview.hks.harvard.edu/article/turning-osinv-inside-the-machine-open-source-investigations-and-information-disorder/",
-    "https://corporate.dw.com/en/investigative-journalism-and-the-muckraker-as-the-oldest-form-of-fact-checking/a-54014800",
-    "https://verificationhandbook.com/"
+    "https://ejc.net/resources/verification-handbook-1",
+    "https://datajournalism.com/read/handbook/verification-1"
    ],
    "engines": [
     "ddgs:google",
@@ -430,12 +415,12 @@
    "query": "site:note.com データ報道の表計算の点検と検証の手引き（GIJN・DataJournalism.com・ethosrisk の OSINT の実務。前回 WebFetch 不達の本文を取る）",
    "results": [
     "https://note.com/ikeppasan/n/ne59dda95052e",
-    "https://note.com/domonjo01/n/n7b6775deeeca",
-    "https://note.com/crisp_moraea843/n/n6be55f2b06fb",
     "https://note.com/yosatonet/n/ne02cbf66600a",
-    "https://note.com/kazukio/n/nf178e4d3f085",
-    "https://note.com/arima_planning/n/n0ab5b6e24474",
-    "https://note.com/tsubasatada/n/n78f386a76b0f"
+    "https://note.com/crisp_moraea843/n/n6be55f2b06fb",
+    "https://note.com/domonjo01/n/n7b6775deeeca",
+    "https://note.com/ready_clam4260/n/n5b8c1cd11954",
+    "https://note.com/clean_broom590/n/n49ea7629e4c4",
+    "https://note.com/kazukio/n/nf178e4d3f085"
    ],
    "engines": [
     "ddgs:google"
@@ -445,13 +430,13 @@
   {
    "query": "site:x.com データ報道の表計算の点検と検証の手引き（GIJN・DataJournalism.com・ethosrisk の OSINT の実務。前回 WebFetch 不達の本文を取る）",
    "results": [
-    "https://x.com/nkinvestigation",
-    "https://x.com/saito_kentaro_/status/2036827288227217737",
+    "https://x.com/datajournalism",
     "https://x.com/saito_kentaro_/status/2120151733682749780",
-    "https://x.com/nkinvestigation/status/2075358276548767844",
-    "https://x.com/kobesyakai/status/1943192667082674503",
-    "https://x.com/dynahyou3/status/2096151916501966914",
-    "https://x.com/hide2951889/status/2055501292324466780"
+    "https://x.com/nkinvestigation",
+    "https://x.com/upfjapan/status/2059257864250925248",
+    "https://x.com/saito_kentaro_/status/2036827288227217737",
+    "https://x.com/hide2951889/status/2055501292324466780",
+    "https://x.com/yuichy02/status/2126453345242276094"
    ],
    "engines": [
     "ddgs:google"
@@ -461,16 +446,16 @@
   {
    "query": "site:linkedin.com データ報道の表計算の点検と検証の手引き（GIJN・DataJournalism.com・ethosrisk の OSINT の実務。前回 WebFetch 不達の本文を取る）",
    "results": [
+    "https://uk.linkedin.com/in/matthew-davis-98134114",
+    "https://uk.linkedin.com/in/douwe-van-gijn",
     "https://ch.linkedin.com/showcase/gijn-en-français/",
-    "https://jm.linkedin.com/in/aiizumi",
     "https://www.linkedin.com/pulse/essential-strategies-verifying-data-accuracy-nokuthaba-h-z-mathema-btwvf",
-    "https://nl.linkedin.com/in/maaike-moolhuijsen-3aa1aa3a",
     "https://jp.linkedin.com/pulse/how-verify-data-cleaning-process-checklist-sheik-shahul-m-iktic?tl=ja",
     "https://jp.linkedin.com/pulse/from-chaos-confidence-power-data-validation-migration-muraleedhara-luirc?tl=ja",
     "https://www.linkedin.com/posts/global-investigative-journalism-network_gijn-masterclass-round-up-data-journalism-activity-7492856814422732800-teRe"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:yahoo"
    ],
    "n_hits": 7
   },
@@ -479,29 +464,29 @@
    "results": [
     "https://www.facebook.com/groups/498284983562174/",
     "https://www.facebook.com/WatchdogAccuracyNewsJapan/",
+    "https://www.facebook.com/GlobalInvestigativeJournalismNetwork/posts/editors-pick-best-of-data-journalism-from-20252025-was-defined-by-global-upheava/1271848334984265/",
     "https://www.facebook.com/GlobalInvestigativeJournalismNetwork/events/",
     "https://www.facebook.com/data.driven.journalism/",
     "https://www.facebook.com/gijnAfrica/",
-    "https://www.facebook.com/datenjournalismus/",
-    "https://www.facebook.com/sumpo2019/photos/lcacfp算定のデータ収集などのつまずきを解消-epd実務最前線6296社のlcaコンサルが算定第三者検証開示の勘所をステップ別に解説参加無料オンライン-取引/1673807014751084/"
+    "https://www.facebook.com/WatchdogAccuracyNewsJapan/posts/お知らせファクトチェック-イニシアティブｆｉｊがnpo法人になりましたこのたび日本報道検証機構はｆｉｊの会員となり日本で初めてファクトチェックを実施してきた実績/1871285862943536/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
    "query": "データ報道の表計算の点検と検証の手引き（GIJN・DataJournalism.com・ethosrisk の OSINT の実務。前回 WebFetch 不達の本文を取る） note 社長",
    "results": [
-    "https://www.tisi.jp/special/security-diagnosis-column-019/",
-    "https://www.youtube.com/watch?v=lr-4eNnBKNA",
-    "https://ja.exploratory.io/note/kanaugust/2825695731264545/note_content/note.html",
-    "https://www.trendmicro.com/ja_jp/what-is/threat-detection/open-source-intelligence-osint.html",
-    "https://www.crowdstrike.com/ja-jp/cybersecurity-101/threat-intelligence/open-source-intelligence-osint/",
-    "https://www.sun-denshi.co.jp/df/shadowdragon-news/shadowdragon-news-982/",
+    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
+    "https://note.com/hwtnv/n/n0ad7dbf32718",
     "https://scientia-security.github.io/translation/2019-OSINT-Guide.html",
-    "https://www.octoparse.jp/blog/what-is-osint",
-    "https://note.com/tag/OSINT"
+    "https://codebook.machinarecord.com/cyber-intelligence/osint/15117/",
+    "https://product.sct.co.jp/blog/security/what-is-osint",
+    "https://note.com/4989er/n/n40c8fd7dc601",
+    "https://www.youtube.com/watch?v=mVzcLDKHvyc",
+    "https://osint.dev/articles",
+    "https://x.com/osint_journo"
    ],
    "engines": [
     "yahoo_jp"
@@ -512,14 +497,14 @@
    "query": "データ報道の表計算の点検と検証の手引き（GIJN・DataJournalism.com・ethosrisk の OSINT の実務。前回 WebFetch 不達の本文を取る） X 投稿",
    "results": [
     "https://ethosrisk.com/blog/osint-best-practices/",
+    "https://www.tisi.jp/special/security-diagnosis-column-019/",
     "https://www.youtube.com/watch?v=lr-4eNnBKNA",
-    "https://scientia-security.github.io/translation/2019-OSINT-Guide.html",
-    "https://www.crowdstrike.com/ja-jp/cybersecurity-101/threat-intelligence/open-source-intelligence-osint/",
+    "https://support.site24x7.com/portal/ja/community/topic/complaince-report-in-digital-risk-analyzer",
     "https://www.trendmicro.com/ja_jp/what-is/threat-detection/open-source-intelligence-osint.html",
-    "https://nii-auth.atlassian.net/wiki/spaces/meatmailniiacjp/pages/36274344",
-    "https://www.ibm.com/jp-ja/think/topics/osint",
+    "https://www.crowdstrike.com/ja-jp/cybersecurity-101/threat-intelligence/open-source-intelligence-osint/",
+    "https://www.octoparse.jp/blog/what-is-osint",
     "https://www.sans.org/webcasts/nextstep-osint-practical-image-video-verification-techniques-ja",
-    "https://product.sct.co.jp/blog/security/what-is-osint"
+    "https://osint.jp/"
    ],
    "engines": [
     "yahoo_jp"
@@ -535,9 +520,9 @@
     "https://www.linkedin.com/top-content/recruitment-hr/reference-checking-techniques/how-to-verify-engineering-information-sources/",
     "https://www.linkedin.com/pulse/ai-assisted-investigative-journalism-pakistan-practical-aleem-ajkgf",
     "https://www.linkedin.com/pulse/ai-assisted-investigative-journalism-pakistan-practical-aleem-vpv4f",
+    "https://www.linkedin.com/in/gisela-perez-de-acha",
     "https://www.linkedin.com/posts/ayushmeshram22_cybersecurity-osint-threatintelligence-activity-7393891310157516800-U8wx",
     "https://www.linkedin.com/posts/pete-sherlock-99080a167_a-few-people-have-reached-out-on-here-recently-activity-7505667048425992194-141y",
-    "https://ae.linkedin.com/in/isaacarroyov",
     "https://www.linkedin.com/top-content/technology/ethical-hacking-techniques/open-source-intelligence-osint/"
    ],
    "engines": [
@@ -548,10 +533,10 @@
   }
  ],
  "missing": {
-  "突き合わせ・推定": "記載なし（読んだ29頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ29頁・検索12回）"
+  "突き合わせ・推定": "記載なし（読んだ26頁・検索12回）",
+  "一次情報の探し方": "記載なし（読んだ26頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 7,
+ "runs": 8,
  "first_researched_at": "2026-11-07T23:55:56.211871+00:00"
 }
