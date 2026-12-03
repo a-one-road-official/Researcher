@@ -1,0 +1,396 @@
+{
+ "name": "Autoblok S.p.A.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T23:44:38.950516+00:00",
+ "official_url": "https://autoblok.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Advancements in Machine Learning for Predictive Maintenance",
+    "url": "https://autoblok.com/",
+    "pass": 1
+   },
+   {
+    "quote": "At Autoblok, we're committed to harnessing the power of artificial intelligence (AI) to drive innovation and efficiency across various industries. One area where AI has made significant strides is predictive maintenance.",
+    "url": "https://autoblok.com/",
+    "pass": 1
+   },
+   {
+    "quote": "By leveraging machine learning algorithms, our systems can analyze vast amounts of data from sensors, equipment, and other sources to predict when maintenance is required, reducing downtime and increasing overall productivity.",
+    "url": "https://autoblok.com/",
+    "pass": 1
+   },
+   {
+    "quote": "By processing data closer to its source, edge computing enables faster insights and more informed decisions, further enhancing operational efficiency and competitiveness.",
+    "url": "https://autoblok.com/",
+    "pass": 1
+   },
+   {
+    "quote": "As AI and automation continue to transform industries, it's essential to consider the impact on the workforce. While some jobs may become obsolete, new ones will emerge that require different skill sets.",
+    "url": "https://autoblok.com/",
+    "pass": 1
+   },
+   {
+    "quote": "At Autoblok, we're committed to upskilling and reskilling our employees to ensure they remain relevant in an ever-changing job market.",
+    "url": "https://autoblok.com/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "At Autoblok, we're committed to upskilling and reskilling our employees to ensure they remain relevant in an ever-changing job market.",
+    "url": "https://autoblok.com/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "修理やメンテナンスのご依頼はすべて日本で対応できるように致しました",
+    "url": "https://www.smwautoblok.co.jp/about/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "MAG-Autoblok Tecnomagnete S.p.A. | LinkedIn MAG AUTOBLOK Tecnomagnete is the evolution of the well known Italian company established in the early 70’s with the target to research and implement innovative magnetic solutions for the...",
+    "url": "https://it.linkedin.com/company/mag-autoblok-tecnomagnete",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://autoblok.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jp.e-suptec.com/smw-autoblok/12214/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.yusaki-japan.com/smwautoblok",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smwautoblok.co.jp/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yusaki.jp/026116-%E8%A3%BD%E5%93%81%E8%B2%A9%E5%A3%B2_%E6%97%A5%E6%9C%AC-Smw_Autoblok-0-2753",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jabra.com/ja-jp/where-to-buy/authorized-distributors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.siasun.com/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smwautoblok.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smwautoblok.com/us/en/sales/sales-worldwide/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marketresearchintellect.com/ja/companies/smw-autoblok-spa/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smwautoblok.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/abas-erp/case-study/smw-autoblok-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mtdcnc.com/case-studies/smw-autoblok/the-story-behind-smw-autoblok-told-by-someone-whos-lived-it-since-1966/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mtdcnc.com/case-studies/smw-autoblok/quality-at-smw-autoblok-they-use-their-own-products-to-make-their-products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/smw-autoblok",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hostadvice.com/reseller/white-label-hosting/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://fitsmallbusiness.com/best-white-label-crm/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://reply.io/blog/best-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/smw-autoblok-s-a-r-l",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://incfact.com/company/smwautoblok-wheeling-il/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/SMW_AUTOBLOK_S.A.R.L",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zippia.com/smw-autoblok-careers-1581322/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://it.linkedin.com/company/mag-autoblok-tecnomagnete",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Autoblok S.p.A. 日本 導入",
+   "results": [
+    "https://jp.e-suptec.com/smw-autoblok/12214/",
+    "https://www.yusaki-japan.com/smwautoblok",
+    "https://www.smwautoblok.co.jp/catalog/",
+    "https://www.yusaki.jp/026116-製品販売_日本-Smw_Autoblok-0-2753",
+    "https://www.enapart.co.jp/ブランデー/smw-autoblok/12214",
+    "https://www.yusaki.jp/IDNR016952-製品販売_日本-Smw_Autoblok-0-2753",
+    "https://www.smwautoblok.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Autoblok S.p.A. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jabra.com/ja-jp/where-to-buy/authorized-distributors",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "https://en.siasun.com/ja/",
+    "https://www.parker.com/jp/ja/home.html",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://jp.brinks.com/local-overview"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Autoblok S.p.A. Japan",
+   "results": [
+    "https://www.smwautoblok.co.jp/",
+    "https://www.smwautoblok.com/us/en/sales/sales-worldwide/",
+    "https://www.marketresearchintellect.com/ja/companies/smw-autoblok-spa/",
+    "https://www.smwautoblok.co.jp/about/",
+    "https://www.smwautoblok.com/wp-content/uploads/2026/01/SMW-AUTOBLOK_JAWS-CATALOGUE_2025_EN.pdf",
+    "https://www.yusaki-japan.com/smwautoblok",
+    "https://jpn.bizdirlib.com/node/121953"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Autoblok S.p.A. manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/abas-erp/case-study/smw-autoblok-customer-case-study",
+    "https://mtdcnc.com/case-studies/smw-autoblok/the-story-behind-smw-autoblok-told-by-someone-whos-lived-it-since-1966/",
+    "https://mtdcnc.com/case-studies/smw-autoblok/quality-at-smw-autoblok-they-use-their-own-products-to-make-their-products/",
+    "https://www.casestudies.com/customer/smw-autoblok",
+    "https://www.cati.com/case-study/smw-autoblok/",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/smw-autoblok-spannsysteme-gmbh.pdf",
+    "https://www.autoblocks.co/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Autoblok S.p.A. white label OR reseller OR partner program",
+   "results": [
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://hostadvice.com/reseller/white-label-hosting/",
+    "https://fitsmallbusiness.com/best-white-label-crm/",
+    "https://reply.io/blog/best-saas-reseller-programs/",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://www.emailvendorselection.com/best-white-label-saas-software-services/",
+    "https://www.personizely.net/blog/white-label-saas"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Autoblok S.p.A. founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/smw-autoblok-s-a-r-l",
+    "https://incfact.com/company/smwautoblok-wheeling-il/",
+    "https://growjo.com/company/SMW_AUTOBLOK_S.A.R.L",
+    "https://www.zippia.com/smw-autoblok-careers-1581322/revenue/",
+    "https://rocketreach.co/smw-autoblok-group-profile_b5c8f240f42e3653",
+    "https://www.easyleadz.com/company/smw-autoblok-group/financials",
+    "https://www.cbinsights.com/company/smw-autoblok/financials"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Autoblok S.p.A.",
+   "results": [
+    "https://note.com/lithe_allium4803",
+    "https://note.com/kentabright",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/bold_python7608/n/na72dfe2e1491",
+    "https://note.com/thomasnano/n/nf976333576bb"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Autoblok S.p.A.",
+   "results": [
+    "https://x.com/SMWTelbrook",
+    "https://x.com/prac_machinist/status/2099570123661054005",
+    "https://about.x.com/en",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x",
+    "https://x.com/calvinwatkins/status/2122107467010036165"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Autoblok S.p.A.",
+   "results": [
+    "https://www.linkedin.com/company/smw-autoblok",
+    "https://www.linkedin.com/company/autoblok-spa",
+    "https://it.linkedin.com/company/mag-autoblok-tecnomagnete",
+    "https://de.linkedin.com/company/smw-autoblok",
+    "https://in.linkedin.com/company/smw-autoblok-workholding",
+    "https://it.linkedin.com/company/oml-autoblok-group",
+    "https://de.linkedin.com/company/mag-autoblok-tecnomagnete"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Autoblok S.p.A.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Autoblok S.p.A. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.expansion.com/ejecutivo-administrador/autoblok-spa_4077295_G50.html",
+    "https://rocketreach.co/autoblok-spa-management_b7367064c43c6eff",
+    "https://www.cbinsights.com/company/smw-autoblok/people",
+    "https://www.productionmachining.com/articles/first-imts-as-smw-autobloks-president-and-ceo-2",
+    "https://www.linkedin.com/in/larry-robbins-479a88b",
+    "https://www.marketresearchintellect.com/ja/companies/smw-autoblok-spa/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Autoblok S.p.A. X 投稿",
+   "results": [
+    "https://www.smwautoblok.com/it/it/",
+    "https://www.smwautoblok.com/it/en/contact-us/",
+    "https://www.youtube.com/channel/UCC3YuPosDlQ_xOcLaHNjXiQ/featured",
+    "https://www.facebook.com/SMWAutoblokGroup/",
+    "https://www.info-clipper.com/en/company/italy/autoblok-spa.itd7955ma.html",
+    "https://www.marketresearchintellect.com/ja/companies/smw-autoblok-spa/",
+    "https://www.youtube.com/@autoblok"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

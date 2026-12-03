@@ -1,0 +1,396 @@
+{
+ "name": "METAFORGEX MAKİNA SAN.TİC.LTD.ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T00:27:24.646289+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/brand/metaforgex-makina-santicltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "Metal - sheet metal processing machines",
+    "url": "https://www.maktekfuari.com/en/brand/metaforgex-makina-santicltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/brand/metaforgex-makina-santicltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/metaforgex-makina-santicltdsti",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "METAFORGEX MAKİNA SAN.TİC.LTD.ŞTİ. | Machineer — Oct 13, 2026 · METAFORGEX MAKİNA SAN.TİC.LTD.ŞTİ. - Metal İşleme Makineleri - Selçuklu, Konya. Metal işleme ve yan sanayi firmalarını, ürünlerini ve satın alma taleplerini...",
+    "url": "https://machineer.com.tr/tr/firmalar/metaforgex-makina",
+    "pass": 3
+   },
+   {
+    "quote": "METAFORGEX MAKİNA SAN.TİC.LTD.ŞTİ. - maktekfuari.com — MAKTEK AVRASYA 2026 9. Uluslararası Takım Tezgahları, Metal - Sac İşleme Makineleri, Tutucular - Kesici Takımlar, Kalite Kontrol - Ölçüm Sistemleri, CAD/CAM, PLM Yazılımları ve Üretim Teknolojileri Fuarı",
+    "url": "https://www.maktekfuari.com/brand/metaforgex-makina-santicltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "METAFORGEX MAKİNA SAN.TİC.LTD.ŞTİ. - maktekfuari.com — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/brand/metaforgex-makina-santicltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "METAFORGEX MAKİNA SAN.TİC.LTD.ŞTİ. - maktekfuari.com — Uluslararası Takım Tezgahları, Metal - Sac İşleme Makineleri, Tutucular - Kesici Takımlar, Kalite Kontrol - Ölçüm Sistemleri, CAD/CAM, PLM Yazılımları ve Üretim Teknolojileri Fuarı.",
+    "url": "https://www.maktekfuari.com/brand/metaforgex-makina-santicltdsti",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://machineer.com.tr/tr/firmalar/metaforgex-makina",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/metaforgex-makina-santicltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gentesmakina.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/metaforgex-makina-santicltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://machineer.com.tr/tr/firmalar/metaforgex-makina",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/metaforgex-makina-santicltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metamak.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/metaforgex-makina-santicltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://machineer.com.tr/tr/firmalar/metaforgex-makina",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://metamak.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Meta_Trafo_Makina_San_Ve_Tic_Ltd_Sti_en_24079387.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/metaforgex-makina-santicltdsti",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "METAFORGEX MAKİNA SAN.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://machineer.com.tr/tr/firmalar/metaforgex-makina",
+    "https://www.maktekfuari.com/brand/metaforgex-makina-santicltdsti",
+    "https://mukellef.info/6191322702",
+    "https://www.metodmakina.com/",
+    "https://www.maktekfuari.com/en/brand/metaforgex-makina-santicltdsti",
+    "https://metaformakina.com/",
+    "https://metamak.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社METAFORGEX MAKİNA SAN.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://machineer.com.tr/tr/firmalar/metaforgex-makina",
+    "https://www.maktekfuari.com/brand/metaforgex-makina-santicltdsti",
+    "https://www.metodmakina.com/",
+    "https://mkmakina.com/",
+    "https://www.maktekfuari.com/en/brand/metaforgex-makina-santicltdsti",
+    "https://metaformakina.com/",
+    "https://metamak.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "METAFORGEX MAKİNA SAN.TİC.LTD.ŞTİ. 株式会社",
+   "results": [
+    "https://machineer.com.tr/tr/firmalar/metaforgex-makina",
+    "https://www.maktekfuari.com/brand/metaforgex-makina-santicltdsti",
+    "https://mukellef.info/6191322702",
+    "https://mkmakina.com/",
+    "https://www.maktekfuari.com/en/brand/metaforgex-makina-santicltdsti",
+    "https://metaformakina.com/",
+    "https://metamak.com.tr/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＭＥＴＡＦＯＲＧＥＸ　ＭＡＫİＮＡ　ＳＡＮ．ＴİＣ．ＬＴＤ．ŞＴİ．",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/metaforgex-makina-santicltdsti",
+    "https://www.maktekfuari.com/brand/metaforgex-makina-santicltdsti",
+    "https://machineer.com.tr/tr/firmalar/metaforgex-makina",
+    "https://metaformakina.com/",
+    "https://metamak.com.tr/",
+    "https://metaformakina.com/iletisim.html",
+    "https://www.gentesmakina.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "METAFORGEXMAKİNASAN.TİC.LTD.ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "METAFORGEX MAKİNA SAN.TİC.LTD.ŞTİ. Japan",
+   "results": [
+    "https://machineer.com.tr/tr/firmalar/metaforgex-makina",
+    "https://www.maktekfuari.com/brand/metaforgex-makina-santicltdsti",
+    "https://metamak.com.tr/",
+    "https://www.maktekfuari.com/en/brand/metaforgex-makina-santicltdsti",
+    "https://metaformakina.com/",
+    "https://metamakine.com/",
+    "https://www.metagroup.com.tr/iletisim"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "METAFORGEX MAKİNA SAN.TİC.LTD.ŞTİ. 日本",
+   "results": [
+    "https://machineer.com.tr/tr/firmalar/metaforgex-makina",
+    "https://www.maktekfuari.com/brand/metaforgex-makina-santicltdsti",
+    "https://www.maktekfuari.com/en/brand/metaforgex-makina-santicltdsti",
+    "https://metaformakina.com/",
+    "https://metaformakina.com/kurumsal.html",
+    "https://metamak.com.tr/",
+    "https://www.matechmak.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "METAFORGEX MAKİNA SAN.TİC.LTD.ŞTİ. K.K.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "METAFORGEX MAKİNA SAN.TİC.LTD.ŞTİ. 日本 導入",
+   "results": [
+    "https://machineer.com.tr/tr/firmalar/metaforgex-makina",
+    "https://www.maktekfuari.com/brand/metaforgex-makina-santicltdsti",
+    "https://www.gentesmakina.com/",
+    "https://www.maktekfuari.com/en/brand/metaforgex-makina-santicltdsti",
+    "https://metaformakina.com/",
+    "https://metamak.com.tr/",
+    "https://www.metodmachine.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "METAFORGEX MAKİNA SAN.TİC.LTD.ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "METAFORGEX MAKİNA SAN.TİC.LTD.ŞTİ. Japan",
+   "results": [
+    "https://machineer.com.tr/tr/firmalar/metaforgex-makina",
+    "https://www.maktekfuari.com/brand/metaforgex-makina-santicltdsti",
+    "https://metamak.com.tr/",
+    "https://www.maktekfuari.com/en/brand/metaforgex-makina-santicltdsti",
+    "https://metaformakina.com/",
+    "https://metamakine.com/",
+    "https://www.metagroup.com.tr/iletisim"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "METAFORGEX MAKİNA SAN.TİC.LTD.ŞTİ. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "METAFORGEX MAKİNA SAN.TİC.LTD.ŞTİ. white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "METAFORGEX MAKİNA SAN.TİC.LTD.ŞTİ. founded funding employees revenue",
+   "results": [
+    "https://machineer.com.tr/tr/firmalar/metaforgex-makina",
+    "https://metamak.com.tr/",
+    "https://www.emis.com/php/company-profile/TR/Meta_Trafo_Makina_San_Ve_Tic_Ltd_Sti_en_24079387.html",
+    "https://www.maktekfuari.com/brand/metaforgex-makina-santicltdsti",
+    "https://www.emis.com/php/company-profile/TR/Meta-for_Makine_Ve_Kalip_Sanayi_Ticaret_Ltd_Sti_en_3863743.html",
+    "https://www.maktekfuari.com/en/brand/metaforgex-makina-santicltdsti",
+    "https://metaformakina.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com METAFORGEX MAKİNA SAN.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://note.com/tag/工藤公康",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/hippo1/n/n7efeb77c4fc7",
+    "https://note.com/keizokuramoto/n/nef2f6f1c855d",
+    "https://note.com/tag/ザ・ファーザー・ミスアドベンチャー・オブ・クリフ・ブース",
+    "https://note.com/noted_pothos7691/n/nfaa8c322d641",
+    "https://note.com/cm_blog/n/nbdaeb58571a2"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com METAFORGEX MAKİNA SAN.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://x.com/CrommacG",
+    "https://jf.x.com/images/media-preview/2113541052632281462",
+    "https://x.com/x_forge57956",
+    "https://x.com/TerttyW52256",
+    "https://x.com/ozka_makina",
+    "https://x.com/neri_ltd",
+    "https://x.com/MetaForgee"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com METAFORGEX MAKİNA SAN.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://www.linkedin.com/company/matech-maki̇na-san-ve-ti̇c-ltd-şti̇",
+    "https://tr.linkedin.com/in/metod-makina-16a548203",
+    "https://www.linkedin.com/company/mecmot/",
+    "https://et.linkedin.com/company/metaforce-trading-llc",
+    "https://tr.linkedin.com/company/metkrom",
+    "https://tr.linkedin.com/company/meta-mak-metalurji̇-maki̇na-mümessi̇lli̇k-ltd-şti̇",
+    "https://tr.linkedin.com/company/meta-otomasyon-mekatronik-ltd-şti-"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com METAFORGEX MAKİNA SAN.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://www.facebook.com/maktemmakina/",
+    "https://www.facebook.com/metmakinaelektrik/",
+    "https://www.facebook.com/MetaForLtdSti/",
+    "https://www.facebook.com/Akemmakina/",
+    "https://www.facebook.com/p/META-Makine-Elektrik-Mühendislik-TicLtdŞti-100054293780369/",
+    "https://www.facebook.com/eskinmakina/",
+    "https://www.facebook.com/METASOKET/about/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "METAFORGEX MAKİNA SAN.TİC.LTD.ŞTİ. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "METAFORGEX MAKİNA SAN.TİC.LTD.ŞTİ. X 投稿",
+   "results": [
+    "https://machineer.com.tr/tr/firmalar/metaforgex-makina",
+    "https://www.maktekfuari.com/brand/metaforgex-makina-santicltdsti",
+    "https://www.matechmak.com/",
+    "https://metaformakina.com/iletisim.html",
+    "https://www.maktekfuari.com/en/brand/metaforgex-makina-santicltdsti",
+    "https://metaformakina.com/",
+    "https://metamak.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）"
+ }
+}

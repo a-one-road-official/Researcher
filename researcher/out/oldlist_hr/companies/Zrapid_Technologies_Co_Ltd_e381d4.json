@@ -1,0 +1,507 @@
+{
+ "name": "Zrapid Technologies Co., Ltd.",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-02T23:17:17.886395+00:00",
+ "official_url": "https://www.zrapid.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "ZRapid Tech - Innovator of 3D printing technologies",
+    "url": "https://www.zrapid.com/en/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "SLA 3D Printer",
+    "url": "https://www.zrapid.com/en/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "Ultra fast precise building, dynamic focusing technology",
+    "url": "https://www.zrapid.com/en/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "SLM 3D Printer",
+    "url": "https://www.zrapid.com/en/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "Independent intellectual property rights, Focus on complex metal customization",
+    "url": "https://www.zrapid.com/en/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "SLS 3D Printer",
+    "url": "https://www.zrapid.com/en/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "AMC 3D Printer",
+    "url": "https://www.zrapid.com/en/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "iDEN 3D Printer",
+    "url": "https://www.zrapid.com/en/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "Innovator of China 3D printing technologies",
+    "url": "https://www.zrapid.com/en/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printer",
+    "url": "https://www.zrapid.com/en/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "SLA 3D Printer (Resin)",
+    "url": "https://www.zrapid.com/en/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "SLM 3D Printer (Metal)",
+    "url": "https://www.zrapid.com/en/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "SLS 3D Printer (Nylon)",
+    "url": "https://www.zrapid.com/en/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "AMC 3D Printer (Ceramics)",
+    "url": "https://www.zrapid.com/en/index.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Flexible support, Intelligent array, Ultimate scan",
+    "url": "https://www.zrapid.com/en/index.html",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us | Purchase",
+    "url": "https://www.zrapid.com/en/index.html",
+    "pass": 1
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ZRapid Technologies - LinkedIn ZRapid Technologies - LinkedIn LinkedIn https://www.linkedin.com > zrapid",
+    "url": "https://www.linkedin.com/company/zrapid",
+    "pass": 3
+   },
+   {
+    "quote": "ZRapid Technologies - 领英 ZRapid Technologies - 领英 LinkedIn https://cn.linkedin.com > zrapid",
+    "url": "https://cn.linkedin.com/company/zrapid",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.zrapid.com/en/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://3dprinter.be-full.jp/products/zrapid/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://doho.co.jp/3d-print-business/zrapid/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=uAyLzTGni1s",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2506/03/news006.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zero-tek.com/en/contactus.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://doho.co.jp/3d-print-business/zrapid/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=CX8hxDfg9oE",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://sharelab.jp/company/zrapid-tech/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zero-tek.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=YKFgFfUF6zg",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.fabbaloo.com/2016/07/who-is-zrapid-tech-and-why-dont-you-know-about-them",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/zrapid-europe",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.stratasys.com/en/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ricoh-usa.com/en/insights/case-studies/rapid-prototyping-additive-manufacturing-lab",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://proto3000.com/resources/case_studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://markforged.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentz.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getquantic.com/become-white-label-software-reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.zero-tek.com/en/aboutus.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.voxelmatters.com/these-are-the-top-10-polymer-am-companies-by-revenue-in-2024/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.crunchbase.com/venture/3d-printing-venture-funding-fsrd-dm-mkfg/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fabbaloo.com/2016/07/who-is-zrapid-tech-and-why-dont-you-know-about-them",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/zrapid",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/company/zrapid",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/zrapid",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Zrapid Technologies 日本 導入",
+   "results": [
+    "https://3dprinter.be-full.jp/products/zrapid/",
+    "https://doho.co.jp/3d-print-business/zrapid/",
+    "https://www.youtube.com/watch?v=uAyLzTGni1s",
+    "https://monoist.itmedia.co.jp/mn/articles/2506/03/news006.html",
+    "https://sharelab.jp/company/zrapid-tech/",
+    "https://x.com/3dpZrapid",
+    "https://news.aperza.jp/%E3%83%95%E3%83%9E%E3%82%AD%E3%83%A9%E3%83%BC%E3%80%81%E7%94%A3%E6%A5%AD%E7%94%A83d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%80%8Czrapid-isla-bybfull%E3%80%8D%E5%B0%8E%E5%85%A5%E3%81%A7%E6%9D%90/",
+    "https://www.ipros.com/product/detail/2000819630/",
+    "https://prtimes.jp/main/html/rd/p/000000594.000019615.html",
+    "https://doho.co.jp/3d-print-business/zrapid/lp/zoukei/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Zrapid Technologies 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.zero-tek.com/en/contactus.html",
+    "https://doho.co.jp/3d-print-business/zrapid/about",
+    "https://www.youtube.com/watch?v=CX8hxDfg9oE",
+    "https://sharelab.jp/company/zrapid-tech/",
+    "https://3dprinter.be-full.jp/products/zrapid/",
+    "https://www.zero-tek.com/en/honor.html",
+    "https://x.com/3dpZrapid",
+    "https://doho.co.jp/3d-print-business/zrapid/faq",
+    "https://www.youtube.com/watch?v=uAyLzTGni1s",
+    "https://en.wikipedia.org/wiki/Rapidus"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Zrapid Technologies Japan",
+   "results": [
+    "https://www.zero-tek.com/en/",
+    "https://www.youtube.com/watch?v=YKFgFfUF6zg",
+    "https://www.fabbaloo.com/2016/07/who-is-zrapid-tech-and-why-dont-you-know-about-them",
+    "https://www.linkedin.com/company/zrapid-europe",
+    "https://anima.eu/zrapid",
+    "https://zrapid.en.made-in-china.com/",
+    "https://www.zero-tek.com/en/history.html",
+    "https://www.3dnatives.com/en/zrapid-targets-expansion-into-europe-with-islm-3d-printer-range-050520254/",
+    "https://www.treatstock.com/machines/item/425-sla660",
+    "https://www.zero-tek.com/en/index.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Zrapid Technologies manufacturing customer case study",
+   "results": [
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://www.ricoh-usa.com/en/insights/case-studies/rapid-prototyping-additive-manufacturing-lab",
+    "https://proto3000.com/resources/case_studies/",
+    "https://markforged.com/resources/case-studies",
+    "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "https://www.sciencedirect.com/science/article/pii/S221282711500863X",
+    "https://www.youtube.com/watch?v=YKFgFfUF6zg",
+    "https://blog.bambulab.com/tag/case-study/",
+    "https://www.hp.com/us-en/printers/3d-printers/resources/case-studies-resources.html",
+    "https://www.zero-tek.com/en/index.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Zrapid Technologies white label OR reseller OR partner program",
+   "results": [
+    "https://www.agentz.ai/partners",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://getquantic.com/become-white-label-software-reseller/",
+    "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "https://www.wirediq.com/partners/white-label-program/",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://www.zero-tek.com/en/",
+    "https://3innovative.com/white-label",
+    "https://webinone.com/reseller-program",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Zrapid Technologies founded funding employees revenue",
+   "results": [
+    "https://www.zero-tek.com/en/aboutus.html",
+    "https://www.voxelmatters.com/these-are-the-top-10-polymer-am-companies-by-revenue-in-2024/",
+    "https://news.crunchbase.com/venture/3d-printing-venture-funding-fsrd-dm-mkfg/",
+    "https://www.fabbaloo.com/2016/07/who-is-zrapid-tech-and-why-dont-you-know-about-them",
+    "https://www.youtube.com/watch?v=YKFgFfUF6zg",
+    "https://www.linkedin.com/company/zrapid",
+    "https://www.nanalyze.com/2023/04/3d-printing-startups-disrupt-industry/",
+    "https://dealroom.co/lists/3d-printing-startups/",
+    "https://www.instagram.com/reel/DPnrOnBgRwp/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com Zrapid Technologies",
+   "results": [
+    "https://note.com/fair_tern282/n/n38c6a941cd6f?hl=en",
+    "https://note.com/clean_quoll6918/n/n40366beac2a1",
+    "https://note.com/fair_tern282/n/n38c6a941cd6f",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/tag/オデュッセイア",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/ngtlegal/n/n7cc5468f3ab1"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com Zrapid Technologies",
+   "results": [
+    "https://x.com/3dpZrapid",
+    "https://x.com/ICRAD_EU",
+    "https://x.com/nextengine",
+    "https://x.com/darkpulse",
+    "https://x.com/gewuerleo/status/2126562781059252521",
+    "https://x.com/zrapid3d",
+    "https://x.com/CDG_3DTech",
+    "https://x.com/",
+    "https://x.com/brane_mija64426/status/2064805296694854087",
+    "https://x.com/3Dnatives"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:linkedin.com Zrapid Technologies",
+   "results": [
+    "https://www.linkedin.com/company/zrapid-europe",
+    "https://www.linkedin.com/company/zrapid",
+    "https://cn.linkedin.com/company/zrapid",
+    "https://in.linkedin.com/company/shreerapidtechnologies",
+    "https://sv.linkedin.com/company/zrapid",
+    "https://www.linkedin.com/company/applied-rapid-technologies",
+    "https://uk.linkedin.com/company/paragon-rapid-technologies",
+    "https://in.linkedin.com/in/shashidhar-kumar-a0370639",
+    "https://www.linkedin.com/company/rapid-technologies",
+    "https://cn.linkedin.com/in/zrapid-tek-0036ba117"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Zrapid Technologies",
+   "results": [
+    "https://www.facebook.com/shreerapidtechnologies/",
+    "https://www.facebook.com/3dsystemscorp/posts/3d-systems-is-excited-to-announce-that-elmet-technologies-is-utilizing-the-dmp-f/1490228929816005/",
+    "https://www.facebook.com/ParagonRT/",
+    "https://www.facebook.com/shreerapidtechnologies/posts/expanding-innovation-at-shree-rapid-technologies-we-have-installed-the-3d-system/1080251470781524/",
+    "https://www.facebook.com/zrapid3D/posts/not-every-metal-part-needs-a-large-build-platform-as-industries-move-toward-mini/1315242427404124/",
+    "https://www.facebook.com/raise3d/posts/from-january-2830-japan-3d-printer-co-ltd-will-present-raise3ds-flagship-sls-pri/1665322994446359/",
+    "https://www.facebook.com/srtshreerapidtechnologies/",
+    "https://www.facebook.com/p/Rapid-Technologies-100063670747715/",
+    "https://www.facebook.com/shreerapidtechnologies/posts/%F0%9D%97%98%F0%9D%98%85%F0%9D%97%B0%F0%9D%97%B9%F0%9D%98%82%F0%9D%98%80%F0%9D%97%B6%F0%9D%98%83%F0%9D%97%B2-%F0%9D%97%A2%F0%9D%97%B3%F0%9D%97%B3%F0%9D%97%B2%F0%9D%97%BF-get-22-free-pla-filament-bundles-withraise3d-technologies-e2-max/1091311569675514/",
+    "https://www.facebook.com/zrapid3D/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Zrapid Technologies note 社長",
+   "results": [
+    "https://www.zero-tek.com/en/aboutus.html",
+    "https://www.linkedin.com/company/zrapid",
+    "https://www.zero-tek.com/en/honor.html",
+    "https://note.com/firstloop_tech/n/na2dcd07890f5",
+    "https://sharelab.jp/company/zrapid-tech/",
+    "https://3dprintingindustry.com/news/new-context-report-highlights-24-sales-drop-in-chaotic-3d-printing-industry-235712/",
+    "https://www.anima.gr/isla880",
+    "https://3dprinter.be-full.jp/products/zrapid/",
+    "https://www.anima.eu/islm280",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Zrapid Technologies X 投稿",
+   "results": [
+    "https://www.zero-tek.com/en/Article160930.html",
+    "https://x.com/hyperknot",
+    "https://www.instagram.com/reel/DaTqzecBfrJ/",
+    "https://news.sharelab.jp/3dp-news/plastics-3dprinter/bfull_220614/",
+    "https://zenn.dev/beachone1155/articles/20251001-x-automation",
+    "https://www.zoho.com/jp/social/twitter.html",
+    "https://twitter.com/ZZR250_type90/status/1068694338249490434",
+    "https://x.com/i/communities/1724390935406981529",
+    "https://n2p.co.jp/blog/twitter-wiki/twitter-commercial-picture/",
+    "https://x.com/zrapid3d"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）"
+ }
+}

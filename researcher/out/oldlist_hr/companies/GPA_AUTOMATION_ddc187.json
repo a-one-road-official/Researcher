@@ -1,0 +1,564 @@
+{
+ "name": "GPA AUTOMATION",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-02T23:29:52.128371+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "GPA (@g_p_automation) / X GPA @g_p_automation NEW ACCOUNT: @ GPAUTOMATION global-business.net Joined January 2021",
+    "url": "https://x.com/g_p_automation",
+    "pass": 3
+   },
+   {
+    "quote": "️ Introducing GPA: GUI Process Automation from Salesforce AI ... In pilot testing against Gemini 3 Pro's computer-use agent, GPA achieved 100% success rate at ~10× faster execution across 16 desktop GUI tasks. No prompt engineering.",
+    "url": "https://x.com/SFResearch/status/2039877292361462048",
+    "pass": 3
+   },
+   {
+    "quote": "From One Demo to Reliable Automation: How GPA Reimagines GUI ... Apr 7, 2026 · From One Demo to Reliable Automation: How GPA Reimagines GUI Process Automation www.salesforce.com",
+    "url": "https://x.com/SFResearch/status/2041570973858615753",
+    "pass": 3
+   },
+   {
+    "quote": "Introducing GPA : GUI Process Automation from Salesforce AI ... Introducing 🔥GPA🔥: GUI Process Automation from Salesforce AI Research Project page: https://t.co/ip6EK32PoH Demo: https://t.co/Ixi80Ux0fl Submitting receipts, logging customer meeting notes, navigating clunky enterprise UIs… all on autopilot.",
+    "url": "https://x.com/LiJunnan0409/status/2039917609509155201",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "GPA - LinkedIn Global Process Automation™ (GPA) is a full-service industrial technology solutions provider specializing in Discrete & Process Automation, OT Infrastructure & ICS Cybersecurity, and ...",
+    "url": "https://www.linkedin.com/company/global-process-automation",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Global Process Automation | Wilmington NC - FacebookGlobal - At GPA, automation is not just about technology. It ...Grupo GPA | León - FacebookGPA is a full-service... - Global Process Automation - FacebookAt GPA’s Ruston office, we’re hitting all the right notes ...GPA selected to plan, build... - Global Process Automation ...Inductive Automation has... - Global Process Automation Nov 10, 2026 · ",
+    "url": "https://www.facebook.com/globalprocessautomation/",
+    "pass": 3
+   },
+   {
+    "quote": "Global - At GPA, automation is not just about technology. It ... Sep 30, 2025 · At GPA, automation is not just about technology. It is about people. In our latest employee spotlight, Process Automation Manager Andrew Jones shares...",
+    "url": "https://www.facebook.com/globalprocessautomation/photos/at-gpa-automation-is-not-just-about-technology-it-is-about-peoplein-our-latest-e/1195529052595570/",
+    "pass": 3
+   },
+   {
+    "quote": "Grupo GPA | León - FacebookGPA is a full-service... - Global Process Automation - FacebookAt GPA’s Ruston office, we’re hitting all the right notes ...GPA selected to plan, build... - Global Process Automation ...Inductive Automation has... - Global Process Automation Sep 30, 2026 · Para GPA, participar en este tipo de encuentros representa una oportunidad para seguir posicionando el talento y la ",
+    "url": "https://www.facebook.com/gpamex/",
+    "pass": 3
+   },
+   {
+    "quote": "GPA is a full-service... - Global Process Automation - Facebook GPA is a full-service automation and technology development firm dedicated to serving manufacturers around the world. For over 27 years, GPA has been a trusted partner in maximizing efficiency and achieving optimal ROI from industrial assets.",
+    "url": "https://www.facebook.com/globalprocessautomation/posts/gpa-is-a-full-service-automation-and-technology-development-firm-dedicated-to-se/914662420682236/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://thinkgpa.com/ja/gpa-japan-new-av-demo-rooms/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.global-business.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gpa-automation.com/index.php/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gpa-net.co.jp/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.global-business.net/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.glautomation.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gpa-automation.com/index.php/en/guarantee.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fagorautomation.com/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.global-business.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gpa-automation.com/index.php/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thinkgpa.com/our-locations/gpa-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thinkgpa.com/ja/%E7%A7%81%E3%81%9F%E3%81%A1%E3%81%AE%E5%A0%B4%E6%89%80/gpa-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://facturmfg.com/wp-content/uploads/Factur-GPA-Case-Study-2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.gpaglobal.net/our-customers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/ul-solutions/case-study/how-gpa-global-is-empowering-their-manufacturing-sites-to-measure-and-manage-their-carbon-footprint",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.global-business.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sap.com/partners/partner-program",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/gpa-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/gpa-technologies-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/368030-53",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/gpa",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/g_p_automation",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SFResearch/status/2039877292361462048",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SFResearch/status/2041570973858615753",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/LiJunnan0409/status/2039917609509155201",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/global-process-automation",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/globalprocessautomation/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/globalprocessautomation/photos/at-gpa-automation-is-not-just-about-technology-it-is-about-peoplein-our-latest-e/1195529052595570/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/gpamex/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/globalprocessautomation/posts/gpa-is-a-full-service-automation-and-technology-development-firm-dedicated-to-se/914662420682236/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/g_p_automation",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "GPA AUTOMATION",
+   "results": [
+    "https://www.global-business.net/",
+    "https://gpa-automation.com/index.php/en/",
+    "https://www.gpa-automation.com/",
+    "https://www.global-business.net/about",
+    "https://portal.gpa.net/login",
+    "https://www.linkedin.com/company/global-process-automation",
+    "https://gpamex.com/es-MX"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社GPA AUTOMATION",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "GPA AUTOMATION 株式会社",
+   "results": [
+    "https://www.global-business.net/",
+    "https://gpa-automation.com/index.php/en/",
+    "https://www.global-business.net/automation",
+    "https://gpa.jp/",
+    "https://www.gpausa.com/",
+    "https://thinkgpa.com/ja/about-us/",
+    "https://www.gpa-automation.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＧＰＡ　ＡＵＴＯＭＡＴＩＯＮ",
+   "results": [
+    "https://www.global-business.net/",
+    "https://gpa-automation.com/index.php/en/",
+    "https://www.gpa-automation.com/",
+    "https://www.global-business.net/about",
+    "https://portal.gpa.net/login",
+    "https://www.youtube.com/@gpaautomation",
+    "https://www.linkedin.com/company/global-process-automation"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GPAAUTOMATION",
+   "results": [
+    "https://www.youtube.com/@gpaautomation",
+    "https://www.global-business.net/",
+    "https://gpa-automation.com/index.php/en/",
+    "https://www.gpa-automation.com/",
+    "https://www.global-business.net/automation",
+    "https://portal.gpa.net/login",
+    "https://gpamex.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GPA AUTOMATION Japan",
+   "results": [
+    "https://www.global-business.net/",
+    "https://gpa-automation.com/index.php/en/",
+    "https://thinkgpa.com/our-locations/gpa-japan/",
+    "https://thinkgpa.com/ja/私たちの場所/gpa-japan/",
+    "https://www.global-business.net/automation",
+    "https://gpa.jp/",
+    "https://www.gpa-automation.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GPA AUTOMATION 日本",
+   "results": [
+    "https://www.global-business.net/",
+    "https://gpa-automation.com/index.php/en/",
+    "https://thinkgpa.com/ja/gpa-japan-new-av-demo-rooms/",
+    "https://www.gpa-net.co.jp/ja/",
+    "https://thinkgpa.com/ja/私たちの場所/gpa-japan/",
+    "https://gpa.jp/",
+    "https://www.gpa-automation.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GPA AUTOMATION K.K.",
+   "results": [
+    "https://www.global-business.net/",
+    "https://gpa-automation.com/index.php/en/",
+    "https://gpaidentify.com/",
+    "https://www.global-business.net/automation",
+    "https://portal.gpa.net/login",
+    "https://www.linkedin.com/company/global-process-automation",
+    "https://www.gpa-automation.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GPA AUTOMATION 日本 導入",
+   "results": [
+    "https://thinkgpa.com/ja/gpa-japan-new-av-demo-rooms/",
+    "https://www.global-business.net/",
+    "https://gpa-automation.com/index.php/en/",
+    "https://www.gpa-net.co.jp/ja/",
+    "https://thinkgpa.com/ja/私たちの場所/gpa-japan/",
+    "https://gpa.jp/",
+    "https://www.itmedia.co.jp/itselect/rpa/article/6823/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GPA AUTOMATION 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.global-business.net/about",
+    "https://www.glautomation.com/",
+    "https://www.gpa-automation.com/index.php/en/guarantee.html",
+    "https://www.fagorautomation.com/ja/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.jetro.go.jp/world/reports/2026/03/5e0fc55fa6dcbc00.html",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GPA AUTOMATION Japan",
+   "results": [
+    "https://www.global-business.net/",
+    "https://gpa-automation.com/index.php/en/",
+    "https://thinkgpa.com/our-locations/gpa-japan/",
+    "https://thinkgpa.com/ja/私たちの場所/gpa-japan/",
+    "https://www.global-business.net/automation",
+    "https://gpa.jp/",
+    "https://www.gpa-automation.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GPA AUTOMATION manufacturing customer case study",
+   "results": [
+    "https://facturmfg.com/wp-content/uploads/Factur-GPA-Case-Study-2.pdf",
+    "https://www.gpaglobal.net/our-customers/",
+    "https://www.casestudies.com/company/ul-solutions/case-study/how-gpa-global-is-empowering-their-manufacturing-sites-to-measure-and-manage-their-carbon-footprint",
+    "https://www.global-business.net/",
+    "https://thinkgpa.com/our-portfolio/",
+    "https://convergixautomation.com/case-studies",
+    "https://www.gpaglobal.net/packaging/case-studies/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GPA AUTOMATION white label OR reseller OR partner program",
+   "results": [
+    "https://www.sap.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://partner.vw.com/partner",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GPA AUTOMATION founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/gpa-revenue",
+    "https://prospeo.io/c/gpa-technologies-revenue",
+    "https://pitchbook.com/profiles/company/368030-53",
+    "https://compworth.com/company/gpa",
+    "https://www.crunchbase.com/organization/gpa",
+    "https://compworth.com/company/gpa-global",
+    "https://www.zoominfo.com/c/global-process-automation-llc/16154932"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com GPA AUTOMATION",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/diparururun",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/kk_ss2616/n/na66504240a2c?hl=en",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/ipusiro/n/nc92ad555b463"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com GPA AUTOMATION",
+   "results": [
+    "https://x.com/g_p_automation",
+    "https://x.com/SFResearch/status/2039877292361462048",
+    "https://x.com/SFResearch/status/2041570973858615753",
+    "https://x.com/LiJunnan0409/status/2039917609509155201",
+    "https://x.com/keshtech_/status/2126451058788418025",
+    "https://x.com/GlobalPayAssoc/status/2020903127126265939",
+    "https://x.com/silviocinguetta"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com GPA AUTOMATION",
+   "results": [
+    "https://www.linkedin.com/company/global-process-automation",
+    "https://www.linkedin.com/company/gpa-bv",
+    "https://mx.linkedin.com/company/gpamex",
+    "https://in.linkedin.com/company/gpa-bv",
+    "https://it.linkedin.com/company/g-p-a-italiana-s-r-l",
+    "https://es.linkedin.com/company/gpainnova",
+    "https://au.linkedin.com/company/gpa-engineering"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com GPA AUTOMATION",
+   "results": [
+    "https://www.facebook.com/globalprocessautomation/",
+    "https://www.facebook.com/globalprocessautomation/photos/at-gpa-automation-is-not-just-about-technology-it-is-about-peoplein-our-latest-e/1195529052595570/",
+    "https://www.facebook.com/gpamex/",
+    "https://www.facebook.com/globalprocessautomation/posts/gpa-is-a-full-service-automation-and-technology-development-firm-dedicated-to-se/914662420682236/",
+    "https://www.facebook.com/globalprocessautomation/videos/at-gpas-ruston-office-were-hitting-all-the-right-notes-when-it-comes-to-connecti/925137082381715/",
+    "https://www.facebook.com/globalprocessautomation/posts/2908039172596857/",
+    "https://www.facebook.com/globalprocessautomation/posts/inductive-automation-has-designated-gpa-as-a-premier-integrator-with-ignition-ch/3015967701804003/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GPA AUTOMATION note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.global-business.net/",
+    "https://gpa-automation.com/index.php/en/",
+    "https://www.global-business.net/post/de-robertson-president",
+    "https://gpaidentify.com/",
+    "https://www.gpa-automation.com/",
+    "https://www.gpa-net.co.jp/ja/outline/company/message.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GPA AUTOMATION X 投稿",
+   "results": [
+    "https://x.com/g_p_automation",
+    "https://gpa-automation.com/index.php/en/",
+    "https://www.global-business.net/",
+    "https://www.gpa-automation.com/",
+    "https://note.com/mymind26/n/n08b55adcff3c",
+    "https://ild.xsrv.jp/g3ai/blogs/114",
+    "https://eatransform.net/x-twitter-trend-detection-rpa-playwright-gemini"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部34頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部34頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部34頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部34頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部34頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部34頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部34頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部34頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部34頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部34頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部34頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部34頁・検索20回）"
+ }
+}

@@ -1,0 +1,362 @@
+{
+ "name": "MCİ KESİCİ TAKIMLAR A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T00:12:58.813811+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/brand/mci-kesici-takimlar-as",
+    "pass": 3
+   },
+   {
+    "quote": "We set out as MCI Tool in 2020 and were established with 100% domestic capital. Today, we are Turkey's largest investment in the cutting tools sector regarding machine taps. We have reached this point through a meticulous 4-year R&D process carried out with our Turkish and Swiss engineers.",
+    "url": "https://www.maktekfuari.com/en/brand/mci-kesici-takimlar-as",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/brand/mci-kesici-takimlar-as",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/mci-kesici-takimlar-as",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "We set out as MCI Tool in 2020 and were established with 100% domestic capital. Today, we are Turkey's largest investment in the cutting tools sector regarding machine taps. We have reached this point through a meticulous 4-year R&D process carried out with our Turkish and Swiss engineers.",
+    "url": "https://www.maktekfuari.com/en/brand/mci-kesici-takimlar-as",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "MCİ KESİCİ TAKIMLAR A.Ş. - maktekfuari.com — We set out as MCI Tool in 2020 and were established with 100% domestic capital. Today, we are Turkey's largest investment in the cutting tools sector regarding machine taps. We have reached this point through a meticulous 4-year R&D process carried out with our Turkish and Swiss engineers.",
+    "url": "https://www.maktekfuari.com/en/brand/mci-kesici-takimlar-as",
+    "pass": 3
+   },
+   {
+    "quote": "MCİ KESİCİ TAKIMLAR A.Ş. - maktekfuari.com — MCI Tool olarak 2020 yılında yola çıktık ve %100 yerli ve milli sermaye ile kurulduk. Bugün Türkiye'nin makine kılavuzları konusunda kesici takım sektöründeki en büyük yatırımıyız. Bu noktaya Türk ve İsviçreli mühendislerimizle yürüttüğümüz 4 yıllık titiz bir Ar-Ge süreciyle geldik.",
+    "url": "https://www.maktekfuari.com/brand/mci-kesici-takimlar-as",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.maktekfuari.com/en/brand/mci-kesici-takimlar-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mtckesici.com/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/mci-kesici-takimlar-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/mcitool/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/find-your-partner-or-reseller?view=o365-worldwide",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.godaddy.com/reseller-program",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.godaddy.com/become-a-partner",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/mci-kesici-takimlar-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/mci-kesici-takimlar-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/kesci/__uhi5t_TGMY6ETe0MCcGlQzF2YeG6fALsowDJQAyaVIw/funding-and-investors",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://stockanalysis.com/stocks/mksi/revenue/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "MCİ KESİCİ TAKIMLAR A.Ş.",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/mci-kesici-takimlar-as",
+    "https://www.maktekfuari.com/brand/mci-kesici-takimlar-as",
+    "https://mcitool.com/",
+    "https://mtckesici.com/",
+    "https://www.linkedin.com/company/mci-tool",
+    "https://www.instagram.com/mcitool/",
+    "https://www.kariyer.net/is-ilani/mci-kesici-takimlar-a-s-saha-satis-destek-elemani-4517661"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社MCİ KESİCİ TAKIMLAR A.Ş.",
+   "results": [
+    "https://mtckesici.com/",
+    "https://www.maktekfuari.com/brand/mci-kesici-takimlar-as",
+    "https://www.linkedin.com/company/mci-tool",
+    "https://www.endustri.io/firma/mci-kesici-takimlar/",
+    "https://mti-tools.com/",
+    "https://www.maktekfuari.com/en/brand/mci-kesici-takimlar-as",
+    "https://mcitool.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MCİ KESİCİ TAKIMLAR A.Ş. 株式会社",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/mci-kesici-takimlar-as",
+    "https://mtckesici.com/",
+    "https://www.maktekfuari.com/brand/mci-kesici-takimlar-as",
+    "https://www.linkedin.com/company/mci-tool",
+    "https://mcitool.com/",
+    "https://www.instagram.com/mcitool/",
+    "https://mti-tools.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＭＣİ　ＫＥＳİＣİ　ＴＡＫＩＭＬＡＲ　Ａ．Ş．",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/mci-kesici-takimlar-as",
+    "https://mtckesici.com/",
+    "https://www.maktekfuari.com/brand/mci-kesici-takimlar-as",
+    "https://www.linkedin.com/company/mci-tool",
+    "https://mcitool.com/",
+    "https://www.instagram.com/mcitool/",
+    "https://mcitool.com/hakkimizda.php"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MCİKESİCİTAKIMLARA.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MCİ KESİCİ TAKIMLAR A.Ş. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MCİ KESİCİ TAKIMLAR A.Ş. 日本",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MCİ KESİCİ TAKIMLAR A.Ş. K.K.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MCİ KESİCİ TAKIMLAR A.Ş. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MCİ KESİCİ TAKIMLAR A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MCİ KESİCİ TAKIMLAR A.Ş. Japan",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/mci-kesici-takimlar-as",
+    "https://mtckesici.com/",
+    "https://www.maktekfuari.com/brand/mci-kesici-takimlar-as",
+    "https://www.instagram.com/mcitool/",
+    "https://mcitool.com/",
+    "https://www.linkedin.com/company/mci-tool",
+    "https://mti-tools.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MCİ KESİCİ TAKIMLAR A.Ş. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MCİ KESİCİ TAKIMLAR A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/find-your-partner-or-reseller?view=o365-worldwide",
+    "https://www.godaddy.com/reseller-program",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://www.godaddy.com/become-a-partner",
+    "https://www.google.com/",
+    "https://maps.google.com/",
+    "https://wa.me/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MCİ KESİCİ TAKIMLAR A.Ş. founded funding employees revenue",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/mci-kesici-takimlar-as",
+    "https://www.maktekfuari.com/brand/mci-kesici-takimlar-as",
+    "https://tracxn.com/d/companies/kesci/__uhi5t_TGMY6ETe0MCcGlQzF2YeG6fALsowDJQAyaVIw/funding-and-investors",
+    "https://stockanalysis.com/stocks/mksi/revenue/",
+    "https://www.crunchbase.com/organization/ada-kesici-takımlar",
+    "https://mtckesici.com/",
+    "https://www.linkedin.com/company/mci-tool"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com MCİ KESİCİ TAKIMLAR A.Ş.",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/diparururun",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/tiyu/n/nf9fff74208ab"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com MCİ KESİCİ TAKIMLAR A.Ş.",
+   "results": [
+    "https://x.com/MciTool",
+    "https://x.com/",
+    "https://x.com/GovernessZ1761",
+    "https://x.com/jessesingal/status/2126001388484268365",
+    "https://x.com/RobDemovsky/status/2118455899698380956",
+    "https://x.com/DerrickEvans/status/2115482148803412332",
+    "https://x.com/KNVB/status/2119391842240221271"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com MCİ KESİCİ TAKIMLAR A.Ş.",
+   "results": [
+    "https://www.linkedin.com/company/mci-tool",
+    "https://tr.linkedin.com/in/fatih-tuzsuz-8900a8212",
+    "https://tr.linkedin.com/in/recep-cetin-aydin-ab020a182",
+    "https://www.linkedin.com/company/marmarakesici/",
+    "https://si.linkedin.com/company/karcan-cutting-tools",
+    "https://tr.linkedin.com/in/hüseyin-göktaş-8964101ab",
+    "https://www.linkedin.com/posts/mci-tool_taps-activity-7375880938087518208-8YBD"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com MCİ KESİCİ TAKIMLAR A.Ş.",
+   "results": [
+    "https://www.facebook.com/mcitool/",
+    "https://www.facebook.com/people/Mds-Kesici-Takimlar-Ve-Mekanik-Çözümler-Aş/61570313614172/",
+    "https://www.facebook.com/profile.php/?id=61570313614172",
+    "https://www.facebook.com/mcitool/posts/hizmet-ağımızı-bölgesel-iş-birlikleriyle-genişletiyoruz-mci-kesici-takımlar-aş-o/122177439992776643/",
+    "https://www.facebook.com/MicroDynamicsFA/",
+    "https://www.facebook.com/groups/475242320057/",
+    "https://www.facebook.com/megatekkesici/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MCİ KESİCİ TAKIMLAR A.Ş. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MCİ KESİCİ TAKIMLAR A.Ş. X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）"
+ }
+}

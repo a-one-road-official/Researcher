@@ -8,8 +8,40 @@
  ],
  "context": "一次の探し方",
  "kind": "market",
- "researched_at": "2026-12-01T08:42:33.509655+00:00",
+ "researched_at": "2026-12-02T23:16:54.123029+00:00",
  "evidence": {
+  "失敗・落とし穴": [
+   {
+    "quote": "検索を使うときの最大の注意点は、収録範囲だ",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "注意点として、2025年3月15日にサービスの提供内容が変更されており、旧A・B・Cコース（日付検索のみ1,672円、日付＋記事検索2,200円など）は同年3月31日に終了している",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "「公的記録に載っていない」という事実を、その主張が事実ではないことの証明として使うのは、論理的には誤りだ",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "実務的に注意したい「読み取れない情報」の代表例を挙げる",
+    "url": "https://shiraberu-note.com/corporate-realestate-registry-scope/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "申請の内容自体に誤りがあれば、それが登記に反映されることもある",
+    "url": "https://shiraberu-note.com/corporate-realestate-registry-scope/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "手順・やり方": [
    {
     "quote": "日付を選んで全体目次からたどるのが基本的な使い方だ",
@@ -189,190 +221,6 @@
    },
    {
     "quote": "：登記上の地目や種類と、現実の利用実態が食い違っているケースは珍しくない",
-    "url": "https://shiraberu-note.com/corporate-realestate-registry-scope/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "捜査の現場で使われてきた「物証と語りを突き合わせる」という原理は、ネット時代の一般読者の自衛策としても、ほぼそのまま使える",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "登記簿・判決検索・官報といった公的記録を使って、ネット上の企業情報を自分で裏取りする方法を、手順と限界の両面から整理しました",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "危機管理と情報検証の実務で、情報の真偽を判定する作業に長く関わってきた",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "その経験から断言できるのは、ネット上に流通する企業情報の多くは、調査会社に頼まなくても、公的記録を読めば一般読者が自分で裏取りできるということだ",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "商業登記・裁判記録・官報がその代表で、ネット上の主張を一次情報で裏取りする際の中核になる",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ただし、企業の裏取りで実際に使う記録の多くは、いちいち情報公開請求を出さなくても、法定の公示制度として最初から閲覧可能になっている",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "役員の就任日・退任日と本店所在地の履歴を時系列で追うことが、登記簿を企業情報の裏取りに使う基本になる",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "なお、「履歴事項全部証明書」は現在事項に加えて過去の変更履歴も追えるので、企業の裏取りには「現在事項証明書」よりこちらを取り寄せた方がよい",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "「本店所在地＝営業実態の所在地」と短絡しないことが、裏取り記事では重要だ",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "実際にこの方法で買取大吉と株式会社エンパワーの2社の商業登記を取り寄せ、両社の関係を独立検証した事例として",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "同じ手法で、アクセスジャーナルが報じた株式会社エンパワーをめぐる9つの個別主張を項目別に登記と照合した事例として",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "いずれも、第三者が同じ手順で登記を取れば再現できる検証だ",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "企業の裏取りで実務上よく使うのは、まず民事・刑事・行政という事件の性質を頭で分けたうえで、画面上は統合検索または行政事件タブを使い分ける、というやり方だ",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "判決理由のどこに着目すれば、現代のネット告発の検証に橋を架けられるかを、フレームごとに示している",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "公的記録は強力な裏取り手段だが、設計上の限界がある",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "公的記録を使えば、ネット上に流通している企業情報の多くは、第三者が独立に裏取りできる",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Teikoku Databank (tdb.co.jp) or Tokyo Shoko Research (tsrdata.co.jp). Order a company report — ¥3,000–30,000 depending on depth. Contains estimated financials, employee count, credit score, and in many cases partial shareholder data collected through banking relationships. Japanese only.",
-    "url": "https://zephira.ai/japan-company-registry-the-complete-guide-to-kk-gk-and-corporate-number/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Where GK accounts are unavailable, Zephira appends revenue estimates, employee bands, and credit signals from bureau partnerships.",
-    "url": "https://zephira.ai/japan-company-registry-the-complete-guide-to-kk-gk-and-corporate-number/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "All Japanese-language registry output is normalised and delivered in English. GK financial gaps are supplemented with bureau-sourced estimates. Available via REST API or bulk delivery via S3 or SFTP.",
-    "url": "https://zephira.ai/japan-company-registry-the-complete-guide-to-kk-gk-and-corporate-number/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "この「法律が定めた範囲」の内側と外側の境界を意識することが、登記を情報検証に使う際の出発点になる",
-    "url": "https://shiraberu-note.com/corporate-realestate-registry-scope/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "商業登記を情報検証に使うとき、この「制度の射程の外側」を理解していないと、書かれていない情報を「存在しない」と誤読してしまう",
-    "url": "https://shiraberu-note.com/corporate-realestate-registry-scope/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "裁判での証拠、行政手続、契約の前提確認、報道の裏取りなど、幅広い場面で信頼できる情報源として使われている",
-    "url": "https://shiraberu-note.com/corporate-realestate-registry-scope/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "両者は目的も記載内容も異なるので、情報検証の際は目的に応じて使い分けます",
-    "url": "https://shiraberu-note.com/corporate-realestate-registry-scope/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "登記情報を情報検証の一次資料として使うときの実務姿勢は、「登記でわかることを最大限に活用しつつ、わからないことは別の情報源で埋める」というシンプルな原則に集約できる",
-    "url": "https://shiraberu-note.com/corporate-realestate-registry-scope/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ネット上の風評や告発記事を、登記簿や公的記録で裏取りして検証しています",
-    "url": "https://shiraberu-note.com/corporate-realestate-registry-scope/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "検索を使うときの最大の注意点は、収録範囲だ",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "注意点として、2025年3月15日にサービスの提供内容が変更されており、旧A・B・Cコース（日付検索のみ1,672円、日付＋記事検索2,200円など）は同年3月31日に終了している",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "「公的記録に載っていない」という事実を、その主張が事実ではないことの証明として使うのは、論理的には誤りだ",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "実務的に注意したい「読み取れない情報」の代表例を挙げる",
-    "url": "https://shiraberu-note.com/corporate-realestate-registry-scope/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "申請の内容自体に誤りがあれば、それが登記に反映されることもある",
     "url": "https://shiraberu-note.com/corporate-realestate-registry-scope/",
     "pass": 3,
     "first_seen": "2026-11-05"
@@ -613,33 +461,165 @@
     "pass": 3,
     "first_seen": "2026-11-05"
    }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "捜査の現場で使われてきた「物証と語りを突き合わせる」という原理は、ネット時代の一般読者の自衛策としても、ほぼそのまま使える",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "登記簿・判決検索・官報といった公的記録を使って、ネット上の企業情報を自分で裏取りする方法を、手順と限界の両面から整理しました",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "危機管理と情報検証の実務で、情報の真偽を判定する作業に長く関わってきた",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "その経験から断言できるのは、ネット上に流通する企業情報の多くは、調査会社に頼まなくても、公的記録を読めば一般読者が自分で裏取りできるということだ",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "商業登記・裁判記録・官報がその代表で、ネット上の主張を一次情報で裏取りする際の中核になる",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ただし、企業の裏取りで実際に使う記録の多くは、いちいち情報公開請求を出さなくても、法定の公示制度として最初から閲覧可能になっている",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "役員の就任日・退任日と本店所在地の履歴を時系列で追うことが、登記簿を企業情報の裏取りに使う基本になる",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "なお、「履歴事項全部証明書」は現在事項に加えて過去の変更履歴も追えるので、企業の裏取りには「現在事項証明書」よりこちらを取り寄せた方がよい",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "「本店所在地＝営業実態の所在地」と短絡しないことが、裏取り記事では重要だ",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "実際にこの方法で買取大吉と株式会社エンパワーの2社の商業登記を取り寄せ、両社の関係を独立検証した事例として",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "同じ手法で、アクセスジャーナルが報じた株式会社エンパワーをめぐる9つの個別主張を項目別に登記と照合した事例として",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "いずれも、第三者が同じ手順で登記を取れば再現できる検証だ",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "企業の裏取りで実務上よく使うのは、まず民事・刑事・行政という事件の性質を頭で分けたうえで、画面上は統合検索または行政事件タブを使い分ける、というやり方だ",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "判決理由のどこに着目すれば、現代のネット告発の検証に橋を架けられるかを、フレームごとに示している",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "公的記録は強力な裏取り手段だが、設計上の限界がある",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "公的記録を使えば、ネット上に流通している企業情報の多くは、第三者が独立に裏取りできる",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Teikoku Databank (tdb.co.jp) or Tokyo Shoko Research (tsrdata.co.jp). Order a company report — ¥3,000–30,000 depending on depth. Contains estimated financials, employee count, credit score, and in many cases partial shareholder data collected through banking relationships. Japanese only.",
+    "url": "https://zephira.ai/japan-company-registry-the-complete-guide-to-kk-gk-and-corporate-number/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Where GK accounts are unavailable, Zephira appends revenue estimates, employee bands, and credit signals from bureau partnerships.",
+    "url": "https://zephira.ai/japan-company-registry-the-complete-guide-to-kk-gk-and-corporate-number/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "All Japanese-language registry output is normalised and delivered in English. GK financial gaps are supplemented with bureau-sourced estimates. Available via REST API or bulk delivery via S3 or SFTP.",
+    "url": "https://zephira.ai/japan-company-registry-the-complete-guide-to-kk-gk-and-corporate-number/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "この「法律が定めた範囲」の内側と外側の境界を意識することが、登記を情報検証に使う際の出発点になる",
+    "url": "https://shiraberu-note.com/corporate-realestate-registry-scope/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "商業登記を情報検証に使うとき、この「制度の射程の外側」を理解していないと、書かれていない情報を「存在しない」と誤読してしまう",
+    "url": "https://shiraberu-note.com/corporate-realestate-registry-scope/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "裁判での証拠、行政手続、契約の前提確認、報道の裏取りなど、幅広い場面で信頼できる情報源として使われている",
+    "url": "https://shiraberu-note.com/corporate-realestate-registry-scope/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "両者は目的も記載内容も異なるので、情報検証の際は目的に応じて使い分けます",
+    "url": "https://shiraberu-note.com/corporate-realestate-registry-scope/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "登記情報を情報検証の一次資料として使うときの実務姿勢は、「登記でわかることを最大限に活用しつつ、わからないことは別の情報源で埋める」というシンプルな原則に集約できる",
+    "url": "https://shiraberu-note.com/corporate-realestate-registry-scope/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ネット上の風評や告発記事を、登記簿や公的記録で裏取りして検証しています",
+    "url": "https://shiraberu-note.com/corporate-realestate-registry-scope/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/jackfrost3/n/n9a3da2945e6f",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/itojukusyoshi/n/n2290d24d0baa",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/long_quoll6738/n/n7e227185e06b",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/s_o_0517/n/n3b0359c33d8a",
+    "url": "https://note.com/hourei_ch/n/nbfae3e5dc976",
     "status": "ok",
     "method": "http"
    },
@@ -649,17 +629,57 @@
     "method": "http"
    },
    {
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "url": "https://note.com/loyal_ivy9071/n/nf92c1c37330d",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://kigyo-research-compass.com/corporate-registry-reading-guide/",
+    "url": "https://note.com/ichi_twnovel/n/n40d2bf551f0f",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://shiraberu-note.com/",
+    "url": "https://note.com/o_tawarada/n/n6f5a2f44c17c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/rosy_puma1215/n/n63c1e215dc99",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/joshima_s/n/n1adfe91dd30e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/itojukusyoshi/n/n2290d24d0baa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/shi_sunao/n/n8b691a95614c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/real_ram9758/n/n015e975a7128",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cent-legal.com/blog/colum_02/218/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blog.ishimoto-legal.com/tips/online-official-gazette-for-registration/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanpo-ad.com/10/online-touki.html",
     "status": "ok",
     "method": "http"
    },
@@ -669,47 +689,72 @@
     "method": "http"
    },
    {
-    "url": "https://kigyo-research-compass.com/public-data-tool-comprehensive-guide/",
+    "url": "https://shiodome.co.jp/js/blog/15187",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://corporate.ai-con.lawyer/articles/basic-knowledge/28",
+    "url": "https://www.moj.go.jp/MINJI/minji81.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://kigyo-research-compass.com/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/download.php/AN00224504-20181228-0077.pdf?file_id=142748",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.courts.go.jp/hanrei/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.mc-law.jp/kigyohomu/30163/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://koukai-hogo-db.soumu.go.jp/judge",
+    "url": "https://biz.moneyforward.com/establish/basic/84885/",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://en-corpus.com/en/check",
+    "url": "https://www.foresight-law.gr.jp/column/qa/111101.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://regbase.jp/en/guides/how-to-verify-a-japanese-company",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tfujita.j.u-tokyo.ac.jp/2015/shoho2/s550911.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.pkulaw.com/case/full/127950741.html,2015%E5%B9%B411%E6%9C%8820%E6%97%A5%E8%AE%BF%E9%97%AE%E3%80%82",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.kuroda-law.gr.jp/column/tw-law/10216/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-86548.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://aslp.law.keio.ac.jp/pdf/AN00224504-20020928-0107.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://regbase.jp/en/japanese-company-registry",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ulawk.com/en/guides/check-a-company-in-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/fb-answers/japanese-corporate-registry-search/?locale=fi_FI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/4434/en",
     "status": "ok",
     "method": "browser"
    },
@@ -719,19 +764,9 @@
     "method": "http"
    },
    {
-    "url": "https://regbase.jp/en/guides",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://japancompanycheck.com/",
+    "url": "https://www.globaldatabase.com/japan-company-register-how-to-search-the-corporate-number-touki",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://didit.me/blog/japan-business-verification-kyb/",
-    "status": "ok",
-    "method": "browser"
    }
   ]
  },
@@ -739,112 +774,134 @@
   {
    "query": "公的記録で会社を裏取りする（商業登記・判決・官報） site:note.com",
    "results": [
-    "https://note.com/jackfrost3/n/n9a3da2945e6f",
-    "https://note.com/itojukusyoshi/n/n2290d24d0baa",
-    "https://note.com/joshima_s/n/n1adfe91dd30e",
-    "https://note.com/long_quoll6738/n/n7e227185e06b",
-    "https://note.com/s_o_0517/n/n3b0359c33d8a",
+    "https://note.com/hourei_ch/n/nbfae3e5dc976",
     "https://note.com/kumaro/n/n3efed43289e5",
-    "https://note.com/iidabashi_law/n/nefa4feea06ef"
+    "https://note.com/loyal_ivy9071/n/nf92c1c37330d",
+    "https://note.com/ichi_twnovel/n/n40d2bf551f0f",
+    "https://note.com/o_tawarada/n/n6f5a2f44c17c",
+    "https://note.com/rosy_puma1215/n/n63c1e215dc99",
+    "https://note.com/glad_orca2535/n/n429fcaebc191",
+    "https://note.com/asada727/n/n31202118f3c0",
+    "https://note.com/dakudhigura/n/n639a0575552d",
+    "https://note.com/kakonyususyoukai/n/n06a253b9feb1"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "公的記録で会社を裏取りする（商業登記・判決・官報） note",
    "results": [
-    "https://shiraberu-note.com/public-records-corporate-verification/",
-    "https://kigyo-research-compass.com/corporate-registry-reading-guide/",
-    "https://shiraberu-note.com/",
-    "https://note.com/itojukusyoshi/n/n2290d24d0baa",
     "https://note.com/joshima_s/n/n1adfe91dd30e",
-    "https://www.kanpo.go.jp/",
-    "https://kigyo-research-compass.com/public-data-tool-comprehensive-guide/"
+    "https://note.com/itojukusyoshi/n/n2290d24d0baa",
+    "https://note.com/shi_sunao/n/n8b691a95614c",
+    "https://note.com/real_ram9758/n/n015e975a7128",
+    "https://www.youtube.com/watch?v=7PPG9WwRuSA",
+    "https://cent-legal.com/blog/colum_02/218/",
+    "https://blog.ishimoto-legal.com/tips/online-official-gazette-for-registration/",
+    "https://asanagi.co.jp/consultation/%E9%9B%BB%E7%A3%81%E7%9A%84%E9%96%8B%E7%A4%BA%E5%88%B6%E5%BA%A6%E3%82%92%E6%8E%A1%E7%94%A8%E3%81%97%E7%99%BB%E8%A8%98%E3%82%92%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E4%BC%9A%E7%A4%BE%E3%81%8C%E8%A8%88/",
+    "https://researchmap.jp/read0122404/books_etc/33196871",
+    "https://shiraberu-note.com/public-records-corporate-verification/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 14
   },
   {
    "query": "公的記録で会社を裏取りする（商業登記・判決・官報） やり方",
    "results": [
-    "https://shiraberu-note.com/public-records-corporate-verification/",
-    "https://kigyo-research-compass.com/corporate-registry-reading-guide/",
-    "https://corporate.ai-con.lawyer/articles/basic-knowledge/28",
-    "https://kigyo-research-compass.com/",
-    "https://note.com/joshima_s/n/n1adfe91dd30e",
-    "https://shiraberu-note.com/",
-    "https://www.kanpo.go.jp/"
+    "https://kanpo-ad.com/10/online-touki.html",
+    "https://www.kanpo.go.jp/",
+    "https://shiodome.co.jp/js/blog/15187",
+    "https://www.moj.go.jp/MINJI/minji81.html",
+    "https://biz.moneyforward.com/establish/basic/84885/",
+    "https://www.foresight-law.gr.jp/column/qa/111101.html",
+    "https://www.tsr-net.co.jp/data/detail/1197761_1527.html",
+    "https://corporate.ai-con.lawyer/articles/basic-knowledge/40",
+    "https://www.fukuoka-shihousyoshi.jp/column/8976",
+    "https://shiraberu-note.com/public-records-corporate-verification/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "公的記録で会社を裏取りする（商業登記・判決・官報） 事例",
    "results": [
     "https://shiraberu-note.com/public-records-corporate-verification/",
-    "https://note.com/joshima_s/n/n1adfe91dd30e",
-    "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/download.php/AN00224504-20181228-0077.pdf?file_id=142748",
-    "https://www.courts.go.jp/hanrei/",
-    "https://www.mc-law.jp/kigyohomu/30163/",
-    "https://koukai-hogo-db.soumu.go.jp/judge",
-    "https://shiraberu-note.com/"
+    "http://www.tfujita.j.u-tokyo.ac.jp/2015/shoho2/s550911.pdf",
+    "http://www.pkulaw.com/case/full/127950741.html,2015%E5%B9%B411%E6%9C%8820%E6%97%A5%E8%AE%BF%E9%97%AE%E3%80%82",
+    "https://www.kuroda-law.gr.jp/column/tw-law/10216/",
+    "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-86548.pdf",
+    "https://aslp.law.keio.ac.jp/pdf/AN00224504-20020928-0107.pdf",
+    "https://note.com/jackfrost3/n/n9a3da2945e6f",
+    "http://www.esg-hp.com/",
+    "https://oneasia.legal/15996",
+    "https://note.com/joshima_s/n/n1adfe91dd30e"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "public records corporate verification Japan registry court kanpo",
    "results": [
-    "https://en-corpus.com/en/check",
-    "https://regbase.jp/en/guides/how-to-verify-a-japanese-company",
+    "https://regbase.jp/en/japanese-company-registry",
+    "https://ulawk.com/en/guides/check-a-company-in-japan/",
+    "https://www.facebook.com/fb-answers/japanese-corporate-registry-search/?locale=fi_FI",
+    "https://www.japaneselawtranslation.go.jp/en/laws/view/4434/en",
     "https://www.houjin-bangou.nta.go.jp/en/index.html",
-    "https://regbase.jp/en/guides",
-    "https://japancompanycheck.com/",
-    "https://didit.me/blog/japan-business-verification-kyb/",
-    "https://www.moj.go.jp/EN/MINJI/houjintouki.html"
+    "https://www.globaldatabase.com/japan-company-register-how-to-search-the-corporate-number-touki",
+    "https://vlolawfirm.com/insights/japan-company-registry-extract",
+    "https://zephira.ai/japan-company-registry-the-complete-guide-to-kk-gk-and-corporate-number/",
+    "https://org-id.guide/list/JP-JCN"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "site:note.com 公的記録で会社を裏取りする（商業登記・判決・官報）",
    "results": [
-    "https://note.com/itojukusyoshi/n/n2290d24d0baa",
-    "https://note.com/joshima_s/n/n1adfe91dd30e",
-    "https://note.com/long_quoll6738/n/n7e227185e06b",
-    "https://note.com/iidabashi_law/n/nefa4feea06ef",
+    "https://note.com/hourei_ch/n/nbfae3e5dc976",
+    "https://note.com/loyal_ivy9071/n/nf92c1c37330d",
     "https://note.com/kumaro/n/n3efed43289e5",
-    "https://note.com/noelhatch/n/neb8753f9b1fa",
-    "https://note.com/s_o_0517/n/n3b0359c33d8a"
+    "https://note.com/ichi_twnovel/n/n40d2bf551f0f",
+    "https://note.com/dakudhigura/n/n639a0575552d",
+    "https://note.com/dakudhigura/n/n54b04dfbbe50",
+    "https://note.com/dakudhigura/n/n55af22458dd3",
+    "https://note.com/jackfrost3/n/n9a3da2945e6f",
+    "https://note.com/itojukusyoshi/n/n2290d24d0baa",
+    "https://note.com/joshima_s/n/n1adfe91dd30e"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 13
   },
   {
    "query": "site:x.com 公的記録で会社を裏取りする（商業登記・判決・官報）",
    "results": [
     "https://x.com/Kure_Genzei/status/2090539872117534961",
-    "https://x.com/office4417/status/2111232471383826929",
     "https://x.com/hiroaki_kosaki/status/1950311878250606870",
-    "https://x.com/okaguchik/status/2043899228691542121",
     "https://x.com/hojotomohisa4/status/2113239674491932773",
-    "https://x.com/techcirc_daihyo/status/2115744969302462808",
-    "https://x.com/kanpo_blog"
+    "https://x.com/j__g0405/status/2062208255607341267",
+    "https://x.com/okaguchik/status/2043899228691542121",
+    "https://x.com/taniguchan1212/status/2081633592040706441",
+    "https://x.com/chiyo1945/status/2021075309068521584"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
@@ -853,10 +910,10 @@
    "results": [
     "https://px.ads.linkedin.com/collect/?pid=8434833&fmt=gif",
     "https://tw.linkedin.com/pulse/工商登記必知-稅籍登記商業登記公司登記營利事業登記證我到底該辦哪一個-彥竹-林-vds5f",
+    "https://jp.linkedin.com/posts/ゆう子-天沢-b1a13826b_公益通報者への報復訴訟5120万円損害請求法的制限を求める署名にご協力をお-activity-7388667440538247168-GMPY",
     "https://www.linkedin.com/posts/旭-井村-97b9ba2a2_pgm子会社への課税処分取り消し東京地裁判決-日本経済新聞-activity-7251588623190433793-wYpf",
     "https://www.linkedin.com/posts/ampersand-tax_企業の公的情報登記で一括変更年500万件手続き省略-日本経済新聞-activity-7164570892830797824-qf-g",
-    "https://jp.linkedin.com/posts/ゆう子-天沢-b1a13826b_公益通報者への報復訴訟5120万円損害請求法的制限を求める署名にご協力をお-activity-7388667440538247168-GMPY",
-    "https://jp.linkedin.com/pulse/意匠権が登録されている商品の販売は商標の使用に該当しない知的財産及び商業裁判所111年度民商訴字第11号民事判-",
+    "https://jp.linkedin.com/posts/kei-yamamoto-39794a132_独立から4ヶ月法人の設立と店舗準備も進みつつこの辺りでこれまでの振り返りと気づきを-activity-7292097085921710080-t5MX",
     "https://cn.linkedin.com/posts/clonn_google-這次踩到了一個動搖根本的商業-bug慕尼黑法院的一紙判決直接擊穿了搜尋引擎過去二十年最核心的印鈔邏輯-activity-7473865287214256131-asQk"
    ],
    "engines": [
@@ -867,95 +924,76 @@
   {
    "query": "site:facebook.com 公的記録で会社を裏取りする（商業登記・判決・官報）",
    "results": [
-    "https://www.facebook.com/p/官報ブログ-100050929632349/",
-    "https://www.facebook.com/www.jaroc.org.tw/posts/分享-最高法院-新聞稿最高法院審理111年度台上字第3655號何建廷等人違反營業秘密法案件新聞稿111-刑24壹本院判決摘要一何建廷王永銘戎樂天違反營業秘密法案/5650384748325941/",
-    "https://www.facebook.com/okaguchik/posts/記録外領域という新しい概念判決による登記をする場合はmintsの記録外領域に電子判決書その内容が実際の判決と同一である旨を証明しかつ電子署名が付されたものがアッ/26380706268247635/",
-    "https://www.facebook.com/tsrnet/photos/tsrデータインサイト官報で決算公告株式会社のわずか182022年官報決算公告調査-情報開示が求められる時代ですが株式会社で官報での公告を記載しながら実際に決算/952067602763343/",
-    "https://www.facebook.com/TiLa.talk/posts/複習-公司法第8條關於公司負責人的判斷️-最高法院109年度台上字第514號民事判決商業會計法第71條第1-款之以明知為不實之事項而填製會計憑證罪其犯罪主體必須/1685912511566580/",
-    "https://www.facebook.com/kozotakei/photos/官報ってそもそも何やねん会社いっぱいやってると官報を使わざるをえないケースもあるのね資本金の減資とか官報って何載せたの誰が見るのそしてこの東京官書普及株式会社っ/26420831087545161/",
-    "https://www.facebook.com/ai.yoshinaga.5/photos/チャットgptに聞いてみたq東京都行政書士会会長当選無効一審判決後全く公表することなく隠蔽し続ける事態にどう対応すべきaとても重要な問題提起ですね東京都行政書士/29309037438740902/"
+    "https://www.facebook.com/groups/325141627499796/"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 1
   },
   {
    "query": "公的記録で会社を裏取りする（商業登記・判決・官報） note 社長",
    "results": [
-    "https://shiraberu-note.com/public-records-corporate-verification/",
-    "https://shiraberu-note.com/",
-    "https://note.com/itojukusyoshi/n/n2290d24d0baa",
     "https://note.com/joshima_s/n/n1adfe91dd30e",
-    "https://ma-tsushinbo.com/guide/ma-buyer-check/",
-    "https://www.kanpo.go.jp/",
-    "https://shiraberu-note.com/fact-check-procedure/"
+    "https://note.com/itojukusyoshi/n/n2290d24d0baa",
+    "https://note.com/shi_sunao/n/n8b691a95614c",
+    "https://note.com/real_ram9758/n/n015e975a7128",
+    "https://www.npb.go.jp/product_service/books/kanpo_user/user001.html",
+    "https://www.youtube.com/watch?v=7PPG9WwRuSA",
+    "https://cent-legal.com/blog/colum_02/218/",
+    "https://www.kanpo.go.jp/pdf/s_guide.pdf",
+    "https://blog.ishimoto-legal.com/tips/online-official-gazette-for-registration/",
+    "https://shiraberu-note.com/public-records-corporate-verification/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "公的記録で会社を裏取りする（商業登記・判決・官報） X 投稿",
    "results": [
-    "https://shiraberu-note.com/public-records-corporate-verification/",
-    "https://kigyo-research-compass.com/",
     "https://note.com/joshima_s/n/n1adfe91dd30e",
-    "https://shiraberu-note.com/",
-    "https://www.kanpo.go.jp/",
-    "https://x.com/kessan_db",
-    "https://tenra.jp/"
+    "https://x.com/kanpo_blog",
+    "https://www.youtube.com/watch?v=7PPG9WwRuSA",
+    "https://www.kanpo.go.jp/old/20160415/20160415g00088/20160415g000880005f.html",
+    "https://www.moj.go.jp/MINJI/minji81.html",
+    "https://www.ppc.go.jp/personalinfo/faq/APPI_QA/",
+    "https://blog.ishimoto-legal.com/tips/online-official-gazette-for-registration/",
+    "https://www.cc.kyoto-su.ac.jp/~suga/hanrei/182-1.html",
+    "https://daishi-office.com/column/2026-11-25-company-public-notice-method-change.html",
+    "https://shiraberu-note.com/public-records-corporate-verification/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "public records corporate verification Japan registry court kanpo site:linkedin.com",
    "results": [
+    "https://jp.linkedin.com/in/komatani",
+    "https://www.linkedin.com/in/stephaniehsia",
+    "https://jp.linkedin.com/in/simonealexander-scientist-eng-jp-bilingual",
+    "https://ph.linkedin.com/in/patrixia-santos",
+    "https://lt.linkedin.com/in/gintare-samuole",
+    "https://jp.linkedin.com/in/yoshimitsu-fukushima-a32a22336",
+    "https://it.linkedin.com/in/giulia-tavella-054a59a0",
     "https://www.linkedin.com/company/registry-support-japan",
-    "https://mx.linkedin.com/company/japan-registry",
-    "https://www.linkedin.com/top-content/recruitment-hr/reference-checking-techniques/corporate-registry-verification-tips/",
-    "https://ph.linkedin.com/products/shufti-pro-kyb-corporate-verification/",
-    "https://sg.linkedin.com/company/asiaverify",
-    "https://sg.linkedin.com/company/jcai-ltd",
-    "https://jp.linkedin.com/in/emi-suehiro"
+    "https://www.linkedin.com/posts/zavia-ai_japanbusiness-kyb-companyverification-activity-7458497294439690240-hgWa",
+    "https://mx.linkedin.com/company/japan-registry"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 14
   }
  ],
  "missing": {},
- "new_this_run": {
-  "手順・やり方": [
-   {
-    "quote": "日付を選んで全体目次からたどるのが基本的な使い方だ",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "捜査の現場で使われてきた「物証と語りを突き合わせる」という原理は、ネット時代の一般読者の自衛策としても、ほぼそのまま使える",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "公的記録の信頼性が高いのは、作成主体・作成根拠・取得経路が明確で、第三者が同じ窓口から同じ記録を再取得できるからだ",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ]
- },
- "runs": 25,
+ "new_this_run": {},
+ "runs": 26,
  "first_researched_at": "2026-11-05T06:04:15.032851+00:00"
 }

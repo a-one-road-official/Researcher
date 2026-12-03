@@ -3152,6 +3152,9 @@
 ## Schunk Ingenieurkeramik GmbH（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「Ceramics Japan, Tokyo/JP」（https://www.ceramic-applications.com/supplier/schunk-ingenieurkeramik-gmbh/）
 
+## SONOTEC GmbH（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
+- 「124-0023, Japan」（https://www.sonotec.eu/en/sonotec-worldwide/）
+
 ## SPEE3D Pty Ltd（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「If the information provided is held by us, we generally store the personal information that we collect in electronic databases. These databases are generally hosted in our dedicated data centres in Australia, USA, and Japan.」（https://www.spee3d.com/privacy-policy/）
 
@@ -3280,14 +3283,29 @@
 ## TeXtreme / Oxeon（https://textreme.com/）
 - 「The store shows prices automatically in your local currency, so you do not need to convert anything. We support the euro (EUR), the US dollar (USD), the Canadian dollar (CAD), the British pound (GBP), the New Zealand dollar (NZD), the Japanese yen (JPY) and the Australian dollar (AUD).」（https://textreme.it/en）
 
+## Specialty Materials, Inc.（https://www.specmaterials.com/）
+- 「management and sales of them in Japan under the name of Mitsui Bussan Chemicals to ensure」（https://www.mb-chemicals.co.jp/en/specialtymaterials）
+- 「We sell Japanese manufacturers’ products as raw materials for fragrance and flavor」（https://www.mb-chemicals.co.jp/en/specialtymaterials）
+- 「Click here for Japan regional insights:」（https://note.com/tender_badger967/n/n393b6d071178?hl=en）
+- 「goods in 2016 alone. Roughly 250,000 employees work in the Commonwealth’s manufacturing sector,」（https://static1.squarespace.com/static/5eadc71745076c408aa17d6f/t/619cf53bfa576b256fb57397/1637676347470/FINAL_CAM+M2I2+Specialty+Materials+grant+announcement+111721.pdf）
+
 ## Westlake Epoxy（https://www.westlake.com/）
 - 「Tokyo, 100-6007, Japan」（https://www.westlakeepoxy.com/en-us/find-epoxy-distributor）
 - 「HOUSTON, Nov. 20, 2026 (GLOBE NEWSWIRE) -- Westlake Corporation (NYSE: WLK) today released its 2025 Sustainability Report, marking the company’s ninth annual sustainability report. The report...」（https://www.westlake.com/）
+
+## CHASM Advanced Materials（https://www.chasmtek.com/）
+- 「Carbon Fly is a company that develops and produces carbon nanotubes (CNTs) for various industries. The company engages in the growth of CNTs with controlled diameter and length, providing products in forms such as powders, films, and cables. Carbon Fly's technology utilizes carbon dioxide as a raw m」（https://www.cbinsights.com/company/chasm-advanced-materials/customers）
+- 「/ -- CHASM Advanced Materials, Inc. (CHASM) announced today the signing by Ingevity Corporation (NYSE:」（https://www.chasmtek.com/blog/chasm-and-ingevity-expand-partnership-2025）
 
 ## Twikit（https://www.twikit.com/）
 - 「今回の東京都知事選、相変わらず日本のメディアは腐ってた」（https://note.com/diy_smile/n/n52aec5eba567）
 - 「個人献金は2ヶ月で岸田総理を超え日本一の2億円」（https://note.com/diy_smile/n/n52aec5eba567）
 - 「Text: 東京終了及び日本終了のお知らせ」（https://note.com/diy_smile/n/n52aec5eba567）
+
+## Avadain（https://www.avadaingraphene.com/）
+- 「Avadain Granted Patent by Japanese Patent Office - Avadain Graphene」（https://avadaingraphene.com/avadain-granted-patent-by-japanese-patent-office/）
+- 「Avadain Granted Patent by Japanese Patent Office」（https://avadaingraphene.com/avadain-granted-patent-by-japanese-patent-office/）
+- 「The Japanese Patent Office has granted Avadain’s patent for its green technology to manufacture high quality graphene flakes.」（https://avadaingraphene.com/avadain-granted-patent-by-japanese-patent-office/）
 
 ## HydroGraph Clean Power（https://hydrograph.com/）
 - 「【国内企業の最新事例】日本で最もペロブスカイトを取材するジャーナリストに聞く、国内のリアルな開発状況 #4」（https://www.youtube.com/watch?v=B4dbiISYjnE）
@@ -3442,6 +3460,11 @@
 - 「MIC Certification for Japan Radio Law」（https://www.element.com/connected-technologies/product-certification-and-approvals/japan-radio-law-and-mic-certification）
 - 「What is MIC Certification for Japan Radio Law at Element?」（https://www.element.com/connected-technologies/product-certification-and-approvals/japan-radio-law-and-mic-certification）
 
+## PANOPTIMIZATION LLC（https://www.panoptimization.com）
+- 「TCT Japan -3Dプリンティング & AM技術の総合展-」（https://bizexpo.jp/companies/panoptimization/products/panx-lpbf）
+- 「TCT Japan -3Dプリンティング & AM技術の総合展-にはこんな企業も出展します」（https://bizexpo.jp/companies/panoptimization/products/panx-lpbf）
+- 「PanOptimization LLC｜出展展示会・製品情報（TCT Japan -3Dプ…出展）｜BizExpo.jp」（https://bizexpo.jp/companies/panoptimization）
+
 ## FOLLOW-ME! Technology GmbH（https://www.follow-me-tech.com）
 - 「FOLLOW-ME! Techology GmbH was founded in 2007. This has since become the FOLLOW-ME! Technology Group with 6 subsidiaries worldwide, four in Asia (China, Korea, Japan, Asia Pacific), in North America and in Italy. The head office is located in Munich, Germany.」（https://www.follow-me-tech.com/company/）
 
@@ -3515,6 +3538,9 @@
 - 「7-3, Marunouchi 2-chome, Chiyoda-ku, Tokyo, 100-8310 Japan」（https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf）
 - 「Mitsubishi Electric’s sheet metal laser processing machine business is developing globally in Japan, the」（https://www.mitsubishielectric.com/en/pr/pdf/2018/0806.pdf）
 
+## Autoblok S.p.A.（https://autoblok.com）
+- 「修理やメンテナンスのご依頼はすべて日本で対応できるように致しました」（https://www.smwautoblok.co.jp/about/）
+
 ## AXILE（https://www.axilemachine.com/）
 - 「Used & New Axile Equipment for Sale | Japan Machine Tools, Corp.」（https://japanmachinetools.net/brands/axile）
 - 「Japan Machine Tools, Corp.」（https://japanmachinetools.net/brands/axile）
@@ -3576,6 +3602,11 @@
 - 「・Song Kang Japan Official Site: "My Demon" appearance information」（https://note.com/kpop_sonosaki/n/n3e5741b2d18d?hl=en）
 - 「While headquartered in Nanjing/China with R&D, Supply Chain Management and Manufacturing, Hansong today also operates R&D centers in Denmark and India, as well as manufacturing sites in Vietnam and the USA. With a global workforce of over 2,000 employees, including more than 300 R&D engineers, Hanso」（https://official.website.test.hansonggroup.com/about/company/）
 
+## HAOZHI（https://www.haozhihs.net/）
+- 「Japan Haozhi Co Ltd | ImportGenius Company Profile」（https://www.importgenius.com/suppliers/japan-haozhi-co-ltd）
+- 「Related companies to Japan Haozhi Co Ltd」（https://www.importgenius.com/suppliers/japan-haozhi-co-ltd）
+- 「First spindle enterprise listed on the market」（https://haozhispindle.com/）
+
 ## HOWFIT SCIENCE AND TECHNOLOGY CO.LTD.（https://www.howfit-press.com/）
 - 「RIKEN bottom dead center detector from Japan」（https://www.howfit-press.com/howfit/）
 - 「HOWFIT’s technological strength has earned high recognition from both capital markets and the industry. The company was listed on the New Third Board (NEEQ) in 2017 (Stock Code: 870520) and has since been awarded titles such as “National High-Tech Enterprise” and “Guangdong Contract-Honoring & Credi」（https://www.howfit-press.com/news/howfit-driving-global-smart-manufacturing-with-precision-press-tech/）
@@ -3587,6 +3618,9 @@
 - 「Fuchu, Hiroshima, Japan」（https://kitagawa.com/）
 - 「kitagawa 上海北川铁社贸易有限公司 日本 卡盘 数控分度盘」（https://www.kitagawa.com.cn/）
 - 「Fuchu, Hiroshima, Japan」（https://www.kitagawa.com.cn/）
+
+## LZK CNC MACHINE TOOL(ANHUI) MANUFACTURING CO.,LTD.（https://www.lzkchina.com/）
+- 「North America, South America, Europe, Southeast Asia/ Mideast, Africa, East Asia(Japan/ South Korea), Australia, Domestic, South Asia」（https://shearing-machine.en.made-in-china.com/company-LZK-CNC-Machine-Tool-Anhui-Manufacturing-Co-Ltd-.html）
 
 ## Aura3D Technology Inc（https://aura3dofficial.com）
 - 「Company certification profile across FCC, KR KC, CMIIT, NCC, ANATEL, and Japan Giteki records.」（https://fccid.io/company/Aura3D-Technology-Inc）

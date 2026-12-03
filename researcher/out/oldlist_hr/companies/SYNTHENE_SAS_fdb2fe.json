@@ -1,0 +1,316 @@
+{
+ "name": "SYNTHENE SAS",
+ "aliases": [],
+ "context": "旧営業リスト｜Polymer materials｜未接触",
+ "researched_at": "2026-12-02T23:41:33.826665+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "SYNTHENE SAS | Exhibitor Formnext 2026 — As one of the leading companies in the world regarding the formulation of vacuum casting resins, Synthene presents you its range of polyurethane materials. Many options are available to replicate most thermoplastics such as ABS, PC or HDPE.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/synthene-sas.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.synthene.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sas.com/ja_jp/news/press-releases/2026/december/sbcs-discributer-partnership.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000001119.000022656.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.dellows.jp/1476874/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.synthene.com/fr/page-intro/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.synthene.com/frontpage/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.synthene.com/categorie/polyurethanes/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.slideshare.net/slideshow/sas-syngenta-case-study/42949011",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sas.com/en_us/customers.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sap.com/partners/partner-program",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/synthene",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/synapsys-sas",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/synthene-profile_b41bdfecff4d4975",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/845120-44",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SYNTHENE SAS 日本 導入",
+   "results": [
+    "https://www.synthene.com/",
+    "https://www.sas.com/ja_jp/news/press-releases/2026/december/sbcs-discributer-partnership.html",
+    "https://prtimes.jp/main/html/rd/p/000001119.000022656.html",
+    "https://news.dellows.jp/1476874/",
+    "https://cas.softbank.jp/information/261202_01/",
+    "https://www.sas.com/ja_jp/customers.html",
+    "https://www.synthene.com/contact_en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SYNTHENE SAS 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SYNTHENE SAS Japan",
+   "results": [
+    "https://www.synthene.com/fr/page-intro/",
+    "https://www.synthene.com/frontpage/about-us/",
+    "https://www.synthene.com/categorie/polyurethanes/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/synthene-sas.html",
+    "https://sas-japan.com/",
+    "https://www.synthene.com/",
+    "https://www.synthene.com/contact_en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SYNTHENE SAS manufacturing customer case study",
+   "results": [
+    "https://www.slideshare.net/slideshow/sas-syngenta-case-study/42949011",
+    "https://www.sas.com/en_us/customers.html",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/synthene-sas.html",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://support.sas.com/resources/papers/proceedings/proceedings/sugi28/152-28.pdf",
+    "https://www.synthene.com/",
+    "https://www.synthene.com/contact_en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SYNTHENE SAS white label OR reseller OR partner program",
+   "results": [
+    "https://www.sap.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.superantispyware.com/reseller-program",
+    "https://www.samsung.com/us/business/partners/",
+    "https://partner.vw.com/partner"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SYNTHENE SAS founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/synthene",
+    "https://compworth.com/company/synapsys-sas",
+    "https://rocketreach.co/synthene-profile_b41bdfecff4d4975",
+    "https://pitchbook.com/profiles/company/845120-44",
+    "https://www.pappers.fr/entreprise/synthene-542043153",
+    "https://www.synthene.com/frontpage/about-us/",
+    "https://www.synthene.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SYNTHENE SAS",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com SYNTHENE SAS",
+   "results": [
+    "https://x.com/",
+    "https://x.com/TomiLahren/status/2119598238160556235",
+    "https://x.com/beyoncegarden/status/2118038080372474019",
+    "https://x.com/NickiJhabvala/status/2127129414702190677",
+    "https://x.com/ArthurMacwaters/status/2125800328700604838",
+    "https://x.com/bstoff350/status/2113294954281767115",
+    "https://x.com/Ariszn12/status/2113131654462185533"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SYNTHENE SAS",
+   "results": [
+    "https://www.linkedin.com/company/synthene/",
+    "https://fr.linkedin.com/company/synthenova",
+    "https://www.linkedin.com/company/groupe-synthese",
+    "https://fr.linkedin.com/company/synthesart",
+    "https://fr.linkedin.com/company/polyresine-sas",
+    "https://www.linkedin.com/jobs/société-béarnaise-de-synthèse-sas-jobs-worldwide",
+    "https://www.linkedin.com/company/extrasynthese/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SYNTHENE SAS",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SYNTHENE SAS note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.synthene.com/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.linkedin.com/company/synthene/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://rocketreach.co/synthene-management_b41bdfecff4d4975",
+    "https://www.synthene.com/contact_en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SYNTHENE SAS X 投稿",
+   "results": [
+    "https://www.synthene.com/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/synthene-sas.html",
+    "https://www.synthene.com/wp-content/uploads/2024/06/240628-summary-SYNTH3D-AFC01-EN.pdf",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/synthene-sas/mf_6_0012302385_5315595_10000133202601.html",
+    "https://x.com/Synthane/with_replies",
+    "https://x.com/hashtag/synthane",
+    "https://koebako.app/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部18頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部18頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部18頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部18頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部18頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部18頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部18頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部18頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部18頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部18頁・検索12回）"
+ }
+}

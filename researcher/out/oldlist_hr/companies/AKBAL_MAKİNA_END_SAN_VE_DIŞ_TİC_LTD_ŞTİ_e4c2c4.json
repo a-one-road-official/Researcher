@@ -1,0 +1,286 @@
+{
+ "name": "AKBAL MAKİNA END.SAN. VE DIŞ TİC.LTD.ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T23:18:57.887327+00:00",
+ "official_url": "https://www.akbalmakina.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "KÖPRÜ TİPİ CNC DİK İŞLEME MERKEZİ",
+    "url": "https://www.akbalmakina.com/",
+    "pass": 1
+   },
+   {
+    "quote": "As a team, we are committed to consistently conducting research and development with reputable global distributors, aligning with the needs of the sector. Our primary principles are to offer our valued domestic and international customers the best prices, quality, and service through an innovative and competitive sales policy.",
+    "url": "https://www.maktekfuari.com/en/brand/akbal-makina-endsan-ve-dis-ticltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/akbal-makina-endsan-ve-dis-ticltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "As a team, we are committed to consistently conducting research and development with reputable global distributors, aligning with the needs of the sector. Our primary principles are to offer our valued domestic and international customers the best prices, quality, and service through an innovative and competitive sales policy.",
+    "url": "https://maktekkonya.com/en/brand/akbal-makina-endsan-ve-dis-ticltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://maktekkonya.com/en/brand/akbal-makina-endsan-ve-dis-ticltdsti",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AKBAL MAKİNA END.SAN. VE DIŞ TİC.LTD.ŞTİ. | Machineer — Oct 12, 2026 · AKBAL MAKİNA END.SAN. VE DIŞ TİC.LTD.ŞTİ. - Metal İşleme Makineleri - Esenyurt, İstanbul. Metal işleme ve yan sanayi firmalarını, ürünlerini ve satın alma ta...",
+    "url": "https://machineer.com.tr/tr/firmalar/akbal-makina",
+    "pass": 3
+   },
+   {
+    "quote": "AKBAL MAKİNA END.SAN. VE DIŞ TİC.LTD.ŞTİ. - maktekfuari.com — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/brand/akbal-makina-endsan-ve-dis-ticltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "AKBAL MAKİNA END.SAN. VE DIŞ TİC.LTD.ŞTİ. - Maktek Konya — Our primary principles are to offer our valued domestic and international customers the best prices, quality, and service through an innovative and competitive sales policy. We thank you, our valued customers, for your interest, concern, and trust in our company. Akçaburgaz Mah. Alkop Yolu Üzeri 319. Sok. No: 86-88/2 Esenyurt.",
+    "url": "https://maktekkonya.com/en/brand/akbal-makina-endsan-ve-dis-ticltdsti",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Yalçın mutlu - AKBAL MAKİNA END.SAN. VE DIŞ TİC.LTD.ŞTİ ...MEFAMAK MAKİNA İMALAT SAN. VE DIŞ TİC. LTD ŞTİ. - LinkedInGE-MAK İNŞ END VE SAN MALZ DIŞ TİC LTD ŞTİ - LinkedIn谢凯凯 - GE-MAK İNŞ END VE SAN MALZ DIŞ TİC LTD ŞTİ — 老板 | 领英刘洁 - GE-MAK İNŞ END VE SAN MALZ DIŞ TİC LTD ŞTİ - 个体 | 领英 Hali hazırda bünyesinde bulunduğum Akbal Makina'da sorumluluğum doğrultusunda 2013 yılından bu zamana muhasebe sor",
+    "url": "https://tr.linkedin.com/in/yalçın-mutlu-b5480b192",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.akbalmakina.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.makinaturkiye.com/en/akbalmakina/iletisim",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Akbal_Makina_Endustri_San_Ve_Dis_Tic_Ltd_Sti_en_9420590.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://machineer.com.tr/tr/firmalar/akbal-makina",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/akbal-makina-endsan-ve-dis-ticltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Akbal_Makina_Endustri_San_Ve_Dis_Tic_Ltd_Sti_en_9420590.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://maktekkonya.com/en/brand/akbal-makina-endsan-ve-dis-ticltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gartner.com/reviews/market/software-resellers",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://api.whatsapp.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://maps.google.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tr.linkedin.com/in/yalçın-mutlu-b5480b192",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "AKBAL MAKİNA END.SAN. VE DIŞ TİC.LTD.ŞTİ. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "AKBAL MAKİNA END.SAN. VE DIŞ TİC.LTD.ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "AKBAL MAKİNA END.SAN. VE DIŞ TİC.LTD.ŞTİ. Japan",
+   "results": [
+    "https://www.akbalmakina.com/",
+    "https://www.makinaturkiye.com/en/akbalmakina/iletisim",
+    "https://www.emis.com/php/company-profile/TR/Akbal_Makina_Endustri_San_Ve_Dis_Tic_Ltd_Sti_en_9420590.html",
+    "https://machineer.com.tr/tr/firmalar/akbal-makina",
+    "https://www.makineci.com/iletisim",
+    "https://www.worldmach.com/dealers/details/akbal-makina",
+    "https://www.akbalmakina.com/iletisim/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AKBAL MAKİNA END.SAN. VE DIŞ TİC.LTD.ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://www.akbalmakina.com/",
+    "https://www.maktekfuari.com/en/brand/akbal-makina-endsan-ve-dis-ticltdsti",
+    "https://www.emis.com/php/company-profile/TR/Akbal_Makina_Endustri_San_Ve_Dis_Tic_Ltd_Sti_en_9420590.html",
+    "https://maktekkonya.com/en/brand/akbal-makina-endsan-ve-dis-ticltdsti",
+    "https://www.worldmach.com/dealer/details/akbal-makina?page=2",
+    "https://turkishmarketer.com/en/company/akbal-makina-end-san-ve-dis-tic-ltd-sti",
+    "https://kimuretir.com/en/company/akbal-makina-end-san-ve-dis-tic-ltd-sti-2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AKBAL MAKİNA END.SAN. VE DIŞ TİC.LTD.ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://www.gartner.com/reviews/market/software-resellers",
+    "https://wa.me/",
+    "https://maps.google.com/",
+    "https://translate.google.com/",
+    "https://play.kahoot.it/",
+    "https://www.cnn.com/cnn-underscored/deals/amazon-black-friday-2026-11-23"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AKBAL MAKİNA END.SAN. VE DIŞ TİC.LTD.ŞTİ. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com AKBAL MAKİNA END.SAN. VE DIŞ TİC.LTD.ŞTİ.",
+   "results": [
+    "https://note.com/naru797574",
+    "https://note.com/nankanshidai/n/n79ce37294e34",
+    "https://note.com/1aqua1/n/ne5defbf971db",
+    "https://note.com/tg2032/n/ne7c34bcb69b6",
+    "https://note.com/kokyu_1069/n/nd5cdc938c73d",
+    "https://note.com/tmg500/n/n67a124ba3629",
+    "https://note.com/kokoro_hunter/n/na3f665524bcc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com AKBAL MAKİNA END.SAN. VE DIŞ TİC.LTD.ŞTİ.",
+   "results": [
+    "https://x.com/akbalmakina",
+    "https://x.com/ozka_makina",
+    "https://jf.x.com/images/media-preview/2116119911550562758",
+    "https://x.com/neri_ltd",
+    "https://x.com/deniz_akbal_",
+    "https://x.com/peliinnakbal",
+    "https://x.com/denizhanakbal"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com AKBAL MAKİNA END.SAN. VE DIŞ TİC.LTD.ŞTİ.",
+   "results": [
+    "https://www.linkedin.com/company/akbal-makina",
+    "https://tr.linkedin.com/in/asım-akbal-7a310a1a7",
+    "https://tr.linkedin.com/in/yalçın-mutlu-b5480b192",
+    "https://www.linkedin.com/company/mefamak-maki̇na-i̇malat-san-ve-diş-ti̇c-ltd-şti̇",
+    "https://cn.linkedin.com/in/凯凯-谢-105660102",
+    "https://cn.linkedin.com/in/洁-刘-9a2413113",
+    "https://ca.linkedin.com/company/ge-mak-in-end-ve-san-malz-di-tic-ltd-ti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com AKBAL MAKİNA END.SAN. VE DIŞ TİC.LTD.ŞTİ.",
+   "results": [
+    "https://www.facebook.com/akbalmak/",
+    "https://www.facebook.com/ercan.akbal.90/",
+    "https://www.facebook.com/akbal.makina/",
+    "https://www.facebook.com/diyaframpompa/",
+    "https://www.facebook.com/eskinmakina/",
+    "https://www.facebook.com/akbalmak/videos/-akbal-makina-ve-arı-makina-ortaklığı-ile-gentiger-kalıpçı-freze-tezgahlarını-ar/910278688830041/",
+    "https://www.facebook.com/akemakina/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AKBAL MAKİNA END.SAN. VE DIŞ TİC.LTD.ŞTİ. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "AKBAL MAKİNA END.SAN. VE DIŞ TİC.LTD.ŞTİ. X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索12回）"
+ }
+}

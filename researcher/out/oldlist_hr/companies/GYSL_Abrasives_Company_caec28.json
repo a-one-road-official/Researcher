@@ -1,0 +1,484 @@
+{
+ "name": "GYSL Abrasives Company",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T23:50:20.919807+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/brand/gysl-abrasives-company",
+    "pass": 3
+   },
+   {
+    "quote": "Representative Company",
+    "url": "https://www.maktekfuari.com/en/brand/gysl-abrasives-company",
+    "pass": 3
+   },
+   {
+    "quote": "Go to Company Profile",
+    "url": "https://www.maktekfuari.com/en/brand/gysl-abrasives-company",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/brand/gysl-abrasives-company",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/gysl-abrasives-company",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Fengxin Industrial Area",
+    "url": "https://www.maktekfuari.com/en/brand/gysl-abrasives-company",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "GYSL Abrasives Company — Affiliated Company UNIVERSAL AŞINDIRICI SİSTEMLERİ SAN. VE TİC. A.Ş. Go to Company Profile",
+    "url": "https://www.maktekfuari.com/en/brand/gysl-abrasives-company",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "GYSL Abrasives - LinkedIn If you are looking for a growing company where you can contribute, be inspired, and make choices that matter please drop us a line.",
+    "url": "https://www.linkedin.com/company/jiangxi-guanyi-grit-wheel-co--ltd",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.gysl.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gysl.en.alibaba.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://deltalegen.co.il/brands/gysl/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/gysl-abrasives-company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gysl.en.alibaba.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/gysl-abrasives/425393061",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/jiangxi-guanyi-grit-wheel-co--ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://gysl.en.alibaba.com/in_ID/company_profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.gysl.com/Introduction.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gysl.en.alibaba.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/gysl-abrasives-company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gysl.en.alibaba.com/in_ID/company_profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gysl.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.gysl.com/Introduction.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=k2GRuvu8DbU",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=7r1RagotUtU",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/gysl-abrasives-profile_b5a24773f622bc7c",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/gysl-abrasives/425393061",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://insights.arounddeal.com/company/gysl-abrasives",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://en.gysl.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/jiangxi-guanyi-grit-wheel-co--ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "GYSL Abrasives Company",
+   "results": [
+    "https://en.gysl.com/Introduction.html",
+    "https://gysl.en.alibaba.com/",
+    "https://www.linkedin.com/company/jiangxi-guanyi-grit-wheel-co--ltd",
+    "https://www.zoominfo.com/c/gysl-abrasives/425393061",
+    "https://en.gysl.com/",
+    "https://www.gysl.com/",
+    "https://jxgysl.en.made-in-china.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社GYSL Abrasives Company",
+   "results": [
+    "https://gysl.en.alibaba.com/",
+    "https://www.maktekfuari.com/en/brand/gysl-abrasives-company",
+    "https://www.linkedin.com/company/jiangxi-guanyi-grit-wheel-co--ltd",
+    "https://jxgysl.en.made-in-china.com/",
+    "https://en.gysl.com/",
+    "https://en.gysl.com/Introduction.html",
+    "https://www.gysl.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GYSL Abrasives Company 株式会社",
+   "results": [
+    "https://en.gysl.com/Introduction.html",
+    "https://gysl.en.alibaba.com/",
+    "https://www.gysl.com/",
+    "https://www.maktekfuari.com/en/brand/gysl-abrasives-company",
+    "https://en.gysl.com/Products/13.html",
+    "https://en.gysl.com/",
+    "https://en.gysl.com/Products/12.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＧＹＳＬ　Ａｂｒａｓｉｖｅｓ　Ｃｏｍｐａｎｙ",
+   "results": [
+    "https://en.gysl.com/",
+    "https://www.gysl.com/",
+    "https://en.gysl.com/Introduction.html",
+    "https://gysl.en.alibaba.com/",
+    "https://jxgysl.en.made-in-china.com/",
+    "https://www.linkedin.com/company/jiangxi-guanyi-grit-wheel-co--ltd",
+    "https://theorg.com/org/gysl-abrasives"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GYSLAbrasivesCompany",
+   "results": [
+    "https://en.gysl.com/",
+    "https://en.gysl.com/Introduction.html",
+    "https://gysl.en.alibaba.com/",
+    "https://www.gysl.com/",
+    "https://jxgysl.en.made-in-china.com/",
+    "https://www.youtube.com/@gyslabrasives",
+    "https://jxgysl.en.made-in-china.com/product-catalog/Grinding-Wheel-1.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GYSL Abrasives Company Japan",
+   "results": [
+    "https://en.gysl.com/Introduction.html",
+    "https://gysl.en.alibaba.com/",
+    "https://www.maktekfuari.com/en/brand/gysl-abrasives-company",
+    "https://gysl.en.alibaba.com/in_ID/company_profile.html",
+    "https://www.linkedin.com/company/jiangxi-guanyi-grit-wheel-co--ltd",
+    "https://en.gysl.com/",
+    "https://www.gysl.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GYSL Abrasives Company 日本",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "GYSL Abrasives Company K.K.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "GYSL Abrasives Company 日本 導入",
+   "results": [
+    "https://www.gysl.com/",
+    "https://gysl.en.alibaba.com/",
+    "https://deltalegen.co.il/brands/gysl/",
+    "https://www.maktekfuari.com/en/brand/gysl-abrasives-company",
+    "https://en.gysl.com/",
+    "https://en.gysl.com/download.html",
+    "https://engis.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GYSL Abrasives Company 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://gysl.en.alibaba.com/",
+    "https://www.zoominfo.com/c/gysl-abrasives/425393061",
+    "https://www.linkedin.com/company/jiangxi-guanyi-grit-wheel-co--ltd",
+    "https://gysl.en.alibaba.com/in_ID/company_profile.html",
+    "https://rocketreach.co/gysl-abrasives-profile_b5a24773f622bc7c",
+    "https://jxgysl.en.made-in-china.com/",
+    "https://en.gysl.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GYSL Abrasives Company Japan",
+   "results": [
+    "https://en.gysl.com/Introduction.html",
+    "https://gysl.en.alibaba.com/",
+    "https://www.maktekfuari.com/en/brand/gysl-abrasives-company",
+    "https://gysl.en.alibaba.com/in_ID/company_profile.html",
+    "https://www.linkedin.com/company/jiangxi-guanyi-grit-wheel-co--ltd",
+    "https://en.gysl.com/",
+    "https://www.gysl.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GYSL Abrasives Company manufacturing customer case study",
+   "results": [
+    "https://www.gysl.com/",
+    "https://en.gysl.com/Introduction.html",
+    "https://www.youtube.com/watch?v=k2GRuvu8DbU",
+    "https://www.youtube.com/watch?v=7r1RagotUtU",
+    "https://www.linkedin.com/company/jiangxi-guanyi-grit-wheel-co--ltd",
+    "https://gysl.en.alibaba.com/",
+    "https://en.gysl.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GYSL Abrasives Company white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/enroll-as-indirect-reseller",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GYSL Abrasives Company founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/gysl-abrasives-profile_b5a24773f622bc7c",
+    "https://www.zoominfo.com/c/gysl-abrasives/425393061",
+    "https://insights.arounddeal.com/company/gysl-abrasives",
+    "https://en.gysl.com/",
+    "https://pitchbook.com/profiles/company/57563-11",
+    "https://www.linkedin.com/company/jiangxi-guanyi-grit-wheel-co--ltd",
+    "https://www.gysl.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com GYSL Abrasives Company",
+   "results": [
+    "https://note.com/fukamidorinowaki",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/math_translator/n/n5d2600a29405",
+    "https://note.com/quirky_hosta1908/n/nd6d649b7840e",
+    "https://note.com/tiyu/n/nf9fff74208ab"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com GYSL Abrasives Company",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com GYSL Abrasives Company",
+   "results": [
+    "https://www.linkedin.com/company/jiangxi-guanyi-grit-wheel-co--ltd",
+    "https://cn.linkedin.com/in/yuri-shubov",
+    "https://cn.linkedin.com/in/anna-chen-7212bbbb",
+    "https://www.linkedin.com/posts/jiangxi-guanyi-grit-wheel-co--ltd_qualityassurance-precisiongrinding-industryleader-activity-7237289118982938625-6Lk-",
+    "https://br.linkedin.com/in/gustavo-cabral-da-silva-9a16a5413",
+    "https://hk.linkedin.com/in/yiqin-wu-302283369",
+    "https://pe.linkedin.com/posts/yuri-shubov_qualitymatters-grindingsolutions-precisionengineering-activity-7237290640709984257-7pZC"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com GYSL Abrasives Company",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "GYSL Abrasives Company note 社長",
+   "results": [
+    "https://www.gysl.com/",
+    "https://en.gysl.com/Introduction.html",
+    "https://www.linkedin.com/company/jiangxi-guanyi-grit-wheel-co--ltd",
+    "https://cn.linkedin.com/in/yuri-shubov",
+    "https://rocketreach.co/gysl-abrasives-management_b5a24773f622bc7c",
+    "https://rocketreach.co/gysl-abrasives-profile_b5a24773f622bc7c",
+    "https://en.gysl.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GYSL Abrasives Company X 投稿",
+   "results": [
+    "https://www.gysl.com/",
+    "https://gysl.en.alibaba.com/",
+    "https://www.linkedin.com/company/jiangxi-guanyi-grit-wheel-co--ltd",
+    "https://www.facebook.com/GYSL88/",
+    "https://www.gysl.com/Products.html",
+    "https://en.gysl.com/",
+    "https://en.gysl.com/globalSearch.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）"
+ }
+}

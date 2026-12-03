@@ -8,106 +8,8 @@
  ],
  "context": "統計",
  "kind": "market",
- "researched_at": "2026-12-01T09:35:11.159034+00:00",
+ "researched_at": "2026-12-02T23:26:49.215473+00:00",
  "evidence": {
-  "一次情報の探し方": [
-   {
-    "quote": "Morris Hansen Lecture, September 26, 2024. 2024Citro_paper.pdf. BLS and BEA have also estimated consumer unit distributions of personal",
-    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "戦後の統計体系の見直しに向けた作業が内閣府の統計委員会を中心に行われている",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "現在の統計体系は、戦後の混乱した日本経済を建て直し、国民生活の安定を確保する",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "こうした中で実施された 60年ぶりの今回の統計法の全面改訂は、 新たな時代にふさ",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "わしい統計の構築に向けた幕開けといえるものである",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "本年秋には、 「公的統計の整備",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "時代から取り残されつつある現在の統計体系を見直すには、多様なアクターが参加",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "われわれは、統計利用者の立場から、現在の統計の諸",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "問題、今後の課題について議論を重ね、今回、新たな時代にふさわしい統計改革につ",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "1. 統計の役割と最近の統計制度見直しの経緯",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "(1) 統計の目的",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "統計は現実に生じていることの実態を把握することが目的であるが、 その用途には、",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "(2) 統計制度見直しの経緯",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "今回の統計制度の見直しの議論は、当時、経済財政諮問会議民間議員であった吉川",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "洋氏（東京大学大学院経済学研究科教授）が、日本の抱える統計の問題を経済財政諮",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "は、行政改革の一つとして、農林水産統計に偏った要員配置等を含めて、既存の統計",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "実例": [
    {
     "quote": "Funded by the Alfred P . Sloan Foundation, Annie E. Casey Foundation, California Community Foundation, and",
@@ -290,227 +192,99 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "手順・やり方": [
+  "一次情報の探し方": [
    {
-    "quote": "methodologists, and recent hires with up-to-date skills. These",
+    "quote": "Morris Hansen Lecture, September 26, 2024. 2024Citro_paper.pdf. BLS and BEA have also estimated consumer unit distributions of personal",
     "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "novation and have been introducing data science methods,",
-    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Recommendation 1—Staffing: As a first step toward restor-",
-    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "modernized data collection methods, and improved accessi-",
-    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "system-wide portfolio review framework. Agencies should",
-    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "use the framework to regularly assess, modernize, add to, and",
-    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Congress should take steps to strengthen this trust. Congress",
-    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "data sources and methods in Supporting Materials: G.",
-    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "the Covid-19 pandemic and the October 1–November 12, 2025, government shutdown, and harnessing new methods and",
-    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "the current administration has taken numerous steps that have weakened federal statistical agencies. Some of these actions have",
-    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "In this section, we step back to consider the broader ramifications of the developments discussed in subsections 2.1 and 2.2.",
-    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "innovation and improved data collection technologies and methods from the private sector to agency staff. They were a voice",
-    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Comparisons. ” “Number of uses” should be viewed as illustrative. For further explanation, detailed methodology, and",
-    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "methods and technology while minimizing costs and respondent burden.",
-    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2. Supportive policy and procedural frameworks. Agencies need clear, streamlined processes for data acquisition, IT mod-",
-    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "その趣旨は、いわゆる分散型の統計機構の下で各省が独自に統計調",
+    "quote": "戦後の統計体系の見直しに向けた作業が内閣府の統計委員会を中心に行われている",
     "url": "https://nira.or.jp/paper/report0810.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "また、現行の統計行政は、よく知られているように分散型であり、各府省の統計部",
+    "quote": "現在の統計体系は、戦後の混乱した日本経済を建て直し、国民生活の安定を確保する",
     "url": "https://nira.or.jp/paper/report0810.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "また、各論の永濱利廣氏の論文にあるように、いわゆる分散型の統計行政で",
+    "quote": "こうした中で実施された 60年ぶりの今回の統計法の全面改訂は、 新たな時代にふさ",
     "url": "https://nira.or.jp/paper/report0810.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "つまり、日本では、中央レベルでは分散型の統計機構",
+    "quote": "わしい統計の構築に向けた幕開けといえるものである",
     "url": "https://nira.or.jp/paper/report0810.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "集中型機構ともいえる＊2",
+    "quote": "本年秋には、 「公的統計の整備",
     "url": "https://nira.or.jp/paper/report0810.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "一性を図るため、調査方法、分類基準、定義などについての調査を実施している",
+    "quote": "時代から取り残されつつある現在の統計体系を見直すには、多様なアクターが参加",
     "url": "https://nira.or.jp/paper/report0810.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "②加工統計の加工方法が公表されていること、③第三者が再現可能であること等が挙",
+    "quote": "われわれは、統計利用者の立場から、現在の統計の諸",
     "url": "https://nira.or.jp/paper/report0810.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "がない、統計間で重複がみられるなど、分散型統計行政の弊害が大きくなっているた",
+    "quote": "問題、今後の課題について議論を重ね、今回、新たな時代にふさわしい統計改革につ",
     "url": "https://nira.or.jp/paper/report0810.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "JIPデータベースの作成方法は、深尾・宮川（2008）第 2章に詳しく書かれているので、",
+    "quote": "1. 統計の役割と最近の統計制度見直しの経緯",
     "url": "https://nira.or.jp/paper/report0810.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "実質化方法 1990年価格の1970－80年実質値を1995年価格の1980年以降の実質値にリンクして推計 基準年次（1965,70,75,80,85年）の価格指数をリンクして1985年基準の価格指数系列を作成",
+    "quote": "(1) 統計の目的",
     "url": "https://nira.or.jp/paper/report0810.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "推計方法 RAS法ベンチマーク・イヤー法 KEO-RAS法（ダブルベンチマーク）恒久棚卸法",
+    "quote": "統計は現実に生じていることの実態を把握することが目的であるが、 その用途には、",
     "url": "https://nira.or.jp/paper/report0810.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "データベースは、共通の計測方法の下での国際比較が可能となっている",
+    "quote": "(2) 統計制度見直しの経緯",
     "url": "https://nira.or.jp/paper/report0810.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "方法が考えられるが、大きく粗資本ストックと純資本ストックに分けることができる",
+    "quote": "今回の統計制度の見直しの議論は、当時、経済財政諮問会議民間議員であった吉川",
     "url": "https://nira.or.jp/paper/report0810.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "しているが、各物価指数が共通の方法で計測されているわけではない",
+    "quote": "洋氏（東京大学大学院経済学研究科教授）が、日本の抱える統計の問題を経済財政諮",
     "url": "https://nira.or.jp/paper/report0810.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "常に有機的な活用方法を想定して統計を整備しているかどうか、という点である",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "Since January 2025, the administration has made unsubstantiated claims of biased data, baselessly criticized statistical agency",
-    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "response rates reduce the effective sample size and thereby have the same impacts as sample cuts and, in addition, may introduce bias.",
-    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "data and nonresponse bias, and improved modeling of earnings",
-    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "価ではない自己評価形式となっており、評価にバイアスがかかりやすくなること、ま",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "で、時系列的に連続させるには注意が必要である",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "これら低回収率がもたらすバイアスならびにその補正については",
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "correcting for unit nonresponse bias in surveys,\" Journal of Econometrics, vol. 136(1), pages",
+    "quote": "は、行政改革の一つとして、農林水産統計に偏った要員配置等を含めて、既存の統計",
     "url": "https://nira.or.jp/paper/report0810.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
@@ -697,55 +471,281 @@
     "pass": 3,
     "first_seen": "2026-11-05"
    }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "Since January 2025, the administration has made unsubstantiated claims of biased data, baselessly criticized statistical agency",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "response rates reduce the effective sample size and thereby have the same impacts as sample cuts and, in addition, may introduce bias.",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "data and nonresponse bias, and improved modeling of earnings",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "価ではない自己評価形式となっており、評価にバイアスがかかりやすくなること、ま",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "で、時系列的に連続させるには注意が必要である",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "これら低回収率がもたらすバイアスならびにその補正については",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "correcting for unit nonresponse bias in surveys,\" Journal of Econometrics, vol. 136(1), pages",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "methodologists, and recent hires with up-to-date skills. These",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "novation and have been introducing data science methods,",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Recommendation 1—Staffing: As a first step toward restor-",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "modernized data collection methods, and improved accessi-",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "system-wide portfolio review framework. Agencies should",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "use the framework to regularly assess, modernize, add to, and",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Congress should take steps to strengthen this trust. Congress",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "data sources and methods in Supporting Materials: G.",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "the Covid-19 pandemic and the October 1–November 12, 2025, government shutdown, and harnessing new methods and",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "the current administration has taken numerous steps that have weakened federal statistical agencies. Some of these actions have",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "In this section, we step back to consider the broader ramifications of the developments discussed in subsections 2.1 and 2.2.",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "innovation and improved data collection technologies and methods from the private sector to agency staff. They were a voice",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Comparisons. ” “Number of uses” should be viewed as illustrative. For further explanation, detailed methodology, and",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "methods and technology while minimizing costs and respondent burden.",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "2. Supportive policy and procedural frameworks. Agencies need clear, streamlined processes for data acquisition, IT mod-",
+    "url": "https://www.amstat.org/docs/default-source/amstat-documents/the-nations-data-at-risk-2025/The-Nations-Data-at-Risk-2025-Report.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "その趣旨は、いわゆる分散型の統計機構の下で各省が独自に統計調",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "また、現行の統計行政は、よく知られているように分散型であり、各府省の統計部",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "また、各論の永濱利廣氏の論文にあるように、いわゆる分散型の統計行政で",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "つまり、日本では、中央レベルでは分散型の統計機構",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "集中型機構ともいえる＊2",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "一性を図るため、調査方法、分類基準、定義などについての調査を実施している",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "②加工統計の加工方法が公表されていること、③第三者が再現可能であること等が挙",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "がない、統計間で重複がみられるなど、分散型統計行政の弊害が大きくなっているた",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "JIPデータベースの作成方法は、深尾・宮川（2008）第 2章に詳しく書かれているので、",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "実質化方法 1990年価格の1970－80年実質値を1995年価格の1980年以降の実質値にリンクして推計 基準年次（1965,70,75,80,85年）の価格指数をリンクして1985年基準の価格指数系列を作成",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "推計方法 RAS法ベンチマーク・イヤー法 KEO-RAS法（ダブルベンチマーク）恒久棚卸法",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "データベースは、共通の計測方法の下での国際比較が可能となっている",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "方法が考えられるが、大きく粗資本ストックと純資本ストックに分けることができる",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "しているが、各物価指数が共通の方法で計測されているわけではない",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "常に有機的な活用方法を想定して統計を整備しているかどうか、という点である",
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://nira.or.jp/paper/report0810.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.cirje.e.u-tokyo.ac.jp/research/reports/R-15-1.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.pejp.net/DownLoads/answer_example/answer2024_21sokanQr229Hf.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.mext.go.jp/content/20260706-mxt_kagkoku_000050876_002.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.mhlw.go.jp/content/11200000/001471931.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.amed.go.jp/content/000036628.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.jil.go.jp/institute/zassi/backnumber/2025/06/pdf/025-039.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.soumu.go.jp/main_content/000981492.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.stat.go.jp/",
+    "url": "https://note.com/_swika/n/n7f1f830b47a0",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://note.com/_swika/n/n542656232c7b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/naoki0921/n/n228f3f04ac14",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/keisemi/n/naf14ab3c9062",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/deft_viper1604/n/n896a3a75d25b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/naka2656/n/n128ed7de4a51",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jil.go.jp/institute/zassi/backnumber/2025/06/pdf/014-024.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jil.go.jp/institute/zassi/backnumber/2025/06/pdf/004-013.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.soumu.go.jp/main_content/000567905.pdf",
+    "status": "ok",
+    "method": "pdf"
    },
    {
     "url": "https://www.dir.co.jp/report/research/economics/japan/20250327_025004.pdf",
@@ -753,103 +753,53 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.e-stat.go.jp/terms-of-use",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.nstac.go.jp/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2020pdf/20201001082.pdf",
+    "url": "https://www.ipss.go.jp/syoushika/bunken/DATA/pdf/25810103.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://techcrunch.com/region/asia/china/",
+    "url": "https://ndlsearch.ndl.go.jp/books/R000000004-I034187894",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://techcrunch.com/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://mobility.techcrunch.com/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://techcrunch.com/tag/uk/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://techcrunch.com/tag/jobs/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://mail.aol.com/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.justanswer.com/email/8n4t1-typing-email-aol-write-mail-text-disappeared.html",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.justanswer.com/email/990ad-retrieve-lost-draft-aol.html",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://support.google.com/chrome/thread/5592624/how-do-i-get-rid-of-guce-advertising-com?hl=en",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://support.google.com/mail/thread/225696197/i-am-trying-to-stop-my-aol-mail-from-being-imported-to-gmail-but-it-is-not-showing",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.justanswer.com/email/q248h-want-sign-aol-account-its-asking-six.html",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://hdsr.mitpress.mit.edu/pub/vb6hwxez",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
+    "url": "https://www.sangiin.go.jp/japanese/annai/chousa/rippou_chousa/backnumber/2020pdf/20201001082.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.nationalacademies.org/projects/DBASSE-CNSTAT-17-04",
+    "url": "https://www.crepe.e.u-tokyo.ac.jp/results/2020/CREPEDP87.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.gao.gov/products/gao-26-107538",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2025/03/do-low-survey-response-rates-threaten-data-dependence/",
+    "url": "https://files.gao.gov/reports/GAO-26-107538/index.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://legis1.com/news/jobs-report-data-quality-faces-risks-as-survey",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://aspe.hhs.gov/sites/default/files/private/pdf/255531/Decliningresponserates.pdf",
+    "url": "https://www.bls.gov/cps/methods/response_rates.htm",
     "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nature.com/articles/d41586-026-00838-9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agc.org/sites/default/files/USACE-AGC+Joint+Study+on+Construction+Contract+Modifications.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://webdocs.gmu.edu/wp-content/uploads/baroni-center-government-contracing-trends-and-performance-index.pdf",
+    "status": "ok",
     "method": "pdf"
    }
   ]
@@ -858,236 +808,178 @@
   {
    "query": "統計の利用者から見た政府統計の問題点（自己評価式・低回収率・委託先の変更による継続性・加工統計の再現性）を書いた報告書 site:note.com",
    "results": [
-    "https://nira.or.jp/paper/report0810.pdf",
-    "https://www.cirje.e.u-tokyo.ac.jp/research/reports/R-15-1.pdf",
-    "https://www.pejp.net/DownLoads/answer_example/answer2024_21sokanQr229Hf.pdf",
-    "https://www.mext.go.jp/content/20260706-mxt_kagkoku_000050876_002.pdf",
-    "https://www.mhlw.go.jp/content/11200000/001471931.pdf",
-    "https://www.amed.go.jp/content/000036628.pdf",
-    "https://www.jfc.go.jp/n/findings/pdf/soukenrepo_17_06_30a.pdf",
-    "https://www.ipa.go.jp/archive/publish/qv6pgp0000000zlp-att/000005144.pdf",
-    "https://www.avvo.com/real-estate-lawyer.html",
-    "https://www.justia.com/lawyers/real-estate-law"
+    "https://note.com/_swika/n/n7f1f830b47a0",
+    "https://note.com/_swika/n/n542656232c7b",
+    "https://note.com/naoki0921/n/n228f3f04ac14",
+    "https://note.com/keisemi/n/naf14ab3c9062",
+    "https://note.com/deft_viper1604/n/n896a3a75d25b",
+    "https://note.com/naka2656/n/n128ed7de4a51",
+    "https://note.com/toshi_1012/n/n18f1a0eb3b40"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 28
+   "n_hits": 7
   },
   {
    "query": "統計の利用者から見た政府統計の問題点（自己評価式・低回収率・委託先の変更による継続性・加工統計の再現性）を書いた報告書 note",
    "results": [
-    "https://www.jil.go.jp/institute/zassi/backnumber/2025/06/pdf/025-039.pdf",
-    "https://www.soumu.go.jp/main_content/000981492.pdf",
-    "https://nira.or.jp/paper/report0810.pdf",
-    "https://www.stat.go.jp/",
+    "https://www.jil.go.jp/institute/zassi/backnumber/2025/06/pdf/014-024.pdf",
+    "https://www.jil.go.jp/institute/zassi/backnumber/2025/06/pdf/004-013.pdf",
+    "https://www.soumu.go.jp/main_content/000567905.pdf",
     "https://www.dir.co.jp/report/research/economics/japan/20250327_025004.pdf",
-    "https://www.e-stat.go.jp/terms-of-use",
-    "https://www.nstac.go.jp/",
-    "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2020pdf/20201001082.pdf",
-    "https://genius.com/Tyga-taste-lyrics",
-    "https://genius.com/Qmayb-una-cunumi-remix-lyrics"
+    "https://www.ipss.go.jp/syoushika/bunken/DATA/pdf/25810103.pdf",
+    "https://ndlsearch.ndl.go.jp/books/R000000004-I034187894",
+    "https://www.crepe.e.u-tokyo.ac.jp/results/2020/CREPEDP87.pdf"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 27
+   "n_hits": 7
   },
   {
    "query": "統計の利用者から見た政府統計の問題点（自己評価式・低回収率・委託先の変更による継続性・加工統計の再現性）を書いた報告書 やり方",
    "results": [
-    "https://www.jil.go.jp/institute/zassi/backnumber/2025/06/pdf/025-039.pdf",
-    "https://www.soumu.go.jp/main_content/000981492.pdf",
-    "https://www.stat.go.jp/",
-    "https://nira.or.jp/paper/report0810.pdf",
+    "https://www.jil.go.jp/institute/zassi/backnumber/2025/06/pdf/014-024.pdf",
+    "https://www.jil.go.jp/institute/zassi/backnumber/2025/06/pdf/004-013.pdf",
+    "https://www.soumu.go.jp/main_content/000567905.pdf",
     "https://www.dir.co.jp/report/research/economics/japan/20250327_025004.pdf",
-    "https://www.nstac.go.jp/",
-    "https://www.e-stat.go.jp/terms-of-use",
-    "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2020pdf/20201001082.pdf",
-    "https://techcrunch.com/region/asia/china/",
-    "https://techcrunch.com/"
+    "https://ndlsearch.ndl.go.jp/books/R000000004-I034187894",
+    "https://www.ipss.go.jp/syoushika/bunken/DATA/pdf/25810103.pdf",
+    "https://www.sangiin.go.jp/japanese/annai/chousa/rippou_chousa/backnumber/2020pdf/20201001082.pdf"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 18
+   "n_hits": 7
   },
   {
    "query": "統計の利用者から見た政府統計の問題点（自己評価式・低回収率・委託先の変更による継続性・加工統計の再現性）を書いた報告書 事例",
    "results": [
-    "https://www.jil.go.jp/institute/zassi/backnumber/2025/06/pdf/025-039.pdf",
-    "https://www.soumu.go.jp/main_content/000981492.pdf",
-    "https://nira.or.jp/paper/report0810.pdf",
-    "https://www.stat.go.jp/",
+    "https://www.jil.go.jp/institute/zassi/backnumber/2025/06/pdf/014-024.pdf",
+    "https://www.jil.go.jp/institute/zassi/backnumber/2025/06/pdf/004-013.pdf",
+    "https://www.soumu.go.jp/main_content/000567905.pdf",
     "https://www.dir.co.jp/report/research/economics/japan/20250327_025004.pdf",
-    "https://www.e-stat.go.jp/terms-of-use",
-    "https://www.nstac.go.jp/",
-    "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2020pdf/20201001082.pdf",
-    "https://mail.aol.com/",
-    "https://www.justanswer.com/email/8n4t1-typing-email-aol-write-mail-text-disappeared.html"
+    "https://ndlsearch.ndl.go.jp/books/R000000004-I034187894",
+    "https://www.ipss.go.jp/syoushika/bunken/DATA/pdf/25810103.pdf",
+    "https://www.crepe.e.u-tokyo.ac.jp/results/2020/CREPEDP87.pdf"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 28
+   "n_hits": 7
   },
   {
    "query": "official statistics user problems low response rate contractor change continuity reproducibility report",
    "results": [
-    "https://hdsr.mitpress.mit.edu/pub/vb6hwxez",
-    "https://www.amstat.org/docs/default-source/amstat-documents/ResponseRates.pdf",
-    "https://www.nationalacademies.org/projects/DBASSE-CNSTAT-17-04",
-    "https://www.frbsf.org/research-and-insights/publications/economic-letter/2025/03/do-low-survey-response-rates-threaten-data-dependence/",
-    "https://legis1.com/news/jobs-report-data-quality-faces-risks-as-survey",
-    "https://aspe.hhs.gov/sites/default/files/private/pdf/255531/Decliningresponserates.pdf",
-    "https://www.bls.gov/blog/2023/what-is-bls-doing-to-maintain-data-quality-as-response-rates-decline.htm",
-    "https://osr.statisticsauthority.gov.uk/publications/systemic-review-of-ons-economic-statistics-interim-report/pages/5/",
-    "https://analysisfunction.civilservice.gov.uk/policy-store/user-engagement-strategy-for-statistics-ensuring-official-statistics-meet-societys-need/",
-    "https://www.hayfieldmn.com/"
+    "https://www.gao.gov/products/gao-26-107538",
+    "https://files.gao.gov/reports/GAO-26-107538/index.html",
+    "https://www.bls.gov/cps/methods/response_rates.htm",
+    "https://www.nature.com/articles/d41586-026-00838-9",
+    "https://www.agc.org/sites/default/files/USACE-AGC+Joint+Study+on+Construction+Contract+Modifications.pdf",
+    "https://webdocs.gmu.edu/wp-content/uploads/baroni-center-government-contracing-trends-and-performance-index.pdf",
+    "https://www.cpars.gov/"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "site:note.com 統計の利用者から見た政府統計の問題点（自己評価式・低回収率・委託先の変更による継続性・加工統計の再現性）を書いた報告書",
    "results": [
-    "https://note.com/joho_no_todai/n/n4d1ccdcbcdc0",
-    "https://note.com/ichi_twnovel/n/n882ed4255064",
-    "https://note.com/good_dill292/n/n95f7881e6d4f",
-    "https://note.com/ichi_twnovel/n/n40d2bf551f0f",
-    "https://note.com/good_dill292/n/n38c834bd0deb",
-    "https://note.com/sute_aca/n/n7b9fe27ae4b2",
-    "https://note.com/ichi_twnovel/n/n56533998f7d3",
-    "https://note.com/automationjp/n/nedc6c5889a1e",
-    "https://note.com/xoperation/n/n93109494872d",
-    "https://note.com/nyomu_cat/n/n3518c84e5642"
-   ],
-   "engines": [
-    "ddgs:google",
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 24
-  },
-  {
-   "query": "site:x.com 統計の利用者から見た政府統計の問題点（自己評価式・低回収率・委託先の変更による継続性・加工統計の再現性）を書いた報告書",
-   "results": [
-    "https://www.microsoft.com/",
-    "https://myaccount.microsoft.com/login",
-    "https://account.microsoft.com/account-checkup",
-    "https://m365.cloud.microsoft/",
-    "https://www.microsoft.com/en-us/",
-    "https://account.microsoft.com/account",
-    "https://myaccount.microsoft.com/",
-    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
-    "https://support.microsoft.com/en-us/",
-    "https://apps.microsoft.com/"
+    "https://note.com/naoki0921/n/n228f3f04ac14",
+    "https://note.com/deft_viper1604/n/n896a3a75d25b",
+    "https://note.com/_swika/n/n542656232c7b",
+    "https://note.com/_swika/n/n7f1f830b47a0",
+    "https://note.com/toshi_1012/n/n18f1a0eb3b40",
+    "https://note.com/naka2656/n/n128ed7de4a51",
+    "https://note.com/keisemi/n/naf14ab3c9062"
    ],
    "engines": [
     "ddgs:bing"
    ],
-   "n_hits": 10
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 統計の利用者から見た政府統計の問題点（自己評価式・低回収率・委託先の変更による継続性・加工統計の再現性）を書いた報告書",
+   "results": [
+    "https://jf.x.com/images/media-preview/2094826004954874079",
+    "https://jf.x.com/images/media-preview/2105921777767694794",
+    "https://x.com/grok/status/2118302203551027687",
+    "https://x.com/tsukamoto_ishin/status/2041784934847934824",
+    "https://help.x.com/ja/rules-and-policies/state-affiliated-china",
+    "https://x.com/Nagapiii/status/2100396398277730466",
+    "https://x.com/blackright0/status/2111561567729066446"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
   },
   {
    "query": "site:linkedin.com 統計の利用者から見た政府統計の問題点（自己評価式・低回収率・委託先の変更による継続性・加工統計の再現性）を書いた報告書",
    "results": [
-    "https://kuku.baidu.com/landing/tscp_doc/01805f209735b4f70a8839bb0d4ef6f7",
-    "https://zhuanlan.zhihu.com/p/695000262",
-    "https://zhuanlan.zhihu.com/p/15111445040",
-    "https://wenku.baidu.com/view/d464db7cbad5b9f3f90f76c66137ee06eff94eab.html",
-    "https://www.sohu.com/a/432747636_120067304",
-    "https://www.zhihu.com/question/2026202780218435094",
-    "https://wenku.baidu.com/view/98a987f57b3e0912a21614791711cc7930b77840.html",
-    "https://health.baidu.com/m/detail/ar_5662190893564664480",
-    "https://www.zhihu.com/question/650055151",
-    "https://health.baidu.com/m/detail/ar_6189856205425355341"
+    "https://jp.linkedin.com/pulse/official-statistics-personal-decision-making-ken-roy-xkh8e?tl=ja",
+    "https://jp.linkedin.com/pulse/problems-solutions-statistically-speaking-stacey-alcorn-nnkhe?tl=ja",
+    "https://jp.linkedin.com/learning/linkedin-create-and-utilize-a-company-page-2023/4481399",
+    "https://jp.linkedin.com/pulse/ai-simply-just-statistics-exploring-intersection-machine-makobe-fvm8f?tl=ja",
+    "https://jp.linkedin.com/pulse/6-types-non-human-use-official-statistics-some-potential-ken-roy-wwwae?tl=ja",
+    "https://www.linkedin.com/pulse/わかりやすい労働統計の見方使い方統計の基礎と応用を対話形式で楽しく学ぶ-昌幸-増田",
+    "https://www.linkedin.com/pulse/データの正規性確認不良データのバラつきを科学的に評価する実験計画法を実践する前に知っておくべき統計的思考-鈴木-xjnbc/"
    ],
    "engines": [
     "ddgs:yahoo"
    ],
-   "n_hits": 10
+   "n_hits": 7
   },
   {
    "query": "site:facebook.com 統計の利用者から見た政府統計の問題点（自己評価式・低回収率・委託先の変更による継続性・加工統計の再現性）を書いた報告書",
    "results": [
-    "https://www.facebook.com/kidera.yoshi/",
-    "https://www.facebook.com/pages/It%E3%83%97%E3%83%AD%E3%83%9E%E3%83%83%E3%83%81%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0/987854894580882/"
+    "https://www.facebook.com/stat.japan/",
+    "https://www.facebook.com/naganokentokei/",
+    "https://www.facebook.com/groups/ecomonics/permalink/3958062640924686/",
+    "https://www.facebook.com/stat.japan/posts/総務省統計局からのお知らせ明日への統計2025を統計局ホームページに掲載しました統計調査の結果をグラフや図を用いてわかりやすく説明しています日本の社会経済の今の/1111615271002500/",
+    "https://www.facebook.com/jst.RISTEX/posts/topics社会問題の俯瞰調査の報告書2024年度を掲載多面的視点による社会的問題の抽出結果の評価について2024年度の調査研究報告書を掲載しました2024報告/999976422313188/",
+    "https://www.facebook.com/ItoGaku.ouen/posts/総務省行政評価局が行ったクールジャパンの推進に関する政策評価の調査のうち一部は総務相の承認を受けておらず統計法違反に当たることが本紙の取材で分かった同省は関係し/2315080555441637/",
+    "https://www.facebook.com/ikue.itouh/videos/税金の使途ではない-一般的な予算の使い道何に支出したかではなく税の減免間接的な補助金の報告品質や網羅性を評価するものです-日本の順位と-日本は先進国の中で低い順/1718328745903719/"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 2
+   "n_hits": 7
   },
   {
    "query": "統計の利用者から見た政府統計の問題点（自己評価式・低回収率・委託先の変更による継続性・加工統計の再現性）を書いた報告書 note 社長",
-   "results": [
-    "https://www.jil.go.jp/institute/zassi/backnumber/2025/06/pdf/025-039.pdf",
-    "https://www.soumu.go.jp/main_content/000981492.pdf",
-    "https://nira.or.jp/paper/report0810.pdf",
-    "https://www.stat.go.jp/",
-    "https://www.dir.co.jp/report/research/economics/japan/20250327_025004.pdf",
-    "https://www.e-stat.go.jp/terms-of-use",
-    "https://www.nstac.go.jp/",
-    "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2020pdf/20201001082.pdf"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 8
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "統計の利用者から見た政府統計の問題点（自己評価式・低回収率・委託先の変更による継続性・加工統計の再現性）を書いた報告書 X 投稿",
-   "results": [
-    "https://www.jil.go.jp/institute/zassi/backnumber/2025/06/pdf/025-039.pdf",
-    "https://nira.or.jp/paper/report0810.pdf",
-    "https://www.stat.go.jp/",
-    "https://www.e-stat.go.jp/",
-    "https://www.soumu.go.jp/main_content/000957653.pdf",
-    "https://www.cirje.e.u-tokyo.ac.jp/research/reports/R-15-1.pdf",
-    "https://www.sdc4society.org/article/4492/",
-    "https://www.centralbank-project.jp/wp-content/uploads/2019/12/%E3%80%8C%E7%B5%B1%E8%A8%88%E5%95%8F%E9%A1%8C%E3%81%AE%E6%9C%AC%E8%B3%AA%E3%80%8D_%E7%B5%8C%E6%B8%88%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC6%E3%83%BB7%E6%9C%88%E5%8F%B7_%E8%A5%BF%E6%9D%91.pdf",
-    "https://www.amazon.com/",
-    "https://www.amazon.com/-/es/"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 18
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "official statistics user problems low response rate contractor change continuity reproducibility report site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/future-provenance-why-data-acquisition-must-code-jo%C3%A3o-pedro-azevedo-jbinf",
-    "https://www.linkedin.com/posts/adedapo-adeola-ph-d-8270a485_chemistry-service-stewardship-activity-7489768032311898112--kfh",
-    "https://www.linkedin.com/posts/krysta-svore-a8920542_quantum-ldpc-codes-with-design-rate-15-and-activity-7491199782259146753-mT9Y",
-    "https://www.linkedin.com/posts/david-graham-phd-b962ba66_scientific-software-and-sourcetracer-graham-activity-7513006593937096704-fCu_",
-    "https://www.linkedin.com/posts/ncatauburn_how-do-we-improve-the-repeatability-and-reproducibility-activity-7483177333630128128-bJLp",
-    "https://www.linkedin.com/posts/nfratinho_its-funny-because-its-true-plenty-of-companies-activity-7354096877723693057-WHp3",
-    "https://www.linkedin.com/in/liraneisenberg",
-    "https://www.linkedin.com/pulse/why-esg-data-fails-assurance-structural-gaps-between-reporting-jut0c",
-    "https://www.linkedin.com/posts/office-of-the-under-secretary-for-science-and-innovation_what-started-with-an-ambitious-vision-has-activity-7513975064741146624-mdPt",
-    "https://www.linkedin.com/in/mohanmuppidi"
+    "https://www.linkedin.com/posts/michael-nelson-15a2851a9_contractors-who-automate-this-one-thing-double-activity-7449472403937652737-QuoO",
+    "https://www.linkedin.com/pulse/why-poor-change-management-becomes-expert-witness-stephen-u9zqc",
+    "https://pe.linkedin.com/pulse/23-business-continuity-statistics-know-updated-2023-dale-shulmistra/",
+    "https://pulse.linkedin.com/research-and-trends/publications/work-change-report",
+    "https://news.linkedin.com/2025/work-change-report-2025",
+    "https://www.linkedin.com/advice/0/how-can-you-overcome-low-response-rates-dropouts",
+    "https://www.linkedin.com/pulse/testing-impact-low-response-rates-joe-hopper"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 17
+   "n_hits": 7
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 18,
+ "runs": 19,
  "first_researched_at": "2026-11-05T20:04:51.574480+00:00"
 }

@@ -1,0 +1,719 @@
+{
+ "name": "PANOPTIMIZATION LLC",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-02T23:52:37.724335+00:00",
+ "official_url": "https://www.panoptimization.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Home - Industry Leading Additive Process Simulation",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Account for Machine Processing Conditions",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Accelerate design, manufacturing, and qualification of even the largest and most complex production components by eliminating costly trial-and-error builds",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We are the technical authority in AM and welding simulation, led by the pioneers of the field. Our team is an elite assembly of engineers from the world’s premier universities and global industrial leaders.",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A stable presence in the industry; our company is run on the licensing revenue of our products. We do not accept (let alone depend on) outside funding, making us accountable not to investors, but to our end-users.",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PanX is a FEA platform that allows users to predict and optimize build outcomes virtually – eliminating failed builds that result from experimental trial and error.",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Multi-Grid modeling represents a paradigm shift for the industry and makes traditional simulation techniques obsolete. PanX is fast becoming the industry standard for thermomechanical modeling of AM.",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Users can evaluate designs, compensate for distortion, predict and mitigate cracking, optimize dwell times to control heating, and control machine parameters for optimal melt quality and material properties.",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Users can evaluate designs, fixturing, and toolpath strategies, compensate for distortion, predict and mitigate cracking, and optimize toolpath timing to achieve target interpass temperatures.",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "As AM continues to shift from research/prototyping to production applications, economics become critical. Parts must be printed “first-time right” and meet their design intent. Production print strategies must be optimized to avoid wasted time and money.",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PanX is an enabling technology that allows users to simulate and optimize the thermomechanical response of the build process virtually, eliminating costly trial and error iterations and accelerating the time to reach a successful print.",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“When you are printing a part that costs $100k to Print and finish, you want to make sure that it succeeds”",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PanX is specifically architected to accurately scale to large and complex production parts. It is the only solver on the market capable of doing so.",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The AMCM Aerospike (right) requires over 26M nodes and 50M elements to mesh, making it ~10x too large to mesh (let alone solve) using traditional simulation approaches. This thermomechanical model in PanX completes in just 3.5 hours on an engineering desktop.",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“To push the boundaries of additive manufacturing, we’ve partnered with PanOptimization, whose cutting-edge simulation software PanX allows us to model the entire AM process with exceptional resolution and performance – even for very large components.”",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PanX integrates directly with existing design and manufacturing workflows. Simulation can be leveraged as early on as the design stage or as far downstream as the print stage.",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Integrations eliminate redundant and error-prone setup, greatly improve simulation accuracy, and can easily be used by design and manufacturing engineers, rather than simulation experts.",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PanX - EOSPrint integration",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Print First-Time Right",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PanX predicts all common print failures (including buckling, bolt failure, powder sticking, recoater collisions, cracking, etc.) and compensates for distortion to meet dimensional tolerances. Distortion compensation had historically proven difficult prior to PanX, especially on large geometries where distortions get larger but required tolerances do not.",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "These capabilities combine to finally make “first-time right” printing a reality. A study by Velo3D on 12 Copper Nickel Alloy XC Large-format builds, including 33 geometries and taking 1756 print hours found that PanX assisted in producing first-time right prints on 11 of the 12 builds [1].",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PanX distortion compensation allows this Microturbine Engine core (325mm x 357mm, 430mm) to be printed within tolerance (median distortion ~0.07mm) [1].",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PanX offers a solution in the form process parameter [3] and dwell time optimization. Simulation-based feed-forward control of the process results in uniform material properties and increases the chance of successful part qualification.",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Optimize Your Production Build Strategy",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PanX optimizes build strategies and outcomes to minimize print times while maintain part quality. Modules offered include process parameter optimization [3] and dwell time optimization.",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Company - Industry Leading Additive Process Simulation",
+    "url": "https://www.panoptimization.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Account for Machine Processing Conditions",
+    "url": "https://www.panoptimization.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "We are experts. Our company is the technical authority in AM and welding simulation and is led by the pioneers of the field. Our team is an elite assembly of engineers from the world’s premier universities and global industrial leaders. We wrote the books on this, and we wrote the first commercial AM simulation solver (CUBES by Pan Computing).",
+    "url": "https://www.panoptimization.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "A stable presence in the industry; our business is run entirely on PanX licensing revenue. We do not accept (let alone depend on) outside funding , making us accountable not to investors, but to our end-users.",
+    "url": "https://www.panoptimization.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "20th in the 3D printing",
+    "url": "https://www.panoptimization.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "on Additive Manufacturing Processes and a book on",
+    "url": "https://www.panoptimization.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Principal Computational Mechanics Engineer",
+    "url": "https://www.panoptimization.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Principal Engineer – Additive Manufacturing",
+    "url": "https://www.panoptimization.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Design, Processes, Materials, Quality",
+    "url": "https://www.panoptimization.com/wp-content/uploads/2024/02/Additive_Manufacturing_with_Metals.webp",
+    "pass": 2
+   },
+   {
+    "quote": "TKPガーデンシティPREMIUM仙台西口",
+    "url": "https://bizexpo.jp/companies/panoptimization/products/panx-lpbf",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industry-Leading Simulation and Optimization for Additive Manufacturing",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Accelerate design, manufacturing, and qualification of even the largest and most complex production components by eliminating costly trial-and-error builds",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We are the technical authority in AM and welding simulation, led by the pioneers of the field. Our team is an elite assembly of engineers from the world’s premier universities and global industrial leaders.",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our software is critical for enabling effective manufacturing and design across a variety of AM industry segments, including Aerospace, Defense, New Space, Energy, and Automotive. We have a network of partners and resellers that spans the globe.",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“To push the boundaries of additive manufacturing, we’ve partnered with PanOptimization, whose cutting-edge simulation software PanX allows us to model the entire AM process with exceptional resolution and performance – even for very large components.”",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PanX integrates directly with existing design and manufacturing workflows. Simulation can be leveraged as early on as the design stage or as far downstream as the print stage.",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Integrations eliminate redundant and error-prone setup, greatly improve simulation accuracy, and can easily be used by design and manufacturing engineers, rather than simulation experts.",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We are experts. Our company is the technical authority in AM and welding simulation and is led by the pioneers of the field. Our team is an elite assembly of engineers from the world’s premier universities and global industrial leaders. We wrote the books on this, and we wrote the first commercial AM simulation solver (CUBES by Pan Computing).",
+    "url": "https://www.panoptimization.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Thermo-Mechanical Modeling of Additive Manufacturing",
+    "url": "https://www.panoptimization.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing with Metals",
+    "url": "https://www.panoptimization.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "on Additive Manufacturing Processes and a book on",
+    "url": "https://www.panoptimization.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Principal Engineer – Additive Manufacturing",
+    "url": "https://www.panoptimization.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "of Additive Manufacturing",
+    "url": "https://www.panoptimization.com/wp-content/uploads/2024/02/Thermo-Mechanical_Modeling_of_Additive_Manufacturing.webp",
+    "pass": 2
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Our software is critical for enabling effective manufacturing and design across a variety of AM industry segments, including Aerospace, Defense, New Space, Energy, and Automotive. We have a network of partners and resellers that spans the globe.",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PanOptimization headquarters is in State College, PA, show in black. Our offices are shown in orange, and resellers in blue.",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "All major OEM workflows are supported, including:",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We are headquartered in State College Pennsylvania, just across the street from Penn State’s CIMP-3D Lab. Our network of employees, contractors, resellers, and partners spans the globe.",
+    "url": "https://www.panoptimization.com/company/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "A stable presence in the industry; our company is run on the licensing revenue of our products. We do not accept (let alone depend on) outside funding, making us accountable not to investors, but to our end-users.",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A stable presence in the industry; our business is run entirely on PanX licensing revenue. We do not accept (let alone depend on) outside funding , making us accountable not to investors, but to our end-users.",
+    "url": "https://www.panoptimization.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "We are headquartered in State College Pennsylvania, just across the street from Penn State’s CIMP-3D Lab. Our network of employees, contractors, resellers, and partners spans the globe.",
+    "url": "https://www.panoptimization.com/company/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us to speak directly with an engineer, learn more about our software capabilities, and get up and running with PanX.",
+    "url": "https://www.panoptimization.com/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "TCT Japan -3Dプリンティング & AM技術の総合展-",
+    "url": "https://bizexpo.jp/companies/panoptimization/products/panx-lpbf",
+    "pass": 3
+   },
+   {
+    "quote": "2026年12月16日（水）〜12月18日（金）・東京ビッグサイト",
+    "url": "https://bizexpo.jp/companies/panoptimization/products/panx-lpbf",
+    "pass": 3
+   },
+   {
+    "quote": "TCT Japan -3Dプリンティング & AM技術の総合展-にはこんな企業も出展します",
+    "url": "https://bizexpo.jp/companies/panoptimization/products/panx-lpbf",
+    "pass": 3
+   },
+   {
+    "quote": "東京都立多摩産業交流センター（東京たま未来メッセ）",
+    "url": "https://bizexpo.jp/companies/panoptimization/products/panx-lpbf",
+    "pass": 3
+   },
+   {
+    "quote": "TODA HALL & CONFERENCE TOKYO",
+    "url": "https://bizexpo.jp/companies/panoptimization/products/panx-lpbf",
+    "pass": 3
+   },
+   {
+    "quote": "PanOptimization LLC｜出展展示会・製品情報（TCT Japan -3Dプ…出展）｜BizExpo.jp",
+    "url": "https://bizexpo.jp/companies/panoptimization",
+    "pass": 3
+   },
+   {
+    "quote": "TCT Japan -3Dプリンティング & AM技術の総合展-",
+    "url": "https://bizexpo.jp/companies/panoptimization",
+    "pass": 3
+   },
+   {
+    "quote": "2026年12月16日（水）〜12月18日（金）・東京ビッグサイト",
+    "url": "https://bizexpo.jp/companies/panoptimization",
+    "pass": 3
+   },
+   {
+    "quote": "TCT Japan -3Dプリンティング & AM技術の総合展-にはこんな企業も出展します",
+    "url": "https://bizexpo.jp/companies/panoptimization",
+    "pass": 3
+   },
+   {
+    "quote": "PayPal Pte. Ltd. 東京支店",
+    "url": "https://bizexpo.jp/companies/panoptimization",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "PanX LPBF（PanOptimization LLC）｜BizExpo.jp — この製品の企業 PanOptimization LLC情報通信業・企業ページ（ほかの製品・会社情報）出展情報出展予定：TCT Japan -3Dプリンティング & AM技術の総合展- PanOptimization LLC の企業ページへ戻る",
+    "url": "https://bizexpo.jp/companies/panoptimization/products/panx-lpbf",
+    "pass": 3
+   },
+   {
+    "quote": "PanOptimization LLCの企業情報・製品｜BizExpo.jp — 有限要素解析プラットフォーム「PanX」を年間サブスクリプションのオンプレミス導入でライセンス提供し、造形前に変形や割れを予測・補正して試行錯誤による造形失敗を減らすことをめざす。",
+    "url": "https://bizexpo.jp/companies/panoptimization",
+    "pass": 3
+   },
+   {
+    "quote": "PANOPTIMIZATION LLC | Exhibitor Formnext 2026 — Explore the AM Directory – your comprehensive resource for Additive Manufacturing and 3D Printing. Find suppliers, providers, products, and solutions year-round.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/panoptimization-llc.html",
+    "pass": 3
+   },
+   {
+    "quote": "PanOptimization LLCの企業情報・製品｜BizExpo.jp — 事業は PanX のライセンス収入で運営し、外部資金を受けていないとしている。 会社名 PanOptimization LLC 業種 情報通信業 公式サイト www.panoptimization.com",
+    "url": "https://bizexpo.jp/companies/panoptimization",
+    "pass": 3
+   },
+   {
+    "quote": "PanOptimization LLC | Top 2% Scientists | TOPSCINET — 3 researchers from PanOptimization LLC, United States in the Stanford Top 2% Scientists list. Rankings, h-index and citation metrics by researcher.",
+    "url": "https://topscinet.com/university_profile/PanOptimization+LLC/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Pan-Op, LLC - FacebookPanOptimization... - Metal Additive Manufacturing magazine ...Meta for Business (formerly Facebook for Business)Facebook - log in or sign upOpmdolls - FacebookPrecision Optimization llc - FacebookOptimization, LLC | Denver CO - Facebook Jan 8, 2021 · Pan-Op, LLC. 89 likes · 1 talking about this. PAN-OP, LLC offers comprehensive, full-services in regards to land Jun 23, 2026 ·",
+    "url": "https://www.facebook.com/panopservices/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Pan Michaleris - Founder and CEO | LinkedInPan Michaleris Email & Phone Number | PanOptimization Founder ...#254 PanOptimization: 'Customers, not investors, are our ...Evan Butcher - PanOptimization | LinkedInPanOptimization Management Team | Org Chart - RocketReach Founder and CEO · Experience: PanOptimization · Location: State College · 256 connections on LinkedIn. View Pan Michaleris’ profile o",
+    "url": "https://www.linkedin.com/in/pan-michaleris-b598a85",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.panoptimization.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.panoptimization.com/company/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.panoptimization.com/wp-content/uploads/2024/02/Additive_Manufacturing_with_Metals.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.panoptimization.com/wp-content/uploads/2024/02/Thermo-Mechanical_Modeling_of_Additive_Manufacturing.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://bizexpo.jp/companies/panoptimization/products/panx-lpbf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3druck.com/ja/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0/panoptimization%E3%81%AF%E3%80%81%E3%82%B7%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%80%8Cpanx%E3%80%8D%E3%82%92%E7%94%A8-2/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://bizexpo.jp/companies/panoptimization",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/panoptimization/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/panoptimization-llc.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bizexpo.jp/companies/panoptimization",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bizexpo.jp/companies/panoptimization/products/panx-lpbf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/panoptimization/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.metal-am.com/panoptimization-showcases-panx-for-large-scale-metal-am-modelling/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tctmagazine.com/podcasts/254-panoptimization-customers-not-investors-are-our-guiding-force/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.autodesk.com/support/partners",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/digitalexperience/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/panoptimization-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/panoptimization/1311998339",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/panoptimization",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/panopservices/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/pan-michaleris-b598a85",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "PANOPTIMIZATION LLC 日本 導入",
+   "results": [
+    "https://www.panoptimization.com/",
+    "https://bizexpo.jp/companies/panoptimization/products/panx-lpbf",
+    "https://3druck.com/ja/プログラム/panoptimizationは、シミュレーションソフトウェア「panx」を用-2/",
+    "https://bizexpo.jp/companies/panoptimization",
+    "https://news.dellows.jp/1441561/",
+    "https://www.panoptimization.com/company/",
+    "https://3druck.com/ja/プログラム/パノプティマイゼーションによる大型金属3dプリン/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PANOPTIMIZATION LLC 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://www.linkedin.com/company/panoptimization/",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/panoptimization-llc.html",
+    "https://www.panoptimization.com/",
+    "https://www.panoptimization.com/company/",
+    "https://www.anthropic.com/news/opening-our-tokyo-office"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PANOPTIMIZATION LLC Japan",
+   "results": [
+    "https://www.panoptimization.com/",
+    "https://bizexpo.jp/companies/panoptimization",
+    "https://bizexpo.jp/companies/panoptimization/products/panx-lpbf",
+    "https://www.linkedin.com/company/panoptimization/",
+    "https://topscinet.com/university_profile/PanOptimization+LLC/",
+    "https://www.panoptimization.com/company/",
+    "https://www.machinedesign.com/home/company/55241654/pan-optimization"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PANOPTIMIZATION LLC manufacturing customer case study",
+   "results": [
+    "https://www.panoptimization.com/",
+    "https://www.metal-am.com/panoptimization-showcases-panx-for-large-scale-metal-am-modelling/",
+    "https://www.panoptimization.com/optimization/",
+    "https://www.tctmagazine.com/podcasts/254-panoptimization-customers-not-investors-are-our-guiding-force/",
+    "https://www.metal-am.com/articles/panoptimizations-panx-scalable-simulation-and-optimisation-for-large-format-metal-am/",
+    "https://3dprint.com/329339/panoptimization-gets-attaboy-from-afrl-for-panx-software/",
+    "https://www.panoptimization.com/company/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PANOPTIMIZATION LLC white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.autodesk.com/support/partners",
+    "https://partners.adobe.com/digitalexperience/",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://sketchup.trimble.com/en/resellers",
+    "https://www.upcounsel.com/reseller-agreement"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PANOPTIMIZATION LLC founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/panoptimization-revenue",
+    "https://www.panoptimization.com/",
+    "https://www.zoominfo.com/c/panoptimization/1311998339",
+    "https://www.crunchbase.com/organization/panoptimization",
+    "https://compworth.com/company/pandion-optimization-alliance",
+    "https://www.panoptimization.com/company/",
+    "https://www.prnewswire.com/news-releases/panoplai-named-no-320-on-the-2026-inc-5000-list-the-most-prestigious-ranking-of-americas-fastest-growing-private-companies-302866243.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com PANOPTIMIZATION LLC",
+   "results": [
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/seigo77",
+    "https://note.com/brave_raven4464",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/umamusume_sui/n/nbaa80fbeea73",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/yoneyan_ss/n/n745f1f64a5d7"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com PANOPTIMIZATION LLC",
+   "results": [
+    "https://x.com/hashtag/PanOptimization",
+    "https://x.com/Engupdate/status/2112540144788176983",
+    "https://help.x.com/_next/image?url=/api/image/sanity/f2bd0977542cb9d35d0bb760550e730dbf252460-1200x630.png?w=1200&h=630&w=1200&q=90",
+    "https://jf.x.com/images/media-preview/2024061331557789921",
+    "https://x.com/3DPrint_com/status/2117527529607299178",
+    "https://x.com/3DPrint_com/status/2118801677738508668",
+    "https://help.x.com/en/using-x/create-x-account"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com PANOPTIMIZATION LLC",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com PANOPTIMIZATION LLC",
+   "results": [
+    "https://www.facebook.com/panopservices/",
+    "https://www.facebook.com/metalAMmag/posts/panoptimization-has-highlighted-the-use-of-its-panx-simulation-software-in-the-a/1631096565690849/",
+    "https://business.facebook.com/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/precisionoptimization/",
+    "https://www.facebook.com/OptimizationDenver/",
+    "https://www.facebook.com/opmdolls/about/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PANOPTIMIZATION LLC note 社長",
+   "results": [
+    "https://www.panoptimization.com/",
+    "https://www.linkedin.com/in/pan-michaleris-b598a85",
+    "https://rocketreach.co/pan-michaleris-email_91714955",
+    "https://www.tctmagazine.com/podcasts/254-panoptimization-customers-not-investors-are-our-guiding-force/",
+    "https://www.linkedin.com/in/evan-butcher-83673735",
+    "https://rocketreach.co/panoptimization-management_b72e4ebac4521e2d",
+    "https://www.panoptimization.com/company/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PANOPTIMIZATION LLC X 投稿",
+   "results": [
+    "https://www.panoptimization.com/",
+    "https://x.com/hashtag/PanOptimization",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/panoptimization-llc.html",
+    "https://www.youtube.com/channel/UC1-g18D-AVFpHGCvdwsrojA",
+    "https://www.panoptimization.com/company/",
+    "https://www.panoptimization.com/tutorials/",
+    "https://www.panoptimization.com/optimization/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像2件／外部21頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像2件／外部21頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像2件／外部21頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像2件／外部21頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像2件／外部21頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像2件／外部21頁・検索12回）"
+ }
+}

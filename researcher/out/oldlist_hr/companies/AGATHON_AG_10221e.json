@@ -1,0 +1,778 @@
+{
+ "name": "AGATHON AG",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜送付済み",
+ "researched_at": "2026-12-02T23:14:57.544206+00:00",
+ "official_url": "https://www.agathon.ch/en/home",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Learn more about the event, video stream and live chats.",
+    "url": "https://www.agathon.ch/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Complete product portfolio and unique technology for the production of indexable inserts.",
+    "url": "https://www.agathon.ch/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "Standards of highest precision and durability for punching and injection molding tools as well as for mechanical engineering.",
+    "url": "https://www.agathon.ch/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "April 19-24, 2027",
+    "url": "https://www.agathon.ch/en/home",
+    "pass": 1
+   },
+   {
+    "quote": "PRECITRAME MACHINES SA",
+    "url": "https://www.jmtia.gr.jp/directory/member/category.php?categoryID=5",
+    "pass": 3
+   },
+   {
+    "quote": "High Precision Polishing Machine",
+    "url": "https://www.jmtia.gr.jp/directory/member/category.php?categoryID=5",
+    "pass": 3
+   },
+   {
+    "quote": "BIG KAISER Precision Tooling Ltd.",
+    "url": "https://swissbiz.jp/swiss-companies-at-jimtof-2018-jp/?lang=ja",
+    "pass": 3
+   },
+   {
+    "quote": "Krall Representacoes Ltda.",
+    "url": "https://www.dadco.net/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "NG17 5FS Nottinghamshire",
+    "url": "https://www.dadco.net/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "DADCO ASIA Limited Tianjin Representative",
+    "url": "https://www.dadco.net/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "Jouder Precision Industry (Kunshan) Co., Ltd.",
+    "url": "https://www.dadco.net/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "No. 3168, Beimen Road, Kunshan City, Jiangsu Province, China. 215316",
+    "url": "https://www.dadco.net/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "Xiabian, Chang’an Town, Dongguan City, Guangdong Province,523868",
+    "url": "https://www.dadco.net/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "Building A1, East District, Private Science and Technology Industrial Park,",
+    "url": "https://www.dadco.net/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "marketing@maruttechno.com",
+    "url": "https://www.dadco.net/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "Papanggo, Tanjung Priok",
+    "url": "https://www.dadco.net/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "Broad World Precision Industry",
+    "url": "https://www.dadco.net/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "Samuthprakarn 10540",
+    "url": "https://www.dadco.net/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "Structures with Prof. H",
+    "url": "https://www.youtube.com/watch?v=Zp0iAoNOIqs",
+    "pass": 3
+   },
+   {
+    "quote": "Standard Parts, Punching Tools, Guide Elements, Centering Systems, Die-Sets, Precision, Durability",
+    "url": "https://www.youtube.com/watch?v=Zp0iAoNOIqs",
+    "pass": 3
+   },
+   {
+    "quote": "Agathon standard parts for punching tool construction – precise and durable. Made in Switzerland.",
+    "url": "https://www.youtube.com/watch?v=Zp0iAoNOIqs",
+    "pass": 3
+   },
+   {
+    "quote": "Apollo.io API Pricing",
+    "url": "https://growjo.com/company/Agathon_AG",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "日本工作機械輸入協会 - MEMBER : 株式会社ユーロテクノ",
+    "url": "https://www.jmtia.gr.jp/directory/member/category.php?categoryID=5",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ユーロテクノ（EUROTECHNO Inc）",
+    "url": "https://www.jmtia.gr.jp/directory/member/category.php?categoryID=5",
+    "pass": 3
+   },
+   {
+    "quote": "東京都杉並区荻窪5-20-10",
+    "url": "https://www.jmtia.gr.jp/directory/member/category.php?categoryID=5",
+    "pass": 3
+   },
+   {
+    "quote": "Swiss companies at JIMTOF 2018 JP | Swiss Business Japan",
+    "url": "https://swissbiz.jp/swiss-companies-at-jimtof-2018-jp/?lang=ja",
+    "pass": 3
+   },
+   {
+    "quote": "BioJapan 2026 スイス・パビリオン",
+    "url": "https://swissbiz.jp/swiss-companies-at-jimtof-2018-jp/?lang=ja",
+    "pass": 3
+   },
+   {
+    "quote": "Swiss Business Hub Japan",
+    "url": "https://swissbiz.jp/swiss-companies-at-jimtof-2018-jp/?lang=ja",
+    "pass": 3
+   },
+   {
+    "quote": "106-8589 Tokyo Japan",
+    "url": "https://swissbiz.jp/swiss-companies-at-jimtof-2018-jp/?lang=ja",
+    "pass": 3
+   },
+   {
+    "quote": "tokyo.sbhjapan@eda.admin.ch",
+    "url": "https://swissbiz.jp/swiss-companies-at-jimtof-2018-jp/?lang=ja",
+    "pass": 3
+   },
+   {
+    "quote": "252-0243 Japan",
+    "url": "https://www.dadco.net/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "Agathon – Guiding | Centering | Quick-change for punching tool construction (japanese) - YouTube",
+    "url": "https://www.youtube.com/watch?v=Zp0iAoNOIqs",
+    "pass": 3
+   },
+   {
+    "quote": "Agathon – Guiding | Centering | Quick-change for punching tool construction (japanese)",
+    "url": "https://www.youtube.com/watch?v=Zp0iAoNOIqs",
+    "pass": 3
+   },
+   {
+    "quote": "【世界が驚愕】もう浄化槽はいらない!? 日本の革命的な新技術！",
+    "url": "https://www.youtube.com/watch?v=Zp0iAoNOIqs",
+    "pass": 3
+   },
+   {
+    "quote": "【工場潜入】株式会社山崎技研に潜入!!!フライス盤日本トップシェアたる理由が一目瞭然!!! #78",
+    "url": "https://www.youtube.com/watch?v=Zp0iAoNOIqs",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Stellar Industrial Supply",
+    "url": "https://www.dadco.net/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "3002 Industrial Pkwy.",
+    "url": "https://www.dadco.net/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "tmeyers@stellarindustrial.com",
+    "url": "https://www.dadco.net/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "613 Industrial Blvd.",
+    "url": "https://www.dadco.net/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "8625-A Industrial Drive",
+    "url": "https://www.dadco.net/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "No.28, Xiangyu Road, Konggang Industrial Park,Yubei District, Chongqing City,400020",
+    "url": "https://www.dadco.net/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "No.21, Huaming Avenue, Huaming Industrial Park, Dongli District, Tianjin City, 300300",
+    "url": "https://www.dadco.net/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "Building A1, East District, Private Science and Technology Industrial Park,",
+    "url": "https://www.dadco.net/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "【工場見学】振れ精度0.001mmのスピンドルができるまで /Factory Tour How spindles with a runout accuracy of 0.001 mm are made",
+    "url": "https://www.youtube.com/watch?v=Zp0iAoNOIqs",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Inarak Ingenieria de Arquetipos y Acabados, S.L.",
+    "url": "https://www.dadco.net/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "Agathon AG: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/Agathon_AG",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/Agathon_AG",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/Agathon_AG",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/Agathon_AG",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/Agathon_AG",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "salesinfo@jmservices.biz",
+    "url": "https://www.dadco.net/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "sales@stamponeinc.com",
+    "url": "https://www.dadco.net/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "sales@colemanmachinery.com",
+    "url": "https://www.dadco.net/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "sales@dixietoolcompany.com",
+    "url": "https://www.dadco.net/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "info@allintegrated.com",
+    "url": "https://www.dadco.net/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "sales@broad-world.com",
+    "url": "https://www.dadco.net/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "info@theintertoolgroup.com",
+    "url": "https://www.dadco.net/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/Agathon_AG",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/Agathon_AG",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Agathon machines enter the international scene — Agathon machines enter the international scene Agathon AG https://www.agathon.ch > international",
+    "url": "https://www.agathon.ch/en/international/",
+    "pass": 3
+   },
+   {
+    "quote": "Agathon AG - LinkedIn — Agathon AG - LinkedIn LinkedIn https://www.linkedin.com > agathon-ag",
+    "url": "https://www.linkedin.com/company/agathon-ag",
+    "pass": 3
+   },
+   {
+    "quote": "Indexable insert laser & grinding machines and standard parts — Indexable insert laser & grinding machines and standard parts Agathon AG https://www.agathon.ch > ...",
+    "url": "https://www.agathon.ch/en/home",
+    "pass": 3
+   },
+   {
+    "quote": "Agathon AG - Swiss Machining — Agathon AG - Swiss Machining swiss-machining.ch https://www.swiss-machining.ch > aga...",
+    "url": "https://www.swiss-machining.ch/company/agathon-ag/",
+    "pass": 3
+   },
+   {
+    "quote": "Agathon as a modern and digital employer — Agathon as a modern and digital employer Agathon AG https://www.agathon.ch > news > agat...",
+    "url": "https://www.agathon.ch/en/news/agathon-as-a-modern-and-digital-employer",
+    "pass": 3
+   },
+   {
+    "quote": "Contact one of our local sales agencies today to get your offer. — Contact one of our local sales agencies today to get your offer. Agathon AG https://www.agathon.ch > machine-ag...",
+    "url": "https://www.agathon.ch/en/machine-agencies",
+    "pass": 3
+   },
+   {
+    "quote": "Agathon AG : Revenue , Competitors, Alternatives - Growjo — Agathon AG : Revenue , Competitors, Alternatives - Growjo Growjo https://growjo.com > Agathon_AG",
+    "url": "https://growjo.com/company/Agathon_AG",
+    "pass": 3
+   },
+   {
+    "quote": "Company owners since 1918 | 100 years of Agathon history — Company owners since 1918 | 100 years of Agathon history Agathon AG https://www.agathon.ch > owners",
+    "url": "https://www.agathon.ch/en/owners",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Agathon AG - LinkedIn Agathon AG - LinkedIn LinkedIn https://www.linkedin.com > agathon-ag",
+    "url": "https://www.linkedin.com/company/agathon-ag",
+    "pass": 3
+   },
+   {
+    "quote": "From Laser Prototyping to Mass Production | Agathon AG From Laser Prototyping to Mass Production | Agathon AG LinkedIn https://www.linkedin.com > posts > a...",
+    "url": "https://www.linkedin.com/posts/agathon-ag_from-laser-prototyping-to-mass-production-activity-7531275256750346240-97CE",
+    "pass": 3
+   },
+   {
+    "quote": "Shaun Merkle - Driving Change at Agathon AG - LinkedIn Shaun Merkle - Driving Change at Agathon AG - LinkedIn LinkedIn Schweiz https://ch.linkedin.com > shaunmerkl...",
+    "url": "https://ch.linkedin.com/in/shaunmerkleagathon",
+    "pass": 3
+   },
+   {
+    "quote": "Evo Quinto | Agathon AG | 10 comments - LinkedIn Evo Quinto | Agathon AG | 10 comments - LinkedIn LinkedIn https://www.linkedin.com > posts > a...",
+    "url": "https://www.linkedin.com/posts/agathon-ag_evo-quinto-activity-6887762432270340096-eKHb",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Agathon AG | Bellach - Facebook Agathon AG | Bellach - Facebook Facebook https://www.facebook.com > ... > Manufacturer/Supplier",
+    "url": "https://www.facebook.com/AgathonAG/",
+    "pass": 3
+   },
+   {
+    "quote": "Die Agathon AG aus Bellach SO leidet unter schlechter ... Die Agathon AG aus Bellach SO leidet unter schlechter ... Facebook https://www.facebook.com > blick > posts",
+    "url": "https://www.facebook.com/blick/posts/-die-schweizer-industrie-ist-unter-druck-j%C3%BCngstes-beispiel-die-agathon-ag-aus-be/1183909210433780/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.agathon.ch/en/home",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.agathon.cloud/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jmtia.gr.jp/directory/member/category.php?categoryID=5",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://eurotechno.co.jp/products_category_maker/agathon/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://swissbiz.jp/swiss-companies-at-jimtof-2018-jp/?lang=ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jmtia.gr.jp/directory/member/category.php?categoryID=5",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://eurotechno.co.jp/products_category_maker/agathon/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agathon.cloud/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dadco.net/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/distributors/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Zp0iAoNOIqs",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/company/agathon-ag",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.apriori.com/resources/case-study/streamlined-manufacturability-analysis-for-agriculture-equipment/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.guidewheel.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.athenaswc.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.arvani-media.com/blog/white-label-lead-generation-reseller-programs-best-partners-for-agencies-in-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Agathon_AG",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eu-startups.com/2026/02/stockholm-based-agaton-secures-e8-4-million-to-turn-customer-conversations-into-revenue-insights/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/agathon/1771180",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/agathon-ag",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/agathon-ag_from-laser-prototyping-to-mass-production-activity-7531275256750346240-97CE",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ch.linkedin.com/in/shaunmerkleagathon",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/agathon-ag_evo-quinto-activity-6887762432270340096-eKHb",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AgathonAG/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/blick/posts/-die-schweizer-industrie-ist-unter-druck-j%C3%BCngstes-beispiel-die-agathon-ag-aus-be/1183909210433780/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "AGATHON AG 日本 導入",
+   "results": [
+    "https://www.agathon.cloud/",
+    "https://www.jmtia.gr.jp/directory/member/category.php?categoryID=5",
+    "https://eurotechno.co.jp/products_category_maker/agathon/",
+    "https://swissbiz.jp/swiss-companies-at-jimtof-2018-jp/?lang=ja",
+    "https://www.itohdenki.co.jp/case/p14680/",
+    "https://new.express.adobe.com/webpage/5FUrfX8pgsRLI",
+    "https://www.nihondengi.co.jp/ia/solution/detail/agv_amr/",
+    "https://www.nikkan.co.jp/articles/view/434447",
+    "https://www.youtube.com/watch?v=hJP803B1k8I",
+    "https://www.agathon.ch/en/home"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "AGATHON AG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jmtia.gr.jp/directory/member/category.php?categoryID=5",
+    "https://eurotechno.co.jp/products_category_maker/agathon/",
+    "https://www.agathon.cloud/",
+    "https://www.dadco.net/ja/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0/distributors/",
+    "https://www.ag-point.jp/en/index.html",
+    "https://www.facebook.com/agathoncompany/",
+    "https://www.jimtof.org/2016/jp/exhi_search_pronoun",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=2010401181733",
+    "https://aginc.jp/",
+    "https://ja.wikipedia.org/wiki/アゴダ"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "AGATHON AG Japan",
+   "results": [
+    "https://www.agathon.ch/en/international/",
+    "https://www.youtube.com/watch?v=Zp0iAoNOIqs",
+    "https://www.linkedin.com/company/agathon-ag",
+    "https://www.agathon.ch/en/home",
+    "https://www.swiss-machining.ch/company/agathon-ag/",
+    "https://growjo.com/company/Agathon_AG",
+    "https://www.clarkandosborne.com/manufacturer/agathon/",
+    "https://www.youtube.com/c/AgathonAG",
+    "https://leadiq.com/c/agathon-ag/5a1d904e540000530075e0ac",
+    "https://www.agathon.cloud/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "AGATHON AG manufacturing customer case study",
+   "results": [
+    "https://www.agathon.ch/en/news/agathon-as-a-modern-and-digital-employer",
+    "https://www.apriori.com/resources/case-study/streamlined-manufacturability-analysis-for-agriculture-equipment/",
+    "https://www.guidewheel.com/case-studies",
+    "https://www.athenaswc.com/case-studies/",
+    "https://www.advantech.com/en-us/resources/case-study/explore-success-stories-for-smart-manufacturing",
+    "https://www.accountmate.com/casestudies-manufacturing/",
+    "https://c3.ai/customers",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://appliedmfg.com/case-studies/",
+    "https://precision-parts.agathon.ch/en/case-studies"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "AGATHON AG white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://arvani-media.com/blog/white-label-lead-generation-reseller-programs-best-partners-for-agencies-in-2026",
+    "https://www.agathon.ch/en/machine-agencies",
+    "https://webinone.com/reseller-program",
+    "https://wayfront.com/features/resellers",
+    "https://suitedash.com/white-label-software-to-resell/",
+    "https://www.cloudcampaign.com/smm-tips/best-white-label-saas-companies-to-partner-with",
+    "https://boomerangme.com/blog/white-label-saas-software-for-resellers-and-agencies-the-ultimate-guide",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "AGATHON AG founded funding employees revenue",
+   "results": [
+    "https://growjo.com/company/Agathon_AG",
+    "https://www.agathon.ch/en/owners",
+    "https://www.eu-startups.com/2026/02/stockholm-based-agaton-secures-e8-4-million-to-turn-customer-conversations-into-revenue-insights/",
+    "https://www.zoominfo.com/c/agathon/1771180",
+    "https://www.linkedin.com/posts/tviguier_ai-agentic-seed-activity-7435368534949507072-N1tJ",
+    "https://www.reveliolabs.com/companies/ag-growth-intl/employees",
+    "https://agfundernews.com/category/startups",
+    "https://www.augury.com/media/augury-announces-75-million-of-funding-and-maintains-1b-valuation-as-it-accelerates-leadership-in-industrial-ai-solutions/",
+    "https://news.crunchbase.com/agtech-foodtech/startup-vc-funding-ai-automation-data/",
+    "https://compworth.com/company/agathon-ag"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com AGATHON AG",
+   "results": [
+    "https://note.com/crisp_ruff4317/n/n04ebf076fa3b",
+    "https://note.com/qy_research/n/n65730d622cb0?hl=ko",
+    "https://note.com/qy_research/n/n65730d622cb0",
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/arafune/n/n6d730f4b90f7",
+    "https://note.com/elastic_dale5686/n/n3d1463fcae79",
+    "https://note.com/umamusume_sui/n/nbaa80fbeea73"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com AGATHON AG",
+   "results": [
+    "https://x.com/albcontact/status/1167511221186310145?lang=ca",
+    "https://x.com/iwacuinfo/status/1877342173978316879",
+    "https://x.com/iwacuinfo/status/1263141699796307968",
+    "https://x.com/IrisNews_/status/2125473632432357544/video/1",
+    "https://x.com/bwanjeburundi?lang=bn",
+    "https://x.com/XB_ST",
+    "https://x.com/agathon_ag",
+    "https://x.com/agathongroup",
+    "https://x.com/agathon_company",
+    "https://x.com/agathontohen"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:linkedin.com AGATHON AG",
+   "results": [
+    "https://www.linkedin.com/company/agathon-ag",
+    "https://www.linkedin.com/posts/agathon-ag_from-laser-prototyping-to-mass-production-activity-7531275256750346240-97CE",
+    "https://ch.linkedin.com/in/shaunmerkleagathon",
+    "https://www.linkedin.com/posts/agathon-ag_evo-quinto-activity-6887762432270340096-eKHb",
+    "https://www.linkedin.com/in/seth-roy-8aa942ba",
+    "https://www.linkedin.com/in/bob-dionne-724806b",
+    "https://ch.linkedin.com/in/stefan-baumann-5432814",
+    "https://www.linkedin.com/posts/cecimo_friday-the-13th-is-living-up-to-its-reputation-activity-7526969139215634432-Z2j3",
+    "https://ch.linkedin.com/in/stephanscholze",
+    "https://ch.linkedin.com/in/michael-merkle-3443416"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com AGATHON AG",
+   "results": [
+    "https://www.facebook.com/AgathonAG/",
+    "https://www.facebook.com/klaus.rothen.3/",
+    "https://www.facebook.com/blick/posts/-die-schweizer-industrie-ist-unter-druck-j%C3%BCngstes-beispiel-die-agathon-ag-aus-be/1183909210433780/",
+    "https://www.facebook.com/groups/989147474493021/posts/31517065874607780/",
+    "https://www.facebook.com/nicola.wyssen/",
+    "https://www.facebook.com/IdrissManiragaba257/posts/yasavye-agathon-rwasa-ko-yomushigikira-mu-matora-y-umukuru-w-igihugu-bishitse-ag/1635233421735636/",
+    "https://www.facebook.com/NyandwiErick/posts/umuntu-yumvirije-neza-ntahorwamiye-akanyaro-agasuzuguro-ubwibone-akoresha-iyo-ag/1720705606085539/",
+    "https://www.facebook.com/AgathonAG/posts/unsere-werte-produkte-und-dienstleistungen-k%C3%B6nnen-schnell-kopiert-werden-der-wah/846186524181391/",
+    "https://www.facebook.com/100032389013474/videos/agathon-rwasa-abonako-ikirwiza-ibiturire-mu-gihugu-ari-agashahara-gake-gahembwa-/1407110501413095/",
+    "https://www.facebook.com/agathon.ag.5/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "AGATHON AG note 社長",
+   "results": [
+    "https://www.agathon.ch/en/management-archiv/",
+    "https://www.agathon.ch/en/news/agathon-ag-has-expanded-board-of-directors",
+    "https://www.agathon.ch/en/owners",
+    "https://www.theofficialboard.com/org-chart/agathon",
+    "https://ch.linkedin.com/in/michael-merkle-3443416",
+    "https://www.linkedin.com/company/agathon-ag/",
+    "https://www.kmu-magazin.ch/autoren/michael-merkle",
+    "https://jp.linkedin.com/in/雅也-河野-74bbb8245"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "AGATHON AG X 投稿",
+   "results": [
+    "https://x.com/AG",
+    "https://account.agxplatform.com/",
+    "https://www.instagram.com/agxfilm/",
+    "https://www.facebook.com/agxfilm/",
+    "https://www.agx.so/",
+    "https://www.linkedin.com/company/agxcommunity",
+    "https://aginnovationhub.org/events/agx-summit-2026",
+    "https://agxtech.com/",
+    "https://agx.community/agx-ai/",
+    "https://x.com/agathon_ag"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

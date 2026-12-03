@@ -1,0 +1,902 @@
+{
+ "name": "Sigmatex",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon Fiber Textile / Reinforcement｜送付済み",
+ "researched_at": "2026-12-02T23:28:13.407063+00:00",
+ "official_url": "https://www.sigmatexlanier.com/",
+ "identified_by": "search:ddgs:google:Sigmatex",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/sigmatex-lanier-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/sigmatex-lanier-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "551 Fifth Avenue, Suite 1110, New York, NY 10176, US",
+    "url": "https://prospeo.io/c/sigmatex-lanier-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1976",
+    "url": "https://prospeo.io/c/sigmatex-lanier-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Aprons Spun Polyester",
+    "url": "https://www.sigmatexlanier.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Incontinence Products",
+    "url": "https://www.sigmatexlanier.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Through our unwavering commitment to excellence in performance, exceptional service, and the highest quality textiles, along with our steadfast trustworthiness, we have become the most reliable and premier source of textiles for the Healthcare, Hospitality, and Textile Rental industries.",
+    "url": "https://www.sigmatexlanier.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Premium Select Bath Blankets",
+    "url": "https://www.sigmatexlanier.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Premium Select High Density Sheets",
+    "url": "https://www.sigmatexlanier.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We are dedicated to building trust and lasting relationships with our customers by offering top-tier products, a resilient supply chain, and exceptional customer service.",
+    "url": "https://www.sigmatexlanier.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our products consistently meet high-quality standards and specifications. Our meticulous distribution process ensures each order is handled with care, maintaining quality during transit—from pallet integrity to detailed markings. This is all supported by our dedicated sales and support teams.",
+    "url": "https://www.sigmatexlanier.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aprons Spun Polyester",
+    "url": "https://www.sigmatexlanier.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Incontinence Products",
+    "url": "https://www.sigmatexlanier.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "With our exceptional customer service and strategically located national distribution centers, we ensure your textile needs are met at the right time and place, boasting an impressive 98% on-time performance.",
+    "url": "https://www.sigmatexlanier.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "We know your time is valuable. That’s why our dedicated warehouse staff puts extra effort in packing and labeling your shipments with care and precision. This ensures that your deliveries reach you intact and save you valuable time upon receiving.",
+    "url": "https://www.sigmatexlanier.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Our Healthcare products are designed with the patient in mind.",
+    "url": "https://www.sigmatexlanier.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "From our popular patient gowns to contour sheets, blankets and terry products, we are committed to provide you with high quality products at a great value, with the added service of same-day shipping. We are also experienced in developing products at customer’s specifications",
+    "url": "https://www.sigmatexlanier.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Our Hospitality products will enhance your guest experience.",
+    "url": "https://www.sigmatexlanier.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "We carry a large selection of terry products; from the finest towels, soft and luxurious, to towels that perform under many different environments. Our sheets, blankets and table linens deliver unsurpassed quality at a great value. We are also experienced in developing products at customer’s specifications.",
+    "url": "https://www.sigmatexlanier.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Our Textile Rental products are first, consistent and reliable quality",
+    "url": "https://www.sigmatexlanier.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": ". A plethora of goods from aprons, terry and kitchen towels to microfiber products and dust control, we carry them all. These products are manufactured to last, helping to reduce operational cost. We are also experienced in developing products at customer’s specifications",
+    "url": "https://www.sigmatexlanier.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "improvements across a wide range of",
+    "url": "https://www.sigmatex.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Reducing energy consumption by 25% per linear meter of fabric produced by 2025",
+    "url": "https://www.sigmatex.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Reducing CO2 by >25% from the transportation of products to customers by the end of 2024",
+    "url": "https://www.sigmatex.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Runcorn, Cheshire",
+    "url": "https://www.sigmatex.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Print Management Case Study",
+    "url": "https://woodbankoffice.co.uk/sigmatex-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "is one of the world’s leading converters of Carbon Fibre. Having expertise in this field since 1972, they have grown rapidly to meet ever-increasing demands for their products and services.",
+    "url": "https://woodbankoffice.co.uk/sigmatex-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Sigmatex develops and manufactures carbon fibre textiles for composite material applications. From global locations, Sigmatex supplies spread tow, 2D woven, unidirectional, multiaxial (non-crimp), 3D and recycled textiles across a broad range of industries.",
+    "url": "https://woodbankoffice.co.uk/sigmatex-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Woodbank’s sales and engineering team worked closely with Sigmatex to provide a solution that would drive cost reduction and efficiencies across the organisations print infrastructure. Woodbank provided 2 Kyocera A3 multi functional devices, both of which were up and tested prior to delivery and were ready for plug and play at the point of installation.",
+    "url": "https://woodbankoffice.co.uk/sigmatex-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Reduction of total monthly printing and copying costs",
+    "url": "https://woodbankoffice.co.uk/sigmatex-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Printing equipment that is easy to operate by all employees",
+    "url": "https://woodbankoffice.co.uk/sigmatex-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "professional and reliable",
+    "url": "https://woodbankoffice.co.uk/sigmatex-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "EV Comms created a marketing strategy for Sigmatex, the world’s leading independent converter of carbon fibre, to help the global company achieve ambitious growth targets.",
+    "url": "https://automotivecomms.co.uk/casestudy/sigmatex/",
+    "pass": 3
+   },
+   {
+    "quote": "Do you have a project to discuss?",
+    "url": "https://automotivecomms.co.uk/casestudy/sigmatex/",
+    "pass": 3
+   },
+   {
+    "quote": "Sigmatex Lanier is a leading distributor of commercial linens for the Healthcare, Hospitality and Linen Rental Industry. Since 1976 our mission has been to provide superior and measurable value to our customers while delivering a consistent and secure source of supply of high-quality textile products; delivered on time and to specification.",
+    "url": "https://prospeo.io/c/sigmatex-lanier-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/sigmatex-lanier-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/sigmatex-lanier-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Sigmatex Lanier has approximately",
+    "url": "https://prospeo.io/c/sigmatex-lanier-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/sigmatex-lanier-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/sigmatex-lanier-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/sigmatex-lanier-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Terry Towels - Healthcare & Industrial",
+    "url": "https://www.sigmatexlanier.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Terry Towels - Healthcare & Industrial",
+    "url": "https://www.sigmatexlanier.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "We know your time is valuable. That’s why our dedicated warehouse staff puts extra effort in packing and labeling your shipments with care and precision. This ensures that your deliveries reach you intact and save you valuable time upon receiving.",
+    "url": "https://www.sigmatexlanier.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Sigmatex | Case Study | Woodbank Office Solutions Ltd",
+    "url": "https://woodbankoffice.co.uk/sigmatex-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Print Management Case Study",
+    "url": "https://woodbankoffice.co.uk/sigmatex-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Textile Manufacturing",
+    "url": "https://prospeo.io/c/sigmatex-lanier-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "We carry a large selection of terry products; from the finest towels, soft and luxurious, to towels that perform under many different environments. Our sheets, blankets and table linens deliver unsurpassed quality at a great value. We are also experienced in developing products at customer’s specifications.",
+    "url": "https://www.sigmatexlanier.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": ". A plethora of goods from aprons, terry and kitchen towels to microfiber products and dust control, we carry them all. These products are manufactured to last, helping to reduce operational cost. We are also experienced in developing products at customer’s specifications",
+    "url": "https://www.sigmatexlanier.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "partner in high performance carbon fibre textiles. With the widest array of conversion technologies available, coupled with an unrivalled range of carbon fibre grades, including recycled materials, our innovative, customised carbon textile solutions are truly designed for performance.",
+    "url": "https://www.sigmatex.com/",
+    "pass": 3
+   },
+   {
+    "quote": "With the widest array of conversion",
+    "url": "https://www.sigmatex.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Printing equipment that is easy to operate by all employees",
+    "url": "https://woodbankoffice.co.uk/sigmatex-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Sigmatex Lanier Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/sigmatex-lanier-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Sigmatex Lanier Revenue",
+    "url": "https://prospeo.io/c/sigmatex-lanier-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Sigmatex Lanier",
+    "url": "https://prospeo.io/c/sigmatex-lanier-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/sigmatex-lanier-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/sigmatex-lanier-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/sigmatex-lanier-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Sigmatex Lanier?",
+    "url": "https://prospeo.io/c/sigmatex-lanier-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Sigmatex Lanier generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/sigmatex-lanier-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/sigmatex-lanier-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/sigmatex-lanier-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Sigmatex Lanier have?",
+    "url": "https://prospeo.io/c/sigmatex-lanier-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/sigmatex-lanier-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E sales@sigmatex.co.uk",
+    "url": "https://www.sigmatex.com/ja/sectors",
+    "pass": 3
+   },
+   {
+    "quote": "メール sales@sigmatex.com",
+    "url": "https://www.sigmatex.com/ja/sectors",
+    "pass": 3
+   },
+   {
+    "quote": "E sales@sigmatex.co.uk",
+    "url": "https://www.sigmatex.com/",
+    "pass": 3
+   },
+   {
+    "quote": "E sales@sigmatex.co.uk",
+    "url": "https://www.sigmatex.com/ja/products",
+    "pass": 3
+   },
+   {
+    "quote": "メール sales@sigmatex.com",
+    "url": "https://www.sigmatex.com/ja/products",
+    "pass": 3
+   },
+   {
+    "quote": "E sales@sigmatex.co.uk",
+    "url": "https://www.sigmatex.com/ja",
+    "pass": 3
+   },
+   {
+    "quote": "メール sales@sigmatex.com",
+    "url": "https://www.sigmatex.com/ja",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/sigmatex-lanier-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Market Sectors | Sigmatex — 1 シグマテックスウェイ キャメロン、 サウスカロライナ 29030, アメリカ合衆国 電話 1 803 828-7886 メール sales@sigmatex.com シグマテックスアジア 。 1号館 65 フアン・ドン・イー・ルー 鳳京鎮 上海金山区 中華人民共和国 電話 86 21 6735 5986 電子 sales@sigmatex.cn",
+    "url": "https://www.sigmatex.com/ja/sectors",
+    "pass": 3
+   },
+   {
+    "quote": "Sigmatex - Carbon fibre for composite material applications — For well over 30 years, Sigmatex has been a pioneer in the design, development and manufacture of carbon fibre textiles to the composites industry. By achieving excellence in innovation, service level, quality and trust, we are driven to be the first-choice partner in high performance carbon fibre textiles.",
+    "url": "https://www.sigmatex.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Product | Sigmatex — 私たちは高度な 複合材料 豊富で比類のない製品ラインナップ Sigmatex は、お客様のあらゆるニーズに応える、比類のないカーボンファイバー生地の品揃えを提供します。 必要な製品をクリックして詳細をご確認ください。 2D織物",
+    "url": "https://www.sigmatex.com/ja/products",
+    "pass": 3
+   },
+   {
+    "quote": "Sigmatex - Carbon fibre for composite material applications — 1 シグマテックスウェイ キャメロン、 サウスカロライナ 29030, アメリカ合衆国 電話 1 803 828-7886 メール sales@sigmatex.com シグマテックスアジア 。 1号館 65 フアン・ドン・イー・ルー 鳳京鎮 上海金山区 中華人民共和国 電話 86 21 6735 5986 電子 sales@sigmatex.cn",
+    "url": "https://www.sigmatex.com/ja",
+    "pass": 3
+   },
+   {
+    "quote": "Sigmatex-Case-Study-FINAL.indd - Sharing in Growth — On the back of this success, a second lighthouse cell project was launched in its multiaxial manufacturing area. It is now operational, demonstrating record sales and enabling competitive bidding on contracts for new customers.",
+    "url": "https://www.sig-uk.org/wp-content/uploads/2021/10/Sigmatex-Case-Study-FINAL.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Sigmatex | Case Study | Woodbank Office Solutions Ltd — Read the full case study to learn how we solved a key print issue for UK-based carbon fibre manufacturer, Sigmatex. Click here to learn more.",
+    "url": "https://woodbankoffice.co.uk/sigmatex-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Sigmatex - Automotive Comms — Automotive Comms created a marketing strategy for Sigmatex, the world’s leading independent converter of carbon fibre, to help the global company achieve ambitious growth targets.",
+    "url": "https://automotivecomms.co.uk/casestudy/sigmatex/",
+    "pass": 3
+   },
+   {
+    "quote": "Contact | Sigmatex — Established in 1986, Sigmatex UK is our Headquarters and largest site, possessing all technologies, as well as our centralised functions, including R&D: Modern, purpose-built facility c.110,000 sq. ft.",
+    "url": "https://www.sigmatex.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "Sigmatex – Business Snapshot & Rival Analysis – 2026 — At Sigmatex, each employee is estimated to contribute about $140K in annual revenue. More than 1-10 individuals currently work at Sigmatex. Sigmatex experienced a 43% drop in staff numbers last year. Sigmatex operates in a competitive market alongside 5 tracked alternatives.",
+    "url": "https://compworth.com/company/sigmatex",
+    "pass": 3
+   },
+   {
+    "quote": "Sigmatex Lanier Revenue, Funding & Valuation - prospeo.io — Sigmatex Lanier is a leading distributor of commercial linens for the Healthcare, Hospitality and Linen Rental Industry. Since 1976 our mission has been to provide superior and measurable value to our customers while delivering a consistent and secure source of supply of high-quality textile products; delivered on time and to specificatio",
+    "url": "https://prospeo.io/c/sigmatex-lanier-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Sigmatex’s Competitors, Revenue, Number of Employees, Funding ... — Sigmatex’s Profile, Revenue and Employees. Sigmatex is an England-based textile engineering company that manufactures carbon fiber for composite material applications in space, aerospace, and marine.",
+    "url": "https://www.owler.com/company/sigmatex",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Sigmatex Group (@Sigmatexgroup) / Posts / X With over 30 years of experience, Sigmatex develops and manufactures carbon fibre textiles for composite material applications.",
+    "url": "https://x.com/sigmatexgroup",
+    "pass": 3
+   },
+   {
+    "quote": "Sigmatex Lanier (@SigmatexLanier) / Posts / X For over 45 years, Sigmatex Lanier has remained a pioneer of globally sourced textiles. Our trusted manufacturing partners ensures that our customers receive a consistent and reliable supply of high-quality products.",
+    "url": "https://x.com/sigmatexlanier",
+    "pass": 3
+   },
+   {
+    "quote": "Sigmatex Group on X: \"And we're open! Visit us at JEC World ... Sigmatex Group on X: \"And we're open! Visit us at JEC World, hall 6 booth G5 #JECWORLD2017\"",
+    "url": "https://x.com/Sigmatexgroup/status/841562655521411072",
+    "pass": 3
+   },
+   {
+    "quote": "Sigmatex Lanier (@SigmatexLanier) / Posts / X With the right #linens from Sigmatex Lanier, there's nothing your #healthcare clients can't do! Our warm, durable blankets are designed for use in a variety of medical facilities.",
+    "url": "https://x.com/sigmatexlanier",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Sigmatex - LinkedIn Design for Performance | For well over 30 years, Sigmatex has been a pioneer in the design, development and manufacture of carbon fibre textiles to the composites industry.",
+    "url": "https://www.linkedin.com/company/sigmatex-uk",
+    "pass": 3
+   },
+   {
+    "quote": "Sigmatex - LinkedIn Sigmatex Textile Manufacturing Elmahalla Elkobra , Gharbia 10 followers Premium Towels & Bathrobes Manufacturer | Made in Egypt | B2B & Export About us",
+    "url": "https://www.linkedin.com/company/sigmatexegypt",
+    "pass": 3
+   },
+   {
+    "quote": "Sigmatex - LinkedIn As one of the world’s leading independent converters of carbon fibre, Sigmatex supplies advanced composite materials that make a positive difference to people’s lives throughout the automotive,...",
+    "url": "https://uk.linkedin.com/company/sigmatex-uk",
+    "pass": 3
+   },
+   {
+    "quote": "SIGMATEX - LinkedIn 🌍 Présentation de Sigmatex Global Manufacturing Sigmatex est une société industrielle textile basée à Casablanca, spécialisée dans la production de vêtements en CMT (Cut, Make & Trim) et FOB...",
+    "url": "https://ma.linkedin.com/company/sigmatex",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Sigmatex Lanier | Hoschton GA - FacebookSigmatex Maquinarias Sac - FacebookSigmatex Lanier - Celebrating 50 years of excellence ...Sigmatex Lanier - For 50 years, we've had the privilege of ...Sigmatex Lanier - June marks 50 years of serving the ...Sigmatex Lanier - Our 50th anniversary is more than a ...Sigmatex Maquinarias Sac | Lima - Facebook Oct 12, 2026 · Sigmatex Lanier's hospitality textil",
+    "url": "https://www.facebook.com/SigmatexLanier/",
+    "pass": 3
+   },
+   {
+    "quote": "Sigmatex Maquinarias Sac - Facebook Oct 1, 2026 · Sigmatex Maquinarias Sac. 479 followers · 29 talking about this. COMPRA Y VENTA DE MAQUINAS DE COSER PARA LA INDUSTRIA TEXTIL 🌍 prolongación huanuco 2218...",
+    "url": "https://www.facebook.com/profile.php/?id=61580292421841",
+    "pass": 3
+   },
+   {
+    "quote": "Sigmatex Lanier - Celebrating 50 years of excellence ... Nov 16, 2026 · Celebrating 50 years of excellence starts with the people who make it all possible! Behind every shipment, every customer interaction, and every quality textile product is a team committed to...",
+    "url": "https://www.facebook.com/SigmatexLanier/posts/celebrating-50-years-of-excellence-starts-with-the-people-who-make-it-all-possib/1470957201828127/",
+    "pass": 3
+   },
+   {
+    "quote": "Sigmatex Lanier - For 50 years, we've had the privilege of ... Aug 9, 2026 · 1 Sigmatex Lanier 2w · Public Celebrating 50 years of excellence starts with the people who make it all possible! Behind every shipment, every customer interaction, and every quality textile product is a team committed to exceptional service. From hospitality to healthcare, businesses across the United States count on Sig",
+    "url": "https://www.facebook.com/SigmatexLanier/posts/for-50-years-weve-had-the-privilege-of-supporting-the-commercial-laundries-that/1380801164177065/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.sigmatexlanier.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sigmatexlanier.com/about/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.sigmatex.com/ja/sectors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sigmatex.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sigmatex.com/ja/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sigmatex.com/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bing.com/aclick?ld=e8QIzbIlNcyPi6r4Oetbcx7zVUCUxxl4PWaA78gvQZS8kCZrrxZQUahyiD8jGcPt8OicW7vAr2p7B_fTZneJhk0GUJsm6PGNA97BiWjbtBs_kelK3wIWRGEWH1g_Ur3S9DryM1OK9HWljzQF8Ir_uAkiaG11KxYEEp2EaRlwUu_tQY2NndfvfZVbpdsOQ3RcgC_cJ2fw&u=aHR0cHMlM2ElMmYlMmZ3d3cuc2l4c2lnbWFvbmxpbmUub3JnJTJmc2l4LXNpZ21hLWJsYWNrLWJlbHQtdHJhaW5pbmclMmYlM2Z1dG1fY2FtcGFpZ24lM2RTU08lMjUyMCUyNTdDJTI1MjBHZW5lcmFsJTI2dXRtX3Rlcm0lM2RzaXglMjUyMHNpZ21hJTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2lkJTNkNTY2NTg3NTQ1JTI2aHNhX2FjYyUzZDEzODE2MjcwMyUyNmhzYV9jYW0lM2Q1NjY1ODc1NDUlMjZoc2FfZ3JwJTNkMTE3ODY3NzU1NTI4NTU3NCUyNmhzYV9hZCUzZDczNjY3NTgyMjAxNzYxJTI2aHNhX2t3JTNkc2l4JTI1MjBzaWdtYSUyNmhzYV9tdCUzZHAlMjZoc2Ffc3JjJTNkbyUyNmhzYV90Z3QlM2Rrd2QtNzM2Njc2NzI2MzE2NjMlM2Fsb2MtMTkwJTI2aHNhX25ldCUzZGJpbmclMjZoc2FfdmVyJTNkMyUyNmhzYV9hY2MlM2Q4MTMzNjQ3OTQ0JTI2aHNhX2NhbSUzZDE4NTA3MzY0NTQ2JTI2aHNhX2dycCUzZDExNzg2Nzc1NTUyODU1NzQlMjZoc2FfYWQlM2QlMjZoc2Ffc3JjJTNkbyUyNmhzYV90Z3QlM2Rrd2QtNzM2Njc2NzI2MzE2NjMlM2Fsb2MtMTkwJTI2aHNhX2t3JTNkc2l4JTI1MjBzaWdtYSUyNmhzYV9tdCUzZHAlMjZoc2FfbmV0JTNkYWR3b3JkcyUyNmhzYV92ZXIlM2QzJTI2bXNjbGtpZCUzZDA4NjhkOWZkNTMwYjEyYTU5MTdmYjJlZGZhYjRjMjFiJTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkU1NPJTI1MjAlMjU3QyUyNTIwR2VuZXJhbCUyNnV0bV90ZXJtJTNkc2l4JTI1MjBzaWdtYSUyNnV0bV9jb250ZW50JTNkR2VuZXJhbCUyNTIwJTI1N0MlMjUyME9ubGluZQ&rlid=0868d9fd530b12a5917fb2edfab4c21b",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.sts-japan.com/asia/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shigematsu.shop/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.admatechs.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sig-uk.org/wp-content/uploads/2021/10/Sigmatex-Case-Study-FINAL.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sigmatex.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://woodbankoffice.co.uk/sigmatex-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://automotivecomms.co.uk/casestudy/sigmatex/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.bing.com/aclick?ld=e8XtoPCC1ESsG-h3SBYIrOdTVUCUyXJWuIOv7abo3h48dPRYhk4OGp6u4NFPp9CZmWxDZpbR8p8oz0EV2_fxk98J7QCU8T9DQ1fB75aS0kBSIGaLWKQuA9i6q4twD8bMBqGdiaf7zKZe7TXIMXmWTG9ctnnoVm76KwB-ALLappz5gyMc3oj1jeNjum2eInL0ENcJajnA&u=aHR0cHMlM2ElMmYlMmZ3d3cubmF0aW9uYWxmdW5kaW5nLmNvbSUyZmxvYW5zLWZvci1zbWFsbC1idXNpbmVzcyUyZiUzZnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jYW1wYWlnbiUzZFNFTV9Ob25CcmFuZF9CdXNpbmVzc0xvYW5zX0ZlYjIwMjYlMjZ1dG1fdGVybSUzZGJ1c2luZXNzJTI1MjBmdW5kaW5nJTI2dXRtX2NvbnRlbnQlM2RjJTI2dXRtX2lkJTNkYmlfY21wLTYwNjIyNTQ1Ml9hZGctMTMwOTUxOTYyODk1MTk5N19hZC04MTg0NTA0MTAxNTU0Ml9rd2QtODE4NDUyOTAzMjA1NzUlM2Fsb2MtMTkwX2Rldi1jX2V4dC1fcHJkLV9zaWctOGE2MmFiNzMwZWU1MWFjMjE2OGNjMDYzYTRkZDM0MmMlMjZtc2Nsa2lkJTNkOGE2MmFiNzMwZWU1MWFjMjE2OGNjMDYzYTRkZDM0MmM&rlid=8a62ab730ee51ac2168cc063a4dd342c",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.bing.com/aclick?ld=e8UDRzFrhwJmQXSdhKRdTAvTVUCUy7IxXEtsNKofIsT6omxAq-Nt2qK8DVVInuilkTKvCZb2pVr2bm1SjOSTKZ6FsJJHYaBYk-2_w4pJbF6PRiadk8wirSgctZFqrq5dr-tSiI0KOtkMC4LAghLHHJolktv_S3J6F0tn_1E24ud7ur0FTAiT7838wjSEexFlEzzaNniA&u=aHR0cHMlM2ElMmYlMmZvZmZlci56b29taW5mby5jb20lMmZndG0lMmZjb21wYW55LWZpbmFuY2lhbC1kYXRhLThhZDIxMzVlLWRiODgtNDg1My1hNDJhLTFhZjlmYjMwZDBiZiUzZmNxX3NyYyUzZGdvb2dsZV9hZHMlMjZjcV9jbXAlM2Q0ODc4MjMyMTklMjZjcV9jb24lM2QxMTUzMzg5NTc2ODkxMzU5JTI2Y3FfdGVybSUzZGNvbXBhbnklMjUyMGZpbmFuY2lhbCUyNTIwcmVwb3J0JTI2Y3FfbWVkJTNkJTI2Y3FfcGxhYyUzZCUyNmNxX25ldCUzZG8lMjZjcV9wb3MlM2QlMjZjcV9wbHQlM2RncCUyNmNhbXBfaWQlM2Q3MDE3eTAwMDAwcTdFOFdBQVUlMjZ1dG1fY2FtcGFpZ25pZCUzZDQ4NzgyMzIxOSUyNnV0bV9jYW1wYWlnbm5hbWUlM2RDb21wYW55X1JldmVudWVGaW5hbmNpYWxzX05BX1VTJTI2dXRtX2NhbXBhaWduJTNkQ29tcGFueV9SZXZlbnVlRmluYW5jaWFsc19OQV9VUyUyNnV0bV90ZXJtJTNkY29tcGFueSUyNTIwZmluYW5jaWFsJTI1MjByZXBvcnQlMjZ1dG1fbWVkaXVtJTNkcHBjJTI2dXRtX3NvdXJjZSUzZGJpbmclMjZvZmZlciUzZGZyZWVfdHJpYWwlMjZ1dG1fY29udGVudCUzZCUyNm1zY2xraWQlM2Q1MzcwNTg0ZjhhNmUxNmRlZTVlMDMzNWYyMDU2ZmUzZg&rlid=5370584f8a6e16dee5e0335f2056fe3f",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://compworth.com/company/sigmatex",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/sigmatex-lanier-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/sigmatexgroup",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/sigmatexlanier",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Sigmatexgroup/status/841562655521411072",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/sigmatex-uk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/sigmatexegypt",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/sigmatex-uk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ma.linkedin.com/company/sigmatex",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SigmatexLanier/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/profile.php/?id=61580292421841",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SigmatexLanier/posts/celebrating-50-years-of-excellence-starts-with-the-people-who-make-it-all-possib/1470957201828127/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SigmatexLanier/posts/for-50-years-weve-had-the-privilege-of-supporting-the-commercial-laundries-that/1380801164177065/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/sigmatexgroup",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/sigmatexlanier",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Sigmatex",
+   "results": [
+    "https://www.sigmatex.com/",
+    "https://www.sigmatexlanier.com/",
+    "https://www.sigmatex.com/products",
+    "https://www.linkedin.com/company/sigmatex-uk",
+    "https://www.sigmatexlanier.com/about/",
+    "https://sigmatex.ma/",
+    "http://www.sigmatex.net/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sigmatex 日本 導入",
+   "results": [
+    "https://www.sigmatex.com/ja/sectors",
+    "https://www.sigmatex.com/",
+    "https://www.sigmatex.com/ja/products",
+    "https://www.sigmatex.com/ja",
+    "https://www.bing.com/aclick?ld=e8alkBa80G-VuwmUnVLjEDETVUCUxm2WZlXbCzM0lIszLHyJXFO7AgZ7HDGfiV6FwFjPoirjvxEyj0njBM4zFuGKUuNaF0gDVUhieMpd4OHZK4lA9V-Nmxij-MQPw-c-_gDBAEJB5snuRXABv5BzSC4rD3TKhtgqspsvRtVIzyG1WZPNQqEL57XkKFXBummVZ89KVjlQ&u=aHR0cHMlM2ElMmYlMmZ3d3cuc2l4c2lnbWFvbmxpbmUub3JnJTJmc2l4LXNpZ21hLWJsYWNrLWJlbHQtdHJhaW5pbmclMmYlM2Z1dG1fY2FtcGFpZ24lM2RTU08lMjUyMCUyNTdDJTI1MjBHZW5lcmFsJTI2dXRtX3Rlcm0lM2RzaXglMjUyMHNpZ21hJTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2lkJTNkNTY2NTg3NTQ1JTI2aHNhX2FjYyUzZDEzODE2MjcwMyUyNmhzYV9jYW0lM2Q1NjY1ODc1NDUlMjZoc2FfZ3JwJTNkMTE3ODY3NzU1NTI4NTU3NCUyNmhzYV9hZCUzZDczNjY3NTgyMjAxNzYxJTI2aHNhX2t3JTNkc2l4JTI1MjBzaWdtYSUyNmhzYV9tdCUzZHAlMjZoc2Ffc3JjJTNkbyUyNmhzYV90Z3QlM2Rrd2QtNzM2Njc2NzI2MzE2NjMlM2Fsb2MtMTkwJTI2aHNhX25ldCUzZGJpbmclMjZoc2FfdmVyJTNkMyUyNmhzYV9hY2MlM2Q4MTMzNjQ3OTQ0JTI2aHNhX2NhbSUzZDE4NTA3MzY0NTQ2JTI2aHNhX2dycCUzZDExNzg2Nzc1NTUyODU1NzQlMjZoc2FfYWQlM2QlMjZoc2Ffc3JjJTNkbyUyNmhzYV90Z3QlM2Rrd2QtNzM2Njc2NzI2MzE2NjMlM2Fsb2MtMTkwJTI2aHNhX2t3JTNkc2l4JTI1MjBzaWdtYSUyNmhzYV9tdCUzZHAlMjZoc2FfbmV0JTNkYWR3b3JkcyUyNmhzYV92ZXIlM2QzJTI2bXNjbGtpZCUzZGNiYmYyMDkyMzY5NzFmMzI3ZjEzNGI4MjlmMzBhZjA3JTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkU1NPJTI1MjAlMjU3QyUyNTIwR2VuZXJhbCUyNnV0bV90ZXJtJTNkc2l4JTI1MjBzaWdtYSUyNnV0bV9jb250ZW50JTNkR2VuZXJhbCUyNTIwJTI1N0MlMjUyME9ubGluZQ&rlid=cbbf209236971f327f134b829f30af07",
+    "https://www.sigmateksystems.com/ja",
+    "https://car.watch.impress.co.jp/docs/news/impression/2159046.html",
+    "https://carview.yahoo.co.jp/article/detail/dc7cb203421f2a6a75668c637cbe58ed87b10cca/",
+    "https://www.bing.com/aclick?ld=e8y_qdyW_NP3z6bQjR_ExZXzVUCUwWSAUdy9vVn3zfRpRZsWTFlFNZ3Zp5fLuEHhF8pQOnbqriAF-66oWMHBLAsx0OF2s95Lt-JUy1cS8CpvqrxQl7AsoHyWwBN7YtkPCtBJJ5YiYY6qKZ54ztrWJn8ZaeSQR85wYh3SdbYr4SyENxbAyB-8fLwXVYa-5A53-Y01sbNg&u=aHR0cHMlM2ElMmYlMmZ3d3cuc2l4c2lnbWFvbmxpbmUub3JnJTJmbGVhbi1zaXgtc2lnbWEtYmxhY2stYmVsdC1jZXJ0aWZpY2F0aW9uJTJmJTNmdXRtX2NhbXBhaWduJTNkU1NPJTI1MjAlMjU3QyUyNTIwR2VuZXJhbCUyNnV0bV90ZXJtJTNkbGVhbiUyNTIwc2lnbWElMjUyMHNpeCUyNnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9pZCUzZDU2NjU4NzU0NSUyNmhzYV9hY2MlM2QxMzgxNjI3MDMlMjZoc2FfY2FtJTNkNTY2NTg3NTQ1JTI2aHNhX2dycCUzZDExODA4NzY1Nzg0ODA3MjglMjZoc2FfYWQlM2Q3MzgwNTAyMTk4NTk2NSUyNmhzYV9rdyUzZGxlYW4lMjUyMHNpZ21hJTI1MjBzaXglMjZoc2FfbXQlM2RwJTI2aHNhX3NyYyUzZG8lMjZoc2FfdGd0JTNka3dkLTczODA1MTExNjQ1NTkyJTNhbG9jLTE5MCUyNmhzYV9uZXQlM2RiaW5nJTI2aHNhX3ZlciUzZDMlMjZoc2FfYWNjJTNkODEzMzY0Nzk0NCUyNmhzYV9jYW0lM2QxODUwNzM2NDU0NiUyNmhzYV9ncnAlM2QxMTgwODc2NTc4NDgwNzI4JTI2aHNhX2FkJTNkJTI2aHNhX3NyYyUzZG8lMjZoc2FfdGd0JTNka3dkLTczODA1MTExNjQ1NTkyJTNhbG9jLTE5MCUyNmhzYV9rdyUzZGxlYW4lMjUyMHNpZ21hJTI1MjBzaXglMjZoc2FfbXQlM2RwJTI2aHNhX25ldCUzZGFkd29yZHMlMjZoc2FfdmVyJTNkMyUyNm1zY2xraWQlM2QxNDhkMzY3MzA5MDUxN2EwOWM1OTVkNjNhMGFiMTY5ZSUyNnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jYW1wYWlnbiUzZFNTTyUyNTIwJTI1N0MlMjUyMEdlbmVyYWwlMjZ1dG1fdGVybSUzZGxlYW4lMjUyMHNpZ21hJTI1MjBzaXglMjZ1dG1fY29udGVudCUzZEdlbmVyYWwlMjUyMCUyNTdDJTI1MjBMZWFu&rlid=148d3673090517a09c595d63a0ab169e"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Sigmatex 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.bing.com/aclick?ld=e8QIzbIlNcyPi6r4Oetbcx7zVUCUxxl4PWaA78gvQZS8kCZrrxZQUahyiD8jGcPt8OicW7vAr2p7B_fTZneJhk0GUJsm6PGNA97BiWjbtBs_kelK3wIWRGEWH1g_Ur3S9DryM1OK9HWljzQF8Ir_uAkiaG11KxYEEp2EaRlwUu_tQY2NndfvfZVbpdsOQ3RcgC_cJ2fw&u=aHR0cHMlM2ElMmYlMmZ3d3cuc2l4c2lnbWFvbmxpbmUub3JnJTJmc2l4LXNpZ21hLWJsYWNrLWJlbHQtdHJhaW5pbmclMmYlM2Z1dG1fY2FtcGFpZ24lM2RTU08lMjUyMCUyNTdDJTI1MjBHZW5lcmFsJTI2dXRtX3Rlcm0lM2RzaXglMjUyMHNpZ21hJTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2lkJTNkNTY2NTg3NTQ1JTI2aHNhX2FjYyUzZDEzODE2MjcwMyUyNmhzYV9jYW0lM2Q1NjY1ODc1NDUlMjZoc2FfZ3JwJTNkMTE3ODY3NzU1NTI4NTU3NCUyNmhzYV9hZCUzZDczNjY3NTgyMjAxNzYxJTI2aHNhX2t3JTNkc2l4JTI1MjBzaWdtYSUyNmhzYV9tdCUzZHAlMjZoc2Ffc3JjJTNkbyUyNmhzYV90Z3QlM2Rrd2QtNzM2Njc2NzI2MzE2NjMlM2Fsb2MtMTkwJTI2aHNhX25ldCUzZGJpbmclMjZoc2FfdmVyJTNkMyUyNmhzYV9hY2MlM2Q4MTMzNjQ3OTQ0JTI2aHNhX2NhbSUzZDE4NTA3MzY0NTQ2JTI2aHNhX2dycCUzZDExNzg2Nzc1NTUyODU1NzQlMjZoc2FfYWQlM2QlMjZoc2Ffc3JjJTNkbyUyNmhzYV90Z3QlM2Rrd2QtNzM2Njc2NzI2MzE2NjMlM2Fsb2MtMTkwJTI2aHNhX2t3JTNkc2l4JTI1MjBzaWdtYSUyNmhzYV9tdCUzZHAlMjZoc2FfbmV0JTNkYWR3b3JkcyUyNmhzYV92ZXIlM2QzJTI2bXNjbGtpZCUzZDA4NjhkOWZkNTMwYjEyYTU5MTdmYjJlZGZhYjRjMjFiJTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkU1NPJTI1MjAlMjU3QyUyNTIwR2VuZXJhbCUyNnV0bV90ZXJtJTNkc2l4JTI1MjBzaWdtYSUyNnV0bV9jb250ZW50JTNkR2VuZXJhbCUyNTIwJTI1N0MlMjUyME9ubGluZQ&rlid=0868d9fd530b12a5917fb2edfab4c21b",
+    "https://www.sts-japan.com/asia/",
+    "https://shigematsu.shop/",
+    "https://www.admatechs.co.jp/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://sigmaintl.jp/",
+    "https://prematex-shop.jp/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.bing.com/aclick?ld=e8SWL6k-OWg5xdzTti0TvSMDVUCUyJBguSlMQyR47Y9EgeDsai5JY7hSzMYziDUw9Gbwad5ekv45OAJgIqo8hwznfT4bfoIMcgsj5kN0QMOpogBZvAM88_x5tMMMwmSJx9JqonJa0DUMSibNupoTcYzZ4XC_ySwl2mUW_KoaN5Ks2yIdTtC9P1-dQRIUsiiVGRKmW5_A&u=aHR0cHMlM2ElMmYlMmZ3d3cuc2l4c2lnbWFvbmxpbmUub3JnJTJmc2l4LXNpZ21hLWJsYWNrLWJlbHQtdHJhaW5pbmclMmYlM2Z1dG1fY2FtcGFpZ24lM2RTU08lMjUyMCUyNTdDJTI1MjBHZW5lcmFsJTI2dXRtX3Rlcm0lM2RzaXglMjUyMHNpZ21hJTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2lkJTNkNTY2NTg3NTQ1JTI2aHNhX2FjYyUzZDEzODE2MjcwMyUyNmhzYV9jYW0lM2Q1NjY1ODc1NDUlMjZoc2FfZ3JwJTNkMTE3ODY3NzU1NTI4NTU3NCUyNmhzYV9hZCUzZDczNjY3NTgyMjAxNzYxJTI2aHNhX2t3JTNkc2l4JTI1MjBzaWdtYSUyNmhzYV9tdCUzZHAlMjZoc2Ffc3JjJTNkbyUyNmhzYV90Z3QlM2Rrd2QtNzM2Njc2NzI2MzE2NjMlM2Fsb2MtMTkwJTI2aHNhX25ldCUzZGJpbmclMjZoc2FfdmVyJTNkMyUyNmhzYV9hY2MlM2Q4MTMzNjQ3OTQ0JTI2aHNhX2NhbSUzZDE4NTA3MzY0NTQ2JTI2aHNhX2dycCUzZDExNzg2Nzc1NTUyODU1NzQlMjZoc2FfYWQlM2QlMjZoc2Ffc3JjJTNkbyUyNmhzYV90Z3QlM2Rrd2QtNzM2Njc2NzI2MzE2NjMlM2Fsb2MtMTkwJTI2aHNhX2t3JTNkc2l4JTI1MjBzaWdtYSUyNmhzYV9tdCUzZHAlMjZoc2FfbmV0JTNkYWR3b3JkcyUyNmhzYV92ZXIlM2QzJTI2bXNjbGtpZCUzZDRkMTViZjI0ZTgxMjE4MmFlZDc4ZDQzNDQxZGVhNTExJTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkU1NPJTI1MjAlMjU3QyUyNTIwR2VuZXJhbCUyNnV0bV90ZXJtJTNkc2l4JTI1MjBzaWdtYSUyNnV0bV9jb250ZW50JTNkR2VuZXJhbCUyNTIwJTI1N0MlMjUyME9ubGluZQ&rlid=4d15bf24e812182aed78d43441dea511"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Sigmatex Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Sigmatex manufacturing customer case study",
+   "results": [
+    "https://www.sig-uk.org/wp-content/uploads/2021/10/Sigmatex-Case-Study-FINAL.pdf",
+    "https://www.sigmatex.com/",
+    "https://woodbankoffice.co.uk/sigmatex-case-study/",
+    "https://automotivecomms.co.uk/casestudy/sigmatex/",
+    "https://www.sigmatex.com/contact",
+    "https://sig-uk.org/wp-content/uploads/2023/09/Sigmatex-Case-study.pdf",
+    "http://www.sigmatex.net/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sigmatex white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://www.servicenow.com/partners.html",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sigmatex founded funding employees revenue",
+   "results": [
+    "https://www.bing.com/aclick?ld=e8XtoPCC1ESsG-h3SBYIrOdTVUCUyXJWuIOv7abo3h48dPRYhk4OGp6u4NFPp9CZmWxDZpbR8p8oz0EV2_fxk98J7QCU8T9DQ1fB75aS0kBSIGaLWKQuA9i6q4twD8bMBqGdiaf7zKZe7TXIMXmWTG9ctnnoVm76KwB-ALLappz5gyMc3oj1jeNjum2eInL0ENcJajnA&u=aHR0cHMlM2ElMmYlMmZ3d3cubmF0aW9uYWxmdW5kaW5nLmNvbSUyZmxvYW5zLWZvci1zbWFsbC1idXNpbmVzcyUyZiUzZnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jYW1wYWlnbiUzZFNFTV9Ob25CcmFuZF9CdXNpbmVzc0xvYW5zX0ZlYjIwMjYlMjZ1dG1fdGVybSUzZGJ1c2luZXNzJTI1MjBmdW5kaW5nJTI2dXRtX2NvbnRlbnQlM2RjJTI2dXRtX2lkJTNkYmlfY21wLTYwNjIyNTQ1Ml9hZGctMTMwOTUxOTYyODk1MTk5N19hZC04MTg0NTA0MTAxNTU0Ml9rd2QtODE4NDUyOTAzMjA1NzUlM2Fsb2MtMTkwX2Rldi1jX2V4dC1fcHJkLV9zaWctOGE2MmFiNzMwZWU1MWFjMjE2OGNjMDYzYTRkZDM0MmMlMjZtc2Nsa2lkJTNkOGE2MmFiNzMwZWU1MWFjMjE2OGNjMDYzYTRkZDM0MmM&rlid=8a62ab730ee51ac2168cc063a4dd342c",
+    "https://www.bing.com/aclick?ld=e8UDRzFrhwJmQXSdhKRdTAvTVUCUy7IxXEtsNKofIsT6omxAq-Nt2qK8DVVInuilkTKvCZb2pVr2bm1SjOSTKZ6FsJJHYaBYk-2_w4pJbF6PRiadk8wirSgctZFqrq5dr-tSiI0KOtkMC4LAghLHHJolktv_S3J6F0tn_1E24ud7ur0FTAiT7838wjSEexFlEzzaNniA&u=aHR0cHMlM2ElMmYlMmZvZmZlci56b29taW5mby5jb20lMmZndG0lMmZjb21wYW55LWZpbmFuY2lhbC1kYXRhLThhZDIxMzVlLWRiODgtNDg1My1hNDJhLTFhZjlmYjMwZDBiZiUzZmNxX3NyYyUzZGdvb2dsZV9hZHMlMjZjcV9jbXAlM2Q0ODc4MjMyMTklMjZjcV9jb24lM2QxMTUzMzg5NTc2ODkxMzU5JTI2Y3FfdGVybSUzZGNvbXBhbnklMjUyMGZpbmFuY2lhbCUyNTIwcmVwb3J0JTI2Y3FfbWVkJTNkJTI2Y3FfcGxhYyUzZCUyNmNxX25ldCUzZG8lMjZjcV9wb3MlM2QlMjZjcV9wbHQlM2RncCUyNmNhbXBfaWQlM2Q3MDE3eTAwMDAwcTdFOFdBQVUlMjZ1dG1fY2FtcGFpZ25pZCUzZDQ4NzgyMzIxOSUyNnV0bV9jYW1wYWlnbm5hbWUlM2RDb21wYW55X1JldmVudWVGaW5hbmNpYWxzX05BX1VTJTI2dXRtX2NhbXBhaWduJTNkQ29tcGFueV9SZXZlbnVlRmluYW5jaWFsc19OQV9VUyUyNnV0bV90ZXJtJTNkY29tcGFueSUyNTIwZmluYW5jaWFsJTI1MjByZXBvcnQlMjZ1dG1fbWVkaXVtJTNkcHBjJTI2dXRtX3NvdXJjZSUzZGJpbmclMjZvZmZlciUzZGZyZWVfdHJpYWwlMjZ1dG1fY29udGVudCUzZCUyNm1zY2xraWQlM2Q1MzcwNTg0ZjhhNmUxNmRlZTVlMDMzNWYyMDU2ZmUzZg&rlid=5370584f8a6e16dee5e0335f2056fe3f",
+    "https://compworth.com/company/sigmatex",
+    "https://prospeo.io/c/sigmatex-lanier-revenue",
+    "https://www.owler.com/company/sigmatex",
+    "https://incfact.com/company/sigmatex-newyork-ny/",
+    "https://incfact.com/company/sigmatex-suwanee-ga/",
+    "https://techlist.ai/sigmatex.com",
+    "https://www.zoominfo.com/c/sigmatex-ltd/34947440",
+    "https://www.bing.com/aclick?ld=e8Vjb6p5FdiV7mi3MmW7mIlzVUCUxnGA8B05gpHsNPz_0ZFYy4ugti9HXgLtYcJUf66JHixD51y9Pe-ccZ4OWGMsTkGaFc-L-Nq8_PW_GWFCggt1u71QHgSHyvNDqQ6irgxDuMEwCiF1XjfIQXevVum5XUG2waHRG1W_Jdl3BhrPvh8JToFIg_L2WJ_PWbG2Qz30c7ww&u=aHR0cHMlM2ElMmYlMmZ3d3cubGVuZGlvLmNvbSUyZmxwJTJmZGlyZWN0JTJmc2ItZmluYW5jaW5nJTNmdXRtX21lZGl1bSUzZFBhaWQlMjZ1dG1fc291cmNlJTNkQmluZyUyNnV0bV9jYW1wYWlnbiUzZFJldGFyZ2V0aW5nLVNlYXJjaC1CdXNpbmVzcy1Mb2Fucy1JQlIlMjZ1dG1fYWRncm91cCUzZEJyb2FkLUJ1c2luZXNzLUxvYW5zJTI2a2V5d29yZHMlM2RidXNpbmVzcyUyNTIwY2FwaXRhbCUyNnN1YmlkJTNkJTI2YnVpZCUzZE1QJTI2dXRtX2RldmljZSUzZGMlMjZ1dG1fdGVybSUzZGJ1c2luZXNzJTI1MjBjYXBpdGFsJTI2Y2FtcGFpZ25pZCUzZDYyNzU2MDA0NCUyNmFkZ3JvdXBpZCUzZDEzMDQwMjIwMTg0MDA0NDAlMjZhZGlkJTNkJTI2bXNjbGtpZCUzZGQxYzRlZjliMWFhMzEwZGY1MDg3ODQ4YmIwOWJhMDQzJTI2dXRtX2NvbnRlbnQlM2RSZXRhcmdldGluZ19Ccm9hZCUyNTIwQnVzaW5lc3MlMjUyMExvYW5z&rlid=d1c4ef9b1aa310df5087848bb09ba043"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com Sigmatex",
+   "results": [
+    "https://note.com/truly_marc/all",
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/quruli/n/n35d2b6cdc37a",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Sigmatex",
+   "results": [
+    "https://x.com/sigmatexgroup",
+    "https://x.com/sigmatexlanier",
+    "https://x.com/Sigmatexgroup/status/841562655521411072",
+    "https://x.com/",
+    "https://x.com/HelenCSymonds",
+    "https://x.com/NodeWire/status/2111150568240783378",
+    "https://x.com/capitalradiob/status/2115361013121814857"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Sigmatex",
+   "results": [
+    "https://www.linkedin.com/company/sigmatex-uk",
+    "https://www.linkedin.com/company/sigmatexegypt",
+    "https://uk.linkedin.com/company/sigmatex-uk",
+    "https://ma.linkedin.com/company/sigmatex",
+    "https://jp.linkedin.com/company/sigmatex-high-technology-fabrics",
+    "https://cn.linkedin.com/company/sigmatex-uk",
+    "https://uk.linkedin.com/in/paul-mcmullan-66843aa"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Sigmatex",
+   "results": [
+    "https://www.facebook.com/SigmatexLanier/",
+    "https://www.facebook.com/profile.php/?id=61580292421841",
+    "https://www.facebook.com/SigmatexLanier/posts/celebrating-50-years-of-excellence-starts-with-the-people-who-make-it-all-possib/1470957201828127/",
+    "https://www.facebook.com/SigmatexLanier/posts/for-50-years-weve-had-the-privilege-of-supporting-the-commercial-laundries-that/1380801164177065/",
+    "https://www.facebook.com/SigmatexLanier/posts/june-marks-50-years-of-serving-the-hospitality-healthcare-and-laundry-industries/1341017168155465/",
+    "https://www.facebook.com/SigmatexLanier/posts/our-50th-anniversary-is-more-than-a-milestone-it-is-a-reminder-of-the-care-preci/1335270568730125/",
+    "https://www.facebook.com/p/Sigmatex-Maquinarias-Sac-61581838172682/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sigmatex note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Sigmatex X 投稿",
+   "results": [
+    "https://x.com/sigmatexgroup",
+    "https://x.com/sigmatexlanier",
+    "https://www.sigmatex.com/",
+    "https://www.sigmatexlanier.com/",
+    "https://www.sigmatex.com/zh",
+    "https://www.youtube.com/@SIGMATEXGLOBALMANUFACTURING",
+    "http://www.sigmatex.net/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部33頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部33頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部33頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部33頁・検索13回）"
+ }
+}

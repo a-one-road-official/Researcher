@@ -8,136 +8,8 @@
  ],
  "context": "名寄せ",
  "kind": "market",
- "researched_at": "2026-12-01T09:34:16.736475+00:00",
+ "researched_at": "2026-12-02T23:14:02.253723+00:00",
  "evidence": {
-  "失敗・落とし穴": [
-   {
-    "quote": "9. 営業で使うときの注意点とチェックリスト",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "営業リストを無料で作る方法｜企業リストの集め方7選と注意点",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "AIで営業リストを作る方法｜ChatGPTの注意点と企業データベースの使い分け",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "テレアポリストの作成方法｜無料の集め方・作成ツール・AI活用の注意点",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ここで一つ注意したいのが、個々のリソース（実データ）には提供元省庁ごとに別のライセンスが指定されている場合があること",
-    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "注意点として、第三者が著作権等を有するコンテンツが含まれる場合は利用者側で許諾取得の責任を負います",
-    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ここで一つ注意しておきたいのが、同じ調査項目でも調査年によって集計区分や項目名が変わることがある点",
-    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ここが要注意ポイントで、データによって整備年度・更新頻度が異なるので、利用前に各データの仕様書に目を通しておくと後で困りません",
-    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ここは少し注意が必要で、基盤地図情報は測量法上の「基本測量成果」に該当するため、複製・使用にあたって測量法に基づく申請が必要な場合があります",
-    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ここは実務で効いてくる注意点ですが、市町村ごとに登録・更新されるため、地域によってデータの整備状況や更新時期に差があります",
-    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "一つ注意したいのが入手経路で、データは法務省のページからではなく、外部の「Ｇ空間情報センター」（",
-    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ここが落とし穴になりがちで、座標は公共測量座標系で記録されているため、緯度経度（JGD2011）で扱うには変換処理が必要です",
-    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "中心となるのは気象庁防災情報XMLフォーマットで、警報・注意報や地震・津波情報などをXMLのスキーマに沿って構造化したデータです",
-    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "気象警報・注意報、地震情報、津波情報、台風情報、火山情報などの防災気象情報を、機械可読なXML形式の電文として配信するサービスです",
-    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ただし一点注意で、加工せずにファイルをそのまま複製して第三者へ配布するのは禁止されており、販売目的の商用利用は事前の問い合わせが必要です",
-    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "一点注意なのが、個人が特定されないよう件数が少ないセルは秘匿処理（マスキング）されていること",
-    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ひとつ落とし穴として、オープンカウンタ（少額）案件のうち個人事業主が落札した案件は収録対象外になっている点は、分析の前提として頭に入れておいたほうがいいです",
-    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ただし連携する外部データベースごとにメタデータ項目の粒度が違う場合があるので、そこは横断利用時の注意点です",
-    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ここが要注意で、連携先機関ごとに個別の利用条件が設定されている場合があるため、実際に取得した資料・画像を二次利用するときは各資料の詳細ページに書かれた権利情報も併せて確認してください",
-    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "弊社の導入の事例の試作では、同じ題材で、文章の指示は発注番号を3回のうち2回誤り、添付のコードは2回とも誤りませんでした",
-    "url": "https://gomumari.com/knowledge/koukou-data-list/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "分け方の問い、進める手順、誤りを仕込む照合の進め方を、弊社の記録でまとめます",
-    "url": "https://gomumari.com/knowledge/koukou-data-list/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
   "突き合わせ・推定": [
    {
     "quote": "展示会や過去の問い合わせなどで集まった会社の一覧に法人番号を付けておけば、gBizINFOの補助金情報や、他の名簿と法人番号で突き合わせやすくなります",
@@ -430,201 +302,129 @@
     "first_seen": "2026-11-07"
    }
   ],
-  "一次情報の探し方": [
+  "失敗・落とし穴": [
    {
-    "quote": "gBizINFOは、国税庁の法人番号公表サイトが公表している法人番号・法人名・本店所在地に、各府省が持つ財務・特許・届出認定・補助金・調達・表彰・職場などの情報を法人番号でつないで提供する経済産業省のサイトです",
+    "quote": "9. 営業で使うときの注意点とチェックリスト",
     "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "gBizINFOは、国税庁の法人番号公表サイトで公表されている法人の基本3情報（法人番号・法人名・本店所在地）に、各府省が持っている財務情報、決算情報、特許情報、届出・認定情報、補助金情報、調達情報、表彰情報、職場情報を法人番号でひもづけて提供しています",
+    "quote": "営業リストを無料で作る方法｜企業リストの集め方7選と注意点",
     "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "法人番号・法人名・本店所在地、登記記録の閉鎖の日付と事由",
+    "quote": "AIで営業リストを作る方法｜ChatGPTの注意点と企業データベースの使い分け",
     "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "財務、決算、特許・意匠・商標、調達、補助金、届出・認定、表彰、職場の情報",
+    "quote": "テレアポリストの作成方法｜無料の集め方・作成ツール・AI活用の注意点",
     "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "EDINET（日次）、特許庁のデータ（年次）、政府電子調達（GEPS）（日次）、インターネット版官報（月次）、各府省（不定期）など",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "：「データに関する留意事項」によると、法人番号の運用が始まった平成28年（2016年）1月以降に登記されている法人を掲載しており、それより前に存在して登記が抹消された法人は載っていません",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "財務情報も、金融庁に有価証券報告書を提出していない法人にはありません",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "特許（商標）、調達、補助金、届出・認定・表彰、担当府省や出典元",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "登記記録が閉鎖された法人は灰色で表示されるので、営業先を探すときはここで見分けられます",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "「PDF」ボタンでプロフィールをPDFとして保存できます",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "法人情報（一括）と決算情報はUTF-8だけの提供です",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "法人情報（一括）と決算情報はZIP形式だけの提供です",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "また、よくある質問「法人基本情報とは何ですか」は、法人登記の内容に変更があった場合、おおよそ1週間後を目途にサイトの情報も更新していると説明しています",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "公式ページ「APIの利用」によると、gBizINFOの情報提供REST APIでは、指定した条件に合う法人の法人番号を検索できるほか、指定した法人番号の法人活動情報（法人基本情報、届出・認定情報、表彰情報、財務情報、特許情報、調達情報、補助金情報、職場情報）を取得できます",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "基本3情報に、代表者名・資本金・従業員数などと、財務・特許・補助金・調達・届出認定・表彰・職場などの情報を法人番号でつないだもの",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "地図、統計、気象、防災、不動産、企業情報、医療、交通、文化財、研究データ、法令、調達情報、衛星データ、地盤、3D都市モデルまで、普段のWebサービス開発やAIアプリ、BIダッシュボード、GIS分析にそのまま使える素材がゴロゴロ転がっています",
+    "quote": "ここで一つ注意したいのが、個々のリソース（実データ）には提供元省庁ごとに別のライセンスが指定されている場合があること",
     "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "3. e-Stat API",
+    "quote": "注意点として、第三者が著作権等を有するコンテンツが含まれる場合は利用者側で許諾取得の責任を負います",
     "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "4. 統計LOD",
+    "quote": "ここで一つ注意しておきたいのが、同じ調査項目でも調査年によって集計区分や項目名が変わることがある点",
     "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "6. 統計GIS・境界データ",
+    "quote": "ここが要注意ポイントで、データによって整備年度・更新頻度が異なるので、利用前に各データの仕様書に目を通しておくと後で困りません",
     "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "30. 統計ダッシュボード",
+    "quote": "ここは少し注意が必要で、基盤地図情報は測量法上の「基本測量成果」に該当するため、複製・使用にあたって測量法に基づく申請が必要な場合があります",
     "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "42. エネルギー消費統計調査",
+    "quote": "ここは実務で効いてくる注意点ですが、市町村ごとに登録・更新されるため、地域によってデータの整備状況や更新時期に差があります",
     "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "88. 財務省貿易統計",
+    "quote": "一つ注意したいのが入手経路で、データは法務省のページからではなく、外部の「Ｇ空間情報センター」（",
     "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "89. 国民経済計算 / GDP統計",
+    "quote": "ここが落とし穴になりがちで、座標は公共測量座標系で記録されているため、緯度経度（JGD2011）で扱うには変換処理が必要です",
     "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "91. 日本銀行 時系列統計データAPI",
+    "quote": "中心となるのは気象庁防災情報XMLフォーマットで、警報・注意報や地震・津波情報などをXMLのスキーマに沿って構造化したデータです",
     "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "13. 登記所備付地図データ",
+    "quote": "気象警報・注意報、地震情報、津波情報、台風情報、火山情報などの防災気象情報を、機械可読なXML形式の電文として配信するサービスです",
     "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "14. mojxml2geojson（登記所備付地図データ変換コンバータ）",
+    "quote": "ただし一点注意で、加工せずにファイルをそのまま複製して第三者へ配布するのは禁止されており、販売目的の商用利用は事前の問い合わせが必要です",
     "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "22. 交通事故統計情報のオープンデータ",
+    "quote": "一点注意なのが、個人が特定されないよう件数が少ないセルは秘匿処理（マスキング）されていること",
     "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "23. 犯罪統計",
+    "quote": "ひとつ落とし穴として、オープンカウンタ（少額）案件のうち個人事業主が落札した案件は収録対象外になっている点は、分析の前提として頭に入れておいたほうがいいです",
     "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "50. mojxml2geojson（登記所備付地図データ変換コンバータ）",
+    "quote": "ただし連携する外部データベースごとにメタデータ項目の粒度が違う場合があるので、そこは横断利用時の注意点です",
     "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "各データセットのページではCSV・Excel・PDFなど実データファイルへの直接リンクや更新履歴が確認でき、ダウンロードに会員登録は不要です",
+    "quote": "ここが要注意で、連携先機関ごとに個別の利用条件が設定されている場合があるため、実際に取得した資料・画像を二次利用するときは各資料の詳細ページに書かれた権利情報も併せて確認してください",
     "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "資本金・従業員数・届出/認定・財務・特許・補助金など",
+    "quote": "弊社の導入の事例の試作では、同じ題材で、文章の指示は発注番号を3回のうち2回誤り、添付のコードは2回とも誤りませんでした",
     "url": "https://gomumari.com/knowledge/koukou-data-list/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "経済産業省が「500万社以上」の政府保有法人データを提供するサイトで、法人番号をキーに資本金・従業員数などの法人基本情報から届出/認定・財務・特許・調達・補助金・職場情報までを引けます",
-    "url": "https://gomumari.com/knowledge/koukou-data-list/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "有価証券報告書等の開示書類は、サイトでの閲覧・取得なら登録不要で、APIによる機械取得にはAPIキー（登録制）が必要です（キーなしのリクエストは拒否されます）",
+    "quote": "分け方の問い、進める手順、誤りを仕込む照合の進め方を、弊社の記録でまとめます",
     "url": "https://gomumari.com/knowledge/koukou-data-list/",
     "pass": 3,
     "first_seen": "2026-11-07"
@@ -901,360 +701,6 @@
     "pass": 3,
     "first_seen": "2026-11-07"
    }
-  ]
- },
- "figures": {},
- "checked": {
-  "pass3": [
-   {
-    "url": "https://www.invoice-kohyo.nta.go.jp/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.meti.go.jp/policy/digital_transformation/gbizinfo/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://disclosure2.edinet-fsa.go.jp/",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.smartocr.jp/invoice-id/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.fsa.go.jp/search/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://help.info.gbiz.go.jp/hc/ja/articles/4795050523806-%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E5%87%BA%E5%85%B8%E5%85%83%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://gomumari.com/download/public-data-company-list-guide/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.jspmi.or.jp/biclibrary/search/reference/back-number/no4.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://submit2.edinet-fsa.go.jp/WAEK0010.aspx",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://lfb.mof.go.jp/kantou/disclo/tairyou/edinet.htm",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://help.info.gbiz.go.jp/hc/ja/articles/5009135569054-%E8%87%AA%E7%A4%BE%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E7%AE%A1%E7%90%86%E6%A6%82%E8%A6%81",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://shirube.zaikyo.or.jp/article/2023/12/04/10289513.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://sera-tax.jp/%E3%82%A4%E3%83%B3%E3%83%9C%E3%82%A4%E3%82%B9%E5%88%B6%E5%BA%A6%EF%BC%9A%E3%80%8C%E9%81%A9%E6%A0%BC%E8%AB%8B%E6%B1%82%E6%9B%B8%E7%99%BA%E8%A1%8C%E4%BA%8B%E6%A5%AD%E8%80%85%E5%85%AC%E8%A1%A8%E3%82%B5/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://codigital.co.jp/en/posts/how-to-search-company-registry-in-japan",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://japancompanycheck.com/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://pyconjp.connpass.com/event/255827/presentation/",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://github.com/xpaysh/awesome-x402",
-    "status": "ok",
-    "method": "http"
-   }
-  ]
- },
- "search_log": [
-  {
-   "query": "官公データ（法人番号公表サイト・gBizINFO・適格請求書発行事業者公表サイト・EDINET）で企業リストを作り閉鎖・移転・重複を洗い直す手順（差分データ・鮮度の保ち方）-求人 -就活 site:note.com",
-   "results": [
-    "https://www.invoice-kohyo.nta.go.jp/",
-    "https://www.meti.go.jp/policy/digital_transformation/gbizinfo/",
-    "https://disclosure2.edinet-fsa.go.jp/",
-    "https://www.smartocr.jp/invoice-id/",
-    "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "https://www.fsa.go.jp/search/",
-    "https://help.info.gbiz.go.jp/hc/ja/articles/5009135569054-%E8%87%AA%E7%A4%BE%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E7%AE%A1%E7%90%86%E6%A6%82%E8%A6%81",
-    "https://shirube.zaikyo.or.jp/article/2023/12/04/10289513.html",
-    "https://sera-tax.jp/%E3%82%A4%E3%83%B3%E3%83%9C%E3%82%A4%E3%82%B9%E5%88%B6%E5%BA%A6%EF%BC%9A%E3%80%8C%E9%81%A9%E6%A0%BC%E8%AB%8B%E6%B1%82%E6%9B%B8%E7%99%BA%E8%A1%8C%E4%BA%8B%E6%A5%AD%E8%80%85%E5%85%AC%E8%A1%A8%E3%82%B5/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "官公データ（法人番号公表サイト・gBizINFO・適格請求書発行事業者公表サイト・EDINET）で企業リストを作り閉鎖・移転・重複を洗い直す手順（差分データ・鮮度の保ち方）-求人 -就活 note",
-   "results": [
-    "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 2
-  },
-  {
-   "query": "官公データ（法人番号公表サイト・gBizINFO・適格請求書発行事業者公表サイト・EDINET）で企業リストを作り閉鎖・移転・重複を洗い直す手順（差分データ・鮮度の保ち方）-求人 -就活 やり方",
-   "results": [
-    "https://www.meti.go.jp/policy/digital_transformation/gbizinfo/",
-    "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "https://help.info.gbiz.go.jp/hc/ja/articles/4795050523806-%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E5%87%BA%E5%85%B8%E5%85%83%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
-    "https://disclosure2.edinet-fsa.go.jp/",
-    "https://gomumari.com/download/public-data-company-list-guide/",
-    "https://www.fsa.go.jp/search/",
-    "https://www.jspmi.or.jp/biclibrary/search/reference/back-number/no4.html",
-    "https://submit2.edinet-fsa.go.jp/WAEK0010.aspx",
-    "https://lfb.mof.go.jp/kantou/disclo/tairyou/edinet.htm"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "官公データ（法人番号公表サイト・gBizINFO・適格請求書発行事業者公表サイト・EDINET）で企業リストを作り閉鎖・移転・重複を洗い直す手順（差分データ・鮮度の保ち方）-求人 -就活 事例",
-   "results": [
-    "https://www.invoice-kohyo.nta.go.jp/",
-    "https://www.meti.go.jp/policy/digital_transformation/gbizinfo/",
-    "https://disclosure2.edinet-fsa.go.jp/",
-    "https://www.smartocr.jp/invoice-id/",
-    "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "https://www.fsa.go.jp/search/",
-    "https://help.info.gbiz.go.jp/hc/ja/articles/5009135569054-%E8%87%AA%E7%A4%BE%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E7%AE%A1%E7%90%86%E6%A6%82%E8%A6%81",
-    "https://shirube.zaikyo.or.jp/article/2023/12/04/10289513.html",
-    "https://sera-tax.jp/%E3%82%A4%E3%83%B3%E3%83%9C%E3%82%A4%E3%82%B9%E5%88%B6%E5%BA%A6%EF%BC%9A%E3%80%8C%E9%81%A9%E6%A0%BC%E8%AB%8B%E6%B1%82%E6%9B%B8%E7%99%BA%E8%A1%8C%E4%BA%8B%E6%A5%AD%E8%80%85%E5%85%AC%E8%A1%A8%E3%82%B5/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "government open data company list houjin bangou gBizINFO closed relocated duplicate cleanup",
-   "results": [
-    "https://www.houjin-bangou.nta.go.jp/en/index.html",
-    "https://codigital.co.jp/en/posts/how-to-search-company-registry-in-japan",
-    "https://japancompanycheck.com/",
-    "https://pyconjp.connpass.com/event/255827/presentation/",
-    "https://github.com/xpaysh/awesome-x402"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 5
-  },
-  {
-   "query": "site:note.com 官公データ（法人番号公表サイト・gBizINFO・適格請求書発行事業者公表サイト・EDINET）で企業リストを作り閉鎖・移転・重複を洗い直す手順（差分データ・鮮度の保ち方）-求人 -就活",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
-   "query": "site:x.com 官公データ（法人番号公表サイト・gBizINFO・適格請求書発行事業者公表サイト・EDINET）で企業リストを作り閉鎖・移転・重複を洗い直す手順（差分データ・鮮度の保ち方）-求人 -就活",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
-   "query": "site:linkedin.com 官公データ（法人番号公表サイト・gBizINFO・適格請求書発行事業者公表サイト・EDINET）で企業リストを作り閉鎖・移転・重複を洗い直す手順（差分データ・鮮度の保ち方）-求人 -就活",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
-   "query": "site:facebook.com 官公データ（法人番号公表サイト・gBizINFO・適格請求書発行事業者公表サイト・EDINET）で企業リストを作り閉鎖・移転・重複を洗い直す手順（差分データ・鮮度の保ち方）-求人 -就活",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
-   "query": "官公データ（法人番号公表サイト・gBizINFO・適格請求書発行事業者公表サイト・EDINET）で企業リストを作り閉鎖・移転・重複を洗い直す手順（差分データ・鮮度の保ち方）-求人 -就活 note 社長",
-   "results": [
-    "https://www.invoice-kohyo.nta.go.jp/",
-    "https://www.meti.go.jp/policy/digital_transformation/gbizinfo/",
-    "https://disclosure2.edinet-fsa.go.jp/",
-    "https://www.smartocr.jp/invoice-id/",
-    "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "https://www.fsa.go.jp/search/",
-    "https://help.info.gbiz.go.jp/hc/ja/articles/5009135569054-%E8%87%AA%E7%A4%BE%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E7%AE%A1%E7%90%86%E6%A6%82%E8%A6%81",
-    "https://shirube.zaikyo.or.jp/article/2023/12/04/10289513.html",
-    "https://sera-tax.jp/%E3%82%A4%E3%83%B3%E3%83%9C%E3%82%A4%E3%82%B9%E5%88%B6%E5%BA%A6%EF%BC%9A%E3%80%8C%E9%81%A9%E6%A0%BC%E8%AB%8B%E6%B1%82%E6%9B%B8%E7%99%BA%E8%A1%8C%E4%BA%8B%E6%A5%AD%E8%80%85%E5%85%AC%E8%A1%A8%E3%82%B5/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "官公データ（法人番号公表サイト・gBizINFO・適格請求書発行事業者公表サイト・EDINET）で企業リストを作り閉鎖・移転・重複を洗い直す手順（差分データ・鮮度の保ち方）-求人 -就活 X 投稿",
-   "results": [
-    "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 2
-  },
-  {
-   "query": "government open data company list houjin bangou gBizINFO closed relocated duplicate cleanup site:linkedin.com",
-   "results": [
-    "https://www.linkedin.com/company/houjin-bangou",
-    "https://www.linkedin.com/company/opengovsg",
-    "https://in.linkedin.com/directory/companies",
-    "https://hk.linkedin.com/company/hkcleanup",
-    "https://sg.linkedin.com/jobs/cellivate-technologies-acquired-by-closed-shut-down-liquidation-receivership-ceased-trading-headquarters-relocated-2025-2026-company-jobs",
-    "https://about.linkedin.com/transparency/government-requests-report",
-    "https://hk.linkedin.com/posts/cybermann_government-servers-not-relocated-despite-activity-7052329759963254784-c8WS"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  }
- ],
- "missing": {},
- "new_this_run": {
-  "失敗・落とし穴": [
-   {
-    "quote": "9. 営業で使うときの注意点とチェックリスト",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "営業リストを無料で作る方法｜企業リストの集め方7選と注意点",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "AIで営業リストを作る方法｜ChatGPTの注意点と企業データベースの使い分け",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "テレアポリストの作成方法｜無料の集め方・作成ツール・AI活用の注意点",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "展示会や過去の問い合わせなどで集まった会社の一覧に法人番号を付けておけば、gBizINFOの補助金情報や、他の名簿と法人番号で突き合わせやすくなります",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "両方とも法人番号を持っているので、法人番号公表サイトで作った地域の一覧に、gBizINFOの活動情報を法人番号で突き合わせて足す、という組み合わせ方ができます",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "補助金情報や届出認定情報のCSVを、法人番号を鍵にして表計算ソフトの検索の関数などで突き合わせ、補助金名や認定名、日付の列を足します",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "手持ちの顧客名簿と合わせる場合は、法人番号付与ツールで名簿に法人番号を付けてから突き合わせる方法もあります",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ダウンロードしたCSVの法人番号とgBizINFOの一覧を突き合わせ、電話番号や問い合わせフォーム、推奨アプローチチャネルなどの列を足します",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "地域の土台は法人番号公表サイト、営業の手がかりはgBizINFO、連絡先は公式ホームページや企業データベースで補い、法人番号で突き合わせる",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "gBizINFOのヘルプ「検索機能・表示機能のマニュアル」をもとに、検索のしかたと結果の見方を紹介します",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "マニュアルによると、検索結果は初めは法人番号の小さい順に並び、法人名・所在地・法人活動情報の欄の▲▼ボタンで並べ替えられます",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "検索結果の画面からは、条件を変えて絞り込み直すこともできます",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "たとえば、省エネ設備を扱う会社が「県内で、省エネ関連の補助金に採択された製造業」を探す、という想定ケースでは、詳細検索で所在地と業種を選び、政府情報の補助金の条件を加えます",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "検索結果は無料で閲覧できるので、狙いどおりかを確かめてから選びます",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
   ],
   "一次情報の探し方": [
    {
@@ -1346,101 +792,385 @@
     "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
     "pass": 3,
     "first_seen": "2026-12-01"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "gBizINFO（Gビズインフォ）とは｜営業リストの作り方と検索・ダウンロード手順 | ListGene",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
    },
    {
-    "quote": "営業リストの作り方と検索・ダウンロード手順",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
+    "quote": "地図、統計、気象、防災、不動産、企業情報、医療、交通、文化財、研究データ、法令、調達情報、衛星データ、地盤、3D都市モデルまで、普段のWebサービス開発やAIアプリ、BIダッシュボード、GIS分析にそのまま使える素材がゴロゴロ転がっています",
+    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "3. 画面で法人を検索する方法",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
+    "quote": "3. e-Stat API",
+    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "4. データをダウンロードする方法（形式・単位・更新の頻度）",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
+    "quote": "4. 統計LOD",
+    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "8. gBizINFOのデータを営業リストに仕上げる手順",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
+    "quote": "6. 統計GIS・境界データ",
+    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "「法人情報 無料 検索」や「gBizINFO 使い方」と調べると、国税庁の法人番号公表サイトと並んでよく名前が挙がるのが、経済産業省の",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
+    "quote": "30. 統計ダッシュボード",
+    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "データをダウンロードする方法（形式・単位・更新の頻度）",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
+    "quote": "42. エネルギー消費統計調査",
+    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "ヘルプの「データダウンロード画面操作マニュアル」に沿うと、手順は次のようになります",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
+    "quote": "88. 財務省貿易統計",
+    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "法令や公序良俗に反する目的・方法での利用、他人の権利の侵害、掲載企業や第三者に損害を与える（おそれのある）行為など",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
+    "quote": "89. 国民経済計算 / GDP統計",
+    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "営業の連絡がすぐにこれにあたるという意味ではありませんが、断られた会社に連絡を重ねるような、相手の負担になる使い方は避けるのが無難です",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
+    "quote": "91. 日本銀行 時系列統計データAPI",
+    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "代表者名を残したリストを事業で使う場合は、利用目的の特定や通知・公表といった個人情報保護法の扱いに沿うようにし、要らなければ列ごと外しておくのも一つの方法です",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
+    "quote": "13. 登記所備付地図データ",
+    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "スタートアップ・新設法人への営業戦略：成長企業を見つけて先行アプローチする方法",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
+    "quote": "14. mojxml2geojson（登記所備付地図データ変換コンバータ）",
+    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "営業リストを無料で作る方法｜企業リストの集め方7選と注意点",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
+    "quote": "22. 交通事故統計情報のオープンデータ",
+    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "gBizINFOのデータを営業リストに仕上げる手順",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
+    "quote": "23. 犯罪統計",
+    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "ここからは、gBizINFOのデータを実際に営業で使えるリストに仕上げる手順です",
-    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
+    "quote": "50. mojxml2geojson（登記所備付地図データ変換コンバータ）",
+    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "各データセットのページではCSV・Excel・PDFなど実データファイルへの直接リンクや更新履歴が確認でき、ダウンロードに会員登録は不要です",
+    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "資本金・従業員数・届出/認定・財務・特許・補助金など",
+    "url": "https://gomumari.com/knowledge/koukou-data-list/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "経済産業省が「500万社以上」の政府保有法人データを提供するサイトで、法人番号をキーに資本金・従業員数などの法人基本情報から届出/認定・財務・特許・調達・補助金・職場情報までを引けます",
+    "url": "https://gomumari.com/knowledge/koukou-data-list/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "有価証券報告書等の開示書類は、サイトでの閲覧・取得なら登録不要で、APIによる機械取得にはAPIキー（登録制）が必要です（キーなしのリクエストは拒否されます）",
+    "url": "https://gomumari.com/knowledge/koukou-data-list/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
    }
   ]
  },
- "runs": 10,
+ "figures": {},
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://www.invoice-kohyo.nta.go.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meti.go.jp/policy/digital_transformation/gbizinfo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://disclosure2.edinet-fsa.go.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.smartocr.jp/invoice-id/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fsa.go.jp/search/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.info.gbiz.go.jp/hc/ja/articles/4795050523806-%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E5%87%BA%E5%85%B8%E5%85%83%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://gomumari.com/download/public-data-company-list-guide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jspmi.or.jp/biclibrary/search/reference/back-number/no4.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://submit2.edinet-fsa.go.jp/WAEK0010.aspx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lfb.mof.go.jp/kantou/disclo/tairyou/edinetqa.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.info.gbiz.go.jp/hc/ja/articles/5009135569054-%E8%87%AA%E7%A4%BE%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E7%AE%A1%E7%90%86%E6%A6%82%E8%A6%81",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://shirube.zaikyo.or.jp/article/2023/12/04/10289513.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lemreveal.com/data/japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://regbase.jp/en/guides/gbizinfo-japanese-company-profile",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://companiesdata.cloud/open-company-data-japan.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://codigital.co.jp/en/posts/how-to-search-company-registry-in-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://infoguides.gmu.edu/govdata/data",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "官公データ（法人番号公表サイト・gBizINFO・適格請求書発行事業者公表サイト・EDINET）で企業リストを作り閉鎖・移転・重複を洗い直す手順（差分データ・鮮度の保ち方）-求人 -就活 site:note.com",
+   "results": [
+    "https://www.invoice-kohyo.nta.go.jp/",
+    "https://www.meti.go.jp/policy/digital_transformation/gbizinfo/",
+    "https://disclosure2.edinet-fsa.go.jp/",
+    "https://www.smartocr.jp/invoice-id/",
+    "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
+    "https://www.fsa.go.jp/search/",
+    "https://help.info.gbiz.go.jp/hc/ja/articles/5009135569054-%E8%87%AA%E7%A4%BE%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E7%AE%A1%E7%90%86%E6%A6%82%E8%A6%81",
+    "https://shirube.zaikyo.or.jp/article/2023/12/04/10289513.html",
+    "https://submit2.edinet-fsa.go.jp/WAEK0010.aspx"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "官公データ（法人番号公表サイト・gBizINFO・適格請求書発行事業者公表サイト・EDINET）で企業リストを作り閉鎖・移転・重複を洗い直す手順（差分データ・鮮度の保ち方）-求人 -就活 note",
+   "results": [
+    "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
+    "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 2
+  },
+  {
+   "query": "官公データ（法人番号公表サイト・gBizINFO・適格請求書発行事業者公表サイト・EDINET）で企業リストを作り閉鎖・移転・重複を洗い直す手順（差分データ・鮮度の保ち方）-求人 -就活 やり方",
+   "results": [
+    "https://www.meti.go.jp/policy/digital_transformation/gbizinfo/",
+    "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
+    "https://help.info.gbiz.go.jp/hc/ja/articles/4795050523806-%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E5%87%BA%E5%85%B8%E5%85%83%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
+    "https://disclosure2.edinet-fsa.go.jp/",
+    "https://gomumari.com/download/public-data-company-list-guide/",
+    "https://www.fsa.go.jp/search/",
+    "https://www.jspmi.or.jp/biclibrary/search/reference/back-number/no4.html",
+    "https://submit2.edinet-fsa.go.jp/WAEK0010.aspx",
+    "https://lfb.mof.go.jp/kantou/disclo/tairyou/edinetqa.htm"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "官公データ（法人番号公表サイト・gBizINFO・適格請求書発行事業者公表サイト・EDINET）で企業リストを作り閉鎖・移転・重複を洗い直す手順（差分データ・鮮度の保ち方）-求人 -就活 事例",
+   "results": [
+    "https://www.invoice-kohyo.nta.go.jp/",
+    "https://www.meti.go.jp/policy/digital_transformation/gbizinfo/",
+    "https://disclosure2.edinet-fsa.go.jp/",
+    "https://www.smartocr.jp/invoice-id/",
+    "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
+    "https://www.fsa.go.jp/search/",
+    "https://help.info.gbiz.go.jp/hc/ja/articles/5009135569054-%E8%87%AA%E7%A4%BE%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E7%AE%A1%E7%90%86%E6%A6%82%E8%A6%81",
+    "https://shirube.zaikyo.or.jp/article/2023/12/04/10289513.html",
+    "https://submit2.edinet-fsa.go.jp/WAEK0010.aspx"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "government open data company list houjin bangou gBizINFO closed relocated duplicate cleanup",
+   "results": [
+    "https://lemreveal.com/data/japan",
+    "https://regbase.jp/en/guides/gbizinfo-japanese-company-profile",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://companiesdata.cloud/open-company-data-japan.html",
+    "https://codigital.co.jp/en/posts/how-to-search-company-registry-in-japan",
+    "https://infoguides.gmu.edu/govdata/data",
+    "https://www.businessdataguide.com/blog/jurisdictions/japan-company-search-guide",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9548308/",
+    "https://www.digital.go.jp/en/resources/govdashboard/gbiz-id"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com 官公データ（法人番号公表サイト・gBizINFO・適格請求書発行事業者公表サイト・EDINET）で企業リストを作り閉鎖・移転・重複を洗い直す手順（差分データ・鮮度の保ち方）-求人 -就活",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com 官公データ（法人番号公表サイト・gBizINFO・適格請求書発行事業者公表サイト・EDINET）で企業リストを作り閉鎖・移転・重複を洗い直す手順（差分データ・鮮度の保ち方）-求人 -就活",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com 官公データ（法人番号公表サイト・gBizINFO・適格請求書発行事業者公表サイト・EDINET）で企業リストを作り閉鎖・移転・重複を洗い直す手順（差分データ・鮮度の保ち方）-求人 -就活",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 官公データ（法人番号公表サイト・gBizINFO・適格請求書発行事業者公表サイト・EDINET）で企業リストを作り閉鎖・移転・重複を洗い直す手順（差分データ・鮮度の保ち方）-求人 -就活",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "官公データ（法人番号公表サイト・gBizINFO・適格請求書発行事業者公表サイト・EDINET）で企業リストを作り閉鎖・移転・重複を洗い直す手順（差分データ・鮮度の保ち方）-求人 -就活 note 社長",
+   "results": [
+    "https://www.meti.go.jp/policy/digital_transformation/gbizinfo/",
+    "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
+    "https://help.info.gbiz.go.jp/hc/ja/articles/4795050523806-%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E5%87%BA%E5%85%B8%E5%85%83%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
+    "https://disclosure2.edinet-fsa.go.jp/",
+    "https://gomumari.com/download/public-data-company-list-guide/",
+    "https://www.fsa.go.jp/search/",
+    "https://www.jspmi.or.jp/biclibrary/search/reference/back-number/no4.html",
+    "https://submit2.edinet-fsa.go.jp/WAEK0010.aspx",
+    "https://lfb.mof.go.jp/kantou/disclo/tairyou/edinetqa.htm"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "官公データ（法人番号公表サイト・gBizINFO・適格請求書発行事業者公表サイト・EDINET）で企業リストを作り閉鎖・移転・重複を洗い直す手順（差分データ・鮮度の保ち方）-求人 -就活 X 投稿",
+   "results": [
+    "https://www.invoice-kohyo.nta.go.jp/",
+    "https://www.meti.go.jp/policy/digital_transformation/gbizinfo/",
+    "https://disclosure2.edinet-fsa.go.jp/",
+    "https://eigyouya.jp/listgene/column/gbizinfo-sales-list.html",
+    "https://www.fsa.go.jp/search/",
+    "https://help.info.gbiz.go.jp/hc/ja/articles/5009135569054-%E8%87%AA%E7%A4%BE%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E7%AE%A1%E7%90%86%E6%A6%82%E8%A6%81",
+    "https://shirube.zaikyo.or.jp/article/2023/12/04/10289513.html",
+    "https://submit2.edinet-fsa.go.jp/WAEK0010.aspx",
+    "https://lfb.mof.go.jp/kantou/disclo/tairyou/edinetqa.htm"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "government open data company list houjin bangou gBizINFO closed relocated duplicate cleanup site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/company/houjin-bangou",
+    "https://www.linkedin.com/posts/gary-johal_governmentframeworks-duplication-digitaltransformation-activity-7428234030640451584-7neM",
+    "https://in.linkedin.com/directory/companies",
+    "https://sg.linkedin.com/company/opengovsg",
+    "https://bd.linkedin.com/company/cleanup-bangladesh",
+    "https://sg.linkedin.com/jobs/cellivate-technologies-acquired-by-closed-shut-down-liquidation-receivership-ceased-trading-headquarters-relocated-2025-2026-company-jobs",
+    "https://uk.linkedin.com/in/man-hon-tsang-2794351b5"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {},
+ "new_this_run": {},
+ "runs": 11,
  "first_researched_at": "2026-11-07T06:02:13.529796+00:00"
 }

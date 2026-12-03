@@ -2226,7 +2226,7 @@
   - 「結果を分析することにより、 京都府社会が、 府政運営の指針である 「明日の京都」」（https://www.soumu.go.jp/main_content/000432276.pdf）
   - 「【調査事項】 １．定期歯科健康診断の実施状況、２．定期歯科健康診断の結果」（https://www.soumu.go.jp/main_content/000432276.pdf）
   - 「【調査事項】 １．定期歯科健康診断の実施状況、２．定期歯科健康診断の結果、３．歯」（https://www.soumu.go.jp/main_content/000432276.pdf）
-- 失敗・落とし穴：記載なし（読んだ21頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
 
 ## 決算公告・官報から中小企業の実力を読む（純資産・当期純利益の推移）（reading Japanese public financial notices small companies net assets net income）
 - 文脈：決算公告
@@ -9589,38 +9589,41 @@
 ## アンケート・調査のバイアスを工程（設計・設問・分析報告）ごとに点検する方法と調査方式の違い（モード効果）（survey bias checklist by process mode effect sampling reach）
 - 文脈：裏取り
 - 手順・やり方：
-  - 「テキストによる質問を行い選択肢で回答してもらうというアンケート特有の方法は、同じことを多くの人に聞くという点で効率的な方法です」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「質問紙法というアンケートの手法はマーケティングリサーチだけでなく、社会学や心理学の分野でも多く用いられてきた方法であり、母集団に対する代表性の問題や測定段階で発生する誤差はさまざまなものが指摘されています」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「「代表性」に関わる誤差は、選んだ調査対象が母集団の実態を反映しているかどうかということであり、サンプリングの方法（誰が答えたものか）と回収結果に起因します」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「「測定」に関わる誤差は、知りたいことの結果を得るための方法が適切かどうかという要素であり、調査アプローチの考え方や質問項目の聞き方、選択肢の設定の仕方、集計作業の段階で発生するものです」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「調査対象を選び出す方法の違いと、得られた回答結果と意図的な調整を行った場合に、想定した属性を持つ人全体の特徴が調査結果に正しく反映されなくなることが代表性の誤差です」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「特定の属性の条件に当てはまる人すべてを特定し調査することは不可能であるため、なんらかの方法で条件に該当する人を選び出す標本調査を行います」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「調査対象を選び出す方法によって、目的とする特定の属性を持つ母集団とのずれが生じてしまうことがカバレッジ誤差です」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「また、選んだ方法により目標とする母集団以外の属性の人も対象にしてしまうことをオーバーカバレッジ、反対に、目標とする母集団の属性の人を取りこぼしてしまうことをアンダーカバレッジといいます」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「調査方法が適切かどうか、調査項目が妥当なものかどうか、調査項目に対する質問文と選択肢が適切なものかどうかなど、調査設計の巧拙によって誤差が生まれることから、測定誤差を知った上で調査設計を行うことが重要です」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「測定誤差は、調査方法や形態、質問文の文言・文章、選択肢の作り方など、回答者が回答する段階で発生する誤差を指します」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「カバレッジ誤差にはサンプリング方法の工夫が有効です」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「事前調査と本調査を繰り返して精度を高める方法が現実的です」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「マーケティングリサーチに求められるスピードとコストの問題を解消できるのがセルフ型アンケートツールQiQUMOです」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「How to Avoid Survey Bias: 10 Practical Strategies - Enghouse Insights」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
-  - 「How to Avoid Survey Bias: 10 Practical Strategies」（https://www.enghouseinsights.com/blog/survey-design-how-to-avoid-survey-bias/）
+  - 「対象者の集め方・調査方法で起きるバイアス3種類」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「18. モード効果・調査員バイアス｜調査方法や聞き手で回答が変わる」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「バイアスを防ぐアンケートの作り方7ステップ」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「STEP1：調査の目的と仮説を明確にする」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「STEP2：調査対象者と集め方を決める」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「STEP3：1問1論点・中立的な表現で質問を書く」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「STEP4：質問の順番と選択肢を設計する」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「STEP5：匿名性と回答しやすい環境を整える」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「STEP6：プリテストで偏りを確認する」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「STEP7：配信と回収をモニタリングする」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「回答精度を高める質問設計の5つのコツ」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「コツ1：具体的・簡潔・一義的に書く」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「コツ2：選択肢は網羅性と排他性を担保する」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「コツ3：設問数を目的に必要な数に絞る」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「コツ4：評価尺度を目的に合わせて選ぶ」（https://www.interviewz.io/blog/bias-questionnaire/）
 - 突き合わせ・推定：
-  - 「確率的なバラつきによる再現性がない推定の精度が低下する」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「何らかの要因が存在する再現性がある推定に系統的な誤りが生じる」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「構成概念がマーケティング課題を解決するための枠組みとする考え方であり、有効な仮説を立てる上での前提となります」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「判断・計測・推定・設計などを行う際に、何が“系統的なゆがみ”の発生源となるかを説明するための共通語として、さまざまな領域で使われます」（https://qiqumo.jp/contents/knowhow/7500）
-  - 「、設計上の欠陥によって推定が系統的に偏るリスクとして整理されます」（https://qiqumo.jp/contents/knowhow/7500）
-  - 「推定量の系統誤差、設計・計測上の偏り」（https://qiqumo.jp/contents/knowhow/7500）
-  - 「確証バイアス（Confirmation Bias）──仮説・目的が“結論ありき”になる」（https://qiqumo.jp/contents/knowhow/7500）
-  - 「確証バイアスは、調査の目的設定や意思決定の前提、仮説の置き方、そしてアウトプット要件（分析軸）の定義といった、設計の上流で起きやすいバイアスです」（https://qiqumo.jp/contents/knowhow/7500）
-  - 「具体的には、事前仮説に合う設問・選択肢・分析軸だけを用意してしまい、反証や想定外の理由を拾えなくなることがあります」（https://qiqumo.jp/contents/knowhow/7500）
-  - 「満足度向上が目的であるにもかかわらず、改善要因の候補が仮説に基づく数項目に限定されており、自由記述欄や「その他」選択肢の設計が不十分」（https://qiqumo.jp/contents/knowhow/7500）
-  - 「選択肢は仮説の列挙で終わらせず、」（https://qiqumo.jp/contents/knowhow/7500）
-  - 「分析軸も仮説だけで決めず、「探索枠（未想定の分岐）」を残す」（https://qiqumo.jp/contents/knowhow/7500）
-  - 「市場全体の推定をしたつもりでも、実際には「特定チャネルにいる人の意見」を測っている状態になり、解釈を誤るリスクが生じます」（https://qiqumo.jp/contents/knowhow/7500）
-  - 「「全体の推定」か「特定セグメントの理解」かを明確にし、目的とサンプル設計を一致させる」（https://qiqumo.jp/contents/knowhow/7500）
-  - 「3) 想起・推定の過大要求」（https://qiqumo.jp/contents/knowhow/7500）
+  - 「19. 確証バイアス｜仮説に合う結果ばかりに目が向く」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「STEP1：調査の目的と仮説を明確にする」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「自分の仮説や期待に合う情報ばかりに注目し、反する情報を軽視してしまう偏り」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「設問の段階で仮説に合う質問しか用意しないと、反証となる意見を拾うことすらできません」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「仮説を否定する可能性のある回答の受け皿を設問に用意しましょう」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「仮説を立てる際は、」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「仮説が外れた場合にどのような結果が出るかも想定」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「仮説に合わない結果が出た場合も、」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「Survey sampling is the process of selecting a subset of individuals from a larger population to estimate characteristics of the whole group. Every sampling approach falls into one of two families:」（https://veridatainsights.com/survey-and-sampling/）
+  - 「when you need statistically defensible estimates, margin-of-error reporting, or results that generalize to a defined population.」（https://veridatainsights.com/survey-and-sampling/）
+  - 「Think of the sampling frame as a map of your population. If the map has blank spots (undercoverage) or duplicates (overcoverage), your estimates will be biased no matter how large your sample is. A classic illustration: a frame built from landline phone records systematically excludes mobile-only households, skewing any estimate that correlates with age or income.」（https://veridatainsights.com/survey-and-sampling/）
+  - 「Imagine you want to estimate the share of U.S. small-business owners who plan to hire in the next quarter. Your population is all U.S. small-business owners. Your sampling frame might be a commercial business database. Your sampling unit is one business owner per firm. The gap between that database and the true population (new businesses, sole proprietors not yet listed) is your coverage risk.」（https://veridatainsights.com/survey-and-sampling/）
+  - 「When subgroup estimates matter (region, age, industry)」（https://veridatainsights.com/survey-and-sampling/）
+  - 「Descriptive population estimates require probability methods. Exploratory hypothesis generation can tolerate non-probability approaches.」（https://veridatainsights.com/survey-and-sampling/）
+  - 「Will you need subgroup-level estimates? If so, are those subgroups large enough in your proposed sample to support separate analysis?」（https://veridatainsights.com/survey-and-sampling/）
 - 一次情報の探し方：
+  - 「高度なランダム化、品質チェック、統計分析」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「高度なランダム化や回答品質のチェック、統計分析」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「依頼文で「回答は統計的に処理し、個人が特定されることはありません」と伝えると、社会的望ましさバイアスを抑えられます」（https://www.interviewz.io/blog/bias-questionnaire/）
   - 「調査対象について知りたい事実をありのままに写し取ることがアンケートの理想ですが、質問紙法という統計的な手続きが持つ特性によって事実が歪められてしまう可能性があることを知っておく必要があります」（https://qiqumo.jp/contents/knowhow/3691）
   - 「サンプリングのカンタン語句解説 サンプリングの意味は、統計調査・リサーチの場合とセールスプロモーションの場合によって少々異なります」（https://qiqumo.jp/contents/knowhow/3691）
   - 「単純な例では、yesの意見を持つ7人とnoの意見を持つ3人の合計10人の集団に対して、10人全員の意見を聞いて多数決をとった場合はyesが採用されます」（https://qiqumo.jp/contents/knowhow/3691）
@@ -9633,41 +9636,38 @@
   - 「https://journals.plos.org/plosone/s/file?id=wjVg/PLOSOne_formatting_sample_main_body.pdf」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10019664/）
   - 「https://journals.plos.org/plosone/s/file?id=ba62/PLOSOne_formatting_sample_title_authors_affiliations.pdf」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10019664/）
   - 「Plos1_review.pdf」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10019664/）
-  - 「(98.6KB, pdf)」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10019664/）
-  - 「survey review PLOS.pdf」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10019664/）
-  - 「(102.2KB, pdf)」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10019664/）
 - 失敗・落とし穴：
-  - 「調査設計を行う際に知っておきたいアンケート調査の誤差とバイアス」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「アンケート調査の誤差とバイアスを総調査誤差（TSE）の枠組みで体系的に理解できる」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「設問文・選択肢・調査形態によって生じる測定誤差とバイアスの種類と対策を紹介」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「を行う際に配慮しなければならない、調査品質に関わる誤差とバイアスについて解説します」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「ネットリサーチが一般的になったことで調査の構造が複雑化し、誤差やバイアスの発生源とその影響をどう捉えるかという問題も新たな枠組みで捉える必要性が出てきました」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「調査を実施する上で想定される誤差やバイアスは総調査誤差（TSE：Total Surbey Error）と呼ばれ、次のようにまとめられています」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「誤差は、確率的なバラつきである偶然誤差（Error）と何らかの操作的な要素が紛れ込むことによって生じる系統誤差を総合したものとして観測され、系統誤差はバイアス（Bias）と呼ばれます」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「何らかの要因が存在する再現性がある推定に系統的な誤りが生じる」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「カバレッジ誤差は系統誤差にあたり、選択バイアスやサンプリングバイアスとも呼ばれます」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「主に、曖昧な回答や回答の誤りなどが原因で発生してしまいます」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「アンケートの回答形式によって生じるバイアスのことです」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「設問文の文言や聞き方によって生じるバイアスには次のようなものが考えられます」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「選択肢の設定の仕方によって生じるバイアスには次のようなものがあります」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「処理誤差は、回収したアンケートの集計処理する過程で生じる可能性のある間違いやミスによって生じるものです」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「紙のアンケートを集計ソフトに入力する場合の入力ミス、自由回答をアフターコーディングする際の間違いなどがこれにあたります」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「アンケートのバイアス20種類と対策｜回答精度を高める質問設計 | ヒアリングDXブログ」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「アンケートのバイアス20種類と対策｜回答精度を高める質問設計」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「バイアスの定義｜回答が一定の方向に偏ること」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「バイアスが生まれる3つの原因」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「バイアスを放置する4つのリスク」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「【一覧比較表】アンケートのバイアス20種類」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「質問設計で起きるバイアス5種類」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「1. タイトルバイアス｜調査テーマの表現が回答を誘導する」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「2. 誘導質問バイアス｜評価や前提が回答を引っ張る」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「選択肢の設計で起きるバイアス2種類」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「回答者の心理で起きるバイアス6種類」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「8. 社会的望ましさバイアス｜望ましいとされる回答を選んでしまう」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「9. 黙認バイアス（同意傾向）｜内容にかかわらず「はい」と答えやすい」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「11. 極端反応バイアス｜両端の選択肢を選びやすい」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「12. 迎合バイアス（期待バイアス）｜調査する側の期待に合わせてしまう」（https://www.interviewz.io/blog/bias-questionnaire/）
 - 実例：
-  - 「「代表性」に関わる誤差は、選んだ調査対象が母集団の実態を反映しているかどうかということであり、サンプリングの方法（誰が答えたものか）と回収結果に起因します」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「「測定」に関わる誤差は、知りたいことの結果を得るための方法が適切かどうかという要素であり、調査アプローチの考え方や質問項目の聞き方、選択肢の設定の仕方、集計作業の段階で発生するものです」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「調査対象を選び出す方法の違いと、得られた回答結果と意図的な調整を行った場合に、想定した属性を持つ人全体の特徴が調査結果に正しく反映されなくなることが代表性の誤差です」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「例えば、ネット調査はインターネット端末を日常的に使っている人が対象になりやすいので、端末を持っていない人、日常的に使っていない人は調査対象から外れてしまいます」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「調査対象とする母集団がネット端末を持っていない人や日常的に使っていない人も多く含まれると想定される場合、調査結果は目標とする母集団のうちネット環境にある人だけを選びだしたことになり、調査結果に偏りが出る可能性が高まります」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「しかし、無作為に選ぶ人数を6人以下にすると、noの意見を持つ3人が全員含まれた場合の多数決の結果はyes/noが同数になる場合や、noのほうが多い結果になる場合もあります」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「（7人以上に調査を行えば、必ず全体の意見を反映した結果となる」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「選びだした調査対象に調査を行った結果として、求める回答が得られなかった場合に生じる誤差の総称が無回答誤差です」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「無回答誤差には次のようなケースが想定されます」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「回答誤差のカンタン語句解説 回答誤差とは、言葉の通り回答結果に生じる誤差のことです」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「サンプルの集め方をはじめとして、質問項目や選択肢をどう設定すればいいのかなど、専門的な知識なしにアンケート調査を実施しても、結果を効果的に活用できるものにはな…」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「紙に記入するアンケートとフォームに入力するアンケート、あるいは、調査員が質問を説明しながら回答を得る訪問調査と郵送調査など、調査形態が持つ環境要因や情報の伝わり方によって回答結果が異なる場合があります」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「ブランド認知調査など、回答者が調査主体に抱くイメージが回答を左右する可能性が考えられる場合は、調査主体を非開示にするほうが客観的な調査結果が得られると想定され、顧客を対象とした調査では調査主体を明示することは必然的なことです」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「一方で、商品開発やブランディングなど、調査主体や調査目的を理解してもらうことがより具体的な意見につながるケースでは積極的に情報を提供することも考えられます」（https://qiqumo.jp/contents/knowhow/3691）
-  - 「善悪の判断などが質問内容に含まれる場合、社会的に望ましい結果を回答する」（https://qiqumo.jp/contents/knowhow/3691）
+  - 「19. 確証バイアス｜仮説に合う結果ばかりに目が向く」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「「結果が実態とずれている気がする」「この数字を信じて意思決定してよいのか」」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「調査結果のずれには、」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「誘導的な質問で集めた回答は、1万件集めても誘導された結果のままです」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「調査方法の偏りを指摘され、結果が活用されなくなる」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「結果として、どちらに対する評価なのかが分からないデータになってしまいます」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「「とても満足」「満足」「やや満足」「不満」という4択では、肯定側が3つあるため、結果は満足側に寄ってしまいます」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「回答者の性格や文化的な背景によって差が出るため、属性ごとの比較で結果をゆがめることがあります」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「回答者の集め方や調査方法に偏りがあれば、結果は実態からずれます」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「自社のメールリストだけに配信する場合は、「既存顧客の意見」として結果を解釈しましょう」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「調査する側の思い込みが、結果の読み方をゆがめる」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「仮説が外れた場合にどのような結果が出るかも想定」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「既存顧客だけに聞く場合は、その前提で結果を解釈することを関係者と共有しておきましょう」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「結果を見てから基準を変えると、確証バイアスにつながります」（https://www.interviewz.io/blog/bias-questionnaire/）
+  - 「必要に応じて、母集団の構成比に合わせて集計結果を補正する」（https://www.interviewz.io/blog/bias-questionnaire/）
 - 検索結果の抜粋：
   - 「【バイアス対策】無意識の歪みを排除するーアンケートに潜むバイアス... — Feb 2, 2026 · アンケート調査に潜むバイアスを調査設計・設問設計・分析報告の工程別に解説します。 確証バイアスや誘導質問など具体的な対策チェックポイントを紹介。 QiQUMOで精度の高いデータ収集を実現しましょう。」（https://qiqumo.jp/contents/knowhow/7500）
   - 「【バイアス対策】無意識の歪みを排除するーアンケートに潜むバイアス... — Feb 2, 2026 · アンケート調査に潜むバイアスを調査設計・設問設計・分析報告の工程別に解説します。確証バイアスや誘導質問など具体的な対策チェックポイントを紹介。QiQUMOで精度の高いデータ収集を実現しましょう。」（https://qiqumo.jp/contents/knowhow/7500）
@@ -12476,39 +12476,42 @@
 ## 決算公告の貸借対照表を内訳の合計と資産合計で照合して読む実務と、株式会社以外の法人（医療法人・協同組合・社団）の決算の科目の違い（開示ワイヤー 決算公告ガイドの書き手）（reading Japanese statutory balance sheet notices verify totals non-stock corporations accounts）
 - 文脈：手法
 - 手順・やり方：
+  - 「公告の方法は定款で官報・日刊新聞紙・電子公告のいずれかを定め、官報または日刊新聞紙の場合は貸借対照表の「要旨」の公告で足ります（同条2項）」（https://kaijiwire.jp/guide/kessan-kokoku）
+  - 「資本金の科目はなく、持分のある社団は「出資金」、基金拠出型の社団は「基金」が純資産の部に計上されます」（https://kaijiwire.jp/guide/kessan-kokoku）
+  - 「公告の方法は官報、日刊新聞紙、電子公告のいずれかで、定款に定めがなければ官報です」（https://kaisha-techo.com/articles/kessan-koukoku-yomikata/）
+  - 「公告方法が官報または日刊新聞紙の株式会社は、貸借対照表の要旨でよい」（https://kaisha-techo.com/articles/kessan-koukoku-yomikata/）
+  - 「公告の方法は官報、日刊新聞紙、電子公告の3つです」（https://kaisha-techo.com/articles/kessan-koukoku-yomikata/）
+  - 「会社法第939条により、会社は、官報に掲載する方法、時事に関する事項を掲載する日刊新聞紙に掲載する方法、電子公告のいずれかを、公告方法として定款で定めます」（https://kaisha-techo.com/articles/kessan-koukoku-yomikata/）
+  - 「定めがない会社の公告方法は官報、という扱いです」（https://kaisha-techo.com/articles/kessan-koukoku-yomikata/）
+  - 「法務省の「電子公告制度について」には、電子公告を公告方法とする会社が決算公告をするときは、要旨の公告はできず、必ず全文を公告しなければならないとあります」（https://kaisha-techo.com/articles/kessan-koukoku-yomikata/）
+  - 「公告方法が官報または日刊新聞紙の会社でも、決算公告だけをインターネット上のホームページに載せることも可能です」（https://kaisha-techo.com/articles/kessan-koukoku-yomikata/）
+  - 「公告方法が官報または日刊新聞紙の会社が、決算公告をホームページで行うときも、会社法第440条第3項のとおり、同じ5年の間は公開が続く決まりです」（https://kaisha-techo.com/articles/kessan-koukoku-yomikata/）
   - 「大事な取引の前には、決算公告にあわせて、決算書そのものを見せてもらう、信用調査を使うなどの方法を組み合わせるのが確実です」（https://kessan-zukan.jp/guide/balance-sheet）
   - 「官報への決算公告申し込み方法｜15営業日前の締切と費用を解説【2026年版】」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
   - 「15営業日前の締切、1行3,589円の費用計算、必要書類の準備から掲載確認まで実務担当者向けに手順をわかりやすく説明します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
   - 「一般社団法人が電子公告で決算公告を行う方法｜手順・費用・株式会社との違いを解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
   - 「一般社団法人の決算公告を電子公告で行う方法を解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
-  - 「一般法人法128条の義務、定款変更・URL登記の手順、電磁的開示との違い、株式会社との違いまで実務担当者向けに網羅します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
-  - 「株式会社保険会社との違い、公告方法、罰則、現存する生保5社を一次資料で解説します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
-  - 「決算公告のうち司法書士に依頼できるのは主に公告方法の変更登記（代理申請20,000〜40,000円）です」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
-  - 「決算公告の記載事項とは？必須項目と公告方法別の違いを解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
-  - 「決算公告に必ず記載すべき事項を、会社の区分・公告方法（官報/新聞/電子公告）別に整理」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
-  - 「合併公告と決算公告の同時掲載とは？手順・費用・スケジュールを徹底解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
-  - 「会社法の要件から官報申込みまで、実務担当者が迷わず進められる手順を紹介」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
-  - 「公告方法の種類ごとの メリット、デメリット」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
-  - 「その方法は様々であり、官報、日刊新聞紙、電子公告などがあります」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
-  - 「それぞれの方法にはメリットとデメリットが存在し、適切な選択が求められます」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
 - 突き合わせ・推定：
+  - 「この場合、印字された内訳（株主資本・負債の部の各科目など）から合計を算出し、資産合計との一致を検証できた行だけを表示しています」（https://kaijiwire.jp/guide/kessan-kokoku）
+  - 「「検証中」は、その期の公告に当期純利益の印字はあるが、符号または単位の判読を検証中のため非掲載にしていることを示します」（https://kaijiwire.jp/guide/kessan-kokoku）
+  - 「期の区切りは前後の期末からの推定で、欠落した期を詰めずに軸上に空きを残して描きます」（https://kaijiwire.jp/guide/kessan-kokoku）
   - 「「遅滞なく」の実務解釈、申込スケジュール逆算、決算期別タイムラインを完全解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/）
 - 一次情報の探し方：
-  - 「決算公告（貸借対照表）の読み方 ─ 総資産・純資産・利益剰余金を見るポイント｜決算ずかん」（https://kessan-zukan.jp/guide/balance-sheet）
-  - 「決算公告（貸借対照表）の読み方 ─ 総資産・純資産・利益剰余金を見るポイント」（https://kessan-zukan.jp/guide/balance-sheet）
-  - 「決算ずかん 編集部（CLT合同会社）・最終更新 2026年11月4日」（https://kessan-zukan.jp/guide/balance-sheet）
-  - 「決算公告に載る貸借対照表（バランスシート）は、決算日の時点で、会社がどんな財産を持ち、そのお金をどこから集めたかを一覧にした表です」（https://kessan-zukan.jp/guide/balance-sheet）
-  - 「官報の決算公告は、次のような「要旨」で載ることがほとんどです（数字は説明のための例です」（https://kessan-zukan.jp/guide/balance-sheet）
-  - 「決算公告の単位は「千円」「百万円」などばらばらです」（https://kessan-zukan.jp/guide/balance-sheet）
-  - 「決算ずかんの会社ページでは、単位をそろえて「億円・万円」で出しています」（https://kessan-zukan.jp/guide/balance-sheet）
-  - 「決算公告では「△」「▲」や「－」がついた数字で書かれます」（https://kessan-zukan.jp/guide/balance-sheet）
-  - 「決算ずかんに載っている19,261社の中央値は50.0%ですが、業種によって大きく違います」（https://kessan-zukan.jp/guide/balance-sheet）
-  - 「決算ずかんの会社ページでは、載っている期の推移をグラフにしています」（https://kessan-zukan.jp/guide/balance-sheet）
-  - 「中小企業の決算公告からは、売上の大きさはわかりません」（https://kessan-zukan.jp/guide/balance-sheet）
-  - 「その後に大きな借入れや損失があっても、次の決算公告まではわかりません」（https://kessan-zukan.jp/guide/balance-sheet）
-  - 「大事な取引の前には、決算公告にあわせて、決算書そのものを見せてもらう、信用調査を使うなどの方法を組み合わせるのが確実です」（https://kessan-zukan.jp/guide/balance-sheet）
-  - 「表の数字は決算ずかんに載っている会社の決算から計算したもので、毎日の取り込みにあわせて変わります（」（https://kessan-zukan.jp/guide/balance-sheet）
-  - 「決算公告の貸借対照表 要旨とは？記載例・書き方・テンプレートを完全解説【2026年版】 | 電子決算公告ドットコムMagazine」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-bs-summary/）
+  - 「このページは、開示ワイヤーが収録する官報の決算公告を読むときの前提と、公告ページ・企業ページに出てくる表記の意味をまとめたものです」（https://kaijiwire.jp/guide/kessan-kokoku）
+  - 「公告の方法は定款で官報・日刊新聞紙・電子公告のいずれかを定め、官報または日刊新聞紙の場合は貸借対照表の「要旨」の公告で足ります（同条2項）」（https://kaijiwire.jp/guide/kessan-kokoku）
+  - 「有価証券報告書を提出している会社は決算公告が免除されます」（https://kaijiwire.jp/guide/kessan-kokoku）
+  - 「上場企業の決算が官報にほとんど載らないのはこのためで、上場企業の決算はEDINETの有価証券報告書とTDnetの決算短信から収録しています」（https://kaijiwire.jp/guide/kessan-kokoku）
+  - 「ただしTOKYO PRO Marketなどプロ向け市場の上場企業は有価証券報告書を提出しないため、決算公告の義務が残ります」（https://kaijiwire.jp/guide/kessan-kokoku）
+  - 「開示ワイヤーが「決算公告」として収録するのは、官報（インターネット版官報）に掲載された分と、一部の企業の電子公告（自社サイト掲載分）です」（https://kaijiwire.jp/guide/kessan-kokoku）
+  - 「官報の要旨公告は貸借対照表のみのものが大半で、損益計算書の要旨まで掲載する公告は全体の1割弱です」（https://kaijiwire.jp/guide/kessan-kokoku）
+  - 「官報の原本では「△」が使われることがあります」（https://kaijiwire.jp/guide/kessan-kokoku）
+  - 「期末月が決算月で、企業ページの決算月の表示もこれにもとづきます」（https://kaijiwire.jp/guide/kessan-kokoku）
+  - 「「非開示」「—」は、その期の公告に損益計算書の要旨が掲載されていない（貸借対照表のみの決算公告）ことを示します」（https://kaijiwire.jp/guide/kessan-kokoku）
+  - 「「未収録」は、その期間の決算公告・報告書を収録していない期です」（https://kaijiwire.jp/guide/kessan-kokoku）
+  - 「官報の収録に抜けがあり期間が離れている場合、公告ページでは前期の列を出さず、企業ページの決算ハイライトでは「2024年3月期比」のように比較対象の期を明示します」（https://kaijiwire.jp/guide/kessan-kokoku）
+  - 「売上高・営業利益・経常利益は損益計算書の要旨が掲載された公告、または有価証券報告書・決算短信からのみ収録します」（https://kaijiwire.jp/guide/kessan-kokoku）
+  - 「企業ページのこれらの項目は国税庁法人番号公表サイト・gBizINFO・日本年金機構の適用事業所検索、および商業・法人登記から取得しています」（https://kaijiwire.jp/guide/kessan-kokoku）
+  - 「株式会社以外の法人は、決算書の様式と科目の名称が会社法の計算書類と異なります」（https://kaijiwire.jp/guide/kessan-kokoku）
 - 失敗・落とし穴：
   - 「100%を下回ると、1年以内に払うお金のほうが多いことになり、資金繰りに注意が必要とされます」（https://kessan-zukan.jp/guide/balance-sheet）
   - 「有限会社に決算公告の義務はある？特例有限会社の扱いと注意点を解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-kisairei/）
@@ -14239,37 +14242,37 @@
 ## ストック（時点の数）とフロー（期間の量）を分けて推定し、公表値と対象範囲をそろえて確かめる実務（フェルミ推定・市場規模の推定の書き手・需要側と供給側の2つの切り口）（stock vs flow estimation market sizing demand side supply side sanity check）
 - 文脈：推定
 - 手順・やり方：
-  - 「Market Sizing Models: 4 Methods, Formulas and Examples | Soreno」（https://soreno.ai/articles/market-sizing-models）
-  - 「TAM, SAM, and SOM are nested scope boundaries, not separate modeling methods. You can calculate all three using bottom-up math, and each smaller circle must sit strictly inside the one above it using consistent units and time periods, almost always annual recurring revenue or yearly unit sales.」（https://soreno.ai/articles/market-sizing-models）
-  - 「Durable goods and hardware require one extra step inside demand-side math: separating stock from flow. If households keep a residential heat pump or a laptop for several years, annual unit demand is not the total installed base. Yearly sales equal the installed base divided by the average replacement lifespan in years, plus net new first-time adopters entering the category that year.」（https://soreno.ai/articles/market-sizing-models）
-  - 「Invented worked example written by our team. The company and numbers are case data created to show the math step by step. Suppose FleetPulse sells cold-chain temperature sensors and compliance software to refrigerated trucking fleets in the United States for $600 per trailer per year. Management wants to size US TAM, SAM, and Year 1 SOM, then cross-check SAM from the top down.」（https://soreno.ai/articles/market-sizing-models）
-  - 「How to structure a 5-tab market sizing spreadsheet」（https://soreno.ai/articles/market-sizing-models）
-  - 「BCG evaluates analytical and problem-solving skills in Step 3 (Case Interview) and Step 4 (Team Interview) of its four-step consulting interview process, following Step 1 (Application) and Step 2 (Skills Interview). Across McKinsey case interview,」（https://soreno.ai/articles/market-sizing-models）
-  - 「Chooses a supply-side capacity model with a clear operational reason, segments airports into two non-overlapping tiers, accounts for cleaning turnovers and maintenance days, shows clean vocalized arithmetic with units at every step, and closes with a profitability next step.」（https://soreno.ai/articles/market-sizing-models）
-  - 「McKinsey uses its Problem-Solving Interview to evaluate your logic on client scenarios and looks for specific solutions built for the case rather than standard frameworks. BCG assesses problem-solving, analytical, and communication skills during its Case Interview and Team Interview stages, focusing on clear segmentation, vocalized math, and business judgment.」（https://soreno.ai/articles/market-sizing-models）
-  - 「【フェルミ推定】基礎知識や最新例題から具体的なやり方について解説 | マイビジョン」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「【フェルミ推定】基礎知識や最新例題から具体的なやり方について解説」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「フェルミ推定の基礎知識や5つの手順、難易度別の例題・解答例、面接で評価されるポイントまで解説」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「フェルミ推定を解くための5つの手順」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「手順1．問いの定義と前提条件を確認する」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「手順2．推定に使うアプローチを決める」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「手順3．計算に必要な要素へ因数分解する」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
+  - 「ストック型・フロー型とは？フェルミ推定の2大アプローチを解説 | CaseMaster Pro」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「本メディアはそのコンテンツ部門として、ケース面接・フェルミ推定・フレームワーク・コンサルキャリアに関する実践的な情報を発信しています」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「フェルミ推定の分解方法は大きく2つに分類されます」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「ストック型アプローチの考え方と使いどころとは？」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「ストック型は「母数となる人口や世帯数から、対象の保有率・普及率を掛ける」方法が基本です」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「「〜は何台？」「〜は何店？」という問い方はストック型のサインです」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「フロー型アプローチの考え方と使いどころとは？」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「フロー型は「1日・1ヶ月・1年といった時間軸で、単位時間あたりの発生量を積み上げる」方法です」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「「〜の市場規模は？」という問い方も、売上（フロー）で答えることが多いためフロー型が活きます」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「ストック型アプローチで解く問題の実例とは？」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「就業人口（参考値：約6,500万人）× 年間搭乗頻度（参考値：約1〜2回）＋ 旅行・観光利用（参考値：人口の30%が年1回）などで積み上げて推計する方法があります」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「15歳以上人口（参考値：約1.1億人）× コーヒー飲用率（参考値：約70%）× 1日あたり消費量（参考値：約1〜2杯）× 1杯あたり単価（参考値：缶コーヒー150円〜カフェ500円の加重平均）× 365日で年間市場規模を推計する方法があります」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「実際のフェルミ推定では、ストック型とフロー型を組み合わせることで検算ができます」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「例：ATM台数をストック型で推計した後、「1台あたりの1日の利用回数 × 全台数」で年間取引回数を算出し、既知の数値感と照合することで推計の妥当性を確認できます」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「ストック型とフロー型を混同して「台数 × 1日利用回数」を「総台数」として出してしまう（単位のミス）」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
 - 突き合わせ・推定：
-  - 「Early screening and cross-checking bottom-up totals」（https://soreno.ai/articles/market-sizing-models）
-  - 「Invented worked example written by our team. The company and numbers are case data created to show the math step by step. Suppose FleetPulse sells cold-chain temperature sensors and compliance software to refrigerated trucking fleets in the United States for $600 per trailer per year. Management wants to size US TAM, SAM, and Year 1 SOM, then cross-check SAM from the top down.」（https://soreno.ai/articles/market-sizing-models）
-  - 「Estimate the annual US revenue market size for airport sleeping pod rentals, and explain which market sizing model you chose.」（https://soreno.ai/articles/market-sizing-models）
-  - 「A market sizing model is a structured equation that estimates the maximum number of buyers or annual revenue available for a product or service. Analysts use top-down, bottom-up, value-theory, or analog models to group demand into Total Addressable Market (TAM), Serviceable Available Market (SAM), and Serviceable Obtainable Market (SOM).」（https://soreno.ai/articles/market-sizing-models）
-  - 「【フェルミ推定】基礎知識や最新例題から具体的なやり方について解説 | マイビジョン」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「【フェルミ推定】基礎知識や最新例題から具体的なやり方について解説」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「フェルミ推定について調べているものの、「どのように考えればよいのか」「面接では何を見られるのか」と悩む人もいるでしょう」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「フェルミ推定は、限られた情報から前提を置き、数値を分解しながら妥当な答えを導く思考法です」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「フェルミ推定の基礎知識や5つの手順、難易度別の例題・解答例、面接で評価されるポイントまで解説」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「これからフェルミ推定を学びたい人や、コンサル転職の面接対策を進めたい人は、ぜひ参考にしてみてください」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「フェルミ推定を解くための5つの手順」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「手順2．推定に使うアプローチを決める」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「手順5．計算結果が現実的か検証する」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「Q1.フェルミ推定とケース面接の違いは何ですか？」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
-  - 「Q2.フェルミ推定は暗算が苦手でも通過できますか？」（https://my-vision.co.jp/articles/fermi-estimation-explanation）
+  - 「ストック型・フロー型とは？フェルミ推定の2大アプローチを解説 | CaseMaster Pro」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「本メディアはそのコンテンツ部門として、ケース面接・フェルミ推定・フレームワーク・コンサルキャリアに関する実践的な情報を発信しています」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「フェルミ推定の練習問題を解く（無料で5問）」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「フェルミ推定で数値を推計するとき、「どこから分解を始めるか」が答えの精度を大きく左右します」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「フェルミ推定の2大アプローチとは何か？」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「フェルミ推定の分解方法は大きく2つに分類されます」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「ある時点に「存在している数」を推計するアプローチ」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「一定期間に「発生する数・量」を推計するアプローチ」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「普及率の仮定が推計全体の精度に大きく影響します」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「時間帯・曜日・季節によって変動が大きい対象は、ピーク時と閑散時で分けて加重平均を取ることでより現実的な推計になります」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「「コンビニの数は？」→ ストック（店舗数）でもフロー（新規出店数から逆算）でも解けるケースがある」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「フェルミ推定 練習問題集（20問）」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「フェルミ推定 練習問題集（20問・解き方と模範解答つき）」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「日本の世帯数（参考値：約5,000〜5,500万世帯）× 世帯あたり保有率（参考値：約60〜70%）× 1世帯あたり台数（参考値：約1.1台）≒ 約3,300〜4,200万台程度と推計できます」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「人口（参考値：約1.2億人）÷ 1店舗あたりのカバー人口（参考値：5,000〜10,000人）≒ 約1.2万〜2.4万店程度と推計できます」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
 - 一次情報の探し方：
   - 「Public securities filings give you audited financial anchors for peer pricing, customer counts, and segment revenue. In the United States, the SEC's EDGAR system gives free public access to millions of informational documents filed by publicly traded companies, including registration statements and periodic reports.」（https://soreno.ai/articles/market-sizing-models）
   - 「Public peer filings: Read S-1 registration statements and 10-K segment footnotes on SEC EDGAR for customer counts, net dollar retention, and average revenue per user.」（https://soreno.ai/articles/market-sizing-models）
@@ -14302,22 +14305,24 @@
   - 「Mistake 7: Applying National Averages to Local Markets」（https://casescoach.com/en/guides/market-sizing-techniques/）
   - 「Avoid the seven common mistakes — especially missing segments, false precision, and failing to sanity-check」（https://casescoach.com/en/guides/market-sizing-techniques/）
 - 実例：
+  - 「ストック型・フロー型とは？フェルミ推定の2大アプローチを解説 | CaseMaster Pro」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「CaseMaster Pro メディア編集部」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「CaseMaster Pro は、MBB出身者が開発・監修するケース面接対策プラットフォームです」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「本メディアはそのコンテンツ部門として、ケース面接・フェルミ推定・フレームワーク・コンサルキャリアに関する実践的な情報を発信しています」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「1問10分のミニケースから、6軸評価つきの本番形式まで練習できます」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「本記事では、2つのアプローチの違いと使い分け方を実例を交えて解説します」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「「コンビニの数は？」→ ストック（店舗数）でもフロー（新規出店数から逆算）でも解けるケースがある」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「ストック型アプローチで解く問題の実例とは？」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「例えば「自分の周りで○○を持っている人は何割か」から推測し、「なぜその割合を仮定したか」を一言添えることで説得力が増します」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
+  - 「CaseMaster Proなら、1問10分のミニケースから本番形式まで、回答ごとのフィードバック付きで練習できます」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
   - 「Market Sizing Models: 4 Methods, Formulas and Examples | Soreno」（https://soreno.ai/articles/market-sizing-models）
   - 「Operating plans, fundraising, M&A diligence, case interviews」（https://soreno.ai/articles/market-sizing-models）
   - 「TAM formula (bottom-up): Total global or national accounts with the use case x Annual contract value or yearly spend per account.」（https://soreno.ai/articles/market-sizing-models）
   - 「Worked example: bottom-up vs. top-down reconciliation」（https://soreno.ai/articles/market-sizing-models）
   - 「Invented worked example written by our team. The company and numbers are case data created to show the math step by step. Suppose FleetPulse sells cold-chain temperature sensors and compliance software to refrigerated trucking fleets in the United States for $600 per trailer per year. Management wants to size US TAM, SAM, and Year 1 SOM, then cross-check SAM from the top down.」（https://soreno.ai/articles/market-sizing-models）
-  - 「Bull case (supply-capped)」（https://soreno.ai/articles/market-sizing-models）
-  - 「Primary price testing: Test price thresholds with target procurement leads before locking value-theory capture rates into your base case.」（https://soreno.ai/articles/market-sizing-models）
-  - 「Tab 4 (Sensitivity Matrices): Two-way data tables showing how SAM and SOM move when your two highest-uncertainty variables shift simultaneously (for example, adoption rate on rows against net price on columns).」（https://soreno.ai/articles/market-sizing-models）
-  - 「BCG evaluates analytical and problem-solving skills in Step 3 (Case Interview) and Step 4 (Team Interview) of its four-step consulting interview process, following Step 1 (Application) and Step 2 (Skills Interview). Across McKinsey case interview,」（https://soreno.ai/articles/market-sizing-models）
-  - 「, and Bain case interview rounds, interviewers grade how cleanly you scope the unit of measurement, segment buyers to avoid overlap, talk through arithmetic out loud with units attached, and connect the final figure to the client's decision.」（https://soreno.ai/articles/market-sizing-models）
-  - 「Most market sizing models break on structural logic rather than multiplication slips. Run this seven-point verification checklist written by our team before sharing numbers in a deck, investment memo, or live case interview.」（https://soreno.ai/articles/market-sizing-models）
-  - 「Mutually exclusive segments: Check that no buyer can sit in two rows at once (for example, splitting enterprises by employee count rather than overlapping software use cases).」（https://soreno.ai/articles/market-sizing-models）
-  - 「McKinsey & Company: Interviewing and Sample Cases」（https://soreno.ai/articles/market-sizing-models）
-  - 「Practice the case interview,」（https://soreno.ai/articles/market-sizing-models）
-  - 「Soreno's AI interviewer runs a full case one question at a time, checks your math and scores your structure, any time you have 30 minutes.」（https://soreno.ai/articles/market-sizing-models）
 - 検索結果の抜粋：
+  - 「フローとストック · HonKit - GitHub Pagesストックとフローの違い｜在籍人数・採用数・退職数を資料解釈で読み...ストック型・フロー型とは？フェルミ推定の2大アプローチを解説 | Cas...フローとストック - Wikipediaストック・フローデータを - J-STAGE — ・flowという英単語は、そのまま「流れる」という意味 ・経済学的な意味でのフローは、そこから、「【一定期間】に流れた量」を指す ⇒もう少し言うと、一般的には「一定期間（普通は一年間）の経済活動の量」という意味で使う。これが多ければ多いほど、その国の経済活動が活発であり、また豊かであるという話になる ・代表例が【（広義の）国民所得】 ⇒ただ、「国民所得とはつまり一定期間の経済活動の量」と言っても、「経済活動の量って具体的になんだよ」となる。国民所得の場合は、「一定期間に作り出された［付加価値］」（https://teacheramesaka.github.io/highschooleconomics/01_09.html）
+  - 「ストック型・フロー型とは？フェルミ推定の2大アプローチを解説 | Cas... — Apr 14, 2026 · フェルミ推定で数値を推計するとき、「どこから分解を始めるか」が答えの精度を大きく左右します。その出発点として使われる2つの代表的なアプローチが ストック型 と フロー型 です。 本記事では、2つのアプローチの違いと使い分け方を実例を交えて解説します。問題文を見た瞬間に ...」（https://casemaster-pro.com/media/fermi-estimation/stock-vs-flow）
   - 「ストック問題とフロー問題の違い | ケース面接ジム — Jun 1, 2026 · フェルミ推定の問題は、ある時点の量を問うストック問題と、一定期間の量を問うフロー問題に大きく分かれます。見分け方と解き方の違いを整理します。 30秒でわかるこの記事 本文 約3分」（https://casemensetsu.com/columns/stock-flow-difference）
 
 ## 事業所・企業の調査の欠けを埋める順（大きい先の追跡→行政記録の直接の値→モデルの推計）と、早く答えた先と遅く答えた先の比較で非回答の向きを見る実務（統計局・センサス局・調査方法の書き手）（business survey nonresponse follow-up large units administrative data substitution early late respondents comparison）
@@ -16171,6 +16176,8 @@
 ## 登記の住所の実在の確かめ方（地図・航空写真・バーチャルオフィス・私書箱・本店と工場の住所の違い・EBU Spotlight・GIJN・4-119）（verifying registered address virtual office PO box satellite imagery company OSINT）
 - 文脈：推定
 - 手順・やり方：
+  - 「不動産登記事項証明書の取得に関する最適な申請方法は何ですか？」（https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/）
+  - 「弁護士の探し方には、自治体などの公的な窓口、ネット検索、信頼できる知人からの紹介など、実はいろいろな方法があります」（https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/）
   - 「. Understanding what cyberattackers can see is the first step toward ensuring that information cannot be used against the organization.」（https://www.adaptivesecurity.com/blog/company-osint-footprint-complete-guide）
   - 「. They start with data that the organization has already exposed on the public internet. The fundamental distinction between technical OSINT and personal OSINT is that infrastructure data reveals where and how to launch a cyberattack, while personnel and executive data reveal precisely who to target and what will make that person comply.」（https://www.adaptivesecurity.com/blog/company-osint-footprint-complete-guide）
   - 「ISO 27001 mandates the identification and assessment of information security risks tied to an organization's context. Publicly exposed organizational data, from credential leaks to detailed network architecture discussions on employee forums, constitutes an identifiable risk that must be documented and addressed under the standard's risk assessment framework.」（https://www.adaptivesecurity.com/blog/company-osint-footprint-complete-guide）
@@ -16185,21 +16192,34 @@
 - 突き合わせ・推定：
   - 「. Data broker sites aggregate and sell profiles that include current and former home addresses, family member names and relationships, personal phone numbers, and estimated net worth, all legally compiled from utility records, property transactions, and credit header data.」（https://www.adaptivesecurity.com/blog/company-osint-footprint-complete-guide）
 - 一次情報の探し方：
-  - 「is the total collection of publicly accessible open-source intelligence (OSINT) about an organization. Employee LinkedIn profiles, leaked credentials, forgotten subdomains, and regulatory filings all feed into it. Cyberattackers systematically mine every data point to build hyper-targeted cyberattacks.」（https://www.adaptivesecurity.com/blog/company-osint-footprint-complete-guide）
-  - 「SEC filings, nonprofit Form 990s, and FEC databases all contain searchable personal information linked to leadership names. Property records and vehicle registrations, accessible through county clerk databases, provide physical location precision.」（https://www.adaptivesecurity.com/blog/company-osint-footprint-complete-guide）
-  - 「The same data brokers that sell executive profiles operate continuously, adding new records with every mortgage filing, LLC registration, and utility connection. Shutting down this exposure pipeline is the difference between being a hard target and an open book.」（https://www.adaptivesecurity.com/blog/company-osint-footprint-complete-guide）
-  - 「They map organizational charts from LinkedIn to identify who in finance has wire authority, track executive travel patterns from social media posts to time cyberattacks when the actual CFO is unreachable on a plane, and pull vendor payment schedules, contract renewal dates, and public filing details to craft requests that match real business rhythms.」（https://www.adaptivesecurity.com/blog/company-osint-footprint-complete-guide）
-  - 「Surface web sources, including corporate websites, job postings, press releases, and SEC filings;」（https://www.adaptivesecurity.com/blog/company-osint-footprint-complete-guide）
-  - 「A self-directed assessment using the tools described above typically requires 20 to 40 hours to thoroughly evaluate a mid-sized organization, covering domain enumeration, executive profiling, credential exposure checks, infrastructure scanning, and document metadata analysis.」（https://www.adaptivesecurity.com/blog/company-osint-footprint-complete-guide）
-  - 「Major corporate events temporarily inflate the OSINT footprint in ways a single audit cannot track. M&A activity generates new executive profiles, press coverage, and regulatory filings. IPO preparations surface financial disclosures and leadership biographies, while funding announcements produce media coverage that enriches the publicly available data adversaries use for reconnaissance.」（https://www.adaptivesecurity.com/blog/company-osint-footprint-complete-guide）
-  - 「. Many elements of organizational digital exposure are mandatory: SEC filings, business registrations, patent databases, and court records remain permanently public.」（https://www.adaptivesecurity.com/blog/company-osint-footprint-complete-guide）
+  - 「【弁護士が回答】「登記上の住所 実際の住所」の相談355件 - 弁護士ドットコム」（https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/）
+  - 「会社の登記と、特定商取引法上の表記に関する質問です」（https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/）
+  - 「登記簿上もそうなっているので、この点だけ見ると問題はなさそうに見えます」（https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/）
+  - 「本店の登記（会社謄本）が自宅の住所Aとなっているが、実際には別の事務所（住所B）で業務を行っており、会社案内（ホームページ）や名刺なども住所Bが所在地として記載している」（https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/）
+  - 「その場合、官報の決算公告に記載の住所は住所Bとしても良いのでしょうか（登記上の本店住所は自宅であり、できれば住所Bを決算公告記載の住所としたいのですが）」（https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/）
+  - 「１自宅を法人本登記」（https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/）
+  - 「このシェアオフィスは支店登記は未了だが支店登記は可能」（https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/）
+  - 「住所変更登記についてご教授頂けませんでしょうか」（https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/）
+  - 「この度、自分名義の土地建物の住所変更登記をする予定なのですが、」（https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/）
+  - 「「実際には住んでいない住民票の住所」への住所変更登記は大丈夫なものでしょうか？」（https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/）
+  - 「そこで、その企業(A)を分かる範囲で調べようと登記を申請したところ企業名での登記がありません」（https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/）
+  - 「登記は、企業名に間違えなければ、知らされている住所地に登記が存在しなくても別の住所地以外でもどこかの住所地で登記があれば企業として登記申請されているものなのでしょうか」（https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/）
+  - 「また、企業として登記申請していない...」（https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/）
+  - 「そんな状況で、自分と弟の名義の不動産の、自分の住所変更登記を、住民票の住所へ移しました」（https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/）
+  - 「あとから知って激しく後悔してるのですが、住所変更登記は有効でしょうか？」（https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/）
+- 失敗・落とし穴：
+  - 「ネットの記事を見ると、不動産を記載する際の注意点として、原住所地ではなく」（https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/）
 - 実例：
+  - 「財産開示の財産調査結果報告書についてご相談です」（https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/）
+  - 「例えば回答される弁護士先生が、ある依頼者から依頼されて訴状を出したとします」（https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/）
+  - 「その契約書の記名押印が相手企業の代表者がその企業の代表者として記名押印したものであると証明できなければ、裁判で敗訴して契約したとは認められないという結果になります」（https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/）
+  - 「しかし諸事情があり店舗の賃貸契約を早期解約したいため（資産隠しなど悪質なことが目的ではありません）、本店の住所を別の場所（例えば自宅など）に移してから破産を申し立てたいと考えてお...」（https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/）
+  - 「お金を貸して欲しいと言われ貸したものの返さない為に民事訴訟をし、結果裁判所で和解し和解調書を作成しました」（https://www.bengo4.com/c_1012/bbs/%E7%99%BB%E8%A8%98%E4%B8%8A%E3%81%AE%E4%BD%8F%E6%89%80+%E5%AE%9F%E9%9A%9B%E3%81%AE%E4%BD%8F%E6%89%80/）
   - 「The Business Case for Managing a Company OSINT Footprint」（https://www.adaptivesecurity.com/blog/company-osint-footprint-complete-guide）
   - 「The business case for managing a」（https://www.adaptivesecurity.com/blog/company-osint-footprint-complete-guide）
   - 「For example, a finance manager's LinkedIn profile becomes far more dangerous when correlated with a credential breach that shows the same email-password combination and a GitHub commit that reveals internal project naming conventions.」（https://www.adaptivesecurity.com/blog/company-osint-footprint-complete-guide）
   - 「, 99% of executives have personal information listed on more than 3 dozen data broker websites. This data typically includes home addresses, personal phone numbers, family members' names and ages, property records, political donations, and vehicle registrations; in 70% of cases, personal social media content and photographs are also exposed.」（https://www.adaptivesecurity.com/blog/company-osint-footprint-complete-guide）
   - 「Human Risk Scoring: 12 Practical Use Cases for Prioritizing Security Action and Measuring Behavior Change」（https://www.adaptivesecurity.com/blog/company-osint-footprint-complete-guide）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
 
 ## デューデリジェンスで深い確認に上げる条件と否定的な情報の重み付け（所有不明・悪い報道・越境・出どころの食い違い・継続の見張り・4-119）（enhanced due diligence escalation triggers adverse media weighting OSINT）
 - 文脈：推定
@@ -16348,37 +16368,37 @@
 ## 毎月勤労統計の標本交替・ベンチマーク更新の断層の読み方（1月分の段差・ギャップの要因の分け方・統計委員会の評価・4-120）（Monthly Labour Survey Japan sample rotation benchmark revision gap）
 - 文脈：統計の版
 - 手順・やり方：
-  - 「毎月勤労統計調査の労働者数推計のダメさ加減 (やりかたが統計学的に間違っており、実際にセンサスの労働者数と大きくずれるうえ、計算方法の細部がブラックボックスである) は当ブログでも指摘してきた」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
-  - 「センサスと毎月勤労統計調査の労働者数がこの20年間にどう変化してきたかを確認しておこう (方法については」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
-  - 「どうしても労働者数の推計をつづけるというのであれば、現行の方法にある問題点を洗い出して、正しい推計ができるよう改善する必要がある」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
-  - 「私が考える対応方法は、2023年の各月の指数の実績値に、公表される前年同月比を掛け合わせることで2024年の各月の指数を延長することです」（https://note.com/todobuono/n/n74c5a63bfea5）
-  - 「イト（ベンチマーク）更新に伴うギャップの処理方法が注目を集めた」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
-  - 「労統計」の接続方法及び情報提供に係る統計委員会の評価」を取りまとめ、新旧データ接続検討ワーキンググループにおいて考え方を整理する際」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
-  - 「マーク）更新に起因するギャップ」についても、遡及改定しないことが適当な処理方法であることを明確化した」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
-  - 「見込まれるものの、それでも発生するギャップに対応した指数の作成方法については、本統計の意図しているもの」（https://www.soumu.go.jp/main_content/000576510.pdf）
-  - 「 ワーキンググループでは、各種統計調査の接続方法に係る『望ましい方法』として次の通り結論付けた」（https://www.soumu.go.jp/main_content/000576510.pdf）
-  - 「『特性に応じた対応が望ましい方法』として次のとおり取りまとめた」（https://www.soumu.go.jp/main_content/000576510.pdf）
-  - 「 サンプル替えの影響に係る計測方法についても併せて検討したが、短期間では結論を出すことができなかった」（https://www.soumu.go.jp/main_content/000576510.pdf）
-  - 「じめ定められている支給条件、算定方法によって支給される給与のこと」（https://www.soumu.go.jp/main_content/000576510.pdf）
-  - 「）のうち、資料八−五における「ベンチマーク更新」について、これは、二〇一八年一月から適用されていますが、その適用に伴い、第百二十六回統計委員会参考一として配布された第百二十五回統計委員会での「『毎月勤労統計』の接続方法及び情報提供に係る統計委員会の評価」（以下、「統計委員会の評価」という」（https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a198054.htm）
-  - 「九 「雇用者報酬推計における「毎月勤労統計調査」データの調整方法について」（二〇一八年十月三十一日、内閣府経済社会総合研究所国民経済計算部）によれば、「二〇一七年十二月以前の毎勤の賃金データに対してギャップの要因に応じた調整を施した上で、推計に利用する」とされていますが、内閣府はなぜこのような対応をしたのですか」（https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a198054.htm）
-  - 「）の、第五回検討会で示された、「毎月勤労統計のサンプル入れ替え方法とギャップの補正方法の今後の方向」では、「ベンチマークの更新によるギャップは従来の三角修正をそれぞれ適用することとするが、過去の増減率については再計算せず変更しない方式が望ましいと考えられる」（https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a198054.htm）
+  - 「お尋ねについては、平成二十七年十二月十一日の統計委員会基本計画部会において、厚生労働省から、御指摘の「資料三」を用いて、賃金及び労働時間の指数のいわゆる「ギャップ」の補正方法について「今後はギャップの分だけ調整して、新しい標本の指数を作成いたしまして、旧標本の指数に接続させるという方式に変えることを考えております」（https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/b198079.htm）
+  - 「・・・こういった考え方、御意見あるいはギャップの要因に標本誤差によるものが大きいこととか、標本抽出に使う名簿をできるだけ最新のものにするとしてもどうしてもラグがあるといったことから、過去の数字をあえて改めるのではなくて、利用者にとっての分かりやすさとか納得性を勘案しまして、旧標本の指数に接続させる八ページの方法が適当と考えた次第です」、「労働者数の基準数値の更新を伴う入れ替えのときも同様です」（https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/b198079.htm）
+  - 「過去の前年同月比の改訂をしない以上、八ページの方法が適当と考えております」等と説明したところである」（https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/b198079.htm）
+  - 「）においては、毎月勤労統計の「賃金・労働時間指数のギャップ補正方法」について、主な論点の一つとして「労働者数の基準数値の更新時の補正方法について、どのような方法を検討しているのか」が示され、厚生労働省の検討状況を踏まえた上で、「課題解決に向けた今後の取組の方向性」として、御指摘の「ベンチマーク（ウエイト）更新時の補正方法」も含め「賃金・労働時間指数の補正方法について、本統計の意図しているものや期待される役割を考慮し、引き続き検討していく必要がある」（https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/b198079.htm）
+  - 「御指摘の発言は、専ら毎月勤労統計調査の調査対象事業所におけるいわゆる「ローテーション・サンプリング」の導入後の標本の交替時における新旧計数の接続方法について述べたものであり、お尋ねの「理由」については、当該発言の中で述べられてはいない」（https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/b198079.htm）
+  - 「間移動事業所の労働者数推計方法の変更である」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「この層間移動事業所の労働者数推計の方法が 2018 年 1 月に変更され、集計時の所属層の」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「厚生労働省の説明では、この間違った計算方法は、2018 年 1 月に集計プログラムを変更」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「間違った推計方法を過去のデータに適用して再集計してしまったということだ」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「かのぼっておこなった際には、間違った方法はとらなかったようである」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「計表は「政府統計の総合窓口」(e-Stat) で公開されているし、調査・集計方法も報告書で説」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「これは D 群の調査方法が異なるためであり、また、２」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「抽出率の違いを反映した正確な推計方法を使っていたというのが厚生労働省の説 明なので、」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「の方法と結果を詳細に検討していれば、早い段階で、推計方法の誤りに気づくことができ」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「労統計」が採択した新たな方法とは何か？」を解説しているのであるが、その答えとして」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
 - 突き合わせ・推定：
-  - 「毎月勤労統計調査の労働者数推計のダメさ加減 (やりかたが統計学的に間違っており、実際にセンサスの労働者数と大きくずれるうえ、計算方法の細部がブラックボックスである) は当ブログでも指摘してきた」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
-  - 「毎月勤労統計調査は、産業・事業所規模別に推計した労働者数でウエイト付けして集計する方式をとっている」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
-  - 「なお、毎月勤労統計調査における労働者数推計とその問題点については、つぎの論文を参照」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
-  - 「ではなぜベンチマーク更新で労働者数が減るのかというと、毎月勤労統計調査では、労働者数を毎月推計していて、その値が、センサスを上回る勢いで増えてきたからである」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
-  - 「図1からわかるとおり、センサスによる労働者数は徐々に増えてきているのだが、毎月勤労統計調査の推計する労働者数は、それを上回って増加する傾向にある」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
-  - 「図2のように5-29人規模事業所の労働者数が大きく減ったこととあいまって、毎月勤労統計調査全体の推計に使う労働者数の分布が大規模事業所のほうに大きく傾いた」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
-  - 「毎月勤労統計調査の労働者数推計がおかしいという根本的な問題は、手つかずのまま残っている」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
-  - 「問題を根本的に解決する方向のひとつは、労働者数の推計自体をやめてしまうことだ」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
-  - 「どうしても労働者数の推計をつづけるというのであれば、現行の方法にある問題点を洗い出して、正しい推計ができるよう改善する必要がある」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
-  - 「一番上の2024年１月の速報値では、資料で公表されている前年比と、当年と前年同月の指数の割り算で算出される前年比が一致しています」（https://note.com/todobuono/n/n74c5a63bfea5）
-  - 「今回のベンチマーク更新では、「2021年経済センサスー活動調査」に基づいて推計された母集団が用いられています」（https://note.com/todobuono/n/n74c5a63bfea5）
-  - 「５年経てば、産業・規模別の労働者の比率が変わっているのは無理もなく（もちろん、この間、変化を推計していますが）、結果として、日本全体の賃金、労働時間の集計結果が変わるのは当然でしょう」（https://note.com/todobuono/n/n74c5a63bfea5）
-  - 「○ 毎月勤労統計調査の調査結果は、産業・規模別に母集団労働者数を用いた比推定により推計を行っている」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
-  - 「数を更新し、実績と推計の乖離を是正 している」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
-  - 「④推計比率(Ｒ)を用いて、」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf）
+  - 「こうした経緯等から、同委員会において、御指摘の「諮問」を受けた平成二十八年十一月十八日から御指摘の「諮問」に係る答申を行った平成二十九年一月二十七日までの間に、御指摘の「ベンチマーク由来のギャップ」に着目した議論及び「試算や検証の実施もしくは指示」はなかったと承知している」（https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/b198079.htm）
+  - 「推計の問題をとりあげて、この問いに応えることにしよう」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「間移動事業所の労働者数推計方法の変更である」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「この層ごとに、母集団において労働者数がどれだけいるかを推計」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「この母集団労働者数推計の手続きのなかに、労働者が辞めたり新しく採用されたりして」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「人) に抽出率逆数をかけて、層間移動した労働者数が母集団で何人いるかを推計する」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「この層間移動事業所の労働者数推計の方法が 2018 年 1 月に変更され、集計時の所属層の」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「一貫しておなじウエイトを使って層間移動事業所の労働者数を推計しているなら、これ」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「所の労働者数が過大に推計されるこの傾向は、時間の経過とともに大きくなっていく」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「のようにしてゆがんだ推計母集団労働者数で重み付けて計算される平均給与などについて」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「間違った推計方法を過去のデータに適用して再集計してしまったということだ」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「ウエイトを小さくしているので、給与額の推計はおそらく過大である」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「その後、2011 年 12 月から 2004 年 1 月までさかのぼって「時系列比較のための推計値」」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「そこには不審な増減はないので、この期間の推計をさ」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「報を入手して検証することを期待できる状態にあったのである」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
 - 一次情報の探し方：
   - 「毎月勤労統計調査 2026（令和８）年１月分確報の公表」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20260807.pdf）
   - 「○ 毎月勤労統計調査では、毎年１月分調査時に 30 人以上規模の調査対象事業所の部」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20260807.pdf）
@@ -16396,27 +16416,35 @@
   - 「（参考）毎月勤労統計調査における遡及改訂の考え方について」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20260807.pdf）
   - 「※ 平成 31 年２月 22 日 統計委員会委員長談話」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20260807.pdf）
 - 失敗・落とし穴：
+  - 「(MHLW). The survey faced the criticism that its sampling and estimation scheme was biased between 2004」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「の方法と結果を詳細に検討していれば、早い段階で、推計方法の誤りに気づくことができ」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「の紹介では「報告書に固有名詞の誤りや表記のゆれなどがありましたので，訂正しました」」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「ぐらい差が出るだろうと考えていたけれども、実際には、毎勤は誤りがあっ」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「0.3%程度であり、残りは層間移動事業所に関する計算間違いで賃金が高くなっているのだ」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「• サンプルサイズが小さいことなど、注意が必要」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
+  - 「⚫ また、継続サンプルの賃金には、一般に、サバイバル・バイアスが存在することから、共通事業所系列は本系」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
+  - 「入れ替えによる断層（サバイバル・バイアスを含むと考えられる）を補正するものではない」（https://www.mhlw.go.jp/content/10700000/001770930.pdf）
   - 「毎月勤労統計調査の労働者数推計のダメさ加減 (やりかたが統計学的に間違っており、実際にセンサスの労働者数と大きくずれるうえ、計算方法の細部がブラックボックスである) は当ブログでも指摘してきた」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
   - 「2024年以降の指数を使ってはダメ‼～毎月勤労統計調査｜飯塚 信夫」（https://note.com/todobuono/n/n74c5a63bfea5）
   - 「2024年以降の指数を使ってはダメ‼～毎月勤労統計調査」（https://note.com/todobuono/n/n74c5a63bfea5）
   - 「○ 賃上げや季節性の要因等もあるが、毎月勤労統計調査は、サンプルを継続的に調査していることから、生存者バイアス」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20260807.pdf）
   - 「すなわち、毎月勤労統計の賃金において、「生存者バイアス」が一定程度存在することを示している」（https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20260807.pdf）
 - 実例：
-  - 「に基づいたベンチマーク更新がおこなわれたのだが、その結果をみると、かつて見たことがないレベルで、労働者数と平均給与が動いている」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
-  - 「今回のベンチマーク更新結果については、次の検討がすでになされている：」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
-  - 「「実数原表」の「月次」の2024年1月分から、「毎勤原表 (2024年1月確報)」と「毎勤原表 (2024年1月確報)・新サンプル・旧母集団結果」をダウンロードして使う」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
-  - 「事業所規模区分別に結果を整理したのが表1である」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
-  - 「(e-Stat掲載の「実数原表」の「月次」の2024年1月分「毎勤原表 (2024年1月確報)」「毎勤原表 (2024年1月確報)・新サンプル・旧母集団結果」の「前調査期間末」の労働者数)」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
-  - 「断層が生じて大問題になった2018年のケースでさえ、5-29人規模事業所の労働者が190万人弱の減少、全体では110万人 (2.1％) 程度の減少であった (表2)」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
-  - 「(e-Stat掲載の「【参考】従来の公表値」の「実数原表」の「月次」の2018年1月分「毎勤原表（2018年1月分確報）（従来の公表値）」「毎勤原表（2018年1月分確報・旧サンプル結果）（従来の公表値）」の「前調査期間末」の労働者数)」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
-  - 「2022年は「実数原表」の「月次」の2022年1月分「毎勤原表 (2022年1月確報)」「毎勤原表 (2022年1月確報)・新サンプル・旧母集団結果」の「前調査期間末」の労働者数」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
-  - 「厚生労働省 (2024-03-15) 毎月勤労統計調査（全国調査）の令和６年１月分調査結果の公表（ベンチマーク更新等）について」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
-  - 「毎月勤労統計調査では、ほとんど常にセンサスから大きく外れた労働者数構成によるウエイトで調査結果を集計している」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
-  - 「ベンチマーク更新は、累積したずれを数年に一度まとめて清算しているだけであって、毎月の集計結果をさかのぼって訂正するものではない」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
-  - 「偏った労働者数を使った集計結果になっているということ自体に変わりはないのである」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
-  - 「(2004年1月から2024年1月までの毎月勤労統計調査集計結果)」（https://remcat.hatenadiary.jp/entry/20240411/bm2024）
-  - 「現時点で最新の結果である2024年2月の速報値でも同様です」（https://note.com/todobuono/n/n74c5a63bfea5）
-  - 「この比率は、「経済センサス」など全企業（母集団）を対象に行う調査の結果などが用いられています」（https://note.com/todobuono/n/n74c5a63bfea5）
+  - 「平成二十八年三月二十二日の統計委員会で決定された「平成二十六年度統計法施行状況に関する審議結果報告書（未諮問基幹統計確認関連分）」（以下「平成二十六年度審議結果報告書」という」（https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/b198079.htm）
+  - 「（平成二十八年度中に想定している統計委員会への諮問時期までに検討結果を得る）」とされたところである」（https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/b198079.htm）
+  - 「お尋ねの「経緯、議論」については、提出資料の一から七までに記載されているところであり、お尋ねの「根拠となる具体的な資料、議事録の箇所」については、多岐にわたることから、網羅的にお答えすることは困難であるが、例えば、平成二十七年十二月十一日の統計委員会基本計画部会の資料三や平成二十六年度審議結果報告書がある」（https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/b198079.htm）
+  - 「のデータ分析による問題の告発があったケースを収集した」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「報告においては、これらのケースについて、どのようなデータに基づいてどのような問題が告発」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「newspaper. The results show a few cases of non -experts analyzing data to find the surveys' defects. Experts」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「正抽出に対処した再集計結果である (これが現在では毎月勤労統計調査の「本系列」データ」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「厚生労働省がおこなった再集計結果における母集団労働者数の動向が不審であることを」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「なる抽出率の復元」の結果であるとはとても考えにくい」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「この結果で注目されるのは、全産業計の「決まって支給する給与」平均額が、修正前よ」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「の方法と結果を詳細に検討していれば、早い段階で、推計方法の誤りに気づくことができ」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「その結果、以前とは違って、大きな差異が出なくなりました」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「に新規採用をおこなった事業所が上昇移動した結果なのであるが、2018 年 6 月の現金給与」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「比推定とは、調査で得られる結果を、調査とは別な経路で入手できる母集」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
+  - 「に 2 回全数調査として実施される経済センサスの結果から得られる「母集団」（https://idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com/cos-prod-osf-1-files-ash/2bd51578b20ae47e114e658b329198ef9a95f468f11a2262538648ae0820d1c8?response-content-disposition=attachment%3B+filename%3D%22Tanaka-JASPS144-full.pdf%22%3B+filename%2A%3DUTF-8%27%27Tanaka-JASPS144-full.pdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8a1e5869d3122814cba7bd4265a84ad444199855%2F20261202%2Fus-ashburn-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T230950Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=c2eba2375a78c5aa81f2bc4e7633144d958301521950f6d5f71889610314d0b3）
 - 検索結果の抜粋：
   - 「Monthly Labour Survey - 政府統計の総合窓口Statistics Bureau Home Page/Labour Force Survey/Monthly ResultsJapan Wages (Monthly Labour Survey) Sep 2026: avg. ¥310,651 ...Labour Force Survey Basic Tabulation Whole Japan Monthly2-4 ...Updates on the Output Gap and Potential Growth Rate, and ...Japan_Chartbook_Sep26_EN — 政府統計の総合窓口（e-Stat）は各府省等が公表する統計データを一つにまとめ、統計データを検索したり、地図上に表示できるなど、統計を利用する上で、たくさんの便利な機能を備えた政府統」（https://www.e-stat.go.jp/en/statistics/00450071）
 

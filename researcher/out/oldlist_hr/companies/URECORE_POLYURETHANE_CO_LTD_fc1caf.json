@@ -1,0 +1,360 @@
+{
+ "name": "URECORE POLYURETHANE CO., LTD.",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜FORMNEXT案件",
+ "researched_at": "2026-12-02T23:09:02.284020+00:00",
+ "official_url": "https://www.urecore.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "URECORE POLYURETHANE CO ., LTD . — URECORE POLYURETHANE CO ., LTD . Formnext https://formnext.mesago.com > ureco...",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/urecore-polyurethane-co-ltd/mf_6_0052921228_5506432_10000133202601.html",
+    "pass": 3
+   },
+   {
+    "quote": "Urecore Polyurethane Co ., Ltd . - cnverify — Urecore Polyurethane Co ., Ltd . - cnverify Verify chinese companies,cnverify.com https://www.cnverify.com > company",
+    "url": "https://www.cnverify.com/company/Urecore-Polyurethane-Co-Ltd",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.urecore.com/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/urecore-polyurethane-co-ltd/mf_6_0052921228_5506432_10000133202601.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.k-expo.com/en/vis/v1/exhprofiles/TwNVI9obS4ixMOIJZPkESA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cnverify.com/company/Urecore-Polyurethane-Co-Ltd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ube.com/ube/en/contents/chemical/urethane/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.okaurejapan.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://polyurea.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cnverify.com/company/Urecore-Polyurethane-Co-Ltd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.covestro.com/en/company/covestro-worldwide/japan/covestro-in-japan/legal-entities/sumika-covestro-urethane",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inoac.co.jp/en/solution/urethane/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/urecore-polyurethane-co-ltd/mf_6_0052921228_5506432_10000133202601.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.k-expo.com/en/vis/v1/exhprofiles/TwNVI9obS4ixMOIJZPkESA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cnverify.com/company/Urecore-Polyurethane-Co-Ltd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.k-expo.com/en/vis/v1/exhprofiles/TwNVI9obS4ixMOIJZPkESA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cnverify.com/company/Urecore-Polyurethane-Co-Ltd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/partner-program/white-label/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cnverify.com/company/Urecore-Polyurethane-Co-Ltd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.urecorp.com/en/404/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://revenuebase.ai/companies/polyurethane-manufacturers/united-states",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.utech-polyurethane.com/financial/ut-rising-prices-income-growth-wanhua/",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "URECORE POLYURETHANE CO., LTD. 日本 導入",
+   "results": [
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/urecore-polyurethane-co-ltd/mf_6_0052921228_5506432_10000133202601.html",
+    "https://www.urecore.com/",
+    "https://www.k-online.com/vis/v1/en/exhprofiles/TwNVI9obS4ixMOIJZPkESA",
+    "https://www.cnverify.com/company/Urecore-Polyurethane-Co-Ltd",
+    "https://www.polyurethanex.com/about/exhibition-archive/polyurethanex-2026.html",
+    "https://jp.mitsuichemicals.com/en/service/product/polyurethane/index.htm",
+    "http://www.ugiken.co.jp/UG_CompanyProfile01.pdf",
+    "https://www.miractran.co.jp/",
+    "https://www.urethane-jp.org/",
+    "https://ja.wikipedia.org/wiki/ポリウレタン"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "URECORE POLYURETHANE CO., LTD. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.urecore.com/prepolymer",
+    "https://www.ube.com/ube/en/contents/chemical/urethane/",
+    "https://www.okaurejapan.net/",
+    "https://polyurea.jp/",
+    "https://www.aokitech.co.jp/company_network_sales_agencies",
+    "https://nomjim.co.jp/pages/60/",
+    "https://www.urecore.com/product",
+    "https://www.chori-pc.com/biz-polyurethane",
+    "https://industrial-diagnostics.biz.sdc.shimadzu.co.jp/support/distributor/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "URECORE POLYURETHANE CO., LTD. Japan",
+   "results": [
+    "https://www.cnverify.com/company/Urecore-Polyurethane-Co-Ltd",
+    "https://www.covestro.com/en/company/covestro-worldwide/japan/covestro-in-japan/legal-entities/sumika-covestro-urethane",
+    "https://www.urecore.com/prepolymer",
+    "https://www.inoac.co.jp/en/solution/urethane/",
+    "https://www.tosoh.com/our-products/polyurethanes",
+    "https://www.okaurejapan.net/",
+    "https://www.ube.com/ube/en/contents/chemical/urethane-systems/",
+    "https://jp.mitsuichemicals.com/en/service/product/polyurethane/index.htm",
+    "https://www.tadapla.com/polyurethane.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "URECORE POLYURETHANE CO., LTD. manufacturing customer case study",
+   "results": [
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/urecore-polyurethane-co-ltd/mf_6_0052921228_5506432_10000133202601.html",
+    "https://www.urecore.com/",
+    "https://www.k-online.com/vis/v1/en/exhprofiles/TwNVI9obS4ixMOIJZPkESA",
+    "https://www.cnverify.com/company/Urecore-Polyurethane-Co-Ltd",
+    "https://polymerize.io/resources-pages/case-study",
+    "https://www.polyurethanex.com/about/exhibition-archive/polyurethanex-2026.html",
+    "https://www.sciencedirect.com/science/article/pii/S1359836821004881",
+    "https://www.mdpi.com/2072-666x/17/2/230",
+    "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=10000UXP.TXT",
+    "https://www.polyurethanex.com/25-urecore.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "URECORE POLYURETHANE CO., LTD. white label OR reseller OR partner program",
+   "results": [
+    "https://www.k-online.com/vis/v1/en/exhprofiles/TwNVI9obS4ixMOIJZPkESA",
+    "https://www.urecore.com/",
+    "https://www.cnverify.com/company/Urecore-Polyurethane-Co-Ltd",
+    "https://viirtue.com/partner-program/white-label/",
+    "https://www.intermedia.com/resellers",
+    "https://webinone.com/reseller-program",
+    "https://www.forgeway.com/white-label-manufacturing",
+    "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "https://d3uc.com/partner-program/",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "URECORE POLYURETHANE CO., LTD. founded funding employees revenue",
+   "results": [
+    "https://www.cnverify.com/company/Urecore-Polyurethane-Co-Ltd",
+    "https://www.urecorp.com/en/investors/29/34/",
+    "https://revenuebase.ai/companies/polyurethane-manufacturers/united-states",
+    "https://www.utech-polyurethane.com/financial/ut-rising-prices-income-growth-wanhua/",
+    "https://www.ube.com/ube/en/lp/urethane-systems/",
+    "https://www.privco.com/company/unitrex_private_stock_annual_report_financials",
+    "https://www.openpr.com/news/4701992/waterborne-polyurethane-market-poised-for-steady-expansion",
+    "https://www.united-reit.co.jp/en/ir/highlight.html",
+    "https://repon.com.tw/_upload/files/3_113(EN).pdf?srsltid=AY6E961g3SlvVoOUdt5j-DbSG7DFQcNmsXv8aqRrh5RWipqKoLfpQbAl",
+    "https://en.wikipedia.org/wiki/Polyurethane"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com URECORE POLYURETHANE CO., LTD.",
+   "results": [
+    "https://note.com/qy_research/n/na827284dd7d2?hl=en",
+    "https://note.com/recore_inc",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/muratamika2021",
+    "https://note.com/better_equation/n/neadf23b1abc0?hl=en",
+    "https://note.com/qy_research/n/n1f91ef4d199d?hl=en",
+    "https://note.com/math_translator/n/n5d2600a29405"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com URECORE POLYURETHANE CO., LTD.",
+   "results": [
+    "https://x.com/Utech_PU",
+    "https://jf.x.com/images/media-preview/2095348556521410870",
+    "https://x.com/hashtag/UtechEurope",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/Feinsand/status/2127412211517632968",
+    "https://x.com/Eddieug10Ug/status/2114380123864469742",
+    "https://x.com/korekore19"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com URECORE POLYURETHANE CO., LTD.",
+   "results": [
+    "https://cn.linkedin.com/in/songtao-shan-92391980"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 1
+  },
+  {
+   "query": "site:facebook.com URECORE POLYURETHANE CO., LTD.",
+   "results": [
+    "https://www.facebook.com/utecheurope/",
+    "https://www.facebook.com/utecheurope/posts/we-are-delighted-to-welcome-urecore-polyurethane-co-ltd-as-exhibitors-at-utech-e/122372603642003301/",
+    "https://www.facebook.com/UTECHPolyurethane2/posts/1016504966239265/",
+    "https://www.facebook.com/utecheurope/posts/we-are-delighted-to-welcome-milliken-europe-as-exhibitors-at-utech-europe-2027-a/122366278292003301/",
+    "https://www.facebook.com/utecheurope/posts/we-are-delighted-to-welcome-honeywell-as-exhibitors-at-utech-europe-2027-at-mecc/122320764032003301/",
+    "https://www.facebook.com/614011262326470/",
+    "https://www.facebook.com/UReCoRe/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "URECORE POLYURETHANE CO., LTD. note 社長",
+   "results": [
+    "https://patents.google.com/patent/JPS5938223A/fulltext",
+    "https://note.com/visavis_visit/n/nbc080bffb4d8",
+    "https://www.unitika.co.jp/e/company/executive/",
+    "https://www.pu-zaidan.jp/report02.html",
+    "https://www.linkedin.com/posts/mems-usa_welcome-to-new-mems-ceo-naoto-tsuchiya-activity-7188566883917357056-0fYy",
+    "https://www.torex.co.jp/about-us/profile?_pid=852767783424_1793232000110",
+    "https://jp.linkedin.com/in/yuichi-urano-18859855",
+    "https://www.ubematerial.com/corporate/officers.html",
+    "https://neplus-u.com/speaker/detail.php?id=neplus24_spk_204",
+    "https://www.cnverify.com/company/Urecore-Polyurethane-Co-Ltd"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "URECORE POLYURETHANE CO., LTD. X 投稿",
+   "results": [
+    "https://www.urecore.com/prepolymer",
+    "https://www.ube.com/ube/en/contents/chemical/urethane/",
+    "https://ecoquery.ecoinvent.org/3.7.1/cutoff/dataset/7730",
+    "https://www.utech-polyurethane.com/",
+    "https://www.facebook.com/groups/advancedmetallicfloors/posts/1093783166219609/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7865350/",
+    "https://www.youtube.com/watch?v=YS74Msu58d8",
+    "https://www.urecore.com/product",
+    "https://www.facebook.com/Ureblock/videos/ureblock-drives-innovation-in-the-automotive-industrywith-8-strategically-locate/569344316047770/",
+    "https://en.wikipedia.org/wiki/Polyurethane"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）"
+ }
+}

@@ -1,0 +1,436 @@
+{
+ "name": "İĞREK MAKİNA SANAYİ VE TİC. A. Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-02T23:31:06.615642+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/igrek-makina-sanayi-ve-tic-a-s-150695-3162",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "İĞREK MAKİNA SANAYİ VE TİC. A. Ş. - maktekfuari.com — Founded in 1946 in Bursa, İğrek Makina combines decades of casting expertise with advanced engineering to design and manufacture high-performance CNC machine tools.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/igrek-makina-sanayi-ve-tic-a-s-150695-3162",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Osman Igrek - İğrek Makina | LinkedInİberka Makina Sanayi ve Tic. A.Ş - LinkedInErmaksan - LinkedInFatih İğrek - İğrek Makina | LinkedInVİG MAKİNA Sanayi Tic. A.Ş. - LinkedInTSM GLOBAL TURKEY MAKİNA SANAYİ VE TİC. A.Ş. - LinkedIn Deneyim: İğrek Makina · Konum: Türkiye · 500+ bağlantı LinkedIn‘de. Osman Igrek adlı kişinin profilini 1 milyar üyenin yer aldığı profesyonel bir topluluk olan LinkedIn‘d",
+    "url": "https://tr.linkedin.com/in/osman-igrek-12b215188",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.igrek.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.igrek.com.tr/iletisim/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://turkishship.com/en/company/i-rek-makina-san-ve-tic-a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sahaistanbul.org.tr/en/firma/igrek-makina-san-tic-a-s",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.igrek.com.tr/en/igrek-machine-tools/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sahaistanbul.org.tr/en/firma/igrek-makina-san-tic-a-s",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/igrek-makina-sanayi-ve-tic-a-s-150695-3162",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sahaistanbul.org.tr/firma/igrek-makina-san-tic-a-s",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Igrek_Makina_AS_en_3314210.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ostimsavunma.org/companies/igrek-makina-sanve-tic-as-1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/i-%C4%9Frek-makina",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/igrek-makina-profile_b45cdfc8fc6dcae3",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/in/osman-igrek-12b215188",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "İĞREK MAKİNA SANAYİ VE TİC. A. Ş.",
+   "results": [
+    "https://www.igrek.com.tr/",
+    "https://www.igrek.com.tr/iletisim/",
+    "https://www.sahaistanbul.org.tr/en/firma/igrek-makina-san-tic-a-s",
+    "https://www.maktekfuari.com/brand/igrek-makina-sanayi-ve-tic-a-s",
+    "https://www.sahaistanbul.org.tr/firma/igrek-makina-san-tic-a-s",
+    "https://turkishship.com/en/company/i-rek-makina-san-ve-tic-a",
+    "https://www.ostimsavunma.org/firmalar/igrek-makina-sanve-tic-as/iletisim"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社İĞREK MAKİNA SANAYİ VE TİC. A. Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "İĞREK MAKİNA SANAYİ VE TİC. A. Ş. 株式会社",
+   "results": [
+    "https://www.igrek.com.tr/",
+    "https://turkishship.com/en/company/i-rek-makina-san-ve-tic-a",
+    "https://mib.org.tr/en/firm/igrek-makina-2/",
+    "https://www.sahaistanbul.org.tr/en/firma/igrek-makina-san-tic-a-s",
+    "https://www.sahaistanbul.org.tr/firma/igrek-makina-san-tic-a-s",
+    "https://www.maktekfuari.com/brand/igrek-makina-sanayi-ve-tic-a-s",
+    "https://www.igrek.com.tr/en/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İĞＲＥＫ　ＭＡＫİＮＡ　ＳＡＮＡＹİ　ＶＥ　ＴİＣ．　Ａ．　Ş．",
+   "results": [
+    "https://www.igrek.com.tr/",
+    "https://www.igrek.com.tr/iletisim/",
+    "https://www.sahaistanbul.org.tr/en/firma/igrek-makina-san-tic-a-s/b2b",
+    "https://www.maktekfuari.com/brand/igrek-makina-sanayi-ve-tic-a-s",
+    "https://www.maktekfuari.com/en/exhibitor-list/igrek-makina-sanayi-ve-tic-a-s-150695-3162",
+    "https://www.otomotivsanayi.com/tr/firmalar/igrek-makina-sanayi-a-s",
+    "https://www.sahaistanbul.org.tr/firma/igrek-makina-san-tic-a-s",
+    "https://www.igrek.com.tr/en/",
+    "https://www.nikrotek.com.tr/",
+    "https://www.sahaistanbul.org.tr/en/firma/igrek-makina-san-tic-a-s"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "İĞREKMAKİNASANAYİVETİC.A.Ş.",
+   "results": [
+    "https://bielmakine.com/",
+    "https://www.antalyaosb.org.tr/tr/firma/comertoglu-otelcilik-ve-tic-a-s/95?tr/firma/comertoglu-otelcilik-ve-tic-a-s/95",
+    "https://gesplast.com/",
+    "https://www.ahesinsaat.com/",
+    "https://alcas.com.tr/",
+    "https://korumatemizlik.com.tr/",
+    "https://www.ubcchemicals.com/",
+    "https://www.igrek.com.tr/en/",
+    "https://www.agrimac.com.tr/",
+    "https://www.gulermak.com.tr/en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "İĞREK MAKİNA SANAYİ VE TİC. A. Ş. Japan",
+   "results": [
+    "https://www.igrek.com.tr/",
+    "https://www.igrek.com.tr/iletisim/",
+    "https://turkishship.com/en/company/i-rek-makina-san-ve-tic-a",
+    "https://www.sahaistanbul.org.tr/en/firma/igrek-makina-san-tic-a-s",
+    "https://www.emis.com/php/company-profile/TR/Igrek_Makina_AS_en_3314210.html",
+    "https://mib.org.tr/en/firm/igrek-makina-2/",
+    "https://www.sahaistanbul.org.tr/firma/igrek-makina-san-tic-a-s"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İĞREK MAKİNA SANAYİ VE TİC. A. Ş. 日本",
+   "results": [
+    "https://www.igrek.com.tr/iletisim/",
+    "https://turkishship.com/en/company/i-rek-makina-san-ve-tic-a",
+    "https://mib.org.tr/en/firm/igrek-makina-2/",
+    "https://mib.org.tr/firm/igrek-makina/",
+    "https://yakametal.com/firmalar/igrek-makina/",
+    "https://www.igrek.com.tr/",
+    "https://www.ostimsavunma.org/firmalar/igrek-makina-sanve-tic-as/iletisim"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İĞREK MAKİNA SANAYİ VE TİC. A. Ş. K.K.",
+   "results": [
+    "https://www.igrek.com.tr/",
+    "https://www.igrek.com.tr/iletisim/",
+    "https://www.sahaistanbul.org.tr/firma/igrek-makina-san-tic-a-s",
+    "https://www.emis.com/php/company-profile/TR/Igrek_Makina_AS_en_3314210.html",
+    "https://www.sahaistanbul.org.tr/en/firma/igrek-makina-san-tic-a-s",
+    "https://turkishship.com/en/company/i-rek-makina-san-ve-tic-a",
+    "https://mib.org.tr/en/firm/igrek-makina-2/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İĞREK MAKİNA SANAYİ VE TİC. A. Ş. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "İĞREK MAKİNA SANAYİ VE TİC. A. Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "İĞREK MAKİNA SANAYİ VE TİC. A. Ş. Japan",
+   "results": [
+    "https://www.igrek.com.tr/",
+    "https://www.igrek.com.tr/iletisim/",
+    "https://turkishship.com/en/company/i-rek-makina-san-ve-tic-a",
+    "https://www.sahaistanbul.org.tr/en/firma/igrek-makina-san-tic-a-s",
+    "https://www.emis.com/php/company-profile/TR/Igrek_Makina_AS_en_3314210.html",
+    "https://mib.org.tr/en/firm/igrek-makina-2/",
+    "https://www.sahaistanbul.org.tr/firma/igrek-makina-san-tic-a-s"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İĞREK MAKİNA SANAYİ VE TİC. A. Ş. manufacturing customer case study",
+   "results": [
+    "https://www.igrek.com.tr/en/igrek-machine-tools/",
+    "https://www.sahaistanbul.org.tr/en/firma/igrek-makina-san-tic-a-s",
+    "https://www.maktekfuari.com/en/exhibitor-list/igrek-makina-sanayi-ve-tic-a-s-150695-3162",
+    "https://www.sahaistanbul.org.tr/firma/igrek-makina-san-tic-a-s",
+    "https://www.tudoksad.org.tr/igrek-makina-dan-buyuk-dokumhane-yatirimi",
+    "https://www.ostimsavunma.org/companies/igrek-makina-sanve-tic-as-1",
+    "https://www.igrek.com.tr/en/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İĞREK MAKİNA SANAYİ VE TİC. A. Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://aws.amazon.com/partners/programs/",
+    "https://partner.vw.com/partner",
+    "https://www.teachable.com/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İĞREK MAKİNA SANAYİ VE TİC. A. Ş. founded funding employees revenue",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Igrek_Makina_AS_en_3314210.html",
+    "https://www.ostimsavunma.org/companies/igrek-makina-sanve-tic-as-1",
+    "https://www.crunchbase.com/organization/i-ğrek-makina",
+    "https://rocketreach.co/igrek-makina-profile_b45cdfc8fc6dcae3",
+    "https://www.sahaistanbul.org.tr/en/firma/igrek-makina-san-tic-a-s",
+    "https://xk.kompass.com/c/igrek-makine-sanayi-ve-ticaret-a-s/tr024416/",
+    "https://www.linkedin.com/company/igrek-makina"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com İĞREK MAKİNA SANAYİ VE TİC. A. Ş.",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/hatomuneotoko/n/naa4bf911c77e",
+    "https://note.com/draft_candidate/m/mc6ed818cf2b4",
+    "https://note.com/nagimys5/n/nabe3b25d342e",
+    "https://note.com/hirotokawabata/n/na55fe2ffc4a8",
+    "https://note.com/tutta_la_notte/n/n65b2aae23757",
+    "https://note.com/aya_2020/n/n1c83aeaf04d5"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com İĞREK MAKİNA SANAYİ VE TİC. A. Ş.",
+   "results": [
+    "https://x.com/IgrekMakina",
+    "https://x.com/EkonomimCom/status/2113152130018070858",
+    "https://x.com/KaraKulak__/status/1652590771797630976",
+    "https://x.com/IgrekMakina/status/2029090549634830540",
+    "https://x.com/hamlesiTR/status/1440758151784001544",
+    "https://x.com/AtronmacMakine",
+    "https://x.com/igrekglobal"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com İĞREK MAKİNA SANAYİ VE TİC. A. Ş.",
+   "results": [
+    "https://tr.linkedin.com/company/igrek-makina",
+    "https://tr.linkedin.com/in/osman-igrek-12b215188",
+    "https://www.linkedin.com/company/iberkamakinaas/",
+    "https://www.linkedin.com/company/ermaksanmachine",
+    "https://tr.linkedin.com/in/fatih-iğrek-94b36220",
+    "https://www.linkedin.com/company/vigmakina",
+    "https://www.linkedin.com/company/tsm-global-turkey-makina-sanayi-ve-tic-a-ş-"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com İĞREK MAKİNA SANAYİ VE TİC. A. Ş.",
+   "results": [
+    "https://www.facebook.com/IgrekMakina/",
+    "https://www.facebook.com/100046361622809/",
+    "https://www.facebook.com/people/İĞREK-Makina-SAN-VE-TİC-AŞ/100046361622809/",
+    "https://www.facebook.com/IgrekMakina/posts/-yeni-logomuzla-iğrek-takım-tezgahlarıiğrek-takım-tezgahları-iğrek-makina-aş-mar/1549537740504763/",
+    "https://www.facebook.com/İğrek-Makine-San-ve-Tic-AŞ-228181030670832/",
+    "https://www.facebook.com/IgrekMakina/videos/-yeni-logomuzla-iğrek-takım-tezgahlarıiğrek-takım-tezgahları-iğrek-makina-aş-mar/1566966927774453/",
+    "https://www.facebook.com/TezmaksanAS/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İĞREK MAKİNA SANAYİ VE TİC. A. Ş. note 社長",
+   "results": [
+    "https://www.igrek.com.tr/iletisim/",
+    "https://mib.org.tr/en/firm/igrek-makina-2/",
+    "https://turkishship.com/en/company/i-rek-makina-san-ve-tic-a",
+    "https://mib.org.tr/firm/igrek-makina/",
+    "https://tr.linkedin.com/company/igrek-makina",
+    "https://www.sahaistanbul.org.tr/firma/igrek-makina-san-tic-a-s",
+    "https://www.igrek.com.tr/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "İĞREK MAKİNA SANAYİ VE TİC. A. Ş. X 投稿",
+   "results": [
+    "https://www.igrek.com.tr/",
+    "https://www.igrek.com.tr/iletisim/",
+    "https://turkishship.com/en/company/i-rek-makina-san-ve-tic-a",
+    "https://mib.org.tr/en/firm/igrek-makina-2/",
+    "https://www.sahaistanbul.org.tr/en/firma/igrek-makina-san-tic-a-s",
+    "https://www.ostimsavunma.org/companies/igrek-makina-sanve-tic-as-1/communication",
+    "https://www.ostimsavunma.org/firmalar/igrek-makina-sanve-tic-as/iletisim"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）"
+ }
+}
