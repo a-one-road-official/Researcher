@@ -1,0 +1,387 @@
+{
+ "name": "VDMA e.V. AG Additive Manufacturing",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜FORMNEXT案件",
+ "researched_at": "2026-12-03T00:47:14.443369+00:00",
+ "official_url": "https://www.am.vdma.org",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.am.vdma.org",
+    "status": "network_error:SSLError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.meti.go.jp/meti_lib/report/2025FY/080824/report_202608241049_0.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.vdma.eu/en/office-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.newlifematerial.com/ja/blog/intelligence/vdma-autumn-survey-reports-signs-of-20261023-170014",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sankituushin/n/nb4fa8b323d2f?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meti.go.jp/meti_lib/report/2025FY/080824/report_202608241049_0.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.meti.go.jp/meti_lib/report/2021FY/000606.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jstra.jp/PDF/research_2020_5.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vdma.eu/en/office-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vdma.eu/en/wg-additive-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japan.ahk.de/en/membership/member-directory/vdma-european-machinery-association",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Machinery_and_Equipment_Manufacturers_Association",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://vdma.eu/en/additive-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963YzNW3ic1xT9JZX8Jn0gOC_ugDgHWqYTYZ8aHa271NFkXRMoGh",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.researchgate.net/publication/385015894_Sustainable_Transformation_A_Case_Study_of_an_Engineering-to-Order_Additive_Manufacturing_Firm",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vdma.eu/en/wg-additive-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vdma.eu/en/wg-additive-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://additive-edge.com/partnerships",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vdma.eu/en/additive-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vdma.eu/en/membership",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vdma.eu/en/wg-additive-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/vdma",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.computer-automation.de/e-mechanics---interfaces-en/vdma--electrical-automation-sees-8--increase-in-revenue.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vdma.eu/en/additive-manufacturing",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "VDMA e.V. AG Additive Manufacturing 日本 導入",
+   "results": [
+    "https://www.meti.go.jp/meti_lib/report/2025FY/080824/report_202608241049_0.pdf",
+    "https://www.vdma.eu/en/office-japan",
+    "https://www.newlifematerial.com/ja/blog/intelligence/vdma-autumn-survey-reports-signs-of-20261023-170014",
+    "https://note.com/sankituushin/n/nb4fa8b323d2f?hl=en",
+    "https://www.nttdata-xam.com/blog/development/article_9467/",
+    "https://www.vdma.eu/en/wg-additive-manufacturing",
+    "https://www.linkedin.com/posts/kazuo-maeda-b57567122_am-3dprint-dnv-activity-7465099984145637376-ea6n",
+    "https://tuv.com/jp-ja/industrial-lifecycle/topics/additive-manufacturing",
+    "https://prtimes.jp/main/html/rd/p/000000048.000039004.html",
+    "https://vdma.eu/ja/additive-manufacturing"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "VDMA e.V. AG Additive Manufacturing 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.meti.go.jp/meti_lib/report/2025FY/080824/report_202608241049_0.pdf",
+    "https://www.meti.go.jp/meti_lib/report/2021FY/000606.pdf",
+    "https://www.jstra.jp/PDF/research_2020_5.pdf",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.galderma.com/jp-jp/japan",
+    "https://japan.ahk.de/jp/mitgliedschaft/mitgliederverzeichnis",
+    "https://www.siemens.com/ja-jp/",
+    "https://www.dsm-firmenich.com/ja-jp/home.html",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "VDMA e.V. AG Additive Manufacturing Japan",
+   "results": [
+    "https://www.vdma.eu/en/office-japan",
+    "https://www.vdma.eu/en/wg-additive-manufacturing",
+    "https://japan.ahk.de/en/membership/member-directory/vdma-european-machinery-association",
+    "https://en.wikipedia.org/wiki/Machinery_and_Equipment_Manufacturers_Association",
+    "https://www.additivejapan.com/about",
+    "https://de.linkedin.com/company/vdma-additive-manufacturing",
+    "https://vdma.eu/zh/c/portal/update_language?redirect=%2Fzh%2Fviewer%2F-%2Fv2article%2Frender%2F166198026&groupId=34570&privateLayout=false&layoutId=36&languageId=en_GB",
+    "https://vdma-branchenfuehrer.de/fileadmin/battprod/downloads/VDMA_Batterieproduktion_Roadmap_2023_EN__1_.pdf",
+    "https://www.druckspiegel.de/HomeEn/News/35675",
+    "https://vdma.eu/en/wg-additive-manufacturing"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "VDMA e.V. AG Additive Manufacturing manufacturing customer case study",
+   "results": [
+    "https://vdma.eu/en/additive-manufacturing",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963YzNW3ic1xT9JZX8Jn0gOC_ugDgHWqYTYZ8aHa271NFkXRMoGh",
+    "https://www.researchgate.net/publication/385015894_Sustainable_Transformation_A_Case_Study_of_an_Engineering-to-Order_Additive_Manufacturing_Firm",
+    "https://www.vdma.eu/en/wg-additive-manufacturing",
+    "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "https://www.druckspiegel.de/HomeEn/News/35675",
+    "https://www.lines-manufacturing.com/news/lines-manufacturing-takes-the-stage-at-vdma-educating-germanys-mechanical-engineering-leaders-on-large-scale-additive-manufacturing",
+    "https://www.automotiveworld.com/analysis/additive-manufacturing-case-study-flexible-and-precise/",
+    "https://3dprintingindustry.com/news/the-future-of-3d-printing-and-key-industry-trends-identified-in-new-vdma-survey-233935/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "VDMA e.V. AG Additive Manufacturing white label OR reseller OR partner program",
+   "results": [
+    "https://www.vdma.eu/en/wg-additive-manufacturing",
+    "https://additive-edge.com/partnerships",
+    "https://vdma.eu/en/additive-manufacturing",
+    "https://www.vdma.eu/en/membership",
+    "https://vdma.eu/en/startup-machine-startups",
+    "https://www.vdma.eu/en/organization",
+    "https://www.vdma.eu/en/future-business",
+    "https://www.vdma.eu/en/healthtech",
+    "https://vdma.eu/documents/d/group-34568/vdma-future-business_excerpt_humanoid-robotics-2040_en-2",
+    "https://www.materialise.com/en/industrial/software/partnerships/reseller"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "VDMA e.V. AG Additive Manufacturing founded funding employees revenue",
+   "results": [
+    "https://www.vdma.eu/en/wg-additive-manufacturing",
+    "https://www.crunchbase.com/organization/vdma",
+    "https://www.computer-automation.de/e-mechanics---interfaces-en/vdma--electrical-automation-sees-8--increase-in-revenue.htm",
+    "https://vdma.eu/en/additive-manufacturing",
+    "https://www.druckspiegel.de/HomeEn/News/35675",
+    "https://dealroom.co/lists/additive-manufacturing-startups/",
+    "https://www.all-about-industries.com/vdma-export-growth-a-991b2d713e49a60dd5418b5e7233fb82/",
+    "https://www.photonics.com/Articles/VDMA-German-Robotics-and-Automation-Industry/a71115",
+    "https://www.voxelmatters.com/investment-injection-sets-additive-drives-on-growth-push/",
+    "https://rocketreach.co/vdma-additive-manufacturing-management_b7b98cc2c53a3dbf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com VDMA e.V. AG Additive Manufacturing",
+   "results": [
+    "https://note.com/sankituushin/n/nb4fa8b323d2f",
+    "https://note.com/sfujimura/n/na386ee238b5e",
+    "https://note.com/bostonlungmd/n/n3c611b84ac80",
+    "https://note.com/syokugyosyokai/n/n6e92f0959adb?hl=en",
+    "https://note.com/syokugyosyokai/n/n4af12950ee2f?hl=en",
+    "https://note.com/tatsuya_sabato/n/nfd38b04d9701",
+    "https://note.com/modern_eider5829/n/n4b68f7ac8869"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com VDMA e.V. AG Additive Manufacturing",
+   "results": [
+    "https://x.com/VDMAeu",
+    "https://x.com/VDMAonline",
+    "https://jf.x.com/images/media-preview/2098328191987294558",
+    "https://jf.x.com/images/media-preview/2126796956982706561",
+    "https://x.com/vdmaindia",
+    "https://x.com/VDMAonline/status/989070435370315776",
+    "https://x.com/venturekick/status/1860974638718742627"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com VDMA e.V. AG Additive Manufacturing",
+   "results": [
+    "https://de.linkedin.com/company/vdma-additive-manufacturing",
+    "https://de.linkedin.com/in/karsten-heuser-am",
+    "https://de.linkedin.com/in/irene-skibinski-hassinger-4b6b61100",
+    "https://www.linkedin.com/posts/lzh_looking-for-the-right-platform-to-showcase-activity-7515723991198842881-aWo3",
+    "https://de.linkedin.com/in/christian-seidel-a6b218182/en",
+    "https://de.linkedin.com/in/rohan-rajput-b0923181",
+    "https://de.linkedin.com/in/jens-huebner-am/en",
+    "https://www.linkedin.com/company/vdma/?originalSubdomain=de",
+    "https://de.linkedin.com/in/christoph-hauck-33904a85",
+    "https://www.linkedin.com/company/vdma-additive-manufacturing"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com VDMA e.V. AG Additive Manufacturing",
+   "results": [
+    "https://www.facebook.com/BengaluruTechSummit/posts/on-day-3-of-bengaluru-tech-summit-2026-at-startup-stage-1-the-electric-mobility/1575447527955556/",
+    "https://www.facebook.com/reluxelectric/posts/driving-the-future-of-mobility-with-innovation-leadership-meet-dr-karthikeyan-sa/1623674379769273/",
+    "https://www.facebook.com/industrialautomationmagazine/posts/harting-ceo-philip-harting-joins-vdma-main-board-amid-0-growth-forecasts-the-ev/1670838031710981/",
+    "https://www.facebook.com/NationalStockExchange/posts/marking-25-years-of-listing-on-nse-shri-harsha-kadam-ceo-md-schaeffler-india-ltd/1584488937056533/",
+    "https://www.facebook.com/CmtiBengaluru/posts/on-the-occasion-of-the-65th-foundation-day-of-cmti-we-were-privileged-to-welcome/1004438691960493/",
+    "https://www.facebook.com/middayindia/posts/maharashtra-and-hessen-germany-are-joining-hands-to-drive-sustainable-economic-g/1511436311021981/",
+    "https://www.facebook.com/DahuaHQ/posts/intersolar-europe-2026-is-now-open-day-1-is-live-ready-to-see-how-visible-ai-pow/1536593381831618/",
+    "https://www.facebook.com/mhi_goi/posts/honble-union-minister-shri-h-d-kumaraswamy-inaugurated-the-certified-reference-m/1149059350598263/",
+    "https://www.facebook.com/BYKAdditives/posts/what-does-the-future-of-battery-technology-look-like-the-bavarian-battery-congre/1611841920946931/",
+    "https://www.facebook.com/Eisenwarenmesse/posts/eisenworkshop-2026-delivered-a-strong-premiere-with-real-impact-across-three-day/1409995344262682/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "VDMA e.V. AG Additive Manufacturing note 社長",
+   "results": [
+    "https://www.vdma.eu/en/wg-additive-manufacturing",
+    "https://vdma.eu/en/additive-manufacturing",
+    "https://www.vdma.eu/en-GB/board-additive-manufacturing",
+    "https://www.vdma.eu/de/ag-additive-manufacturing",
+    "https://en.industryarena.com/vdma-ag-am",
+    "https://vdw.de/wp-content/uploads/2024/08/Info_AG-AM.pdf",
+    "https://www.linkedin.com/company/vdma-additive-manufacturing",
+    "https://lrstaging2025.vdma.eu/de/ag-additive-manufacturing",
+    "https://en.industryarena.com/vdma-ag-am/imprint"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "VDMA e.V. AG Additive Manufacturing X 投稿",
+   "results": [
+    "https://www.vdma.eu/en/wg-additive-manufacturing",
+    "https://www.vdma.eu/en/manufacturing-x",
+    "https://vdma.eu/en/additive-manufacturing",
+    "https://www.vdma.eu/en/events-trade-fairs",
+    "https://lrstaging2025.vdma.eu/en/wg-additive-manufacturing",
+    "https://lrstaging2025.vdma.eu/de/ag-additive-manufacturing",
+    "https://www.vdma.eu/c/document_library/get_file?uuid=879808f3-4343-6ed2-f86d-eb0f96fc3c41&groupId=34570",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/vdma-ev.html",
+    "https://www.sciencedirect.com/journal/additive-manufacturing/publish/guide-for-authors",
+    "https://vdw.de/wp-content/uploads/2024/08/Info_AG-AM.pdf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

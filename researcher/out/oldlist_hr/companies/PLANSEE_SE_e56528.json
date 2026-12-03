@@ -1,0 +1,376 @@
+{
+ "name": "PLANSEE SE",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜FORMNEXT案件",
+ "researched_at": "2026-12-03T01:25:36.898608+00:00",
+ "official_url": "https://www.plansee.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Plansee SE - Wikipedia — Plansee SE has 32 sites in 24 countries, [2] of which 12 are also production sites located in Austria, Germany, Switzerland, Japan, United States, France, India, South Korea, China and Bulgaria.",
+    "url": "https://en.wikipedia.org/wiki/Plansee_SE",
+    "pass": 3
+   },
+   {
+    "quote": "プランゼージャパン - Wikipedia — プランゼージャパン （ぷらんぜーじゃぱん、 PLANSEE Japan Ltd.）は、 オーストリア ・ チロル州 のプランゼー社（PLANSEE SE）が100%出資している日本法人。 モリブデン ・ タングステン ・ タンタル ・ ニオブ などの高融点金属材料や加工品を製造・販売している。",
+    "url": "https://ja.wikipedia.org/wiki/プランゼージャパン",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study Report on Plansee SE - DocsLib — Concerned subsidiaries (SE/DI Art. 2 Para. d): ‘Concerned subsidiary or establishment’ means a subsidiary or establishment of a participating company which is proposed to become a subsidiary or establishment of the SE upon its formation.",
+    "url": "https://docslib.org/doc/5670810/case-study-report-on-plansee-se",
+    "pass": 3
+   },
+   {
+    "quote": "Plansee SE - Wikipedia — Plansee SE was founded on 24 June 1921 as Metallwerk Plansee Ges.m.b.H. by the Jewish chemist Paul Schwarzkopf, who came from Prague, and his business partner Richard Kurtz in Reutte.",
+    "url": "https://en.wikipedia.org/wiki/Plansee_SE",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "robert (@plansee) / X 14 followers · 42 following. Joined Jul 2009. See the latest conversations with @plansee",
+    "url": "https://x.com/plansee",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Plansee - LinkedIn With more than 100 years of materials expertise, Plansee combines powder production, metallurgy, component manufacturing and recycling within an integrated value chain.",
+    "url": "https://www.linkedin.com/company/plansee",
+    "pass": 3
+   },
+   {
+    "quote": "Plansee Group - LinkedIn We specialize in the processing of molybdenum and tungsten. Ceratizit processes tungsten carbide into tools. Plansee processes molybdenum and tungsten metals into semifinished products and...",
+    "url": "https://www.linkedin.com/company/plansee-group",
+    "pass": 3
+   },
+   {
+    "quote": "Plansee | LinkedIn Plansee is one of the world's leading manufacturers of products made from molybdenum, tungsten. Our refractory metals, alloys and composites enable demanding applications in semiconductor...",
+    "url": "https://in.linkedin.com/company/plansee",
+    "pass": 3
+   },
+   {
+    "quote": "Plansee Group | LinkedIn Plansee processes molybdenum and tungsten metals into semifinished products and components. The supply of our key raw materials molybdenum and tungsten is also guaranteed.",
+    "url": "https://se.linkedin.com/company/plansee-group",
+    "pass": 3
+   },
+   {
+    "quote": "Isao Nishida - Managing Director at Plansee Japan Ltd. | LinkedInPlansee Group | 経営とガバナンスPlansee Group | Management and Governance Managing Director at Plansee Japan Ltd. · 職歴: Plansee Japan · 学歴: Kansai University · 場所: 日本 · LinkedInのつながり348人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでIsao Nishidaさんのプロフィールを閲覧しましょう。 Aug 27, 2026 · 1997年にCeratizitの営業部門でキャリアをスタートさせ、その後Planseeに移籍した。 取締役として、サプライチェーンマネジメ",
+    "url": "https://jp.linkedin.com/in/isao-nishida-5031617b",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.plansee.com/",
+    "status": "http_403",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Regis_Philbin",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toshin-dental.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Plansee_SE",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%A9%E3%83%B3%E3%82%BC%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=zw1S30HWDLg",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.towa-digital.com/en/case-study/plansee/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.towa-digital.com/case-study/plansee/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.g2.com/what-is-a-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Plansee_Group",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Plansee_SE",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/plansee-group",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://incfact.com/company/planseeusa-franklin-ma/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/plansee",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/plansee",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/plansee-group",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/plansee",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://se.linkedin.com/company/plansee-group",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/isao-nishida-5031617b",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "PLANSEE SE 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "PLANSEE SE 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Regis_Philbin",
+    "https://www.plansee.com/",
+    "https://www.toshin-dental.com/",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.plansee.com/shop/",
+    "https://biz.toyokeizai.net/data/service/detail/id=418"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PLANSEE SE Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Plansee_SE",
+    "https://ja.wikipedia.org/wiki/プランゼージャパン",
+    "https://www.plansee.com/en/company/contact/japan.html",
+    "https://www.youtube.com/watch?v=zw1S30HWDLg",
+    "https://www.bloomberg.com/profile/company/PLANSZ:JP",
+    "https://www.plansee.com/ja/会社情報/連絡先/日本.html",
+    "https://ionimplant.plansee.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PLANSEE SE manufacturing customer case study",
+   "results": [
+    "https://www.plansee.com/en/expertise/manufacturing-and-technology.html",
+    "https://www.towa-digital.com/en/case-study/plansee/",
+    "https://www.plansee.com/en.html",
+    "https://www.towa-digital.com/case-study/plansee/",
+    "https://docslib.org/doc/5670810/case-study-report-on-plansee-se",
+    "https://weblounge.atoss.com/en-gb/industries-and-customers/logistics-and-transportation/plansee-se",
+    "https://www.planview.com/our-customers/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PLANSEE SE white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.seoreseller.com/",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://business.google.com/us/support/become-a-partner/",
+    "https://www.bartendersoftware.com/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PLANSEE SE founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Plansee_Group",
+    "https://en.wikipedia.org/wiki/Plansee_SE",
+    "https://compworth.com/company/plansee-group",
+    "https://incfact.com/company/planseeusa-franklin-ma/",
+    "https://seedtable.com/companies/plansee-group",
+    "https://www.thecompanycheck.com/company/b/plansee/07elduvodv0ts4kes",
+    "https://rocketreach.co/plansee-profile_b453c9a3fc84466b"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com PLANSEE SE",
+   "results": [
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/dashboard",
+    "https://note.com/muratamika2021",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/akiko_saito/n/n73d3b110538d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com PLANSEE SE",
+   "results": [
+    "https://x.com/plansee",
+    "https://x.com/",
+    "https://x.com/NateAtkins_/status/2121320362768298030",
+    "https://x.com/ArthurMacwaters/status/2125800328700604838",
+    "https://x.com/jessesingal/status/2126001388484268365",
+    "https://x.com/EppoTjuchem/status/2127148960976666658",
+    "https://x.com/JonHeyman/status/2127250762116010264"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com PLANSEE SE",
+   "results": [
+    "https://www.linkedin.com/company/plansee",
+    "https://www.linkedin.com/company/plansee-group",
+    "https://in.linkedin.com/company/plansee",
+    "https://se.linkedin.com/company/plansee-group",
+    "https://at.linkedin.com/company/plansee",
+    "https://fr.linkedin.com/company/plansee",
+    "https://kr.linkedin.com/company/plansee"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com PLANSEE SE",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "PLANSEE SE note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://jp.linkedin.com/in/isao-nishida-5031617b",
+    "https://plansee-group.com/ja/company/management-governance",
+    "https://plansee-group.com/en/company/management-governance",
+    "https://www.plansee.com/ja/会社情報.html",
+    "https://business.nikkei.com/atcl/gen/19/00965/112600005/",
+    "https://www.plansee.com/ja.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PLANSEE SE X 投稿",
+   "results": [
+    "https://www.plansee.com/",
+    "https://www.plansee.com/zh.html",
+    "https://www.xvideos.com/?k=素人投稿セックス",
+    "https://tubesafari.com/search/素人-投稿",
+    "https://jp.xhamster.com/search/セックス投稿",
+    "https://www.xvideos.com/tags/素人-投稿"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 6
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）"
+ }
+}

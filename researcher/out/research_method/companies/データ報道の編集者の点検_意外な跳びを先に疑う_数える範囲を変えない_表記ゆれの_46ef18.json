@@ -8,158 +8,158 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-12-01T11:10:43.542543+00:00",
+ "researched_at": "2026-12-03T00:55:17.461045+00:00",
  "evidence": {},
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/tktksan/n/n75c2a6954d4b",
+    "url": "https://en.wikipedia.org/wiki/Proboards",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://proboards.com/help/docs/guide/how-to-use",
+    "status": "http_202",
+    "method": "http"
+   },
+   {
+    "url": "https://support.proboards.com/",
+    "status": "http_202",
+    "method": "http"
+   },
+   {
+    "url": "https://applications.theproboard.org/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kimo9/n/n0eff7679c5b6",
-    "status": "ok",
+    "url": "https://volleytalk.proboards.com/",
+    "status": "http_202",
     "method": "http"
    },
    {
-    "url": "https://note.com/zenai/n/nef29a49ad6c8",
-    "status": "ok",
+    "url": "https://login.proboards.com/login/12690/1",
+    "status": "http_202",
     "method": "http"
    },
    {
-    "url": "https://note.com/a_drop_an/n/n613d77ba2084",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/kazumahorita/n/n12b6515de810",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/legit_minnow1784/n/na06085e612de",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.u-tokyo.ac.jp/content/400296490.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://researchmap.jp/blogs/blog_entries/view/76981/750b5f58a239ef5e651d9548ff5f8c1c",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.help-note.com/hc/ja/articles/42378114041369-note%E3%83%9E%E3%83%8D%E3%83%BC%E3%81%A7%E4%B8%8D%E9%81%A9%E5%88%87%E3%81%AA%E8%A8%98%E4%BA%8B%E3%82%92%E8%A6%8B%E3%81%A4%E3%81%91%E3%81%9F%E5%A0%B4%E5%90%88-%E3%81%A9%E3%81%86%E3%81%99%E3%82%8C%E3%81%B0%E8%89%AF%E3%81%84%E3%81%A7%E3%81%99%E3%81%8B",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://note.com/pokemimi/n/nc4b6cfd25f67",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.facebook.com/lightcafe.co.jp/posts/note-%E3%81%A7%E6%96%B0%E3%81%97%E3%81%84%E8%A8%98%E4%BA%8B%E3%82%92%E5%85%AC%E9%96%8B-salesforce%E6%A1%88%E4%BB%B6%E3%81%A7%E3%81%A4%E3%81%BE%E3%81%A5%E3%81%8D%E3%81%8C%E3%81%A1%E3%81%AA%E8%AA%B2%E9%A1%8C%E3%82%84-%E4%BE%BF%E5%88%A9%E3%81%95%E3%81%AE%E8%A3%8F%E3%81%AB%E3%81%82%E3%82%8B%E8%90%BD%E3%81%A8%E3%81%97%E7%A9%B4%E3%81%A8%E3%81%AF-%E5%A4%B1%E6%95%97%E3%82%92%E7%B5%8C%E9%A8%93%E3%81%97%E3%81%9F%E3%81%8B%E3%82%89%E3%81%93%E3%81%9D%E5%AE%9F%E6%84%9F%E3%81%97%E3%81%9F-%E3%83%AA%E3%82%B9%E3%82%AF%E3%82%92%E6%B8%9B%E3%82%89%E3%81%99%E3%81%9F%E3%82%81%E3%81%AE/1611614460968069/",
+    "url": "https://maps.google.com/",
     "status": "robots_disallowed",
     "method": ""
    },
    {
-    "url": "https://note.com/bunsekiya_tech/n/nd098d6f8c603",
+    "url": "https://support.google.com/maps/answer/6258979?hl=pt-BR&co=GENIE.Platform=Desktop",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://data-viz-lab.com/text-data-cleansing",
+    "url": "https://support.google.com/maps/?hl=sv",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://qiita.com/takatoshiroto/items/ce27adb51e14fba4f3c9",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://shikumika.org/entry/excel-data-cleansing-10steps",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
-    "status": "http_403",
-    "method": "pdf"
-   },
-   {
-    "url": "https://note.com/excel_shukan/n/nf229c8933557",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ngc.nikkei.com/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "http://www.asahi.com/miraimedia/dj/case/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://researchmap.jp/read0200646/misc/21020896",
+    "url": "https://webapps.stackexchange.com/questions/90918/google-maps-how-do-i-start-a-route-that-ive-saved-to-my-maps",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://synapsesocial.com/ja/papers/69a67f1ff353c071a6f0b09a",
+    "url": "https://webapps.stackexchange.com/questions/4438/create-a-google-maps-link-to-a-specific-location",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "http://www.kenkyuu2.net/cgi-biotech2012/biotechforum.cgi?mode=view;Code=8308",
+    "url": "https://support.google.com/maps/answer/2839911?hl=en&co=GENIE.Platform=Desktop",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.murc.jp/wp-json/wp/v2/column_reports/94236/revisions/",
-    "status": "http_404",
-    "method": "http"
-   },
-   {
-    "url": "https://qiita.com/Octoparse_Japan/items/ed284b1860bcd1efce78",
+    "url": "https://www.microsoft.com/en-us/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://datajournalism.com/read/longreads/data-journalism-a-guide-for-editors",
+    "url": "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://gijn.org/stories/developing-a-data-state-of-mind-key-tips-for-editors/",
+    "url": "https://techcommunity.microsoft.com/category/microsoft365/discussions/word",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Stripchat",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://simple.wikipedia.org/wiki/Stripchat",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://strip.chat/user/Live",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://stripchhat.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ja.stripchat.com/?campaignId=domain&userId=bdd7db78ced4d7c68b1415920c54da675ef0e228780ca7c07a3461ce8af9fd2f",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en-us-stripchat.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Data",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/data",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://viewjournal.eu/articles/10.18146/view.332",
-    "status": "network_error:ConnectTimeout",
-    "method": "http"
-   },
-   {
-    "url": "https://shorthand.com/the-craft/outstanding-data-journalism-examples/index.html",
+    "url": "https://data.gov/?dg",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://americanpressinstitute.org/how-data-journalism-is-different/",
+    "url": "https://www.ibm.com/think/topics/data",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.theopennotebook.com/2020/07/28/interrogating-data-a-science-writers-guide-to-data-journalism/",
+    "url": "https://www.microsoft.com/en-us/microsoft-fabric/resources/data-101/what-is-data",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://publicdatasets.dev/",
     "status": "ok",
     "method": "http"
    }
@@ -169,125 +169,152 @@
   {
    "query": "データ報道の編集者の点検（意外な跳びを先に疑う・数える範囲を変えない・表記ゆれの一覧・データの日誌・別の人の再現） site:note.com",
    "results": [
-    "https://note.com/tktksan/n/n75c2a6954d4b",
-    "https://note.com/kimo9/n/n0eff7679c5b6",
-    "https://note.com/zenai/n/nef29a49ad6c8",
-    "https://note.com/a_drop_an/n/n613d77ba2084",
-    "https://note.com/kazumahorita/n/n12b6515de810",
-    "https://note.com/legit_minnow1784/n/na06085e612de",
-    "https://note.com/toino_shoko/n/n1e1161bf069d",
-    "https://note.com/kazukio/n/n2a704557e23c"
+    "https://en.wikipedia.org/wiki/Proboards",
+    "http://proboards.com/help/docs/guide/how-to-use",
+    "https://support.proboards.com/",
+    "https://applications.theproboard.org/",
+    "https://volleytalk.proboards.com/",
+    "https://login.proboards.com/login/12690/1",
+    "https://theproboard.org/",
+    "https://officialfan.proboards.com/board/38/wwe-current",
+    "https://support.proboards.com/board/74/users-members",
+    "http://proboards.forumsland.com/login.php"
    ],
    "engines": [
+    "ddgs:bing",
     "ddgs:google",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 8
+   "n_hits": 30
   },
   {
    "query": "データ報道の編集者の点検（意外な跳びを先に疑う・数える範囲を変えない・表記ゆれの一覧・データの日誌・別の人の再現） note",
    "results": [
-    "https://www.u-tokyo.ac.jp/content/400296490.pdf",
-    "https://researchmap.jp/blogs/blog_entries/view/76981/750b5f58a239ef5e651d9548ff5f8c1c",
-    "https://www.help-note.com/hc/ja/articles/42378114041369-note%E3%83%9E%E3%83%8D%E3%83%BC%E3%81%A7%E4%B8%8D%E9%81%A9%E5%88%87%E3%81%AA%E8%A8%98%E4%BA%8B%E3%82%92%E8%A6%8B%E3%81%A4%E3%81%91%E3%81%9F%E5%A0%B4%E5%90%88-%E3%81%A9%E3%81%86%E3%81%99%E3%82%8C%E3%81%B0%E8%89%AF%E3%81%84%E3%81%A7%E3%81%99%E3%81%8B",
-    "https://note.com/pokemimi/n/nc4b6cfd25f67",
-    "https://www.facebook.com/lightcafe.co.jp/posts/note-%E3%81%A7%E6%96%B0%E3%81%97%E3%81%84%E8%A8%98%E4%BA%8B%E3%82%92%E5%85%AC%E9%96%8B-salesforce%E6%A1%88%E4%BB%B6%E3%81%A7%E3%81%A4%E3%81%BE%E3%81%A5%E3%81%8D%E3%81%8C%E3%81%A1%E3%81%AA%E8%AA%B2%E9%A1%8C%E3%82%84-%E4%BE%BF%E5%88%A9%E3%81%95%E3%81%AE%E8%A3%8F%E3%81%AB%E3%81%82%E3%82%8B%E8%90%BD%E3%81%A8%E3%81%97%E7%A9%B4%E3%81%A8%E3%81%AF-%E5%A4%B1%E6%95%97%E3%82%92%E7%B5%8C%E9%A8%93%E3%81%97%E3%81%9F%E3%81%8B%E3%82%89%E3%81%93%E3%81%9D%E5%AE%9F%E6%84%9F%E3%81%97%E3%81%9F-%E3%83%AA%E3%82%B9%E3%82%AF%E3%82%92%E6%B8%9B%E3%82%89%E3%81%99%E3%81%9F%E3%82%81%E3%81%AE/1611614460968069/",
-    "https://note.com/bunsekiya_tech/n/nd098d6f8c603",
-    "https://note.com/nice_moraea8655/n/nae8fef64f8e0",
-    "https://dynasoft.co.jp/post/26054917623",
-    "https://note.com/lovely_mole373/n/n8df94417210a"
+    "https://maps.google.com/",
+    "https://support.google.com/maps/answer/6258979?hl=pt-BR&co=GENIE.Platform=Desktop",
+    "https://support.google.com/maps/?hl=sv",
+    "https://webapps.stackexchange.com/questions/90918/google-maps-how-do-i-start-a-route-that-ive-saved-to-my-maps",
+    "https://webapps.stackexchange.com/questions/4438/create-a-google-maps-link-to-a-specific-location",
+    "https://support.google.com/maps/answer/2839911?hl=en&co=GENIE.Platform=Desktop",
+    "https://support.google.com/maps/?hl=ro",
+    "https://support.google.com/maps/answer/144349?hl=en&co=GENIE.Platform=Android",
+    "https://support.google.com/maps/thread/6314345/how-do-you-make-google-maps-open-up-to-a-specific-location?hl=en",
+    "https://support.google.com/maps/answer/7055486?hl=en&co=GENIE.Platform=Android"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
    ],
-   "n_hits": 9
+   "n_hits": 30
   },
   {
    "query": "データ報道の編集者の点検（意外な跳びを先に疑う・数える範囲を変えない・表記ゆれの一覧・データの日誌・別の人の再現） やり方",
    "results": [
-    "https://data-viz-lab.com/text-data-cleansing",
-    "https://qiita.com/takatoshiroto/items/ce27adb51e14fba4f3c9",
-    "https://shikumika.org/entry/excel-data-cleansing-10steps",
-    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
-    "https://note.com/excel_shukan/n/nf229c8933557",
-    "https://ngc.nikkei.com/",
-    "https://aismiley.co.jp/ai_news/how-to-date-cleansing/",
-    "http://www.japangreen.tv/journal/cheat_neutral03.html",
-    "https://peopledot.co.jp/insight/explaining-dive-into-time-series-anomaly-detection02"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "データ報道の編集者の点検（意外な跳びを先に疑う・数える範囲を変えない・表記ゆれの一覧・データの日誌・別の人の再現） 事例",
-   "results": [
-    "http://www.asahi.com/miraimedia/dj/case/",
-    "https://researchmap.jp/read0200646/misc/21020896",
-    "https://synapsesocial.com/ja/papers/69a67f1ff353c071a6f0b09a",
-    "http://www.kenkyuu2.net/cgi-biotech2012/biotechforum.cgi?mode=view;Code=8308",
-    "https://www.murc.jp/wp-json/wp/v2/column_reports/94236/revisions",
-    "https://qiita.com/Octoparse_Japan/items/ed284b1860bcd1efce78",
-    "https://analytics.leverages.jp/entry/2025/01/20/160000",
-    "https://www.ntv.co.jp/",
-    "https://www.adep.jp/public/img/21.pdf"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "data journalism editors checklist verify surprising results data diary backstop",
-   "results": [
-    "https://datajournalism.com/read/longreads/data-journalism-a-guide-for-editors",
-    "https://gijn.org/stories/developing-a-data-state-of-mind-key-tips-for-editors/",
-    "https://viewjournal.eu/articles/10.18146/view.332",
-    "https://shorthand.com/the-craft/outstanding-data-journalism-examples/index.html",
-    "https://www.youtube.com/watch?v=u0KrAESsDAc",
-    "https://americanpressinstitute.org/how-data-journalism-is-different/",
-    "https://www.theopennotebook.com/2020/07/28/interrogating-data-a-science-writers-guide-to-data-journalism/",
-    "https://www.researchgate.net/publication/384480743_Data_Journalism_Digital_Verification_and_AI_The_Case_for_Newsroom_Convergence",
-    "https://www.ire.org/2018/03/10/how-to-build-a-bulletproof-data-story/",
-    "https://datajournalism.com/read/handbook/verification-2/5-investigating-with-databases-verifying-data-quality"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "site:note.com データ報道の編集者の点検（意外な跳びを先に疑う・数える範囲を変えない・表記ゆれの一覧・データの日誌・別の人の再現）",
-   "results": [
-    "https://note.com/fujikawa/n/n1194125d4c6a",
-    "https://note.com/ichi_twnovel/n/n56533998f7d3",
-    "https://note.com/kusajima888/n/n8d368043c5b6",
-    "https://note.com/kusajima888/n/ne8c071b18737",
-    "https://note.com/kagawatomo/n/n82d6ebfa2926",
-    "https://note.com/ideal_lynx1277/n/ne45b5ae813ed",
-    "https://note.com/platypus2000jp/n/n4d2adfe23136",
-    "https://note.com/ocaml/n/n8b838ecd894f",
-    "https://note.com/huge_kamaitachi/n/n13b33e5dc981",
-    "https://note.com/dakudhigura/n/n699b7597dbca"
+    "https://www.microsoft.com/en-us/",
+    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "https://techcommunity.microsoft.com/category/microsoft365/discussions/word",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128",
+    "https://techcommunity.microsoft.com/category/windows/discussions/windowsinsiderprogram",
+    "https://support.microsoft.com/en-us/forms/sign-in-to-microsoft-forms",
+    "https://techcommunity.microsoft.com/category/Azure"
    ],
    "engines": [
     "ddgs:google",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
    "n_hits": 17
   },
   {
+   "query": "データ報道の編集者の点検（意外な跳びを先に疑う・数える範囲を変えない・表記ゆれの一覧・データの日誌・別の人の再現） 事例",
+   "results": [
+    "https://en.wikipedia.org/wiki/Stripchat",
+    "https://simple.wikipedia.org/wiki/Stripchat",
+    "https://strip.chat/user/Live",
+    "https://stripchhat.com/",
+    "https://www.stripschat.com/",
+    "https://en-us-stripchat.com/",
+    "https://stripchat.nl/",
+    "https://stripchat.website/",
+    "https://stripchat.app/model-registration",
+    "https://chatib.io/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "data journalism editors checklist verify surprising results data diary backstop",
+   "results": [
+    "https://en.wikipedia.org/wiki/Data",
+    "https://www.merriam-webster.com/dictionary/data",
+    "https://data.gov/?dg",
+    "https://www.ibm.com/think/topics/data",
+    "https://www.microsoft.com/en-us/microsoft-fabric/resources/data-101/what-is-data",
+    "https://publicdatasets.dev/",
+    "https://www.comptia.org/en-us/certifications/data/",
+    "https://catalog.data.gov/",
+    "https://opendata.elpasotexas.gov/",
+    "https://www.globaltechcouncil.org/data-science/what-is-data/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com データ報道の編集者の点検（意外な跳びを先に疑う・数える範囲を変えない・表記ゆれの一覧・データの日誌・別の人の再現）",
+   "results": [
+    "https://www.microsoft.com/",
+    "https://account.microsoft.com/account-checkup",
+    "https://myaccount.microsoft.com/services",
+    "https://m365.cloud.microsoft/",
+    "https://www.microsoft.com/en-us/",
+    "https://account.microsoft.com/account",
+    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "https://apps.microsoft.com/",
+    "https://myaccount.microsoft.com/",
+    "https://outlook.cloud.microsoft/mail/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
    "query": "site:x.com データ報道の編集者の点検（意外な跳びを先に疑う・数える範囲を変えない・表記ゆれの一覧・データの日誌・別の人の再現）",
    "results": [
-    "https://x.com/tmaita77/status/2089212837898093018",
-    "https://x.com/i/trending/2069044018789376015",
-    "https://x.com/i/trending/2069289924701106197",
-    "https://x.com/nkinvestigation",
-    "https://x.com/aritayoshifu/status/2117059543532511347",
-    "https://x.com/_y_u_ki_yu_k_i_/status/2119037405181379021",
-    "https://x.com/saito_kentaro_/status/2120151733682749780"
+    "https://en.m.wikipedia.org/wiki/University_of_Washington",
+    "https://admit.washington.edu/Apply/",
+    "https://grad.uw.edu/prospective-students/how-to-apply/apply-now/",
+    "https://www.washington.edu/",
+    "https://it.uw.edu/summary/myuw/",
+    "https://advising.uw.edu/degree-overview/majors/list-of-undergraduate-majors/",
+    "https://lib.uw.edu/",
+    "https://www.uwmedicine.org/",
+    "https://admit.washington.edu/Contact/",
+    "https://nursing.uw.edu/academics/bsn/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com データ報道の編集者の点検（意外な跳びを先に疑う・数える範囲を変えない・表記ゆれの一覧・データの日誌・別の人の再現）",
+   "results": [
+    "https://www.adam4adam.com/",
+    "https://www.adam4adamsfw.com/",
+    "https://m.adam4adam.com/registration",
+    "https://www.adam4adam.com/members/online/nearme",
+    "https://www.facebook.com/Adam4Adam/",
+    "https://adam4adam.zendesk.com/hc/en-us",
+    "https://www.adam4adam.com/members/online/location"
    ],
    "engines": [
     "ddgs:google"
@@ -295,99 +322,71 @@
    "n_hits": 7
   },
   {
-   "query": "site:linkedin.com データ報道の編集者の点検（意外な跳びを先に疑う・数える範囲を変えない・表記ゆれの一覧・データの日誌・別の人の再現）",
-   "results": [
-    "https://www.linkedin.com/in/masaaki-moribayashi-1a54a5/",
-    "https://jp.linkedin.com/in/yuichiro-kanematsu-40ba6a65",
-    "https://in.linkedin.com/in/siddharthkumar-global",
-    "https://jp.linkedin.com/pulse/physical-ai-drive-worlds-biggest-network-refresh-cycle-eino-8yrse?tl=ja",
-    "https://jp.linkedin.com/in/takashi-higuchi-561353360",
-    "https://jp.linkedin.com/in/hiroaki-kuramae",
-    "https://jp.linkedin.com/in/yuri-shiono",
-    "https://jp.linkedin.com/jobs/view/%E3%80%90%E5%B7%9D%E8%B6%8A%EF%BC%8F%E5%B8%82%E5%BD%B9%E6%89%80%E7%B5%8C%E9%A8%93%E3%82%92%E6%B4%BB%E3%81%8B%E3%81%99%E3%80%91%E5%9B%BA%E5%AE%9A%E8%B3%87%E7%94%A3%E7%A8%8E%E8%A9%95%E4%BE%A1%E6%94%AF%E6%8F%B4%EF%BC%88%E8%87%AA%E6%B2%BB%E4%BD%93%E5%90%91%E3%81%91%EF%BC%89%E3%83%88%E3%83%A8%E3%82%BFg%EF%BC%8F%E7%AA%93%E5%8F%A3%E5%AF%BE%E5%BF%9C%E7%84%A1%EF%BC%8F%E8%87%AA%E6%B2%BB%E4%BD%93%E5%87%BA%E8%BA%AB%E8%80%85%E6%B4%BB%E8%BA%8D-at-doda-%E3%83%87%E3%83%A5%E3%83%BC%E3%83%80-4489106352",
-    "https://jp.linkedin.com/in/keisuke-miyamoto-b70718205",
-    "https://jp.linkedin.com/in/mayo-tomioka-mba-b4731711"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
    "query": "site:facebook.com データ報道の編集者の点検（意外な跳びを先に疑う・数える範囲を変えない・表記ゆれの一覧・データの日誌・別の人の再現）",
    "results": [
-    "https://www.facebook.com/takako.daichi/posts/%E5%86%8D%E5%BA%A6%E3%81%AE%E7%99%BA%E4%BF%A1%E3%81%82%E3%81%BE%E3%82%8A%E3%81%AB%E3%82%82%E8%A1%8C%E3%81%8D%E9%81%8E%E3%81%8E%E3%81%9F%E6%9A%B4%E5%8A%9B%E7%9A%84%E3%81%AA%E8%A8%80%E8%91%89%E9%81%A3%E3%81%84%E3%81%AB%E3%82%88%E3%82%8B%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88%E3%82%84%E3%83%A1%E3%83%BC%E3%83%AB%E3%81%8C%E5%AF%84%E3%81%9B%E3%82%89%E3%82%8C%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99%E4%BD%95%E3%82%88%E3%82%8A%E3%82%82%E6%86%B6%E6%B8%AC%E3%82%84%E6%8E%A8%E5%AF%9F%E3%81%AB%E3%82%88%E3%82%8B%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88%E3%82%92%E3%81%82%E3%81%9F%E3%81%8B%E3%82%82%E4%BA%8B%E5%AE%9F%E3%81%AE%E3%82%88%E3%81%86%E3%81%AB%E6%8B%A1%E6%95%A3%E3%81%95%E3%82%8C%E3%82%8B%E3%81%93%E3%81%A8%E3%81%AF%E5%BF%83/3243219439187693/",
-    "https://www.facebook.com/koichan88/posts/%E3%82%A4%E3%82%BF%E3%83%AA%E3%82%A2%E5%BD%93%E5%B1%80meta%E3%81%B88%E5%84%84500%E4%B8%87%E3%83%A6%E3%83%BC%E3%83%AD%E3%81%AE%E5%88%B6%E8%A3%81%E9%87%91facebook%E3%81%8C%E5%90%8C%E6%84%8F%E3%81%AA%E3%81%8F%E5%86%99%E7%9C%9F%E5%8B%95%E7%94%BB%E3%81%B8%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%82%A4%E3%82%BF%E3%83%AA%E3%82%A2%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E4%BF%9D%E8%AD%B7%E5%BD%93%E5%B1%80garante%E3%81%AF2026%E5%B9%B411%E6%9C%8814%E6%97%A5met/1796411001922490/",
-    "https://www.facebook.com/photo.php?fbid=1505264861743772&set=a.303466415256962&type=3",
-    "https://www.facebook.com/yasuomi.sawa/",
-    "https://www.facebook.com/koichan88/posts/lovable%E3%81%A7%E4%BD%9C%E3%82%89%E3%82%8C%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%83%91%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%88%E6%83%85%E5%A0%B1%E3%81%AA%E3%81%A9%E5%A4%9A%E6%95%B0%E3%81%AE%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E3%81%8C%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E4%B8%8D%E8%A6%81%E3%81%A7%E9%96%B2%E8%A6%A7%E5%8F%AF%E8%83%BD%E3%81%AB%E8%AA%BF%E6%9F%BB%E4%BC%9A%E7%A4%BEcrissy-field%E3%81%8Clovable%E3%81%A7%E4%BD%9C%E3%82%89%E3%82%8C%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E5%A4%9A%E3%81%8F%E3%81%A7/1796759718554285/",
-    "https://www.facebook.com/JapanDownSyndromeSociety/posts/php%E3%81%AE%E8%84%86%E5%BC%B1%E6%80%A7%E5%AF%BE%E5%BF%9C%E3%81%AB%E4%BC%B4%E3%81%86web%E3%82%B5%E3%82%A4%E3%83%88%E4%B8%80%E9%83%A8%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84%E3%81%AE%E4%B8%80%E6%99%82%E5%81%9C%E6%AD%A2%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E5%90%84%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%81%A7%E5%A0%B1%E9%81%93%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E9%80%9A%E3%82%8A%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0%E8%A8%80%E8%AA%9Ephp%E3%81%AB%E3%81%8A%E3%81%84%E3%81%A6%E6%B7%B1%E5%88%BB%E3%81%AA%E8%84%86%E5%BC%B1%E6%80%A7%E3%81%8C%E7%A2%BA%E8%AA%8D%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F/1133394422531981/",
-    "https://www.facebook.com/photo.php?fbid=1505226541747604&set=a.303466415256962&type=3",
-    "https://www.facebook.com/KeioBusinessSchool1962/posts/20260413-%E8%8A%A6%E6%BE%A4%E5%85%88%E7%94%9F%E3%81%8C%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E3%81%A8%E3%81%97%E3%81%A6%E5%8A%A0%E3%82%8F%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%83%81%E3%83%BC%E3%83%A0%E3%81%AE%E7%A0%94%E7%A9%B6%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%E3%82%A8%E3%82%B3%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%83%8F%E3%83%A9%E3%82%B9%E3%83%A1%E3%83%B3%E3%83%88%E8%AA%BF%E6%9F%BB%E3%82%92%E5%AE%9F%E6%96%BD%E8%B5%B7%E6%A5%AD%E5%AE%B6%E8%AA%BF%E6%9F%BB%E3%81%A73%E5%89%B2%E3%81%8C%E3%83%8F%E3%83%A9%E3%82%B9%E3%83%A1%E3%83%B3%E3%83%88%E7%B5%8C%E9%A8%93%E5%A4%9A%E6%A7%98/1393643085898583/",
-    "https://www.facebook.com/datatimes/posts/-%E5%85%88%E9%80%B1%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E3%81%98%E3%81%8B%E3%82%933%E6%9C%AC%E3%81%BE%E3%81%A8%E3%82%8110%E6%9C%8811%E6%97%A5%E3%81%8B%E3%82%8917%E6%97%A5%E3%81%AB%E3%81%8B%E3%81%91%E3%81%A6%E5%85%AC%E9%96%8B%E3%81%95%E3%82%8C%E3%81%9F3%E6%9C%AC%E3%81%AE%E8%A8%98%E4%BA%8B%E3%82%92%E7%9F%AD%E4%BF%A1%E3%81%A7%E3%81%8A%E5%B1%8A%E3%81%91%E3%81%97%E3%81%BE%E3%81%99%E8%87%AA%E5%88%86%E3%81%AE%E5%A3%B0%E3%81%A7%E6%AD%8C%E3%81%86ai%E7%84%A1%E6%96%99%E3%81%A7%E3%81%A7%E3%81%8D%E3%82%8Byoutube%E7%BF%BB%E8%A8%B3%E3%81%9D%E3%81%97%E3%81%A6%E5%AD%A6%E6%AD%B4/1483612537203202/",
-    "https://www.facebook.com/photo.php?fbid=1622275193246702&set=a.665827322224832&type=3"
+    "https://www.growthunhinged.com/p/2026-claude-code-gtm-report",
+    "https://dev.to/danishashko/claude-code-for-growth-marketing-hell-yeah-i7i",
+    "https://growthmethod.com/claude-code-guide-marketers/",
+    "https://enterprisedna.co/resources/news/claude-code-25-billion-arr-anthropic-2026/",
+    "https://medium.com/@OzairImranDigitalMarketer/how-claude-and-claude-code-are-changing-performance-marketing-in-2026-d92049f81229",
+    "https://www.gtm8020.com/blog/claude-code-marketing-leaders",
+    "https://x.com/i/status/2039342079957164145",
+    "https://www.founderland.ai/articles/anthropics-claude-code-hits-1b-revenue-fastest-ai-tool-ever-mi9d3b19",
+    "https://chatforest.com/guides/claude-code-market-leader-2-5-billion-revenue/",
+    "https://news.ycombinator.com/item?id=47505768"
    ],
    "engines": [
     "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google",
+    "ddgs:yahoo"
    ],
-   "n_hits": 17
+   "n_hits": 30
   },
   {
    "query": "データ報道の編集者の点検（意外な跳びを先に疑う・数える範囲を変えない・表記ゆれの一覧・データの日誌・別の人の再現） note 社長",
    "results": [
-    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
-    "https://wired.jp/preview/story/6a4a11f31cbf120000caa134",
-    "https://note.com/neos_jp/rss",
-    "https://itokumi.com/html/07.html",
-    "https://nisimino.exblog.jp/36652685/",
-    "https://www.japangreen.tv/journal/cheat_neutral03.html",
-    "https://www.mext.go.jp/content/20220715-mxt_tokubetu01-100002983_1.pdf",
-    "https://membersmedia.m3.com/articles/1749",
-    "https://www.nara-edu.ac.jp/IPC/ICTkenshuText_150511.pdf"
+    "https://gccsatx.com/hymns/victory-in-jesus/",
+    "https://www.azlyrics.com/lyrics/michaelwsmith/victoryinjesus.html",
+    "https://www.azlyrics.com/lyrics/stevencurtischapman/victoryinjesus.html",
+    "https://genius.com/Bart-millard-victory-in-jesus-lyrics",
+    "https://www.songlyrics.com/tony-weeks/victory-in-jesus-lyrics/",
+    "https://www.hymnallibrary.org/hymns/victory-in-jesus-i-heard-an-old-old-story/",
+    "https://www.songlyrics.com/michael-w-smith/victory-in-jesus-lyrics/",
+    "https://devonshirechurch.org/lyrics/",
+    "https://genius.com/Acappella-victory-in-jesus-lyrics",
+    "https://www.godtube.com/popular-hymns/victory-in-jesus/"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:google",
+    "ddgs:yahoo"
    ],
-   "n_hits": 9
+   "n_hits": 20
   },
   {
    "query": "データ報道の編集者の点検（意外な跳びを先に疑う・数える範囲を変えない・表記ゆれの一覧・データの日誌・別の人の再現） X 投稿",
    "results": [
-    "https://x.com/datachain_jp/media",
-    "https://wired.jp/preview/story/6a4a11f31cbf120000caa134",
-    "https://news.google.com/read/CBMiVEFVX3lxTFAxMkNtUjhuUzMyOGc4TnVIUUpfdkg3UGx3dDZLQXlXSTJBdWNVcnQ1UzBTVVhDb1Ytd2lBQW9Jc2todU16UjE4ck5wUFhiRURhZWU4RA?hl=ja&gl=JP&ceid=JP%3Aja",
-    "https://cir.nii.ac.jp/crid/1362825893666369664",
-    "https://membersmedia.m3.com/articles/1749",
-    "https://digitallife.tokyo/archives/IMG_10299.html",
-    "https://www.adep.jp/public/img/21.pdf",
-    "https://www.seinan-gu.ac.jp/jyukensei/document_request/ooneph000000g67s-att/2026mondai.pdf"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 8
-  },
-  {
-   "query": "data journalism editors checklist verify surprising results data diary backstop site:linkedin.com",
-   "results": [
-    "https://www.linkedin.com/in/jenniferreingold",
-    "https://uk.linkedin.com/in/tim-den-dekker",
-    "https://www.linkedin.com/in/ravipuri",
-    "https://uk.linkedin.com/in/nick-shanagher-0583249",
-    "https://www.linkedin.com/advice/1/what-best-ways-validate-verify-data-effective",
-    "https://www.linkedin.com/advice/1/your-data-analysis-just-produced-surprising-results-qyuue",
-    "https://uk.linkedin.com/in/amanda-farnsworth-33555018",
-    "https://www.linkedin.com/advice/0/what-do-you-your-data-analysis-leads-unexpected-results-jmy2f",
-    "https://www.linkedin.com/advice/0/what-best-ways-verify-statistics-skills-journalism-sortf",
-    "https://www.linkedin.com/advice/3/what-steps-analyze-data-news-story-skills-journalism-moelc"
+    "https://www.websudoku.com/",
+    "https://www.thedaonline.com/culture/puzzle_answers/",
+    "https://www.thedaonline.com/find_a_paper/",
+    "https://www.thedaonline.com/culture/chill_page/",
+    "https://www.thedaonline.com/culture/puzzle_answers/sudoku-answers--august-21/image_dbc8b72a-01e6-11ef-9039-0b52719a8a7f.html",
+    "https://www.thedaonline.com/culture/puzzle_answers/sudoku-answer-09-15-17/image_5bc5e06e-99c6-11e7-8952-03b4aa47b917.html",
+    "https://www.thedaonline.com/homecoming/meet-the-2025-homecoming-court/article_08a30225-a9ad-4741-a323-f94221c01f74.html",
+    "https://www.thedaonline.com/culture/puzzle_answers/sudoku-answers-august-19-2021/image_7e73184a-0040-11ec-b439-5be3d339b2ee.html",
+    "https://www.thedaonline.com/u92blog/mountaineers-host-unbeaten-temple-in-early-season-test/article_a79b76cb-2f4b-5240-9573-700e728ee998.html",
+    "https://www.thedaonline.com/arts_and_entertainment/yankee-candle-releases-collegiate-line-wvu-candle/article_74bd1502-32d6-11e3-a6e1-001a4bcf6878.html"
    ],
    "engines": [
     "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 11
+   "n_hits": 20
+  },
+  {
+   "query": "data journalism editors checklist verify surprising results data diary backstop site:linkedin.com",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   }
  ],
  "missing": {
@@ -398,6 +397,6 @@
   "実例": "記載なし（読んだ30頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 7,
+ "runs": 8,
  "first_researched_at": "2026-11-07T22:00:42.471780+00:00"
 }

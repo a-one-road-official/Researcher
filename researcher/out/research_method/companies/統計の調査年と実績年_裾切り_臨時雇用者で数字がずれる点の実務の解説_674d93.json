@@ -8,7 +8,7 @@
  ],
  "context": "一次情報の探し方",
  "kind": "market",
- "researched_at": "2026-12-01T09:33:46.097372+00:00",
+ "researched_at": "2026-12-03T00:53:02.351010+00:00",
  "evidence": {},
  "figures": {},
  "checked": {
@@ -19,17 +19,12 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/yoshi993/n/n24c3dbc880aa",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/data_pn/n/n3a33a9120a47",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/real_iguana8000/n/nb1cb5a88ce14",
+    "url": "https://note.com/yoshi993/n/n24c3dbc880aa",
     "status": "ok",
     "method": "http"
    },
@@ -39,17 +34,32 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/yoshi993/n/n95e654ef41d0",
+    "url": "https://note.com/real_iguana8000/n/nb1cb5a88ce14",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/hrm_selevari/n/n11ed91f14a30",
+    "url": "https://note.com/good_poppy696/n/nab4cdc77186d",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.stat.go.jp/info/kenkyu/kkj/pdf/bunkagiji02-1.pdf",
+    "url": "https://note.com/keisemi/n/naf14ab3c9062",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/goto_finance/n/n56c063ba82ec",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tufspress/n/n54a291268bab",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/rikatsuyou/pdf/junior_manual23_1.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -59,42 +69,17 @@
     "method": "http"
    },
    {
-    "url": "https://www.bbc.com/japanese/articles/c4gl2994d71o",
+    "url": "https://www.jichiken.jp/article/0116/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/saboten99/n/naf736d6a5c96",
+    "url": "https://www.stat.go.jp/training/2kenkyu/2-2-old.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.jil.go.jp/institute/zassi/backnumber/2022/special/pdf/056-057.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.stat.go.jp/data/roudou/pdf/hndbk5_2.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.mhlw.go.jp/toukei/list/43-1d.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.smtb.jp/personal/column/market-column/sera-column_72",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.m2j.co.jp/market/report/50763",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.soumu.go.jp/main_content/000293001.pdf",
+    "url": "https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001840596.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -104,27 +89,37 @@
     "method": "http"
    },
    {
-    "url": "https://www.stat.go.jp/training/2kenkyu/2-2-old.html",
+    "url": "https://www.cirje.e.u-tokyo.ac.jp/research/reports/R-15-1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jil.go.jp/institute/zassi/backnumber/2025/06/pdf/025-039.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nira.or.jp/pdf/0803kawaguchi.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.soumu.go.jp/main_content/000605455.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://digitalkodomo.jp/kids-study/tanoshii/toukei/c/h-fraud.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.mhlw.go.jp/content/10700000/000594241.pdf",
+    "url": "https://www.dir.co.jp/report/column/20220202_010800.html",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    },
    {
-    "url": "https://www.jsest.jp/wp-content/uploads/taikai/2016/2016proceedings.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www3.boj.or.jp/josa/past_release/chosa199605e.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.pref.oita.jp/uploaded/life/7491_9770_misc.pdf",
+    "url": "https://www.soumu.go.jp/main_content/000623516.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -134,17 +129,22 @@
     "method": "pdf"
    },
    {
+    "url": "https://www.stat.go.jp/data/roudou/10.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://www.stat.go.jp/english/info/guide/2025pamphlet.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.census.gov/programs-surveys/abs/technical-documentation/methodology.html",
+    "url": "https://www.census.gov/programs-surveys/popest/about/faq.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.e-census2026.go.jp/en/",
+    "url": "https://www.demographic-research.org/articles/volume/32/26",
     "status": "ok",
     "method": "http"
    },
@@ -154,12 +154,12 @@
     "method": "http"
    },
    {
-    "url": "https://dsbb.imf.org/sddsplus/dqaf-base/country/JPN/category/POP00",
+    "url": "https://usa.ipums.org/usa-action/revisions",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.demographic-research.org/articles/volume/32/26",
+    "url": "https://files.gao.gov/reports/GAO-25-107160/index.html",
     "status": "ok",
     "method": "http"
    }
@@ -170,13 +170,13 @@
    "query": "統計の調査年と実績年・裾切り・臨時雇用者で数字がずれる点の実務の解説 site:note.com",
    "results": [
     "https://note.com/bearcapital/n/n4f3d135558b3",
-    "https://note.com/yoshi993/n/n24c3dbc880aa",
     "https://note.com/data_pn/n/n3a33a9120a47",
-    "https://note.com/real_iguana8000/n/nb1cb5a88ce14",
+    "https://note.com/yoshi993/n/n24c3dbc880aa",
     "https://note.com/good_poppy696/n/n4f00eca6d7e1",
-    "https://note.com/yoshi993/n/n95e654ef41d0",
-    "https://note.com/shindo_kento/n/n0ba07200a861",
-    "https://note.com/good_poppy696/n/nab4cdc77186d"
+    "https://note.com/real_iguana8000/n/nb1cb5a88ce14",
+    "https://note.com/good_poppy696/n/nab4cdc77186d",
+    "https://note.com/yoshi993/n/n23319afbc4e7",
+    "https://note.com/yoshi993/n/n95e654ef41d0"
    ],
    "engines": [
     "ddgs:google",
@@ -187,15 +187,15 @@
   {
    "query": "統計の調査年と実績年・裾切り・臨時雇用者で数字がずれる点の実務の解説 note",
    "results": [
-    "https://note.com/hrm_selevari/n/n11ed91f14a30",
-    "https://www.stat.go.jp/info/kenkyu/kkj/pdf/bunkagiji02-1.pdf",
+    "https://note.com/keisemi/n/naf14ab3c9062",
+    "https://note.com/goto_finance/n/n56c063ba82ec",
+    "https://note.com/tufspress/n/n54a291268bab",
+    "https://www.stat.go.jp/rikatsuyou/pdf/junior_manual23_1.pdf",
     "https://note.com/tnishimaki/n/ndbaaed8d02be",
-    "https://www.bbc.com/japanese/articles/c4gl2994d71o",
-    "https://note.com/saboten99/n/naf736d6a5c96",
-    "https://www.jil.go.jp/institute/zassi/backnumber/2022/special/pdf/056-057.pdf",
-    "https://www.dir.co.jp/report/research/economics/usa/20251114_025414.pdf",
-    "https://www.boj.or.jp/research/brp/ron_2017/data/ron170428a.pdf",
-    "https://note.com/wsnavi/n/nfb284b0f69f5",
+    "https://www.jichiken.jp/article/0116/",
+    "https://www.soumu.go.jp/main_content/001010938.pdf",
+    "https://www.youtube.com/watch?v=kQ1x79mMD_E",
+    "https://www.jstat.or.jp/toukei_y24/editinal_note/",
     "https://www.soumu.go.jp/main_content/000623516.pdf"
    ],
    "engines": [
@@ -207,16 +207,16 @@
   {
    "query": "統計の調査年と実績年・裾切り・臨時雇用者で数字がずれる点の実務の解説 やり方",
    "results": [
-    "https://www.stat.go.jp/data/roudou/pdf/hndbk5_2.pdf",
-    "https://www.mhlw.go.jp/toukei/list/43-1d.html",
-    "https://www.youtube.com/watch?v=AX7nENl0h7s",
-    "https://www.smtb.jp/personal/column/market-column/sera-column_72",
-    "https://www.m2j.co.jp/market/report/50763",
-    "https://www.soumu.go.jp/main_content/000293001.pdf",
-    "https://www.jil.go.jp/institute/zassi/backnumber/2022/special/pdf/056-057.pdf",
+    "https://www.stat.go.jp/training/2kenkyu/2-2-old.html",
+    "https://www.jichiken.jp/article/0116/",
+    "https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001840596.pdf",
+    "https://www.youtube.com/watch?v=Q8ByWPOwnUo",
     "https://www.jstat.or.jp/toukei_y24/editinal_note/",
-    "https://www.bbc.com/japanese/articles/c4gl2994d71o",
-    "https://www.pref.oita.jp/uploaded/life/7491_9770_misc.pdf"
+    "https://www.cirje.e.u-tokyo.ac.jp/research/reports/R-15-1.pdf",
+    "https://www.jil.go.jp/institute/zassi/backnumber/2025/06/pdf/025-039.pdf",
+    "https://www.nira.or.jp/pdf/0803kawaguchi.pdf",
+    "https://www.soumu.go.jp/main_content/000819396.pdf",
+    "https://www.stat.go.jp/info/kenkyu/kkj/pdf/bunkagiji02-1.pdf"
    ],
    "engines": [
     "ddgs:bing",
@@ -228,15 +228,15 @@
    "query": "統計の調査年と実績年・裾切り・臨時雇用者で数字がずれる点の実務の解説 事例",
    "results": [
     "https://www.stat.go.jp/training/2kenkyu/2-2-old.html",
+    "https://www.jichiken.jp/article/0116/",
     "https://www.jstat.or.jp/toukei_y24/editinal_note/",
-    "https://www.soumu.go.jp/main_content/000293001.pdf",
-    "https://www.jil.go.jp/institute/zassi/backnumber/2022/special/pdf/056-057.pdf",
-    "https://www.mhlw.go.jp/content/10700000/000594241.pdf",
-    "https://www.bbc.com/japanese/articles/c4gl2994d71o",
-    "https://www.smtb.jp/personal/column/market-column/sera-column_72",
-    "https://www.jsest.jp/wp-content/uploads/taikai/2016/2016proceedings.pdf",
-    "https://www3.boj.or.jp/josa/past_release/chosa199605e.pdf",
-    "https://www.pref.oita.jp/uploaded/life/7491_9770_misc.pdf"
+    "https://www.soumu.go.jp/main_content/000605455.pdf",
+    "https://www.jil.go.jp/institute/zassi/backnumber/2025/06/pdf/025-039.pdf",
+    "https://www.youtube.com/watch?v=kQ1x79mMD_E",
+    "https://digitalkodomo.jp/kids-study/tanoshii/toukei/c/h-fraud.html",
+    "https://www.dir.co.jp/report/column/20220202_010800.html",
+    "https://www.nira.or.jp/pdf/0803kawaguchi.pdf",
+    "https://www.soumu.go.jp/main_content/000623516.pdf"
    ],
    "engines": [
     "ddgs:yahoo",
@@ -248,18 +248,18 @@
    "query": "survey year vs reference year statistics pitfalls Japan census",
    "results": [
     "https://www.stat.go.jp/english/info/guide/2025pamphlet.html",
-    "https://www.census.gov/programs-surveys/abs/technical-documentation/methodology.html",
-    "https://www.e-census2026.go.jp/en/",
-    "https://www.boj.or.jp/en/statistics/outline/exp/tk/faqtk03.htm",
-    "https://www.youtube.com/watch?v=xoCY12mv0ug",
-    "https://dsbb.imf.org/sddsplus/dqaf-base/country/JPN/category/POP00",
+    "https://www.census.gov/programs-surveys/popest/about/faq.html",
     "https://www.demographic-research.org/articles/volume/32/26",
+    "https://www.boj.or.jp/en/statistics/outline/exp/tk/faqtk03.htm",
     "https://usa.ipums.org/usa-action/revisions",
-    "https://www.ipss.go.jp/pr-ad/e/ipss_english2024.pdf",
+    "https://files.gao.gov/reports/GAO-25-107160/index.html",
+    "https://www.unsiap.or.jp/sites/default/files/pdf/e-learning_el_material_4_eco_4_2_business_prp_el_0913prp_m1_l03.pdf",
+    "https://www.jstor.org/stable/30209542",
+    "https://www.ilo.org/media/416511/download",
     "https://www.stat.go.jp/english/data/kokusei/index.html"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -267,16 +267,16 @@
   {
    "query": "site:note.com 統計の調査年と実績年・裾切り・臨時雇用者で数字がずれる点の実務の解説",
    "results": [
-    "https://note.com/yoshi993/n/n24c3dbc880aa",
     "https://note.com/data_pn/n/n3a33a9120a47",
-    "https://note.com/real_iguana8000/n/nb1cb5a88ce14",
+    "https://note.com/yoshi993/n/n24c3dbc880aa",
     "https://note.com/good_poppy696/n/n4f00eca6d7e1",
-    "https://note.com/yoshi993/n/n95e654ef41d0",
+    "https://note.com/real_iguana8000/n/nb1cb5a88ce14",
     "https://note.com/furu_kaggle/n/ne5ef243c586a",
-    "https://note.com/shindo_kento/n/n0ba07200a861"
+    "https://note.com/aitoshi/n/n95fbc7e00baf",
+    "https://note.com/yoshi993/n/n23319afbc4e7"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
@@ -285,11 +285,11 @@
    "results": [
     "https://x.com/tsukamoto_ishin/status/2041784934847934824",
     "https://x.com/nineKan821/status/2091011604200759444",
-    "https://x.com/kudoyama456489/status/2089005533953249391",
-    "https://x.com/oKX506FHUVli8AL/status/2105318812065378435",
-    "https://x.com/jilpt_PR2023/status/2049735812712181834",
     "https://x.com/gudetama_nise/status/2106736183334351152",
-    "https://x.com/DAKURAblog/status/2029919305320780283"
+    "https://x.com/MHLWitter/status/2067427175830278163",
+    "https://x.com/DAKURAblog/status/2029919305320780283",
+    "https://x.com/oKX506FHUVli8AL/status/2105318812065378435",
+    "https://x.com/nakaikeya/status/2060731660870832192"
    ],
    "engines": [
     "ddgs:google"
@@ -303,8 +303,8 @@
     "https://jp.linkedin.com/posts/nobuakitanaka_表面的な雇用統計の数字だけを見ていると現代の労働市場の本当の変化を見誤るかもしれません-activity-7501775286707888128-m9Bv",
     "https://www.linkedin.com/feed/update/urn:li:activity:7467172911100055552/",
     "https://www.linkedin.com/feed/update/urn:li:activity:7377298388138029056/",
-    "https://jp.linkedin.com/pulse/2025-pivotal-year-contingent-workforce-market-sajjad-husain-rizvi-octkc?tl=ja",
     "https://jp.linkedin.com/posts/leverages-us_米国経済-雇用統計-bls-activity-7432944798162124800-5iQJ",
+    "https://jp.linkedin.com/pulse/2025-pivotal-year-contingent-workforce-market-sajjad-husain-rizvi-octkc?tl=ja",
     "https://jp.linkedin.com/posts/katsushi-tamagawa_国はなぜ数えるのか-戸籍度量衡統計で読む数字の出所-activity-7505103851054886912-NW7k"
    ],
    "engines": [
@@ -315,13 +315,13 @@
   {
    "query": "site:facebook.com 統計の調査年と実績年・裾切り・臨時雇用者で数字がずれる点の実務の解説",
    "results": [
-    "https://www.facebook.com/mhlw.japan/posts/令和7年下半期-雇用動向調査を実施中主要産業における入職離職や未充足求人の状況などを調査しています調査票がお手元に届きましたらぜひご協力をお願いします入職者票離/1315096163987107/",
     "https://www.facebook.com/mhlw.japan/posts/令和7年上半期-雇用動向調査を実施中主要産業における入職離職や未充足求人の状況などを調査しています調査票がお手元に届きましたらぜひご協力をお願いします入職者票離/1159409019555823/",
+    "https://www.facebook.com/mhlw.japan/posts/令和7年下半期-雇用動向調査を実施中主要産業における入職離職や未充足求人の状況などを調査しています調査票がお手元に届きましたらぜひご協力をお願いします入職者票離/1315096163987107/",
     "https://www.facebook.com/mhlw.japan/posts/令和6年下半期-雇用動向調査を実施中主要産業における入職離職や未充足求人の状況などを調査しています調査票がお手元に届きましたらぜひご協力をお願いします回答はオン/1019527123544014/",
-    "https://www.facebook.com/mhlw.japan/posts/雇用動向調査上半期を実施しています主要産業における入職離職や未充足求人の状況などを調査していますお手元に調査票が届いている事業所でまだ回答がお済みでない場合はご/1435509178612471/",
     "https://www.facebook.com/mhlw.japan/posts/調査票が届いた方へ雇用動向調査上半期を実施しています入職者票は上半期に入職された方にお願いしています離職者票は事業所内の離職状況などを調査しています抽出調査とな/1465888648907857/",
-    "https://www.facebook.com/mhlw.japan/posts/令和6年下半期雇用動向調査にご協力ください主要産業における入職離職や未充足求人の状況などを調査しています調査票がお手元に届きましたらぜひご協力をお願いします事業/984165253746868/",
-    "https://www.facebook.com/mhlw.japan/posts/令和7年下半期雇用動向調査にご協力ください主要産業における入職離職や未充足求人の状況などを調査しています調査票がお手元に届きましたらぜひご協力をお願いします事業/1270702971759760/"
+    "https://www.facebook.com/mhlw.japan/posts/雇用動向調査上半期を実施しています主要産業における入職離職や未充足求人の状況などを調査していますお手元に調査票が届いている事業所でまだ回答がお済みでない場合はご/1435509178612471/",
+    "https://www.facebook.com/worksinstitute/posts/民間企業の正規社員の中途採用の見通しと実績を調査しました2026年度の中途採用数が前年より増える197が減る59を上回り中途採用diは5年連続のプラスとなりまし/1479524270626425/",
+    "https://www.facebook.com/mhlw.japan/posts/令和7年上半期雇用動向調査にご協力ください主要産業における入職離職や未充足求人の状況などを調査しています調査票がお手元に届きましたらぜひご協力をお願いします事業/1130393482457377/"
    ],
    "engines": [
     "ddgs:google"
@@ -331,36 +331,16 @@
   {
    "query": "統計の調査年と実績年・裾切り・臨時雇用者で数字がずれる点の実務の解説 note 社長",
    "results": [
+    "https://note.com/keisemi/n/naf14ab3c9062",
     "https://note.com/tnishimaki/n/ndbaaed8d02be",
-    "https://www.stat.go.jp/info/today/pass.html",
-    "https://note.com/jyaga0716/n/n0aa7362ae7b7",
-    "https://www.bbc.com/japanese/articles/c4gl2994d71o",
-    "https://www.nikkei.com/article/DGXZQOUA014930R01C26A0000000/",
+    "https://www.stat.go.jp/training/2kenkyu/2-research_top.html",
+    "https://www.jichiken.jp/article/0116/",
+    "https://note.com/tnishimaki/n/nafcd956884d7",
     "https://www.jstat.or.jp/toukei_y24/editinal_note/",
-    "https://shikiho.toyokeizai.net/news/0/34650",
-    "https://www.jil.go.jp/institute/zassi/backnumber/2022/special/pdf/056-057.pdf",
-    "https://www.mhlw.go.jp/content/10700000/000594241.pdf",
+    "https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2015/1104/shiryo_03.pdf",
+    "https://www.cirje.e.u-tokyo.ac.jp/research/reports/R-15-1.pdf",
+    "https://www.high-s.tsukuba.ac.jp/shs/kiyou/2009/kiyou2009.pdf",
     "https://www.pref.oita.jp/uploaded/life/7491_9770_misc.pdf"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "統計の調査年と実績年・裾切り・臨時雇用者で数字がずれる点の実務の解説 X 投稿",
-   "results": [
-    "https://www.youtube.com/watch?v=RnyKBeQn6X0",
-    "https://www.youtube.com/watch?v=AX7nENl0h7s",
-    "https://www.dlri.co.jp/report/macro/495194.html",
-    "https://x.com/nicosokufx/status/2105999923888246954",
-    "https://www.bbc.com/japanese/articles/c4gl2994d71o",
-    "https://www.m2j.co.jp/market/report/90495",
-    "https://www.dir.co.jp/report/research/economics/usa/20250804_025250.html",
-    "https://www.reuters.com/jp/markets/japan/WPO4FDFF2BI6HDEFHHP4BHTNEA-2026-08-28/",
-    "https://www.stat.go.jp/info/kenkyu/kkj/pdf/bunkagiji02-1.pdf",
-    "https://www.soumu.go.jp/main_content/000623516.pdf"
    ],
    "engines": [
     "ddgs:bing",
@@ -369,21 +349,41 @@
    "n_hits": 16
   },
   {
-   "query": "survey year vs reference year statistics pitfalls Japan census site:linkedin.com",
+   "query": "統計の調査年と実績年・裾切り・臨時雇用者で数字がずれる点の実務の解説 X 投稿",
    "results": [
-    "https://jp.linkedin.com/in/philip-leclerc-219315a",
-    "https://www.linkedin.com/in/carolina-franco-20826145",
-    "https://www.linkedin.com/in/damoncroberts",
-    "https://www.linkedin.com/in/erika-mcentarfer-b61579311",
-    "https://www.linkedin.com/in/patrick-madamba",
-    "https://www.linkedin.com/in/catherine-doren-guerrero-phd-6b463a93",
-    "https://www.linkedin.com/in/roderick-little-03874616",
-    "https://www.linkedin.com/in/kekoura-sakouvogui-phd-54497782",
-    "https://www.linkedin.com/in/lindsay-m-monte-phd-43b44b45",
-    "https://www.linkedin.com/in/cassandra-logan-phd-19667812"
+    "https://www.youtube.com/watch?v=kQ1x79mMD_E",
+    "https://www.jichiken.jp/article/0116/",
+    "https://www.youtube.com/watch?v=0dAOO8YGe1o",
+    "https://x.com/TMiyajima1115/status/1951432290296533083",
+    "https://note.com/tnishimaki/n/ndbaaed8d02be",
+    "https://www.stat.go.jp/training/2kenkyu/2-2-new.html",
+    "https://tsigeto.info/Tanaka-JASPS144-full.pdf",
+    "https://president.jp/articles/-/27563?page=1",
+    "https://www.soumu.go.jp/main_content/000623516.pdf",
+    "https://www.stat.go.jp/info/kenkyu/kkj/pdf/bunkagiji02-1.pdf"
    ],
    "engines": [
     "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "survey year vs reference year statistics pitfalls Japan census site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/in/patrick-madamba",
+    "https://www.linkedin.com/in/emma-reburn-8563a679",
+    "https://www.linkedin.com/in/joeymarshall",
+    "https://www.linkedin.com/in/bethany-desalvo-76587112",
+    "https://www.linkedin.com/in/mark-muenchrath-348228b",
+    "https://www.linkedin.com/in/staskolenikov",
+    "https://www.linkedin.com/in/curtiss-chapman",
+    "https://www.linkedin.com/in/diana-elliott-2166a414",
+    "https://www.linkedin.com/in/mark-s-mather",
+    "https://uk.linkedin.com/in/owen-abbott-obe-29b29593"
+   ],
+   "engines": [
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -397,6 +397,6 @@
   "実例": "記載なし（読んだ30頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 21,
+ "runs": 22,
  "first_researched_at": "2026-11-05T11:30:04.763256+00:00"
 }

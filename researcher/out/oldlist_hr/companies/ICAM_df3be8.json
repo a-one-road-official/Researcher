@@ -1,0 +1,729 @@
+{
+ "name": "ICAM",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-03T01:21:36.237068+00:00",
+ "official_url": "https://www.icamonline.eu/en/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "We work with manufacturers, distributors, healthcare providers, and organizations managing critical records.",
+    "url": "https://www.icamonline.eu/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Different environments. Different priorities.",
+    "url": "https://www.icamonline.eu/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Optimized storage and material management for production and distribution.",
+    "url": "https://www.icamonline.eu/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Proximity, speed, and autonomous handling of product pickups and deliveries.",
+    "url": "https://www.icamonline.eu/en/",
+    "pass": 1
+   },
+   {
+    "quote": "We offer three core product families.",
+    "url": "https://www.icamonline.eu/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Mobile bases that slide to eliminate fixed aisles and increase storage capacity within the existing footprint. A flexible solution for industrial racking and document archiving applications.",
+    "url": "https://www.icamonline.eu/en/",
+    "pass": 1
+   },
+   {
+    "quote": "A project does not end when the system is installed.",
+    "url": "https://www.icamonline.eu/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Every project begins with a specific requirement and evolves into tangible, trackable results.",
+    "url": "https://www.icamonline.eu/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Tempraglass accelerates production in the window and door sector with ICAM automated storage systems",
+    "url": "https://www.icamonline.eu/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Tempraglass has revamped its internal logistics by introducing the ICAM MAXIᴸ and SILO² automated vertical storage systems.",
+    "url": "https://www.icamonline.eu/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Duvel Moortgat Brewery: SILO² for spare parts storage, 70% faster picking and zero production downtime",
+    "url": "https://www.icamonline.eu/en/",
+    "pass": 1
+   },
+   {
+    "quote": "CEFI installs a SILO² VLM outside its Castellamonte (TO) facility to free up internal production floor space: 14.5 m in height, 3,000 part references including mechanical…",
+    "url": "https://www.icamonline.eu/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Vertical Lift Module cost: why the list price isn’t the right question",
+    "url": "https://www.icamonline.eu/en/",
+    "pass": 1
+   },
+   {
+    "quote": "If your warehouse is reaching capacity, inventory processes feel complex, traceability is limited, or picking errors are slowing production or shipping, let’s talk. Together, we’ll design an automated storage solution aligned with your operational needs and long-term objectives.",
+    "url": "https://www.icamonline.eu/en/",
+    "pass": 1
+   },
+   {
+    "quote": "ICAM is a chocolate manufacturer and a leading company in non-conventional chocolate production, focusing on organic, fair trade, sugar-free and gluten-free products. Founded in 1946, ICAM produces chocolate in Lecco, Italy, and is an ambassador of Italian quality in chocolate production for consumers worldwide.",
+    "url": "https://pacera.com/case-studies/icam-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "ICAM wanted to improve stability and efficiency in its reporting and planning processes. The objective was to move from an Excel-based solution to a system that could provide reliable financial statements, support monthly forecasting, and enable secure access to actual, forecast, and budget data in a single database.",
+    "url": "https://pacera.com/case-studies/icam-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "ICAM now produces monthly financial statements based on standardized calculations for cost of goods sold, accruals, and adjustments.",
+    "url": "https://pacera.com/case-studies/icam-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Improved management reporting",
+    "url": "https://pacera.com/case-studies/icam-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Report packages for management are created using predefined templates, ensuring consistency and efficiency.",
+    "url": "https://pacera.com/case-studies/icam-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "All actual, forecast, and budget data is accessible in one secure database, replacing Excel-based processes.",
+    "url": "https://pacera.com/case-studies/icam-case-study/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "We work with manufacturers, distributors, healthcare providers, and organizations managing critical records.",
+    "url": "https://www.icamonline.eu/en/",
+    "pass": 1
+   },
+   {
+    "quote": "The ideal automated warehouse solution to ensure efficiency in facilities with low ceilings or specific layout constraints.",
+    "url": "https://www.icamonline.eu/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Mobile bases that slide to eliminate fixed aisles and increase storage capacity within the existing footprint. A flexible solution for industrial racking and document archiving applications.",
+    "url": "https://www.icamonline.eu/en/",
+    "pass": 1
+   },
+   {
+    "quote": "With IRIDE, the picking-refilling station becomes a working environment where every piece of information is exactly where it needs to be, enabling operators to work like experts from day one.",
+    "url": "https://www.icamonline.eu/en/",
+    "pass": 1
+   },
+   {
+    "quote": "ICAM returns to Parts Aftermarket Congress 2026: customer service starts in the parts warehouse",
+    "url": "https://www.icamonline.eu/en/",
+    "pass": 1
+   },
+   {
+    "quote": "If your warehouse is reaching capacity, inventory processes feel complex, traceability is limited, or picking errors are slowing production or shipping, let’s talk. Together, we’ll design an automated storage solution aligned with your operational needs and long-term objectives.",
+    "url": "https://www.icamonline.eu/en/",
+    "pass": 1
+   },
+   {
+    "quote": "ICAM Case Study - Pacera",
+    "url": "https://pacera.com/case-studies/icam-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "ICAM is a chocolate manufacturer and a leading company in non-conventional chocolate production, focusing on organic, fair trade, sugar-free and gluten-free products. Founded in 1946, ICAM produces chocolate in Lecco, Italy, and is an ambassador of Italian quality in chocolate production for consumers worldwide.",
+    "url": "https://pacera.com/case-studies/icam-case-study/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "一般財団法人ICAM JAPANは、全国の学校を通じて、フランスの資格制度に準拠したエステティック、メイ クアップ等の国際ライセンスを発給しています",
+    "url": "https://www.icamjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "現在、日本ではエステティックをはじめ美容に関する国家資格制度は確立されておりませんが、プロフェッショナルとして活躍するにあたり高水準な教育は必要不可欠であるとICAM JAPANは考えます",
+    "url": "https://www.icamjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "そしてICAM FRANCEとの提携のもと、フランスの伝統とトータルビューティと呼ばれる美の総合プロデュースに日本の繊細なホスピタリティと技術力を融合させた教育カリキュラムと認定制度を提供することで、世界に通じる技術と知識を併せ持つ人材育成に取り組んでいます",
+    "url": "https://www.icamjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "東京ビッグサイト/2024年5月13日～15日開催",
+    "url": "https://www.icamjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ICAM JAPANについて | ICAM JAPAN",
+    "url": "https://www.icamjapan.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "一般財団法人 ICAM JAPANは、ICAMの目指す資格制度の国際化の一翼を担い、日本およびアジア地域における美容に関わる技術者の資質の向上を図るために設立されました",
+    "url": "https://www.icamjapan.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "〒150-0002 東京都渋谷区渋谷三丁目1番1号 PMO渋谷Ⅱ 2F",
+    "url": "https://www.icamjapan.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "一般財団法人 ICAM JAPANでは、ICAMが標準的に定める資格審査制度に基づき、それぞれの美容分野に必要となる適正なカリキュラムの提供と国際レベルの試験制度を実施し、ICAMが認証する国際ライセンスを発給しています",
+    "url": "https://www.icamjapan.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "一般財団法人 ICAM JAPANは、2016年に国内資格「認定エステティシャン」を新設し、一般財団法人日本エステティック試験センターの登録養成団体となりました",
+    "url": "https://www.icamjapan.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "米国を中心とするグローバルな枠組みにおいて、重要インフラやサプライチェーンに対するセキュリティ基準の制定が活発になってきたことを受けて、一般社団法人セキュア IoT プラットフォーム協議会が、「国際社会と協調するために、日本の重要インフラ並びにそのサプライチェーンが今取り組むべきこと ～ICAM とセキュリティクリアランス制度の考察～」を公開しました",
+    "url": "https://www.cybertrust.co.jp/blog/security/icam-security-clearance.html",
+    "pass": 3
+   },
+   {
+    "quote": "この考察では、重要インフラおよびサプライチェーンセキュリティ確保のため、ICAM（Identity, Credential, Access Management：ID/ 資格 / アクセス管理）による厳格な個人識別・認証・アクセス管理と、セキュリティクリアランスへの対応が日本の産業界においても重要と説いています",
+    "url": "https://www.cybertrust.co.jp/blog/security/icam-security-clearance.html",
+    "pass": 3
+   },
+   {
+    "quote": "その上で、 ICAM と日本版セキュリティクリアランス制度を統合的に捉え、現在日本企業や産業界に求められる視点を整理しています",
+    "url": "https://www.cybertrust.co.jp/blog/security/icam-security-clearance.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本においても、セキュリティ要件適合評価及びラベリング制度（JC-STAR: Labeling Scheme based on Japan Cyber-Security Technical Assessment Requirements）がスタートし、NIST などの国内外基準への適合性を可視化する取組みが行われるようになりました",
+    "url": "https://www.cybertrust.co.jp/blog/security/icam-security-clearance.html",
+    "pass": 3
+   },
+   {
+    "quote": "セキュリティに対する技術的なアプローチが国際安全基準に進化してきた過程において、日本においても、あらゆるエンティティ（人・機器・プロセス）を統合的、かつ、動的に管理するゼロトラスト型アクセスフレームワークが効果的であるという認識が高まっています",
+    "url": "https://www.cybertrust.co.jp/blog/security/icam-security-clearance.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本においても 2024 年以降、政府 / 企業 / 研究機関を対象とするセキュリティクリアランス制度（機密情報保全法制）の導入議論が本格化してきており、2025 年 5 月 16 日に施行された「重要経済安全情報保護活用法」にて日本版セキュリティクリアランスの内容が定義されています",
+    "url": "https://www.cybertrust.co.jp/blog/security/icam-security-clearance.html",
+    "pass": 3
+   },
+   {
+    "quote": "サイバートラスト株式会社 プリンシパルセキュリティアーキテクト",
+    "url": "https://www.cybertrust.co.jp/blog/security/icam-security-clearance.html",
+    "pass": 3
+   },
+   {
+    "quote": "同年、一般社団法人 日本画像医療システム工業会（JIRA）のリモートサービスセキュリティ WG でリーダーを務める",
+    "url": "https://www.cybertrust.co.jp/blog/security/icam-security-clearance.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ICAM JAPAN - フランス×日本 — 一般財団法人ICAM JAPANは、全国の学校を通じて、フランスの資格制度に準拠したエステティック、メイクアップ等の国際ライセンスを発給しています。",
+    "url": "https://www.icamjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ICAM JAPANについてゼロトラストアーキテクチャを実現する ICAM とセキュリティクリアラ...情シス部門のゼロトラスト導入に向けて#6 認証認可について考えてみよ...アイデンティティ・資格情報・アクセス管理（ICAM） | Akamai情シス部門のゼロトラスト導入に向けて#6 認証認可について考えてみよ...ステランティスジャパンが米国製自動車認定制度を活用してピックアッ... — ICAM JAPANについて 美容技術者の未来を創る一般財団法人 ICAM JAPANは、ICAMの目指す資格制度の国際化の一翼を担い、日本およびアジア地域における美容に関わる技術者の資質の向上を図るために設立されました。美容業界を支える多くの技術者に世界レベルの教育カリキュラムを提供することに ... ゼロトラストアーキテクチャを実現する ICAM とセキュリティクリアランス 米国を中心とするグロ",
+    "url": "https://www.icamjapan.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "ゼロトラストアーキテクチャを実現する ICAM とセキュリティクリアラ... — ゼロトラストアーキテクチャを実現する ICAM とセキュリティクリアランス 米国を中心とするグローバルな枠組みにおいて、重要インフラやサプライチェーンに対するセキュリティ基準の制定が活発になってきたことを受けて、一般社団法人セキュア IoT プラットフォーム協議会が、「国際社会と ...",
+    "url": "https://www.cybertrust.co.jp/blog/security/icam-security-clearance.html",
+    "pass": 3
+   },
+   {
+    "quote": "アイデンティティ・資格情報・アクセス管理（ICAM） | Akamai — AkamaiのICAMは、ゼロトラスト・セキュリティ戦略を構築するうえでの柱となります。強力な認証、リアルタイムのアクセス制御、コンプライアンスレポートで、デジタル資産を保護します。",
+    "url": "https://www.akamai.com/ja/solutions/identity-credential-and-access-management",
+    "pass": 3
+   },
+   {
+    "quote": "情シス部門のゼロトラスト導入に向けて#6 認証認可について考えてみよ... — Nov 28, 2024 · 「全ての資産の認証と認可は動的に行われ、アクセスが許可される前に厳格に実施する」というゼロトラストの前提について、ZTAを実装するために必要なICAM構成について解説します。セキュリティ、可用性、使いやすさ、およびコスト効率のバランスが重要です。",
+    "url": "https://www.lac.co.jp/lacwatch/people/20241128_004207.html",
+    "pass": 3
+   },
+   {
+    "quote": "ICAM JAPAN — 一般財団法人ICAM JAPANは、全国の学校を通じて、フランスの資格制度に準拠したエステティック、メイクアップ等の国際ライセンスを発給しています。",
+    "url": "https://www.icamjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ICAM JAPANについてTOP - ICMJAPAN一般財団法人 ICAM JAPAN - FacebookIcom Inc. Globalアイカム/いのちの顕微鏡映像のパイオニア株式会社アイカム｜会社情報 — ICAM JAPANについて 美容技術者の未来を創る一般財団法人 ICAM JAPANは、ICAMの目指す資格制度の国際化の一翼を担い、日本およびアジア地域における美容に関わる技術者の資質の向上を図るために設立されました。美容業界を支える多くの技術者に世界レベルの教育カリキュラムを提供することに ... Yokohama Kinko-Cho Bld 7F Kinko-cho 6-3, Kanagawa-ku, Yokohama TEL +81-45-444-4320 / +81 50 3137 0733 sales@icmjapan.net Oct 14, 2026 · 🔷IC",
+    "url": "https://www.icamjapan.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "一般財団法人 ICAM JAPAN - FacebookIcom Inc. Globalアイカム/いのちの顕微鏡映像のパイオニア株式会社アイカム｜会社情報 — Oct 14, 2026 · 🔷ICAM JAPAN 夏季休業のお知らせ🔷 いつもICAM JAPANをご支援いただき 誠にありがとうございます。 美容を学び、技術を磨き、人を育てる。 その歩みをこれからも大切にしながら、 より良い学びをお届けできるよう努めてまいります。 Icom is an outstanding, comprehensive radio manufacturer that produces radio communication equipment of all genres, from amateur radios to terrestrial, marine and avionics radios, as ",
+    "url": "https://www.facebook.com/japan.icam/",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How ICAM Uses Software & Services — Explore case studies featuring ICAM as the customer — learn how vendors and partners helped ICAM solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/icam",
+    "pass": 3
+   },
+   {
+    "quote": "ICAM Case Study - Pacera - Mercur — ICAM is a chocolate manufacturer and a leading company in non-conventional chocolate production, focusing on organic, fair trade, sugar-free and gluten-free products. Founded in 1946, ICAM produces chocolate in Lecco, Italy, and is an ambassador of Italian quality in chocolate production for consumers worldwide.",
+    "url": "https://pacera.com/case-studies/icam-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies Featuring ICAM Training as the Customer — Explore case studies featuring ICAM Training as the customer — learn how vendors and partners helped ICAM Training solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/icam-training",
+    "pass": 3
+   },
+   {
+    "quote": "ICAM storage systems for water network components: the ... — Discover how Fondedil optimized its water network component warehousing. Through ICAM SILO² VLM and COMPATTA mobile racking systems, the company achieved same-day shipping, absolute inventory accuracy, and reclaimed 1,000 m² of valuable facility floor space.",
+    "url": "https://www.icamonline.eu/en/case-studies/case-study-fondedil-icam-silo-compatta/",
+    "pass": 3
+   },
+   {
+    "quote": "ICAM Investigation Completed In Less than 45 Minutes ...Quick ICAM Investigation Case Study | PDF | Business - ScribdCustomer Testimonials, ICAM Technologies Corp. — Mar 22, 2016 · The ICAM Investigation Tool is a very diverse model for investigating incidents and near misses, however when we talk about ICAM to safety professionals, many feel that it is too cumbersome or requires too much input an",
+    "url": "https://safetywise.com/post/2016/03/22/icam-investigation-completed-in-less-than-45-minutes-absolutely",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Ilustre Colegio de la Abogacía de Madrid (@icam_es) / X 📽️ Así fue la Jura de nuevos/as letrados/as del ICAM, presidida por S.M el Rey (@CasaReal) Un emotivo evento que ha constituido una reivindicación del papel esencial de la abogacía en la defensa de los derechos fundamentales, las libertades públicas y el Estado de Derecho, en un Show more ...",
+    "url": "https://x.com/icam_es",
+    "pass": 3
+   },
+   {
+    "quote": "The Institute of Chartered Accountants in Malawi (@icam ... The Institute of Chartered Accountants in Malawi icam_malawi May 1 celebrating the hands, hearts, and minds that move Malawi forward. on this Labour Day, ICAM proudly stands with every worker in championing skills, dignity, rights, and inclusive growth. 💬 0",
+    "url": "https://x.com/icam_malawi",
+    "pass": 3
+   },
+   {
+    "quote": "Coach & Mentor Ivan ⛹ ♂️ (@Coach_ICAM) / X TX Takeover 17U 1st Assistant Coach #TTE 🌊 - “It’s nothing you can’t do, just gotta put the work in.” - ICAM USA GOLD CERTIFIED & NCAA 🏀 CERTIFIED ΓΒ Nupe ♦️",
+    "url": "https://x.com/Coach_ICAM",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ICAM (Institute of Chartered Accountants in Malawi) - LinkedIn ICAM (Institute of Chartered Accountants in Malawi) | 1,893 followers on LinkedIn. promoting the accountancy profession in Malawi through qualifications & training and advocacy for accountancy issues | The Institute of Chartered Accountants in Malawi (ICAM) is a Professional Accountancy Organization (PAO) which was formed in 2013 out o",
+    "url": "https://mw.linkedin.com/company/icammalawi",
+    "pass": 3
+   },
+   {
+    "quote": "ICAM - LinkedIn ICAM is an alternative investments fund manager specialising in off-market sourcing, structuring and active management of real estate and infrastructure assets. ICAM has an institutional grade ...",
+    "url": "https://www.linkedin.com/company/inheritance-capital-asset-management",
+    "pass": 3
+   },
+   {
+    "quote": "iCam Solution Private Limited. | LinkedIn ICAM Solution Pvt. Ltd., based in Bangalore, is a precision engineering and contract manufacturing company specializing in Machining, high-level mechanical & electro-mechanical assemblies, Testing and refurbishment. SFO Technologies, founded in 1990 and headquartered in Kochi, is the flagship company of the NeST Group, offering end-to-end ODM Plus solution",
+    "url": "https://in.linkedin.com/company/icam-solution-pvt-ltd-",
+    "pass": 3
+   },
+   {
+    "quote": "ICAM S.p.A. - LinkedIn ICAM S.p.A. | 8,335 followers on LinkedIn. Simplifying intralogistics complexity through smart technologies, delivering business value. | Founded in 1957, ICAM is a global provider of intelligent ...",
+    "url": "https://www.linkedin.com/company/icam-intelligent-storage-solutions/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Cámara de Industria, Comercio y Servicios de Cochabamba - ICAMICAM | Blantyre - FacebookImmaculate Conception Academy of Manila - ICAM - FacebookICam - FacebookICAM - the International Companion Animal Management CoalitionICAM - Istituto Culturale di Arti e Mestieri | Foligno - FacebookICAM - the ICAM Annual Lakeshore Conference 2026 is here ... 1 day ago · ICAM ACOGIÓ ENCUENTRO EMPRESARIAL DE ALD",
+    "url": "https://www.facebook.com/ICAMCBBA/",
+    "pass": 3
+   },
+   {
+    "quote": "ICAM | Blantyre - FacebookImmaculate Conception Academy of Manila - ICAM - FacebookICam - FacebookICAM - the International Companion Animal Management CoalitionICAM - Istituto Culturale di Arti e Mestieri | Foligno - FacebookICAM - the ICAM Annual Lakeshore Conference 2026 is here ... Nov 18, 2026 · ICAM, Blantyre. 10,819 followers · 129 talking about this · 52 were here. promoting accountancy pro",
+    "url": "https://www.facebook.com/icammalawi/",
+    "pass": 3
+   },
+   {
+    "quote": "Immaculate Conception Academy of Manila - ICAM - FacebookICam - FacebookICAM - the International Companion Animal Management CoalitionICAM - Istituto Culturale di Arti e Mestieri | Foligno - FacebookICAM - the ICAM Annual Lakeshore Conference 2026 is here ... Nov 14, 2026 · Immaculate Conception Academy of Manila - ICAM, Manila. 7,821 followers · 30 talking about this · 2,462 were here. ICAManila ",
+    "url": "https://www.facebook.com/ICAMites/",
+    "pass": 3
+   },
+   {
+    "quote": "ICam - FacebookICAM - the International Companion Animal Management CoalitionICAM - Istituto Culturale di Arti e Mestieri | Foligno - FacebookICAM - the ICAM Annual Lakeshore Conference 2026 is here ... ICam, Louisville. 55,617 likes · 1,941 talking about this. Follow Your Bliss Oct 24, 2026 · ICAM - the International Companion Animal Management Coalition. 2,559 followers · 21 talking about this ·",
+    "url": "https://www.facebook.com/GamingWithICam/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.icamonline.eu/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.icamjapan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.icamjapan.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cybertrust.co.jp/blog/security/icam-security-clearance.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akamai.com/ja/solutions/identity-credential-and-access-management",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gaishikei.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jpass.com.tw/2026/07/10/japan-corporate-visa-types-guide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/IWA%E3%83%BBJAPAN",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.icamjapan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.icamjapan.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://icmjapan.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/icam",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pacera.com/case-studies/icam-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/icam-training",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/icam_es",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/icam_malawi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Coach_ICAM",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mw.linkedin.com/company/icammalawi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/inheritance-capital-asset-management",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/icam-solution-pvt-ltd-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/icam-intelligent-storage-solutions/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ICAMCBBA/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/icammalawi/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ICAMites/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/GamingWithICam/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ICAM 日本 導入",
+   "results": [
+    "https://www.icamjapan.com/",
+    "https://www.icamjapan.com/about/",
+    "https://www.cybertrust.co.jp/blog/security/icam-security-clearance.html",
+    "https://www.akamai.com/ja/solutions/identity-credential-and-access-management",
+    "https://www.lac.co.jp/lacwatch/people/20241128_004207.html",
+    "https://www.lac.co.jp/lacwatch/people/20241121_004205.html",
+    "https://bestcarweb.jp/news/entame/1669612"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ICAM 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://www.gaishikei.net/",
+    "https://jpass.com.tw/2026/07/10/japan-corporate-visa-types-guide/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.icam.com/",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ICAM Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/IWA・JAPAN",
+    "https://www.icamjapan.com/",
+    "https://www.icamjapan.com/about/",
+    "https://icmjapan.net/",
+    "https://www.facebook.com/japan.icam/",
+    "http://www.icaminc.co.jp/en/company/company.html",
+    "https://www.icomjapan.com/",
+    "https://www.icam.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "ICAM manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/customer/icam",
+    "https://pacera.com/case-studies/icam-case-study/",
+    "https://www.casestudies.com/customer/icam-training",
+    "https://www.icamonline.eu/en/case-studies/case-study-fondedil-icam-silo-compatta/",
+    "https://safetywise.com/post/2016/03/22/icam-investigation-completed-in-less-than-45-minutes-absolutely",
+    "https://www.scribd.com/document/789785029/The-ICAM-Investigation-Tool",
+    "https://www.icam.com/customer-testimonials/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ICAM white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://partners.wiz.io/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ICAM founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com ICAM",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/bennoinstitute/n/n6502b4ec3f1f",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/quirky_hosta1908/n/nd6d649b7840e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ICAM",
+   "results": [
+    "https://x.com/icam_es",
+    "https://x.com/icam_malawi",
+    "https://x.com:8443/Icam",
+    "https://x.com/Coach_ICAM",
+    "https://x.com/Icam_Quito",
+    "https://help.x.com/en",
+    "https://x.com/beltrangambier"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ICAM",
+   "results": [
+    "https://mw.linkedin.com/company/icammalawi",
+    "https://www.linkedin.com/company/inheritance-capital-asset-management",
+    "https://in.linkedin.com/company/icam-solution-pvt-ltd-",
+    "https://www.linkedin.com/company/icam-intelligent-storage-solutions/",
+    "https://in.linkedin.com/company/icam-systems-llp",
+    "https://it.linkedin.com/company/icam-cioccolato",
+    "https://it.linkedin.com/company/icam-tec"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ICAM",
+   "results": [
+    "https://www.facebook.com/ICAMCBBA/",
+    "https://www.facebook.com/icammalawi/",
+    "https://www.facebook.com/ICAMites/",
+    "https://www.facebook.com/GamingWithICam/",
+    "https://www.facebook.com/ICAMcoalition/",
+    "https://www.facebook.com/istitutoculturale/",
+    "https://www.facebook.com/icammalawi/posts/the-icam-annual-lakeshore-conference-2026-is-herejoin-us-from-17th-to-19th-septe/1661357752665134/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ICAM note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/sadaaki",
+    "https://note.jp/n/n51b6ea4b0bd6"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ICAM X 投稿",
+   "results": [
+    "https://www.icam-x.org/",
+    "https://icamportal.us.army.mil/",
+    "https://www.icam-bm.com/",
+    "https://www.icam-x.org/home/scientific-programme/",
+    "https://icam.dcsa.mil/",
+    "https://x.com/icam_officam/status/2069074839458267533",
+    "https://x.com/icam_nyaru/status/2110378373071675548"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）"
+ }
+}

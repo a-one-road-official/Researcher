@@ -1,0 +1,968 @@
+{
+ "name": "Agile Ultrasonics Corporation",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-03T00:55:06.160209+00:00",
+ "official_url": "https://www.agileultrasonics.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Agile Ultrasonics | Polymer Composite Product Manufacturing | Continuous Ultrasonic Welding",
+    "url": "https://www.agileultrasonics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Make your process Agile",
+    "url": "https://www.agileultrasonics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "that integrate easily and enable high-rate processing",
+    "url": "https://www.agileultrasonics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "for neat resin or composite tape, braid and preformed components",
+    "url": "https://www.agileultrasonics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "As a commercial enterprise, you have the opportunity to leverage our company’s growing portfolio of",
+    "url": "https://www.agileultrasonics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "intellectual property, in-house expertise and trade secrets",
+    "url": "https://www.agileultrasonics.com/",
+    "pass": 1
+   },
+   {
+    "quote": ". Agile Ultrasonics’ approach to joining and shaping TPs is gaining traction thanks to",
+    "url": "https://www.agileultrasonics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "NASA, DoD and Tier 1 aerospace programs",
+    "url": "https://www.agileultrasonics.com/",
+    "pass": 1
+   },
+   {
+    "quote": ". Based on the program objective, our approach can be uniquely advantageous over or complimentary to laser, induction or resistance welding methods. Our patented process for continuous welding of carbon fiber- reinforced thermoplastic (CFRTP) composites is a prime enabler of",
+    "url": "https://www.agileultrasonics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "These solutions provide our customers with greater versatility in",
+    "url": "https://www.agileultrasonics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "IN PRACTICE, WE DELIVER PRECISE AMOUNTS OF ENERGY INTO A COMPOSITE MATERIAL TO CAUSE A HEAT EVENT. WHAT YOU DO WITH THAT ENERGY CAN VARY WIDELY.",
+    "url": "https://www.agileultrasonics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Many of our customers are actively engaged in R&D efforts to integrate welding processes into their manufacturing. If TPCs are going to scale in use, high-rate, low power technologies need to be developed for joining and welding. Currently available options include:",
+    "url": "https://www.agileultrasonics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "However, there is no single approach that has been shown to be consistently and repeatably scalable. No ONE technology will do it all, yet each has value. Often, the solution is a hybrid, combining multiple technologies, each contributing what they do best.​",
+    "url": "https://www.agileultrasonics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Preform tack and place",
+    "url": "https://www.agileultrasonics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Continuing to refine our CUW process",
+    "url": "https://www.agileultrasonics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Ultrasonic welding is a well-established joining method for thermoplastic (TP) materials, particularly in automotive parts manufacturing and consumer products packaging.",
+    "url": "https://www.agileultrasonics.com/versatility",
+    "pass": 1
+   },
+   {
+    "quote": "TP performance pyramid below illustrates the breadth of resin matrices applicable to Agile’s approach.",
+    "url": "https://www.agileultrasonics.com/versatility",
+    "pass": 1
+   },
+   {
+    "quote": "A materials-first approach",
+    "url": "https://www.agileultrasonics.com/versatility",
+    "pass": 1
+   },
+   {
+    "quote": "Patent ＆Marketing運営 佐藤総合特許事務所 代表弁理士",
+    "url": "https://patent-i.com/report/wo/applicant/0076218/",
+    "pass": 3
+   },
+   {
+    "quote": "また、Patent ＆ Marketingでは特許やマーケティングリサーチに役立つリンク集などを提供しています",
+    "url": "https://patent-i.com/report/wo/applicant/0076218/",
+    "pass": 3
+   },
+   {
+    "quote": "Past, Present and Future",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Workforce Development",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "SPE Announces ACCE 2027 Theme, Presentation Topics",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Horizon Aircraft Completes Preliminary Design Review of Cavorite X7 Hybrid eVTOL",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Samson Sky partners with real estate specialist Cresa for site selection of a 200,000-square-foot facility for carbon fiber composite flying car production after $80 million funding.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Joint laboratory will focus on critical forming process development and cost-efficiency initiatives to replace conventional phenolic resins across high-end industrial sectors including aerospace and rail transit.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Beta Secures FAA Authorization to Conduct VTOL Flight Operations With Prospective Customers",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "The Alia VTOL (A250) is now authorized to conduct flight operations with operators and key stakeholders, following Beta’s earlier CTOL approval.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Managing Composites ran FIA-approved load cases of the cross car unveiled by the Royal Spanish Motorsports Federation (RFEDA) to test whether accessibility came at a cost to safety.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Built on its own tooling operations, Plyable’s AutoQuote and AutoMould applications now combines ML with established engineering algorithms to automate project quoting and repetitive mold CAD work for composites and metallics manufacturers.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "ASTM development efforts for SCB, SCB fatigue and S-MMB test methods continue to support the progression of a fracture mechanics-based framework for sandwich composites.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "DarkAero leverages low-cost FDM 3D printing and an iterative manufacturing development cycle to quickly produce multi-pi joint primary structure components.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Datum’s three decades of quality, trusted work designing and providing metal and composite tooling will support Corvero’s aim of end-to-end integration for global aerospace and defense OEMs and Tier 1s.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "An Israeli startup has developed recycled PA and PET compounds, including glass fiber-reinforced grades. The materials have been successfully tested, and the company is now looking for additional industrial partners to conduct pilot trials ahead of commercial production.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Project ReFrame Demonstrator Uses AFP, Pressing to Combine RCF/LMPAEK With Local Reinforcement",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "The research project targets a closed recycling loop for thermoplastic composites in electrically powered aircraft structures.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Australia’s only GFRP reinforcement manufacturer adds production lines, expands its locally made range and opens its plant to engineers, councils and contractors.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Phase 1 award for Carbon Crunch program will produce representative densified C/C samples for hypersonic aeroshell parts from new manufacturing facility in Wilmington, Massachusetts.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "The towable GÉNESIS NV-4 unit processes wind blades of up to 16 metric tons without shredding, pyrolysis or combustion, with six more units planned by the end of 2027.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "COCOMO Project Advances Composite Structures for Space Launchers",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "SNAPSHOT: Compositadour, in collaboration with Mecano ID and other partners, has developed an 8 × 3.5-meter carbon fiber/epoxy transverse fairing prototype for micro and mini launchers.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "VIDEO: Continuous Thermoplastic Pultrusion Process Makes Longer and Thicker Parts, Competes With Steel",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "In a video interview with CW, startup ReForm Composites highlights the advantages of its technology vs traditional thermoplastic and thermoset pultrusion, and how it is already making strides in commercial and industrial applications.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "The direct-wound towpreg sleeve retains 1,400 MPa pre-load and has a Tg above 300°C, enabling samarium-cobalt magnets to run across full temperature range for high-speed electric machines.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Kevlar Exo enables Kinetixx to develop novel in-house UD prepregs and innovative golf shafts, paving the way for a new generation of high-performance consumer applications.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Video at AgileUltrasonics.com",
+    "url": "https://iacmi.org/wp-content/uploads/2024/10/Agile-Ultrasonics-IACMI-Deck-25-June-2025_TO-SHARE.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• Hybrid approach advantageous or complimentary to other forms of welding/joining",
+    "url": "https://iacmi.org/wp-content/uploads/2024/10/Agile-Ultrasonics-IACMI-Deck-25-June-2025_TO-SHARE.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Prepreg unidirectional tape, braid, preforms and additive materials with nylon, glass or fiber fill",
+    "url": "https://iacmi.org/wp-content/uploads/2024/10/Agile-Ultrasonics-IACMI-Deck-25-June-2025_TO-SHARE.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Agile Ultrasonics Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/agile-ultrasonics/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Valuations are submitted by companies, mined from state filings or news, provided by VentureSource, or based on a comparables valuation model.",
+    "url": "https://www.cbinsights.com/company/agile-ultrasonics/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Pre-Seed funding round",
+    "url": "https://www.cbinsights.com/company/agile-ultrasonics/financials",
+    "pass": 3
+   },
+   {
+    "quote": "EireComposites specializes in the manufacturing, design, and development of composite structures and technology within the aviation, space, renewable energy, and mobility sectors. EireComposites primarily serves clients in the aerospace, space exploration, renewable energy, and transportation industries. It was founded in 1998 and is based in Galway, Ireland.",
+    "url": "https://www.cbinsights.com/company/agile-ultrasonics/financials",
+    "pass": 3
+   },
+   {
+    "quote": "permits us to improve and customize your experience. You can read more about your",
+    "url": "https://www.cbinsights.com/company/agile-ultrasonics/financials",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Agile Ultrasonics | Polymer Composite Product Manufacturing | Continuous Ultrasonic Welding",
+    "url": "https://www.agileultrasonics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Agile Ultrasonics enables continuous ultrasonic welding (CUW) of high-performance thermoplastic composites without energy directors or film layer inserts. This patented breakthrough enables freedom of design and expands material selection options in aerospace, automotive, industrial and consumer applications.",
+    "url": "https://www.agileultrasonics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Composites World: Agile Ultrasonics breaks new ground for ultrasonic composites welding in space manufacturing -",
+    "url": "https://www.agileultrasonics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Composites World: Ultrasonic welding for in-space manufacturing of CFRTP - (8/22/2025)",
+    "url": "https://www.agileultrasonics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "NASA, DoD and Tier 1 aerospace programs",
+    "url": "https://www.agileultrasonics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Many of our customers are actively engaged in R&D efforts to integrate welding processes into their manufacturing. If TPCs are going to scale in use, high-rate, low power technologies need to be developed for joining and welding. Currently available options include:",
+    "url": "https://www.agileultrasonics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Ultrasonic welding is a well-established joining method for thermoplastic (TP) materials, particularly in automotive parts manufacturing and consumer products packaging.",
+    "url": "https://www.agileultrasonics.com/versatility",
+    "pass": 1
+   },
+   {
+    "quote": "Agile’s breakthrough developments in ultrasonic joining can be uniquely enabling regardless of resin matrix or fiber volume. Thus, its technology applies to high-performance aerospace, mid-market automotive or commodity consumer applications with carbon fiber, fiberglass or nylon fill as used across diverse industries and applications. The",
+    "url": "https://www.agileultrasonics.com/versatility",
+    "pass": 1
+   },
+   {
+    "quote": "Agile Ultrasonics breaks new ground for ultrasonic composites welding in space manufacturing | CompositesWorld",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Vertical Aerospace Achieves AS9100 Aerospace Quality Certification for Valo eVTOL",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Certification confirms Vertical meets the quality management benchmark used by major aerospace manufacturers.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Samson Sky Taps Cresa to Find Home for U.S. Switchblade Flying Car Factory",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Joint laboratory will focus on critical forming process development and cost-efficiency initiatives to replace conventional phenolic resins across high-end industrial sectors including aerospace and rail transit.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "The Alia VTOL (A250) is now authorized to conduct flight operations with operators and key stakeholders, following Beta’s earlier CTOL approval.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Embraer will work with the U.K. center on aerospace manufacturing and materials R&D, while Plyable will test and scale its automated composites quoting and mold design software across NCC’s industry network.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Built on its own tooling operations, Plyable’s AutoQuote and AutoMould applications now combines ML with established engineering algorithms to automate project quoting and repetitive mold CAD work for composites and metallics manufacturers.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Intricate Composite Parts With Minimal Investment",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "DarkAero leverages low-cost FDM 3D printing and an iterative manufacturing development cycle to quickly produce multi-pi joint primary structure components.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Datum’s three decades of quality, trusted work designing and providing metal and composite tooling will support Corvero’s aim of end-to-end integration for global aerospace and defense OEMs and Tier 1s.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "TextRe Expands Industrial Pilots for Sustainable Engineered Compounds Made From Textile Waste",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "An Israeli startup has developed recycled PA and PET compounds, including glass fiber-reinforced grades. The materials have been successfully tested, and the company is now looking for additional industrial partners to conduct pilot trials ahead of commercial production.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Australia’s only GFRP reinforcement manufacturer adds production lines, expands its locally made range and opens its plant to engineers, councils and contractors.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Phase 1 award for Carbon Crunch program will produce representative densified C/C samples for hypersonic aeroshell parts from new manufacturing facility in Wilmington, Massachusetts.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "In a video interview with CW, startup ReForm Composites highlights the advantages of its technology vs traditional thermoplastic and thermoset pultrusion, and how it is already making strides in commercial and industrial applications.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Composite Integration’s Tim Searle shares practical steps for moving liquid composite molding processes from the lab to the factory floor.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "With the space sector in a race for strategic dominance and the lunar economy coming into view, composite materials are accelerating into an era of high-rate production, advanced autonomous manufacturing and structural innovation that would have seemed like science fiction a generation ago.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Your Composite Process Worked in R&D. But Will It Survive the Factory Floor?",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Liquid composite moulding has been studied and practised for decades, yet turning a successful process into robust, repeatable industrial production remains one of the biggest challenges in composite manufacturing.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Using large-scale wind blade manufacturing as a key industrial context, alongside experience from aerospace and other composite sectors, this webinar will explore what really changes when a composite process leaves R&D and reaches the factory floor.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Practical steps required to move from successful trials to dependable, industrialized composite manufacturing.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Solving the Production Rate Challenge in Aerospace & Defense Composites",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Opportunities: Finding the right balance between throughput, cost and structural performance in aerospace and defense composites",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "EireComposites specializes in the manufacturing, design, and development of composite structures and technology within the aviation, space, renewable energy, and mobility sectors. EireComposites primarily serves clients in the aerospace, space exploration, renewable energy, and transportation industries. It was founded in 1998 and is based in Galway, Ireland.",
+    "url": "https://www.cbinsights.com/company/agile-ultrasonics/financials",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Agile's game-changing breakthroughs set us apart from mainstream ultrasonic industry OEMs",
+    "url": "https://www.agileultrasonics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Datum’s three decades of quality, trusted work designing and providing metal and composite tooling will support Corvero’s aim of end-to-end integration for global aerospace and defense OEMs and Tier 1s.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "• Focus on high-performance TP composite applications not served by existing ultrasonic OEMs",
+    "url": "https://iacmi.org/wp-content/uploads/2024/10/Agile-Ultrasonics-IACMI-Deck-25-June-2025_TO-SHARE.pdf",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "『パテント・インテグレーション レポート』は、知的財産権の専門家である弁理士が運営する「パテント・インテグレーション株式会社」が提供するウェブサービスです",
+    "url": "https://patent-i.com/report/wo/applicant/0076218/",
+    "pass": 3
+   },
+   {
+    "quote": "特許事務所における事務所実務経験と、ヤマハ発動機株式会社のグループ会社における知財部門の担当として企業知財での経験と、当該会社における企画部門での戦略立案担当としの経験を活かし、クライアント企業の『事業の勝ち』にこだわったサービスを提供しています",
+    "url": "https://patent-i.com/report/wo/applicant/0076218/",
+    "pass": 3
+   },
+   {
+    "quote": "特許AIアシスタント「サマリア」開発者 ／ パテント・インテグレーション株式会社 Founder CEO ／ 弁理士",
+    "url": "https://patent-i.com/report/wo/applicant/0076218/",
+    "pass": 3
+   },
+   {
+    "quote": "経営するパテント・インテグレーション株式会社は、2023年に特許庁「第4回IP BASE AWARD」奨励賞を受賞",
+    "url": "https://patent-i.com/report/wo/applicant/0076218/",
+    "pass": 3
+   },
+   {
+    "quote": "Co-organized by the South Asia Institute of Science and Engineering (SAISE) with Tokyo University of Science, Yonsei University and Sichuan University, the International Conference on Composite Materials and Materials Engineering (ICCMME) covers composite materials and material engineering research, with accepted full papers published in Key Engineering Materials.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Agile Ultrasonics | Polymer Composite Product Manufacturing ... — Agile Ultrasonics’ approach to joining and shaping TPs is gaining traction thanks to ongoing scientific research in collaboration with NASA, DoD and Tier 1 aerospace programs.",
+    "url": "https://www.agileultrasonics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "AGILE ULTRASONICS CORP 特許 特許情報・特許分析レポート (PCT特許) — 出願件数上位である「AGILE ULTRASONICS CORP」の特許出願件数の推移から業界の動向を把握して、あなたの会社の研究開発で注力すべき領域や研究開発の方向性に関する洞察を得ることができます。",
+    "url": "https://patent-i.com/report/wo/applicant/0076218/",
+    "pass": 3
+   },
+   {
+    "quote": "Agile Ultrasonics -IACMI Deck 25 June 2025_v2 — Agile Ultrasonics enables continuous ultrasonic welding (CUW) of high-performance thermoplastic composites without energy directors or film layer inserts. This patented breakthrough enables freedom of design and expands material selection options in aerospace, automotive, industrial and consumer applications.",
+    "url": "https://iacmi.org/wp-content/uploads/2024/10/Agile-Ultrasonics-IACMI-Deck-25-June-2025_TO-SHARE.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Agile Ultrasonics breaks new ground for ultrasonic composites ... — May 30, 2025 · Agile Ultrasonics (Columbus, Ohio, U.S.), a company developing advanced ultrasonic welding solutions for thermoplastic composites (TPC), and a key player in the “Structural Materials Joining in Space” project, funded by Ohio Federal Research Network (OFRN), is tackling the challenge of achieving reliable TPC welding",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Agile Ultrasonics | Polymer Composite Product Manufacturing ... — Agile Ultrasonics enables continuous ultrasonic welding (CUW) of high-performance thermoplastic composites without energy directors or film layer inserts. This patented breakthrough enables freedom of design and expands material selection options in aerospace, automotive, industrial and consumer applications.",
+    "url": "https://www.agileultrasonics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Agile Ultrasonics | Assorted Plastic Articles — Explore Agile Ultrasonics Corp’s products and sourcing profile. We can contact the supplier and help you request a quote.",
+    "url": "https://www.matilogistics.com/supplier/agile-ultrasonics-corp",
+    "pass": 3
+   },
+   {
+    "quote": "Agile Ultrasonics - LinkedIn — Agile Ultrasonics is applying patented methods and building machinery that changes the way composite materials are formed.",
+    "url": "https://www.linkedin.com/company/agile-ultrasonics",
+    "pass": 3
+   },
+   {
+    "quote": "Agile Ultrasonics Corp - Company Profile and News — Company profile page for Agile Ultrasonics Corp including stock price, company news, executives, board members, and contact information",
+    "url": "https://www.bloomberg.com/profile/company/1823198D:US",
+    "pass": 3
+   },
+   {
+    "quote": "Agile Ultrasonics Corp Details - govtribe.com — As a corporate entity, Agile Ultrasonics Corp has positioned itself as a key provider of advanced manufacturing techniques crucial for developing and fabricating spacecraft components and structures.",
+    "url": "https://govtribe.com/vendors/agile-ultrasonics-corporation-8f8a6",
+    "pass": 3
+   },
+   {
+    "quote": "Agile Ultrasonics - JumpStart Ventures — Advanced ultrasonic technologies for aerospace, automotive and armor. Agile Ultrasonics Corp. designs and builds breakthrough ultrasonic welding solutions for thermoplastic composite materials manufacturing.",
+    "url": "https://jumpstart.vc/portfolio-company/agileultrasonics/",
+    "pass": 3
+   },
+   {
+    "quote": "Agile Ultrasonics 2026 Company Profile: Valuation, Funding ...Agile Ultrasonics Stock Price, Funding, Valuation, Revenue ...Agile Lab Revenue 2024: $23.8M Est., $2M Raised - LATKAAgile Ultrasonics Corporation - Financial Details - CrunchbaseAgile Ultrasonics: Contact Details and Business ProfileAGILE ULTRASONICS CORP — Funding, Investors & Profile — CapbaseAGILE ULTRASONICS CORP | Federal Award Re",
+    "url": "https://pitchbook.com/profiles/company/433214-47",
+    "pass": 3
+   },
+   {
+    "quote": "Agile Ultrasonics Stock Price, Funding, Valuation, Revenue ... — See Agile Ultrasonics funding rounds, investors, investments, exits and more. Evaluate their financials based on Agile Ultrasonics's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/agile-ultrasonics/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Agile Ultrasonics Corporation - Financial Details - Crunchbase — Agile Ultrasonics is transforming thermoplastic composites into usable structures in consumer, automotive and defense aero segments.",
+    "url": "https://www.crunchbase.com/organization/agile-ultrasonics-corporation/financial_details",
+    "pass": 3
+   },
+   {
+    "quote": "Agile Ultrasonics: Contact Details and Business Profile — Agile Ultrasonics is a Defense and Space Manufacturing, Software General, and Other Materials company_reader located in US with $10 million in revenue and 2 employees.",
+    "url": "https://rocketreach.co/agile-ultrasonics-profile_b7f1852fc25c0746",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Corvero Welcomes Third Strategic Acquisition, Tooling Specialist Datum Design",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "NDIA Delaware Valley - 2026 Naval Nuclear Submarine & Aircraft Carrier Suppliers Conference & Technology Expo",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "The NDIA Delaware Valley chapter hosts 2026 Naval Nuclear Submarine & Aircraft Carrier Suppliers Conference & Technology Expo on Dec. 2-3, 2026 in Philadelphia, PA.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Arris Composites demonstrates advantages of natural fibers applied with Additive Molding",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Arris presents mechanical testing results of an Arris-designed natural fiber thermoplastic composite in comparison to similarly produced glass and carbon fiber-based materials.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Agile Ultrasonics Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/agile-ultrasonics/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/agile-ultrasonics/financials",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Enter your email and password below to sign in.",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Please enter your email below to sign up or sign in",
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Replies by Center for Design and Manufacturing Excellence ... We're thrilled to have you. Welcome! 1 Center for Design and Manufacturing Excellence @cdmeosu May 27, 2020 Columbus-based Agile Ultrasonics is working with CDME engineers to develop critical composite processing capabilities used in military armor. 📰: go.osu.edu/cdme-052620 1 2 2 Center for Design and Manufacturing Excellence @cdmeosu ",
+    "url": "https://x.com/cdmeosu/with_replies",
+    "pass": 3
+   },
+   {
+    "quote": "Ohio Aerospace Institute (@OhioAerospace) / X Advancing Space Welding: Agile Ultrasonics’ Pioneering Project Breaks New Ground in Space Manufac... The Ohio Federal Research Network news page is the gateway to OFRN’s press releases, blog posts and coverage on collaborator’s sites.",
+    "url": "https://x.com/ohioaerospace",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "The Ultrasonics - FacebookColumbus-b... - Center for Design and Manufacturing ...Agile Technologies - FacebookPro Ultrasonics - Facebook The Ultrasonics. 1,305 followers · 1 talking about this. https://linktr.ee/theultrasonics May 27, 2020 · Columbus-based Agile Ultrasonics is working with CDME engineers to develop critical composite processing capabilities used in military armor. “Our goal... Dec",
+    "url": "https://www.facebook.com/thewildultrasonics/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.agileultrasonics.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agileultrasonics.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agileultrasonics.com/versatility",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.kyodo.co.jp/pr/2026-11-18_4050018/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ainow.jp/agile-robots-series-f-500m-humanoid-production-202611/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://patent-i.com/report/wo/applicant/0076218/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agileguitars.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agile-robots.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matilogistics.com/supplier/agile-ultrasonics-corp",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/agile-ultrasonics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/1823198D:US",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://agilemanufacturing.weebly.com/case-studies.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iacmi.org/wp-content/uploads/2024/10/Agile-Ultrasonics-IACMI-Deck-25-June-2025_TO-SHARE.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://agilar.com/insights/case-studies/implementing-agile-on-the-factory-floor-of-a-manufacturing-network",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/433214-47",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/agile-ultrasonics/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/agile-lab",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/agile-ultrasonics-corporation/financial_details",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/cdmeosu/with_replies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ohioaerospace",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/thewildultrasonics/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Agile Ultrasonics 日本 導入",
+   "results": [
+    "https://www.agileultrasonics.com/",
+    "https://www.kyodo.co.jp/pr/2026-11-18_4050018/",
+    "https://ainow.jp/agile-robots-series-f-500m-humanoid-production-202611/",
+    "https://patent-i.com/report/wo/applicant/0076218/",
+    "https://iacmi.org/wp-content/uploads/2024/10/Agile-Ultrasonics-IACMI-Deck-25-June-2025_TO-SHARE.pdf",
+    "https://robotstart.info/article/2026/11/20/382655.html",
+    "https://www.agileultrasonics.com/joining-applications"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Agile Ultrasonics 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.agileguitars.net/",
+    "https://www.compositesworld.com/news/agile-ultrasonics-breaks-new-ground-for-ultrasonic-composites-welding-in-space-manufacturing",
+    "https://www.agile-robots.com/en/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.sonotecusa.com/",
+    "https://agssci.com/",
+    "https://www.jll.com/ja-jp/about-jll/japan-information"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Agile Ultrasonics Japan",
+   "results": [
+    "https://www.agileultrasonics.com/",
+    "https://www.matilogistics.com/supplier/agile-ultrasonics-corp",
+    "https://www.linkedin.com/company/agile-ultrasonics",
+    "https://www.bloomberg.com/profile/company/1823198D:US",
+    "https://govtribe.com/vendors/agile-ultrasonics-corporation-8f8a6",
+    "https://www.agileultrasonics.com/about",
+    "https://www.highergov.com/awardee/agile-ultrasonics-corp-12696100/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Agile Ultrasonics manufacturing customer case study",
+   "results": [
+    "https://www.agileultrasonics.com/",
+    "https://agilemanufacturing.weebly.com/case-studies.html",
+    "https://iacmi.org/wp-content/uploads/2024/10/Agile-Ultrasonics-IACMI-Deck-25-June-2025_TO-SHARE.pdf",
+    "https://agilar.com/case-studies/implementing-agile-on-the-factory-floor-of-a-manufacturing-network",
+    "https://jumpstart.vc/portfolio-company/agileultrasonics/",
+    "https://www.centralstate.edu/news/agile-ultrasonics-pioneers-spaceready-composite-welding-central-state-university-collaborator",
+    "https://www.agileultrasonics.com/q-a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Agile Ultrasonics white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://upcloud.com/partner-program/",
+    "https://partner.vw.com/partner"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Agile Ultrasonics founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/433214-47",
+    "https://www.cbinsights.com/company/agile-ultrasonics/financials",
+    "https://getlatka.com/companies/agile-lab",
+    "https://www.crunchbase.com/organization/agile-ultrasonics-corporation/financial_details",
+    "https://rocketreach.co/agile-ultrasonics-profile_b7f1852fc25c0746",
+    "https://capbase.fyi/companies/agile-ultrasonics-corp",
+    "https://www.usaspending.gov/recipient/f348290d-6c48-ccd4-ca8e-e043e8b20356-C/latest"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Agile Ultrasonics",
+   "results": [
+    "https://note.com/kentabright",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/agile_oxalis4232/n/ndaf796a5eba5?hl=en",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/kentabright/n/nb116f899a6ac",
+    "https://note.com/shinsuke510/n/n383a2d993990"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Agile Ultrasonics",
+   "results": [
+    "https://x.com/cdmeosu/with_replies",
+    "https://help.x.com/en/using-x",
+    "https://x.com/ohioaerospace",
+    "https://x.com/AgileJebrim/status/2113332252432064831",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/JanMolski/status/2119081625644638449",
+    "https://x.com/EppoTjuchem/status/2127148960976666658"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Agile Ultrasonics",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Agile Ultrasonics",
+   "results": [
+    "https://www.facebook.com/agileblast/videos/ultrasonic-sensor/927128625560909/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/thewildultrasonics/",
+    "https://www.facebook.com/agileteq/",
+    "https://www.facebook.com/ProUltrasonics/",
+    "https://www.facebook.com/agileteq/videos/lable-cutting-machine/1348048028601940/",
+    "https://www.facebook.com/OSUCDME/posts/columbus-based-agile-ultrasonics-is-working-with-cdme-engineers-to-develop-criti/997365573992226/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Agile Ultrasonics note 社長",
+   "results": [
+    "https://www.agileultrasonics.com/",
+    "https://craft.co/agile-ultrasonics/executives",
+    "https://www.crunchbase.com/person/jim-stratton",
+    "https://www.f6s.com/member/jim-stratton",
+    "https://www.cbinsights.com/company/agile-ultrasonics/people",
+    "https://www.linkedin.com/in/jistratton",
+    "https://au.marketscreener.com/insider/JIM-STRATTON-A3JMNE/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Agile Ultrasonics X 投稿",
+   "results": [
+    "https://www.agileultrasonics.com/",
+    "https://www.sciencedirect.com/journal/ultrasonics/publish/guide-for-authors",
+    "https://www.agileultrasonics.com/about",
+    "https://www.youtube.com/watch?v=HmXjx5_xLxw",
+    "https://www.highergov.com/contract/FA864925P0507/",
+    "https://patents.justia.com/assignee/agile-ultrasonics-corp",
+    "https://g2x.com/app/awards/sbir/sbir_award_hash_c1a0ea82a45055688a69b4ca9cec08441c66d31e52f54cd9c79bb2be582accc1"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

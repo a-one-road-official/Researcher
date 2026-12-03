@@ -1,0 +1,421 @@
+{
+ "name": "ONPLUS TEKNOLOJİ HİZMETLERİ DANIŞMANLIK VE DIŞ TİC. A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T01:47:03.761707+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/brand/onplus-teknoloji-hizmetleri-danismanlik-ve-dis-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "ONPLUS Teknoloji Hizmetleri A.S. continues its activities in Turkish metal working sector with machining systems and the other special products, which is developing expected to be developed further, especially for the purpose of rendering production oriented solutions, innovative visionary technologies and production techniques of the sector.",
+    "url": "https://www.maktekfuari.com/en/brand/onplus-teknoloji-hizmetleri-danismanlik-ve-dis-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/brand/onplus-teknoloji-hizmetleri-danismanlik-ve-dis-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/onplus-teknoloji-hizmetleri-danismanlik-ve-dis-tic-as",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrial software technologies (IoT, CAD, CAM, PLM, MES, RPA, AI, AR/VR, sensor fusion, machine vision, ERP/MRP, etc.)",
+    "url": "https://www.maktekfuari.com/en/brand/onplus-teknoloji-hizmetleri-danismanlik-ve-dis-tic-as",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ONPLUS TEKNOLOJİ HİZMETLERİ DANIŞMANLIK VE DIŞ TİC. A.Ş. — ONPLUS Teknoloji Hizmetleri A.S. continues its activities in Turkish metal working sector with machining systems and the other special products, which is developing expected to be developed further, especially for the purpose of rendering production oriented solutions, innovative visionary technologies and production techniques of the sect",
+    "url": "https://www.maktekfuari.com/en/brand/onplus-teknoloji-hizmetleri-danismanlik-ve-dis-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "ONPLUS TEKNOLOJİ - İstanbul, Türkiye | Profesyonel Profil ...ONPLUS TEKNOLOJİ HİZMETLERİ DANIŞMANLIK VE DIŞ TİC. A.Ş.Hakkımızda | Onplus | Yüksek Teknolojili CNC Çözümleri ve ...ONPLUS TEKNOLOJİ HİZMETLERİ DAN. VE DIŞ TİC. A.Ş. | LinkedInONPLUS TEKNOLOJİ HİZMETLERİ DAN. VE DIŞ TİC. A.ŞONPLUS TEKNOLOJİ HİZMETLERİ DANIŞMANLIK VE DIŞ TİC. A.Ş. — WFL Millturn Technologies ile Onplus Teknoloji Hizmetle",
+    "url": "https://tr.linkedin.com/in/onplus-teknoloji-hizmetleri",
+    "pass": 3
+   },
+   {
+    "quote": "ONPLUS TEKNOLOJİ HİZMETLERİ DANIŞMANLIK VE DIŞ TİC. A.Ş. — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/brand/onplus-teknoloji-hizmetleri-danismanlik-ve-dis-tic-as",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ONPLUS TEKNOLOJİ - İstanbul, Türkiye | Profesyonel Profil ...ONPLUS TEKNOLOJİ HİZMETLERİ DAN. VE DIŞ TİC. A.Ş. | LinkedInONPLUS TEKNOLOJİ HİZMETLERİ DANIŞMANLIK VE DIŞ TİC. A.Ş.ONPLUS TEKNOLOJİ HİZMETLERİ DAN. VE DIŞ TİC. A.Ş Konum: İstanbul · 500+ bağlantı LinkedIn‘de. ONPLUS TEKNOLOJİ adlı kişinin profilini 1 milyar üyenin yer aldığı profesyonel bir topluluk olan LinkedIn‘de görüntüleyin. ONPLUS",
+    "url": "https://tr.linkedin.com/in/onplus-teknoloji-hizmetleri",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://onplus.com.tr/tr/hakkimizda",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/onplus-teknoloji-hizmetleri-danismanlik-ve-dis-tic-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/onplusteknoloji",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tr.linkedin.com/in/onplus-teknoloji-hizmetleri",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tr.linkedin.com/in/onplus-teknoloji-hizmetleri",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/onplus-teknoloji-hizmetleri-danismanlik-ve-dis-tic-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://onplus.com.tr/tr/hakkimizda",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/onplusteknoloji",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://images.google.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://translate.google.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.usncc.edu/s/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://maps.google.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tr.linkedin.com/in/onplus-teknoloji-hizmetleri",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ONPLUS TEKNOLOJİ HİZMETLERİ DANIŞMANLIK VE DIŞ TİC. A.Ş.",
+   "results": [
+    "https://onplus.com.tr/",
+    "https://onplus.com.tr/tr/hakkimizda",
+    "https://www.linkedin.com/company/onplusteknoloji",
+    "https://www.maktekfuari.com/en/brand/onplus-teknoloji-hizmetleri-danismanlik-ve-dis-tic-as",
+    "https://www.maktekfuari.com/brand/onplus-teknoloji-hizmetleri-danismanlik-ve-dis-tic-as",
+    "https://www.cbinsights.com/company/onplus-teknoloji-hizmetleri-dan-ve-dis-tic-as",
+    "https://tr.linkedin.com/in/onplus-teknoloji-hizmetleri"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社ONPLUS TEKNOLOJİ HİZMETLERİ DANIŞMANLIK VE DIŞ TİC. A.Ş.",
+   "results": [
+    "https://onplus.com.tr/",
+    "https://onplus.com.tr/tr/hakkimizda",
+    "https://www.linkedin.com/company/onplusteknoloji",
+    "https://www.maktekfuari.com/en/brand/onplus-teknoloji-hizmetleri-danismanlik-ve-dis-tic-as",
+    "https://www.cbinsights.com/company/onplus-teknoloji-hizmetleri-dan-ve-dis-tic-as",
+    "https://www.maktekfuari.com/brand/onplus-teknoloji-hizmetleri-danismanlik-ve-dis-tic-as",
+    "https://www.mikron.com/en/onplus-teknoloji-hizmetleri-dan-ve-dis-tic"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ONPLUS TEKNOLOJİ HİZMETLERİ DANIŞMANLIK VE DIŞ TİC. A.Ş. 株式会社",
+   "results": [
+    "https://onplus.com.tr/",
+    "https://onplus.com.tr/tr/hakkimizda",
+    "https://www.maktekfuari.com/en/brand/onplus-teknoloji-hizmetleri-danismanlik-ve-dis-tic-as",
+    "https://www.linkedin.com/company/onplusteknoloji",
+    "https://tr.linkedin.com/in/onplus-teknoloji-hizmetleri",
+    "https://www.maktekfuari.com/brand/onplus-teknoloji-hizmetleri-danismanlik-ve-dis-tic-as",
+    "https://www.cbinsights.com/company/onplus-teknoloji-hizmetleri-dan-ve-dis-tic-as"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＯＮＰＬＵＳ　ＴＥＫＮＯＬＯＪİ　ＨİＺＭＥＴＬＥＲİ　ＤＡＮＩŞＭＡＮＬＩＫ　ＶＥ　ＤＩŞ　ＴİＣ．　Ａ．Ş．",
+   "results": [
+    "https://onplus.com.tr/",
+    "https://onplus.com.tr/tr/hakkimizda",
+    "https://www.maktekfuari.com/en/exhibitor-list/onplus-teknoloji-hizmetleri-danismanlik-ve-dis-tic-as-145304-3162",
+    "https://gucaktarim.com/onplus-teknoloji-hizmetleri-danismanlik-ve-dis-tic-a-s/",
+    "https://www.maktekfuari.com/katilimci-listesi/onplus-teknoloji-hizmetleri-danismanlik-ve-dis-tic-as-145304-3162",
+    "https://www.cbinsights.com/company/onplus-teknoloji-hizmetleri-dan-ve-dis-tic-as",
+    "https://www.mikron.com/en/onplus-teknoloji-hizmetleri-dan-ve-dis-tic"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ONPLUSTEKNOLOJİHİZMETLERİDANIŞMANLIKVEDIŞTİC.A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ONPLUS TEKNOLOJİ HİZMETLERİ DANIŞMANLIK VE DIŞ TİC. A.Ş. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ONPLUS TEKNOLOJİ HİZMETLERİ DANIŞMANLIK VE DIŞ TİC. A.Ş. 日本",
+   "results": [
+    "https://onplus.com.tr/tr/hakkimizda",
+    "https://www.linkedin.com/company/onplusteknoloji",
+    "https://www.maktekfuari.com/en/brand/onplus-teknoloji-hizmetleri-danismanlik-ve-dis-tic-as",
+    "https://www.cbinsights.com/company/onplus-teknoloji-hizmetleri-dan-ve-dis-tic-as",
+    "https://tr.linkedin.com/in/onplus-teknoloji-hizmetleri",
+    "https://www.endustri.io/firma/onplus-teknoloji-hizmetleri/",
+    "https://onplus.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ONPLUS TEKNOLOJİ HİZMETLERİ DANIŞMANLIK VE DIŞ TİC. A.Ş. K.K.",
+   "results": [
+    "https://onplus.com.tr/",
+    "https://onplus.com.tr/tr/hakkimizda",
+    "https://www.linkedin.com/company/onplusteknoloji",
+    "https://tr.linkedin.com/in/onplus-teknoloji-hizmetleri",
+    "https://www.cbinsights.com/company/onplus-teknoloji-hizmetleri-dan-ve-dis-tic-as",
+    "https://www.maktekfuari.com/en/brand/onplus-teknoloji-hizmetleri-danismanlik-ve-dis-tic-as",
+    "https://www.mikron.com/en/onplus-teknoloji-hizmetleri-dan-ve-dis-tic"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ONPLUS TEKNOLOJİ HİZMETLERİ DANIŞMANLIK VE DIŞ TİC. A.Ş. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ONPLUS TEKNOLOJİ HİZMETLERİ DANIŞMANLIK VE DIŞ TİC. A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ONPLUS TEKNOLOJİ HİZMETLERİ DANIŞMANLIK VE DIŞ TİC. A.Ş. Japan",
+   "results": [
+    "https://onplus.com.tr/tr/hakkimizda",
+    "https://www.maktekfuari.com/en/brand/onplus-teknoloji-hizmetleri-danismanlik-ve-dis-tic-as",
+    "https://www.linkedin.com/company/onplusteknoloji",
+    "https://tr.linkedin.com/in/onplus-teknoloji-hizmetleri",
+    "https://www.endustri.io/firma/onplus-teknoloji-hizmetleri/",
+    "https://www.cbinsights.com/company/onplus-teknoloji-hizmetleri-dan-ve-dis-tic-as",
+    "https://onplus.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ONPLUS TEKNOLOJİ HİZMETLERİ DANIŞMANLIK VE DIŞ TİC. A.Ş. manufacturing customer case study",
+   "results": [
+    "https://tr.linkedin.com/in/onplus-teknoloji-hizmetleri",
+    "https://www.maktekfuari.com/en/brand/onplus-teknoloji-hizmetleri-danismanlik-ve-dis-tic-as",
+    "https://onplus.com.tr/tr/hakkimizda",
+    "https://www.linkedin.com/company/onplusteknoloji",
+    "https://www.cbinsights.com/company/onplus-teknoloji-hizmetleri-dan-ve-dis-tic-as",
+    "https://www.maktekfuari.com/brand/onplus-teknoloji-hizmetleri-danismanlik-ve-dis-tic-as",
+    "https://onplus.com.tr/",
+    "https://www.google.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "ONPLUS TEKNOLOJİ HİZMETLERİ DANIŞMANLIK VE DIŞ TİC. A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://images.google.com/",
+    "https://translate.google.com/",
+    "https://www.usncc.edu/s/",
+    "https://maps.google.com/",
+    "https://wa.me/",
+    "https://stopandshop.com/",
+    "https://play.kahoot.it/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ONPLUS TEKNOLOJİ HİZMETLERİ DANIŞMANLIK VE DIŞ TİC. A.Ş. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com ONPLUS TEKNOLOJİ HİZMETLERİ DANIŞMANLIK VE DIŞ TİC. A.Ş.",
+   "results": [
+    "https://note.com/ncoo",
+    "https://note.com/tag/一人ご飯",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/wallymiim/n/n960d60152df3",
+    "https://note.com/ample_racoon5396/n/n81c052b03294",
+    "https://note.com/jinseikoryaku_/n/n6df696f04d02",
+    "https://note.com/kondomasaru77/n/n10309988b7b1"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ONPLUS TEKNOLOJİ HİZMETLERİ DANIŞMANLIK VE DIŞ TİC. A.Ş.",
+   "results": [
+    "https://x.com/onplusteknoloji",
+    "https://x.com/yukselbiltek",
+    "https://x.com/ONPlusGlobal",
+    "https://x.com/TeknolojiPlusTr",
+    "https://x.com/BcTeknoloji",
+    "https://x.com/onplusteknoloji/status/1146739861858193410",
+    "https://x.com/oneplus"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ONPLUS TEKNOLOJİ HİZMETLERİ DANIŞMANLIK VE DIŞ TİC. A.Ş.",
+   "results": [
+    "https://www.linkedin.com/company/onplusteknoloji",
+    "https://tr.linkedin.com/in/fatma-çiçek-77754834",
+    "https://tr.linkedin.com/in/onplus-teknoloji-hizmetleri",
+    "https://www.linkedin.com/posts/onplusteknoloji_simtos2022-simtos2022-onplusteknoloji-activity-6934471815054385152-D8cU",
+    "https://tr.linkedin.com/in/yavuzoncu",
+    "https://tr.linkedin.com/in/erdem-erbil-4326ba407",
+    "https://ch.linkedin.com/posts/onplusteknoloji_maktekeurasia-onplusteknoloji-onplusteknoloji-activity-6972892364214296578-uwo1"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ONPLUS TEKNOLOJİ HİZMETLERİ DANIŞMANLIK VE DIŞ TİC. A.Ş.",
+   "results": [
+    "https://www.facebook.com/onplusteknoloji/",
+    "https://www.facebook.com/onplusteknoloji/posts/823502521192380/",
+    "https://www.facebook.com/onplusteknoloji/posts/151572475052058/",
+    "https://www.facebook.com/onplusteknoloji/posts/249023768640261/",
+    "https://www.facebook.com/onplusteknoloji/posts/334690966740207/",
+    "https://www.facebook.com/onplusteknoloji/posts/159780094231296/",
+    "https://www.facebook.com/onplusteknoloji/posts/161411284068177/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ONPLUS TEKNOLOJİ HİZMETLERİ DANIŞMANLIK VE DIŞ TİC. A.Ş. note 社長",
+   "results": [
+    "https://tr.linkedin.com/in/onplus-teknoloji-hizmetleri",
+    "https://www.linkedin.com/company/onplusteknoloji",
+    "https://www.cbinsights.com/company/onplus-teknoloji-hizmetleri-dan-ve-dis-tic-as",
+    "https://rocketreach.co/onplus-teknoloji-hizmetleri-dan-ve-dis-tic-as-profile_b7c1d30dc1784cac",
+    "https://www.mikron.com/en/onplus-teknoloji-hizmetleri-dan-ve-dis-tic",
+    "https://onplus.com.tr/",
+    "https://onplus.com.tr/tr/hakkimizda"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ONPLUS TEKNOLOJİ HİZMETLERİ DANIŞMANLIK VE DIŞ TİC. A.Ş. X 投稿",
+   "results": [
+    "https://onplus.com.tr/",
+    "https://x.com/onplusteknoloji",
+    "https://onplus.com.tr/tr/hakkimizda",
+    "https://tr.linkedin.com/in/onplus-teknoloji-hizmetleri",
+    "https://www.linkedin.com/company/onplusteknoloji",
+    "https://www.maktekfuari.com/brand/onplus-teknoloji-hizmetleri-danismanlik-ve-dis-tic-as",
+    "https://www.cbinsights.com/company/onplus-teknoloji-hizmetleri-dan-ve-dis-tic-as"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部13頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部13頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部13頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部13頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部13頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部13頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部13頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部13頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部13頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部13頁・検索20回）"
+ }
+}

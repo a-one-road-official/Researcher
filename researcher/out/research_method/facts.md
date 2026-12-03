@@ -6672,6 +6672,11 @@
 ## 構造化分析手法（シナリオの4本・仮定の書き出し・グループでの分析）の実務（structured analytic techniques scenarios key assumptions check practitioner）
 - 文脈：突き合わせ・推定
 - 手順・やり方：
+  - 「SATs form a methodology for qualitative analysis of the kinds of uncertainties that analysts deal with.」（https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c）
+  - 「See events from perspective of adversary or others: Assessment of Cause and Effect (Key Assumptions Check, Role Playing, Red Hat Analysis), Challenge Analysis (Red Team Analysis, Delphi Method), Conflict Management, Decision Support (Impact Matrix).」（https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c）
+  - 「Structured Brainstorming: Systematic, multistep process with silent brainstorming and sticky notes or wiki, led by facilitator, to identify variables, driving forces, hypotheses, key players/stakeholders, evidence, potential solutions, potential outcomes.」（https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c）
+  - 「Scenarios Analysis: Postulate different scenarios to identify ways situation might develop, to help decide how to exploit opportunities or avoid risks.」（https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c）
+  - 「Deception Detection: Use checklists to determine when to look for deception, discover whether deception is present, and figure out how to avoid being deceived. Checklists: Motive, Opportunity, and Means (MOM), Post Opposition Practices (POP), Manipulability of Sources (MOSES), Evaluation of Evidence (EVE).」（https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c）
   - 「Stephen Artner, Richard S. Girven, and James B. Bruce」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
   - 「* One promising method of assessing these techniques」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
   - 「One primarily qualitative method of evaluating these」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
@@ -6682,11 +6687,6 @@
   - 「also provide step-by-step guidance for designing analysis to」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
   - 「We interviewed analytic managers and analytic methodologists」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
   - 「tional analytic methodologies. We also held an analyst focus」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「IC to reinforce analytic methods that challenge long-standing」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「complex problems." One critique of the ACH method argues」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「managers, analysts, and methodologists in 2014 indicate that」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「STEPS TOWARD SYSTEMATIC」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「tion to a single method. The RAND pilot project documented」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
 - 突き合わせ・推定：
   - 「Decision Trees: Chart a range of options, estimate probability of each, show likely outcomes.」（https://warnerchad.medium.com/structured-analytic-techniques-for-intelligence-analysis-notes-f11c9a8c934c）
   - 「techniques that estimate (see Fig. 10).」（https://econjournals.sgh.waw.pl/JMFS/article/download/732/635/1283）
@@ -15593,21 +15593,21 @@
 
 ## 非公開の会社を記録で調べる調査報道の手順（IRE・Investigative Reporters and Editors のティップシート・裁判記録・登記の全件データの一括取得・規制当局の処分の頻度を同業と比べる・不動産の記録・4-111）（IRE tipsheet investigating private companies records court filings business registry bulk data regulatory violations）
 - 文脈：探し先
-- 手順・やり方：記載なし（読んだ23頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ23頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ23頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ23頁・検索12回）
-- 実例：記載なし（読んだ23頁・検索12回）
+- 手順・やり方：記載なし（読んだ30頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 実例：記載なし（読んだ30頁・検索12回）
 
 ## 従業員数の定義の違い（税の会社規模判定・年金の被保険者・統計の従業者・有報の従業員・役員と短時間の扱い・換算時間）を書いた税理士・社労士・統計の解説（4-111）（employee count definitions Japan tax valuation pension insured statistics comparison）
 - 文脈：推定
 - 検索結果の抜粋：
   - 「従業員の範囲 - 国税庁会社規模判定要素 従業員数 - 輸出入・越境EC・消費税還付に強い税理...【新設】（従業者の範囲）｜国税庁労務・社会保険、従業員数の数え方にご注意を！｜アセント社労士事務...会社規模の判定基準・非上場株式の評価とは？従業員数や業種・総資産...事業所・企業統計調査及び経済センサスにおける従業者区分 — 財産評価基本通達178（取引相場のない株式の評価上の区分）による会社規模区分の判定において、次の者については、いずれの会社の従業員としてカウントするのでしょうか。 出向中の者 人材派遣会社より派遣されている者 See full list on nta.go.jp 雇用関係や勤務実態を確認して判定します。 (理由) 1 出向中の者 従業員数基準における従業員とは、原則として、評価会社との雇用契約に基づき使用される個人で賃金が支払われる者をいいますから、例えば、出向元」（https://www.nta.go.jp/law/shitsugi/hyoka/06/02.htm）
-- 手順・やり方：記載なし（読んだ26頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ26頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ26頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ26頁・検索12回）
-- 実例：記載なし（読んだ26頁・検索12回）
+- 手順・やり方：記載なし（読んだ30頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 実例：記載なし（読んだ30頁・検索12回）
 
 ## 基準率と似た事例の集まりから予測する実務（Mauboussin の Base Rate Book 本体・売上成長率と営業利益率の分布・平均への回帰の縮み推定・Flyvbjerg の参照クラス予測・集まりの選び方の感度・4-112）（Mauboussin base rate book PDF sales growth distribution reference class forecasting Flyvbjerg shrinkage）
 - 文脈：推定
@@ -15718,8 +15718,8 @@
   - 「coverage across all economic sectors . It may indeed be the case that these data are being」（https://www.apec.org/docs/default-source/publications/2020/4/overview-of-the-sme-sector-in-the-apec-region---key-issues-on-market-access-and-internationalization/220_psu_sme-market-access-and-internalization.pdf?sfvrsn=2758bd1_1）
   - 「Please give a precise definition. For example, if small-sized enterprises are differentiated」（https://www.apec.org/docs/default-source/publications/2020/4/overview-of-the-sme-sector-in-the-apec-region---key-issues-on-market-access-and-internationalization/220_psu_sme-market-access-and-internalization.pdf?sfvrsn=2758bd1_1）
   - 「possible (for example, if the data are disaggregated by firm size or by economic sector).」（https://www.apec.org/docs/default-source/publications/2020/4/overview-of-the-sme-sector-in-the-apec-region---key-issues-on-market-access-and-internationalization/220_psu_sme-market-access-and-internalization.pdf?sfvrsn=2758bd1_1）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ22頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ22頁・検索12回）
 
 ## 数字の衛生の経験則の全文（英国王立統計学会 Getstats・David Walker の12の経験則の解説・平均の種類・誤差・一定の人数あたり・4-113）（Getstats number hygiene rules explained in full Royal Statistical Society journalists）
 - 文脈：検証
@@ -15770,6 +15770,7 @@
   - 「placements by demographic group have the potential to lead to bias in coeﬃcient estimates ( Bond et al. ,」（https://harris.uchicago.edu/sites/default/files/inline-files/Autor%20PPE%20seminar%20paper%204-8-25_0.pdf）
   - 「Card et al. (2024) provide biased-corrected estimates of industry pay premiums purged of」（https://harris.uchicago.edu/sites/default/files/inline-files/Autor%20PPE%20seminar%20paper%204-8-25_0.pdf）
 - 実例：
+  - 「In the case of multiunit companies, the manufacturer was requested to report the value of products transferred to」（https://downloads.regulations.gov/EPA-HQ-OAR-2016-0243-0450/content.pdf）
   - 「of output vary over time. Such variations may occur, for example,」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
   - 「may not, because of imperfections, for example, in the data for price」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
   - 「(or, in a few cases, material inputs) are used to estimate output,」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
@@ -15784,7 +15785,8 @@
   - 「totals. For example, the 1955 figure for IVA raised the GPO total for」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
   - 「also been a significant shift of product mix. For example, metal house-」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
   - 「production and may include, as in the case of ferrous castings, the」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
-  - 「current-dollar series. For example, the 1963 gap between the two in-」（https://www.nber.org/system/files/chapters/c1142/c1142.pdf）
+- 検索結果の抜粋：
+  - 「第1回 機械屋にもわかる経済統計の読み方 | 日本機械学会誌製造業、卸小売業、鉱業の生産物分類への対応について工業統計表（産業編、品目編）経済産業省生産動態統計と 工業統計の概念差について機械屋にもわかる経済統計の読み方 - J-STAGE — 2018年12月、勤労統計不正で世の中が大きく揺れた。経済統計に従来以上の注目が向けられ、統計の精度の低下が心配されている。 経済統計には「報告」「作成」「利用」の三つの側面があるが、「報告」の側面については語られることが少なく、議論されることはほとんどない。経済統計の解説書も「作成者」（=政府・法人等の作成機関）または「利用者」（=行政・研究者等）によって大半が書かれている。統計について精度が低いと声を大にして叫ぶのは「利用者」であり、それとは反対に企業の報告者は黙々と官庁等に統計数値を記載した調査票を送付している。 ほとんど注目されていない統計」（https://www.jsme.or.jp/kaisi/1214-50/）
 
 ## 出どころどうしの値が割れたときに平均せず赤信号にする実務（会社データの照合・人数の割れの閾値・期待される記録の欠け・確かさの帯で人の確認に回す・4-114）（firmographic data conflicting sources do not average red flag headcount discrepancy threshold expected missing data）
 - 文脈：検証
@@ -16278,22 +16280,25 @@
 ## 国・業種をまたいだ生産性の水準の比べ方（業種の元の単価・照合できた割合・裾切りと従業者の定義をそろえる・Groningen の ICOP の手引き・4-120）（industry of origin productivity level comparison unit value ratio coverage ICOP methodology）
 - 文脈：推定
 - 手順・やり方：
-  - 「[なんでやねん！ クレームを伝えるコツはツッコミ!?]」（https://apj.aidem.co.jp/current/detail/5282.html）
-  - 「人の心が引き起こすさまざまなトラブルを取り上げ、その背景や解決方法、予防策などを探ります」（https://apj.aidem.co.jp/current/detail/5282.html）
-  - 「データから産業レベルの労働生産性を計算する手順をした後に、実務・政策的な議論に」（https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf）
-  - 「計測方法を踏筐しつつ、利用可能な複数の公表データを組み合わせることで、分析用のデ」（https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf）
-  - 「次に、 労働生産性の計測方法を示す」（https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf）
-  - 「２．データと計測方法」（https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf）
-  - 「Prasada Rao, D. S., & Timmer, M. (2000). Multilateral comparisons in the ICOP project: issues, methods」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
-  - 「of manufacturing sector output and productivity within the framework of the ICOP project. A」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
-  - 「depth the problem of aggregation of unit value ratios. Various aggregation methods, both well-」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
-  - 「known methods and new ones, are applied and sensitivity of the results is examined. New」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
-  - 「multilateral aggregation methods are developed which take into account differences in number」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
-  - 「data from the Food and Agriculture Organization and the Geary-Khamis method for」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
-  - 「agricultural comparisons based on multilateral methods. Pilat and Rao (1991, 1996)」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
-  - 「methods using recent major developments in the area of index number methods for」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
-  - 「of aggregation of price data below the branch level. Index number methods including」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
+  - 「目的は労働生産性水準を正確に把握できる、実用性に富み、計算手続きが比較的簡単で、理論的基礎を持ち得ている計測方法の開発です」（https://jpc.jpc-net.jp/productivitynavi/productivity2/）
+  - 「それまでの生産性の国際比較は、データ等の制約から“伸び率”による比較にとどまっていましたが、これに対し“水準”の国際比較を可能にする分析方法を開発するという画期的な試みでした」（https://jpc.jpc-net.jp/productivitynavi/productivity2/）
+  - 「「労働生産性の国際比較」レポートで使用されている主な用語の定義や計算方法について紹介します」（https://jpc.jpc-net.jp/productivitynavi/productivity2/）
+  - 「「労働生産性の国際比較」は第一回から日本円で表現する方法を採用していますが、換算には為替変動の大きい為替レートではなくPPPを用いています」（https://jpc.jpc-net.jp/productivitynavi/productivity2/）
+  - 「これらを踏まえて、レポートのメインとなる3つの計算方法を見てみましょう」（https://jpc.jpc-net.jp/productivitynavi/productivity2/）
+  - 「上記3つの計算方法を用いて、国全体や産業別の労働生産性を算出し、比較しています」（https://jpc.jpc-net.jp/productivitynavi/productivity2/）
+  - 「またこうした定点観測を基本としながらも、リーマンショックの影響、GDP基準の改定、新型コロナウイルス感染拡大前後での比較など、その年に合わせた項目を追加しています」（https://jpc.jpc-net.jp/productivitynavi/productivity2/）
+  - 「2024 年 6 月、 「経済財政運営と改革の基本方針2024 ～賃上げと投資がけん引する成長型」（https://cdn.kyodonewsprwire.jp/prwfile/release/M106914/202412121596/_prw_PA2fl_88mDUH24.pdf）
+  - 「V ol.13（滝澤（2020））の計測方法をもとに、各国の産業別労働生産性水準の計測が可能な最」（https://cdn.kyodonewsprwire.jp/prwfile/release/M106914/202412121596/_prw_PA2fl_88mDUH24.pdf）
+  - 「次に、労働生産性の計測方法を示す」（https://cdn.kyodonewsprwire.jp/prwfile/release/M106914/202412121596/_prw_PA2fl_88mDUH24.pdf）
+  - 「第21回 生産性って？種類から算出方法まで解説！ | ワークスタイル変革ソリューション | 日立ソリューションズ」（https://www.hitachi-solutions.co.jp/wsi/column/c021.html）
+  - 「第21回 生産性って？種類から算出方法まで解説！」（https://www.hitachi-solutions.co.jp/wsi/column/c021.html）
+  - 「付加価値性を測定するためには付加価値を算出する必要がありますが、その算出方法として「控除法（中小企業庁方式）」と「加算法（日銀方式）」という2つの方式があります」（https://www.hitachi-solutions.co.jp/wsi/column/c021.html）
+  - 「上で説明した物的生産性および付加価値生産性の測定方法に基づいて、現時点での自社の生産性を数値として算出」（https://www.hitachi-solutions.co.jp/wsi/column/c021.html）
+  - 「そんなときには、補助金を活用するという方法があります」（https://www.hitachi-solutions.co.jp/wsi/column/c021.html）
 - 突き合わせ・推定：
+  - 「総人口は2030年の1億1,662万人を経て、2048年には1億人を割って9,913万人程度となり、2060年には8,674万人程度になるものと推計され、現在の3分の2の規模まで減少することとなる」（https://www.hitachi-solutions.co.jp/wsi/column/c021.html）
+  - 「さらに、同仮定を長期まで延長すると、100年後の2110年には4,286万人程度になるものと推計される」（https://www.hitachi-solutions.co.jp/wsi/column/c021.html）
+  - 「Accurate and reliable price data are critical to providing meaningful estimates of PPPs and real expenditures. The ICP Global Office and the Regional Implementing Agency (RIA) consider data validation as an important step in the process.」（https://icp.adb.org/resources/methodology）
   - 「産業別価格水準指数の計測を行い、併せて、生産性水準の比較と格差の要因検証を行って」（https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf）
   - 「なお、2017 年度国民経済計算年次推計においても、これまで同様、産業を29（製造業で」（https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf）
   - 「Pilat et al (1993), Canada from De Jong (1996), Germany from ICOP/LCRA estimates (1996),」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
@@ -16306,10 +16311,11 @@
   - 「estimates coincide with PPPs and P i’s from the Rao system. However, the Rao」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
   - 「本研究は、日本生産性本部が2024年12月に公表した「産業別労働生産性水準の国際比較2024」の最新データ（2020年基準）を用いて、日本の産業別労働生産性の実態を詳細に分析し、従来の「日本の生産性は一律に低い」という通説に対する実証的検証を行った」（https://note.com/btobmarketing/n/n7bb1cd09fab1）
   - 「業種別の詳細分析を行い、「日本の生産性は一律に低い」という通説を実証的に検証する」（https://note.com/btobmarketing/n/n7bb1cd09fab1）
-  - 「構造的要因に対する具体的な政策介入効果の検証」（https://note.com/btobmarketing/n/n7bb1cd09fab1）
-  - 「. These estimates make use of ICOP's unit value ratios, but - in contrast to the estimates presented here - output and employment are directly taken from national accounts of individual countries instead of from industrial surveys and manufacturing censuses.」（https://www.rug.nl/ggdc/productivity/pr-projects/icop?lang=en）
-  - 「measures. Some discussion focussed on the data estimates for the 31 countries included in the」（https://www.ilo.org/media/305836/download）
 - 一次情報の探し方：
+  - 「「労働生産性の国際比較」は第一回から日本円で表現する方法を採用していますが、換算には為替変動の大きい為替レートではなくPPPを用いています」（https://jpc.jpc-net.jp/productivitynavi/productivity2/）
+  - 「これはデータの制約によるものであり、公式統計を利用しても実態とずれがある場合が避けられないからです」（https://jpc.jpc-net.jp/productivitynavi/productivity2/）
+  - 「例えばスラムで鉄くずを拾って、その交換を通じて金銭を得るのは「労働」だと思いますが、これを国の公式統計として把握することは難しいです」（https://jpc.jpc-net.jp/productivitynavi/productivity2/）
+  - 「特に開発途上国では、こうした面で正確に捕捉できていない場合があるため、公式統計と実態のずれが比較的小さいと思われるOECD加盟国に対象を絞って比較を行っています」（https://jpc.jpc-net.jp/productivitynavi/productivity2/）
   - 「Download full PDF article」（https://csls.ca/ipm-archive/issue-3/the-icop-manufacturing-database-international-comparisons-of-productivity-levels/）
   - 「IMPORTANT NOTE: You are advised to consult the publisher's version (publisher's PDF) if you wish to cite from」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
   - 「Publisher's PDF, also known as Version of record」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
@@ -16320,6 +16326,10 @@
   - 「information are derived from the same primary source. However, production censuses and industrial surveys often」（https://www.ilo.org/media/305836/download）
   - 「primary source. For manufacturing the best source is the national census」（https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf）
 - 失敗・落とし穴：
+  - 「ータの出典とデータの作成基準及び産業分類が異なるため、単純には比較できない点に注意」（https://cdn.kyodonewsprwire.jp/prwfile/release/M106914/202412121596/_prw_PA2fl_88mDUH24.pdf）
+  - 「滝澤 （2016、2018、2020） などでも繰り返し注意喚起されてきた通り、 産」（https://cdn.kyodonewsprwire.jp/prwfile/release/M106914/202412121596/_prw_PA2fl_88mDUH24.pdf）
+  - 「業別生産性の絶対水準を国際比較する際には十分な注意が必要である」（https://cdn.kyodonewsprwire.jp/prwfile/release/M106914/202412121596/_prw_PA2fl_88mDUH24.pdf）
+  - 「また、作業分担にも落とし穴があります」（https://www.hitachi-solutions.co.jp/wsi/column/c021.html）
   - 「実際に、経済のファンダメンタルを決めるのは生産性であり、経済学において長期の経済」（https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf）
   - 「働生産性の比較を行う際には注意が必要となる」（https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf）
   - 「たが、 製造業において完全には対応していない部分が存在している点には注意が必要である」（https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf）
@@ -16331,26 +16341,22 @@
   - 「generates quite different results although there is no uniform bias. Except for」（https://pure.rug.nl/ws/files/3136999/00C61.pdf）
   - 「ータの出典とデータの作成基準及び産業分類が異なるため、単純には比較できない点に注意」（https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf）
   - 「滝澤 （2016、2018、2020） などでも繰り返し注意喚起されてきた通り、 産」（https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf）
-  - 「業別生産性の絶対水準を国際比較する際には十分な注意が必要である」（https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf）
-  - 「to considerable biases. First, expenditure-based PPPs include prices of」（https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf）
-  - 「high distribution margins in Japan and therefore to a substantial bias in」（https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf）
-  - 「systematic bias in our UVRs across industries. 1 In branches that in-」（https://www.brookings.edu/wp-content/uploads/1993/01/1993b_bpeamicro_vanark.pdf）
 - 実例：
-  - 「第三に、 これらの結果を他国の産業別労働生産性水準でベ」（https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf）
-  - 「その結果、2005 年の」（https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf）
-  - 「るが、米国を 100 とした場合、日本は 70 との計測結果が得られている」（https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf）
-  - 「得られた結果は、1991 年以前の時期において、日本が製造業と非製造業の両方で米国」（https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf）
-  - 「おける生産性は米国の 6 割、 非製造業の生産性は同じく 45%程度であるとの結果を示して」（https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf）
-  - 「ス業といった非製造業で相対的に低い TFP 水準になっているとの結果も得られている」（https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf）
-  - 「(付加価値) が増加 した結果、生産性が向上するパターンに対応している」（https://www.rieti.go.jp/jp/publications/pdp/18p007.pdf）
-  - 「3 次産業では、 滝澤（2018）の結果同様、 金融・保険、 専門・科学技術、 業務支援サービス（研」（https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf）
-  - 「年時点の結果と比べると製造業でやや格差が縮小、サービス産業でやや格差が拡大している」（https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf）
-  - 「図２は、1997 年時点のデータを用いて同様の試算結果を描画したものである」（https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf）
-  - 「水準に関する日米格差が拡大している結果、サービス産業全体の日米の労働生産性格差も拡」（https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf）
-  - 「結果として、 製造業全体の労働生産性格差についても、97 年から 2017 年にかけて」（https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf）
-  - 「今回の結果は、 こうした先端的テクノロジーのフロンティアである米国にさ」（https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf）
-  - 「次に、 ドイツとの比較の結果を示す」（https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf）
-  - 「2017 年の労働生産性比較の結果を示した図３から」（https://www.jpc-net.jp/research/assets/pdf/10bad8fb307149202fee4c4be50b5f9d_1.pdf）
+  - 「“水準”で比較するというのは、例えば労働生産性が同程度のA国とB国があったとして、ある年にA国は「10％」、B国は「ｰ10％」の成長率だったとします」（https://jpc.jpc-net.jp/productivitynavi/productivity2/）
+  - 「別の国で同じものを同じ量だけ購入するときに、それぞれの国の通貨がいくら必要か調べ、多品目での結果を平均した数値です」（https://jpc.jpc-net.jp/productivitynavi/productivity2/）
+  - 「例えば、ハンバーガー・コーヒー・文庫本が全てアメリカでは1ドルで買えるとします」（https://jpc.jpc-net.jp/productivitynavi/productivity2/）
+  - 「例えば1米ドルを手に入れるために150円必要な場合の為替レートは、1米ドル=150円となります」（https://jpc.jpc-net.jp/productivitynavi/productivity2/）
+  - 「例えばスラムで鉄くずを拾って、その交換を通じて金銭を得るのは「労働」だと思いますが、これを国の公式統計として把握することは難しいです」（https://jpc.jpc-net.jp/productivitynavi/productivity2/）
+  - 「それ以降も新しい結果の公表に合わせて都度紹介したり、経年で変化の分析を紹介したいと思っています」（https://jpc.jpc-net.jp/productivitynavi/productivity2/）
+  - 「業務改善のヒントや調査結果、すぐに使えるテンプレートなど、」（https://jpc.jpc-net.jp/productivitynavi/productivity2/）
+  - 「結果として消費者態度指数 （消費者マインド）も 50 を下回る状態が続いている」（https://cdn.kyodonewsprwire.jp/prwfile/release/M106914/202412121596/_prw_PA2fl_88mDUH24.pdf）
+  - 「新年（2020 年）までデータを更新し、その計測結果を踏まえて、米国に加えて他の先進諸国」（https://cdn.kyodonewsprwire.jp/prwfile/release/M106914/202412121596/_prw_PA2fl_88mDUH24.pdf）
+  - 「図１から、 今回の試算結果において日本の労働生産性が米国の労働生産性を超えている」（https://cdn.kyodonewsprwire.jp/prwfile/release/M106914/202412121596/_prw_PA2fl_88mDUH24.pdf）
+  - 「図２は、5 年遡った 2015 年時点のデータを用いて同様の試算結果を描画したものである」（https://cdn.kyodonewsprwire.jp/prwfile/release/M106914/202412121596/_prw_PA2fl_88mDUH24.pdf）
+  - 「今回新たな計測結果からも、サービス産業を中心とする非製造業の生産性につい」（https://cdn.kyodonewsprwire.jp/prwfile/release/M106914/202412121596/_prw_PA2fl_88mDUH24.pdf）
+  - 「次に、ドイツとの比較の結果を示す」（https://cdn.kyodonewsprwire.jp/prwfile/release/M106914/202412121596/_prw_PA2fl_88mDUH24.pdf）
+  - 「2020 年の労働生産性比較の結果を示した図３か」（https://cdn.kyodonewsprwire.jp/prwfile/release/M106914/202412121596/_prw_PA2fl_88mDUH24.pdf）
+  - 「らは、 滝澤 （2020） の結果同様、 米国との比較とは大きく異なり、 製造業を中心として対独比」（https://cdn.kyodonewsprwire.jp/prwfile/release/M106914/202412121596/_prw_PA2fl_88mDUH24.pdf）
 - 検索結果の抜粋：
   - 「産業別労働生産性水準の国際比較 2024 - jpc-net.jp — ベルの生産性」にブレイクダウンした上で、その動向を観察する。これまでも、滝澤(2016、2018、2020)(生産性レポート Vol.2、Vol.7、Vol.13 で公表)において、米国および主要先進国との労働生産性水準の産業別比較が行われてきた。本レポートでは、直近の生産性レポート Vol.13(滝澤(2020))の計測方法 ...」（https://www.jpc-net.jp/research/assets/pdf/Productivity_report_vol20.pdf）
   - 「ICOP | Related Projects | Groningen Growth and Development ... — Apr 23, 2026 · The ICOP project now covers about 30 countries in Asia, East and West Europe, and North and South America. Comparisons of manufacturing output and productivity, which are based on unit value ratio comparisons and disaggregated into 16 manufacturing branches, are available for almost all of these countries.」（https://www.rug.nl/ggdc/productivity/pr-projects/icop?lang=en）

@@ -1,0 +1,1246 @@
+{
+ "name": "HWACHEON",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-03T01:15:54.427429+00:00",
+ "official_url": "https://www.hwacheon.com/",
+ "identified_by": "search:ddgs:google:HWACHEON",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/hwacheon-revenue",
+    "pass": 3
+   },
+   {
+    "label": "Revenue per employee",
+    "value": "$1,421,000",
+    "url": "https://prospeo.io/c/hwacheon-machinery-america-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/hwacheon-revenue",
+    "pass": 3
+   },
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/hwacheon-machinery-america-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "XX",
+    "url": "https://prospeo.io/c/hwacheon-revenue",
+    "pass": 3
+   },
+   {
+    "label": "Headquarters",
+    "value": "555 Bond Street, Lincolnshire, Illinois 60069, US",
+    "url": "https://prospeo.io/c/hwacheon-machinery-america-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1945",
+    "url": "https://prospeo.io/c/hwacheon-revenue",
+    "pass": 3
+   },
+   {
+    "label": "Founded",
+    "value": "Founded：1945",
+    "url": "https://prospeo.io/c/hwacheon-machinery-america-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "We Produce The World Best Products & Services.",
+    "url": "https://www.hwacheon.com/ko/company/corporate/overview",
+    "pass": 1
+   },
+   {
+    "quote": "Cost < Price < Value 철학을 바탕으로 비용을 넘어서는 가치를 제공하며 고객과 함께 성장합니다.",
+    "url": "https://www.hwacheon.com/ko/company/corporate/overview",
+    "pass": 1
+   },
+   {
+    "quote": "국내 최초의 Furan 조형 Process 도입으로 조형공정에 대한 장년의 다양한 노하우 축적",
+    "url": "https://www.hwacheon.com/ko/company/business/materials/overview",
+    "pass": 1
+   },
+   {
+    "quote": "ProductivityとHwacheonのパートナーシップは、CNC加工ディストリビューターに対するProductivityの高い基準の結果として生まれました",
+    "url": "https://ja.mfgrobots.com/equipment/industry/1007020879.html",
+    "pass": 3
+   },
+   {
+    "quote": "その結果、HwacheonマシンをProductivityから購入すれば、優れた製造精度、プロセス安定性、不良品削減、長寿命を期待できます",
+    "url": "https://ja.mfgrobots.com/equipment/industry/1007020879.html",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、Productivityは直接的な技術サポート、オンサイトサービス、迅速なスペアパーツ調達で、お客様の生産ラインをスムーズに稼働させます",
+    "url": "https://ja.mfgrobots.com/equipment/industry/1007020879.html",
+    "pass": 3
+   },
+   {
+    "quote": "2021年8月10-12日、オハイオ州クリーブランドのHuntington Convention Centerで開催されるPrecision Machining Technology Show（PMTS）2021で、精密機械加工業界と再びつながる時が来ました",
+    "url": "https://ja.mfgrobots.com/equipment/industry/1007020879.html",
+    "pass": 3
+   },
+   {
+    "quote": "Production Machiningは、PMTS製品プレビューシリーズで皆様のリサーチをお手伝いします",
+    "url": "https://ja.mfgrobots.com/equipment/industry/1007020879.html",
+    "pass": 3
+   },
+   {
+    "quote": "Automatic Products、CNC機導入で生産効率を大幅向上",
+    "url": "https://ja.mfgrobots.com/equipment/industry/1007020879.html",
+    "pass": 3
+   },
+   {
+    "quote": "ワシントン州サムナーのAutomatic Productsは、1990年代初頭にカム式自動盤のジョブショップとしてスタート",
+    "url": "https://ja.mfgrobots.com/equipment/industry/1007020879.html",
+    "pass": 3
+   },
+   {
+    "quote": "Hwacheon produces high quality machine tools and provides excellent services worldwide.",
+    "url": "https://hwacheonasia.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Hwacheon leads the future machine tool technology for convergent manufacturing",
+    "url": "https://hwacheonasia.com/",
+    "pass": 3
+   },
+   {
+    "quote": "With over 76 years of history, Hwacheon is dedicated to crafting high quality CNC machine tools. From castings, box guideways, spindles, and gears to sheet metal, every component of our machines are precision engineered with top quality materials, allowing us to deliver long-lasting value to our customers.",
+    "url": "https://hwacheonasia.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Hwacheon develops state-of-the-art CNC lathes and CNC milling machines. Our researchers continually improve our entire manufacturing process",
+    "url": "https://hwacheonasia.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Every Hwacheon CNC lathe and CNC milling machine is custom manufactured in-house and not mass produced, to achieve higher precision, longer lifespan, reduced rework and lower maintenance costs.",
+    "url": "https://hwacheonasia.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Hwacheon Asia Pacific’s local offices and distributors provide direct technical support, on-site services, and supply wear and tear spare parts and critical parts essential for the uptime of your machines.",
+    "url": "https://hwacheonasia.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Premium CNC Machine Tools Made In Korea",
+    "url": "https://hwacheonasia.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Hwacheon’s advanced manufacturing and assembly technology produce machines with exceptional quality and precision, providing tailor made machining solutions for your industry.",
+    "url": "https://hwacheonasia.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Hwacheon’s continuous R&D efforts uses feedback from various industries to innovate and deliver new CNC machine tools with higher performance, quality and precision.",
+    "url": "https://hwacheonasia.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Hwacheon’s SMART machines offer unique machining optimization and smart software technology to achieve high productivity and high quality machining 24 hours a day.",
+    "url": "https://hwacheonasia.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Specially made for hard-to-machine materials, our high precision and high performance 5-Axis machining centers can machine complex parts with optimal machining quality.",
+    "url": "https://hwacheonasia.com/",
+    "pass": 3
+   },
+   {
+    "quote": "From small component machining to large-size processing, our highly rigid horizontal, vertical and integrated multiplex turning centers offer the best performance in the class .",
+    "url": "https://hwacheonasia.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Hwacheon’s machining software optimizes machining quality and productivity by monitoring the different variables and makes automatic adjustments to ensure top production quality and efficiency.",
+    "url": "https://hwacheonasia.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Hwacheon’s Promise Of Quality",
+    "url": "https://hwacheonasia.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Rooted in engineering excellence since 1945, Hwacheon's CNC machine tools are manufactured to meet exacting quality and top-notch precision. As a customer, you can be assured of their excellent performance and longevity.",
+    "url": "https://hwacheonasia.com/",
+    "pass": 3
+   },
+   {
+    "quote": "By submitting your particulars, you consent to receive our latest product updates, news and insights",
+    "url": "https://hwacheonasia.com/",
+    "pass": 3
+   },
+   {
+    "quote": "By submitting your particulars, you consent to receive our latest product updates, news and insights and agree to our",
+    "url": "https://hwacheonasia.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Products - Hwacheon Asia Pacific Pte. Ltd.",
+    "url": "https://hwacheonasia.com/category/products/",
+    "pass": 3
+   },
+   {
+    "quote": "When Business Gets Stagnant… The typical approach is to search for more projects—often limiting yourself to jobs that your existing machines can handle. But what if, instead of chasing projects, expand your machining capabilities to take on a wider range of higher...",
+    "url": "https://hwacheonasia.com/category/products/",
+    "pass": 3
+   },
+   {
+    "quote": "As industrial sectors continue to push the boundaries of innovation, the demand for higher precision and increasingly complex CNC components has become essential to meet their evolving requirements. Here are some of the in-demand components: Turbine Blades: Used in...",
+    "url": "https://hwacheonasia.com/category/products/",
+    "pass": 3
+   },
+   {
+    "quote": "In the fast-paced world of CNC machining and manufacturing, staying ahead with the latest trends, innovations, and practices is crucial. Often, we find ourselves subscribing to multiple newsletters or RSS feeds, yet missing out on key insights. That’s why...",
+    "url": "https://hwacheonasia.com/category/products/",
+    "pass": 3
+   },
+   {
+    "quote": "Graphite Machining Center Hi-M G1 Pro",
+    "url": "https://hwacheonasia.com/category/products/",
+    "pass": 3
+   },
+   {
+    "quote": "Graphite is a material that presents both challenges and opportunities to manufacturers due to its unique combination of high strength, thermal conductivity, resistance to high heat and corrosion, and machinability. Coupled with the precision achievable through...",
+    "url": "https://hwacheonasia.com/category/products/",
+    "pass": 3
+   },
+   {
+    "quote": "April 30, 2024",
+    "url": "https://hwacheonasia.com/category/products/",
+    "pass": 3
+   },
+   {
+    "quote": "Programming CNC Lathe",
+    "url": "https://hwacheonasia.com/category/products/",
+    "pass": 3
+   },
+   {
+    "quote": "By submitting your particulars, you consent to receive our latest product updates, news and insights",
+    "url": "https://hwacheonasia.com/category/products/",
+    "pass": 3
+   },
+   {
+    "quote": "By submitting your particulars, you consent to receive our latest product updates, news and insights and agree to our",
+    "url": "https://hwacheonasia.com/category/products/",
+    "pass": 3
+   },
+   {
+    "quote": "An upgrade of its milling capability and improved setups let a job shop improve productivity on a key job more than 200%. With 24 employees, a job shop serves the packaging, energy, hydraulic industries, and government projects specializing in tight tolerance milling and turning demanded by its many customers.",
+    "url": "https://www.hwacheonamerica.com/case_studies.html",
+    "pass": 3
+   },
+   {
+    "quote": "Lead times cut in half when a 3+C axis lathe out produces a 5-axis lathe",
+    "url": "https://www.hwacheonamerica.com/case_studies.html",
+    "pass": 3
+   },
+   {
+    "quote": "Founded in 1958, a 40-man machine shop specializes in high-precision aerospace and military work, offering value-added services for its prime defense contractors and commercial customers.",
+    "url": "https://www.hwacheonamerica.com/case_studies.html",
+    "pass": 3
+   },
+   {
+    "quote": "He decided a Hwacheon Vesta 1000 vertical machining center would be the machine to help him handle a wide variety of prototype and short run production work that would come in the door, from aluminum to cold rolled steel.",
+    "url": "https://www.hwacheonamerica.com/case_study_machineWork.html",
+    "pass": 3
+   },
+   {
+    "quote": "The machine is designed for heavy-duty machining. Its direct-drive 10000 rpm spindle provides stable high-speed cutting and high torque values. All Hwacheon spindles are oil-cooled, including the gear box, to minimize thermal displacement and promote long spindle life. The Vesta 1000 produces micron-accuracy in even heavy-duty cuts.",
+    "url": "https://www.hwacheonamerica.com/case_study_machineWork.html",
+    "pass": 3
+   },
+   {
+    "quote": "Tool load detection (HTLD) software provides real time measurement of tool load ensuring consistent and safe machining. Constantly monitoring tool damage and deterioration for prevention of complete tool failure causing work piece damage, this software ensures accuracy and performance. Such a system will measures tool load very frequently, such as every 8 msecs.",
+    "url": "https://www.hwacheonamerica.com/case_study_machineWork.html",
+    "pass": 3
+   },
+   {
+    "quote": "At the machine shop, Jim may produce about 30 different parts a month; lot sizes run from a few pieces to 250 or more. Customer industries range from recreation to automotive and die repair. He says with the Hwacheon, he knows he can handle the work on time to the quality demanded, from tough steels to freer cutting material. With the Optima software, the Vesta knows that, too.",
+    "url": "https://www.hwacheonamerica.com/case_study_machineWork.html",
+    "pass": 3
+   },
+   {
+    "quote": "Hwacheon Case Study: “We had a milling bottleneck.” – Premier Machine Tool Midwest – Providing Unique ManufacturingTools",
+    "url": "https://pmtmidwest.com/pmt-blog/hwacheon-case-study-we-had-a-milling-bottleneck/",
+    "pass": 3
+   },
+   {
+    "quote": "Your Premier Source For Industry News and Leadership Insights",
+    "url": "https://pmtmidwest.com/pmt-blog/hwacheon-case-study-we-had-a-milling-bottleneck/",
+    "pass": 3
+   },
+   {
+    "quote": "April 25, 2017",
+    "url": "https://pmtmidwest.com/pmt-blog/hwacheon-case-study-we-had-a-milling-bottleneck/",
+    "pass": 3
+   },
+   {
+    "quote": "An upgrade of its milling capability and improved setups let a job shop improve productivity on a key job more than 200%. With 24 employees, a job shop serves the packaging, energy, hydraulic industries, and government projects specializing in tight tolerance milling and turning demanded by its many customers.",
+    "url": "https://pmtmidwest.com/pmt-blog/hwacheon-case-study-we-had-a-milling-bottleneck/",
+    "pass": 3
+   },
+   {
+    "quote": "This is a high quality job shop producing precision machined components in various materials such as aluminum, tool steel, plastics, high alloy steels, stainless steels, brass and bronze, quantities from low to higher volume with emphasis on quality of product made to customer specifications.",
+    "url": "https://pmtmidwest.com/pmt-blog/hwacheon-case-study-we-had-a-milling-bottleneck/",
+    "pass": 3
+   },
+   {
+    "quote": "Another job became available that the Hwacheon made possible to quote. “We could not quote the job before as we lacked the spindle rpm required to put a .062” end mill into a pocket running at 17000 rpm,” Chris said. “Now, because of the additional speed the machine provides, we successfully quoted the job and we are getting greater productivity,” he added.",
+    "url": "https://pmtmidwest.com/pmt-blog/hwacheon-case-study-we-had-a-milling-bottleneck/",
+    "pass": 3
+   },
+   {
+    "quote": "“Hwacheon is a family business,” Chris pointed out. “They design cast their own bases–as well as many for other machine tool companies–make their gearing and couplings, and chucks. The base is to me is a key component of the machine. As a properly designed foundation, it provides us a much better chance at running optimally.”",
+    "url": "https://pmtmidwest.com/pmt-blog/hwacheon-case-study-we-had-a-milling-bottleneck/",
+    "pass": 3
+   },
+   {
+    "quote": "In addition, high pressure though the spindle coolant has made a big difference in the job shop’s ability to tap and drill parts faster.",
+    "url": "https://pmtmidwest.com/pmt-blog/hwacheon-case-study-we-had-a-milling-bottleneck/",
+    "pass": 3
+   },
+   {
+    "quote": "Sirius UM provides powerful feed performance using the Z-axis 6-block LM guide. The servo motor is coupled directly to the drive; and while the tensile preload ball screws provide smooth operation, the roller linear guide allows for rapid feed and rigid performance.",
+    "url": "https://pmtmidwest.com/pmt-blog/hwacheon-case-study-we-had-a-milling-bottleneck/",
+    "pass": 3
+   },
+   {
+    "quote": "Learn more from Premier as we are your exclusive distributor of all Hwacheon products for the state of Wisconsin and UP of Michigan including the Sirius series of Mills.",
+    "url": "https://pmtmidwest.com/pmt-blog/hwacheon-case-study-we-had-a-milling-bottleneck/",
+    "pass": 3
+   },
+   {
+    "quote": "Discover Breakthrough Manufacturing Technologies with Premier Machine Tool Midwest at IMTS",
+    "url": "https://pmtmidwest.com/pmt-blog/hwacheon-case-study-we-had-a-milling-bottleneck/",
+    "pass": 3
+   },
+   {
+    "quote": "This year, we’re delighted to reveal game-changing innovations from industry leaders such as Index, United Grinding, Grob, Sodick, among others. These pioneering advancements promise to",
+    "url": "https://pmtmidwest.com/pmt-blog/hwacheon-case-study-we-had-a-milling-bottleneck/",
+    "pass": 3
+   },
+   {
+    "quote": "As we approach Labor Day",
+    "url": "https://pmtmidwest.com/pmt-blog/hwacheon-case-study-we-had-a-milling-bottleneck/",
+    "pass": 3
+   },
+   {
+    "quote": "a day dedicated to the hard work and achievements of American workers, I want to take a moment to express my gratitude to our incredible",
+    "url": "https://pmtmidwest.com/pmt-blog/hwacheon-case-study-we-had-a-milling-bottleneck/",
+    "pass": 3
+   },
+   {
+    "quote": "EMCO Industrial Training – Worldwide Leading",
+    "url": "https://pmtmidwest.com/pmt-blog/hwacheon-case-study-we-had-a-milling-bottleneck/",
+    "pass": 3
+   },
+   {
+    "quote": "A Partnership With PMT Midwest Is A Lifelong Commitment To First Rate Production Of Any CNC Machined Parts.",
+    "url": "https://pmtmidwest.com/pmt-blog/hwacheon-case-study-we-had-a-milling-bottleneck/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Manufacturing Equipment",
+    "url": "https://ja.mfgrobots.com/equipment/industry/1007020879.html",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Equipment",
+    "url": "https://ja.mfgrobots.com/equipment/cnc/1007020876.html",
+    "pass": 3
+   },
+   {
+    "quote": "Hwacheon leads the future machine tool technology for convergent manufacturing",
+    "url": "https://hwacheonasia.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced Manufacturing Technology",
+    "url": "https://hwacheonasia.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Hwacheon develops state-of-the-art CNC lathes and CNC milling machines. Our researchers continually improve our entire manufacturing process",
+    "url": "https://hwacheonasia.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Hwacheon’s advanced manufacturing and assembly technology produce machines with exceptional quality and precision, providing tailor made machining solutions for your industry.",
+    "url": "https://hwacheonasia.com/",
+    "pass": 3
+   },
+   {
+    "quote": "As industrial sectors continue to push the boundaries of innovation, the demand for higher precision and increasingly complex CNC components has become essential to meet their evolving requirements. Here are some of the in-demand components: Turbine Blades: Used in...",
+    "url": "https://hwacheonasia.com/category/products/",
+    "pass": 3
+   },
+   {
+    "quote": "When manufacturers evaluate new machining centers for machining complex and multi-sided parts efficiently, they often deliberate over Horizontal Machining Centers, considering the technologies and benefits they offer. Increased efficiency and accuracy, multi clamping,...",
+    "url": "https://hwacheonasia.com/category/products/",
+    "pass": 3
+   },
+   {
+    "quote": "CNC machined shafts and pipe components continue to be in high demand and are widely utilized in various devices and systems utilised in everyday life around the world. However, these demands bring various challenges to part manufacturers. Quality specifications are...",
+    "url": "https://hwacheonasia.com/category/products/",
+    "pass": 3
+   },
+   {
+    "quote": "In the fast-paced world of CNC machining and manufacturing, staying ahead with the latest trends, innovations, and practices is crucial. Often, we find ourselves subscribing to multiple newsletters or RSS feeds, yet missing out on key insights. That’s why...",
+    "url": "https://hwacheonasia.com/category/products/",
+    "pass": 3
+   },
+   {
+    "quote": "Graphite is a material that presents both challenges and opportunities to manufacturers due to its unique combination of high strength, thermal conductivity, resistance to high heat and corrosion, and machinability. Coupled with the precision achievable through...",
+    "url": "https://hwacheonasia.com/category/products/",
+    "pass": 3
+   },
+   {
+    "quote": "CNC Manufacturing: Inspiring and Attracting Young Engineering Talents",
+    "url": "https://hwacheonasia.com/category/products/",
+    "pass": 3
+   },
+   {
+    "quote": "Founded in 1958, a 40-man machine shop specializes in high-precision aerospace and military work, offering value-added services for its prime defense contractors and commercial customers.",
+    "url": "https://www.hwacheonamerica.com/case_studies.html",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: “Let the machine do the work”",
+    "url": "https://www.hwacheonamerica.com/case_study_machineWork.html",
+    "pass": 3
+   },
+   {
+    "quote": "At the machine shop, Jim may produce about 30 different parts a month; lot sizes run from a few pieces to 250 or more. Customer industries range from recreation to automotive and die repair. He says with the Hwacheon, he knows he can handle the work on time to the quality demanded, from tough steels to freer cutting material. With the Optima software, the Vesta knows that, too.",
+    "url": "https://www.hwacheonamerica.com/case_study_machineWork.html",
+    "pass": 3
+   },
+   {
+    "quote": "Hwacheon Case Study: “We had a milling bottleneck.” – Premier Machine Tool Midwest – Providing Unique ManufacturingTools",
+    "url": "https://pmtmidwest.com/pmt-blog/hwacheon-case-study-we-had-a-milling-bottleneck/",
+    "pass": 3
+   },
+   {
+    "quote": "Hwacheon Case Study: “We had a milling bottleneck.”",
+    "url": "https://pmtmidwest.com/pmt-blog/hwacheon-case-study-we-had-a-milling-bottleneck/",
+    "pass": 3
+   },
+   {
+    "quote": "Discover Breakthrough Manufacturing Technologies with Premier Machine Tool Midwest at IMTS",
+    "url": "https://pmtmidwest.com/pmt-blog/hwacheon-case-study-we-had-a-milling-bottleneck/",
+    "pass": 3
+   },
+   {
+    "quote": "EMCO Industrial Training – Worldwide Leading",
+    "url": "https://pmtmidwest.com/pmt-blog/hwacheon-case-study-we-had-a-milling-bottleneck/",
+    "pass": 3
+   },
+   {
+    "quote": "Premier has teamed up with manufacturers from all over the world to supply you with the best machines in the industry. If you need it done, and you want it done right the first time, Premier Machine Tool Midwest is YOUR SOLUTION PROVIDER!",
+    "url": "https://pmtmidwest.com/pmt-blog/hwacheon-case-study-we-had-a-milling-bottleneck/",
+    "pass": 3
+   },
+   {
+    "quote": "Machinery Manufacturing",
+    "url": "https://prospeo.io/c/hwacheon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Hwacheon is a leading manufacturer of CNC machine tools based in South Korea, with a proud history since 1945. We specialize in vertical and horizontal machining centers, turning centers, and mold-processing solutions trusted by manufacturers around the world.",
+    "url": "https://prospeo.io/c/hwacheon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "With in-house foundry and production capabilities, Hwacheon delivers uncompromising quality, durability, and precision. We listen to the needs of the field and continue to innovate for productivity, reliability, and smart manufacturing.",
+    "url": "https://prospeo.io/c/hwacheon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Machinery Manufacturing",
+    "url": "https://prospeo.io/c/hwacheon-machinery-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Established in 1952, Hwacheon operates eight plants, delivering more than 3000 CNC machine tools worldwide annually. Half of these are installed in Korea at automotive, die and mold, and machining job shops.",
+    "url": "https://prospeo.io/c/hwacheon-machinery-america-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "最初は光州市宮洞で「Hwacheon Machine Works」として知られ、Kwon氏はHwacheon工作機械株式会社を設立しました",
+    "url": "https://ja.mfgrobots.com/equipment/cnc/1007020876.html",
+    "pass": 3
+   },
+   {
+    "quote": "You can read stories about how envious we were of Inje's Smelt Festival and the hardships of scouring fish farms across the country with side-by-side Japanese and Korean translations on the website:",
+    "url": "https://note.com/gtshin/n/n63da1ee5fbbf?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Hwacheon：精度を追求したカスタムメイドのCNCフライス盤・旋盤 — HwacheonのH6とH8モデルの横形CNCフライス盤は、それぞれパレットサイズ630mmと800mm、高性能ギアスピンドル、全軸ボックスガイドウェイを備えます。 Hwacheon HMCのコンパクトなフットプリントと精密な送りシステムは、工場自動化生産ジョブに最適です。",
+    "url": "https://ja.mfgrobots.com/equipment/industry/1007020879.html",
+    "pass": 3
+   },
+   {
+    "quote": "HWACHEONモデル、販売、オークション、募集、営業所、販売代理店、サ... — HWACHEONモデル、販売、オークション、募集、営業所、販売代理店、サービスおよび修理, ボーリングミルズ, マシニングセンター, 旋盤と旋盤, 掘削機, 研削盤, 石材・ガラス機器, フライス盤",
+    "url": "https://www.machinetools.com/ja/brands/hwacheon",
+    "pass": 3
+   },
+   {
+    "quote": "HWACHEON — The Magok R&D Center serves as Hwacheon’s core hub for next-generation machine tool and digital manufacturing technology development. It focuses on control systems, machining algorithms, and smart manufacturing to strengthen long-term technological competitiveness.",
+    "url": "https://www.hwacheon.com/en/index",
+    "pass": 3
+   },
+   {
+    "quote": "Hwacheon工作機械：74年のCNCイノベーションとグローバル展開の軌跡 — HwacheonのCNC工作機械の性能と生産性は、機械設計の品質、スピンドルの性能、Hwacheonのソフトウェア技術によるサポートにかかっています。 #5 加工は私たちのミドルネーム 加工に特化した企業として、お客様の加工プロセスのあらゆる側面をサポートでき ...",
+    "url": "https://ja.mfgrobots.com/equipment/cnc/1007020876.html",
+    "pass": 3
+   },
+   {
+    "quote": "工作機械 HWACHEON 販売中（中古品、価格） > CAE — Hwacheon：工作機械の精度、耐久性、高度な技術。コンパクトでパワフルなハイテク200A CNCターニングセンタから汎用性の高いCUTEX-240垂直マシニングセンタまで、Hwacheonはさまざまな産業向けに幅広い高性能マシンを提供しています。AFC自動給餌制御システムのような独自の技術で構築されたこれら ...",
+    "url": "https://jp.caeonline.com/buy/machine-tools/hwacheon",
+    "pass": 3
+   },
+   {
+    "quote": "HWACHEON — Hwacheon Machining Centers deliver outstanding precision, rigidity, and productivity for demanding machining applications.",
+    "url": "https://www.hwacheon.com/en/index",
+    "pass": 3
+   },
+   {
+    "quote": "CNC Machine Tools | HWACHEON ASIA PACIFIC — Hwacheon Asia Pacific is a leading CNC Machine Tool manufacturer, making top quality CNC Lathes, CNC Milling Machines, 5-Axis CNC Machining Centres, and other machine tools; we're one of the first companies to use smart operating systems and automation software.",
+    "url": "https://hwacheonasia.com/",
+    "pass": 3
+   },
+   {
+    "quote": "HWACHEON — Hwacheon Machinery,Hwacheon Machine Tool,기계,공작기계,스마트머신,Machining Centers,Turning Centers,범용,선반,밀링",
+    "url": "https://www.hwacheon.com/en/lineup/index",
+    "pass": 3
+   },
+   {
+    "quote": "Products - Hwacheon Asia Pacific Pte. Ltd. — Hwacheon CNC Machine Tools by Hwacheon Asia | Jun 25, 2024 | Products In the fast-paced world of CNC machining and manufacturing, staying ahead with the latest trends, innovations, and practices is crucial. Often, we find ourselves subscribing to multiple newsletters or RSS feeds, yet missing out on key insights. That’s why...",
+    "url": "https://hwacheonasia.com/category/products/",
+    "pass": 3
+   },
+   {
+    "quote": "Goda Advertising Case Study: Hwacheon – Hwacheon - Customer ... — Hwacheon (Machinery) partnered with Goda Advertising to solve key challenges. \"Hwacheon - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/goda-advertising/case-study/hwacheon-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Hwacheon Corporation — Case Studies “We had a milling bottleneck.” An upgrade of its milling capability and improved setups let a job shop improve productivity on a key job more than 200%.",
+    "url": "https://www.hwacheonamerica.com/case_studies.html",
+    "pass": 3
+   },
+   {
+    "quote": "Hwacheon Corporation — Case Study: “Let the machine do the work” A machine shop owner operating as a motorcycle performance shop was looking to broaden his range of customers, as performance parts work started to slow down. So he got on Practical Machinist (practicalmachinist.com) and learned about a used Hwacheon lathe.",
+    "url": "https://www.hwacheonamerica.com/case_study_machineWork.html",
+    "pass": 3
+   },
+   {
+    "quote": "Hwacheon Case Study: “We had a milling bottleneck.” – Premier ... — An upgrade of its milling capability and improved setups let a job shop improve productivity on a key job more than 200%. With 24 employees, a job shop serves the packaging, energy, hydraulic industries, and government projects specializing in tight tolerance milling and turning demanded by its many customers.",
+    "url": "https://pmtmidwest.com/pmt-blog/hwacheon-case-study-we-had-a-milling-bottleneck/",
+    "pass": 3
+   },
+   {
+    "quote": "Hwacheon Sirius UM+: A Case Study in Tight Tolerancing ... — If this case study has peaked your interest and you want to learn more about Hwacheon and its lines, please check out our blog, “ Hwacheon – Building CNC Milling and Turning Machines One Customer at a Time”. Still need more on the Hwacheon Sirius UM series, check details and specifications here.",
+    "url": "https://productivity.com/resource/success-stories/hwacheon-sirius-um-a-case-study-in-tight-tolerancing-unattended-operation/",
+    "pass": 3
+   },
+   {
+    "quote": "HWACHEON Revenue, Funding & Valuation - prospeo.io — HWACHEON has revenue of $85,555, estimated valuation of $273,776. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/hwacheon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Hwacheon Machinery America Revenue, Funding & Valuation — Hwacheon Machinery America has revenue of $27,000,000, estimated valuation of $86,400,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/hwacheon-machinery-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Hwacheon - 2026 Company Profile, Team & Financials | The ... — Hwacheon is a publicly listed company based in Seoul, South Korea, founded in 1945. Industrial machines and tools are manufactured by Hwacheon.",
+    "url": "https://www.thecompanycheck.com/company/b/hwacheon/0o7ou1ff4ibxhgpsd",
+    "pass": 3
+   },
+   {
+    "quote": "Hwacheon Machine Tool (KRX:000850) Revenue - Stock Analysis — 2 days ago · Current and historical revenue information for Hwacheon Machine Tool Co., Ltd. (KRX:000850) stock, including a chart and comparison to related stocks.",
+    "url": "https://stockanalysis.com/quote/krx/000850/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Hwacheon Machinery America – Revenue, Valuation & Top Competit… — Hwacheon Machinery America reflects growth via estimated revenue of $6.2M, team of around 20+ employees in LINCOLNSHIRE, with increasing traction in its field.",
+    "url": "https://compworth.com/company/hwacheon-machinery-america",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "You can unsubscribe anytime via our email link.",
+    "url": "https://hwacheonasia.com/",
+    "pass": 3
+   },
+   {
+    "quote": "You can unsubscribe anytime via our email link.",
+    "url": "https://hwacheonasia.com/category/products/",
+    "pass": 3
+   },
+   {
+    "quote": "info@staging.pmtmidwest.com",
+    "url": "https://pmtmidwest.com/pmt-blog/hwacheon-case-study-we-had-a-milling-bottleneck/",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/hwacheon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/hwacheon-machinery-america-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "An upgrade of its milling capability and improved setups let a job shop improve productivity on a key job more than 200%. With 24 employees, a job shop serves the packaging, energy, hydraulic industries, and government projects specializing in tight tolerance milling and turning demanded by its many customers.",
+    "url": "https://www.hwacheonamerica.com/case_studies.html",
+    "pass": 3
+   },
+   {
+    "quote": "An upgrade of its milling capability and improved setups let a job shop improve productivity on a key job more than 200%. With 24 employees, a job shop serves the packaging, energy, hydraulic industries, and government projects specializing in tight tolerance milling and turning demanded by its many customers.",
+    "url": "https://pmtmidwest.com/pmt-blog/hwacheon-case-study-we-had-a-milling-bottleneck/",
+    "pass": 3
+   },
+   {
+    "quote": "HWACHEON Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/hwacheon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At HWACHEON",
+    "url": "https://prospeo.io/c/hwacheon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/hwacheon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/hwacheon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of HWACHEON?",
+    "url": "https://prospeo.io/c/hwacheon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "HWACHEON generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/hwacheon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/hwacheon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/hwacheon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does HWACHEON have?",
+    "url": "https://prospeo.io/c/hwacheon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/hwacheon-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Hwacheon Machinery America Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/hwacheon-machinery-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Hwacheon Machinery America Revenue",
+    "url": "https://prospeo.io/c/hwacheon-machinery-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Hwacheon Machinery America",
+    "url": "https://prospeo.io/c/hwacheon-machinery-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/hwacheon-machinery-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/hwacheon-machinery-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/hwacheon-machinery-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Hwacheon Machinery America?",
+    "url": "https://prospeo.io/c/hwacheon-machinery-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Hwacheon Machinery America generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/hwacheon-machinery-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/hwacheon-machinery-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/hwacheon-machinery-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Hwacheon Machinery America have?",
+    "url": "https://prospeo.io/c/hwacheon-machinery-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/hwacheon-machinery-america-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Hwacheon Machine Tool (KRX:000850) Revenue",
+    "url": "https://stockanalysis.com/quote/krx/000850/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Hwacheon Machine Tool Revenue",
+    "url": "https://stockanalysis.com/quote/krx/000850/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, also called sales, is the amount of money a company receives from its business activities, such as sales of",
+    "url": "https://stockanalysis.com/quote/krx/000850/revenue/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "\"Who Would Come Fishing in the Winter?\"—The Miracle of ... Today, January in Hwacheon, South Korea, sees tens of thousands of people packing the frozen river. It is the \"Hwacheon Sancheoneo Ice Festival.\" Yet just over twenty years ago, there was hardly anyone in this town during the winter. A Town with Only Soldiers and Visiting Families Located near North ...",
+    "url": "https://note.com/gtshin/n/n63da1ee5fbbf?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "\"Who Would Come Fishing in the Winter?\"—The Miracle of 220,000 People Witnessed by a Skeptic Like Me｜シン・グァンテ｜韓国から届く般若心経と観音さま",
+    "url": "https://note.com/gtshin/n/n63da1ee5fbbf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"Who Would Come Fishing in the Winter?\"—The Miracle of 220,000 People Witnessed by a Skeptic Like Me",
+    "url": "https://note.com/gtshin/n/n63da1ee5fbbf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "シン・グァンテ｜韓国から届く般若心経と観音さま",
+    "url": "https://note.com/gtshin/n/n63da1ee5fbbf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Today, January in Hwacheon, South Korea, sees tens of thousands of people packing the frozen river. It is the \"Hwacheon Sancheoneo Ice Festival.\"",
+    "url": "https://note.com/gtshin/n/n63da1ee5fbbf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Yet just over twenty years ago, there was hardly anyone in this town during the winter.",
+    "url": "https://note.com/gtshin/n/n63da1ee5fbbf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A Town with Only Soldiers and Visiting Families",
+    "url": "https://note.com/gtshin/n/n63da1ee5fbbf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Located near North Korea, Hwacheon is home to numerous military units. In winter, the only people seen around town were soldiers and the families visiting them.",
+    "url": "https://note.com/gtshin/n/n63da1ee5fbbf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Young South Korean men are subject to compulsory military service. On weekends, parents and partners would come to town to see their sons or boyfriends. In Korean, this is called 면회 (myeonhoe), meaning a visitation.",
+    "url": "https://note.com/gtshin/n/n63da1ee5fbbf?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "#hwacheon - Search / X See posts about #hwacheon on X. See what people are saying and join the conversation.",
+    "url": "https://x.com/hashtag/hwacheon",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Hwacheon Asia | Singapore Singapore - FacebookHWACHEON HI ECO 35 CNC TURING CENTER | FacebookFacebook - log in or sign upMeta for Business (formerly Facebook for Business)Công Ty TNHH Hwacheon Machine Tool Việt Nam - FacebookHwacheon Hungary | Vitnyéd - Facebook화천토마토축제 | Hwacheon - Facebook Mar 25, 2025 · Hwacheon Asia, Singapore. 1,955 likes. HWACHEON ASIA is the Asia Pacific office for HWACHEON ",
+    "url": "https://www.facebook.com/hwacheonasia/",
+    "pass": 3
+   },
+   {
+    "quote": "HWACHEON HI ECO 35 CNC TURING CENTER | Facebook Feb 17, 2026 · Hwacheon hi-tech 700 mc cnc turning and milling center for sale Planet Machine Company All Machine tools 1y · Public",
+    "url": "https://www.facebook.com/groups/3298390066889077/posts/26050165564618204/",
+    "pass": 3
+   },
+   {
+    "quote": "Công Ty TNHH Hwacheon Machine Tool Việt Nam - Facebook Công Ty TNHH Hwacheon Machine Tool Việt Nam, Ho Chi Minh City. 404 followers. Hwacheon là nhà chế tạo máy công cụ đầu tiên của Hàn Quốc",
+    "url": "https://www.facebook.com/p/Công-Ty-TNHH-Hwacheon-Machine-Tool-Việt-Nam-100087052749815/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.hwacheon.com/ko/index",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hwacheon.com/ko/company/corporate/overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hwacheon.com/ko/company/network/branch/domestic",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hwacheon.com/ko/company/trade/models",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hwacheon.com/ko/company/business/machinery",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hwacheon.com/ko/company/corporate/history",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hwacheon.com/ko/company/corporate/ci",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hwacheon.com/ko/company/corporate/location/machine",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hwacheon.com/ko/company/corporate/recruit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hwacheon.com/ko/company/network/affiliate/tech",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hwacheon.com/ko/company/trade/compliance",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hwacheon.com/ko/company/business/materials/overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hwacheon.com/ko/company/business/automotive/overview",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.mfgrobots.com/equipment/industry/1007020879.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinetools.com/ja/brands/hwacheon",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.mfgrobots.com/equipment/cnc/1007020876.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/ARCHION",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sidebizz.net/blog/agent/general-agency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hwacheonasia.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hwacheonasia.com/category/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/goda-advertising/case-study/hwacheon-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hwacheonamerica.com/case_studies.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hwacheonamerica.com/case_study_machineWork.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pmtmidwest.com/pmt-blog/hwacheon-case-study-we-had-a-milling-bottleneck/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/hwacheon-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/hwacheon-machinery-america-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/hwacheon/0o7ou1ff4ibxhgpsd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/krx/000850/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gtshin/n/n63da1ee5fbbf?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hashtag/hwacheon",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hwacheonasia/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/3298390066889077/posts/26050165564618204/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Công-Ty-TNHH-Hwacheon-Machine-Tool-Việt-Nam-100087052749815/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HWACHEON",
+   "results": [
+    "https://grokipedia.com/page/hwacheon_dam",
+    "https://www.hwacheon.com/en/index",
+    "https://www.hwacheonamericas.com/",
+    "https://www.hwacheonamerica.com/",
+    "https://www.hwacheon.com/en/company/corporate/overview",
+    "https://www.hwacheonamericas.com/about-1",
+    "https://www.hwacheon-europe.com/en",
+    "https://hwacheonasia.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "HWACHEON 日本 導入",
+   "results": [
+    "https://ja.mfgrobots.com/equipment/industry/1007020879.html",
+    "https://www.machinetools.com/ja/brands/hwacheon",
+    "https://www.hwacheon.com/en/index",
+    "https://ja.mfgrobots.com/equipment/cnc/1007020876.html",
+    "https://jp.caeonline.com/buy/machine-tools/hwacheon",
+    "https://pdf.directindustry.com/ja/pdf/hwacheon-61452.html",
+    "https://www.hwacheon.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HWACHEON 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ARCHION",
+    "https://www.hwacheon.com/en/index",
+    "https://www.sidebizz.net/blog/agent/general-agency/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://www.washion.co.jp/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://jp.ext.hp.com/hp-information/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HWACHEON Japan",
+   "results": [
+    "https://www.hwacheon.com/en/index",
+    "https://hwacheonasia.com/",
+    "https://www.hwacheon.com/en/lineup/index",
+    "https://hwacheonasia.com/category/products/",
+    "https://jp.caeonline.com/buy/machine-tools/hwacheon",
+    "https://www.machinetools.com/ja/brands/hwacheon",
+    "https://whacheon.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HWACHEON manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/goda-advertising/case-study/hwacheon-customer-case-study",
+    "https://www.hwacheonamerica.com/case_studies.html",
+    "https://www.hwacheonamerica.com/case_study_machineWork.html",
+    "https://pmtmidwest.com/pmt-blog/hwacheon-case-study-we-had-a-milling-bottleneck/",
+    "https://productivity.com/resource/success-stories/hwacheon-sirius-um-a-case-study-in-tight-tolerancing-unattended-operation/",
+    "https://mtdcnc.com/case-studies/mtdcnc/hwacheon-factory-tour-global-excellence-and-an-inside-look-at-korean-innovation/",
+    "https://mtdcnc.com/case-studies/mtdcnc/its-hotting-up-at-hwacheon/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HWACHEON white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://creators.riotgames.com/en-us"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HWACHEON founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/hwacheon-revenue",
+    "https://prospeo.io/c/hwacheon-machinery-america-revenue",
+    "https://www.thecompanycheck.com/company/b/hwacheon/0o7ou1ff4ibxhgpsd",
+    "https://stockanalysis.com/quote/krx/000850/revenue/",
+    "https://compworth.com/company/hwacheon-machinery-america",
+    "https://stockanalysis.com/quote/krx/010660/financials/",
+    "https://incfact.com/company/hwacheonmachineryamerica-lincolnshire-il/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com HWACHEON",
+   "results": [
+    "https://note.com/gtshin/n/n63da1ee5fbbf?hl=en",
+    "https://note.com/fukamidorinowaki",
+    "https://note.com/seigo77",
+    "https://note.com/dashboard",
+    "https://note.com/gtshin/n/n6d29afd2dfc7?hl=en",
+    "https://note.com/gtshin/n/n2e9d6c706a8f?hl=en",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com HWACHEON",
+   "results": [
+    "https://x.com/hashtag/hwacheon",
+    "https://jf.x.com/images/media-preview/2106358972663914761",
+    "https://help.x.com/en",
+    "https://x.com/hwacheon19/status/2121971417604579805",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/hwacheon19/status/2121954569202901374",
+    "https://x.com/hwacheon19/status/2121872702210551874"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com HWACHEON",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com HWACHEON",
+   "results": [
+    "https://www.facebook.com/hwacheonasia/",
+    "https://www.facebook.com/groups/3298390066889077/posts/26050165564618204/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/p/Công-Ty-TNHH-Hwacheon-Machine-Tool-Việt-Nam-100087052749815/",
+    "https://www.facebook.com/hwacheonhungary/",
+    "https://www.facebook.com/tomatofestival/",
+    "https://business.facebook.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HWACHEON note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.hwacheon.com/en/index",
+    "https://www.bloomberg.com/profile/person/17410660",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://craft.co/hwacheon/executives"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HWACHEON X 投稿",
+   "results": [
+    "https://www.hwacheon.com/en/index",
+    "https://www.hwacheon.com/",
+    "https://www.hwacheonamericas.com/",
+    "https://www.patreon.com/posts/hwacheon-x-heps-104853964",
+    "https://www.patreon.com/posts/hwacheon-x-124837938",
+    "https://x.com/hwacheon19/status/2121864241229832598",
+    "https://x.com/hwacheon19/status/2121954569202901374"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部25頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部25頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部25頁・検索13回）"
+ }
+}

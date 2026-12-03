@@ -1,0 +1,439 @@
+{
+ "name": "3D Minerals SAS",
+ "aliases": [],
+ "context": "旧営業リスト｜MANUFACTURING｜未接触",
+ "researched_at": "2026-12-03T01:10:36.248901+00:00",
+ "official_url": "https://www.3d-minerals.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "3D Minerals - Fabricant d'imprimantes 3D céramiques par fabrication additive brevetée (robot, axes)",
+    "url": "https://www.3d-minerals.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fabricant d'imprimantes 3D céramiques innovantes",
+    "url": "https://www.3d-minerals.com/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Minerals, équipementier pour l'industrie céramique, conçoit et développe des solutions d’impression 3D dédiées à la céramique grâce à la technologie brevetée",
+    "url": "https://www.3d-minerals.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ce procédé de fabrication additive repose sur l’injection simultanée d’une barbotine liquide et d’un faible pourcentage d’adjuvant directement dans une tête d’extrusion intégrant un mélangeur dynamique. Ce mélange est transformé en une pâte parfaitement extrudable, permettant de construire la pièce couche après couche avec précision et stabilité.",
+    "url": "https://www.3d-minerals.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Contrairement aux procédés traditionnels de fabrication additive céramique, le SDM fonctionne en voie liquide continue. Cette approche offre une plus grande maîtrise et homogénéité du matériau, améliore la qualité des pièces imprimées et ouvre la voie à la fabrication de composants céramiques de très grandes dimensions.",
+    "url": "https://www.3d-minerals.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Une nouvelle approche de la fabrication additive céramique",
+    "url": "https://www.3d-minerals.com/",
+    "pass": 1
+   },
+   {
+    "quote": "permet d’explorer de nouvelles possibilités de conception et de production dans les domaines du design, de l’architecture, de l’industrie et de la recherche.",
+    "url": "https://www.3d-minerals.com/",
+    "pass": 1
+   },
+   {
+    "quote": "En combinant maîtrise des matériaux, innovation procédé et flexibilité machine, nous accompagnons les acteurs de la céramique vers une fabrication plus libre, plus performante et plus durable.",
+    "url": "https://www.3d-minerals.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Le procédé SDM d'impression 3D apporte des avantages dimensionnels déterminants pour les applications industrielles, architecturales, artistiques et techniques pour les céramiques traditionnelles ou techniques.",
+    "url": "https://www.3d-minerals.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Grâce à l’utilisation d’une barbotine liquide (slurry), l’impression 3D s’effectue de manière fluide et continue, sans interruption liée à l'utilisation d'une pâte plastique et à la préparation d’une pâte en amont.",
+    "url": "https://www.3d-minerals.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Le procédé limite fortement la présence de bulles d’air pendant l’impression, améliorant la densité, l’homogénéité et la fiabilité des pièces après cuisson. Les rebuts liés à l'explosion de bulles d'air sous pression en sortie de buse d'impression sont inexistants.",
+    "url": "https://www.3d-minerals.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cette technologie SDM ne présente pas de limite théorique de taille. Elle permet d’imprimer aussi bien des pièces complexes de petite taille que des structures céramiques monumentales.",
+    "url": "https://www.3d-minerals.com/",
+    "pass": 1
+   },
+   {
+    "quote": "L'étape de traitement thermique ne nécessite pas de déliantage lors de la cuisson, réduisant les contraintes thermiques, les risques de défauts et les temps de production.",
+    "url": "https://www.3d-minerals.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Afin de répondre aux contraintes de production, de précision et de dimension des projets, nos systèmes d'impression 3D pour la fabrication additive peuvent être déployés selon différentes architectures.",
+    "url": "https://www.3d-minerals.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Imprimantes cartésiennes XYZ",
+    "url": "https://www.3d-minerals.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Des solutions robustes et précises adaptées au prototypage, à la recherche et à la production industrielle. Un assemblage de platines offrent un déplacement suivant 3 axes XYZ.",
+    "url": "https://www.3d-minerals.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Une configuration optimisée pour certaines géométries de révolution et applications spécifiques, dans le même esprit qu'un tour de potier.",
+    "url": "https://www.3d-minerals.com/",
+    "pass": 1
+   },
+   {
+    "quote": "L’intégration de la technologie SDM sur bras robotisé permet d’imprimer des pièces de très grandes dimensions avec une liberté de mouvement étendue. Le robot peut être associé à une platine rotative pour apporter un 7e axe et encore augmenter les possibilités de mise en forme de pièces complexes en céramique.",
+    "url": "https://www.3d-minerals.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Nos solutions peuvent intégrer des robots 6 axes avec platine rotative pour maximiser les volumes imprimables et la complexité géométrique des pièces tout en s'intégrant dans des chaînes de production sur site (intégration d'un système de convoyage, système de lissage automatisé,...).",
+    "url": "https://www.3d-minerals.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Imprimante 3D cartésienne",
+    "url": "https://www.3d-minerals.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Imprimante 3D Rotative",
+    "url": "https://www.3d-minerals.com/",
+    "pass": 1
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Cédric JACQUEMENT - Responsable Recherche, Développement et ...3D Soluciones SAS - LinkedIn3D Solutions - LinkedInClaude Schneider - CEO 3D Minerals / 3D ceramic printing ... 3D Minerals est une jeune société spécialisée dans l'impression 3D céramique permettant la fabrication de grandes pièces à partir d'une simple barbotine liquide. 3D SOLUCIONES SAS, somos una organización especializada en el D",
+    "url": "https://fr.linkedin.com/in/cédric-jacquement",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.3d-minerals.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://3dminerals.us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/3d-minerals",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.3dmart.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blog.met3dp.com/ja/blog/copper-alloy-powder-for-metal-3d-printing-applications/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nsminiature.thebase.in/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://3dminerals.us/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cerameurop.com/en/adherent/3d-minerals/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/3d-minerals",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://exhibitors.ceramitec.com/en/exhibitors-details/exhibitors-brands-cross-references/exhibitors-brands-cross-references-details/exhibitorDetail/ID/1471855/?cHash=3b72c01bf1e53d9d8d3698cfdf0538da",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://3dminerals.us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sas.com/en_us/customers.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/3dsystems/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/3d-minerals",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/three-d-metals",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/CO/3D_Mobile_3Dm_Sas_en_3405360.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/435829-51",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://fr.linkedin.com/in/cédric-jacquement",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "3D Minerals SAS 日本 導入",
+   "results": [
+    "https://3dminerals.us/",
+    "https://jp.linkedin.com/company/3d-minerals",
+    "https://www.3dmart.co.jp/",
+    "https://blog.met3dp.com/ja/blog/copper-alloy-powder-for-metal-3d-printing-applications/",
+    "https://ja.3dsystems.com/",
+    "https://www.raise3d.jp/case",
+    "https://www.raise3d.jp/case/25"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3D Minerals SAS 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://nsminiature.thebase.in/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.jetro.go.jp/world/reports/2026/03/5e0fc55fa6dcbc00.html",
+    "https://www.capgemini.com/jp-jp/about-us/overview-and-access/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3D Minerals SAS Japan",
+   "results": [
+    "http://3dminerals.us/about/",
+    "https://www.cerameurop.com/en/adherent/3d-minerals/",
+    "https://jp.linkedin.com/company/3d-minerals",
+    "https://exhibitors.ceramitec.com/en/exhibitors-details/exhibitors-brands-cross-references/exhibitors-brands-cross-references-details/exhibitorDetail/ID/1471855/?cHash=3b72c01bf1e53d9d8d3698cfdf0538da",
+    "https://3dmatrix.com/offices",
+    "https://3dmatrix.com/about",
+    "http://www.3d-matrix.co.jp/en/about-us/abo5.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3D Minerals SAS manufacturing customer case study",
+   "results": [
+    "https://3dminerals.us/",
+    "https://www.sas.com/en_us/customers.html",
+    "https://www.featuredcustomers.com/vendor/3dsystems/case-studies",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.cerameurop.com/en/adherent/3d-minerals/",
+    "https://www.materialise.com/en/inspiration/cases",
+    "https://www.3dsystems.com/resources/customer-story"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3D Minerals SAS white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.cohesity.com/partners/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.reseller.co.nz/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3D Minerals SAS founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/3d-minerals",
+    "https://compworth.com/company/three-d-metals",
+    "https://www.emis.com/php/company-profile/CO/3D_Mobile_3Dm_Sas_en_3405360.html",
+    "https://pitchbook.com/profiles/company/435829-51",
+    "https://pitchbook.com/profiles/company/522887-50",
+    "https://3dminerals.us/",
+    "https://compworth.com/company/3d-systems"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 3D Minerals SAS",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com 3D Minerals SAS",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com 3D Minerals SAS",
+   "results": [
+    "https://www.linkedin.com/company/3d-minerals",
+    "https://www.linkedin.com/company/mineral-exploration-3d",
+    "https://fr.linkedin.com/in/cédric-jacquement",
+    "https://co.linkedin.com/company/3d-soluciones",
+    "https://co.linkedin.com/company/3d-solutions-s-a-s",
+    "https://fr.linkedin.com/in/claude-schneider/en",
+    "https://ca.linkedin.com/company/cnt-mineral-consulting-inc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 3D Minerals SAS",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "3D Minerals SAS note 社長",
+   "results": [
+    "https://www.cerameurop.com/en/adherent/3d-minerals/",
+    "https://www.lejournaldesentreprises.com/entreprise/3-d-minerals",
+    "https://www.verif.com/en/company/3-D-MINERALS-68d9c0c312992303384eb9dc/",
+    "https://www.pappers.fr/entreprise/3-d-minerals-848506846",
+    "https://www.dnb.com/business-directory/company-profiles.3_d_minerals.2327673aeee225495be584ad3eef4f6e.html",
+    "https://www.societe.com/societe/3-d-minerals-848506846.html",
+    "https://3dminerals.us/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3D Minerals SAS X 投稿",
+   "results": [
+    "https://3dminerals.us/",
+    "https://www.mdpi.com/journal/minerals/instructions",
+    "https://www.cerameurop.com/en/adherent/3d-minerals/",
+    "https://sketchfab.com/MineralogyPetrographyMuseum/collections/rocks-and-minerals-71b1710f4db4496690946e2c51b6ee7d",
+    "https://www.linkedin.com/company/3d-minerals",
+    "https://mineral3d.com/",
+    "https://bowlroll.net/user/311286"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

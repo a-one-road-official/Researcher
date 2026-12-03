@@ -1,0 +1,351 @@
+{
+ "name": "MYK CNC MAK SAN VE MÜH DIŞ TİC AŞ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T01:01:33.412932+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/brand/myk-cnc-mak-san-ve-muh-dis-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "As the company MYK CNC, we are the representing highest quality and the most high-performance driven toolholders used in lathes and milling machines.",
+    "url": "https://www.maktekfuari.com/en/brand/myk-cnc-mak-san-ve-muh-dis-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/brand/myk-cnc-mak-san-ve-muh-dis-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/myk-cnc-mak-san-ve-muh-dis-tic-as",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "MYK CNC MAK SAN VE MÜH DIŞ TİC AŞ - maktekfuari.com — As the company MYK CNC, we are the representing highest quality and the most high-performance driven toolholders used in lathes and milling machines.",
+    "url": "https://www.maktekfuari.com/en/brand/myk-cnc-mak-san-ve-muh-dis-tic-as",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.mykcnc.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/myk-cnc-mak-san-ve-muh-dis-tic-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kariyer.net/firma-profil/myk-cnc-mak-san-ve-muh-dis-tic-a-s-418094-482689",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kariyer.net/is-ilani/myk-cnc-mak-san-ve-muh-dis-tic-a-s-kalite-kontrol-teknisyeni-4591115",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.microsoft.com/en-US/partnership/partner-benefits-guide",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "MYK CNC MAK SAN VE MÜH DIŞ TİC AŞ",
+   "results": [
+    "https://www.mykcnc.com.tr/",
+    "https://www.mykcnc.com.tr/hakkimizda",
+    "https://www.maktekfuari.com/en/brand/myk-cnc-mak-san-ve-muh-dis-tic-as",
+    "https://www.maktekfuari.com/brand/myk-cnc-mak-san-ve-muh-dis-tic-as",
+    "https://www.kariyer.net/firma-profil/myk-cnc-mak-san-ve-muh-dis-tic-a-s-418094-482689",
+    "https://myk.gov.tr/",
+    "https://en.mykcnc.com.tr/about-us"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社MYK CNC MAK SAN VE MÜH DIŞ TİC AŞ",
+   "results": [
+    "https://www.mykcnc.com.tr/",
+    "https://www.maktekfuari.com/en/brand/myk-cnc-mak-san-ve-muh-dis-tic-as",
+    "https://www.maktekfuari.com/brand/myk-cnc-mak-san-ve-muh-dis-tic-as",
+    "https://www.kariyer.net/firma-profil/myk-cnc-mak-san-ve-muh-dis-tic-a-s-418094-482689",
+    "https://www.mykcnc.com.tr/iletisim",
+    "https://en.mykcnc.com.tr/contact",
+    "https://en.mykcnc.com.tr/about-us"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MYK CNC MAK SAN VE MÜH DIŞ TİC AŞ 株式会社",
+   "results": [
+    "https://www.mykcnc.com.tr/",
+    "https://en.mykcnc.com.tr/",
+    "https://www.maktekfuari.com/en/brand/myk-cnc-mak-san-ve-muh-dis-tic-as",
+    "https://www.maktekfuari.com/brand/myk-cnc-mak-san-ve-muh-dis-tic-as",
+    "https://www.kariyer.net/firma-profil/myk-cnc-mak-san-ve-muh-dis-tic-a-s-418094-482689",
+    "https://en.mykcnc.com.tr/about-us",
+    "https://www.mykcnc.com.tr/iletisim"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＭＹＫ　ＣＮＣ　ＭＡＫ　ＳＡＮ　ＶＥ　ＭÜＨ　ＤＩŞ　ＴİＣ　ＡŞ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MYKCNCMAKSANVEMÜHDIŞTİCAŞ",
+   "results": [
+    "https://www.meineke.com/",
+    "http://www.z8games.com/",
+    "https://www.facebook.com/groups/1916589559292980/permalink/2215151416103458/",
+    "https://megamanmaker.com/",
+    "https://portuguese.people.com.cn/n3/2026/1202/c309806-20525332.html",
+    "https://cgv.com.hk/show/105651",
+    "https://steamcommunity.com/id/ShiroTaiyaki/videos/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MYK CNC MAK SAN VE MÜH DIŞ TİC AŞ Japan",
+   "results": [
+    "https://www.mykcnc.com.tr/",
+    "https://www.maktekfuari.com/en/brand/myk-cnc-mak-san-ve-muh-dis-tic-as",
+    "https://www.kariyer.net/firma-profil/myk-cnc-mak-san-ve-muh-dis-tic-a-s-418094-482689",
+    "https://www.kariyer.net/is-ilani/myk-cnc-mak-san-ve-muh-dis-tic-a-s-kalite-kontrol-teknisyeni-4591115",
+    "https://tr.linkedin.com/in/hüseyin-tatlıdil-10a216445",
+    "https://en.mykcnc.com.tr/about-us",
+    "https://www.mykcnc.com.tr/iletisim"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MYK CNC MAK SAN VE MÜH DIŞ TİC AŞ 日本",
+   "results": [
+    "https://www.mykcnc.com.tr/",
+    "https://en.mykcnc.com.tr/",
+    "https://www.maktekfuari.com/en/brand/myk-cnc-mak-san-ve-muh-dis-tic-as",
+    "https://www.maktekfuari.com/brand/myk-cnc-mak-san-ve-muh-dis-tic-as",
+    "https://www.kariyer.net/firma-profil/myk-cnc-mak-san-ve-muh-dis-tic-a-s-418094-482689",
+    "https://en.mykcnc.com.tr/contact",
+    "https://www.mykcnc.com.tr/iletisim"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MYK CNC MAK SAN VE MÜH DIŞ TİC AŞ K.K.",
+   "results": [
+    "https://www.mykcnc.com.tr/",
+    "https://www.maktekfuari.com/en/brand/myk-cnc-mak-san-ve-muh-dis-tic-as",
+    "https://www.maktekfuari.com/brand/myk-cnc-mak-san-ve-muh-dis-tic-as",
+    "https://www.kariyer.net/firma-profil/myk-cnc-mak-san-ve-muh-dis-tic-a-s-418094-482689",
+    "https://tr.linkedin.com/in/hüseyin-tatlıdil-10a216445",
+    "https://www.mykcnc.com.tr/iletisim",
+    "https://en.mykcnc.com.tr/about-us"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MYK CNC MAK SAN VE MÜH DIŞ TİC AŞ 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MYK CNC MAK SAN VE MÜH DIŞ TİC AŞ 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MYK CNC MAK SAN VE MÜH DIŞ TİC AŞ Japan",
+   "results": [
+    "https://www.mykcnc.com.tr/",
+    "https://www.maktekfuari.com/en/brand/myk-cnc-mak-san-ve-muh-dis-tic-as",
+    "https://www.kariyer.net/firma-profil/myk-cnc-mak-san-ve-muh-dis-tic-a-s-418094-482689",
+    "https://www.kariyer.net/is-ilani/myk-cnc-mak-san-ve-muh-dis-tic-a-s-kalite-kontrol-teknisyeni-4591115",
+    "https://tr.linkedin.com/in/hüseyin-tatlıdil-10a216445",
+    "https://en.mykcnc.com.tr/about-us",
+    "https://www.mykcnc.com.tr/iletisim"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MYK CNC MAK SAN VE MÜH DIŞ TİC AŞ manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MYK CNC MAK SAN VE MÜH DIŞ TİC AŞ white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.microsoft.com/en-US/partnership/partner-benefits-guide",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partner.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MYK CNC MAK SAN VE MÜH DIŞ TİC AŞ founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com MYK CNC MAK SAN VE MÜH DIŞ TİC AŞ",
+   "results": [
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/claw_bar1708/n/n456ea9c4394f",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/quruli/n/n35d2b6cdc37a",
+    "https://note.com/fps_ai/n/n1245218f85f9",
+    "https://note.com/offtrack_notes/n/nf8423f92d072"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com MYK CNC MAK SAN VE MÜH DIŞ TİC AŞ",
+   "results": [
+    "https://x.com/mykgrupas",
+    "https://x.com/MYKGRUPAS/with_replies",
+    "https://jf.x.com/images/media-preview/2124449069321929067",
+    "https://x.com/PiyasaTturkiye/status/2080391603416334445",
+    "https://x.com/Pravda1923/status/2113565216227102958",
+    "https://x.com/TheArchivistLC/status/2124685679187939650",
+    "https://help.x.com/zh-cn/using-x"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com MYK CNC MAK SAN VE MÜH DIŞ TİC AŞ",
+   "results": [
+    "https://tr.linkedin.com/in/hüseyin-tatlıdil-10a216445",
+    "https://tr.linkedin.com/in/yunus-emre-yildiz-",
+    "https://www.linkedin.com/company/myk-makina-sanayi-ve-ticaret-limited-şirketi",
+    "https://tr.linkedin.com/jobs/view/kalite-kontrol-at-myk-cnc-mak-san-ve-müh-dış-tic-a-ş-4483080400",
+    "https://tr.linkedin.com/in/muzaffer-yılmaz-028255243",
+    "https://tr.linkedin.com/posts/muzaffer-yılmaz-028255243_myk-cnc-mak-san-ve-müh-dış-tic-aş-üretim-activity-7463223916099031041-VyeL",
+    "https://tr.linkedin.com/in/ümit-demirel-8042262a0"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com MYK CNC MAK SAN VE MÜH DIŞ TİC AŞ",
+   "results": [
+    "https://www.facebook.com/p/MYK-CNC-Makina-Sanayi-ve-Muhendislik-Dis-Ticaret-Anonim-Sirketi-100066770745872/",
+    "https://www.facebook.com/people/MYK-CNC-Makina-Sanayi-ve-Muhendislik-Dis-Ticaret-Anonim-Sirketi/100066770745872/",
+    "https://www.facebook.com/Mykmakinasanayi/",
+    "https://www.facebook.com/MYK-CNC-Makina-Sanayi-ve-Muhendislik-Dis-Ticaret-Anonim-Sirketi-523763164341211/photos/5537412549642889/",
+    "https://secure.facebook.com/",
+    "https://tr-tr.facebook.com/marketplace/sanjose/pavers/",
+    "https://tr-tr.facebook.com/marketplace/sanjose/honda-vtx-motorcycles/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MYK CNC MAK SAN VE MÜH DIŞ TİC AŞ note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MYK CNC MAK SAN VE MÜH DIŞ TİC AŞ X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）"
+ }
+}

@@ -1,0 +1,300 @@
+{
+ "name": "BOĞAZİÇİ ENDÜSTRİYEL YAĞ. KİM. MAD. SAN. VE TİC. A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T01:10:40.731902+00:00",
+ "official_url": "https://www.bogazicifiltrasyon.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Dişli Profil Taşlama Filtrasyonu",
+    "url": "https://www.bogazicifiltrasyon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CBN taşlarla dişli profil taşlama makinaları için hassas filtrasyon sistemlerinin satışını gerçekleştiriyoruz.",
+    "url": "https://www.bogazicifiltrasyon.com/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "BOĞAZİÇİ ENDÜSTRİYEL YAĞ. KİM. MAD. SAN. VE TİC. A.Ş. — Oct 2, 2026 · BOĞAZİÇİ ENDÜSTRİYEL YAĞ. KİM. MAD. SAN. VE TİC. A.Ş. in İstanbul: verified machines, processes, materials and certificates.",
+    "url": "https://kimuretir.com/en/company/bogazici-endustriyel-yag-kim-mad-san-ve-tic-a-s",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.bogazicifiltrasyon.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.bogazicifiltrasyon.com/wp-content/uploads/2026/01/vezelogo-guncel-urun-logosu.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E5%95%86%E6%B9%AF%E7%A7%91%E6%8A%80",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amazon.co.jp/-/en/AJAZZ-AK820V2Pro-Mechanical-Keyboard-Silicone/dp/B0H2YN5481",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://sportradar.com/about/locations/?lang=en-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bogaziciendustriyel.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bogaziciendustriyel.com.tr/iletisim/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eshop.bogaziciendustriyel.com.tr/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eshop.bogaziciendustriyel.com.tr/en/pages/hakkimizda",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bose.com/support/authdealers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://portal.reseller.flixbus.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://images.google.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://api.whatsapp.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.bogaziciendustriyel.com.tr/kurumsal/hakkimizda",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/bogaziciendustriyel",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.bogaziciendustriyel.com.tr/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BOĞAZİÇİ ENDÜSTRİYEL YAĞ. KİM. MAD. SAN. VE TİC. A.Ş. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BOĞAZİÇİ ENDÜSTRİYEL YAĞ. KİM. MAD. SAN. VE TİC. A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://ja.wikipedia.org/wiki/商湯科技",
+    "https://www.amazon.co.jp/-/en/AJAZZ-AK820V2Pro-Mechanical-Keyboard-Silicone/dp/B0H2YN5481",
+    "https://sportradar.com/about/locations/?lang=en-us",
+    "https://japan.ncsu.edu/what-we-do/japanese-businesses-in-north-carolina/",
+    "https://www.americanexpress.com/ja-jp/company/",
+    "https://www.hyundaimotorgroup.com/en/group/hyundai-glovis"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BOĞAZİÇİ ENDÜSTRİYEL YAĞ. KİM. MAD. SAN. VE TİC. A.Ş. Japan",
+   "results": [
+    "https://www.bogaziciendustriyel.com.tr/",
+    "https://www.bogaziciendustriyel.com.tr/iletisim/",
+    "https://eshop.bogaziciendustriyel.com.tr/",
+    "https://eshop.bogaziciendustriyel.com.tr/en/pages/hakkimizda",
+    "https://bogaziciendustriyel.sanayiden.com/",
+    "https://43647-tr.all.biz/",
+    "https://tr.linkedin.com/company/bogaziciendustriyel"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BOĞAZİÇİ ENDÜSTRİYEL YAĞ. KİM. MAD. SAN. VE TİC. A.Ş. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BOĞAZİÇİ ENDÜSTRİYEL YAĞ. KİM. MAD. SAN. VE TİC. A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://www.bose.com/support/authdealers",
+    "https://portal.reseller.flixbus.com/",
+    "https://images.google.com/",
+    "https://wa.me/",
+    "https://www.usncc.edu/s/",
+    "https://stopandshop.com/",
+    "https://wsu.percipio.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BOĞAZİÇİ ENDÜSTRİYEL YAĞ. KİM. MAD. SAN. VE TİC. A.Ş. founded funding employees revenue",
+   "results": [
+    "https://www.bogaziciendustriyel.com.tr/kurumsal/hakkimizda",
+    "https://tr.linkedin.com/company/bogaziciendustriyel",
+    "https://www.bogaziciendustriyel.com.tr/",
+    "https://www.bogazicifiltrasyon.com/hakkimizda/",
+    "https://kimuretir.com/en/company/bogazici-endustriyel-yag-kim-mad-san-ve-tic-a-s",
+    "https://eshop.bogaziciendustriyel.com.tr/en/pages/hakkimizda",
+    "https://eshop.bogaziciendustriyel.com.tr/pages/hakkimizda"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com BOĞAZİÇİ ENDÜSTRİYEL YAĞ. KİM. MAD. SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://note.com/catap_art3d/n/naaafa894b3d3",
+    "https://note.com/seruji/n/n7dbead192fa2",
+    "https://note.com/okzwh/n/n5497c13555af",
+    "https://note.com/nkconsulting/n/n3a2fa838808d",
+    "https://note.com/clever_worm4902/n/n70534db1ef07",
+    "https://note.com/lithe_ixora3527/n/n42d4d7db2a03",
+    "https://note.com/usinc_corporate/n/nbb488416487a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com BOĞAZİÇİ ENDÜSTRİYEL YAĞ. KİM. MAD. SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://x.com/grup_bogazici",
+    "https://jf.x.com/images/media-preview/2124623959693934899",
+    "https://jf.x.com/images/media-preview/2105898813970092290",
+    "https://x.com/bosphorusmedia",
+    "https://x.com/bogaziciyonetim",
+    "https://x.com/bogazicidagitim",
+    "https://x.com/elcin_karaoglu"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com BOĞAZİÇİ ENDÜSTRİYEL YAĞ. KİM. MAD. SAN. VE TİC. A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com BOĞAZİÇİ ENDÜSTRİYEL YAĞ. KİM. MAD. SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://www.facebook.com/bogazici.end/",
+    "https://www.facebook.com/bogazicigrup/",
+    "https://www.facebook.com/bogaziciyonetim/",
+    "https://www.facebook.com/bogaziciraf/",
+    "https://www.facebook.com/bogazicisucuklari/",
+    "https://www.facebook.com/bogazicigrup.1/",
+    "https://www.facebook.com/p/Boğaziçi-Şehircilik-İnşaat-Yapı-San-ve-Tic-A-Ş-100063504432526/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BOĞAZİÇİ ENDÜSTRİYEL YAĞ. KİM. MAD. SAN. VE TİC. A.Ş. note 社長",
+   "results": [
+    "https://www.bogaziciendustriyel.com.tr/",
+    "https://www.bogaziciendustriyel.com.tr/iletisim/",
+    "https://eshop.bogaziciendustriyel.com.tr/",
+    "https://eshop.bogaziciendustriyel.com.tr/en/pages/hakkimizda",
+    "https://bogaziciendustriyel.sanayiden.com/",
+    "https://43647-tr.all.biz/",
+    "https://www.bogazicikimyevi.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BOĞAZİÇİ ENDÜSTRİYEL YAĞ. KİM. MAD. SAN. VE TİC. A.Ş. X 投稿",
+   "results": [
+    "https://www.bogaziciendustriyel.com.tr/",
+    "https://www.bogaziciendustriyel.com.tr/iletisim/",
+    "https://eshop.bogaziciendustriyel.com.tr/",
+    "https://eshop.bogaziciendustriyel.com.tr/pages/contact",
+    "https://www.bogazicikimyevi.com/",
+    "https://bogaziciendustriyel.sanayiden.com/",
+    "https://tr.linkedin.com/company/bogaziciendustriyel"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部15頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部15頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部15頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部15頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部15頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部15頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部15頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部15頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部15頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部15頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部15頁・検索12回）"
+ }
+}

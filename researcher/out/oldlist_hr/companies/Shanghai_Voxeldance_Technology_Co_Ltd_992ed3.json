@@ -1,0 +1,374 @@
+{
+ "name": "Shanghai Voxeldance Technology Co., Ltd",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜送付済み",
+ "researched_at": "2026-12-03T00:58:28.638822+00:00",
+ "official_url": "https://www.voxeldance.com/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：1992年6月19日",
+    "url": "https://www.value-press.com/pressrelease/333775",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "VoxelDance | Additive Manufacturing Software | 3D Printing Software Provider",
+    "url": "https://voxeldance.com/",
+    "pass": 1
+   },
+   {
+    "quote": "「Revopoint RANGE 3/RANGE 3 Pro」日本国内販売準備開始！",
+    "url": "https://www.value-press.com/pressrelease/333775",
+    "pass": 3
+   },
+   {
+    "quote": "valuepressが許可なくFacebookなどへ投稿することはありません",
+    "url": "https://www.value-press.com/pressrelease/333775",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "VoxelDance | Additive Manufacturing Software | 3D Printing Software Provider",
+    "url": "https://voxeldance.com/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "オール・イン・ワン3Dプリントデータ作成ソフト「Voxeldance Additive」販売開始！ - 株式会社システムクリエイトのプレスリリース",
+    "url": "https://www.value-press.com/pressrelease/333775",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社システムクリエイト（東大阪市荒本新町）は、Shanghai Voxeldance Technology Co., LTD.と日本国内販売理店契約を締結し、オール・イン・ワン産業用3Dプリントデータ作成ソフトウェア「Voxeldance Additive」の販売を開始致します",
+    "url": "https://www.value-press.com/pressrelease/333775",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社システムクリエイト、3Dプリントデータ作成ソフト『Voxeldance Additive』の国内販売開始を発表",
+    "url": "https://www.value-press.com/pressrelease/333775",
+    "pass": 3
+   },
+   {
+    "quote": "ものづくりツール販売・サポート・受託請負サービスを手掛ける株式会社システムクリエイト（所在地：東大阪市荒本新町、CEO：川上正義）は、オインテリジェント製造を目的とした積層造形のための産業用ソフトウェアを開発するShanghai Voxeldance Technology Co., LTD（所在地：B-02, Building 6, Sizhuan road 351, Songjiang district, Shanghai, China 、代表：CEO Zhang Chaoxin）と、販売代理店契約を締結し、オール・イン・ワン産業用3Dプリントデータ作成ソフトウェア「Voxeldance Additive(ボクセルダンス アディティブ)」の日本国内販売を開始します",
+    "url": "https://www.value-press.com/pressrelease/333775",
+    "pass": 3
+   },
+   {
+    "quote": "「Revopoint RANGE 3/RANGE 3 Pro」日本国内販売準備開始！",
+    "url": "https://www.value-press.com/pressrelease/333775",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "オール・イン・ワン3Dプリントデータ作成ソフト「Voxeldance Additive... — Mar 14, 2024 · 株式会社システムクリエイト（東大阪市荒本新町）は、Shanghai Voxeldance Technology Co., LTD.と日本国内販売理店契約を締結し、オール・イン・ワン産業 ...",
+    "url": "https://www.value-press.com/pressrelease/333775",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://voxeldance.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://systemcreate-inc.co.jp/products/voxeldance-additive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://voxeldance.com/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.value-press.com/pressrelease/333775",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000026.000140772.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/ByteDance",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.value-press.com/pressrelease/333775",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/shanghai-voxeldance-technology-co-ltd.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://systemcreate-inc.co.jp/products/voxeldance-additive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://voxeldance.com/mobile/aboutus.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://voxeldance.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://systemcreate-inc.co.jp/products/voxeldance-additive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://craft.co/voxeldance",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/ByteDance",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://voxeldance.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://voxeldance.com/mobile/aboutus.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.voxelmatters.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.t-mobile.com/business/partner-recruitment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.selfshop.reseller&hl=en-US",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/voxeldance/__ddMkWZX76weqWbOy4SJg2mB5Q1JmiXfaI6bu3d5ktEA",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/399601-90",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/voxeldance",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ampulse.online/company/voxeldance",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Shanghai Voxeldance Technology Co., Ltd 日本 導入",
+   "results": [
+    "https://systemcreate-inc.co.jp/products/voxeldance-additive",
+    "https://voxeldance.com/ja/",
+    "https://www.value-press.com/pressrelease/333775",
+    "https://prtimes.jp/main/html/rd/p/000000026.000140772.html",
+    "https://voxeldance.com/mobile/aboutus.html",
+    "https://prtimes.jp/main/html/rd/p/000000062.000140772.html",
+    "https://nmgiken.jp/home/product/voxeldance/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shanghai Voxeldance Technology Co., Ltd 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/ByteDance",
+    "https://www.value-press.com/pressrelease/333775",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/shanghai-voxeldance-technology-co-ltd.html",
+    "https://systemcreate-inc.co.jp/products/voxeldance-additive",
+    "https://prtimes.jp/main/html/rd/p/000000026.000140772.html",
+    "https://voxeldance.com/mobile/contact.html",
+    "https://prtimes.jp/main/html/rd/p/000000062.000140772.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shanghai Voxeldance Technology Co., Ltd Japan",
+   "results": [
+    "https://voxeldance.com/mobile/aboutus.html",
+    "https://voxeldance.com/",
+    "https://systemcreate-inc.co.jp/products/voxeldance-additive",
+    "https://craft.co/voxeldance",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/shanghai-voxeldance-technology-co-ltd.html",
+    "https://en.industryarena.com/voxeldance",
+    "https://nmgiken.jp/home/product/voxeldance/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shanghai Voxeldance Technology Co., Ltd manufacturing customer case study",
+   "results": [
+    "https://en.wikipedia.org/wiki/ByteDance",
+    "https://voxeldance.com/contact",
+    "https://voxeldance.com/mobile/aboutus.html",
+    "https://www.voxelmatters.com/",
+    "https://clutch.co/cn/logistics/manufacturing-companies",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/shanghai-voxeldance-technology-co-ltd.html",
+    "https://voxeldance.cn/case_study"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shanghai Voxeldance Technology Co., Ltd white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://play.google.com/store/apps/details?id=com.selfshop.reseller&hl=en-US",
+    "https://sketchup.trimble.com/en/resellers",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.npr.org/2026/09/04/nx-s1-5946396/how-do-you-know-if-its-real-luxury-reseller-faces-chanel-lawsuit"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shanghai Voxeldance Technology Co., Ltd founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/voxeldance/__ddMkWZX76weqWbOy4SJg2mB5Q1JmiXfaI6bu3d5ktEA",
+    "https://pitchbook.com/profiles/company/399601-90",
+    "https://www.crunchbase.com/organization/voxeldance",
+    "https://www.ampulse.online/company/voxeldance",
+    "https://www.crunchbase.com/organization/voxeldance/financial_details",
+    "https://aiqicha.baidu.com/company_detail_11594729657980",
+    "https://www.qcc.com/firm/de140c6c94010605bb6be81045d8ea79.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Shanghai Voxeldance Technology Co., Ltd",
+   "results": [
+    "https://note.com/madayumiko_0516",
+    "https://note.com/seigo77",
+    "https://note.com/lively_pika8336/n/n5adf36c23e7b",
+    "https://note.com/kirik",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/haloclinic/n/nb8fbe816b83d",
+    "https://note.com/cisdem/n/n65d96688d551"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Shanghai Voxeldance Technology Co., Ltd",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Shanghai Voxeldance Technology Co., Ltd",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Shanghai Voxeldance Technology Co., Ltd",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Shanghai Voxeldance Technology Co., Ltd note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/ByteDance",
+    "https://trademarks.justia.com/owners/shanghai-voxeldance-technology-co-ltd-5544994/",
+    "https://voxeldance.com/mobile/aboutus.html",
+    "https://www.trademarkelite.com/trademark/trademark-owner/Shanghai+VoxelDance+Technology+Co.,Ltd/1",
+    "https://trademarks.justia.com/980/22/voxeldance-98022583.html",
+    "https://voxeldance.com/article/voxeldance-official-statement",
+    "https://www.trademarkia.com/owners/shanghai-voxeldance-technology-coltd"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shanghai Voxeldance Technology Co., Ltd X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

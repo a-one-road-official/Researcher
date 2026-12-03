@@ -1,0 +1,2123 @@
+{
+ "name": "BLUESHIFT",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced materials / Composite ecosystem｜未接触",
+ "researched_at": "2026-12-03T01:28:19.456901+00:00",
+ "official_url": "https://blueshift.com/",
+ "identified_by": "search:ddgs:bing:BLUESHIFT",
+ "profile": {
+  "料金": [
+   {
+    "label": "料金プラン",
+    "value": "4 種類（無料プランあり）",
+    "url": "https://my-best.ai/ai-tools/blueshift/",
+    "pass": 3
+   },
+   {
+    "label": "料金",
+    "value": "無料プランあり（有料プランは月額1250ドル〜）",
+    "url": "https://my-best.ai/ai-tools/blueshift/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Designed for cross-channel marketers, Blueshift is the most agile Customer Engagement Platform to efficiently harness customer and content data, and orchestrate intelligent personalization.",
+    "url": "https://blueshift.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Unified Profiles for Intelligent Personalization",
+    "url": "https://blueshift.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Unify behavioral, transactional, and identity data into a single, real-time profile with Blueshift’s built-in Customer Data Platform (CDP). Empower marketers to build audiences without any IT help.",
+    "url": "https://blueshift.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn About Cross-Channel Marketing",
+    "url": "https://blueshift.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Blueshift’s onboarding, support, and success teams don’t just answer tickets. We act as an extension of your team to help you build, launch, and scale faster. And, we stay with you throughout your partnership with us.",
+    "url": "https://blueshift.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Director of Digital Marketing, Ent Credit Union",
+    "url": "https://blueshift.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“We saved 60+ hours of marketing operations work per month and launched 50+ experiments in a single month.”",
+    "url": "https://blueshift.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Blueshift is an AI-powered Customer Engagement Platform (CEP) built for mid-market B2C companies. It helps marketing teams unify customer data from multiple sources, segment audiences in real time, and automate personalized campaigns across email, SMS, push notifications, paid media, and more — without requiring engineering support for every campaign.",
+    "url": "https://blueshift.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Blueshift has a built-in CDP that collects and unifies behavioral, transactional, and identity data from across your marketing stack into a single real-time customer profile. This means marketers can build audiences, trigger campaigns, and personalize content based on a complete view of each customer — without waiting on a separate data team or a separate CDP tool.",
+    "url": "https://blueshift.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Blueshift supports email, SMS and MMS, mobile push notifications, in-app messages, paid media (Google, Facebook, and other ad platforms), website content personalization, and WhatsApp. All channels are managed from a single platform and can be orchestrated together in multi-step customer journeys.",
+    "url": "https://blueshift.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Blueshift is built for mid-market B2C and B2B2C companies — typically in retail and ecommerce, media and publishing, financial services, and healthcare — with dedicated marketing operations or CRM functions running high-volume lifecycle marketing programs. Customers include CarParts.com, Udacity, LendingTree, Five Below, and Sweetwater.",
+    "url": "https://blueshift.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes — retail and ecommerce is Blueshift's primary growth vertical. The platform is built to handle the high data volumes, fast customer behavior signals, and complex segmentation needs that ecommerce marketing requires. Common use cases include cart abandonment, post-purchase sequences, win-back campaigns, product recommendation engines, and loyalty program messaging.",
+    "url": "https://blueshift.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Maximize the power of your marketing stack and unlock growth with our network of pre-built integrations and service & agency partners.",
+    "url": "https://blueshift.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Blueshift’s segmentation and personalization are based on a 360-degree view of the user, that’s easily accessible by marketers in the form of user pages. Blueshift also provides near-real-time reports on end-to-end campaign performance and supports attribution and custom goals that marketers can customize. This can all be connected to Amazon S3 to store and retrieve data anytime, anywhere!",
+    "url": "https://blueshift.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Agility to easily build precise segments and drive campaigns without SQL knowledge.",
+    "url": "https://blueshift.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Email &amp; SMS Marketing Automation: 1:1 Emails and SMS messages. Intelligent triggers for cart abandonment, cross-sells, price drop alerts and more.",
+    "url": "https://blueshift.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Website Personalization: Adaptive website recommendations tailored to customer behaviors and product attributes.",
+    "url": "https://blueshift.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Salesforce is a leading CRM. Create new leads and contacts directly in Salesforce from your Blueshift campaign journeys.",
+    "url": "https://blueshift.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Map custom attributes of Salesforce objects to customer profiles and recommendations.",
+    "url": "https://blueshift.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "LiveRamp, a data connectivity platform, enables companies and their partners can connect, control, and activate data to transform customer experiences and generate more valuable business outcomes. The LiveRamp and Blueshift integration brings you richer identifiable customer data to deliver personalized marketing and advertisement campaigns – fast and at scale.",
+    "url": "https://blueshift.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Criteo is a global technology company powering the world’s marketers with trusted and impactful advertising. The Criteo and Blueshift integration brings you Criteo’s Audience Match and Shopper Graph, with the segmentation and scoring of the Blueshift platform.",
+    "url": "https://blueshift.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Personalize your marketing campaigns by connecting the data from your Magento store to Blueshift.",
+    "url": "https://blueshift.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Optimize the customer experience by leveraging real-time product catalog, transaction, and user behavior data.",
+    "url": "https://blueshift.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Enhance product listings, lifecycle journeys, checkout flows, sales, and marketing ROI.",
+    "url": "https://blueshift.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Enable unified 360-degree customer profiles that remain consistent across all your tools.",
+    "url": "https://blueshift.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Powers greater personalization by enriching your Blueshift customer profiles with data from your data warehouse.",
+    "url": "https://blueshift.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Maximize the power of your marketing stack and unlock growth with our network of pre-built integrations and service & agency partners.",
+    "url": "https://blueshift.com/partners/#integration-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Blueshift’s segmentation and personalization are based on a 360-degree view of the user, that’s easily accessible by marketers in the form of user pages. Blueshift also provides near-real-time reports on end-to-end campaign performance and supports attribution and custom goals that marketers can customize. This can all be connected to Amazon S3 to store and retrieve data anytime, anywhere!",
+    "url": "https://blueshift.com/partners/#integration-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Agility to easily build precise segments and drive campaigns without SQL knowledge.",
+    "url": "https://blueshift.com/partners/#integration-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Email &amp; SMS Marketing Automation: 1:1 Emails and SMS messages. Intelligent triggers for cart abandonment, cross-sells, price drop alerts and more.",
+    "url": "https://blueshift.com/partners/#integration-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Website Personalization: Adaptive website recommendations tailored to customer behaviors and product attributes.",
+    "url": "https://blueshift.com/partners/#integration-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Salesforce is a leading CRM. Create new leads and contacts directly in Salesforce from your Blueshift campaign journeys.",
+    "url": "https://blueshift.com/partners/#integration-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Map custom attributes of Salesforce objects to customer profiles and recommendations.",
+    "url": "https://blueshift.com/partners/#integration-partners",
+    "pass": 1
+   },
+   {
+    "quote": "LiveRamp, a data connectivity platform, enables companies and their partners can connect, control, and activate data to transform customer experiences and generate more valuable business outcomes. The LiveRamp and Blueshift integration brings you richer identifiable customer data to deliver personalized marketing and advertisement campaigns – fast and at scale.",
+    "url": "https://blueshift.com/partners/#integration-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Criteo is a global technology company powering the world’s marketers with trusted and impactful advertising. The Criteo and Blueshift integration brings you Criteo’s Audience Match and Shopper Graph, with the segmentation and scoring of the Blueshift platform.",
+    "url": "https://blueshift.com/partners/#integration-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Personalize your marketing campaigns by connecting the data from your Magento store to Blueshift.",
+    "url": "https://blueshift.com/partners/#integration-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Optimize the customer experience by leveraging real-time product catalog, transaction, and user behavior data.",
+    "url": "https://blueshift.com/partners/#integration-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Enhance product listings, lifecycle journeys, checkout flows, sales, and marketing ROI.",
+    "url": "https://blueshift.com/partners/#integration-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Enable unified 360-degree customer profiles that remain consistent across all your tools.",
+    "url": "https://blueshift.com/partners/#integration-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Powers greater personalization by enriching your Blueshift customer profiles with data from your data warehouse.",
+    "url": "https://blueshift.com/partners/#integration-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Optimize Your Marketing Stack with Our Partners | Blueshift",
+    "url": "https://blueshift.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Maximize the power of your marketing stack and unlock growth with our network of integration and agency partners.",
+    "url": "https://blueshift.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Solvenna is a boutique consulting firm specializing in helping clients optimize customer interactions through the deployment of modern data and customer engagement solutions. Solvenna works with clients to solve data, marketing, and analytics challenges.",
+    "url": "https://blueshift.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "AlchemyWorx is a full service retention marketing agency focused on data analysis and strategy. Since 2001, they have provided best-in-class email and SMS marketing and support, to eCommerce brands.",
+    "url": "https://blueshift.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Their data-driven, test and learn approach has helped clients with online sales ranging from $2M to multi-billions, to scale audiences with powerful results. They cover the full service of what&#8217;s needed to scale your retention program, with expertise in each platform they work in.",
+    "url": "https://blueshift.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Chartis is a marketing technology consultancy focused on helping brands activate data to create and optimize digital solutions that drive customer acquisition and engagement.",
+    "url": "https://blueshift.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "They understand the importance of data-driven insights and innovative marketing solutions which are required to drive growth. They have deep expertise across optimization strategies &amp; marketing technologies to stay ahead of the curve for their clients.",
+    "url": "https://blueshift.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "At Smart Panda Labs, our team of experts — who have previously led successful digital experience initiatives at Fortune 1000 companies — help mid-market and enterprise organizations with consulting and managed digital services. So marketers can sit back and focus on what they really need to do: serving your customers better by delivering on-brand and highly personalized digital experiences.",
+    "url": "https://blueshift.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Ragnarok is a full-service digital agency combining MarTech expertise with hands-on execution to help brands grow faster. Their services include cross-channel marketing (email, SMS, push, in-app, paid media), migrations and implementations, analytics, and martech consulting.",
+    "url": "https://blueshift.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Ecommerce Marketing Solutions for Personalized Experiences",
+    "url": "https://blueshift.com/retail-and-ecommerce/",
+    "pass": 1
+   },
+   {
+    "quote": "RETAIL AND ECOMMERCE MARKETING SOLUTIONS",
+    "url": "https://blueshift.com/retail-and-ecommerce/",
+    "pass": 1
+   },
+   {
+    "quote": "Retail and Ecommerce Marketing Solutions to Convert Every Visitor Into a Repeat Purchaser",
+    "url": "https://blueshift.com/retail-and-ecommerce/",
+    "pass": 1
+   },
+   {
+    "quote": "Drive growth with Blueshift’s retail and ecommerce marketing solutions, delivering personalized campaigns and 1:1 recommendations for each customer.",
+    "url": "https://blueshift.com/retail-and-ecommerce/",
+    "pass": 1
+   },
+   {
+    "quote": "Go From Prompt to Campaign in Minutes",
+    "url": "https://blueshift.com/retail-and-ecommerce/",
+    "pass": 1
+   },
+   {
+    "quote": "Stop configuring — start describing. Blueshift’s AI accelerates campaign production while keeping marketers firmly in control of every decision, refinement, and approval. Use AI to build everything you need for retail success:",
+    "url": "https://blueshift.com/retail-and-ecommerce/",
+    "pass": 1
+   },
+   {
+    "quote": "Create personalized content variations:",
+    "url": "https://blueshift.com/retail-and-ecommerce/",
+    "pass": 1
+   },
+   {
+    "quote": "Nothing launches without your approval. Marketers review, refine, and decide — AI handles the heavy lifting.",
+    "url": "https://blueshift.com/retail-and-ecommerce/",
+    "pass": 1
+   },
+   {
+    "quote": "Grow lifetime value by engaging shoppers with highly personalized messages, recommendations, and content. AI-powered cross-channel marketing is already delivering measurable impact in retail—80% of marketing leaders say it’s increased customer lifetime value.",
+    "url": "https://blueshift.com/retail-and-ecommerce/",
+    "pass": 1
+   },
+   {
+    "quote": "Use predictive recommendations to drive highest engagement.",
+    "url": "https://blueshift.com/retail-and-ecommerce/",
+    "pass": 1
+   },
+   {
+    "quote": "Automate Price-Drop or Back-in-Stock Alerts:",
+    "url": "https://blueshift.com/retail-and-ecommerce/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Blueshift is built for mid-market B2C and B2B2C companies — typically in retail and ecommerce, media and publishing, financial services, and healthcare — with dedicated marketing operations or CRM functions running high-volume lifecycle marketing programs. Customers include CarParts.com, Udacity, LendingTree, Five Below, and Sweetwater.",
+    "url": "https://blueshift.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock and activate the potential of your first-party data from top data warehouses such as Databricks, Google BigQuery, Azure Synapse, and Amazon Redshift with Blueshift&#8217;s integration with Census:",
+    "url": "https://blueshift.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Seamlessly combine data from your data warehouses with real-time customer behaviors in Blueshift.",
+    "url": "https://blueshift.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Powers greater personalization by enriching your Blueshift customer profiles with data from your data warehouse.",
+    "url": "https://blueshift.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock and activate the potential of your first-party data from top data warehouses such as Databricks, Google BigQuery, Azure Synapse, and Amazon Redshift with Blueshift&#8217;s integration with Census:",
+    "url": "https://blueshift.com/partners/#integration-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Seamlessly combine data from your data warehouses with real-time customer behaviors in Blueshift.",
+    "url": "https://blueshift.com/partners/#integration-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Powers greater personalization by enriching your Blueshift customer profiles with data from your data warehouse.",
+    "url": "https://blueshift.com/partners/#integration-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Leverage pre-built integrations with e-commerce systems, data warehouses, and more.",
+    "url": "https://blueshift.com/retail-and-ecommerce/",
+    "pass": 1
+   },
+   {
+    "quote": "Snowflake is a leading data cloud company offering workloads like Data Warehouses, Data Engineering, Data Science, Data Sharing, and Data Lakes.",
+    "url": "https://blueshift.com/integration-partner/snowflake-and-blueshift/",
+    "pass": 1
+   },
+   {
+    "quote": "The direct integration enables Blueshift customers to ingest multi-dimensional data tables from Snowflake Warehouses (customer table, transactions table, product catalog table, etc.) into Blueshift to create customer profiles. The bi-directional integration ensures the real-time data attributes computed in Blueshift and other syndications are written back into Snowflake tables.",
+    "url": "https://blueshift.com/integration-partner/snowflake-and-blueshift/",
+    "pass": 1
+   },
+   {
+    "quote": ", Chief Marketing Officer at PRO Compression. Read the entire case study",
+    "url": "https://blueshift.com/integration-partner/shopify-and-blueshift/",
+    "pass": 1
+   },
+   {
+    "quote": "Absolutely. Our unlimited connectors bring in data from CRMs, warehouses, and third-party apps. For on-premises systems or custom sources, leverage our Integration Hub (open APIs) or partner-led solutions. Reach out to your Customer Success Manager for a custom integration plan.",
+    "url": "https://blueshift.com/pricing-summary/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by Innovative, Modern Marketers",
+    "url": "https://blueshift.com/about-blueshift/",
+    "pass": 1
+   },
+   {
+    "quote": "Japan's ¥150T+ GX buildout — renewables, hydrogen, storage, the EV & battery value chain, and industrial decarbonization. The founder spent two decades in energy, resources, and the materials behind this shift.",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Iterable empowers growth marketers to create world-class user engagement campaigns throughout the full lifecycle, and across all channels. Iterable are making the growth and user engagement tools used by leaders like Twitter and Facebook available to all B2C marketers. Iterable …",
+    "url": "https://www.featuredcustomers.com/vendor/blueshift_/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/blueshift_/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Check out this case study to see how AeroZero Tape is changing industry standards.",
+    "url": "https://www.blueshiftmaterials.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Rapid growth pushed Chen Foods beyond spreadsheets. Planning teams struggled to keep forecasts, trade spend and financial views aligned across retailers and categories. This case study explores how Chen Foods rethought its planning foundations to support scale, speed and better decisions.",
+    "url": "https://blueshift.one/en-US/resources/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Integria needed clearer demand signals across a complex customer and product mix. Siloed data limited S&OP conversations and confidence in forecasts. This case study looks at how Integria approached demand planning to improve visibility, collaboration and planning discipline.",
+    "url": "https://blueshift.one/en-US/resources/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Managing trade spend across legacy systems created risk and manual effort for Mrs Mac's. Promotions, accruals and customer profitability lacked a single view. This case study outlines how the business tackled trade spend visibility and control across sales, finance and operations.",
+    "url": "https://blueshift.one/en-US/resources/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "An ERP transformation forced Tasti to rethink how critical planning systems integrated with core operations. The risk of disruption was high and timelines were tight. This case study explores how Tasti approached native integration to protect planning continuity during change.",
+    "url": "https://blueshift.one/en-US/resources/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "As part of its Revenue Growth Management focus, PZ Cussons Indonesia needed better insight into promotion performance and financial control. Manual processes limited decision quality and speed. This case study examines how the team approached promotion evaluation, trade spend and planning integration.",
+    "url": "https://blueshift.one/en-US/resources/case-studies/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "See How Brands Use Blueshift to Scale Personalization, Drive Revenue, and Reduce Time to Market",
+    "url": "https://blueshift.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“We increased our email revenue by 181% within the first year with AI-driven lifecycle journeys.”",
+    "url": "https://blueshift.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Chartis is a marketing technology consultancy focused on helping brands activate data to create and optimize digital solutions that drive customer acquisition and engagement.",
+    "url": "https://blueshift.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "GROW CUSTOMER REVENUE",
+    "url": "https://blueshift.com/retail-and-ecommerce/",
+    "pass": 1
+   },
+   {
+    "quote": "Email revenue increase with relevant journeys",
+    "url": "https://blueshift.com/retail-and-ecommerce/",
+    "pass": 1
+   },
+   {
+    "quote": "Tuft & Needle partners with Blueshift to move from batch-and-blast email campaigns to richly personalized customer journeys. With a focus on personalized recommendations, Tuft & Needle has increased email revenue by 181% and grown traffic by 578% year over year.",
+    "url": "https://blueshift.com/retail-and-ecommerce/",
+    "pass": 1
+   },
+   {
+    "quote": "Drive additional revenue with fully automated price drop and back-in-stock campaigns",
+    "url": "https://blueshift.com/retail-and-ecommerce/",
+    "pass": 1
+   },
+   {
+    "quote": "revenue-driving channel. Their email campaigns have become more targeted and sophisticated, combining increased frequency with relevance to drive continued engagement.",
+    "url": "https://blueshift.com/integration-partner/shopify-and-blueshift/",
+    "pass": 1
+   },
+   {
+    "quote": "grew email revenue 181%",
+    "url": "https://blueshift.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "How U.S. News Turned a Stale Subscriber List Into a 30% Revenue Lift with Blueshift",
+    "url": "https://blueshift.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Predictive Insights and Personalization Drive Increased Revenue at Slickdeals",
+    "url": "https://blueshift.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "boost deal postings by 65%, driving revenue growth.",
+    "url": "https://blueshift.com/cross-channel-marketing-hub/",
+    "pass": 1
+   },
+   {
+    "quote": "Tuft & Needle Increased Email Revenue by 181% | Blueshift",
+    "url": "https://blueshift.com/case-studies/tuft-needle/",
+    "pass": 1
+   },
+   {
+    "quote": "Tuft & Needle Increased Email Revenue by 181%",
+    "url": "https://blueshift.com/case-studies/tuft-needle/",
+    "pass": 1
+   },
+   {
+    "quote": "Tuft & Needle leveraged rich customer data and personalized recommendations to deliver 1:1 customer journeys resulting in increasing email revenue by 181% and traffic by 578% year over year.",
+    "url": "https://blueshift.com/case-studies/tuft-needle/",
+    "pass": 1
+   },
+   {
+    "quote": "181% Increase in Email Revenue within the First Year",
+    "url": "https://blueshift.com/case-studies/tuft-needle/",
+    "pass": 1
+   },
+   {
+    "quote": "We celebrate when we make positive impacts with our initiatives, but we always want to create something better and more impactful in our next projects. We’re always learning and improving, and that’s great news for our customers and employees.",
+    "url": "https://blueshift.com/about-blueshift/",
+    "pass": 1
+   },
+   {
+    "quote": "Loved by Customers & Employees. Recognized by Analysts.",
+    "url": "https://blueshift.com/about-blueshift/",
+    "pass": 1
+   },
+   {
+    "quote": "Every quarter Blueshift recognizes employees that exemplify our core values. The values can be summed up with the M.O.R.P.H acronym which stands for",
+    "url": "https://blueshift.com/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "ask you to provide sensitive information like your social security number or bank account details as a part of our interview process or through a PDF form. If you receive a suspicious email regarding a position or job offer with Blueshift, please don’t respond. Report it as spam, and forward that email to",
+    "url": "https://blueshift.com/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "Voyager 1 is carrying a Golden Record, inscribed with music, sounds and messages from our planet and its people, deep into interstellar space.",
+    "url": "https://blueshift-news.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Named Japanese and foreign competitors, estimated revenues, product weaknesses, and where the gaps are.",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "3-Year Revenue Scenarios",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "58 pages ・ 16 chapters ・ competitors, targets, positioning, pricing, GTM, revenue scenarios",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "3-year revenue scenarios",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/blueshift_/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Flame and Thermal Barrier",
+    "url": "https://www.blueshiftmaterials.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Ultra-low dielectric constant performance that carries signals, while also helping to solve regulatory and environmental concerns.",
+    "url": "https://www.blueshiftmaterials.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Flame & Thermal Barrier",
+    "url": "https://www.blueshiftmaterials.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "As part of its Revenue Growth Management focus, PZ Cussons Indonesia needed better insight into promotion performance and financial control. Manual processes limited decision quality and speed. This case study examines how the team approached promotion evaluation, trade spend and planning integration.",
+    "url": "https://blueshift.one/en-US/resources/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "We can provide a list of client references that be contacted as part of final stage due diligence.",
+    "url": "https://blueshift.one/en-US/resources/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Blueshift Revenue 2025: $12.4M Est.",
+    "url": "https://getlatka.com/companies/blueshift.com",
+    "pass": 3
+   },
+   {
+    "quote": "Blueshift has not published its revenue. GetLatka estimates it at about $12.4M a year (December 2025).",
+    "url": "https://getlatka.com/companies/blueshift.com",
+    "pass": 3
+   },
+   {
+    "quote": "All 4 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/blueshift.com",
+    "pass": 3
+   },
+   {
+    "quote": "Blueshift CEO, founders & employees",
+    "url": "https://getlatka.com/companies/blueshift.com",
+    "pass": 3
+   },
+   {
+    "quote": "Manyam Mallela and Mehul Shah founded Blueshift in 2014. Vijay Chittoor is CEO. Blueshift has 113 employees (December 2025, LinkedIn), up from 104 a year earlier.",
+    "url": "https://getlatka.com/companies/blueshift.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is Blueshift's revenue?",
+    "url": "https://getlatka.com/companies/blueshift.com",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Blueshift's revenue at about",
+    "url": "https://getlatka.com/companies/blueshift.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Blueshift have?",
+    "url": "https://getlatka.com/companies/blueshift.com",
+    "pass": 3
+   },
+   {
+    "quote": "employees as of December 2025, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/blueshift.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/blueshift.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/blueshift.com",
+    "pass": 3
+   },
+   {
+    "quote": "Unlock filed revenue history, with growth over every year.",
+    "url": "https://www.inven.ai/data/companies/blueshift-com",
+    "pass": 3
+   },
+   {
+    "quote": "Retail digital transformation case studies highlight AI's revenue impact.",
+    "url": "https://www.inven.ai/data/companies/blueshift-com",
+    "pass": 3
+   },
+   {
+    "quote": "Blueshift: 33 Tools Behind $35M Revenue [2026] | TechList.ai",
+    "url": "https://techlist.ai/blueshift.com",
+    "pass": 3
+   },
+   {
+    "quote": "In a market dominated by Salesforce and Adobe, Blueshift is carving out a $34.8M revenue niche by doing something most CDPs fail at: actually making AI marketing automation work. With 114 employees and a lean $2.1M funding history, they're proving that product-led growth beats enterprise sales.",
+    "url": "https://techlist.ai/blueshift.com",
+    "pass": 3
+   },
+   {
+    "quote": "The Silent Acquisition Play",
+    "url": "https://techlist.ai/blueshift.com",
+    "pass": 3
+   },
+   {
+    "quote": "Capital efficiency at $305K revenue/employee",
+    "url": "https://techlist.ai/blueshift.com",
+    "pass": 3
+   },
+   {
+    "quote": "Blueshift isn't trying to outspend Salesforce. They're out-teaching and out-automating. With $34.8M in revenue and a lean team, they're proving that in the CDP wars, product beats budget every time.",
+    "url": "https://techlist.ai/blueshift.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is Blueshift's Revenue?",
+    "url": "https://techlist.ai/blueshift.com",
+    "pass": 3
+   },
+   {
+    "quote": "Blueshift generates approximately $35M in annual revenue. With 114 employees, that's $305,263 per employee. The company has raised $2M in total funding.",
+    "url": "https://techlist.ai/blueshift.com",
+    "pass": 3
+   },
+   {
+    "quote": "The company has 25+ known employees.",
+    "url": "https://techlist.ai/blueshift.com",
+    "pass": 3
+   },
+   {
+    "quote": "ただし品質は保証されません）、有料のデータベンダー（Quandl/Nasdaq Data Linkなど）、専門のFXデータプロバイダーなどが考えられます",
+    "url": "https://note.com/code_punk/n/n53feb25da5a1",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Email, SMS, push, in-app, and more— fully orchestrated, real-time, and easy to manage from one AI-powered platform.",
+    "url": "https://blueshift.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“We increased our email revenue by 181% within the first year with AI-driven lifecycle journeys.”",
+    "url": "https://blueshift.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Email, Tuft & Needle",
+    "url": "https://blueshift.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Blueshift is an AI-powered Customer Engagement Platform (CEP) built for mid-market B2C companies. It helps marketing teams unify customer data from multiple sources, segment audiences in real time, and automate personalized campaigns across email, SMS, push notifications, paid media, and more — without requiring engineering support for every campaign.",
+    "url": "https://blueshift.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Blueshift supports email, SMS and MMS, mobile push notifications, in-app messages, paid media (Google, Facebook, and other ad platforms), website content personalization, and WhatsApp. All channels are managed from a single platform and can be orchestrated together in multi-step customer journeys.",
+    "url": "https://blueshift.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Email &amp; SMS Marketing Automation: 1:1 Emails and SMS messages. Intelligent triggers for cart abandonment, cross-sells, price drop alerts and more.",
+    "url": "https://blueshift.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "List Growth: Popups and forms for capturing and growing your email and SMS subscriber list.",
+    "url": "https://blueshift.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Email &amp; SMS Marketing Automation: 1:1 Emails and SMS messages. Intelligent triggers for cart abandonment, cross-sells, price drop alerts and more.",
+    "url": "https://blueshift.com/partners/#integration-partners",
+    "pass": 1
+   },
+   {
+    "quote": "List Growth: Popups and forms for capturing and growing your email and SMS subscriber list.",
+    "url": "https://blueshift.com/partners/#integration-partners",
+    "pass": 1
+   },
+   {
+    "quote": "AlchemyWorx is a full service retention marketing agency focused on data analysis and strategy. Since 2001, they have provided best-in-class email and SMS marketing and support, to eCommerce brands.",
+    "url": "https://blueshift.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Ragnarok is a full-service digital agency combining MarTech expertise with hands-on execution to help brands grow faster. Their services include cross-channel marketing (email, SMS, push, in-app, paid media), migrations and implementations, analytics, and martech consulting.",
+    "url": "https://blueshift.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Use Blueshift’s powerful and intuitive Recommendation Studio to build content and product recommendations for email, SMS, and web.",
+    "url": "https://blueshift.com/retail-and-ecommerce/",
+    "pass": 1
+   },
+   {
+    "quote": "Personalized emails triggered by real-time customer data to drive purchases with 9 campaigns, ready for launch: abandoned cart, price change, back in stock, and more.",
+    "url": "https://blueshift.com/retail-and-ecommerce/",
+    "pass": 1
+   },
+   {
+    "quote": "Email revenue increase with relevant journeys",
+    "url": "https://blueshift.com/retail-and-ecommerce/",
+    "pass": 1
+   },
+   {
+    "quote": "Tuft & Needle partners with Blueshift to move from batch-and-blast email campaigns to richly personalized customer journeys. With a focus on personalized recommendations, Tuft & Needle has increased email revenue by 181% and grown traffic by 578% year over year.",
+    "url": "https://blueshift.com/retail-and-ecommerce/",
+    "pass": 1
+   },
+   {
+    "quote": "Build connected customer experiences by integrating and automating your marketing campaigns across email, SMS, mobile app, paid marketing, and more.",
+    "url": "https://blueshift.com/retail-and-ecommerce/",
+    "pass": 1
+   },
+   {
+    "quote": "Add the power of Blueshift AI to your MarTech investments and maximize ROI. We integrate across email, mobile, web, digital, customer support, and more.",
+    "url": "https://blueshift.com/retail-and-ecommerce/",
+    "pass": 1
+   },
+   {
+    "quote": "Email & SMS Marketing Automation:",
+    "url": "https://blueshift.com/integration-partner/shopify-and-blueshift/",
+    "pass": 1
+   },
+   {
+    "quote": "1:1 Emails and SMS messages. Intelligent triggers for cart abandonment, cross-sells, price drop alerts and more.",
+    "url": "https://blueshift.com/integration-partner/shopify-and-blueshift/",
+    "pass": 1
+   },
+   {
+    "quote": "Popups and forms for capturing and growing your email and SMS subscriber list.",
+    "url": "https://blueshift.com/integration-partner/shopify-and-blueshift/",
+    "pass": 1
+   },
+   {
+    "quote": ", a fast-growing D2C brand of premium compression socks, wanted to lean into email to drive growth and scale up. They needed a platform with",
+    "url": "https://blueshift.com/integration-partner/shopify-and-blueshift/",
+    "pass": 1
+   },
+   {
+    "quote": ", the PRO Compression team transformed email into their",
+    "url": "https://blueshift.com/integration-partner/shopify-and-blueshift/",
+    "pass": 1
+   },
+   {
+    "quote": "revenue-driving channel. Their email campaigns have become more targeted and sophisticated, combining increased frequency with relevance to drive continued engagement.",
+    "url": "https://blueshift.com/integration-partner/shopify-and-blueshift/",
+    "pass": 1
+   },
+   {
+    "quote": "“Automating audience syndication with Blueshift saves us countless hours and eliminates a tedious, manual process. With real-time lists powering our digital advertising, we’ve become as sophisticated and precise with our targeting across digital as we are in email.” – said",
+    "url": "https://blueshift.com/integration-partner/shopify-and-blueshift/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how Five Below used Blueshift to bring all their customer data into one place and automate their campaigns. This led to a 22% increase in sales and a 41% open rate on abandoned cart emails. It proves you don’t need a huge team or IT help to get better results.",
+    "url": "https://blueshift.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "grew email revenue 181%",
+    "url": "https://blueshift.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "From Blanket Emails to Precision Targeting: How CARiD Boosted Conversions with Blueshift",
+    "url": "https://blueshift.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Automate your marketing on channels including email, SMS, mobile apps, website, and more.",
+    "url": "https://blueshift.com/pricing-summary/",
+    "pass": 1
+   },
+   {
+    "quote": "We know priorities shift as you grow. You can add new modules or upgrade your plan any time from the Blueshift dashboard. Downgrades take effect at the next billing cycle and are prorated, so you only pay for what you’ve used. For a fully tailored package, email our sales team at",
+    "url": "https://blueshift.com/pricing-summary/",
+    "pass": 1
+   },
+   {
+    "quote": "To request support, contact us at",
+    "url": "https://blueshift.com/pricing-summary/",
+    "pass": 1
+   },
+   {
+    "quote": "Email support with 24-hour SLAs",
+    "url": "https://blueshift.com/pricing-summary/",
+    "pass": 1
+   },
+   {
+    "quote": "– Dynamically tailor email subject lines, or SMS copy using customer, transaction, and catalog data.",
+    "url": "https://blueshift.com/agentic-customer-ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect all marketing channels to build timely interactions across email, mobile, web, support, and more.",
+    "url": "https://blueshift.com/rich-customer-data/",
+    "pass": 1
+   },
+   {
+    "quote": "The CDP powers AI-driven recommendations—like related items, next-best products, or trending content—that update dynamically as customer behavior changes. These can be used across email, SMS, web, app, and ads.",
+    "url": "https://blueshift.com/rich-customer-data/",
+    "pass": 1
+   },
+   {
+    "quote": "Improve the effectiveness of your email outreach by using A/B tests in Blueshift",
+    "url": "https://blueshift.com/cross-channel-marketing-hub/",
+    "pass": 1
+   },
+   {
+    "quote": "Use our Cross-Channel Hub to connect multiple marketing channels to build timely interactions across email, mobile, web, digital, customer support, and more.",
+    "url": "https://blueshift.com/cross-channel-marketing-hub/",
+    "pass": 1
+   },
+   {
+    "quote": "Engage customers throughout the lifecycle with automated timely and personalized email outreach.",
+    "url": "https://blueshift.com/cross-channel-marketing-hub/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore Email Marketing",
+    "url": "https://blueshift.com/cross-channel-marketing-hub/",
+    "pass": 1
+   },
+   {
+    "quote": "A cross-channel marketing hub is software that helps brands manage all customer interactions in one place. With Blueshift, you can design, automate, and optimize journeys across email, SMS, push, in-app, web, and ads — so every touchpoint feels connected.",
+    "url": "https://blueshift.com/cross-channel-marketing-hub/",
+    "pass": 1
+   },
+   {
+    "quote": "All major channels: email, SMS, push notifications, in-app messages, web personalization, and paid media. You can start with a few and expand as your customer strategy grows.",
+    "url": "https://blueshift.com/cross-channel-marketing-hub/",
+    "pass": 1
+   },
+   {
+    "quote": "When I started, we were using an antiquated, on-prem email system. If we wanted to run a campaign, we had to go to enterprise analytics, request a list, wait for criteria matching, then execute manually. It was time-consuming and inflexible—no behavioral triggers, no dynamic personalization.",
+    "url": "https://blueshift.com/case-studies/ent-credit-union/",
+    "pass": 1
+   },
+   {
+    "quote": "We’re also doing more strategic campaigns. One example: positioning certificates of deposit (CDs) as viable savings tools again. Now we can identify when CDs are about to mature and reach customers proactively with personalized renewal options. That one change led to a 250% increase in email engagement—because it felt helpful, not salesy.",
+    "url": "https://blueshift.com/case-studies/ent-credit-union/",
+    "pass": 1
+   },
+   {
+    "quote": "Email is still our primary channel, and with Blueshift, we've seen a 32% increase in engagement. Conversion attribution is also way up—about a 1200% increase—because we can now personalize content and measure impact more effectively.",
+    "url": "https://blueshift.com/case-studies/ent-credit-union/",
+    "pass": 1
+   },
+   {
+    "quote": "Beyond email, we’re using:",
+    "url": "https://blueshift.com/case-studies/ent-credit-union/",
+    "pass": 1
+   },
+   {
+    "quote": "We paused the campaign, then ran a slightly optimized version at the end of the year—and saw another 47% lift. Testing things like the promo’s position in the email taught us what really resonated.",
+    "url": "https://blueshift.com/case-studies/ent-credit-union/",
+    "pass": 1
+   },
+   {
+    "quote": "Tuft & Needle Increased Email Revenue by 181% | Blueshift",
+    "url": "https://blueshift.com/case-studies/tuft-needle/",
+    "pass": 1
+   },
+   {
+    "quote": "Tuft & Needle Increased Email Revenue by 181%",
+    "url": "https://blueshift.com/case-studies/tuft-needle/",
+    "pass": 1
+   },
+   {
+    "quote": "“Blueshift’s recommendation engine is great and easy-to-use. I have the ability to plug in our recommendation blocks into any email template with ease, and still customize the design to our specific brand guidelines.”",
+    "url": "https://blueshift.com/case-studies/tuft-needle/",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Email, Tuft & Needle",
+    "url": "https://blueshift.com/case-studies/tuft-needle/",
+    "pass": 1
+   },
+   {
+    "quote": "Effectively communicate with a massive customer base at scale by moving from batch-and-blast email campaigns to personalized customer journeys using an AI-powered long-term solution.",
+    "url": "https://blueshift.com/case-studies/tuft-needle/",
+    "pass": 1
+   },
+   {
+    "quote": "Tuft & Needle leveraged rich customer data and personalized recommendations to deliver 1:1 customer journeys resulting in increasing email revenue by 181% and traffic by 578% year over year.",
+    "url": "https://blueshift.com/case-studies/tuft-needle/",
+    "pass": 1
+   },
+   {
+    "quote": "Their legacy solution (a basic ESP) limited the team to batch-and-blast email campaigns with no ability to leverage historical data or natively host their product catalog to deliver product recommendations. In addition to that, they had no ability to export their first-party data to any external system for deeper analysis on campaign performance, resulting in a loss of data and insight.",
+    "url": "https://blueshift.com/case-studies/tuft-needle/",
+    "pass": 1
+   },
+   {
+    "quote": "across systems for deeper analysis to better optimize email elements and campaign performance",
+    "url": "https://blueshift.com/case-studies/tuft-needle/",
+    "pass": 1
+   },
+   {
+    "quote": "Quickly build branded emails",
+    "url": "https://blueshift.com/case-studies/tuft-needle/",
+    "pass": 1
+   },
+   {
+    "quote": "by developing highly-targeted email campaigns, while freeing up creative capacity to build new segments and templates",
+    "url": "https://blueshift.com/case-studies/tuft-needle/",
+    "pass": 1
+   },
+   {
+    "quote": "to boost the success of email campaigns such as mattress sleep trials, product brochure requests, welcome series, abandoned cart, referral bonus and catalog upsells",
+    "url": "https://blueshift.com/case-studies/tuft-needle/",
+    "pass": 1
+   },
+   {
+    "quote": "181% Increase in Email Revenue within the First Year",
+    "url": "https://blueshift.com/case-studies/tuft-needle/",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us for all other questions",
+    "url": "https://blueshift.com/request-demo/",
+    "pass": 1
+   },
+   {
+    "quote": "We have been made aware of a scam in which fraudsters impersonate legitimate businesses for personal gain. These seem to be on the rise and can come in many forms. Blueshift doesn’t interview candidates via email, and job offers are only extended after a thorough interview process. Our recruiters only use @getblueshift.com or @blueshift.com email addresses, and we will",
+    "url": "https://blueshift.com/jobs/",
+    "pass": 1
+   },
+   {
+    "quote": "ask you to provide sensitive information like your social security number or bank account details as a part of our interview process or through a PDF form. If you receive a suspicious email regarding a position or job offer with Blueshift, please don’t respond. Report it as spam, and forward that email to",
+    "url": "https://blueshift.com/jobs/",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Maximize the power of your marketing stack and unlock growth with our network of pre-built integrations and service & agency partners.",
+    "url": "https://blueshift.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Service & Agency Partners",
+    "url": "https://blueshift.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Maximize the power of your marketing stack and unlock growth with our network of pre-built integrations and service & agency partners.",
+    "url": "https://blueshift.com/partners/#integration-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Service & Agency Partners",
+    "url": "https://blueshift.com/partners/#integration-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Maximize the power of your marketing stack and unlock growth with our network of integration and agency partners.",
+    "url": "https://blueshift.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Service & Agency Partners",
+    "url": "https://blueshift.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Featured Agency Partners",
+    "url": "https://blueshift.com/agency-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Leverage all your customer data for any use case, data complexity, and volume demand as your brand scales and customer behaviors evolve.",
+    "url": "https://blueshift.com/integration-partner/snowflake-and-blueshift/",
+    "pass": 1
+   },
+   {
+    "quote": "Leverage all your customer data for any use case, data complexity, and volume demand as your brand scales and customer behaviors evolve.",
+    "url": "https://blueshift.com/integration-partner/shopify-and-blueshift/",
+    "pass": 1
+   },
+   {
+    "quote": "Leverage all your customer data for any use case, data complexity, and volume demand as your brand scales and customer behaviors evolve.",
+    "url": "https://blueshift.com/integration-partner/salesforce-and-blueshift/",
+    "pass": 1
+   },
+   {
+    "quote": "Leverage all your customer data for any use case, data complexity, and volume demand as your brand scales and customer behaviors evolve.",
+    "url": "https://blueshift.com/integration-partner/magento-and-blueshift/",
+    "pass": 1
+   },
+   {
+    "quote": "Service & Agency Partners",
+    "url": "https://blueshift.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Send messages when your customers are more likely to engage with your brand.",
+    "url": "https://blueshift.com/cross-channel-marketing-hub/",
+    "pass": 1
+   },
+   {
+    "quote": "Service & Agency Partners",
+    "url": "https://blueshift.com/integration-partner/criteo-and-blueshift/",
+    "pass": 1
+   },
+   {
+    "quote": "Named SIs, resellers, and distribution partners — with commentary on how to approach each one.",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "AIツールの情報を、日本のユーザーに向けて紹介しませんか",
+    "url": "https://my-best.ai/ai-tools/blueshift/",
+    "pass": 3
+   },
+   {
+    "quote": "地域・観光・伝統工芸のWeb制作 | Blueshift Japan — 日本は、素晴らしい",
+    "url": "https://blueshift-japan.com/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Blueshift Japanは、地域・観光・伝統工芸に特化したWeb制作・多言語マーケティングの会社です",
+    "url": "https://blueshift-japan.com/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "外国人観光客が「行きたい」と思う瞬間は、日本人が想像する瞬間と違います",
+    "url": "https://blueshift-japan.com/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "地域と、日本をつなぐ",
+    "url": "https://blueshift-japan.com/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "地域の外にいる日本中の人へ、「知られていないだけの名品」が届くページをつくります",
+    "url": "https://blueshift-japan.com/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "日本語と英語を切り替えて、「海外の旅行者にどう見えるか」をぜひ体験してください",
+    "url": "https://blueshift-japan.com/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "藍色は、海外で「Japan Blue」と呼ばれる日本の色",
+    "url": "https://blueshift-japan.com/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "工房の物語、染めの工程、作品、藍染体験の予約導線までを、英語・日本語の2言語で構成しています",
+    "url": "https://blueshift-japan.com/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Blueshiftのもうひとつの事業は、海外企業に日本市場を解説する市場調査レポートです",
+    "url": "https://blueshift-japan.com/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "つまり、「外国人が日本の何に惹かれ、何につまずくか」を毎日考えている会社がつくるインバウンドサイト、ということです",
+    "url": "https://blueshift-japan.com/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "ceo@blueshift-japan.com",
+    "url": "https://blueshift-japan.com/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "日本は、素晴らしい",
+    "url": "https://blueshift-japan.com/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "その中で何度も、外国の友人や取引先が日本の風景に、食に、職人の仕事に、心を動かされる瞬間に立ち会ってきました",
+    "url": "https://blueshift-japan.com/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "足りないのは魅力ではなく、それを世界と日本中に「伝えるかたち」だけです",
+    "url": "https://blueshift-japan.com/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Blueshift Japanは、その架け橋になるためにつくった会社です",
+    "url": "https://blueshift-japan.com/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Blueshift Japan合同会社（Blueshift Japan LLC）",
+    "url": "https://blueshift-japan.com/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "〒150-0043 東京都渋谷区道玄坂1丁目10番8号 渋谷道玄坂東急ビル2F-C",
+    "url": "https://blueshift-japan.com/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "地域・観光・伝統工芸のWebサイト制作、多言語マーケティング支援、補助金活用サポート、海外企業向け日本市場調査レポート（",
+    "url": "https://blueshift-japan.com/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan's Hayabusa-2 space probe revises mission target over engine trouble",
+    "url": "https://blueshift-news.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Blueshift Japan — Japan Market Entry Intelligence",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Market Intelligence",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Institutional-quality Japan market intelligence. Delivered in 5–15 business days. Not months.",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan trading experience",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Generic market reports tell you the market is \"large and growing.\" We tell you which companies to partner with, which segments to avoid, and why, by our estimate, roughly 70% of independent Japan entries stall by year two.",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Validated TAM, addressable segments, and growth drivers with Japan-specific data — not global averages.",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Named Japanese and foreign competitors, estimated revenues, product weaknesses, and where the gaps are.",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "We built the same engagement — a fictional overseas carbon-accounting SaaS (\"Verdex\") entering Japan — at all three plan levels. Read the actual deliverables and see exactly what each plan buys.",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "\"Should we even look at Japan?\"",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "All three samples are in English. Japanese-language versions of the same reports are available on request — the language your Japanese partners and auditors read.",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "\"Is Japan's ¥9.1T non-life insurance market worth a serious look?\"",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "A client exploring the Japanese non-life insurance market commissioned a Starter screening. We delivered a 22-page Go/No-Go assessment covering TAM/SAM, top-3 segments, the 3-mega oligopoly, and the six foreign retail exits — fully async, no calls. Verdict:",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "\"Is there room for us in the Japanese market?\"",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "A foreign-affiliated retailer evaluating entry into Japan commissioned a Starter screening. Beyond a general market overview, the report gave the client's team a clear basis for judging whether entry was viable — with every claim traced to its source and analysis kept clearly separate from fact. The client rated the report",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "It starts with a structured questionnaire about your product, goals, and assumptions — the more you share, the sharper the report. We then combine 20 years of Japan market knowledge with AI-driven deep research across hundreds of sources.",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "A 40–60 page report in days, not months, raises a fair question: is this just AI output? No. We use AI to compress the slow part — and spend the time we save on the part that actually decides whether you win in Japan.",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "AI-driven research sweeps hundreds of Japanese and English sources — company filings, industry data, competitor sites, regulatory notices — and assembles the market model. This is the work that used to take analysts weeks. We compress it into days — so none of your fee pays for time spent gathering.",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Unreleased products, financials, go-to-market plans — everything you share is treated as strictly confidential. We're glad to sign your NDA before any sensitive details change hands. Your data is never shared with third parties, and never used to train AI models. Your Japan strategy is kept fully separate from any other engagement.",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "\"Is Japan worth a serious look?\"",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "\"What does entering Japan involve?\"",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "All prices exclude Japanese consumption tax (JCT), added where applicable.",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Founder & CEO, Blueshift Japan LLC",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ceo@blueshift-japan.com",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "I spent 20 years at Sumitomo Corporation, one of Japan's five major general trading companies (sogo shosha), working across commodity trade, cross-border investment evaluation, and business development in global markets.",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "That career taught me something that no consulting firm can replicate: how decisions actually get made in Japan. Not the official process — the real one. Who controls budget. Which relationships open doors. Why certain deals die in committee even when the numbers work.",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "それぞれのサービス内容や機能（特にPython連携の部分）、料金体系、利用できるヒストリカルデータの質と量、使い勝手、そして日本語での利用が可能かどうか、といった点を評価しています",
+    "url": "https://note.com/code_punk/n/n53feb25da5a1",
+    "pass": 3
+   },
+   {
+    "quote": "公開されている情報を見る限り、日本語のインターフェースやドキュメント、サポートに関する明確な記述は見当たりませんでした",
+    "url": "https://note.com/code_punk/n/n53feb25da5a1",
+    "pass": 3
+   },
+   {
+    "quote": "日本語に関する情報は見当たらず、こちらも主に英語での利用が前提と考えられます",
+    "url": "https://note.com/code_punk/n/n53feb25da5a1",
+    "pass": 3
+   },
+   {
+    "quote": "こちらも日本語に関する言及は見当たらず、主に英語での利用が前提となりそうです",
+    "url": "https://note.com/code_punk/n/n53feb25da5a1",
+    "pass": 3
+   },
+   {
+    "quote": "6.5. 日本語言語サポート比較",
+    "url": "https://note.com/code_punk/n/n53feb25da5a1",
+    "pass": 3
+   },
+   {
+    "quote": "日本語のUI、ドキュメント、カスタマーサポートが提供されているという明確な情報は見当たりませんでした",
+    "url": "https://note.com/code_punk/n/n53feb25da5a1",
+    "pass": 3
+   },
+   {
+    "quote": "もし日本語での利用が必須条件となる場合は、MetaTrader (MT4/MT5) やTradeStationといった、日本国内での利用実績が豊富で日本語情報も多いプラットフォームとPythonを連携させる、といった別のアプローチを検討する必要がありそうです",
+    "url": "https://note.com/code_punk/n/n53feb25da5a1",
+    "pass": 3
+   },
+   {
+    "quote": "今回調査した主要SaaS（QC, QR, Blueshift）では、残念ながら日本語サポートはあまり期待できなさそうです",
+    "url": "https://note.com/code_punk/n/n53feb25da5a1",
+    "pass": 3
+   },
+   {
+    "quote": "日本語での利用が必須なら、MT4/MT5 や TradeStation といった日本で普及しているプラットフォームとPythonを連携させる方法を検討するのが現実的かもしれません",
+    "url": "https://note.com/code_punk/n/n53feb25da5a1",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Blueshiftとは｜料金・機能・評判｜MY-BEST.AI — Oct 18, 2026 · BlueshiftはCDPとAIマーケティング、マルチチャネル運用を統合したカスタマーエンゲージメントプラットフォームです。 料金プラン・使い方・メリット/デメリット・評判・代替ツールまで本記事で徹底解説します。",
+    "url": "https://my-best.ai/ai-tools/blueshift/",
+    "pass": 3
+   },
+   {
+    "quote": "地域・観光・伝統工芸のWeb制作 | Blueshift Japan — 日本は、素晴ら... — この国の地方には、世界に誇れる風景と、技と、味と、物語がある。 足りないのは魅力ではなく、 それを「伝えるかたち」 だと私たちは考えています。 Blueshift Japanは、地域・観光・伝統工芸に特化したWeb制作・多言語マーケティングの会社です。",
+    "url": "https://blueshift-japan.com/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Blueshift | AI-Powered Customer Engagement Platform — Yes — retail and ecommerce is Blueshift's primary growth vertical. The platform is built to handle the high data volumes, fast customer behavior signals, and complex segmentation needs that ecommerce marketing requires.",
+    "url": "https://blueshift.com/",
+    "pass": 3
+   },
+   {
+    "quote": "BlueShift: Down‑to‑Earth Space Coverage & Investigative Reporting — Follow expert reporting on the space sector, covering policy, innovation, discovery, and security at BlueShift-News.com",
+    "url": "https://blueshift-news.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Blueshift Japan — Japan Market Entry Intelligence — A foreign-affiliated retailer evaluating entry into Japan commissioned a Starter screening. Beyond a general market overview, the report gave the client's team a clear basis for judging whether entry was viable — with every claim traced to its source and analysis kept clearly separate from fact.",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Blueshift Japan — Japan Market Entry Intelligence — We go deepest where Japan's biggest openings meet the founder's real depth: Climate Tech & Energy Transition (GX), and Digital Transformation & AI. We also support cross-border market entry and investment more broadly — if you're unsure whether we're a fit, just ask in your brief.",
+    "url": "https://blueshift-japan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Blueshift Global Partners – Connecting Silicon Valley and Japan — Alliance Building Bridging between Japanese companies and US startups.",
+    "url": "https://blueshiftglobal.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Blueshift Japan LLC | LinkedIn — Blueshift delivers institutional-quality Japan market-entry intelligence for global companies — in 5–15 business days, at a fraction of traditional consulting cost.",
+    "url": "https://jp.linkedin.com/company/blueshift-japan-com",
+    "pass": 3
+   },
+   {
+    "quote": "Blueshift Japan - Products, Competitors, Financials ... — Blueshift Japan serves sectors interested in cross-border market entry and investment, including Climate Tech, Energy Transition, and Digital Transformation. It was founded in 2026 and is based in Tokyo, Japan.",
+    "url": "https://www.cbinsights.com/company/blueshift-japan",
+    "pass": 3
+   },
+   {
+    "quote": "30 Blueshift Case Studies, Success Stories, & Customer ...Blueshift B2B Case Studies & Customer SuccessesCase Studies - BlueshiftIBP Case Studies for CPG Companies | Blueshift ONEB2B Case Studies: How Blueshift Uses Software & ServicesIBP Customer Success Stories for CPG | Blueshift ONECase Studies - Blueshift Group — Narrow down 30 case studies by company size & industry to find out how Blueshift",
+    "url": "https://www.featuredcustomers.com/vendor/blueshift_/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Blueshift B2B Case Studies & Customer Successes — See how Blueshift solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/blueshift_",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - Blueshift — Check out this case study to see how AeroZero Tape is changing industry standards. Have confidence in your thermal solutions with Blueshift.",
+    "url": "https://www.blueshiftmaterials.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "IBP Case Studies for CPG Companies | Blueshift ONE — Discover how leading CPG companies are transforming their planning processes with Blueshift. Rapid growth pushed Chen Foods beyond spreadsheets. Planning teams struggled to keep forecasts, trade spend and financial views aligned across retailers and categories.",
+    "url": "https://blueshift.one/en-US/resources/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How Blueshift Uses Software & Services — Explore case studies featuring Blueshift as the customer — learn how vendors and partners helped Blueshift solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/blueshift",
+    "pass": 3
+   },
+   {
+    "quote": "Blueshift – Revenue Estimate & Market Landscape – 2026 — According to data, Blueshift has estimated revenue of $34.8M, team of around 100+ employees, centered in San Francisco, with ongoing milestones reached.",
+    "url": "https://compworth.com/company/blueshift",
+    "pass": 3
+   },
+   {
+    "quote": "Blueshift Revenue 2025: $12.4M Est. - LATKA — Oct 30, 2026 · Blueshift has not published its revenue. GetLatka estimates it at about $12.4M a year (December 2025). Blueshift competes most directly with Klaviyo, Iterable, Listrak, Optimove and 1 other. Manyam Mallela and Mehul Shah founded Blueshift in 2014. Vijay Chittoor is CEO.",
+    "url": "https://getlatka.com/companies/blueshift.com",
+    "pass": 3
+   },
+   {
+    "quote": "Blueshift — company profile, headcount and funding | Inven — Blueshift is a marketing technology company that specializes in customer engagement and data-driven marketing solutions. It offers a suite of products including a Customer Engagement Platform and Customer Data Platform, aimed at helping businesses automate and personalize their marketing efforts.",
+    "url": "https://www.inven.ai/data/companies/blueshift-com",
+    "pass": 3
+   },
+   {
+    "quote": "Blueshift: 33 Tools Behind $35M Revenue [2026] | TechList.ai — In a market dominated by Salesforce and Adobe, Blueshift is carving out a $34.8M revenue niche by doing something most CDPs fail at: actually making AI marketing automation work. With 114 employees and a lean $2.1M funding history, they're proving that product-led growth beats enterprise sales. $34.8M annual revenue 114 employees 52K m",
+    "url": "https://techlist.ai/blueshift.com",
+    "pass": 3
+   },
+   {
+    "quote": "BlueShift 2026 Company Profile: Valuation, Funding ... — Information on valuation, funding, cap tables, investors, and executives for BlueShift. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/742284-10",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Pythonで行うFX投資のバックテスト：SaaSプラットフォーム徹底調査 May 2, 2025 · もし可能であれば、QuantConnect や Blueshift の無料プランやトライアルを実際に触ってみたり、Backtrader や Zipline といったオープンソースライブラリをまずは自分のPCで試してみたりして、実際の使用感を確かめてみることを強くお勧めします。",
+    "url": "https://note.com/code_punk/n/n53feb25da5a1",
+    "pass": 3
+   },
+   {
+    "quote": "宇宙の膨張がもたらす赤方偏移：銀河の距離を測るカギ Jan 19, 2025 · 光は波の性質を持っており、その波長が長くなると赤い色に近づくため「赤方偏移」と呼ばれます。 逆に、波長が短くなり青い色に近づく場合は「青方偏移（blueshift）」といいます。 赤方偏移は、音のドップラー効果と類似した性質を持っています。",
+    "url": "https://note.com/yaandyu0423/n/nff22f91ddfae",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Pythonで行うFX投資のバックテスト：SaaSプラットフォーム徹底調査｜kantaro｜海外AI活用事例",
+    "url": "https://note.com/code_punk/n/n53feb25da5a1",
+    "pass": 3
+   },
+   {
+    "quote": "Pythonで行うFX投資のバックテスト：SaaSプラットフォーム徹底調査",
+    "url": "https://note.com/code_punk/n/n53feb25da5a1",
+    "pass": 3
+   },
+   {
+    "quote": "このレポートでは、外国為替（FX）投資戦略のバックテストが行えるSaaS（Software as a Service）プラットフォームについて、特にPython APIやPython環境との連携に対応しているものを中心に調査し、その結果をまとめました。",
+    "url": "https://note.com/code_punk/n/n53feb25da5a1",
+    "pass": 3
+   },
+   {
+    "quote": "近年、アルゴリズム取引が身近になるにつれて、個人投資家からプロの機関投資家まで、より効率的で精度の高いバックテスト環境を求める声が高まっています。中でもPythonは、豊富なデータ分析ライブラリや機械学習ツールが揃っていることから、戦略開発の現場で広く使われている言語ですよね。",
+    "url": "https://note.com/code_punk/n/n53feb25da5a1",
+    "pass": 3
+   },
+   {
+    "quote": "今回の調査では、代表的なSaaSプラットフォームと、Pythonライブラリを自分でクラウド上に構築して使う「自己ホスト型」アプローチを比較検討しました。それぞれのサービス内容や機能（特にPython連携の部分）、料金体系、利用できるヒストリカルデータの質と量、使い勝手、そして日本語での利用が可能かどうか、といった点を評価しています。",
+    "url": "https://note.com/code_punk/n/n53feb25da5a1",
+    "pass": 3
+   },
+   {
+    "quote": "このレポートが、皆さんの技術レベルや予算、そして「こんなことがしたい」という具体的なニーズに合ったバックテスト環境を見つけるための一助となれば幸いです。",
+    "url": "https://note.com/code_punk/n/n53feb25da5a1",
+    "pass": 3
+   },
+   {
+    "quote": "今回の調査では、以下のポイントを重視して、Pythonを使ったFXバックテストが可能なプラットフォームを選び、評価を行いました。",
+    "url": "https://note.com/code_punk/n/n53feb25da5a1",
+    "pass": 3
+   },
+   {
+    "quote": "Python APIが用意されているか、Pythonの開発環境とスムーズに連携できるか。",
+    "url": "https://note.com/code_punk/n/n53feb25da5a1",
+    "pass": 3
+   },
+   {
+    "quote": "宇宙の膨張がもたらす赤方偏移：銀河の距離を測るカギ｜松尾靖隆",
+    "url": "https://note.com/yaandyu0423/n/nff22f91ddfae",
+    "pass": 3
+   },
+   {
+    "quote": "宇宙の膨張がもたらす赤方偏移：銀河の距離を測るカギ",
+    "url": "https://note.com/yaandyu0423/n/nff22f91ddfae",
+    "pass": 3
+   },
+   {
+    "quote": "私たちが住む宇宙は膨張を続けています。この現象は、単なる理論ではなく、観測によって明確に証明されています。その重要な証拠の一つが「赤方偏移」です。この記事では、赤方偏移の仕組みと、その観測がどのようにして遠方の銀河の距離測定や宇宙膨張の理解に貢献しているのかを解説します。",
+    "url": "https://note.com/yaandyu0423/n/nff22f91ddfae",
+    "pass": 3
+   },
+   {
+    "quote": "赤方偏移（redshift）は、遠方の天体から届く光の波長が伸びる現象を指します。この現象は、宇宙が膨張していることによって起こります。光は波の性質を持っており、その波長が長くなると赤い色に近づくため「赤方偏移」と呼ばれます。逆に、波長が短くなり青い色に近づく場合は「青方偏移（blueshift）」といいます。",
+    "url": "https://note.com/yaandyu0423/n/nff22f91ddfae",
+    "pass": 3
+   },
+   {
+    "quote": "赤方偏移は、音のドップラー効果と類似した性質を持っています。例えば、救急車のサイレンが近づくと高く聞こえ、遠ざかると低く聞こえるのと同じように、天体が観測者から遠ざかると光の波長が伸びるのです。",
+    "url": "https://note.com/yaandyu0423/n/nff22f91ddfae",
+    "pass": 3
+   },
+   {
+    "quote": "宇宙はビッグバンから始まり、現在も膨張を続けています。この膨張により、空間そのものが引き伸ばされるため、遠方の天体から放たれた光の波長も伸びるのです。光が私たちに届くまでの間に波長が引き伸ばされることで、赤方偏移が生じます。",
+    "url": "https://note.com/yaandyu0423/n/nff22f91ddfae",
+    "pass": 3
+   },
+   {
+    "quote": "この現象は、宇宙膨張の直接的な証拠となります。1920年代にエドウィン・ハッブルが発見した「ハッブルの法則」によれば、遠くの天体ほど速い速度で遠ざかっており、その速度は赤方偏移の大きさから測定することができます。",
+    "url": "https://note.com/yaandyu0423/n/nff22f91ddfae",
+    "pass": 3
+   },
+   {
+    "quote": "赤方偏移は、天体の距離を測る重要な指標として利用されています。たとえば、遠方の銀河が地球から128億光年以上離れていると確認されたのも、赤方偏移の観測によるものです。",
+    "url": "https://note.com/yaandyu0423/n/nff22f91ddfae",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "blueshift (@blueshift) / X Industry leading developer training from Solana Core contributors. Join the Discord and enroll in our free, flexible delivery courses at 👉 blueshift.gg",
+    "url": "https://x.com/blueshift",
+    "pass": 3
+   },
+   {
+    "quote": "blueshift (@blueshiftmusic) / X May 14, 2022 going thru new releases and TWO tracks sample Never Gonna Give You Up. please don't make this a thing 1 blueshift @blueshiftmusic May 12, 2022 this lady at dunkin just got an iced coffee with 8 caramels and 6 sugars 😑",
+    "url": "https://x.com/blueshiftmusic",
+    "pass": 3
+   },
+   {
+    "quote": "blueshift (@blueshiftgd) / X Follow PostsPosts RepliesReplies RepostsReposts MediaMedia Pinned blueshift @blueshiftgd Jan 31",
+    "url": "https://x.com/blueshiftgd",
+    "pass": 3
+   },
+   {
+    "quote": "blueshiftip (@blueshiftip) / X Join Blueshift IP co-founder Robert Plotkin and Reich-IP’s Dr. Jochen Reich for the upcoming virtual training “Patenting Software in the U.S. and Europe” on October 3 at 11 a.m. ET (5 p.m. CEST).",
+    "url": "https://x.com/blueshiftip",
+    "pass": 3
+   },
+   {
+    "quote": "BlueShift (@BlueShift_X) / X Unique people. Unique stories. You won’t find them anywhere else. Stay tuned. Joined October 2026 17Following 16Followers Mention Follow RepliesRepostsRepostsMediaMedia BlueShift @BlueShift_X 4h",
+    "url": "https://x.com/Blueshift_X",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Blueshift - LinkedIn Blueshift powers the future of highly personalized, customer-centric engagement for the world’s leading brands by making data & intelligence effortlessly actionable on every channel in real time.",
+    "url": "https://www.linkedin.com/company/blueshift-labs-inc",
+    "pass": 3
+   },
+   {
+    "quote": "Blueshift - LinkedIn Blueshift specialises in Integrated Business Planning incorporating Trade Promotion Management (TPM), Demand Forecasting, Joint Business Planning and Business Intelligence.",
+    "url": "https://www.linkedin.com/company/blueshift",
+    "pass": 3
+   },
+   {
+    "quote": "Blueshift | LinkedIn With an integrated customer data platform and cross-channel marketing hub, Blueshift equips brands with everything needed to deliver seamless, real-time 1:1 experiences throughout the entire...",
+    "url": "https://in.linkedin.com/company/blueshift-labs-inc",
+    "pass": 3
+   },
+   {
+    "quote": "Blueshift - LinkedInBlueshift | LinkedInBlueshift Computer Technology Inc - LinkedInBlueshift Inc. - LinkedIn With an integrated customer data platform and cross-channel marketing hub, Blueshift equips brands with everything needed to deliver seamless, real-time 1:1 experiences throughout the entire... Dotada de vasta experiencia e “track record” na gestão de unidades hoteleiras de marcas internac",
+    "url": "https://uk.linkedin.com/company/blueshift-labs-inc",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Blueshift - FacebookBlueshift | San Francisco CA - FacebookFacebook - log in or sign upBlueshift | Spencer MA - FacebookBlueshift - FacebookBlueshift - FacebookBlueshift Nutrition - Facebook Aug 2, 2024 · Blueshift. 2,153 followers. With a finely-tuned ear for future hits, there is no question Blueshift has his finger on the pulse Jun 16, 2026 · AMN Healthcare built an advanced recommendation reci",
+    "url": "https://www.facebook.com/blueshiftmusic/",
+    "pass": 3
+   },
+   {
+    "quote": "Blueshift | San Francisco CA - FacebookFacebook - log in or sign upBlueshift | Spencer MA - FacebookBlueshift - FacebookBlueshift - FacebookBlueshift Nutrition - Facebook Jun 16, 2026 · AMN Healthcare built an advanced recommendation recipe with Blueshift to deliver more relevant job matches at scale, driving 10.7M+ sends, 1.5M+ clicks, a ~20% average open rate, and a 15% peak click rate. Connect ",
+    "url": "https://www.facebook.com/blueshiftlabs/",
+    "pass": 3
+   },
+   {
+    "quote": "Blueshift | Spencer MA - FacebookBlueshift - FacebookBlueshift - FacebookBlueshift Nutrition - Facebook Mar 9, 2026 · Blueshift is heading to CAMX 2024! 🎉 Join us at Booth F39 from September 10-12 to explore our latest innovations. Don't miss our President, Tim Burbey, as he takes the stage on September 10th at 11:30 AM to share some groundbreaking insights! Oct 26, 2023 · Blueshift. 371 followers",
+    "url": "https://www.facebook.com/BlueshiftMaterials/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://blueshift.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blueshift.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blueshift.com/partners/#integration-partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blueshift.com/agency-partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blueshift.com/retail-and-ecommerce/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blueshift.com/integration-partner/snowflake-and-blueshift/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blueshift.com/integration-partner/shopify-and-blueshift/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blueshift.com/integration-partner/salesforce-and-blueshift/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blueshift.com/integration-partner/magento-and-blueshift/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blueshift.com/customers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blueshift.com/pricing-summary/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blueshift.com/agentic-customer-ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blueshift.com/rich-customer-data/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blueshift.com/cross-channel-marketing-hub/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blueshift.com/case-studies/ent-credit-union/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blueshift.com/case-studies/tuft-needle/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blueshift.com/integration-partner/criteo-and-blueshift/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blueshift.com/request-demo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blueshift.com/about-blueshift/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blueshift.com/jobs/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://blueshift.com/wp-content/plugins/wp-fastest-cache-premium/pro/images/blank.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://blueshift.com/wp-content/plugins/wp-fastest-cache-premium/pro/images/blank.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://blueshift.com/wp-content/plugins/wp-fastest-cache-premium/pro/images/blank.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://blueshift.com/wp-content/plugins/wp-fastest-cache-premium/pro/images/blank.gif",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://my-best.ai/ai-tools/blueshift/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blueshift-japan.com/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blueshift-news.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_American_films_of_2009",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://context.reverso.net/%E7%BF%BB%E8%A8%B3/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%8B%B1%E8%AA%9E/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkhashi.com/blogs/detail/145/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blueshift-japan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blueshift-japan.com/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blueshiftglobal.com/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/blueshift-japan-com",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/blueshift_/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/blueshift_",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.blueshiftmaterials.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blueshift.one/en-US/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/blueshift",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/blueshift.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inven.ai/data/companies/blueshift-com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techlist.ai/blueshift.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/code_punk/n/n53feb25da5a1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yaandyu0423/n/nff22f91ddfae",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/blueshift",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/blueshiftmusic",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/blueshiftgd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/blueshiftip",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/blueshift-labs-inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/blueshift",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/blueshift-labs-inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/blueshift-labs-inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/blueshiftmusic/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/blueshiftlabs/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BlueshiftMaterials/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/blueshift",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Blueshift_X",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BLUESHIFT",
+   "results": [
+    "https://grokipedia.com/page/Blueshift_customer_engagement_platform",
+    "https://ja.wikipedia.org/wiki/Blue_Shift",
+    "https://blueshift.com/",
+    "https://www.buildblueshift.com/",
+    "https://www.blueshiftnutrition.com/",
+    "https://blueshift.quantinsti.com/",
+    "https://blueshift.com/about-blueshift/",
+    "https://www.blueshiftmaterials.com/",
+    "https://blueshift.one/en-US/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BLUESHIFT 日本 導入",
+   "results": [
+    "https://my-best.ai/ai-tools/blueshift/",
+    "https://blueshift-japan.com/ja/",
+    "https://blueshift.com/",
+    "https://blueshift-news.com/",
+    "https://blueshift-japan.com/",
+    "https://blueshiftglobal.com/",
+    "http://blueshifttechnology.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BLUESHIFT 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/List_of_American_films_of_2009",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://www.indexpro.co.jp/distributor/search-distributor"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BLUESHIFT Japan",
+   "results": [
+    "https://blueshift-japan.com/",
+    "https://blueshift-japan.com/ja/",
+    "https://blueshiftglobal.com/",
+    "https://jp.linkedin.com/company/blueshift-japan-com",
+    "https://www.cbinsights.com/company/blueshift-japan",
+    "https://blu3shift.com/en/flight",
+    "https://blu3shift.com/en/flight/japan-domestic"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BLUESHIFT manufacturing customer case study",
+   "results": [
+    "https://www.featuredcustomers.com/vendor/blueshift_/case-studies",
+    "https://www.casestudies.com/company/blueshift_",
+    "https://www.blueshiftmaterials.com/case-studies/",
+    "https://blueshift.one/en-US/resources/case-studies/",
+    "https://www.casestudies.com/customer/blueshift",
+    "https://blueshift.one/en-US/clients/",
+    "https://blueshift-group.com/en/case-studies/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BLUESHIFT white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BLUESHIFT founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/blueshift",
+    "https://getlatka.com/companies/blueshift.com",
+    "https://www.inven.ai/data/companies/blueshift-com",
+    "https://techlist.ai/blueshift.com",
+    "https://pitchbook.com/profiles/company/742284-10",
+    "https://incfact.com/company/blueshiftmaterials-austin-tx/",
+    "https://growjo.com/company/Blueshift"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com BLUESHIFT",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/code_punk/n/n53feb25da5a1",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/yaandyu0423/n/nff22f91ddfae",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/quirky_hosta1908/n/nd6d649b7840e"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com BLUESHIFT",
+   "results": [
+    "https://x.com/blueshift",
+    "https://x.com/blueshiftmusic",
+    "https://x.com/blueshiftgd",
+    "https://x.com/blueshiftip",
+    "https://x.com/BlueshiftMatls",
+    "https://x.com/blueshiftcoding",
+    "https://x.com/blueshift101"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com BLUESHIFT",
+   "results": [
+    "https://www.linkedin.com/company/blueshift-labs-inc",
+    "https://www.linkedin.com/company/blueshift",
+    "https://in.linkedin.com/company/blueshift-labs-inc",
+    "https://uk.linkedin.com/company/blueshift-labs-inc",
+    "https://pt.linkedin.com/company/blueshift-hospitality",
+    "https://ca.linkedin.com/company/blueshift-computer-technology-inc",
+    "https://ph.linkedin.com/in/blueshiftinc"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com BLUESHIFT",
+   "results": [
+    "https://www.facebook.com/blueshiftmusic/",
+    "https://www.facebook.com/blueshiftlabs/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/BlueshiftMaterials/",
+    "https://www.facebook.com/BlueshiftEdu/",
+    "https://www.facebook.com/blueshifttunes/",
+    "https://www.facebook.com/BlueshiftNutrition/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BLUESHIFT note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "http://blueshifttechnology.com/president_j.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BLUESHIFT X 投稿",
+   "results": [
+    "https://x.com/blueshift",
+    "https://x.com/Blueshift_X",
+    "https://blueshiftjournal.wixsite.com/blueshift/submit",
+    "https://www.instagram.com/blueshift.one/reels/",
+    "https://blueshift.com/",
+    "https://www.instagram.com/p/DJTS8izTBaU/",
+    "https://yaposh.hatenablog.com/entry/2026/11/29/125123"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部34頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部34頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部34頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部34頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部34頁・検索13回）"
+ }
+}

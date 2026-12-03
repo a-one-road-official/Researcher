@@ -1,0 +1,841 @@
+{
+ "name": "Sharebot S.r.l.",
+ "aliases": [],
+ "context": "旧営業リスト｜LPBF_SLM | compact open-parameter metalONE｜未接触",
+ "researched_at": "2026-12-03T00:49:49.562966+00:00",
+ "official_url": "https://www.sharebot.it/en/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "Address",
+    "value": "via Montello 18",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Sharebot – Sharebot 3D Printers",
+    "url": "https://www.sharebot.it/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise 1,200×2,000×1,200",
+    "url": "https://www.sharebot.it/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Think Big. Print Bigger.",
+    "url": "https://www.sharebot.it/en/",
+    "pass": 1
+   },
+   {
+    "quote": "A 600 mm cube of pure precision designed for professionals who refuse to compromise.",
+    "url": "https://www.sharebot.it/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Fast, reliable, and ready for the toughest materials — it redefines what compact large-format printing can achieve.",
+    "url": "https://www.sharebot.it/en/",
+    "pass": 1
+   },
+   {
+    "quote": "gives professionals the freedom to create large prototypes, functional parts, and final components — with the confidence of Sharebot’s signature precision.",
+    "url": "https://www.sharebot.it/en/",
+    "pass": 1
+   },
+   {
+    "quote": "ENTERPRISE 2.000 mm",
+    "url": "https://www.sharebot.it/en/",
+    "pass": 1
+   },
+   {
+    "quote": "is the embodiment of Sharebot’s engineering excellence — a system that turns scale into strength and precision into art.",
+    "url": "https://www.sharebot.it/en/",
+    "pass": 1
+   },
+   {
+    "quote": "When your projects aim for the stars, this is your vessel.",
+    "url": "https://www.sharebot.it/en/",
+    "pass": 1
+   },
+   {
+    "quote": "metal powder 3D printer with",
+    "url": "https://www.sharebot.it/en/",
+    "pass": 1
+   },
+   {
+    "quote": ", start a print in",
+    "url": "https://www.sharebot.it/en/",
+    "pass": 1
+   },
+   {
+    "quote": "printer designed and built for",
+    "url": "https://www.sharebot.it/en/",
+    "pass": 1
+   },
+   {
+    "quote": "printing chamber allows you to print",
+    "url": "https://www.sharebot.it/en/",
+    "pass": 1
+   },
+   {
+    "quote": "and faithfully replicate industrial processes.",
+    "url": "https://www.sharebot.it/en/",
+    "pass": 1
+   },
+   {
+    "quote": "you can start printing with both",
+    "url": "https://www.sharebot.it/en/",
+    "pass": 1
+   },
+   {
+    "quote": "model, a unique SLS printer engineered for advanced research and development applications requiring elevated temperatures. Building upon the proven capabilities of the Snowwhite2, this system stands out",
+    "url": "https://www.sharebot.it/en/",
+    "pass": 1
+   },
+   {
+    "quote": "loading/unloading cylinders, expands the range of printable materials, opening doors to new possibilities in material science and engineering.",
+    "url": "https://www.sharebot.it/en/",
+    "pass": 1
+   },
+   {
+    "quote": "We also use different external services like Google Webfonts, Google Maps, and external Video providers. Since these providers may collect personal data like your IP address we allow you to block them here. Please be aware that this might heavily reduce the functionality and appearance of our site. Changes will take effect once you reload the page.",
+    "url": "https://www.sharebot.it/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Vimeo and Youtube video embeds:",
+    "url": "https://www.sharebot.it/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Click to enable/disable video embeds.",
+    "url": "https://www.sharebot.it/en/",
+    "pass": 1
+   },
+   {
+    "quote": "burns. You must avoid to put your hands or other body parts in the printing area when printing and",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "for minutes after the printing process is over. The current temperature of the extruder is indicated on",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ATTENTION – HEATED PRINTING BED",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "All the printing plate is made of metal with the addition of a glass plate. Shartebot NG may have a",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "heater at the pot’s bottom depending by which printer you decided to purchase. This device is elec-",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "trically heated and serves to bring to desired temperature the entire printing bed, including the glass",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "will be less than the one shown for several minutes after the beginning of the heating process, but",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the printing due to the the phenomenon of thermal inertia. If you have the heated bed, remember",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "perature for prints is usually 60-70 degrees. At these temperatures the unintentional contact does",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "not produce damage and burns if you retract immediately the body part that is in contact, while at",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the temperature indicated on the display before you start maneuvering like the posting of printed",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "piece or the removing of the glass plate on the printing bed.",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Chapter 1 – Preliminar operations 12",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Positioning the printer",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Chapter 2 – Process of 3D Printing 19",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "From a 3D model to a printing file",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "A good STL, a good slicing, a good print",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Access to principal menu",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Chapter 4 – Setting the printer 28",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Preparing the printing plate",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Chapter 5 – Our first print from a SD Card 34",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Modifying printing parameters",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Detaching the 3D printed object",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Loading the model to print",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Chapter 7 – Material and printing plate 43",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printer",
+    "url": "https://jp.treatstock.com/machines/item/469-sharebot-42",
+    "pass": 3
+   },
+   {
+    "quote": "3D printed products made using the Sharebot 42",
+    "url": "https://jp.treatstock.com/machines/item/469-sharebot-42",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "and faithfully replicate industrial processes.",
+    "url": "https://www.sharebot.it/en/",
+    "pass": 1
+   },
+   {
+    "quote": "In case your printer should re-enter in the factory to be repaired, our technical support will give as-",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Upon receiving your printer, our technicians will assess whether the problem stems from a failure,",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "assembled in Italy by qualified staff. Before leaving the factory it was submitted to a quality control",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "your ideas, but it helps you to identify any constraints and limitations of the technology used by this",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ers. While the STL file of the template can be used by anyone with a 3D printer to create a printing",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the remnants of previous material. When the flow of new wire is satisfactory, press the menu knob",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Just exit out of the box, Sharebot NG should be even with the exact factory calibration, but a long",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "into G-Code (see Chapter 2) that you want to print. Preloaded at the factory were some sample file,",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "any changes in the diameter of the wire than that stated by the manufacturer. The flow rate can also",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "This material, created by processing the pulp plant waste rich in cellulose, comes from many pre -",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "understood and used by applying various measures over time more and more sophisticated. If on the one",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "time result in loss of any realignment obtained with this system. At the factory your Sharebot was",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Sharebot s.r.l company. cannot be held responsible or liable for damage caused by incorrect use of the documentation. To avoid incorrect manoeuvres which",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "While showing all the attention and the instructions for the correct use of the machine by the operators or to allow maintenance personnel to intervene correctly,",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The manufacturer declares that the information contained in this manual are congruent with the technical specifications and safety devices of the machine",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The manufacturer reserves the right to make changes or improvements without notice to this documentary material.",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The manufacturer assumes no liability for direct or indirect damage to people, things or animals arising from the use of this document or material of the ma-",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "In order to avoid any dangerous conditions for persons or damage to the machine caused by residual risks, namely those risks remain despite all the measures",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "taken, or to be potential risks not evident, the manufacturer advises users of the machine follow the instructions indicated in the following pages.",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "- crushing limbs of operators handling personnel;",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Assembling the reel-carrier",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "in this case the repair under warranty will be carried out for free, or by improper use of the printer",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "you with a quote to request your consent to repair. For out-of-warranty printers may be required a",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "1. Carriage of axis Z",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "rial listed below are all in the package:",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "1. Reel-carrier in assembly kit",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "9. Warranty",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Remember that the wire is usually in a spool and that this should be positioned on the reel-carrier",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "reel-carrier without any hindrances or preventing the entrainment of the wire by the extruder. For",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "behind or sideways into the printer recalling that the wire must carry out unhindered and in the di-",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "prints; loosen the allen screw on the plate that connects the two carriers, we can move in parking",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Before you start printing with your Sharebot NG it is important to understand how you arrive at a",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "you the possibility to carry out an analysis of borders to check for holes.",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "sequently invalidate the warranty. After a series of prints or when the dish will have bumps or dirt",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "This operation should be carried out with the tip of the nozzle clean, residue-free material. For clean-",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Y CARRIAGE OUT OF ALIGNMENT",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "narrow to protect the motor is too under stress and consequently lose steps.",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "printer, then the second extruder, scarrellato done the calibration plot and plan you have also up -",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the steps just listed, please go back and reread it before continuing.",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "must arrive on the other side.",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "addition of only support necessary to achieve a flawless printing: the lower part of the chin started",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "to remove the backing material and arrange some finishes (if deemed necessary).",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ers. If in spite of the measures listed above are required a further correction to bring the same vertical",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the perimeters that are alternated between the two extruders, so there is a large part of the border",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ed on the pulley and onto the sprocket. If you want to carry out thorough cleaning, unscrew the 4 lat-",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "If you are interested in customized assistance programs please contact info@sharebot.it",
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.sharebot.it/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.sharebot.it/wp-content/uploads/2022/06/logoSharebot.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://static.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://sharebot.us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dprintingindustry.com/news/italian-made-sharebot-42-looks-to-make-mark-in-desktop-3d-printing-market-67485/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.medicalexpo.com/ja/prod/sharebot-srl/product-121462-2796078.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/660/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3075896&pid=889282938&vcptn=dF1Uk_JssBc5nM8-t8bzS-JaMNwwOeFpIimOu_R6NN9UDOb5vkU5kQ",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sharelab.jp/company/3dprinter/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.treatstock.com/machines/item/469-sharebot-42",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gustoor.ca/sharebot",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/user/Sharebot3D",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961s2RhiYhMn3Rt5Bo7DuEHDrXVRo1sRuJuiTzcu4f-ht8wXGgt_",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.com/en/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3deo.co/metal-3d-printing-applications-customer-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wayfront.com/features/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://autonews.gasgoo.com/articles/news/seeds-sharebot-closes-strategic-financing-round-worth-hundreds-of-millions-of-yuan-2121195679657132032",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bullfincher.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/ForbesMENA.English/posts/three-stanford-friends-turned-openai-colleagues-left-the-ai-behemoth-to-start-an/1652787810190439/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Sharebot S.r.l. 日本 導入",
+   "results": [
+    "https://www.sharebot.it/en/",
+    "https://www.treatstock.com/static/uploads/printers/Manual_EN.pdf",
+    "https://sharebot.us/",
+    "https://3dprintingindustry.com/news/italian-made-sharebot-42-looks-to-make-mark-in-desktop-3d-printing-market-67485/",
+    "https://www.youtube.com/watch?v=L6EWoldKars",
+    "https://portal.brexa-tech.jp/node/5838",
+    "https://solvelight.com/product/sharebot-big-large-build-volume-dlp-3d-printer/",
+    "https://www.youtube.com/watch?v=wwWthTleJ8U",
+    "https://news.sharelab.jp/who-we-are/",
+    "https://www.hezi-auto.com/archives/2901"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Sharebot S.r.l. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.medicalexpo.com/ja/prod/sharebot-srl/product-121462-2796078.html",
+    "https://metoree.com/companies/660/distributors/",
+    "https://www.webbellmark.jp/affiliate/C004025/07Gp5ci2hxoo44jtSlVz7Q",
+    "https://sharelab.jp/company/3dprinter/",
+    "https://s.japan.zdnet.com/bizportal/?login_company_id=30000867",
+    "https://jp.treatstock.com/machines/item/190-sharebot-next-generation",
+    "https://www.theshuter.com/ja/page/distributors.html",
+    "https://otiselevator.sharepoint.com/sites/Policies/Policy%20Library/17.%20Service%20Vendors_Japanese.pdf",
+    "https://www.scskminori.co.jp/product/sales-partner-information/partner/",
+    "https://www.jabra.com/ja-jp/where-to-buy/authorized-distributors"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Sharebot S.r.l. Japan",
+   "results": [
+    "https://www.sharebot.it/en/",
+    "https://www.treatstock.com/machines/item/469-sharebot-42",
+    "https://gustoor.ca/sharebot",
+    "https://www.youtube.com/user/Sharebot3D",
+    "https://it.linkedin.com/company/sharebot",
+    "https://www.multistation.com/en/fabricant/sharebot/",
+    "https://3dprint.com/13062/sharebot-xxl-3d-printer/",
+    "https://gatto.it/en/blog/sarno-display-starts-a-partnership-with-sharebot-for-3d-printing/",
+    "https://sharebot.us/",
+    "https://www.sharebot.com/en"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Sharebot S.r.l. manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961s2RhiYhMn3Rt5Bo7DuEHDrXVRo1sRuJuiTzcu4f-ht8wXGgt_",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.3deo.co/metal-3d-printing-applications-customer-case-studies/",
+    "https://solidprint3d.ie/case-study-library/",
+    "https://www.creat3d.solutions/case-studies",
+    "https://www.sharebot.it/en/case-history/aprilia-racing/",
+    "https://www.sculpteo.com/en/resources/customer-stories/",
+    "https://it.linkedin.com/in/laura-longoni-b32297145",
+    "https://evo3d.co.uk/blogs/sharebot-case-studies"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Sharebot S.r.l. white label OR reseller OR partner program",
+   "results": [
+    "https://www.sharebot.it/en/",
+    "https://webinone.com/reseller-program",
+    "https://wayfront.com/features/resellers",
+    "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "https://simvoly.com/website-reseller",
+    "https://technovisionengg.com/sharebot-s-r-l/",
+    "https://wolfbot.ai/partners",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://botpenguin.com/blogs/white-label-reseller-program"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Sharebot S.r.l. founded funding employees revenue",
+   "results": [
+    "https://autonews.gasgoo.com/articles/news/seeds-sharebot-closes-strategic-financing-round-worth-hundreds-of-millions-of-yuan-2121195679657132032",
+    "https://www.sharebot.it/en/",
+    "https://bullfincher.io/",
+    "https://www.facebook.com/ForbesMENA.English/posts/three-stanford-friends-turned-openai-colleagues-left-the-ai-behemoth-to-start-an/1652787810190439/",
+    "https://www.tryspecter.com/companies",
+    "https://www.prnewswire.com/news-releases/teamshares-raises-245-million-in-venture-capital-to-scale-small-business-employee-ownership-301904500.html",
+    "https://www.crunchbase.com/",
+    "https://3dprintingindustry.com/news/italian-made-sharebot-42-looks-to-make-mark-in-desktop-3d-printing-market-67485/",
+    "https://pitchbook.com/profiles/company/483382-54"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com Sharebot S.r.l.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Sharebot S.r.l.",
+   "results": [
+    "https://x.com/Sharebot3D",
+    "https://x.com/sharebot3dstore",
+    "https://x.com/sharebot_de",
+    "https://x.com/Sharebot3",
+    "https://x.com/pvieito/status/1465378164406988807",
+    "https://x.com/Sharebot3D/status/1050294486138609664",
+    "https://x.com/thePandaily/status/2057323998745338083"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Sharebot S.r.l.",
+   "results": [
+    "https://it.linkedin.com/company/sharebot",
+    "https://it.linkedin.com/in/laura-longoni-b32297145",
+    "https://it.linkedin.com/in/ambrogio-donghi-b98a7bb1",
+    "https://it.linkedin.com/in/lorenzo-annibale-06a0a61ab",
+    "https://it.linkedin.com/in/chiara-corti-830241137",
+    "https://it.linkedin.com/in/michele-borsi-aa2649b7",
+    "https://it.linkedin.com/in/cristian-siciliano-ba20811a4",
+    "https://it.linkedin.com/in/fabiola-alini-86756119b",
+    "https://it.linkedin.com/in/fabrizio-scalco-3484564b"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com Sharebot S.r.l.",
+   "results": [
+    "https://www.facebook.com/tacchificiorabbi/?locale=zh_CN",
+    "https://www.facebook.com/3dnasrl/",
+    "https://www.facebook.com/sidesignemilia/",
+    "https://www.facebook.com/INKAY3DSCAN/",
+    "https://www.facebook.com/maprint3d/",
+    "https://www.facebook.com/Procosil/mentions/",
+    "https://www.facebook.com/3dvicenza.it/",
+    "https://www.facebook.com/kentstrapper3D/",
+    "https://www.facebook.com/help3d/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Sharebot S.r.l. note 社長",
+   "results": [
+    "https://www.sharebot.it/en/",
+    "https://www.sharebot.it/en/our-history/",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://x.com/sadaaki",
+    "https://note.com/tokuriki/n/nb880fbe1aa47",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/shi3zblog/n/n8a9e2f511b01",
+    "https://www.youtube.com/watch?v=xPafg3yYObE",
+    "https://note.com/santa346"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Sharebot S.r.l. X 投稿",
+   "results": [
+    "https://www.sharebot.it/en/",
+    "https://www.youtube.com/watch?v=gO8fbObZAHk",
+    "https://jp.treatstock.com/machines/item/469-sharebot-42",
+    "https://3dprint.com/13062/sharebot-xxl-3d-printer/",
+    "https://www.youtube.com/user/Sharebot3D",
+    "https://evo3d.co.uk/pages/sharebot?srsltid=AY6E963hPM_HjFquc1GFoapqMn-QJsO1y6jHY8NPcnT2mskMrlJNJizN",
+    "https://pdf.directindustry.com/ja/pdf/sharebot-srl-173451.html",
+    "https://sharebot.us/metalone/",
+    "https://x.com/Sharebot3D",
+    "https://x.com/Sharebot3"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）"
+ }
+}

@@ -3189,6 +3189,11 @@
 - 「: 11/24 (Tue) 09:30 JST — Japan's November Purchasing Managers' Index preliminary report (au Jibun Bank)[*3]. 11/25 (Wed) 14:00 JST — Bank of Japan's underlying consumer price index[*4]. 11/25 (Wed) 22:30 JST — US October Personal Consumption Expenditures[*3]. 11/26 (Thu) — US markets closed for Tha」（https://note.com/tokyotickertape/n/n57a8e14c93fa?hl=en）
 - 「[*4] Bank of Japan (Source)」（https://note.com/tokyotickertape/n/n57a8e14c93fa?hl=en）
 
+## ATC MANUFACTURING（https://atcmanufacturing.com/）
+- 「この動きは、航空宇宙・防衛分野における材料技術と生産方式の転換を示唆しており、日本の製造業にとっても重要な意味を持ちます」（https://seisan-navi.com/20260324-tpcatc/）
+- 「これは、日本の地方における製造業の在り方を考える上でも参考になる視点です」（https://seisan-navi.com/20260324-tpcatc/）
+- 「今回の米国の事例は、日本の製造業、特に航空宇宙や次世代モビリティに関わる企業にとって、いくつかの重要な示唆を与えてくれます」（https://seisan-navi.com/20260324-tpcatc/）
+
 ## AUROS（https://www.auros.global/）
 - 「AUROS Technology - SEMICON Japan 2026」（https://portal2026.semiconjapan.org/co/auros-technology）
 
@@ -3313,6 +3318,11 @@
 
 ## Nano-C（https://nano-c.com/）
 - 「Nagoya, Japan」（https://pitchbook.com/profiles/company/56447-02）
+
+## AFPT（https://www.afpt.de/）
+- 「AFP Certification | Japan Assosiation for Financial Planners」（https://www.jafp.or.jp/eng/certifications/afp_cert/）
+- 「, and AFFILIATED FINANCIAL PLANNER (spelled in Japanese Katakana characters)」（https://www.jafp.or.jp/eng/certifications/afp_cert/）
+- 「are registered trademarks of the Japan Association for Financial Planners.」（https://www.jafp.or.jp/eng/certifications/afp_cert/）
 
 ## Fortify（https://www.3dfortify.com）
 - 「24時間365日の日本語サポートは、リアルタイム性が求められる金融機関にとって生命線です」（https://www.fortify.jp/）
@@ -3465,6 +3475,12 @@
 - 「TCT Japan -3Dプリンティング & AM技術の総合展-にはこんな企業も出展します」（https://bizexpo.jp/companies/panoptimization/products/panx-lpbf）
 - 「PanOptimization LLC｜出展展示会・製品情報（TCT Japan -3Dプ…出展）｜BizExpo.jp」（https://bizexpo.jp/companies/panoptimization）
 
+## Fives AddUp SAS（https://www.addupsolutions.com）
+- 「TCT Japan 2026」（https://addupsolutions.com/）
+- 「TCT Japan 2026」（https://addupsolutions.com/company/partners/）
+- 「TCT Japan 2026」（https://addupsolutions.com/company/）
+- 「Part of the Fives Group」（https://addupsolutions.com/）
+
 ## FOLLOW-ME! Technology GmbH（https://www.follow-me-tech.com）
 - 「FOLLOW-ME! Techology GmbH was founded in 2007. This has since become the FOLLOW-ME! Technology Group with 6 subsidiaries worldwide, four in Asia (China, Korea, Japan, Asia Pacific), in North America and in Italy. The head office is located in Munich, Germany.」（https://www.follow-me-tech.com/company/）
 
@@ -3478,6 +3494,9 @@
 - 「With over 19 years of real experience in finishing AM parts, the MMP TECHNOLOGY® is one of the most used finishing technologies by the biggest users of AM in the USA, Europe, India, and Japan.」（https://mmptechnology.com/industries/additive/）
 - 「4020-23, Wada, Matsumoto-shi, Nagano, 390-1242, Japan」（https://mmptechnology.com/about-us/）
 - 「BinC Industries has expanded through partnerships in Germany (First Surface), India (Infini Precision), Japan (Infini Japan), and China (Bridge Fine Works). Our joint ventures represent our commitment to global growth and superior products and services for customers.」（https://mmptechnology.com/about-us/）
+
+## Grenzebach Additive Solutions GmbH（https://www.grenzebach.com）
+- 「Japan Wsew Battery 2016」（https://bbs.fobshanghai.com/company/n1kb78c9658l627.html）
 
 ## Librestream（https://librestream.com/）
 - 「Librestream Brings its Onsight Augmented Reality Solution to Japan and Establishes Localized Sales and Support Operations」（https://www.media-outreach.com/news/company/8015/librestream/）
@@ -3607,6 +3626,16 @@
 - 「Related companies to Japan Haozhi Co Ltd」（https://www.importgenius.com/suppliers/japan-haozhi-co-ltd）
 - 「First spindle enterprise listed on the market」（https://haozhispindle.com/）
 
+## HD EXPO SERVİCE TOURİST (HK) LIMITED（https://gateb2b.com/）
+- 「As I mentioned earlier, whether or not there is a bathtub makes an overwhelming difference in how well you recover from fatigue at Disney. Soaking in a bathtub is the best way to relieve physical fatigue. It is also a good idea to bring bath salts from Japan. Massage your feet and arms in the bath t」（https://note.com/rose_techno/n/n27b00d9b4a84?hl=en）
+- 「This is very important. The price should be 10,000 yen or more even for a room-only stay. You should definitely refer to the reviews. (Especially those from Japanese people) I think it is best to look for facilities, services, and hotel staff responses with 4 stars or more.」（https://note.com/rose_techno/n/n27b00d9b4a84?hl=en）
+
+## HONOR（https://www.honor.com/）
+- 「HONOR Japan Institute」（https://www.honor.com/global/brand/）
+- 「Honor「Honor 700」は日本で買える？背面にも画面を載せ、9,000mAhバッテリーを積んだ新スマホ [インターネットコム]」（https://internetcom.jp/211442/honor-700-japan）
+- 「Honor「Honor 700」は日本で買える？背面にも画面を載せ、9,000mAhバッテリーを積んだ新スマホ」（https://internetcom.jp/211442/honor-700-japan）
+- 「Seth Sternberg founded Honor Technology in 2014 and runs it as CEO. Honor Technology had 1,022 employees (November 2024, LinkedIn).」（https://getlatka.com/companies/Honor_Technology）
+
 ## HOWFIT SCIENCE AND TECHNOLOGY CO.LTD.（https://www.howfit-press.com/）
 - 「RIKEN bottom dead center detector from Japan」（https://www.howfit-press.com/howfit/）
 - 「HOWFIT’s technological strength has earned high recognition from both capital markets and the industry. The company was listed on the New Third Board (NEEQ) in 2017 (Stock Code: 870520) and has since been awarded titles such as “National High-Tech Enterprise” and “Guangdong Contract-Honoring & Credi」（https://www.howfit-press.com/news/howfit-driving-global-smart-manufacturing-with-precision-press-tech/）
@@ -3614,10 +3643,18 @@
 ## IMAO CLAMP（）
 - 「(Japan). IMAO’s Quarter Turn Fasteners are used on assembly fixtures for motor actuators.」（https://romheld.com.au/imao-quick-release-fastener-case-studies/）
 
+## KISSsoft AG（https://www.kisssoft.com/）
+- 「グリーソンは、米国、ブラジル、ドイツ、スイス、インド、中国、日本に製造拠点を持ち、南北アメリカ、ヨーロッパ、アジア太平洋地域に販売およびサービス拠点を持っています」（https://www.gleason.com/jp/facts-and-news/news-room/kisssoft-launches-new-website）
+
 ## KITAGAWA EUROPE（https://kitagawa.global/）
 - 「Fuchu, Hiroshima, Japan」（https://kitagawa.com/）
 - 「kitagawa 上海北川铁社贸易有限公司 日本 卡盘 数控分度盘」（https://www.kitagawa.com.cn/）
 - 「Fuchu, Hiroshima, Japan」（https://www.kitagawa.com.cn/）
+
+## LX Cutting Machine（）
+- 「Case Study: Elevating Japanese Tube Processing Precision with the LX-GL70-5 Laser Tube Cutting Machine」（https://www.lxcuttingmachine.com/industrial-equipment/case-study:-elevating-japanese-tube-processing-precision-with-the-lx-gl70-5-laser-tube-cutting-machine.html）
+- 「In the highly competitive metal processing industry, Japanese manufacturers are globally renowned for their strict adherence to quality, precision, and efficiency. When a leading Japanese tube processing company needed to upgrade their manufacturing line to meet rigorous production standards, they t」（https://www.lxcuttingmachine.com/industrial-equipment/case-study:-elevating-japanese-tube-processing-precision-with-the-lx-gl70-5-laser-tube-cutting-machine.html）
+- 「The integration of the LX-GL70-5 into the Japanese client's facility yielded immediate and measurable improvements:」（https://www.lxcuttingmachine.com/industrial-equipment/case-study:-elevating-japanese-tube-processing-precision-with-the-lx-gl70-5-laser-tube-cutting-machine.html）
 
 ## LZK CNC MACHINE TOOL(ANHUI) MANUFACTURING CO.,LTD.（https://www.lzkchina.com/）
 - 「North America, South America, Europe, Southeast Asia/ Mideast, Africa, East Asia(Japan/ South Korea), Australia, Domestic, South Asia」（https://shearing-machine.en.made-in-china.com/company-LZK-CNC-Machine-Tool-Anhui-Manufacturing-Co-Ltd-.html）

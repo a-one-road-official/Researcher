@@ -8,8 +8,108 @@
  ],
  "context": "同一性",
  "kind": "market",
- "researched_at": "2026-12-01T11:05:46.488575+00:00",
+ "researched_at": "2026-12-03T00:50:08.409929+00:00",
  "evidence": {
+  "失敗・落とし穴": [
+   {
+    "quote": "「半年ぶりに見たら移転していた」「社名変更に気づかなかった」という手動管理の罠から抜け出せる",
+    "url": "https://note.com/sr_mako/n/n611995af6f74",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "唯一の注意点は、個人事業主と外資系の一部には付与されていないことだ",
+    "url": "https://note.com/sr_mako/n/n611995af6f74",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Dates can change in format or have mistakes, but they typically reflect a consistent historical fact about the entity.",
+    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "Case study: How DataLab finds new US businesses twice a week, straight from state registry filings",
+    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Filing history and incorporation date",
+    "url": "https://zephira.ai/entity-resolution-without-fuzzy-matching-how-registry-identifiers-solve-the-duplicate-problem/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Zephira sources company data directly from government registries worldwide. Not scraped. Not aggregated from third-party datasets. Every data point links back to its official filing.",
+    "url": "https://zephira.ai/entity-resolution-without-fuzzy-matching-how-registry-identifiers-solve-the-duplicate-problem/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": ": 設立登記法人(株式会社・合同会社・NPO等)、国・地方公共団体、一定の人格なき社団等",
+    "url": "https://note.com/sr_mako/n/n611995af6f74",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": ": 13桁(先頭1桁はチェックデジット + 商業登記番号ベースの12桁)",
+    "url": "https://note.com/sr_mako/n/n611995af6f74",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "国が全法人に付与し、誰でも使えるようにしている、きわめて珍しい公的識別子だ",
+    "url": "https://note.com/sr_mako/n/n611995af6f74",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "採用動向・プレスリリースから「今アプローチすべき理由」を見つけるシグナル検知",
+    "url": "https://note.com/sr_mako/n/n611995af6f74",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Most failed person resolutions trace to incomplete name-variant generation at this step. The standard error is querying only the romanization the analyst encountered first, missing the form used by the entity’s home-jurisdiction primary sources. See the multi-lingual OSINT standing rule on actor-language tiering.",
+    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Entity-Resolution-Methodology",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Filings such as annual reports, corporate bylaws, or statements of control.",
+    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Secondary identifiers often come from filings or user forms. Their quality and consistency vary greatly.",
+    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Check if the matched records align on secondary attributes—do the addresses, operational details, or official filings match?",
+    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "5.3 Regulatory filings and audits",
+    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "– like addresses and corporate filings – are vital. They add context that strengthens risk assessments and reveals hidden links.",
+    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
   "突き合わせ・推定": [
    {
     "quote": "Revenue and employee estimates",
@@ -260,106 +360,6 @@
     "first_seen": "2026-11-06"
    }
   ],
-  "失敗・落とし穴": [
-   {
-    "quote": "「半年ぶりに見たら移転していた」「社名変更に気づかなかった」という手動管理の罠から抜け出せる",
-    "url": "https://note.com/sr_mako/n/n611995af6f74",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "唯一の注意点は、個人事業主と外資系の一部には付与されていないことだ",
-    "url": "https://note.com/sr_mako/n/n611995af6f74",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Dates can change in format or have mistakes, but they typically reflect a consistent historical fact about the entity.",
-    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "Case study: How DataLab finds new US businesses twice a week, straight from state registry filings",
-    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Filing history and incorporation date",
-    "url": "https://zephira.ai/entity-resolution-without-fuzzy-matching-how-registry-identifiers-solve-the-duplicate-problem/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Zephira sources company data directly from government registries worldwide. Not scraped. Not aggregated from third-party datasets. Every data point links back to its official filing.",
-    "url": "https://zephira.ai/entity-resolution-without-fuzzy-matching-how-registry-identifiers-solve-the-duplicate-problem/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": ": 設立登記法人(株式会社・合同会社・NPO等)、国・地方公共団体、一定の人格なき社団等",
-    "url": "https://note.com/sr_mako/n/n611995af6f74",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": ": 13桁(先頭1桁はチェックデジット + 商業登記番号ベースの12桁)",
-    "url": "https://note.com/sr_mako/n/n611995af6f74",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "国が全法人に付与し、誰でも使えるようにしている、きわめて珍しい公的識別子だ",
-    "url": "https://note.com/sr_mako/n/n611995af6f74",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "採用動向・プレスリリースから「今アプローチすべき理由」を見つけるシグナル検知",
-    "url": "https://note.com/sr_mako/n/n611995af6f74",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Most failed person resolutions trace to incomplete name-variant generation at this step. The standard error is querying only the romanization the analyst encountered first, missing the form used by the entity’s home-jurisdiction primary sources. See the multi-lingual OSINT standing rule on actor-language tiering.",
-    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Entity-Resolution-Methodology",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Filings such as annual reports, corporate bylaws, or statements of control.",
-    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Secondary identifiers often come from filings or user forms. Their quality and consistency vary greatly.",
-    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Check if the matched records align on secondary attributes—do the addresses, operational details, or official filings match?",
-    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "5.3 Regulatory filings and audits",
-    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "– like addresses and corporate filings – are vital. They add context that strengthens risk assessments and reveals hidden links.",
-    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
   "実例": [
    {
     "quote": "Case study: How DataLab finds new US businesses twice a week, straight from state registry filings",
@@ -444,29 +444,54 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/ripla_business/n/n0e31a2c5fb03",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%9A%E7%A4%BE",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Company",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kounotori17/n/n3346583df4c7",
+    "url": "https://jisho.org/search/%E4%BC%9A%E7%A4%BE",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/aijitanlab365/n/n853564136baf",
+    "url": "https://en.wiktionary.org/wiki/%E4%BC%9A%E7%A4%BE",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ai_komon/n/n6648da91c563",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/xxiv_/n/nffa74649861a",
+    "url": "https://note.com/gicloud/n/nfebf91991a56",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/aijitanlab365/n/n3e1dcf4a06db",
+    "url": "https://note.com/gisuke/n/n7c241cf11b4b",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/accounting/basic/77802/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.na4.teamsupport.com/knowledgeBase/21652590",
+    "status": "ok",
+    "method": "browser"
    },
    {
     "url": "https://note.com/backofficelab/n/nfbd0096445af",
@@ -474,62 +499,37 @@
     "method": "http"
    },
    {
+    "url": "https://jp.cdata.com/blog/invoice",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wheat-biz.com/acc/keiri-daiko-invoice-tourokubangou/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nojima.co.jp/support/koneta/164705/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://code41.com/ja/projects/unify/steps/chap72",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
     "url": "https://data-viz-lab.com/excel",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/manacof/n/na6390202cf0b",
+    "url": "https://tenshoku.mynavi.jp/engineer/guide/articles/ZlpyihAAACEARZ3p",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/1831",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/sakusaku_excel/n/n826880608161",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/yuran_learning/n/n797b181badd9",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://askhub.jp/blog/glossary/name-matching/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.issoh.co.jp/column/details/11357/",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://biz.moneyforward.com/accounting/basic/77802/",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://remogu.jp/c/sole-proprietor-corporate-number/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.crie.co.jp/chokotech/detail/642/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://it-trend.jp/company_database/article/892-15651",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.netbk.co.jp/contents/hojin/tips/2021/1206_001884.html",
+    "url": "https://www.moj.go.jp/MINJI/minji44.html",
     "status": "ok",
     "method": "http"
    },
@@ -539,24 +539,24 @@
     "method": "http"
    },
    {
-    "url": "https://www.all-senmonka.jp/moneyizm/management/78419/",
+    "url": "https://information.pay.rakuten.net/hc/ja/articles/15241600162319--%E8%B5%B7%E6%A5%AD%E5%AE%B6%E5%BF%85%E8%A6%8B-%E5%95%86%E5%8F%B7%E3%81%A8%E3%81%AF-%E4%BC%9A%E7%A4%BE%E5%90%8D%E3%81%AE%E6%B1%BA%E3%82%81%E6%96%B9-%E3%83%AB%E3%83%BC%E3%83%AB-%E5%A4%89%E6%9B%B4%E6%96%B9%E6%B3%95%E3%81%AA%E3%81%A9%E3%82%92%E8%A7%A3%E8%AA%AC",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/moritaro_hanashi/n/n2fcd8fc69a79",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://yamashita-legal.com/cms/kaisha_gaiyo/shogo/",
+    "url": "https://www.fukuoka-shihousyoshi.jp/column/8656",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.mlit.go.jp/tec/content/001751888.pdf",
+    "url": "https://corporate.ai-con.lawyer/articles/company-establish/72",
     "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.e-nexco.co.jp/assets/pdf/bids/doc_download/specifications/gen_spec_research.pdf",
-    "status": "ok",
-    "method": "pdf"
+    "method": "http"
    },
    {
     "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
@@ -564,7 +564,7 @@
     "method": "http"
    },
    {
-    "url": "https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/",
+    "url": "https://www.elastic.co/docs/solutions/security/advanced-entity-analytics/entity-resolution",
     "status": "ok",
     "method": "http"
    },
@@ -574,12 +574,12 @@
     "method": "http"
    },
    {
-    "url": "https://www.rudderstack.com/blog/what-is-entity-resolution/",
+    "url": "https://dataladder.com/best-entity-resolution-software/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://senzing.com/what-is-entity-resolution/",
+    "url": "https://torch.ai/learn/entity-resolution-vs-record-linkage",
     "status": "ok",
     "method": "http"
    },
@@ -595,99 +595,101 @@
    "query": "会社の照合で主の番号と付随の属性を分けて確度を付ける方法 site:note.com",
    "results": [
     "https://note.com/ocaml/n/n25a2c177afc3",
-    "https://note.com/ripla_business/n/n0e31a2c5fb03",
-    "https://note.com/kounotori17/n/n3346583df4c7",
-    "https://note.com/aijitanlab365/n/n853564136baf",
-    "https://note.com/xxiv_/n/nffa74649861a",
-    "https://note.com/aijitanlab365/n/n3e1dcf4a06db",
-    "https://note.com/kohworks/n/naa472d6ce84a",
-    "https://note.com/renketsu_cpa/n/n0be2195756f2"
+    "https://ja.wikipedia.org/wiki/会社",
+    "https://ja.wikipedia.org/wiki/株式会社",
+    "https://en.wikipedia.org/wiki/Company",
+    "https://jisho.org/search/会社",
+    "https://en.wiktionary.org/wiki/会社",
+    "https://doda.jp/companyinfo/contents/finance/017.html",
+    "https://www.komon-lawyer.jp/qa/establishment/",
+    "https://www.weblio.jp/content/会社",
+    "https://kotobank.jp/word/会社-42462"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 8
+   "n_hits": 11
   },
   {
    "query": "会社の照合で主の番号と付随の属性を分けて確度を付ける方法 note",
    "results": [
+    "https://note.com/ai_komon/n/n6648da91c563",
+    "https://note.com/gicloud/n/nfebf91991a56",
+    "https://note.com/gisuke/n/n7c241cf11b4b",
+    "https://biz.moneyforward.com/accounting/basic/77802/",
+    "https://ja.na4.teamsupport.com/knowledgeBase/21652590",
     "https://note.com/backofficelab/n/nfbd0096445af",
-    "https://data-viz-lab.com/excel",
-    "https://note.com/manacof/n/na6390202cf0b",
-    "https://nano.globis.ac.jp/r/digital-glossary/article/1831",
-    "https://note.com/sakusaku_excel/n/n826880608161",
-    "https://note.com/yuran_learning/n/n797b181badd9",
-    "https://help.sap.com/doc/37c8938b12384f399940e22b7315979f/2025/ja-JP/cr2025_usergde_ja.pdf",
-    "https://assets.kpmg.com/content/dam/kpmgsites/jp/pdf/2016/jp-kpi19.pdf.coredownload.inline.pdf",
-    "http://ftp.uoregon.edu/ubuntu/dists/bionic-proposed/universe/i18n/by-hash/SHA256/f35085987e1b76773a50e379894c28363cb9b1d02324ccdc039d152500f89f1a",
-    "https://note.com/aijitanlab365/n/n853564136baf"
+    "https://note.com/colla_tech/n/n9b88770ff25a",
+    "https://www.crie.co.jp/chokotech/detail/642/",
+    "https://www.youtube.com/watch?v=URHByPOV0-M",
+    "https://ja.wikipedia.org/wiki/会社"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 19
   },
   {
    "query": "会社の照合で主の番号と付随の属性を分けて確度を付ける方法 やり方",
    "results": [
-    "https://askhub.jp/blog/glossary/name-matching/",
-    "https://www.issoh.co.jp/column/details/11357/",
     "https://biz.moneyforward.com/accounting/basic/77802/",
-    "https://remogu.jp/c/sole-proprietor-corporate-number/",
-    "https://www.crie.co.jp/chokotech/detail/642/",
-    "https://it-trend.jp/company_database/article/892-15651",
     "https://jp.cdata.com/blog/invoice",
-    "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/qa/01-05.pdf",
-    "https://www.togu.co.jp/column/detail/85",
-    "https://www.ntttp-db.com/column/kigyou-houjin-list-riyouhouhou/data-cleansing-riyouhouhou/202610-company-name-matching.html"
+    "https://wheat-biz.com/acc/keiri-daiko-invoice-tourokubangou/",
+    "https://www.nojima.co.jp/support/koneta/164705/",
+    "https://code41.com/ja/projects/unify/steps/chap72",
+    "https://data-viz-lab.com/excel",
+    "https://www.youtube.com/watch?v=URHByPOV0-M",
+    "https://tenshoku.mynavi.jp/engineer/guide/articles/ZlpyihAAACEARZ3p",
+    "https://business.youseful.jp/blog/c36",
+    "https://ja.wikipedia.org/wiki/会社"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 19
   },
   {
    "query": "会社の照合で主の番号と付随の属性を分けて確度を付ける方法 事例",
    "results": [
-    "https://www.netbk.co.jp/contents/hojin/tips/2021/1206_001884.html",
+    "https://www.moj.go.jp/MINJI/minji44.html",
     "https://www.setuzei.biz/archives/92",
-    "https://www.all-senmonka.jp/moneyizm/management/78419/",
-    "https://yamashita-legal.com/cms/kaisha_gaiyo/shogo/",
-    "https://www.mlit.go.jp/tec/content/001751888.pdf",
-    "https://www.e-nexco.co.jp/assets/pdf/bids/doc_download/specifications/gen_spec_research.pdf",
-    "https://www.mext.go.jp/content/000251039.pdf",
-    "https://www.fsa.go.jp/frtc/seika/discussion/2025/DP2025-1.pdf",
-    "https://www.moj.go.jp/content/001414864.pdf",
-    "https://gxo.co.jp/column/master-data-matching-guide-2026"
+    "https://information.pay.rakuten.net/hc/ja/articles/15241600162319--%E8%B5%B7%E6%A5%AD%E5%AE%B6%E5%BF%85%E8%A6%8B-%E5%95%86%E5%8F%B7%E3%81%A8%E3%81%AF-%E4%BC%9A%E7%A4%BE%E5%90%8D%E3%81%AE%E6%B1%BA%E3%82%81%E6%96%B9-%E3%83%AB%E3%83%BC%E3%83%AB-%E5%A4%89%E6%9B%B4%E6%96%B9%E6%B3%95%E3%81%AA%E3%81%A9%E3%82%92%E8%A7%A3%E8%AA%AC",
+    "https://note.com/moritaro_hanashi/n/n2fcd8fc69a79",
+    "https://www.fukuoka-shihousyoshi.jp/column/8656",
+    "https://corporate.ai-con.lawyer/articles/company-establish/72",
+    "https://shiodome.co.jp/js/blog/167",
+    "https://e-teikan.online/kiji0034/",
+    "https://www.netbk.co.jp/contents/hojin/tips/2021/1206_001884.html",
+    "https://ja.wikipedia.org/wiki/会社"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 19
   },
   {
    "query": "entity resolution primary secondary identifiers confidence scoring company registry",
    "results": [
     "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
-    "https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/",
+    "https://www.elastic.co/docs/solutions/security/advanced-entity-analytics/entity-resolution",
     "https://cdp.com/glossary/entity-resolution/",
-    "https://www.rudderstack.com/blog/what-is-entity-resolution/",
-    "https://senzing.com/what-is-entity-resolution/",
+    "https://docs.aws.amazon.com/entityresolution/latest/userguide/what-is-service.html",
+    "https://dataladder.com/best-entity-resolution-software/",
+    "https://torch.ai/learn/entity-resolution-vs-record-linkage",
     "https://veridion.com/services/entity-resolution",
-    "https://matchdatapro.com/entity-resolution-guide/",
-    "https://www.getgalaxy.io/articles/identity-resolution-entity-mastering-enterprise-context-layer",
-    "https://www.sigma360.com/how-entity-resolution-solves-for-rapidly-growing-risk-data-challenges/",
-    "https://companydata.com/blog/entity-resolution/"
+    "https://www.rudderstack.com/blog/what-is-entity-resolution/",
+    "https://arxiv.org/html/2607.26298v1",
+    "https://en.wikipedia.org/wiki/Entity"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 19
   },
   {
    "query": "site:note.com 会社の照合で主の番号と付随の属性を分けて確度を付ける方法",
@@ -695,143 +697,140 @@
     "https://note.com/ishizakahiroshi/n/n73e80a085b4b",
     "https://note.com/kagawatomo/n/nb6c0632d2e41",
     "https://note.com/hecatoncheir/n/nc1d30ca61a4e",
-    "https://note.com/kitecareplan/n/n646794b88c34",
     "https://note.com/bunkichi_kujo/n/nb407982bc194",
-    "https://note.com/ichi_twnovel/n/nc7a804e0096d"
+    "https://note.com/ichi_twnovel/n/nc7a804e0096d",
+    "https://ja.wikipedia.org/wiki/会社",
+    "https://ja.wikipedia.org/wiki/株式会社",
+    "https://en.wikipedia.org/wiki/Company",
+    "https://jisho.org/search/会社",
+    "https://en.wiktionary.org/wiki/会社"
    ],
    "engines": [
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 6
+   "n_hits": 15
   },
   {
    "query": "site:x.com 会社の照合で主の番号と付随の属性を分けて確度を付ける方法",
    "results": [
-    "https://x.com/911_takuya/status/2104165916510679128",
-    "https://x.com/houjinbase/status/2108441091775004907",
-    "https://x.com/nayuta_office/status/2110279656309989497",
-    "https://x.com/ksmi_aiworks/status/2104896477520679160",
-    "https://x.com/shimo_adiem/status/2121544298776986020",
-    "https://x.com/Massu15/status/2122108933062156393",
-    "https://x.com/shibasaki_k/article/2102181183807455547"
+    "https://ja.wikipedia.org/wiki/会社",
+    "https://ja.wikipedia.org/wiki/株式会社",
+    "https://en.wikipedia.org/wiki/Company",
+    "https://jisho.org/search/会社",
+    "https://en.wiktionary.org/wiki/会社",
+    "https://doda.jp/companyinfo/contents/finance/017.html",
+    "https://www.komon-lawyer.jp/qa/establishment/",
+    "https://www.weblio.jp/content/会社",
+    "https://kotobank.jp/word/会社-42462",
+    "https://tenshoku.mynavi.jp/knowhow/caripedia/215/"
    ],
    "engines": [
     "ddgs:google"
    ],
-   "n_hits": 7
+   "n_hits": 10
   },
   {
    "query": "site:linkedin.com 会社の照合で主の番号と付随の属性を分けて確度を付ける方法",
    "results": [
-    "https://in.linkedin.com/company/hexaware-technologies",
-    "https://www.linkedin.com/posts/harakan_記事掲載経理情報実務解説親子会社間で会計ソフトが異なる際の照合差額の検証-activity-7191370890947747842-0_xL",
-    "https://jp.linkedin.com/pulse/cmdb-management-servicenow-using-identification-rules-kiran-r-qv9kc?tl=ja",
-    "https://jp.linkedin.com/pulse/master-data-management-101-part-2-guide-haresh-joshi-1e?tl=ja",
-    "https://www.linkedin.com/posts/shiori-c-62b5461a1_sapジャパン-on-twitter-連結決算プロセスにイノベーションを-activity-6957870694252597249-3BhG",
-    "https://jp.linkedin.com/pulse/how-generative-ai-revolutionized-our-data-process-naveen-chauhan-xslrc?tl=ja",
-    "https://jp.linkedin.com/pulse/understanding-servicenow-cmdb-identification-reconciliation-jk7qc?tl=ja"
+    "https://ja.wikipedia.org/wiki/会社",
+    "https://ja.wikipedia.org/wiki/株式会社",
+    "https://en.wikipedia.org/wiki/Company",
+    "https://jisho.org/search/会社",
+    "https://en.wiktionary.org/wiki/会社",
+    "https://doda.jp/companyinfo/contents/finance/017.html",
+    "https://www.komon-lawyer.jp/qa/establishment/",
+    "https://www.weblio.jp/content/会社",
+    "https://kotobank.jp/word/会社-42462",
+    "https://tenshoku.mynavi.jp/knowhow/caripedia/215/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
-   "n_hits": 7
+   "n_hits": 10
   },
   {
    "query": "site:facebook.com 会社の照合で主の番号と付随の属性を分けて確度を付ける方法",
    "results": [
-    "https://www.facebook.com/GLOOBE/posts/gloobe-architect-操作ガイド-プロパティリンク編-gloobe-architectの各部材オブジェクトには初めからさまざまな属性情報プロパティ項/5466585053372642/",
-    "https://www.facebook.com/SansanJapan/posts/bill-oneに請求書の照合業務をアシストするai新機能を実装しました請求書と納品検収データに記載された品目をaiが比較し表記ゆれがあっても同一品目を特定照合/1436432445186761/",
-    "https://www.facebook.com/SansanJapan/posts/bill-oneに発注データ照合オプション機能を追加しました発注データをbill-oneにインポートすることで発注内容と請求書情報の照合作業をbill-one上/666023288894351/",
-    "https://www.facebook.com/MitsubishiElectricFA.JP/posts/課題解決ガイドブック照合機能でラクラク解決変更したプログラムやパラメータの箇所が分からないそんなお悩みはございませんかシーケンサ用のエンジニアリングツール-gx/711581991127674/",
-    "https://www.facebook.com/pfu.jp/videos/まずは自社の業務でどこにムダがありどう見直せるのかチェックしませんか/2173828220233834/",
-    "https://www.facebook.com/pfu.jp/videos/まずは自社の業務でどこにムダがありどう見直せるのかチェックしませんか/2450498005431450/",
-    "https://www.facebook.com/MitsubishiElectricFA.JP/photos/便利機能紹介gx-works3-照合機能シーケンサ-のプログラムを作成する際の便利機能をご紹介編集していたプログラムやパラメータの変更箇所がわからなくなったru/415578364041658/"
+    "https://ja.wikipedia.org/wiki/会社",
+    "https://ja.wikipedia.org/wiki/株式会社",
+    "https://en.wikipedia.org/wiki/Company",
+    "https://jisho.org/search/会社",
+    "https://en.wiktionary.org/wiki/会社",
+    "https://doda.jp/companyinfo/contents/finance/017.html",
+    "https://www.komon-lawyer.jp/qa/establishment/",
+    "https://www.weblio.jp/content/会社",
+    "https://kotobank.jp/word/会社-42462",
+    "https://tenshoku.mynavi.jp/knowhow/caripedia/215/"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:bing"
    ],
-   "n_hits": 7
+   "n_hits": 10
   },
   {
    "query": "会社の照合で主の番号と付随の属性を分けて確度を付ける方法 note 社長",
    "results": [
-    "https://note.com/gocchan/n/n46da9f63e172",
     "https://note.com/vigilena/n/n374dcaf34545",
-    "https://www.help-note.com/hc/ja/articles/4402387600409-note%E3%81%AE%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%82%BF%E3%83%BC%E3%81%8C%E7%AC%AC%E4%B8%89%E8%80%85%E3%81%8B%E3%82%89%E3%81%AE%E4%BE%9D%E9%A0%BC%E3%81%A7%E8%A8%98%E4%BA%8B%E3%82%92%E6%9B%B8%E3%81%8F%E3%81%A8%E3%81%8D%E3%81%AE%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3",
-    "https://note.com/atom_/n/n9cbe7bde4fb7",
-    "https://ja.na4.teamsupport.com/knowledgeBase/21652590",
-    "https://note.com/gisuke/n/n7c241cf11b4b",
-    "https://liskul.com/note-operation-howto-166064",
-    "https://note.com/takeru_tl/n/nf22289568436",
-    "https://www.crie.co.jp/chokotech/detail/642/",
-    "https://note.com/kohworks/n/naa472d6ce84a"
+    "https://note.com/sr_mako/n/n611995af6f74",
+    "https://www.help-note.com/hc/ja/articles/42429933268761-%E3%82%A4%E3%83%B3%E3%83%9C%E3%82%A4%E3%82%B9%E5%88%B6%E5%BA%A6%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F",
+    "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/qa/21-2.pdf",
+    "https://www.youtube.com/watch?v=tH6DErX9fLw",
+    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "https://note.com/yosooi/n/n35ca411a7f4d",
+    "https://ja.na4.teamsupport.com/knowledgeBase/17796193",
+    "https://learn.microsoft.com/ja-jp/answers/questions/6085821/question-6085821?orderby=helpful&page=1",
+    "https://ja.wikipedia.org/wiki/会社"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 19
   },
   {
    "query": "会社の照合で主の番号と付随の属性を分けて確度を付ける方法 X 投稿",
    "results": [
     "https://help.x.com/ja/managing-your-account/how-to-use-the-delegate-feature",
     "https://sogyotecho.jp/x-algorithm/",
-    "https://www.tribalmedia.co.jp/note/marketing-1068/",
     "https://www.ajsa.or.jp/kentei/sns/x/x-get-recommended.html",
     "https://www.youtube.com/watch?v=Sc3ewp_bN-0",
-    "https://www.nttcoms.com/service/social/column/20220131/",
+    "https://www.tribalmedia.co.jp/note/marketing-1068/",
     "https://yosca.jp/sns-marketing/13172/",
-    "https://ad-notebook.hatenablog.com/entry/x-third-party-ads",
+    "https://www.nttcoms.com/service/social/column/20220131/",
     "https://note.com/yusuke_motoyama/n/n4dd3c56c7df1",
-    "https://docs.oracle.com/cd/G24923_01/trans/F77895-07/best-practices-for-mapping-matching-attributes.html"
+    "https://www.sharecoto.co.jp/twitterlab/function/operation-system/",
+    "https://ja.wikipedia.org/wiki/会社"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 19
   },
   {
    "query": "entity resolution primary secondary identifiers confidence scoring company registry site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/in/darsei",
     "https://www.linkedin.com/in/nreineke",
-    "https://www.linkedin.com/pulse/design-rag-qa-system-millions-documents-hundreds-users-prem-vishnoi-irqmc",
+    "https://www.linkedin.com/in/darsei",
     "https://www.linkedin.com/in/nitish-shrivastava",
-    "https://id.linkedin.com/in/faizallutfiyt",
-    "https://www.linkedin.com/in/saswat-nanda",
+    "https://www.linkedin.com/pulse/design-rag-qa-system-millions-documents-hundreds-users-prem-vishnoi-irqmc",
     "https://www.linkedin.com/in/kbsriharsha",
-    "https://uk.linkedin.com/in/dinesh-shetty-993933a",
+    "https://www.linkedin.com/in/tomjonescfo",
     "https://www.linkedin.com/pulse/directed-acyclic-graphs-knowledge-assimilation-causal-scott-foote-mexde",
-    "https://www.linkedin.com/in/pricehatfield"
+    "https://www.linkedin.com/in/saswat-nanda",
+    "https://www.linkedin.com/in/benhachey",
+    "https://www.linkedin.com/pulse/gen-ai-business-97-winter-olympics-edition-eugina-jordan-pgmue"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 20
   }
  ],
  "missing": {},
- "new_this_run": {
-  "一次情報の探し方": [
-   {
-    "quote": "Case study: How DataLab finds new US businesses twice a week, straight from state registry filings",
-    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "Case study: How DataLab finds new US businesses twice a week, straight from state registry filings",
-    "url": "https://blog.opencorporates.com/2025/02/03/primary-vs-secondary-identifiers-for-entity-resolution/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ]
- },
- "runs": 12,
+ "new_this_run": {},
+ "runs": 13,
  "first_researched_at": "2026-11-06T20:08:54.369214+00:00"
 }

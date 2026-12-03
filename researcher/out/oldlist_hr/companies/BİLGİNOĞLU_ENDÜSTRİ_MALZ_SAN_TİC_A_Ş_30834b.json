@@ -1,0 +1,220 @@
+{
+ "name": "BİLGİNOĞLU ENDÜSTRİ MALZ. SAN. TİC. A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T01:01:08.739839+00:00",
+ "official_url": "https://www.bilginoglu-endustri.com.tr/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Reklam ortaklarımız tarafından ilgi profilinizi oluşturmak ve diğer sitelerde ilgili reklamlar göstermek için kullanılır. Kapalıysa daha az hedefli reklam görürsünüz.",
+    "url": "https://www.bilginoglu-endustri.com.tr/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "BİLGİNOĞLU ENDÜSTRİ MALZ. SAN. TİC. A.Ş. — Merkezi İzmir’de bulunan Bilginoğlu Endüstri, İstanbul, Bursa ve Ankara’da ofis ve showroomlarıyla hizmet vermektedir. İzmir Ulucak’taki hizmet üssü; depo, kalibrasyon ve teknik servis ihtiyaçları için kullanılmaktadır.",
+    "url": "https://www.fastenerexpoeurasia.com/brand/bilginoglu-endustri-malz-san-tic-as",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.bilginoglu-endustri.com.tr/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.bilginoglu-endustri.com.tr/images2/img/1556/Image/rx_solutions_ct_sistemleri_2026_tr.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.bdmbilginogludokum.com.tr/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fastenerexpoeurasia.com/brand/bilginoglu-endustri-malz-san-tic-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://plugreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.transunion.com/data-reporting/credit-data-resellers",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://maps.google.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BİLGİNOĞLU ENDÜSTRİ MALZ. SAN. TİC. A.Ş. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BİLGİNOĞLU ENDÜSTRİ MALZ. SAN. TİC. A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BİLGİNOĞLU ENDÜSTRİ MALZ. SAN. TİC. A.Ş. Japan",
+   "results": [
+    "https://www.bdmbilginogludokum.com.tr/en",
+    "https://www.fastenerexpoeurasia.com/brand/bilginoglu-endustri-malz-san-tic-as",
+    "https://www.bilginoglu-endustri.com.tr/company-profile",
+    "https://www.bilginoglu-endustri.com.tr/",
+    "https://www.bdmbilginogludokum.com.tr/",
+    "https://www.bilginoglu.eu/",
+    "https://www.fastenerexpoeurasia.com/en/brand/bilginoglu-endustri-malz-san-tic-as"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BİLGİNOĞLU ENDÜSTRİ MALZ. SAN. TİC. A.Ş. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BİLGİNOĞLU ENDÜSTRİ MALZ. SAN. TİC. A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://plugreseller.com/",
+    "https://www.transunion.com/data-reporting/credit-data-resellers",
+    "https://maps.google.com/",
+    "https://www.usncc.edu/s/",
+    "https://www.google.com/",
+    "https://translate.google.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BİLGİNOĞLU ENDÜSTRİ MALZ. SAN. TİC. A.Ş. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com BİLGİNOĞLU ENDÜSTRİ MALZ. SAN. TİC. A.Ş.",
+   "results": [
+    "https://note.com/terrakei07",
+    "https://note.com/tag/工藤公康",
+    "https://note.com/brave_raven4464",
+    "https://tales.note.com/menmennovel2/works",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/shi3zblog/n/naabc7413c8fc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com BİLGİNOĞLU ENDÜSTRİ MALZ. SAN. TİC. A.Ş.",
+   "results": [
+    "https://x.com/bilginogluend",
+    "https://x.com/bilginogludokum",
+    "https://x.com/BilginogluM",
+    "https://x.com/nbilginoglu",
+    "https://x.com/izmirgibiyiz/status/2120534525067280511",
+    "https://x.com/aleynabilginogl",
+    "https://x.com/nilvegun33"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com BİLGİNOĞLU ENDÜSTRİ MALZ. SAN. TİC. A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com BİLGİNOĞLU ENDÜSTRİ MALZ. SAN. TİC. A.Ş.",
+   "results": [
+    "https://www.facebook.com/bilginogluendustri/",
+    "https://www.facebook.com/Bilginoğlu-Endüstri-Malz-San-Tic-A-Ş-475583062550900/",
+    "https://www.facebook.com/bilginogludokum/",
+    "https://www.facebook.com/bilginogluendustriistanbul/",
+    "https://www.facebook.com/bilginogluendustri/posts/bilz-ile-titreşime-sonbilginoğlu-olarak-gnl-global-tekstilin-kullandığı-çok-iğne/3185130805067349/",
+    "https://www.facebook.com/bilginoglumakine/",
+    "https://www.facebook.com/bilginoğlu-endustri-malzemeleri-aş-328292394648321/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BİLGİNOĞLU ENDÜSTRİ MALZ. SAN. TİC. A.Ş. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BİLGİNOĞLU ENDÜSTRİ MALZ. SAN. TİC. A.Ş. X 投稿",
+   "results": [
+    "https://www.bilginoglu-endustri.com.tr/",
+    "https://www.bilginoglu-endustri.com.tr/en",
+    "https://www.bdmbilginogludokum.com.tr/en",
+    "https://www.machinetools.com/en/companies/305491-bilginoglu-endustri-malz-san-ve-tic-as",
+    "https://www.bdmbilginogludokum.com.tr/",
+    "https://x.com/bilginogluend",
+    "https://www.bilginoglu.eu/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部6頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部6頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部6頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部6頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部6頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部6頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部6頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部6頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部6頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部6頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部6頁・検索12回）"
+ }
+}

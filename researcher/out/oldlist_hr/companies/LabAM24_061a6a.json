@@ -1,0 +1,715 @@
+{
+ "name": "LabAM24",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜送付済み",
+ "researched_at": "2026-12-03T01:17:52.271035+00:00",
+ "official_url": "https://labam24.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Part size isn't limited by enclosure dimensions anymore. Print at meter scale in open air.",
+    "url": "https://labam24.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A local shielding system that protects the melt pool from oxidation with dynamic argon gas flow morphing to the printing geometry.",
+    "url": "https://labam24.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ranging across numerous industries in aerospace, defense, and automotive, we help you build parts with superior material properties.",
+    "url": "https://labam24.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you're scaling production, developing new alloys, or pushing part-size boundaries — we'll configure around your workflow.",
+    "url": "https://labam24.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We are a research-driven team solving critical manufacturing challenges without compromise.",
+    "url": "https://labam24.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "In 2024, we kicked off this journey asking a single question, an we overcome the constraints of inert 3D printing with portability?",
+    "url": "https://labam24.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you're scaling production, developing new alloys, or pushing part-size boundaries — we'll configure around your workflow.",
+    "url": "https://labam24.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Chamber inertization often takes up to days. Print interruptions require complete restart.",
+    "url": "https://labam24.com/technology",
+    "pass": 1
+   },
+   {
+    "quote": "Optimize process timeline with a MST that only takes 60seconds to reach 20ppm.",
+    "url": "https://labam24.com/technology",
+    "pass": 1
+   },
+   {
+    "quote": "Pristine material qualities that passes ASTM standards.",
+    "url": "https://labam24.com/technology",
+    "pass": 1
+   },
+   {
+    "quote": "Comparison of Ti-6Al-4V Material Properties Under Various Inert Environment Conditions (As-Built)",
+    "url": "https://labam24.com/technology",
+    "pass": 1
+   },
+   {
+    "quote": "1. Procedia CIRP Volume 124, 2024, Pages 254-256 “Additive Manufacturing of Ti-6Al-4V with laser-wire DED and local shielding gas protection”",
+    "url": "https://labam24.com/technology",
+    "pass": 1
+   },
+   {
+    "quote": "2. Physics Procedia 39 ( 2012 ) 416 – 424 “Material properties of Ti6Al4V parts produced by laser metal deposition” VITO (Flemish Institute for Technological Research), Materials Technology, Boeretang 200, 2400 Mol, Belgium",
+    "url": "https://labam24.com/technology",
+    "pass": 1
+   },
+   {
+    "quote": "3. Degree Project in Materials Design and Engineering, Second cycle, 30 Credits Stockholm, Sweden 2018 “Effect of oxygen concentration in build chamber during laser metal deposition of Ti-64 wire”",
+    "url": "https://labam24.com/technology",
+    "pass": 1
+   },
+   {
+    "quote": "Hardness Properties (Hv)",
+    "url": "https://labam24.com/technology",
+    "pass": 1
+   },
+   {
+    "quote": "Whether you're scaling production, developing new alloys, or pushing part-size boundaries — we'll configure around your workflow.",
+    "url": "https://labam24.com/technology",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printers",
+    "url": "https://www.3dnatives.com/en/3d-printing-directory/labam24-19122025/",
+    "pass": 3
+   },
+   {
+    "quote": "How to choose your first 3D printer",
+    "url": "https://www.3dnatives.com/en/3d-printing-directory/labam24-19122025/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dnatives Lab, in-depth product tests",
+    "url": "https://www.3dnatives.com/en/3d-printing-directory/labam24-19122025/",
+    "pass": 3
+   },
+   {
+    "quote": "Between Layers, interviews",
+    "url": "https://www.3dnatives.com/en/3d-printing-directory/labam24-19122025/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printer Manufacturer",
+    "url": "https://www.3dnatives.com/en/3d-printing-directory/labam24-19122025/",
+    "pass": 3
+   },
+   {
+    "quote": "Every Wednesday, we bring you the best articles from the past week, a must-watch video highlight, and a heads-up on upcoming events you won't want to miss.",
+    "url": "https://www.3dnatives.com/en/3d-printing-directory/labam24-19122025/",
+    "pass": 3
+   },
+   {
+    "quote": "Subscribe to Get the Most Important News From the World of 3D Printing on a Regular Basis.",
+    "url": "https://www.3dnatives.com/en/3d-printing-directory/labam24-19122025/",
+    "pass": 3
+   },
+   {
+    "quote": "LabAM24 prints C103 rocket nozzles for KARI with Aibuild CAM. | Aibuild",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   },
+   {
+    "quote": "Wire feedstock costs around 20% less than powder for additive manufacturing and gives over 95% material utilisation during printing, yet wire-based deposition case studies for C103, a costly niobium alloy used in rocket nozzles, remain scarce. KARI launched this project to close that gap.",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   },
+   {
+    "quote": "LabAM24 has delivered three C103 rocket nozzle components to KARI, printed on their in-house gantry-type laser-wire DED system with Aibuild CAM. Mechanical testing shows ultimate tensile strength of 470 to 495 MPa, yield strength of 378 to 445 MPa, and with elongation of 22.2 to 29.4%, all above the ASTM B655 minimum and comparing favourably to as-cast benchmarks.",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   },
+   {
+    "quote": "LabAM24’s Morphing Shield Technology (MST) replaces a sealed inert chamber with a portable inert environment, dynamically optimising argon gas flow to each part’s deposition geometry as it prints. That’s what makes their chamber-free process possible, but it means the CAM software has to compute the gas flow along with the toolpath, not just plan the toolpath.",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   },
+   {
+    "quote": "Aibuild CAM’s flexibility let LabAM24 build that fully custom capability, with Aibuild’s team working closely with them through the customisation process. This capability currently exists only within LabAM24’s Aibuild-based workflow.",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   },
+   {
+    "quote": "C103 is expensive, and both traditional manufacturing and powder-based additive manufacturing lose significant material and cost getting there. Wire-DED addresses that directly, with material utilisation exceeding 95%. LabAM24’s chamber-free approach also removes the size limitations of a sealed chamber, making larger parts possible.",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   },
+   {
+    "quote": "Mechanical properties",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   },
+   {
+    "quote": "All three components have been delivered. They’re now awaiting the firing test stage from KARI, the next milestone before these results translate into a flight-qualified process.",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   },
+   {
+    "quote": "What material were the KARI rocket nozzle components printed from?",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   },
+   {
+    "quote": "The components are printed from C103, a niobium alloy used in rocket nozzles, using wire-based directed energy deposition (laser-wire DED) rather than powder-based additive manufacturing.",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   },
+   {
+    "quote": "Wire feedstock costs around 20% less than powder and achieves over 95% material utilisation during printing, which matters for an expensive material like C103 where traditional manufacturing and powder AM both lose significant material and cost.",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   },
+   {
+    "quote": "Morphing Shield Technology (MST) is LabAM24’s proprietary process that replaces a sealed inert chamber with a portable inert environment, dynamically optimising the argon gas flow to each part’s geometry during printing, removing the size limitations of a chamber-based system.",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   },
+   {
+    "quote": "How did the mechanical properties of the printed parts compare to specification?",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   },
+   {
+    "quote": "What role did Aibuild CAM play in this project?",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   },
+   {
+    "quote": "Aibuild CAM’s flexibility allowed LabAM24 to build a fully custom capability that computes gas flow alongside the toolpath itself, a requirement specific to their chamber-free Morphing Shield Technology process",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   },
+   {
+    "quote": "LabAM24 is a research-driven manufacturing company based in Daejeon, South Korea, specialising in chamber-free laser-wire DED for reactive metals using its proprietary Morphing Shield Technology.",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   },
+   {
+    "quote": "Your project could be next.",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   },
+   {
+    "quote": "Tell us about your part or process and we’ll show you how Aibuild can help.",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   },
+   {
+    "quote": "Professor Beom Kwan Kim’s Studio (University of Ulsan) prints an award-winning solar façade with Aibuild CAM",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   },
+   {
+    "quote": "Dakacom’s DXL lab prints a chair from coffee waste and PLA",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Ranging across numerous industries in aerospace, defense, and automotive, we help you build parts with superior material properties.",
+    "url": "https://labam24.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We are a research-driven team solving critical manufacturing challenges without compromise.",
+    "url": "https://labam24.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial R&D Certifications",
+    "url": "https://labam24.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "1. Procedia CIRP Volume 124, 2024, Pages 254-256 “Additive Manufacturing of Ti-6Al-4V with laser-wire DED and local shielding gas protection”",
+    "url": "https://labam24.com/technology",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive & Transport",
+    "url": "https://www.3dnatives.com/en/3d-printing-directory/labam24-19122025/",
+    "pass": 3
+   },
+   {
+    "quote": "What is additive manufacturing?",
+    "url": "https://www.3dnatives.com/en/3d-printing-directory/labam24-19122025/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printer Manufacturer",
+    "url": "https://www.3dnatives.com/en/3d-printing-directory/labam24-19122025/",
+    "pass": 3
+   },
+   {
+    "quote": "The week in additive manufacturing",
+    "url": "https://www.3dnatives.com/en/3d-printing-directory/labam24-19122025/",
+    "pass": 3
+   },
+   {
+    "quote": "Wire feedstock costs around 20% less than powder for additive manufacturing and gives over 95% material utilisation during printing, yet wire-based deposition case studies for C103, a costly niobium alloy used in rocket nozzles, remain scarce. KARI launched this project to close that gap.",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   },
+   {
+    "quote": "Why wire-DED over powder or traditional manufacturing for C103.",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   },
+   {
+    "quote": "C103 is expensive, and both traditional manufacturing and powder-based additive manufacturing lose significant material and cost getting there. Wire-DED addresses that directly, with material utilisation exceeding 95%. LabAM24’s chamber-free approach also removes the size limitations of a sealed chamber, making larger parts possible.",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   },
+   {
+    "quote": "The components are printed from C103, a niobium alloy used in rocket nozzles, using wire-based directed energy deposition (laser-wire DED) rather than powder-based additive manufacturing.",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   },
+   {
+    "quote": "Why use wire-DED instead of powder-based additive manufacturing for C103?",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   },
+   {
+    "quote": "Wire feedstock costs around 20% less than powder and achieves over 95% material utilisation during printing, which matters for an expensive material like C103 where traditional manufacturing and powder AM both lose significant material and cost.",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   },
+   {
+    "quote": "LabAM24 is a research-driven manufacturing company based in Daejeon, South Korea, specialising in chamber-free laser-wire DED for reactive metals using its proprietary Morphing Shield Technology.",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   },
+   {
+    "quote": "The Korea Aerospace Research Institute (KARI) is South Korea’s national aeronautics and space agency, based in Daejeon, responsible for aerospace research and development including satellites, space launch vehicles and aircraft.",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   },
+   {
+    "quote": "Case study · Construction · 2 November 2026",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   },
+   {
+    "quote": "Case study · Furniture · 20 October 2026",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   },
+   {
+    "quote": "Case study · R&D · 30 September 2026",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   },
+   {
+    "quote": "Teaching the full manufacturing chain. How FHNW brings industrial AM into the classroom",
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "LabAM24: No Chamber, Yes Inert. — LabAM24 is heading to Manufacturing World Tokyo 2025! Discover our innovative Morphing Shield technology at the Additive Manufacturing Expo. 📅 July 9-11, 2025 | 📍 Makuhari Messe 🎯 Additive Manufacturing Expo (Hall 7-8), Booth 47-10We're excited to share our developments.",
+    "url": "https://labam24.com/post/manufacturing-world-japan",
+    "pass": 3
+   },
+   {
+    "quote": "No Chamber, Yes Inert: Laser-Wire DED at LabAM24 — Nov 5, 2026 · LabAM24 at IIT 3D GEM Show Build without chambers, constraints, or limitations. Let's work together Whether you're scaling production, developing new alloys, or pushing part-size boundaries — we'll configure around your workflow. Close",
+    "url": "https://labam24.com/",
+    "pass": 3
+   },
+   {
+    "quote": "We are a research-driven team solving critical ... - labam24.com — Nov 5, 2026 · Learn about LabAM24's mission to revolutionize additive manufacturing. Building without chambers, constraints, or limitations for advanced production.",
+    "url": "https://labam24.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "The latest updates from LabAM24 — Nov 5, 2026 · Latest news, updates, and insights from LabAM24. Stay informed about our additive manufacturing innovations, research grants, and industry events.",
+    "url": "https://labam24.com/blog",
+    "pass": 3
+   },
+   {
+    "quote": "Product - labam24.com — InertOn LW-DED head module enables chamber-free 3D printing of reactive metals with MST oxidation control. Integrate with gantry or robotic systems.",
+    "url": "https://labam24.com/product",
+    "pass": 3
+   },
+   {
+    "quote": "LabAM24 - 3Dnatives — LabAM24 is advancing a more sustainable and efficient future in manufacturing through innovative technologies that challenge existing industry standards. The company was founded in response to a central question: whether the limitations of inert 3D printing could be overcome through portability. This challenge became the driving force behind LabAM24’s engineering-led approach",
+    "url": "https://www.3dnatives.com/en/3d-printing-directory/labam24-19122025/",
+    "pass": 3
+   },
+   {
+    "quote": "No Chamber, Yes Inert: Laser-Wire DED at LabAM24 — Nov 5, 2026 · Revolutionary additive manufacturing with unlimited build volumes, 60-second downtime, and real-time oxidation control. No chamber required to build inert environment .",
+    "url": "https://labam24.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Company — Nov 5, 2026 · Learn about LabAM24's mission to revolutionize additive manufacturing. Building without chambers, constraints, or limitations for advanced production.",
+    "url": "https://labam24.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "LabAM24 Co Ltd - Company Profile and News - Bloomberg Markets — Company profile page for LabAM24 Co Ltd including stock price, company news, executives, board members, and contact information",
+    "url": "https://www.bloomberg.com/profile/company/2683337D:KS",
+    "pass": 3
+   },
+   {
+    "quote": "LabAM24 - LinkedIn — From November 17 to 20, LabAM24 will be at Booth 11.0 A21, sharing our chamber-free wire-DED approach, Morphing Shield Technology, as well as our newest technical developments in wire-DED.",
+    "url": "https://www.linkedin.com/company/labam24",
+    "pass": 3
+   },
+   {
+    "quote": "No Chamber, Yes Inert: Laser-Wire DED at LabAM24 — Nov 5, 2026 · Whether you're scaling production, developing new alloys, or pushing part-size boundaries — we'll configure around your workflow. Revolutionary additive manufacturing with unlimited build volumes, 60-second downtime, and real-time oxidation control. No chamber required to build inert environment .",
+    "url": "https://labam24.com/",
+    "pass": 3
+   },
+   {
+    "quote": "LabAM24_Aibuild_Case_Study | Videos & Movies on Vimeo — This is \"LabAM24_Aibuild_Case_Study\" by Michail Desyllas on Vimeo, the home for high quality videos and the people who love them.",
+    "url": "https://vimeo.com/1237294482",
+    "pass": 3
+   },
+   {
+    "quote": "LabAM24 rocket nozzles - Aibuild — Oct 27, 2026 · LabAM24 is a research-driven manufacturing company based in Daejeon, South Korea, specialising in chamber-free laser-wire DED for reactive metals using its proprietary Morphing Shield Technology.",
+    "url": "https://ai-build.com/resources/labam24-rocket-nozzles/",
+    "pass": 3
+   },
+   {
+    "quote": "No Chamber, Yes Inert. — InertOn is a laser-wire directed energy deposition (LW-DED) head module that enables chamber-less metal 3D printing of reactive metals by implementing LabAM24’s MST.",
+    "url": "https://cdn.prod.website-files.com/689d38dd9d1c0041bd0b73dc/6a16937fa9126473ae6a1ebd_LabAM24_Brochure_General_2026-Q2_v1.6.pdf",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Your email has been added to our lists",
+    "url": "https://www.3dnatives.com/en/3d-printing-directory/labam24-19122025/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Introducing InertOn by LabAM24. A laser-wire directed energy ... Feb 13, 2026 · Introducing InertOn by LabAM24. A laser-wire directed energy deposition (LW-DED) head module that enables chamber-less metal 3D printing of reactive...",
+    "url": "https://www.facebook.com/Evo3Duk/videos/introducing-inerton-by-labam24/25799091063079881/",
+    "pass": 3
+   },
+   {
+    "quote": "With InertOn, LABAM24 enables large-format metal printing ... Mar 17, 2026 · With InertOn, LABAM24 enables large-format metal printing with consistent oxygen control across the entire part. No sealed chamber needed, just...",
+    "url": "https://www.facebook.com/Evo3Duk/videos/labam-inerton-deposition-head-printing/969832495615402/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "LabAM24 - LinkedIn LabAM24 | 777 followers on LinkedIn. No Chamber, Yes Inert. | \"Break the Frame of Thinking\" Shield On, Protect your melt pool from Oxygen",
+    "url": "https://www.linkedin.com/company/labam24",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://labam24.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://labam24.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://labam24.com/technology",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dnatives.com/en/3d-printing-directory/labam24-19122025/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atlassian.com/ja/blog/atlassian-japan-launched",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/2683337D:KS",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://vimeo.com/1237294482",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ai-build.com:443/resources/labam24-rocket-nozzles/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/support/partners",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ramp_(company)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Alibaba_Group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corpdigest.com/company/lambda-labs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/Evo3Duk/videos/introducing-inerton-by-labam24/25799091063079881/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Evo3Duk/videos/labam-inerton-deposition-head-printing/969832495615402/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/labam24",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "LabAM24 日本 導入",
+   "results": [
+    "https://labam24.com/post/manufacturing-world-japan",
+    "https://labam24.com/",
+    "https://labam24.com/company",
+    "https://labam24.com/blog",
+    "https://labam24.com/product",
+    "https://car.watch.impress.co.jp/docs/news/2153280.html",
+    "https://bestcarweb.jp/news/entame/1669612"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LabAM24 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://www.3dnatives.com/en/3d-printing-directory/labam24-19122025/",
+    "https://labam24.com/",
+    "https://www.atlassian.com/ja/blog/atlassian-japan-launched",
+    "https://labam24.com/company",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.tdb.co.jp/service/u/1005.jsp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LabAM24 Japan",
+   "results": [
+    "https://labam24.com/post/manufacturing-world-japan",
+    "https://labam24.com/company",
+    "https://labam24.com/blog",
+    "https://www.bloomberg.com/profile/company/2683337D:KS",
+    "https://www.linkedin.com/company/labam24",
+    "https://labam24.com/",
+    "https://labam24.com/product"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LabAM24 manufacturing customer case study",
+   "results": [
+    "https://labam24.com/",
+    "https://vimeo.com/1237294482",
+    "https://ai-build.com/resources/labam24-rocket-nozzles/",
+    "https://labam24.com/company",
+    "https://cdn.prod.website-files.com/689d38dd9d1c0041bd0b73dc/6a16937fa9126473ae6a1ebd_LabAM24_Brochure_General_2026-Q2_v1.6.pdf",
+    "https://cdn.prod.website-files.com/689d38dd9d1c0041bd0b73dc/6aec19f5de5344b168342bbf_LabAM24+Brochure+2026-Q4_Digital-compressed.pdf",
+    "https://www.youtube.com/watch?v=aVPkYrjLL4w"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LabAM24 white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.autodesk.com/support/partners",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/digitalexperience/",
+    "https://labam24.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LabAM24 founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Ramp_(company)",
+    "https://en.wikipedia.org/wiki/Alibaba_Group",
+    "https://labam24.com/company",
+    "https://corpdigest.com/company/lambda-labs",
+    "https://www.linkedin.com/company/labam24",
+    "https://prospeo.io/c/labam24",
+    "https://labam24.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com LabAM24",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/tag/Claude+Design",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com LabAM24",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com LabAM24",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com LabAM24",
+   "results": [
+    "https://www.facebook.com/Evo3Duk/videos/introducing-inerton-by-labam24/25799091063079881/",
+    "https://www.facebook.com/Evo3Duk/videos/labam-inerton-deposition-head-printing/969832495615402/",
+    "https://secure.facebook.com/",
+    "https://l.facebook.com/",
+    "https://business.facebook.com/",
+    "https://www.facebook.com/3Dnatives/videos/christy-zo-introduced-us-to-their-open-atmosphere-laser-wire-ded-technology-at-f/1007553368539027/",
+    "https://www.facebook.com/Evo3Duk/videos/labam24-inerton-stable-reliable/928151303518847/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LabAM24 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://labam24.com/company",
+    "https://labam24.com/",
+    "https://www.bloomberg.com/profile/company/2683337D:KS",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/",
+    "https://www.linkedin.com/company/labam24",
+    "https://kr.linkedin.com/in/henry-lee-이현식-a574339b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LabAM24 X 投稿",
+   "results": [
+    "https://labam24.com/",
+    "https://labam24.com/company",
+    "https://www.linkedin.com/company/labam24",
+    "https://labam24.com/post/manufacturing-world-japan",
+    "https://labam24.com/blog",
+    "https://labam24.com/product",
+    "https://labomipost.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部16頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部16頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部16頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部16頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部16頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部16頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部16頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部16頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部16頁・検索12回）"
+ }
+}

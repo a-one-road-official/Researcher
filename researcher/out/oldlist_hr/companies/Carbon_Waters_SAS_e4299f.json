@@ -1,0 +1,405 @@
+{
+ "name": "Carbon Waters SAS",
+ "aliases": [],
+ "context": "旧営業リスト｜ADVANCED_MATERIALS｜未接触",
+ "researched_at": "2026-12-03T01:00:50.201774+00:00",
+ "official_url": "https://www.carbon-waters.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Additifs de protection",
+    "url": "https://www.carbon-waters.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Projets de développement",
+    "url": "https://www.carbon-waters.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Producteur de matériaux avancés à base de graphène",
+    "url": "https://www.carbon-waters.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Confiez-nous votre projet",
+    "url": "https://www.carbon-waters.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Carbon Waters a mis au point un procédé unique au monde et à faible empreinte écologique pour la conception, le développement et la production d’additifs de performance à base de graphène afin d’améliorer les propriétés des matériaux conventionnels et en apporter de nouvelles.",
+    "url": "https://www.carbon-waters.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Une innovation prête à l’emploi et durable,",
+    "url": "https://www.carbon-waters.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Notre procédé est le résultat de 15 années de R&D au cours desquelles Carbon Waters a développé un savoir-faire unique pour produire un graphène de qualité pré-dispersé de façon stable et homogène en phase liquide.",
+    "url": "https://www.carbon-waters.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cette technologie, objet de six brevets, permet de proposer aux industriels des additifs de performance à base de graphène transférables dans une large palette de matrices et compatibles avec les principaux procédés industriels.",
+    "url": "https://www.carbon-waters.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Carbon Waters offre sur le marché la solution la plus simple d’utilisation et à un faible coût d’intégration, tout en conservant les extraordinaires propriétés du graphène : renforcement thermique et mécanique, amélioration de l’efficacité énergétique et allongement de la durée de vie des matériaux et des revêtements.",
+    "url": "https://www.carbon-waters.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Les additifs Carbon Waters présentent également des solutions alternatives aux substances toxiques et soumises à réglementation.",
+    "url": "https://www.carbon-waters.com/",
+    "pass": 1
+   },
+   {
+    "quote": "L’équipe de Carbon Waters est principalement composée de docteurs experts en production et formulation de produits à base de graphène, qui développent et testent continuellement de nouvelles formulations en fonction des demandes et besoins de nos clients.",
+    "url": "https://www.carbon-waters.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Procédé et produits à faible impact environnemental",
+    "url": "https://www.carbon-waters.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Transfert et intégration dans le produit ou le matériau final",
+    "url": "https://www.carbon-waters.com/",
+    "pass": 1
+   },
+   {
+    "quote": "La Région et l’Union Européenne soutiennent le projet Carbon Waters dans le cadre du Programme Opérationnel FEDER/FSE 2021-2027.",
+    "url": "https://www.carbon-waters.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Le projet d’industrialisation est financé par la Région Nouvelle-Aquitaine.",
+    "url": "https://www.carbon-waters.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Le stockage ou l’accès technique est nécessaire dans la finalité d’intérêt légitime de stocker des préférences qui ne sont pas demandées par l’abonné ou l’utilisateur.",
+    "url": "https://www.carbon-waters.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Le stockage ou l’accès technique est nécessaire pour créer des profils d’utilisateurs afin d’envoyer des publicités, ou pour suivre l’utilisateur sur un site web ou sur plusieurs sites web ayant des finalités marketing similaires.",
+    "url": "https://www.carbon-waters.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Enregistrer les préférences",
+    "url": "https://www.carbon-waters.com/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Le projet d’industrialisation est financé par la Région Nouvelle-Aquitaine.",
+    "url": "https://www.carbon-waters.com/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "CARBON WATERS SAS - VentureRadar — Carbon Waters is an advanced materials producer specializing in graphene-based performance additives. The company has developed a unique, eco-friendly process for creating, developing, and producing graphene additives that enhance and introduce new properties to conventional materials.",
+    "url": "https://www.ventureradar.com/organisation/CARBON+WATERS+SAS/17451c74-de9f-4a31-b779-6f4a0f1ea642",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.carbon-waters.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%A2%E3%83%BB%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%BF%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.waters.com/nextgen/jp/ja/about-waters/company-overview.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://jp-support.waters.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aquas.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/carbon-waters",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.ventureradar.com/organisation/CARBON+WATERS+SAS/17451c74-de9f-4a31-b779-6f4a0f1ea642",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.sas.com/en_us/customers.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.cbinsights.com/company/carbon-waters/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/carbon-waters",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/223021-27",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pappers.fr/entreprise/carbon-waters-833714694",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/carbon-waters",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Carbon Waters SAS 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Carbon Waters SAS 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/エア・ウォーター",
+    "https://www.waters.com/nextgen/jp/ja/about-waters/company-overview.html",
+    "https://jp-support.waters.com/",
+    "https://www.aquas.co.jp/",
+    "https://sakidori.co/article/150502",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://sodafactory.co/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carbon Waters SAS Japan",
+   "results": [
+    "https://www.carbon-waters.com/en/",
+    "https://www.carbon-waters.com/",
+    "https://jp.linkedin.com/company/carbon-waters",
+    "https://www.ventureradar.com/organisation/CARBON+WATERS+SAS/17451c74-de9f-4a31-b779-6f4a0f1ea642",
+    "https://www.chemanager-online.com/en/companies/carbon-waters",
+    "https://www.cbinsights.com/company/carbon-waters",
+    "https://www.ulprospector.com/en/asia/Coatings/Detail/124573/6718308/CARBON-WATERS"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carbon Waters SAS manufacturing customer case study",
+   "results": [
+    "https://www.carbon-waters.com/en/projects/case-studies-and-testimonials/",
+    "https://www.carbon-waters.com/en/",
+    "https://www.sas.com/en_us/customers.html",
+    "https://www.cbinsights.com/company/carbon-waters/customers",
+    "https://saswater.co.uk/case-studies/case-study/",
+    "https://macrame-project.eu/macrame-partner-spotlight-carbon-waters/",
+    "https://www.waters.com/content/dam/waters/ko/library/case-studies/2018/waters-casestudy-PartnershipLeadstoImprovedSupplyChainQualityControl-720006241.pdf"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carbon Waters SAS white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.superantispyware.com/reseller-program",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carbon Waters SAS founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/carbon-waters",
+    "https://pitchbook.com/profiles/company/223021-27",
+    "https://www.pappers.fr/entreprise/carbon-waters-833714694",
+    "https://www.crunchbase.com/organization/carbon-waters",
+    "https://www.cbinsights.com/company/carbon-waters/financials",
+    "https://growjo.com/company/CARBON_WATERS",
+    "https://tracxn.com/d/companies/carbon-waters/__WRiEkvPed6Swe4cz-cxftVArqlpzbCY_UtQeInFvz-0"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Carbon Waters SAS",
+   "results": [
+    "https://note.com/kentabright",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/inokun/n/n7efa91c9eeb2",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/witty_clover608/n/na857017670b3"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Carbon Waters SAS",
+   "results": [
+    "https://x.com/carbondoneright",
+    "https://x.com/SASWaterLtd",
+    "https://x.com/WatersCorp",
+    "https://help.x.com/en/using-x",
+    "https://help.x.com/en",
+    "https://x.com/lilyslynch/status/2114460317845422573",
+    "https://x.com/Adams_Steve/status/2117335268311101763"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Carbon Waters SAS",
+   "results": [
+    "https://fr.linkedin.com/company/carbon-waters",
+    "https://www.linkedin.com/jobs/view/business-development-carbon-east-coast-usa-at-bluegreen-water-technologies-4474294264",
+    "https://www.linkedin.com/in/sharon-waters-0742257b",
+    "https://fr.linkedin.com/posts/paris-business-angels_cp-carbon-waters-activity-7052571735719579648-bNtP",
+    "https://ca.linkedin.com/jobs/view/senior-process-mechanical-engineers-–-carbon-capture-ccus-at-caneil-4491894139",
+    "https://www.linkedin.com/jobs/view/business-development-manager-at-norit-activated-carbon-4481885914",
+    "https://www.linkedin.com/in/emma-bast-a3201a134"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Carbon Waters SAS",
+   "results": [
+    "https://www.facebook.com/p/Carbon-Waters-100076485888228/",
+    "https://www.facebook.com/Carbon-100-sas-101223365450341/",
+    "https://www.facebook.com/p/Continental-Water-Sas-61561089205883/",
+    "https://www.facebook.com/carbonesandinosas/",
+    "https://www.facebook.com/p/SAS-Water-Filters-61585136093517/",
+    "https://www.facebook.com/p/SAS-Carbon-Electrical-Ltd-61553345370426/",
+    "https://www.facebook.com/p/Kitty-Vaughns-Tea-Thyme-61589269686410/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carbon Waters SAS note 社長",
+   "results": [
+    "https://www.carbon-waters.com/en/",
+    "https://rocketreach.co/carbon-waters-management_b4405b41fdcc18ee",
+    "https://www.carbon-waters.com/",
+    "https://www.pappers.fr/entreprise/carbon-waters-833714694",
+    "https://greyb.com/blog/carbon-water-scouted-interview/",
+    "https://www.cbinsights.com/company/carbon-waters/people",
+    "https://pitchbook.com/profiles/company/223021-27"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carbon Waters SAS X 投稿",
+   "results": [
+    "https://www.carbon-waters.com/en/",
+    "https://www.carbon-waters.com/",
+    "https://www.youtube.com/@carbonwaters",
+    "https://muchong.com/t-13744625-1",
+    "http://muchong.com/html/201607/10512473.html",
+    "https://x.com/soda_352",
+    "https://www.editorialmanager.com/carbon/Default.aspx"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）"
+ }
+}

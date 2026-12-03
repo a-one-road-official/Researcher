@@ -1,0 +1,557 @@
+{
+ "name": "NEXTURN CO.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T01:23:49.944651+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Praha 150 00",
+    "url": "https://www.machinetools.com/en/companies/51796-nexturn-co-dot-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Nexturn Co.,Ltd. Company Profile - South Korea | Financials & Key Executives | EMIS",
+    "url": "https://www.emis.com/php/company-profile/KR/Nexturn_CoLtd_en_2078491.html",
+    "pass": 3
+   },
+   {
+    "quote": "EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.",
+    "url": "https://www.emis.com/php/company-profile/KR/Nexturn_CoLtd_en_2078491.html",
+    "pass": 3
+   },
+   {
+    "quote": "Net Profit/Loss for the Period",
+    "url": "https://www.emis.com/php/company-profile/KR/Nexturn_CoLtd_en_2078491.html",
+    "pass": 3
+   },
+   {
+    "quote": "Operating Profit Margin",
+    "url": "https://www.emis.com/php/company-profile/KR/Nexturn_CoLtd_en_2078491.html",
+    "pass": 3
+   },
+   {
+    "quote": "Abpro Bio Co., Ltd.",
+    "url": "https://www.emis.com/php/company-profile/KR/Nexturn_CoLtd_en_2078491.html",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "swiss cnc turning lathe manufacturer",
+    "url": "https://www.machinetools.com/en/companies/51796-nexturn-co-dot-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "7420 Industrial Parkway",
+    "url": "https://www.machinetools.com/en/companies/51796-nexturn-co-dot-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Machinery Manufacturing",
+    "url": "https://www.emis.com/php/company-profile/KR/Nexturn_CoLtd_en_2078491.html",
+    "pass": 3
+   },
+   {
+    "quote": "Metalworking Machinery Manufacturing",
+    "url": "https://www.emis.com/php/company-profile/KR/Nexturn_CoLtd_en_2078491.html",
+    "pass": 3
+   },
+   {
+    "quote": "Machine Tool Manufacturing",
+    "url": "https://www.emis.com/php/company-profile/KR/Nexturn_CoLtd_en_2078491.html",
+    "pass": 3
+   },
+   {
+    "quote": "Valeo Pyeonghwa Automotive Components Co.,Ltd.",
+    "url": "https://www.emis.com/php/company-profile/KR/Nexturn_CoLtd_en_2078491.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Email this company to an Associate",
+    "url": "https://www.machinetools.com/en/companies/51796-nexturn-co-dot-ltd",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.",
+    "url": "https://www.emis.com/php/company-profile/KR/Nexturn_CoLtd_en_2078491.html",
+    "pass": 3
+   },
+   {
+    "quote": "Total Operating Revenue",
+    "url": "https://www.emis.com/php/company-profile/KR/Nexturn_CoLtd_en_2078491.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Nexturn Co., Ltd - MachineTools.com — Nexturn Co., Ltd. 400-29 Gomae-dong, Kiheung-gu, Yongin-shi, Kyungki-do 446-901, Korea, Republic of",
+    "url": "https://www.machinetools.com/en/companies/51796-nexturn-co-dot-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Nexturn Co.,Ltd. Company Profile - South Korea | Financials ... — Jun 19, 2025 · Nexturn Co.,Ltd. is based in South Korea. The head office is in Yongin. It operates in the Metalworking Machinery Manufacturing sector. It was established on July 18, 2000. The total number of employees is currently 57 (2024). The latest financial highlights indicate a net sales revenue increase of 207.18% in Q2C2026.",
+    "url": "https://www.emis.com/php/company-profile/KR/Nexturn_CoLtd_en_2078491.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://nexturn.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/pulse/reimagining-forecasting-how-nexturn-enabled-real-time-scalable-lfijc?tl=ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/pulse/real-world-netsuite-transformation-story-unifying-finance-xqmec?tl=ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "http://nexturn.kr/jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.machinetools.com/en/companies/51796-nexturn-co-dot-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://nexturn.co.kr/eng/main/main.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Nexturn_CoLtd_en_2078491.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nexturn.co.kr/eng/about/greeting.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://nexturn.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nexturn.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nexturn.ai/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://nexturn.kr/jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://nexturn.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nexturn.ai/resource-group/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nexturn.ai/netsuite-erp-transformation-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/pulse/real-world-netsuite-transformation-story-unifying-finance-xqmec",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://nextcloud.com/channel-partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/global/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/nexturn-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/nexturn",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/nexturn/__uxaAp3JdtjLgKP8Yya2ZDhm_GU2Esk_yJdJsqTzMnzo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://prospeo.io/c/nexturn-ventures-revenue",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "NEXTURN CO.",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Next☆Rico",
+    "https://nexturn.com/about-us/",
+    "https://nexturn.com/",
+    "https://in.linkedin.com/company/nexturn-inc",
+    "https://www.nexturna.com/",
+    "https://nexturn.ai/about-us/",
+    "https://nexturn.co.kr/eng/main/main.html",
+    "https://nexturn.co.kr/eng/about/overview.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "株式会社NEXTURN CO.",
+   "results": [
+    "https://nexturn.com/",
+    "https://nexturn.co.kr/eng/main/main.html",
+    "http://www.nexturn.co.kr/eng/about/overview.html",
+    "https://nexturn.com/about-us/",
+    "https://sites.google.com/nexturncompany.xyz/enhome",
+    "https://nexturn.ai/about-us/",
+    "http://nexturn.kr/jp/company.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NEXTURN CO. 株式会社",
+   "results": [
+    "https://nexturn.com/",
+    "https://nexturn.co.kr/eng/main/main.html",
+    "https://nexturn.com/about-us/",
+    "http://nexturn.kr/jp/company.html",
+    "https://nexturn.ai/about-us/",
+    "https://sites.google.com/nexturncompany.xyz/enhome",
+    "http://www.nexturn.co.kr/eng/about/overview.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＮＥＸＴＵＲＮ　ＣＯ．",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Next☆Rico",
+    "https://nexturn.com/",
+    "https://nextern.com/",
+    "https://nexturn.com/about-us/",
+    "https://nexturn.ai/about-us/",
+    "https://in.linkedin.com/company/nexturn-inc",
+    "https://nexturn.co.kr/eng/main/main.html",
+    "https://nexturn.co.kr/eng/about/overview.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "NEXTURNCO.",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Next☆Rico",
+    "https://nexturn.com/",
+    "https://shop.nexturn.app/",
+    "https://nexturn.co.kr/eng/main/main.html",
+    "https://nexturn.com/about-us/",
+    "https://nextern.com/",
+    "https://in.linkedin.com/company/nexturn-inc",
+    "https://nexturn.co.kr/eng/product/cnc.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "NEXTURN CO. Japan",
+   "results": [
+    "https://nexturn.com/",
+    "https://nexturn.com/about-us/",
+    "https://nexturn.ai/about-us/",
+    "http://nexturn.kr/jp/",
+    "https://jp.linkedin.com/company/nexturn",
+    "https://nexturn.co.kr/eng/main/main.html",
+    "https://nexturn.co.kr/eng/about/overview.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NEXTURN CO. 日本",
+   "results": [
+    "https://nexturn.com/",
+    "https://nexturn.com/about-us/",
+    "https://jp.linkedin.com/company/nexturn",
+    "https://nexturn.ai/about-us/",
+    "http://nexturn.kr/jp/",
+    "https://nexturn.co.kr/eng/main/main.html",
+    "http://nexturn.kr/jp/company.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NEXTURN CO. K.K.",
+   "results": [
+    "https://nexturn.com/",
+    "https://nexturn.com/about-us/",
+    "https://nexturn.ai/about-us/",
+    "https://www.emis.com/php/company-profile/KR/Nexturn_CoLtd_en_2078491.html",
+    "https://in.linkedin.com/company/nexturn-inc",
+    "https://nexturn.co.kr/eng/main/main.html",
+    "http://www.nexturn.co.kr/eng/about/overview.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NEXTURN CO. 日本 導入",
+   "results": [
+    "https://nexturn.com/",
+    "https://jp.linkedin.com/pulse/reimagining-forecasting-how-nexturn-enabled-real-time-scalable-lfijc?tl=ja",
+    "https://jp.linkedin.com/pulse/real-world-netsuite-transformation-story-unifying-finance-xqmec?tl=ja",
+    "http://nexturn.kr/jp/",
+    "https://nexturn.co.kr/eng/main/main.html",
+    "https://prtimes.jp/main/html/rd/p/000000004.000175869.html",
+    "http://nexturn.kr/jp/company.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NEXTURN CO. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.machinetools.com/en/companies/51796-nexturn-co-dot-ltd",
+    "http://nexturn.co.kr/eng/main/main.html",
+    "https://www.emis.com/php/company-profile/KR/Nexturn_CoLtd_en_2078491.html",
+    "https://www.nexturn.co.kr/eng/about/greeting.html",
+    "https://nexturn.com/",
+    "https://nextern.com/",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NEXTURN CO. Japan",
+   "results": [
+    "https://nexturn.com/",
+    "https://nexturn.com/about-us/",
+    "https://nexturn.ai/about-us/",
+    "http://nexturn.kr/jp/",
+    "https://jp.linkedin.com/company/nexturn",
+    "https://nexturn.co.kr/eng/main/main.html",
+    "https://nexturn.co.kr/eng/about/overview.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NEXTURN CO. manufacturing customer case study",
+   "results": [
+    "https://nexturn.com/case-studies/",
+    "https://nexturn.ai/resource-group/case-studies/",
+    "https://nexturn.ai/netsuite-erp-transformation-case-study/",
+    "https://www.linkedin.com/pulse/real-world-netsuite-transformation-story-unifying-finance-xqmec",
+    "https://www.linkedin.com/pulse/from-specialized-engineering-strategic-trust-case-study-nexturn-inc-wcdvc",
+    "https://yespress.io/nexturn",
+    "https://nexturn.com/resource-group/case-studies/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NEXTURN CO. white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://nextcloud.com/channel-partner-program/",
+    "https://partner.vw.com/",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NEXTURN CO. founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/nexturn-revenue",
+    "https://compworth.com/company/nexturn",
+    "https://tracxn.com/d/companies/nexturn/__uxaAp3JdtjLgKP8Yya2ZDhm_GU2Esk_yJdJsqTzMnzo",
+    "https://prospeo.io/c/nexturn-ventures-revenue",
+    "https://growjo.com/company/nexturn",
+    "https://www.crunchbase.com/organization/nexturn-c5b1",
+    "https://nexturn.com/about-us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com NEXTURN CO.",
+   "results": [
+    "https://note.com/kentabright",
+    "https://note.com/dashboard",
+    "https://note.com/ooop24/n/nacb058f1761d",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/kino9988/n/n712dab997be3"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com NEXTURN CO.",
+   "results": [
+    "https://x.com/nexturn",
+    "https://x.com/nexturn196",
+    "https://x.com/nexturn196/status/2095481949595078663",
+    "https://x.com/nexturn196/status/2047880902819430458",
+    "https://x.com/savemen2025/status/2126384654664257727",
+    "https://x.com/PunishedLuddite/status/2118301636518977878",
+    "https://x.com/Frontieresmedia/status/2112260730405949728"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com NEXTURN CO.",
+   "results": [
+    "https://www.linkedin.com/company/nexturn-inc",
+    "https://in.linkedin.com/company/nexturn-inc",
+    "https://in.linkedin.com/company/nexturn",
+    "https://www.linkedin.com/company/nexturn-inc-",
+    "https://ph.linkedin.com/company/nexturn-inc-",
+    "https://it.linkedin.com/company/nexturn-org",
+    "https://kr.linkedin.com/in/matthew-seunghyun-lee-306720186"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com NEXTURN CO.",
+   "results": [
+    "https://www.facebook.com/NexturnUAE/",
+    "https://www.facebook.com/nexturninc/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/p/NexTurn-61592917479677/",
+    "https://www.facebook.com/nexturntransportation/reviews/",
+    "https://www.facebook.com/NexusWorkshop/posts/the-nexturn-tabletop-system-helps-you-keep-control-of-even-the-most-complex-boar/122189237834789527/",
+    "https://www.facebook.com/p/Nexturn-Componentcraft-Pvt-Ltd-61589137580858/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NEXTURN CO. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "NEXTURN CO. X 投稿",
+   "results": [
+    "https://x.com/nexturn",
+    "https://x.com/nexturn196/status/2095481949595078663",
+    "https://nexturn.com/",
+    "https://www.instagram.com/nexturn.co/",
+    "https://nexturn.co.kr/eng/main/main.html",
+    "https://jp.linkedin.com/company/nexturn",
+    "https://nexturn.me/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

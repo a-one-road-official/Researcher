@@ -1,0 +1,682 @@
+{
+ "name": "Mitsui Chemicals Europe GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜FORMNEXT案件",
+ "researched_at": "2026-12-03T00:54:02.828218+00:00",
+ "official_url": "https://eu.mitsuichemicals.com/",
+ "identified_by": "search:yahoo_jp:Mitsui Chemicals Europe GmbH",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：1990.10",
+    "url": "https://jp.mitsuichemicals.com/jp/corporate/group/oversea_02/index.htm",
+    "pass": 3
+   },
+   {
+    "label": "設立",
+    "value": "設立：2006.1",
+    "url": "https://jp.mitsuichemicals.com/jp/corporate/group/oversea_02/index.htm",
+    "pass": 3
+   },
+   {
+    "label": "設立",
+    "value": "設立：1934.12",
+    "url": "https://jp.mitsuichemicals.com/jp/corporate/group/oversea_02/index.htm",
+    "pass": 3
+   },
+   {
+    "label": "設立",
+    "value": "設立：1967.4",
+    "url": "https://jp.mitsuichemicals.com/jp/corporate/group/oversea_02/index.htm",
+    "pass": 3
+   },
+   {
+    "label": "設立",
+    "value": "設立：2007.11",
+    "url": "https://jp.mitsuichemicals.com/jp/corporate/group/oversea_02/index.htm",
+    "pass": 3
+   },
+   {
+    "label": "設立",
+    "value": "設立：2018.6",
+    "url": "https://jp.mitsuichemicals.com/jp/corporate/group/oversea_02/index.htm",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "株主",
+    "value": "当社100％",
+    "url": "https://jp.mitsuichemicals.com/jp/corporate/group/oversea_02/index.htm",
+    "pass": 3
+   },
+   {
+    "label": "株主",
+    "value": "当社50％、Polymer-Chemie50％",
+    "url": "https://jp.mitsuichemicals.com/jp/corporate/group/oversea_02/index.htm",
+    "pass": 3
+   },
+   {
+    "label": "株主",
+    "value": "エムシーデンタルホールディングスヨーロッパ 100％",
+    "url": "https://jp.mitsuichemicals.com/jp/corporate/group/oversea_02/index.htm",
+    "pass": 3
+   },
+   {
+    "label": "株主",
+    "value": "株式会社アーク100％",
+    "url": "https://jp.mitsuichemicals.com/jp/corporate/group/oversea_02/index.htm",
+    "pass": 3
+   },
+   {
+    "label": "株主",
+    "value": "三井化学75%、プライムポリマー10%、三井物産15% (ドイツ三井物産有限会社含む)",
+    "url": "https://jp.mitsuichemicals.com/jp/corporate/group/oversea_02/index.htm",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Product-Specific Content",
+    "url": "https://eu.mitsuichemicals.com/en/index.htm",
+    "pass": 1
+   },
+   {
+    "quote": "Search for products by application",
+    "url": "https://eu.mitsuichemicals.com/en/index.htm",
+    "pass": 1
+   },
+   {
+    "quote": "Packaging / Printing materials",
+    "url": "https://eu.mitsuichemicals.com/en/index.htm",
+    "pass": 1
+   },
+   {
+    "quote": "FY26-2 CEO Presentation(PDF : 3.3MB)",
+    "url": "https://eu.mitsuichemicals.com/en/index.htm",
+    "pass": 1
+   },
+   {
+    "quote": "【Timely Disclosure】 (Progress of Disclosure Matters) Notice Regarding the Status of Consideration of the Split-off of Basic & Green Materials and other Businesses(PDF : 99.9KB)",
+    "url": "https://eu.mitsuichemicals.com/en/index.htm",
+    "pass": 1
+   },
+   {
+    "quote": "Video Recording for Briefing on the Acquisition of JSR Corporation in November 2026",
+    "url": "https://eu.mitsuichemicals.com/en/index.htm",
+    "pass": 1
+   },
+   {
+    "quote": "Mitsui Prime Advanced Composites Europe B.V.",
+    "url": "https://jp.mitsuichemicals.com/jp/corporate/group/oversea_02/index.htm",
+    "pass": 3
+   },
+   {
+    "quote": "oncentrates primarily on the production, distribution and distribution and marketing of Mitsui Chemicals products in the automotive the automotive, food and packaging, and healthcare sectors.",
+    "url": "https://www.hico-group.com/case-studies/mitsui-chemicals",
+    "pass": 3
+   },
+   {
+    "quote": "“With Jedox AIssisted™ Planning, we can plan in a level of detail that was previously not possible. With the AI engine, we achieve very accurate forecast values - and we still see a lot of potential for further optimization and automation.”",
+    "url": "https://www.hico-group.com/case-studies/mitsui-chemicals",
+    "pass": 3
+   },
+   {
+    "quote": "To solve the existing challenges in sales and demand planning, Mitsui Chemicals Europe introduced a customized planning application based on Jedox together with the HICO Group in 2017. This new solution significantly simplified and accelerated the planning processes, enabled",
+    "url": "https://www.hico-group.com/case-studies/mitsui-chemicals",
+    "pass": 3
+   },
+   {
+    "quote": "agile adjustments and integrated standard reporting directly into the platform. On this basis, Mitsui Chemicals was able to react more efficiently to market requirements and improve planning quality. In a further step, the planning environment was expanded to include “Predictive Forecast”,",
+    "url": "https://www.hico-group.com/case-studies/mitsui-chemicals",
+    "pass": 3
+   },
+   {
+    "quote": "solution. This module made it possible to create precise sales forecasts based on a continuously growing database. After just a short time, Mitsui achieved forecast accuracy of up to 95% for several product groups.",
+    "url": "https://www.hico-group.com/case-studies/mitsui-chemicals",
+    "pass": 3
+   },
+   {
+    "quote": "Mitsui Chemicals Europe plans to further expand the existing Jedox platform and link sales planning with production and purchasing. The continuously growing database is intended to further optimize both the accuracy of forecasts and the efficiency of planning.",
+    "url": "https://www.hico-group.com/case-studies/mitsui-chemicals",
+    "pass": 3
+   },
+   {
+    "quote": "Respecting your privacy is our priority.",
+    "url": "https://www.hico-group.com/case-studies/mitsui-chemicals",
+    "pass": 3
+   },
+   {
+    "quote": "Mitsui Chemicals Europe produces rubber, battery materials, semiconductors, composites, adhesives, and injection-molded components, and holds certifications including IATF 16949, ISO 14001, ISO 45001, ISO 50001, and ISO 9001.",
+    "url": "https://lightsource.ai/m/suppliers/mitsui-chemicals-europe-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Products and capabilities described on the company's own site include Rubber, Battery, Semiconductor, Composite, Adhesive, Electronics, Injection Molding (source:",
+    "url": "https://lightsource.ai/m/suppliers/mitsui-chemicals-europe-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Mitsui Chemicals Europe GmbH is associated with the following certifications in public sources. Confirm the certified scope for the specific plant producing your part:",
+    "url": "https://lightsource.ai/m/suppliers/mitsui-chemicals-europe-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Mitsui Chemicals Europe GmbH lists IATF 16949 · ISO 14001 · ISO 45001 · ISO 50001 · ISO 9001 on its website. Confirm the certified scope for the specific plant producing your part.",
+    "url": "https://lightsource.ai/m/suppliers/mitsui-chemicals-europe-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "This profile is part of a public-data sample of the full LightSource directory. Book a demo to see the full LightSource marketplace and supplier discovery platform — 1M+ credible suppliers, with AI-run sourcing events.",
+    "url": "https://lightsource.ai/m/suppliers/mitsui-chemicals-europe-gmbh",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Construction / Industrial materials",
+    "url": "https://eu.mitsuichemicals.com/en/index.htm",
+    "pass": 1
+   },
+   {
+    "quote": "oncentrates primarily on the production, distribution and distribution and marketing of Mitsui Chemicals products in the automotive the automotive, food and packaging, and healthcare sectors.",
+    "url": "https://www.hico-group.com/case-studies/mitsui-chemicals",
+    "pass": 3
+   },
+   {
+    "quote": "Mitsui Chemicals Europe GmbH is associated with the following certifications in public sources. Confirm the certified scope for the specific plant producing your part:",
+    "url": "https://lightsource.ai/m/suppliers/mitsui-chemicals-europe-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Mitsui Chemicals Europe GmbH lists IATF 16949 · ISO 14001 · ISO 45001 · ISO 50001 · ISO 9001 on its website. Confirm the certified scope for the specific plant producing your part.",
+    "url": "https://lightsource.ai/m/suppliers/mitsui-chemicals-europe-gmbh",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Mitsui Chemicals Group to Exhibit at SEMICON® JAPAN 2026",
+    "url": "https://eu.mitsuichemicals.com/en/index.htm",
+    "pass": 1
+   },
+   {
+    "quote": "海外関係会社 ヨーロッパ | 三井化学株式会社",
+    "url": "https://jp.mitsuichemicals.com/jp/corporate/group/oversea_02/index.htm",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アーク100％",
+    "url": "https://jp.mitsuichemicals.com/jp/corporate/group/oversea_02/index.htm",
+    "pass": 3
+   },
+   {
+    "quote": "globally active chemical company Mitsui Chemicals Inc. founded in 1997, the subsidiary of the traditional Japanese company",
+    "url": "https://www.hico-group.com/case-studies/mitsui-chemicals",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Blue Value Day 2026 - MCE employees and families took part in local clean up initiative",
+    "url": "https://eu.mitsuichemicals.com/en/index.htm",
+    "pass": 1
+   },
+   {
+    "quote": "Video Recording for Briefing on the Acquisition of JSR Corporation in November 2026",
+    "url": "https://eu.mitsuichemicals.com/en/index.htm",
+    "pass": 1
+   },
+   {
+    "quote": "ARRK Engineering GmbH",
+    "url": "https://jp.mitsuichemicals.com/jp/corporate/group/oversea_02/index.htm",
+    "pass": 3
+   },
+   {
+    "quote": "https://engineering.arrk.com",
+    "url": "https://jp.mitsuichemicals.com/jp/corporate/group/oversea_02/index.htm",
+    "pass": 3
+   },
+   {
+    "quote": "Mitsui Chemicals Europe GmbH, headquartered in Düsseldorf, is part of the globally",
+    "url": "https://www.hico-group.com/case-studies/mitsui-chemicals",
+    "pass": 3
+   },
+   {
+    "quote": "globally active chemical company Mitsui Chemicals Inc. founded in 1997, the subsidiary of the traditional Japanese company",
+    "url": "https://www.hico-group.com/case-studies/mitsui-chemicals",
+    "pass": 3
+   },
+   {
+    "quote": "Encouraging to see Mitsui Chemicals Europe, Brückner Maschinenbau, and BOBST advancing the path toward fully recyclable mono-material barrier films. Commitments like these drive the small steps that lead to big change. | Denise H.",
+    "url": "https://lightsource.ai/m/suppliers/mitsui-chemicals-europe-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Mitsui Chemicals Europe GmbH has an estimated 10,000-50,000 employees, with revenue in the $10B+ range (estimated).",
+    "url": "https://lightsource.ai/m/suppliers/mitsui-chemicals-europe-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "This profile is part of a public-data sample of the full LightSource directory. Book a demo to see the full LightSource marketplace and supplier discovery platform — 1M+ credible suppliers, with AI-run sourcing events.",
+    "url": "https://lightsource.ai/m/suppliers/mitsui-chemicals-europe-gmbh",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "About Us | Mitsui Chemicals Europe GmbH — About Us | Mitsui Chemicals Europe GmbH Mitsui Chemicals Europe GmbH https://eu.mitsuichemicals.com > corp...",
+    "url": "https://eu.mitsuichemicals.com/en/corporate/index.htm",
+    "pass": 3
+   },
+   {
+    "quote": "Mitsui Chemicals Europe GmbH - Mitsui Chemicals — Mitsui Chemicals Europe GmbH - Mitsui Chemicals Mitsui Chemicals Europe GmbH https://eu.mitsuichemicals.com > ...",
+    "url": "https://eu.mitsuichemicals.com/en/index.htm",
+    "pass": 3
+   },
+   {
+    "quote": "New Business | Mitsui Chemicals Europe GmbH — New Business | Mitsui Chemicals Europe GmbH Mitsui Chemicals Europe GmbH https://eu.mitsuichemicals.com > service",
+    "url": "https://eu.mitsuichemicals.com/en/service/new_business/index.htm",
+    "pass": 3
+   },
+   {
+    "quote": "Mitsui Chemicals Europe GmbH - LightSource — Mitsui Chemicals Europe GmbH - LightSource LightSource https://lightsource.ai > suppliers > mit...",
+    "url": "https://lightsource.ai/m/suppliers/mitsui-chemicals-europe-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Corporate Overview | About Us - Mitsui Chemicals Europe — Corporate Overview | About Us - Mitsui Chemicals Europe Mitsui Chemicals Europe GmbH https://eu.mitsuichemicals.com > over...",
+    "url": "https://eu.mitsuichemicals.com/en/corporate/overview/index.htm",
+    "pass": 3
+   },
+   {
+    "quote": "Mitsui Chemicals Europe GmbH - Company Profile and News — Mitsui Chemicals Europe GmbH - Company Profile and News Bloomberg.com https://www.bloomberg.com > profile",
+    "url": "https://www.bloomberg.com/profile/company/7125837Z:GR",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Mitsui Chemicals Europe - LinkedIn Mitsui Chemicals Europe - LinkedIn LinkedIn https://jp.linkedin.com > mitsui-chemicals-europe-gmbh",
+    "url": "https://jp.linkedin.com/company/mitsui-chemicals-europe-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Mitsui Chemicals Europe | LinkedIn Mitsui Chemicals Europe | LinkedIn LinkedIn https://jp.linkedin.com > mitsui-chemicals-europe-gmbh",
+    "url": "https://jp.linkedin.com/company/mitsui-chemicals-europe-gmbh?trk=ppro_cprof",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://eu.mitsuichemicals.com/en/index.htm",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jp.mitsuichemicals.com/jp/index.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.mitsuichemicals.com/jp/corporate/group/oversea_02/index.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.mitsuichemicals.com/content/dam/mitsuichemicals/sites/mci/documents/ir/ar/ar25_all_jp.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://jp.mitsuichemicals.com/jp/corporate/group/oversea_02/index.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.mitsuichemicals.com/jp/index.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.mitsuichemicals.com/jp/corporate/group/domestic_01/index.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.mitsuichemicals.com/jp/special/aurum/network/global/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.mitsuichemicals.com/en/index.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://admer.eu/company-profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mitsuichemicals.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hico-group.com/case-studies/mitsui-chemicals",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mitsui.com/jp/en/ir/library/online2026/case_study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.mitsuichemicals.com/content/dam/mitsuichemicals/sites/mci/documents/sustainability/report/esg2025web_e.pdf.coredownload.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://jp.mitsuichemicals.com/content/dam/mitsuichemicals/sites/mci/documents/release/2025/event_251217e.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://jp.mitsuichemicals.com/en/sustainability/society/supplier/deal/index.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mitsui.com/de/en/business/1214827_8625.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jedox.com/en/customers/mitsui-chemicals/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lightsource.ai/m/suppliers/mitsui-chemicals-europe-gmbh",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/mitsui-chemicals-europe",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/mitsui-chemicals-inc/49153093",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/mitsui-chemicals-europe-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/mitsui-chemicals-europe-gmbh?trk=ppro_cprof",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Mitsui Chemicals Europe GmbH",
+   "results": [
+    "https://us.mitsuichemicals.com/index.htm",
+    "https://eu.mitsuichemicals.com/en/career/index.htm",
+    "https://www.bloomberg.com/profile/company/7125837Z:GR",
+    "https://de.linkedin.com/company/mitsui-chemicals-europe-gmbh",
+    "https://eu.mitsuichemicals.com/en/contact/index.htm",
+    "https://eu.mitsuichemicals.com/en/corporate/oversea/europe_01/index.htm",
+    "https://www.chemeurope.com/en/companies/23321/mitsui-chemicals-europe-gmbh.html",
+    "https://eu.mitsuichemicals.com/en/corporate/index.htm",
+    "https://admer.eu/company-profile",
+    "https://eu.mitsuichemicals.com/en/index.htm"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Mitsui Chemicals Europe GmbH 日本 導入",
+   "results": [
+    "https://jp.mitsuichemicals.com/jp/index.htm",
+    "https://eu.mitsuichemicals.com/en/corporate/index.htm",
+    "https://jp.mitsuichemicals.com/jp/corporate/group/oversea_02/index.htm",
+    "https://jp.mitsuichemicals.com/content/dam/mitsuichemicals/sites/mci/documents/ir/ar/ar25_all_jp.pdf",
+    "https://jp.mitsuichemicals.com/jp/service/new_business/index.htm",
+    "https://jp.mitsuichemicals.com/content/dam/mitsuichemicals/sites/mci/documents/ir/ar/ar23_all_jp_A4.pdf.coredownload.inline.pdf",
+    "https://tafnex.com/ja/blogs/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/tsc-laboratory?srsltid=AY6E963Z71JlCE1646BYTT1msiAs-nF0duHdMeMZb428TgY4_ecXkNLt",
+    "https://jp.mitsuichemicals.com/jp/corporate/overview/index.htm",
+    "https://jp.mitsuichemicals.com/jp/sustainability/beplayer-replayer/soso/archive/column/common/2022-0808-01",
+    "https://en.wikipedia.org/wiki/Mitsui_Chemicals"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Mitsui Chemicals Europe GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://jp.mitsuichemicals.com/jp/corporate/group/oversea_02/index.htm",
+    "https://jp.mitsuichemicals.com/jp/index.htm",
+    "https://jp.mitsuichemicals.com/jp/corporate/group/domestic_01/index.htm",
+    "https://jp.mitsuichemicals.com/jp/special/aurum/network/global/",
+    "https://kitaishihon.com/company/4183/story",
+    "https://jp.mitsuichemicals.com/jp/corporate/group/group/index.htm",
+    "https://knak.jp/kakusha/maker-euro/mitsui.htm",
+    "https://jp.mitsuichemicals.com/jp/corporate/overview/index.htm",
+    "https://www.chem-t.com/cgi-bin/passFile/NCODE/20945",
+    "https://en.wikipedia.org/wiki/Mitsui_Chemicals"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Mitsui Chemicals Europe GmbH Japan",
+   "results": [
+    "https://eu.mitsuichemicals.com/en/index.htm",
+    "https://jp.mitsuichemicals.com/en/index.htm",
+    "https://admer.eu/company-profile",
+    "https://www.mitsuichemicals.com/",
+    "https://jp.mitsuichemicals.com/en/corporate/group/oversea_02/index.htm",
+    "https://en.wikipedia.org/wiki/Mitsui_Chemicals",
+    "https://www.mc-croplifesolutions.com/en/about-us/office/",
+    "https://chemdmart.com/company-profile/mitsui-chemicals-europe-gmbh",
+    "https://de.linkedin.com/company/mitsui-chemicals-group",
+    "https://eu.mitsuichemicals.com/en/corporate/index.htm"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "Mitsui Chemicals Europe GmbH manufacturing customer case study",
+   "results": [
+    "https://www.hico-group.com/case-studies/mitsui-chemicals",
+    "https://www.mitsui.com/jp/en/ir/library/online2026/case_study/",
+    "https://jp.mitsuichemicals.com/content/dam/mitsuichemicals/sites/mci/documents/sustainability/report/esg2025web_e.pdf.coredownload.pdf",
+    "https://jp.mitsuichemicals.com/content/dam/mitsuichemicals/sites/mci/documents/release/2025/event_251217e.pdf",
+    "https://eu.mitsuichemicals.com/en/service/new_business/index.htm",
+    "https://www.linkedin.com/pulse/place-built-exchange-mitsui-chemicals-europe-gmbh-5agwe",
+    "https://www.k-online.de/vis-content/event-k2025/exh-k2025.3011491/K-2025-Mitsui-Chemicals-Europe-GmbH-Paper-k2025.3011491-vMxyfJNLSOyrTQKwqp1RlA.pdf",
+    "https://competition-cases.ec.europa.eu/cases/M.10147",
+    "https://jp.mitsuichemicals.com/content/dam/mitsuichemicals/sites/mci/documents/ir/ar/ar23_all_en_A4.pdf.coredownload.pdf",
+    "https://www.casestudies.com/customer/mitsui-chemicals-europe"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Mitsui Chemicals Europe GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://eu.mitsuichemicals.com/en/index.htm",
+    "https://jp.mitsuichemicals.com/en/sustainability/society/supplier/deal/index.htm",
+    "https://www.mitsui.com/de/en/business/1214827_8625.html",
+    "https://www.jedox.com/en/customers/mitsui-chemicals/",
+    "https://eu.mitsuichemicals.com/en/service/new_business/index.htm",
+    "https://jp.mitsuichemicals.com/en/corporate/group/oversea_02/index.htm",
+    "https://eu.mitsuichemicals.com/en/service/index.htm",
+    "https://www.linkedin.com/company/mitsui-co-performance-materials-europe",
+    "https://eu.mitsuichemicals.com/en/corporate/reach/index.htm",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Mitsui Chemicals Europe GmbH founded funding employees revenue",
+   "results": [
+    "https://lightsource.ai/m/suppliers/mitsui-chemicals-europe-gmbh",
+    "https://www.crunchbase.com/organization/mitsui-chemicals-europe",
+    "https://eu.mitsuichemicals.com/en/corporate/overview/index.htm",
+    "https://www.zoominfo.com/c/mitsui-chemicals-inc/49153093",
+    "https://www.bloomberg.com/profile/company/7125837Z:GR",
+    "https://tracxn.com/d/companies/mitsui-chemicals/__kLYJWshI1BuwJdgueTVu_8CKpxnfakn_qVKmWQZPwkY",
+    "https://jp.mitsuichemicals.com/en/corporate/number/index.htm",
+    "https://multiples.vc/public-comps/mitsui-chemicals-valuation-multiples",
+    "https://www.reveliolabs.com/companies/mitsui-chemicals/employees",
+    "https://eu.mitsuichemicals.com/en/corporate/index.htm"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Mitsui Chemicals Europe GmbH",
+   "results": [
+    "https://note.com/goriochem/n/n864366f6f116?hl=en",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/osirius3150/n/n5105c880ad9c",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Mitsui Chemicals Europe GmbH",
+   "results": [
+    "https://x.com/JakalOvid",
+    "https://x.com/mitsuru_okuda/status/2058483851811594280",
+    "https://x.com/humilliatedTina",
+    "https://x.com/Kat_Terrell/status/2126402479135072339",
+    "https://x.com/ZBerm/status/2126046060791345432",
+    "https://x.com/MehekCooke/status/2119183723400761473",
+    "https://x.com/criahacesium/status/2118497181544202512"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Mitsui Chemicals Europe GmbH",
+   "results": [
+    "https://de.linkedin.com/company/mitsui-chemicals-europe-gmbh",
+    "https://jp.linkedin.com/company/mitsui-chemicals-europe-gmbh",
+    "https://jp.linkedin.com/company/mitsui-chemicals-europe-gmbh?trk=ppro_cprof",
+    "https://www.linkedin.com/company/mitsui-co-performance-materials-europe",
+    "https://de.linkedin.com/in/dr-raaj-jain-dba-445a90312",
+    "https://www.linkedin.com/company/mitsui-chemicals-group",
+    "https://de.linkedin.com/in/dr-marta-heuser",
+    "https://de.linkedin.com/in/anne-ebert-1b24801a9",
+    "https://ng.linkedin.com/company/mitsui-chemicals-group/jobs"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com Mitsui Chemicals Europe GmbH",
+   "results": [
+    "https://www.facebook.com/p/BIEGLO-GmbH-100064346876004/",
+    "https://www.facebook.com/getthepoint/",
+    "https://www.facebook.com/packexpo/posts/and-the-tech-excellence-awards-winners-are-were-excited-to-recognize-this-years/1419372170310954/",
+    "https://www.facebook.com/CompetitionandConsumerAuthorityBotswana/posts/merger-decision-no-29-2026-pursuant-to-the-provision-of-section-53-of-the-compet/1487428193423292/",
+    "https://www.facebook.com/MAS.mumbai1994/",
+    "https://www.facebook.com/iotlenses/posts/day-2-at-mido-is-in-full-swing-our-booth-is-buzzing-as-the-team-meets-visitors-a/1495238909274359/",
+    "https://www.facebook.com/TangerMed.officiel/posts/sfc-solutions-group-is-inaugurating-a-new-plant-within-tangermed-industrial-plat/1376144171210655/",
+    "https://www.facebook.com/p/KOMPOZ%C4%B0T-MALZEMELER-100064825113350/",
+    "https://www.facebook.com/CPhISEA/photos/1640114971307563/",
+    "https://www.facebook.com/Mitsui-Chemicals-Europe-Gmbh-552403654808681/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Mitsui Chemicals Europe GmbH note 社長",
+   "results": [
+    "https://eu.mitsuichemicals.com/en/corporate/message/index.htm",
+    "https://jp.mitsuichemicals.com/en/corporate/overview/director/index.htm",
+    "https://note.com/counterclubjapan/n/nb755b5e1d374",
+    "https://de.linkedin.com/in/takeo-okuyama-6109a725",
+    "https://jp.mitsuichemicals.com/en/corporate/message/index.htm",
+    "https://jp.mitsuichemicals.com/jp/corporate/overview/director/index.htm",
+    "https://admer.eu/contact/imprint",
+    "https://jp.mitsuichemicals.com/jp/corporate/message/index.htm",
+    "https://jp.mitsuichemicals.com/en/special/ar2022/ceo_message/",
+    "https://en.wikipedia.org/wiki/Mitsui_Chemicals"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Mitsui Chemicals Europe GmbH X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索13回）"
+ }
+}

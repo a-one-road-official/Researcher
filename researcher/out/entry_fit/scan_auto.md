@@ -1219,8 +1219,8 @@
   - 工場設備更新計画・修繕費の予実管理
   - 見積・受注の採算判断支援
 - 独立の出どころ2か所以上が数字を持つ品目（突き合わせできる品目）：19件／数字のある品目 19件（100%）。残りは判定の一致を測る前に、別の出どころが同じ問いを扱っていない（選択の不一致）
-  - www.chusho.meti.go.jp と inada-tax.com：品目の重なり 2/3（67%）
-  - yachiyo-sol.com と inada-tax.com：品目の重なり 0/5（0%）
+  - www.chusho.meti.go.jp と www.otsuka-shokai.co.jp：品目の重なり 2/3（67%）
+  - yachiyo-sol.com と www.otsuka-shokai.co.jp：品目の重なり 0/5（0%）
   - yachiyo-sol.com と hnavi.co.jp：品目の重なり 0/5（0%）
   - yachiyo-sol.com と gxo.co.jp：品目の重なり 0/5（0%）
   - www.chusho.meti.go.jp と yachiyo-sol.com：品目の重なり 0/6（0%）

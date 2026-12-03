@@ -1,0 +1,1733 @@
+{
+ "name": "LIEBHERR",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T01:13:31.875662+00:00",
+ "official_url": "https://www.liebherr.com/",
+ "identified_by": "search:ddgs:bing:LIEBHERR",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "E-mail",
+    "value": "shuttle@shuttle-inc.jp",
+    "url": "http://www.shuttle-inc.jp/liebherr/",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1949 ; 77 years ago ( 1949 ) Kirchdorf an der Iller , West Germany",
+    "url": "https://en.wikipedia.org/wiki/Liebherr",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Bulle , Switzerland",
+    "url": "https://en.wikipedia.org/wiki/Liebherr",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue",
+    "value": "€ 14.772 billion [ 2 ] (2025)",
+    "url": "https://en.wikipedia.org/wiki/Liebherr",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "For more than 75 years, Liebherr has stood for a large, continually developing range of sophisticated products and services. Exceptionally practical, seasoned and proven engineering as well as a consistent high quality level ensure customer benefit in all product areas.",
+    "url": "https://www.liebherr.com/en-us/group/start-page-3782471",
+    "pass": 1
+   },
+   {
+    "quote": "Liebherr relies on competent and motivated employees. We offer exciting jobs for all levels of experience - whether for professionals, young professionals, students or pupils. Discover our diverse professional fields and individual development opportunities.",
+    "url": "https://www.liebherr.com/en-us/group/start-page-3782471",
+    "pass": 1
+   },
+   {
+    "quote": "Liebherr-Components begins series production on its site in Dalian (China)",
+    "url": "https://www.liebherr.com/en-us/group/start-page-3782471",
+    "pass": 1
+   },
+   {
+    "quote": "More than 55,000 employees help to shape technological progress in many industries. The Group is managed to this day by the Liebherr family.",
+    "url": "https://www.liebherr.com/en-us/group/start-page-3782471",
+    "pass": 1
+   },
+   {
+    "quote": "Liebherr started to focus on international business and establish companies outside Germany at the end of the 1950s. The Liebherr Group now comprises over 150 companies in more than 50 countries on every continent.",
+    "url": "https://www.liebherr.com/en-us/group/start-page-3782471",
+    "pass": 1
+   },
+   {
+    "quote": "Aside from high quality products, Liebherr offers its customers tailored solutions according to their respective needs. Whether spare parts orders, production licenses or telemetry systems – Liebherr stands for comprehensive service and competent advice.",
+    "url": "https://www.liebherr.com/en-us/group/start-page-3782471",
+    "pass": 1
+   },
+   {
+    "quote": "News and press releases",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/sales-and-service-partners/sales-and-service-3781939",
+    "pass": 1
+   },
+   {
+    "quote": "Product Cybersecurity",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/sales-and-service-partners/sales-and-service-3781939",
+    "pass": 1
+   },
+   {
+    "quote": "Data protection notice",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/sales-and-service-partners/sales-and-service-3781939",
+    "pass": 1
+   },
+   {
+    "quote": "Local production using Liebherr technology",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "Liebherr-Industrieanlagen AG draws on the expertise and technological capabilities of the Liebherr Group’s manufacturing sites around the world. Together with our partners – whether in the private or public sector – we develop solutions that cover everything from initial planning through to series production.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "We support international companies in establishing their own production facilities with the aim of assembling selected Liebherr products locally and marketing them successfully. Our range of services includes:",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "Planning and setting up production sites:",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "we provide support for the planning, engineering and organisation of local manufacturing and the modernisation of existing factory facilities.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "supply of machinery, components and spare parts required for production.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "Technical documentation and training:",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "comprehensive documentation, targeted training for local employees and technical assistance.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "the products can be marketed under the partner’s name, under a joint brand name, or as Liebherr equipment.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "Preparation of energy studies and decarbonisation strategies:",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "with the aim of reducing the use of fossil fuels and actively promoting the expansion of renewable energy, particularly in the fields of photovoltaics and hydrogen.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "As an established brand, we offer you access to new markets, work with you to create economic synergies at a local level, promote regional industrialisation and, through local value creation, strengthen both your supply chains and employment in your region.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "liebherr-productivity-icon-rgb-64px",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "Fewer obstacles to production",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "Thanks to the modular kit system and technical support from Liebherr, production processes can be implemented more quickly, more easily and with less investment risk.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "Liebherr supports its partners with technical expertise, training and ongoing support – to ensure successful and independent production.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "The planning and implementation of industrial plants require many years’ experience in production, manufacturing and assembly to ensure that Liebherr’s quality standards are met, as well as a production site of a suitable size. There must also be scope for expanding production facilities and providing training for employees.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "Which products can be manufactured locally?",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "In principle, all Liebherr construction machines can be manufactured locally. This depends on local requirements and priorities in each individual case.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "Company Profile - Liebherr",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/company-profile-3781636",
+    "pass": 1
+   },
+   {
+    "quote": "News and press releases",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/company-profile-3781636",
+    "pass": 1
+   },
+   {
+    "quote": "The Liebherr Group has a decentralized organizational structure and comprises 13 product segments. The highest level of management within the Group is a shareholders’ committee made up exclusively of members of the Liebherr family.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/company-profile-3781636",
+    "pass": 1
+   },
+   {
+    "quote": "Product Cybersecurity",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/company-profile-3781636",
+    "pass": 1
+   },
+   {
+    "quote": "Data protection notice",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/company-profile-3781636",
+    "pass": 1
+   },
+   {
+    "quote": "Presentation of active shareholders",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/organizational-structure/organizational-structure-3781638",
+    "pass": 1
+   },
+   {
+    "quote": "Product segments of Liebherr",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/organizational-structure/organizational-structure-3781638",
+    "pass": 1
+   },
+   {
+    "quote": "Expert and market leader in many product areas - Liebherr",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/product-segments/product-segments-3781640",
+    "pass": 1
+   },
+   {
+    "quote": "News and press releases",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/product-segments/product-segments-3781640",
+    "pass": 1
+   },
+   {
+    "quote": "Expert and market leader in many product areas",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/product-segments/product-segments-3781640",
+    "pass": 1
+   },
+   {
+    "quote": "Product Cybersecurity",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/product-segments/product-segments-3781640",
+    "pass": 1
+   },
+   {
+    "quote": "Data protection notice",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/product-segments/product-segments-3781640",
+    "pass": 1
+   },
+   {
+    "quote": "President of the administrative board",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/shareholders/shareholders-3781668",
+    "pass": 1
+   },
+   {
+    "quote": "Vice president of the administrative board",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/shareholders/shareholders-3781668",
+    "pass": 1
+   },
+   {
+    "quote": "To date, the principles of the company founder Hans Liebherr have shaped our business activities and the structure of the Liebherr Group.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/self-conception/self-conception-3781670",
+    "pass": 1
+   },
+   {
+    "quote": "The family shareholders are aware of their entrepreneurial responsibility. Long-term success and sustainability form the basis for the sound ongoing development of the company. Job security and preserving integrity as business partners are important business directives.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/self-conception/self-conception-3781670",
+    "pass": 1
+   },
+   {
+    "quote": "Thanks to the high equity ratio and a diversified product portfolio, Liebherr is able to cover market-related economic fluctuations. To ensure long-term and forward-looking success, profits are reinvested and remain in the company. Apart from responsible management, this solid financial basis also secures the future of the company and jobs.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/self-conception/self-conception-3781670",
+    "pass": 1
+   },
+   {
+    "quote": "Hans Liebherr – Entrepreneur, inventor, visionary - Liebherr",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/portrait-of-the-company-founder/portrait-of-the-company-founder-3781672",
+    "pass": 1
+   },
+   {
+    "quote": "Hans Liebherr – Entrepreneur, inventor, visionary",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/portrait-of-the-company-founder/portrait-of-the-company-founder-3781672",
+    "pass": 1
+   },
+   {
+    "quote": "The success story of the Liebherr Group is linked inseparably to the person who founded it. It is the story of Hans Liebherr, a qualified master builder, tireless tinkerer, pragmatic businessman and successful pioneering enterpriser.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/portrait-of-the-company-founder/portrait-of-the-company-founder-3781672",
+    "pass": 1
+   },
+   {
+    "quote": "The family enterpriser - Taking responsibility",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/portrait-of-the-company-founder/portrait-of-the-company-founder-3781672",
+    "pass": 1
+   },
+   {
+    "quote": "As an international Group, Liebherr supplies goods and provides services all over the world. Consequently, the Group is regularly confronted with laws and regulations from the area of foreign trade law (which we also consider the provisions of customs law to be part of).",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/compliance/compliance-3781676",
+    "pass": 1
+   },
+   {
+    "quote": "Violations against the applicable laws and provisions of foreign trade law usually have far-reaching consequence for the companies involved and the individuals responsible for the violations.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/compliance/compliance-3781676",
+    "pass": 1
+   },
+   {
+    "quote": "Both in our own interest and in the interest of our customers and buyers, we therefore ensure that in our company the applicable national or intergovernmental rules and provisions of foreign trade law are observed and that appropriate processes and structures are maintained for this purpose.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/compliance/compliance-3781676",
+    "pass": 1
+   },
+   {
+    "quote": "From our principles and code of conduct, the following standards of conduct for the applicable area can be derived:",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/compliance/compliance-3781676",
+    "pass": 1
+   },
+   {
+    "quote": "In our company, we maintain relevant processes and structures that enable us to adhere to the rules of foreign trade law in an appropriate and economically viable manner.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/compliance/compliance-3781676",
+    "pass": 1
+   },
+   {
+    "quote": "This ultimately also serves to prevent giving the impression that one is susceptible to such conduct or indeed corrupt. This approach should protect business partners and customers as well as staff of the Group against captious situations.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/compliance/compliance-3781676",
+    "pass": 1
+   },
+   {
+    "quote": "From the principles and code of conduct of our company group, the following standards of conduct can be derived for the area of “hospitality and gifts”:",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/compliance/compliance-3781676",
+    "pass": 1
+   },
+   {
+    "quote": "We always orientate gifts and invitations around the occasion and group so that they are appropriate, and we avoid creating potential conflicts of interest.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/compliance/compliance-3781676",
+    "pass": 1
+   },
+   {
+    "quote": "This applies with greater importance to business partners who are directly involved with sales activities and who represent Liebherr and its business interests in dealings with third parties or advise the Group on specific projects or act in Liebherr's name when dealing with third parties.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/compliance/compliance-3781676",
+    "pass": 1
+   },
+   {
+    "quote": "On one hand, there is no way of ruling out that criminal or civil action could be taken against Liebherr for the sales partners' actions. On the other, it is about protecting the reputation of the Group.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/compliance/compliance-3781676",
+    "pass": 1
+   },
+   {
+    "quote": "From our principles and code of conduct, the following standards of conduct for the way in which we deal with sales partners can be derived:",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/compliance/compliance-3781676",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Aerospace and transportation systems",
+    "url": "https://www.liebherr.com/en-us/group/start-page-3782471",
+    "pass": 1
+   },
+   {
+    "quote": "Liebherr-Aerospace opens new industrial center of excellence in France",
+    "url": "https://www.liebherr.com/en-us/group/start-page-3782471",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace and transportation systems",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/sales-and-service-partners/sales-and-service-3781939",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial partnerships with Liebherr - Liebherr",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "Liebherr’s industrial partnerships and technology transfer",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "Liebherr-Industrieanlagen AG draws on the expertise and technological capabilities of the Liebherr Group’s manufacturing sites around the world. Together with our partners – whether in the private or public sector – we develop solutions that cover everything from initial planning through to series production.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "we provide support for the planning, engineering and organisation of local manufacturing and the modernisation of existing factory facilities.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "Supply of manufacturing equipment and components:",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "As an established brand, we offer you access to new markets, work with you to create economic synergies at a local level, promote regional industrialisation and, through local value creation, strengthen both your supply chains and employment in your region.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "Local assembly and manufacturing create skilled jobs in the area and actively contribute to the region’s economic development.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing in the destination country reduces long transport distances – this saves costs, conserves resources and strengthens regional security of supply.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "Local manufacturing enables shorter response times, better service and a stronger relationship with the end customer – directly within the relevant market.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "Would you like to become a partner, or do you have any questions about the range of services we offer? We look forward to hearing from you! Together, we develop bespoke solutions for your local manufacturing operations – with Liebherr’s expertise and technology at your side.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "The planning and implementation of industrial plants require many years’ experience in production, manufacturing and assembly to ensure that Liebherr’s quality standards are met, as well as a production site of a suitable size. There must also be scope for expanding production facilities and providing training for employees.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace and transportation systems",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/company-profile-3781636",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace and transportation systems",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/product-segments/product-segments-3781640",
+    "pass": 1
+   },
+   {
+    "quote": "Sustainability Days foster exchange at Liebherr-Aerospace & Transportation SAS",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/corporate-responsibility/corporate-responsibility-3781681",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace and transportation systems",
+    "url": "https://www.liebherr.com/en-us/group/products/solutions/solutions-3782015",
+    "pass": 1
+   },
+   {
+    "quote": "China International Aviation & Aerospace Exhibition, Zhuhai",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/about-liebherr-3781634",
+    "pass": 1
+   },
+   {
+    "quote": "Saline, MI, Production, Liebherr Aerospace Saline, Inc.",
+    "url": "https://www.liebherr.com/en-us/careers/job-vacancies-4294645",
+    "pass": 1
+   },
+   {
+    "quote": "Hoisting very heavy presents continuous challenges to port operators. The ongoing expansion of Liebherr’s product portfolio tracks the increase in tonnages which have to be handled at ports around the world.",
+    "url": "https://www.liebherr.com/en-us/group/products/solutions/heavy-duty-cranes/heavy-duty-cranes-3782020",
+    "pass": 1
+   },
+   {
+    "quote": "Towers made from concrete segments constitute the very foundation of wind turbines. The high-performance mixing plants in the Betomat and Betomix series from Liebherr are used to manufacture concrete used in these sophisticated segments. Thanks to precise process controls and moisture-measuring systems, the concrete is perfectly matched to the strict quality requirements.",
+    "url": "https://www.liebherr.com/en-us/group/products/solutions/wind-energy/wind-energy-3782026",
+    "pass": 1
+   },
+   {
+    "quote": "Liebherr has many decades of experience in the wind energy sector and has made its name as a leading provider of high-quality components. The company is applying its extensive technical expertise and its innovative strength to increase the efficiency and reliability of wind power plants around the world.",
+    "url": "https://www.liebherr.com/en-us/group/products/solutions/wind-energy/wind-energy-3782026",
+    "pass": 1
+   },
+   {
+    "quote": "Liebherr is one of the world's largest manufacturers of construction equipment. The Liebherr Group has a decentralized organizational structure and comprises 13 product segments.",
+    "url": "https://japan.ahk.de/en/membership/member-directory/liebherr-japan-co.-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "10) Aerospace and transportation systems",
+    "url": "https://japan.ahk.de/en/membership/member-directory/liebherr-japan-co.-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturers of construction machinery in the",
+    "url": "https://crestcom.com/wp-content/uploads/2019/08/EN_Case-Study-Liebherr.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Liebherr is now one of the largest manufacturers",
+    "url": "https://crestcom.com/wp-content/uploads/2019/08/EN_Case-Study-Liebherr.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "from aerospace systems to domestic appliances to",
+    "url": "https://crestcom.com/wp-content/uploads/2019/08/EN_Case-Study-Liebherr.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "construction of two manufacturing facilities and",
+    "url": "https://crestcom.com/wp-content/uploads/2019/08/EN_Case-Study-Liebherr.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Liebherr Case study - Pimcore Customer Success Story",
+    "url": "https://pimcore.com/en/customers/liebherr_c176241",
+    "pass": 3
+   },
+   {
+    "quote": "Pimcore is a seamless platform trusted by over 118,000 companies for managing data and digital experiences, driving digital transformation, and creating personalized omni-channel experiences.",
+    "url": "https://pimcore.com/en/customers/liebherr_c176241",
+    "pass": 3
+   },
+   {
+    "quote": "Equipment manufacturer company",
+    "url": "https://en.wikipedia.org/wiki/Liebherr",
+    "pass": 3
+   },
+   {
+    "quote": "equipment manufacturer based in",
+    "url": "https://en.wikipedia.org/wiki/Liebherr",
+    "pass": 3
+   },
+   {
+    "quote": "Over the years, the family business has grown into a group of varied companies, and has locations in many countries, including Germany, Australia, Britain, Ireland, Turkey, and the United States. Since 1958, its Irish factory in",
+    "url": "https://en.wikipedia.org/wiki/Liebherr",
+    "pass": 3
+   },
+   {
+    "quote": ", Australia; this development includes adding a new three-storey office, workshops, warehouse, component plant, and distribution centre to the Para Hills facility.",
+    "url": "https://en.wikipedia.org/wiki/Liebherr",
+    "pass": 3
+   },
+   {
+    "quote": ", factory, offices, and warehouse. The company sought to increase its production there beyond 100 mining trucks per year.",
+    "url": "https://en.wikipedia.org/wiki/Liebherr",
+    "pass": 3
+   },
+   {
+    "quote": "Liebherr's aerospace division has been a supplier to various tier one companies, such as providing the",
+    "url": "https://en.wikipedia.org/wiki/Liebherr",
+    "pass": 3
+   },
+   {
+    "quote": "Liebherr is also a significant supplier to the European aerospace company",
+    "url": "https://en.wikipedia.org/wiki/Liebherr",
+    "pass": 3
+   },
+   {
+    "quote": "In the 2020s, the company was reportedly researching methods of reducing both the size and weight of aerospace components as well as to make greater use of",
+    "url": "https://en.wikipedia.org/wiki/Liebherr",
+    "pass": 3
+   },
+   {
+    "quote": "Expansion Projects for Manufacturing Program of Mining Trucks",
+    "url": "https://en.wikipedia.org/wiki/Liebherr",
+    "pass": 3
+   },
+   {
+    "quote": "Construction Plant News",
+    "url": "https://en.wikipedia.org/wiki/Liebherr",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace and transportation systems",
+    "url": "https://en.wikipedia.org/wiki/Liebherr",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing companies established in 1949",
+    "url": "https://en.wikipedia.org/wiki/Liebherr",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing companies of Germany",
+    "url": "https://en.wikipedia.org/wiki/Liebherr",
+    "pass": 3
+   },
+   {
+    "quote": "Construction equipment manufacturers of Switzerland",
+    "url": "https://en.wikipedia.org/wiki/Liebherr",
+    "pass": 3
+   },
+   {
+    "quote": "Aircraft component manufacturers",
+    "url": "https://en.wikipedia.org/wiki/Liebherr",
+    "pass": 3
+   },
+   {
+    "quote": "Aircraft undercarriage manufacturers",
+    "url": "https://en.wikipedia.org/wiki/Liebherr",
+    "pass": 3
+   },
+   {
+    "quote": "Diesel engine manufacturers",
+    "url": "https://en.wikipedia.org/wiki/Liebherr",
+    "pass": 3
+   },
+   {
+    "quote": "Engine manufacturers of Switzerland",
+    "url": "https://en.wikipedia.org/wiki/Liebherr",
+    "pass": 3
+   },
+   {
+    "quote": "Electric motor manufacturers",
+    "url": "https://en.wikipedia.org/wiki/Liebherr",
+    "pass": 3
+   },
+   {
+    "quote": "Gas engine manufacturers",
+    "url": "https://en.wikipedia.org/wiki/Liebherr",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturer of construction machinery intended for the infrastructure and mining industry.",
+    "url": "https://pitchbook.com/profiles/company/91954-72",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturer of construction machinery intended for the infrastructure and mining industry. The company specializes in t",
+    "url": "https://pitchbook.com/profiles/company/91954-72",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Liebherr relies on competent and motivated employees. We offer exciting jobs for all levels of experience - whether for professionals, young professionals, students or pupils. Discover our diverse professional fields and individual development opportunities.",
+    "url": "https://www.liebherr.com/en-us/group/start-page-3782471",
+    "pass": 1
+   },
+   {
+    "quote": "More than 55,000 employees help to shape technological progress in many industries. The Group is managed to this day by the Liebherr family.",
+    "url": "https://www.liebherr.com/en-us/group/start-page-3782471",
+    "pass": 1
+   },
+   {
+    "quote": "comprehensive documentation, targeted training for local employees and technical assistance.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "liebherr-employees-icon-rgb-64px",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "The planning and implementation of industrial plants require many years’ experience in production, manufacturing and assembly to ensure that Liebherr’s quality standards are met, as well as a production site of a suitable size. There must also be scope for expanding production facilities and providing training for employees.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "As an international Group, Liebherr supplies goods and provides services all over the world. Consequently, the Group is regularly confronted with laws and regulations from the area of foreign trade law (which we also consider the provisions of customs law to be part of).",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/compliance/compliance-3781676",
+    "pass": 1
+   },
+   {
+    "quote": "We avoid entering into agreements that infringe on monopolies law or acting in a pre-arranged manner with third parties.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/compliance/compliance-3781676",
+    "pass": 1
+   },
+   {
+    "quote": "Our aim is to combine quality, precision and durability with cost-effective solutions. As we continuously further develop our products and processes, we take energy and resource consumption into account. We also examine approaches to reducing emissions and, in consultation with employees, customers and partners, assess their technical and economic feasibility.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/corporate-responsibility/corporate-responsibility-3781681",
+    "pass": 1
+   },
+   {
+    "quote": "‘For us, sustainability is not just a formal requirement, but also an integral part of our business operations.’",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/corporate-responsibility/corporate-responsibility-3781681",
+    "pass": 1
+   },
+   {
+    "quote": "Our corporate responsibility strategy is based on the 17 sustainability targets of the United Nations and incorporates four areas: products and services, environment and energy, employees and society, and sustainable business practices.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/corporate-responsibility/corporate-responsibility-3781681",
+    "pass": 1
+   },
+   {
+    "quote": "Employees and society",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/corporate-responsibility/corporate-responsibility-3781681",
+    "pass": 1
+   },
+   {
+    "quote": "No-one knows better: employees share what it is like to work for Liebherr.",
+    "url": "https://www.liebherr.com/en-us/careers/careers-4294637",
+    "pass": 1
+   },
+   {
+    "quote": "In the 2025 business year, Liebherr achieved a total revenue of €14,772 million, which represents an increase of 1.0% compared to the previous year. The Group employed 55,963 people, 2.3% more than in 2024. Learn more about the past business year here.",
+    "url": "https://www.liebherr.com/en-us/careers/careers-4294637",
+    "pass": 1
+   },
+   {
+    "quote": "Our social media channels offer you direct insights into the working world of our employees.",
+    "url": "https://www.liebherr.com/en-us/careers/careers-4294637",
+    "pass": 1
+   },
+   {
+    "quote": "Liebherr sees itself as a pioneer. Based on this attitude, the more than 55,000 employees play a decisive role in shaping technological progress in numerous industries and are already dedicating themselves today to the challenges that customers will face tomorrow. The management of the Liebherr Group is still in the hands of the Liebherr family.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/about-liebherr-3781634",
+    "pass": 1
+   },
+   {
+    "quote": "Whether experienced specialists or young professionals, skilled and dedicated employees are always welcome at Liebherr.",
+    "url": "https://www.liebherr.com/en-us/careers/job-vacancies-4294645",
+    "pass": 1
+   },
+   {
+    "quote": "LIPOS® Liebherr positioning system for deep foundation machines",
+    "url": "https://www.liebherr.com/en-us/group/products/solutions/digital-solutions/digital-solutions-3782017",
+    "pass": 1
+   },
+   {
+    "quote": "Deep foundation machines from Liebherr with LIPOS create the ideal conditions for the exact positioning and execution of drilling and ramming activities.",
+    "url": "https://www.liebherr.com/en-us/group/products/solutions/digital-solutions/digital-solutions-3782017",
+    "pass": 1
+   },
+   {
+    "quote": "13 locations with more than 1,088 employees. This",
+    "url": "https://crestcom.com/wp-content/uploads/2019/08/EN_Case-Study-Liebherr.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Liebherr, that the employees are the key factor",
+    "url": "https://crestcom.com/wp-content/uploads/2019/08/EN_Case-Study-Liebherr.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Ryan explained that part of his job is doing due",
+    "url": "https://crestcom.com/wp-content/uploads/2019/08/EN_Case-Study-Liebherr.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "importantly the belief that their employees are a",
+    "url": "https://crestcom.com/wp-content/uploads/2019/08/EN_Case-Study-Liebherr.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "believes their employees are key to their success,",
+    "url": "https://crestcom.com/wp-content/uploads/2019/08/EN_Case-Study-Liebherr.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "for those employees. Ryan asks, \"How can you",
+    "url": "https://crestcom.com/wp-content/uploads/2019/08/EN_Case-Study-Liebherr.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Liebherr firm as a whole, that it's the employees",
+    "url": "https://crestcom.com/wp-content/uploads/2019/08/EN_Case-Study-Liebherr.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "are key to our success and employees have",
+    "url": "https://crestcom.com/wp-content/uploads/2019/08/EN_Case-Study-Liebherr.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "in developing their employees. They are both",
+    "url": "https://crestcom.com/wp-content/uploads/2019/08/EN_Case-Study-Liebherr.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "proud to be part of a brand that takes leadership",
+    "url": "https://crestcom.com/wp-content/uploads/2019/08/EN_Case-Study-Liebherr.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "and transportation systems, machine tools and automation systems, domestic appliances, and components. It has a worldwide workforce over 53,000, with fourteen billion euros in revenue for 2023.",
+    "url": "https://en.wikipedia.org/wiki/Liebherr",
+    "pass": 3
+   },
+   {
+    "quote": ", West Germany, the business is still entirely owned by the Liebherr family. After his death in 1993,",
+    "url": "https://en.wikipedia.org/wiki/Liebherr",
+    "pass": 3
+   },
+   {
+    "quote": "magazine listed them as",
+    "url": "https://en.wikipedia.org/wiki/Liebherr",
+    "pass": 3
+   },
+   {
+    "quote": "By 2017, Liebherr had expanded its workforce to 43,869 employees.",
+    "url": "https://en.wikipedia.org/wiki/Liebherr",
+    "pass": 3
+   },
+   {
+    "quote": "\"New mobile harbor crane arrives at Port Canaveral\"",
+    "url": "https://en.wikipedia.org/wiki/Liebherr",
+    "pass": 3
+   },
+   {
+    "quote": "Aircraft undercarriage manufacturers",
+    "url": "https://en.wikipedia.org/wiki/Liebherr",
+    "pass": 3
+   },
+   {
+    "quote": "Corporate Backed or Acquired",
+    "url": "https://pitchbook.com/profiles/company/91954-72",
+    "pass": 3
+   },
+   {
+    "quote": "Investments & Acquisitions (12)",
+    "url": "https://pitchbook.com/profiles/company/91954-72",
+    "pass": 3
+   },
+   {
+    "quote": "You’re viewing 5 of 12 investments and acquisitions. Get the full list »",
+    "url": "https://pitchbook.com/profiles/company/91954-72",
+    "pass": 3
+   },
+   {
+    "quote": "Liebherr has 55,000 total employees.",
+    "url": "https://pitchbook.com/profiles/company/91954-72",
+    "pass": 3
+   },
+   {
+    "quote": "What is Liebherr’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/91954-72",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Liebherr is",
+    "url": "https://pitchbook.com/profiles/company/91954-72",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Would you like to become a partner, or do you have any questions about the range of services we offer? We look forward to hearing from you! Together, we develop bespoke solutions for your local manufacturing operations – with Liebherr’s expertise and technology at your side.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   },
+   {
+    "quote": "Who can become a partner?",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Please contact us if you want to know more about our solutions or ask any questions. A contact person will be in touch soon to help with your enquiry.",
+    "url": "https://www.liebherr.com/en-us/group/products/solutions/wind-energy/wind-energy-3782026",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail:shuttle@shuttle-inc.jp",
+    "url": "http://www.shuttle-inc.jp/liebherr/",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/91954-72",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "日本国内（電材重機）において、LIEBHERR社（リープヘル）のオールテレーンクレーン LTM1700を導入致しました",
+    "url": "https://www.denzai.group/news/836/",
+    "pass": 3
+   },
+   {
+    "quote": "LIEBHERR（リープヘル）、東京ショールームを移転",
+    "url": "https://www.lwl-style.com/post-0000290/",
+    "pass": 3
+   },
+   {
+    "quote": "ドイツのラグジュアリー家電ブランド「LIEBHERR（リープヘル）」の日本総代理店を務めるインタックSPS株式会社は本社および東京ショールームを東京都港区芝へ移転する",
+    "url": "https://www.lwl-style.com/post-0000290/",
+    "pass": 3
+   },
+   {
+    "quote": "新たな「LIEBHERR 東京ショールーム」は、完全予約制で運営される体験型ショールーム",
+    "url": "https://www.lwl-style.com/post-0000290/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の住宅においては、家電が空間のなかで強く主張しすぎてしまうケースも少なくない",
+    "url": "https://www.lwl-style.com/post-0000290/",
+    "pass": 3
+   },
+   {
+    "quote": "LIEBHERR 東京ショールームは、日本のビルトイン家電文化を広げる拠点へ",
+    "url": "https://www.lwl-style.com/post-0000290/",
+    "pass": 3
+   },
+   {
+    "quote": "日本でも、キッチンやLDKを中心とした住空間のデザイン性は、いっそう重視されるようになっている",
+    "url": "https://www.lwl-style.com/post-0000290/",
+    "pass": 3
+   },
+   {
+    "quote": "LIEBHERR 東京ショールームの移転は単なる展示場所の変更ではなく、冷蔵・冷凍機器を「置く家電」から「設計する設備」へと捉え直し、日本の住環境におけるビルトイン家電文化の成熟を促すための拠点となるだろう",
+    "url": "https://www.lwl-style.com/post-0000290/",
+    "pass": 3
+   },
+   {
+    "quote": "LIEBHERR 東京ショールームでは、ビルトインモデルからフリースタンディングモデルまで、冷蔵・冷凍機器やワインキャビネットを実際の空間スケールで確認できる",
+    "url": "https://www.lwl-style.com/post-0000290/",
+    "pass": 3
+   },
+   {
+    "quote": "住所：〒105-0014 東京都港区芝 2-2-14 一星芝ビルディング 6F",
+    "url": "https://www.lwl-style.com/post-0000290/",
+    "pass": 3
+   },
+   {
+    "quote": "・JR／東京モノレール「浜松町駅」南口より徒歩約7分",
+    "url": "https://www.lwl-style.com/post-0000290/",
+    "pass": 3
+   },
+   {
+    "quote": "新たなLIEBHERR 東京ショールームは、完全予約制で運営される体験型の空間",
+    "url": "https://www.lwl-style.com/post-0000290/",
+    "pass": 3
+   },
+   {
+    "quote": "インタックSPS株式会社は、ドイツのLiebherr-Hausgeräte社製品を日本で取り扱う正規輸入代理店",
+    "url": "https://www.lwl-style.com/post-0000290/",
+    "pass": 3
+   },
+   {
+    "quote": "本社所在地は、東京都港区芝 2-2-14 一星芝ビルディング 6F",
+    "url": "https://www.lwl-style.com/post-0000290/",
+    "pass": 3
+   },
+   {
+    "quote": "100年以上受け継がれてきた革のクラフツマンシップと、日本の伝統文化を「Rethink」する舘鼻氏の表現",
+    "url": "https://www.lwl-style.com/post-0000290/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年5月に移転オープンした東京ショールームに続く西日本の新拠点だ",
+    "url": "https://www.lwl-style.com/post-0000290/",
+    "pass": 3
+   },
+   {
+    "quote": "2025年11月7日、東京・南青山に、イタリア発・世界的照明ブランド〈FLOS（フロス）〉の世界を五感で楽しめる新ショールーム「FLOS DESIGN SPACE AOYAMA（フロスデザインスペース青山）」が誕生する",
+    "url": "https://www.lwl-style.com/post-0000290/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の空間思想を象徴する“空（うつ）”の概念が、いま最新テクノロジーによって再解釈されようとしている",
+    "url": "https://www.lwl-style.com/post-0000290/",
+    "pass": 3
+   },
+   {
+    "quote": "世界中のユニークなプロダクトを体験できる次世代型ショールーム「蔦屋家電＋」（東京・二子玉川）では、クラウドファンディング開始わずか20分で1,000万円を超える支援を集めた、Dreame Technologyの最新ロボット掃除機「Aqua10 Ultra Roller」の実機が展示されている",
+    "url": "https://www.lwl-style.com/post-0000290/",
+    "pass": 3
+   },
+   {
+    "quote": "アルマーニ／カーザが彩る高級住宅、東京・池田山に誕生へ",
+    "url": "https://www.lwl-style.com/post-0000290/",
+    "pass": 3
+   },
+   {
+    "quote": "LIEBHERR > 株式会社シャトル Shuttle Corporation -For the closer distance. リサイクル先進諸国と日本の距離をゼロに",
+    "url": "http://www.shuttle-inc.jp/liebherr/",
+    "pass": 3
+   },
+   {
+    "quote": "〒108-0074 東京都港区高輪2-17-13 テイケン東京ビル9F",
+    "url": "http://www.shuttle-inc.jp/liebherr/",
+    "pass": 3
+   },
+   {
+    "quote": "9F TEIKEN TOKYO BLD, 2-17-13 TAKANAWA MINATO-KU TOKYO JAPAN 108-0074",
+    "url": "http://www.shuttle-inc.jp/liebherr/",
+    "pass": 3
+   },
+   {
+    "quote": "Liebherr Japan Co., Ltd. / リープヘル・ジャパン株式会社",
+    "url": "https://japan.ahk.de/ja/membership/member-directory/liebherr-japan-co.-ltd.",
+    "pass": 3
+   },
+   {
+    "quote": "Liebherr Japan Co., Ltd.",
+    "url": "https://japan.ahk.de/en/membership/member-directory/liebherr-japan-co.-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "■ Branch office: Tokyo (Shibuya)",
+    "url": "https://japan.ahk.de/en/membership/member-directory/liebherr-japan-co.-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo, Japan",
+    "url": "https://pitchbook.com/profiles/company/91954-72",
+    "pass": 3
+   },
+   {
+    "quote": ", a Corporation company based in Tokyo, Japan.",
+    "url": "https://pitchbook.com/profiles/company/91954-72",
+    "pass": 3
+   },
+   {
+    "quote": "Osaka, Japan",
+    "url": "https://pitchbook.com/profiles/company/91954-72",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "日本におけるリープヘル - Liebherr — 日本におけるリープヘル 1983 年、まずは日本のパートナー企業とともに「Nippon Liebherr Co.」として設立された「Liebherr Japan Co., Ltd.,」は、1991 年以来 Liebherr-International AG の 100 % 子会社として横浜および東京を拠点に事業を展開しています。",
+    "url": "https://www.liebherr.com/ja-jp/グループ/リープヘルについて/liebherr-worldwide/japan/liebherr-in-japan-4497146",
+    "pass": 3
+   },
+   {
+    "quote": "リープヘルについて - Liebherr — 6 days ago · Liebherr-Components begins series production on its site in Dalian (China) 2026/11/30 Press releases",
+    "url": "https://www.liebherr.com/ja-jp/グループ/リープヘルについて/リープヘルについて-4496907",
+    "pass": 3
+   },
+   {
+    "quote": "LIEBHERR社 オールテレーンクレーン LTM1700 導入のお知らせ | DENZAI — Apr 11, 2023 · LIEBHERR社 オールテレーンクレーン LTM1700 導入のお知らせ 日本国内（電材重機）において、LIEBHERR社（リープヘル）のオールテレーンクレーン LTM1700を導入致しました。 英語のカタログは こちら 日本語のカタログは こちら お知らせ一覧に戻る",
+    "url": "https://www.denzai.group/news/836/",
+    "pass": 3
+   },
+   {
+    "quote": "The Liebherr Group in Japan - Liebherr — With sites on all continents, the Liebherr Group has an international presence. Find out more about Liebherr in Japan.",
+    "url": "https://www.liebherr.com/en-gb/group/about-liebherr/liebherr-worldwide/japan/liebherr-in-japan-4715399",
+    "pass": 3
+   },
+   {
+    "quote": "クローラークレーン LR 12500-1.0 - Liebherr — LR 13000のローエンドモデルとしてLR 12500-1.0が当社のクローラークレーン ラインナップに加わります。新基準を打ち立てたのは回転部とメインブームの構造。他社製の追随を許さない幅の広さのメインブームでクレーンのPowerBoomに安定性をもたらします。そのため、当社ではこの新しいブーム構造 ...",
+    "url": "https://www.liebherr.com/ja-jp/モバイルクレーンとクローラークレーン/クローラークレーン/lrクローラークレーン/lr-12500-1-0-4522468",
+    "pass": 3
+   },
+   {
+    "quote": "Liebherr アジア太平洋地域の正規販売店をお探しの方はこちら — Liebherrの冷蔵庫および冷凍庫は、正規販売店を通じてご購入いただけます。最寄りのLiebherr正規販売店は、以下の販売店検索からご確認いただけます。」",
+    "url": "https://www.liebherr.com/ja-jp/冷蔵庫-冷凍庫/販売店検索-3641144",
+    "pass": 3
+   },
+   {
+    "quote": "LIEBHERR（リープヘル）、東京ショールームを移転。ビルトイン家電文... — LIEBHERR（リープヘル）、東京ショールームを移転。ビルトイン家電文化を体感する新拠点が5月21日オープン 取材／LWL online編集部 2026.5.18 ドイツのラグジュアリー家電ブランド「LIEBHERR（リープヘル）」の日本総代理店を務めるインタックSPS株式会社は本社および東京ショールームを東京都港区芝 ...",
+    "url": "https://www.lwl-style.com/post-0000290/",
+    "pass": 3
+   },
+   {
+    "quote": "LIEBHERR > 株式会社シャトル Shuttle Corporation -For the close... — TOP > LIEBHERR リープヘルは世界最大級のマテリアルハンドラーメーカー。 様々な環境に対応する、世界No.1の荷役力とスピードがここにあります。",
+    "url": "http://www.shuttle-inc.jp/liebherr/",
+    "pass": 3
+   },
+   {
+    "quote": "Liebherr Japan Co., Ltd. / リープヘル・ジャパン株式会社 — リープヘルは、建設機械の世界最大メーカーの一社です。リープヘルには、独自で開発した合計11の製品セグメントがあり ...",
+    "url": "https://japan.ahk.de/ja/membership/member-directory/liebherr-japan-co.-ltd.",
+    "pass": 3
+   },
+   {
+    "quote": "ブランド/インタックSPS株式会社 — インタックSPSは、独リープヘル・ハウスゲレート社の日本正規輸入代理店です。 革新的な機能と品質、そして高いデザイン性から、Cooling / Freezing の製品分野においてヨーロッパ最大級のシェアを誇る、ドイツのハイエンド家電ブランド『LIEBHERR（リープヘル）』。 佇まいの美しい単独置き ...",
+    "url": "https://www.intac-sps.co.jp/brand/",
+    "pass": 3
+   },
+   {
+    "quote": "リープヘル - Wikipedia — 概要 リープヘルグループ （Liebherr Group）は、 スイス のリープヘルインターナショナルを持ち株会社とし、グループ企業は完全な 同族経営 である [1]。 世界17ヵ国に生産販売・サービス拠点を置き、グループの従業員数は5万1,300人に達する [1]。",
+    "url": "https://ja.wikipedia.org/wiki/リープヘル",
+    "pass": 3
+   },
+   {
+    "quote": "日本におけるリープヘル - Liebherr — Liebherr Japan Co., Ltd. は、横浜本社より日本市場における可動クレーン、クローラークレーン、可動式建設クレーンの販売と顧客サービスを行っています。 リープヘルグループは、全世界で130以上のファミリー企業を有する国際的な企業グループです。 日本では、横浜市に日本法人を置いています。",
+    "url": "https://www.liebherr.com/ja-jp/グループ/リープヘルについて/liebherr-worldwide/japan/liebherr-in-japan-4497146",
+    "pass": 3
+   },
+   {
+    "quote": "The Liebherr Group in Japan - Liebherr — With sites on all continents, the Liebherr Group has an international presence. Find out more about Liebherr in Japan.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/liebherr-worldwide/japan/liebherr-in-japan-3781874",
+    "pass": 3
+   },
+   {
+    "quote": "Liebherr Japan Co., Ltd. — The Liebherr Group has a decentralized organizational structure and comprises 13 product segments.",
+    "url": "https://japan.ahk.de/en/membership/member-directory/liebherr-japan-co.-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "リープヘル LIEBHERR/冷蔵庫、ワインキャビネット、シガーキャビネッ... — ドイツ発のハイエンドな高級家電冷蔵庫、ワインセラー付冷凍冷蔵庫、ワインキャビネット、シガーキャビネットなどのリープヘル（LIEBHERR）です。",
+    "url": "https://www.intac-sps.co.jp/liebherr/",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY: LIEBHERR - Crestcom International — For more than 65 years, Liebherr has been an independent, family-owned company that is committed to forming close long-term relationships with customers and colleagues, which has led to Liebherr becoming one of the largest manufacturers of construction machinery in the world.",
+    "url": "https://crestcom.com/wp-content/uploads/2019/08/EN_Case-Study-Liebherr.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Liebherr - Customer Case Study — Liebherr (Mechanical or Industrial Engineering) partnered with Our Agency to solve key challenges. \"Liebherr - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/our-agency/case-study/liebherr-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Liebherr - Customer Case Study — Liebherr (Mechanical or Industrial Engineering) partnered with SuccessFlow to solve key challenges. \"Liebherr - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/successflow/case-study/liebherr-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Liebherr Case study - Pimcore Customer Success Story — For the launch of the new G8 crawler generation, we created a digital product experience for Liebherr based on Pimcore platform, which enabled the sales department to present the features and benefits of the new product range in an innovative and impressive way: available worldwide and 24/7!",
+    "url": "https://pimcore.com/en/customers/liebherr_c176241",
+    "pass": 3
+   },
+   {
+    "quote": "How Liebherr Earthmoving Transformed Product Development to ... — With manufacturing sites in Germany, France, Austria, and beyond, Liebherr Earthmoving combines decades of engineering expertise with cutting-edge technologies such as semi-automatic machine control systems, digital assistance features, and alternative drive concepts.",
+    "url": "https://www.ptc.com/en/case-studies/liebherr-earthmoving-product-development-transformation",
+    "pass": 3
+   },
+   {
+    "quote": "Liebherr - Wikipedia — It has a worldwide workforce over 53,000, with fourteen billion euros in revenue for 2023. [2] Established in 1949 by Hans Liebherr in Kirchdorf, Württemberg-Hohenzollern, West Germany, the business is still entirely owned by the Liebherr family.",
+    "url": "https://en.wikipedia.org/wiki/Liebherr",
+    "pass": 3
+   },
+   {
+    "quote": "Facts and figures - Liebherr — The Liebherr Group’s employees are the key to its success: with their specialist training and dedication, they make a vital contribution to the company’s growth.",
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/annual-reports/annual-report/facts-and-figures/facts-and-figures-9008973",
+    "pass": 3
+   },
+   {
+    "quote": "Annual Report 2025 - Liebherr — Apr 2, 2026 · At the end of the year, Liebherr had a total of 55,963 employees worldwide. Liebherr is pursuing an objective to be a major player in the advancement of technological innovation. That’s why the company invested a total of € 708 million in research and development.",
+    "url": "https://www.liebherr.com/en-us/n/annual-report-2025-244864-3782185",
+    "pass": 3
+   },
+   {
+    "quote": "Liebherr 2026 Company Profile: Valuation, Funding & Investors ...Liebherr - WikipediaLiebherr - 2026 Company Profile, Funding & Investors | The ...Facts and figures 2023 - www-assets.liebherr.comLiebherr Group Revenue, Funding & Valuation - prospeo.io — Liebherr FAQs When was Liebherr founded? Liebherr was founded in 1949. Where is Liebherr headquartered? Liebherr is headquartered in Biberach, Ger",
+    "url": "https://pitchbook.com/profiles/company/91954-72",
+    "pass": 3
+   },
+   {
+    "quote": "Liebherr - 2026 Company Profile, Funding & Investors | The ... — Oct 19, 2026 · Liebherr is an Industrial Goods & Manufacturing company based in Biberach (Germany) founded in 1949 by Hans Liebherr. Liebherr is recognized as a global manufacturer of sophisticated machinery and appliances.",
+    "url": "https://www.thecompanycheck.com/company/b/liebherr/z3xdm807m0p0qypza",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Liebherr develops new used machine marketplace app Liebherr: December 20, 2024・Find used machines with just a few clicks: New used machine marketplace app・This app allows you to search for used machines, attachments, and spare parts.・The personal dashboard displays important metrics related to your advertisements. The Used Equipment Marketplace",
+    "url": "https://note.com/sankituushin/n/n445edaa35354?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Liebherr develops new used machine marketplace app｜kikai-news.net 産機通信",
+    "url": "https://note.com/sankituushin/n/n445edaa35354?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Liebherr develops new used machine marketplace app",
+    "url": "https://note.com/sankituushin/n/n445edaa35354?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・Find used machines with just a few clicks: New used machine marketplace app",
+    "url": "https://note.com/sankituushin/n/n445edaa35354?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・This app allows you to search for used machines, attachments, and spare parts.",
+    "url": "https://note.com/sankituushin/n/n445edaa35354?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・The personal dashboard displays important metrics related to your advertisements.",
+    "url": "https://note.com/sankituushin/n/n445edaa35354?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Used Equipment Marketplace is a portal dedicated to the sale of Liebherr used machines. Since the beginning of this year, customers have been able to find a wide range of used construction machines, material handling machines, used attachments and accessories, and used spare parts directly from Liebherr's authorized sales and service partners on the digital platform. The Used Equipment Marketp",
+    "url": "https://note.com/sankituushin/n/n445edaa35354?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "■ Targeted search for machines, attachments, and spare parts",
+    "url": "https://note.com/sankituushin/n/n445edaa35354?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In the app, you can use the search function to find the equipment you need immediately. Use various filter options such as brand, model, year of manufacture, and price to narrow down your selection and find the product you want. This includes a wide selection of various earthmoving and material handling machines, mobile and crawler cranes, tower cranes, maritime cranes, and concrete technology pro",
+    "url": "https://note.com/sankituushin/n/n445edaa35354?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Liebherr Appliances US/CA (@LiebherrHomeUS) / X Properly stored, wine continues to develop its natural flavor in the bottle. Liebherr's wine storage cabinets create ideal conditions for in-bottle aging, providing a climate similar to a wine cellar. #liebherrappliancesus #wine #winepreservation #winestorage #winelover",
+    "url": "https://x.com/LiebherrHomeUS",
+    "pass": 3
+   },
+   {
+    "quote": "Liebherr Group (@Liebherr) / X Jul 16, 2012 · The Liebherr Group is a leading construction equipment manufacturer and also offers high-quality, user-oriented products and services in many other areas.",
+    "url": "https://x.com/Liebherr",
+    "pass": 3
+   },
+   {
+    "quote": "Liebherr Gear Technology (@LiebherrGearTec) / Posts / X Jun 18, 2018 · The Liebherr Group offers high-quality, user-oriented products and services in the areas of gear technology and automation systems.",
+    "url": "https://x.com/LiebherrGearTec",
+    "pass": 3
+   },
+   {
+    "quote": "#Liebherr966 - Search / X See posts about #Liebherr966 on X. See what people are saying and join the conversation.",
+    "url": "https://x.com/hashtag/Liebherr966",
+    "pass": 3
+   },
+   {
+    "quote": "Liebherr Gear Technology (@LiebherrGearTec) / Posts / X Jun 18, 2018 · On Dec 12-13, 2023, we hosted Liebherr gear machine tool & automation users, from China for an insightful Open Day. Delving into the importance of gears for electric vehicles and exploring the latest trends in gear processing technology.",
+    "url": "https://x.com/LiebherrGearTec",
+    "pass": 3
+   },
+   {
+    "quote": "Liebherr Construction (@LH_Construction) / X Nov 30, 2012 · Welcome to Liebherr Construction on Twitter. The Liebherr Group offers high-quality, user-oriented products and services for the construction industry.",
+    "url": "https://x.com/LH_Construction",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Liebherr USA - LinkedIn Liebherr USA | 7,158 followers on LinkedIn. Liebherr in the USA was established in 1970 in Newport News, VA.",
+    "url": "https://www.linkedin.com/company/liebherr-usa",
+    "pass": 3
+   },
+   {
+    "quote": "Liebherr Group - LinkedIn KIRCHDORF/ILLER, 88457, DE Get directions LIEBHERR MINING EQUIPMENT (LME) Chestnut Avenue Newport News, VA 23605, US Get directions LIEBHERR FRANCE (LFR) Avenue Joseph Rey COLMAR, 68005, FR Get...",
+    "url": "https://www.linkedin.com/company/liebherr",
+    "pass": 3
+   },
+   {
+    "quote": "Liebherr Group | LinkedIn Get directions LIEBHERR HYDRAULIKBAGGER (LHB) Liebherrstrasse KIRCHDORF/ILLER, 88457, DE Get directions LIEBHERR MINING EQUIPMENT (LME) Chestnut Avenue Newport News, VA 23605, US Get directions",
+    "url": "https://in.linkedin.com/company/liebherr",
+    "pass": 3
+   },
+   {
+    "quote": "Liebherr Group - LinkedIn Obtenir l’itinéraire LIEBHERR HYDRAULIKBAGGER (LHB) Liebherrstrasse 88457 KIRCHDORF/ILLER, DE Obtenir l’itinéraire LIEBHERR MINING EQUIPMENT (LME) Chestnut Avenue VA 23605 Newport News, US...",
+    "url": "https://fr.linkedin.com/company/liebherr",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "LiebherrConstruction | Newport News VA - FacebookLiebherr Construction | Biberach an der Riß - FacebookLiebherr Appliances - FacebookLiebherr Maritime Cranes | Biberach - FacebookLiebherr Appliances - FacebookFacebookLiebherr Australia - Facebook 2 days ago · He supports Liebherr by managing the Newport News facility maintenance team, oversees the 6S program at our offices in Virginia, Florida, an",
+    "url": "https://www.facebook.com/LiebherrUS/",
+    "pass": 3
+   },
+   {
+    "quote": "Liebherr Construction | Biberach an der Riß - FacebookLiebherr Appliances - FacebookLiebherr Maritime Cranes | Biberach - FacebookLiebherr Appliances - FacebookFacebookLiebherr Australia - Facebook 6 days ago · Liebherr Construction, Biberach an der Riß. 663,961 followers · 5,175 talking about this. Welcome to our Page! Liebherr is a leading manufacturer of hiqh-quality construction equipment. Imp",
+    "url": "https://www.facebook.com/LiebherrConstruction/",
+    "pass": 3
+   },
+   {
+    "quote": "Liebherr Appliances - FacebookLiebherr Maritime Cranes | Biberach - FacebookLiebherr Appliances - FacebookFacebookLiebherr Australia - Facebook Aug 4, 2026 · Liebherr Appliances (US) Welcome to the Liebherr Outstanding quality. Elegant design. State-of-the-art innovation. When it comes to refrigeration, #Liebherr is synonymous with excellence. Oct 21, 2026 · Liebherr Maritime Cranes, Biberach. 65,",
+    "url": "https://www.facebook.com/LiebherrAppliancesUS/",
+    "pass": 3
+   },
+   {
+    "quote": "Liebherr Maritime Cranes | Biberach - FacebookLiebherr Appliances - FacebookFacebookLiebherr Australia - Facebook Oct 21, 2026 · Liebherr Maritime Cranes, Biberach. 65,907 followers · 1,107 talking about this · 6 were here. Welcome to our Page! Liebherr is a leading manufacturer of hiqh-quality maritime cranes, port equipme Liebherr Appliances. 495,548 followers · 38 talking about this. Liebherr A",
+    "url": "https://www.facebook.com/LiebherrMaritime/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.liebherr.com/en-us/group/start-page-3782471",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/sales-and-service-partners/sales-and-service-3781939",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/services/licensing-partnerships-3781977",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/company-profile-3781636",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/organizational-structure/organizational-structure-3781638",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/product-segments/product-segments-3781640",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/shareholders/shareholders-3781668",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/self-conception/self-conception-3781670",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/portrait-of-the-company-founder/portrait-of-the-company-founder-3781672",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/compliance/compliance-3781676",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/corporate-responsibility/corporate-responsibility-3781681",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.liebherr.com/en-us/careers/careers-4294637",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.liebherr.com/en-us/group/products/solutions/solutions-3782015",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.liebherr.com/en-us/group/about-liebherr/about-liebherr-3781634",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.liebherr.com/en-us/careers/job-vacancies-4294645",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.liebherr.com/en-us/group/products/solutions/digital-solutions/digital-solutions-3782017",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.liebherr.com/en-us/group/products/solutions/heavy-duty-cranes/heavy-duty-cranes-3782020",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.liebherr.com/en-us/group/products/solutions/wind-energy/wind-energy-3782026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.liebherr.com/en-us/group/products/solutions/liebherr-connect-7479057",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.liebherr.com/en-us/group/solutions/drive-technologies-7528024",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www-assets.liebherr.com/media/bu-media/lhbu-emt/services/customer-service/general/liebherr-customerservice-digitaleservices-kacheln-mylhperformance-de-sprachabhaengig_w288.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.denzai.group/news/836/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lwl-style.com/post-0000290/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.shuttle-inc.jp/liebherr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japan.ahk.de/ja/membership/member-directory/liebherr-japan-co.-ltd.",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%BC%E3%83%97%E3%83%98%E3%83%AB",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://japan.ahk.de/en/membership/member-directory/liebherr-japan-co.-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://crestcom.com/wp-content/uploads/2019/08/EN_Case-Study-Liebherr.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.casestudies.com/company/our-agency/case-study/liebherr-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/successflow/case-study/liebherr-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pimcore.com/en/customers/liebherr_c176241",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://learn.g2.com/what-is-a-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Liebherr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/91954-72",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/sankituushin/n/n445edaa35354?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/LiebherrHomeUS",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Liebherr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/LiebherrGearTec",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/Liebherr966",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/liebherr-usa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/liebherr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/liebherr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/company/liebherr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/LiebherrUS/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/LiebherrConstruction/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/LiebherrAppliancesUS/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/LiebherrMaritime/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Liebherr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/LiebherrGearTec",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/LH_Construction",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "LIEBHERR",
+   "results": [
+    "https://grokipedia.com/page/Liebherr",
+    "https://en.wikipedia.org/wiki/Liebherr",
+    "https://www.liebherr.com/",
+    "https://my.liebherr.com/",
+    "https://www.constructionequipment.com/directory/company/10713382/liebherr-usa-co",
+    "https://go.liebherr.com/ch61xt",
+    "https://aerospace.liebherr.com/home",
+    "https://apps.home.liebherr.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "LIEBHERR 日本 導入",
+   "results": [
+    "https://www.liebherr.com/ja-jp/グループ/リープヘルについて/liebherr-worldwide/japan/liebherr-in-japan-4497146",
+    "https://www.liebherr.com/ja-jp/グループ/リープヘルについて/リープヘルについて-4496907",
+    "https://www.denzai.group/news/836/",
+    "https://www.liebherr.com/en-gb/group/about-liebherr/liebherr-worldwide/japan/liebherr-in-japan-4715399",
+    "https://www.liebherr.com/ja-jp/モバイルクレーンとクローラークレーン/クローラークレーン/lrクローラークレーン/lr-12500-1-0-4522468",
+    "https://www.liebherr.com/ja-jp/グループ/スタートページ-4496894",
+    "https://www.denzai.group/content/uploads/2024/04/JP_LR12500_20240425_fixed.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LIEBHERR 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.liebherr.com/ja-jp/冷蔵庫-冷凍庫/販売店検索-3641144",
+    "https://www.lwl-style.com/post-0000290/",
+    "http://www.shuttle-inc.jp/liebherr/",
+    "https://japan.ahk.de/ja/membership/member-directory/liebherr-japan-co.-ltd.",
+    "https://www.intac-sps.co.jp/brand/",
+    "https://sur.ly/i/intac-sps.co.jp/",
+    "https://www.intac-sps.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LIEBHERR Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/リープヘル",
+    "https://www.liebherr.com/ja-jp/グループ/リープヘルについて/liebherr-worldwide/japan/liebherr-in-japan-4497146",
+    "https://www.liebherr.com/en-us/group/about-liebherr/liebherr-worldwide/japan/liebherr-in-japan-3781874",
+    "https://japan.ahk.de/en/membership/member-directory/liebherr-japan-co.-ltd",
+    "https://www.intac-sps.co.jp/liebherr/",
+    "https://www.bloomberg.com/profile/company/5822765Z:JP",
+    "https://japan.ahk.de/ja/membership/member-directory/liebherr-japan-co.-ltd."
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LIEBHERR manufacturing customer case study",
+   "results": [
+    "https://crestcom.com/wp-content/uploads/2019/08/EN_Case-Study-Liebherr.pdf",
+    "https://www.casestudies.com/company/our-agency/case-study/liebherr-customer-case-study",
+    "https://www.casestudies.com/company/successflow/case-study/liebherr-customer-case-study",
+    "https://pimcore.com/en/customers/liebherr_c176241",
+    "https://www.ptc.com/en/case-studies/liebherr-earthmoving-product-development-transformation",
+    "https://www.theprojectgroup.com/en/case-study/microsoft-project-management-liebherr",
+    "https://www.liebherr.com/en-int/aerospace-and-transportation-systems/markets/commercial-aircraft/case-studies/a220-100/-300-7174890"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LIEBHERR white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://www.seoreseller.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LIEBHERR founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Liebherr",
+    "https://www.liebherr.com/en-us/group/about-liebherr/annual-reports/annual-report/facts-and-figures/facts-and-figures-9008973",
+    "https://www.liebherr.com/en-us/n/annual-report-2025-244864-3782185",
+    "https://pitchbook.com/profiles/company/91954-72",
+    "https://www.thecompanycheck.com/company/b/liebherr/z3xdm807m0p0qypza",
+    "https://www-assets.liebherr.com/media/bu-media/lhbu-corp/annual-report/annual-report-2023/pdf/facts-and-figures-2023.pdf",
+    "https://prospeo.io/c/liebherr-group-revenue"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com LIEBHERR",
+   "results": [
+    "https://note.com/sankituushin/n/n445edaa35354?hl=en",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com LIEBHERR",
+   "results": [
+    "https://x.com/LiebherrHomeUS",
+    "https://x.com/Liebherr",
+    "https://x.com/LiebherrGearTec",
+    "https://x.com/hashtag/Liebherr966",
+    "https://x.com/hashtag/LoveFreshIdeasLoveLiebherr?f=live",
+    "https://help.x.com/en",
+    "https://x.com/HydroviaEnergy/status/2127837252621566425"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com LIEBHERR",
+   "results": [
+    "https://www.linkedin.com/company/liebherr-usa",
+    "https://www.linkedin.com/company/liebherr",
+    "https://in.linkedin.com/company/liebherr",
+    "https://fr.linkedin.com/company/liebherr",
+    "https://uk.linkedin.com/jobs/view/sales-operations-support-manager-earthmoving-at-liebherr-group-4481320521",
+    "https://in.linkedin.com/jobs/view/junior-engineer-pcb-layout-bu-led-at-liebherr-tower-cranes-4457968237",
+    "https://mx.linkedin.com/jobs/view/lean-manufacturing-intern-at-liebherr-group-4494395128"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com LIEBHERR",
+   "results": [
+    "https://www.facebook.com/LiebherrUS/",
+    "https://www.facebook.com/LiebherrConstruction/",
+    "https://www.facebook.com/LiebherrAppliancesUS/",
+    "https://www.facebook.com/LiebherrMaritime/",
+    "https://www.facebook.com/LiebherrAppliancesAU/",
+    "https://www.facebook.com/LiebherrAustralia/",
+    "https://www.facebook.com/LiebherrAppliances/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LIEBHERR note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/藤原岳史",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://www.liebherr.com/ja-jp/グループ/リープヘルについて/会社のプロフィール/会社のプロフィール-4496909"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LIEBHERR X 投稿",
+   "results": [
+    "https://x.com/Liebherr",
+    "https://x.com/LiebherrGearTec",
+    "https://x.com/LH_Construction",
+    "https://my.liebherr.com/",
+    "https://x.com/Liebherr/media",
+    "https://x.com/Preciouslx10/status/2126558179844829328",
+    "https://xhozonx.com/?lang=zh-TW"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部32頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部32頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像1件／外部32頁・検索13回）"
+ }
+}

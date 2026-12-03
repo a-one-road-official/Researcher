@@ -1,0 +1,923 @@
+{
+ "name": "AFPT",
+ "aliases": [],
+ "context": "旧営業リスト｜Composite Forming / LATP｜未接触",
+ "researched_at": "2026-12-03T00:47:25.954735+00:00",
+ "official_url": "https://www.afpt.de/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "___ MACHINE BUILDING · PROCESS DEVELOPMENT",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "AFPT develops and manufactures tool heads and systems for the automated production of continuous-fiber-reinforced thermoplastic composites. Since 2003, we have been setting the standard for LATW/LATP process technology. From individual machines to integrated production lines.",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "EU REASEARCH PROJECTS",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "PROCESS DATA TRACEABILITY",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "AFPT offers process expertise that extends far beyond the equipment itself. We support our customers from the initial feasibility study through to the integrated production line—with a genuine understanding of the process, built on more than two decades of applied LATW development.",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Complete real-time control of temperature, pressure, and tension. All process data is automatically recorded for quality assurance purposes.",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Experience from initial development to research machines to industrial systems to large-scale series production.",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "In-situ consolidation during the ongoing process. No post-treatment, no expensive pressure vessels, no long cycle times.",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Complete Process Data Logging",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Prototype to Mass Production",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "The same core technology is used in R&D cells and in fully automated mass-production facilities.",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "A laser beam precisely heats the tape and substrate to the processing temperature",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "The pressure roller feeds the tape into place. The plastic bonds and sets within seconds.",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "The part leaves the machine fully consolidated - no post processing necessary.",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Essential to operating a LATW/LATP process is the software to control the equipment, as well as the process.",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "AFPT’s Control Center lets operators set and monitor key process parameters—including tape tension, consolidation pressure, and temperature—while displaying system feedback, infrared images, and temperature distribution for quality monitoring.",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "AFPT’s LATW/LATP process uses closed-loop infrared control to monitor tape and substrate temperatures and automatically adjust laser power and angle for target nip-point temperature and full matrix melt.",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "The adaptable post processor supports common robot, CNC, and gantry systems, converting part geometry into motion paths and control signals, including laser activation and tape cutting.",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "The digital process stores high-frequency measurements in an SQL database for online/offline quality control, limit warnings, trend and batch analysis, and ply- or part-level production reports.",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "RESEARCH AND DEVELOPMENT PROJECTS",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "AFPT's process technology is not just theory—it is the result of more than 15 completed and ongoing public research projects conducted in collaboration with industry partners and research institutions.",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "with mobile injection molding, the project utilizes resource-efficient material",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "MATERIAL & PROCESS QUALITY",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Avoid the occurrence of material-related defects during automated production by a quality analysis prior to tape laying to",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Consolidation thermoplastic process to outperform existing shielding flap on wings of large passenger aircraft in",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "in solutions for the (mass) production of",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "In 2000, Coert Kok visited a Boeing plant in St. Louis. What he saw there was not a mass-produced product, nor a mature process—but a promise: the laser-assisted fabrication of thermoplastic composite structures. A technology that hardly anyone in Europe knew about at the time, let alone used industrially.",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Kok recognized the potential immediately. What followed was more than two decades of groundwork—technological, organizational, and entrepreneurial—that has culminated today in AFPT GmbH: the world’s leading manufacturer of machines for laser-assisted tape laying and winding of thermoplastic composites.",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "AFPT deliberately chose a different path: not thermosets, but thermoplastics. Not autoclaves, but in-situ consolidation. Not manual post-processing, but fully automated processes.",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "to develop a closed-loop control system for the laser technology—a crucial step toward precisely and reproducibly controlling the process temperature at the melting point. In 2006, Patrick Kölzer tested the",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "for laser-assisted tape laying in Aachen. It proved that the technology worked.",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "was founded in Dörth (Rhineland-Palatinate) by Patrick Kölzer, Coert Kok, and Frank Rittenbruch—now as a German company with a clear focus on mechanical engineering and process development.",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "into operation at the Dörth site. This marked the beginning of a systematic build-up of process expertise, which remains the foundation of AFPT technology to this day.",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": ". AFPT was now no longer just a developer, but a machine manufacturer. The technology left the company’s own laboratory and was transferred to university and industrial research environments—an important step toward legitimizing and spreading the process.",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "the first innovative concepts for manufacturing pressure vessels",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "first integration of multiple laser-assisted winding heads into a continuous-tube winding system",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": ". Multi-spindle systems enabled true mass-production speeds for the first time—a unique selling point that clearly set AFPT apart from competitors who continued to rely on single-head architectures.",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "2017–2022: From Prototype to Production Machine",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "turnkey projects for continuous winding machines for offshore applications",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "—complete, turnkey production systems for demanding industrial customers. This was followed in 2018 by the",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "first prototype of an automated winding system",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "The first automated production machines were sold to industrial partners",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": ". The technology had reached the level of maturity required for use in series production. At this point, other market players also began to intensify their laser AFP activities: Electroimpact introduced its Variable Spot Size Laser (VSSL) AFP technology, which promised a new level of precision for thermoplastic processing.",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "to spin off the contract manufacturing business into an independent unit. The logic behind this is clear: AFPT remains a machine manufacturer and technology developer. Alformet assumes the role of manufacturing partner—leveraging privileged access to AFPT machines and process know-how to produce CFR-TP tubes and profiles for customers in the aerospace, automotive, and industrial sectors.",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Today, as sustainability, recyclability, and production efficiency become decisive competitive factors, the market is ready for what AFPT has been building from the very beginning: a fully automated, autoclave-free production of continuous-fiber-reinforced thermoplastic structures with integrated online quality control.",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "For companies that now want to invest in thermoplastic composite structures without having to set up their own production line, Alformet—as an AFPT subsidiary—offers direct access to this technology—as a manufacturing partner, not as a machine builder.",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Alformet GmbH founded to take over AFPT's contract production business",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "First automated production machines sold to industrial partners",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "First prototype for automated winding system developed",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Turnkey projects for further endless winding machines for offshore applications delivered",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "and AFP certification as a domestic credential distinguishes competent financial planners who constantly improve knowledge and skills through continuing education. AFP certification is also the first step towards eligibility to obtain CFP",
+    "url": "https://www.jafp.or.jp/eng/certifications/afp_cert/",
+    "pass": 3
+   },
+   {
+    "quote": "AFP certificants are required to have fundamental interview skills needed to assist clients in creating a financial plan, and have the knowledge to implement the plan.",
+    "url": "https://www.jafp.or.jp/eng/certifications/afp_cert/",
+    "pass": 3
+   },
+   {
+    "quote": "AFP certificants are required to possess appropriate education and knowledge as professionals to serve the society.",
+    "url": "https://www.jafp.or.jp/eng/certifications/afp_cert/",
+    "pass": 3
+   },
+   {
+    "quote": "General Principles of Financial Planning",
+    "url": "https://www.jafp.or.jp/eng/certifications/afp_cert/",
+    "pass": 3
+   },
+   {
+    "quote": "There is no age limit to attend the AFP certification program or sitting for the AFP certification examination, however, an applicant is required to submit the proof of the completion of required education, or equivalent academic achievement.",
+    "url": "https://www.jafp.or.jp/eng/certifications/afp_cert/",
+    "pass": 3
+   },
+   {
+    "quote": "The AFP certification program course must be a minimum of one month long for both in-class and distance learning, however, one is required to complete the course within one year after starting it. The duration and credit hours differ at each registered educational institution.",
+    "url": "https://www.jafp.or.jp/eng/certifications/afp_cert/",
+    "pass": 3
+   },
+   {
+    "quote": "A candidate is required to pass the 2nd-grade Certified Skilled Professional of Financial Planning examination. The exam consists of a two-hour knowledge-based and a 90-minute practice-skill examinations. The costs are 4,200 yen and 4,500 yen respectively.",
+    "url": "https://www.jafp.or.jp/eng/certifications/afp_cert/",
+    "pass": 3
+   },
+   {
+    "quote": "AFP certification examination (the 2nd-grade Certified Skilled Professional of Financial Planning examination)",
+    "url": "https://www.jafp.or.jp/eng/certifications/afp_cert/",
+    "pass": 3
+   },
+   {
+    "quote": "A candidate is required to sign an agreement to adhere to the JAFP Bylaws, the Ethical Principles, and the Rules of Conduct.",
+    "url": "https://www.jafp.or.jp/eng/certifications/afp_cert/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "AFPT develops and manufactures tool heads and systems for the automated production of continuous-fiber-reinforced thermoplastic composites. Since 2003, we have been setting the standard for LATW/LATP process technology. From individual machines to integrated production lines.",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "AFPT offers process expertise that extends far beyond the equipment itself. We support our customers from the initial feasibility study through to the integrated production line—with a genuine understanding of the process, built on more than two decades of applied LATW development.",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Experience from initial development to research machines to industrial systems to large-scale series production.",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Development and manufacturing at the Dörth facility delivered worldwide. Short distances, direct points of contact, EU supply chain.",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "AFPT’s Control Center lets operators set and monitor key process parameters—including tape tension, consolidation pressure, and temperature—while displaying system feedback, infrared images, and temperature distribution for quality monitoring.",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Highly productive, cost-effective manufacturing of 3D metal/CFRT multi-material components using automated laser patterning and tape layup.",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Development of worldwide first automated turnkey manufacturing",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing of an in-situ consolidated",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Are you interesting in purchasing a machine and need prototypes? Or do you only want parts and need a contract manufacturer using AFPT's equipment?",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "is the manufacturing spin-off of AFPT for you manufacturing needs. From prototypes to large-scale production, directly from the factory in Dörth.",
+    "url": "https://www.afpt.de/",
+    "pass": 1
+   },
+   {
+    "quote": "In 2000, Coert Kok visited a Boeing plant in St. Louis. What he saw there was not a mass-produced product, nor a mature process—but a promise: the laser-assisted fabrication of thermoplastic composite structures. A technology that hardly anyone in Europe knew about at the time, let alone used industrially.",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Kok recognized the potential immediately. What followed was more than two decades of groundwork—technological, organizational, and entrepreneurial—that has culminated today in AFPT GmbH: the world’s leading manufacturer of machines for laser-assisted tape laying and winding of thermoplastic composites.",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "2008–2013: From Research Machine to Industrial Application",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": ". AFPT was now no longer just a developer, but a machine manufacturer. The technology left the company’s own laboratory and was transferred to university and industrial research environments—an important step toward legitimizing and spreading the process.",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "the first innovative concepts for manufacturing pressure vessels",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "—complete, turnkey production systems for demanding industrial customers. This was followed in 2018 by the",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "The first automated production machines were sold to industrial partners",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "to spin off the contract manufacturing business into an independent unit. The logic behind this is clear: AFPT remains a machine manufacturer and technology developer. Alformet assumes the role of manufacturing partner—leveraging privileged access to AFPT machines and process know-how to produce CFR-TP tubes and profiles for customers in the aerospace, automotive, and industrial sectors.",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "What sets AFPT apart from other AFP machine manufacturers?",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "For companies that now want to invest in thermoplastic composite structures without having to set up their own production line, Alformet—as an AFPT subsidiary—offers direct access to this technology—as a manufacturing partner, not as a machine builder.",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "First automated production machines sold to industrial partners",
+    "url": "https://www.afpt.de/about-us",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "AFP Certification | Japan Assosiation for Financial Planners",
+    "url": "https://www.jafp.or.jp/eng/certifications/afp_cert/",
+    "pass": 3
+   },
+   {
+    "quote": ", and AFFILIATED FINANCIAL PLANNER (spelled in Japanese Katakana characters)",
+    "url": "https://www.jafp.or.jp/eng/certifications/afp_cert/",
+    "pass": 3
+   },
+   {
+    "quote": "are registered trademarks of the Japan Association for Financial Planners.",
+    "url": "https://www.jafp.or.jp/eng/certifications/afp_cert/",
+    "pass": 3
+   },
+   {
+    "quote": "AFFILIATED FINANCIAL PLANNER(spelled in Japanese Katakana characters)",
+    "url": "https://www.jafp.or.jp/eng/certifications/afp_cert/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AFPT GmbH: Automated Thermoplastic Composite Systems — AFPT GmbH: Automated Thermoplastic Composite Systems AFPT GmbH https://www.afpt.de",
+    "url": "https://www.afpt.de/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Cashury on X: \"IC, IP, AFPT ™, CFP® คืออะไร? มาทำความรู้จักกับ ... Cashury on X: \"IC, IP, AFPT ™, CFP® คืออะไร? มาทำความรู้จักกับ ... X https://x.com > @Cashury_",
+    "url": "https://x.com/Cashury_/status/1971834133384253951",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "AFPT GmbH - LinkedIn AFPT GmbH - LinkedIn LinkedIn https://de.linkedin.com > afpt-gmbh",
+    "url": "https://de.linkedin.com/company/afpt-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "AFPT - Le Club Phase I - LinkedIn AFPT - Le Club Phase I - LinkedIn LinkedIn https://fr.linkedin.com > company > a...",
+    "url": "https://fr.linkedin.com/company/association-fran%C3%A7aise-de-pharmacologie-translationnelle-afpt",
+    "pass": 3
+   },
+   {
+    "quote": "Understanding Airflow Pattern Test ( AFPT ) for Cleanrooms Understanding Airflow Pattern Test ( AFPT ) for Cleanrooms LinkedIn https://www.linkedin.com > posts > sr...",
+    "url": "https://www.linkedin.com/posts/sreelakshmi-p-597a50219_afpt-smokestudy-pharma-activity-7389526090337353728-oAFx",
+    "pass": 3
+   },
+   {
+    "quote": "AFPT Fibre Furn - LinkedIn AFPT Fibre Furn - LinkedIn LinkedIn Australia https://au.linkedin.com > afpt",
+    "url": "https://au.linkedin.com/company/afpt",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "AFPT | Kochi - Facebook AFPT | Kochi - Facebook Facebook https://www.facebook.com > ... > Recruiter",
+    "url": "https://www.facebook.com/defenceaim/",
+    "pass": 3
+   },
+   {
+    "quote": "AFPT International (@ afpt .io) - Facebook AFPT International (@ afpt .io) - Facebook Facebook https://www.facebook.com > ... > Education website",
+    "url": "https://www.facebook.com/afpt.io/",
+    "pass": 3
+   },
+   {
+    "quote": "AFPT Institute - Facebook AFPT Institute - Facebook Facebook https://www.facebook.com > ... > Recruiter",
+    "url": "https://www.facebook.com/p/AFPT-Institute-100079455105701/",
+    "pass": 3
+   },
+   {
+    "quote": "AFPT Armed Forces Pre-Recruitment Training Across 25 ... AFPT Armed Forces Pre-Recruitment Training Across 25 ... Facebook https://www.facebook.com > ... > AFPT > Videos",
+    "url": "https://www.facebook.com/defenceaim/videos/you-r-dream-our-missionjoin-armed-forces-pre-recruitment-training-afpt-shaping-t/1126019493745603/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.afpt.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afpt.de/about-us",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.corning.com/jp/jp/about-us/news-events/news-releases/2023/advanced-flow-reactors_afpt_helps_speed_creation_of_future_medicines2.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.noblelight.com/jp/etc/uv_ir_flash_academy/webinars/webinar_addcomposite_excelitas_jp.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mhi.com/jp/technology/review/pdf/624/624090.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://apfr.jp/?from=brand",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afp-japan.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sompo-japan.co.jp/agent/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://labosoltech.com/products/afp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://xn--6oqv20bx8erncw47a.com/shops/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.afp.com/en/external-communications/fpt-surpasses-y100-billion-japan-revenue-marking-new-phase-growth",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jafp.or.jp/eng/certifications/afp_cert/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mofa.go.jp/policy/environment/afp/index.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961Xshm0fOBEvUDQnoctfES4MxLOXXFokJVcosfgxm_uxUQEdDBM",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://appliedmfg.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factory-twin.com/casestudies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://markforged.com/resources/case-studies/u-s-air-force-cannon-air-force-base",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/association-for-financial-professionals",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.apqc.org/resources/benchmarking/open-standards-benchmarking/measures/number-finance-function-ftes-1-billion",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://afpglobal.org/news/fundraising-effectiveness-project-reports-strongest-revenue-growth-five-years-even-fewer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://factcheck.afp.com/about-afp",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Cashury_/status/1971834133384253951",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/afpt-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/company/association-fran%C3%A7aise-de-pharmacologie-translationnelle-afpt",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/sreelakshmi-p-597a50219_afpt-smokestudy-pharma-activity-7389526090337353728-oAFx",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://au.linkedin.com/company/afpt",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/defenceaim/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/afpt.io/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/AFPT-Institute-100079455105701/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/defenceaim/videos/you-r-dream-our-missionjoin-armed-forces-pre-recruitment-training-afpt-shaping-t/1126019493745603/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "AFPT 日本 導入",
+   "results": [
+    "https://www.corning.com/jp/jp/about-us/news-events/news-releases/2023/advanced-flow-reactors_afpt_helps_speed_creation_of_future_medicines2.html",
+    "https://www.noblelight.com/jp/etc/uv_ir_flash_academy/webinars/webinar_addcomposite_excelitas_jp.html",
+    "https://www.mhi.com/jp/technology/review/pdf/624/624090.pdf",
+    "https://www.apothekefragrance.jp/",
+    "https://asahi-photoproducts.com/ja/products/asahi-flexo-plates",
+    "http://www.sunwa-trading.co.jp/info/afpautomated-fiber-placement-%E3%83%86%E3%83%BC%E3%83%97%E3%83%AF%E3%82%A4%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E8%A3%85%E7%BD%AE%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E9%96%8B%E5%A7%8B/",
+    "https://www.itcmt.co.jp/products/2017/07/afp.html",
+    "https://fptsoftware.jp/",
+    "https://www.jafp.or.jp/",
+    "https://www.marketresearchintellect.com/ja/blog/ensuring-quality-and-reliability-the-rise-of-automatic-flying-probe-testers-in-pharma-electronics/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "AFPT 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.afp-japan.co.jp/",
+    "https://map-agent.sompo-japan.jp/detail/B3924000/",
+    "https://labosoltech.com/products/afp/",
+    "https://xn--6oqv20bx8erncw47a.com/shops/",
+    "https://tenshoku.mynavi.jp/list/o111/pa1_pa2/kwAFP/",
+    "https://www.cosmobio.co.jp/product/detail/anti-afp-antibody-pgi.asp?entry_id=34654",
+    "https://compalyze.co.jp/company/2012701005092",
+    "https://millboard.info/introduction_our_company/",
+    "https://alpc.tokyo/pages/business-d2c"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "AFPT Japan",
+   "results": [
+    "https://www.afp.com/en/external-communications/fpt-surpasses-y100-billion-japan-revenue-marking-new-phase-growth",
+    "https://www.jafp.or.jp/eng/certifications/afp_cert/",
+    "https://www.afpt.de/",
+    "https://www.mofa.go.jp/policy/environment/afp/index.html",
+    "https://www.afp.com/en/agency/inside-afp/press-release/afp-moves-bureau-japan",
+    "https://www.linkedin.com/pulse/afp-atl-machines-market-us-japan-korea-europe-analysis-ridyf",
+    "https://tp-composites.com/wp-content/uploads/sites/3/2018/01/AFPT_general_information.pdf",
+    "https://afpglobal.org/",
+    "https://www.afp-japan.co.jp/",
+    "https://jp.linkedin.com/company/afpt-gmbh"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "AFPT manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961Xshm0fOBEvUDQnoctfES4MxLOXXFokJVcosfgxm_uxUQEdDBM",
+    "https://appliedmfg.com/case-studies/",
+    "https://www.factory-twin.com/casestudies",
+    "https://markforged.com/resources/case-studies/u-s-air-force-cannon-air-force-base",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.advantech.com/en-us/resources/case-study/explore-success-stories-for-smart-manufacturing",
+    "https://f7i.ai/case-studies",
+    "https://www.epicor.com/en-us/blog/technology-and-data/manufacturing-case-study/",
+    "https://www.ptc.com/en/case-studies?srsltid=AY6E9626g6-R7VLlQpR7x8bpnfkN59oPtMmuDjh1OI7LIb0Ex-KSEssK",
+    "https://www.afpt.de/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "AFPT white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://customgpt.ai/white-label-software-to-resell/",
+    "https://www.corpnet.com/partners/how-it-works/",
+    "https://www.nuwebgroup.com/blog/entrepreneur/everything-you-need-to-know-about-white-label-reseller-programs",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://omc.cloud/partners-program",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "AFPT founded funding employees revenue",
+   "results": [
+    "https://www.linkedin.com/company/association-for-financial-professionals",
+    "https://www.apqc.org/resources/benchmarking/open-standards-benchmarking/measures/number-finance-function-ftes-1-billion",
+    "https://afpglobal.org/news/fundraising-effectiveness-project-reports-strongest-revenue-growth-five-years-even-fewer",
+    "https://factcheck.afp.com/about-afp",
+    "https://growjo.com/company/Association_of_Fundraising_Professionals_(AFP-Global)",
+    "https://www.youtube.com/watch?v=AfP-wuR1Ce4",
+    "https://grants.ccat.us/s/funding-program/a1uPd00000iLdQ1IAK/apprenticeship-funding-program-afp",
+    "https://www.financialprofessionals.org/about/who-we-are/afp-subject-matter-experts",
+    "https://en.wikipedia.org/wiki/Americans_for_Prosperity",
+    "https://prospeo.io/c/american-friends-of-the-phelophepa-train-afpt-revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com AFPT",
+   "results": [
+    "https://note.com/hannou_univ/n/nde96f700f2ae",
+    "https://note.com/ozappa/n/ne9d1871307d1",
+    "https://note.com/waitinglist/n/n5f193935a917",
+    "https://note.com/visionarywork/n/nc594747a5051",
+    "https://note.com/waitinglist/n/n5f193935a917/comments",
+    "https://note.com/fit_pony7497/n/n3ebb1bfb3601",
+    "https://note.com/waitinglist/n/n2ffa1f1f4869",
+    "https://note.com/waitinglist/n/n2ffa1f1f4869/comments",
+    "https://note.com/shicci/n/n41b3254c32c1",
+    "https://note.com/dashboard"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com AFPT",
+   "results": [
+    "https://x.com/Cashury_/status/1971834133384253951",
+    "https://x.com/Krungthai_Care/status/2050440147364463059",
+    "https://x.com/whitechickpink/status/2013609457750811006",
+    "https://x.com/D_ganger_69/status/2125166009644720350",
+    "https://x.com/Eig_Banphot/status/2125589368660463682",
+    "https://x.com/Eig_Banphot/status/2127933194905465116",
+    "https://x.com/Eig_Banphot/status/2126824561031414036",
+    "https://x.com/Eig_Banphot/status/2127524371124391961",
+    "https://x.com/Eig_Banphot/status/2126079433639612746",
+    "https://x.com/AdamFretwellPT"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com AFPT",
+   "results": [
+    "https://de.linkedin.com/company/afpt-gmbh",
+    "https://fr.linkedin.com/company/association-fran%C3%A7aise-de-pharmacologie-translationnelle-afpt",
+    "https://www.linkedin.com/posts/sreelakshmi-p-597a50219_afpt-smokestudy-pharma-activity-7389526090337353728-oAFx",
+    "https://au.linkedin.com/company/afpt",
+    "https://www.linkedin.com/company/american-friends-of-the-phelophepa-train-afpt-",
+    "https://www.linkedin.com/in/nongnapat-piyachotisukit",
+    "https://www.linkedin.com/posts/association-fran%C3%A7aise-de-pharmacologie-translationnelle-afpt_afpt-eufemed-earlyclinicaldevelopment-activity-7407447040953196544-tbEj",
+    "https://th.linkedin.com/in/nat-kasaemakaravipas-afpt-mdrt-3181a082",
+    "https://sg.linkedin.com/in/krisakorn-klongsungsorn-afpt%E2%84%A2-2020a015b",
+    "https://www.linkedin.com/company/afpt10"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com AFPT",
+   "results": [
+    "https://www.facebook.com/defenceaim/",
+    "https://www.facebook.com/afpt.io/",
+    "https://www.facebook.com/p/AFPT-Institute-100079455105701/",
+    "https://www.facebook.com/defenceaim/videos/you-r-dream-our-missionjoin-armed-forces-pre-recruitment-training-afpt-shaping-t/1126019493745603/",
+    "https://www.facebook.com/AFPTinternational/",
+    "https://www.facebook.com/100079455105701/about/",
+    "https://www.facebook.com/defenceaim/posts/you-r-dream-our-missionjoin-armed-forces-pre-recruitment-training-afpt-shaping-t/1531147445701617/",
+    "https://www.facebook.com/defenceaim/posts/%EF%B8%8F-afpt-airforce-udaan-batch-admission-started-dreaming-of-a-career-in-the-indian/1513113217505040/",
+    "https://www.facebook.com/AFPT.no/",
+    "https://www.facebook.com/afptonline.org/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "AFPT note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://note.com/firebrand",
+    "https://note.com/sadaaki",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "AFPT X 投稿",
+   "results": [
+    "https://x.com/AFP",
+    "https://afpos.togetter.com/",
+    "https://www.afpbb.com/articles/-/3522690",
+    "https://note.com/sane_mink364/n/n8b39cb26eea8",
+    "https://www.tokyo-np.co.jp/article/531683",
+    "https://www.bbc.com/japanese/52844958",
+    "https://www.donga.com/jp/article/all/20230805/4336870/1",
+    "https://x.com/afpt_info",
+    "https://www.instagram.com/afpt_official/",
+    "https://www.afpt.de/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部32頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部32頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部32頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部32頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部32頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部32頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部32頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部32頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部32頁・検索12回）"
+ }
+}

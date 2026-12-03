@@ -1,0 +1,931 @@
+{
+ "name": "Benz GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-03T00:54:02.005416+00:00",
+ "official_url": "https://www.benztooling.com/en/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "world of metal products",
+    "url": "https://www.benztooling.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "world of wood products",
+    "url": "https://www.benztooling.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "You process other materials or need an individual solution?",
+    "url": "https://www.benztooling.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Together with our customers, we play a decisive role in shaping machine tooling technology in the field of metal, wood and composite processing.",
+    "url": "https://www.benztooling.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "YouTube Video blocked due to",
+    "url": "https://www.benztooling.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Driven by innovation. Defined by precision. Welcome to BENZ Tooling!",
+    "url": "https://www.benztooling.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Thanks to the BENZ 5-axis heads, we achieve the highest precision with maxed-out dynamics. The power density of these heads plays a crucial role, especially during large-scale casting operations. The compact design and high rigidity ensure that we can deliver consistent quality even during long machining cycles.",
+    "url": "https://www.benztooling.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "With BENZ angle heads, we can now machine a component with hard-to-reach places directly on one machine. Our throughput times are shorter, productivity is higher. A real, sustainable added value for us.",
+    "url": "https://www.benztooling.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Andreas Lang, Head of Product Management, DMG Mori, Pfronten",
+    "url": "https://www.benztooling.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Volker Manz, Head of Production, STÖBER Antriebstechnik GmbH + Co.KG",
+    "url": "https://www.benztooling.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Simply Great! Thanks to BENZ Tooling, we are now able to optimize our production processes and tailor them to the needs of our customers. A real benefit that sustainably secures and improves our production.",
+    "url": "https://www.benztooling.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "We made the right decision: after two years of operation in a continuous production cycle we see no backlash or wear marks and are still accurate in processing – a crucial fact for us.",
+    "url": "https://www.benztooling.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "BENZ Tooling has very good solutions for equipping HAAS lathes with tool holders. We purchased a set of driven toolholders for our lathe more than two years ago. The high quality of BENZ products is outstanding and allows us to completely fulfill our customers' orders.",
+    "url": "https://www.benztooling.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "BENZ Tooling offers a wide range of products that are used in all major metalworking and composites processing industries.",
+    "url": "https://www.benztooling.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether used for high-precision work in the medical technology, engine block machining in the automotive industry, drilling in airplane engines or with limited space: there is the perfect BENZ tool for every industry and every application.",
+    "url": "https://www.benztooling.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Economically process wood and composites: we provide angle heads and other units for drilling, milling, sawing, moulding, sanding, cutting, chiseling, brushing and other special applications.",
+    "url": "https://www.benztooling.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "これらのクッキーによって当社およびサービスプロバイダー（例えば、Piwik PROービスなど）は、お客様が当社のウェブサイトと交わした通信に関する情報および統計データを入手して評価できるようになり、こうして得られた結果を用いて当社のウェブサイトを最適化できるようになります",
+    "url": "https://www.homag.com/ja/%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E6%83%85%E5%A0%B1/%E8%A3%BD%E9%80%A0%E6%8B%A0%E7%82%B9%E6%83%85%E5%A0%B1/benz-tooling-haslach",
+    "pass": 3
+   },
+   {
+    "quote": "その他、第三者プロバイダーのマーケティングクッキーは、他者のウェブサイト上での弊社の広告表示の効果を計測することに役立ちます（例えばGoogle Ads）",
+    "url": "https://www.homag.com/ja/%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E6%83%85%E5%A0%B1/%E8%A3%BD%E9%80%A0%E6%8B%A0%E7%82%B9%E6%83%85%E5%A0%B1/benz-tooling-haslach",
+    "pass": 3
+   },
+   {
+    "quote": "Company Profile Benz Werkzeugsysteme",
+    "url": "https://processing-wood.com/manufacturers/benz",
+    "pass": 3
+   },
+   {
+    "quote": "The company BENZ Tooling Systems is specialized in CNC-units technology. As a technology leader, the company acts as a partner to machine manufacturers and users in the wood, composite and metal processing industries. BENZ guarantees longevity, low-noise operation, user-friendliness and the highest precision of its own products.",
+    "url": "https://processing-wood.com/manufacturers/benz",
+    "pass": 3
+   },
+   {
+    "quote": "With its wide range of services, BENZ supports its customers worldwide rapidly and reliably, e.g. with express repairs, preventive maintenance and \"crash packages\" that include customer-specific consumable parts and customized parts for the units.",
+    "url": "https://processing-wood.com/manufacturers/benz",
+    "pass": 3
+   },
+   {
+    "quote": "Benz offers in summary the following products and technical solutions:",
+    "url": "https://processing-wood.com/manufacturers/benz",
+    "pass": 3
+   },
+   {
+    "quote": "Representatives in your location",
+    "url": "https://processing-wood.com/manufacturers/benz",
+    "pass": 3
+   },
+   {
+    "quote": "Guangzhou Locus Technology Application Private Limited",
+    "url": "https://processing-wood.com/manufacturers/benz",
+    "pass": 3
+   },
+   {
+    "quote": "biuro@elprofserwis.pl",
+    "url": "https://processing-wood.com/manufacturers/benz",
+    "pass": 3
+   },
+   {
+    "quote": "Facebook Ads templates",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": "AI prompt library & Guides",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": "Product documentation",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": "How a popular German home improvement online shop used Windsor.ai to integrate multi-channel data for product-level ROAS measurement and data-driven budget optimization across EU markets.",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": "Unified ROAS view across multiple marketing channels",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": "across 100,000+ products.",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": "Implemented real-time, product-level performance tracking",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": "like price-comparison websites and increased investment in them.",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": "Benz24 is one of Germany’s leading online retailers in the construction and home improvement industry that offers over 100,000 products for professionals and DIY consumers. The company is the e-commerce division of Benz GmbH & Co. KG Baustoffe, founded back in 1919, and has operations across Germany, Austria, Switzerland, and France.",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": "As Benz24 significantly scaled across Europe, so did the complexity of managing their performance data across diverse marketing channels—including",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": "Google Ads, social, retargeting, email, affiliates,",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": "Benz24’s marketing team strived to achieve cross-channel ROAS visibility to make smarter budget decisions, but they’ve faced the following pitfalls:",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": "Affiliate and programmatic spend was",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": ", especially at the product and regional levels.",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": "Benz24 partnered with Windsor.ai to bring its fragmented data into a unified data infrastructure. The project focused on building a centralized, scalable, and real-time data integration layer, using Windsor.ai’s ELT connectors.",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": "from all major ad and affiliate platforms (Google Ads, Meta, Retargeting, Email, etc.)",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": "for programmatic and comparison shopping networks",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": "✅ Got a holistic performance view with the possibility to filter results by country, product, and campaign type",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": ": Google Ads, Meta, Affiliate Networks, Retargeting, Email.",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": ": Product-level reporting and campaign dashboards refresh automatically.",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": "previously undervalued channels,",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": "identifying that affiliate and price comparison sites were driving the most impact.",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": "deep product-level insights for over 100,000 items",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": "after shifting the budget to high-performing sources like price comparison sites.",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": "With Windsor.ai, Benz24 moved from fragmented marketing reports to a centralized, always up-to-date source of truth. The company can now:",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": "Benz is a staffing provider offering individualized and rapid personnel solutions.",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   },
+   {
+    "quote": "Staffing and Recruiting",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   },
+   {
+    "quote": "Retail staffing and training services",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   },
+   {
+    "quote": "Offshore staffing service providers",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   },
+   {
+    "quote": "Employee onboarding agencies",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   },
+   {
+    "quote": "Workforce accommodation providers",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   },
+   {
+    "quote": "<img src=\"https://revenuebase.ai/companies/profiles/benz-personal/recognition-companies-design-temporary-staffing-agencies-germany-20261105-71ed4745683ee73eb8c8869549ea294b8f73fadf1c162888b4433bec089ef411.svg\" alt=\"Benz Gmbh Personaldienstleistungen listed #7 on Design temporary staffing agencies, November 5, 2026\" width=\"220\" height=\"319\" style=\"max-width:100%;height:auto;\" />",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   },
+   {
+    "quote": "RevenueBase prepared this profile from",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   },
+   {
+    "quote": "Help keep this profile accurate",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   },
+   {
+    "quote": "Explore company profiles →",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "BENZ Tooling is one of the world's leading manufacturers and suppliers of components and systems for tool and machine tooling technology for all industries.",
+    "url": "https://www.benztooling.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Karlheinz Rötter, Master manufacturing, Maschinenfabrik Seydelmann KG",
+    "url": "https://www.benztooling.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether used for high-precision work in the medical technology, engine block machining in the automotive industry, drilling in airplane engines or with limited space: there is the perfect BENZ tool for every industry and every application.",
+    "url": "https://www.benztooling.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "The company BENZ Tooling Systems is specialized in CNC-units technology. As a technology leader, the company acts as a partner to machine manufacturers and users in the wood, composite and metal processing industries. BENZ guarantees longevity, low-noise operation, user-friendliness and the highest precision of its own products.",
+    "url": "https://processing-wood.com/manufacturers/benz",
+    "pass": 3
+   },
+   {
+    "quote": "Benz24 Case Study | Windsor.ai",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study – Benz24",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": "Download Benz24 Case Study as PDF",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@nbk1560.com",
+    "url": "https://processing-wood.com/manufacturers/benz",
+    "pass": 3
+   },
+   {
+    "quote": "Google Ads, social, retargeting, email, affiliates,",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": "from all major ad and affiliate platforms (Google Ads, Meta, Retargeting, Email, etc.)",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": ": Google Ads, Meta, Affiliate Networks, Retargeting, Email.",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Solution partner program",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": "Design temporary staffing agencies",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   },
+   {
+    "quote": "Remote accounting staffing agencies",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   },
+   {
+    "quote": "Broadcast staffing agencies",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   },
+   {
+    "quote": "Employee onboarding agencies",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   },
+   {
+    "quote": "Delivery driver staffing agencies",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   },
+   {
+    "quote": "Financial reporting temporary agencies",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   },
+   {
+    "quote": "Demand planning staffing agencies",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   },
+   {
+    "quote": "Remote ux staffing agencies",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   },
+   {
+    "quote": "Airport operations staffing agencies",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   },
+   {
+    "quote": "Collections staffing agencies",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   },
+   {
+    "quote": "#7 Design temporary staffing agencies · Germany",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   },
+   {
+    "quote": "#7 Remote accounting staffing agencies · Germany",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   },
+   {
+    "quote": "#7 Design temporary staffing agencies",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   },
+   {
+    "quote": "<a href=\"https://revenuebase.ai/companies/design-temporary-staffing-agencies/germany\" target=\"_blank\" rel=\"nofollow noopener\">",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   },
+   {
+    "quote": "<img src=\"https://revenuebase.ai/companies/profiles/benz-personal/recognition-companies-design-temporary-staffing-agencies-germany-20261105-71ed4745683ee73eb8c8869549ea294b8f73fadf1c162888b4433bec089ef411.svg\" alt=\"Benz Gmbh Personaldienstleistungen listed #7 on Design temporary staffing agencies, November 5, 2026\" width=\"220\" height=\"319\" style=\"max-width:100%;height:auto;\" />",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "hard to match with revenue",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": "This operational clarity is now a core part of Benz24’s digital strategy, supporting its continued growth across Europe.",
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "pass": 3
+   },
+   {
+    "quote": "Benz Gmbh Personaldienstleistungen: Company Overview, Services & Contacts | RevenueBase",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   },
+   {
+    "quote": ", supplied through RevenueBase.",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   },
+   {
+    "quote": "Supported appearances on published RevenueBase lists, including available memberships beyond displayed rankings.",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   },
+   {
+    "quote": "<a href=\"https://revenuebase.ai/companies/design-temporary-staffing-agencies/germany\" target=\"_blank\" rel=\"nofollow noopener\">",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   },
+   {
+    "quote": "<img src=\"https://revenuebase.ai/companies/profiles/benz-personal/recognition-companies-design-temporary-staffing-agencies-germany-20261105-71ed4745683ee73eb8c8869549ea294b8f73fadf1c162888b4433bec089ef411.svg\" alt=\"Benz Gmbh Personaldienstleistungen listed #7 on Design temporary staffing agencies, November 5, 2026\" width=\"220\" height=\"319\" style=\"max-width:100%;height:auto;\" />",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   },
+   {
+    "quote": "RevenueBase prepared this profile from",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   },
+   {
+    "quote": "and RevenueBase company data. These source records were retrieved on November 21, 2026. AI helped summarize these sources, with a separate automated check against the source text completed on November 22, 2026. Directory positions use company-contact counts from separate saved list snapshots dated September 27, 2026, November 4, 2026, November 5, 2026 and November 6, 2026.",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Success stories of our customers — Success stories of our customers BENZ GmbH Werkzeugsysteme https://www.benztooling.com > metal",
+    "url": "https://www.benztooling.com/en/metal/applications/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Success stories from customers — Success stories from customers BENZ GmbH Werkzeugsysteme https://www.benztooling.com > wood",
+    "url": "https://www.benztooling.com/en/wood/applications/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "BENZ Moulder: more flexible than with a brush machine — BENZ Moulder: more flexible than with a brush machine BENZ GmbH Werkzeugsysteme https://www.benztooling.com > wood",
+    "url": "https://www.benztooling.com/en/wood/applications/case-studies/moulder-hoffmann-ladenbau",
+    "pass": 3
+   },
+   {
+    "quote": "Privacy policy - BENZ GmbH Werkzeugsysteme — Privacy policy - BENZ GmbH Werkzeugsysteme BENZ GmbH Werkzeugsysteme https://www.benztooling.com > priva...",
+    "url": "https://www.benztooling.com/en/privacy-policy",
+    "pass": 3
+   },
+   {
+    "quote": "Rolf Benz GmbH & Co. KG, Nagold – Datenschutz / Data ... — Rolf Benz GmbH & Co. KG, Nagold – Datenschutz / Data ... Rolf Benz https://www.rolf-benz.com > pages",
+    "url": "https://www.rolf-benz.com/pages/datenschutz/en/datenschutz_englisch/",
+    "pass": 3
+   },
+   {
+    "quote": "Benz Gmbh Personaldienstleistungen - RevenueBase — Benz Gmbh Personaldienstleistungen - RevenueBase RevenueBase https://revenuebase.ai > benz-personal",
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Mercedes- Benz Connectivity Services GmbH | LinkedIn Mercedes- Benz Connectivity Services GmbH | LinkedIn LinkedIn Ghana https://gh.linkedin.com > company",
+    "url": "https://gh.linkedin.com/company/mercedes-benz_connectivity_services_gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Mercedes- Benz Customer Solutions GmbH | LinkedIn Mercedes- Benz Customer Solutions GmbH | LinkedIn LinkedIn https://de.linkedin.com > company",
+    "url": "https://de.linkedin.com/company/mercedes-benz-customer-solutions-gmbh",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Benz GmbH Personaldienstleistungen | Kirchheim unter Teck Benz GmbH Personaldienstleistungen | Kirchheim unter Teck Facebook https://www.facebook.com > ... > Recruiter",
+    "url": "https://www.facebook.com/benz.personal/",
+    "pass": 3
+   },
+   {
+    "quote": "BENZ GmbH & Co. KG Baustoffe | Neckarbischofsheim BENZ GmbH & Co. KG Baustoffe | Neckarbischofsheim Facebook https://www.facebook.com > ... > Building Materials",
+    "url": "https://www.facebook.com/BenzBaustoffe/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.benztooling.com/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.benztooling.com/fileadmin/_processed_/9/7/csm_seydelmann-roetter-karlheinz_c2cccf5ac0.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.homag.com/ja/%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E6%83%85%E5%A0%B1/%E8%A3%BD%E9%80%A0%E6%8B%A0%E7%82%B9%E6%83%85%E5%A0%B1/benz-tooling-haslach",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finance.biggo.jp/news/15f9ef49-b682-4488-84b5-3835243c31c3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://car.watch.impress.co.jp/docs/news/2116293.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://response.jp/article/2026/10/27/418270.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mercedes-benz.co.jp/passengercars/mercedes-benz-cars/dealer-locator.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://stern-s.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.brabus-japan.com/company/company.html",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amg-tokyosetagaya.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://group.mercedes-benz.com/careers/about-us/locations/location-detail-page-5192.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.homag.com/ja/%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E6%83%85%E5%A0%B1/%E8%A3%BD%E9%80%A0%E6%8B%A0%E7%82%B9%E6%83%85%E5%A0%B1/benz-tooling-haslach",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://processing-wood.com/manufacturers/benz",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://group.mercedes-benz.com/careers/about-us/locations/location-detail-page-18174.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://windsor.ai/case-studies/benz24/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mbwhiteplains.com/mercedes-benz-partner-program/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mercedes-benz.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.abat.de/en/customers/success-stories/mercedes-benz-gss-plus",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://group.mercedes-benz.com/company/at-a-glance.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://app.dealroom.co/companies/mercedes_benz_group_ag",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://revenuebase.ai/companies/profiles/benz-personal",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/10685-53",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://gh.linkedin.com/company/mercedes-benz_connectivity_services_gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/mercedes-benz-customer-solutions-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/benz.personal/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BenzBaustoffe/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Benz GmbH 日本 導入",
+   "results": [
+    "https://www.homag.com/ja/%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E6%83%85%E5%A0%B1/%E8%A3%BD%E9%80%A0%E6%8B%A0%E7%82%B9%E6%83%85%E5%A0%B1/benz-tooling-haslach",
+    "https://finance.biggo.jp/news/15f9ef49-b682-4488-84b5-3835243c31c3",
+    "https://car.watch.impress.co.jp/docs/news/2116293.html",
+    "https://response.jp/article/2026/10/27/418270.html",
+    "https://www.mercedes-benz.co.jp/passengercars/services/charging/hpc-corporate.html",
+    "https://prtimes.jp/main/html/rd/p/000000003.000154171.html",
+    "https://news.jkn.co.kr/editions/japanese/post/1091061",
+    "https://careerforum.net/en/company_list/38/company_detail/",
+    "https://www.mercedes-benz.co.jp/",
+    "https://www.goo-net.com/magazine/newmodel/imported-car/285710/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Benz GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.mercedes-benz.co.jp/passengercars/mercedes-benz-cars/dealer-locator.html",
+    "https://stern-s.co.jp/",
+    "http://www.brabus-japan.com/company/company.html",
+    "https://www.amg-tokyosetagaya.jp/",
+    "https://www.mercedes-benz-chuo.jp/",
+    "https://www.gottlieb.jp/brand/",
+    "https://www.mercedes-benz.co.jp/passengercars/brand/corporate.html",
+    "https://benz.co.jp/business-content/",
+    "http://www.caro-hamburg.de/Japanese",
+    "https://kathalo.com/kathalog/import-business/1027/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Benz GmbH Japan",
+   "results": [
+    "https://group.mercedes-benz.com/careers/about-us/locations/location-detail-page-5192.html",
+    "https://www.homag.com/ja/%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E6%83%85%E5%A0%B1/%E8%A3%BD%E9%80%A0%E6%8B%A0%E7%82%B9%E6%83%85%E5%A0%B1/benz-tooling-haslach",
+    "https://processing-wood.com/manufacturers/benz",
+    "https://group.mercedes-benz.com/careers/about-us/locations/location-detail-page-18174.html",
+    "https://japan.ahk.de/en/membership/member-directory/mercedes-benz-japan-g.k",
+    "https://www.facebook.com/mercedesbenz.jp/?locale=ja_JP",
+    "https://brand.com/brandpedia/mercedes-benz-japan",
+    "https://rocketreach.co/mercedes-benz-japan-co-ltd-profile_b55ec6edf62fdb6d",
+    "https://guide.narashino-cci.or.jp/en/176",
+    "https://www.mercedes-benz.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Benz GmbH manufacturing customer case study",
+   "results": [
+    "https://www.benztooling.com/en/metal/applications/case-studies",
+    "https://www.benztooling.com/en/wood/applications/case-studies",
+    "https://windsor.ai/case-studies/benz24/",
+    "https://www.benztooling.com/en/wood/applications/case-studies/moulder-hoffmann-ladenbau",
+    "https://developer.mercedes-benz.com/success-stories",
+    "http://article.sapub.org/10.5923.j.ajis.20211101.02.html",
+    "https://aishwariyasubakkar.medium.com/case-study-mercedes-benz-9fb2357a0653",
+    "https://increasebusinessvalue.com/benz-case-study/",
+    "https://www.relesys.ai/success-stories/mercedes-benz"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Benz GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://www.mbwhiteplains.com/mercedes-benz-partner-program/",
+    "https://www.benztooling.com/en/privacy-policy",
+    "https://www.mercedes-benz.com/en/",
+    "https://www.abat.de/en/customers/success-stories/mercedes-benz-gss-plus",
+    "https://www.rolf-benz.com/pages/datenschutz/en/datenschutz_englisch/",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://www.sap.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "Benz GmbH founded funding employees revenue",
+   "results": [
+    "https://group.mercedes-benz.com/company/at-a-glance.html",
+    "https://app.dealroom.co/companies/mercedes_benz_group_ag",
+    "https://revenuebase.ai/companies/profiles/benz-personal",
+    "https://pitchbook.com/profiles/company/10685-53",
+    "https://www.forbes.com/companies/mercedes-benz-group/",
+    "https://seedtable.com/companies/mercedes-benz-group",
+    "https://www.crunchbase.com/organization/mercedes-benz-group-ag",
+    "https://www.globaldata.com/company-profile/mercedes-benz-group-ag/",
+    "https://www.owler.com/company/mercedes-benz",
+    "https://prospeo.io/c/benz-revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Benz GmbH",
+   "results": [
+    "https://note.com/china_case/n/nf4c031b2f0b5",
+    "https://note.com/better_equation/n/n4424131a0747",
+    "https://note.com/medicalconsult/n/n9bf7a7c5d32c",
+    "https://note.com/novel_carp852/n/n5ae6dfe0b59f",
+    "https://note.com/studiebob/n/n1cdf3d9eb9a9",
+    "https://note.com/china_case/n/need7444432e6",
+    "https://note.com/kagawatomo/n/n56f2676ca976",
+    "https://note.com/camp_tennoz/n/nde1ffa630dc8",
+    "https://note.com/nec_iise/n/nf5651e1b78be",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com Benz GmbH",
+   "results": [
+    "https://x.com/zerofukuda/status/2125060969915470211",
+    "https://x.com/skichi01/status/1902333898610372735?lang=ar",
+    "https://x.com/responsejp/status/1970058249681645917",
+    "https://x.com/DaimlerTruck",
+    "https://x.com/usaotoday/status/1890891509173465442",
+    "https://x.com/UNIMOG_JP",
+    "https://x.com/Cyber_Valley",
+    "https://x.com/realUNICARNS/status/1958491462678487152",
+    "https://x.com/WRCPAST/status/2011802198645133548",
+    "https://x.com/MercedesBenz"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com Benz GmbH",
+   "results": [
+    "https://gh.linkedin.com/company/mercedes-benz_connectivity_services_gmbh",
+    "https://www.linkedin.com/company/benztooling",
+    "https://de.linkedin.com/company/mercedes-benz-customer-solutions-gmbh",
+    "https://www.linkedin.com/company/mercedes-benz_ag",
+    "https://jp.linkedin.com/company/mercedes-benz_ag",
+    "https://www.linkedin.com/company/mercedes-benz-ups",
+    "https://de.linkedin.com/company/rolf-benz",
+    "https://de.linkedin.com/company/mercedes-benz-consulting-gmbh",
+    "https://jp.linkedin.com/company/mercedes-benz_ag?trk=public_profile_experience-group-header",
+    "https://www.linkedin.com/company/benz-gmbh-&-co-kg-baustoffe"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Benz GmbH",
+   "results": [
+    "https://www.facebook.com/benztooling/photos/",
+    "https://www.facebook.com/benztooling/",
+    "https://www.facebook.com/benz.personal/",
+    "https://www.facebook.com/BenzBaustoffe/",
+    "https://www.facebook.com/benztooling.de/",
+    "https://www.facebook.com/p/Holzmanufaktur-BENZ-GmbH-100094689724201/",
+    "https://www.facebook.com/AutoCenterBenz/",
+    "https://www.facebook.com/MercedesBenz/photos/1416007513895793/",
+    "https://www.facebook.com/elektrobenz.de/",
+    "https://secure.facebook.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Benz GmbH note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/",
+    "https://note.com/sadaaki",
+    "https://www.zaikai.jp/articles/detail/2552"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Benz GmbH X 投稿",
+   "results": [
+    "https://x.com/MercedesBenz_JP",
+    "https://jp.linkedin.com/company/mercedes-benz_ag"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 2
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）"
+ }
+}

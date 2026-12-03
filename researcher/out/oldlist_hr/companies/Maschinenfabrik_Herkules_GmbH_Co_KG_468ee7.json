@@ -1,0 +1,467 @@
+{
+ "name": "Maschinenfabrik Herkules GmbH & Co. KG",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T01:37:02.313793+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Maschinenfabrik Herkules GmbH & Co. KG Company Profile ...Herkules Roll Machining - Roll Grinding to the Highest ...Maschinenfabrik Herkules & Co. KG – Company Overview株式会社エスアンドエフ — Find company research, competitor information, contact details & financial data for Maschinenfabrik Herkules GmbH & Co. KG of Siegen, Nordrhein-Westfalen. Get the latest business insights from Dun & Bradstreet. The pio",
+    "url": "https://www.dnb.com/business-directory/company-profiles.maschinenfabrik_herkules_gmbh__co_kg.1e794a296d5c4df9fde37b60e5abf4f8.html",
+    "pass": 3
+   },
+   {
+    "quote": "Maschinenfabrik Herkules Information - RocketReachMaschinenfabrik Herkules - Overview, News & Similar companies ...Maschinenfabrik Herkules - WikipediaMaschinenfabrik Herkules 2026 Company Profile: Valuation ...Maschinenfabrik Herkules GmbH & Co. KG (Siegen) im Ranking ...Maschinenfabrik Herkules company profile: firmographics ...Maschinenfabrik Herkules - Crunchbase Company Profile & Funding — Ma",
+    "url": "https://rocketreach.co/maschinenfabrik-herkules-profile_b559de8af6430425",
+    "pass": 3
+   },
+   {
+    "quote": "Maschinenfabrik Herkules 2026 Company Profile: Valuation ...Maschinenfabrik Herkules GmbH & Co. KG (Siegen) im Ranking ...Maschinenfabrik Herkules company profile: firmographics ...Maschinenfabrik Herkules - Crunchbase Company Profile & Funding — Information on acquisition, funding, investors, and executives for Maschinenfabrik Herkules. Use the PitchBook Platform to explore the full profile. Apr ",
+    "url": "https://pitchbook.com/profiles/company/58372-30",
+    "pass": 3
+   },
+   {
+    "quote": "Maschinenfabrik Herkules GmbH & Co. KG (Siegen) im Ranking ... — Apr 30, 2026 · Maschinenfabrik Herkules GmbH & Co. KG, Siegen: Umsatz, Mitarbeiter, Kennzahlen und Rang in der Firmendatenbank von DDW.",
+    "url": "https://die-deutsche-wirtschaft.de/unternehmen/maschinenfabrik-herkules-gmbh-co-kg-siegen/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Ralf Klews. - Sales Manager bei Maschinenfabrik Herkules GmbH ...HerkulesGroup - LinkedInHerkulesGroup Services GmbH - LinkedInSelina Eggers – Teamleiterin - Technisches Büro Mechanik bei ... Sales Manager bei Maschinenfabrik Herkules GmbH & Co. KG · Experience: Maschinenfabrik Herkules GmbH & Co. KG · Location: Siegen · 500+ connections on LinkedIn. View Ralf... HerkulesGroup | 1,599 followers on",
+    "url": "https://de.linkedin.com/in/ralf-klews-a597b7ab/en",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.herkules-machinetools.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.herkules-machinetools.com/about-us/locations/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.herkulesgroup.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/maschinenfabrik-herkules",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Maschinenfabrik_Herkules",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.herkules-machinetools.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.herkulesgroup.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.maschinenfabrik_herkules_gmbh__co_kg.1e794a296d5c4df9fde37b60e5abf4f8.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Maschinenfabrik_Herkules",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.herkules-machinetools.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.herkulesgroup.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.herkulesgroup.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/eos-gmbh/case-study/maschinenfabrik-herkules-cuts-part-delivery-time-to-3-weeks-with-eos-gmbh",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories/manufacturing/steady-rests-for-roll-machining-tools",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories/manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.herkules-machinetools.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Maschinenfabrik_Herkules",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/maschinenfabrik-herkules-profile_b559de8af6430425",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/maschinenfabrik-herkules-gmbh--co-kg/563344753",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/58372-30",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/in/ralf-klews-a597b7ab/en",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Maschinenfabrik Herkules GmbH & Co. KG",
+   "results": [
+    "https://en.wikipedia.org/wiki/Maschinenfabrik_Herkules",
+    "https://www.herkules-machinetools.com/",
+    "https://www.herkulesgroup.com/",
+    "https://www.herkules-machinetools.de/",
+    "https://www.dnb.com/business-directory/company-profiles.maschinenfabrik_herkules_gmbh__co_kg.1e794a296d5c4df9fde37b60e5abf4f8.html",
+    "https://www.herkulesgroup.de/",
+    "https://weltmarktfuehrer-sw.de/en/unternehmen/herkules/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Maschinenfabrik Herkules GmbH & Co. KG",
+   "results": [
+    "https://en.wikipedia.org/wiki/Maschinenfabrik_Herkules",
+    "https://www.herkules-machinetools.com/",
+    "https://www.herkules-machinetools.com/About-us/",
+    "https://www.herkulesgroup.com/",
+    "https://www.dnb.com/business-directory/company-profiles.maschinenfabrik_herkules_gmbh__co_kg.1e794a296d5c4df9fde37b60e5abf4f8.html",
+    "https://www.herkulesgroup.com/about-us/",
+    "https://www.bloomberg.com/profile/company/346234Z:GR"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Maschinenfabrik Herkules GmbH & Co. KG 株式会社",
+   "results": [
+    "https://en.wikipedia.org/wiki/Maschinenfabrik_Herkules",
+    "https://www.herkules-machinetools.com/",
+    "https://www.bloomberg.com/profile/company/346234Z:GR",
+    "https://www.dnb.com/business-directory/company-profiles.maschinenfabrik_herkules_gmbh__co_kg.1e794a296d5c4df9fde37b60e5abf4f8.html",
+    "https://www.herkulesgroup.com/",
+    "https://www.herkules-machinetools.com/products/",
+    "https://www.herkulesgroup.com/about-us/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｍａｓｃｈｉｎｅｎｆａｂｒｉｋ　Ｈｅｒｋｕｌｅｓ　ＧｍｂＨ　＆　Ｃｏ．　ＫＧ",
+   "results": [
+    "https://en.wikipedia.org/wiki/Maschinenfabrik_Herkules",
+    "https://de.wikipedia.org/wiki/Maschinenfabrik_Herkules",
+    "https://www.herkules-machinetools.com/",
+    "https://www.herkules-machinetools.de/",
+    "https://www.herkulesgroup.de/",
+    "https://www.bloomberg.com/profile/company/346234Z:GR",
+    "https://www.herkules-machinetools.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MaschinenfabrikHerkulesGmbH&Co.KG",
+   "results": [
+    "https://en.wikipedia.org/wiki/Maschinenfabrik_Herkules",
+    "https://www.herkules-machinetools.com/",
+    "https://www.herkulesgroup.com/",
+    "https://www.herkules-machinetools.de/",
+    "https://www.herkulesgroup.de/",
+    "https://www.herkules-machinetools.com/contact/",
+    "https://www.dnb.com/business-directory/company-profiles.maschinenfabrik_herkules_gmbh__co_kg.1e794a296d5c4df9fde37b60e5abf4f8.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Maschinenfabrik Herkules GmbH & Co. KG Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Maschinenfabrik_Herkules",
+    "https://www.herkules-machinetools.com/",
+    "https://www.herkulesgroup.com/",
+    "https://www.herkulesgroup.com/about-us/",
+    "https://www.herkules-machinetools.com/about-us/locations/",
+    "https://www.dnb.com/business-directory/company-profiles.maschinenfabrik_herkules_gmbh__co_kg.1e794a296d5c4df9fde37b60e5abf4f8.html",
+    "https://www.bloomberg.com/profile/company/346234Z:GR"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Maschinenfabrik Herkules GmbH & Co. KG 日本",
+   "results": [
+    "https://en.wikipedia.org/wiki/Maschinenfabrik_Herkules",
+    "https://www.herkules-machinetools.com/",
+    "https://www.herkules-machinetools.com/about-us/locations/",
+    "https://www.herkulesgroup.com/",
+    "https://www.dnb.com/business-directory/company-profiles.maschinenfabrik_herkules_gmbh__co_kg.1e794a296d5c4df9fde37b60e5abf4f8.html",
+    "https://www.herkulesgroup.com/about-us/",
+    "https://www.herkules-machinetools.de/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Maschinenfabrik Herkules GmbH & Co. KG K.K.",
+   "results": [
+    "https://www.herkules-machinetools.com/",
+    "https://www.herkules-machinetools.de/kontakt/",
+    "https://www.dnb.com/business-directory/company-profiles.maschinenfabrik_herkules_gmbh__co_kg.1e794a296d5c4df9fde37b60e5abf4f8.html",
+    "https://www.herkulesgroup.de/",
+    "https://www.herkules-machinetools.de/",
+    "https://www.herkulesgroup.com/",
+    "https://weltmarktfuehrer-sw.de/en/unternehmen/herkules/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Maschinenfabrik Herkules GmbH & Co. KG 日本 導入",
+   "results": [
+    "https://www.herkules-machinetools.com/",
+    "https://www.herkules-machinetools.com/about-us/locations/",
+    "https://www.herkulesgroup.de/",
+    "https://jp.linkedin.com/company/maschinenfabrik-herkules",
+    "https://www.herkulesgroup.com/",
+    "https://www.herkulesgroup.com/about-us/",
+    "https://www.achilles.jp/english/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Maschinenfabrik Herkules GmbH & Co. KG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Maschinenfabrik_Herkules",
+    "https://www.herkules-machinetools.com/",
+    "https://www.herkulesgroup.com/",
+    "https://www.dnb.com/business-directory/company-profiles.maschinenfabrik_herkules_gmbh__co_kg.1e794a296d5c4df9fde37b60e5abf4f8.html",
+    "https://www.herkules-machinetools.com/products/",
+    "https://mergr.com/company/maschinenfabrik-herkules-co-kg",
+    "https://www.sandfinc.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Maschinenfabrik Herkules GmbH & Co. KG Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Maschinenfabrik_Herkules",
+    "https://www.herkules-machinetools.com/",
+    "https://www.herkulesgroup.com/",
+    "https://www.herkulesgroup.com/about-us/",
+    "https://www.herkules-machinetools.com/about-us/locations/",
+    "https://www.dnb.com/business-directory/company-profiles.maschinenfabrik_herkules_gmbh__co_kg.1e794a296d5c4df9fde37b60e5abf4f8.html",
+    "https://www.bloomberg.com/profile/company/346234Z:GR"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Maschinenfabrik Herkules GmbH & Co. KG manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/eos-gmbh/case-study/maschinenfabrik-herkules-cuts-part-delivery-time-to-3-weeks-with-eos-gmbh",
+    "https://www.eos.info/industries/customer-success-stories/manufacturing/steady-rests-for-roll-machining-tools",
+    "https://www.eos.info/industries/customer-success-stories/manufacturing",
+    "https://www.herkules-machinetools.com/",
+    "https://www.casestudies.com/customer/maschinenfabrik-herkules",
+    "https://www.linkedin.com/posts/nigel-yap-highimpactmarketer_additivemanufacturing-3dprinting-machinetooling-activity-7392366872295325698-O-9R",
+    "https://www.linkedin.com/posts/eos_herkules-case-study-activity-7391101633981464576-aFo9"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Maschinenfabrik Herkules GmbH & Co. KG white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Maschinenfabrik Herkules GmbH & Co. KG founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Maschinenfabrik_Herkules",
+    "https://rocketreach.co/maschinenfabrik-herkules-profile_b559de8af6430425",
+    "https://www.zoominfo.com/c/maschinenfabrik-herkules-gmbh--co-kg/563344753",
+    "https://pitchbook.com/profiles/company/58372-30",
+    "https://die-deutsche-wirtschaft.de/unternehmen/maschinenfabrik-herkules-gmbh-co-kg-siegen/",
+    "https://akta.pro/company-profiles/000xghp/maschinenfabrik-herkules",
+    "https://www.crunchbase.com/organization/maschinenfabrik-herkules"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Maschinenfabrik Herkules GmbH & Co. KG",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/amatsuka65homare",
+    "https://note.com/seigo77",
+    "https://note.com/kentabright",
+    "https://note.com/topic/language_learning",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Maschinenfabrik Herkules GmbH & Co. KG",
+   "results": [
+    "https://x.com/Herkules",
+    "https://jf.x.com/images/media-preview/2122169476028522776",
+    "https://x.com/BenStandig/status/2122767207260164455",
+    "https://x.com/DavidFurones_/status/2127139821713809492",
+    "https://x.com/NickiJhabvala/status/2127129414702190677",
+    "https://x.com/NodeWire/status/2105418010660073551",
+    "https://x.com/JamesPalmerTV/status/2126483926244069860"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Maschinenfabrik Herkules GmbH & Co. KG",
+   "results": [
+    "https://in.linkedin.com/company/maschinenfabrik-herkules",
+    "https://www.linkedin.com/company/maschinenfabrik-herkules",
+    "https://www.linkedin.com/company/maschinenfabrik-herkules-meuselwitz",
+    "https://de.linkedin.com/in/ralf-klews-a597b7ab/en",
+    "https://www.linkedin.com/company/herkulesgroup",
+    "https://www.linkedin.com/company/herkulesgroup-services-gmbh",
+    "https://de.linkedin.com/in/selina-eggers-4b2540160"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Maschinenfabrik Herkules GmbH & Co. KG",
+   "results": [
+    "https://www.facebook.com/MaschinenfabrikHerkules/",
+    "https://www.facebook.com/HerkulesMeuselwitz/",
+    "https://www.facebook.com/Maschinenfabrik-Herkules-102843039760490/",
+    "https://www.facebook.com/HerkulesGroup/",
+    "https://www.facebook.com/MaschinenfabrikHerkules/reels/",
+    "https://www.facebook.com/MaschinenfabrikHerkules/menu/",
+    "https://www.facebook.com/HerkulesMeuselwitz/reels/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Maschinenfabrik Herkules GmbH & Co. KG note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Maschinenfabrik Herkules GmbH & Co. KG X 投稿",
+   "results": [
+    "https://www.herkules-machinetools.com/",
+    "https://www.herkules-machinetools.com/products/",
+    "https://www.herkules-machinetools.de/",
+    "https://www.herkulesgroup.de/",
+    "https://www.directindustry.com/prod/maschinenfabrik-herkules-gmbh-co-kg-192912.html",
+    "https://www.herkulesgroup.com/",
+    "https://www.herkules-machinetools.de/ueber-uns/standorte/herkules-meuselwitz/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）"
+ }
+}

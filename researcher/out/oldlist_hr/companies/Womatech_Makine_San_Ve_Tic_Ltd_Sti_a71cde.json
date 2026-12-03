@@ -1,0 +1,381 @@
+{
+ "name": "Womatech Makine San. Ve Tic. Ltd. Sti.",
+ "aliases": [],
+ "context": "旧営業リスト｜AM equipment｜未接触",
+ "researched_at": "2026-12-03T00:50:56.401589+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.womatechnology.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://womatech.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.womatechnology.com/service/3d-printing-service",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/WomatechMachinery/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.womatechnology.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aokitech.co.jp/company_network_sales_agencies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.womatechnology.com/author/womatech",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/womatech-machinery",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.womatechnology.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.womatechnology.com/author/womatech",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://womatech.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/womatech-machinery",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.womatechnology.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.womatechnology.com/additive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ampulse.online/company/womatech-makine-san-ve-ticltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.womatechnology.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.womatechnology.com/author/womatech",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.womatechnology.com/corporate",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/BfloBusinessFirst/posts/manufacturer-hits-67-employees-after-77m-investment-see-the-full-article-below/1651334526992116/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://growjo.com/company/WEMCO",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thefabricator.com/thefabricator/article/lasercutting/how-an-acquisition-in-metal-fabrication-saved-jobs",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Womatech Makine San. Ve Tic. Sti. 日本 導入",
+   "results": [
+    "https://www.womatechnology.com/",
+    "http://womatech.com/",
+    "https://www.womatechnology.com/service/3d-printing-service",
+    "https://www.facebook.com/WomatechMachinery/",
+    "https://sites.google.com/view/womatech/",
+    "https://www.instagram.com/womatechnology/",
+    "http://www.wanotec.co.jp/en/service.html",
+    "https://www.wintech-com.jp/index.php",
+    "https://www.muratec.jp/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Womatech Makine San. Ve Tic. Sti. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.womatechnology.com/",
+    "https://www.aokitech.co.jp/company_network_sales_agencies",
+    "https://www.womatechnology.com/author/womatech",
+    "https://tr.linkedin.com/company/womatech-machinery",
+    "http://womatech.com/",
+    "https://www.facebook.com/WomatechMachinery/",
+    "https://www.wt-park.com/2019/exhibitor/detail.php-l=jp&company=7869.html",
+    "https://www.muratec.com/",
+    "https://www.instagram.com/womatechnology/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Womatech Makine San. Ve Tic. Sti. Japan",
+   "results": [
+    "https://www.womatechnology.com/",
+    "https://www.womatechnology.com/author/womatech",
+    "http://womatech.com/",
+    "https://tr.linkedin.com/company/womatech-machinery",
+    "https://www.facebook.com/WomatechMachinery/",
+    "https://www.muratec.com/",
+    "https://www.instagram.com/womatechnology/",
+    "http://www.wanotec.co.jp/en/",
+    "https://jtektmachinery.com/about-jtektmachinery",
+    "https://www.womatechnology.com/?lang=tr"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Womatech Makine San. Ve Tic. Sti. manufacturing customer case study",
+   "results": [
+    "https://www.womatechnology.com/",
+    "https://www.womatechnology.com/additive",
+    "https://www.ampulse.online/company/womatech-makine-san-ve-ticltdsti",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.casestudies.com/",
+    "https://www.linkedin.com/company/womatech-machinery",
+    "https://www.autodesk.com/customer-stories/case-studies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Womatech Makine San. Ve Tic. Sti. white label OR reseller OR partner program",
+   "results": [
+    "https://www.womatechnology.com/",
+    "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "https://webinone.com/reseller-program",
+    "https://www.womatechnology.com/author/womatech",
+    "https://www.fabtechexpo.com/assets/downloads/fb21-exhibitor-list.pdf",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://www.viact.ai/reseller-partner-program",
+    "https://www.fatbit.com/partner-program-engagement-models.html",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Womatech Makine San. Ve Tic. Sti. founded funding employees revenue",
+   "results": [
+    "https://www.womatechnology.com/corporate",
+    "https://www.facebook.com/BfloBusinessFirst/posts/manufacturer-hits-67-employees-after-77m-investment-see-the-full-article-below/1651334526992116/",
+    "https://growjo.com/company/WEMCO",
+    "https://www.thefabricator.com/thefabricator/article/lasercutting/how-an-acquisition-in-metal-fabrication-saved-jobs",
+    "https://www.voortman.net/en/knowledge-base/cost-automated-welding-vs.-welders",
+    "https://www.womatechnology.com/author/womatech",
+    "https://www.industryweek.com/pai-asset/6ad23e25b65736f5c602b4a0",
+    "https://www.ffjournal.net/industry-news/159-metal-fabricating/36-laser-technology/multitasker",
+    "https://csimarket.com/Industry/Industry_Data.php?ind=202",
+    "https://en.wikipedia.org/wiki/Wikimedia_Foundation"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Womatech Makine San. Ve Tic. Sti.",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/sakakishinichiro",
+    "https://note.com/winracingclub",
+    "https://note.com/srt_taka/n/nff6c2d40c11b",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/assolato25253/n/n8c42ab9df9a9"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Womatech Makine San. Ve Tic. Sti.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Womatech Makine San. Ve Tic. Sti.",
+   "results": [
+    "https://tr.linkedin.com/company/womatech-machinery",
+    "https://www.linkedin.com/company/oggotech",
+    "https://www.linkedin.com/company/ceylan-makine-proses",
+    "https://tr.linkedin.com/directory/companies/w",
+    "https://tr.linkedin.com/company/hi%CC%87dro-center-hi%CC%87droli%CC%87k-pn%C3%B6mati%CC%87k-ltd%C5%9Fti%CC%87",
+    "https://tr.linkedin.com/company/smart-tech-mekatronik-sanayi-ticaret-limited-%C5%9Firketi"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "site:facebook.com Womatech Makine San. Ve Tic. Sti.",
+   "results": [
+    "https://www.facebook.com/WomatechMachinery/",
+    "https://www.facebook.com/WomatechMachinery/posts/130951376533203/",
+    "https://www.facebook.com/Womatech.world/about/",
+    "https://www.facebook.com/WomatechMachinery/videos/metal-additive-manufacturing-machine-womatech-w-dent-150-150-d-mass-production-i/1054866405897604/",
+    "https://www.facebook.com/WomatechMachinery/photos/superior-performance-affordable-price-right-investment-womatech-boru-ve-profil-k/132422189719455/",
+    "https://www.facebook.com/WomatechMachinery/posts/get-the-fastest-access-to-laser-consumables-for-all-brands-and-models-with-womat/139733625654978/",
+    "https://www.facebook.com/WomatechMachinery/videos/mükemmel-üretim-kalitesi-womatech-w-dent-laser-sinter-makinesi-w-dent-150-serisi/652855796624332/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Womatech Makine San. Ve Tic. Sti. note 社長",
+   "results": [
+    "https://www.womatechnology.com/",
+    "https://www.womatechnology.com/author/womatech",
+    "https://www.facebook.com/WomatechMachinery/",
+    "https://tr.linkedin.com/company/womatech-machinery",
+    "https://www.muratec-usa.com/press-release/",
+    "https://www.instagram.com/womatechnology/",
+    "https://note.com/mobio_osaka/n/nfda4648220a8",
+    "http://vintagemachinery.org/members/detail.aspx?id=112973",
+    "https://www.muratec.com/company/info/history/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Womatech Makine San. Ve Tic. Sti. X 投稿",
+   "results": [
+    "https://www.womatechnology.com/",
+    "https://www.facebook.com/WomatechMachinery/",
+    "http://womatech.com/",
+    "https://www.womatechnology.com/terms-of-use",
+    "https://www.instagram.com/womatechnology/",
+    "https://www.muratec-usa.com/press-release/",
+    "https://www.youtube.com/shorts/mc18Yg5r0NY",
+    "https://www.mazak.com/us-en/products/automation-machining/",
+    "https://www.facebook.com/textilefocus/videos/murata-sees-immense-potential-for-the-bangladesh-market-tsuranori-nomura-textile/1090151892240840/",
+    "https://www.instagram.com/womatech.machinery/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）"
+ }
+}

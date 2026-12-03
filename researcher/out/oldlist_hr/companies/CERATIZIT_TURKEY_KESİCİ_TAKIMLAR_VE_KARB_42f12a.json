@@ -1,0 +1,198 @@
+{
+ "name": "CERATIZIT TURKEY KESİCİ TAKIMLAR VE KARBÜR ÇÖZÜMLERİ TİC. LTD. ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T01:26:45.908325+00:00",
+ "official_url": "https://www.ceratizit.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "CERATIZIT TURKEY KESİCİ TAKIMLAR - Bulurum.com — CERATIZIT TURKEY KESİCİ TAKIMLAR - CERATIZIT TURKEY KESİCİ TAKIMLAR VE KARBÜR ÇÖZÜMLERİ TİC.LTD.ŞTİ. , Kartal , İstanbul : Kartal bölgesinde bulunan CERATIZIT TURKEY KESİCİ TAKIMLAR - CERATIZIT TURKEY KESİCİ TAKIMLAR VE KARBÜR ÇÖZÜMLERİ TİC.LTD.ŞTİ. kaydının bulunduğu kategori Kesici Takımlar ve Kesici Aletler. CERATIZIT TURKEY KESİCİ TAKIMLAR - CER",
+    "url": "https://www.bulurum.com/details/1g3_40_3aecf46_ka5532j7hagb5d2a6",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ceratizit.com/",
+    "status": "http_403",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.ceratizit_turkey_kesici_takimlar_ve_karbur_cozumleri_ticaret_limited_sirketi.471ed8b1b07b52f4eea25fba8a326a17.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Ceratizit_Turkey_Kesici_Takimlar_Ve_Karbur_Cozumleri_Ticaret_Ltd_Sti_en_9905508.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cuttingtools.ceratizit.com/tr/tr/takim-cozumleri.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/ceratizit-turkey",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Ceratizit_Turkey_Kesici_Takimlar_Ve_Karbur_Cozumleri_Ticaret_Ltd_Sti_en_9905508.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ceratizit.com/int/en.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "CERATIZIT TURKEY KESİCİ TAKIMLAR VE KARBÜR ÇÖZÜMLERİ TİC. LTD. ŞTİ. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "CERATIZIT TURKEY KESİCİ TAKIMLAR VE KARBÜR ÇÖZÜMLERİ TİC. LTD. ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.ceratizit_turkey_kesici_takimlar_ve_karbur_cozumleri_ticaret_limited_sirketi.471ed8b1b07b52f4eea25fba8a326a17.html",
+    "https://www.emis.com/php/company-profile/TR/Ceratizit_Turkey_Kesici_Takimlar_Ve_Karbur_Cozumleri_Ticaret_Ltd_Sti_en_9905508.html",
+    "https://cuttingtools.ceratizit.com/tr/tr/takim-cozumleri.html",
+    "https://www.linkedin.com/company/ceratizit-turkey",
+    "https://cuttingtools.ceratizit.com/tr/tr.html",
+    "https://plansee-group.com/en/locations/turkey/istanbul",
+    "https://www.maktekfuari.com/katilimci-listesi/ceratizit-turkey-kesici-takimlar-ve-karbur-cozumleri-tic-ltd-sti-145241-3162"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CERATIZIT TURKEY KESİCİ TAKIMLAR VE KARBÜR ÇÖZÜMLERİ TİC. LTD. ŞTİ. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "CERATIZIT TURKEY KESİCİ TAKIMLAR VE KARBÜR ÇÖZÜMLERİ TİC. LTD. ŞTİ. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "CERATIZIT TURKEY KESİCİ TAKIMLAR VE KARBÜR ÇÖZÜMLERİ TİC. LTD. ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Ceratizit_Turkey_Kesici_Takimlar_Ve_Karbur_Cozumleri_Ticaret_Ltd_Sti_en_9905508.html",
+    "https://ceratizit.com/int/en.html",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.bulurum.com/details/1g3_40_3aecf46_ka5532j7hagb5d2a6",
+    "https://ceratizit.com/int/en/about-us/locations.html",
+    "https://www.maktekfuari.com/katilimci-listesi/ceratizit-turkey-kesici-takimlar-ve-karbur-cozumleri-tic-ltd-sti-145241-3162"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CERATIZIT TURKEY KESİCİ TAKIMLAR VE KARBÜR ÇÖZÜMLERİ TİC. LTD. ŞTİ. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com CERATIZIT TURKEY KESİCİ TAKIMLAR VE KARBÜR ÇÖZÜMLERİ TİC. LTD. ŞTİ.",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/tech_caremanager/n/ndf29578ec178",
+    "https://note.com/hippo1/n/n7efeb77c4fc7",
+    "https://note.com/tolove/n/n08cf64926fd4",
+    "https://note.com/ready_gnu3180/n/n80a3eb7e5582",
+    "https://note.com/wataruasada/n/n25402ddb880d",
+    "https://note.com/draft_candidate/n/n3338b6279d80"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com CERATIZIT TURKEY KESİCİ TAKIMLAR VE KARBÜR ÇÖZÜMLERİ TİC. LTD. ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com CERATIZIT TURKEY KESİCİ TAKIMLAR VE KARBÜR ÇÖZÜMLERİ TİC. LTD. ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com CERATIZIT TURKEY KESİCİ TAKIMLAR VE KARBÜR ÇÖZÜMLERİ TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.facebook.com/nktnermet/",
+    "https://www.facebook.com/basariteknikkesici/videos/binlerce-kesici-takım-kesici-uç-karbür-üç-karbür-freze-freze-ucu-helicoil-klavuz/2358336227606403/",
+    "https://www.facebook.com/motifkesicitakimlar/",
+    "https://www.facebook.com/burkutkarbur/",
+    "https://www.facebook.com/tgttools/",
+    "https://www.facebook.com/Kartescomtr/",
+    "https://www.facebook.com/p/Bold-Dia-Kesici-Takımlar-San-ve-Tic-Ltd-Şti-100078925144088/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CERATIZIT TURKEY KESİCİ TAKIMLAR VE KARBÜR ÇÖZÜMLERİ TİC. LTD. ŞTİ. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "CERATIZIT TURKEY KESİCİ TAKIMLAR VE KARBÜR ÇÖZÜMLERİ TİC. LTD. ŞTİ. X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部8頁・検索12回）"
+ }
+}

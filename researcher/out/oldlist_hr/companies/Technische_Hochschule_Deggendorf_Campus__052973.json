@@ -1,0 +1,310 @@
+{
+ "name": "Technische Hochschule Deggendorf Campus Hutthurm – Institut für Kunststofftechnik und Simulation",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜送付済み",
+ "researched_at": "2026-12-03T01:04:41.037209+00:00",
+ "official_url": "https://www.th-deg.de/tc-hutthurm",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Wir bieten individuelle Entwicklungslösungen in vier interdisziplinären Forschungsfeldern. Dabei legen wir großen Wert darauf, Nachhaltigkeit nicht durch Einschränkungen, sondern durch innovative Konzepte aus der Ingenieurskunst zu realisieren. Unser Ziel ist es, Ressourcen durch die Entwicklung fortschrittlicher Technologien zu schonen und Prozesse effektiv einzusetzen.",
+    "url": "https://www.th-deg.de/campus-hutthurm",
+    "pass": 1
+   },
+   {
+    "quote": "Forschung die in der Praxis ankommt",
+    "url": "https://www.th-deg.de/campus-hutthurm",
+    "pass": 1
+   },
+   {
+    "quote": "Technikerprojekt untersucht Kunststoffrecycling am TC Hutthurm",
+    "url": "https://www.th-deg.de/campus-hutthurm",
+    "pass": 1
+   },
+   {
+    "quote": "Selbstentfaltbare Trägerstruktur für SmallSats – Forschungsergebnis aus dem Projekt HiPower",
+    "url": "https://www.th-deg.de/campus-hutthurm",
+    "pass": 1
+   },
+   {
+    "quote": "THD startet Studiengang Ressourceneffiziente Produktentwicklung",
+    "url": "https://www.th-deg.de/campus-hutthurm",
+    "pass": 1
+   },
+   {
+    "quote": "Technik, Umwelt und Wirtschaft zukunftssicher gestalten - TH Deggendorf startet Bachelorstudiengang Ressourceneffiziente Produktentwicklung",
+    "url": "https://www.th-deg.de/campus-hutthurm",
+    "pass": 1
+   },
+   {
+    "quote": "Politik trifft Rehabilitationstechnologie: MdL Julian Preidl besucht Technologie Campus Hutthurm",
+    "url": "https://www.th-deg.de/campus-hutthurm",
+    "pass": 1
+   },
+   {
+    "quote": "Forschungsprojekt erhält Förderurkunde von Staatsminister Hubert Aiwanger",
+    "url": "https://www.th-deg.de/campus-hutthurm",
+    "pass": 1
+   },
+   {
+    "quote": "„AutoClean“ automatisiert 3D-Druck-Prozesse",
+    "url": "https://www.th-deg.de/campus-hutthurm",
+    "pass": 1
+   },
+   {
+    "quote": "„AutoClean“ automatisiert Prozesse im pulverbasierten 3D-Druck - Technologie der Industrie- und Wissenschaftskooperation erfolgreich umgesetzt",
+    "url": "https://www.th-deg.de/campus-hutthurm",
+    "pass": 1
+   },
+   {
+    "quote": "Interdisziplinäres Forschungsprojekt des TC Hutthurm",
+    "url": "https://www.th-deg.de/campus-hutthurm",
+    "pass": 1
+   },
+   {
+    "quote": "Prof. Sebastian Kölbl",
+    "url": "https://www.th-deg.de/campus-hutthurm",
+    "pass": 1
+   },
+   {
+    "quote": "Prof. Dr. rer. nat. Martin Aust",
+    "url": "https://www.th-deg.de/campus-hutthurm",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "HiPower hebt ab – Luftfahrttag 2025 bei Hufschmied Zerspanungssysteme GmbH",
+    "url": "https://www.th-deg.de/campus-hutthurm",
+    "pass": 1
+   },
+   {
+    "quote": "Selbstentfaltbare Trägerstruktur für SmallSats – Forschungsergebnis aus dem Projekt HiPower",
+    "url": "https://www.th-deg.de/campus-hutthurm",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Technische Hochschule Deggendorf Campus Hutthurm – Institut ... — Entdecken Sie Technische Hochschule Deggendorf Campus Hutthurm – Institut für Kunststofftechnik und Simulation auf der Formnext 2026. Informationen zu Additive ...",
+    "url": "https://formnext.mesago.com/frankfurt/de/ausstellersuche.detail.html/technische-hochschule-deggendorf-campus-hutthurm--institut-fuer-kunststofftechnik-und-simulation.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.th-deg.de/campus-hutthurm",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.th-deg.de/static/images/redesign/logos/THD-Logo_grau.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.th-deg.de/static/images/logos/icon_bespiel_footer.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/technische-hochschule-deggendorf-campus-hutthurm--institut-fuer-kunststofftechnik-und-simulation.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://th-deg.de/institute/iks",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ec.th-deg.de/en/research/research-locations/campus-hutthurm-en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Deggendorf_Institute_of_Technology",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/technische-hochschule-deggendorf-campus-hutthurm--institut-fuer-kunststofftechnik-und-simulation.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ec.dit.edu/campus-hutthurm",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Technische Hochschule Deggendorf Campus Hutthurm – Institut für Kunststofftechnik und Simulation 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Technische Hochschule Deggendorf Campus Hutthurm – Institut für Kunststofftechnik und Simulation 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/technische-hochschule-deggendorf-campus-hutthurm--institut-fuer-kunststofftechnik-und-simulation.html",
+    "http://th-deg.de/institut-fuer-kunststofftechnik-und-simulation",
+    "https://www.th-deg.de/de/forschung/forschungsstandorte/campus-hutthurm",
+    "https://ec.th-deg.de/en/research/research-locations/campus-hutthurm-en",
+    "https://formnext.mesago.com/frankfurt/de/ausstellersuche.detail.html/technische-hochschule-deggendorf-campus-hutthurm--institut-fuer-kunststofftechnik-und-simulation.html",
+    "https://www.k-online.com/vis/v1/en/exhprofiles/CtKJR1q8SS6cX7qvTjJPLQ",
+    "https://www.bayern-innovativ.de/kompetenzen-material/technische-hochschule-deggendorf-kunststoffcampus-bayern/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Technische Hochschule Deggendorf Campus Hutthurm – Institut für Kunststofftechnik und Simulation Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Technische Hochschule Deggendorf Campus Hutthurm – Institut für Kunststofftechnik und Simulation manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Technische Hochschule Deggendorf Campus Hutthurm – Institut für Kunststofftechnik und Simulation white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Deggendorf_Institute_of_Technology",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/technische-hochschule-deggendorf-campus-hutthurm--institut-fuer-kunststofftechnik-und-simulation.html",
+    "https://ec.dit.edu/campus-hutthurm",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "https://www.th-deg.de/de/Presseartikel?id=43451972"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Technische Hochschule Deggendorf Campus Hutthurm – Institut für Kunststofftechnik und Simulation founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Technische Hochschule Deggendorf Campus Hutthurm – Institut für Kunststofftechnik und Simulation",
+   "results": [
+    "https://note.com/gyanchu_09/n/n1fdc1a475fb7",
+    "https://note.com/natty_zephyr3481/n/n39ee48eedb8a",
+    "https://note.com/think_in_5min/n/n013bfb509a40",
+    "https://note.com/dobokutorisetsu/n/n0e58e6ebd207",
+    "https://note.com/wareomou_yueni/n/ncfcdc5c95121",
+    "https://note.com/houkan_pt/n/ndbaeed994a8c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "site:x.com Technische Hochschule Deggendorf Campus Hutthurm – Institut für Kunststofftechnik und Simulation",
+   "results": [
+    "https://jf.x.com/images/media-preview/2093140822980022719",
+    "https://jf.x.com/images/media-preview/2108903228306067911",
+    "https://jf.x.com/images/media-preview/2096423545857355841",
+    "https://jf.x.com/images/media-preview/2098917015595401692",
+    "https://jf.x.com/images/media-preview/2095198674011803918",
+    "https://x.com/TU_Muenchen",
+    "https://x.com/rosenbusch_/status/2116580244941422815"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Technische Hochschule Deggendorf Campus Hutthurm – Institut für Kunststofftechnik und Simulation",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Technische Hochschule Deggendorf Campus Hutthurm – Institut für Kunststofftechnik und Simulation",
+   "results": [
+    "https://www.facebook.com/HochschuleDeggendorf/videos/tc-hutthurm-kunstsoffcampus-bayern-thd/236449404626213/",
+    "https://www.facebook.com/tchutthurm/",
+    "https://www.facebook.com/HochschuleDeggendorf/",
+    "https://www.facebook.com/HochschuleDeggendorf/posts/-einer-der-dreizehn-technologie-campus-der-thd-ist-der-tc-hutthurmhier-wird-an-t/5596345940421375/",
+    "https://www.facebook.com/tchutthurm/posts/abschlussarbeit-bama-am-technologie-campus-hutthurm-der-technischen-hochschule-d/275239291033586/",
+    "https://www.facebook.com/tchutthurm/posts/kickoff-für-sim3dapp-additive-fertigung-neu-denkenist-eine-fertigung-mit-null-au/1237859261213472/",
+    "https://www.facebook.com/HochschuleDeggendorf/posts/️-innovatives-raumfahrtprojekt-in-arbeitder-tc-hutthurm-baut-zusammen-mit-dcubed/690718306491020/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Technische Hochschule Deggendorf Campus Hutthurm – Institut für Kunststofftechnik und Simulation note 社長",
+   "results": [
+    "https://th-deg.de/campus-hutthurm",
+    "http://th-deg.de/institut-fuer-kunststofftechnik-und-simulation",
+    "https://www.bayern-innovativ.de/kompetenzen-material/technische-hochschule-deggendorf-institut-fuer-kunststofftechnik-und-simulation/",
+    "https://www.bayern-innovativ.de/en/kompetenzen/competencies-cluster-new-materials/technische-hochschule-deggendorf-institut-fuer-kunststofftechnik-und-simulation/",
+    "https://ec.th-deg.de/en/research/institutes/institute-for-plastics-technology-and-simulation",
+    "https://de.linkedin.com/in/prof-sebastian-kölbl-a39b852b8",
+    "https://ec.dit.edu/en/research/research-locations/campus-hutthurm-en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Technische Hochschule Deggendorf Campus Hutthurm – Institut für Kunststofftechnik und Simulation X 投稿",
+   "results": [
+    "https://th-deg.de/campus-hutthurm",
+    "http://th-deg.de/institut-fuer-kunststofftechnik-und-simulation",
+    "https://ec.th-deg.de/en/research/institutes/institute-for-plastics-technology-and-simulation",
+    "https://ec.dit.edu/en/research/research-locations/campus-hutthurm-en",
+    "https://www.bayern-innovativ.de/en/kompetenzen/competencies-cluster-new-materials/technische-hochschule-deggendorf-institut-fuer-kunststofftechnik-und-simulation/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/technische-hochschule-deggendorf-campus-hutthurm--institut-fuer-kunststofftechnik-und-simulation.html",
+    "https://www.bayern-innovativ.de/kompetenzen-material/technische-hochschule-deggendorf-institut-fuer-kunststofftechnik-und-simulation/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部7頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部7頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部7頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部7頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部7頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部7頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部7頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部7頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部7頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部7頁・検索12回）"
+ }
+}
