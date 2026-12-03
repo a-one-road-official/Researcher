@@ -1,0 +1,370 @@
+{
+ "name": "Der SL PROFI - Jörg Grießbach",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜送付済み",
+ "researched_at": "2026-12-03T06:19:14.032090+00:00",
+ "official_url": "https://www.der-sl-profi.de",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Welcome to SL Profi - Your specialist forstereolithography. - Der SL Profi",
+    "url": "https://www.der-sl-profi.de/en/home-2/",
+    "pass": 1
+   },
+   {
+    "quote": "THE SL PRO has specialized in the production of complicated small parts, which are characterized by high precision, fit and function. Offering a wide range",
+    "url": "https://www.der-sl-profi.de/en/home-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Our machines are special stereolithography 3D printers, which usually consist of five main components. In addition to the UV laser, these include an optical scanner",
+    "url": "https://www.der-sl-profi.de/en/home-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Suitable materials for the SLA process are liquid epoxy resins, acrylates or elastomers that are photosensitive to ultraviolet light. The materials we use are listed",
+    "url": "https://www.der-sl-profi.de/en/home-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Welcome to SL Profi – Your specialist for",
+    "url": "https://www.der-sl-profi.de/en/home-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Are you interested in 3D printing or this process?",
+    "url": "https://www.der-sl-profi.de/en/home-2/",
+    "pass": 1
+   },
+   {
+    "quote": "15. April 2020",
+    "url": "https://www.der-sl-profi.de/en/home-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Der SL PROFI - Jörg Grießbach – Spätschicht Chemnitz",
+    "url": "https://buchung.industriekultur-chemnitz.de/tdik-firmen/der-sl-profi-jorg-griessbach/",
+    "pass": 3
+   },
+   {
+    "quote": "Der SL PROFI - Jörg Grießbach",
+    "url": "https://buchung.industriekultur-chemnitz.de/tdik-firmen/der-sl-profi-jorg-griessbach/",
+    "pass": 3
+   },
+   {
+    "quote": "Entwicklungsdienstleiter - Muster- und Prototypenbau - Additive Fertigung / 3D-Druck",
+    "url": "https://buchung.industriekultur-chemnitz.de/tdik-firmen/der-sl-profi-jorg-griessbach/",
+    "pass": 3
+   },
+   {
+    "quote": "die sich durch hohe Präzision, Passgenauigkeit und Funktionalität auszeichnen.",
+    "url": "https://buchung.industriekultur-chemnitz.de/tdik-firmen/der-sl-profi-jorg-griessbach/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "🦕 Distinguished Innovator Operators Award (DINO)",
+    "url": "https://www.der-sl-profi.de/en/home-2/",
+    "pass": 1
+   },
+   {
+    "quote": "Die DINO-Auszeichnung ist eine der renommiertesten Ehrungen der AMUG (Additive Manufacturing Users Group) .",
+    "url": "https://buchung.industriekultur-chemnitz.de/tdik-firmen/der-sl-profi-jorg-griessbach/",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Manufacturing Users Group ( AMUG )",
+    "url": "https://buchung.industriekultur-chemnitz.de/tdik-firmen/der-sl-profi-jorg-griessbach/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Suitable materials for the SLA process are liquid epoxy resins, acrylates or elastomers that are photosensitive to ultraviolet light. The materials we use are listed",
+    "url": "https://www.der-sl-profi.de/en/home-2/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Der SL PROFI - Jörg Grießbach – Spätschicht Chemnitz — Der SL PROFI - Jörg Grießbach Entwicklungsdienstleiter - Muster- und Prototypenbau - Additive Fertigung / 3D-Druck",
+    "url": "https://buchung.industriekultur-chemnitz.de/tdik-firmen/der-sl-profi-jorg-griessbach/",
+    "pass": 3
+   },
+   {
+    "quote": "Der SL PROFI - Jörg Grießbach – Spätschicht Chemnitz — Sie wird an diejenigen verliehen, die über ein hohes Maß an Fachkompetenz im Bereich der additiven Fertigung verfügen und bereit sind, dieses Wissen durch Beiträge für AMUG, seine Mitglieder und die von ihm vertretene Branche weiterzugeben.",
+    "url": "https://buchung.industriekultur-chemnitz.de/tdik-firmen/der-sl-profi-jorg-griessbach/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Joerg Griessbach (AMUG ) – Owner bei Der SL PROFI | LinkedInDer SL PROFI - LinkedInJoerg Griessbach Email & Phone Number | Der SL PROFI Owner ...Der SL PROFI | Additive Manufacturing Company - AMPulse Owner bei Der SL PROFI · Berufserfahrung: Der SL PROFI · Standort: Olbernhau · 214 Kontakte auf LinkedIn. Sehen Sie sich das Profil von Joerg Griessbach (AMUG🦕) auf LinkedIn, einer... Der SL PROFI | ",
+    "url": "https://de.linkedin.com/in/theslpro",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.der-sl-profi.de/en/home-2/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.industryarena.com/sl-profi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/joerg-griessbach-email_123250718",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/der-sl-profi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/sl-profi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://buchung.industriekultur-chemnitz.de/tdik-firmen/der-sl-profi-jorg-griessbach/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ampulse.online/company/der-sl-profi-jrg-griebach",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.additive-fertigung.com/bericht/sla---stereolithografiep_3595/der_name_ist_programm-2019-10-30",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.superantispyware.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/in/theslpro",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Der SL PROFI - Jörg Grießbach 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Der SL PROFI - Jörg Grießbach 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.der-sl-profi.de/en/home-2/contact/",
+    "https://en.industryarena.com/sl-profi",
+    "https://rocketreach.co/joerg-griessbach-email_123250718",
+    "https://prospeo.io/c/der-sl-profi",
+    "https://buchung.industriekultur-chemnitz.de/tdik-firmen/der-sl-profi-jorg-griessbach/",
+    "https://www.der-sl-profi.de/en/home-2/",
+    "https://www.ampulse.online/company/der-sl-profi-jrg-griebach"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Der SL PROFI - Jörg Grießbach Japan",
+   "results": [
+    "https://www.der-sl-profi.de/home/kontakt/",
+    "https://www.der-sl-profi.de/",
+    "https://en.industryarena.com/sl-profi",
+    "https://buchung.industriekultur-chemnitz.de/tdik-firmen/der-sl-profi-jorg-griessbach/",
+    "https://www.ampulse.online/company/der-sl-profi-jrg-griebach",
+    "https://www.linkedin.com/company/der-sl-profi",
+    "https://de.industryarena.com/sl-profi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Der SL PROFI - Jörg Grießbach manufacturing customer case study",
+   "results": [
+    "https://www.ampulse.online/company/der-sl-profi-jrg-griebach",
+    "https://www.additive-fertigung.com/bericht/sla---stereolithografiep_3595/der_name_ist_programm-2019-10-30",
+    "https://www.der-sl-profi.de/",
+    "https://www.der-sl-profi.de/en/home-2/",
+    "https://www.facebook.com/bmf3d/posts/bmfs-kirk-dyke-just-installed-the-first-microarch-s350-in-europe-at-sl-profi-in-/756761119787518/",
+    "https://www.linkedin.com/posts/e-j-nordstrom-847838a_attention-viper-projet-users-if-you-are-activity-7084901625529593857-1E7O",
+    "https://www.linkedin.com/posts/kirk-dyke-848a0660_great-install-fantastic-company-looking-activity-7084893461597843456-ZU6X"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Der SL PROFI - Jörg Grießbach white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.superantispyware.com/reseller-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.ampulse.online/company/der-sl-profi-jrg-griebach"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Der SL PROFI - Jörg Grießbach founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Der SL PROFI - Jörg Grießbach",
+   "results": [
+    "https://note.com/info/n/nd031a92f4965",
+    "https://note.com/tag/首里城正殿",
+    "https://note.com/fukubiyori/n/n4bea216f13f4",
+    "https://note.com/sanukitrading/n/n4d4e7394abec",
+    "https://note.com/maipo0018/n/na702eed29156",
+    "https://note.com/arrows_column/n/nc266340c0609",
+    "https://note.com/zenkok/n/n9550d4455982"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Der SL PROFI - Jörg Grießbach",
+   "results": [
+    "https://x.com/jonas_grie",
+    "https://x.com/iJoerch",
+    "https://jf.x.com/images/media-preview/2094751254060949525",
+    "https://x.com/Kachelmann/status/2127035104803631572",
+    "https://x.com/JoergMGehrke/status/2115429736281252129",
+    "https://x.com/DerVolkslehrer/status/2124052586189799560",
+    "https://x.com/Kachelmann/status/2117186131678892239"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Der SL PROFI - Jörg Grießbach",
+   "results": [
+    "https://de.linkedin.com/in/theslpro",
+    "https://www.linkedin.com/company/der-sl-profi",
+    "https://de.linkedin.com/in/jörg-griesbach-1b936427a",
+    "https://www.linkedin.com/posts/axtra3d_welcome-der-sl-profi-to-our-growing-install-activity-7140743599914201089-AUfa",
+    "https://www.linkedin.com/posts/amecos-gmbh_welcome-our-latest-member-of-the-lumia-x1-activity-7140738895012356096-p1AN",
+    "https://de.linkedin.com/in/soeren-griessbach-1163b9a8",
+    "https://www.linkedin.com/posts/bostonmicrofab_micro-3dprinter-enablingminiaturization-activity-7084882465269452800-O12Z"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Der SL PROFI - Jörg Grießbach",
+   "results": [
+    "https://www.facebook.com/profile.php/?id=100002348473122",
+    "https://www.facebook.com/public/Jörg-Griesbach/",
+    "https://www.facebook.com/jorg.griesbach.1/",
+    "https://www.facebook.com/joerg.profi/",
+    "https://www.facebook.com/people/Jörg-P-Griesbach/100012275115519/",
+    "https://www.facebook.com/public/Jörg-Griess/",
+    "https://www.facebook.com/bmf3d/posts/bmfs-kirk-dyke-just-installed-the-first-microarch-s350-in-europe-at-sl-profi-in-/756761119787518/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Der SL PROFI - Jörg Grießbach note 社長",
+   "results": [
+    "https://www.der-sl-profi.de/en/home-2/contact/",
+    "https://www.der-sl-profi.de/home/kontakt/",
+    "https://buchung.industriekultur-chemnitz.de/tdik-firmen/der-sl-profi-jorg-griessbach/",
+    "https://de.linkedin.com/in/theslpro",
+    "https://www.linkedin.com/company/der-sl-profi",
+    "https://rocketreach.co/joerg-griessbach-email_123250718",
+    "https://www.ampulse.online/company/der-sl-profi-jrg-griebach"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Der SL PROFI - Jörg Grießbach X 投稿",
+   "results": [
+    "https://www.der-sl-profi.de/home/kontakt/",
+    "https://www.der-sl-profi.de/en/home-2/contact/",
+    "https://buchung.industriekultur-chemnitz.de/tdik-firmen/der-sl-profi-jorg-griessbach/",
+    "https://en.industryarena.com/sl-profi",
+    "https://de.linkedin.com/in/theslpro",
+    "https://formnext.mesago.com/frankfurt/de/ausstellersuche.detail.html/der-sl-profi---joerg-griessbach.html",
+    "https://www.vg-kunst.de/unternehmen/historie/",
+    "https://www.11880.com/branchenbuch/lichtenau-bei-chemnitz/160381221B102609093/griessbach-joerg-der-sl-profi.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）"
+ }
+}

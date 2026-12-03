@@ -1,0 +1,962 @@
+{
+ "name": "EML (Eloi MateriaLs)",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜FORMNEXT案件",
+ "researched_at": "2026-12-03T06:00:11.707163+00:00",
+ "official_url": "https://www.eloiml.com",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2018-12 Financial Supervisory Service (DART) +3 · verified 2026-11-28",
+    "url": "https://qedindex.com/orgs/eml",
+    "pass": 3
+   },
+   {
+    "label": "Founded",
+    "value": "Founded：2018-12 primary 감사보고서 (2025.12) · Financial Supervisory Service (DART) · published 2026-04-06 · in ko primary 기업개요 | 주식회사 이엠엘 (Wayback Machine snapshot 2024-08-12) · EML · in ko primary Eloi MateriaLs — Company Overview (Wayback Machine snapshot 2024-09-17) · EML primary 주요연혁 | 주식회사 이엠엘 (Wayback Machine snapshot 2024-08-12) · EML · in ko verified 2026-11-28",
+    "url": "https://qedindex.com/orgs/eml",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Yeongtong-gu, Suwon-si, Gyeonggi-do Financial Supervisory Service (DART) +2 · verified 2026-11-28",
+    "url": "https://qedindex.com/orgs/eml",
+    "pass": 3
+   },
+   {
+    "label": "Headquarters",
+    "value": "Yeongtong-gu, Suwon-si, Gyeonggi-do primary DART company overview (기업개황), corp_code 01920312 · Financial Supervisory Service (DART) · in ko primary 감사보고서 (2025.12) · Financial Supervisory Service (DART) · published 2026-04-06 · in ko primary Eloi MateriaLs — Company Overview (Wayback Machine snapshot 2024-09-17) · EML verified 2026-11-28",
+    "url": "https://qedindex.com/orgs/eml",
+    "pass": 3
+   },
+   {
+    "label": "Full Address",
+    "value": "77 Changryong-daero 256beon-gil, Yeongtong-gu, Suwon-si, (Iui-dong) Ace Gwanggyo Tower 3, 409, Gyeonggi-do, South Korea",
+    "url": "https://www.voxelmatters.directory/company/eloi-materials/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "label": "Contact (general)",
+    "value": "+82-31-5186-6282 primary 기업개요 | 주식회사 이엠엘 (Wayback Machine snapshot 2024-08-12) · EML · in ko primary Eloi MateriaLs — Company Overview (Wayback Machine snapshot 2024-09-17) · EML primary DART company overview (기업개황), corp_code 01920312 · Financial Supervisory Service (DART) · in ko verified 2026-11-28",
+    "url": "https://qedindex.com/orgs/eml",
+    "pass": 3
+   },
+   {
+    "label": "Contact (general)",
+    "value": "EML@eloiml.com primary 기업개요 | 주식회사 이엠엘 (Wayback Machine snapshot 2024-08-12) · EML · in ko primary Eloi MateriaLs — Company Overview (Wayback Machine snapshot 2024-09-17) · EML verified 2026-11-28",
+    "url": "https://qedindex.com/orgs/eml",
+    "pass": 3
+   },
+   {
+    "label": "E-mail",
+    "value": "EML@eloiml.com",
+    "url": "https://www.voxelmatters.directory/company/eloi-materials/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "EML ( Eloi MateriaLs ) - LinkedIn — EML ( Eloi MateriaLs ) - LinkedIn LinkedIn https://kr.linkedin.com > eloimaterials",
+    "url": "https://kr.linkedin.com/company/eloimaterials",
+    "pass": 3
+   },
+   {
+    "quote": "Eloi MateriaLs - 이엠엘 — Eloi MateriaLs - 이엠엘 주식회사 이엠엘 https://www.eloiml.com > bbs > board",
+    "url": "https://www.eloiml.com/eml/bbs/board.php?bo_table=05PR_Center_02_en&wr_id=31&lang=1&lang=1&lang=2",
+    "pass": 3
+   },
+   {
+    "quote": "Eloi MateriaLs — Eloi MateriaLs 주식회사 이엠엘 https://www.eloiml.com > bbs > content",
+    "url": "https://www.eloiml.com/eml/bbs/content.php?co_id=01ABOUT_03&lang=2",
+    "pass": 3
+   },
+   {
+    "quote": "EML ( Eloi MateriaLs ) - LinkedIn — EML ( Eloi MateriaLs ) - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/eloimaterials/",
+    "pass": 3
+   },
+   {
+    "quote": "EML ( Eloi Materials ) - YouTube — EML ( Eloi Materials ) - YouTube YouTube https://www.youtube.com > about",
+    "url": "https://www.youtube.com/channel/UCPdMkNsz2XFEvCzZVieqUyA/about",
+    "pass": 3
+   },
+   {
+    "quote": "Eloi MateriaLs ( EML ) - QED Index — Eloi MateriaLs ( EML ) - QED Index qedindex.com https://qedindex.com > orgs > eml",
+    "url": "https://qedindex.com/orgs/eml.html",
+    "pass": 3
+   },
+   {
+    "quote": "EML ( Eloi MateriaLs ) - A Global Leader in the ... - YouTube — EML ( Eloi MateriaLs ) - A Global Leader in the ... - YouTube YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=4O5YBVWqS_w",
+    "pass": 3
+   },
+   {
+    "quote": "Eloi Materials — VoxelMatters - The largest database of ... — Eloi Materials — VoxelMatters - The largest database of ... voxelmatters.directory https://www.voxelmatters.directory > ...",
+    "url": "https://www.voxelmatters.directory/company/eloi-materials/",
+    "pass": 3
+   },
+   {
+    "quote": "EML Payments Limited - Enterprise Profile - IBISWorld — EML Payments Limited - Enterprise Profile - IBISWorld IBISWorld https://www.ibisworld.com > company",
+    "url": "https://www.ibisworld.com/australia/company/eml-payments-limited/425964/",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "[EML] DED Metal 3D Printing - Direct Energy Deposition",
+    "url": "https://www.youtube.com/channel/UCPdMkNsz2XFEvCzZVieqUyA/about",
+    "pass": 3
+   },
+   {
+    "quote": "[EML] PBF Metal 3D Printing - Powder Bed Fusion",
+    "url": "https://www.youtube.com/channel/UCPdMkNsz2XFEvCzZVieqUyA/about",
+    "pass": 3
+   },
+   {
+    "quote": "EML (Eloi MateriaLs) was founded based on technological innovation and provides total solutions for advanced materials by developing breakthrough technologies and manufacturing world-class products in advanced alloy materials, metal powders, PVD coating/targets and metal 3D printing.",
+    "url": "https://www.youtube.com/channel/UCPdMkNsz2XFEvCzZVieqUyA/about",
+    "pass": 3
+   },
+   {
+    "quote": "Metal 3D Printing",
+    "url": "https://www.youtube.com/channel/UCPdMkNsz2XFEvCzZVieqUyA/about",
+    "pass": 3
+   },
+   {
+    "quote": "36 facts from 14 sources (14 primary) · verified",
+    "url": "https://qedindex.com/orgs/eml",
+    "pass": 3
+   },
+   {
+    "quote": "Super-Gap Startup 1000+ Project (DIPS), Future mobility 2024",
+    "url": "https://qedindex.com/orgs/eml",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced alloys, Metal powders, PVD sputtering targets, Metal 3D printing",
+    "url": "https://qedindex.com/orgs/eml",
+    "pass": 3
+   },
+   {
+    "quote": "High-purity spherical alloy and pure metal powders, including powders for medical, aerospace, brazing/soldering, thermal spray, magnetic and 3D printing applications (e.g. Ni Alloy 625, 718, 738, Cu, CuZrCr, Mo, MoTi, CuCrNb).",
+    "url": "https://qedindex.com/orgs/eml",
+    "pass": 3
+   },
+   {
+    "quote": "Multi-component alloy targets for PVD coating: colored alloy targets, low-friction and wear-resistant coating targets, hard-coating targets for tools and molds, Mo and MoTi targets for displays, precious metal targets and ceramic targets.",
+    "url": "https://qedindex.com/orgs/eml",
+    "pass": 3
+   },
+   {
+    "quote": "Metal 3D Printing",
+    "url": "https://qedindex.com/orgs/eml",
+    "pass": 3
+   },
+   {
+    "quote": "Direct energy deposition (DED) metal 3D printing equipment, materials design, DED and PBF printing services, and post-processing such as HIP, heat treatment and machining.",
+    "url": "https://qedindex.com/orgs/eml",
+    "pass": 3
+   },
+   {
+    "quote": "· Material production equipment",
+    "url": "https://qedindex.com/orgs/eml",
+    "pass": 3
+   },
+   {
+    "quote": "Smart gas atomizers (VIGA, EIGA), vacuum induction melters, vacuum plasma melters and DED metal 3D printers; customization available.",
+    "url": "https://qedindex.com/orgs/eml",
+    "pass": 3
+   },
+   {
+    "quote": "Super-Gap Startup 1000+ Project (DIPS), Future mobility (Ministry of SMEs and Startups), 2024",
+    "url": "https://qedindex.com/orgs/eml",
+    "pass": 3
+   },
+   {
+    "quote": "[EML] PBF Metal 3D Printing - Powder Bed Fusion",
+    "url": "https://www.youtube.com/watch?v=4O5YBVWqS_w",
+    "pass": 3
+   },
+   {
+    "quote": "The beginning of Korean material technology, EML is the only company in Korea that provides total alloy material solutions and is constantly striving to produce innovative products that lead the material industry. Our challenge continues today with world-class products and technologies to embrace a wider market beyond the domestic material industry .",
+    "url": "https://www.voxelmatters.directory/company/eloi-materials/",
+    "pass": 3
+   },
+   {
+    "quote": "Join other professionals and receive the AM industry insights that matter directly to your inbox each week.",
+    "url": "https://www.voxelmatters.directory/company/eloi-materials/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.",
+    "url": "https://www.voxelmatters.directory/company/eloi-materials/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://www.voxelmatters.directory/company/eloi-materials/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.",
+    "url": "https://www.voxelmatters.directory/company/eloi-materials/",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2018/469923/07 E AND Q HAIR PROFESSIONALS",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2022/727635/07 EJ AND NS PROJECTS",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2019/220331/07 ETHNOLWANDLE ENTERPRISE",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2024/406450/07 EMMAD MAYA TRADING AND PROJECTS",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2020/461094/07 ELESLEY AMAMBO ENTERPRISE",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2001/073361/23 EASTROCK PROPERTIES",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2024/435284/07 EAGLE PRINCIPLES LEGAL CYBER FORENSIC AND PRIVATE INVESTIGATION EXPERTS",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2023/760320/07 EIMANS FARMING ENTERPRISE",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2023/586370/07 EXEGESIS TRADING AND PROJECTS",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2017/155744/07 EXCELLING WOMANS TRADING AND PROJECTS",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2023/003894/07 EUDY PROJECTS",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2021/118398/08 ENGONYAMENI YOUTH DEVELOPMENT PROJECT",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2022/875371/07 EWT PROP",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2023/150767/07 EMDUO AUTO SAPRES",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2022/663899/07 ELO-MAPHITHA BUSINESS ENTERPRISE",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2020/205378/07 EDVICON PROJECTS",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2017/277541/07 EXCEL PARLOUR AND PROJECTS",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2001/006964/23 EMATHOLE BUSINESS ENTERPRISES",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2017/215141/07 ENTERPRISE ACADEMY SA",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2021/621211/07 ENTERPRENUER CONSULTING",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2024/595722/07 EXODUS 1414 ENTERPRISE",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2014/203768/07 ESTATE AGENCY PROPERTY PORTAL COMPANY",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2010/017167/23 EBENSTAN CONSULTANT TRADING AND PROJECTS",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2020/891378/07 ESE AND ESI PROJECT MANAGERS",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2009/003140/23 ESAU MASHIGO CONSTRUCTION AND PROJECTS",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "EML (Eloi MateriaLs) was founded based on technological innovation and provides total solutions for advanced materials by developing breakthrough technologies and manufacturing world-class products in advanced alloy materials, metal powders, PVD coating/targets and metal 3D printing.",
+    "url": "https://www.youtube.com/channel/UCPdMkNsz2XFEvCzZVieqUyA/about",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial & Manufacturing",
+    "url": "https://qedindex.com/orgs/eml",
+    "pass": 3
+   },
+   {
+    "quote": "Additive manufacturing",
+    "url": "https://qedindex.com/orgs/eml",
+    "pass": 3
+   },
+   {
+    "quote": "High-purity spherical alloy and pure metal powders, including powders for medical, aerospace, brazing/soldering, thermal spray, magnetic and 3D printing applications (e.g. Ni Alloy 625, 718, 738, Cu, CuZrCr, Mo, MoTi, CuCrNb).",
+    "url": "https://qedindex.com/orgs/eml",
+    "pass": 3
+   },
+   {
+    "quote": "· Metal additive manufacturing",
+    "url": "https://qedindex.com/orgs/eml",
+    "pass": 3
+   },
+   {
+    "quote": "Eloi Materials — VoxelMatters - The largest database of additive manufacturing companies",
+    "url": "https://www.voxelmatters.directory/company/eloi-materials/",
+    "pass": 3
+   },
+   {
+    "quote": "VoxelMatters is a leading market research and analysis publisher for the additive manufacturing industry. We help companies and organizations capitalize on the latest trends and communicate their offerings to their target audience.",
+    "url": "https://www.voxelmatters.directory/company/eloi-materials/",
+    "pass": 3
+   },
+   {
+    "quote": "csv：1998/012696/07 EMMET MANUFACTURING AND GENERAL DEALER",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2020/441677/07 ENHLE PLANT HIRE",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2008/045508/23 ELITE PLANT HIRE",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2015/221993/07 ETHEKWINI TRANSMISSION INDUSTRIAL SUPPLY",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2021/813640/07 ELLIES FASHION FACTORY",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2015/119528/07 ELECTRICIANS WAREHOUSE",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2008/132670/23 EUROINTERNATIONAL BEARING AND INDUSTRIAL SUPPLIES",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2023/822239/07 EM DIESEL AUTOMOTIVE",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2024/551297/07 ETL AUTOMOTIVE PARTS",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2017/240342/07 ECO AUTOMOTIVE",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：1995/054472/23 ENSIGN PLANT",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2024/165957/07 EDEN PLANT PARK AND VEG",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2008/136931/23 ELZELOAN INDUSTRIAL SUPPLIERS",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2023/947875/07 EMAK ENGINEERING AND INDUSTRIAL SUPPLY",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2019/213942/07 EFS MANUFACTURING",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2022/529085/07 EHLAZENI CONTRACTORS AND PLANT HIRE",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2014/013455/07 EATHCON PLANT AND CIVILS",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：1999/024517/23 EGGPLANTS AND ADDITIVES ADVERTISING AND DESIGN",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2023/865247/07 EXTREME AUTOMOTIVE",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2023/615402/07 EZIBUKWENI MANUFACTURING",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2023/968263/07 EMMY WELDERS HARDWARE",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2006/170469/23 ERASMUS INDUSTRIALS",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2024/716314/07 EVOLUTION TRADING AND PLANT HIRE",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2023/936642/07 EXTREME INDUSTRIAL CLEANING EQUIPMENT",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2021/760792/07 ETHENDENI PRODUCTION LINE",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "FY2024 revenue: KRW 6,431,171,149",
+    "url": "https://qedindex.com/orgs/eml",
+    "pass": 3
+   },
+   {
+    "quote": "FY2025 revenue: KRW 16,544,445,646",
+    "url": "https://qedindex.com/orgs/eml",
+    "pass": 3
+   },
+   {
+    "quote": "FY2025 (separate), revenue KRW 16,544,445,646, operating income KRW 1,544,604,556, net income KRW 1,087,700,665, total assets KRW 38,886,578,679, total equity KRW 19,766,024,927",
+    "url": "https://qedindex.com/orgs/eml",
+    "pass": 3
+   },
+   {
+    "quote": "FY2024 (separate), revenue KRW 6,431,171,149, operating income KRW 239,609,183, net income KRW 44,038,141, total assets KRW 18,937,451,323, total equity KRW 7,878,278,578",
+    "url": "https://qedindex.com/orgs/eml",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://www.voxelmatters.directory/company/eloi-materials/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://www.voxelmatters.directory/company/eloi-materials/",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2015/230022/07 ELMI CASH AND CARRY",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：1998/009420/23 ENDURO CARRIERS",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2018/558297/07 ERNESTGARRY TRADING ENTERPRISE",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2023/148952/07 ELVIPO",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2024/106425/07 ENTER OPC CASH AND CARRY",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2023/772727/07 EQUIPOLLENT SUPPLIES",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2015/255261/07 ENGELBRECHT FARRIERS",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2024/150688/07 EXTRA ARRAY",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "csv：2024/615819/07 ERNST SINGH AGENCIES",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   },
+   {
+    "quote": "csv：2024/310966/07 EVOCORE CONSULTING AGENCIES",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "csv：2021/476504/07 EMAIL TRAFFIC",
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "EML ( Eloi MateriaLs ) - LinkedIn EML ( Eloi MateriaLs ) - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/eloimaterials/",
+    "pass": 3
+   },
+   {
+    "quote": "EML ( Eloi MateriaLs ) - LinkedIn EML ( Eloi MateriaLs ) - LinkedIn LinkedIn https://kr.linkedin.com > eloimaterials",
+    "url": "https://kr.linkedin.com/company/eloimaterials",
+    "pass": 3
+   },
+   {
+    "quote": "EML (Eloi MateriaLs) - LinkedIn EML (Eloi MateriaLs) Manufacturing Metal 3D prinitng | Advanced alloy | Metal powder | PVD coating/Target | Soft Magnetic materials About us",
+    "url": "https://www.linkedin.com/company/eloimaterials/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.eloiml.com/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://kr.linkedin.com/company/eloimaterials",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.em-japan.com/corporate_Info.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/114661/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/18855/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.aokitech.co.jp/company_network_sales_agencies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/eloimaterials/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/channel/UCPdMkNsz2XFEvCzZVieqUyA/about",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://qedindex.com/orgs/eml",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/eloimaterials/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=4O5YBVWqS_w",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963x_469us9-EbNUDlMAiDZInio3feaHVOVvUVvHjOqSVsU-jUpi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/eloimaterials/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=4O5YBVWqS_w",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.voxelmatters.directory/company/eloi-materials/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ibisworld.com/australia/company/eml-payments-limited/425964/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://digitallibrary.un.org/record/3896452/files/sowc_1992.pdf?ln=en",
+    "status": "http_202",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "status": "ok",
+    "method": "table"
+   },
+   {
+    "url": "https://www.linkedin.com/company/eloimaterials/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://kr.linkedin.com/company/eloimaterials",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/eloimaterials/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "EML (Eloi MateriaLs) 日本 導入",
+   "results": [
+    "https://kr.linkedin.com/company/eloimaterials",
+    "http://www.eloiml.com/",
+    "https://www.eloiml.com/eml/bbs/board.php?bo_table=05PR_Center_02_en&wr_id=31&lang=1&lang=1&lang=2",
+    "https://www.eloiml.com/eml/bbs/content.php?co_id=01ABOUT_03&lang=2",
+    "https://trustmate.io/ja/company/b219f4d2-4aa0-4712-a8ab-017d50fac2ba/product/19943",
+    "https://www.youtube.com/watch?v=5K8lPPDBEPU",
+    "https://www-mat.eng.osaka-u.ac.jp/msp6/nakano/9c5aae5d33e1e58411712bcff887f190c85335b6.pdf",
+    "https://www.youtube.com/watch?v=dGTzDr8o_Ro",
+    "https://www.eloiml.com/eml/bbs/content.php?co_id=01ABOUT_02&lang=2",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/eml-eloi-materials.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "EML (Eloi MateriaLs) 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.em-japan.com/corporate_Info.html",
+    "https://mono.ipros.com/company/detail/114661/",
+    "https://metoree.com/companies/18855/distributors/",
+    "https://www.aokitech.co.jp/company_network_sales_agencies",
+    "https://compalyze.co.jp/api/company/7010001196805/export",
+    "https://eitai-sangyo.com/company-outline/",
+    "https://www.yolo-japan.com/ja/work/company/5058",
+    "https://www.saitama-youzai.co.jp/company/link/",
+    "https://confit.atlas.jp/guide/event/jgs58/exhibitor/1070/list/ja?page=2&initial=&&lang=ja",
+    "https://www.eloiml.com/eml/bbs/content.php?co_id=01ABOUT_02&lang=2"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "EML (Eloi MateriaLs) Japan",
+   "results": [
+    "https://www.linkedin.com/company/eloimaterials/",
+    "http://www.eloiml.com/",
+    "https://www.youtube.com/channel/UCPdMkNsz2XFEvCzZVieqUyA/about",
+    "https://qedindex.com/orgs/eml.html",
+    "https://kr.linkedin.com/company/eloimaterials",
+    "https://komachine.com/en/companies/eml",
+    "https://www.eloiml.com/eml/bbs/content.php?co_id=01ABOUT_03&lang=2",
+    "https://sumitomoelectric.com/id/project/v27/03",
+    "https://www.mmc.co.jp/corporate/en/business/metals/",
+    "https://www.eloiml.com/eml/bbs/content.php?co_id=01ABOUT_02&lang=2"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "EML (Eloi MateriaLs) manufacturing customer case study",
+   "results": [
+    "https://www.linkedin.com/company/eloimaterials/",
+    "https://www.youtube.com/watch?v=4O5YBVWqS_w",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963x_469us9-EbNUDlMAiDZInio3feaHVOVvUVvHjOqSVsU-jUpi",
+    "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.voxelmatters.directory/company/eloi-materials/",
+    "https://proto3000.com/resources/case_studies/",
+    "https://www.eloiml.com/eml/bbs/board.php?bo_table=05PR_Center_02_en&wr_id=31&lang=1&lang=1&lang=2",
+    "https://www.mdpi.com/2076-3417/14/20/9417",
+    "https://www.eloiml.com/eml/bbs/content.php?co_id=01ABOUT_02&lang=2"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "EML (Eloi MateriaLs) white label OR reseller OR partner program",
+   "results": [
+    "https://www.linkedin.com/company/eloimaterials/",
+    "https://www.youtube.com/watch?v=4O5YBVWqS_w",
+    "https://www.voxelmatters.directory/company/eloi-materials/",
+    "https://www.eloiml.com/eml/bbs/content.php?co_id=01ABOUT_03&lang=2",
+    "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "https://wolfbot.ai/partners",
+    "https://www.youtube.com/@eloimaterials",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://conversight.ai/oem-partners/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "EML (Eloi MateriaLs) founded funding employees revenue",
+   "results": [
+    "https://www.eloiml.com/eml/bbs/content.php?co_id=01ABOUT_03&lang=2",
+    "https://www.ibisworld.com/australia/company/eml-payments-limited/425964/",
+    "https://digitallibrary.un.org/record/3896452/files/sowc_1992.pdf?ln=en",
+    "https://www.cipc.co.za/wp-content/uploads/2025/01/list-5.csv",
+    "https://www.linkedin.com/in/xicheng-he-562439234",
+    "https://link.springer.com/article/10.1186/s13195-022-01013-8",
+    "https://www.iafastro.org/assets/files/publications/iac-papers/IAC2016_FP_FULL-Doc_Sept201620_FINAL_LowResCHECK2.pdf",
+    "https://www.calphad2024.kit.edu/downloads/CALPHAD2024_Book_of_Abstracts_Web.pdf",
+    "https://www.crunchbase.com/organization/eloi-materials",
+    "https://pitchbook.com/profiles/company/673463-44"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com EML (Eloi MateriaLs)",
+   "results": [
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/dashboard",
+    "https://note.com/loots/n/n25be9d77e014?hl=en",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com EML (Eloi MateriaLs)",
+   "results": [
+    "https://x.com/eloirobot",
+    "https://x.com/EFillionICRC",
+    "https://x.com/eloicordomi",
+    "https://x.com/NPSBsuptEloi",
+    "https://x.com/EloiRovira",
+    "https://x.com/eloijuniorcost",
+    "https://x.com/LiDaosen/status/2111891775044341926"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com EML (Eloi MateriaLs)",
+   "results": [
+    "https://www.linkedin.com/company/eloimaterials/",
+    "https://kr.linkedin.com/company/eloimaterials",
+    "https://kr.linkedin.com/in/jiyeon-ku-7ab69897",
+    "https://kr.linkedin.com/in/chung-soo-kim-3a7b3121",
+    "https://kr.linkedin.com/in/hansol-kim-865927161",
+    "https://www.linkedin.com/pub/dir/Jiyeon/Ku",
+    "https://kr.linkedin.com/in/eun-soo-park-681b7953",
+    "https://fr.linkedin.com/company/temisth",
+    "https://www.linkedin.com/posts/jean-michel-hugo-b5711930_thermalmanagement-heatexchanger-lbpf-activity-7526584360934805504-SYtz"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com EML (Eloi MateriaLs)",
+   "results": [
+    "https://www.facebook.com/Temisth/",
+    "https://www.facebook.com/amadaamerica/videos/influent-by-amada-is-like-having-a-247-production-consultant-influent-monitor-is/227565856760085/",
+    "https://www.facebook.com/groups/259360414439004/posts/2945916699116682/",
+    "https://www.facebook.com/groups/195858767119066/posts/27133398482938396/",
+    "https://www.facebook.com/teamyee/posts/50-cent-explains-why-he-never-joined-a-g_ng-ive-never-seen-anyone-successful-in/1136382577858001/",
+    "https://www.facebook.com/groups/1692434970978397/",
+    "https://www.facebook.com/guarusp/videos/guarulhos-thiago-surfista-%C3%A9-eleito-deputado-federal-e-agradece-mais-de-161-mil-v/1669605414878339/",
+    "https://www.facebook.com/diariodonordeste/videos/a-pol%C3%ADcia-civil-do-cear%C3%A1-identificou-o-propriet%C3%A1rio-e-o-arrendat%C3%A1rio-do-terreno/1653256999103263/",
+    "https://www.facebook.com/groups/annonces.nouvelle.caledonie/posts/3786001368220540/",
+    "https://www.facebook.com/eloimaterials/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "EML (Eloi MateriaLs) note 社長",
+   "results": [
+    "https://www.eloiml.com/eml/bbs/content.php?co_id=01ABOUT_02&lang=2",
+    "https://www.linkedin.com/company/eloimaterials/",
+    "https://linkonbiz.com/en/seller/4416/intro",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/eml-eloi-materials.html",
+    "https://www.signalhire.com/companies/eml-eloi-materials/employees",
+    "http://www.eloiml.com/",
+    "https://kr.linkedin.com/in/jiyeon-ku-7ab69897"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EML (Eloi MateriaLs) X 投稿",
+   "results": [
+    "https://www.youtube.com/channel/UCPdMkNsz2XFEvCzZVieqUyA/about",
+    "https://www.eloiml.com/eml/bbs/board.php?bo_table=05PR_Center_02_en&wr_id=31&lang=1&lang=1&lang=2",
+    "https://www.eloiml.com:49860/eml/bbs/board.php?bo_table=05PR_Center_02_en&wr_id=16&lang=2&lang=1&lang=2",
+    "https://sercoas.com/view/item/detail/10965207274.shtml",
+    "https://jp.linkedin.com/in/israel-rodrigues-soares",
+    "https://www.erra.es/?u=et02ldot1xomea5",
+    "https://bodoge.hoobby.net/games/take-a-seat?srsltid=AY6E961Sy1RNVJ7w5E9f2ux4_SgG90F3SVtxRakipZiYvgn0rLgaxiZV",
+    "https://www.computersysteme-krug.de/goods/search/detail/60082404523",
+    "https://www.eloiml.com/eml/bbs/content.php?co_id=01ABOUT_02&lang=2",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/eml-eloi-materials.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）"
+ }
+}

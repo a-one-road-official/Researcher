@@ -1,0 +1,768 @@
+{
+ "name": "ANGELUX Co., Ltd.",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-03T06:10:40.882193+00:00",
+ "official_url": "https://angeluxenails.com/",
+ "identified_by": "search:yahoo_jp:ANGELUX",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "We recommend booking appointments to guarantee your preferred time slot, but we gladly accommodate walk-ins based on availability during our operating hours.",
+    "url": "https://angeluxenails.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Gel X offers a lighter, more flexible feel with a natural appearance, while Acrylic provides maximum durability and strength for longer lengths and intricate designs.",
+    "url": "https://angeluxenails.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Most clients benefit from professional pedicures every 4-6 weeks to maintain healthy feet, smooth skin, and beautiful nail appearance throughout the year.",
+    "url": "https://angeluxenails.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Absolutely! While we have an extensive collection of premium polishes, you’re welcome to bring your own colors for a truly personalized nail experience.",
+    "url": "https://angeluxenails.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, we provide customized group packages for bridal parties, birthdays, and special celebrations with advance booking to ensure we can accommodate your entire party comfortably.",
+    "url": "https://angeluxenails.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AngeLuxe Nail Bar is Lawrence’s premier destination for luxury nail care and comprehensive beauty services. Located at 290 Merrimack St #117, Lawrence, MA 01843, we are dedicated to providing the best nail salon experience for each guest through our exceptional service and technical excellence in manicures, pedicures, and advanced nail treatments.",
+    "url": "https://angeluxenails.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Our privilege is to provide you with a comfortable and friendly place where you can truly relax, rejuvenate, and be pampered from tip to toe. As Lawrence's top-rated nail salon, we specialize in professional manicures, luxurious pedicures, stunning Acrylic extensions, innovative Gel X applications, durable Builder Gel treatments, and long-lasting Dipping Powder services.",
+    "url": "https://angeluxenails.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Safety & Hygiene - Our Top Priority",
+    "url": "https://angeluxenails.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Professional Excellence You Can Trust",
+    "url": "https://angeluxenails.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Our expert staff will follow the service procedures that have been proven effective to your safety so that you can one hundred percent lavish yourself in comfort. Beyond nail services, AngeLuxe Nail Bar offers rejuvenating facial treatments, professional Lash Lifting & Tinting, glamorous Eyelash Extensions, gentle Waxing services, and specialized Kids Services for our youngest clients.",
+    "url": "https://angeluxenails.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive Beauty Services",
+    "url": "https://angeluxenails.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Premium Products & Sterilization",
+    "url": "https://angeluxenails.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Your appointments are precious to us. They are reserved, especially just for you. We respectfully request at least 24-hour notice for cancellations or rescheduling.",
+    "url": "https://angeluxenails.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printing",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced 3D Printing & Composite Solutions",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing · Composite Materials · Precision Machining · Technical Education",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "We develop more than just vehicles. Every project, from start to finish, is designed with a deep commitment to delivering",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Proven engineering capabilities backed by over 20 years of research and manufacturing experience",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "One-stop production process from rapid prototyping to mass production",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing Service",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "We provide 3D printing services using various methods such as FDM, SLA, SLS, and MJF, delivering customized manufacturing from high-strength industrial materials to precision medical devices.",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Precision Machining Service",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "We achieve micron-level precision through advanced facilities such as 5-axis CNC, EDM, and laser processing, supporting the entire process from prototyping to mass production.",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "We run training courses in 3D printing operation, composite material design, and reverse engineering. As a government-certified training institution, we provide hands-on, practical education.",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "We develop and manufacture aerospace-grade composite components such as launch vehicle structures, drone frames, and satellite parts, leading domestic production in cooperation with ADD and KARI.",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "We manufacture high-performance kayaks, surfboards, and paddleboards using carbon-fiber-reinforced composite materials, leading the global marine leisure market with lightweight and durable products.",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "We welcome technical inquiries, requests for quotes, and partnership proposals.",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our professional engineering team will get back to you promptly.",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "- Fulfillment of contracts regarding service provision",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "- Use for marketing and advertising",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "3. Retention and Use Period of Personal Information",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "4. Procedures and Methods for Destruction of Personal Information",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "In principle, the Company destroys the relevant information without delay once the purpose of collection and use of personal information has been achieved. The procedures and methods for destruction are as follows: - Destruction Procedure",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Personal information transferred to a separate database is not used for any purpose other than retention, unless required by law.",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "- Personal information stored in the form of electronic files is deleted using technical methods that prevent the records from being reproduced.",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "5. Provision of Personal Information",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "In principle, the Company does not provide users' personal information to external parties. However, exceptions apply in the following cases:",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "- When users have given prior consent",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Expert Nail Technicians & Beauty Specialists",
+    "url": "https://angeluxenails.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Proven engineering capabilities backed by over 20 years of research and manufacturing experience",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Operating aerospace-grade quality management and ISO certification systems",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "We provide 3D printing services using various methods such as FDM, SLA, SLS, and MJF, delivering customized manufacturing from high-strength industrial materials to precision medical devices.",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "We offer one-stop design, fabrication, and testing services for high-performance composite materials such as carbon fiber, glass fiber, and aramid, delivering optimized solutions for the aerospace, defense, and marine sectors.",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "We develop and manufacture aerospace-grade composite components such as launch vehicle structures, drone frames, and satellite parts, leading domestic production in cooperation with ADD and KARI.",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Factory: 27, Saneopdanji-ro 43beon-gil, Sabong-myeon, Jinju-si, Gyeongsangnam-do",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "『VOGUE JAPAN』2027年1月号｜弊社代表が冬のスキン…",
+    "url": "https://angelux.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本式トリートメント「大和撫子美容法®︎」を実践するSPAです",
+    "url": "https://angelux.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "『VOGUE JAPAN』2027年1月号｜弊社代表が冬のスキンケア特集を監修",
+    "url": "https://angelux.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "予約受付開始翌日に初回予約枠完売！関西地区初出店となる『アンジェラックス スキンケアセンター心斎橋』7月12日（水）にOPEN！ | 株式会社アンジェラックスのプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000017.000048587.html",
+    "pass": 3
+   },
+   {
+    "quote": "多様な生活スタイルを持つ大人の女性のためのラグジュアリーで非日常的な空間、最高のリラクゼーションを提供するエステティックサロン「ANGELUX（アンジェラックス）」を運営する株式会社アンジェラックス(本社：長野県長野市、代表取締役社長：大杉 みどり) は、アンジェラックスの原点である「お客様の全ての悩みに応え、徹底的に寄り添うサロン」に立ち返り、2021年に『アンジェラックス スキンケアセンター渋谷』をオープンい��たしました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000017.000048587.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アンジェラックス 代表取締役社長 大杉みどりコメント",
+    "url": "https://prtimes.jp/main/html/rd/p/000000017.000048587.html",
+    "pass": 3
+   },
+   {
+    "quote": "2021年に日本初上陸した際、当社が日本で初めてこのマシンを導入",
+    "url": "https://prtimes.jp/main/html/rd/p/000000017.000048587.html",
+    "pass": 3
+   },
+   {
+    "quote": "（日本初上陸の肌診断機を使って専門のスタッフがカウンセリング）",
+    "url": "https://prtimes.jp/main/html/rd/p/000000017.000048587.html",
+    "pass": 3
+   },
+   {
+    "quote": "FORBES JAPAN WOMEN AWARD 2019 および 2018 従業員規模300名未満の部 5位入賞、エステティックグランプリ 2023年、2020年、2017年、2016年、2013年 顧客満足部門 全国1位 (史上初5度)",
+    "url": "https://prtimes.jp/main/html/rd/p/000000017.000048587.html",
+    "pass": 3
+   },
+   {
+    "quote": "東 京 支 社 : 〒151-0051 東京都渋谷区千駄ヶ谷1-9-1 ヒルズ葵402",
+    "url": "https://prtimes.jp/main/html/rd/p/000000017.000048587.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社アンジェラックス — 株式会社アンジェラックス 株式会社アンジェラックス https://angelux.co.jp",
+    "url": "https://angelux.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ANGELUX / アンジェラックス (@angelux_salon) - Instagram — ANGELUX / アンジェラックス (@angelux_salon) - Instagram Instagram https://www.instagram.com > angelux_salon",
+    "url": "https://www.instagram.com/angelux_salon/",
+    "pass": 3
+   },
+   {
+    "quote": "【どこポイ 導入 事例】株式会社アンジェラックス — 【どこポイ 導入 事例】株式会社アンジェラックス どこポイ https://dokopoi.rewired.jp > blogs > case > angelux-point",
+    "url": "https://dokopoi.rewired.jp/blogs/case/angelux-point",
+    "pass": 3
+   },
+   {
+    "quote": "ANGELUX アンジェラックス エステサロン | エンビロン公式 ... — ANGELUX アンジェラックス エステサロン | エンビロン公式 ... angelux.jp https://angelux.jp",
+    "url": "https://angelux.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ビジネス成長パートナー事業 Franchise/Independent/Owner ... — ビジネス成長パートナー事業 Franchise/Independent/Owner ... angelux-saga.com https://angelux-saga.com > keiei",
+    "url": "https://angelux-saga.com/keiei/",
+    "pass": 3
+   },
+   {
+    "quote": "Angelux Bag’s Japan - Facebook — Angelux Bag’s Japan was live. Our items are Brand New and Original Direct Factory from Outlet at Bagsak po sa Quality Control kaya bawal po sa maselan po sa maarte!!!For Personal Used Only not sale for reseller!",
+    "url": "https://www.facebook.com/p/Angelux-Bags-Japan-100075831808025/",
+    "pass": 3
+   },
+   {
+    "quote": "Angelux Bag’s Japan - Facebook — Feb 17, 2026 · Japan Jewelries Salamat sa nag pay madam send done na po mga Jewelries po🥰🙏🙇♂️ Erie Love and Angelux Bag’s Japan 2 1",
+    "url": "https://www.facebook.com/people/Angelux-Bags-Japan/100075831808025/",
+    "pass": 3
+   },
+   {
+    "quote": "ANGELUX アンジェラックス エステサロン | エンビロン公式 表参道 恵... — 流行に流されない、肌のメカニズムに基づいた本格的なフェイシャルエステを提供。 35年以上の伝統の中で培ったハンド技術を用いた、深い呼吸で満たされる体験。 エンビロン公式パートナー。 表参道、恵比寿、新宿、長野、松本南、福岡天神.",
+    "url": "https://angelux.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ANGELUX Co., Ltd. — We provide 3D printing services using various methods such as FDM, SLA, SLS, and MJF, delivering customized manufacturing from high-strength industrial materials to precision medical devices.",
+    "url": "https://www.angelux.co.kr/en/",
+    "pass": 3
+   },
+   {
+    "quote": "회사소개 | ANGELUX Co., Ltd. — We provide one-stop manufacturing solutions that transform customer ideas into reality, accelerating industrial innovation through continuous R&D.",
+    "url": "https://www.angelux.co.kr/en/sub/sub1_1.php",
+    "pass": 3
+   },
+   {
+    "quote": "Angelux - Crunchbase Company Profile & Funding — Angelux operates esthetic salons that provide facial treatments, skincare services, and related cosmetic offerings. The company focuses on esthetic care using branded skincare lines and customized facial courses.",
+    "url": "https://www.crunchbase.com/organization/angelux",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Angelux Note 社長 Jobs in United States (2,000+ Open Roles ... 1 day ago · Today’s top 2,000+ Angelux Note 社長 jobs in United States. Leverage your professional network, and get hired. New Angelux Note 社長 jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/angelux-note-社長-jobs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Angelux (@Angelux187) / Posts / X Oct 8, 2024 · Angelux (@Angelux187) - Posts - loyal trust respect real. | X (formerly Twitter)",
+    "url": "https://x.com/Angelux187",
+    "pass": 3
+   },
+   {
+    "quote": "ANGELUX (@angeluxwave) / X @angeluxwave hola :) Barranquilla, Colombia linktr.ee/angelux Joined July 2015 173 Following",
+    "url": "https://x.com/angeluxwave",
+    "pass": 3
+   },
+   {
+    "quote": "Angel (@Angelux1111) / X Animal Rights 🪼 Climate Crisis #Screenwriter #Screenwriting #Films These posts are protected Only approved followers can see @Angelux1111’s posts. To request access, click Follow. Learn more",
+    "url": "https://x.com/Angelux1111",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://angeluxenails.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://angeluxenails.com/about-us",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://angelux.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/angelux_salon/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://dokopoi.rewired.jp/blogs/case/angelux-point",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000017.000048587.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://angelux.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/angelux_salon/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/angelux.official/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://angelux-saga.com/keiei/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/Angel_(X_JAPAN%E3%81%AE%E6%9B%B2)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/p/Angelux-Bags-Japan-100075831808025/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://angelus-japan.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/people/Angelux-Bags-Japan/100075831808025/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.casestudies.com/company/shopify/case-study/angelus-direct-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/angelus-brand",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tryjoe.co/case-studies/angelus",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.angelux.co.kr/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/angelux",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/heliux-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/angel-funding-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://companypaisa.com/company/ANGX",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/angelux-note-社長-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Angelux187",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/angeluxwave",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Angelux1111",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ANGELUX",
+   "results": [
+    "https://angeluxenails.com/",
+    "https://www.instagram.com/angelux_music/",
+    "https://www.angelux.org/projects-7",
+    "https://angeluxtravel.com/",
+    "https://www.facebook.com/AngeluxDubs/photos/",
+    "https://open.spotify.com/artist/30wMy0T2Gc4iWIhzBj56ZP",
+    "https://www.tiktok.com/discover/angelux-studios",
+    "https://www.youtube.com/@AngeLuxOfficial-US",
+    "https://www.instagram.com/angeluxtravel/",
+    "https://ja.wikipedia.org/wiki/Angel_Beats!"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ANGELUX 日本 導入",
+   "results": [
+    "https://angelux.co.jp/",
+    "https://www.instagram.com/angelux_salon/",
+    "https://dokopoi.rewired.jp/blogs/case/angelux-point",
+    "https://prtimes.jp/main/html/rd/p/000000017.000048587.html",
+    "https://angelux.jp/",
+    "https://job.mynavi.jp/28/pc/search/corp200914/outline.html",
+    "https://be-story.jp/prtimes/29791/",
+    "https://jp-store.endermologie.com/",
+    "https://voyage-media.com/beauty-wellness/angelux_1/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ANGELUX 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://angelux.co.jp/",
+    "https://www.instagram.com/angelux_salon/",
+    "https://www.facebook.com/angelux.official/?locale=ja_JP",
+    "https://angelux-saga.com/keiei/",
+    "https://job.mynavi.jp/28/pc/search/corp200914/outline.html",
+    "https://angelux.jp/",
+    "https://environ.jp/become-a-stockist?srsltid=AY6E960u4VoounojEWxkg015cw-RzanoVpYrL7TwtNGXHRASUrgieE3_",
+    "https://www.instagram.com/reel/De0AZm6RLr5/",
+    "https://kaijiwire.jp/companies/1100001005029",
+    "https://tre-x.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "ANGELUX Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Angel_(X_JAPANの曲)",
+    "https://www.facebook.com/p/Angelux-Bags-Japan-100075831808025/",
+    "https://angelus-japan.co.jp/products/",
+    "https://www.facebook.com/people/Angelux-Bags-Japan/100075831808025/",
+    "https://angelux.jp/",
+    "https://angelus-japan.co.jp/",
+    "http://angelux.co.jp/",
+    "https://angelux.co.jp/about/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "ANGELUX manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/shopify/case-study/angelus-direct-customer-case-study",
+    "https://www.casestudies.com/customer/angelus-brand",
+    "https://tryjoe.co/case-studies/angelus",
+    "https://www.angelux.co.kr/en/",
+    "https://www.angelux.co.kr/en/sub/sub1_1.php",
+    "https://cloud.google.com/customers/angelus",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Angelus-Direct-.pdf",
+    "https://www.shopify.com/case-studies/angelus-direct",
+    "https://www.shopify.com/lv/case-studies/angelus-direct",
+    "https://www.gorgias.com/customers/angelus-direct"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "ANGELUX white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://partners.spectrum.com/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ANGELUX founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/angelux",
+    "https://prospeo.io/c/heliux-revenue",
+    "https://prospeo.io/c/angel-funding-revenue",
+    "https://companypaisa.com/company/ANGX",
+    "https://stockanalysis.com/stocks/angx/revenue/",
+    "https://www.emis.com/php/company-profile/KR/Angelux_CoLtd_en_23375590.html",
+    "https://getlatka.com/companies/agiliux.com",
+    "https://www.zippia.com/the-angelus-careers-294785/revenue/",
+    "https://www.crunchbase.com/organization/angelus",
+    "https://ir.angel.com/news-events/press-releases/angel-reports-fourth-quarter-and-full-year-2025-financial-results"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com ANGELUX",
+   "results": [
+    "https://angeluxenails.com/",
+    "https://www.angelux.org/",
+    "http://angelux.com/",
+    "https://www.angelux.co.kr/en/",
+    "https://www.instagram.com/a1ngelux/",
+    "https://angeluxtravel.com/",
+    "https://theangelusprayer.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ANGELUX",
+   "results": [
+    "https://angeluxenails.com/",
+    "https://www.angelux.org/",
+    "http://angelux.com/",
+    "https://www.angelux.co.kr/en/",
+    "https://www.instagram.com/a1ngelux/",
+    "https://angeluxtravel.com/",
+    "https://theangelusprayer.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ANGELUX",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com ANGELUX",
+   "results": [
+    "https://angeluxenails.com/",
+    "https://www.angelux.org/",
+    "http://angelux.com/",
+    "https://www.angelux.co.kr/en/",
+    "https://www.instagram.com/a1ngelux/",
+    "https://angeluxtravel.com/",
+    "https://theangelusprayer.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ANGELUX note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.linkedin.com/jobs/angelux-note-社長-jobs",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/sadaaki",
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://note.com/angelceo",
+    "https://angelux.co.jp/news/1519/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ANGELUX X 投稿",
+   "results": [
+    "https://x.com/Angelux187",
+    "https://x.com/angeluxwave",
+    "https://x.com/Angelux1111",
+    "https://www.instagram.com/_angelux_x/",
+    "https://x.com/angesal_",
+    "https://fantia.jp/posts/3870028",
+    "https://angels.fanbox.cc/posts?page=1&sort=newest",
+    "https://fantia.jp/posts/2962687",
+    "https://fantia.jp/posts/4204993?locale=zh-tw",
+    "https://x.com/angelucxr"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部28頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部28頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部28頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部28頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部28頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部28頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部28頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部28頁・検索13回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部28頁・検索13回）"
+ }
+}

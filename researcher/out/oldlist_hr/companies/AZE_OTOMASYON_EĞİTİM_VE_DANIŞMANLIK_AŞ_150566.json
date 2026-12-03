@@ -1,0 +1,404 @@
+{
+ "name": "AZE OTOMASYON EĞİTİM VE DANIŞMANLIK AŞ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-03T06:00:15.544802+00:00",
+ "official_url": "https://www.azeotomasyon.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "AZEPAS-H1 laboratuvar ve üretim sahası şartlarında çalışabilen masaüstü video ölçüm sistemi, Türkçe yazılım ile kolay programlanabilir ve kolay kullanılabilir özelliktedir. Çap, boy, mesafe, açı, diş ölçüleri, geometrik toleranslar da dahil[…]",
+    "url": "https://www.azeotomasyon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "özel tasarım projeler ile ihtiyaçlarınıza göre çözümler üretiyoruz.",
+    "url": "https://www.azeotomasyon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "İhtiyaçlarınızı göz önünde bulundurarak sürekli ofisimizde bulunan demo sistemlerimizle projenize özel bir çalışma hazırlıyor, sonuçlarını size raporluyoruz.",
+    "url": "https://www.azeotomasyon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "3. TEKLİF, PROJELENDİRME",
+    "url": "https://www.azeotomasyon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Tarafınızla son detayları netleştirdikten sonra, tüm detayları değerlendirip titizlikle hazırladığımız Proje Değerlendirme Raporu’na göre teklif ve tasarımımızı oluşturuyoruz.",
+    "url": "https://www.azeotomasyon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Tüm süreçleri planlanmış olan projemize yönelik tarafınızdan gelen onay ile birlikte kurulum ve devreye alma hizmetlerini gerçekleştiriyoruz.",
+    "url": "https://www.azeotomasyon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AZE Otomasyon, endüstriyel otomasyon teknolojileri alanında, ölçme ve kontrol sistemleri üzerine faaliyet gösteren bir firma olarak kurulmuştur. Kendi yazılımıyla görüntü işleme konusunda ayıklama ve ölçme kontrol sistemleri üzerine çözüm üretmektedir. Tasarımdan teslime tüm faaliyetleri üstlenerek proje bazlı çalışma sağlamaktadır.",
+    "url": "https://www.maktekfuari.com/brand/aze-otomasyon-egitim-ve-danismanlik-as",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@azeotomasyon.com",
+    "url": "https://www.azeotomasyon.com/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AZE . - AZE Otomasyon Eğitim ve Danışmanlık A.Ş. | LinkedInaze.com.trAZE OTOMASYON EĞİTİM VE DANIŞMANLIK AŞAZE Otomasyon A.Ş. - LinkedInAZE OTOMASYON EĞİTİM VE DANIŞMANLIK - Bilmo — AZE Otomasyon, endüstriyel otomasyon teknolojileri alanında, ölçme ve kontrol sistemleri üzerine faaliyet gösteren bir firma olarak kurulmuştur. Kendi yazılımıyla görüntü işleme konusunda... KALITE 2022 FUARI, 29 EKIM ",
+    "url": "https://tr.linkedin.com/in/azeotomasyon",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.azeotomasyon.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.logi-today.com/897247",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.azbil.com/jp/news/250630.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000017.000131898.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/aze-otomasyon-egitim-ve-danismanlik-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kariyer.net/firma-profil/aze-otomasyon-egitim-ve-danismanlik-anonim-sirketi-393456-454000",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/aze-otomasyon",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tr.linkedin.com/in/azeotomasyon",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/aze-otomasyon-egitim-ve-danismanlik-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://etechgroup.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sepasoft.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indx.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elisaindustriq.com/resources/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/aze-otomasyon",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kariyer.net/firma-profil/aze-otomasyon-egitim-ve-danismanlik-anonim-sirketi-393456-454000",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/azeotomasyon/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/aza-finance/employees",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bullfincher.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.owler.com/company/azets",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "AZE OTOMASYON EĞİTİM VE DANIŞMANLIK AŞ 日本 導入",
+   "results": [
+    "https://www.logi-today.com/897247",
+    "https://www.azbil.com/jp/news/250630.html",
+    "https://prtimes.jp/main/html/rd/p/000000017.000131898.html",
+    "https://www.azeotomasyon.com/aze/urun-ve-hizmetlerimiz/",
+    "https://tr.linkedin.com/in/azeotomasyon",
+    "https://aze.com.tr/",
+    "https://www.maktekfuari.com/en/brand/aze-otomasyon-egitim-ve-danismanlik-as",
+    "https://www.bilmo.com.tr/firma/aze-otomasyon-egitim-ve-danismanlik/",
+    "https://www.azeotomasyon.com/",
+    "https://tr.linkedin.com/company/aze-otomasyon"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "AZE OTOMASYON EĞİTİM VE DANIŞMANLIK AŞ 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.maktekfuari.com/brand/aze-otomasyon-egitim-ve-danismanlik-as",
+    "https://www.azeotomasyon.com/aze/kurumsal/iletisim/",
+    "https://www.kariyer.net/firma-profil/aze-otomasyon-egitim-ve-danismanlik-anonim-sirketi-393456-454000",
+    "https://tr.linkedin.com/company/aze-otomasyon",
+    "https://www.instagram.com/azeotomasyon/",
+    "https://www.facebook.com/azeotomasyon/",
+    "https://www.azeotomasyon.com/",
+    "https://kariyerajansi.com/is-ilanlari/aze-otomasyon-egitim-ve-danismanlik-as-uc-boyutlu-olcum-operatoru-421232",
+    "https://www.manageengine.jp/pace/",
+    "https://www.crunchbase.com/organization/aze-otomasyon-eğitim-ve-danışmanlık"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "AZE OTOMASYON EĞİTİM VE DANIŞMANLIK AŞ Japan",
+   "results": [
+    "https://www.azeotomasyon.com/",
+    "https://www.azeotomasyon.com/aze/kurumsal/iletisim/",
+    "https://tr.linkedin.com/in/azeotomasyon",
+    "https://www.maktekfuari.com/brand/aze-otomasyon-egitim-ve-danismanlik-as",
+    "https://www.instagram.com/azeotomasyon/",
+    "https://www.feinmess-suhl.com/en/company/contact/distributors-national-and-international/",
+    "https://www.eaa-s.jp/eaa-japan-2-2/",
+    "https://www.azesystems.com/our-factory.html",
+    "https://www.youtube.com/c/AZEotomasyon",
+    "https://aze.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "AZE OTOMASYON EĞİTİM VE DANIŞMANLIK AŞ manufacturing customer case study",
+   "results": [
+    "https://etechgroup.com/case-studies/",
+    "https://www.sepasoft.com/case-studies/",
+    "https://indx.com/case-studies",
+    "https://www.elisaindustriq.com/resources/customer-stories",
+    "https://www.azumuta.com/case-studies/",
+    "https://www.olofsimren.com/business-central-case-study-engineer-to-order-manufacturing-at-zook/",
+    "https://evocon.com/case-studies/",
+    "https://eshocan.com/casestudy-1",
+    "https://www.emixa.com/cases"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "AZE OTOMASYON EĞİTİM VE DANIŞMANLIK AŞ white label OR reseller OR partner program",
+   "results": [
+    "https://www.azeotomasyon.com/",
+    "https://tr.linkedin.com/company/aze-otomasyon",
+    "https://www.kariyer.net/firma-profil/aze-otomasyon-egitim-ve-danismanlik-anonim-sirketi-393456-454000",
+    "https://www.instagram.com/azeotomasyon/",
+    "https://www.infomazeelite.com/partners/",
+    "https://partners.ezeetechnosys.com/hospitality-solutions-resellers.php",
+    "https://www.facebook.com/azeotomasyon/",
+    "https://20618537.hs-sites.com/reseller-program?hsLang=en",
+    "https://www.azeotomasyon.com/aze/kurumsal/iletisim/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "AZE OTOMASYON EĞİTİM VE DANIŞMANLIK AŞ founded funding employees revenue",
+   "results": [
+    "https://www.reveliolabs.com/companies/aza-finance/employees",
+    "https://bullfincher.io/",
+    "https://www.owler.com/company/azets",
+    "https://www.azeotomasyon.com/",
+    "https://www.instagram.com/azeotomasyon/",
+    "https://tr.linkedin.com/company/aze-otomasyon",
+    "https://tracxn.com/d/companies/aize/__ugaGdTnZS2Amh9ZOkyRhDSF4979qz2mFDdNMSuMgi04",
+    "https://muratulker.com/en/the-end-of-the-plaza-empire-and-the-inevitable-rise-of-telework-in-business-life/",
+    "https://www.facebook.com/azeotomasyon/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com AZE OTOMASYON EĞİTİM VE DANIŞMANLIK AŞ",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/tag/料理エッセイ",
+    "https://note.com/tag/80歳",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/tag/フライパン料理",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/tiyu/n/nf9fff74208ab"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com AZE OTOMASYON EĞİTİM VE DANIŞMANLIK AŞ",
+   "results": [
+    "https://x.com/azeotomasyon",
+    "https://x.com/mekmuhder/status/1655969973318176769",
+    "https://x.com/avademyildirim/status/2064319222507782436",
+    "https://x.com/",
+    "https://x.com/KTGEgitim",
+    "https://x.com/isiasegitim",
+    "https://x.com/hashtag/apologies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com AZE OTOMASYON EĞİTİM VE DANIŞMANLIK AŞ",
+   "results": [
+    "https://tr.linkedin.com/in/azeotomasyon",
+    "https://tr.linkedin.com/company/aze-otomasyon",
+    "https://www.linkedin.com/company/aze-otomasyon",
+    "https://tr.linkedin.com/pub/dir/Aze/+/tr-0-T%C3%BCrkiye",
+    "https://tr.linkedin.com/directory/companies/a-4",
+    "https://tr.linkedin.com/in/aysun-%C3%B6zcan-488a72138",
+    "https://www.linkedin.com/pub/dir/Abdullah/Ku%C5%9F",
+    "https://tr.linkedin.com/posts/aze-otomasyon_te%C5%9Fekk%C3%BCrler-4-7-ekim-tarihleri-aras%C4%B1nda-i%CC%87stanbul-activity-7117197482610049024-vx9y",
+    "https://tr.linkedin.com/in/elvanpehlivan96",
+    "https://www.linkedin.com/posts/aze-otomasyon_aze-otomasyon-eği̇ti̇m-ve-danişmanlik-anoni̇m-activity-7230182158366068736-JhG_"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com AZE OTOMASYON EĞİTİM VE DANIŞMANLIK AŞ",
+   "results": [
+    "https://www.facebook.com/azeotomasyon/",
+    "https://www.facebook.com/groups/1801408676839296/",
+    "https://www.facebook.com/AZE-Otomasyon-Eğitim-ve-Danışmanlık-1533322523649638/",
+    "https://www.facebook.com/azeotomasyon/videos/otomasyon-alanında-aradığınız-herşey/757434634418680/",
+    "https://www.facebook.com/azeotomasyon/posts/the-new-member-of-our-family-cmmmarket-cmmretrofit-metrologx4/858474732956707/",
+    "https://www.facebook.com/azeotomasyon/posts/olcum-cihazlarinizin-eski-performansini-tekrar-kazandirin-biza-ulasin-yazilim-ve/696972929106889/",
+    "https://www.facebook.com/hakehizliokuma/",
+    "https://www.facebook.com/azeotomasyon/photos/olcum-cihazlarinizin-eski-performansini-tekrar-kazandirin-biza-ulasin-yazilim-ve/696972912440224/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "AZE OTOMASYON EĞİTİM VE DANIŞMANLIK AŞ note 社長",
+   "results": [
+    "https://tr.linkedin.com/in/azeotomasyon",
+    "https://www.kariyer.net/firma-profil/aze-otomasyon-egitim-ve-danismanlik-anonim-sirketi-393456-454000",
+    "https://www.instagram.com/azeotomasyon/",
+    "https://note.com/azworksince2024",
+    "https://www.youtube.com/shorts/KLy9f-TGcmI",
+    "https://www.azeotomasyon.com/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/ai_shacho",
+    "https://www.azeotomasyon.com/aze/kurumsal/hakkimizda/",
+    "https://aze.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "AZE OTOMASYON EĞİTİM VE DANIŞMANLIK AŞ X 投稿",
+   "results": [
+    "https://tr.linkedin.com/in/azeotomasyon",
+    "https://www.azeotomasyon.com/aze/kurumsal/iletisim/",
+    "https://www.kariyer.net/firma-profil/aze-otomasyon-egitim-ve-danismanlik-anonim-sirketi-393456-454000",
+    "https://x.com/AZDHS/photo",
+    "https://www.instagram.com/azeotomasyon/",
+    "https://www.facebook.com/azeotomasyon/",
+    "https://aisa.one/docs/agent-skills/twitter-autopilot",
+    "https://zenn.dev/spacemarket/articles/9fbff59b801631",
+    "https://tr.linkedin.com/company/aze-otomasyon",
+    "https://www.azeotomasyon.com/aze/kurumsal/hakkimizda/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）"
+ }
+}

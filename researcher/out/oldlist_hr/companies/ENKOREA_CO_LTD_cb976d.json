@@ -1,0 +1,430 @@
+{
+ "name": "ENKOREA CO., LTD",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-03T06:17:10.274620+00:00",
+ "official_url": "http://enkorea.asia/",
+ "identified_by": "search:ddgs:google:ENKOREA CO., LTD",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Enkorea Co., Ltd - to Jeollabuk-do, South Korea | Kompass — ENKOREA Co., Ltd (Carbon based products, Jeollabuk-do) Manufacturer • Jeollabuk-do 54853 - South Korea •",
+    "url": "https://kr.kompass.com/c/enkorea-co-ltd/kr122139/",
+    "pass": 3
+   },
+   {
+    "quote": "주식회사이앤코리아 | ENKOREA Co., Ltd – [KOBDi] — 주식회사이앤코리아 (ENKOREA Co., Ltd) falls under the Manufacturing industry. It operates within the Plastic Films & Sheets sector, specifically focusing on Plastic film manufacturing business activities.",
+    "url": "https://kobdi.co.kr/bizpage/10751085/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://enkorea.asia/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://enkorea.asia/default/about/sub1.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://enkorea.asia/default/about/sub2.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://enkorea.asia/default/about/sub3.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://enkorea.asia/default/about/sub4.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://enkorea.asia/default/about/sub5.php",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://kr.kompass.com/c/enkorea-co-ltd/kr122139/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.encored.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sankei.com/pressrelease/prtimes/KBXWIOE2GZPCREUJLHMJXB5TSA/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cellresources.co.jp/news/encell-co-ltd-%E3%81%A8%E3%81%AE%E6%A5%AD%E5%8B%99%E6%8F%90%E6%90%BA%E3%81%AB%E5%90%91%E3%81%91%E3%81%9F%E5%9F%BA%E6%9C%AC%E5%90%88%E6%84%8F%E6%9B%B8%E7%B7%A0%E7%B5%90%E3%81%AE%E3%81%8A%E7%9F%A5/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://distymap.com/distributors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/91/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/SEO/comments/15opat1/does_anyone_know_good_prompts_to_create_humanlike/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1dcxb0a/what_is_the_best_prompt_youve_used_or_created_to/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://discover.oreateai.com/discover/the-exact-prompts-redditors-use-to-make-ai-text-sound-human",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://solvely.ai/blog/chatgpt-human-writing-prompts",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en-core.com/eng/company/stories",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.microsoft.com/ko-kr/case-studies/encore",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://sustaincase.com/case-study-how-enka-creates-economic-value-for-its-stakeholders/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.superantispyware.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shopify.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/enkorea",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/En-Core_CoLtd_en_13790044.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Enk_CoLtd_en_23294089.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cookiedeal.io/en/company-search/4028196832/EN-KOREA-CO.LTD",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ENKOREA CO., LTD",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.enkorea_co_ltd.79be7d7990ef0f59af57e52138ba245b.html",
+    "https://buykorea.org/seller-home/1168696/com/index.do",
+    "http://enkorea.asia/default/division/sub5.php",
+    "https://www.dnb.com/business-directory/company-profiles.engkorea_co_ltd.813fad35f153f7522e71e28de50c7af4.html",
+    "https://kr.kompass.com/c/enkorea-co-ltd/kr122139/",
+    "https://www.emis.com/php/company-profile/KR/Em_Korea_CoLtd_en_2381781.html",
+    "https://kr.kompass.com/c/en-korea-co-ltd/kr023983/",
+    "https://wholekorea.com/en-korea-co-ltd/",
+    "http://enkcf.com/eng/index.php",
+    "https://enmkorea.kr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "ENKOREA CO., LTD 日本 導入",
+   "results": [
+    "https://kr.kompass.com/c/enkorea-co-ltd/kr122139/",
+    "https://www.encored.co.jp/",
+    "https://www.sankei.com/pressrelease/prtimes/KBXWIOE2GZPCREUJLHMJXB5TSA/",
+    "https://www.cellresources.co.jp/news/encell-co-ltd-との業務提携に向けた基本合意書締結のお知/",
+    "https://www.encore.co.jp/",
+    "https://www.encore.co.jp/会社概要/",
+    "https://www.businesswire.com/news/home/20250313579053/ja/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ENKOREA CO., LTD 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://distymap.com/distributors",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://partner-prop.com/lab/partner-business/agency/91/",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://www.sidebizz.net/blog/agent/general-agency/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://compalyze.co.jp/company/3010001061021",
+    "https://www.korea-labo.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "ENKOREA CO., LTD Japan",
+   "results": [
+    "https://www.reddit.com/r/SEO/comments/15opat1/does_anyone_know_good_prompts_to_create_humanlike/",
+    "https://www.reddit.com/r/ChatGPTCoding/comments/1dcxb0a/what_is_the_best_prompt_youve_used_or_created_to/",
+    "https://discover.oreateai.com/discover/the-exact-prompts-redditors-use-to-make-ai-text-sound-human",
+    "https://solvely.ai/blog/chatgpt-human-writing-prompts",
+    "https://www.eesel.ai/blog/prompts-that-make-ai-write-like-a-human",
+    "https://gptprompts.ai/humanize-ai-text-prompts",
+    "https://ainaturalwrite.com/blog/humanize-ai-prompt-templates",
+    "https://godofprompt.ai/blog/prompts-that-makes-chatgpt-write-like-a-human/",
+    "https://medium.com/lets-code-future/5-chatgpt-prompts-that-make-ai-writing-feel-surprisingly-human-fd73b905c570",
+    "https://academy.techpresso.co/prompts/claude-write-like-a-human-prompt"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "ENKOREA CO., LTD manufacturing customer case study",
+   "results": [
+    "https://en-core.com/eng/company/stories",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://partner.microsoft.com/ko-kr/case-studies/encore",
+    "https://sustaincase.com/case-study-how-enka-creates-economic-value-for-its-stakeholders/",
+    "https://kobdi.co.kr/bizpage/10751085/",
+    "https://bas-korea.com/en/company/case-studies",
+    "https://www.en-core.com/kor/why/stories_1",
+    "http://enkcf.com/eng/index.php",
+    "https://enkcf.com/eng/bbs/content.php?co_id=intro01",
+    "http://enlkorea.co.kr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "ENKOREA CO., LTD white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.superantispyware.com/reseller-program",
+    "https://www.shopify.com/partners",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://opensrs.com/campaigns/become-a-domain-reseller"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ENKOREA CO., LTD founded funding employees revenue",
+   "results": [
+    "https://www.cbinsights.com/company/enkorea/financials",
+    "https://www.emis.com/php/company-profile/KR/En-Core_CoLtd_en_13790044.html",
+    "https://www.emis.com/php/company-profile/KR/Enk_CoLtd_en_23294089.html",
+    "https://cookiedeal.io/en/company-search/4028196832/EN-KOREA-CO.LTD",
+    "https://prospeo.io/c/e-j-korea-revenue",
+    "https://www.dnb.com/business-directory/company-profiles.enkorea_co_ltd.79be7d7990ef0f59af57e52138ba245b.html",
+    "https://www.emis.cn/php/company-profile/KR/Enk_Company_Co_Ltd_en_23457438.html",
+    "https://kr.kompass.com/c/en-korea-co-ltd/kr023983/",
+    "https://audtn2273.en.ec21.com/company_info.html",
+    "https://databasesets.com/company/KR_01210048"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com ENKOREA CO., LTD",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.enkorea_co_ltd.79be7d7990ef0f59af57e52138ba245b.html",
+    "https://buykorea.org/seller-home/1168696/com/index.do",
+    "https://kr.kompass.com/c/en-korea-co-ltd/kr023983/",
+    "https://wholekorea.com/en-korea-co-ltd/",
+    "http://enkorea.asia/default/division/sub5.php",
+    "https://www.dnb.com/business-directory/company-profiles.engkorea_co_ltd.813fad35f153f7522e71e28de50c7af4.html",
+    "https://kr.kompass.com/c/enkorea-co-ltd/kr122139/",
+    "https://www.emis.com/php/company-profile/KR/Em_Korea_CoLtd_en_2381781.html",
+    "http://enkcf.com/eng/index.php",
+    "https://enmkorea.kr/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com ENKOREA CO., LTD",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.enkorea_co_ltd.79be7d7990ef0f59af57e52138ba245b.html",
+    "https://buykorea.org/seller-home/1168696/com/index.do",
+    "https://kr.kompass.com/c/en-korea-co-ltd/kr023983/",
+    "https://wholekorea.com/en-korea-co-ltd/",
+    "http://enkorea.asia/default/division/sub5.php",
+    "https://www.dnb.com/business-directory/company-profiles.engkorea_co_ltd.813fad35f153f7522e71e28de50c7af4.html",
+    "https://kr.kompass.com/c/enkorea-co-ltd/kr122139/",
+    "https://www.emis.com/php/company-profile/KR/Em_Korea_CoLtd_en_2381781.html",
+    "http://enkcf.com/eng/index.php",
+    "https://enmkorea.kr/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com ENKOREA CO., LTD",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.enkorea_co_ltd.79be7d7990ef0f59af57e52138ba245b.html",
+    "https://buykorea.org/seller-home/1168696/com/index.do",
+    "https://kr.kompass.com/c/en-korea-co-ltd/kr023983/",
+    "https://wholekorea.com/en-korea-co-ltd/",
+    "http://enkorea.asia/default/division/sub5.php",
+    "https://www.dnb.com/business-directory/company-profiles.engkorea_co_ltd.813fad35f153f7522e71e28de50c7af4.html",
+    "https://kr.kompass.com/c/enkorea-co-ltd/kr122139/",
+    "https://www.emis.com/php/company-profile/KR/Em_Korea_CoLtd_en_2381781.html",
+    "http://enkcf.com/eng/index.php",
+    "https://enmkorea.kr/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com ENKOREA CO., LTD",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.enkorea_co_ltd.79be7d7990ef0f59af57e52138ba245b.html",
+    "https://buykorea.org/seller-home/1168696/com/index.do",
+    "https://kr.kompass.com/c/en-korea-co-ltd/kr023983/",
+    "https://wholekorea.com/en-korea-co-ltd/",
+    "http://enkorea.asia/default/division/sub5.php",
+    "https://www.dnb.com/business-directory/company-profiles.engkorea_co_ltd.813fad35f153f7522e71e28de50c7af4.html",
+    "https://kr.kompass.com/c/enkorea-co-ltd/kr122139/",
+    "https://www.emis.com/php/company-profile/KR/Em_Korea_CoLtd_en_2381781.html",
+    "http://enkcf.com/eng/index.php",
+    "https://enmkorea.kr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "ENKOREA CO., LTD note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://buykorea.org/seller-home/1168696/com/index.do",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=E43025",
+    "https://us.kompass.com/c/enkorea-co-ltd/kr122139/",
+    "https://databasesets.com/company/KR_01210048",
+    "https://kr.linkedin.com/in/jekook-james-kang-a4040a12a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "ENKOREA CO., LTD X 投稿",
+   "results": [
+    "https://x.com/grok/status/2128134006818414782",
+    "https://x.com/coen_co_ltd",
+    "https://www.youtube.com/playlist?list=PLRYanop1Wp8089j_wJdBiQv0rs09hQRr1",
+    "https://x.com/xkorea",
+    "https://www.youtube.com/@enkorea/shorts",
+    "http://enlkorea.co.kr/",
+    "https://x.com/enako_cos"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部24頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部24頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部24頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部24頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部24頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部24頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部24頁・検索13回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部24頁・検索13回）",
+  "製造業の実績": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部24頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部24頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部24頁・検索13回）",
+  "規模・親会社": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部24頁・検索13回）"
+ }
+}

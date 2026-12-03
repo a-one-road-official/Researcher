@@ -1,0 +1,840 @@
+{
+ "name": "PARCO MACHINERY FZC",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T06:37:41.242539+00:00",
+ "official_url": "https://parco-machiner.abraa.com/",
+ "identified_by": "search:ddgs:google:PARCO MACHINERY FZC",
+ "profile": {
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "UAE",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "label": "Headquarters",
+    "value": "UAE",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Food and beverages production lines",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Packaging & Advertising",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fruit & Vegetable Processing Machines",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Beverage Processing Machinery",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Meat & Poultry Processing",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fish Processing & Handling",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Food Preparation Equipment",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Printing & Personalization",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Printing Accessories & Supplies",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Promotional Tables & Panel Displays",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Printers,Scanners, Inks & Toners",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Explosion Proof Lights",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Textile & Leather Products",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Power Protection & Distribution",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Primary & Dry Batteries",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "TV, Audio & Video Accessories",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Audio/Video Transmitters",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Video Cables & Transmitters",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Video & Audio Door Phones",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Protective Masks, Helmets & Caps",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "HIGH SPEED PRECISION PRESS MACHINE",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "C Frame Type Hydraulic Press",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "GOLDEN GEMINI GROUP established since 1986, has successfully assisted many companies to improvement production capacity by introducing automatic handling, transporting, processing and packaging solutions. With main market focused in Middle East and North Africa, we have proven to be a reliable choice of strategic partner for both steel fabrication & surface treatment industry.",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We design and fabricate Turn-key project for Heat exchanger manufacturing equipment, such as fin stamping machine, fin rolling machine, tube machine, core builder, brazing furnace. wire tightening machine, fin inserting machine.",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Overseas purchasing office in China to obtain purchasing price reduction, high level quality control, quick problem management.",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Food and beverages production lines",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Packaging & Advertising",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Fruit & Vegetable Processing Machines",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Beverage Processing Machinery",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Meat & Poultry Processing",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Fish Processing & Handling",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Food Preparation Equipment",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Printing & Personalization",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Printing Accessories & Supplies",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Promotional Tables & Panel Displays",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Printers,Scanners, Inks & Toners",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Explosion Proof Lights",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Textile & Leather Products",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Power Protection & Distribution",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Primary & Dry Batteries",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "TV, Audio & Video Accessories",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Audio/Video Transmitters",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Video Cables & Transmitters",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Video & Audio Door Phones",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Protective Masks, Helmets & Caps",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "HIGH SPEED PRECISION PRESS MACHINE",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "C Frame Type Hydraulic Press",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "GOLDEN GEMINI GROUP established since 1986, has successfully assisted many companies to improvement production capacity by introducing automatic handling, transporting, processing and packaging solutions. With main market focused in Middle East and North Africa, we have proven to be a reliable choice of strategic partner for both steel fabrication & surface treatment industry.",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "We design and fabricate Turn-key project for Heat exchanger manufacturing equipment, such as fin stamping machine, fin rolling machine, tube machine, core builder, brazing furnace. wire tightening machine, fin inserting machine.",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Overseas purchasing office in China to obtain purchasing price reduction, high level quality control, quick problem management.",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "- Metal Forming & Sheet Metal - Processing Solutions",
+    "url": "https://www.maktekfuari.com/en/brand/parco-machinery-fzc",
+    "pass": 3
+   },
+   {
+    "quote": "- Press Automation & Coil Handling Systems",
+    "url": "https://www.maktekfuari.com/en/brand/parco-machinery-fzc",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/parco-machinery-fzc",
+    "pass": 3
+   },
+   {
+    "quote": "Products & Services :",
+    "url": "https://yellowpages-uae.com/parco-machinery-fzc-96622",
+    "pass": 3
+   },
+   {
+    "quote": "Prefabricated Buildings",
+    "url": "https://yellowpages-uae.com/parco-machinery-fzc-96622",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Food and beverages production lines",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial & Construction",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Plants, Seeds & Bulbs",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Ultrasonic Cleaner",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We design and fabricate Turn-key project for Heat exchanger manufacturing equipment, such as fin stamping machine, fin rolling machine, tube machine, core builder, brazing furnace. wire tightening machine, fin inserting machine.",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Abraa.com is where MENA region’s businesses and traders go to source products from manufacturers and suppliers from around the globe.",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Food and beverages production lines",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial & Construction",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Plants, Seeds & Bulbs",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Ultrasonic Cleaner",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "We design and fabricate Turn-key project for Heat exchanger manufacturing equipment, such as fin stamping machine, fin rolling machine, tube machine, core builder, brazing furnace. wire tightening machine, fin inserting machine.",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Abraa.com is where MENA region’s businesses and traders go to source products from manufacturers and suppliers from around the globe.",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "With over 30 years of experience in industrial machinery and engineering solutions, PARCO Group has established a strong reputation for delivering high-quality machinery, turnkey manufacturing systems, and automation solutions to customers worldwide.",
+    "url": "https://www.maktekfuari.com/en/brand/parco-machinery-fzc",
+    "pass": 3
+   },
+   {
+    "quote": "- Industrial Machinery & Manufacturing Equipment",
+    "url": "https://www.maktekfuari.com/en/brand/parco-machinery-fzc",
+    "pass": 3
+   },
+   {
+    "quote": "- Heat Exchanger Manufacturing Equipment",
+    "url": "https://www.maktekfuari.com/en/brand/parco-machinery-fzc",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "HMI, PLCs & Data Acquisitions",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Barricades & Barriers",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "HMI, PLCs & Data Acquisitions",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Barricades & Barriers",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Subscribe now to receive the Abraa Newsletter with latest products, best offers and current deals directly to your email.",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We'll never share your email address with a third-party.",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Subscribe now to receive the Abraa Newsletter with latest products, best offers and current deals directly to your email !",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Subscribe now to receive the Abraa Newsletter with latest products, best offers and current deals directly to your email.",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "We'll never share your email address with a third-party.",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   },
+   {
+    "quote": "Subscribe now to receive the Abraa Newsletter with latest products, best offers and current deals directly to your email !",
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "PARCO MACHINERY FZC - Abraa — PARCO MACHINERY FZC (U.A.E.): Our first overseas service point setup in Sharjah, U.A.E. with our well-trained technical team serving our existing partners in MENA region and aiming to explore into European countries.",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "PARCO MACHINERY FZC — With over 30 years of experience in industrial machinery and engineering solutions, PARCO Group has established a strong reputation for delivering high-quality machinery, turnkey manufacturing systems, and automation solutions to customers worldwide.",
+    "url": "https://www.maktekfuari.com/en/brand/parco-machinery-fzc",
+    "pass": 3
+   },
+   {
+    "quote": "PARCO MACHINERY FZC B2B Tedarikçisi-PARCO MACHINERY FZC — PARCO MACHINERY FZC (U.A.E.): Our first overseas service point setup in Sharjah, U.A.E. with our well-trained technical team serving our existing partners in MENA region and aiming to explore into European countries.",
+    "url": "https://parco-machiner.abraa.com/tr/",
+    "pass": 3
+   },
+   {
+    "quote": "PARCO MACHINERY FZC — PARCO Group, endüstriyel makine ve mühendislik çözümleri alanında 30 yılı aşkın deneyimiyle, dünya genelindeki müşterilerine yüksek kaliteli makineler, anahtar teslim üretim sistemleri ve otomasyon çözümleri sunarak güçlü ve güvenilir bir itibar kazanmıştır.",
+    "url": "https://www.maktekfuari.com/brand/parco-machinery-fzc",
+    "pass": 3
+   },
+   {
+    "quote": "PARCO MACHINERY FZC - Abraa — PARCO MACHINERY FZC is a supplier and wholesaler in UAE on Abraa wholesale market since, 22-Jan-2017",
+    "url": "https://parco-machiner.abraa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Parco Machinery FZC - ATN UAE — Parco Machinery FZC, Sharjah, UAE ☎Phone +971-6-5578207 located in . Specialists in Precision Dies & Tools, ..",
+    "url": "https://www.atninfo.com/co/parco-machinery-fzc-sharjah-78973",
+    "pass": 3
+   },
+   {
+    "quote": "Parco Machinery FZC in Sharjah | Trusted Machinery - New ... — Find Parco Machinery FZC in Sharjah, UAE – Your trusted supplier for Machinery - New. Call- 06-5578207, or visit us at",
+    "url": "https://yellowpages-uae.com/parco-machinery-fzc-96622",
+    "pass": 3
+   },
+   {
+    "quote": "Parco Machinery FZC – Arabian Business Directory — Visit Parco Machinery FZC Showcase Page On Arabian Business Directory – For Products, Services, Promotions & Exclusive Offers",
+    "url": "https://abc-gcc.net/companies/42369",
+    "pass": 3
+   },
+   {
+    "quote": "Annual Revenue, Growth & Competitor Analysis Report for Parco ...Parco Information - RocketReachParco 2026 Company Profile: Valuation, Funding & Investors ...PARCO MACHINERY FZC - Abraa — Oct 26, 2026 · A competitive analysis shows these companies are in the same general field as Parco, even though they may not compete head-to-head. These are the largest companies by revenue. 74 people are employe",
+    "url": "https://incfact.com/company/parco-washington-dc/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Fasi Ahmed - Regional Sales Manager at PARCO INTERNATIONAL ...Parco, Inc. - LinkedInJohn Barides - General Manager - PARCO A.G. CORP ... - LinkedInPARCO - Pak-Arab Refinery Limited - LinkedInCKG International FZC | LinkedInAsif Iqbal - Chief Executive Officer - PARCO Gunvor Limited ... Regional Sales Manager at PARCO INTERNATIONAL FZC · Experience: PARCO INTERNATIONAL FZC · Location: Chennai · 19 ",
+    "url": "https://in.linkedin.com/in/fasi-ahmed-a880015",
+    "pass": 3
+   },
+   {
+    "quote": "John Barides - General Manager - PARCO A.G. CORP ... - LinkedInPARCO - Pak-Arab Refinery Limited - LinkedInCKG International FZC | LinkedInAsif Iqbal - Chief Executive Officer - PARCO Gunvor Limited ... John Barides General Manager - PARCO A.G. CORP. General Manager - POLICO MACHINERY CO.,LTD. 台灣 159 人關注 156 位聯絡人 查看您的共同聯絡人 PARCO - PAK-ARAB REFINERY LTD. is a Joint Venture between the Government of",
+    "url": "https://tw.linkedin.com/in/john-barides-76120920",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://parco-machiner.abraa.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://parco-machiner.abraa.com/pages/about",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://s101.abraacdn.com/files/abraa-logos.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://assets.abraacdn.com/assets/images/abraa-white-logos.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.maktekfuari.com/en/brand/parco-machinery-fzc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://uaeplusplus.com/pages/companies/CompanyDetails.aspx?Id=428282&t1=5&t2=0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://uaeplusplus.com/pages/companies/CompanyDetails.aspx?Id=428282&t1=5&t2=0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atninfo.com/co/parco-machinery-fzc-sharjah-78973",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yellowpages-uae.com/parco-machinery-fzc-96622",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/parco-machinery-fzc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.parco.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.parco.co.jp/en/",
+    "status": "http_504",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yello.ae/company/130860/parco-machinery-fzc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.parco.com.pk/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.parco.com.pk/case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/parco-machinery-fzc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.superantispyware.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/pcm-fzc-me-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b2bhint.com/en/company/ae-sh/parco-machinery--11613932",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zippia.com/parco-careers-1104538/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://incfact.com/company/parco-washington-dc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://in.linkedin.com/in/fasi-ahmed-a880015",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tw.linkedin.com/in/john-barides-76120920",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "PARCO MACHINERY FZC",
+   "results": [
+    "https://parco-machiner.abraa.com/",
+    "https://www.maktekfuari.com/en/brand/parco-machinery-fzc",
+    "https://www.yello.ae/company/130860/parco-machinery-fzc",
+    "https://parco-machiner.abraa.com/tr/",
+    "https://bestthings.ae/sharjah/parco-machinery-fzc/495588",
+    "https://www.exportersindia.com/ae/parco-machinery-fzc/",
+    "https://parco-me.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PARCO MACHINERY FZC 日本 導入",
+   "results": [
+    "https://parco-machiner.abraa.com/",
+    "https://www.maktekfuari.com/en/brand/parco-machinery-fzc",
+    "https://parco-machiner.abraa.com/tr/",
+    "https://uaeplusplus.com/pages/companies/CompanyDetails.aspx?Id=428282&t1=5&t2=0",
+    "https://www.maktekfuari.com/brand/parco-machinery-fzc",
+    "https://b2bhint.com/en/company/ae-sh/parco-machinery--11613932",
+    "https://cn.parco.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PARCO MACHINERY FZC 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://parco-machiner.abraa.com/",
+    "https://uaeplusplus.com/pages/companies/CompanyDetails.aspx?Id=428282&t1=5&t2=0",
+    "https://www.atninfo.com/co/parco-machinery-fzc-sharjah-78973",
+    "https://yellowpages-uae.com/parco-machinery-fzc-96622",
+    "https://abc-gcc.net/companies/42369",
+    "https://www.yellowpages-uae.com/sharjah-parco-machinery-fzc-96622",
+    "https://www.yellowpages.net/phone-971-65578207-machinery-parts-manufacturer-Sharjah-AEEN19978.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PARCO MACHINERY FZC Japan",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/parco-machinery-fzc",
+    "https://en.parco.jp/",
+    "https://www.parco.co.jp/en/",
+    "https://www.yello.ae/company/130860/parco-machinery-fzc",
+    "https://parco-machiner.abraa.com/tr/",
+    "https://bestthings.ae/sharjah/parco-machinery-fzc/495588",
+    "https://parco-machiner.abraa.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PARCO MACHINERY FZC manufacturing customer case study",
+   "results": [
+    "https://parco-machiner.abraa.com/",
+    "https://www.parco.com.pk/case-studies/",
+    "https://www.parco.com.pk/case-study/",
+    "https://www.maktekfuari.com/en/brand/parco-machinery-fzc",
+    "https://www.casestudies.com/company/softweb-solutions/case-study/parco-customer-case-study",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Parco_iPhone_Inventory_Management_Application_for_Manufacturing_Company_vDZOtmX.pdf",
+    "https://www.casestudies.com/company/coalition-technologies/case-study/parco-inc-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PARCO MACHINERY FZC white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.superantispyware.com/reseller-program",
+    "https://partner.vw.com/partner",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://aws.amazon.com/partners/programs/",
+    "https://www.maktekfuari.com/en/brand/parco-machinery-fzc"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PARCO MACHINERY FZC founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/pcm-fzc-me-revenue",
+    "https://b2bhint.com/en/company/ae-sh/parco-machinery--11613932",
+    "https://www.zippia.com/parco-careers-1104538/revenue/",
+    "https://incfact.com/company/parco-washington-dc/",
+    "https://rocketreach.co/parco-profile_b5dabbbcf42e579c",
+    "https://pitchbook.com/profiles/company/399558-25",
+    "https://parco-machiner.abraa.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com PARCO MACHINERY FZC",
+   "results": [
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/suzukan01/n/n03dd42e7794c",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/nikkyo/n/n72fbc5c51f5e",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com PARCO MACHINERY FZC",
+   "results": [
+    "https://x.com/globalfzcuae",
+    "https://x.com/parco__official",
+    "https://about.x.com/en",
+    "https://x.com/parco_factory",
+    "https://x.com/",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/herandrews/status/2123386577745481793"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com PARCO MACHINERY FZC",
+   "results": [
+    "https://www.linkedin.com/company/goparco",
+    "https://in.linkedin.com/in/fasi-ahmed-a880015",
+    "https://www.linkedin.com/company/parco-inc.",
+    "https://tw.linkedin.com/in/john-barides-76120920",
+    "https://pk.linkedin.com/company/pak-arab-refinery",
+    "https://in.linkedin.com/company/ckg-international-fzc",
+    "https://pk.linkedin.com/in/asif-iqbal-238b9b33"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com PARCO MACHINERY FZC",
+   "results": [
+    "https://www.facebook.com/Parco-machinery-FZC-205170100255443/",
+    "https://www.facebook.com/en.parco/",
+    "https://www.facebook.com/ParcoInc/",
+    "https://www.facebook.com/parco.gm/",
+    "https://www.facebook.com/people/Polico-Machinery-COLTD/100064132569021/",
+    "https://www.facebook.com/p/PARCO-Home-Appliances-100065250001911/",
+    "https://www.facebook.com/groups/jobsforfilipinoinuae/permalink/27277244425258912/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PARCO MACHINERY FZC note 社長",
+   "results": [
+    "https://parco-machiner.abraa.com/",
+    "https://b2bhint.com/en/company/ae-sh/parco-machinery--11613932",
+    "https://www.maktekfuari.com/en/brand/parco-machinery-fzc",
+    "https://www.parco.com.pk/core-management-team/",
+    "https://parco-me.com/",
+    "https://tw.linkedin.com/in/john-barides-76120920",
+    "https://www.yellowpages.net/phone-971-65578207-machinery-parts-manufacturer-Sharjah-AEEN19978.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PARCO MACHINERY FZC X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像2件／外部22頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像2件／外部22頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像2件／外部22頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像2件／外部22頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像2件／外部22頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像2件／外部22頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像2件／外部22頁・検索13回）"
+ }
+}

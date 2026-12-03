@@ -8,156 +8,8 @@
  ],
  "context": "企業",
  "kind": "market",
- "researched_at": "2026-12-01T14:38:35.485379+00:00",
+ "researched_at": "2026-12-03T06:10:00.647634+00:00",
  "evidence": {
-  "実例": [
-   {
-    "quote": "If your stack is Node, the same call, and note the filter keys keep their camelCase form in both languages because they are Live API parameters:",
-    "url": "https://renidly.com/blog/hiring-signals-job-postings-data",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "use case, and the filtering techniques that keep a market query from returning everything are in",
-    "url": "https://renidly.com/blog/hiring-signals-job-postings-data",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "Generic technographic providers rely on brittle scraping and pattern matching, missing the nuanced technology signals embedded in job postings, case studies, and SEC filings. A custom inference engine trained on these unstructured sources delivers the precision required for competitor displacement and account-based marketing.",
-    "url": "https://inferensys.com/train/autonomous-b2b-sales-sdr-agents-for-enrichment-and-engagement/firmographic-and-technographic-data-enrichment-models/training-a-technographic-inference-engine-from-job-postings-and-public-filings",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "15 examples",
-    "url": "https://inferensys.com/train/autonomous-b2b-sales-sdr-agents-for-enrichment-and-engagement/firmographic-and-technographic-data-enrichment-models/training-a-technographic-inference-engine-from-job-postings-and-public-filings",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "20K-50K labeled snippets; active learning loop with SME review for edge cases",
-    "url": "https://inferensys.com/train/autonomous-b2b-sales-sdr-agents-for-enrichment-and-engagement/firmographic-and-technographic-data-enrichment-models/training-a-technographic-inference-engine-from-job-postings-and-public-filings",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "For example, if “cross-functional collaboration” appears five times in a job posting while “Excel skills” is mentioned only once, you can infer that teamwork abilities might be more crucial than specific technical skills—even if both are listed as “requirements.”",
-    "url": "https://blog.theinterviewguys.com/the-hidden-job-description-analyzer/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "For example, a job description might emphasize technical skills, but employee reviews might reveal that political savvy and relationship-building are what truly lead to success at the company.",
-    "url": "https://blog.theinterviewguys.com/the-hidden-job-description-analyzer/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Stories and examples the company chooses to highlight",
-    "url": "https://blog.theinterviewguys.com/the-hidden-job-description-analyzer/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "For example, if a company’s materials repeatedly emphasize “innovation” and “challenging the status quo,” your application should highlight examples of creative problem-solving and initiative, even if the job description focuses more on technical requirements.",
-    "url": "https://blog.theinterviewguys.com/the-hidden-job-description-analyzer/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "For each high-priority requirement (identified using tools 1-9), select a specific example from your background that demonstrates that skill or quality",
-    "url": "https://blog.theinterviewguys.com/the-hidden-job-description-analyzer/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Example application customization:",
-    "url": "https://blog.theinterviewguys.com/the-hidden-job-description-analyzer/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Targeted cover letter that prominently addresses the three requirements that your analysis revealed as most important, with specific examples that demonstrate your capabilities in these areas",
-    "url": "https://blog.theinterviewguys.com/the-hidden-job-description-analyzer/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Real‑World Example: Turning a Vague Posting into a Winning Application",
-    "url": "https://www.resumly.ai/blog/how-to-read-between-the-lines-of-job-postings",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Insert concrete examples—e.g., “Led a cross‑functional team of 5 to deliver project X two weeks ahead of schedule.”",
-    "url": "https://www.resumly.ai/blog/how-to-read-between-the-lines-of-job-postings",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Add at least one quantified soft‑skill example.",
-    "url": "https://www.resumly.ai/blog/how-to-read-between-the-lines-of-job-postings",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "Training a Technographic Inference Engine from Job Postings and Public Filings",
-    "url": "https://inferensys.com/train/autonomous-b2b-sales-sdr-agents-for-enrichment-and-engagement/firmographic-and-technographic-data-enrichment-models/training-a-technographic-inference-engine-from-job-postings-and-public-filings",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Generic technographic providers rely on brittle scraping and pattern matching, missing the nuanced technology signals embedded in job postings, case studies, and SEC filings. A custom inference engine trained on these unstructured sources delivers the precision required for competitor displacement and account-based marketing.",
-    "url": "https://inferensys.com/train/autonomous-b2b-sales-sdr-agents-for-enrichment-and-engagement/firmographic-and-technographic-data-enrichment-models/training-a-technographic-inference-engine-from-job-postings-and-public-filings",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "A rigorous approach to transforming noisy job postings and public filings into a high-precision technographic inference engine, designed to give enterprise sales teams a decisive competitive advantage.",
-    "url": "https://inferensys.com/train/autonomous-b2b-sales-sdr-agents-for-enrichment-and-engagement/firmographic-and-technographic-data-enrichment-models/training-a-technographic-inference-engine-from-job-postings-and-public-filings",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Off-the-shelf technographic data is a commodity, often stale and inaccurate. We train a custom classification engine by constructing a labeled dataset from millions of job postings and SEC filings, using a",
-    "url": "https://inferensys.com/train/autonomous-b2b-sales-sdr-agents-for-enrichment-and-engagement/firmographic-and-technographic-data-enrichment-models/training-a-technographic-inference-engine-from-job-postings-and-public-filings",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Fine-tune a DeBERTa-v3-large encoder on a curated dataset of job postings and filings, each tagged with a multi-hot vector from your technology taxonomy. This approach excels at capturing context-dependent technology mentions (e.g., 'deployed on AWS' vs. 'migrating from AWS') and provides well-calibrated confidence scores via sigmoid outputs. Training leverages PyTorch and Hugging Face",
-    "url": "https://inferensys.com/train/autonomous-b2b-sales-sdr-agents-for-enrichment-and-engagement/firmographic-and-technographic-data-enrichment-models/training-a-technographic-inference-engine-from-job-postings-and-public-filings",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": ", using a combination of few-shot prompting for rapid category expansion and supervised training on a human-labeled corpus of job postings and 10-K filings. The core challenge is not just extraction, but",
-    "url": "https://inferensys.com/train/autonomous-b2b-sales-sdr-agents-for-enrichment-and-engagement/firmographic-and-technographic-data-enrichment-models/training-a-technographic-inference-engine-from-job-postings-and-public-filings",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Comparative delivery options for training a custom technographic inference engine from job postings and public filings, scoped by data strategy, model complexity, deployment boundary, and business integration depth.",
-    "url": "https://inferensys.com/train/autonomous-b2b-sales-sdr-agents-for-enrichment-and-engagement/firmographic-and-technographic-data-enrichment-models/training-a-technographic-inference-engine-from-job-postings-and-public-filings",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Deploying a technographic inference engine trained on job postings and SEC filings demands an MLOps pipeline that tightly couples batch inference with active evaluation. We deploy the fine-tuned classification model—typically a",
-    "url": "https://inferensys.com/train/autonomous-b2b-sales-sdr-agents-for-enrichment-and-engagement/firmographic-and-technographic-data-enrichment-models/training-a-technographic-inference-engine-from-job-postings-and-public-filings",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "PDF, DOC, or DOCX",
-    "url": "https://www.resumly.ai/blog/how-to-read-between-the-lines-of-job-postings",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "手順・やり方": [
    {
     "quote": "Hiring signals are underused because reading them well takes more thought than reading a funding announcement. This post covers what job postings actually reveal, the inference mistakes that make people distrust the signal, and how to pull the data programmatically.",
@@ -316,6 +168,154 @@
     "first_seen": "2026-11-05"
    }
   ],
+  "実例": [
+   {
+    "quote": "If your stack is Node, the same call, and note the filter keys keep their camelCase form in both languages because they are Live API parameters:",
+    "url": "https://renidly.com/blog/hiring-signals-job-postings-data",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "use case, and the filtering techniques that keep a market query from returning everything are in",
+    "url": "https://renidly.com/blog/hiring-signals-job-postings-data",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "Generic technographic providers rely on brittle scraping and pattern matching, missing the nuanced technology signals embedded in job postings, case studies, and SEC filings. A custom inference engine trained on these unstructured sources delivers the precision required for competitor displacement and account-based marketing.",
+    "url": "https://inferensys.com/train/autonomous-b2b-sales-sdr-agents-for-enrichment-and-engagement/firmographic-and-technographic-data-enrichment-models/training-a-technographic-inference-engine-from-job-postings-and-public-filings",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "15 examples",
+    "url": "https://inferensys.com/train/autonomous-b2b-sales-sdr-agents-for-enrichment-and-engagement/firmographic-and-technographic-data-enrichment-models/training-a-technographic-inference-engine-from-job-postings-and-public-filings",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "20K-50K labeled snippets; active learning loop with SME review for edge cases",
+    "url": "https://inferensys.com/train/autonomous-b2b-sales-sdr-agents-for-enrichment-and-engagement/firmographic-and-technographic-data-enrichment-models/training-a-technographic-inference-engine-from-job-postings-and-public-filings",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "For example, if “cross-functional collaboration” appears five times in a job posting while “Excel skills” is mentioned only once, you can infer that teamwork abilities might be more crucial than specific technical skills—even if both are listed as “requirements.”",
+    "url": "https://blog.theinterviewguys.com/the-hidden-job-description-analyzer/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "For example, a job description might emphasize technical skills, but employee reviews might reveal that political savvy and relationship-building are what truly lead to success at the company.",
+    "url": "https://blog.theinterviewguys.com/the-hidden-job-description-analyzer/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Stories and examples the company chooses to highlight",
+    "url": "https://blog.theinterviewguys.com/the-hidden-job-description-analyzer/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "For example, if a company’s materials repeatedly emphasize “innovation” and “challenging the status quo,” your application should highlight examples of creative problem-solving and initiative, even if the job description focuses more on technical requirements.",
+    "url": "https://blog.theinterviewguys.com/the-hidden-job-description-analyzer/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "For each high-priority requirement (identified using tools 1-9), select a specific example from your background that demonstrates that skill or quality",
+    "url": "https://blog.theinterviewguys.com/the-hidden-job-description-analyzer/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Example application customization:",
+    "url": "https://blog.theinterviewguys.com/the-hidden-job-description-analyzer/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Targeted cover letter that prominently addresses the three requirements that your analysis revealed as most important, with specific examples that demonstrate your capabilities in these areas",
+    "url": "https://blog.theinterviewguys.com/the-hidden-job-description-analyzer/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Real‑World Example: Turning a Vague Posting into a Winning Application",
+    "url": "https://www.resumly.ai/blog/how-to-read-between-the-lines-of-job-postings",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Insert concrete examples—e.g., “Led a cross‑functional team of 5 to deliver project X two weeks ahead of schedule.”",
+    "url": "https://www.resumly.ai/blog/how-to-read-between-the-lines-of-job-postings",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Add at least one quantified soft‑skill example.",
+    "url": "https://www.resumly.ai/blog/how-to-read-between-the-lines-of-job-postings",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "Training a Technographic Inference Engine from Job Postings and Public Filings",
+    "url": "https://inferensys.com/train/autonomous-b2b-sales-sdr-agents-for-enrichment-and-engagement/firmographic-and-technographic-data-enrichment-models/training-a-technographic-inference-engine-from-job-postings-and-public-filings",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Generic technographic providers rely on brittle scraping and pattern matching, missing the nuanced technology signals embedded in job postings, case studies, and SEC filings. A custom inference engine trained on these unstructured sources delivers the precision required for competitor displacement and account-based marketing.",
+    "url": "https://inferensys.com/train/autonomous-b2b-sales-sdr-agents-for-enrichment-and-engagement/firmographic-and-technographic-data-enrichment-models/training-a-technographic-inference-engine-from-job-postings-and-public-filings",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "A rigorous approach to transforming noisy job postings and public filings into a high-precision technographic inference engine, designed to give enterprise sales teams a decisive competitive advantage.",
+    "url": "https://inferensys.com/train/autonomous-b2b-sales-sdr-agents-for-enrichment-and-engagement/firmographic-and-technographic-data-enrichment-models/training-a-technographic-inference-engine-from-job-postings-and-public-filings",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Off-the-shelf technographic data is a commodity, often stale and inaccurate. We train a custom classification engine by constructing a labeled dataset from millions of job postings and SEC filings, using a",
+    "url": "https://inferensys.com/train/autonomous-b2b-sales-sdr-agents-for-enrichment-and-engagement/firmographic-and-technographic-data-enrichment-models/training-a-technographic-inference-engine-from-job-postings-and-public-filings",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Fine-tune a DeBERTa-v3-large encoder on a curated dataset of job postings and filings, each tagged with a multi-hot vector from your technology taxonomy. This approach excels at capturing context-dependent technology mentions (e.g., 'deployed on AWS' vs. 'migrating from AWS') and provides well-calibrated confidence scores via sigmoid outputs. Training leverages PyTorch and Hugging Face",
+    "url": "https://inferensys.com/train/autonomous-b2b-sales-sdr-agents-for-enrichment-and-engagement/firmographic-and-technographic-data-enrichment-models/training-a-technographic-inference-engine-from-job-postings-and-public-filings",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": ", using a combination of few-shot prompting for rapid category expansion and supervised training on a human-labeled corpus of job postings and 10-K filings. The core challenge is not just extraction, but",
+    "url": "https://inferensys.com/train/autonomous-b2b-sales-sdr-agents-for-enrichment-and-engagement/firmographic-and-technographic-data-enrichment-models/training-a-technographic-inference-engine-from-job-postings-and-public-filings",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Comparative delivery options for training a custom technographic inference engine from job postings and public filings, scoped by data strategy, model complexity, deployment boundary, and business integration depth.",
+    "url": "https://inferensys.com/train/autonomous-b2b-sales-sdr-agents-for-enrichment-and-engagement/firmographic-and-technographic-data-enrichment-models/training-a-technographic-inference-engine-from-job-postings-and-public-filings",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Deploying a technographic inference engine trained on job postings and SEC filings demands an MLOps pipeline that tightly couples batch inference with active evaluation. We deploy the fine-tuned classification model—typically a",
+    "url": "https://inferensys.com/train/autonomous-b2b-sales-sdr-agents-for-enrichment-and-engagement/firmographic-and-technographic-data-enrichment-models/training-a-technographic-inference-engine-from-job-postings-and-public-filings",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "PDF, DOC, or DOCX",
+    "url": "https://www.resumly.ai/blog/how-to-read-between-the-lines-of-job-postings",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "失敗・落とし穴": [
    {
     "quote": "Hiring signals are underused because reading them well takes more thought than reading a funding announcement. This post covers what job postings actually reveal, the inference mistakes that make people distrust the signal, and how to pull the data programmatically.",
@@ -335,27 +335,32 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/iwakami_takahiro/n/nd1e4f1ad0ad6",
+    "url": "https://note.com/trex_ai/n/n464c7836d02b",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/lucky_daphne262/n/n0aedd82619a8",
+    "url": "https://note.com/next_career_jp/n/n7886e2979384",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tag/%E6%8E%A1%E7%94%A8%E3%83%9A%E3%83%BC%E3%82%B8",
+    "url": "https://note.com/imprecruitment/n/n82254ebe4955",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tenshoku_pro/n/nf27132488254",
+    "url": "https://note.com/takagi_career/n/n6e9f0013289b",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/dac_kansai_saiyo/n/n56fb3d06719d",
+    "url": "https://note.com/moto_chro_jinji/n/nb84e8ecd45aa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/nagashimakyo/n/nc034536d537c",
     "status": "ok",
     "method": "http"
    },
@@ -365,124 +370,99 @@
     "method": "http"
    },
    {
-    "url": "https://www.help-note.com/hc/ja/articles/33937437714969-note%E3%81%AB%E6%B1%82%E4%BA%BA%E6%83%85%E5%A0%B1%E3%82%92%E8%A1%A8%E7%A4%BA%E3%81%95%E3%81%9B%E3%82%8B-%E9%80%A3%E6%90%BA%E3%81%A7%E3%81%8D%E3%82%8B%E6%8E%A1%E7%94%A8%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E4%B8%80%E8%A6%A7-ATS%E9%80%A3%E6%90%BA",
-    "status": "ok",
-    "method": "browser"
+    "url": "https://www.onecareer.jp/articles/3345",
+    "status": "http_403",
+    "method": "http"
    },
    {
-    "url": "https://note.jp/n/na66380adc503?cdr=1",
+    "url": "https://job.rikunabi.com/contents/company/21862/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://biz.note.com/n/ne042982856d1",
+    "url": "https://www.s-agent.jp/column/21673",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://saas-job.com/note-career/",
+    "url": "https://shinsotu.com/%E5%B0%B1%E6%B4%BB%E3%81%A7%E4%BC%81%E6%A5%AD%E3%81%AE%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E5%BE%B9%E5%BA%95%E5%88%86%E6%9E%90%EF%BC%81%E8%A6%8B%E3%82%8B%E3%81%B9%E3%81%8D/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://saiyo.migi-nanameue.co.jp/posts-1/note_recruit/",
+    "url": "https://jinzai-tenshokuroot.jp/column/362/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.mhlw.go.jp/content/11600000/001319267.pdf",
-    "status": "ok",
-    "method": "pdf"
+    "url": "https://jp.indeed.com/career-advice/finding-a-job/the-complete-guide-to-researching-a-company",
+    "status": "http_403",
+    "method": "http"
    },
    {
-    "url": "https://www.querylift.co.jp/blog/qxetp5k-n",
+    "url": "https://job.rikunabi.com/contents/company/2536/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://baigie.me/recruit-blog/2024/10/09/midcareer-survey-2024/",
+    "url": "https://career-akashi.jp/media/tenshoku-12.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://recpr.jp/blog/saiyo-koho-senryaku-3-kuhaku",
+    "url": "https://doda.jp/guide/oubo/kenkyu/",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://doda.jp/guide/oubo/question/023.html",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://coosy.co.jp/blog/recruiting-site-data/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://kizuna-group.jp/nestlab/topic-recruit-jobsearch.html",
-    "status": "network_error:ConnectTimeout",
-    "method": "http"
-   },
-   {
-    "url": "https://prtimes.jp/main/html/rd/p/000000280.000140336.html",
+    "url": "https://sunagawa-office.jp/2026/09/27/recruitment-strength-and-communication/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ahr-lab.jp/recruiting-pr",
+    "url": "https://noside-ltd.co.jp/blog/recruit-data/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.cinc-j.co.jp/service/analytics/column/ai-research-2608/",
+    "url": "https://www.resumly.ai/blog/how-to-read-between-the-lines-of-job-postings",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://baigie.me/recruit-blog/2025/03/12/newgrad-survey-2024/",
+    "url": "https://blog.theinterviewguys.com/the-hidden-job-description-analyzer/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://sugosugi.jp/blog/recruiting-marketing",
+    "url": "https://vurzel.com/tools/jd-analyzer",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://nalevi.mynavi.jp/seeker-trends/21704/",
+    "url": "https://blog.theinterviewguys.com/ghost-jobs-exposed/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.tracom.co.jp/tralog/saiyo-site/",
+    "url": "https://inferensys.com/train/autonomous-b2b-sales-sdr-agents-for-enrichment-and-engagement/firmographic-and-technographic-data-enrichment-models/training-a-technographic-inference-engine-from-job-postings-and-public-filings",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://talk-smith.com/articles/hr/049-recruitment-site-content/",
+    "url": "https://wildandfreetools.com/blog/how-to-analyze-job-posting-step-by-step/",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://www.linkedin.com/posts/peter-a-44b095181_how-can-i-block-companies-and-job-adverts-activity-7285353445836947458-GLoQ",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://www.reddit.com/r/technicalwriting/comments/16lzcpw/why_are_some_jobs_listed_on_a_jobs_board_but_not/",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://www.infor.com/about/careers",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://workplace.stackexchange.com/questions/202459/avoiding-fake-job-postings-when-applying-to-jobs",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.quora.com/How-do-I-exclude-a-company-from-a-LinkedIn-job-search",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://www.facebook.com/jonathanwordsofwisdom/videos/dont-apply-to-jobs-on-linkedin-or-indeed-theyre-filled-with-reposted-and-old-job/1469297944283969/",
-    "status": "robots_disallowed",
-    "method": ""
    }
   ]
  },
@@ -490,248 +470,190 @@
   {
    "query": "求人情報・採用ページから会社の実態を読む方法 site:note.com",
    "results": [
-    "https://note.com/iwakami_takahiro/n/nd1e4f1ad0ad6",
-    "https://note.com/lucky_daphne262/n/n0aedd82619a8",
-    "https://note.com/tag/%E6%8E%A1%E7%94%A8%E3%83%9A%E3%83%BC%E3%82%B8",
-    "https://note.com/tenshoku_pro/n/nf27132488254",
-    "https://note.com/dac_kansai_saiyo/n/n56fb3d06719d",
-    "https://note.com/sota_career/n/n93ea578f39e8",
-    "https://note.com/kigyouannainin/n/n36664ff33901",
-    "https://note.com/lucky_zebra337/n/na8522c36ffae",
-    "https://note.com/yutaro_ishii/n/n657611c8a7c4",
-    "https://note.com/work_with/n/nfa0d5a71309f"
+    "https://note.com/trex_ai/n/n464c7836d02b",
+    "https://note.com/next_career_jp/n/n7886e2979384",
+    "https://note.com/imprecruitment/n/n82254ebe4955",
+    "https://note.com/takagi_career/n/n6e9f0013289b",
+    "https://note.com/moto_chro_jinji/n/nb84e8ecd45aa",
+    "https://note.com/nagashimakyo/n/nc034536d537c",
+    "https://note.com/restart_notes25/n/n8c54a60e6f90"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "求人情報・採用ページから会社の実態を読む方法 note",
    "results": [
     "https://note.com/sota_career/n/n93ea578f39e8",
-    "https://note.com/lucky_daphne262/n/n0aedd82619a8",
-    "https://www.help-note.com/hc/ja/articles/33937437714969-note%E3%81%AB%E6%B1%82%E4%BA%BA%E6%83%85%E5%A0%B1%E3%82%92%E8%A1%A8%E7%A4%BA%E3%81%95%E3%81%9B%E3%82%8B-%E9%80%A3%E6%90%BA%E3%81%A7%E3%81%8D%E3%82%8B%E6%8E%A1%E7%94%A8%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E4%B8%80%E8%A6%A7-ATS%E9%80%A3%E6%90%BA",
-    "https://note.jp/n/na66380adc503",
-    "https://biz.note.com/n/ne042982856d1",
-    "https://saas-job.com/note-career/",
-    "https://saiyo.migi-nanameue.co.jp/posts-1/note_recruit/",
-    "https://www.mhlw.go.jp/content/11600000/001319267.pdf",
-    "https://note.com/butsuda_saiyou/n/n99eedf6988ad",
-    "https://note.com/syotyo_builmen/n/n5948c824d44a"
+    "https://note.com/imprecruitment/n/n82254ebe4955",
+    "https://www.onecareer.jp/articles/3345",
+    "https://job.rikunabi.com/contents/company/21862/",
+    "https://www.s-agent.jp/column/21673",
+    "https://shinsotu.com/就活で企業のホームページを徹底分析！見るべき/",
+    "https://jinzai-tenshokuroot.jp/column/362/"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "求人情報・採用ページから会社の実態を読む方法 やり方",
    "results": [
-    "https://www.querylift.co.jp/blog/qxetp5k-n",
-    "https://baigie.me/recruit-blog/2024/10/09/midcareer-survey-2024/",
-    "https://recpr.jp/blog/saiyo-koho-senryaku-3-kuhaku",
-    "https://kizuna-group.jp/nestlab/topic-recruit-jobsearch.html",
-    "https://prtimes.jp/main/html/rd/p/000000280.000140336.html",
-    "https://ahr-lab.jp/recruiting-pr",
-    "https://nalevi.mynavi.jp/seeker-trends/21704/",
+    "https://job.rikunabi.com/contents/company/21862/",
     "https://jp.indeed.com/career-advice/finding-a-job/the-complete-guide-to-researching-a-company",
-    "https://one-group.jp/press/210719.html",
-    "https://job.rikunabi.com/contents/company/21862/"
+    "https://www.s-agent.jp/column/21673",
+    "https://job.rikunabi.com/contents/company/2536/",
+    "https://career-akashi.jp/media/tenshoku-12.html",
+    "https://doda.jp/guide/oubo/kenkyu/",
+    "https://doda.jp/guide/oubo/question/023.html"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 15
+   "n_hits": 7
   },
   {
    "query": "求人情報・採用ページから会社の実態を読む方法 事例",
    "results": [
-    "https://www.mhlw.go.jp/content/11600000/001319267.pdf",
-    "https://www.cinc-j.co.jp/service/analytics/column/ai-research-2608/",
-    "https://baigie.me/recruit-blog/2025/03/12/newgrad-survey-2024/",
-    "https://sugosugi.jp/blog/recruiting-marketing",
-    "https://nalevi.mynavi.jp/seeker-trends/21704/",
-    "https://recpr.jp/blog/saiyo-koho-senryaku-3-kuhaku",
-    "https://www.tracom.co.jp/tralog/saiyo-site/",
-    "https://talk-smith.com/articles/hr/049-recruitment-site-content/",
+    "https://coosy.co.jp/blog/recruiting-site-data/",
+    "https://shinsotu.com/就活で企業のホームページを徹底分析！見るべき/",
+    "https://sunagawa-office.jp/2026/09/27/recruitment-strength-and-communication/",
+    "https://note.com/imprecruitment/n/n82254ebe4955",
     "https://noside-ltd.co.jp/blog/recruit-data/",
-    "https://shinsotu.com/就活で企業のホームページを徹底分析！見るべき/"
+    "https://jinzai-tenshokuroot.jp/column/362/",
+    "https://www.onecareer.jp/articles/3345"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 15
+   "n_hits": 7
   },
   {
    "query": "infer company from job postings",
    "results": [
-    "https://www.linkedin.com/posts/peter-a-44b095181_how-can-i-block-companies-and-job-adverts-activity-7285353445836947458-GLoQ",
-    "https://www.reddit.com/r/technicalwriting/comments/16lzcpw/why_are_some_jobs_listed_on_a_jobs_board_but_not/",
-    "https://www.infor.com/about/careers",
-    "https://workplace.stackexchange.com/questions/202459/avoiding-fake-job-postings-when-applying-to-jobs",
-    "https://www.quora.com/How-do-I-exclude-a-company-from-a-LinkedIn-job-search",
-    "https://www.facebook.com/jonathanwordsofwisdom/videos/dont-apply-to-jobs-on-linkedin-or-indeed-theyre-filled-with-reposted-and-old-job/1469297944283969/",
-    "https://thejobhopper.substack.com/p/skip-the-job-boards-smarter-ways",
-    "https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-investigates-linkedin-advertising-fake-and-misleading-job-opportunities",
-    "https://www.indeed.com/help/employers/articles/suspicious-job-postings-using-your-company-s-name-what-to-do?hl=en&co=US",
-    "https://www.inferencejobs.com/"
+    "https://www.resumly.ai/blog/how-to-read-between-the-lines-of-job-postings",
+    "https://blog.theinterviewguys.com/the-hidden-job-description-analyzer/",
+    "https://vurzel.com/tools/jd-analyzer",
+    "https://blog.theinterviewguys.com/ghost-jobs-exposed/",
+    "https://inferensys.com/train/autonomous-b2b-sales-sdr-agents-for-enrichment-and-engagement/firmographic-and-technographic-data-enrichment-models/training-a-technographic-inference-engine-from-job-postings-and-public-filings",
+    "https://wildandfreetools.com/blog/how-to-analyze-job-posting-step-by-step/",
+    "https://www.wrk.com/blog/automate-extraction-company-info-job-postings"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "site:note.com 求人情報・採用ページから会社の実態を読む方法",
    "results": [
-    "https://note.com/lucky_daphne262/n/n0aedd82619a8",
-    "https://note.com/tag/%E6%8E%A1%E7%94%A8%E3%83%9A%E3%83%BC%E3%82%B8",
-    "https://note.com/dac_kansai_saiyo/n/n56fb3d06719d",
-    "https://note.com/sota_career/n/n93ea578f39e8",
-    "https://note.com/ready_prawn3804/n/n5ee232f6341e",
-    "https://note.com/lucky_zebra337/n/na8522c36ffae",
-    "https://note.com/reoer/n/n17145b5bbfd8",
-    "https://note.com/ehimesr/n/n97a50cfe0ee7",
-    "https://note.com/35masataka/n/na7c4ce36e2b1",
-    "https://note.com/kigyouannainin/n/n36664ff33901"
+    "https://note.com/trex_ai/n/n464c7836d02b",
+    "https://note.com/next_career_jp/n/n7886e2979384",
+    "https://note.com/imprecruitment/n/n82254ebe4955",
+    "https://note.com/restart_notes25/n/n8c54a60e6f90",
+    "https://note.com/moto_chro_jinji/n/nb84e8ecd45aa",
+    "https://note.com/takagi_career/n/n6e9f0013289b",
+    "https://note.com/nagashimakyo/n/nc034536d537c"
    ],
    "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "site:x.com 求人情報・採用ページから会社の実態を読む方法",
    "results": [
-    "https://x.com/HRFreaksYamane",
-    "https://x.com/HelloBoss_NGA",
-    "https://x.com/nocompany_jp",
-    "https://x.com/luigi_jpn/status/2090779211283976223",
-    "https://x.com/rik_kaki",
-    "https://x.com/shacho_meshi/status/2122956495822217240",
-    "https://x.com/mynavi_saponet",
-    "https://x.com/MOJ_IMMI",
-    "https://x.com/tanaka_hisashi_",
-    "https://x.com/kyosukesaiha"
+    "https://x.com/ses_yasuhara/status/2090357979472351612",
+    "https://x.com/taku_openagent/status/2108912778165833778",
+    "https://x.com/Barry_teizi55/status/2072425259228438835",
+    "https://x.com/career_bible_/status/2059406295648887292",
+    "https://x.com/yohaku0906/status/2101676546000117863",
+    "https://x.com/chikako_career/status/2112655848711561643",
+    "https://x.com/haru_haru1h/status/2086987440791937293"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "site:linkedin.com 求人情報・採用ページから会社の実態を読む方法",
    "results": [
-    "https://jp.linkedin.com/posts/hidetoshitakano_ai%E3%81%A7%E4%BB%95%E4%BA%8B%E3%81%AF%E7%84%A1%E3%81%8F%E3%81%AA%E3%82%8B%E3%81%AE%E3%81%8B-%E3%81%93%E3%81%AE%E5%95%8F%E3%81%84%E3%81%AB%E4%B8%8A%E5%A0%B4%E4%BC%81%E6%A5%AD%E3%81%AEir%E8%B3%87%E6%96%99%E3%81%A7%E6%AD%A3%E9%9D%A2%E3%81%8B%E3%82%89%E7%AD%94%E3%81%88%E3%81%A6%E3%81%84%E3%82%8B%E3%82%82%E3%81%AE%E3%82%92-activity-7452151541639290880-eO0m",
-    "https://jp.linkedin.com/in/takeshi-kikui",
-    "https://jp.linkedin.com/pulse/why-linkedin-longer-useful-finding-job-where-look-instead-john-miller-vswcc?tl=ja",
-    "https://jp.linkedin.com/in/akira0420",
-    "https://jp.linkedin.com/in/%E5%8D%9A%E4%BF%A1-%E9%A2%A8%E8%97%A4-7438783a0",
-    "https://jp.linkedin.com/directory/posts/r",
-    "https://jp.linkedin.com/company/shljapan",
-    "https://jp.linkedin.com/in/poteagent-maria",
-    "https://jp.linkedin.com/in/%E5%A4%9A%E8%81%9E-%E5%B0%8F%E5%B1%B1-1614613ab",
-    "https://jp.linkedin.com/posts/hidetoshitakano_%E4%BB%8A%E9%80%B1%E3%81%AE%E8%B3%87%E9%87%91%E8%AA%BF%E9%81%94%E3%82%9249%E7%A4%BE%E3%81%BE%E3%81%A8%E3%82%81%E3%81%BE%E3%81%97%E3%81%9F%E7%B4%84255%E5%84%84%E5%86%86%E3%81%A7%E3%81%99-%E6%AF%8E%E9%80%B1%E3%81%93%E3%82%8C%E3%82%92%E3%82%84%E3%81%A3%E3%81%A6%E3%81%84%E3%81%A6%E6%80%9D%E3%81%86%E3%81%AE%E3%81%AF-activity-7492840571821182976-QIQj"
+    "https://jp.linkedin.com/pulse/企業のlinkedin運用のやり方と事例解説採用営業ブランディングに活かす方法-嘉一-中島-618uc",
+    "https://business.linkedin.com/ja-jp/talent-solutions",
+    "https://www.linkedin.com/help/recruiter/answer/a540857?lang=ja-JP",
+    "https://business.linkedin.com/ja-jp/talent-solutions/post-jobs",
+    "https://jp.linkedin.com/learning/linkedin-premium-quick-tips-23337616/4230412",
+    "https://opportunity.linkedin.com/ja-jp/jobs",
+    "https://www.linkedin.com/pulse/aiで書いた応募書類をaiが読む時代採用のやり方を変える前に会社が決めておく4つのこと-駿介-原-rkigc/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "site:facebook.com 求人情報・採用ページから会社の実態を読む方法",
-   "results": [
-    "https://www.facebook.com/net.phoenix/",
-    "https://www.facebook.com/HidetoshiTakano/posts/ai%E3%81%A7%E4%BB%95%E4%BA%8B%E3%81%AF%E7%84%A1%E3%81%8F%E3%81%AA%E3%82%8B%E3%81%AE%E3%81%8B-%E3%81%93%E3%81%AE%E5%95%8F%E3%81%84%E3%81%AB%E4%B8%8A%E5%A0%B4%E4%BC%81%E6%A5%AD%E3%81%AEir%E8%B3%87%E6%96%99%E3%81%A7%E6%AD%A3%E9%9D%A2%E3%81%8B%E3%82%89%E7%AD%94%E3%81%88%E3%81%A6%E3%81%84%E3%82%8B%E3%82%82%E3%81%AE%E3%82%92%E7%A7%81%E3%81%AF%E5%88%9D%E3%82%81%E3%81%A6%E8%A6%8B%E3%81%9Fshift2026%E5%B9%B48%E6%9C%88%E6%9C%9F-%E7%AC%AC2%E5%9B%9B%E5%8D%8A%E6%9C%9F%E6%B1%BA%E7%AE%97%E8%B3%87%E6%96%99-6%E3%83%9A%E3%83%BC%E3%82%B8%E7%9B%AE%E3%82%92%E9%96%8B%E3%81%84%E3%81%9F/10164393305092459/",
-    "https://www.facebook.com/ARGjp/posts/%E5%85%AC%E5%8B%9F%E3%81%AB%E3%82%88%E3%82%8B%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95%E6%8E%A1%E7%94%A8%E3%82%92%E5%AE%9F%E6%96%BD-%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%83%83%E3%82%AF%E3%83%AA%E3%82%BD%E3%83%BC%E3%82%B9%E3%82%AC%E3%82%A4%E3%83%89%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEarg%E3%81%AF%E5%85%AC%E5%8B%9F%E3%81%AB%E3%82%88%E3%82%8B%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95%E6%8E%A1%E7%94%A8%E3%82%92%E5%AE%9F%E6%96%BD%E3%81%97%E3%81%BE%E3%81%99-%E5%85%AC%E5%8B%9F%E3%81%AE%E8%A9%B3%E7%B4%B0%E3%81%AF%E6%97%A5%E6%9C%AC%E4%BB%95%E4%BA%8B%E7%99%BE%E8%B2%A8%E3%81%AE%E8%A8%98%E4%BA%8B-%E8%81%B4%E3%81%84%E3%81%A6%E8%AA%BF%E3%81%B9%E3%81%A6%E5%AF%BE%E8%A9%B1%E3%81%97%E3%81%A6/1621981913264014/",
-    "https://www.facebook.com/nextpreneurs/?locale=ja_JP",
-    "https://www.facebook.com/saponet.mynavi/",
-    "https://www.facebook.com/nextbeat1/",
-    "https://www.facebook.com/AIKatsuyoKikou/posts/%E3%81%86%E3%81%9D%E3%81%AF%E6%9B%B8%E3%81%84%E3%81%A6%E3%81%84%E3%81%AA%E3%81%84%E3%81%9D%E3%82%8C%E3%81%A7%E3%82%82%E8%A9%B1%E3%81%8C%E9%81%95%E3%81%86-%E5%AE%9F%E6%BC%94%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%82%92%E7%B6%9A%E3%81%91%E3%81%A6%E5%85%AC%E9%96%8B%E4%B8%AD%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E3%83%95%E3%82%A9%E3%83%AD%E3%83%BC%E3%81%99%E3%82%8B%E3%81%A8%E6%AC%A1%E5%9B%9E%E3%81%8C%E5%B1%8A%E3%81%8D%E3%81%BE%E3%81%99-ai%E3%81%A7%E5%AE%9F%E9%9A%9B%E3%81%AB%E4%BD%95%E3%82%92%E3%81%99%E3%82%8B%E3%81%AE%E3%81%8B%E3%82%92%E7%94%BB%E9%9D%A2%E3%81%AE%E3%81%BE%E3%81%BE%E8%A6%8B%E3%81%9B%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%81%A4%E3%81%8F%E3%81%A3%E3%81%9F%E5%87%BA%E5%8A%9B/122111486126479033/",
-    "https://www.facebook.com/castdice/?locale=ja_JP",
-    "https://www.facebook.com/researcherjp/",
-    "https://www.facebook.com/AdvancedSolutionLeading/posts/%E6%8E%A1%E7%94%A8%E3%82%B5%E3%82%A4%E3%83%88%E6%83%85%E5%A0%B1doda%E3%81%95%E3%82%93%E5%BC%8A%E7%A4%BE%E3%81%AB%E3%81%AF%E5%89%8D%E8%81%B7%E3%81%8C%E3%83%A6%E3%83%8B%E3%83%BC%E3%82%AF%E3%81%AA%E7%A4%BE%E5%93%A1%E3%81%8C%E3%81%9F%E3%81%8F%E3%81%95%E3%82%93%E3%81%84%E3%82%8B%E3%82%93%E3%81%A7%E3%81%99%E4%BB%8A%E5%9B%9E%E3%81%AF5%E4%BA%BA%E3%81%AE%E7%A4%BE%E5%93%A1%E3%81%8C%E5%89%8D%E8%81%B7%E3%81%AE%E3%83%A6%E3%83%8B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E3%81%AB%E8%BA%AB%E3%82%92%E5%8C%85%E3%81%BF%E6%9C%AC%E6%A0%BC%E7%9A%84%E3%81%AA%E6%92%AE%E5%BD%B1%E3%81%AB%E6%8C%91%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E6%98%A0%E7%94%BB%E3%81%AE/1556249234727202/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "求人情報・採用ページから会社の実態を読む方法 note 社長",
    "results": [
-    "https://note.com/sota_career/n/n93ea578f39e8",
-    "https://note.com/iwakami_takahiro/n/nd1e4f1ad0ad6",
-    "https://www.help-note.com/hc/ja/articles/35517346279833-%E6%8E%A1%E7%94%A8%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%84%E3%83%BC%E3%83%AB-%E6%8E%A1%E7%94%A8%E4%BF%82%E9%95%B7-%E3%81%AE%E6%B1%82%E4%BA%BA%E6%83%85%E5%A0%B1%E3%81%AE%E4%B8%80%E8%A6%A7%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E8%A1%A8%E7%A4%BA%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95",
-    "https://biz.note.com/n/n99a97967b5f2",
-    "https://jinji.ejinzai.jp/jinji/note-recruit/",
-    "https://note.jp/n/na66380adc503",
-    "https://saas-job.com/note-career/",
-    "https://mytalent.jp/lab/s_recruitment_seo/",
-    "https://biz.note.com/n/n1169ea18b8be",
-    "https://note.com/yoshi1456/n/ne0b285061612"
+    "https://note.com/yoshi1456/n/ne0b285061612",
+    "https://note.com/trex_ai/n/n464c7836d02b",
+    "https://www.onecareer.jp/articles/3345",
+    "https://job.rikunabi.com/contents/company/21862/",
+    "https://shinsotu.com/就活で企業のホームページを徹底分析！見るべき/",
+    "https://jinzai-tenshokuroot.jp/column/362/",
+    "https://next.rikunabi.com/tenshokuknowhow/checking-company-reality/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "求人情報・採用ページから会社の実態を読む方法 X 投稿",
    "results": [
-    "https://tameike.co.jp/newsposts/recruitment-communications",
-    "https://whom-hr.co.jp/uncategorized/recruitment-sns/",
-    "https://ats.atcompany.jp/recruiting/2589/",
-    "https://rc-group.co.jp/blog/blog_recruitment_management_techniques",
-    "https://www.tracom.co.jp/tralog/sns-recruitment-2/",
-    "https://note.com/shibu_yu_1844/n/ndad620cd2126",
+    "https://note.com/stoneweb_sns/n/ne38914068f4d",
+    "https://media.boosttech.jp/sns/x-corporate-operation-guide/",
+    "https://www.xserver.ne.jp/bizhp/how-to-make-recruitment-site/",
     "https://sharefull.com/content/business/20188/",
-    "https://www.youtube.com/watch?v=sz-CGBt5M9o",
-    "https://nicop.jp/blog/sns-recruitment-guide/",
-    "https://jp.indeed.com/career-advice/finding-a-job/the-complete-guide-to-researching-a-company"
+    "https://jinzai-tenshokuroot.jp/column/362/",
+    "https://jp.indeed.com/career-advice/finding-a-job/the-complete-guide-to-researching-a-company",
+    "https://jp.indeed.com/求人広告/c/info/what-contents-should-be-on-the-hiring-page"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "infer company from job postings site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/company/infer-solutions",
+    "https://uk.linkedin.com/company/infer-app",
     "https://www.linkedin.com/company/infer-so",
-    "https://www.linkedin.com/company/infer-inc-",
-    "https://www.linkedin.com/posts/greg-coquillo_ai-job-hunting-gets-much-easier-when-you-activity-7500922511757467648-3A-O",
-    "https://www.linkedin.com/top-content/career/job-search-strategies/how-to-find-tech-jobs-on-linkedin/",
-    "https://www.linkedin.com/pulse/you-applying-job-doesnt-exist-what-seekers-need-know-growing-4nnnc",
-    "https://www.linkedin.com/jobs/causal-inference-jobs",
-    "https://www.linkedin.com/blog/engineering/infrastructure/engineering-linkedins-job-ingestion-system-at-scale",
-    "https://www.linkedin.com/top-content/recruitment-hr/job-posting-optimization/",
-    "https://www.linkedin.com/top-content/career/leveraging-linkedin-for-job-opportunities/using-linkedin-signals-for-job-search/"
+    "https://www.linkedin.com/company/inferifi",
+    "https://in.linkedin.com/company/infer-solutions",
+    "https://in.linkedin.com/company/inferindia",
+    "https://sg.linkedin.com/jobs/jogs-infer-jobs",
+    "https://business.linkedin.com/hire/resources/talent-acquisition/how-to-use-linkedin-recruiter"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   }
  ],
  "missing": {
-  "突き合わせ・推定": "記載なし（読んだ30頁・検索12回）"
+  "突き合わせ・推定": "記載なし（読んだ26頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 26,
+ "runs": 27,
  "first_researched_at": "2026-11-05T04:38:24.140781+00:00"
 }

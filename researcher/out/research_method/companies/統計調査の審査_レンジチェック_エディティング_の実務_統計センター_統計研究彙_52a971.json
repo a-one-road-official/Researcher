@@ -8,14 +8,164 @@
  ],
  "context": "集計",
  "kind": "market",
- "researched_at": "2026-12-01T13:21:06.452843+00:00",
+ "researched_at": "2026-12-03T06:13:55.853365+00:00",
  "evidence": {
-  "SNS・note（X・検索結果の抜粋）": [
+  "実例": [
    {
-    "quote": "鶴見教育工学研究所 on X: \"野呂、和田, 2015, 統計実務におけるレン... 野呂、和田, 2015, 統計実務におけるレンジチェックのための外れ値検出方法, 統計研究彙報 第72号 No.3 【PDF】 stat.go.jp/training/2kenk…",
-    "url": "https://x.com/tetlabo/status/1696775723984580797",
+    "quote": "統計センターでは、製表業務の高度化や製表結果の品質の向上、統計ニーズの多様化への対応",
+    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
     "pass": 3,
     "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "査票に記入された文字（イメージデータ）を認識し、その結果を用い、格付ルールによる格付支",
+    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "平成25年度は、現行ＯＣＲ機を用いて、平成27年国勢調査第１次及び第２次試験調査結果のう",
+    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "下でテストを行い、認識結果を検証することにより技法を高めた",
+    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "似ミクロデータの作成方法の研究については、検証結果を統計技術研究会において報告した",
+    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "製表業務の高度化や製表結果の品質の向上、統計ニーズの多様化への対応などに資するため、",
+    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "第51回 25. 6.12 ･ＯＣＲ機による文字認識結果を利用した格付支援システムの研究",
+    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "第54回 25. 9.11 ･平成24年就業構造基本調査 結果表審査を終えて ･小地域人口統計データの活用とその未来",
+    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "チェックのレンジの設定を行った事例を紹介する",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "unimodal and symmetric distribution (after transformation, if necessary). We also show the case of monthly sales",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ビス産業動向調査の調査票データを用いて実際に検証を行った結果について示している",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "れており、これが統計調査データにおける外れ値検出に流用されるケースがよくみられるが、",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "る調査結果を公表するためには、外れ値の影響を受けにくい適切な外れ値検出手法を用いな",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "上高データについて、この方法の事例として第４章で紹介する",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "いが、データ集計や分析の際にその存在が結果の精度を悪化させる可能性があるものを指す",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "例えば、上の９つのデータでは、６，７，８，９",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "実際の統計調査データ、例えば売上高や資本金等の金額データは、右裾が長い歪んだ分布",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "実例として、事業従事者１人当たりの売上高データを図７に示す",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "4.2 検証結果",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "この二つの結果を比較すると、第３章２節で説明したように、図８に示す①の方法では、",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ここでは上述Ａの結果を踏まえ、同じデータを使用して、分布の対称性を確保するために",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "修正された結果、このデータの場合は検出される外れ値は変わらないが、レンジの位置が上",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "本稿で提案している方法は、 サービス産業動向調査を事例として検証を行ったが、この方",
+    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": " エラーの可能性があり、調査結果に影響",
+    "url": "https://www.nstac.go.jp/files/static/services/society_paper/25_02_01.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "適用可能性（ケース1）",
+    "url": "https://www.nstac.go.jp/files/static/services/society_paper/25_02_01.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "適用可能性（ケース2）",
+    "url": "https://www.nstac.go.jp/files/static/services/society_paper/25_02_01.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
    }
   ],
   "手順・やり方": [
@@ -204,6 +354,14 @@
     "url": "https://www.nstac.go.jp/files/static/services/society_paper/25_02_01.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "鶴見教育工学研究所 on X: \"野呂、和田, 2015, 統計実務におけるレン... 野呂、和田, 2015, 統計実務におけるレンジチェックのための外れ値検出方法, 統計研究彙報 第72号 No.3 【PDF】 stat.go.jp/training/2kenk…",
+    "url": "https://x.com/tetlabo/status/1696775723984580797",
+    "pass": 3,
+    "first_seen": "2026-12-01"
    }
   ],
   "一次情報の探し方": [
@@ -478,56 +636,6 @@
     "first_seen": "2026-11-09"
    }
   ],
-  "失敗・落とし穴": [
-   {
-    "quote": "施者が集計を行うが、集計前に調査票等の記入内容に誤りがないかなどの様々な審査が行われる",
-    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "統計調査データにおいては、 記入誤りや入力誤りあるいは間違いではないが特異な値など、",
-    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "一般的に、外れ値とは、データの大部分の傾向と異なるもので、必ずしも誤りとは限らな",
-    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "本稿の目的は、誤りの",
-    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "らかの誤りを含む可能性が高いものを指す」こととする",
-    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "よって偏ったり拡大したりすると、それにより外れ値検出に誤りを生じやすい",
-    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "経理項目の記入漏れ、記入誤りが発生",
-    "url": "https://www.nstac.go.jp/files/static/services/society_paper/25_02_01.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "セットを統合するには、バイアスを修正",
-    "url": "https://www.nstac.go.jp/files/static/services/society_paper/25_02_01.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
   "突き合わせ・推定": [
    {
     "quote": "下でテストを行い、認識結果を検証することにより技法を高めた",
@@ -686,159 +794,51 @@
     "first_seen": "2026-11-09"
    }
   ],
-  "実例": [
+  "失敗・落とし穴": [
    {
-    "quote": "統計センターでは、製表業務の高度化や製表結果の品質の向上、統計ニーズの多様化への対応",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "査票に記入された文字（イメージデータ）を認識し、その結果を用い、格付ルールによる格付支",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "平成25年度は、現行ＯＣＲ機を用いて、平成27年国勢調査第１次及び第２次試験調査結果のう",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "下でテストを行い、認識結果を検証することにより技法を高めた",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "似ミクロデータの作成方法の研究については、検証結果を統計技術研究会において報告した",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "製表業務の高度化や製表結果の品質の向上、統計ニーズの多様化への対応などに資するため、",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "第51回 25. 6.12 ･ＯＣＲ機による文字認識結果を利用した格付支援システムの研究",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "第54回 25. 9.11 ･平成24年就業構造基本調査 結果表審査を終えて ･小地域人口統計データの活用とその未来",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "チェックのレンジの設定を行った事例を紹介する",
+    "quote": "施者が集計を行うが、集計前に調査票等の記入内容に誤りがないかなどの様々な審査が行われる",
     "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "unimodal and symmetric distribution (after transformation, if necessary). We also show the case of monthly sales",
+    "quote": "統計調査データにおいては、 記入誤りや入力誤りあるいは間違いではないが特異な値など、",
     "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "ビス産業動向調査の調査票データを用いて実際に検証を行った結果について示している",
+    "quote": "一般的に、外れ値とは、データの大部分の傾向と異なるもので、必ずしも誤りとは限らな",
     "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "れており、これが統計調査データにおける外れ値検出に流用されるケースがよくみられるが、",
+    "quote": "本稿の目的は、誤りの",
     "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "る調査結果を公表するためには、外れ値の影響を受けにくい適切な外れ値検出手法を用いな",
+    "quote": "らかの誤りを含む可能性が高いものを指す」こととする",
     "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "上高データについて、この方法の事例として第４章で紹介する",
+    "quote": "よって偏ったり拡大したりすると、それにより外れ値検出に誤りを生じやすい",
     "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "いが、データ集計や分析の際にその存在が結果の精度を悪化させる可能性があるものを指す",
-    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "例えば、上の９つのデータでは、６，７，８，９",
-    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "実際の統計調査データ、例えば売上高や資本金等の金額データは、右裾が長い歪んだ分布",
-    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "実例として、事業従事者１人当たりの売上高データを図７に示す",
-    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "4.2 検証結果",
-    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "この二つの結果を比較すると、第３章２節で説明したように、図８に示す①の方法では、",
-    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ここでは上述Ａの結果を踏まえ、同じデータを使用して、分布の対称性を確保するために",
-    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "修正された結果、このデータの場合は検出される外れ値は変わらないが、レンジの位置が上",
-    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "本稿で提案している方法は、 サービス産業動向調査を事例として検証を行ったが、この方",
-    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": " エラーの可能性があり、調査結果に影響",
+    "quote": "経理項目の記入漏れ、記入誤りが発生",
     "url": "https://www.nstac.go.jp/files/static/services/society_paper/25_02_01.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "適用可能性（ケース1）",
-    "url": "https://www.nstac.go.jp/files/static/services/society_paper/25_02_01.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "適用可能性（ケース2）",
+    "quote": "セットを統合するには、バイアスを修正",
     "url": "https://www.nstac.go.jp/files/static/services/society_paper/25_02_01.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
@@ -849,73 +849,38 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.researchgate.net/publication/282130677_tongjishiwuniokerurenjichekkunotamenowairezhijianchufangfa_A_Univariate_Outlier_Detection_Manual_for_Tabulating_Statistical_Survey",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://bellcurve.jp/statistics/course/12929.html",
+    "url": "https://note.com/jitsumu_drill/n/necb36dfd9438",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.sdc4society.org/article/4492/",
+    "url": "https://note.com/jitsumu_drill/n/na0b830f325c1",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://qiita.com/Mrs_P/items/90f14c4c548a1eb69c82",
+    "url": "https://note.com/jitsumu_drill/n/n8786dd7b9a82",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://metricgate.com/blogs/ja/outlier-removal-when-is-it-ok/",
+    "url": "https://note.com/jitsumu_drill/n/n208dd0617fed",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://surveroid.jp/mr-journal/statistics/50Nq8",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.soumu.go.jp/main_content/000339425.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://cysec148.hatenablog.com/entry/2025/06/22/220205",
+    "url": "https://note.com/sikakusiken/n/n0a087c552e9a",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://okumuralab.org/~okumura/cs/outliers.html",
+    "url": "https://note.com/domonjo01/n/ne3f4d5b1f9f3",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.ism.ac.jp/editsec/toukei/pdf/69-2-all.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://note.com/aiya_en/n/ne076a6c6e325",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.docswell.com/s/6484025/KR2481-2025-04-21-054620",
-    "status": "ok",
+    "url": "https://en.wikipedia.org/wiki/Log_transformation_(statistics)",
+    "status": "http_429",
     "method": "http"
    },
    {
@@ -924,27 +889,22 @@
     "method": "http"
    },
    {
-    "url": "https://www.reddit.com/r/statistics/comments/pu2h1w/q_what_is_the_point_of_log_transforming_skewed/",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://journals.sagepub.com/doi/10.1177/00045632211050531",
+    "status": "http_403",
+    "method": "http"
    },
    {
-    "url": "https://rcompanion.org/handbook/I_12.html",
+    "url": "https://casrai.org/guides/log-and-other-data-transformations",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://medium.com/@lamunozs/dealing-with-high-skewed-data-a-practical-guide-part-iii-19fc38a10a7c",
+    "url": "https://www.datanovia.com/learn/biostatistics/assumptions/data-transformation-in-r",
     "status": "ok",
-    "method": "browser"
+    "method": "http"
    },
    {
-    "url": "https://stats.stackexchange.com/questions/107610/what-is-the-reason-the-log-transformation-is-used-with-right-skewed-distribution",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.researchgate.net/post/What_should_I_do_if_my_data_after_log_transformation_remain_not_normally_distributed",
+    "url": "https://journals.physiology.org/doi/full/10.1152/advan.00018.2018",
     "status": "http_403",
     "method": "http"
    },
@@ -959,105 +919,63 @@
   {
    "query": "統計調査の審査（レンジチェック・エディティング）の実務（統計センター・統計研究彙報・対数変換してからの範囲・外れ値は誤りとは限らない・公的統計の製表） site:note.com",
    "results": [
-    "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
-    "https://www.researchgate.net/publication/282130677_tongjishiwuniokerurenjichekkunotamenowairezhijianchufangfa_A_Univariate_Outlier_Detection_Manual_for_Tabulating_Statistical_Survey",
-    "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "https://bellcurve.jp/statistics/course/12929.html",
-    "https://www.sdc4society.org/article/4492/",
-    "https://qiita.com/Mrs_P/items/90f14c4c548a1eb69c82",
-    "https://metricgate.com/blogs/ja/outlier-removal-when-is-it-ok/",
-    "https://surveroid.jp/mr-journal/statistics/50Nq8",
-    "https://www.soumu.go.jp/main_content/000339425.pdf",
-    "https://note.com/jitsumu_drill/n/necb36dfd9438"
+    "https://note.com/jitsumu_drill/n/necb36dfd9438",
+    "https://note.com/jitsumu_drill/n/na0b830f325c1",
+    "https://note.com/jitsumu_drill/n/n8786dd7b9a82",
+    "https://note.com/jitsumu_drill/n/n208dd0617fed",
+    "https://note.com/sikakusiken/n/n0a087c552e9a",
+    "https://note.com/domonjo01/n/ne3f4d5b1f9f3",
+    "https://note.com/jitsumu_drill/n/n14e2f97bac51"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "統計調査の審査（レンジチェック・エディティング）の実務（統計センター・統計研究彙報・対数変換してからの範囲・外れ値は誤りとは限らない・公的統計の製表） note",
-   "results": [
-    "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
-    "https://www.researchgate.net/publication/282130677_tongjishiwuniokerurenjichekkunotamenowairezhijianchufangfa_A_Univariate_Outlier_Detection_Manual_for_Tabulating_Statistical_Survey",
-    "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "https://bellcurve.jp/statistics/course/12929.html",
-    "https://www.sdc4society.org/article/4492/",
-    "https://qiita.com/Mrs_P/items/90f14c4c548a1eb69c82",
-    "https://metricgate.com/blogs/ja/outlier-removal-when-is-it-ok/",
-    "https://surveroid.jp/mr-journal/statistics/50Nq8",
-    "https://www.soumu.go.jp/main_content/000339425.pdf"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "統計調査の審査（レンジチェック・エディティング）の実務（統計センター・統計研究彙報・対数変換してからの範囲・外れ値は誤りとは限らない・公的統計の製表） やり方",
-   "results": [
-    "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
-    "https://www.researchgate.net/publication/282130677_tongjishiwuniokerurenjichekkunotamenowairezhijianchufangfa_A_Univariate_Outlier_Detection_Manual_for_Tabulating_Statistical_Survey",
-    "https://cysec148.hatenablog.com/entry/2025/06/22/220205",
-    "https://okumuralab.org/~okumura/cs/outliers.html",
-    "https://www.ism.ac.jp/editsec/toukei/pdf/69-2-all.pdf",
-    "https://note.com/aiya_en/n/ne076a6c6e325",
-    "https://www.docswell.com/s/6484025/KR2481-2025-04-21-054620"
-   ],
-   "engines": [
-    "yahoo_jp"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
+   "query": "統計調査の審査（レンジチェック・エディティング）の実務（統計センター・統計研究彙報・対数変換してからの範囲・外れ値は誤りとは限らない・公的統計の製表） note",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "統計調査の審査（レンジチェック・エディティング）の実務（統計センター・統計研究彙報・対数変換してからの範囲・外れ値は誤りとは限らない・公的統計の製表） やり方",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
    "query": "統計調査の審査（レンジチェック・エディティング）の実務（統計センター・統計研究彙報・対数変換してからの範囲・外れ値は誤りとは限らない・公的統計の製表） 事例",
-   "results": [
-    "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
-    "https://www.researchgate.net/publication/282130677_tongjishiwuniokerurenjichekkunotamenowairezhijianchufangfa_A_Univariate_Outlier_Detection_Manual_for_Tabulating_Statistical_Survey",
-    "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "https://www.sdc4society.org/article/4492/",
-    "https://bellcurve.jp/statistics/course/12929.html",
-    "https://qiita.com/Mrs_P/items/90f14c4c548a1eb69c82",
-    "https://metricgate.com/blogs/ja/outlier-removal-when-is-it-ok/",
-    "https://www.soumu.go.jp/main_content/000339425.pdf",
-    "https://surveroid.jp/mr-journal/statistics/50Nq8"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "statistical data editing range check skewed distribution log transform official statistics",
    "results": [
+    "https://en.wikipedia.org/wiki/Log_transformation_(statistics)",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC9036143/",
-    "https://www.reddit.com/r/statistics/comments/pu2h1w/q_what_is_the_point_of_log_transforming_skewed/",
-    "https://rcompanion.org/handbook/I_12.html",
-    "https://medium.com/@lamunozs/dealing-with-high-skewed-data-a-practical-guide-part-iii-19fc38a10a7c",
-    "https://stats.stackexchange.com/questions/107610/what-is-the-reason-the-log-transformation-is-used-with-right-skewed-distribution",
-    "https://www.youtube.com/watch?v=2CN8L_hkxZE",
-    "https://www.researchgate.net/post/What_should_I_do_if_my_data_after_log_transformation_remain_not_normally_distributed",
-    "https://statmodeling.stat.columbia.edu/2019/08/21/you-should-usually-log-transform-your-positive-data/",
-    "https://biostathandbook.com/transformation.html",
-    "https://en.wikipedia.org/wiki/Log_transformation_(statistics)"
+    "https://journals.sagepub.com/doi/10.1177/00045632211050531",
+    "https://casrai.org/guides/log-and-other-data-transformations",
+    "https://www.datanovia.com/learn/biostatistics/assumptions/data-transformation-in-r",
+    "https://journals.physiology.org/doi/full/10.1152/advan.00018.2018",
+    "https://www.dataanalysishelp.net/how-to-transform-skewed-data-for-analysis/"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 15
+   "n_hits": 7
   },
   {
    "query": "site:note.com 統計調査の審査（レンジチェック・エディティング）の実務（統計センター・統計研究彙報・対数変換してからの範囲・外れ値は誤りとは限らない・公的統計の製表）",
    "results": [
     "https://note.com/jitsumu_drill/n/n8786dd7b9a82",
-    "https://note.com/jitsumu_drill/n/necb36dfd9438",
     "https://note.com/jitsumu_drill/n/na0b830f325c1",
-    "https://note.com/crep_since2018/n/n3229c767963b",
-    "https://note.com/chokuzen_note/n/n7623a2d85035",
+    "https://note.com/jitsumu_drill/n/necb36dfd9438",
     "https://note.com/jitsumu_drill/n/n208dd0617fed",
-    "https://note.com/paguinu/n/n8f522394d90d"
+    "https://note.com/crisp_beetle8875/n/n0b95be0b1d11",
+    "https://note.com/jitsumu_drill/n/n14e2f97bac51",
+    "https://note.com/crep_since2018/n/n3229c767963b"
    ],
    "engines": [
     "ddgs:google"
@@ -1068,12 +986,12 @@
    "query": "site:x.com 統計調査の審査（レンジチェック・エディティング）の実務（統計センター・統計研究彙報・対数変換してからの範囲・外れ値は誤りとは限らない・公的統計の製表）",
    "results": [
     "https://jf.x.com/images/media-preview/2106058418457100404",
-    "https://jf.x.com/images/media-preview/2116482460385149005",
+    "https://jf.x.com/images/media-preview/2122141806217552059",
     "https://x.com/47maps",
     "https://x.com/tetlabo/status/1696775723984580797",
     "https://help.x.com/ja/rules-and-policies/x-user-research",
-    "https://x.com/yadoken_cis",
-    "https://x.com/tousuuken"
+    "https://x.com/Shuntarooo3",
+    "https://x.com/yadoken_cis"
    ],
    "engines": [
     "ddgs:google"
@@ -1083,16 +1001,16 @@
   {
    "query": "site:linkedin.com 統計調査の審査（レンジチェック・エディティング）の実務（統計センター・統計研究彙報・対数変換してからの範囲・外れ値は誤りとは限らない・公的統計の製表）",
    "results": [
-    "https://uk.linkedin.com/company/roylopartners",
+    "https://in.linkedin.com/company/amplesoftech",
     "https://www.linkedin.com/home?originalSubdomain=za",
-    "https://br.linkedin.com/jobs/ensino-superior-vagas",
+    "https://za.linkedin.com/jobs/gig-jobs",
     "https://jp.linkedin.com/learning/statistics-foundations-the-basics-15564773/4361455",
-    "https://jp.linkedin.com/pulse/研究者の調査設計が抱える3つの課題と私たちができること-daisuke-yamashita-njudc",
+    "https://jp.linkedin.com/pulse/lakehouse-statistics-ii-range-metadata-neil-carson-d7p6c?tl=ja",
     "https://uk.linkedin.com/in/yayoi-shoji-8a51b5439/ja",
     "https://www.linkedin.com/posts/shokamura_近況報告-english-follows-japanese-財団法人-実務教育研究所-activity-7314497092347932672-h5Ca"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
@@ -1102,370 +1020,47 @@
     "https://www.facebook.com/stat.japan/",
     "https://www.facebook.com/gisajapan/posts/統計研究彙報第84号の論文募集について統計研究彙報は公的統計の改善及び発展並びに政策立案の証拠としての公的統計の利活用の促進に資する研究成果を提供することを目的/1523974079770629/",
     "https://www.facebook.com/kanagawa.tokei.ch/",
+    "https://www.facebook.com/moshimo.laboratory/",
     "https://www.facebook.com/gisajapan/posts/統計研究彙報第84号の論文募集について応募の締切り〇論文概要の事前提出令和8年8月31日月〇論文提出-令和8年9月30日水統計研究彙報は公的統計の改善及び発展並/1512296630938374/",
-    "https://www.facebook.com/gisajapan/posts/統計研究彙報令和３年度論文募集主催-総務省統計研究研修所応募締切-2021年10月末詳しくは-httpswwwstatgojptraining2kenkyu2-/5890775170965029/",
     "https://www.facebook.com/techdesignpage/posts/技術者のための実務で役立つ統計解析入門シリーズhttpstech-djpcolumnds_begginer5統計ビギナーでも大丈夫オンデマンドなので何度でも繰り/266251228629431/",
-    "https://www.facebook.com/moshimo.laboratory/"
+    "https://www.facebook.com/KurumeUniversity/posts/久留米大学-研究者インタビュー今回はバイオ統計センターの角間-辰之教授に話を聞きました-久留米大学kurumeuniversity久留米kurumeバイオ統計/2447911388561313/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
   {
    "query": "統計調査の審査（レンジチェック・エディティング）の実務（統計センター・統計研究彙報・対数変換してからの範囲・外れ値は誤りとは限らない・公的統計の製表） note 社長",
-   "results": [
-    "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
-    "https://www.researchgate.net/publication/282130677_tongjishiwuniokerurenjichekkunotamenowairezhijianchufangfa_A_Univariate_Outlier_Detection_Manual_for_Tabulating_Statistical_Survey",
-    "https://www.nstac.go.jp/files/static/services/society_paper/25_02_01.pdf",
-    "https://chuo-u.repo.nii.ac.jp/record/2003251/files/0453-4778_65_5-6_125-136.pdf",
-    "https://bellcurve.jp/statistics/course/12929.html",
-    "https://qiita.com/Mrs_P/items/90f14c4c548a1eb69c82",
-    "https://metricgate.com/blogs/ja/outlier-removal-when-is-it-ok/",
-    "https://yukiyanai.github.io/jp/classes/stat2/contents/slides/stat2_slides_topic03_pub.pdf",
-    "https://www.soumu.go.jp/toukei_toukatsu/index/seido/8.htm"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "統計調査の審査（レンジチェック・エディティング）の実務（統計センター・統計研究彙報・対数変換してからの範囲・外れ値は誤りとは限らない・公的統計の製表） X 投稿",
-   "results": [
-    "https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf",
-    "https://www.researchgate.net/publication/282130677_tongjishiwuniokerurenjichekkunotamenowairezhijianchufangfa_A_Univariate_Outlier_Detection_Manual_for_Tabulating_Statistical_Survey",
-    "https://okumuralab.org/~okumura/cs/outliers.html",
-    "https://www.ism.ac.jp/editsec/toukei/pdf/69-2-all.pdf",
-    "https://www.academia.edu/16742033/_%E3%83%90%E3%82%A4%E3%83%AA%E3%83%B3%E3%82%AC%E3%83%AB%E3%82%B3%E3%83%BC%E3%83%91%E3%82%B9_%E3%83%8A%E3%83%93%E3%82%B2%E3%83%BC%E3%82%BF%E3%83%BC_%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E6%97%A5%E4%BC%8A%E4%B8%A6%E5%88%97%E3%82%B3%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%80%E3%83%B3%E3%82%B5%E3%81%AE%E6%A7%8B%E7%AF%89%E3%81%A8%E6%B4%BB%E7%94%A8"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 5
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "statistical data editing range check skewed distribution log transform official statistics site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/data-science-approaches-quality-from-raw-dataset-yair-rajwan-ms-dsc",
-    "https://www.linkedin.com/posts/richard-hahn-a1096050_as-a-student-i-found-the-idea-of-a-population-activity-7499870432368414720-5SOw",
-    "https://www.linkedin.com/posts/wchanspss_spss-ibmbob-surveydata-activity-7505540938690236416-wkDC",
-    "https://www.linkedin.com/pulse/temporal-convolutional-networks-tcn-return-prediction-adam-darmanin-icmae",
-    "https://www.linkedin.com/in/17s-sonnynguyen",
-    "https://mx.linkedin.com/in/jenifer-guzman",
-    "https://www.linkedin.com/in/schennapragada",
-    "https://www.linkedin.com/in/geetha-arunachalam-bab36927",
-    "https://in.linkedin.com/in/anurag-rana-26677b2b",
-    "https://www.linkedin.com/in/pspagon"
+    "https://www.linkedin.com/pulse/steps-choose-right-technique-reducing-skewness-data-saad-otai-m-sc--o3hvf",
+    "https://www.linkedin.com/pulse/how-remove-skewness-data-learn-6-powerful-siddharth-sahasrabudhe-xla3f",
+    "https://lb.linkedin.com/posts/youssef-hosni-b2960b135_ml-practical-tip-29-using-log-transform-activity-7042079553522929664-m8L3",
+    "https://pe.linkedin.com/advice/0/how-do-you-check-your-statistical-results-skills-statistics",
+    "https://in.linkedin.com/posts/datawithdanny_data-dataanalytics-datascience-activity-7017176034710056960-Uw71",
+    "https://pe.linkedin.com/advice/3/what-key-differences-between-mean-median-mode-skewed-7mf0e",
+    "https://www.linkedin.com/advice/0/how-do-you-use-spc-detect-correct-skewness"
    ],
    "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 17
+   "n_hits": 7
   }
  ],
  "missing": {},
- "new_this_run": {
-  "SNS・note（X・検索結果の抜粋）": [
-   {
-    "quote": "鶴見教育工学研究所 on X: \"野呂、和田, 2015, 統計実務におけるレン... 野呂、和田, 2015, 統計実務におけるレンジチェックのための外れ値検出方法, 統計研究彙報 第72号 No.3 【PDF】 stat.go.jp/training/2kenk…",
-    "url": "https://x.com/tetlabo/status/1696775723984580797",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "第２ 多変量外れ値の検出方法の研究",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "そのため、外れ値を数学的理論により検出する方法について研究を行って いる",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "第３ 事業所・企業調査におけるデータエディティング方法の研究",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "事業所・企業を対象とする調査における経理項目に対するデータエディティングの方法につい",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "平成25年度は、多重代入法を用いた補定方法について24年度に引き続き実務に適用可能なアル",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "第１ 統計情報の提供方法の強化に関する研究",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "見・要望を踏まえた作成方法及び利活用方法の検討を継続中である",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "似ミクロデータの作成方法の研究については、検証結果を統計技術研究会において報告した",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "第４ 各種匿名化技法による有用性と秘匿性の評価方法に関する研究",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "匿名化技法の違いが匿名データの有用性と秘匿性に与える影響の評価方法に関し、定量的な分",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "析に基づく相対的評価方法について、平成25年度は、諸外国における先行研究の調査を行うとと",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "の効率化の研究、匿名データの有用性と秘匿性の評価方法などの研究を行った",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Limitation Methods for Census Microdata in",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "･統計調査における経理項目の欠測値補定方法について",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "統計センターでは、製表業務の高度化や製表結果の品質の向上、統計ニーズの多様化への対応",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "平成25年度は、統計分類の格付支援システムの研究、データエディティングに関する研究、統",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ラーとなったデータの特性をロジスティック回帰分析による統計的手法を用いてデータチェック",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "学会連合大会、経済統計学会、 科学研究費シンポジウムで報告したほか、「統計研究彙報」に論",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "第３節 統計データの提供に関する研究",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "第１ 統計情報の提供方法の強化に関する研究",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "統計センターでは、公的統計の利用可能性の拡充及び統計利用者の利便性向上を図るため次世",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "代統計利用システム開発計画構想プロジェクトを平成23年４月に立ち上げ研究開発を進めている",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "匿名データの提供等統計の二次的利用を推進するため、 大学などで統計演習等に利用可能な 「擬",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "似ミクロデータ 20」の作成について、統計委員会等の意見・要望があった",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "これを受けて、統計",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "似ミクロデータの作成方法の研究については、検証結果を統計技術研究会において報告した",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "また、 中国マカオで開催された 「国際統計教育協会(IASE)/国際公的統計協会(IAOS)合同サテラ",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "20 擬似ミクロデータ：統計調査を特別集計した統計表から乱数を発生させて生成した擬似的なデータ",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "また、統計局との共同研究により、平成25年度は社会生活基本調査Ｂ票の匿名データの作成方",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "下でテストを行い、認識結果を検証することにより技法を高めた",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "同審査の効率化を図るため、平成22年 国勢調査人口等基本集計のデータを用いて検証を行",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "適用について検証を行ったほか、多変量外れ値検出手法の一つであるＭＳＤ(modified",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "平成24年度には、欠測値補定における多重代入法の有用性を検証した",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "エディティング事情～混淆正規分布モデルによる多変量外れ値検出 法の検証～」 を刊行するなど、",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "似ミクロデータの作成方法の研究については、検証結果を統計技術研究会において報告した",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "のデータに対する有用性と秘匿性の定量的評価による検証を、平成24年度に引き続き実施した",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "(邦題 ： 多変量外れ値検出のためのMSD推定量",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "25. 8 製表技術参考資料23 ･諸外国における最新のデータエディティング事情 －混淆正規分布モデルによる多変量外れ値検出法の検証－",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "･ミクロデータにおける匿名化技法の適用可能性の検証",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "統計センターでは、製表業務の高度化や製表結果の品質の向上、統計ニーズの多様化への対応",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "査票に記入された文字（イメージデータ）を認識し、その結果を用い、格付ルールによる格付支",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "平成25年度は、現行ＯＣＲ機を用いて、平成27年国勢調査第１次及び第２次試験調査結果のう",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "下でテストを行い、認識結果を検証することにより技法を高めた",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "似ミクロデータの作成方法の研究については、検証結果を統計技術研究会において報告した",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "製表業務の高度化や製表結果の品質の向上、統計ニーズの多様化への対応などに資するため、",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "第51回 25. 6.12 ･ＯＣＲ機による文字認識結果を利用した格付支援システムの研究",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "第54回 25. 9.11 ･平成24年就業構造基本調査 結果表審査を終えて ･小地域人口統計データの活用とその未来",
-    "url": "https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ]
- },
- "runs": 3,
+ "new_this_run": {},
+ "runs": 4,
  "first_researched_at": "2026-11-09T07:02:34.943915+00:00"
 }

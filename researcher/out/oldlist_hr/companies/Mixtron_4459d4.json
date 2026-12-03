@@ -1,0 +1,838 @@
+{
+ "name": "Mixtron",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T06:25:57.394961+00:00",
+ "official_url": "https://www.mixtron.it/",
+ "identified_by": "search:ddgs:google:Mixtron",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/mixtron-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/mixtron-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Via Curiel, 7, Cavriago, Reggio Emilia 42025, IT",
+    "url": "https://prospeo.io/c/mixtron-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2017",
+    "url": "https://prospeo.io/c/mixtron-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Dosatrici & ad Alta Pressione",
+    "url": "https://www.mixtron.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Mixtron è una azienda leader nella produzione di dosatori volumetrici proporzionali e pompe ad alta pressione.",
+    "url": "https://www.mixtron.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Produttore di pompe dosatrici e ad alta pressione",
+    "url": "https://www.mixtron.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Scopri i nostri prodotti",
+    "url": "https://www.mixtron.it/",
+    "pass": 1
+   },
+   {
+    "quote": "produttori di pompe ad alta pressione e di dosatori volumetrici proporzionali",
+    "url": "https://www.mixtron.it/",
+    "pass": 1
+   },
+   {
+    "quote": ". La nostra vasta gamma di prodotti innovativi è il risultato di un impegno costante verso la qualità, l’affidabilità e la performance. Scoprite come le nostre",
+    "url": "https://www.mixtron.it/",
+    "pass": 1
+   },
+   {
+    "quote": "pompe dosatrici e ad alta pressione",
+    "url": "https://www.mixtron.it/",
+    "pass": 1
+   },
+   {
+    "quote": "possono migliorare i processi, ridurre i costi operativi e garantire risultati ottimali.",
+    "url": "https://www.mixtron.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Pompe ad alta pressione ≫",
+    "url": "https://www.mixtron.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Trova il prodotto che fa al caso tuo",
+    "url": "https://www.mixtron.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Ricerca per proprietà",
+    "url": "https://www.mixtron.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Ricerca per prodotto simile",
+    "url": "https://www.mixtron.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Mixtron presente in Vietnam alla iTECH EXPO",
+    "url": "https://www.mixtron.it/",
+    "pass": 1
+   },
+   {
+    "quote": "15 aprile 2026",
+    "url": "https://www.mixtron.it/",
+    "pass": 1
+   },
+   {
+    "quote": "I prossimi eventi Mixtron del 2026 in UK",
+    "url": "https://www.mixtron.it/",
+    "pass": 1
+   },
+   {
+    "quote": "10 aprile 2026",
+    "url": "https://www.mixtron.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Hai bisogno di una consulenza su quali prodotti Mixtron acquistare? Contatta i nostri esperti per un preventivo personalizzato.",
+    "url": "https://www.mixtron.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Come le nostre pompe Mixtron hanno rivoluzionato i processi produttivi",
+    "url": "https://www.mixtron.it/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Rapid Tramp Oil Removal & Improved Coolant Cleanliness with Fluidmate Tube Type Oil Skimmer OS 001",
+    "url": "https://fluidmate.com/case-study/accurate-coolant-mixing-without-manual-measuring-with-fluidmate-mixtron-pump/",
+    "pass": 3
+   },
+   {
+    "quote": "Extending Coolant Life & Improving Machine Hygiene with Fluidmate OS 001",
+    "url": "https://fluidmate.com/case-study/accurate-coolant-mixing-without-manual-measuring-with-fluidmate-mixtron-pump/",
+    "pass": 3
+   },
+   {
+    "quote": "A precision engineering and machining company based in Kolhapur uses coolant-based machining processes where accurate coolant preparation is important for maintaining consistent machining performance and coolant condition.",
+    "url": "https://fluidmate.com/case-study/accurate-coolant-mixing-without-manual-measuring-with-fluidmate-mixtron-pump/",
+    "pass": 3
+   },
+   {
+    "quote": "The company was manually preparing coolant by measuring and mixing",
+    "url": "https://fluidmate.com/case-study/accurate-coolant-mixing-without-manual-measuring-with-fluidmate-mixtron-pump/",
+    "pass": 3
+   },
+   {
+    "quote": ". This process created several challenges:",
+    "url": "https://fluidmate.com/case-study/accurate-coolant-mixing-without-manual-measuring-with-fluidmate-mixtron-pump/",
+    "pass": 3
+   },
+   {
+    "quote": "Time-consuming coolant preparation",
+    "url": "https://fluidmate.com/case-study/accurate-coolant-mixing-without-manual-measuring-with-fluidmate-mixtron-pump/",
+    "pass": 3
+   },
+   {
+    "quote": ", a proportional coolant dosing pump, was introduced to make coolant preparation more accurate, clean and consistent.",
+    "url": "https://fluidmate.com/case-study/accurate-coolant-mixing-without-manual-measuring-with-fluidmate-mixtron-pump/",
+    "pass": 3
+   },
+   {
+    "quote": "Accurate proportional dosing",
+    "url": "https://fluidmate.com/case-study/accurate-coolant-mixing-without-manual-measuring-with-fluidmate-mixtron-pump/",
+    "pass": 3
+   },
+   {
+    "quote": "Self-priming operation",
+    "url": "https://fluidmate.com/case-study/accurate-coolant-mixing-without-manual-measuring-with-fluidmate-mixtron-pump/",
+    "pass": 3
+   },
+   {
+    "quote": "Faster and cleaner coolant preparation",
+    "url": "https://fluidmate.com/case-study/accurate-coolant-mixing-without-manual-measuring-with-fluidmate-mixtron-pump/",
+    "pass": 3
+   },
+   {
+    "quote": "CNC coolant preparation, centralised coolant system top-ups and machine sump filling",
+    "url": "https://fluidmate.com/case-study/accurate-coolant-mixing-without-manual-measuring-with-fluidmate-mixtron-pump/",
+    "pass": 3
+   },
+   {
+    "quote": "“The Fluidmate Mixtron Pump has made our coolant preparation process much easier and more consistent. Accurate dosing, easy handling and minimal spillage have reduced the effort involved in manual mixing and helped us prepare coolant more efficiently.”",
+    "url": "https://fluidmate.com/case-study/accurate-coolant-mixing-without-manual-measuring-with-fluidmate-mixtron-pump/",
+    "pass": 3
+   },
+   {
+    "quote": "Production / Maintenance Team, Precision Engineering Company",
+    "url": "https://fluidmate.com/case-study/accurate-coolant-mixing-without-manual-measuring-with-fluidmate-mixtron-pump/",
+    "pass": 3
+   },
+   {
+    "quote": "Pratap Tex-Chem Pvt. Ltd.",
+    "url": "https://fluidmate.com/case-study/accurate-coolant-mixing-without-manual-measuring-with-fluidmate-mixtron-pump/",
+    "pass": 3
+   },
+   {
+    "quote": "The dose of concentrate will be directly proportional to the volume of water entering the Mixtron, regardless of variations in flow and pressure which may occur in the main line.",
+    "url": "https://prospeo.io/c/mixtron-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "During the last period, Mixtron, in order to increase the production and the efficiency, invested into a complete automatic assembly line.",
+    "url": "https://prospeo.io/c/mixtron-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "This investment has enabled Mixtron to become a cutting-edge technological reality, controlling the entire production process, automatically testing every single product, maximizing the reliability and quality of its dosing pumps.",
+    "url": "https://prospeo.io/c/mixtron-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Due to an extensive sales network and associates in various application fields, Mixtron, following the same philosophy that led to the engineering and industrialisation of volumetric proportional dosers for its legendary",
+    "url": "https://prospeo.io/c/mixtron-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "lubricant oil industry, has developed an entire range of products for the Fertigation, Irrigation, Livestock, Car Washing, Food and Beverage, Chemical, Printing industries.",
+    "url": "https://prospeo.io/c/mixtron-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/mixtron-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Mixtron has approximately",
+    "url": "https://prospeo.io/c/mixtron-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/mixtron-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/mixtron-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/mixtron-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "MX 900 MIXTRON – 日本国内 | YUSAKI",
+    "url": "https://www.yusaki.jp/MX_900-%E8%A3%BD%E5%93%81%E8%B2%A9%E5%A3%B2_%E6%97%A5%E6%9C%AC-Mixtron-0-0",
+    "pass": 3
+   },
+   {
+    "quote": "MX 900 Mixtron 日本での販売",
+    "url": "https://www.yusaki.jp/MX_900-%E8%A3%BD%E5%93%81%E8%B2%A9%E5%A3%B2_%E6%97%A5%E6%9C%AC-Mixtron-0-0",
+    "pass": 3
+   },
+   {
+    "quote": "は、日本において",
+    "url": "https://www.yusaki.jp/MX_900-%E8%A3%BD%E5%93%81%E8%B2%A9%E5%A3%B2_%E6%97%A5%E6%9C%AC-Mixtron-0-0",
+    "pass": 3
+   },
+   {
+    "quote": "日本 で Mixtron の MX 900 を購入するにはどこで買えばいいですか？",
+    "url": "https://www.yusaki.jp/MX_900-%E8%A3%BD%E5%93%81%E8%B2%A9%E5%A3%B2_%E6%97%A5%E6%9C%AC-Mixtron-0-0",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは 日本 全域のお客様に競争力のある価格と信頼できるサービスを提供しています",
+    "url": "https://www.yusaki.jp/MX_900-%E8%A3%BD%E5%93%81%E8%B2%A9%E5%A3%B2_%E6%97%A5%E6%9C%AC-Mixtron-0-0",
+    "pass": 3
+   },
+   {
+    "quote": "日本 における Mixtron の公式販売代理店または販売者は誰ですか？",
+    "url": "https://www.yusaki.jp/MX_900-%E8%A3%BD%E5%93%81%E8%B2%A9%E5%A3%B2_%E6%97%A5%E6%9C%AC-Mixtron-0-0",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは Mixtron の公式販売代理店または販売者ではありませんが、信頼できるルートから製品を調達し、競争力のある価格でオリジナルの Mixtron 製品を提供しています",
+    "url": "https://www.yusaki.jp/MX_900-%E8%A3%BD%E5%93%81%E8%B2%A9%E5%A3%B2_%E6%97%A5%E6%9C%AC-Mixtron-0-0",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "イタリアミクストロン社液肥混入機 新製品MX1300 日本初上陸です。 50...Mixtron｜製品情報｜緑産株式会社【楽天市場】液肥混入器 薬液混入 ミクストロン MX300OF ON・OFF レバ...明日からスタート！ 農業WEEK｜J-AGRI東京 2026 ただいま、Mixtron（...Amazon | 液肥混入器 薬液混入 ミクストロン MX300OF ON・OFF レバー...New series MX.1100 & MX.1300 - MixtronMX 900 Mixtron | 日本 - yusaki.jp — Apr 26, 2021 · 皆様に安心してお届けできるよう、これから日本のフィ ールドにテスト導入をしていきます。 このテスト導入に際し、使用条件や用途、使用頻度、使 用した印象などのレポートにご協力頂ける方には、本体 をモニター価格で設置させていただきま",
+    "url": "https://www.facebook.com/mystellacoltd/videos/イタリアミクストロン社液肥混入機-新製品mx1300-日本初上陸です50mm口径の混入器にしては部品点数が少なくメンテナンス性が非常に良いと感じました皆様に安心/331447011659995/",
+    "pass": 3
+   },
+   {
+    "quote": "明日からスタート！ 農業WEEK｜J-AGRI東京 2026 ただいま、Mixtron（... — Oct 5, 2026 · ただいま、Mixtron（ミクストロン）社の出展を全面サ ポートするべく、ブース準備中です！ 今回は、比例式薬液混入器「Mixtron」に加えて、 日本初上陸となる高圧ポンプ「ALPHAシリーズ」も展示 いたします 実機をご覧いただける貴重な機会です。",
+    "url": "https://www.facebook.com/mystellacoltd/videos/明日からスタート農業weekj-agri東京-2026-ただいまmixtronミクストロン社の出展を全面サポートするべくブース準備中です今回は比例式薬液混入器m/28614752588176276/",
+    "pass": 3
+   },
+   {
+    "quote": "New series MX.1100 & MX.1300 - Mixtron — May 9, 2024 · Mixtron is pleased to announce the arrival of the expected new metering pumps for agriculture and water treatment in general. Like all Mixtron products, the new MX.1100 and MX.1300 are pumps engineered and produced exclusively in Italy at our Italian factory, with Italian quality and raw materials.",
+    "url": "https://www.mixtron.it/en/news/57/new-series-mx1100-mx1300",
+    "pass": 3
+   },
+   {
+    "quote": "MX 900 Mixtron | 日本 - yusaki.jp — Mixtron MX 900 の優れた品質と性能を、 ユサキ・オートメーション合同会社 を通じて 日本 で体験してください。 信頼性や効率性を求める場合、この製品はすべての産業ニーズに応えます。",
+    "url": "https://www.yusaki.jp/MX_900-製品販売_日本-Mixtron-0-0",
+    "pass": 3
+   },
+   {
+    "quote": "Mixtron｜製品情報｜緑産株式会社 — 牛のよろこぶ理想的なTMR飼料をスピーディーにつくります。 スーパーカッティングミキサー「ミクストロン」は、パワフル駆動でありながら、 独自のミキシング機構で、圧密のなくかつ均質な飼料を短時間に製造し、牛の健康づくりと毎日のTMR給餌作業を効率化します。 幅広いモデルとサイズ ...",
+    "url": "https://www.ryokusan.co.jp/products/mixtron",
+    "pass": 3
+   },
+   {
+    "quote": "Find a distributor - mixtron.it — The interactive, geolocated map makes it easier than ever to find your nearest Mixtron distributor, providing customers with a direct link to the excellence and innovation that define our brand.",
+    "url": "https://www.mixtron.it/en/find-distributor",
+    "pass": 3
+   },
+   {
+    "quote": "Mixtron｜製品情報｜緑産株式会社 — 独自のミキシング機構で、圧密のなくかつ均質な飼料を短時間に製造し、牛の健康づくりと毎日のTMR給餌作業を効率化します。 幅広いモデルとサイズバリエーション、そして豊富なオプションで、飼養規模・牧場形態に合わせた最適な1台をご提案いたします。 ミクストロンは昭和61年にTMRミキサーの先駆けとして誕生以来、常に進化し、高収益牧場経営をサポートしています。 ミクストロン横軸シリーズは、2本のクロスオーガーの回転により、飼料は混ざりながらボックスの中央に寄せられぶつかり合うことで、隆起した後、前後に崩れ自然循環します。 この不要な圧縮がかからないミキシングシステムにより、変質させることなく均一で高品質な飼料を効率的に作ります。",
+    "url": "https://www.ryokusan.co.jp/products/mixtron",
+    "pass": 3
+   },
+   {
+    "quote": "Products - Mixtron — Our wide range of innovative products is the result of an ongoing commitment to quality, reliability and performance. Find out how our dosing and high pressure pumps can improve processes, reduce operating costs and guarantee optimal results. We imagined a lean company.",
+    "url": "https://www.mixtron.it/en/",
+    "pass": 3
+   },
+   {
+    "quote": "KOBE STEEL, Ltd. — KOBELCO is well known for the KOBELCO MIXTRON BB series of rubber internal intensive mixers. The MIXTRON BB series offers a variety of tangential and intermeshing rotors, allowing customers to choose the best rotor type for mixing their products.",
+    "url": "https://www.kobelco.co.jp/english/products/tire/mixer/",
+    "pass": 3
+   },
+   {
+    "quote": "ABOUT US | KOBE STEEL, Ltd. — Kobe Steel, Ltd. (KOBELCO) is well known for the KOBELCO MIXTRON BB series of rubber internal intensive mixers. KOBELCO began in 1905 as a producer of steel castings and forgings. KOBELCO has manufactured and sold rubber mixers since 1931, accumulating many years of valuable experience.",
+    "url": "https://www.kobelco.co.jp/english/products/tire/mixer/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Case studies - mixtron.it — Explore our Case Studies and discover how our dosing and high pressure pumps have transformed the management processes of companies like yours. Each case represents a unique success story where our technology has solved specific challenges and improved efficiency and productivity.",
+    "url": "https://www.mixtron.it/en/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Products - Mixtron — Find out how our dosing and high pressure pumps can improve processes, reduce operating costs and guarantee optimal results. We imagined a lean company. A company where human resources were not just a nice word, very trendy these days, but a force capable of making a difference.",
+    "url": "https://www.mixtron.it/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Accurate Coolant Mixing Without Manual Measuring with ... — “The Fluidmate Mixtron Pump has made our coolant preparation process much easier and more consistent. Accurate dosing, easy handling and minimal spillage have reduced the effort involved in manual mixing and helped us prepare coolant more efficiently.”",
+    "url": "https://fluidmate.com/case-study/accurate-coolant-mixing-without-manual-measuring-with-fluidmate-mixtron-pump/",
+    "pass": 3
+   },
+   {
+    "quote": "C ase Studies - 98oils — The Mixtron MX water powered doser ensures maximum performance in all aspects of mechanical machining including; tool life, sump life, calibrated lubrication and cooling.",
+    "url": "https://www.98oils.com/wp-content/uploads/2021/12/Case-Study-98Tools-Mixtron.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Mixtron Revenue, Funding & Valuation - prospeo.io — Mixtron is a company born more than 50 years of experience that its founders acquired in the development of precision mechanics, power transmission and hydraulic components.",
+    "url": "https://prospeo.io/c/mixtron-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Mixtron - Crunchbase Company Profile & Funding — Mixtron provides hydraulic dosing systems that operate proportionally to inlet water flow and can function without external electrical power. Its pumps are built using engineered technopolymers and corrosion-resistant steel for demanding operating conditions.",
+    "url": "https://www.crunchbase.com/organization/mixtron-s-r-l",
+    "pass": 3
+   },
+   {
+    "quote": "Mixtron S.r.l. Information - RocketReach — Mixtron S.r.l. is an Industrial Machinery Manufacturing, Manufacturing General, and Manufacturing company located in Cavriago, Emilia-romagna with $4 million in revenue and 13 employees.",
+    "url": "https://rocketreach.co/mixtron-srl-profile_b417364fff8a7b04",
+    "pass": 3
+   },
+   {
+    "quote": "Mixtron S.R.L: Contact Details and Business Profile — Mixtron S.R.L is a company located in Cavriago, Emilia-Romagna with $4.00 Million in revenue and 13 employees. Find top employees, contact details and business statistics at RocketReach.",
+    "url": "https://rocketreach.co/mixtron-s-r-l-profile_b417364fff8a7b04",
+    "pass": 3
+   },
+   {
+    "quote": "MIXTRON SRL Company Profile | CAVRIAGO, REGGIO EMILIA, Italy ...MIXTRON s.r.o., Prague, Czech Republic - North DataMixpanel Revenue 2025: $210M Est., $277.1M Raised - LATKA — Find company research, competitor information, contact details & financial data for MIXTRON SRL of CAVRIAGO, REGGIO EMILIA. Get the latest business insights from Dun & Bradstreet. Average salaries per employee Base/share capi",
+    "url": "https://www.dnb.com/business-directory/company-profiles.mixtron_srl.6820ea64ada57836ae158583192aa982.html",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Become a Channel Partner",
+    "url": "https://fluidmate.com/case-study/accurate-coolant-mixing-without-manual-measuring-with-fluidmate-mixtron-pump/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrial Machinery Manufacturing",
+    "url": "https://prospeo.io/c/mixtron-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Due to an extensive sales network and associates in various application fields, Mixtron, following the same philosophy that led to the engineering and industrialisation of volumetric proportional dosers for its legendary",
+    "url": "https://prospeo.io/c/mixtron-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Mixtron Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/mixtron-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Mixtron",
+    "url": "https://prospeo.io/c/mixtron-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/mixtron-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/mixtron-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/mixtron-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Mixtron?",
+    "url": "https://prospeo.io/c/mixtron-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Mixtron generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/mixtron-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/mixtron-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/mixtron-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Mixtron have?",
+    "url": "https://prospeo.io/c/mixtron-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/mixtron-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/mixtron-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "PROCARE Fluid Management (@ProcareFM) / Posts / X Feb 5, 2020 · UK & Ireland official distributor of Mixtron water powered dosing pumps. Serving industries including; metalworking, water treatment, fertilization & livestock.",
+    "url": "https://x.com/procarefm",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "@mixtronofficial_srl proportional volumetric dosing pumps are ... Key Features: ⚙️ Water-powered operation – no electricity required 💧 Proportional and accurate chemical dosing 🔄 Consistent dosing with changing water flow 🧪 Suitable for chlorine, disinfectants, acids and other additives #ashatechnocrats #mixtron #DosingPump - at Hitex City,hyderabad.",
+    "url": "https://www.facebook.com/ashatechnocrat/videos/mixtronofficial_srl-proportional-volumetric-dosing-pumps-are-water-powered-chemi/28565255943148792/",
+    "pass": 3
+   },
+   {
+    "quote": "Mixtron | Cavriago - FacebookFacebook - log in or sign upWhat is a Mixtron? Mixtron is a proportional volumetric ...MIXTRON Dosing Pump is an Italian-made, water-powered ...Mixtron srl - FacebookWater powered #mixtron dosing pump installed in #dubai for # ... Mixtron, Cavriago. 327 followers · 9 were here. Small drops for a better world...... Connect with friends and the world around you on Facebo",
+    "url": "https://www.facebook.com/mixtronsrl/",
+    "pass": 3
+   },
+   {
+    "quote": "What is a Mixtron? Mixtron is a proportional volumetric ... Mixtron proportional volumetric dosing pumps are suitable for a broad range of applications, wherever precise and constant dosing is a requirement. We serve a wide range of industries, including: Animal Health Chemical & Pharmaceutical",
+    "url": "https://www.facebook.com/ProcareFluidManagement/videos/what-is-a-mixtronmixtron-is-a-proportional-volumetric-dosing-pump-that-uses-wate/280380877057849/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.mixtron.it/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mixtron.it/case-studies",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.facebook.com/mystellacoltd/videos/イタリアミクストロン社液肥混入機-新製品mx1300-日本初上陸です50mm口径の混入器にしては部品点数が少なくメンテナンス性が非常に良いと感じました皆様に安心/331447011659995/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/mystellacoltd/videos/明日からスタート農業weekj-agri東京-2026-ただいまmixtronミクストロン社の出展を全面サポートするべくブース準備中です今回は比例式薬液混入器m/28614752588176276/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.yusaki.jp/MX_900-%E8%A3%BD%E5%93%81%E8%B2%A9%E5%A3%B2_%E6%97%A5%E6%9C%AC-Mixtron-0-0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koaglobal.com/corporate/offices/distributors1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://xtrons.co.jp/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lantronix.com/to-buy/locate-partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ryokusan.co.jp/products/mixtron",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kobelco.co.jp/english/products/tire/mixer/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fluidmate.com/case-study/accurate-coolant-mixing-without-manual-measuring-with-fluidmate-mixtron-pump/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/mixtron-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/mixtron-s-r-l",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/mixtron-srl-profile_b417364fff8a7b04",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/mixtron-s-r-l-profile_b417364fff8a7b04",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/procarefm",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ashatechnocrat/videos/mixtronofficial_srl-proportional-volumetric-dosing-pumps-are-water-powered-chemi/28565255943148792/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/mixtronsrl/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ProcareFluidManagement/videos/what-is-a-mixtronmixtron-is-a-proportional-volumetric-dosing-pump-that-uses-wate/280380877057849/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Mixtron",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Mi_Tren",
+    "https://www.mixtron.it/en/products/61/dosing-pumps",
+    "https://www.lubricalia.com/en/brand/22-mixtron",
+    "https://www.manualslib.com/brand/mixtron/",
+    "https://tomigunn.com/wp-content/uploads/2025/09/Mixtron-MX300-brochure.pdf",
+    "https://www.lubricalia.com/en/369-mixtron",
+    "https://www.mixtron.it/en/",
+    "https://www.mixron.it/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Mixtron 日本 導入",
+   "results": [
+    "https://www.facebook.com/mystellacoltd/videos/イタリアミクストロン社液肥混入機-新製品mx1300-日本初上陸です50mm口径の混入器にしては部品点数が少なくメンテナンス性が非常に良いと感じました皆様に安心/331447011659995/",
+    "https://www.facebook.com/mystellacoltd/videos/明日からスタート農業weekj-agri東京-2026-ただいまmixtronミクストロン社の出展を全面サポートするべくブース準備中です今回は比例式薬液混入器m/28614752588176276/",
+    "https://www.mixtron.it/en/news/57/new-series-mx1100-mx1300",
+    "https://www.yusaki.jp/MX_900-製品販売_日本-Mixtron-0-0",
+    "https://www.ryokusan.co.jp/products/mixtron",
+    "https://item.rakuten.co.jp/chubu-vinyl/10000220/",
+    "https://www.amazon.co.jp/ミクストロン-MX300OF-水量比例式混合器-0-2％～2-5℃～40℃/dp/B0DQKKZH29"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mixtron 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://xtrons.co.jp/",
+    "https://www.lantronix.com/to-buy/locate-partner/",
+    "https://etron.com/rep-and-distributors/",
+    "https://www.nitron.jp/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://www.sidebizz.net/blog/agent/general-agency/",
+    "https://taimen-eigyo.com/words/so-dairiten/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Mixtron Japan",
+   "results": [
+    "https://www.mixtron.it/en/find-distributor",
+    "https://www.ryokusan.co.jp/products/mixtron",
+    "https://www.mixtron.it/en/",
+    "https://www.kobelco.co.jp/english/products/tire/mixer/",
+    "https://www.kobelco.co.jp/english/products/tire/mixer/about/",
+    "https://www.mixron.it/",
+    "https://www.jagri-global.jp/tokyo/ja-jp/search/2026m62/directory/directory-details.mixtron+srl.org-2e370912-5ae0-44ad-8aa2-6d9346b6906c.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mixtron manufacturing customer case study",
+   "results": [
+    "https://www.mixtron.it/en/case-studies",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.mixtron.it/en/",
+    "https://fluidmate.com/case-study/accurate-coolant-mixing-without-manual-measuring-with-fluidmate-mixtron-pump/",
+    "https://www.98oils.com/wp-content/uploads/2021/12/Case-Study-98Tools-Mixtron.pdf",
+    "https://www.98oils.com/wp-content/uploads/2024/11/MX-300.pdf",
+    "https://www.grantthornton.com/insights/case-studies/manufacturing/2025/customer-experience-transformation-at-a-global-manufacturer"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mixtron white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://partners.wiz.io/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mixtron founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/mixtron-revenue",
+    "https://www.crunchbase.com/organization/mixtron-s-r-l",
+    "https://rocketreach.co/mixtron-srl-profile_b417364fff8a7b04",
+    "https://rocketreach.co/mixtron-s-r-l-profile_b417364fff8a7b04",
+    "https://www.dnb.com/business-directory/company-profiles.mixtron_srl.6820ea64ada57836ae158583192aa982.html",
+    "https://www.northdata.com/Mixtron+s·r·o·,+Praha/ICO+24304786",
+    "https://getlatka.com/companies/mixpanel"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Mixtron",
+   "results": [
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/osusogura/n/n14df61a0f0dc",
+    "https://note.com/kentabright/n/nb116f899a6ac",
+    "https://note.com/suzukan01/n/n03dd42e7794c",
+    "https://note.com/zono24/n/nfb1fc6e7bef9"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Mixtron",
+   "results": [
+    "https://jf.x.com/images/media-preview/2124769676437905778",
+    "https://jf.x.com/images/media-preview/2119414639318454700",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://x.com/procarefm",
+    "https://x.com/lubricalia",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Mixtron",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Mixtron",
+   "results": [
+    "https://www.facebook.com/ashatechnocrat/videos/mixtronofficial_srl-proportional-volumetric-dosing-pumps-are-water-powered-chemi/28565255943148792/",
+    "https://www.facebook.com/mixtronsrl/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/ProcareFluidManagement/videos/what-is-a-mixtronmixtron-is-a-proportional-volumetric-dosing-pump-that-uses-wate/280380877057849/",
+    "https://www.facebook.com/ashatechnocrat/videos/mixtron-dosing-pump-is-an-italian-made-water-powered-proportional-dosing-pump-de/1517058080105018/",
+    "https://www.facebook.com/Mixtron-srl-100585565673664/",
+    "https://www.facebook.com/mixtronsrl/videos/fertigation-in-dubai/794786254415548/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mixtron note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://diamond.jp/articles/-/388572",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Mixtron X 投稿",
+   "results": [
+    "https://www.mixtron.it/en/",
+    "https://www.instagram.com/mixtron_/",
+    "https://www.mixtron.it/en/news/57/new-series-mx1100-mx1300",
+    "https://www.youtube.com/watch?v=KA5RAaJ8H3I",
+    "https://www.instagram.com/mixtronofficial_srl/",
+    "https://x.com/twitcasting_jp/status/2100831269575868441",
+    "https://x.com/mmton_100100/status/2127731191801634888"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索13回）"
+ }
+}

@@ -1,0 +1,1120 @@
+{
+ "name": "Lasefinity Ltd",
+ "aliases": [],
+ "context": "旧営業リスト｜LPBF_SLM｜未接触",
+ "researched_at": "2026-12-03T06:26:23.236059+00:00",
+ "official_url": "https://www.lasefinity.com/",
+ "identified_by": "given",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "Email",
+    "value": "sales@lasefinity.com",
+    "url": "https://www.lasefinity.com/support",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Industrial Metal 3D Printers - L-PBF & DED | Lasefinity",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Metal 3D Printing",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Systems for Precision Manufacturing",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Simplify the way you design, prototype and manufacture complex metal components with industrial metal 3D printing systems built for accuracy, reliability and long-term performance. Designed with open control for greater flexibility, precision and innovation.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Why metal 3D printing",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Why Metal 3D Printing?",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every manufacturing challenge is different. That's why Lasefinity's metal 3D printing systems give researchers and manufacturers the flexibility, precision and control needed to produce high-quality metal components.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Develop and refine your own process parameters rather than working within a closed system. This gives research teams and engineers greater flexibility when testing new materials, geometries and applications.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From university research and early-stage prototyping to industrial development, our Reliable industrial metal 3D printing systems are designed to support applications where process flexibility and experimentation matter.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Real Process Monitoring",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FusionX provides layer-by-layer process monitoring, while WireX uses back-reflection melt-pool monitoring to help users understand and control the deposition process.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Produce complex geometries with less material waste using advanced metal additive manufacturing technology and open process control.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every manufacturing challenge is unique. Lasefinity's metal 3D printing systems can be customised to suit your materials, applications and production requirements.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Lasefinity isn't limited to a single approach. Our products include laser powder bed fusion and wire-fed directed energy deposition systems, allowing you to choose the technology that fits your application.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Built to support the future of industrial metal 3D printing with scalable systems that adapt to evolving manufacturing requirements.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From installation and operator training to application guidance and technical support, our team helps you move from machine delivery to your first successful builds.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Different applications require different approaches to metal additive manufacturing. Lasefinity develops systems for precision metal printing, research, prototyping and industrial applications, giving you the flexibility to choose the technology that fits your requirements.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A precision laser powder bed fusion system for metal 3D printing, offering control over energy delivery for fine-detail builds and advanced material development across stainless steel, titanium, superalloys and high-entropy alloys.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A compact wire-fed DED metal 3D printer designed for research, education and prototyping. By using metal wire instead of powder, WireX avoids the powder-handling concerns associated with conventional powder-bed systems, making it well suited to shared research and educational environments.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Two L-PBF machines built around the same 500 W fibre laser and galvo scanning: the 100X for parameter development, and the 150X for the same process on larger parts.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A high-performance 500W fibre laser source designed for industrial material processing, additive manufacturing and OEM integration. With stable power delivery from 10-100%, flexible control and a compact 14.5 kg design, it is built for integration into laser systems, CNC equipment and custom automation platforms.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Material, geometry, tolerance and qualification route decide which process fits. Select an industry to see where each of our systems is used.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Open parameters, materials development, reproducible process studies.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Conformal cooling, insert repair and process development.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Rapid engineering, thermal hardware, functional prototypes.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Open parameter access is the entire point here. New alloys, new scan strategies and reproducible experimental conditions matter more than build rate, and every setting needs to be recordable.",
+    "url": "https://www.lasefinity.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Conformal cooling channels, insert repair and process development for tool steels. Post-processing discipline (stress relief, HIP where required, machining allowance) decides whether a printed tool lasts.",
+    "url": "https://www.lasefinity.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Conformal cooling · repair · process dev",
+    "url": "https://www.lasefinity.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Titanium and CoCr research work, porous and lattice structures, and patient-specific geometry studies. Regulatory qualification sits outside the machine, but traceable process data supports it.",
+    "url": "https://www.lasefinity.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Send us the material, the part geometry and the tolerances you are working to. We will recommend the right process and system configuration, including telling you when the answer is not one of ours.",
+    "url": "https://www.lasefinity.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "The barrier to metal additive manufacturing has rarely been interest. It has been cost, floor space and closed process control: three problems that keep universities, research organisations, SMEs and in-house engineering teams out of a technology they could otherwise use well.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Lasefinity was formed to address all three: systems sized for a laboratory rather than a production hall, priced within a research capital budget, and open enough that the people using them can develop the process rather than only run it.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Talking process and applications with visiting engineers",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "We work with manufacturers, universities and engineering software partners on metal additive manufacturing and laser processing.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Regional partners who sell, install and support our systems in their market, with training and technical backup from our engineers.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Powder, wire and consumable suppliers working with us to qualify materials and publish process parameters customers can rely on.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Engineers and researchers with backgrounds in laser processing and metal additive manufacturing, who design, build and support every system we ship.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "CEng MIMechE FHEA. Senior Lecturer at Sheffield Hallam University, previously at the University of Birmingham, with a PhD in laser powder bed fusion from Heriot-Watt University. Founded Manufacturing Made Easy Ltd and leads engineering at Lasefinity.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Specialist in additive manufacturing, structural integrity and fatigue performance of printed metal parts.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Leads day-to-day operations and finance, keeping procurement, delivery and company administration running smoothly.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Laser Materials Processing and AM Research",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Researcher in laser materials processing and additive manufacturing, with a background in ultrafast laser and light-matter interaction.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Process Quality and Compliance Engineer",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Responsible for process quality and compliance across build, inspection and delivery, bringing a PhD and research background in metal additive manufacturing.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Project Assistant Manager",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Coordinates project planning, schedules and delivery across customer and research programmes.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "PhD researcher working with the Lasefinity team on metal additive manufacturing, supporting process studies and experimental builds.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Our engineering approach",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Parameters are exposed, not locked. Develop and refine them for new materials, geometries and research programmes.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial capability sized for a lab or engineering floor, without production-scale facilities behind it.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Material, feature size, geometry and qualification route decide the process. We will tell you when the answer is not our machine.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Installation and training",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Support runs through commissioning, operator onboarding and ongoing applications work.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Customers outside the UK and India are supported from the UK office, with installation and training delivered on site.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Send us the material, the part geometry and the tolerances you are working to. We will recommend the right process and system configuration, including telling you when the answer is not one of ours.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "The parts that keep a machine running: recoater blades, powder, filters, sensors, optics and the mechanical items that wear. Trade pricing is shown to approved account holders.",
+    "url": "https://www.lasefinity.com/shop",
+    "pass": 1
+   },
+   {
+    "quote": "The blade spreads each powder layer, so a worn or nicked edge shows up directly in layer quality. Tell us your machine and we will confirm the right blade type.",
+    "url": "https://www.lasefinity.com/shop",
+    "pass": 1
+   },
+   {
+    "quote": "Sign in to see pricing",
+    "url": "https://www.lasefinity.com/shop",
+    "pass": 1
+   },
+   {
+    "quote": "Protective window and galvo optics glass.",
+    "url": "https://www.lasefinity.com/shop",
+    "pass": 1
+   },
+   {
+    "quote": "The protective window takes the spatter so the expensive optics behind it do not. It is a routine replacement item rather than a repair.",
+    "url": "https://www.lasefinity.com/shop",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrial Metal 3D Printers - L-PBF & DED | Lasefinity",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial fibre laser",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Tooling and manufacturing",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Lasefinity · Advanced manufacturing",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Systems for Precision Manufacturing",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Simplify the way you design, prototype and manufacture complex metal components with industrial metal 3D printing systems built for accuracy, reliability and long-term performance. Designed with open control for greater flexibility, precision and innovation.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every manufacturing challenge is different. That's why Lasefinity's metal 3D printing systems give researchers and manufacturers the flexibility, precision and control needed to produce high-quality metal components.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From university research and early-stage prototyping to industrial development, our Reliable industrial metal 3D printing systems are designed to support applications where process flexibility and experimentation matter.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced Metal Additive Manufacturing",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Produce complex geometries with less material waste using advanced metal additive manufacturing technology and open process control.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every manufacturing challenge is unique. Lasefinity's metal 3D printing systems can be customised to suit your materials, applications and production requirements.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Built to support the future of industrial metal 3D printing with scalable systems that adapt to evolving manufacturing requirements.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore Our Metal Additive Manufacturing Systems",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Different applications require different approaches to metal additive manufacturing. Lasefinity develops systems for precision metal printing, research, prototyping and industrial applications, giving you the flexibility to choose the technology that fits your requirements.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "500W Industrial Fibre Laser Source",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A high-performance 500W fibre laser source designed for industrial material processing, additive manufacturing and OEM integration. With stable power delivery from 10-100%, flexible control and a compact 14.5 kg design, it is built for integration into laser systems, CNC equipment and custom automation platforms.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Working inside the international additive manufacturing ecosystem.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by industry and research centers",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We work with manufacturers, universities and engineering software partners on metal additive manufacturing and laser processing.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Active membership of the UK additive manufacturing and laser associations, and a company record anyone can check.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Member of Additive Manufacturing UK, the national body for the UK additive manufacturing community.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Member of AILU, the UK association for industrial laser users and laser technology.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Metal 3D Printing in Dental and Medical Manufacturing",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See how metal 3D printing supports dental crowns, implants and medical devices, from FusionX and WireX systems to UK MHRA rules and ISO standards.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Design for Additive Manufacturing (DfAM)",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial fibre laser",
+    "url": "https://www.lasefinity.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Tooling and manufacturing",
+    "url": "https://www.lasefinity.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial fibre laser",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Tooling and manufacturing",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "We design, build and support metal additive manufacturing and laser systems from Sheffield in the United Kingdom, with sales and customer support operations in India. We answer our own technical questions, because we built the machines.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Making metal additive manufacturing accessible",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "The barrier to metal additive manufacturing has rarely been interest. It has been cost, floor space and closed process control: three problems that keep universities, research organisations, SMEs and in-house engineering teams out of a technology they could otherwise use well.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Meeting the wider additive manufacturing community",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by industry and research centers",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "We work with manufacturers, universities and engineering software partners on metal additive manufacturing and laser processing.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Active membership of the UK additive manufacturing and laser associations, and a company record anyone can check.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Member of Additive Manufacturing UK, the national body for the UK additive manufacturing community.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Member of AILU, the UK association for industrial laser users and laser technology.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Engineers and researchers with backgrounds in laser processing and metal additive manufacturing, who design, build and support every system we ship.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "CEng MIMechE FHEA. Senior Lecturer at Sheffield Hallam University, previously at the University of Birmingham, with a PhD in laser powder bed fusion from Heriot-Watt University. Founded Manufacturing Made Easy Ltd and leads engineering at Lasefinity.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing and Structural Integrity",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Specialist in additive manufacturing, structural integrity and fatigue performance of printed metal parts.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Researcher in laser materials processing and additive manufacturing, with a background in ultrafast laser and light-matter interaction.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Responsible for process quality and compliance across build, inspection and delivery, bringing a PhD and research background in metal additive manufacturing.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "PhD researcher working with the Lasefinity team on metal additive manufacturing, supporting process studies and experimental builds.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial capability sized for a lab or engineering floor, without production-scale facilities behind it.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Head office · engineering · manufacturing",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial fibre laser",
+    "url": "https://www.lasefinity.com/shop",
+    "pass": 1
+   },
+   {
+    "quote": "Tooling and manufacturing",
+    "url": "https://www.lasefinity.com/shop",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial fibre laser",
+    "url": "https://www.lasefinity.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Tooling and manufacturing",
+    "url": "https://www.lasefinity.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We are a small engineering company building metal additive manufacturing and laser systems in Sheffield, with sales and support operations in India. If that is the kind of work you want to do, we would like to hear from you.",
+    "url": "https://www.lasefinity.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial fibre laser",
+    "url": "https://www.lasefinity.com/news",
+    "pass": 1
+   },
+   {
+    "quote": "Tooling and manufacturing",
+    "url": "https://www.lasefinity.com/news",
+    "pass": 1
+   },
+   {
+    "quote": "International exhibition for additive manufacturing and industrial 3D printing",
+    "url": "https://www.lasefinity.com/news",
+    "pass": 1
+   },
+   {
+    "quote": "Our CTO presented the development of our micro-wire laser DED technology, the process behind high-precision cladding and surface restoration, to the additive manufacturing research community at ICAM 2026.",
+    "url": "https://www.lasefinity.com/news",
+    "pass": 1
+   },
+   {
+    "quote": "ASTM International Conference on Additive Manufacturing",
+    "url": "https://www.lasefinity.com/news",
+    "pass": 1
+   },
+   {
+    "quote": "Meeting the international additive manufacturing ecosystem: suppliers, integrators and research groups.",
+    "url": "https://www.lasefinity.com/news",
+    "pass": 1
+   },
+   {
+    "quote": "Working inside the international additive manufacturing ecosystem.",
+    "url": "https://www.lasefinity.com/news",
+    "pass": 1
+   },
+   {
+    "quote": "Metal 3D Printing in Dental and Medical Manufacturing",
+    "url": "https://www.lasefinity.com/news",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "A high-performance 500W fibre laser source designed for industrial material processing, additive manufacturing and OEM integration. With stable power delivery from 10-100%, flexible control and a compact 14.5 kg design, it is built for integration into laser systems, CNC equipment and custom automation platforms.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Commissioning, operator onboarding and first-build support are part of the delivery.",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Part of the UK industry community",
+    "url": "https://www.lasefinity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The barrier to metal additive manufacturing has rarely been interest. It has been cost, floor space and closed process control: three problems that keep universities, research organisations, SMEs and in-house engineering teams out of a technology they could otherwise use well.",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Part of the UK industry community",
+    "url": "https://www.lasefinity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Let us know when you plan to visit and what you would like to see, and we will make sure the right engineer is free and the parts you care about are on the stand when you arrive.",
+    "url": "https://www.lasefinity.com/news",
+    "pass": 1
+   },
+   {
+    "quote": "We use your details to arrange your visit and answer your enquiry. See our",
+    "url": "https://www.lasefinity.com/news",
+    "pass": 1
+   },
+   {
+    "quote": "These are part of the system delivery, not a separate service contract. If your project needs something beyond this list, tell us at quotation stage and we will price it openly.",
+    "url": "https://www.lasefinity.com/support",
+    "pass": 1
+   },
+   {
+    "quote": "Delivery, siting, connection and first-build commissioning, carried out with your team so the handover is not a manual drop-off.",
+    "url": "https://www.lasefinity.com/support",
+    "pass": 1
+   },
+   {
+    "quote": "Once the design is complete it has to be prepared for the chosen system. For L-PBF that means choosing the build orientation, identifying support requirements and arranging the part within the available build area. Orientation influences the position of supports, surface quality, build height, the risk of distortion and access to features that need finishing.",
+    "url": "https://www.lasefinity.com/blogs/metal-3d-printing-dental-medical-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "For fatigue-critical components these treatments may form part of a qualified manufacturing route. They are not universal requirements for every printed restoration or implant: the processing route has to be selected and validated against the component’s material and intended performance.",
+    "url": "https://www.lasefinity.com/blogs/metal-3d-printing-dental-medical-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Consider a machined bracket with a thick body, two mounting holes and an extended arm. It has to carry a defined load and maintain alignment between its mounting surfaces. An engineer wants to prototype it using L-PBF, and instead of copying the CAD file unchanged, the team reviews both its functional requirements and its manufacturing constraints.",
+    "url": "https://www.lasefinity.com/blogs/design-for-additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "The existing bracket has a broad horizontal overhang that may require extensive support. It also includes a narrow pocket that could be difficult to clean, and two holes whose tolerances may require machining. Those risks inform the next design iteration rather than being discovered after printing.",
+    "url": "https://www.lasefinity.com/blogs/design-for-additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "The productive question is narrower: for this part, which features are best created by adding material, and which are best created by removing it?",
+    "url": "https://www.lasefinity.com/blogs/hybrid-additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Post-processing is part of the process",
+    "url": "https://www.lasefinity.com/blogs/tool-manufacturing-metal-additive",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": ". If your plans change, just reply to our confirmation email.",
+    "url": "https://www.lasefinity.com/news",
+    "pass": 1
+   },
+   {
+    "quote": "Direct access to the engineers who built the system, by email, phone or scheduled call, in your time zone.",
+    "url": "https://www.lasefinity.com/support",
+    "pass": 1
+   },
+   {
+    "quote": "For anything technical, email is usually fastest; include the build, the material and a photograph if you have one.",
+    "url": "https://www.lasefinity.com/support",
+    "pass": 1
+   },
+   {
+    "quote": "Email us with your system serial number and a description of the issue. Urgent production problems are prioritised.",
+    "url": "https://www.lasefinity.com/support",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "LASEFINITY LTD overview - Find and update company information ... — LASEFINITY LTD - Free company information from Companies House including registered office address, filing history, accounts, annual return, officers, charges, business activity",
+    "url": "https://find-and-update.company-information.service.gov.uk/company/17112478",
+    "pass": 3
+   },
+   {
+    "quote": "Lasefinity Ltd - Company Profile - Endole — Mar 24, 2026 · Lasefinity Ltd is an active company located in Sheffield, South Yorkshire. View company profile, shareholders, contacts, financials, industry and description.",
+    "url": "https://open.endole.co.uk/insight/company/17112478-lasefinity-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "LASEFINITY LTD | Exhibitor Formnext 2026 — Lasefinity: metal additive manufacturing, made practical. Lasefinity develops compact, open-architecture laser powder bed fusion (L-PBF) systems that give SMEs, universities, research centres and industrial teams a realistic way into metal additive manufacturing. Founded in Sheffield by a team of academics from several UK universities, and backed by an ac",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/lasefinity-ltd.html",
+    "pass": 3
+   },
+   {
+    "quote": "LASEFINITY LTD | Company Summary — Financial accounts for LASEFINITY LTD are not currently available. Without filed accounts, it is more difficult to assess the company’s financial stability and trading performance.",
+    "url": "https://companycheck.co.uk/company/17112478/LASEFINITY-LTD/companies-house-data",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Dr Prveen Bidare CEng MIMechE FHEA - LinkedInAmala Sebastian - Business Development Head@ Lasefinity ...Mechatronics & Product Development Engineer at Lasefinity ...Laurence Kuo - Cosmetics Packaging Sales Executive Cosfinity ...1Finity - LinkedIn Jun 17, 2017 · Chief Technology Officer at Lasefinity Ltd | Advancing Affordable Metal Additive Manufacturing · -High‐performing, strategic‐thinking pro",
+    "url": "https://uk.linkedin.com/in/prveenbidare",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.lasefinity.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lasefinity.com/industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lasefinity.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lasefinity.com/shop",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lasefinity.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lasefinity.com/news",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lasefinity.com/support",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lasefinity.com/blogs/metal-3d-printing-dental-medical-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lasefinity.com/blogs/design-for-additive-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lasefinity.com/blogs/hybrid-additive-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lasefinity.com/blogs/tool-manufacturing-metal-additive",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.lasefinity.com/media/industry-tooling.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.lasefinity.com/_next/image?url=%2Fmedia%2Fevidence-formnext-networking.webp&w=3840&q=75",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.lasefinity.com/media/partners/autodesk-logo.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.lasefinity.com/media/partners/university-of-birmingham-logo.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.powdersight.com/news/7031",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/lasefinity",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://find-and-update.company-information.service.gov.uk/company/17112478",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://open.endole.co.uk/insight/company/17112478-lasefinity-ltd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://uk.linkedin.com/company/lasefinity",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/lasefinity",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.lsrpf.com/cases",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/lasefinity_formnext2026-lasefinity-additivemanufacturing-activity-7529797563043123200-6C25",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/lasefinity-ltd.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sketchup.trimble.com/en/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ramp_(company)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://find-and-update.company-information.service.gov.uk/company/17112478",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://companycheck.co.uk/company/17112478/LASEFINITY-LTD/companies-house-data",
+    "status": "http_202",
+    "method": "http"
+   },
+   {
+    "url": "https://uk.linkedin.com/in/prveenbidare",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Lasefinity Ltd 日本 導入",
+   "results": [
+    "https://www.lasefinity.com/",
+    "https://www.lasefinity.com/about",
+    "https://www.powdersight.com/news/7031",
+    "https://www.linkedin.com/company/lasefinity",
+    "https://www.linkedin.com/jobs/lasefinity-jobs-worldwide",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/lasefinity-ltd.html",
+    "https://www.las.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lasefinity Ltd 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.lasefinity.com/about",
+    "https://find-and-update.company-information.service.gov.uk/company/17112478",
+    "https://open.endole.co.uk/insight/company/17112478-lasefinity-ltd",
+    "https://uk.linkedin.com/company/lasefinity",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/lasefinity-ltd.html",
+    "https://www.lasefinity.com/",
+    "https://companycheck.co.uk/company/17112478/LASEFINITY-LTD/companies-house-data"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lasefinity Ltd Japan",
+   "results": [
+    "https://www.lasefinity.com/",
+    "https://www.linkedin.com/company/lasefinity",
+    "https://www.lasefinity.com/technologies",
+    "https://www.lasefinity.com/contact",
+    "https://www.lasefinity.com/about",
+    "https://www.lasefinity.com/products",
+    "https://www.lasefinity.com/industries"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lasefinity Ltd manufacturing customer case study",
+   "results": [
+    "https://www.lasefinity.com/research",
+    "https://www.lasefinity.com/",
+    "https://www.lsrpf.com/cases",
+    "https://www.linkedin.com/posts/lasefinity_formnext2026-lasefinity-additivemanufacturing-activity-7529797563043123200-6C25",
+    "https://www.linkedin.com/company/lasefinity",
+    "https://3dprintingindustry.com/news/uk-additive-manufacturing-lasefinity-builds-its-first-metal-3d-printer-for-smaller-manufacturers-256726/",
+    "https://www.researchgate.net/publication/352695028_Lean_Management_Implementation_in_Small_and_Medium_Sized_Companies_-_A_Success_Case_Study_in_a_Manufacturing_Process"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lasefinity Ltd white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/lasefinity-ltd.html",
+    "https://sketchup.trimble.com/en/resellers",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "https://www.facebook.com/groups/796523762150777/",
+    "https://www.lasefinity.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lasefinity Ltd founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Ramp_(company)",
+    "https://www.lasefinity.com/about",
+    "https://find-and-update.company-information.service.gov.uk/company/17112478",
+    "https://companycheck.co.uk/company/17112478/LASEFINITY-LTD/companies-house-data",
+    "https://open.endole.co.uk/insight/company/17112478-lasefinity-ltd",
+    "https://www.lasefinity.com/",
+    "https://www.cbinsights.com/company/lasefinity"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Lasefinity Ltd",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/yuugure0_0/n/n4206f473e528",
+    "https://note.com/tbola/n/nfb0cb0948651",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Lasefinity Ltd",
+   "results": [
+    "https://x.com/efinity",
+    "https://x.com/",
+    "https://x.com/efinity_labs",
+    "https://x.com/efinixinc",
+    "https://x.com/efinityio",
+    "https://x.com/EfinitySupport",
+    "https://x.com/axios/status/2123483088197984661"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Lasefinity Ltd",
+   "results": [
+    "https://www.linkedin.com/company/lasefinity",
+    "https://www.linkedin.com/jobs/lasefinity-jobs-worldwide",
+    "https://uk.linkedin.com/in/prveenbidare",
+    "https://in.linkedin.com/in/amala-sebastian",
+    "https://uk.linkedin.com/jobs/view/mechatronics-product-development-engineer-at-lasefinity-4471435947",
+    "https://www.linkedin.com/company/1finity-inc",
+    "https://cn.linkedin.com/in/cosfinity"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Lasefinity Ltd",
+   "results": [
+    "https://www.facebook.com/lashfinity/",
+    "https://www.facebook.com/LearnfinityLTD/",
+    "https://www.facebook.com/p/Lashfinity-61558888212342/",
+    "https://www.facebook.com/lashfinity1/",
+    "https://www.facebook.com/raquel.centeno.12764/photos/",
+    "https://www.facebook.com/people/Lashfinity-by-Daria-Exeter-Devon/100063300515601/",
+    "https://www.facebook.com/lashfinity/posts/we-all-know-the-importance-of-precision-and-keeping-our-hands-still-while-were-l/1039760270108680/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lasefinity Ltd note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.lasefinity.com/about",
+    "https://www.lasefinity.com/",
+    "https://find-and-update.company-information.service.gov.uk/company/17112478/officers",
+    "https://www.cbinsights.com/company/lasefinity/people",
+    "https://companycheck.co.uk/company/17112478/LASEFINITY-LTD/companies-house-data",
+    "https://www.linkedin.com/company/lasefinity"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lasefinity Ltd X 投稿",
+   "results": [
+    "https://www.lasefinity.com/",
+    "https://www.instagram.com/lasefinity/",
+    "https://www.instagram.com/p/DfaC7sJS1JI/",
+    "https://www.instagram.com/p/Dd4Q5D-kVPe/",
+    "https://www.instagram.com/reel/DYzdbBEoxyY/",
+    "https://www.lasefinity.com/x-series",
+    "https://www.instagram.com/p/DZeZx2fk7iJ/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部16頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部16頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部16頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部16頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部16頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部16頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式11頁／PDF・画像4件／外部16頁・検索12回）"
+ }
+}

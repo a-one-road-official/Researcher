@@ -8,8 +8,70 @@
  ],
  "context": "一次情報",
  "kind": "market",
- "researched_at": "2026-12-01T13:25:25.980245+00:00",
+ "researched_at": "2026-12-03T06:03:00.006778+00:00",
  "evidence": {
+  "突き合わせ・推定": [
+   {
+    "quote": "処理量等を調査・推計することにより、 処理状況を把握し、 東京都の産業廃棄物",
+    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "A ratio estimation method is used to estimate the sales amount for each industrial category. (For",
+    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "the total sales of the current month are estimated as follows:",
+    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "3. Multiplying the estimated sales amount of the previous month by this ratio.",
+    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "estimated by multiplying the value by the multiplier (the reciprocal of the sampling ratio) for each",
+    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "1. The figures for establishments with less than 30 persons engaged are estimated by multiplying",
+    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "establishments with less than 30 persons engaged are separately estimated and summed up.",
+    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "率改定を踏まえた報酬改定に向けた検証のための基礎データとして、 直近の活動",
+    "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "79号）に基づく関係施策の実施状況を検証する と",
+    "url": "https://www.soumu.go.jp/main_content/000668667.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "興施策の展開や施策効果を検証するための基礎資料",
+    "url": "https://www.soumu.go.jp/main_content/000668667.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
   "一次情報の探し方": [
    {
     "quote": "統計法令に基づく統計調査の承認及び届出の状況",
@@ -289,334 +351,6 @@
    },
    {
     "quote": "年法律第148号）（注２）→ 旧統計報告調整法",
-    "url": "https://www.soumu.go.jp/main_content/000668667.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "処理量等を調査・推計することにより、 処理状況を把握し、 東京都の産業廃棄物",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "A ratio estimation method is used to estimate the sales amount for each industrial category. (For",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "the total sales of the current month are estimated as follows:",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "3. Multiplying the estimated sales amount of the previous month by this ratio.",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "estimated by multiplying the value by the multiplier (the reciprocal of the sampling ratio) for each",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "1. The figures for establishments with less than 30 persons engaged are estimated by multiplying",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "establishments with less than 30 persons engaged are separately estimated and summed up.",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "率改定を踏まえた報酬改定に向けた検証のための基礎データとして、 直近の活動",
-    "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "79号）に基づく関係施策の実施状況を検証する と",
-    "url": "https://www.soumu.go.jp/main_content/000668667.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "興施策の展開や施策効果を検証するための基礎資料",
-    "url": "https://www.soumu.go.jp/main_content/000668667.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "児童虐待事例調査（平成２６年届出） （奈良県） ‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥ 28",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "H26.10.10児童虐待事例調査 奈 良 県 知 事",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "【公 表】 インターネットへの掲載又は結果表を閲覧に供する方法（集計区分に応じ、",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "【公 表】 「調査結果報告書」及びＨＰにて公表（調査年翌年３月）",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "その結果、 従前の年次ロ",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "【調査名】 児童虐待事例調査（平成２６年届出）",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "【目 的】 本調査は、効果的な児童虐待対策を実施するために、児童虐待事例を調査す",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "【調査の構成】 １－児童虐待事例調票",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "【調査票名】 １－児童虐待事例調票",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "に対応した児童虐待相談事例を持つ県こども家庭相談センター及び県内市",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "町村 （抽出枠） 「奈良県における児童虐待対応事例リスト」から児童虐待",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "月３１日時点又は事例の相談終結の時点 （系統）奈良県－民間事業者－報",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "６．対応後の事例の変化 等",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Ｉターンへの意識を把握し、 調査結果を今後の施策につなげる資料の一つとして",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "帳等で確認の上、無作為に抽出した結果をもとに実施する",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "various statistical surveys on establishments and enterprises. Examples of the use of the Census",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Examples are shops, factories, offices, sales offices, banks, schools, shrines, temples, hospitals,",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "17 There are some cases to be dealt with exceptionally:",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "(a) In case of self-employed carpenters, plasterers and taxi drivers etc. who manage individually",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "(b) In case of stall keepers, peddlers, stands, and hawkers etc., where there is no fixed facility, the",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Examples are vendors in theaters, sports stadiums and railway stations. However,",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "defined as an enumeration unit. In cases business is carried out at several locations or under more",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "21 Some special cases in view of the field operation are:",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "(4) Head or branch office, and name and address of the head office in case of branch",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "completeness in terms of coverage. For example, it may be very difficult for the enumerators to",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "respective administrative purposes. For example, tax rolls are effective for profit-making",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "【公 表】 調査の結果は、集計完了の都度、インターネット（ e-Stat）への掲載、閲覧",
-    "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "【公 表】 インターネットへの掲載又は結果表を閲覧に供する方法（集計区分に応じ、",
-    "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "【公 表】 インターネット及び印刷物（速報集計結果：調査実施年の翌年５月末、確報",
-    "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "集計結果：調査実施年の翌年９月頃から順次）",
-    "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "年経済センサス－活動調査の結果から作成 した事業所リス ト",
-    "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "また、 調査結果は県の健康増進計画等の評価に",
-    "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "出枠） 平成２６年経済センサス－基礎調査の結果から作成 した事業所リス",
-    "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "出事業所を除く） （抽出枠）平成２６年経済センサス－基礎調査の結果か",
-    "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "（抽出枠） 平成２６年経済センサス－基礎調査の結果から作成 した事業所",
-    "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "所を除く） （抽出枠）平成２６年経済センサス－基礎調査の結果から作成",
-    "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "属性が異なる場合（例えば、調査対象が一定の財で、それを使用する者が報告者であるよ",
-    "url": "https://www.soumu.go.jp/main_content/000668667.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "母集団 情報 前年の調査結果から作成された海面漁業漁獲統計調査の水揚機関名簿及び水揚機関で把握でき",
-    "url": "https://www.soumu.go.jp/main_content/000668667.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "母集団 情報 前年の調査結果から作成された海面養殖業収獲統計調査の水揚機関名簿及び水揚機関で把握で",
-    "url": "https://www.soumu.go.jp/main_content/000668667.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "公 表 インターネットへの掲載又は結果表を閲覧に供する方法（集計区分に応じ、集計の完了した",
-    "url": "https://www.soumu.go.jp/main_content/000668667.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "備 考 今回の主な承認内容は、平成30 年調査結果の年報 （確定数） の公表期日を令和元年９月から",
-    "url": "https://www.soumu.go.jp/main_content/000668667.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "態の把握と分析、課題の抽出を行い、その結果をま と",
-    "url": "https://www.soumu.go.jp/main_content/000668667.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "また、この結果を令和２年 度",
-    "url": "https://www.soumu.go.jp/main_content/000668667.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "じていることから、これまで実施した調査結果と比較 検",
     "url": "https://www.soumu.go.jp/main_content/000668667.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
@@ -959,471 +693,6 @@
     "pass": 3,
     "first_seen": "2026-11-09"
    }
-  ]
- },
- "figures": {},
- "checked": {
-  "pass3": [
-   {
-    "url": "https://note.com/anbou_navi/n/na763da69dd00",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/wish11_11/n/n6c060fcab99b",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/yuika1113/n/nadd1f7e70c23",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/ryokai_os/n/ncb8d15406623",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/shun_maruoka/n/n93ff9a427d7d",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/b76rmxiicg/n/n76e97e019960",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.soumu.go.jp/main_content/000668667.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://200.180.31.150.static.iijgio.jp/main_content/000300875.pdf",
-    "status": "network_error:SSLError",
-    "method": "pdf"
-   },
-   {
-    "url": "https://warp.ndl.go.jp/waid/50821",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://200.180.31.150.static.iijgio.jp/main_content/000300852.pdf",
-    "status": "network_error:SSLError",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.stat.go.jp/data/nenkan/index2-2.htm",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.soumu.go.jp/toukei_toukatsu/index/seido/8.htm",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://lawplayer.com/jp/article/419AC0000000053/9",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.soumu.go.jp/main_content/000793637.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.stat.go.jp/naruhodo/2_dekirumade/index.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://hourei.ndl.go.jp/simple/detail?lawId=0000045781&current=-1",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.pref.mie.lg.jp/DATABOX/46420002703.htm",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.stat.go.jp/info/hyoka/pdf/j01-5-1.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.mhlw.go.jp/file/05-Shingikai-10701000-Daijinkanboutoukeijouhoubu-Kikakuka/1-3betten.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.hosei.ac.jp/toukei_data/shuppan/g_shoho16-mori3.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Sampling_frame",
-    "status": "http_429",
-    "method": "http"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Statistics_Bureau_(Japan)",
-    "status": "http_429",
-    "method": "http"
-   },
-   {
-    "url": "https://www2.census.gov/programs-surveys/international-programs/events/stic/analysis/sampling-frame.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.researchgate.net/profile/Horn-Sarun/publication/401180624_Sampling_methods_probability_non-probability_sampling_sample-size_calculation_sampling_frame_sampling_unit_-Comprehensive_review/links/699e7bfaca66ef6ab9975d2c/Sampling-methods-probability-non-probability-sampling-sample-size-calculation-sampling-frame-sampling-unit-Comprehensive-review.pdf",
-    "status": "http_403",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.soumu.go.jp/main_content/000327472.pdf",
-    "status": "ok",
-    "method": "pdf"
-   }
-  ]
- },
- "search_log": [
-  {
-   "query": "統計調査の承認・届出の記録（総務省 統計法令に基づく統計調査の承認及び届出の状況・全数か抽出か・客体数と母集団数・調べ方の変更・4-123） site:note.com",
-   "results": [
-    "https://note.com/anbou_navi/n/na763da69dd00",
-    "https://note.com/wish11_11/n/n6c060fcab99b",
-    "https://note.com/yuika1113/n/nadd1f7e70c23",
-    "https://note.com/ryokai_os/n/ncb8d15406623",
-    "https://note.com/shun_maruoka/n/n93ff9a427d7d",
-    "https://note.com/b76rmxiicg/n/n76e97e019960",
-    "https://note.com/clever_worm4902/n/ndd230102e2d8"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "統計調査の承認・届出の記録（総務省 統計法令に基づく統計調査の承認及び届出の状況・全数か抽出か・客体数と母集団数・調べ方の変更・4-123） note",
-   "results": [
-    "https://www.soumu.go.jp/main_content/000668667.pdf",
-    "https://200.180.31.150.static.iijgio.jp/main_content/000300875.pdf",
-    "https://warp.ndl.go.jp/waid/50821",
-    "https://200.180.31.150.static.iijgio.jp/main_content/000300852.pdf",
-    "https://www.stat.go.jp/data/nenkan/index2-2.htm",
-    "https://www.soumu.go.jp/toukei_toukatsu/index/seido/8.htm",
-    "https://www.stat.go.jp/info/hyoka/pdf/j01-5-1.pdf"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "統計調査の承認・届出の記録（総務省 統計法令に基づく統計調査の承認及び届出の状況・全数か抽出か・客体数と母集団数・調べ方の変更・4-123） やり方",
-   "results": [
-    "https://lawplayer.com/jp/article/419AC0000000053/9",
-    "https://www.soumu.go.jp/toukei_toukatsu/index/seido/8.htm",
-    "https://www.soumu.go.jp/main_content/000793637.pdf",
-    "https://www.stat.go.jp/naruhodo/2_dekirumade/index.html",
-    "https://hourei.ndl.go.jp/simple/detail?lawId=0000045781&current=-1",
-    "https://www.pref.mie.lg.jp/DATABOX/46420002703.htm",
-    "https://www.stat.go.jp/info/hyoka/pdf/j01-5-1.pdf"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "統計調査の承認・届出の記録（総務省 統計法令に基づく統計調査の承認及び届出の状況・全数か抽出か・客体数と母集団数・調べ方の変更・4-123） 事例",
-   "results": [
-    "https://lawplayer.com/jp/article/419AC0000000053/9",
-    "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "https://warp.ndl.go.jp/waid/50821",
-    "https://www.stat.go.jp/data/nenkan/index2-2.htm",
-    "https://www.soumu.go.jp/toukei_toukatsu/index/seido/8.htm",
-    "https://www.mhlw.go.jp/file/05-Shingikai-10701000-Daijinkanboutoukeijouhoubu-Kikakuka/1-3betten.pdf",
-    "https://www.hosei.ac.jp/toukei_data/shuppan/g_shoho16-mori3.pdf"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "statistical survey approval records sampling frame sample size population Japan MIC",
-   "results": [
-    "https://en.wikipedia.org/wiki/Sampling_frame",
-    "https://en.wikipedia.org/wiki/Statistics_Bureau_(Japan)",
-    "https://www2.census.gov/programs-surveys/international-programs/events/stic/analysis/sampling-frame.pdf",
-    "https://www.researchgate.net/profile/Horn-Sarun/publication/401180624_Sampling_methods_probability_non-probability_sampling_sample-size_calculation_sampling_frame_sampling_unit_-Comprehensive_review/links/699e7bfaca66ef6ab9975d2c/Sampling-methods-probability-non-probability-sampling-sample-size-calculation-sampling-frame-sampling-unit-Comprehensive-review.pdf",
-    "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "https://www.soumu.go.jp/main_content/000327472.pdf",
-    "https://www.stat.go.jp/english/"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:note.com 統計調査の承認・届出の記録（総務省 統計法令に基づく統計調査の承認及び届出の状況・全数か抽出か・客体数と母集団数・調べ方の変更・4-123）",
-   "results": [
-    "https://note.com/anbou_navi/n/na763da69dd00",
-    "https://note.com/yuika1113/n/nadd1f7e70c23",
-    "https://note.com/wish11_11/n/n6c060fcab99b",
-    "https://note.com/hide95097103/n/nf9330e0dd1c9",
-    "https://note.com/b76rmxiicg/n/n76e97e019960",
-    "https://note.com/nyanverse_lab/n/ncef7adf27043",
-    "https://note.com/shun_maruoka/n/n93ff9a427d7d"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:x.com 統計調査の承認・届出の記録（総務省 統計法令に基づく統計調査の承認及び届出の状況・全数か抽出か・客体数と母集団数・調べ方の変更・4-123）",
-   "results": [
-    "https://x.com/taxlawyer01/status/2118678500203003945",
-    "https://x.com/katoh_tax/status/2071575992775389567",
-    "https://x.com/naka_tea_9/status/2090575912115007770",
-    "https://x.com/tomofullmoon/status/2024502623479750843",
-    "https://x.com/20170211febhei/status/2113276871815348351",
-    "https://x.com/mixonlinejp/status/2077121485563678918",
-    "https://x.com/Ria01102/status/2075471258100388038"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:linkedin.com 統計調査の承認・届出の記録（総務省 統計法令に基づく統計調査の承認及び届出の状況・全数か抽出か・客体数と母集団数・調べ方の変更・4-123）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
-   "query": "site:facebook.com 統計調査の承認・届出の記録（総務省 統計法令に基づく統計調査の承認及び届出の状況・全数か抽出か・客体数と母集団数・調べ方の変更・4-123）",
-   "results": [
-    "https://www.facebook.com/stat.japan/",
-    "https://www.facebook.com/Lornemosley/",
-    "https://www.facebook.com/kazuhiro1971/",
-    "https://www.facebook.com/marketplace/item/2393709561459167/",
-    "https://www.facebook.com/keidanren/posts/経団連タイムス99発行公的統計における行政記録情報活用の現状と課題経済財政委員会統計部会httpwwwkeidanrenorjpjournaltimes2021/5108713332490844/",
-    "https://www.facebook.com/nihon.horei/photos/相続土地国庫帰属制度の運用状況相続土地国庫帰属制度の統計-法務省httpswwwmojgojpminjiminji05_00579html法務省は相続土地国庫帰/1212936077502911/",
-    "https://www.facebook.com/maffjapan/posts/農林水産統計調査専門調査員の令和7年度募集が始まります農林水産省では専門調査員の募集を令和7年1月から順次開始します専門調査員とは1農畜産物のコストなど経営に関/1022030153296530/"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "統計調査の承認・届出の記録（総務省 統計法令に基づく統計調査の承認及び届出の状況・全数か抽出か・客体数と母集団数・調べ方の変更・4-123） note 社長",
-   "results": [
-    "https://lawplayer.com/jp/article/419AC0000000053/9",
-    "https://ebisudo-office.com/joubun/toukeihou9/",
-    "https://www.soumu.go.jp/toukei_toukatsu/index/seido/8.htm",
-    "https://www.soumu.go.jp/main_content/000793637.pdf",
-    "https://note.com/wish11_11/n/n6c060fcab99b",
-    "https://elaws.jp/view/419AC0000000053",
-    "https://www.stat.go.jp/info/hyoka/pdf/j01-5-1.pdf"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "統計調査の承認・届出の記録（総務省 統計法令に基づく統計調査の承認及び届出の状況・全数か抽出か・客体数と母集団数・調べ方の変更・4-123） X 投稿",
-   "results": [
-    "https://www.soumu.go.jp/main_content/000668667.pdf",
-    "https://warp.ndl.go.jp/waid/50821",
-    "https://www.stat.go.jp/data/nenkan/index2-2.htm",
-    "https://www.soumu.go.jp/toukei_toukatsu/index/seido/8.htm",
-    "https://www.e-stat.go.jp/admrecord",
-    "https://www.e-survey.go.jp/",
-    "https://www.stat.go.jp/info/hyoka/pdf/j01-5-1.pdf"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "statistical survey approval records sampling frame sample size population Japan MIC site:linkedin.com",
-   "results": [
-    "https://www.linkedin.com/posts/narmadi.com_japan-typeapproval-mic-activity-7447918949293420544-5qKD",
-    "https://www.linkedin.com/advice/1/how-do-you-determine-optimal-sample-size-your-research-1c",
-    "https://pe.linkedin.com/advice/1/how-do-you-use-stratified-cluster-multistage-sampling",
-    "https://www.linkedin.com/pulse/research-methodology-designing-effective-sampling-plan-agarwal-quuvf/",
-    "https://www.linkedin.com/advice/0/how-do-you-choose-sampling-frame-technique-skills-statistics",
-    "https://www.linkedin.com/advice/1/how-can-you-choose-right-sampling-frame-your-experimental-rvjzc",
-    "https://www.linkedin.com/advice/0/how-can-you-select-sampling-frame-your-survey-skills-research-du9cf"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  }
- ],
- "missing": {
-  "失敗・落とし穴": "記載なし（読んだ27頁・検索12回）"
- },
- "new_this_run": {
-  "一次情報の探し方": [
-   {
-    "quote": "統計法令に基づく統計調査の承認及び届出の状況",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "１ 統計調査の承認等の状況（総括表） ‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥1",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "基幹統計調査の承認 ‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥1",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "一般統計調査の承認 ‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥2",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "届出統計調査の受理 ‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥3",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "２ 基幹統計調査の承認 ‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥ 5",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "３ 一般統計調査の承認 ‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥ 6",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "４ 届出統計調査の受理 ‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥19",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "１ 「統計法令に基づく統計調査の承認及び届出の状況」 （以下、 「本月報」 という",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "定統計」とは、改正前の統計法（昭和 22年法律第 18号",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "条の規定に基づき、総務大臣が指定した統計をいう",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "２ 本月報中で「指定統計調査」とは、旧統計法下において、指定統計を作成するために行",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "３ 本月報中で「承認統計調査」とは、改正後の統計法（平成 19年法律第 53号",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "）により廃止された統計報告調整法（昭和27年法律第 148号）の規定に",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "基づく総務大臣の承認を受けて実施された「統計報告の徴集」の通称をいう",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "処理量等を調査・推計することにより、 処理状況を把握し、 東京都の産業廃棄物",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "A ratio estimation method is used to estimate the sales amount for each industrial category. (For",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "the total sales of the current month are estimated as follows:",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "3. Multiplying the estimated sales amount of the previous month by this ratio.",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "estimated by multiplying the value by the multiplier (the reciprocal of the sampling ratio) for each",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "1. The figures for establishments with less than 30 persons engaged are estimated by multiplying",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "establishments with less than 30 persons engaged are separately estimated and summed up.",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
   ],
   "実例": [
    {
@@ -1581,167 +850,509 @@
     "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
     "pass": 3,
     "first_seen": "2026-12-01"
-   }
-  ],
-  "手順・やり方": [
+   },
+   {
+    "quote": "【公 表】 調査の結果は、集計完了の都度、インターネット（ e-Stat）への掲載、閲覧",
+    "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
    {
     "quote": "【公 表】 インターネットへの掲載又は結果表を閲覧に供する方法（集計区分に応じ、",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
+    "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-09"
    },
    {
-    "quote": "【調査方法】 （選定） 全数 （客体数） １２８００００００ （約５２００万世帯） （配",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
+    "quote": "【公 表】 インターネット及び印刷物（速報集計結果：調査実施年の翌年５月末、確報",
+    "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-09"
    },
    {
-    "quote": "【調査方法】 （選定） 全数 （客体数） ４５６ （配布） 郵送 （取集） 郵送 （記入）",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
+    "quote": "集計結果：調査実施年の翌年９月頃から順次）",
+    "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-09"
    },
    {
-    "quote": "【調査方法】 （選定） 全数 （客体数） １７０ （配布） 郵送 （取集） 郵送 （記入）",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
+    "quote": "年経済センサス－活動調査の結果から作成 した事業所リス ト",
+    "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-09"
    },
    {
-    "quote": "【調査方法】 （選定） 全数 （客体数） ８４４ （配布） 郵送 （取集） 郵送 （記入）",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
+    "quote": "また、 調査結果は県の健康増進計画等の評価に",
+    "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-09"
    },
    {
-    "quote": "【調査方法】 （選定） 全数 （客体数） １６７ （配布） 郵送 （取集） 郵送 （記入）",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
+    "quote": "出枠） 平成２６年経済センサス－基礎調査の結果から作成 した事業所リス",
+    "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-09"
    },
    {
-    "quote": "従業者数、 （４）仕入方法、 （５）兼業の状況、 （６）事業所状況、２．医療",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
+    "quote": "出事業所を除く） （抽出枠）平成２６年経済センサス－基礎調査の結果か",
+    "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-09"
    },
    {
-    "quote": "【調査方法】 （選定）無作為抽出 （客体数）６，０００／４２０，０００ （配布）",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
+    "quote": "（抽出枠） 平成２６年経済センサス－基礎調査の結果から作成 した事業所",
+    "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-09"
    },
    {
-    "quote": "【調査方法】 （選定）無作為抽出 （客体数）６，０００／１，６１０，０００ （配",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
+    "quote": "所を除く） （抽出枠）平成２６年経済センサス－基礎調査の結果から作成",
+    "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-09"
    },
    {
-    "quote": "【調査方法】 （選定） 有意抽出 （客体数） ３２／２， １７７ （配布） 郵送 （取集）",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
+    "quote": "属性が異なる場合（例えば、調査対象が一定の財で、それを使用する者が報告者であるよ",
+    "url": "https://www.soumu.go.jp/main_content/000668667.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-09"
    },
    {
-    "quote": "【調査方法】 （選定）有意抽出 （客体数）５２７／５，８７０ （配布）郵送 （取",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
+    "quote": "母集団 情報 前年の調査結果から作成された海面漁業漁獲統計調査の水揚機関名簿及び水揚機関で把握でき",
+    "url": "https://www.soumu.go.jp/main_content/000668667.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-09"
    },
    {
-    "quote": "【調査方法】 （選定）有意抽出 （客体数）３，７００／８，５００ （配布）郵送・",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
+    "quote": "母集団 情報 前年の調査結果から作成された海面養殖業収獲統計調査の水揚機関名簿及び水揚機関で把握で",
+    "url": "https://www.soumu.go.jp/main_content/000668667.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-09"
    },
    {
-    "quote": "【調査方法】 （選定）無作為抽出（一部全数） （客体数）３９７／１，４００ （配",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
+    "quote": "公 表 インターネットへの掲載又は結果表を閲覧に供する方法（集計区分に応じ、集計の完了した",
+    "url": "https://www.soumu.go.jp/main_content/000668667.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-09"
    },
    {
-    "quote": "【調査方法】 （選定）無作為抽出 （客体数）１１，９４４／４９，９７０ （配布）",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
+    "quote": "備 考 今回の主な承認内容は、平成30 年調査結果の年報 （確定数） の公表期日を令和元年９月から",
+    "url": "https://www.soumu.go.jp/main_content/000668667.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-09"
    },
    {
-    "quote": "【調査方法】 （選定） 無作為抽出 （客体数） １０， ０００／２， ９００， ０００ （配",
-    "url": "https://www.soumu.go.jp/main_content/000324734.pdf",
+    "quote": "態の把握と分析、課題の抽出を行い、その結果をま と",
+    "url": "https://www.soumu.go.jp/main_content/000668667.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-09"
    },
    {
-    "quote": "H. Method of the Enumeration",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
+    "quote": "また、この結果を令和２年 度",
+    "url": "https://www.soumu.go.jp/main_content/000668667.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-09"
    },
    {
-    "quote": "methods and procedures as well as estimation and evaluation methodologies.",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
+    "quote": "じていることから、これまで実施した調査結果と比較 検",
+    "url": "https://www.soumu.go.jp/main_content/000668667.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "classified into two types according to how to obtain the list of establishments and enterprises for",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "(b) Developing new enumeration methods using ICT (e.g. EDI for enterprises)",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "7. Percentage of annual sales by sales method",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Method of Estimation of Sales Amount",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "A ratio estimation method is used to estimate the sales amount for each industrial category. (For",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "sales of large retail stores, however, the actual amount is added). In this ratio estimation method,",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Amount of inventory and the method of evaluating inventory",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "proportionate systematic sampling method for prefectures and industrial minor group.",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "random sampling method from the Corporation Directory based on the Statistical Survey on",
-    "url": "https://www.soumu.go.jp/main_content/000327471.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-09"
    }
   ]
  },
- "runs": 3,
+ "figures": {},
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://note.com/saitangoukakulab/n/n624394e1c493",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/limber_skink4659/n/n2dcf2d02b8bc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/saitangoukakulab/n/n868bd110882f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/nao_school/n/n6578f5c1abe9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/pharma_insight/n/na029d3227384",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/trend_insights/n/n243da96ee926",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.soumu.go.jp/toukei_toukatsu/index/seido/8.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lawzilla.jp/law/419AC0000000053?n=ln23",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.digital.archives.go.jp/item/4244236",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/info/tokumei/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2020pdf/20201001082.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.stat.go.jp/naruhodo/14_kuwashii/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.soumu.go.jp/main_content/000793637.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.e-stat.go.jp/microdata/data-use",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meti.go.jp/statistics/toppage/topics/pdf/information_provision_article33.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nstac.go.jp/use/archives/anonymity/?doing_wp_cron=1796262639.4451839923858642578125",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mext.go.jp/content/1362319_002_1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.stat.go.jp/data/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://laws.e-gov.go.jp/law/419AC0000000053/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.e-stat.go.jp/surveyplan/p/sp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.city.adachi.tokyo.jp/somu/ku/aramashi/toke-katsuyojire.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://lexcard.jp/law/419AC0000000053/article/suppl0-7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lawplayer.com/jp/article/419AC0000000053/9",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12897549/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://unstats.un.org/unsd/hhsurveys/pdf/Chapter_5.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.publichealthtoxicology.com/Methodological-considerations-for-the-design-and-implementation-of-reliable-and-valid,141977,0,2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://data.unwomen.org/sites/default/files/documents/Publications/2023/AP-sampling-guidelines.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/methodology/Sampling_Note-Consolidated-2-16-22.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://nces.ed.gov/statprog/2002/std3_1.asp",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "統計調査の承認・届出の記録（総務省 統計法令に基づく統計調査の承認及び届出の状況・全数か抽出か・客体数と母集団数・調べ方の変更・4-123） site:note.com",
+   "results": [
+    "https://note.com/saitangoukakulab/n/n624394e1c493",
+    "https://note.com/limber_skink4659/n/n2dcf2d02b8bc",
+    "https://note.com/saitangoukakulab/n/n868bd110882f",
+    "https://note.com/nao_school/n/n6578f5c1abe9",
+    "https://note.com/pharma_insight/n/na029d3227384",
+    "https://note.com/trend_insights/n/n243da96ee926",
+    "https://note.com/muro_policy_lab/n/nb3c5f55ab050",
+    "https://note.com/lsic/n/nc48f36deda4b",
+    "https://note.com/jpbsa/n/ndaca3d9e05c9",
+    "https://note.com/great_stork8925/n/nb8112319af4d"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "統計調査の承認・届出の記録（総務省 統計法令に基づく統計調査の承認及び届出の状況・全数か抽出か・客体数と母集団数・調べ方の変更・4-123） note",
+   "results": [
+    "https://www.soumu.go.jp/toukei_toukatsu/index/seido/8.htm",
+    "https://note.com/saitangoukakulab/n/n624394e1c493",
+    "https://lawzilla.jp/law/419AC0000000053?n=ln23",
+    "https://note.com/saitangoukakulab/n/n868bd110882f",
+    "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345",
+    "https://www.digital.archives.go.jp/item/4244236",
+    "https://note.com/limber_skink4659/n/n2dcf2d02b8bc",
+    "https://www.stat.go.jp/info/tokumei/index.html",
+    "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2020pdf/20201001082.pdf",
+    "https://www.soumu.go.jp/main_content/000668667.pdf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "統計調査の承認・届出の記録（総務省 統計法令に基づく統計調査の承認及び届出の状況・全数か抽出か・客体数と母集団数・調べ方の変更・4-123） やり方",
+   "results": [
+    "https://www.soumu.go.jp/toukei_toukatsu/index/seido/8.htm",
+    "https://www.stat.go.jp/naruhodo/14_kuwashii/index.html",
+    "https://www.soumu.go.jp/main_content/000793637.pdf",
+    "https://www.e-stat.go.jp/microdata/data-use",
+    "https://www.meti.go.jp/statistics/toppage/topics/pdf/information_provision_article33.pdf",
+    "https://www.nstac.go.jp/use/archives/anonymity/",
+    "https://www.mext.go.jp/content/1362319_002_1.pdf",
+    "https://www.e-survey.go.jp/",
+    "https://www.mof.go.jp/pri/reference/online_syousai.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "統計調査の承認・届出の記録（総務省 統計法令に基づく統計調査の承認及び届出の状況・全数か抽出か・客体数と母集団数・調べ方の変更・4-123） 事例",
+   "results": [
+    "https://www.soumu.go.jp/toukei_toukatsu/index/seido/8.htm",
+    "https://www.stat.go.jp/data/",
+    "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345",
+    "https://laws.e-gov.go.jp/law/419AC0000000053/",
+    "https://www.e-stat.go.jp/surveyplan/p/sp",
+    "https://www.nstac.go.jp/use/archives/anonymity/",
+    "https://www.city.adachi.tokyo.jp/somu/ku/aramashi/toke-katsuyojire.html",
+    "https://www.meti.go.jp/statistics/toppage/topics/pdf/information_provision_article33.pdf",
+    "http://lexcard.jp/law/419AC0000000053/article/suppl0-7",
+    "https://lawplayer.com/jp/article/419AC0000000053/9"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "statistical survey approval records sampling frame sample size population Japan MIC",
+   "results": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12897549/",
+    "https://unstats.un.org/unsd/hhsurveys/pdf/Chapter_5.pdf",
+    "https://www.publichealthtoxicology.com/Methodological-considerations-for-the-design-and-implementation-of-reliable-and-valid,141977,0,2.html",
+    "https://data.unwomen.org/sites/default/files/documents/Publications/2023/AP-sampling-guidelines.pdf",
+    "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/methodology/Sampling_Note-Consolidated-2-16-22.pdf",
+    "https://nces.ed.gov/statprog/2002/std3_1.asp",
+    "https://www.census.gov/about/policies/quality/standards/standarda3.html",
+    "https://www150.statcan.gc.ca/n1/edu/power-pouvoir/ch13/sample-echantillon/5214900-eng.htm",
+    "https://documents1.worldbank.org/curated/en/742581588695955271/pdf/Guidelines-on-Sampling-Design.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com 統計調査の承認・届出の記録（総務省 統計法令に基づく統計調査の承認及び届出の状況・全数か抽出か・客体数と母集団数・調べ方の変更・4-123）",
+   "results": [
+    "https://note.com/nao_school/n/n6578f5c1abe9",
+    "https://note.com/gifted_viola8806/n/n1112fcbb3ab0",
+    "https://note.com/pharma_insight/n/n926f03e27eff",
+    "https://note.com/_takumi_inoue_/n/nf7424f6dcc95",
+    "https://note.com/gram14/n/n1f7e3d3126c7",
+    "https://note.com/kagawatomo/n/n0881a758d4a5",
+    "https://note.com/well_living_ry/n/ncb3a0fe9188f",
+    "https://note.com/kasumigaseki_101/n/nac8db7400983",
+    "https://note.com/hourei_ch/n/n59f9cc5128e7",
+    "https://note.com/d5c/n/n4bc432331c8d"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 統計調査の承認・届出の記録（総務省 統計法令に基づく統計調査の承認及び届出の状況・全数か抽出か・客体数と母集団数・調べ方の変更・4-123）",
+   "results": [
+    "https://x.com/shizuokagyousei/status/2127921679548760234",
+    "https://x.com/carpe_diem0820/status/2088041008940650856",
+    "https://x.com/refeed_official",
+    "https://x.com/ai_security_CT/status/2106773418893070573",
+    "https://x.com/luigi_jpn/article/2095306047552729504",
+    "https://x.com/ai_ai_ailover/status/2091391854202011927",
+    "https://x.com/carpe_diem0820/status/2004816684675465702",
+    "https://x.com/KagawaTomo/status/2127337291266060705",
+    "https://x.com/HoreiGis",
+    "https://x.com/daishi_positive"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com 統計調査の承認・届出の記録（総務省 統計法令に基づく統計調査の承認及び届出の状況・全数か抽出か・客体数と母集団数・調べ方の変更・4-123）",
+   "results": [
+    "https://jp.linkedin.com/in/yuki-kosugi-338a0544",
+    "https://jp.linkedin.com/in/noriko-nakamaru-4959a141a",
+    "https://jp.linkedin.com/in/lsaconsulting",
+    "https://jp.linkedin.com/pulse/ria%E3%82%B3%E3%83%B3%E3%83%97%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%82%B9%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%81%A8%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%AE%E5%9B%BD%E5%86%85%E5%B8%82%E5%A0%B4%E3%81%A8%E5%B0%86%E6%9D%A5%E4%BA%88%E6%B8%AC-the-motor-gazette-43a9e",
+    "https://jp.linkedin.com/in/%E6%B3%B0%E5%B9%B8-%E8%B5%A4%E6%B4%A5-b819b9197"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 5
+  },
+  {
+   "query": "site:facebook.com 統計調査の承認・届出の記録（総務省 統計法令に基づく統計調査の承認及び届出の状況・全数か抽出か・客体数と母集団数・調べ方の変更・4-123）",
+   "results": [
+    "https://www.facebook.com/groups/627324771859424/posts/1460485495210010/",
+    "https://www.facebook.com/p/Watanabe-Research-Consulting-100057589023524/",
+    "https://www.facebook.com/yui.hukushi.station/",
+    "https://www.facebook.com/shigeru.hatta/posts/28814940071502358/",
+    "https://www.facebook.com/kazuhiro1971/",
+    "https://www.facebook.com/stat.japan/",
+    "https://www.facebook.com/Lornemosley/",
+    "https://www.facebook.com/KBJR6/",
+    "https://www.facebook.com/bgolay/",
+    "https://www.facebook.com/marketplace/item/2393709561459167/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "統計調査の承認・届出の記録（総務省 統計法令に基づく統計調査の承認及び届出の状況・全数か抽出か・客体数と母集団数・調べ方の変更・4-123） note 社長",
+   "results": [
+    "https://note.com/kagawatomo/n/n42d0b810bb1b",
+    "https://www.soumu.go.jp/menu_news/s-news/",
+    "https://www.meti.go.jp/meti_lib/report/2021FY/000407.pdf",
+    "https://www.jinji.go.jp/toukei/0321_yakuinhousyu/0321_yakuinhousyu_ichiran.html",
+    "https://www.cas.go.jp/jp/seisakukaigi/kenkouiryou/siryou/pdf/r07_soyaku.pdf",
+    "https://www.fsa.go.jp/common/law/guide/ins/03b.html",
+    "https://www.maff.go.jp/nval/GLP/PDF/gcp_gaiyou_nval2607.pdf",
+    "https://www.nikkei.com/article/DGXZQOUF257960V20C26A8000000/",
+    "https://www.nikkei.com/topics/22A00663",
+    "https://lawplayer.com/jp/article/419AC0000000053/9"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "統計調査の承認・届出の記録（総務省 統計法令に基づく統計調査の承認及び届出の状況・全数か抽出か・客体数と母集団数・調べ方の変更・4-123） X 投稿",
+   "results": [
+    "https://www.soumu.go.jp/toukei_toukatsu/index/seido/8.htm",
+    "https://www.digital.archives.go.jp/item/4244236",
+    "https://x.com/MIC_JAPAN",
+    "https://www.stat.go.jp/",
+    "https://www.e-stat.go.jp/microdata/data-use",
+    "https://lawzilla.jp/law/419AC0000000053?n=ln23",
+    "https://www.nstac.go.jp/use/archives/anonymity/",
+    "http://lexcard.jp/law/420M60000008145/article/4",
+    "https://www.gyoukaku.go.jp/ebpm/img/guideline2.pdf",
+    "https://lawplayer.com/jp/article/419AC0000000053/9"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "statistical survey approval records sampling frame sample size population Japan MIC site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/in/kert-viele-474608272",
+    "https://www.linkedin.com/pulse/feasycom-mic-certification-wireless-bluetooth-",
+    "https://www.linkedin.com/in/lu-mao-63589b14",
+    "https://www.linkedin.com/pulse/thesis-dissertation-chapter-three-research-dr-naureen-aleem-dyu2f",
+    "https://www.linkedin.com/company/sanofi",
+    "https://www.linkedin.com/in/ridwan-oyebayo-olaniran",
+    "https://www.linkedin.com/posts/chrismleone_oracle-fusion-claw-adapts-openclaws-agentic-activity-7510677724324110336-0nvG",
+    "https://ca.linkedin.com/in/michael-willox",
+    "https://www.linkedin.com/in/erwin-berthier-98b94036",
+    "https://www.linkedin.com/in/charmaine-demanuele-98051941"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  }
+ ],
+ "missing": {
+  "失敗・落とし穴": "記載なし（読んだ30頁・検索12回）"
+ },
+ "new_this_run": {},
+ "runs": 4,
  "first_researched_at": "2026-11-09T07:19:13.125811+00:00"
 }

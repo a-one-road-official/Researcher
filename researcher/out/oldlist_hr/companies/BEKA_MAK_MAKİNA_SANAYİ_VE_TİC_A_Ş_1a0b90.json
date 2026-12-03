@@ -1,0 +1,408 @@
+{
+ "name": "BEKA-MAK MAKİNA SANAYİ VE TİC. A. Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-03T06:06:03.665368+00:00",
+ "official_url": "https://www.bekamak.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "SmartSAW projemiz SMART EUREKA Cluster 9. Çağrısı kapsamında Label almaya hak kazandı.",
+    "url": "https://www.bekamak.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bekamak, TÜBİTAK 1831 Desteğiyle Enerji Verimliliği ve Karbon Yönetimi Projesini Hayata Geçiriyor.",
+    "url": "https://www.bekamak.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bekamak olarak, TÜBİTAK 1831 programı kapsamında 8263219 numaralı projemizin desteklenmeye hak kazandığını paylaşmaktan mutluluk duyuyoruz.",
+    "url": "https://www.bekamak.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Proje ile enerji tüketimi ve karb..",
+    "url": "https://www.bekamak.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Üniversite–sanayi iş birliğini güçlendirmek adına, Bekamak olarak Eskişehir Osmangazi Üniversitesi ile Ar-Ge faaliyetleri kapsamında iş birliği protoko..",
+    "url": "https://www.bekamak.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bursa Uludağ Üniversitesi (BUÜ) ile Bekamak Makine arasında bilimsel araştırma, eğitim öğretim ve üniversite - sanayi iş birliğine katkı sağlamak amacıyla özel bir protokol..",
+    "url": "https://www.bekamak.com/",
+    "pass": 1
+   },
+   {
+    "quote": "TÜBİTAK 1711'de 11 Projeden Biri Olmanın Gururu!",
+    "url": "https://www.bekamak.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Uludağ Üniversitesi ve İletişim Yazılım firmasıyla hayata geçireceğimiz Büyük Dil Modeli Tabanlı Akıllı Asistan Projemiz, TÜBİTAK 1711 kapsamında onaylanan 11 proje arası..",
+    "url": "https://www.bekamak.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yeni BMSO 420 XS tam otomatik servo sürüş ve kesim sistemiyle müşterilerimizin yüksek kesim adetlerindeki ağır metal, profil ve boru kesimlerinde üretimlerini maksimuma &cc..",
+    "url": "https://www.bekamak.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/beka-mak-makina-sanayi-ve-tic-a-s",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.bekamak.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.maktekfuari.com/en/brand/beka-mak-makina-sanayi-ve-tic-a-s",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.plantautomation-technology.com/suppliers/beka-mak-makina-industry-trade",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinetools.com/en/companies/132871-beka-mak-makina-sanayi-ve-ticaret-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinetools.com/en/companies/132871-beka-mak-makina-sanayi-ve-ticaret-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/bekamak",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kariyer.net/firma-profil/bekamak-makina-sanayi-ve-ticaret-anonim-sirketi-49493-175588",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makinaturkiye.com/en/bekamak/iletisim",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinetools.com/en/companies/132871-beka-mak-makina-sanayi-ve-ticaret-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=GP9L8tRJ6nM",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elisaindustriq.com/resources/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://appliedmfg.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fanuc.eu/eu-en/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/beka-mak-makina-sanayi-ve-tic-a-s",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/bekamak_bekamak-cuttingtechnology-sawmachines-activity-7365654064157663232-Ahrh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.hesse-maschinen.com/en/brands/detail/hesse-by-bekamak-33",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/bekamak_bekamak-cuttingtechnology-sawmachines-activity-7365654064157663232-Ahrh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.hesse-maschinen.com/en/brands/detail/hesse-by-bekamak-33",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Bekum_America_Corporation",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BEKA-MAK MAKİNA SANAYİ VE TİC. A. Ş. 日本 導入",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/beka-mak-makina-sanayi-ve-tic-a-s",
+    "https://www.plantautomation-technology.com/suppliers/beka-mak-makina-industry-trade",
+    "https://www.bekamak.com/index/en",
+    "https://www.machinetools.com/en/companies/132871-beka-mak-makina-sanayi-ve-ticaret-as",
+    "https://www.scribd.com/document/384606398/Beka-Mak-BMSY-320",
+    "https://tr.linkedin.com/company/bekamak",
+    "https://www.groeneveld-beka.com/ja/",
+    "https://www.facebook.com/bekamaksaw/",
+    "https://www.instagram.com/bekamak_saws/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BEKA-MAK MAKİNA SANAYİ VE TİC. A. Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.machinetools.com/en/companies/132871-beka-mak-makina-sanayi-ve-ticaret-as",
+    "https://tr.linkedin.com/company/bekamak",
+    "https://www.kariyer.net/firma-profil/bekamak-makina-sanayi-ve-ticaret-anonim-sirketi-49493-175588",
+    "https://www.makinaturkiye.com/en/bekamak/iletisim",
+    "https://en.industryarena.com/bekamak/imprint",
+    "https://www.bekamak.com/iletisim/",
+    "https://www.baykal.com.tr/",
+    "https://www.facebook.com/bekamaksaw/",
+    "https://yandex.com.tr/maps/org/beka_mak_makina/1021818334/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BEKA-MAK MAKİNA SANAYİ VE TİC. A. Ş. Japan",
+   "results": [
+    "https://www.bekamak.com/index/en",
+    "https://www.machinetools.com/en/companies/132871-beka-mak-makina-sanayi-ve-ticaret-as",
+    "https://www.youtube.com/watch?v=GP9L8tRJ6nM",
+    "https://www.bekamak.com/",
+    "https://tr.linkedin.com/company/bekamak",
+    "https://www.scribd.com/document/384606398/Beka-Mak-BMSY-320",
+    "http://thmachinetools.co.za/agencies/Bekamak",
+    "https://www.facebook.com/bekamaksaw/",
+    "https://www.directindustry.com/prod/beka-mak-24504.html",
+    "https://www.bekamakine.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "BEKA-MAK MAKİNA SANAYİ VE TİC. A. Ş. manufacturing customer case study",
+   "results": [
+    "https://www.elisaindustriq.com/resources/customer-stories",
+    "https://appliedmfg.com/case-studies/",
+    "https://www.fanuc.eu/eu-en/case-studies",
+    "https://www.bekamak.com/index/en",
+    "https://convergixautomation.com/case-studies",
+    "https://han-tek.com/case-studies/",
+    "https://www.hbkworld.com/en/knowledge/resource-center/case-studies",
+    "https://www.tcs.com/what-we-do/industries/manufacturing/case-study/bekaert-achieves-manufacturing-digitalization-with-data-lake-sol",
+    "https://mfr.edp-open.org/articles/mfreview/full_html/2014/01/mfreview140010/mfreview140010.html",
+    "https://www.bekamakine.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "BEKA-MAK MAKİNA SANAYİ VE TİC. A. Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/beka-mak-makina-sanayi-ve-tic-a-s",
+    "https://www.bekamak.com/index/en",
+    "https://www.linkedin.com/posts/bekamak_bekamak-cuttingtechnology-sawmachines-activity-7365654064157663232-Ahrh",
+    "https://www.hesse-maschinen.com/en/brands/detail/hesse-by-bekamak-33",
+    "https://tr.linkedin.com/company/bekamak",
+    "https://www.youtube.com/watch?v=GP9L8tRJ6nM",
+    "https://www.instagram.com/bekamak_saws/",
+    "https://www.makinaturkiye.com/en/bekamak/iletisim",
+    "https://www.kariyer.net/firma-profil/bekamak-makina-sanayi-ve-ticaret-anonim-sirketi-49493-175588",
+    "https://www.vendasta.com/blog/best-white-label-reseller-programs/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BEKA-MAK MAKİNA SANAYİ VE TİC. A. Ş. founded funding employees revenue",
+   "results": [
+    "https://www.linkedin.com/posts/bekamak_bekamak-cuttingtechnology-sawmachines-activity-7365654064157663232-Ahrh",
+    "https://www.bekamak.com/hakkimizda/en",
+    "https://www.hesse-maschinen.com/en/brands/detail/hesse-by-bekamak-33",
+    "https://growjo.com/company/Bekum_America_Corporation",
+    "https://www.youtube.com/watch?v=GP9L8tRJ6nM",
+    "https://tracxn.com/d/companies/beka/__sP8Y55XRwvQtSpfDV5Dlw5YJ2oE0Cc3bNIqWdwkQO-U",
+    "https://tr.linkedin.com/company/bekamak",
+    "https://www.facebook.com/bekamaksaw/",
+    "https://www.bekamak.com/satis-noktalari/en",
+    "https://www.zoominfo.com/c/bekamak/355750923"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com BEKA-MAK MAKİNA SANAYİ VE TİC. A. Ş.",
+   "results": [
+    "https://note.com/soundwitches/n/n6ec23df11a63?hl=en",
+    "https://note.com/tag/スプラトゥーンレイダース",
+    "https://note.com/tag/ブラッサム",
+    "https://note.com/nori9518/n/ndf27950b40c1",
+    "https://note.com/maru444/n/ndf43994599e2",
+    "https://note.com/tazawamasami03/n/n7b056538f2da",
+    "https://note.com/horibe_yasushi/n/ne2b2c82cb8fa"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com BEKA-MAK MAKİNA SANAYİ VE TİC. A. Ş.",
+   "results": [
+    "https://x.com/beka_mak",
+    "https://x.com/MiyayProses",
+    "https://jf.x.com/images/media-preview/2090531591437050155",
+    "https://x.com/bekacru",
+    "https://x.com/NACEMakine",
+    "https://x.com/BEKA_TURKIYE",
+    "https://x.com/kalemakinacom"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com BEKA-MAK MAKİNA SANAYİ VE TİC. A. Ş.",
+   "results": [
+    "https://tr.linkedin.com/company/bekamak",
+    "https://tr.linkedin.com/in/hasan-%C3%A7etiner-0a8346195",
+    "https://tr.linkedin.com/in/hasan-cetiner-948085154",
+    "https://www.linkedin.com/company/bekamaks-makine",
+    "https://tr.linkedin.com/in/m-berkan-alisino%C4%9Flu-89b174104",
+    "https://tr.linkedin.com/in/yunus-emre-kinaci-m-sc-785158233",
+    "https://tr.linkedin.com/company/bekamaks-makine",
+    "https://tr.linkedin.com/in/onur-pekince-844aa526a",
+    "https://www.linkedin.com/company/nuri%CC%87-k%C3%B6r%C3%BCstan-maki%CC%87na-metal-a-%C5%9F/",
+    "https://tr.linkedin.com/company/kesmak-makina-san-ve-tic-ltd-%C5%9Fti"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com BEKA-MAK MAKİNA SANAYİ VE TİC. A. Ş.",
+   "results": [
+    "https://www.facebook.com/bekamaksaw/",
+    "https://www.facebook.com/100057702810141/posts/we-thank-maj-commerce-bihac-bih-for-choosing-kaban-machinery/1803625453278885/",
+    "https://www.facebook.com/yalitimelektrik/?locale=tr_TR",
+    "https://www.facebook.com/61562686274324/videos/isitan-cnc-malafali-boru-b%C3%BCkme-makinalari-motorlu-ve-hidrolik-32-lik-nc-38-51-65/903481798464349/",
+    "https://www.facebook.com/groups/2815245385433165/",
+    "https://www.facebook.com/HASMTL/",
+    "https://www.facebook.com/groups/818137724864653/",
+    "https://www.facebook.com/100063740013169/videos/amada-abkant-fiessler-akas-uygulama/646214333418610/",
+    "https://www.facebook.com/groups/1762205064056543/",
+    "https://www.facebook.com/bekamaksmakine/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "BEKA-MAK MAKİNA SANAYİ VE TİC. A. Ş. note 社長",
+   "results": [
+    "https://www.scribd.com/document/384606398/Beka-Mak-BMSY-320",
+    "https://www.plantautomation-technology.com/suppliers/beka-mak-makina-industry-trade",
+    "https://www.machinetools.com/en/companies/132871-beka-mak-makina-sanayi-ve-ticaret-as",
+    "https://www.bekamak.com/index/en",
+    "https://www.youtube.com/watch?v=GP9L8tRJ6nM",
+    "https://lenox.bg/images/pdf/BMSY-360CDGH-instruction-manual.pdf",
+    "https://www.facebook.com/bekamaksaw/",
+    "https://www.maktekfuari.com/brand/beka-mak-makina-sanayi-ve-tic-a-s",
+    "https://tr.linkedin.com/company/bekamak",
+    "https://www.bekamakine.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "BEKA-MAK MAKİNA SANAYİ VE TİC. A. Ş. X 投稿",
+   "results": [
+    "https://www.bekamak.com/index/en",
+    "https://www.youtube.com/watch?v=k6YkYk3bwJQ",
+    "https://www.machinetools.com/en/companies/132871-beka-mak-makina-sanayi-ve-ticaret-as",
+    "https://www.bekamak.com/images/ekatalog_diger_diller/bekamak-catalog-2025.pdf",
+    "https://www.youtube.com/watch?v=GP9L8tRJ6nM",
+    "https://beka.ch/en/pourquoi-beka",
+    "https://www.makinaturkiye.com/en/bekamak/iletisim",
+    "https://www.bekamakine.com/",
+    "https://www.bekainc.com/index.php?option=com_content&task=view&id=5&itemid=32",
+    "https://www.bekamak.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）"
+ }
+}

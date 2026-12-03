@@ -3324,6 +3324,12 @@
 - 「Carbon Fly is a company that develops and produces carbon nanotubes (CNTs) for various industries. The company engages in the growth of CNTs with controlled diameter and length, providing products in forms such as powders, films, and cables. Carbon Fly's technology utilizes carbon dioxide as a raw m」（https://www.cbinsights.com/company/chasm-advanced-materials/customers）
 - 「/ -- CHASM Advanced Materials, Inc. (CHASM) announced today the signing by Ingevity Corporation (NYSE:」（https://www.chasmtek.com/blog/chasm-and-ingevity-expand-partnership-2025）
 
+## Norsk Titanium（https://www.norsktitanium.com/）
+- 「』【世界情勢理解】【英語スピーチ】 リスニング 日本語字幕」（https://www.youtube.com/watch?v=JNGXVQsjTwA）
+- 「主な調達先は日本、カザフスタン、サウジアラビアである」（https://www.gminsights.com/ja/industry-analysis/aerospace-titanium-market）
+- 「最後の国内スポンジチタン工場は2024年に閉鎖され、稼働を停止したクロール法の拠点が2カ所残るため、買い手は日本、カザフスタン、サウジアラビアからのスポンジチタンに依存している」（https://www.gminsights.com/ja/industry-analysis/aerospace-titanium-market）
+- 「同社の完全子会社であるTitanium Metals Corporationはスポンジ、インゴット、ミル製品を手掛け、親会社は精密鋳造品と鍛造品を加えている」（https://www.gminsights.com/ja/industry-analysis/aerospace-titanium-market）
+
 ## Twikit（https://www.twikit.com/）
 - 「今回の東京都知事選、相変わらず日本のメディアは腐ってた」（https://note.com/diy_smile/n/n52aec5eba567）
 - 「個人献金は2ヶ月で岸田総理を超え日本一の2億円」（https://note.com/diy_smile/n/n52aec5eba567）
@@ -3340,6 +3346,9 @@
 
 ## Nano-C（https://nano-c.com/）
 - 「Nagoya, Japan」（https://pitchbook.com/profiles/company/56447-02）
+
+## Smooth Robotics（https://smooth-robotics.com/）
+- 「【LIVE】浅間山ライブカメラ 24時間｜群馬県嬬恋村 標高1,444m｜Mt. Asama Live Cam, Japan」（https://www.youtube.com/watch?v=KZ6G7VBvt88）
 
 ## AFPT（https://www.afpt.de/）
 - 「AFP Certification | Japan Assosiation for Financial Planners」（https://www.jafp.or.jp/eng/certifications/afp_cert/）
@@ -3513,6 +3522,11 @@
 ## FOLLOW-ME! Technology GmbH（https://www.follow-me-tech.com）
 - 「FOLLOW-ME! Techology GmbH was founded in 2007. This has since become the FOLLOW-ME! Technology Group with 6 subsidiaries worldwide, four in Asia (China, Korea, Japan, Asia Pacific), in North America and in Italy. The head office is located in Munich, Germany.」（https://www.follow-me-tech.com/company/）
 
+## Global Advanced Metals USA, Inc.（https://www.globaladvancedmetals.com）
+- 「GAM recovers tantalum from Western Australian lithium operations and processes it through to engineered powders and metals in the United States and Japan.」（https://globaladvancedmetals.com/）
+- 「GAM recovers various high performance critical minerals from Western Australian lithium operations and processes it through to engineered powders and metals in the United States and Japan.」（https://globaladvancedmetals.com/）
+- 「GAM develops its powder and metallurgy processes in its own R&D facilities in the United States and Japan, always working with customers to meet their specifications.」（https://globaladvancedmetals.com/）
+
 ## Speedluma (Shanghai)Technology Co., Ltd（https://www.speedluma.com）
 - 「Japan, Thailand」（https://www.go4worldbusiness.com/find?searchText=speedluma+(shanghai)technology+co.,+ltd）
 - 「Looking for suppliers from : Japan, Thailand」（https://www.go4worldbusiness.com/find?searchText=speedluma+(shanghai)technology+co.,+ltd）
@@ -3621,6 +3635,11 @@
 - 「沃尔德携多款刀具产品与加工技术方案亮相本次展会，依托这一亚洲机床行业重要平台，与日本及周边区域客户面对面交流，」（https://www.worldiatools.com/news/company-news-981.html）
 - 「One of the first 25 companies listed on the SSE STAR Market in 2019.」（https://www.worldia-tools.com/）
 
+## BLUM NOVOTEST GMBH（https://www.blum-novotest.com/）
+- 「Tokyo, Japan」（https://www.blum-novotest.com/jp/aktuelles/messen-events/）
+- 「Very fast market entry in Japan thanks to consistent investments and sophisticated quality management」（https://www.blum-novotest.com/jp/solutions/mould-making/）
+- 「Non-contact laser measurement systems at Sodick Co., Ltd. (Japan)」（https://www.blum-novotest.com/jp/solutions/other-areas-of-application/）
+
 ## CASTEK Mechatron Ind. Co., Ltd.（https://www.castek-edmdrill.com/）
 - 「With stable discharge control and consistent performance, the machines deliver reliable drilling accuracy and are exported to Germany, France, the United States, Mexico, Japan, China, Turkey, and India.」（https://www.castek-edmdrill.com/about）
 
@@ -3712,6 +3731,15 @@
 
 ## LZK CNC MACHINE TOOL(ANHUI) MANUFACTURING CO.,LTD.（https://www.lzkchina.com/）
 - 「North America, South America, Europe, Southeast Asia/ Mideast, Africa, East Asia(Japan/ South Korea), Australia, Domestic, South Asia」（https://shearing-machine.en.made-in-china.com/company-LZK-CNC-Machine-Tool-Anhui-Manufacturing-Co-Ltd-.html）
+
+## MST Corporation（https://time-time.net/）
+- 「Current local time in Tokyo, Japan」（https://time-time.net/time/tokyo-japan.php）
+- 「日本で初めてとなるSIMS IMS-4f（カメカ）を導入」（https://www.mst.or.jp/about/history/）
+- 「JST/日本標準時とMST/米国山岳部標準時の変換と時差の計算 - 時差計算ドットコム」（https://www.jisakeisan.com/?t1=jst&t2=mst）
+
+## OSG TURKEY KESİCİ TAKIMLAR SAN. İÇ VE DIŞ TİC.A.Ş（）
+- 「Aichi, Japan-based OSG Corporation is the world’s largest manufacturer of round cutting tools. Established in 1938, OSG has a longstanding reputation as a total solution cutting tool provider throughout the manufacturing industry.」（https://www.maktekfuari.com/en/katilimci-listesi/osg-turkey-kesici-takimlar-san-ic-ve-dis-ticas-126693-2991）
+- 「Aichi, Japan-based OSG Corporation is the world’s largest manufacturer of round cutting tools. Established in 1938, OSG has a longstanding reputation as a total solution cutting tool provider throughout the manufacturing industry.」（https://www.maktekfuari.com/en/brand/osg-turkey-kesici-takimlar-san-ic-ve-dis-ticas）
 
 ## PASS（https://pass.securly.com/）
 - 「Web販売サービスでは、日本円で決済されます」（https://japanrailpass.net/purchase/price/）

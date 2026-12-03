@@ -92,38 +92,40 @@
 ## 複数の情報源を突き合わせる三角測量（トライアンギュレーション）（triangulation multiple sources research）
 - 文脈：突き合わせ
 - 手順・やり方：
-  - 「方法論のセクションでそう述べることは、あなたがその違いを理解していることを示します」（https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research）
-  - 「もしタイプの選択に迷っているなら、関連する「データ対方法論の三角測量」の記事で、どの軸をいつ変化させるべきかを解説しています」（https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research）
-  - 「・業務改革におけるステークホルダーを、役職だけでなく「業務・知識・影響・決裁」の観点から特定する方法」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
-  - 「・関係者の関心・影響力・協力度・必要情報に応じて、調査・合意形成の方法を変える方法」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
-  - 「・ヒアリング、現場観察、資料、システムログを組み合わせて調査計画を作る実務手順」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
-  - 「例えば、EC責任者に「受注確認はどのような仕事か」と尋ねると、公式手順や管理指標を説明してもらえる」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
-  - 「③ 実際に業務を遂行する人：例外処理、暗黙知、手戻りや実際の操作手順を知る担当者」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
-  - 「所属、業務役割、関心事項、影響範囲、参加方法を整理する」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
-  - 「・調査計画表：何を、誰に、いつ、どの方法で確認するか」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
-  - 「4．ステークホルダー分析の進め方」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
-  - 「【ステップ1】改革目的・対象範囲・成功指標を確認する」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
-  - 「【ステップ2】対象の業務を端から端まで仮分解する」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
-  - 「【ステップ3】各工程の実行者・管理者・連携先を挙げる」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
-  - 「組織図、役割分担表、手順書、会議体、業務システムの管理部門から候補者を抽出する」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
-  - 「【ステップ4】役割・関心・必要情報・影響を整理する」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
+  - 「以下では、4つのタイプが実際にどのようなものであるか、三角測量によって得られるものと得られないもの、情報源が対立したときの対処法、そして過剰な主張をせずに方法論のセクションに記述する方法を解説します」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「三角測量とは、複数の視点から現象を検討する手法であり、結論が単一の情報源、単一の方法、単一の分析者、あるいは単一の理論のみに依存しないようにするものです」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「いかなる単一の証拠収集方法にも特有の盲点があり、それらの盲点はランダムに発生するものではありません」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「方法論の三角測量 (Methodological triangulation)」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「この区別については、関連する「データ対方法論の三角測量」の記事で詳しく解説しています」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「三角測量は通常、妥当性を高めるためのもの（同じことを2つの方法で検証し、答えが一致すればより確信を持てる）として喧伝されます」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「は、異なる方法が現象の異なる側面を明らかにするため、その目的は検証ではなく、より全体的な像を描くことにあるとします」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「異なる方法は、」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「他の方法を使用することでは明らかにできない現象の側面を明らかにする」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「方法論のセクションでそう述べることは、あなたがその違いを理解していることを示します」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「そうではなく、それぞれの方法がどのような位置づけで観察していたのかを問いかけてください」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「ここでの異議は、検証としての三角測量が、複数の方法が収束する「単一の客観的現実」を前提としている点にあります」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「1回はデータ収集方法において、もう1回は信頼性を高めるためのテクニックとしてです」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「優れた方法論の段落に含まれるべき内容：どのタイプを使用し、なぜそのタイプなのか、具体的に何を変化させたのか、分析のどの段階で情報源を比較したのか、意見が対立したときにどう対処したのか、そしてその結果として何を主張しているのか」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「もしタイプの選択に迷っているなら、関連する「データ対方法論の三角測量」の記事で、どの軸をいつ変化させるべきかを解説しています」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
 - 突き合わせ・推定：
-  - 「Jenniは、すべての主張がデータに裏付けられているかどうか、下書き、引用、検証をサポートします」（https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research）
-  - 「もし2つ目の情報源も同じ盲点を共有しているなら、それは三角測量ではなく、単に音量を大きくしただけにすぎません」（https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research）
-  - 「各概念の詳細はこれから説明するわけだが、ざっくりと、仮説生成型の...」（https://clitama.human-relation.net/triangulation/）
-  - 「研究者は、三角測量を用いることで、単一の方法やデータソースに存在する欠点や偏りを減らそうとする」（https://mindthegraph.com/blog/ja/%E7%A0%94%E7%A9%B6%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%B8%89%E8%A7%92%E6%B8%AC%E9%87%8F%E3%81%A8%E3%81%AF%E4%BD%95%E3%81%8B%EF%BC%9F/）
-  - 「結果を相互検証し、パターンや矛盾を発見し、研究テーマをより包括的に把握するために三角法を用いることもある」（https://mindthegraph.com/blog/ja/%E7%A0%94%E7%A9%B6%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%B8%89%E8%A7%92%E6%B8%AC%E9%87%8F%E3%81%A8%E3%81%AF%E4%BD%95%E3%81%8B%EF%BC%9F/）
-  - 「研究結果の全体的な強度と信頼性は、多くの異なるタイプの三角測量によって強化され、それぞれに特定の利点がある」（https://mindthegraph.com/blog/ja/%E7%A0%94%E7%A9%B6%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%B8%89%E8%A7%92%E6%B8%AC%E9%87%8F%E3%81%A8%E3%81%AF%E4%BD%95%E3%81%8B%EF%BC%9F/）
-  - 「以下は、研究で用いられる典型的な三角測量のテクニックである：」（https://mindthegraph.com/blog/ja/%E7%A0%94%E7%A9%B6%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%B8%89%E8%A7%92%E6%B8%AC%E9%87%8F%E3%81%A8%E3%81%AF%E4%BD%95%E3%81%8B%EF%BC%9F/）
-  - 「この種の三角測量は、研究テーマに関する洞察を得るために、様々な情報源やデータタイプを用いる」（https://mindthegraph.com/blog/ja/%E7%A0%94%E7%A9%B6%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%B8%89%E8%A7%92%E6%B8%AC%E9%87%8F%E3%81%A8%E3%81%AF%E4%BD%95%E3%81%8B%EF%BC%9F/）
-  - 「研究結果を裏付け、検証するために、研究者はインタビュー、調査、観察、既存の記録など、様々な方法を用いてデータを収集する」（https://mindthegraph.com/blog/ja/%E7%A0%94%E7%A9%B6%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%B8%89%E8%A7%92%E6%B8%AC%E9%87%8F%E3%81%A8%E3%81%AF%E4%BD%95%E3%81%8B%EF%BC%9F/）
-  - 「リサーチクエスチョンを調査するために、異なる手法やアプローチを利用することは、方法論的三角測量（methodological triangulation）として知られている」（https://mindthegraph.com/blog/ja/%E7%A0%94%E7%A9%B6%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%B8%89%E8%A7%92%E6%B8%AC%E9%87%8F%E3%81%A8%E3%81%AF%E4%BD%95%E3%81%8B%EF%BC%9F/）
-  - 「・論点・未確認事項一覧：情報不足や矛盾がどこにあるか、追加確認が必要かを残す」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
-  - 「これらを一つの表に無理に詰め込むと、担当者の変更とデータ取得状況、仮説の検証状態などが追いにくくなる」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
-  - 「異なる方法で得た情報を突き合わせることを、ここでは三角測量という」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
-  - 「例えば「管理者は処理を3分と認識」「現場では決済エラー時に15分かかる」「ログには手動確認の時間が残らない」という違いがあった場合、それを矛盾のまま捨てない」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
-  - 「調査論点・仮説を整理する：工数、手戻り、例外、権限、システム連携などに分解する」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
+  - 「質的研究においてなぜ三角測量（トライアンギュレーション）を用いるのか？」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「三角測量（トライアンギュレーション）は測量法にその名を由来しています」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「その緊張感こそが三角測量において最も興味深い部分であり、ほぼすべてのガイドブックが省略している点です」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「以下では、4つのタイプが実際にどのようなものであるか、三角測量によって得られるものと得られないもの、情報源が対立したときの対処法、そして過剰な主張をせずに方法論のセクションに記述する方法を解説します」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「Jenniは、すべての主張がデータに裏付けられているかどうか、下書き、引用、検証をサポートします」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「三角測量（トライアンギュレーション）とは？」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「三角測量とは、複数の視点から現象を検討する手法であり、結論が単一の情報源、単一の方法、単一の分析者、あるいは単一の理論のみに依存しないようにするものです」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「デンジンによる4つの三角測量のタイプ」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「データの三角測量 (Data triangulation)」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「調査者の三角測量 (Investigator triangulation)」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「理論の三角測量 (Theory triangulation)」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「方法論の三角測量 (Methodological triangulation)」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「この区別については、関連する「データ対方法論の三角測量」の記事で詳しく解説しています」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「環境の三角測量 (environmental triangulation)」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「もし2つ目の情報源も同じ盲点を共有しているなら、それは三角測量ではなく、単に音量を大きくしただけにすぎません」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
 - 一次情報の探し方：
+  - 「三角測量によって結果の妥当性が確立されたと書く場合、あなたは「確認」としての解釈を採用したことになり、構成主義の試験官から「検証されるべき単一の固定された説明が存在するという前提」を擁護するよう求められるかもしれません」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「PDF (2.2 MB)」（https://pmc.ncbi.nlm.nih.gov/articles/PMC9714985/）
   - 「統計的な一般化とは、サンプルから母集団全体の結論を導き出すことを指します」（https://ballparkhq.com/ja/%E3%83%AA%E3%82%B5%E3%83%BC%E3%83%81-%E7%94%A8%E8%AA%9E%E9%9B%86/%E6%B1%8E%E7%94%A8%E6%80%A7）
   - 「疫学や統計学では，因果関」（https://www.jstage.jst.go.jp/article/tmjutmed/35/1/35_19/_pdf）
   - 「疫学や統計学では因果関係を立証するための方」（https://www.jstage.jst.go.jp/article/tmjutmed/35/1/35_19/_pdf）
@@ -137,9 +139,10 @@
   - 「最も感度の高いセンサーが１つでも反応したら、それに従う」のが統計的・論理的な最適解」（https://note.com/tomohiko_naba/n/n45c8146428ce）
   - 「」で平均化・相殺し、機械学習の理論に基づいて統計的な信頼性を飛躍的に向上させるアプローチです」（https://note.com/tomohiko_naba/n/n45c8146428ce）
   - 「最新の一次情報を持つ「人間の専門家」にも相談」（https://note.com/tomohiko_naba/n/n45c8146428ce）
-  - 「1990年代に統計学者レオ・ブライマン（Leo Breiman）が提唱したバギング（Bagging）が祖先的概念です」（https://note.com/tomohiko_naba/n/n45c8146428ce）
-  - 「最もシンプルな実装は多数決（Majority Voting / メジャリティ・ボーティング）で、３つのAIに同じ質問を投げ、多数派の判断を採用します」（https://note.com/tomohiko_naba/n/n45c8146428ce）
 - 失敗・落とし穴：
+  - 「多くの学生は、意見の不一致（対立）を「失敗」と捉えがちです」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「しかしそれは失敗ではなく、適切に対処するための認められた語彙が存在します」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「Moreover, each class of data generated -interviews, questionnaires, observation and physical evidence- is potentially biased and its specificity may be threatened. Ideally, data should converge,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC9714985/）
   - 「逆に不一致が生じた場合は、調査の失敗というよりも、結果が適用できる「境界線」が明らかになったと捉えることができます」（https://ballparkhq.com/ja/%E3%83%AA%E3%82%B5%E3%83%BC%E3%83%81-%E7%94%A8%E8%AA%9E%E9%9B%86/%E6%B1%8E%E7%94%A8%E6%80%A7）
   - 「I've been using Scribbr for years now and I know it's a service that won't disappoint. It does a good job spotting mistakes”」（https://www.scribbr.com/methodology/triangulation/）
   - 「おいてデータは交絡等によるバイアスの影響を受けるた」（https://www.jstage.jst.go.jp/article/tmjutmed/35/1/35_19/_pdf）
@@ -152,10 +155,11 @@
   - 「複数のアプローチの長所と短所，特にバイアスの原」（https://www.jstage.jst.go.jp/article/tmjutmed/35/1/35_19/_pdf）
   - 「Ａ． 少なくとも 2 つ，理想的にはそれ以上，潜在的なバイアスの主な原因が異なり，関連性のない異なるア」（https://www.jstage.jst.go.jp/article/tmjutmed/35/1/35_19/_pdf）
   - 「Ｄ．各アプローチにおいて，研究結果を比較する際に，主要なバイアスの原因が明確に示されている」（https://www.jstage.jst.go.jp/article/tmjutmed/35/1/35_19/_pdf）
-  - 「Ｅ． 各アプローチにおいて，潜在的なバイアスの主要なすべての要因は，予想される影響の方向が明示され」（https://www.jstage.jst.go.jp/article/tmjutmed/35/1/35_19/_pdf）
-  - 「ている，理想的には，比較する一連の研究のアプローチにおいて，潜在的なバイアスの方向が正反対で」（https://www.jstage.jst.go.jp/article/tmjutmed/35/1/35_19/_pdf）
-  - 「Ｆ． 少なくとも 2 つ，理想的にはそれ以上，潜在的なバイアスの主な原因が異なり，関連性のない異なるア」（https://www.jstage.jst.go.jp/article/tmjutmed/35/1/35_19/_pdf）
 - 実例：
+  - 「どちらの立場を主張するかによって結果が異なります」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「三角測量によって結果の妥当性が確立されたと書く場合、あなたは「確認」としての解釈を採用したことになり、構成主義の試験官から「検証されるべき単一の固定された説明が存在するという前提」を擁護するよう求められるかもしれません」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「優れた方法論の段落に含まれるべき内容：どのタイプを使用し、なぜそのタイプなのか、具体的に何を変化させたのか、分析のどの段階で情報源を比較したのか、意見が対立したときにどう対処したのか、そしてその結果として何を主張しているのか」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「一方で「調査結果を三角測量した」という曖昧な記述は検証不可能であり、審査員はそのような曖昧な表現を単なる飾り（装飾）として受け取ります」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
   - 「一方で「調査結果を三角測量した」という曖昧な記述は検証不可能であり、審査員はそのような曖昧な表現を単なる飾り（装飾）として受け取ります」（https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research）
   - 「一般化可能性とは、研究結果が実際に調査された対象者、条件、期間を越えてどの程度適用できるかを意味します」（https://ballparkhq.com/ja/%E3%83%AA%E3%82%B5%E3%83%BC%E3%83%81-%E7%94%A8%E8%AA%9E%E9%9B%86/%E6%B1%8E%E7%94%A8%E6%80%A7）
   - 「ある調査の中で説得力がある結果であっても、別の場面では不確かになることがあります」（https://ballparkhq.com/ja/%E3%83%AA%E3%82%B5%E3%83%BC%E3%83%81-%E7%94%A8%E8%AA%9E%E9%9B%86/%E6%B1%8E%E7%94%A8%E6%80%A7）
@@ -167,10 +171,6 @@
   - 「例えばEC担当者からは実作業と例外、物流担当者からは出荷連携、IT担当からはログや制約を把握する」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
   - 「例えば「受注確認1件12分」は仮定値として置き、操作観察・作業時間記録・注文データなどで測定し、測定対象や平均の定義をそろえる」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
   - 「例えば「管理者は処理を3分と認識」「現場では決済エラー時に15分かかる」「ログには手動確認の時間が残らない」という違いがあった場合、それを矛盾のまま捨てない」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
-  - 「調査目的と意思決定との関係を明文化する：調べた結果、どの改革判断につながるかを書く」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
-  - 「対象期間・サンプル条件を決める：平日／休日、通常／繁忙期、チャネル、例外ケースを考慮する」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
-  - 「実施日程・調査担当・レビューを決める：誰がいつ質問し、誰が結果を確認するか設定する」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
-  - 「Q-01：受注確認の作業工程／通常注文と例外注文の処理差／EC運用担当・業務ログ／インタビュー＋作業観察／第1週／結果はAs-Is工程一覧へ反映／ステータス：未実施」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
 - 検索結果の抜粋：
   - 「【わかりやすく】トライアンギュレーションとは？～具体例も交えて～ ... — Jan 14, 2024 · この情報を文脈のなかで見るために、現場を越えて他の分析レベルで見る必要がある。 企業の水準でいえば、人員削減が他の職場ではなされており、もっと広い社会の文脈で見れば、失業の問題はたしかに重要な要素なのである。」（https://clitama.human-relation.net/triangulation/）
   - 「Triangulation in Research: Definition, Types, Examples, and StepsTriangulation in Research: The 4 Types — CASRAI(PDF) The Role of Triangulation in Qualitative Research ...Triangulation: Enhancing Research Validity Through ...(PDF) Triangulation in ResearchTriangulation in Research | Guide, Types, Examples - Scribbr — See full list on researchmethod.net 1. Data Triangulation This type involves usin」（https://researchmethod.net/triangulation/）
@@ -334,7 +334,7 @@
   - 「Real‑World Example: Turning a Vague Posting into a Winning Application」（https://www.resumly.ai/blog/how-to-read-between-the-lines-of-job-postings）
   - 「Insert concrete examples—e.g., “Led a cross‑functional team of 5 to deliver project X two weeks ahead of schedule.”」（https://www.resumly.ai/blog/how-to-read-between-the-lines-of-job-postings）
   - 「Add at least one quantified soft‑skill example.」（https://www.resumly.ai/blog/how-to-read-between-the-lines-of-job-postings）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ26頁・検索12回）
 
 ## 統計（e-Stat・工業統計・経済センサス）の読み方と時系列の作り方（how to use Japanese government statistics time series）
 - 文脈：統計
@@ -2983,6 +2983,7 @@
 ## 出どころと取り方を分ける証拠の記録（Altss OSINT 検証基準・ICD 203）（OSINT evidence provenance origin vs collection method ICD 203 likelihood language）
 - 文脈：突き合わせ
 - 手順・やり方：
+  - 「Where likelihood addresses what’s expected to happen, confidence addresses how solid the analytical basis is for expecting it. Defense intelligence defines three levels, each evaluated across four dimensions: the quality and corroboration of sources, the number and weight of assumptions, the strength of analytical inferences and methods, and the extent of intelligence gaps (JP 2-0 2022).」（https://pangearesearch.substack.com/p/analytic-tradecraft-standard-2-uncertainty）
   - 「How an OSINT Investigation Actually Works: Method, Limits, and What a Firm Adds Beyond the Tools」（https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds）
   - 「Open-source work is mostly discipline rather than access. The tools return results; the method is what turns a result into something a board can act on, and what it can never turn into anything at all.」（https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds）
   - 「how to verify a U.S. company before you sign」（https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds）
@@ -2997,7 +2998,6 @@
   - 「Explore Data Methodology」（https://altss.com/how-we-collect）
   - 「Data provenance is the record of where a piece of data came from and how it was produced: the source artefacts, the activities that generated or changed it, the people or systems responsible, and when each step happened.」（https://altss.com/taxonomy/data-and-evidence）
   - 「Triangulation is the practice of checking a claim against two or more sources, methods or kinds of evidence that are independent of one another, so that their agreement cannot be explained by a shared origin or a shared error.」（https://altss.com/taxonomy/data-and-evidence）
-  - 「A confidence score is a stated measure, numeric or ordinal, of how strongly the available evidence supports a claim, a match or a judgment; its meaning is set by the method that produces it.」（https://altss.com/taxonomy/data-and-evidence）
 - 突き合わせ・推定：
   - 「Triangulation (Source Triangulation)」（https://altss.com/taxonomy/data-and-evidence）
   - 「Triangulation is the practice of checking a claim against two or more sources, methods or kinds of evidence that are independent of one another, so that their agreement cannot be explained by a shared origin or a shared error.」（https://altss.com/taxonomy/data-and-evidence）
@@ -3031,6 +3031,7 @@
   - 「checked against the cited primary sources on」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
   - 「In the Protocol's terms, gaining possession of online information through a screenshot, a conversion to PDF, a download or another form of capture.」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
 - 失敗・落とし穴：
+  - 「Cognitive Biases in Uncertainty Estimation」（https://pangearesearch.substack.com/p/analytic-tradecraft-standard-2-uncertainty）
   - 「objectivity, bias, politicization, or other issues in Standards application in analytic producti;.」（https://www.bmbs.org/salamanca/readings/ODNI_ICDs_203-206-208.pdf）
   - 「practical mechanisms that reveal and mitigate bias. Analysts should be alert to influence by」（https://www.bmbs.org/salamanca/readings/ODNI_ICDs_203-206-208.pdf）
   - 「well as source access, validation, motivation, possible bias, or expertise. Source summary」（https://www.bmbs.org/salamanca/readings/ODNI_ICDs_203-206-208.pdf）
@@ -3045,8 +3046,9 @@
   - 「— the operational, anti-bias, and tradecraft rules that govern every Fortune Favors the Prepared analytical product.」（https://fortunefavorstheprepared.com/analytical-tradecraft/）
   - 「このことは、国防総省全体における分析成果物の客観性、バイアス、政治化、その他の課題に対するアプローチに一貫性がないリスクを増大させる」（https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html）
   - 「分析者は、バイアスを明らかにし、軽減する推論技術や実践的なメカニズムを用いなければならない」（https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html）
-  - 「4. The Standards also promote a common ethic for achieving analytic rigor and excellence, and for personal integrity in analytic practice. Adherence to IC Analytic Standards is safeguarded by the ODNI Analytic Ombuds, who addresses concerns regarding lack of objectivity, bias, politicization, or other issues in Standards application in analytic products.」（https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html）
 - 実例：
+  - 「” as examples (CIA Directorate of Intelligence 1995). A sentence like “reporting may suggest that the adversary is probably considering an escalatory response” contains three layers of hedging: “」（https://pangearesearch.substack.com/p/analytic-tradecraft-standard-2-uncertainty）
+  - 「There’s also a subtler problem with sourcing language that masquerades as analytical judgment. CIA guidance flags formulations where an analyst’s estimative judgment is confused with a source’s opinion. The example: “」（https://pangearesearch.substack.com/p/analytic-tradecraft-standard-2-uncertainty）
   - 「Three Examples of an OSINT Investigation」（https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds）
   - 「The method is easier to see applied. The three examples below are illustrations of the kind of question open sources can and cannot answer. They are not client matters.」（https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds）
   - 「Which companies, investors and people matter to your work? Check the scope, fields and depth for your use case.」（https://altss.com/how-we-collect）
@@ -3060,8 +3062,6 @@
   - 「Example 3: circular reporting.」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
   - 「Example 4: an attribute no usable source states.」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
   - 「Example 5: separating information from judgment.」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
-  - 「Information: "The June 2026 minutes of Example University Endowment's investment committee record approval of a revised policy portfolio with a 5% private credit target." (OFFICIAL_INSTITUTIONAL, OBSERVED.)」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
-  - 「Example 6: one press release, two origins.」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
 
 ## 公的記録で会社を裏取りする（商業登記・判決・官報）（public records corporate verification Japan registry court kanpo）
 - 文脈：一次の探し方
@@ -14492,22 +14492,29 @@
 ## 名寄せ・照合の正解表を独立の出どころで作る実務（今の結果を下書きにしない・抜き取りの大きさとまとまりの偏り）（entity resolution ground truth independent source benchmark bias evaluation）
 - 文脈：検証
 - 手順・やり方：
-  - 「This paper introduces a novel evaluation methodology for entity resolution algorithms. It is motivated」（https://arxiv.org/pdf/2210.01230）
-  - 「using an entity resolution algorithm. We provide a data collection methodology and tailored performance」（https://arxiv.org/pdf/2210.01230）
-  - 「performance. In the case of PatentsView’s disambiguation, no principled evaluation methodology is avail-」（https://arxiv.org/pdf/2210.01230）
-  - 「able to measure performance, to inform users of the reliability of the data, and to support methodological」（https://arxiv.org/pdf/2210.01230）
-  - 「porting methodological research to improve disambiguation algorithms. We propose novel evaluation method-」（https://arxiv.org/pdf/2210.01230）
-  - 「datasets, with nearly perfect precision and recall reported in the latest methodological report (Monath et al.,」（https://arxiv.org/pdf/2210.01230）
-  - 「There are two main uses for accurate and statistically rigorous evaluation methodology.」（https://arxiv.org/pdf/2210.01230）
-  - 「biguation methodology. This requires choosing between alternative methods and evaluating the results of」（https://arxiv.org/pdf/2210.01230）
-  - 「methodological experiments. Without sound evaluation methodology, decisions regarding the disambigua-」（https://arxiv.org/pdf/2210.01230）
-  - 「disambiguation methodology for evaluation, the proposed estimators, and our simulation study that we use」（https://arxiv.org/pdf/2210.01230）
-  - 「2 Data and Methodology」（https://arxiv.org/pdf/2210.01230）
-  - 「In this section, we introduce the benchmark datasets used at PatentsView, our hand-disambiguation method-」（https://arxiv.org/pdf/2210.01230）
-  - 「ology, our proposed performance metric estimators, and the simulation framework that we use to compare」（https://arxiv.org/pdf/2210.01230）
-  - 「2.2 Hand-Disambiguation Methodology」（https://arxiv.org/pdf/2210.01230）
-  - 「Note that our data collection methodology is biased toward PantentsView’s current disambiguation.」（https://arxiv.org/pdf/2210.01230）
+  - 「formation on how to evaluate the performance. To answer the ques-」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「the closure of such a result set could easily be created, this step」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「consist of multiple steps [44]. Measuring the performance between」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「these steps, as supported by Frost, can provide useful insights for」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「typically consists of the following steps:」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「duplicates [9, 18]. Typically, this step produces a final similarity」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「heterogeneity of datasets are a crucial step towards finding repre-」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「framework [13] and provides 46 datasets, 20 matching solutions」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「Some data matching execution frameworks also work as (par-」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「frameworks or do not use a framework at all. A newer approach to」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「et al. developed a method for this estimation [33].」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「provides a framework for aggregating soft KPIs and quality metrics」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「To achieve this, Snowman optimizes every step of the evaluation」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「and Snowman a significant step in the direction of a standardized」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「ing Record Linkage Methods . Technical Report wp-grlc-2012-01. German Record」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
 - 突き合わせ・推定：
+  - 「so that they can estimate the performance of different matching」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「the performance estimated in this way is only meaningful if both」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「dataset is unknown, these numbers have to be estimated. Heise」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「metrics and evaluation strategies that try to estimate matching」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「Chaudhuri et al. [7] can estimate the quality of the whole match-」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「viations from the majority votes can be used to estimate the」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「the ability to aggregate metrics. For example, to estimate costs, the」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
   - 「is to obtain estimates that are representative of performance on the full data, for which no ground truth」（https://arxiv.org/pdf/2210.01230）
   - 「tative performance estimates (Fuller, 2011).」（https://arxiv.org/pdf/2210.01230）
   - 「Figure 1: Distribution of precision estimates versus the true precision of 52% (shown as a dotted vertical」（https://arxiv.org/pdf/2210.01230）
@@ -14516,14 +14523,23 @@
   - 「In panel A of ﬁgure 1, we see the distribution of precision estimates versus the true precision of 52%」（https://arxiv.org/pdf/2210.01230）
   - 「shown as a dotted vertical line. Precision estimates are usually very close to 100% and always higher than」（https://arxiv.org/pdf/2210.01230）
   - 「benchmark datasets. In our simulation studies (see Figure 3 for instance), naive precision estimates are」（https://arxiv.org/pdf/2210.01230）
-  - 「estimate precision and recall from sampled record pairs. Other approaches to the estimation of performance」（https://arxiv.org/pdf/2210.01230）
-  - 「metrics are model based, where estimated precision and recall can be obtained from predicted match prob-」（https://arxiv.org/pdf/2210.01230）
-  - 「2. It can easily be generalized to estimate other clustering metrics, such as cluster precision, cluster recall,」（https://arxiv.org/pdf/2210.01230）
-  - 「provide estimates for precision or recall (McVeigh et al., 2019), or provided solutions tailored to very speciﬁc」（https://arxiv.org/pdf/2210.01230）
-  - 「provide cost-eﬀective estimates for any disambiguation algorithm.」（https://arxiv.org/pdf/2210.01230）
-  - 「to validate the performance of our estimators. Section 3 then presents our performance estimates and results」（https://arxiv.org/pdf/2210.01230）
-  - 「estimates based on this data might therefore be slightly optimistic, which should be acknowledged when」（https://arxiv.org/pdf/2210.01230）
+- 一次情報の探し方：
+  - 「with traditional profiling metrics and three new metrics for mea-」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「solely on profiling benchmark datasets and grouped 21 benchmarks」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「according to five profiling metrics, namely schema complexity, tex-」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「profiling metrics allow for better comparability of quality metrics」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「sidered. Moreover, profiling metrics that measure the difficulty or」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「Frost supports a wide range of profiling metrics for measuring」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「dataset’s difficulty together with additional profiling dimensions.」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「real-world matching task. A suitability score based on profiling」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「[49] Anna Primpeli and Christian Bizer. 2020. Profiling Entity Matching Benchmark」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「http://ceur-ws.org/Vol-1486/paper_43.pdf」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
 - 失敗・落とし穴：
+  - 「partition. While this technique is unbiased, it may also only」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「1. This technique has the advantage of unbiasedly representing」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「occurrences within an attribute do not bias the𝑛𝑢𝑙𝑙𝑅𝑎𝑡𝑖𝑜 . Calculat-」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「[2] Tobias Bachteler and Jörg Reiher. 2012.TDGen: A Test Data Generator for Evaluat-」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「[58] Tobias Vogel, Arvid Heise, Uwe Draisbach, Dustin Lange, and Felix Naumann.」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
   - 「estimators that account for sampling biases. Our approach is simple, practical and principled – key」（https://arxiv.org/pdf/2210.01230）
   - 「leads to misleading and highly biased performance metrics as shown in section 1.1. This is concerning given」（https://arxiv.org/pdf/2210.01230）
   - 「Example 1 (Bias of precision computed on benchmark datasets). To exemplify the problem with the trivial」（https://arxiv.org/pdf/2210.01230）
@@ -14534,28 +14550,22 @@
   - 「discussed in section 1.1, are nearly unbiased, and are easy to use in practice.」（https://arxiv.org/pdf/2210.01230）
   - 「Furthermore, our approach is novel. To our knowledge, we are the ﬁrst to propose unbiased performance」（https://arxiv.org/pdf/2210.01230）
   - 「estimators based on cluster and block samples. Past work either ignored biases when computing precision」（https://arxiv.org/pdf/2210.01230）
-  - 「Note that our data collection methodology is biased toward PantentsView’s current disambiguation.」（https://arxiv.org/pdf/2210.01230）
-  - 「readability, we present here a generic formula for an approximately unbiased estimator of the ratio of means」（https://arxiv.org/pdf/2210.01230）
-  - 「and then specify the needed quantities for each representation below. The estimator applies a ﬁrst order bias」（https://arxiv.org/pdf/2210.01230）
-  - 「assuming the corrected estimator has a small bias (S¨ arndal et al., 2003; Fuller, 2011). The generic formula」（https://arxiv.org/pdf/2210.01230）
-  - 「100 times in order to provide the distribution of the estimators and metrics such as bias and root mean」（https://arxiv.org/pdf/2210.01230）
 - 実例：
-  - 「performance. In the case of PatentsView’s disambiguation, no principled evaluation methodology is avail-」（https://arxiv.org/pdf/2210.01230）
-  - 「example 1 below.」（https://arxiv.org/pdf/2210.01230）
-  - 「Example 1 (Bias of precision computed on benchmark datasets). To exemplify the problem with the trivial」（https://arxiv.org/pdf/2210.01230）
-  - 「used in numerous scientiﬁc studies (Toole et al., 2021). For example, Choudhury and Kim (2019) studied」（https://arxiv.org/pdf/2210.01230）
-  - 「In cases where no errors were found, the current disambiguation was assumed to be correct. Performance」（https://arxiv.org/pdf/2210.01230）
-  - 「Figure 2: Example of ground truth clustering C (represented by boxes with a full border) and pre-」（https://arxiv.org/pdf/2210.01230）
-  - 「Cluster Sampling Representation In the cluster sampling case, sampling probabilities are typically」（https://arxiv.org/pdf/2210.01230）
-  - 「rate helps showcase the properties of our estimators when only a small proportion of the sampled clusters is」（https://arxiv.org/pdf/2210.01230）
-  - 「record/cluster sampling cases, we looked at the eﬀect of sampling 100, 200 and 400 records/clusters.」（https://arxiv.org/pdf/2210.01230）
-  - 「and with the bias adjustment given in (8). Note that in the case of recall with cluster blocks, the」（https://arxiv.org/pdf/2210.01230）
-  - 「naive recall estimator performs well in this case. However, the recall estimator accounting for the sampling」（https://arxiv.org/pdf/2210.01230）
-  - 「size distributions. The bias of ratio estimators can be high in this case, especially when using small samples」（https://arxiv.org/pdf/2210.01230）
-  - 「estimation accuracy in such cases.」（https://arxiv.org/pdf/2210.01230）
-  - 「This section provides more information on example 1.」（https://arxiv.org/pdf/2210.01230）
-  - 「For this example, we considered the RLdata10000 dataset from Sariyar and Borg (2022). This is a」（https://arxiv.org/pdf/2210.01230）
-- 一次情報の探し方：記載なし（読んだ27頁・検索12回）
+  - 「figure shows the ground truth matches that Examplerun-1 found」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「and Examplerun-2 did not find.」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「detect when a pair of records is a duplicate. An example rule in the」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「other hand, are trained by domain experts who label example pairs」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「To find the best matching solution for a specific use case and to help」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「having a high relevance for common use cases, such as fine-tuning」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「industry use cases with datasets lacking a ground truth.」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「algorithm specific to the use case can be applied [20, 31].」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「about matching solutions in Section 4. Finally, we showcase Snow-」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「tuality, sparsity, development set size , and corner cases [49]. Such」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「ration dashboard to analyze matching results, for example the influ-」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「its use-cases are rather limited, as it also does not allow general」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「called corner cases [49] to push matching solutions to their limits」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「be compatible with the objectives of the evaluation. For example,」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
+  - 「the real-world scenario as defined by the use case (e.g., matching」（https://www.vldb.org/pvldb/vol15/p3292-panse.pdf）
 
 ## 統計の系列の断層（調査の切り替え・対象範囲の変更・新規事業所の繰り入れ）を見つけて接続する実務と、固定基準の指数が基準から遠いほど偏る点の扱い（鉱工業指数の作り方の解説・統計の利用者の書き手）（statistical series break linking coverage change fixed base index bias practice）
 - 文脈：突き合わせ
@@ -16791,7 +16801,7 @@
   - 「６．対応後の事例の変化 等」（https://www.soumu.go.jp/main_content/000324734.pdf）
   - 「Ｉターンへの意識を把握し、 調査結果を今後の施策につなげる資料の一つとして」（https://www.soumu.go.jp/main_content/000324734.pdf）
   - 「帳等で確認の上、無作為に抽出した結果をもとに実施する」（https://www.soumu.go.jp/main_content/000324734.pdf）
-- 失敗・落とし穴：記載なし（読んだ27頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
 
 ## 仮説の確率予測と採点（Brier Score・尤度比での更新・基準率から置く最初の確率・競合仮説分析・インテリジェンス分析の失敗）（forecast calibration Brier score analyst likelihood ratio base rate intelligence analysis）
 - 文脈：推定

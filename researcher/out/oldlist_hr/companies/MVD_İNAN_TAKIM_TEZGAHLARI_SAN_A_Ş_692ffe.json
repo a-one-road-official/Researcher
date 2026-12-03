@@ -1,0 +1,428 @@
+{
+ "name": "MVD İNAN TAKIM TEZGAHLARI SAN A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T06:43:03.512179+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/mvd-inan-takim-tezgahlari-san-as",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "MVD İNAN TAKIM TEZGAHLARI SAN A.Ş. - maktekfuari.com — Dear Valued Customers and Business Partners, Since 1950, MVD İNAN A.Ş. has been a reliable and experienced manufacturer in the sheet metal processing industry, building its reputation on trust and expertise.",
+    "url": "https://www.maktekfuari.com/en/brand/mvd-inan-takim-tezgahlari-san-as",
+    "pass": 3
+   },
+   {
+    "quote": "MVD İNAN TAKIM TEZGAHLARI SAN A.Ş. | Machineer — Oct 14, 2026 · MVD İNAN TAKIM TEZGAHLARI SAN A.Ş. - Metal İşleme Makineleri - Selçuklu, Konya. Metal işleme ve yan sanayi firmalarını, ürünlerini ve satın alma taleplerini...",
+    "url": "https://machineer.com.tr/tr/firmalar/mvd-inan-takim-tezgahlari",
+    "pass": 3
+   },
+   {
+    "quote": "MVD İNAN TAKIM TEZGAHLARI SAN A.Ş. - maktekfuari.com — With our experienced team and modern facilities, we meet the highest standards of quality and safety in compliance with DIN EN ISO 9001, while placing customer satisfaction at the heart of everything we do.",
+    "url": "https://www.maktekfuari.com/en/brand/mvd-inan-takim-tezgahlari-san-as",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Tezsan Takım Tezgahları Ltd.Şti. | Istanbul - FacebookMVD | Konya - FacebookTezpa Takim Tezgahlari SAN.ve PAZ. LTD ŞTİ | Istanbulİnan Plastik Makinaları | Tekirdag - FacebookTezaymak Takım Tezgahları | Istanbul - Facebook İkitelli O.S.B. Demirciler San.Sit., B-2 Bl. No:53-54 Başakşehir, Istanbul, Turkey, 34490 MVD olarak abkant pres, fiber lazer, boru lazer, giyotin makas ve otomasyon çözümlerimiz",
+    "url": "https://www.facebook.com/TezsanLtd/",
+    "pass": 3
+   },
+   {
+    "quote": "MVD | Konya - FacebookTezpa Takim Tezgahlari SAN.ve PAZ. LTD ŞTİ | Istanbulİnan Plastik Makinaları | Tekirdag - FacebookTezaymak Takım Tezgahları | Istanbul - Facebook MVD olarak abkant pres, fiber lazer, boru lazer, giyotin makas ve otomasyon çözümlerimizi gerçek üretim ihtiyaçlarına göre tasarlıyoruz. Ancak bizim işimiz, makine fabrikamızdan çıktığında bitmiyor. Dinliyoruz. Tasarlıyoruz. Destek ",
+    "url": "https://www.facebook.com/mvdmakina/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.mvd.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Mvd_Inan_Takim_Tezgahlari_AS_en_3332083.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mvd.com.tr/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/mvd-inan-takim-tezgahlari-san-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mvd.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thefabricator.com/directory/showroom/mvd-inan-machine",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mvd.com.tr/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/mvd-inan-takim-tezgahlari-san-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://devicepartner.microsoft.com/en-us/support",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pdf.wondershare.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gartner.com/reviews/market/software-resellers",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Mvd_Inan_Takim_Tezgahlari_AS_en_3332083.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/mvd-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mvd.com.tr/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gb.kompass.com/c/mvd-inan-tak%C4%B1m-tezgahlar%C4%B1-sanayi-a-s/tr023994/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.facebook.com/TezsanLtd/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/mvdmakina/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "MVD İNAN TAKIM TEZGAHLARI SAN A.Ş.",
+   "results": [
+    "https://www.mvd.com.tr/",
+    "https://www.mvd.com.tr/tr/",
+    "https://www.emis.com/php/company-profile/TR/Mvd_Inan_Takim_Tezgahlari_AS_en_3332083.html",
+    "https://machineer.com.tr/tr/firmalar/mvd-inan-takim-tezgahlari",
+    "https://listofcompany.com/en/firmalar/machines-c-46/mvd-inan-takim-tezgahlari-san-as-c-7880",
+    "https://www.thefabricator.com/directory/showroom/mvd-inan-machine",
+    "https://www.maktekfuari.com/en/brand/mvd-inan-takim-tezgahlari-san-as"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社MVD İNAN TAKIM TEZGAHLARI SAN A.Ş.",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Mvd_Inan_Takim_Tezgahlari_AS_en_3332083.html",
+    "https://machineer.com.tr/tr/firmalar/mvd-inan-takim-tezgahlari",
+    "https://listofcompany.com/en/firmalar/machines-c-46/mvd-inan-takim-tezgahlari-san-as-c-7880",
+    "https://www.maktekfuari.com/en/brand/mvd-inan-takim-tezgahlari-san-as",
+    "https://listofcompany.com/tr/firmalar/makineler-c-46/mvd-inan-takim-tezgahlari-san-as-c-7880",
+    "https://www.mvd.com.tr/",
+    "https://www.mvd.com.tr/about"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MVD İNAN TAKIM TEZGAHLARI SAN A.Ş. 株式会社",
+   "results": [
+    "https://www.mvd.com.tr/",
+    "https://www.mvd.com.tr/about",
+    "https://www.emis.com/php/company-profile/TR/Mvd_Inan_Takim_Tezgahlari_AS_en_3332083.html",
+    "https://machineer.com.tr/tr/firmalar/mvd-inan-takim-tezgahlari",
+    "https://kimuretir.com/en/company/mvd-inan-takim-tezgahlari-san-a-s",
+    "https://www.maktekfuari.com/en/brand/mvd-inan-takim-tezgahlari-san-as",
+    "https://listofcompany.com/en/firmalar/machines-c-46/mvd-inan-takim-tezgahlari-san-as-c-7880"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＭＶＤ　İＮＡＮ　ＴＡＫＩＭ　ＴＥＺＧＡＨＬＡＲＩ　ＳＡＮ　Ａ．Ş．",
+   "results": [
+    "https://www.mvd.com.tr/",
+    "https://www.mvd.com.tr/tr/",
+    "https://www.maktekfuari.com/en/brand/mvd-inan-takim-tezgahlari-san-as",
+    "https://machineer.com.tr/tr/firmalar/mvd-inan-takim-tezgahlari",
+    "https://listofcompany.com/en/firmalar/machines-c-46/mvd-inan-takim-tezgahlari-san-as-c-7880",
+    "https://www.thefabricator.com/directory/showroom/mvd-inan-machine",
+    "https://listofcompany.com/tr/download-catalog/mvd-inan-takim-tezgahlari-san-as-c-7880"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MVDİNANTAKIMTEZGAHLARISANA.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MVD İNAN TAKIM TEZGAHLARI SAN A.Ş. Japan",
+   "results": [
+    "https://www.mvd.com.tr/",
+    "https://www.emis.com/php/company-profile/TR/Mvd_Inan_Takim_Tezgahlari_AS_en_3332083.html",
+    "https://www.mvd.com.tr/about",
+    "https://www.maktekfuari.com/en/brand/mvd-inan-takim-tezgahlari-san-as",
+    "https://machineer.com.tr/tr/firmalar/mvd-inan-takim-tezgahlari",
+    "https://www.thefabricator.com/directory/showroom/mvd-inan-machine",
+    "https://kimuretir.com/en/company/mvd-inan-takim-tezgahlari-san-a-s"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MVD İNAN TAKIM TEZGAHLARI SAN A.Ş. 日本",
+   "results": [
+    "https://www.mvd.com.tr/",
+    "https://www.mvd.com.tr/about",
+    "https://www.emis.com/php/company-profile/TR/Mvd_Inan_Takim_Tezgahlari_AS_en_3332083.html",
+    "https://kimuretir.com/en/company/mvd-inan-takim-tezgahlari-san-a-s",
+    "https://listofcompany.com/en/firmalar/machines-c-46/mvd-inan-takim-tezgahlari-san-as-c-7880",
+    "https://www.thefabricator.com/directory/showroom/mvd-inan-machine",
+    "https://www.maktekfuari.com/en/brand/mvd-inan-takim-tezgahlari-san-as"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MVD İNAN TAKIM TEZGAHLARI SAN A.Ş. K.K.",
+   "results": [
+    "https://www.mvd.com.tr/",
+    "https://www.mvd.com.tr/tr/",
+    "https://www.emis.com/php/company-profile/TR/Mvd_Inan_Takim_Tezgahlari_AS_en_3332083.html",
+    "https://machineer.com.tr/tr/firmalar/mvd-inan-takim-tezgahlari",
+    "https://listofcompany.com/en/firmalar/machines-c-46/mvd-inan-takim-tezgahlari-san-as-c-7880",
+    "https://www.emis.com/php/company-profile/TR/Mvd_Makina_AS_en_3318206.html",
+    "https://www.maktekfuari.com/en/brand/mvd-inan-takim-tezgahlari-san-as"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MVD İNAN TAKIM TEZGAHLARI SAN A.Ş. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MVD İNAN TAKIM TEZGAHLARI SAN A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MVD İNAN TAKIM TEZGAHLARI SAN A.Ş. Japan",
+   "results": [
+    "https://www.mvd.com.tr/",
+    "https://www.emis.com/php/company-profile/TR/Mvd_Inan_Takim_Tezgahlari_AS_en_3332083.html",
+    "https://www.mvd.com.tr/about",
+    "https://www.maktekfuari.com/en/brand/mvd-inan-takim-tezgahlari-san-as",
+    "https://machineer.com.tr/tr/firmalar/mvd-inan-takim-tezgahlari",
+    "https://www.thefabricator.com/directory/showroom/mvd-inan-machine",
+    "https://kimuretir.com/en/company/mvd-inan-takim-tezgahlari-san-a-s"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MVD İNAN TAKIM TEZGAHLARI SAN A.Ş. manufacturing customer case study",
+   "results": [
+    "https://www.mvd.com.tr/",
+    "https://www.thefabricator.com/directory/showroom/mvd-inan-machine",
+    "https://www.mvd.com.tr/about",
+    "https://www.maktekfuari.com/en/brand/mvd-inan-takim-tezgahlari-san-as",
+    "https://www.scribd.com/document/775641662/MVD-Inan-iLaser-presentation",
+    "https://www.emis.com/php/company-profile/TR/Mvd_Inan_Takim_Tezgahlari_AS_en_3332083.html",
+    "https://maktekkonya.com/en/exhibitor-list/mvd-inan-takim-tezgahlari-san-as-137288-3093"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MVD İNAN TAKIM TEZGAHLARI SAN A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://devicepartner.microsoft.com/en-us/support",
+    "https://www.mycompanyworks.com/reseller",
+    "https://pdf.wondershare.com/partners/",
+    "https://www.gartner.com/reviews/market/software-resellers",
+    "https://www.google.com/",
+    "https://maps.google.com/",
+    "https://translate.google.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MVD İNAN TAKIM TEZGAHLARI SAN A.Ş. founded funding employees revenue",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Mvd_Inan_Takim_Tezgahlari_AS_en_3332083.html",
+    "https://prospeo.io/c/mvd-revenue",
+    "https://www.mvd.com.tr/about",
+    "https://gb.kompass.com/c/mvd-inan-takım-tezgahları-sanayi-a-s/tr023994/",
+    "https://www.linkedin.com/company/mvdmakina",
+    "https://www.info-clipper.com/en/company/turkey/mvd-inan-takim-tezgahlari-sanayi-anonim-sirketi.trd621ohc.html",
+    "https://listofcompany.com/en/download-catalog/mvd-inan-takim-tezgahlari-san-as-c-7880"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com MVD İNAN TAKIM TEZGAHLARI SAN A.Ş.",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/tag/ビデオチャット",
+    "https://note.com/hijiki06/n/na680ba6c0bca",
+    "https://note.com/tanaka_dapanda/n/n9f537e3ad00c",
+    "https://note.com/npaka/n/nf7108e6bd18e",
+    "https://note.com/katoras/n/nd96dc380b11e",
+    "https://note.com/glossy_pika3109/n/n85e1eafab62a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com MVD İNAN TAKIM TEZGAHLARI SAN A.Ş.",
+   "results": [
+    "https://x.com/MGMAKNA",
+    "https://x.com/iskur_konya/status/2119699599401140477",
+    "https://help.x.com/en",
+    "https://x.com/MGMAKNA/with_replies",
+    "https://x.com/tezpa78",
+    "https://x.com/TIME/status/2117976482379358643",
+    "https://x.com/lyonmag/status/2113968721593254008"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com MVD İNAN TAKIM TEZGAHLARI SAN A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com MVD İNAN TAKIM TEZGAHLARI SAN A.Ş.",
+   "results": [
+    "https://www.facebook.com/pages/MVD-İNAN-AŞ/199890020188426/",
+    "https://www.facebook.com/mvd.inan/",
+    "https://www.facebook.com/TezsanLtd/",
+    "https://www.facebook.com/mvdmakina/",
+    "https://www.facebook.com/Tezpa/directory_personal_details/",
+    "https://www.facebook.com/inanplastcs/",
+    "https://www.facebook.com/TezaymakAS/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MVD İNAN TAKIM TEZGAHLARI SAN A.Ş. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MVD İNAN TAKIM TEZGAHLARI SAN A.Ş. X 投稿",
+   "results": [
+    "https://www.mvd.com.tr/",
+    "https://www.mvd.com.tr/tr/",
+    "https://www.emis.com/php/company-profile/TR/Mvd_Inan_Takim_Tezgahlari_AS_en_3332083.html",
+    "https://machineer.com.tr/tr/firmalar/mvd-inan-takim-tezgahlari",
+    "https://www.maktekfuari.com/en/brand/mvd-inan-takim-tezgahlari-san-as",
+    "https://www.konmakfuari.com/katilimci-listesi/mvd-inan-takim-tezgahlari-san-as-148028-3159",
+    "https://listofcompany.com/tr/download-catalog/mvd-inan-takim-tezgahlari-san-as-c-7880"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）"
+ }
+}

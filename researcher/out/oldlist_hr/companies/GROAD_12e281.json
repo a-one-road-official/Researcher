@@ -1,0 +1,508 @@
+{
+ "name": "GROAD",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-03T06:24:16.991749+00:00",
+ "official_url": "https://groad.app/",
+ "identified_by": "search:ddgs:google:GROAD 株式会社",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "A clearer desktop. A perfectly timed meal. A project brought to life. Find a little app that makes your day easier.",
+    "url": "https://groad.app/",
+    "pass": 1
+   },
+   {
+    "quote": "Designed around local processing and privacy.",
+    "url": "https://groad.app/",
+    "pass": 1
+   },
+   {
+    "quote": "Make room for learning. Practice writing, explore subjects and enjoy small learning games.",
+    "url": "https://groad.app/",
+    "pass": 1
+   },
+   {
+    "quote": "A clearer estimate, together. Planning poker for your next sprint, on desktop or the web.",
+    "url": "https://groad.app/",
+    "pass": 1
+   },
+   {
+    "quote": "Plan cuts, reuse suitable offcuts and avoid unnecessary waste with a real laying preview.",
+    "url": "https://groad.app/",
+    "pass": 1
+   },
+   {
+    "quote": "Turn recordings into text. Transcribe audio locally and keep your conversations private.",
+    "url": "https://groad.app/",
+    "pass": 1
+   },
+   {
+    "quote": "Private test version. Not yet released.",
+    "url": "https://groad.app/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Plan a garden that grows together. Arrange plants, explore the database and export your plan.",
+    "url": "https://groad.app/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Plan a garden that grows together. Arrange plants, explore the database and export your plan.",
+    "url": "https://groad.app/",
+    "pass": 1
+   },
+   {
+    "quote": "Keep receipts and warranties together. Know what you own and when coverage runs out.",
+    "url": "https://groad.app/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "groad.app — 毎日に役立つ小さなアプリ — Windows、Mac、iPhone、iPad、Android、ウェブ向けのアプリ。デスク周りや料理、創作に役立つツールを見つけましょう。",
+    "url": "https://groad.app/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Windows・Mac・iOS・Androidのアプリ一覧 — groad.app — 毎日に役立つツールを探しましょう。プラットフォームやカテゴリーを選ぶか、必要なものを検索できます。 アプリを検索カテゴリー すべてのカテゴリー 仕事と集中 ファイルとストレージ ものづくりと創作 日々の暮らし 学びと遊び 提供状況 すべてのアプリ 配信中 近日公開 すべて Windows ...",
+    "url": "https://groad.app/ja/apps/",
+    "pass": 3
+   },
+   {
+    "quote": "Groad - Food Ordering System - UI/UX Case Study - — Groad - Food Ordering System - UI/UX Case Study View Full Project 5.8K 105.8K 203 Appreciate",
+    "url": "https://www.behance.net/gallery/92019977/Groad-Food-Ordering-System-UIUX-Case-Study/modules/531876791",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Groad - Facebook Episode 4: Office Party In this episode, Groad continues to cause trouble wherever he goes. - Plus, we introduce some new characters as our players in Heaven and Hell resume their chess match.",
+    "url": "https://www.facebook.com/GroadTVshow/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "G Road (@GRoad_) / X G Road @GRoad_ Show translation بودكاست بتكلم فيه بشكل عشوائي عن اي شي ترفيهي,انمي,العاب ,مانجا Joined September 2022",
+    "url": "https://x.com/GRoad_",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://groad.app/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.sankei.com/article/20260915-EO5TDWXRVFMG3DHM2ZAK2M5TNY/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.tv-asahi.co.jp/news_economy/articles/900199781.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.caterpillar.com/ja/company/caterpillar-in-japan/about-caterpillar-japan.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.roadbk.com/brand/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gilead.com/ja-jp/company/gilead-in-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Chris_Broad_(YouTuber)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/T%C5%8Dkaid%C5%8D_(road)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.abroadinjapan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/@abroadinjapan",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/customer-stories/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.bcmpublicrelations.com/articles/how-to-write-a-case-study-for-a-manufacturing-company-a-strategic-guide",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/founded",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/founded-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/founded",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/groq.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/GroadTVshow/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/GroadTVshow/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/GroadTVshow/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/GroadTVshow/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/GRoad_",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "GROAD",
+   "results": [
+    "https://ja.wikipedia.org/wiki/GRADATI∞N"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 1
+  },
+  {
+   "query": "株式会社GROAD",
+   "results": [
+    "https://www.microsoft.com/en-us/",
+    "https://www.microsoft.com/",
+    "https://account.microsoft.com/account",
+    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "https://myaccount.microsoft.com/login",
+    "https://myaccount.microsoft.com/",
+    "https://account.microsoft.com/account-checkup",
+    "https://m365.cloud.microsoft/",
+    "https://support.microsoft.com/en-us/",
+    "https://apps.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "GROAD 株式会社",
+   "results": [
+    "https://www.definitions.net/definition/groad",
+    "https://www.urbandictionary.com/define.php?term=groad",
+    "https://www.imdb.com/title/tt14470664/",
+    "https://www.facebook.com/GroadTVshow/",
+    "https://groad.app/",
+    "http://groad.com/",
+    "https://www.groad.org/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GROAD 日本 導入",
+   "results": [
+    "https://groad.app/ja/",
+    "https://groad.app/ja/apps/",
+    "https://www.sankei.com/article/20260915-EO5TDWXRVFMG3DHM2ZAK2M5TNY/",
+    "https://news.tv-asahi.co.jp/news_economy/articles/900199781.html",
+    "https://www.itmedia.co.jp/mobile/articles/2607/12/news040.html",
+    "https://jbpress.ismedia.jp/articles/-/96085",
+    "https://car.watch.impress.co.jp/docs/news/2141001.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GROAD 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.caterpillar.com/ja/company/caterpillar-in-japan/about-caterpillar-japan.html",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.roadbk.com/brand/",
+    "https://www.gilead.com/ja-jp/company/gilead-in-japan",
+    "https://www.specialized-onlinestore.jp/shop/retailer/retailerlist.aspx",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.jll.com/ja-jp/about-jll/japan-information",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.aon.com/japan/company-overview"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "GROAD Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Chris_Broad_(YouTuber)",
+    "https://en.wikipedia.org/wiki/Tōkaidō_(road)",
+    "https://www.abroadinjapan.com/",
+    "https://www.youtube.com/@abroadinjapan",
+    "https://www.youtube.com/@AbroadinJapanPodcast",
+    "https://www.jackroad.co.jp/shop/pages/access_en.aspx",
+    "https://groadjapan.com/real-estate/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GROAD manufacturing customer case study",
+   "results": [
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://www.casestudies.com/",
+    "https://www.bcmpublicrelations.com/articles/how-to-write-a-case-study-for-a-manufacturing-company-a-strategic-guide",
+    "https://www.behance.net/gallery/92019977/Groad-Food-Ordering-System-UIUX-Case-Study/modules/531876791",
+    "https://www.rockwellautomation.com/en-us/company/news/case-studies.html",
+    "https://www.b2bmarketingworld.com/example/case/b2b-marketing-case-study/",
+    "https://www.pinterest.com/pin/942448659505208720/",
+    "https://www.behance.net/gallery/92019977/Groad-Food-Ordering-System-UIUX-Case-Study",
+    "https://www.grantthornton.com/insights/case-studies/manufacturing/2025/customer-experience-transformation-at-a-global-manufacturer"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "GROAD white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.seoreseller.com/",
+    "https://www.canva.com/partners/reseller/",
+    "https://mapptrap.com/resources/guides/authorized-reseller-program",
+    "https://partnerportal.fortinet.com/English/EMEAReseller/home.aspx"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "GROAD founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/founded",
+    "https://prospeo.io/c/founded-revenue",
+    "https://growjo.com/company/founded",
+    "https://getlatka.com/companies/groq.com",
+    "https://www.cbinsights.com/company/glr/financials",
+    "https://www.crunchbase.com/organization/g-road",
+    "https://prospeo.io/c/g-road"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com GROAD",
+   "results": [
+    "https://www.definitions.net/definition/groad",
+    "https://www.urbandictionary.com/define.php?term=groad",
+    "https://www.imdb.com/title/tt14470664/",
+    "https://www.facebook.com/GroadTVshow/",
+    "https://groad.app/",
+    "http://groad.com/",
+    "https://www.groad.org/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com GROAD",
+   "results": [
+    "https://www.definitions.net/definition/groad",
+    "https://www.urbandictionary.com/define.php?term=groad",
+    "https://www.imdb.com/title/tt14470664/",
+    "https://www.facebook.com/GroadTVshow/",
+    "https://groad.app/",
+    "http://groad.com/",
+    "https://www.groad.org/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com GROAD",
+   "results": [
+    "https://www.definitions.net/definition/groad",
+    "https://www.urbandictionary.com/define.php?term=groad",
+    "https://www.imdb.com/title/tt14470664/",
+    "https://www.facebook.com/GroadTVshow/",
+    "https://groad.app/",
+    "http://groad.com/",
+    "https://www.groad.org/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com GROAD",
+   "results": [
+    "https://www.definitions.net/definition/groad",
+    "https://www.urbandictionary.com/define.php?term=groad",
+    "https://www.imdb.com/title/tt14470664/",
+    "https://www.facebook.com/GroadTVshow/",
+    "https://groad.app/",
+    "http://groad.com/",
+    "https://www.groad.org/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GROAD note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/sadaaki",
+    "https://diamond.jp/articles/-/388572",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GROAD X 投稿",
+   "results": [
+    "https://x.com/GRoad_",
+    "https://x.com/GROD_jp",
+    "https://www.issoh.co.jp/tech/details/10456/",
+    "https://football-tribe.com/japan/2026/12/01/362082/",
+    "https://help.x.com/ja/using-x/posting-gifs-and-pictures",
+    "https://note.com/tamotolu/n/nb9effb16bb82",
+    "https://note.com/fuumanpnp/n/n070d33ade5a8",
+    "https://meee.com.tw/",
+    "https://grok.tokyo/grok-x-workflow/",
+    "https://maisondechatofficial.com/entry/2026/08/29/203000"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索15回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索15回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索15回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索15回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索15回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索15回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索15回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索15回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索15回）"
+ }
+}

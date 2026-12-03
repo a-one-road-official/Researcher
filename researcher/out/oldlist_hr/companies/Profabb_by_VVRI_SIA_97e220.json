@@ -1,0 +1,426 @@
+{
+ "name": "Profabb by VVRI SIA",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜送付済み",
+ "researched_at": "2026-12-03T06:38:48.056357+00:00",
+ "official_url": "https://profabb.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "3D printers",
+    "url": "https://www.profabb.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Make your 3D printing bigger",
+    "url": "https://www.profabb.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Larger prints. Lower costs. New possibilities.",
+    "url": "https://www.profabb.com/",
+    "pass": 1
+   },
+   {
+    "quote": "​3D printers​",
+    "url": "https://www.profabb.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Pellet extrusion 3D printers",
+    "url": "https://www.profabb.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Pellet extruder for 3D printing",
+    "url": "https://www.profabb.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Favorite 3D Printer at Formnext: Profabb's GarageBot",
+    "url": "https://www.profabb.com/",
+    "pass": 1
+   },
+   {
+    "quote": "3DPrint.com",
+    "url": "https://www.profabb.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Profabb’s Foldable 3D Printer Redefines Large-Scale Printing",
+    "url": "https://www.profabb.com/",
+    "pass": 1
+   },
+   {
+    "quote": "3D printers",
+    "url": "https://www.profabb.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "We make 3D printing bigger",
+    "url": "https://www.profabb.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "turning low-cost, large format 3D printing into a scalable, automated and intelligent manufacturing technology. This effort helps to",
+    "url": "https://www.profabb.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "create preconditions for entirely new product design, supply chain and business model paradigms in large-format polymer and composite products",
+    "url": "https://www.profabb.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Profabb develops medium / large format pellet extrusion 3D printers — a customizable platform that makes",
+    "url": "https://www.profabb.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "large format polymer and composite 3D printing more accessible and scalable",
+    "url": "https://www.profabb.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Profabb provides application development and piloting services,",
+    "url": "https://www.profabb.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "giving its customers outsourced access to 3D printing capabilities and competence",
+    "url": "https://www.profabb.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Profabb is based in Riga, Latvia. The company is founded by experienced",
+    "url": "https://www.profabb.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "3D printing",
+    "url": "https://www.profabb.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "visionaries with world-class innovation track record across 3D printing hardware, software and manufacturing solutions since 2012.",
+    "url": "https://www.profabb.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Profabb is looking for dedicated resellers.",
+    "url": "https://www.profabb.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Company news, offers and product releases.",
+    "url": "https://www.profabb.com/company/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "turning low-cost, large format 3D printing into a scalable, automated and intelligent manufacturing technology. This effort helps to",
+    "url": "https://www.profabb.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "visionaries with world-class innovation track record across 3D printing hardware, software and manufacturing solutions since 2012.",
+    "url": "https://www.profabb.com/company/",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Profabb is looking for dedicated resellers.",
+    "url": "https://www.profabb.com/company/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Profabb by VVRI SIA | Exhibitor Formnext 2026 — Profabb develops and manufactures large-format pellet extrusion 3D printers of an original, robust design. Our X800 and X1200 machines print parts from Euro-pallet size up to several meters long.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/vvri-sia.html",
+    "pass": 3
+   },
+   {
+    "quote": "Profabb by | Latvia | Metal Forming and Moulding Machines — Explore Profabb by VVRI SIA’s products and sourcing profile. We can contact the supplier and help you request a quote.",
+    "url": "https://www.matilogistics.com/supplier/profabb-by-vvri-sia",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.profabb.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.profabb.com/company/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/ABB%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.profabb.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.profabb.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.profabb.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.profabb.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.profabb.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/vvri-sia.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.profabb.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ssprofab.com/fire-flood-and-fortune/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.profabb.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/vvri-sia.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.profabb.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.profabb.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/vvri-sia.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Profabb by VVRI SIA 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Profabb by VVRI SIA 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ABBグループ",
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://www.profabb.com/",
+    "https://www.profabb.com/contact/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/vvri-sia.html",
+    "https://www.matilogistics.com/supplier/profabb-by-vvri-sia",
+    "https://www.dell.com/ja-jp/blog/837894/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Profabb by VVRI SIA Japan",
+   "results": [
+    "https://www.profabb.com/",
+    "https://www.profabb.com/contact/",
+    "https://www.profabb.com/company/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/vvri-sia.html",
+    "https://www.matilogistics.com/supplier/profabb-by-vvri-sia",
+    "https://www.profabb.com/applications/",
+    "https://profab.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Profabb by VVRI SIA manufacturing customer case study",
+   "results": [
+    "https://www.profabb.com/",
+    "https://ssprofab.com/fire-flood-and-fortune/",
+    "https://www.profabb.com/contact/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/vvri-sia.html",
+    "https://ssprofab.com/stainless-steel-cases/",
+    "https://profabllc.com/blog/profab-helps-rebuild-after-food-safety-crisis/",
+    "https://profabllc.com/blog/overcoming-logistical-challenges-during-install/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Profabb by VVRI SIA white label OR reseller OR partner program",
+   "results": [
+    "https://www.profabb.com/company/",
+    "https://www.profabb.com/contact/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/vvri-sia.html",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.superantispyware.com/reseller-program",
+    "https://creators.riotgames.com/en-us"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Profabb by VVRI SIA founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Profabb by VVRI SIA",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/kentabright",
+    "https://note.com/diparururun",
+    "https://note.com/dashboard",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/elastic_dale5686/n/n3d1463fcae79",
+    "https://note.com/matsuda_mdfarm/n/n579f66efa982"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Profabb by VVRI SIA",
+   "results": [
+    "https://x.com/VVRI",
+    "https://x.com/profabheaders",
+    "https://x.com/bucshockey",
+    "https://x.com/accesspanels",
+    "https://x.com/BNightengale/status/2127160350571450772",
+    "https://x.com/SanderSassen/status/2118368959086883175",
+    "https://x.com/geocrises/status/2111435063967486411"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Profabb by VVRI SIA",
+   "results": [
+    "https://www.linkedin.com/company/profabllc",
+    "https://www.linkedin.com/company/profabtx",
+    "https://in.linkedin.com/company/profab-tech-pvt-ltd",
+    "https://in.linkedin.com/company/pt-profab-indonesia",
+    "https://la.linkedin.com/company/wiitta-oy",
+    "https://id.linkedin.com/in/joeri-irawan-7a5bbaa6",
+    "https://pk.linkedin.com/company/profabconstructions"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Profabb by VVRI SIA",
+   "results": [
+    "https://www.facebook.com/Profabb-111306011043984/",
+    "https://www.facebook.com/Profabltd/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/profab94/",
+    "https://www.facebook.com/profabsolutionsllc/",
+    "https://www.facebook.com/ProFabPro/",
+    "https://www.facebook.com/profabph/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Profabb by VVRI SIA note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.profabb.com/contact/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/vvri-sia.html",
+    "https://www.profabb.com/",
+    "https://note.com/n_teramachi/n/n946a5a985c04",
+    "https://inc42.com/company/profab/people/",
+    "https://www.tokyo-cci.or.jp/shachonet/profile/2903.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Profabb by VVRI SIA X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）"
+ }
+}

@@ -1,0 +1,395 @@
+{
+ "name": "CNC Robotics Limited",
+ "aliases": [],
+ "context": "旧営業リスト｜FLEX_ROBOTIC_CELL｜未接触",
+ "researched_at": "2026-12-03T06:20:03.739265+00:00",
+ "official_url": "https://www.cncrobotics.co.uk/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Is CNC Robotics Li… in Liquidation (CVL)? | administrator.uk — Sep 22, 2026 · CNC Robotics Limited is now in creditors' voluntary liquidation. Below are the key dates, the directors, the public-record timeline that led here, and what the liquidation means if you are a creditor, employee, customer or supplier.",
+    "url": "https://administrator.uk/company/cnc-robotics-limited-07302136/",
+    "pass": 3
+   },
+   {
+    "quote": "CNC Robotics 2026 Company Profile: Valuation, Funding ...CNC Robotics - Financial Details - CrunchbaseCNC Robotics Ltd. Information - RocketReachCNC Robotics - Overview, News & Similar companies - ZoomInfoCNC Robotics Company Profile - Office Locations, Competitors ...CNC Robotics — Company Profile | The Company CheckCnc Robotics Limited Asset Profile | Preqin | BlackRock — Information on valuatio",
+    "url": "https://pitchbook.com/profiles/company/64283-14",
+    "pass": 3
+   },
+   {
+    "quote": "CNC Robotics Ltd. Information - RocketReachCNC Robotics - Overview, News & Similar companies - ZoomInfoCNC Robotics Company Profile - Office Locations, Competitors ...CNC Robotics — Company Profile | The Company CheckCnc Robotics Limited Asset Profile | Preqin | BlackRock — CNC Robotics Ltd. is a Manufacturing, Automation Machinery Manufacturing, and Industrial Machinery & Equipment company locate",
+    "url": "https://rocketreach.co/cnc-robotics-ltd-profile_b45ae8f4fc5b5f17",
+    "pass": 3
+   },
+   {
+    "quote": "CNC Robotics Company Profile - Office Locations, Competitors ...CNC Robotics — Company Profile | The Company CheckCnc Robotics Limited Asset Profile | Preqin | BlackRock — See insights on CNC Robotics including office locations, competitors, revenue, financials, executives, subsidiaries and more at Craft. CNC Robotics is established as a pioneer in the integration of industrial robots for machinin",
+    "url": "https://craft.co/cnc-robotics",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "CNC Robotics LTD | Liverpool - FacebookRobot Trimming: Smarter Approach to Trimming Composite Parts ...Robotics and CNC Innovation and Training Center | UrucaCNC India Tools & Services - FacebookCNC Support LTD - FacebookCNC India Tools and Service Private Limited - FacebookFBR - Facebook Jul 3, 2025 · CNC Robotics Ltd. is the UK's leading integrator specialising in machining applications. We are ",
+    "url": "https://www.facebook.com/CNCRoboticsLTDUK/",
+    "pass": 3
+   },
+   {
+    "quote": "Robotics and CNC Innovation and Training Center | UrucaCNC India Tools & Services - FacebookCNC Support LTD - FacebookCNC India Tools and Service Private Limited - FacebookFBR - Facebook Oct 15, 2026 · Robotics CNC Center está presente con tecnología de impresión 3D y soluciones de automatización, acompañado de Plasmacut y sus equipos de grabado y corte. Visite nuestro stand hoy y mañana, conozca ",
+    "url": "https://www.facebook.com/RoboticsandCNC/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.cncrobotics.co.uk/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/FANUC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/cnc-robotics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://japan.cnet.com/release/31228674/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://worldmetrics.org/cnc-machine-industry-statistics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/FANUC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cnn-robotics.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anthropic.com/news/opening-our-tokyo-office",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://manuals.plus/m/ba030c05c2a38979b9202c3ad8a07aa2aca8613ac9fe621c10191020afda9ecd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/FANUC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/cnc-robotics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cnc-robotics.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://administrator.uk/company/cnc-robotics-limited-07302136/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cnctal.com/robotics-cnc-machining-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cnctal.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://roboconcnc.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hlhprototypes.com/case_studies/cnc-machining-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dor.wa.gov/taxes-rates/retail-sales-tax/reseller-permits/how-verify-reseller-permits",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/64283-14",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/cnc-robotics/financial_details",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/cnc-robotics-ltd-profile_b45ae8f4fc5b5f17",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/cnc-robotics-ltd/346210130",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/CNCRoboticsLTDUK/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/RoboticsandCNC/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "CNC Robotics Limited 日本 導入",
+   "results": [
+    "https://en.wikipedia.org/wiki/FANUC",
+    "https://jp.linkedin.com/company/cnc-robotics",
+    "https://japan.cnet.com/release/31228674/",
+    "https://worldmetrics.org/cnc-machine-industry-statistics/",
+    "https://smart-factory-kenkyujo.com/cnc-kakou/",
+    "https://jp.linkedin.com/pulse/日本のcnc-ニーミル市場2026年版-lexviona-55y4e",
+    "https://www.universal-robots.com/ja/case-stories/yokota-corporation/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CNC Robotics Limited 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/FANUC",
+    "https://www.cnn-robotics.com/",
+    "https://www.anthropic.com/news/opening-our-tokyo-office",
+    "https://manuals.plus/m/ba030c05c2a38979b9202c3ad8a07aa2aca8613ac9fe621c10191020afda9ecd",
+    "https://careers.ucb.com/global/en/search-results",
+    "https://assets.danfoss.com/documents/latest/243207/BC445553025788ja-000101.pdf",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CNC Robotics Limited Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/FANUC",
+    "https://jp.linkedin.com/company/cnc-robotics",
+    "https://cnc-robotics.com/",
+    "https://administrator.uk/company/cnc-robotics-limited-07302136/",
+    "https://www.fanucamerica.com/about",
+    "https://www.fanuc.co.jp/eindex.html",
+    "https://www.fanuc.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CNC Robotics Limited manufacturing customer case study",
+   "results": [
+    "https://www.cnctal.com/robotics-cnc-machining-case-study/",
+    "https://www.cnctal.com/case-studies/",
+    "https://roboconcnc.com/case-studies",
+    "https://www.hlhprototypes.com/case_studies/cnc-machining-case-study/",
+    "https://manufyn.com/case-study/cnc-machining-robotics-aluminum-components-usa/",
+    "https://datron.com/resources/case-studies/",
+    "https://growthplatform.org/news/2020/05/cnc-robotics-case-study/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CNC Robotics Limited white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://dor.wa.gov/taxes-rates/retail-sales-tax/reseller-permits/how-verify-reseller-permits",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.godaddy.com/en/reseller-program",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.se.com/ww/en/partners/alliance-partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CNC Robotics Limited founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/64283-14",
+    "https://www.crunchbase.com/organization/cnc-robotics/financial_details",
+    "https://rocketreach.co/cnc-robotics-ltd-profile_b45ae8f4fc5b5f17",
+    "https://www.zoominfo.com/c/cnc-robotics-ltd/346210130",
+    "https://craft.co/cnc-robotics",
+    "https://www.thecompanycheck.com/company/b/cnc-robotics/zzc0jfxut1a5b5o2j",
+    "https://www.preqin.com/data/profile/asset/cnc-robotics-limited/280452"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com CNC Robotics Limited",
+   "results": [
+    "https://note.com/madayumiko_0516",
+    "https://note.com/geoscience16",
+    "https://note.com/tag/OVERWATCH",
+    "https://note.com/linkcho/n/n4fec3b9e8328?hl=en",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/hatomuneotoko/n/naa4bf911c77e",
+    "https://note.com/math_translator/n/n5d2600a29405"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com CNC Robotics Limited",
+   "results": [
+    "https://x.com/cnc_robotics",
+    "https://x.com/cnc_robot",
+    "https://x.com/cnc_robotics/status/1239837494234972160",
+    "https://x.com/RuntimeBRT/status/2124888098211525055",
+    "https://x.com/jyotiHuron",
+    "https://x.com/RoboticalLtd",
+    "https://x.com/pythonxrobot"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com CNC Robotics Limited",
+   "results": [
+    "https://www.linkedin.com/company/cnc-robotics/",
+    "https://www.linkedin.com/posts/manufacturingmanagement_cnc-robotics-closes-after-16-years-in-industrial-activity-7490742833667198976-c008",
+    "https://uk.linkedin.com/in/madina-barker-95549637",
+    "https://uk.linkedin.com/in/jason-barker-27965b33",
+    "https://ca.linkedin.com/jobs/cnc-machinist-jobs-windsor-on",
+    "https://www.linkedin.com/posts/cnc-robotics_robotics-industrial-additive-activity-7183489440202272768-bR7U",
+    "https://in.linkedin.com/company/cnc-india-robotics-and-automations-pvt-ltd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com CNC Robotics Limited",
+   "results": [
+    "https://www.facebook.com/CNCRoboticsLTDUK/",
+    "https://www.facebook.com/CNCRoboticsLTDUK/videos/robot-trimming-smarter-approach-to-trimming-composite-parts-️-trimming-composite/24001406399493203/",
+    "https://www.facebook.com/RoboticsandCNC/",
+    "https://www.facebook.com/CncIndia92/",
+    "https://www.facebook.com/p/CNC-Support-LTD-61581710693067/",
+    "https://www.facebook.com/p/CNC-India-Tools-and-Service-Private-Limited-100063838334192/",
+    "https://www.facebook.com/FBR.ltd/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CNC Robotics Limited note 社長",
+   "results": [
+    "https://find-and-update.company-information.service.gov.uk/company/07302136",
+    "https://businesscloud.co.uk/news/robotics-firm-announces-shock-closure-after-16-years/",
+    "https://companycheck.co.uk/company/07302136/CNC-ROBOTICS-LIMITED/companies-house-data",
+    "https://rocketreach.co/cnc-robotics-ltd-management_b45ae8f4fc5b5f17",
+    "https://www.companieslist.co.uk/07302136-cnc-robotics-limited",
+    "https://find-and-update.company-information.service.gov.uk/company/07302136/filing-history?page=1",
+    "https://www.crunchbase.com/person/jason-barker-68cf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CNC Robotics Limited X 投稿",
+   "results": [
+    "https://en.wikipedia.org/wiki/FANUC",
+    "https://x.com/cnc_robotics",
+    "https://www.instagram.com/cnc_robotics/",
+    "https://www.facebook.com/CNCRoboticsLTDUK/",
+    "https://www.mdpi.com/journal/robotics/instructions",
+    "https://www.linkedin.com/posts/cnc-robotics_robotics-industrial-additive-activity-7183489440202272768-bR7U",
+    "https://www.youtube.com/@CNCRobotics"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）"
+ }
+}

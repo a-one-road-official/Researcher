@@ -1,0 +1,416 @@
+{
+ "name": "NUKON LAZER MAKİNA METAL SAN. VE TİC. A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Materials / Process Technology｜未接触",
+ "researched_at": "2026-12-03T06:22:51.736565+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Nukon is a young and dynamic organization consisting of experienced engineers and qualified personnel in design and production. Machines and equipments such as fiber laser, plasma, water jet, CNC flame cutting machines and loading - unloading systems have been developed and put into service industry.",
+    "url": "https://www.maktekfuari.com/en/brand/nukon-lazer-makina-metal-san-ve-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "While production, our priority target is to increase workforce and to produce convenient, trouble-free and top quality machines those follow the technology.",
+    "url": "https://www.maktekfuari.com/en/brand/nukon-lazer-makina-metal-san-ve-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "Today, with the knowledge and experience under the brand of NUKON, we are producing sheet metal cutting machines in 20.000m² production area.",
+    "url": "https://www.maktekfuari.com/en/brand/nukon-lazer-makina-metal-san-ve-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/nukon-lazer-makina-metal-san-ve-tic-as",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "NUKONNUKON LAZER MAKİNA METAL SAN. VE TİC. A.Ş.NUKON Laser Cutting Machines Co. - MachineTools.comNukon Lazer Makina Metal A.S. (Turkiye) - EMISNUKON - MİB MemberArel Project | Teknosab – Nukon Lazer Makina A.Ş. - YouTube — Lazer ve Malzeme Etkileşimi: Lazer ışınının malzemelerle etkileşimini daha iyi anlayarak, bu etkileşimi optimize eden araştırmalar yapıyoruz. Böylece kesim kalitesini artırıyor",
+    "url": "https://www.nukon.com.tr/tr/",
+    "pass": 3
+   },
+   {
+    "quote": "NUKON LAZER MAKİNA METAL SAN. VE TİC. A.Ş. — Today, with the knowledge and experience under the brand of NUKON, we are producing sheet metal cutting machines in 20.000m² production area. Our best reference is our running machines.",
+    "url": "https://www.maktekfuari.com/en/brand/nukon-lazer-makina-metal-san-ve-tic-as",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.nukon.com.tr/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nukon.com.tr/en/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nukon.com.tr/tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nukon.com.tr/en/nukon-technologies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nukon.com.tr/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nukon.com.tr/tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/nukon-lazer-makina-metal-san-ve-tic-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinetools.com/en/companies/206757-nukon-laser-cutting-machines-co",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.nokia.com/partners/locator/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.google.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://images.google.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Nukon_Lazer_Makina_Metal_AS_en_3392731.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/nukon-laser-machine-profile_b4534e80fc814eda",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.nukon_lazer_makina_metal_sanayi_ve_ticaret_anonim_sirketi.e0c30f4daa09a16352f9adb42fc8738e.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/nukon-laser-machine-profile_b6a325f1c87c1e2c",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "NUKON LAZER MAKİNA METAL SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://www.nukon.com.tr/en/",
+    "https://www.nukon.com.tr/tr/",
+    "https://www.emis.com/php/company-profile/TR/Nukon_Lazer_Makina_Metal_AS_en_3392731.html",
+    "https://www.dnb.com/business-directory/company-profiles.nukon_lazer_makina_metal_sanayi_ve_ticaret_anonim_sirketi.e0c30f4daa09a16352f9adb42fc8738e.html",
+    "https://www.otomotivsanayi.com/tr/firmalar/nukon-lazer-makine-metal-sanayi-ve-tic-a-s",
+    "https://www.facebook.com/NukonFiberLaser/",
+    "https://www.maktekfuari.com/en/brand/nukon-lazer-makina-metal-san-ve-tic-as"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社NUKON LAZER MAKİNA METAL SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://www.nukon.com.tr/tr/",
+    "https://www.emis.com/php/company-profile/TR/Nukon_Lazer_Makina_Metal_AS_en_3392731.html",
+    "https://www.dnb.com/business-directory/company-profiles.nukon_lazer_makina_metal_sanayi_ve_ticaret_anonim_sirketi.e0c30f4daa09a16352f9adb42fc8738e.html",
+    "https://www.otomotivsanayi.com/tr/firmalar/nukon-lazer-makine-metal-sanayi-ve-tic-a-s",
+    "https://www.maktekfuari.com/en/brand/nukon-lazer-makina-metal-san-ve-tic-as",
+    "https://www.nukon.com.tr/en/",
+    "https://nukongroup.com/us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NUKON LAZER MAKİNA METAL SAN. VE TİC. A.Ş. 株式会社",
+   "results": [
+    "https://www.nukon.com.tr/en/",
+    "https://www.nukon.com.tr/tr/",
+    "https://www.emis.com/php/company-profile/TR/Nukon_Lazer_Makina_Metal_AS_en_3392731.html",
+    "https://www.otomotivsanayi.com/tr/firmalar/nukon-lazer-makine-metal-sanayi-ve-tic-a-s",
+    "https://www.dnb.com/business-directory/company-profiles.nukon_lazer_makina_metal_sanayi_ve_ticaret_anonim_sirketi.e0c30f4daa09a16352f9adb42fc8738e.html",
+    "https://www.facebook.com/NukonFiberLaser/",
+    "https://www.maktekfuari.com/en/brand/nukon-lazer-makina-metal-san-ve-tic-as"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＮＵＫＯＮ　ＬＡＺＥＲ　ＭＡＫİＮＡ　ＭＥＴＡＬ　ＳＡＮ．　ＶＥ　ＴİＣ．　Ａ．Ş．",
+   "results": [
+    "https://www.nukon.com.tr/en/",
+    "https://www.nukon.com.tr/tr/",
+    "https://www.maktekfuari.com/en/brand/nukon-lazer-makina-metal-san-ve-tic-as",
+    "https://www.maktekfuari.com/brand/nukon-lazer-makina-metal-san-ve-tic-as",
+    "https://mib.org.tr/en/firm/nukon-2/",
+    "https://www.otomotivsanayi.com/tr/firmalar/nukon-lazer-makine-metal-sanayi-ve-tic-a-s",
+    "https://mib.org.tr/firm/nukon/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NUKONLAZERMAKİNAMETALSAN.VETİC.A.Ş.",
+   "results": [
+    "https://www.nukon.com.tr/en/",
+    "https://www.otomotivsanayi.com/tr/firmalar/nukon-lazer-makine-metal-sanayi-ve-tic-a-s",
+    "https://www.emis.com/php/company-profile/TR/Nukon_Lazer_Makina_Metal_AS_en_3392731.html",
+    "https://www.nukon.com.tr/tr/urunler/",
+    "https://www.dnb.com/business-directory/company-profiles.nukon_lazer_makina_metal_sanayi_ve_ticaret_anonim_sirketi.e0c30f4daa09a16352f9adb42fc8738e.html",
+    "https://www.exporthub.com/nukon-lazer-makina-metal-san-ve-tic/profile.html",
+    "https://www.kariyer.net/firma-profil/nukon-lazer-makina-metal-san-ve-tic-a-s-94640-162948"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NUKON LAZER MAKİNA METAL SAN. VE TİC. A.Ş. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "NUKON LAZER MAKİNA METAL SAN. VE TİC. A.Ş. 日本",
+   "results": [
+    "https://www.nukon.com.tr/en/",
+    "https://www.nukon.com.tr/tr/",
+    "https://www.emis.com/php/company-profile/TR/Nukon_Lazer_Makina_Metal_AS_en_3392731.html",
+    "https://www.dnb.com/business-directory/company-profiles.nukon_lazer_makina_metal_sanayi_ve_ticaret_anonim_sirketi.e0c30f4daa09a16352f9adb42fc8738e.html",
+    "https://www.otomotivsanayi.com/tr/firmalar/nukon-lazer-makine-metal-sanayi-ve-tic-a-s",
+    "https://www.facebook.com/NukonFiberLaser/",
+    "https://www.machinetools.com/en/brands/nukon"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NUKON LAZER MAKİNA METAL SAN. VE TİC. A.Ş. K.K.",
+   "results": [
+    "https://www.nukon.com.tr/en/",
+    "https://www.nukon.com.tr/tr/",
+    "https://www.emis.com/php/company-profile/TR/Nukon_Lazer_Makina_Metal_AS_en_3392731.html",
+    "https://www.dnb.com/business-directory/company-profiles.nukon_lazer_makina_metal_sanayi_ve_ticaret_anonim_sirketi.e0c30f4daa09a16352f9adb42fc8738e.html",
+    "https://www.facebook.com/NukonFiberLaser/",
+    "https://www.otomotivsanayi.com/tr/firmalar/nukon-lazer-makine-metal-sanayi-ve-tic-a-s",
+    "https://www.machinetools.com/en/brands/nukon"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NUKON LAZER MAKİNA METAL SAN. VE TİC. A.Ş. 日本 導入",
+   "results": [
+    "https://www.nukon.com.tr/en/",
+    "https://www.nukon.com.tr/en/products/",
+    "https://www.nukon.com.tr/tr/",
+    "https://www.nukon.com.tr/en/nukon-technologies/",
+    "https://www.emis.com/php/company-profile/TR/Nukon_Lazer_Makina_Metal_AS_en_3392731.html",
+    "https://www.nukon.com.tr/en/categories/3d-lasers/",
+    "https://www.thefabricator.com/thefabricator/news/lasercutting/blm-group-usa-announces-strategic-partnership"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NUKON LAZER MAKİNA METAL SAN. VE TİC. A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "NUKON LAZER MAKİNA METAL SAN. VE TİC. A.Ş. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "NUKON LAZER MAKİNA METAL SAN. VE TİC. A.Ş. manufacturing customer case study",
+   "results": [
+    "https://www.nukon.com.tr/en/",
+    "https://www.nukon.com.tr/tr/",
+    "https://www.maktekfuari.com/en/brand/nukon-lazer-makina-metal-san-ve-tic-as",
+    "https://www.machinetools.com/en/companies/206757-nukon-laser-cutting-machines-co",
+    "https://www.emis.com/php/company-profile/TR/Nukon_Lazer_Makina_Metal_AS_en_3392731.html",
+    "https://mib.org.tr/en/firm/nukon-2/",
+    "https://www.youtube.com/watch?v=UpFHKNxfEsQ"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NUKON LAZER MAKİNA METAL SAN. VE TİC. A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.nokia.com/partners/locator/",
+    "https://www.google.com/",
+    "https://images.google.com/",
+    "https://www.usncc.edu/s/",
+    "https://translate.google.com/",
+    "https://wa.me/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NUKON LAZER MAKİNA METAL SAN. VE TİC. A.Ş. founded funding employees revenue",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Nukon_Lazer_Makina_Metal_AS_en_3392731.html",
+    "https://rocketreach.co/nukon-laser-machine-profile_b4534e80fc814eda",
+    "https://www.dnb.com/business-directory/company-profiles.nukon_lazer_makina_metal_sanayi_ve_ticaret_anonim_sirketi.e0c30f4daa09a16352f9adb42fc8738e.html",
+    "https://rocketreach.co/nukon-laser-machine-profile_b6a325f1c87c1e2c",
+    "https://www.linkedin.com/company/nukonlaser/",
+    "https://www.nukon.com.tr/en/",
+    "https://www.exporthub.com/nukon-lazer-makina-metal-san-ve-tic/profile.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com NUKON LAZER MAKİNA METAL SAN. VE TİC. A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com NUKON LAZER MAKİNA METAL SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://x.com/nukonlaser",
+    "https://x.com/nukonuk1",
+    "https://x.com/nukonlaser/status/1757048426955452778",
+    "https://x.com/nukonbg",
+    "https://x.com/NukonLasersUK",
+    "https://x.com/nukonconsulting",
+    "https://x.com/erkandonanma"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com NUKON LAZER MAKİNA METAL SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://tr.linkedin.com/company/nukonlaser",
+    "https://bg.linkedin.com/in/nukon-bg",
+    "https://www.linkedin.com/company/nukon-bulgaria-ltd",
+    "https://tr.linkedin.com/in/dincer-budak-13ab5742",
+    "https://www.linkedin.com/posts/dilekkalkan_nukon-lazer-aş-ür-ge-üretim-personeli-i̇ş-activity-6971385462342995968-UFXA",
+    "https://ca.linkedin.com/company/durazer",
+    "https://www.linkedin.com/posts/tutkum-seyrek-a093b7166_nukon-lazer-makina-metal-san-ve-tic-aş-activity-6607209214404243456-I2aL"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com NUKON LAZER MAKİNA METAL SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://www.facebook.com/NukonFiberLaser/",
+    "https://www.facebook.com/NUKON-lazer-makina-metal-sanayi-ve-tic-aş-241742709290731/",
+    "https://www.facebook.com/pages/NUKON-LAZER-MAKİNA-AŞ/128171090615977/",
+    "https://www.facebook.com/pages/NUKON-LASER-MAKİNA/400968173366670/",
+    "https://www.facebook.com/kindemmetal/posts/nukon-lazer-operatörü/3228470317188236/",
+    "https://www.facebook.com/NukonFiberLaser/videos/yüksek-hız-ve-hassas-parça-kesimi-yapan-teknoloji-nukondan-rex-315-maksimum-laze/1222810555052751/",
+    "https://www.facebook.com/NukonFiberLaser/videos/nk-t160-pipe-profile-laser-cutting-machine/930659694057297/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NUKON LAZER MAKİNA METAL SAN. VE TİC. A.Ş. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "NUKON LAZER MAKİNA METAL SAN. VE TİC. A.Ş. X 投稿",
+   "results": [
+    "https://www.nukon.com.tr/en/",
+    "https://www.nukon.com.tr/tr/",
+    "https://www.emis.com/php/company-profile/TR/Nukon_Lazer_Makina_Metal_AS_en_3392731.html",
+    "https://dockets.justia.com/docket/utah/utdce/2:2025cv00510/157470",
+    "https://www.facebook.com/NukonFiberLaser/",
+    "https://www.dnb.com/business-directory/company-profiles.nukon_lazer_makina_metal_sanayi_ve_ticaret_anonim_sirketi.e0c30f4daa09a16352f9adb42fc8738e.html",
+    "https://tr.linkedin.com/company/nukonlaser"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）"
+ }
+}
