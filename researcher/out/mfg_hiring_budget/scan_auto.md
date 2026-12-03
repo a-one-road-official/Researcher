@@ -964,7 +964,7 @@
 - 独立の出どころ2か所以上が数字を持つ品目（突き合わせできる品目）：8件／数字のある品目 8件（100%）。残りは判定の一致を測る前に、別の出どころが同じ問いを扱っていない（選択の不一致）
   - 調査会社 と marugotoinc.jp：品目の重なり 3/4（75%）
   - www.saiyo-doda.jp と marugotoinc.jp：品目の重なり 3/4（75%）
-  - 調査会社 と www.saiyo-doda.jp：品目の重なり 3/5（60%）
+  - www.saiyo-doda.jp と 調査会社：品目の重なり 3/5（60%）
   - www.saiyo-doda.jp と www.neo-career.co.jp：品目の重なり 3/5（60%）
   - www.saiyo-doda.jp と www.rshd.co.jp：品目の重なり 2/4（50%）
 

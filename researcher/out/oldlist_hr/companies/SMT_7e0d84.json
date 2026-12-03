@@ -1,0 +1,1828 @@
+{
+ "name": "SMT",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T12:00:00.038877+00:00",
+ "official_url": "https://smt.com/",
+ "identified_by": "search:ddgs:google:SMT",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "we’ve been the premier",
+    "url": "https://smt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "technology provider for",
+    "url": "https://smt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "transforms raw data and video into dynamic, real-time graphics enriched with statistics, tracking data, predictive analytics and instant replays, unveiling the narratives within the game.",
+    "url": "https://smt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "transforms raw data and video into dynamic, real-time graphics enriched with statistics, tracking data, predictive analytics and instant replays, unveiling the narratives",
+    "url": "https://smt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "https://player.vimeo.com/video/858708993?loop=0",
+    "url": "https://smt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our decades-long partnerships thrive on confidence and trust. With 38 Sports Emmys, we have a proven track record of achieving new heights together.",
+    "url": "https://smt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our decades-long partnerships thrive on confidence and trust. With 37 Sports Emmys, we have a proven track record of achieving new heights together.",
+    "url": "https://smt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SMT founder and CEO Gerard J. Hall develops the first real-time scoring and wireless data delivery system for the PGA Tour, replacing walkie-talkie communication. Using personal computers, he interfaced real-time scoring with TV production workflows to provide NBC Sports with the technology for its PGA Tour broadcasts from 1988 to 1991.",
+    "url": "https://smt.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "In an exclusive four-year agreement, SMT partners with ESPN to provide interfaced TV graphics, including services for NASCAR/IndyCar, NFL, NHL, MLB, NCAA football and NCAA basketball.",
+    "url": "https://smt.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "SMT introduces a comprehensive scoring and management toolset for the chair umpire that includes point, fault, and ace entry with controls for code violation management, countdown clock operation, localized challenge remaining management, and messaging to centralized control for any courtside needs.",
+    "url": "https://smt.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "SMT BECOMES NBA’S OFFICIAL SCORING PROVIDER",
+    "url": "https://smt.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "SMT pioneers the Autograph platform to display constant, on-air, clock-and-score graphics on NFL football telecasts on the FOX network. Known as the “Fox Box” or “scorebug,” the graphic set standing operating procedure for all future sports broadcasts.",
+    "url": "https://smt.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "SMT’s Emmy-winning 1st & Ten system, aka the “yellow first-down line,” premiers on Sept. 27, 1998, on ESPN’s broadcast of the Baltimore Ravens v. Cincinnati Bengals. The 1st & Ten virtual insertion technology relies on reading data from a fixed camera position and matching that data (pan, tilt, and zoom) with a virtual map of the field of play.",
+    "url": "https://smt.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Debuting on ESPN, K-Zone generated and inserted a virtual strike zone graphic in replay for MLB broadcasts. K-Zone won the 2021 Sports Emmy Award for Technical Achievement. By 2011, K-Zone had evolved to a live graphic that ESPN used for every pitch in every game for every pitch in conjunction with a 3D K-Zone system that provided a multidimensional look on replays.",
+    "url": "https://smt.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "PITCHf/x, a full pitch path tracking system, was used in MLB broadcasts until 2014. Installed in every MLB stadium, the system used cameras to measure velocity, position and break of pitches in real time and to show a visual representation of the pitch and whether it entered the strike zone. A database system stored all PITCHf/x data.",
+    "url": "https://smt.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Camera Tracker technology debuts on NBC Sunday Night Football, inserting a virtual first-down line from the moving cable cam with geospatial precision. With the image stabilization provided by this image-based technology, the door was opened for applications such as inserting virtual ads, AR graphics and other virtual content seamlessly on a field.",
+    "url": "https://smt.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "SMT developed the first official timing and scoring services for CrossFit competitions and, in 2012, was named its official design firm. In addition to our comprehensive broadcast package, SMT now supplies in-stadium video board production and data integration, interactive talent touchscreens for the studio, web feeds, on-site direction, Commentator Information Systems and CCTV.",
+    "url": "https://smt.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "NFL broadcasts begin using SMT’s Next Gen Tele system that converts real-time, in-game player- and ball-tracking data into storytelling graphics. The enhanced player-tracking telestrator combined NFL’s Next Gen Stats data and SMT’s proprietary play-marking system to instantly render four virtual player routes on SkyCam video for a “first-replay series, every replay” opportunity for producers.",
+    "url": "https://smt.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "PREMIER TENNIS TECHNOLOGY",
+    "url": "https://smt.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "SMT develops Greenside Tracking, aka ShotLink Plus, a video-based model that uses fixed cameras to track the speed, break and distance of shots from tee to green, replacing the laser system.",
+    "url": "https://smt.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "SMT began its partnership with the Professional Fighters League, providing scoring and powering the first-ever SmartCage that utilizes biometric sensors and proprietary technology to measure and deliver real-time fighter biometric and positional data, which has grown to include kick and strike speed, strike count, fighter tracker, fighter performance rating, and the GOTO Betting Board.",
+    "url": "https://smt.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "NASCAR Broadcast Analytics with its GhostCar feature uses SMT RACEf/x® tracking data to fuel live, virtual visualizations producers use to compare drivers’ lines, strategies and telemetry data.",
+    "url": "https://smt.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "NASCAR Team Analytics was rolled out for 2018 Speedweeks, providing a unique analysis tool that allowed drivers, team engineers, and broadcasters to leverage a flow of data to compare performances against any opponent.",
+    "url": "https://smt.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Two decades in the making, SMT unveiled real-time, puck- and player-tracking technology built on its OASIS platform during the 2019 NHL All-Star Game. Based on infrared ​technology, sensors placed in player uniforms and inside the puck track with never-before-seen precision. The NHL dubs this technology NHL EDGE.",
+    "url": "https://smt.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "SMT-VOL CHOSEN FOR FIFA U-17 WORLD CUP AND PRIMEIRA LIGA",
+    "url": "https://smt.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "SMT’s FIFA-certified virtual offside line technology was selected to assist VAR for the FIFA U-17 World Cup in Brazil. Additionally, SMT-VOL was implemented in the Primeira Liga for the 2019/2020 season, enhancing offside accuracy with its precise graphical presentation tool.",
+    "url": "https://smt.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "In response to restricted in-person fan attendance, SMT launched Virtual Fans, Ads and Brands (VFAB), a virtual insertion system for broadcasts that displays in-program enhancements such as digital fans, ads, and other content.",
+    "url": "https://smt.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "SMT expanded our remote production studios, dubbed ROOSTER, partly in response to the pandemic. ROOSTER replicates the production truck workflow as SMT technicians remotely operate various systems such as the UI, video monitoring, communications, graphics and data integration. Learn more about our remote operations on our",
+    "url": "https://smt.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "NHL OPTICS, driven by the OASIS Platform, debuts, providing broadcasters with a user-friendly graphics integration system to leverage NHL EDGE puck and player tracking by creating pointers, discs and trails that reveal game-winning strategies.",
+    "url": "https://smt.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "SMT-VAR, a FIFA-certified video assistant referee system, enables quick, accurate reviews from every angle, integrating video review and offside decisions into a single interface.",
+    "url": "https://smt.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "The ultimate tennis analytics and video replay system, CARAT empowers courtside coaches with an intuitive app that quickly analyzes player performance. Integrated with SMT’s OASIS data management and EDGE data analytics platforms, CARAT delivers real-time integration of multiple data sources, point-by-point video replay, key performance match statistics and expert tennis insights.",
+    "url": "https://smt.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "VIRTUALf/x player-tracking software, dubbed “Tracker” by commentators, debuted on Amazon’s Thursday Night Football production, integrating live video and data to enrich the game with tagged statistical insights. Features include player speed and yardage with real-time movement across the field.",
+    "url": "https://smt.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Creative Production Manag",
+    "url": "https://smt.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Production Manager, Operations",
+    "url": "https://smt.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "I have always loved sports, and getting to work in this industry on a daily basis is very enjoyable. I appreciate the collaborative aspect of my role, from helping SMT staff with complex travel to building relationships with clients and ensuring a smooth event planning process for all.",
+    "url": "https://smt.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "“It’s really rewarding to play a part in some of the most watched and technologically complex events in the world. I love seeing our products make air and help to tell a better story.”",
+    "url": "https://smt.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "For decades, the Indianapolis 500 has been a proving ground for both drivers and technology. With FOX Sports taking over as the exclusive broadcast partner of IndyCar in 2025, the network wanted to set a bold new standard for race coverage. FOX challenged SMT to expand its signature",
+    "url": "https://smt.com/case-study/ghostcarlive-2-0-for-indycar/",
+    "pass": 1
+   },
+   {
+    "quote": "2.0, SMT delivered a comprehensive suite of enhancements for FOX Sports and Indianapolis Motor Speedway, including:",
+    "url": "https://smt.com/case-study/ghostcarlive-2-0-for-indycar/",
+    "pass": 1
+   },
+   {
+    "quote": "A staple of SMT’s Broadcast Analytics platform, GhostCar provided lap comparisons throughout all qualifying sessions, using SMT’s “Sync Point” technology to maintain data alignment across four-lap runs.",
+    "url": "https://smt.com/case-study/ghostcarlive-2-0-for-indycar/",
+    "pass": 1
+   },
+   {
+    "quote": "HUD (Heads-Up Display) Dashboards:",
+    "url": "https://smt.com/case-study/ghostcarlive-2-0-for-indycar/",
+    "pass": 1
+   },
+   {
+    "quote": "Custom Data Provisioning",
+    "url": "https://smt.com/case-study/ghostcarlive-2-0-for-indycar/",
+    "pass": 1
+   },
+   {
+    "quote": "On-site, SMT elevates the fan experience with real-time scoring across venue screens, including the iconic Pagoda board at Indianapolis Motor Speedway, which features dashboards mirroring a driver’s cockpit view. Stats prompters provide announcers with seamless storytelling support, ensuring consistent and engaging coverage from start to finish.",
+    "url": "https://smt.com/case-study/ghostcarlive-2-0-for-indycar/",
+    "pass": 1
+   },
+   {
+    "quote": "2.0 marked a transformative moment in motorsports broadcasting. By merging live video with real-time data in a visually intuitive way, SMT helps FOX Sports deliver a broadcast experience unlike anything fans have seen before. Beyond captivating television audiences, SMT’s venue integrations create a parallel layer of storytelling for fans at the track, aligning broadcast and in-person experiences.",
+    "url": "https://smt.com/case-study/ghostcarlive-2-0-for-indycar/",
+    "pass": 1
+   },
+   {
+    "quote": "Remote Production & Operations Solution",
+    "url": "https://smt.com/case-study/rooster/",
+    "pass": 1
+   },
+   {
+    "quote": "The primary challenge for SMT was to maintain operational efficiency and the high standards expected by its clients while drastically reducing the number of staff members physically present at event locations. This required innovative solutions to remotely manage various aspects of the broadcast production process, from graphics coordination to real-time data integration.",
+    "url": "https://smt.com/case-study/rooster/",
+    "pass": 1
+   },
+   {
+    "quote": "In response to these challenges, SMT swiftly initiated the development of advanced remote production technologies. By 2021, SMT had significantly accelerated its remote production capabilities through the establishment of ROOSTER studios in Durham, N.C., Jacksonville, Fla., and Fremont, Calif. The",
+    "url": "https://smt.com/case-study/rooster/",
+    "pass": 1
+   },
+   {
+    "quote": "was designed to replicate the functionality of traditional production trucks but with the advantage of remote operation, thereby minimizing on-site personnel.",
+    "url": "https://smt.com/case-study/rooster/",
+    "pass": 1
+   },
+   {
+    "quote": "Additionally, SMT introduced a fleet of mobile production vans, outfitted with remote tools, backend infrastructure, and workstations. These vans provided the flexibility of a control room on wheels, capable of being configured for any sporting event, thus further reducing the need for extensive on-site setups and equipment.",
+    "url": "https://smt.com/case-study/rooster/",
+    "pass": 1
+   },
+   {
+    "quote": "associated with travel and on-site production.",
+    "url": "https://smt.com/case-study/rooster/",
+    "pass": 1
+   },
+   {
+    "quote": "SMT’s innovative remote production solutions exemplify a forward-thinking approach that benefits both clients and the environment. By reducing the need for extensive travel and on-site presence, SMT has established a sustainable workflow that aligns with modern broadcast demands and environmental considerations.",
+    "url": "https://smt.com/case-study/rooster/",
+    "pass": 1
+   },
+   {
+    "quote": "PFL EXECUTIVE PRODUCER",
+    "url": "https://smt.com/case-study/rooster/",
+    "pass": 1
+   },
+   {
+    "quote": "SMT packages PPT data through NHL OPTICS, enabling broadcast partners to easily integrate tracking-driven insights into live production workflows. OPTICS supports automated, event-based choreography of graphical inserts driven by scoreboard, tracking, and official scoring data, allowing for custom replays, enhanced highlights, and faster downstream content creation.",
+    "url": "https://smt.com/case-study/nhl/",
+    "pass": 1
+   },
+   {
+    "quote": "on center-hung video boards, in hospitality suites and",
+    "url": "https://smt.com/case-study/nhl/",
+    "pass": 1
+   },
+   {
+    "quote": ", SMT’s SPRITES app delivers a real-time, graphical visualization",
+    "url": "https://smt.com/case-study/nhl/",
+    "pass": 1
+   },
+   {
+    "quote": "projecting computer-animated digital players with information including names, possessions, shot speeds, circle pulse animations",
+    "url": "https://smt.com/case-study/nhl/",
+    "pass": 1
+   },
+   {
+    "quote": "Every game being played can be displayed simultaneously in a multi-SPRITES view.",
+    "url": "https://smt.com/case-study/nhl/",
+    "pass": 1
+   },
+   {
+    "quote": "and face-off probabilities",
+    "url": "https://smt.com/case-study/nhl/",
+    "pass": 1
+   },
+   {
+    "quote": "links live video with tracking and statistical data to help NHL teams gain a deeper understanding of their players, strategies",
+    "url": "https://smt.com/case-study/nhl/",
+    "pass": 1
+   },
+   {
+    "quote": "SMT’s ROOSTER (Remote Optics Operator Staffing & Technology for Eliminating Risk) production studios provide each NHL broadcast partner with an enhanced feed with live data and tracking. ROOSTER workflows allow the graphics coordinator and operators in remote studios to communicate in real-time with production teams around the world",
+    "url": "https://smt.com/case-study/nhl/",
+    "pass": 1
+   },
+   {
+    "quote": "continues to break new ground in how tracking data can be used to present the game to fans",
+    "url": "https://smt.com/case-study/nhl/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "transforms raw data and video into dynamic, real-time graphics enriched with statistics, tracking data, predictive analytics and instant replays, unveiling the narratives within the game.",
+    "url": "https://smt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "transforms raw data and video into dynamic, real-time graphics enriched with statistics, tracking data, predictive analytics and instant replays, unveiling the narratives",
+    "url": "https://smt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "One of the first major technological advances in tennis, IDS (acquired by SMT in 2012), introduces the first continuous matrix display board at the Lipton International Players at Laver’s International Tennis Resort in Delray Beach. The Lipton relocated to Miami in 1987 and is now known as the Miami Open.",
+    "url": "https://smt.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "FoxTrax, aka “Glow Puck,” debuts at the NHL All-Star Game and is used until the end of the 1997-1998 season. The system used modified pucks with infrared emitters that were read by computer systems to generate a glowing puck and trails to help viewers follow the action. This technology was developed by Sportvision, acquired by SMT in 2016.",
+    "url": "https://smt.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "our employees enjoy lots of fun company outings throughout the year. Holiday celebrations include food trucks, cookouts, and casino nights. SMT gives back to local charities",
+    "url": "https://smt.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "My favorite part of working at SMT is my relationships with fellow co-workers. Delivering services in a live event environment has a lot of similarities to team sports. To be successful, you must work as a team. This has led to me developing close relationships with co-workers and getting to know people from backgrounds that I might not have otherwise.",
+    "url": "https://smt.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Hockey’s speed has always been part of its appeal, but also its greatest broadcast challenge.",
+    "url": "https://smt.com/case-study/nhl/",
+    "pass": 1
+   },
+   {
+    "quote": "By April 2022, LIV Golf confirmed its debut event: June 6-8 at Centurion Club in London. Final player confirmations arrived just days before the tournament, featuring some of the biggest names in golf.",
+    "url": "https://smt.com/case-study/liv-golf/",
+    "pass": 1
+   },
+   {
+    "quote": "同年12月15日（火）には東京証券取引所へ上場する",
+    "url": "http://prisa.jp/2026/11/25/smt-etf-japan-momentum-fund-listing/",
+    "pass": 3
+   },
+   {
+    "quote": "上場日：2026年12月15日（火）",
+    "url": "http://prisa.jp/2026/11/25/smt-etf-japan-momentum-fund-listing/",
+    "pass": 3
+   },
+   {
+    "quote": "Over 800 vehicles are listed every week for clients to choose their desired vehicle from SMT. You can browse through our stock and request the car you have been looking for in the very best condition.",
+    "url": "https://smtjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "SMT Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/smt-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At SMT",
+    "url": "https://prospeo.io/c/smt-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/smt-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/smt-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/smt-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of SMT?",
+    "url": "https://prospeo.io/c/smt-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SMT generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/smt-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/smt-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/smt-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does SMT have?",
+    "url": "https://prospeo.io/c/smt-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/smt-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SMT - Revenue, Funding, Employees, Emails, Phones",
+    "url": "https://loice.ai/company-search/industrial-machinery-manufacturing/smt/",
+    "pass": 3
+   },
+   {
+    "quote": "1,290 employees",
+    "url": "https://loice.ai/company-search/industrial-machinery-manufacturing/smt/",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of SMT?",
+    "url": "https://loice.ai/company-search/industrial-machinery-manufacturing/smt/",
+    "pass": 3
+   },
+   {
+    "quote": "SMT generates an estimated annual revenue of $12,700,000.",
+    "url": "https://loice.ai/company-search/industrial-machinery-manufacturing/smt/",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does SMT have?",
+    "url": "https://loice.ai/company-search/industrial-machinery-manufacturing/smt/",
+    "pass": 3
+   },
+   {
+    "quote": "SMT has approximately 1,290 employees.",
+    "url": "https://loice.ai/company-search/industrial-machinery-manufacturing/smt/",
+    "pass": 3
+   },
+   {
+    "quote": "In addition, the scope is the market for new equipment across five major categories; these figures do not encompass all revenue from PCB assembly services and consumables.",
+    "url": "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Please note that the listed capital investment projects do not guarantee finalized orders or purchases.",
+    "url": "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "You can select target sectors from the global market and narrow down sales prospects using domestic corporate data.",
+    "url": "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Examining Newly Listed ETF SMT ETF Yen Interest Rate Fixed Grid [684A]: Considering Whether It Can Hedge Floating-Rate Mortgages and REITs｜ミトNZWVA",
+    "url": "https://note.com/mt_njk/n/n060e0ebd59ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Examining Newly Listed ETF SMT ETF Yen Interest Rate Fixed Grid [684A]: Considering Whether It Can Hedge Floating-Rate Mortgages and REITs",
+    "url": "https://note.com/mt_njk/n/n060e0ebd59ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The other day, the Tokyo Stock Exchange announced that a newly listed ETF [684A] will be listed on December 2.",
+    "url": "https://note.com/mt_njk/n/n060e0ebd59ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "REITs tend to raise funds at fixed interest rates. I myself hold about seven issues, including individual REITs and TSE-listed ETFs, but their prices continue to fall.",
+    "url": "https://note.com/mt_njk/n/n060e0ebd59ed?hl=en",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "SMT expanded our remote production studios, dubbed ROOSTER, partly in response to the pandemic. ROOSTER replicates the production truck workflow as SMT technicians remotely operate various systems such as the UI, video monitoring, communications, graphics and data integration. Learn more about our remote operations on our",
+    "url": "https://smt.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "SMT’s ROOSTER (Remote Optics Operator Staffing & Technology for Eliminating Risk) production studios provide each NHL broadcast partner with an enhanced feed with live data and tracking. ROOSTER workflows allow the graphics coordinator and operators in remote studios to communicate in real-time with production teams around the world",
+    "url": "https://smt.com/case-study/nhl/",
+    "pass": 1
+   },
+   {
+    "quote": "During the tournament, SMT’s scoring cabin serves as the central hub for data collection and distribution. The cabin transmits scoring alerts to on-course manual scoreboard operators, digital leaderboards and broadcast partners like NBC and Sky Sports. SMT also provides the BrINT (Broadcast Interface) for NBC’s coverage, facilitating seamless integration of data into broadcast graphics.",
+    "url": "https://smt.com/case-study/the-open-championship/",
+    "pass": 1
+   },
+   {
+    "quote": "Used by nearly every NASCAR Cup and Xfinity team for competitive advantage.",
+    "url": "https://smt.com/case-study/nascar/",
+    "pass": 1
+   },
+   {
+    "quote": "量産を見据えた設計（DfM：Design for Manufacturing）を進めていくことで、SMTの安定性を高めることができます",
+    "url": "https://www.willtecgroup-ems.jp/column/smt/",
+    "pass": 3
+   },
+   {
+    "quote": "We have 7 years of experience and worldwide automotive industry, we have been able to build strong and lasting business relationships with Overseas Car Dealers As a result, we are able to obtain automobiles at highly competitive prices. Our goal is to cater to our global client’s base trying our best to meet their vehicle needs for reasonably priced quality vehicles.",
+    "url": "https://smtjapan.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "Every SMT plant is different, which is why Meraif doesn’t offer one-size-fits-all solutions. Below are real customer stories from EMS providers, automotive manufacturers, R&D labs, and regional SMEs—all powered by Meraif’s 0-to-1 expertise and tailored line designs. See how we’ve helped factories in 15+ countries increase capacity, improve precision, and reduce costs.",
+    "url": "https://pickandplacemachine.com/resource/customer-cases/",
+    "pass": 3
+   },
+   {
+    "quote": "Why Choose Meraif – Global Pick and Place Machine Manufacturer",
+    "url": "https://pickandplacemachine.com/resource/customer-cases/",
+    "pass": 3
+   },
+   {
+    "quote": "Full integration, operator training, and comprehensive maintenance packages. Our after-sales service ensures lines run at peak performance. Meraif’s modular lines include MES/ERP integration support for modern factories.",
+    "url": "https://pickandplacemachine.com/resource/customer-cases/",
+    "pass": 3
+   },
+   {
+    "quote": "All equipment emphasizes MES integration and smart factory capabilities. Data-driven monitoring and predictive maintenance optimize production efficiency and reduce unplanned downtime.",
+    "url": "https://pickandplacemachine.com/resource/customer-cases/",
+    "pass": 3
+   },
+   {
+    "quote": "delivering comprehensive PCBA equipment solutions to OEMs, EMS providers, and manufacturers globally.",
+    "url": "https://pickandplacemachine.com/resource/customer-cases/",
+    "pass": 3
+   },
+   {
+    "quote": "Pick and Place Machine Manufacturer – SMT Case Studies & Solutions",
+    "url": "https://pickandplacemachine.com/resource/customer-cases/",
+    "pass": 3
+   },
+   {
+    "quote": "Meraif offers modular, scalable pick-and-place systems designed for the full spectrum of manufacturing needs – from ultra-high-speed production runs to flexible prototyping environments.",
+    "url": "https://pickandplacemachine.com/resource/customer-cases/",
+    "pass": 3
+   },
+   {
+    "quote": "Precision & Large Boards for Automotive & Industrial Electronics",
+    "url": "https://pickandplacemachine.com/resource/customer-cases/",
+    "pass": 3
+   },
+   {
+    "quote": "Use pick-and-place machines with large PCB support and high-torque vision systems. Heads are calibrated for 0.02–0.03mm accuracy, essential for ADAS modules, EV battery controllers, or industrial drives. Integrate SPI/AOI to catch defects early.",
+    "url": "https://pickandplacemachine.com/resource/customer-cases/",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive & New Energy",
+    "url": "https://sunandmountain-smt.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "5G & Industrial Control",
+    "url": "https://sunandmountain-smt.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Capabilities",
+    "url": "https://sunandmountain-smt.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "About Sunandmountain | S&M SMT Equipment Manufacturer",
+    "url": "https://sunandmountain-smt.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "5G & Industrial Control SMT Equipment | S&M",
+    "url": "https://sunandmountain-smt.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive SMT Equipment | EV & ADAS PCB Assembly | S&M",
+    "url": "https://sunandmountain-smt.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "LED Manufacturing SMT Equipment | S&M",
+    "url": "https://sunandmountain-smt.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Nanjing Panda Electronics Manufacturing SMT Equipment Project",
+    "url": "https://sunandmountain-smt.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Qingdao Jingxiang Precision Manufacturing SMT Equipment Project",
+    "url": "https://sunandmountain-smt.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "SMT Equipment Manufacturing Capabilities",
+    "url": "https://sunandmountain-smt.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "SMT Equipment Case Studies Across Global Manufacturing Sites",
+    "url": "https://sunandmountain-smt.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Vietnam · Automotive electronics",
+    "url": "https://sunandmountain-smt.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Vietnam · Electronics manufacturing",
+    "url": "https://sunandmountain-smt.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Thailand · Electronics manufacturing",
+    "url": "https://sunandmountain-smt.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Mexico · Electronics manufacturing",
+    "url": "https://sunandmountain-smt.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Xinjiean Automotive Electronics",
+    "url": "https://sunandmountain-smt.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Qingdao Jingxiang Precision Manufacturing",
+    "url": "https://sunandmountain-smt.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Nanjing Panda Electronics Manufacturing",
+    "url": "https://sunandmountain-smt.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study- Electronic Component Mounting-related Systems - Products - Factory Automation - Panasonic Connect",
+    "url": "https://connect.panasonic.com/en/products-services_fa/solutions/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "We provide more than just equipment. We offer the deep-level support and solutions needed to turn your vision of ideal manufacturing into reality. From initial installation and operation to future automation and optimization—we are with you every step of the way.",
+    "url": "https://connect.panasonic.com/en/products-services_fa/solutions/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Achieve high-precision printing with the latest screen printers and precise line control via mounting software. This case study showcases how advanced automation and data utilization minimize downtime while significantly boosting operational efficiency.",
+    "url": "https://connect.panasonic.com/en/products-services_fa/solutions/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Realizing the Vision of Smart Factory (Ionics)",
+    "url": "https://connect.panasonic.com/en/products-services_fa/solutions/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Ionics, a leading Philippine's EMS company, has drastically improved production efficiency by switching to Panasonic's latest machines and software. We also introduce our efforts to realize smart factories.",
+    "url": "https://connect.panasonic.com/en/products-services_fa/solutions/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Smart Manufacturing to follow various changes (Shimane Fujitsu)",
+    "url": "https://connect.panasonic.com/en/products-services_fa/solutions/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Production line Visualization (Panasonic Connect Kobe Factory)",
+    "url": "https://connect.panasonic.com/en/products-services_fa/solutions/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Machinery Manufacturing",
+    "url": "https://prospeo.io/c/smt-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Machinery Manufacturing",
+    "url": "https://loice.ai/company-search/industrial-machinery-manufacturing/smt/",
+    "pass": 3
+   },
+   {
+    "quote": "SMT Equipment Market 2027–2032 | Which Process Will PCB Assembly Plants Invest in Next? Equipment Demand Sales Representatives Need to Watch｜製造業サプライチェーン研究所",
+    "url": "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "SMT Equipment Market 2027–2032 | Which Process Will PCB Assembly Plants Invest in Next? Equipment Demand Sales Representatives Need to Watch",
+    "url": "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "If you require a quotation for internal approval, purchasing requests, or other purposes, please use the quotation request page of the Manufacturing Supply Chain Research Institute.",
+    "url": "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Demand for products requiring printed circuit boards—such as AI servers, automotive electronics, and industrial equipment—is shifting.",
+    "url": "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What kinds of equipment will future PCB assembly plants require?",
+    "url": "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In this article, we examine the SMT equipment market from 2027 to 2032 through the lens of factory production capacity and capital expenditure demand.",
+    "url": "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Manufacturing Supply Chain Research Institute has conducted a demand forecast for the global SMT and PCB assembly equipment market from 2027 to 2032.",
+    "url": "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "For instance, even if AI server production increases, not every factory will purchase new mounters.",
+    "url": "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Some factories may increase production volume by utilizing their existing equipment, while others may add only inspection systems.",
+    "url": "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Investigating the manufacturing processes that lie between the two is the starting point of an effective sales plan.",
+    "url": "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Required Equipment Differs Across AI Servers, Automotive, and Industrial Equipment",
+    "url": "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Even within the same PCB assembly plant, the purpose of capital investment varies depending on the products being manufactured.",
+    "url": "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "It is also necessary to confirm whether the target plant handles PCB assembly in-house or outsources it.",
+    "url": "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "PCBs for Automotive Electronics",
+    "url": "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In the automotive sector, beyond expanding production capacity, maintaining quality and managing manufacturing traceability influence capital investment decisions.",
+    "url": "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "SMT実装とは？IMTとの違いやメリット、工程、成功のポイントを解説 | WILL ONE | 日本国内のEMS・受託製造",
+    "url": "https://www.willtecgroup-ems.jp/column/smt/",
+    "pass": 3
+   },
+   {
+    "quote": "「ＳＭＴ ＥＴＦ日本株式モメンタムファンド」を12月14日に新規設定 - プライザ",
+    "url": "http://prisa.jp/2026/11/25/smt-etf-japan-momentum-fund-listing/",
+    "pass": 3
+   },
+   {
+    "quote": "三井住友トラスト・アセットマネジメント株式会社は、2026年12月14日（月）に「ＳＭＴ ＥＴＦ日本株式モメンタムファンド 《愛称：ＥＴＦトレンドランキング・日本株》 （銘柄コード：715A）」を新規設定する",
+    "url": "http://prisa.jp/2026/11/25/smt-etf-japan-momentum-fund-listing/",
+    "pass": 3
+   },
+   {
+    "quote": "同年12月15日（火）には東京証券取引所へ上場する",
+    "url": "http://prisa.jp/2026/11/25/smt-etf-japan-momentum-fund-listing/",
+    "pass": 3
+   },
+   {
+    "quote": "市場で評価されている銘柄の移り変わりを捉えることで、日本株式市場の成長機会の獲得を目指すとしている",
+    "url": "http://prisa.jp/2026/11/25/smt-etf-japan-momentum-fund-listing/",
+    "pass": 3
+   },
+   {
+    "quote": "投資者が直接的に負担する費用のうち、販売会社を通じて申込みをする場合と、東京証券取引所で売買する場合の取扱いは異なる",
+    "url": "http://prisa.jp/2026/11/25/smt-etf-japan-momentum-fund-listing/",
+    "pass": 3
+   },
+   {
+    "quote": "ＳＭＴ ＥＴＦ日本株式モメンタムファンドの商品概要",
+    "url": "http://prisa.jp/2026/11/25/smt-etf-japan-momentum-fund-listing/",
+    "pass": 3
+   },
+   {
+    "quote": "銘柄名：ＳＭＴ ＥＴＦ日本株式モメンタムファンド",
+    "url": "http://prisa.jp/2026/11/25/smt-etf-japan-momentum-fund-listing/",
+    "pass": 3
+   },
+   {
+    "quote": "三井住友トラスト・アセットマネジメント株式会社",
+    "url": "http://prisa.jp/2026/11/25/smt-etf-japan-momentum-fund-listing/",
+    "pass": 3
+   },
+   {
+    "quote": "工程の流れと注意点を、動画、イラストを交えて紹介 | アドガワエレクトロニクス株式会社",
+    "url": "https://www.adogawa.co.jp/pick_up/7979.html",
+    "pass": 3
+   },
+   {
+    "quote": "高精度・高品質な製品と技術ノウハウを提供する安曇川電子工業株式会社へぜひお問合せください",
+    "url": "https://www.adogawa.co.jp/pick_up/7979.html",
+    "pass": 3
+   },
+   {
+    "quote": "Distributing Japan's Good Quality Around The World",
+    "url": "https://smtjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "SMT remains to be the leading brand in the export business of used Japanese vehicles for more than ten years. It continues to expand as a well-reputed entity in amongst dealers and users across the globe.",
+    "url": "https://smtjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "SMT has the optimum location of its yards all over Japan top-notch control over course of its operations. It helps to reduce the cost and allows swift vehicle transfers, delivering the best services at lowest rates possible.",
+    "url": "https://smtjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Exporter of Used Engines and Parts from Japan",
+    "url": "https://smtjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "USS is a membership-based organization with close to 50,000 corporate members. These members pay fees to participate in used car auctions, which are held all over Japan. USS is by far the Number One player in the Japanese used vehicle auction market, with a share of over 30%.",
+    "url": "https://smtjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "SMTジャパン株式会社 – 表面実装･挿入ラインの専門企業",
+    "url": "https://smtjp.net/",
+    "pass": 3
+   },
+   {
+    "quote": "大阪岸和田･愛知岡崎を拠点に、西日本から全国へ",
+    "url": "https://smtjp.net/",
+    "pass": 3
+   },
+   {
+    "quote": "SMT株式会社HP：機械部品の専門商社SMT",
+    "url": "http://smt-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本企業のニーズを知る経験豊富なスタッフが全力でサポートさせていただきます",
+    "url": "http://smt-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "SMT Japan aims to provide a distinguished experience to every customer beyond their expectations in a very friendly, professional and efficient manner, creating a true customer value.",
+    "url": "https://smtjapan.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "Apart from our Japan office, we have world-wide offices and car show rooms. Please click on your country and find out our local stock. Our local office in your country will also help you importing your desired car direct from our Japan stock.",
+    "url": "https://smtjapan.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "Established SMT Japan in,Kasukabe-Shi, Saitama Ken, Japan",
+    "url": "https://smtjapan.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "Satellite offices in USA, China, Japan, S. Korea and India connect SMT with experts worldwide.",
+    "url": "https://prospeo.io/c/smt-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Satellite offices in USA, China, Japan, S. Korea and India connect SMT with experts worldwide.",
+    "url": "https://loice.ai/company-search/industrial-machinery-manufacturing/smt/",
+    "pass": 3
+   },
+   {
+    "quote": "If you are looking for specific domestic PCB assembly plants or EMS companies, the Mid-Term Outlook White Paper on the Japanese EMS Industry, which compiles corporate data on 389 companies nationwide, will also serve as a valuable reference.",
+    "url": "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Mid-Term Outlook White Paper on the Japanese EMS Industry 2027–2030 | Database of 389 Companies Nationwide + 121-Page PDF + Excel Data Included [Market Research Report]",
+    "url": "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The other day, the Tokyo Stock Exchange announced that a newly listed ETF [684A] will be listed on December 2.",
+    "url": "https://note.com/mt_njk/n/n060e0ebd59ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Ordinary 10-year Japanese government bonds pay a fixed interest rate. If you hold bonds issued in the past, their valuation drops when rates rise.",
+    "url": "https://note.com/mt_njk/n/n060e0ebd59ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Suppose, for instance, that you have a 10 million yen loan. And suppose you hold 5 million yen in 10-year floating-rate Japanese Government Bonds (JGBs) for individual investors, which benefit from rising interest rates; that leaves 5 million yen exposed to negative impacts.",
+    "url": "https://note.com/mt_njk/n/n060e0ebd59ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "While 10-year bond yields are determined by market supply and demand, short-term rates depend on the Bank of Japan's monetary policy.",
+    "url": "https://note.com/mt_njk/n/n060e0ebd59ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I also think it pairs well with 10-year fixed-rate Japanese government bonds, as well as bond ETFs and mutual funds targeting maturities of 7 to 10 years.",
+    "url": "https://note.com/mt_njk/n/n060e0ebd59ed?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "SMT実装とは？IMTとの違いやメリット、工程、成功のポイントを解説 | ... — 12 hours ago · SMTとは “Surface Mount Technology” の略称で、日本語では表面実装技術を指します。 本記事では、IMT（挿入実装）との違いをはじめ、SMTのメリット、実装工程、成功のポイントについてわかりやすく解説します。",
+    "url": "https://www.willtecgroup-ems.jp/column/smt/",
+    "pass": 3
+   },
+   {
+    "quote": "「SMT ETF日本株式モメンタムファンド」を12月14日に新規設定 — Nov 25, 2026 · 三井住友トラスト・アセットマネジメントは、SMT ETF日本株式モメンタムファンド（愛称：ETFトレンドランキング・日本株）を2026年12月14日に新規設定し、12月15日に東京証券取引所へ上場する。",
+    "url": "http://prisa.jp/2026/11/25/smt-etf-japan-momentum-fund-listing/",
+    "pass": 3
+   },
+   {
+    "quote": "表面実装技術のSMT。工程の流れと注意点を、動画、イラストを交えて紹... — Jan 27, 2025 · 最後にリフロー炉で部品を接着するまでの工程を指しています。 そこで今回は、SMTで多くの部品をプリント基板に実装してきた安曇川電子工業が、 SMTの工程の流れや部品の扱いについて注意すべき点などをご紹介します。",
+    "url": "https://www.adogawa.co.jp/pick_up/7979.html",
+    "pass": 3
+   },
+   {
+    "quote": "SMT表面実装：技術と実用性 | TME 日本 — Nov 17, 2025 · 今日の電子機器の世界では、表面実装技術（SMT）が基本的な役割を果たしています。 SMTは、プリント基板の表面に電子部品を直接組み立てる技術であり、これにより現代のデバイスの設計と製造方法が大きく革新されました。",
+    "url": "https://www.tme.com/jp/ja/news/library-articles/page/73156/smthymenjissasemburigijutsutojitsuytekisokumen/",
+    "pass": 3
+   },
+   {
+    "quote": "SMT（表面実装）とは？工程の流れを図解で解説｜印刷から検査まで全9... — Oct 6, 2025 · SMT（表面実装）とは、基板表面にクリームはんだを印刷し部品を載せて一括加熱する実装技術。 印刷→SPI→マウント→リフロー→AOI・X線まで全9工程の流れとDIPとの違い、不良が出やすいポイントを現場目線で図解解説。",
+    "url": "https://genba-manage.com/smt-beginner-process/8390/",
+    "pass": 3
+   },
+   {
+    "quote": "SMT Japan - Home — SMT is afast growing auto-trading company based in Siatama, Japan. Our expertise lies in selling high quality, economical used Japanese cars to more than 12 countries. We offer our clients a wide range of models and makes, all thoroughly inspected and maintained.",
+    "url": "https://smtjapan.com/",
+    "pass": 3
+   },
+   {
+    "quote": "SMTジャパン株式会社 – 表面実装･挿入ラインの専門企業 — 大阪岸和田･愛知岡崎を拠点に、西日本から全国へ。 国内外の幅広いネットワーク で、お客様の｢欲しい｣｢売りたい｣に応えます。 中古装置の活用や独自のメンテナンス体制により、 設備投資を最適化。 メーカーサポート終了品も 低コストで修理可能 です。 水平展開の実施により長時間のMTBFを実現 いたします。 Copyright © SMTジャパン株式会社 All Rights Reserved.",
+    "url": "https://smtjp.net/",
+    "pass": 3
+   },
+   {
+    "quote": "SMT株式会社HP：機械部品の専門商社SMT — SMTは機械部品の専門商社です。 「油圧用ホースアダプター」の輸入販売、各種機械部品の別作加工、海外調達代行など、国内製造業ユーザー様を、優れた品質と競争力のある価格で支援する事業を展開しています。",
+    "url": "http://smt-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "SMT Japan - About US — SMT is a fast growing auto-trading company based in Siatama, Japan. Our expertise lies in selling high quality, economical used Japanese cars to more than 12 countries. We offer our clients a wide range of models and makes, all thoroughly inspected and maintained.",
+    "url": "https://smtjapan.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "Nankai Seiko Co., Ltd., | SMT bearing — Nankai Seiko Co., Ltd., with its brand SMT, has been engaged in development, manufacture and sale of high quality bearings consistently since the foundation in 1946.",
+    "url": "https://en.smtbearing.com/",
+    "pass": 3
+   },
+   {
+    "quote": "SMT Customer Case Studies & Production Solutions | Meraif — Below are real customer stories from EMS providers, automotive manufacturers, R&D labs, and regional SMEs—all powered by Meraif’s 0-to-1 expertise and tailored line designs. See how we’ve helped factories in 15+ countries increase capacity, improve precision, and reduce costs.",
+    "url": "https://pickandplacemachine.com/resource/customer-cases/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study from the Electronics Manufacturing IndustrySMT Equipment Case Studies | Global EMS & OEM Projects | S&MCase Study- Electronic Component Mounting-related Systems ...SMT Production Line Case Studies - JHIMSSMT Production Line Upgrade Case Study of Hunan Xinyide ...OEM SMT Case Studies - ddmnovastar.com — Nov 23, 2011 · Out of each plant, they serve over 150 different customers with over 5",
+    "url": "https://link.springer.com/chapter/10.1007/978-3-642-24142-0_6",
+    "pass": 3
+   },
+   {
+    "quote": "SMT Equipment Case Studies | Global EMS & OEM Projects | S&M — See documented S&M projects by country, customer, equipment scope and project status. Each case separates delivered equipment, repeat orders and projects still in production.",
+    "url": "https://sunandmountain-smt.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study- Electronic Component Mounting-related Systems ... — Here are some examples of our customer's case study who are introducing Panasonic SMT products and solutions. Please take a look the videos from field perspective and management perspective.",
+    "url": "https://connect.panasonic.com/en/products-services_fa/solutions/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "SMT Production Line Case Studies - JHIMS — Customer success stories and case studies - SMT production line implementations by JHIMS across consumer electronics, LED industry, power electronics, automotive electronics, and communication devices.",
+    "url": "https://www.jhims.com/en_case/",
+    "pass": 3
+   },
+   {
+    "quote": "SMT Revenue, Funding & Valuation - prospeo.ioSMT – Competitor List & Expansion Signals – 2026SMT - 2026 Company Profile, Team, Funding, Competitors ...SMT - Revenue, Funding, Valuation, Employees, Emails, PhonesSMT Corp. 2026 Company Profile: Valuation, Funding ...SMT – Business Snapshot & Rival Analysis – 2026 – DurhamSMT — Company Profile | The Company Check — SMT aspires to be a global market l",
+    "url": "https://prospeo.io/c/smt-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SMT – Competitor List & Expansion Signals – 2026 — Discover SMT's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/smartmtcom",
+    "pass": 3
+   },
+   {
+    "quote": "SMT - 2026 Company Profile, Team, Funding, Competitors ...SMT - Revenue, Funding, Valuation, Employees, Emails, PhonesSMT Corp. 2026 Company Profile: Valuation, Funding ...SMT – Business Snapshot & Rival Analysis – 2026 – DurhamSMT — Company Profile | The Company Check — Oct 23, 2026 · SMT - About the company SMT is a public company based in Surat (India), founded in 1998. It operates as a Manufac",
+    "url": "https://tracxn.com/d/companies/smt/__SEn8Smr14iHq0yIDbAB8MG4qffLOLHfGxwCOR3-i9mQ",
+    "pass": 3
+   },
+   {
+    "quote": "SMT - Revenue, Funding, Valuation, Employees, Emails, Phones — SMT generates $12,700,000 in estimated revenue, has 1,290 employees, uses 2 known email formats, and has a listed phone number. Find verified emails and phone numbers for SMT employees, free to start.",
+    "url": "https://loice.ai/company-search/industrial-machinery-manufacturing/smt/",
+    "pass": 3
+   },
+   {
+    "quote": "SMT Corp. 2026 Company Profile: Valuation, Funding ...SMT – Business Snapshot & Rival Analysis – 2026 – DurhamSMT — Company Profile | The Company Check — Information on valuation, funding, acquisitions, investors, and executives for SMT Corp.. Use the PitchBook Platform to explore the full profile. Discover SMT's estimated revenue, valuation, funding history, employee data, and top competitors. SM",
+    "url": "https://pitchbook.com/profiles/company/225917-29",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Thank you very much indeed for forwarding my name to dealers who were able to look for a Mercedes B180. I received not one, but 42 emails from different people amongst which I found the exact car I was looking for a,2013 B180 with only 35.000km. 4.5 with tan leather upholstery and wood grain dash which I have now purchased. Once again thank you for your assistance.",
+    "url": "https://smtjapan.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/smt-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SMT - Revenue, Funding, Employees, Emails, Phones",
+    "url": "https://loice.ai/company-search/industrial-machinery-manufacturing/smt/",
+    "pass": 3
+   },
+   {
+    "quote": "SMT uses 2 known email formats.",
+    "url": "https://loice.ai/company-search/industrial-machinery-manufacturing/smt/",
+    "pass": 3
+   },
+   {
+    "quote": "Loice finds the right people at SMT and verifies their emails and phone numbers. 14-day free trial with 500 points.",
+    "url": "https://loice.ai/company-search/industrial-machinery-manufacturing/smt/",
+    "pass": 3
+   },
+   {
+    "quote": "Simply enter your company name, contact person's name, email address, and the target product to instantly generate a quotation in PDF format.",
+    "url": "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Serving customers worldwide (North America, Europe, Asia, and beyond). Our international support network ensures local service and spare parts availability. OEMs and integrators trust us as a PCB assembly equipment supplier and partner.",
+    "url": "https://pickandplacemachine.com/resource/customer-cases/",
+    "pass": 3
+   },
+   {
+    "quote": "Company Type: Global EMS OEM (multinational)",
+    "url": "https://pickandplacemachine.com/resource/customer-cases/",
+    "pass": 3
+   },
+   {
+    "quote": "delivering comprehensive PCBA equipment solutions to OEMs, EMS providers, and manufacturers globally.",
+    "url": "https://pickandplacemachine.com/resource/customer-cases/",
+    "pass": 3
+   },
+   {
+    "quote": "SMT Equipment Case Studies | Global EMS & OEM Projects | S&M",
+    "url": "https://sunandmountain-smt.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Custom Reflow Oven Solutions | OEM Configurations | S&M",
+    "url": "https://sunandmountain-smt.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Verified project records · global EMS and OEM production",
+    "url": "https://sunandmountain-smt.com/case-studies/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "SMT Equipment Market 2027–2032 | Which Process Will PCB ... SMT Equipment Market 2027–2032 | Which Process Will PCB Assembly Plants Invest in Next? Equipment Demand Sales Representatives Need to Watch 製造業サプライチェーン研究所 Nov 29, 2026 20:20 To Corporate Customers | Quotations Can Be Issued Prior to Purchase If you require a quotation for internal approval, purchasing requests, or other purposes, please ",
+    "url": "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Examining Newly Listed ETF SMT ETF Yen Interest Rate Fixed ... Nov 15, 2026 · What is [684A] SMT ETF Yen Interest Rate Fixed Grid (10-Year Fixed Payment / OTC Swap Type)? The other day, the Tokyo Stock Exchange announced that a newly listed ETF [684A] will be listed on December 2.",
+    "url": "https://note.com/mt_njk/n/n060e0ebd59ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Part 5️⃣:SMT(Smart Money Technical)｜よっとんSMC特化トレーダー May 26, 2025 · SMTは、相関性の⾼い通貨ペアや市場間の価格の不⼀致（ダイバージェンス）を利⽤して、機関投資 家の動向を分析する⼿法 です。 通貨間ダイバージェンス ゴールドとシルバーでも同じように⾒ることがあります。",
+    "url": "https://note.com/fx_yotton/n/n17d223306733",
+    "pass": 3
+   },
+   {
+    "quote": "SMTソルバーZ3入門：非線形方程式（モーデル方程式）の整数解を解く Oct 10, 2026 · ※SMT: satisfiability modulo theories、背景理論付き制約充足可能性問題 SMTソルバーz3によるSMTソルバーとそのプログラムの記述法SMT-LIB2を紹介していきます。 最近、販売を始めた文書からピックアップして話していきます。",
+    "url": "https://note.com/super_crow2005/n/nc8005171b56f",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "SMT Equipment Market 2027–2032 | Which Process Will PCB Assembly Plants Invest in Next? Equipment Demand Sales Representatives Need to Watch｜製造業サプライチェーン研究所",
+    "url": "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "SMT Equipment Market 2027–2032 | Which Process Will PCB Assembly Plants Invest in Next? Equipment Demand Sales Representatives Need to Watch",
+    "url": "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "To Corporate Customers | Quotations Can Be Issued Prior to Purchase",
+    "url": "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "If you require a quotation for internal approval, purchasing requests, or other purposes, please use the quotation request page of the Manufacturing Supply Chain Research Institute.",
+    "url": "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Simply enter your company name, contact person's name, email address, and the target product to instantly generate a quotation in PDF format.",
+    "url": "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Quotations are issued free of charge.",
+    "url": "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "▶ Generate a Quotation:",
+    "url": "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "https://the-supplier-jp.com/estimate/",
+    "url": "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Examining Newly Listed ETF SMT ETF Yen Interest Rate Fixed Grid [684A]: Considering Whether It Can Hedge Floating-Rate Mortgages and REITs｜ミトNZWVA",
+    "url": "https://note.com/mt_njk/n/n060e0ebd59ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Examining Newly Listed ETF SMT ETF Yen Interest Rate Fixed Grid [684A]: Considering Whether It Can Hedge Floating-Rate Mortgages and REITs",
+    "url": "https://note.com/mt_njk/n/n060e0ebd59ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "1. What is [684A] SMT ETF Yen Interest Rate Fixed Grid (10-Year Fixed Payment / OTC Swap Type)?",
+    "url": "https://note.com/mt_njk/n/n060e0ebd59ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The other day, the Tokyo Stock Exchange announced that a newly listed ETF [684A] will be listed on December 2.",
+    "url": "https://note.com/mt_njk/n/n060e0ebd59ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "For someone like me who tends to watch interest rates more than stock prices when investing, my honest impression was that yet another interesting ETF has emerged.",
+    "url": "https://note.com/mt_njk/n/n060e0ebd59ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "While the product structure is complex, conceptually it is designed so that the price of 684A increases as the 10-year bond yield rises.",
+    "url": "https://note.com/mt_njk/n/n060e0ebd59ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "It might sound complicated, but I think imagining that you are taking out a loan makes it easier to understand.",
+    "url": "https://note.com/mt_njk/n/n060e0ebd59ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Suppose you are taking out a mortgage in three months. Because there is a risk that interest rates will rise, you contract for a 10-year fixed rate. In doing so, the interest rate is determined by the expected rate three months from now.",
+    "url": "https://note.com/mt_njk/n/n060e0ebd59ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Part 5️⃣:SMT(Smart Money Technical)｜よっとんSMC特化トレーダー",
+    "url": "https://note.com/fx_yotton/n/n17d223306733",
+    "pass": 3
+   },
+   {
+    "quote": "Part 5️⃣:SMT(Smart Money Technical)",
+    "url": "https://note.com/fx_yotton/n/n17d223306733",
+    "pass": 3
+   },
+   {
+    "quote": "SMTは、相関性の⾼い通貨ペアや市場間の価格の不⼀致（ダイバージェンス）を利⽤して、機関投資",
+    "url": "https://note.com/fx_yotton/n/n17d223306733",
+    "pass": 3
+   },
+   {
+    "quote": "ゴールドとシルバーでも同じように⾒ることがあります。",
+    "url": "https://note.com/fx_yotton/n/n17d223306733",
+    "pass": 3
+   },
+   {
+    "quote": "例:EURUSD と GBPUSD のダイバージェンス",
+    "url": "https://note.com/fx_yotton/n/n17d223306733",
+    "pass": 3
+   },
+   {
+    "quote": "通常、EUR/USD と GBP/USD は相関関係が強く、同じ⽅向に動くことが多い。",
+    "url": "https://note.com/fx_yotton/n/n17d223306733",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、ある時に EUR/USD は安値を更新したが、GBP/USD は安値を更新しなかった とする。",
+    "url": "https://note.com/fx_yotton/n/n17d223306733",
+    "pass": 3
+   },
+   {
+    "quote": "これは、GBP/USD に買いの圧⼒があることを⽰し、EUR/USD の下落がフェイク（ダマシ）である可",
+    "url": "https://note.com/fx_yotton/n/n17d223306733",
+    "pass": 3
+   },
+   {
+    "quote": "SMTソルバーZ3入門：非線形方程式（モーデル方程式）の整数解を解く｜仰山門 放下著",
+    "url": "https://note.com/super_crow2005/n/nc8005171b56f",
+    "pass": 3
+   },
+   {
+    "quote": "SMTソルバーZ3入門：非線形方程式（モーデル方程式）の整数解を解く",
+    "url": "https://note.com/super_crow2005/n/nc8005171b56f",
+    "pass": 3
+   },
+   {
+    "quote": "※SMT: satisfiability modulo theories、背景理論付き制約充足可能性問題",
+    "url": "https://note.com/super_crow2005/n/nc8005171b56f",
+    "pass": 3
+   },
+   {
+    "quote": "SMTソルバーz3によるSMTソルバーとそのプログラムの記述法SMT-LIB2を紹介していきます。",
+    "url": "https://note.com/super_crow2005/n/nc8005171b56f",
+    "pass": 3
+   },
+   {
+    "quote": "最近、販売を始めた文書からピックアップして話していきます。",
+    "url": "https://note.com/super_crow2005/n/nc8005171b56f",
+    "pass": 3
+   },
+   {
+    "quote": "SMTソルバー z3 解説の文書オントロジーデータ",
+    "url": "https://note.com/super_crow2005/n/nc8005171b56f",
+    "pass": 3
+   },
+   {
+    "quote": "このSMTソルバーz3文書オントロジーデータは、SMT-LIB2スクリプトを挙げたものとなっています。",
+    "url": "https://note.com/super_crow2005/n/nc8005171b56f",
+    "pass": 3
+   },
+   {
+    "quote": "このSMTソルバーz3文書オントロジーデータは、SMT-LIB2スクリプトを挙げたものとなっています。漢文オントロジービューワーで閲覧します。",
+    "url": "https://note.com/super_crow2005/n/nc8005171b56f",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "SMT (@SMTlive) / X NBC Sports has selected SMT to deliver real-time data and TV graphics interfaces for the 2024 Paris Games, where we'll be bringing every thrilling moment to life through our unique technology.",
+    "url": "https://x.com/smtlive",
+    "pass": 3
+   },
+   {
+    "quote": "SMT Corporation (@SMTCorp) / X Whether your product needs better illumination or your product is a luminaire, SMT can help take your product to the next level. Look to us for integrating your LED's, Power Supplies, Drivers, and Controls into your products!",
+    "url": "https://x.com/SMTCorp",
+    "pass": 3
+   },
+   {
+    "quote": "Captain SMT on X: \"Free 2.5K Futures account for everyone ... 12 hours ago · Free 2.5K Futures account for everyone Steps: Follow @_Captain_SMT Signup here: https://t.co/chY7ILaBUq Start Free Trial Go to Giveaway Section and Claim Cancel ...",
+    "url": "https://x.com/_Captain_SMT/status/2128398484705522096",
+    "pass": 3
+   },
+   {
+    "quote": "smt on X: \"このアカウントで一番気持ち悪い投稿はなんですか？ @grok... Aug 1, 2026 · Post smt @sisimiut23452 このアカウントで一番気持ち悪い投稿はなんですか？ @ grok 12:02 AM · Aug 1, 2026 1.8KViews",
+    "url": "https://x.com/sisimiut23452/status/2083448340495392826",
+    "pass": 3
+   },
+   {
+    "quote": "MOVIX・ピカデリー SMT劇場【公式】 (@smt_cinema) / X Feb 19, 2018 · 株式会社松竹マルチプレックスシアターズの公式アカウントです。 MOVIX／ピカデリー／東劇（SMT劇場）の情報をお届けします。 コメントにはご返信致しかねますが、どうぞ楽しんでいってください！ オトクな会員サービスSMT Members⇒ smt-cinema.com/members/",
+    "url": "https://x.com/smt_cinema",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "SMT - LinkedIn Your partner in the Customer Experience Transformation journey. | SMT is your go-to company to implement world’s leading Experience Management technology solutions.",
+    "url": "https://www.linkedin.com/company/smttech",
+    "pass": 3
+   },
+   {
+    "quote": "SMT - LinkedIn SMT aspires to be a global market leader in mechanical transmission innovation by delivering exceptional CAE software and technical services, fostering alliances worldwide and inspiring engineers...",
+    "url": "https://www.linkedin.com/company/smartmtglobal",
+    "pass": 3
+   },
+   {
+    "quote": "SMT | LinkedIn SMT aspires to be a global market leader in mechanical transmission innovation by delivering exceptional CAE software and technical services, fostering alliances worldwide and inspiring engineers...",
+    "url": "https://na.linkedin.com/company/smartmtglobal",
+    "pass": 3
+   },
+   {
+    "quote": "SMT d.o.o. - si.linkedin.com SMT d.o.o. is a European turnkey Electronic Manufacturing Services (EMS) provider delivering top‑quality engineering, development, and manufacturing solutions from the heart of Europe.",
+    "url": "https://si.linkedin.com/company/smt-doo",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "SMT - Facebook 2 days ago · SMT. 875,129 followers · 9,225 talking about this. Follow and Share!!",
+    "url": "https://www.facebook.com/smtyt2/",
+    "pass": 3
+   },
+   {
+    "quote": "SMT Wheels | Glendale AZ - FacebookFacebook - log in or sign upLISTA GUAZZORA SMt | FacebookSMT Technologies | Sungai Petani - FacebookSahajanand Medical Technologies Ltd. | Surat - FacebookSecurity Management Technology - SMT Group | Amman The combination of gloss black and precision-machined aluminum really brings out every detail of this wheel’s aggressive split-spoke design. 😮💨 Our OG Series t",
+    "url": "https://www.facebook.com/SMTMachining/",
+    "pass": 3
+   },
+   {
+    "quote": "SMT Technologies | Sungai Petani - FacebookSahajanand Medical Technologies Ltd. | Surat - FacebookSecurity Management Technology - SMT Group | Amman At EG | SMT, moving forward has always been about more than business and technology. It is also about staying connected to the communities around us and supporting the traditions and values that continue to shape future generations. Visit the SMT Boot",
+    "url": "https://www.facebook.com/smttechnologies/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://smt.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smt.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smt.com/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smt.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smt.com/case-study/ghostcarlive-2-0-for-indycar/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smt.com/case-study/rooster/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smt.com/case-study/nhl/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smt.com/case-study/the-open-championship/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smt.com/case-study/liv-golf/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smt.com/case-study/us-open-tennis/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smt.com/case-study/nascar/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smt.com/case-study/nhra/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://smt.com/wp-content/uploads/2024/05/website-logos-1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://smt.com/wp-content/uploads/2024/05/website-logos-3.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://smt.com/wp-content/uploads/2023/05/website-logos-2.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.willtecgroup-ems.jp/column/smt/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://prisa.jp/2026/11/25/smt-etf-japan-momentum-fund-listing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adogawa.co.jp/pick_up/7979.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tme.com/jp/ja/news/library-articles/page/73156/smthymenjissasemburigijutsutojitsuytekisokumen/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://smtjapan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smtjp.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://smt-japan.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smtjapan.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pickandplacemachine.com/resource/customer-cases/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://link.springer.com/chapter/10.1007/978-3-642-24142-0_6",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://sunandmountain-smt.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://connect.panasonic.com/en/products-services_fa/solutions/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://learn.g2.com/what-is-a-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/smt-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/smartmtcom",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/smt/__SEn8Smr14iHq0yIDbAB8MG4qffLOLHfGxwCOR3-i9mQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://loice.ai/company-search/industrial-machinery-manufacturing/smt/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mt_njk/n/n060e0ebd59ed?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/fx_yotton/n/n17d223306733",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/super_crow2005/n/nc8005171b56f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/smtlive",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SMTCorp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/_Captain_SMT/status/2128398484705522096",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/smttech",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/smartmtglobal",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://na.linkedin.com/company/smartmtglobal",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://si.linkedin.com/company/smt-doo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/smtyt2/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SMTMachining/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/smttechnologies/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/sisimiut23452/status/2083448340495392826",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/smt_cinema",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SMT",
+   "results": [
+    "https://ja.wikipedia.org/wiki/SMT",
+    "https://en.wikipedia.org/wiki/Surface-mount_technology",
+    "https://smt.com/",
+    "https://www.teamsmt.com/",
+    "https://www.smtwheels.com/",
+    "https://smtpl.com/",
+    "https://rapids-smt.dmdc.osd.mil/smt/",
+    "https://grokipedia.com/page/st_margarets_railway_station_hertfordshire",
+    "https://www.smtl.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "SMT 日本 導入",
+   "results": [
+    "https://www.willtecgroup-ems.jp/column/smt/",
+    "http://prisa.jp/2026/11/25/smt-etf-japan-momentum-fund-listing/",
+    "https://www.adogawa.co.jp/pick_up/7979.html",
+    "https://www.tme.com/jp/ja/news/library-articles/page/73156/smthymenjissasemburigijutsutojitsuytekisokumen/",
+    "https://genba-manage.com/smt-beginner-process/8390/",
+    "https://smtjp.net/",
+    "https://www.jfe-shoji-ele.co.jp/business/smt/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMT 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SMT Japan",
+   "results": [
+    "https://smtjapan.com/",
+    "https://smtjp.net/",
+    "http://smt-japan.jp/",
+    "https://smtjapan.com/about",
+    "https://en.smtbearing.com/",
+    "https://smtjp.net/company/",
+    "https://www.smartmt.com/ja/smt-smart-manufacturing-technology/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMT manufacturing customer case study",
+   "results": [
+    "https://pickandplacemachine.com/resource/customer-cases/",
+    "https://link.springer.com/chapter/10.1007/978-3-642-24142-0_6",
+    "https://sunandmountain-smt.com/case-studies/",
+    "https://connect.panasonic.com/en/products-services_fa/solutions/case-studies",
+    "https://www.jhims.com/en_case/",
+    "https://www.ycsmtline.com/cases/smt-production-line-upgrade-case-study-of-hunan-xinyide-technology-co-ltd/",
+    "https://www.ddmnovastar.com/oem-case-studies"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMT white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.seoreseller.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.spectrum.com/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMT founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/smt-revenue",
+    "https://compworth.com/company/smartmtcom",
+    "https://tracxn.com/d/companies/smt/__SEn8Smr14iHq0yIDbAB8MG4qffLOLHfGxwCOR3-i9mQ",
+    "https://loice.ai/company-search/industrial-machinery-manufacturing/smt/",
+    "https://pitchbook.com/profiles/company/225917-29",
+    "https://compworth.com/company/smt",
+    "https://www.thecompanycheck.com/company/b/smt/t46y7npx8gu0q678n"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SMT",
+   "results": [
+    "https://note.com/wish11_11/n/n167864604952?hl=en",
+    "https://note.com/mt_njk/n/n060e0ebd59ed?hl=en",
+    "https://note.com/fx_yotton/n/n17d223306733",
+    "https://note.com/super_crow2005/n/nc8005171b56f",
+    "https://note.com/semiconnavi/n/nc66477f7796a",
+    "https://note.com/seigo77",
+    "https://note.com/sami_calix/n/n60174b514fc0?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SMT",
+   "results": [
+    "https://x.com/smtlive",
+    "https://x.com/SMTCorp",
+    "https://about.x.com/en",
+    "https://x.com/_Captain_SMT/status/2128398484705522096",
+    "https://x.com/hashtag/SMT",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SMT",
+   "results": [
+    "https://www.linkedin.com/company/smttech",
+    "https://www.linkedin.com/company/smartmtglobal",
+    "https://na.linkedin.com/company/smartmtglobal",
+    "https://si.linkedin.com/company/smt-doo",
+    "https://in.linkedin.com/company/smt-labs-pvt-ltd",
+    "https://be.linkedin.com/company/smtholding",
+    "https://in.linkedin.com/company/smt-systems-llp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SMT",
+   "results": [
+    "https://www.facebook.com/smtyt2/",
+    "https://www.facebook.com/SMTMachining/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/smttechnologies/",
+    "https://www.facebook.com/SMTPL/",
+    "https://www.facebook.com/smtcenter/",
+    "https://business.facebook.com/groups/459114398960671/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMT note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://shachojp.com/p/note/",
+    "https://note.com/sadaaki",
+    "https://mystorymark-gov.note.jp/n/n0b5571e25b8c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMT X 投稿",
+   "results": [
+    "https://x.com/sisimiut23452/status/2083448340495392826",
+    "https://x.com/smt_cinema",
+    "https://leaked.jp/r262",
+    "https://video.dmm.co.jp/av/list/?genre=4001,6005",
+    "https://www.xvideos.com/?k=SM+素人投稿動画",
+    "https://video.dmm.co.jp/amateur/list/?genre=4001,6005",
+    "https://tuma.jp/gazou/category/31"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式12頁／PDF・画像3件／外部36頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式12頁／PDF・画像3件／外部36頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式12頁／PDF・画像3件／外部36頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式12頁／PDF・画像3件／外部36頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式12頁／PDF・画像3件／外部36頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式12頁／PDF・画像3件／外部36頁・検索13回）"
+ }
+}

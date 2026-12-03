@@ -1,0 +1,367 @@
+{
+ "name": "CHONGGING JIANGDONG MACHINERY CO., LTD",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T11:07:10.962510+00:00",
+ "official_url": "https://www.cqjdc.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.cqjdc.com",
+    "status": "network_error:SSLError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.cqjdpress.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cqjdpress.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://baike.baidu.com/en/item/Chongqing+Jiangdong+Machinery+Co.,+Ltd./3317170",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.issuewire.com/jd-machinery-showcases-integrated-solutions-as-a-china-leading-metal-forging-forming-company-1881346661404192",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://baike.baidu.com/en/item/Chongqing%20Jiangdong%20Machinery%20Co.%2C%20Ltd./3317170",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.cqjdpress.com/contact-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cqjdpress.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cqjdpress.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://baike.baidu.com/en/item/Chongqing%20Jiangdong%20Machinery%20Co.%2C%20Ltd./3317170",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.cqjdpress.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cqjdpress.com/contact-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cqjdpress.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://baike.baidu.com/en/item/Chongqing%20Jiangdong%20Machinery%20Co.%2C%20Ltd./3317170",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.mordorintelligence.com/industry-reports/asia-pacific-industrial-press-machines-market",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cqjdpress.com/metal-extrusion-press/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cqjdpress.com/contact-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://baike.baidu.com/en/item/Chongqing%20Jiangdong%20Machinery%20Co.%2C%20Ltd./3317170",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.metalex.co.th/en-gb/visitor-info/search-for-exhibitors/exhibitor-profile.jsr%20group.org-c3f46a3e-a7f3-48c5-a6e7-da4f84ef8a2d.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.king-gang.com/merchants/14.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/7884085Z:CH",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://baike.baidu.com/en/item/Chongqing%20Jiangdong%20Machinery%20Co.%2C%20Ltd./3317170",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.cqjdpress.com/company-profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://appliedconjectures.substack.com/p/chongqing-machinery-and-electric",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "CHONGGING JIANGDONG MACHINERY CO., LTD 日本 導入",
+   "results": [
+    "https://www.cqjdpress.com/",
+    "https://www.cqjdpress.com/about-us/",
+    "https://baike.baidu.com/en/item/Chongqing+Jiangdong+Machinery+Co.,+Ltd./3317170",
+    "https://www.issuewire.com/jd-machinery-showcases-integrated-solutions-as-a-china-leading-metal-forging-forming-company-1881346661404192",
+    "https://www.maktekfuari.com/en/brand/chonqging-jiangdong-machinery-co-ltd",
+    "https://discovery.patsnap.com/company/chongqing-jiangdong/",
+    "https://www.globalsources.com/si/FL/Chongqing-Jiangdong/6008828495898/Homepage.htm"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CHONGGING JIANGDONG MACHINERY CO., LTD 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://baike.baidu.com/en/item/Chongqing%20Jiangdong%20Machinery%20Co.%2C%20Ltd./3317170",
+    "https://www.cqjdpress.com/contact-us/",
+    "http://www.cqjdc.com/",
+    "https://www.cqjdpress.com/",
+    "https://www.jgjxzg.com/",
+    "https://cqjqhm.com/en/Content/504914.html",
+    "https://dongjumachinery.en.alibaba.com/ja_JP/company_profile.html",
+    "https://shandongjianggong.en.alibaba.com/",
+    "https://www.chinaplasonline.com/eMarketplace/exhibitorinfo/eng?compid=1002901",
+    "https://ja.wikipedia.org/wiki/秦英之"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "CHONGGING JIANGDONG MACHINERY CO., LTD Japan",
+   "results": [
+    "https://www.cqjdpress.com/",
+    "https://baike.baidu.com/en/item/Chongqing%20Jiangdong%20Machinery%20Co.%2C%20Ltd./3317170",
+    "https://www.cqjdpress.com/about-us/",
+    "https://www.cqjdpress.com/contact-us/",
+    "http://www.cqjdc.com/",
+    "https://cqjqhm.com/en/",
+    "http://en.cqjm.net/",
+    "https://www.jdmcl.com.tw/en/catalog/2.html",
+    "https://www.hongdapress.com/",
+    "https://baike.baidu.com/en/item/Chongqing+Jiangdong+Machinery+Co.,+Ltd./3317170"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "CHONGGING JIANGDONG MACHINERY CO., LTD manufacturing customer case study",
+   "results": [
+    "https://www.cqjdpress.com/",
+    "https://baike.baidu.com/en/item/Chongqing%20Jiangdong%20Machinery%20Co.%2C%20Ltd./3317170",
+    "https://www.mordorintelligence.com/industry-reports/asia-pacific-industrial-press-machines-market",
+    "https://www.cqjdpress.com/metal-extrusion-press/",
+    "https://www.imd.org/research-knowledge/china/case-studies/xcmg-digital-business-transformation-of-a-manufacturing-giant/",
+    "https://www.focusedonmachining.com/customer-case-studies",
+    "https://markforged.com/resources/case-studies",
+    "https://www.weforging.com/forged-cases/",
+    "https://www.globalshopsolutions.com/manufacturing-case-studies",
+    "https://www.cqjdpress.com/about-us/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "CHONGGING JIANGDONG MACHINERY CO., LTD white label OR reseller OR partner program",
+   "results": [
+    "https://www.cqjdpress.com/contact-us/",
+    "https://baike.baidu.com/en/item/Chongqing%20Jiangdong%20Machinery%20Co.%2C%20Ltd./3317170",
+    "https://www.metalex.co.th/en-gb/visitor-info/search-for-exhibitors/exhibitor-profile.jsr%20group.org-c3f46a3e-a7f3-48c5-a6e7-da4f84ef8a2d.html",
+    "https://www.king-gang.com/merchants/14.html",
+    "https://www.cqjdpress.com/",
+    "https://superfulfill.com/partners",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://www.chuanhemachinery.com/partners/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "CHONGGING JIANGDONG MACHINERY CO., LTD founded funding employees revenue",
+   "results": [
+    "https://www.bloomberg.com/profile/company/7884085Z:CH",
+    "https://baike.baidu.com/en/item/Chongqing%20Jiangdong%20Machinery%20Co.%2C%20Ltd./3317170",
+    "https://www.cqjdpress.com/company-profile/",
+    "https://appliedconjectures.substack.com/p/chongqing-machinery-and-electric",
+    "https://ugheavymachinery.en.made-in-china.com/company-ChongQing-Ug-Heavy-Machinery-Co-Ltd-.html",
+    "https://www.moomoo.com/stock/02722-HK/company",
+    "https://www.cqjdpress.com/contact-us/",
+    "https://www.youtube.com/watch?v=3KepfHQKzY4",
+    "https://baike.baidu.com/en/item/Chongqing%20Machinery%20%26%20Electronics%20Holding%20(Group)%20Co.%20Ltd./40116",
+    "https://www.crunchbase.com/organization/jiangdong-machinery"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com CHONGGING JIANGDONG MACHINERY CO., LTD",
+   "results": [
+    "https://note.com/moto_solo_works/n/n8a03776abb1d",
+    "https://note.com/hirokimiyano",
+    "https://note.com/tag/クレイフェイス",
+    "https://note.com/tag/フランス+デモ",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/noiehoie/n/n92f370820748",
+    "https://note.com/cheburashika/n/nbb1742469e93"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com CHONGGING JIANGDONG MACHINERY CO., LTD",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com CHONGGING JIANGDONG MACHINERY CO., LTD",
+   "results": [
+    "https://cn.linkedin.com/in/forrest-zhang-6a93b7135",
+    "https://www.linkedin.com/company/unicrane-machinery-co-ltd",
+    "https://cn.linkedin.com/company/jdfittings",
+    "https://www.linkedin.com/pub/dir/+/Dong/cn-8908-Chongqing-City,-China",
+    "https://cn.linkedin.com/directory/companies/j-1",
+    "https://www.linkedin.com/pub/dir/Kevin/Jiang/cn-0-%E4%B8%AD%E5%9B%BD",
+    "https://www.linkedin.com/company/dewellgroup",
+    "https://sg.linkedin.com/in/takuro-izumi-b8a1144b",
+    "https://cn.linkedin.com/in/bolinyu/en"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com CHONGGING JIANGDONG MACHINERY CO., LTD",
+   "results": [
+    "https://www.facebook.com/20yearsmotorparts/",
+    "https://www.facebook.com/groups/933346940064026/posts/29134985069473502/",
+    "https://www.facebook.com/groups/56806961770/posts/10159971297021771/",
+    "https://www.facebook.com/groups/3390630291213244/posts/4184115318531400/",
+    "https://www.facebook.com/groups/2272131786387224/posts/3867643863502667/",
+    "https://www.facebook.com/camcokenya/posts/diesel-water-pump-set4-pipe-66kw3600-rpm40-cubic-metres-per-hourhead-19m-ksh-762/2997848117143191/",
+    "https://www.facebook.com/61573016011020/posts/%E5%A4%9A%E4%B9%90%E7%B1%B3%E4%B8%87%E9%A9%AC%E5%A5%94%E8%85%BE%E4%B8%80%E6%8B%96%E4%B8%89wanma-benteng-ten-thousand-horses-galloping-3-in-1-machine-by-duolemi/122216904854767200/",
+    "https://www.facebook.com/ClientDieselEngine/posts/water-pump-set-with-water-flow-250cumhr-350cumhr-total-head-24m-use-f3l4l-912-di/903989369963551/",
+    "https://www.facebook.com/txnyKE/posts/heavy-duty-diesel-pump-engine-capacity-32hp-engine-type-4-stroke-single-cylinder/1563475369122720/",
+    "https://www.facebook.com/ABNewswire/posts/chongqing-jiangdong-machinery-co-ltd-to-make-a-grand-appearance-at-metalex-2025-/1328906245922265/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "CHONGGING JIANGDONG MACHINERY CO., LTD note 社長",
+   "results": [
+    "https://baike.baidu.com/en/item/Chongqing%20Jiangdong%20Machinery%20Co.%2C%20Ltd./3317170",
+    "https://www.cqjdpress.com/about-us/",
+    "https://cbtjxkj.en.alibaba.com/ja_JP/company_profile.html",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12845904/",
+    "https://www.mordorintelligence.com/industry-reports/asia-pacific-mechanical-presses-market",
+    "https://www.nature.com/articles/s41598-026-42219-2",
+    "https://www.cqjdpress.com/",
+    "https://docs.publicnow.com/viewDoc.aspx?filename=76446\\EXT\\BDE8945DA2D962E3BA0931E86861739E639A80D6_27F82ADAFA9C351BE077F35F527E12C194A6F261.PDF"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "CHONGGING JIANGDONG MACHINERY CO., LTD X 投稿",
+   "results": [
+    "https://www.cqjdpress.com/",
+    "https://baike.baidu.com/en/item/Chongqing%20Jiangdong%20Machinery%20Co.%2C%20Ltd./3317170",
+    "https://www.cqjdpress.com/contact-us/",
+    "http://www.cqjdc.com/",
+    "https://www.cqjdpress.com/about-us/",
+    "https://www.jdmcl.com.tw/en/video.html",
+    "https://www.kccnc.com/news.html",
+    "http://www.jiangding.com/en/",
+    "https://www.chinaforgingpress.com/",
+    "https://www.issuewire.com/jd-machinery-showcases-integrated-solutions-as-a-china-leading-metal-forging-forming-company-1881346661404192"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）"
+ }
+}

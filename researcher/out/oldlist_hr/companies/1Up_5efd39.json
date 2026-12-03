@@ -1,0 +1,1766 @@
+{
+ "name": "1Up",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜状態なし",
+ "researched_at": "2026-12-03T11:06:14.095769+00:00",
+ "official_url": "https://1up.ai",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$1.3M",
+    "url": "https://getlatka.com/companies/1up",
+    "pass": 3
+   },
+   {
+    "label": "1. Seed Round",
+    "value": "22-Jan-2025 $8.62M   Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/496104-31",
+    "pass": 3
+   },
+   {
+    "label": "Seed-2",
+    "value": "",
+    "url": "https://pitchbook.com/profiles/company/496104-31",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Whether you use an AI tool or a manual process, getting",
+    "url": "https://1up.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "1up searches your trusted sources and gives customers accurate responses to questions about products, pricing, compliance, and more.",
+    "url": "https://1up.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "“With our previous tool, the questionnaire completion rate was roughly 45%. With 1up, we’ve essentially doubled that, now consistently seeing 90% to 95% completion through automation.“",
+    "url": "https://1up.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "“1up has demonstrated exceptional capability in addressing complex technical sales queries with precision.“",
+    "url": "https://1up.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "How Fleetio got 10x faster answers to presales questions",
+    "url": "https://1up.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by Enterprises, Built by Security Engineers",
+    "url": "https://1up.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect Your Sales & Product Knowledge",
+    "url": "https://1up.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Our team has taken a close look at AI tools. When it comes to this specific problem of automating answers to complex sales questions, 1up is light years ahead.\"",
+    "url": "https://1up.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "“Product marketing teams spend a lot of time manually building and distributing content to drive sales. 1up automates that experience.”",
+    "url": "https://1up.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Director of Product Marketing",
+    "url": "https://1up.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "\"1up's team is amazing to work with. The product immediately delivers a lot of value and implementation is a breeze.\"",
+    "url": "https://1up.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "\"I love this tool. Manually responding to questionnaires is a huge pain for our sales and solutions teams. With 1up, we can fully automate this process.\"",
+    "url": "https://1up.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "\"We get lengthy RFPs with hundreds of complex questions. 1up's ability to automate technical knowledge helped us accelerate the process like never before.\"",
+    "url": "https://1up.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Lineup cut four days from every RFP by using 1up to centralize their knowledge and automate the first draft of responses. Instead of spending days on repetitive writing, the bid team now focuses on accuracy, strategy, and tailoring proposals to client needs.",
+    "url": "https://1up.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "From Days to Minutes: Fleetio Automates Presales Enablement with AI",
+    "url": "https://1up.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "1up was able to streamline InfoSec questionnaires by automating responses. By helping Fleetio centralize its knowledge base and providing instant access to company information, staff no longer spend hours searching for answers to product questions.",
+    "url": "https://1up.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Instant Answers, Faster Deals: How Gladly Accelerated Presales",
+    "url": "https://1up.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "1up helped Gladly automate answers using technical documentation. By unifying the company's product docs and sales assets, Gladly is able to generate automated RFP responses and complete technical questionnaires in minutes.",
+    "url": "https://1up.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "How Optimove Automates Enterprise Knowledge Management",
+    "url": "https://1up.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "By combining their compliance knowledge, marketing assets, and product documentation, 1up was able to quickly automate the RFP process without any heavy lifting.",
+    "url": "https://1up.ai/customers",
+    "pass": 1
+   },
+   {
+    "quote": "WalkMe®, an SAP company, faced challenges in managing highly technical questionnaires due to their extensive product suite.",
+    "url": "https://1up.ai/customers/how-walkme-automates-rfp-management",
+    "pass": 1
+   },
+   {
+    "quote": "Efficient RFP management was crucial to maintaining their focus on a growing customer base, necessitating a swift solution to streamline the process.",
+    "url": "https://1up.ai/customers/how-walkme-automates-rfp-management",
+    "pass": 1
+   },
+   {
+    "quote": "WalkMe's partnership with 1up has significantly enhanced their RFP management process.",
+    "url": "https://1up.ai/customers/how-walkme-automates-rfp-management",
+    "pass": 1
+   },
+   {
+    "quote": "This allows presales sales, sales engineers, and account executives to concentrate on high-value, customer-facing tasks such as strategic discussions and partnerships.",
+    "url": "https://1up.ai/customers/how-walkme-automates-rfp-management",
+    "pass": 1
+   },
+   {
+    "quote": "This process can be messy and time-consuming, but it is a real need in the industry. And with WalkMe being one of the top digital adoption platforms, they were getting a lot more prospects sending RFP questionnaires.",
+    "url": "https://1up.ai/customers/how-walkme-automates-rfp-management",
+    "pass": 1
+   },
+   {
+    "quote": "This means the bid team at WalkMe needed in-depth product knowledge to answer tough technical questions for RFPs and security questionnaires.",
+    "url": "https://1up.ai/customers/how-walkme-automates-rfp-management",
+    "pass": 1
+   },
+   {
+    "quote": "The RFP completion process took hours — sometimes days (or longer).",
+    "url": "https://1up.ai/customers/how-walkme-automates-rfp-management",
+    "pass": 1
+   },
+   {
+    "quote": "RFPs got held up during hand-offs to different team members, came with mistakes due to normal human error, and it was just an inefficient process that caused a big headache for everyone involved.",
+    "url": "https://1up.ai/customers/how-walkme-automates-rfp-management",
+    "pass": 1
+   },
+   {
+    "quote": "The team at WalkMe tested 1up against multiple approaches - manual, legacy tooling, new AI-native tools.",
+    "url": "https://1up.ai/customers/how-walkme-automates-rfp-management",
+    "pass": 1
+   },
+   {
+    "quote": "WalkMe already had all the content and technical information they needed. Plus, they already had hundreds of previously completed questionnaires.",
+    "url": "https://1up.ai/customers/how-walkme-automates-rfp-management",
+    "pass": 1
+   },
+   {
+    "quote": "Now, the WalkMe team can quickly, accurately, and precisely respond to RFPs with a simple RFP process:",
+    "url": "https://1up.ai/customers/how-walkme-automates-rfp-management",
+    "pass": 1
+   },
+   {
+    "quote": "When potential clients send over an RFP questionnaire, the Presales team uploads it to 1up.",
+    "url": "https://1up.ai/customers/how-walkme-automates-rfp-management",
+    "pass": 1
+   },
+   {
+    "quote": "The 1up platform's advanced automation features have significantly enhanced our team's productivity, enabling us to allocate more time towards enriching the depth and strategic context of our bid responses. This elevated standard has now become our operational benchmark.",
+    "url": "https://1up.ai/customers/how-walkme-automates-rfp-management",
+    "pass": 1
+   },
+   {
+    "quote": "Pradeep Nayar,",
+    "url": "https://1up.ai/customers/how-walkme-automates-rfp-management",
+    "pass": 1
+   },
+   {
+    "quote": "1up Fully Automates Enterprise Knowledge for Accurate RFP Management",
+    "url": "https://1up.ai/customers/how-walkme-automates-rfp-management",
+    "pass": 1
+   },
+   {
+    "quote": "Product documentation",
+    "url": "https://1up.ai/customers/how-walkme-automates-rfp-management",
+    "pass": 1
+   },
+   {
+    "quote": "The biggest selling point of this entire process is that their bidding teams now have the freedom to build relationships, establish trust, and drive brand loyalty.",
+    "url": "https://1up.ai/customers/how-walkme-automates-rfp-management",
+    "pass": 1
+   },
+   {
+    "quote": "WalkMe's Global Bid Manager Pradeep Nayar discusses",
+    "url": "https://1up.ai/customers/how-walkme-automates-rfp-management",
+    "pass": 1
+   },
+   {
+    "quote": "We’ve transformed the entire sales process for the team at WalkMe with quick response times, a centralized",
+    "url": "https://1up.ai/customers/how-walkme-automates-rfp-management",
+    "pass": 1
+   },
+   {
+    "quote": "WalkMe is a registered trademark of WalkMe Ltd. All other product names and trademarks are the property of their respective owners.",
+    "url": "https://1up.ai/customers/how-walkme-automates-rfp-management",
+    "pass": 1
+   },
+   {
+    "quote": "How Optimove Automates Enterprise Knowledge Management",
+    "url": "https://1up.ai/customers/how-walkme-automates-rfp-management",
+    "pass": 1
+   },
+   {
+    "quote": "Instant Answers, Faster Deals: How Gladly Accelerated Presales",
+    "url": "https://1up.ai/customers/how-walkme-automates-rfp-management",
+    "pass": 1
+   },
+   {
+    "quote": "From Days to Minutes: Fleetio Automates Presales Enablement with AI",
+    "url": "https://1up.ai/customers/how-walkme-automates-rfp-management",
+    "pass": 1
+   },
+   {
+    "quote": "WalkMe®, an SAP company, is a Digital Adoption Platform (DAP) that helps organizations improve software adoption, guide users through workflows, and maximize ROI across enterprise applications.",
+    "url": "https://1up.ai/customers/how-walkme-automates-rfp-management",
+    "pass": 1
+   },
+   {
+    "quote": "We’ve had the privilege of working with some of the best revenue teams in various industries over the past 2 decades. These folks have an incredibly difficult job, and no matter how much training content is provided or how many tools get purchased, GTM teams struggle with the pain of getting accurate information when they need it most.",
+    "url": "https://1up.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "1up in the Press",
+    "url": "https://1up.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "TLDR: We just raised $5.25M from Upfront Ventures and Lightbank to empower our growing customer base of industry leaders like WalkMe, Gladly, Deliveroo, and many more. This is in addition to our previously raised $3.3M...",
+    "url": "https://1up.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "How 1up turns sales reps into product experts with Pinecone",
+    "url": "https://1up.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Sales knowledge automation platform 1up gets a third of its customer leads from memes",
+    "url": "https://1up.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "See how the industry leader sped up the process from days to minutes.",
+    "url": "https://1up.ai/news",
+    "pass": 1
+   },
+   {
+    "quote": "Watch videos of popular 1up use cases",
+    "url": "https://1up.ai/news",
+    "pass": 1
+   },
+   {
+    "quote": "Get tips and best practices",
+    "url": "https://1up.ai/news",
+    "pass": 1
+   },
+   {
+    "quote": "Find out how 1up protects your data",
+    "url": "https://1up.ai/news",
+    "pass": 1
+   },
+   {
+    "quote": "Download logos, wallpapers and headshots",
+    "url": "https://1up.ai/news",
+    "pass": 1
+   },
+   {
+    "quote": "The world’s largest collection of sales & marketing memes",
+    "url": "https://1up.ai/news",
+    "pass": 1
+   },
+   {
+    "quote": "TLDR: We just raised $5.25M from Upfront Ventures and Lightbank to empower our growing customer base of industry leaders like WalkMe, Gladly, Deliveroo, and many more. This is in addition to our previously raised $3.3M...",
+    "url": "https://1up.ai/news",
+    "pass": 1
+   },
+   {
+    "quote": "How 1up turns sales reps into product experts with Pinecone",
+    "url": "https://1up.ai/news",
+    "pass": 1
+   },
+   {
+    "quote": "Sales knowledge automation platform 1up gets a third of its customer leads from memes",
+    "url": "https://1up.ai/news",
+    "pass": 1
+   },
+   {
+    "quote": "1up Pricing - Compare plans, features, and discounts",
+    "url": "https://1up.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "50 Knowledge Uploads",
+    "url": "https://1up.ai/pricing",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by Enterprises, Built by Security Engineers",
+    "url": "https://1up.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Based in New York City, 1up has raised more than $8 million and is trusted by industry leaders such as WalkMe, Gladly, Deliveroo, and many more across the globe to unlock a faster sales experience.",
+    "url": "https://1up.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by customers around the world",
+    "url": "https://1up.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "1UP Factory, Universal Studios Japan - YouTube",
+    "url": "https://www.youtube.com/shorts/IS6YSfXflpg",
+    "pass": 3
+   },
+   {
+    "quote": "1UP Factory, Universal Studios Japan",
+    "url": "https://www.youtube.com/shorts/IS6YSfXflpg",
+    "pass": 3
+   },
+   {
+    "quote": "EN | https://www.usj.co.jp/web/en/us/shopping/1up-factory",
+    "url": "https://www.youtube.com/shorts/IS6YSfXflpg",
+    "pass": 3
+   },
+   {
+    "quote": "ZH | https://www.usj.co.jp/web/zh/tw/shopping/1up-factory",
+    "url": "https://www.youtube.com/shorts/IS6YSfXflpg",
+    "pass": 3
+   },
+   {
+    "quote": "“I had raised close to $100 million at my first startup, but never used SAFEs. At first, I was a little confused by how they work, but Carta made it super easy for me to understand",
+    "url": "https://carta.com/customer-stories/1up/",
+    "pass": 3
+   },
+   {
+    "quote": "A playbook on why a compliant Payer-to-Payer API isn't the same as real data exchange, with a case study on closing that gap.",
+    "url": "https://1up.health/partners/",
+    "pass": 3
+   },
+   {
+    "quote": "A playbook on why a compliant Payer-to-Payer API isn't the same as real data exchange, with a case study on closing that gap.",
+    "url": "https://1up.health/news/inovalon-ust-and-axiom-systems-join-1uphealths-partner-program/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Chief Revenue Officer",
+    "url": "https://1up.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "~1,200 employees",
+    "url": "https://1up.ai/customers/how-walkme-automates-rfp-management",
+    "pass": 1
+   },
+   {
+    "quote": "We’ve had the privilege of working with some of the best revenue teams in various industries over the past 2 decades. These folks have an incredibly difficult job, and no matter how much training content is provided or how many tools get purchased, GTM teams struggle with the pain of getting accurate information when they need it most.",
+    "url": "https://1up.ai/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Officer",
+    "url": "https://1up.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "In fact, pain points radiated out across the revenue team.",
+    "url": "https://1up.ai/customers/docebo-reduced-rfx-response-time-ai",
+    "pass": 1
+   },
+   {
+    "quote": "“1up has enabled us to become innovators in a part of the business that’s rarely seen that way,” says Cascone.",
+    "url": "https://1up.ai/customers/docebo-reduced-rfx-response-time-ai",
+    "pass": 1
+   },
+   {
+    "quote": "Docebo is a global leader in AI-powered learning platforms that help enterprises train employees, partners, and customers at scale.",
+    "url": "https://1up.ai/customers/docebo-reduced-rfx-response-time-ai",
+    "pass": 1
+   },
+   {
+    "quote": "900+ employees",
+    "url": "https://1up.ai/customers/docebo-reduced-rfx-response-time-ai",
+    "pass": 1
+   },
+   {
+    "quote": "1,200 employees",
+    "url": "https://1up.ai/customers/jumpcloud-uses-ai-for-sales-questionnaires",
+    "pass": 1
+   },
+   {
+    "quote": "As part of a GSA group, Fleetio deals with a lot of sensitive data as a company working directly with different departments of the US federal government. Fleetio stores sensitive information and provides secure access to data, so thorough oversight must be firmly in place.",
+    "url": "https://1up.ai/customers/fleetio-automates-presales-enablement-ai",
+    "pass": 1
+   },
+   {
+    "quote": "~250 employees",
+    "url": "https://1up.ai/customers/fleetio-automates-presales-enablement-ai",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Officer",
+    "url": "https://1up.ai/get-a-demo",
+    "pass": 1
+   },
+   {
+    "quote": "アドバンスクリエイトは東証プライム市場に上場しております",
+    "url": "https://www.hokende.com/life-insurance/disability/item-sm18",
+    "pass": 3
+   },
+   {
+    "quote": "アドバンスクリエイトは東京証券取引所プライム市場、福岡証券取引所本則市場、および札幌証券取引所本則市場に上場しております",
+    "url": "https://www.hokende.com/life-insurance/disability/item-sm18",
+    "pass": 3
+   },
+   {
+    "quote": "“When we founded 1up, I bought Carta immediately—pre-funding, pre-customer, pre-revenue—because the cap table was such a mess at my first startup. I wasn’t going to make the same mistake,” says Avetisov. “This time, our cap table and all of our investor docs have been clean since day one. Strong foundations have been a game changer for us.",
+    "url": "https://carta.com/customer-stories/1up/",
+    "pass": 3
+   },
+   {
+    "quote": "Clinical Data Acquisition",
+    "url": "https://1up.health/partners/",
+    "pass": 3
+   },
+   {
+    "quote": "Clinical Data Acquisition",
+    "url": "https://1up.health/news/inovalon-ust-and-axiom-systems-join-1uphealths-partner-program/",
+    "pass": 3
+   },
+   {
+    "quote": "Offer high quality ebikes to your employees or fleet use for company operations.",
+    "url": "https://ride1up.com/partner-program/?srsltid=AY6E960wC5_iUxrmNumY9HwYLTuYJGRmqRn6Yuy75qoli3hFCi5D-hA6",
+    "pass": 3
+   },
+   {
+    "quote": "1up Revenue 2023: $287.5K Est., $1.3M Raised",
+    "url": "https://getlatka.com/companies/1up",
+    "pass": 3
+   },
+   {
+    "quote": "1up revenue",
+    "url": "https://getlatka.com/companies/1up",
+    "pass": 3
+   },
+   {
+    "quote": "1up has not published its revenue. GetLatka estimates it at about $287.5K a year (December 2023).",
+    "url": "https://getlatka.com/companies/1up",
+    "pass": 3
+   },
+   {
+    "quote": "All 2 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/1up",
+    "pass": 3
+   },
+   {
+    "quote": "1up CEO, founders & employees",
+    "url": "https://getlatka.com/companies/1up",
+    "pass": 3
+   },
+   {
+    "quote": "Edward Poon, Manoj Abraham and Andrew Peterson founded 1up in 2021. George Avetisov is CEO. 1up had 16 employees (December 2023, LinkedIn), up from 12 a year earlier.",
+    "url": "https://getlatka.com/companies/1up",
+    "pass": 3
+   },
+   {
+    "quote": "What is 1up's revenue?",
+    "url": "https://getlatka.com/companies/1up",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates 1up's revenue at about",
+    "url": "https://getlatka.com/companies/1up",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does 1up have?",
+    "url": "https://getlatka.com/companies/1up",
+    "pass": 3
+   },
+   {
+    "quote": "employees in December 2023, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/1up",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/1up",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/1up",
+    "pass": 3
+   },
+   {
+    "quote": "1Up has 35 total employees.",
+    "url": "https://pitchbook.com/profiles/company/496104-31",
+    "pass": 3
+   },
+   {
+    "quote": "What is 1Up’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/496104-31",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for 1Up is",
+    "url": "https://pitchbook.com/profiles/company/496104-31",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Scale supported by multilingual responses, including French and Japanese, for WalkMe's worldwide operations.",
+    "url": "https://1up.ai/customers/how-walkme-automates-rfp-management",
+    "pass": 1
+   },
+   {
+    "quote": "including French and Japanese.",
+    "url": "https://1up.ai/customers/how-walkme-automates-rfp-management",
+    "pass": 1
+   },
+   {
+    "quote": "ARCADE 1UPの取り扱いについて | 株式会社シャイン (玩具、文具、ファンシー雑貨、遊戯製品等の企画・開発・設計・製造を手がけています",
+    "url": "https://shine-jp.com/faq/812/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社では米国Tastmakers,LLCが企画、製造している商品（ARCADE 1UPシリーズ ）を2021年より日本国内において販売しています",
+    "url": "https://shine-jp.com/faq/812/",
+    "pass": 3
+   },
+   {
+    "quote": "※株式会社タイトーが過去販売し、購入された下記タイトルの修理等につきましては、",
+    "url": "https://shine-jp.com/faq/812/",
+    "pass": 3
+   },
+   {
+    "quote": "では日本で発売されたものを加え、非常に多くのタイプ、ゲームの種類が発売されているのです",
+    "url": "https://note.com/arcade/n/n938ca36ec37b",
+    "pass": 3
+   },
+   {
+    "quote": "日本国内版のミニ筐体が、約4万5千円で新品購入できるなんて、とても幸せなことなのです",
+    "url": "https://kvc.jp/2020/05/15/%E7%AD%90%E4%BD%93diy5-arcade1up%E3%82%92%E5%BC%84%E3%82%8B%E3%82%88%E3%80%80%E3%81%9D%E3%81%AE1/",
+    "pass": 3
+   },
+   {
+    "quote": "と言うわけで、とても魅力的な ARCADE1UP ですが、メーカーや代理店が想定した",
+    "url": "https://kvc.jp/2020/05/15/%E7%AD%90%E4%BD%93diy5-arcade1up%E3%82%92%E5%BC%84%E3%82%8B%E3%82%88%E3%80%80%E3%81%9D%E3%81%AE1/",
+    "pass": 3
+   },
+   {
+    "quote": "日本のセイミツや三和で育ったゲーセンキッズ的な視点からすると、かなり違和感を感じてしまいます",
+    "url": "https://kvc.jp/2020/05/15/%E7%AD%90%E4%BD%93diy5-arcade1up%E3%82%92%E5%BC%84%E3%82%8B%E3%82%88%E3%80%80%E3%81%9D%E3%81%AE1/",
+    "pass": 3
+   },
+   {
+    "quote": "ARCADE1UPの2018年モデル第一弾、2019年第二弾及び日本国内市場に投入されているモデルの液晶の大半には「",
+    "url": "https://kvc.jp/2020/05/15/%E7%AD%90%E4%BD%93diy5-arcade1up%E3%82%92%E5%BC%84%E3%82%8B%E3%82%88%E3%80%80%E3%81%9D%E3%81%AE1/",
+    "pass": 3
+   },
+   {
+    "quote": "※2019年後半からの（日本未発売）スターウォーズ、TMNT、参考出展されたバーガータイム筐体などでは別の液晶が使われているため、本製品は適合しません",
+    "url": "https://kvc.jp/2020/05/15/%E7%AD%90%E4%BD%93diy5-arcade1up%E3%82%92%E5%BC%84%E3%82%8B%E3%82%88%E3%80%80%E3%81%9D%E3%81%AE1/",
+    "pass": 3
+   },
+   {
+    "quote": "ストIIなど、日本未発売の横画面タイトルの場合はあまり気になりませんが、縦画面タイトルのARCADE1UPの場合、TN液晶の特徴となる上下視野角不足が顕著です",
+    "url": "https://kvc.jp/2020/05/15/%E7%AD%90%E4%BD%93diy5-arcade1up%E3%82%92%E5%BC%84%E3%82%8B%E3%82%88%E3%80%80%E3%81%9D%E3%81%AE1/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都千代田区外神田2-1-16",
+    "url": "https://kvc.jp/2020/05/15/%E7%AD%90%E4%BD%93diy5-arcade1up%E3%82%92%E5%BC%84%E3%82%8B%E3%82%88%E3%80%80%E3%81%9D%E3%81%AE1/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都千代田区千代田1-10-11 東京ラジオデパートB1F",
+    "url": "https://kvc.jp/2020/05/15/%E7%AD%90%E4%BD%93diy5-arcade1up%E3%82%92%E5%BC%84%E3%82%8B%E3%82%88%E3%80%80%E3%81%9D%E3%81%AE1/",
+    "pass": 3
+   },
+   {
+    "quote": "こちらの商品2021年に海外では発売済みで、日本からも購入が可能でした",
+    "url": "https://kaeroom-toku.com/blog/archives/4239",
+    "pass": 3
+   },
+   {
+    "quote": "ですが、ポイント等を合わせると日本購入でもあまり差が無いという事で日本流通で購入しました",
+    "url": "https://kaeroom-toku.com/blog/archives/4239",
+    "pass": 3
+   },
+   {
+    "quote": "また、日本正規代理店（シャイン）の商品の為、１年保証も付いており安心です",
+    "url": "https://kaeroom-toku.com/blog/archives/4239",
+    "pass": 3
+   },
+   {
+    "quote": "本家だと449＄で購入可能でカートでは日本への発送も選択可能",
+    "url": "https://kaeroom-toku.com/blog/archives/4239",
+    "pass": 3
+   },
+   {
+    "quote": "日本で販売権を持っているシャインの日本流通版だと93,500円",
+    "url": "https://kaeroom-toku.com/blog/archives/4239",
+    "pass": 3
+   },
+   {
+    "quote": "日本語説明書兼保証書（A4）ペラ1枚が付属",
+    "url": "https://kaeroom-toku.com/blog/archives/4239",
+    "pass": 3
+   },
+   {
+    "quote": "【タイトーの動画】２０１８年頃はタイトーが日本販売していました",
+    "url": "https://kaeroom-toku.com/blog/archives/4239",
+    "pass": 3
+   },
+   {
+    "quote": "この商品、記事投稿時点では日本で販売されておらず...",
+    "url": "https://kaeroom-toku.com/blog/archives/4239",
+    "pass": 3
+   },
+   {
+    "quote": "サニーデイ・サービス『東京』｜アナログ盤（30周年記念盤）",
+    "url": "https://kaeroom-toku.com/blog/archives/4239",
+    "pass": 3
+   },
+   {
+    "quote": "詳しくは、住友生命の募集代理店までお気軽にご相談ください",
+    "url": "https://www.sumitomolife.co.jp/lineup/other/fi/1upvitality/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社1UP公式ホームページ",
+    "url": "https://1u-p.com/company-profile.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社名：株式会社1UP（ワンアップ）",
+    "url": "https://1u-p.com/company-profile.html",
+    "pass": 3
+   },
+   {
+    "quote": "■住 所 ： 〒160-0021 東京都新宿区歌舞伎町2-27-6 ヒロ歌舞伎町3F",
+    "url": "https://1u-p.com/company-profile.html",
+    "pass": 3
+   },
+   {
+    "quote": "＜渋 谷 支 社＞〒150-0043 東京都渋谷区道玄坂1-22-12 長島第一ビル2F",
+    "url": "https://1u-p.com/company-profile.html",
+    "pass": 3
+   },
+   {
+    "quote": "当商品は対面専用商品であり、募集は協力店「いずみライフデザイナーズ株式会社（ほけん百花）」でのお取り扱いとさせていただきます",
+    "url": "https://www.hokende.com/life-insurance/disability/item-sm18",
+    "pass": 3
+   },
+   {
+    "quote": "保険市場は募集代理店株式会社アドバンスクリエイトが運営しています",
+    "url": "https://www.hokende.com/life-insurance/disability/item-sm18",
+    "pass": 3
+   },
+   {
+    "quote": "アドバンスクリエイトは東京証券取引所プライム市場、福岡証券取引所本則市場、および札幌証券取引所本則市場に上場しております",
+    "url": "https://www.hokende.com/life-insurance/disability/item-sm18",
+    "pass": 3
+   },
+   {
+    "quote": "「保険市場」のアドバンスクリエイトは、再保険会社を傘下に持つ保険代理店として、あらゆる保険の情報提供を通じ、お客さまを第一に保険の新しい在り方を創造します",
+    "url": "https://www.hokende.com/life-insurance/disability/item-sm18",
+    "pass": 3
+   },
+   {
+    "quote": "生活保険「1UP」のシリーズCMが話題となり、全日本シーエム放送連盟（ACC）の主催する「2017 57th ACC TOKYO CREATIVITY AWARDS」において、総務大臣賞／ACC グランプリ（フィルム部門 A カテゴリー）という、まさにホームランに値する賞を受賞した住友生命保険相互会社",
+    "url": "https://www.sendenkaigi.com/marketing/media/sendenkaigi/012207/",
+    "pass": 3
+   },
+   {
+    "quote": "1UP Japan | Meetup",
+    "url": "https://www.meetup.com/ja-jp/1up-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "1UP Japan",
+    "url": "https://www.meetup.com/ja-jp/1up-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo, JP",
+    "url": "https://www.meetup.com/ja-jp/1up-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo Summer Sweets Run",
+    "url": "https://www.meetup.com/ja-jp/1up-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Clock Tower, Yoyogi Park, 2, 代々木神園町2, 2, 代々木神園町2, Tokyo, JP",
+    "url": "https://www.meetup.com/ja-jp/1up-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 1up",
+    "url": "https://1up.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社1up.医療法人社団青燈会感染症、災害時対応協定書調印式",
+    "url": "https://1up.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "1UP Factory, Universal Studios Japan - YouTube",
+    "url": "https://www.youtube.com/shorts/IS6YSfXflpg",
+    "pass": 3
+   },
+   {
+    "quote": "1UP Factory, Universal Studios Japan",
+    "url": "https://www.youtube.com/shorts/IS6YSfXflpg",
+    "pass": 3
+   },
+   {
+    "quote": "10月10にオーダー、18日にはむはむ便に到着して30日に日本に到着しました",
+    "url": "https://note.com/bikes/n/n3f5d80544ab3",
+    "pass": 3
+   },
+   {
+    "quote": "以上、まだまだ日本ではマイナーな1UP USAのヒッチラックのご紹介でした",
+    "url": "https://note.com/bikes/n/n3f5d80544ab3",
+    "pass": 3
+   },
+   {
+    "quote": "結論から書くと、マンション暮らしの日本人には1UP USAのヒッチラックが最適解だと思いました",
+    "url": "https://note.com/bikes/n/n237d5c09409a",
+    "pass": 3
+   },
+   {
+    "quote": "知ってはいたが、日本に発送してくれないことも、結構な値段がすることも知っていた",
+    "url": "https://note.com/bikes/n/n237d5c09409a",
+    "pass": 3
+   },
+   {
+    "quote": "11/27（金）株式投資専門YouTubeチャンネル「1UP投資部屋」出演のお知らせ｜ブロードマインド株式会社 公式note",
+    "url": "https://note.com/b_minded_pr/n/nfe30df2223e1",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "This means Proposals was getting slammed with both their own work and numerous Slack messages, emails, or even calls.",
+    "url": "https://1up.ai/customers/docebo-reduced-rfx-response-time-ai",
+    "pass": 1
+   },
+   {
+    "quote": "These come up in emails, calls, and meetings, and sales reps and SE’s don’t always have the answers. Historically, then, they’ve had to ask for help. This means interrupting co-workers in person or by asking questions in messaging systems like Slack. In the worst-case scenarios, staff have to search endlessly through the company's documentation for answers.",
+    "url": "https://1up.ai/customers/fleetio-automates-presales-enablement-ai",
+    "pass": 1
+   },
+   {
+    "quote": "メールアドレス info@kaeroom-toku.com",
+    "url": "https://kaeroom-toku.com/blog/archives/4239",
+    "pass": 3
+   },
+   {
+    "quote": "partners@ride1up.com.",
+    "url": "https://ride1up.com/partner-program/?srsltid=AY6E960wC5_iUxrmNumY9HwYLTuYJGRmqRn6Yuy75qoli3hFCi5D-hA6",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/496104-31",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ARCADE 1UP の取り扱いについて - 株式会社シャイン — ARCADE 1UP の取り扱いについて - 株式会社シャイン 株式会社シャイン (玩具 https://shine-jp.com > faq",
+    "url": "https://shine-jp.com/faq/812/",
+    "pass": 3
+   },
+   {
+    "quote": "arcade1upで遊ぼう:買おうかどうしようか迷った話 - note — arcade1upで遊ぼう:買おうかどうしようか迷った話 - note note https://note.com > ゲーム > アーケードゲーム",
+    "url": "https://note.com/arcade/n/n938ca36ec37b",
+    "pass": 3
+   },
+   {
+    "quote": "筐体DIY#5 — ARCADE1UPを弄るよ その1 - KVC lab. — 筐体DIY#5 — ARCADE1UPを弄るよ その1 - KVC lab. kvc.jp https://kvc.jp > ... > コラム　筐体DIY",
+    "url": "https://kvc.jp/2020/05/15/%E7%AD%90%E4%BD%93diy5-arcade1up%E3%82%92%E5%BC%84%E3%82%8B%E3%82%88%E3%80%80%E3%81%9D%E3%81%AE1/",
+    "pass": 3
+   },
+   {
+    "quote": "【レビュー】ARCADE1UP（アーケード 1UP ）バンダイ ... — 【レビュー】ARCADE1UP（アーケード 1UP ）バンダイ ... カエルーム https://kaeroom-toku.com > Home > おもちゃ",
+    "url": "https://kaeroom-toku.com/blog/archives/4239",
+    "pass": 3
+   },
+   {
+    "quote": "往年のアーケード筐体を3/4スケールで復刻、『ARCADE 1UP ... — 往年のアーケード筐体を3/4スケールで復刻、『ARCADE 1UP ... Red Bull https://www.redbull.com > jp-ja > home-at-the-game-cent...",
+    "url": "https://www.redbull.com/jp-ja/home-at-the-game-center-arcade-oneup",
+    "pass": 3
+   },
+   {
+    "quote": "1UP Vitality｜金融機関お取扱い商品一覧 - 住友生命 — 1UP Vitality｜金融機関お取扱い商品一覧 - 住友生命 住友生命 https://www.sumitomolife.co.jp > other > 1upvitality",
+    "url": "https://www.sumitomolife.co.jp/lineup/other/fi/1upvitality/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社1UP公式ホームページ — 会社概要 - 株式会社1UP公式ホームページ 1u-p.com https://1u-p.com > company-profile",
+    "url": "https://1u-p.com/company-profile.html",
+    "pass": 3
+   },
+   {
+    "quote": "1UP Vitality - 住友生命 - 保険市場 — 1UP Vitality - 住友生命 - 保険市場 保険市場 https://www.hokende.com > ... > 就業不能保険 > 住友生命",
+    "url": "https://www.hokende.com/life-insurance/disability/item-sm18",
+    "pass": 3
+   },
+   {
+    "quote": "住友生命「 1UP 」、クリエイターの力を信じて得た成功 — 住友生命「 1UP 」、クリエイターの力を信じて得た成功 宣伝会議 https://www.sendenkaigi.com > media > sendenkaigi",
+    "url": "https://www.sendenkaigi.com/marketing/media/sendenkaigi/012207/",
+    "pass": 3
+   },
+   {
+    "quote": "1UP Japan - Meetup — 1UP Japan - Meetup Meetup https://www.meetup.com > ja-JP > 1up-japan",
+    "url": "https://www.meetup.com/ja-JP/1up-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 1up — 株式会社 1up 1up.co.jp https://1up.co.jp",
+    "url": "https://1up.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "1UP Factory, Universal Studios Japan - YouTube — 1UP Factory, Universal Studios Japan - YouTube YouTube https://www.youtube.com > shorts",
+    "url": "https://www.youtube.com/shorts/IS6YSfXflpg",
+    "pass": 3
+   },
+   {
+    "quote": "How 1up Turns Sales Reps Into Product Experts with Pinecone — How 1up Turns Sales Reps Into Product Experts with Pinecone Pinecone https://www.pinecone.io > 1up",
+    "url": "https://www.pinecone.io/customers/1up/",
+    "pass": 3
+   },
+   {
+    "quote": "How 1up Drives Growth with Solid Equity Management ... - Carta — How 1up Drives Growth with Solid Equity Management ... - Carta Carta https://carta.com > 1up",
+    "url": "https://carta.com/customer-stories/1up/",
+    "pass": 3
+   },
+   {
+    "quote": "Partners | 1upHealth — Partners | 1upHealth 1upHealth https://1up.health > partners",
+    "url": "https://1up.health/partners/",
+    "pass": 3
+   },
+   {
+    "quote": "Inovalon, UST, and AXIOM Systems join 1upHealth's Partner ... — Inovalon, UST, and AXIOM Systems join 1upHealth's Partner ... 1upHealth https://1up.health > News",
+    "url": "https://1up.health/news/inovalon-ust-and-axiom-systems-join-1uphealths-partner-program/",
+    "pass": 3
+   },
+   {
+    "quote": "Partner Programs - Ride1Up — Partner Programs - Ride1Up Ride1Up https://ride1up.com > partner-program",
+    "url": "https://ride1up.com/partner-program/?srsltid=AY6E960wC5_iUxrmNumY9HwYLTuYJGRmqRn6Yuy75qoli3hFCi5D-hA6",
+    "pass": 3
+   },
+   {
+    "quote": "1up Revenue 2023: $287.5K Est., $1.3M Raised - GetLatka — 1up Revenue 2023: $287.5K Est., $1.3M Raised - GetLatka GetLatka https://getlatka.com > companies > 1up",
+    "url": "https://getlatka.com/companies/1up",
+    "pass": 3
+   },
+   {
+    "quote": "1Up 2026 Company Profile: Valuation, Funding & Investors — 1Up 2026 Company Profile: Valuation, Funding & Investors PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/496104-31",
+    "pass": 3
+   },
+   {
+    "quote": "1up - Crunchbase Company Profile & Funding — 1up - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > 1up-b...",
+    "url": "https://www.crunchbase.com/organization/1up-b96e",
+    "pass": 3
+   },
+   {
+    "quote": "1up Reviews & Ratings 2026 | Gartner Peer Insights — 1up Reviews & Ratings 2026 | Gartner Peer Insights Gartner https://www.gartner.com > product",
+    "url": "https://www.gartner.com/reviews/product/1up-1886324807",
+    "pass": 3
+   },
+   {
+    "quote": "Sales knowledge automation platform 1up gets a third of its ... — Sales knowledge automation platform 1up gets a third of its ... TechCrunch https://techcrunch.com > 2025/01/22",
+    "url": "https://techcrunch.com/2025/01/22/sales-knowledge-automation-platform-1up-gets-a-third-of-its-customer-leads-from-memes/",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "1up Partner Program",
+    "url": "https://1up.health/partners/",
+    "pass": 3
+   },
+   {
+    "quote": "State agencies and contractors supporting Medicaid and public health initiatives.",
+    "url": "https://1up.health/partners/",
+    "pass": 3
+   },
+   {
+    "quote": "We didn't rebrand someone else's solution. We built our FHIR-first platform from the ground up. We own the technology and control the roadmap. That means faster innovation, fewer limitations, and a partner who can move at your pace.",
+    "url": "https://1up.health/partners/",
+    "pass": 3
+   },
+   {
+    "quote": "1upHealth is the interoperability vendor of choice for leading health plans and state Medicaid agencies. We offer a 99.9% uptime SLA and the most CMS API implementations in the market.",
+    "url": "https://1up.health/partners/",
+    "pass": 3
+   },
+   {
+    "quote": "1upHealth powers the interoperability layer under your brand.",
+    "url": "https://1up.health/partners/",
+    "pass": 3
+   },
+   {
+    "quote": "Inovalon, UST, and AXIOM Systems join 1upHealth's Partner Program",
+    "url": "https://1up.health/partners/",
+    "pass": 3
+   },
+   {
+    "quote": "Inovalon, UST, and AXIOM Systems join 1upHealth’s Partner Program",
+    "url": "https://1up.health/news/inovalon-ust-and-axiom-systems-join-1uphealths-partner-program/",
+    "pass": 3
+   },
+   {
+    "quote": ", a leader in health data interoperability, today announced the addition of three new organizations to the 1up Partner Program:",
+    "url": "https://1up.health/news/inovalon-ust-and-axiom-systems-join-1uphealths-partner-program/",
+    "pass": 3
+   },
+   {
+    "quote": ", a leading AI and technology transformation solutions company. Launched in 2025, the 1up Partner Program allows members to extend interoperability and CMS compliance solutions to their payer clients without the need to build or maintain their own infrastructure.",
+    "url": "https://1up.health/news/inovalon-ust-and-axiom-systems-join-1uphealths-partner-program/",
+    "pass": 3
+   },
+   {
+    "quote": "rule, and many that started later than planned now face a shrinking window to prepare. The 1up Partner Program gives healthcare consultants and technology companies a way to offer their clients easy access to 1upHealth’s purpose-built platform and CMS-0057 regulatory expertise.",
+    "url": "https://1up.health/news/inovalon-ust-and-axiom-systems-join-1uphealths-partner-program/",
+    "pass": 3
+   },
+   {
+    "quote": "Provided minimum orders quantities are met, bikes ship for free for dealers & resellers.",
+    "url": "https://ride1up.com/partner-program/?srsltid=AY6E960wC5_iUxrmNumY9HwYLTuYJGRmqRn6Yuy75qoli3hFCi5D-hA6",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "1UP USAのバイクラックを買った話 後編 - note 1UP USAのバイクラックを買った話 後編 - note note https://note.com > ホビー > 車・乗り物",
+    "url": "https://note.com/bikes/n/n3f5d80544ab3",
+    "pass": 3
+   },
+   {
+    "quote": "1UP USAのバイクラックを買った話 前編 - note 1UP USAのバイクラックを買った話 前編 - note note https://note.com > DIY > 自動車整備",
+    "url": "https://note.com/bikes/n/n237d5c09409a",
+    "pass": 3
+   },
+   {
+    "quote": "10月12日「 1UP 」｜青砥ロロ - note 10月12日「 1UP 」｜青砥ロロ - note note https://note.com > 青砥ロロ",
+    "url": "https://note.com/aotororo/n/n694029517f89",
+    "pass": 3
+   },
+   {
+    "quote": "11/27（金）株式投資専門YouTubeチャンネル「 1UP 投資部屋 ... 11/27（金）株式投資専門YouTubeチャンネル「 1UP 投資部屋 ... note https://note.com > 投資・マネー > 日本株",
+    "url": "https://note.com/b_minded_pr/n/nfe30df2223e1",
+    "pass": 3
+   },
+   {
+    "quote": "1UP 投資部屋 KEN note 1UP 投資部屋 KEN note note https://note.com > ken223 > membership",
+    "url": "https://note.com/ken223/membership",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "1UP USAのバイクラックを買った話 後編｜Ride Eat Sleep Repeat!",
+    "url": "https://note.com/bikes/n/n3f5d80544ab3",
+    "pass": 3
+   },
+   {
+    "quote": "1UP USAのバイクラックを買った話 後編",
+    "url": "https://note.com/bikes/n/n3f5d80544ab3",
+    "pass": 3
+   },
+   {
+    "quote": "Ride Eat Sleep Repeat!",
+    "url": "https://note.com/bikes/n/n3f5d80544ab3",
+    "pass": 3
+   },
+   {
+    "quote": "購入したSuper Duty Rackはモデルチェンジにより、工具なしに畳むことができなくなってしまいました。今日現在畳むことができるものはQuick Rack(50lbs/bike) またはHeavy Duty Rack(65lbs/bike)です。Equip-Dは折りたたみにインチのアーレンキーが必要。",
+    "url": "https://note.com/bikes/n/n3f5d80544ab3",
+    "pass": 3
+   },
+   {
+    "quote": "「平米単価いくら？」で住宅ローンを組んだものとして、小さいフットプリントで済むことはこの島国では絶大なる正義だし、なによりこれなら車のトランクにも収納できるのではないか。そんなふうに考えました。",
+    "url": "https://note.com/bikes/n/n3f5d80544ab3",
+    "pass": 3
+   },
+   {
+    "quote": "他に同じように折りたためるプラットフォーム型のバイクラックを探すと",
+    "url": "https://note.com/bikes/n/n3f5d80544ab3",
+    "pass": 3
+   },
+   {
+    "quote": "Thule EPOS / EasyFoldがあります。だがしかしそこはThuleお値段１５−２０万円。そしてEuroなThuleは国内ではヒッチではなくトウバーマウントです。その他いくつかマイナーメーカーからも見かけましたが、万が一不満が出てkから有名ブランドに買い換えると高くつきますよね。１０５バイクを買って後からアルテに組み替えるとえらく高くついてるアレ、長い間買い替えないものは一撃でしとめたい。というわけで1UP USAに決めました。",
+    "url": "https://note.com/bikes/n/n3f5d80544ab3",
+    "pass": 3
+   },
+   {
+    "quote": "1UP USAの中にもいくつかグレードがあり、ロードだけならばEquip'Dでもいいのですが、こいつのバイクあたりの耐荷重が20kg程度。うちには１台だけ30Kgを超えるカーゴバイクがあり、ここでも一撃でしとめるために最初からSuper Duty Doulbeで。これならばカーゴバイク＋Levo SLでも余裕を持って対応できます。",
+    "url": "https://note.com/bikes/n/n3f5d80544ab3",
+    "pass": 3
+   },
+   {
+    "quote": "1UP USAのバイクラックを買った話 前編｜Ride Eat Sleep Repeat!",
+    "url": "https://note.com/bikes/n/n237d5c09409a",
+    "pass": 3
+   },
+   {
+    "quote": "1UP USAのバイクラックを買った話 前編",
+    "url": "https://note.com/bikes/n/n237d5c09409a",
+    "pass": 3
+   },
+   {
+    "quote": "Ride Eat Sleep Repeat!",
+    "url": "https://note.com/bikes/n/n237d5c09409a",
+    "pass": 3
+   },
+   {
+    "quote": "購入したSuper Duty Rackはモデルチェンジにより、工具なしに畳むことができなくなってしまいました。今日現在畳むことができるものはQuick Rack(50lbs/bike) またはHeavy Duty Rack(65lbs/bike)です。Equip-Dは折りたたみにインチのアーレンキーが必要。",
+    "url": "https://note.com/bikes/n/n237d5c09409a",
+    "pass": 3
+   },
+   {
+    "quote": "ヒッチに続いて今度は自転車ラックを買った話です。",
+    "url": "https://note.com/bikes/n/n237d5c09409a",
+    "pass": 3
+   },
+   {
+    "quote": "結論から書くと、マンション暮らしの日本人には1UP USAのヒッチラックが最適解だと思いました。それに関する経緯です。",
+    "url": "https://note.com/bikes/n/n237d5c09409a",
+    "pass": 3
+   },
+   {
+    "quote": "子供たちの要望を聞いてトヨタのノアを買うことになったとき、漠然と「ヒッチつけて自転車はヒッチに載せるか」と思いました。納期は１年（笑）もあったので脳内構想としてですね。",
+    "url": "https://note.com/bikes/n/n237d5c09409a",
+    "pass": 3
+   },
+   {
+    "quote": "１０万弱でヒッチつけて、アマゾンで引っ掛ける型のラックを３万円くらいで買うかぐらいに。↓こんなやつですね。",
+    "url": "https://note.com/bikes/n/n237d5c09409a",
+    "pass": 3
+   },
+   {
+    "quote": "1UPというのは、もともとは1UP、2UPという、ふたりで遊ぶときの1人目、2人目、という意味だったと聞きます。",
+    "url": "https://note.com/aotororo/n/n694029517f89",
+    "pass": 3
+   },
+   {
+    "quote": "と同じような、「自機」がひとつ増える意味になった、いちばん最初のケースはわからないのですが、",
+    "url": "https://note.com/aotororo/n/n694029517f89",
+    "pass": 3
+   },
+   {
+    "quote": "有名になったのは、あきらかに「スーパーマリオブラザーズ」によってです。",
+    "url": "https://note.com/aotororo/n/n694029517f89",
+    "pass": 3
+   },
+   {
+    "quote": "「スーパーマリオブラザーズ」における1UPというのは、単に言い方が違うだけではなく、自機が増える、ということの意味付けも違っていると思います。",
+    "url": "https://note.com/aotororo/n/n694029517f89",
+    "pass": 3
+   },
+   {
+    "quote": "」、コインを入れてゲームオーバーになるまで遊べる、ゲームオーバーまでの猶予時間を少し延ばすことができるようになるボーナスのことだったと思います。",
+    "url": "https://note.com/aotororo/n/n694029517f89",
+    "pass": 3
+   },
+   {
+    "quote": "自機を増やせるのは「ハイスコアを出した」あるいは「複雑なエクステンド条件をすべて達成した」、「ゲーム的に隠されているアイテムを見つけ出す」などで、例外的に得られるものでした。",
+    "url": "https://note.com/aotororo/n/n694029517f89",
+    "pass": 3
+   },
+   {
+    "quote": "コインを入れてプレイするビデオゲームで、自機がいくらでも増やせてしまうと何時間もプレイされてしまい、コインを入れてくれなくなってしまうのでお店はつぶれてしまいます。自機が増える難易度は非常に高くしておかないといけなかったのだと思います。",
+    "url": "https://note.com/aotororo/n/n694029517f89",
+    "pass": 3
+   },
+   {
+    "quote": "ファミコンもアーケードビデオゲームの再現が多かったですし、オリジナルゲームであっても簡単にクリアできてしまっては「高いお金を出したのにすぐ終わってしまった」と文句が出てしまったことでしょう。エクステンドが発生する確率は下げるのが当然でした。",
+    "url": "https://note.com/aotororo/n/n694029517f89",
+    "pass": 3
+   },
+   {
+    "quote": "11/27（金）株式投資専門YouTubeチャンネル「1UP投資部屋」出演のお知らせ｜ブロードマインド株式会社 公式note",
+    "url": "https://note.com/b_minded_pr/n/nfe30df2223e1",
+    "pass": 3
+   },
+   {
+    "quote": "11/27（金）株式投資専門YouTubeチャンネル「1UP投資部屋」出演のお知らせ",
+    "url": "https://note.com/b_minded_pr/n/nfe30df2223e1",
+    "pass": 3
+   },
+   {
+    "quote": "本日、2026年11月27日（金）に、株式投資専門YouTubeチャンネル「1UP投資部屋」に代表取締役社長の伊藤が出演いたしますので、下記のとおりお知らせいたします。",
+    "url": "https://note.com/b_minded_pr/n/nfe30df2223e1",
+    "pass": 3
+   },
+   {
+    "quote": "「1UP投資部屋」は、個人投資家として成功されながら、XやYouTube等で積極的に情報発信をされているKEN 氏(島田健一氏)といとちゃん氏(伊藤航氏)が運営する株式投資専門のYouTubeチャンネルです。KEN氏と代表取締役社長の伊藤との対話を交えながら、ブロードマインドの魅力をお伝えいたします。",
+    "url": "https://note.com/b_minded_pr/n/nfe30df2223e1",
+    "pass": 3
+   },
+   {
+    "quote": "配 信 日 時 ： 2026年11月27日（金）20時00分～20時40分",
+    "url": "https://note.com/b_minded_pr/n/nfe30df2223e1",
+    "pass": 3
+   },
+   {
+    "quote": "配信チャンネル ： Youtube「1UP投資部屋」",
+    "url": "https://note.com/b_minded_pr/n/nfe30df2223e1",
+    "pass": 3
+   },
+   {
+    "quote": "https://youtu.be/WfFsQqKHNk4",
+    "url": "https://note.com/b_minded_pr/n/nfe30df2223e1",
+    "pass": 3
+   },
+   {
+    "quote": "内     容：①当社ビジネスモデルについて",
+    "url": "https://note.com/b_minded_pr/n/nfe30df2223e1",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "1UP - X 1UP - X X https://x.com > 1UP",
+    "url": "https://x.com/1UP",
+    "pass": 3
+   },
+   {
+    "quote": "1up Cartoons (@1upCartoons) / X 1up Cartoons (@1upCartoons) / X X https://x.com > 1upCartoons",
+    "url": "https://x.com/1upCartoons",
+    "pass": 3
+   },
+   {
+    "quote": "1UP Studios (@1UPGG) / X 1UP Studios (@1UPGG) / X X https://x.com > 1UPGG",
+    "url": "https://x.com/1UPGG",
+    "pass": 3
+   },
+   {
+    "quote": "Ken/ 1UP 投資 (@KenichiShimada2) / X Ken/ 1UP 投資 (@KenichiShimada2) / X X https://x.com > KenichiShimada2",
+    "url": "https://x.com/KenichiShimada2",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "1up | LinkedIn 1up | LinkedIn LinkedIn https://www.linkedin.com > 1up-ai",
+    "url": "https://www.linkedin.com/company/1up-ai",
+    "pass": 3
+   },
+   {
+    "quote": "1UP USA - LinkedIn 1UP USA - LinkedIn LinkedIn https://www.linkedin.com > 1up-usa",
+    "url": "https://www.linkedin.com/company/1up-usa",
+    "pass": 3
+   },
+   {
+    "quote": "1Up Ventures - LinkedIn 1Up Ventures - LinkedIn LinkedIn https://www.linkedin.com > 1upfund",
+    "url": "https://www.linkedin.com/company/1upfund",
+    "pass": 3
+   },
+   {
+    "quote": "1UP Cargo - LinkedIn 1UP Cargo - LinkedIn LinkedIn https://www.linkedin.com > 1upcargo",
+    "url": "https://www.linkedin.com/company/1upcargo",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "1UP CREW (@1UPCREWOFFICIAL) - Facebook 1UP CREW (@1UPCREWOFFICIAL) - Facebook Facebook https://www.facebook.com > ページ > その他 > コミュニティ",
+    "url": "https://www.facebook.com/1UPCREWOFFICIAL/?locale=ja_JP",
+    "pass": 3
+   },
+   {
+    "quote": "1up Racing | Washington UT - Facebook 1up Racing | Washington UT - Facebook Facebook https://www.facebook.com > ... > ブランド > 商品・サービス",
+    "url": "https://www.facebook.com/1upracing/?locale=ja_JP",
+    "pass": 3
+   },
+   {
+    "quote": "1UP USA (@1UpUSA) - Facebook 1UP USA (@1UpUSA) - Facebook Facebook https://www.facebook.com > ... > Sports & recreation",
+    "url": "https://www.facebook.com/1UpUSA/",
+    "pass": 3
+   },
+   {
+    "quote": "1up Reno | Reno NV - Facebook 1up Reno | Reno NV - Facebook Facebook https://www.facebook.com > ... > DJ",
+    "url": "https://www.facebook.com/1upReno/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://1up.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://1up.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://1up.ai/customers/how-walkme-automates-rfp-management",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://1up.ai/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://1up.ai/news",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://1up.ai/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://1up.ai/customers/docebo-reduced-rfx-response-time-ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://1up.ai/customers/jumpcloud-uses-ai-for-sales-questionnaires",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://1up.ai/customers/fleetio-automates-presales-enablement-ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://1up.ai/customers/how-walkme-automates-rfp-management",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://1up.ai/get-a-demo",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://shine-jp.com/faq/812/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/arcade/n/n938ca36ec37b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kvc.jp/2020/05/15/%E7%AD%90%E4%BD%93diy5-arcade1up%E3%82%92%E5%BC%84%E3%82%8B%E3%82%88%E3%80%80%E3%81%9D%E3%81%AE1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kaeroom-toku.com/blog/archives/4239",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sumitomolife.co.jp/lineup/other/fi/1upvitality/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://1u-p.com/company-profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hokende.com/life-insurance/disability/item-sm18",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sendenkaigi.com/marketing/media/sendenkaigi/012207/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.meetup.com/ja-jp/1up-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://1up.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://one-up.shop-pro.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/shorts/IS6YSfXflpg",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.pinecone.io/customers/1up/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E961pNloH4Ip4U_o9Khd-hmO5xx53Qxc-qFJTUlaYsyag7fpAb2jF",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://carta.com/customer-stories/1up/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unilogcorp.com/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://1up.health/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://1up.health/news/inovalon-ust-and-axiom-systems-join-1uphealths-partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ride1up.com/partner-program/?srsltid=AY6E960wC5_iUxrmNumY9HwYLTuYJGRmqRn6Yuy75qoli3hFCi5D-hA6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/1up",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/496104-31",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/1up-b96e",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gartner.com/reviews/product/1up-1886324807",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/bikes/n/n3f5d80544ab3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/bikes/n/n237d5c09409a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/aotororo/n/n694029517f89",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/b_minded_pr/n/nfe30df2223e1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/1UP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/1upCartoons",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/1UPGG",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/KenichiShimada2",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/1up-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/1up-usa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/1upfund",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/1upcargo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/1UPCREWOFFICIAL/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/1upracing/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/1UpUSA/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/1upReno/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/b_minded_pr/n/nfe30df2223e1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ken223/membership",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/1UP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/1UPCREWOFFICIAL/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "1Up 日本 導入",
+   "results": [
+    "https://shine-jp.com/faq/812/",
+    "https://note.com/arcade/n/n938ca36ec37b",
+    "https://kvc.jp/2020/05/15/%E7%AD%90%E4%BD%93diy5-arcade1up%E3%82%92%E5%BC%84%E3%82%8B%E3%82%88%E3%80%80%E3%81%9D%E3%81%AE1/",
+    "https://kaeroom-toku.com/blog/archives/4239",
+    "https://www.redbull.com/jp-ja/home-at-the-game-center-arcade-oneup",
+    "https://www.bandainamcoent.co.jp/goods/page/rights_pm_20220407_goods3.html",
+    "https://www.famitsu.com/news/201811/19167441.html",
+    "https://ameblo.jp/tomomojet/entry-12807520593.html",
+    "https://www.instagram.com/1up.japan/",
+    "https://yutura.net/news/archives/156497"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "1Up 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.sumitomolife.co.jp/lineup/other/fi/1upvitality/index.html",
+    "https://1u-p.com/company-profile.html",
+    "https://www.hokende.com/life-insurance/disability/item-sm18",
+    "https://www.sendenkaigi.com/marketing/media/sendenkaigi/012207/",
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://growth-dx.com/column/agency_system_column/",
+    "https://www.hits-company.co.jp/alliance/column/sales-agent-basic/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://dairitenboshu.com/column/detail/seiki-dairiten"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "1Up Japan",
+   "results": [
+    "https://www.meetup.com/ja-JP/1up-japan/",
+    "https://1up.co.jp/",
+    "https://one-up.shop-pro.jp/",
+    "https://www.youtube.com/shorts/IS6YSfXflpg",
+    "https://en.wiktionary.org/wiki/1-up",
+    "https://1-up-studio.jp/",
+    "https://www.japanesecartrade.com/upcompany/",
+    "https://www.amazon.com/gp/video/detail/B0DGQ76CKM",
+    "https://ja.wikipedia.org/wiki/123JAPAN!",
+    "https://www.youtube.com/c/1upJapan"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "1Up manufacturing customer case study",
+   "results": [
+    "https://www.pinecone.io/customers/1up/",
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E961pNloH4Ip4U_o9Khd-hmO5xx53Qxc-qFJTUlaYsyag7fpAb2jF",
+    "https://carta.com/customer-stories/1up/",
+    "https://www.unilogcorp.com/resources/case-studies/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://1up.ai/customers",
+    "https://www.1factory.com/case-studies.html",
+    "https://www.onec1.com/customer-case-studies",
+    "https://nulogy.com/resources/case-studies/",
+    "https://www.featuredcustomers.com/vendor/1up-digital-marketing/case-studies"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "1Up white label OR reseller OR partner program",
+   "results": [
+    "https://1up.health/partners/",
+    "https://1up.health/news/inovalon-ust-and-axiom-systems-join-1uphealths-partner-program/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://ride1up.com/partner-program/?srsltid=AY6E960wC5_iUxrmNumY9HwYLTuYJGRmqRn6Yuy75qoli3hFCi5D-hA6",
+    "https://sales-label.com/blog/how-to-become-a-white-label-reseller",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://slack.com/marketplace/A050APRNXBL-1up",
+    "https://www.reddit.com/r/GrowthHacking/comments/1rxruln/using_a_whitelabel_or_reseller_program_to/",
+    "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "https://upcloud.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "1Up founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/1up",
+    "https://pitchbook.com/profiles/company/496104-31",
+    "https://www.crunchbase.com/organization/1up-b96e",
+    "https://www.gartner.com/reviews/product/1up-1886324807",
+    "https://techcrunch.com/2025/01/22/sales-knowledge-automation-platform-1up-gets-a-third-of-its-customer-leads-from-memes/",
+    "https://www.zoominfo.com/c/1uphealth/465089188",
+    "https://dealroom.co/companies/1uphealth/",
+    "https://tracxn.com/d/companies/1up-ai/__COGXDYzz8ObjbVfYXlyLa9pws1zSaBJ4xlEEOQz111o",
+    "https://1up.ai/about-us"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com 1Up",
+   "results": [
+    "https://note.com/bikes/n/n3f5d80544ab3",
+    "https://note.com/bikes/n/n237d5c09409a",
+    "https://note.com/aotororo/n/n694029517f89",
+    "https://note.com/b_minded_pr/n/nfe30df2223e1",
+    "https://note.com/hitomi_mur3/n/na1c5d921b549?hl=en",
+    "https://note.com/seleste/n/nf1dcd6bef321",
+    "https://note.com/zeta_ir/n/n867c39ef8063",
+    "https://note.com/theokanemaru/n/nf9655e2aa851",
+    "https://note.com/nordost/n/n347744727f99",
+    "https://note.com/firm_quail2023/n/n883ad487410a"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com 1Up",
+   "results": [
+    "https://x.com/1UP",
+    "https://x.com/1upCartoons",
+    "https://x.com/1UPGG",
+    "https://x.com/KenichiShimada2",
+    "https://x.com/1up_news",
+    "https://x.com/1UP_Box",
+    "https://x.com/1upbb",
+    "https://x.com/1UPESPORT",
+    "https://x.com/1upGamesStudio",
+    "https://x.com/hijk0909/status/1959739403607408685"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com 1Up",
+   "results": [
+    "https://www.linkedin.com/company/1up-ai",
+    "https://www.linkedin.com/company/1up-usa",
+    "https://www.linkedin.com/company/1upfund",
+    "https://www.linkedin.com/company/1upcargo",
+    "https://www.linkedin.com/company/the-1up-arcade-bar",
+    "https://www.linkedin.com/company/1upsolar",
+    "https://ca.linkedin.com/company/1up-media",
+    "https://www.linkedin.com/company/1upcandy",
+    "https://www.linkedin.com/company/1upcapital"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com 1Up",
+   "results": [
+    "https://www.facebook.com/1UPCREWOFFICIAL/?locale=ja_JP",
+    "https://www.facebook.com/1upracing/?locale=ja_JP",
+    "https://www.facebook.com/1UpUSA/",
+    "https://www.facebook.com/1upReno/",
+    "https://www.facebook.com/groups/229895364595675/",
+    "https://www.facebook.com/1upwrestling/",
+    "https://www.facebook.com/The1UPArcadeBarColfax/",
+    "https://www.facebook.com/1uporlando/",
+    "https://www.facebook.com/1upvideogamesstore/",
+    "https://www.facebook.com/1UpBox/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "1Up note 社長",
+   "results": [
+    "https://note.com/b_minded_pr/n/nfe30df2223e1",
+    "https://note.com/ken223/membership",
+    "https://note.com/1upir_knot409/n/n072ebf698cc6",
+    "https://www.dal.co.jp/pressrel/20231225.html",
+    "https://note.com/b_minded_pr/n/n25e2bfd8e63b",
+    "https://x.com/sadaaki",
+    "https://note.com/adsol_ir/n/n8d0ecda65aff",
+    "https://production-mkdd-news.s3.ap-northeast-1.amazonaws.com/urn%3Anewsml%3Atdnet.info%3A20240527507955/140120240527507955.pdf",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/藤原岳史"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "1Up X 投稿",
+   "results": [
+    "https://x.com/1UP",
+    "https://1upgamingfestival.com/",
+    "https://www.facebook.com/1UPCREWOFFICIAL/?locale=ja_JP",
+    "https://www.youtube.com/watch?v=hzG-YCw7Lfg",
+    "https://x.com/oneupgames555",
+    "https://www.youtube.com/@The1UPNetwork",
+    "https://1upvault.substack.com/",
+    "https://x.com/1up",
+    "https://socialxup.com/ph9vysbzva34476",
+    "https://t.co/YssMCMR8UJ"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部44頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部44頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部44頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部44頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部44頁・検索12回）"
+ }
+}

@@ -3487,6 +3487,11 @@
 ## Northbridge New Material Technology (Suzhou) Co., Ltd.（https://www.kexcelled3d.com/）
 - 「Due to our outstanding products and services, we have established long and closed business relations with customers from European, North America, Japan and other Asia countries. We are also one of the suppliers for the top sales resellers from most popular B2B/B2C and C2C websites like Alibaba, Amaz」（https://www.made-in-china.com/showroom/northbridgesuzhou/）
 
+## HeyGears GmbH（https://www.heygears.com/）
+- 「In Japan, lifelong employment is common, and changing jobs is relatively rare. Yet, in 2022, I chose to join HeyGears.」（https://www.heygears.com/aboutUs/joinUs）
+- 「In Japan, clients have exceptionally high expectations when it comes to service. In this regard, I truly believe HeyGears stands out.」（https://www.heygears.com/aboutUs/joinUs）
+- 「When I introduce HeyGears to clients, I hope to be more than just a salesperson; I aim to be a trusted partner. I represent a company I genuinely believe in. I sometimes break the ice by sharing: "I used to work at Japan's largest orthodontic lab, and back then, I was also a HeyGears client. It was 」（https://www.heygears.com/aboutUs/joinUs）
+
 ## CR-3D（https://www.cr-3d.de）
 - 「CR-3D社が可動式3Dプリントシステム「FieldRACK Mobile」を発表 | CAD Japan.com（大塚商会）」（https://www.cadjapan.com/news/2026/d20260109_03.html）
 
@@ -3620,6 +3625,9 @@
 - 「決算調査で判明、日本の大規模ITプロジェクトの真実」（https://xtech.nikkei.com/atcl/nxt/mag/rob/18/00006/00109/）
 - 「旭化成ホームズが森組にTOB、完全子会社化で施工力確保 不動産開発強化」（https://xtech.nikkei.com/atcl/nxt/mag/rob/18/00006/00109/）
 
+## Alison（https://alison.ai）
+- 「Alison Krauss continues to weave a sound that is just right—never straying too far from that music, yet not playing straight-ahead bluegrass either. This 'comfort' is surely pleasant for the local American audience, but it is quite remarkable that it is also pleasant for me, living far away in Chuo-」（https://note.com/country_guitar/n/nde81b4c873d3?hl=en）
+
 ## Alex（https://www.alex.com/）
 - 「Alex Kerr (Japanologist) — Grokipedia」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)）
 - 「Alex Kerr (born June 16, 1952) is an American Japanologist, author, and cultural preservationist focused on traditional」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)）
@@ -3629,6 +3637,10 @@
 - 「日本語ドキュメントの整備が追いついておらず、調査に時間を要します」（https://my-best.ai/ai-tools/aizon/）
 - 「AIツールの情報を、日本のユーザーに向けて紹介しませんか」（https://my-best.ai/ai-tools/aizon/）
 - 「【解説】Geminiの11月の更新11項目、日本で使える機能と使えない機能を仕分ける」（https://innovatopia.jp/ai/ai-news/11510/）
+
+## Agentz（https://www.agentz.ai/）
+- 「日本はなぜここまで落ちぶれたのか?失われた30年の全貌」（https://agentz.jp/）
+- 「日本の1人あたりの生産性を伸ばすことが私たちのビジョンで、まずは多くの方にお使いいただくことを優先しています」（https://agentz.jp/）
 
 ## 1Mind（https://www.1mind.com）
 - 「Annie traveled further than a website widget, too. Birdsall has taken her on the road, presenting her in Japanese at Alteryx on Tour: Tokyo, and Adam appeared live on-site at Alteryx Inspire, answering attendee questions in front of customers.」（https://www.1mind.com/case-study/alteryx）
@@ -3744,6 +3756,11 @@
 - 「As I mentioned earlier, whether or not there is a bathtub makes an overwhelming difference in how well you recover from fatigue at Disney. Soaking in a bathtub is the best way to relieve physical fatigue. It is also a good idea to bring bath salts from Japan. Massage your feet and arms in the bath t」（https://note.com/rose_techno/n/n27b00d9b4a84?hl=en）
 - 「This is very important. The price should be 10,000 yen or more even for a room-only stay. You should definitely refer to the reviews. (Especially those from Japanese people) I think it is best to look for facilities, services, and hotel staff responses with 4 stars or more.」（https://note.com/rose_techno/n/n27b00d9b4a84?hl=en）
 
+## HINAKA FLUID POWER CO., LTD.（）
+- 「HINAKA 公司在氣動與液壓傳動領域有十五年以上的經驗，在成立之初與日本技術合作，率先生產氣動缸」（https://www.slideserve.com/aquila/hinaka-fluid-power-co-ltd）
+- 「HINAKA公司在氣動與液壓傳動領域有十五年以上的經驗，在成立之初與日本技術合作，率先生產氣動缸」（https://www.slideserve.com/aquila/hinaka-fluid-power-co-ltd）
+- 「DS-Pneumatic Cylinders ／ DS---Japanese Standard (Round) DS---Japanese Standard (Round)」（https://www.ezb2b.com/eng/c5655-hinaka-fluid-power-co-ltd）
+
 ## HONOR（https://www.honor.com/）
 - 「HONOR Japan Institute」（https://www.honor.com/global/brand/）
 - 「Honor「Honor 700」は日本で買える？背面にも画面を載せ、9,000mAhバッテリーを積んだ新スマホ [インターネットコム]」（https://internetcom.jp/211442/honor-700-japan）
@@ -3797,6 +3814,10 @@
 
 ## QUASER MACHINE TOOLS（https://www.quaser.com/）
 - 「QUASER MACHINE TOOLS, INC.ON BEHALF(日本) 海关进出口数据 - 贸找找」（https://www.mzhaozhao.com/a/company/58fe19b03d8a5efc6a10f5eae5a838f2）
+
+## SAMYOUNG FITTING CO., LTD.（https://syf30.gobizkorea.com/）
+- 「Registered by IHI Corporation in Japan」（https://www.syf30.co.kr/page/page_en.php?mid=12）
+- 「Registered KUBOTA Corporation in Japan」（https://www.syf30.co.kr/page/page_en.php?mid=12）
 
 ## SILMAX（https://www.silmax.it/）
 - 「【LIVE】浅間山ライブカメラ 24時間｜群馬県嬬恋村 標高1,444m｜Mt. Asama Live Cam, Japan」（https://www.youtube.com/watch?v=WYB7gcEnLUU）

@@ -1,0 +1,519 @@
+{
+ "name": "ESAB CUTTING SYSTEMS",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T11:47:02.283924+00:00",
+ "official_url": "https://ecsk.kr/",
+ "identified_by": "search:ddgs:google:ESAB CUTTING SYSTEMS K.K.",
+ "profile": {},
+ "evidence": {
+  "連絡先": [
+   {
+    "quote": "Tel : 051-974-0230, 0231 ㅣ Fax : 051-974-0232 ㅣ E-mail, esabkor@korea.com ㅣ 사업자등록번호, 617-81-50670",
+    "url": "https://ecsk.kr/",
+    "pass": 1
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Juan Ramon Mena Ahumada - ESAB Cutting Systems | LinkedInESAB - LinkedInFrank Hausberg – Sales Manager Cutting Systems bei ESAB ...ESAB CUTTING AUTOMATION FOR SHIPBUILDINGAnand R - Assistant Product manager - Cutting Systems ... Experiencia: ESAB Cutting Systems · Ubicación: Aguascalientes · 272 contactos en LinkedIn. Ver el perfil de Juan Ramon Mena Ahumada en LinkedIn, una red profesional de más",
+    "url": "https://mx.linkedin.com/in/juan-ramon-mena-ahumada-106b1827",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ESAB Cutting Systems - Facebook ESAB Cutting Systems",
+    "url": "https://www.facebook.com/ESAB-Cutting-Systems-210358969131663/",
+    "pass": 3
+   },
+   {
+    "quote": "Esab Welding & Cutting Systems - Facebook Esab Welding & Cutting Systems",
+    "url": "https://www.facebook.com/pages/Esab-Welding-Cutting-Systems/211847705816641/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://ecsk.kr/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/ESAB",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.raptorsupplies.com/b/esab",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://esab.com/us/nam_en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yusaki.jp/Esab-%E8%A3%BD%E5%93%81%E8%B2%A9%E5%A3%B2_%E6%97%A5%E6%9C%AC-14620",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/ESAB",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/SAP%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%BC%E3%82%B5%E3%82%A4%E3%83%88%E3%83%BB%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/ESAB",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://esab.com/us/nam_en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.raptorsupplies.com/b/esab",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://esab.com/us/nam_en/select-language/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://esab.com/sites/nam_en/assets/Falcon-self-pub-Self-published-case-study.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.linkedin.com/showcase/esab-cutting-automation/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.modularmanagement.com/en/esab",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.industryupdate.com.au/case-studies/versatile-plate-processing-esab-falcon",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/shorts/mfASoocezg8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/ESAB",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/stocks/esab/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://incfact.com/company/esabgroup-florence-sc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/stocks/esab/financials/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mx.linkedin.com/in/juan-ramon-mena-ahumada-106b1827",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ESAB-Cutting-Systems-210358969131663/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/Esab-Welding-Cutting-Systems/211847705816641/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ESAB CUTTING SYSTEMS",
+   "results": [
+    "https://esab.com/us/nam_en/products-solutions/categories/cutting-automation/",
+    "https://esab.com/us/nam_en/",
+    "https://shopus.esab.com/",
+    "https://shopus.esab.com/cutting-automation/cutting-machines",
+    "https://swift-cut.com/esab-cutting-machines/",
+    "https://esabsa.co.za/product/iseries-systems/",
+    "https://www.esabus.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社ESAB CUTTING SYSTEMS",
+   "results": [
+    "https://esab.com/us/nam_en/products-solutions/categories/cutting-automation/",
+    "https://shopus.esab.com/cutting-automation/cutting-machines",
+    "https://shopus.esab.com/",
+    "https://swift-cut.com/esab-cutting-machines/",
+    "https://esab.com/us/nam_en/landing-pages/cutting-automation-and-solutions/",
+    "https://esabcorporation.com/company/esab/",
+    "https://www.esabus.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ESAB CUTTING SYSTEMS 株式会社",
+   "results": [
+    "https://en.wikipedia.org/wiki/ESAB",
+    "https://esab.com/us/nam_en/landing-pages/cutting-automation-and-solutions/",
+    "https://esab.com/us/nam_en/products-solutions/",
+    "https://esabcorporation.com/company/esab/",
+    "https://www.esabus.com/",
+    "https://esabcorporation.com/our-story/history/",
+    "https://shopus.esab.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＥＳＡＢ　ＣＵＴＴＩＮＧ　ＳＹＳＴＥＭＳ",
+   "results": [
+    "https://esab.com/us/nam_en/products-solutions/categories/cutting-automation/",
+    "https://esab.com/us/nam_en/",
+    "https://shopus.esab.com/cutting-automation/cutting-machines",
+    "https://shopus.esab.com/",
+    "https://www.esabus.com/",
+    "https://swift-cut.com/esab-cutting-machines/",
+    "https://www.adinathequipments.com/download/ESAB.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ESABCUTTINGSYSTEMS",
+   "results": [
+    "https://esab.com/us/nam_en/products-solutions/categories/cutting-automation/",
+    "https://esab.com/us/nam_en/",
+    "https://shopus.esab.com/cutting-automation",
+    "https://shopus.esab.com/",
+    "https://swift-cut.com/esab-cutting-machines/",
+    "https://swift-cut.com/usa/esab/",
+    "https://esabsa.co.za/product/iseries-systems/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ESAB CUTTING SYSTEMS Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/ESAB",
+    "https://esab.com/",
+    "https://jp.raptorsupplies.com/b/esab",
+    "https://esab.com/us/nam_en/select-language/",
+    "https://www.alibaba.com/product-insights/esab-japan.html",
+    "https://www.esabus.com/",
+    "https://jp.linkedin.com/company/esabasiapacific"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ESAB CUTTING SYSTEMS 日本",
+   "results": [
+    "https://jp.raptorsupplies.com/b/esab",
+    "https://pdf.directindustry.com/ja/pdf/esab-18224.html",
+    "https://www.yusaki.jp/Esab-製品販売_日本-14620",
+    "https://esab.com/",
+    "https://www.yusaki-japan.com/esab",
+    "https://machineryline.jp/-/laser-cutting-machines/ESAB--c3842tm5523",
+    "https://machineryline.jp/-/plasma-cutting-machines/ESAB--c3843tm5523"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ESAB CUTTING SYSTEMS K.K.",
+   "results": [
+    "https://esab.com/us/nam_en/landing-pages/cutting-automation-and-solutions/",
+    "https://esab.com/us/nam_en/products-solutions/categories/cutting-automation/",
+    "https://esabsa.co.za/product/iseries-systems/",
+    "https://ecsk.kr/",
+    "https://shopus.esab.com/cutting-automation/cutting-machines",
+    "https://shopus.esab.com/all-products",
+    "https://esabsa.co.za/product/phoenix-cs/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ESAB CUTTING SYSTEMS 日本 導入",
+   "results": [
+    "https://en.wikipedia.org/wiki/ESAB",
+    "https://jp.raptorsupplies.com/b/esab",
+    "https://esab.com/",
+    "https://www.yusaki.jp/Esab-製品販売_日本-14620",
+    "https://pdf.directindustry.com/ja/pdf/esab-18224.html",
+    "https://www.yusaki-japan.com/esab",
+    "https://mono.ipros.com/company/detail/2068719/catalog/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ESAB CUTTING SYSTEMS 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/ESAB",
+    "https://ja.wikipedia.org/wiki/SAPジャパン",
+    "https://ja.wikipedia.org/wiki/キーサイト・テクノロジー",
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://esab.com/us/nam_en/products-solutions/categories/cutting-automation/",
+    "https://esab.com/gb/eur_en/products-solutions/categories/cutting-automation/",
+    "https://www.lsab.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ESAB CUTTING SYSTEMS Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/ESAB",
+    "https://esab.com/",
+    "https://jp.raptorsupplies.com/b/esab",
+    "https://esab.com/us/nam_en/select-language/",
+    "https://www.alibaba.com/product-insights/esab-japan.html",
+    "https://www.esabus.com/",
+    "https://jp.linkedin.com/company/esabasiapacific"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ESAB CUTTING SYSTEMS manufacturing customer case study",
+   "results": [
+    "https://esab.com/sites/nam_en/assets/Falcon-self-pub-Self-published-case-study.pdf",
+    "https://www.linkedin.com/showcase/esab-cutting-automation/",
+    "https://www.modularmanagement.com/en/esab",
+    "https://www.industryupdate.com.au/case-studies/versatile-plate-processing-esab-falcon",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/wipro_esab_76151.pdf",
+    "https://www.casestudies.com/customer/esab",
+    "https://www.addsearch.com/customers/esab/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ESAB CUTTING SYSTEMS white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.youtube.com/shorts/mfASoocezg8",
+    "https://www.databricks.com/partners/partner-program",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://cloud.google.com/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ESAB CUTTING SYSTEMS founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/ESAB",
+    "https://stockanalysis.com/stocks/esab/revenue/",
+    "https://incfact.com/company/esabgroup-florence-sc/",
+    "https://stockanalysis.com/stocks/esab/financials/",
+    "https://compworth.com/company/esab",
+    "https://investors.esabcorporation.com/overview/default.aspx",
+    "https://rocketreach.co/esab-welding-and-cutting-products-profile_b5d34d3cf42e461d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ESAB CUTTING SYSTEMS",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/topic/language_learning",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/mugiwaraturisi/n/nb79b7e458ea5",
+    "https://note.com/gusaoyukkuri/n/na20719adee3f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ESAB CUTTING SYSTEMS",
+   "results": [
+    "https://x.com/esabcorp",
+    "https://x.com/MesserCutting",
+    "https://jf.x.com/images/media-preview/2124142541297897750",
+    "https://business.x.com/en/advertising",
+    "https://x.com/EmielDeWit/status/2127358456386531430",
+    "https://x.com/davidlisnard/status/2127750826315731382",
+    "https://x.com/factsaccountt/status/2120143699623436349"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ESAB CUTTING SYSTEMS",
+   "results": [
+    "https://www.linkedin.com/showcase/esab-cutting-automation/",
+    "https://www.linkedin.com/company/esab/",
+    "https://mx.linkedin.com/in/juan-ramon-mena-ahumada-106b1827",
+    "https://se.linkedin.com/company/esab",
+    "https://de.linkedin.com/in/frank-hausberg-60a9a1129",
+    "https://pe.linkedin.com/posts/esabasiapacific_cuttingautomation-shipbuilding-cnc-activity-7311222379077111809-kIJ8",
+    "https://in.linkedin.com/in/anand-r-920b0615"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ESAB CUTTING SYSTEMS",
+   "results": [
+    "https://www.facebook.com/ESAB-Cutting-Systems-210358969131663/",
+    "https://www.facebook.com/esabweldingcutting/",
+    "https://www.facebook.com/pages/Esab-Welding-Cutting-Systems/211847705816641/",
+    "https://www.facebook.com/fb-answers/esab-plasma-cutting-equipment-review/",
+    "https://www.facebook.com/ESAB.Global.Welding.Cutting/",
+    "https://www.facebook.com/pages/ESAB-Cutting-Systems-GmbH/433969660056781/",
+    "https://www.facebook.com/ESAB.Global.Welding.Cutting/videos/the-arcair-slice-cutting-system-cuts-through-any-material-even-alloy-steels-cast/518977623049813/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ESAB CUTTING SYSTEMS note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/ESAB",
+    "https://esab.com/",
+    "https://esab.com/us/nam_en/landing-pages/cutting-automation-and-solutions/",
+    "https://www.youtube.com/watch?v=zJJhAFpySw0",
+    "https://investors.esabcorporation.com/governance/executive-management/default.aspx",
+    "https://esabcorporation.com/our-story/history/",
+    "https://www.insidertrades.com/esab-co-stock/shyam-kambeyanda-1/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ESAB CUTTING SYSTEMS X 投稿",
+   "results": [
+    "https://en.wikipedia.org/wiki/ESAB",
+    "https://esab.com/us/nam_en/products-solutions/search/cutting-automation/plasma-systems/",
+    "https://esab.com/us/nam_en/products-solutions/",
+    "https://www.youtube.com/watch?v=zJJhAFpySw0",
+    "https://www.youtube.com/watch?v=epryia5uuNw",
+    "https://static.machinetools.com/uploads/1882042/MCUT-3045_Avenger_X_Fact_Sheet_2012_03.pdf",
+    "https://www.linkedin.com/company/esab/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索20回）"
+ }
+}

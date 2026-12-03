@@ -1,0 +1,406 @@
+{
+ "name": "AVENCO ROBOTIK VE OTOMASYON SANAYI VE TICARET LIMITED SIRKETI",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-03T10:49:51.752545+00:00",
+ "official_url": "https://www.avenco.com.tr",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "İstanbul ve Dubai merkezli yapımızla, altı kıtada 40’tan fazla ülkeye mühendislik çözümleri sunuyoruz. Yüksek performanslı ekstrüder sistemlerimiz, farklı sektörlerde kanıtlanmış projelerle desteklenmektedir.",
+    "url": "https://avenco.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Mimariyi ileri üretim teknolojileriyle buluşturduğumuz bu özel projede; tasarım, mühendislik ve inovasyonu bir araya getirdik.",
+    "url": "https://avenco.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Dünyanın ilk yerinde (on-site) 3D beton baskı ile üretilmiş cami projesi.",
+    "url": "https://avenco.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Baskılı Yapı Projesi – Türkiye",
+    "url": "https://avenco.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "3D PRINT Lyon 2026 Fuarı Katılımımızı Başarıyla Tamamladık!",
+    "url": "https://avenco.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Uzun vadeli ve karşılıklı güvene dayalı partnerlik yaklaşımımız, projelerin her aşamasında kalite, süreklilik ve ölçeklenebilirliği garanti altına alırken; müşterilerimize farklı sektörlerde güvenle kullanılabilecek sürdürülebilir çözümler sağlamamıza olanak tanır.",
+    "url": "https://avenco.com.tr/partnerlerimiz/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://avenco.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://avenco.com.tr/partnerlerimiz/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://tr.linkedin.com/company/avenco-robotics-automation",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://avenco.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/avencorobotics/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AvencoRobotics/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tr.linkedin.com/company/avenco-robotics-automation",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.instagram.com/avencorobotics/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.avenco3d.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kompozit.org.tr/en/member/avenco-robotics-and-automation-industry-and-trade-ltd-co/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.avenco3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://avenco.com.tr/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/avenco-robotics-automation",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.instagram.com/avencorobotics/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://kawasakirobotics.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://robotics.omron.com/case-studies/automotive-manufacturing-automation-grupo-antolin/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fanuc.eu/eu-en/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://appliedmfg.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/avenco-robotics-automation",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://avenco.com.tr/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.avenco3d.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=DHswDSdE2Hg",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/avenco-robotics-automation",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://newmarketpitch.com/blogs/news/robotics-top-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://encycam.com/powered-by-ency/avenco-3d-thermoplastic-hacettepe-university-turkey/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kompozit.org.tr/en/member/avenco-robotics-and-automation-industry-and-trade-ltd-co/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "AVENCO ROBOTIK VE OTOMASYON SANAYI VE TICARET LIMITED SIRKETI 日本 導入",
+   "results": [
+    "https://tr.linkedin.com/company/avenco-robotics-automation",
+    "https://avenco.com.tr/",
+    "https://www.instagram.com/avencorobotics/",
+    "https://www.facebook.com/AvencoRobotics/",
+    "https://www.avenco3d.com/",
+    "https://www.kariyer.net/firma-profil/avenco-robotik-ve-otomasyon-sanayi-103263-101670",
+    "https://www.innomotics.com/hub/tr/partnerfinder/detail/91045",
+    "https://avenco.com.tr/en/",
+    "https://www.avanco.de/en/industrial-solutions/robotic/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "AVENCO ROBOTIK VE OTOMASYON SANAYI VE TICARET LIMITED SIRKETI 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://tr.linkedin.com/company/avenco-robotics-automation",
+    "https://www.instagram.com/avencorobotics/",
+    "https://www.avenco3d.com/about-us/",
+    "https://kompozit.org.tr/en/member/avenco-robotics-and-automation-industry-and-trade-ltd-co/",
+    "https://www.facebook.com/AvencoRobotics/",
+    "https://asyril.com/ja/%E3%81%8A%E5%95%8F%E5%90%88%E3%81%9B%E5%85%88-%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/",
+    "https://xelarobotics.jp/distributors/",
+    "https://www.avanco.de/en/industrial-solutions/robotic/",
+    "https://inivation.com/distributors/",
+    "https://www.dnb.com/business-directory/company-profiles.avenco_robotik_ve_otomasyon_sanayi_ve_ticaret_limited_sirketi.ef0b68bf745562ec456f7e70b0173073.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "AVENCO ROBOTIK VE OTOMASYON SANAYI VE TICARET LIMITED SIRKETI Japan",
+   "results": [
+    "https://www.avenco3d.com/",
+    "https://avenco.com.tr/en/",
+    "https://tr.linkedin.com/company/avenco-robotics-automation",
+    "https://www.instagram.com/avencorobotics/",
+    "https://www.youtube.com/watch?v=yD_ggSD-yFk",
+    "https://avenco.com.tr/",
+    "https://www.facebook.com/AvencoRobotics/",
+    "https://www.youtube.com/watch?v=DHswDSdE2Hg",
+    "https://www.youtube.com/watch?v=v_T6ah-eSfA",
+    "https://www.dnb.com/business-directory/company-profiles.avenco_robotik_ve_otomasyon_sanayi_ve_ticaret_limited_sirketi.ef0b68bf745562ec456f7e70b0173073.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "AVENCO ROBOTIK VE OTOMASYON SANAYI VE TICARET LIMITED SIRKETI manufacturing customer case study",
+   "results": [
+    "https://kawasakirobotics.com/case-studies/",
+    "https://robotics.omron.com/case-studies/automotive-manufacturing-automation-grupo-antolin/",
+    "https://www.fanuc.eu/eu-en/case-studies",
+    "https://appliedmfg.com/case-studies/",
+    "https://tr.linkedin.com/company/avenco-robotics-automation",
+    "https://industrialrobotics.com/case-studies/",
+    "https://www.advantech.com/en-us/resources/case-study/explore-success-stories-for-smart-manufacturing",
+    "https://www.fanucamerica.com/case-studies",
+    "https://onrobot.com/en/case-studies"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "AVENCO ROBOTIK VE OTOMASYON SANAYI VE TICARET LIMITED SIRKETI white label OR reseller OR partner program",
+   "results": [
+    "https://tr.linkedin.com/company/avenco-robotics-automation",
+    "https://avenco.com.tr/en/",
+    "https://www.avenco3d.com/about-us/",
+    "https://www.youtube.com/watch?v=DHswDSdE2Hg",
+    "https://encycam.com/events/avenco-at-expo-3d-istanbul-2026/",
+    "https://www.instagram.com/avencorobotics/",
+    "https://kompozit.org.tr/en/member/avenco-robotics-and-automation-industry-and-trade-ltd-co/",
+    "https://www.youtube.com/watch?v=v_T6ah-eSfA",
+    "https://www.facebook.com/SpaceTechnologyPage/videos/avenco-robotics-launches-robotic-3d-thermoplastic-printer/1775239429772450/",
+    "https://www.emis.com/php/company-profile/TR/Avenco_Robotik_Ve_Otomasyon_San_Ve_Tic_Ltd_Sti_en_9076763.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "AVENCO ROBOTIK VE OTOMASYON SANAYI VE TICARET LIMITED SIRKETI founded funding employees revenue",
+   "results": [
+    "https://tr.linkedin.com/company/avenco-robotics-automation",
+    "https://newmarketpitch.com/blogs/news/robotics-top-revenue",
+    "https://encycam.com/powered-by-ency/avenco-3d-thermoplastic-hacettepe-university-turkey/",
+    "https://kompozit.org.tr/en/member/avenco-robotics-and-automation-industry-and-trade-ltd-co/",
+    "https://avenco.com.tr/en/",
+    "https://tracxn.com/d/companies/anyware-robotics/__q03po-nAsN3vKmCPs4Z-R4aia5wY7ODwsG0Eq8KYsUA",
+    "https://joinerservices.io/industrial-robot-companies/",
+    "https://www.facebook.com/AvencoRobotics/",
+    "https://www.avenco3d.com/about-us/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com AVENCO ROBOTIK VE OTOMASYON SANAYI VE TICARET LIMITED SIRKETI",
+   "results": [
+    "https://note.com/planetary_gear/n/necb564c234b7",
+    "https://note.com/harunatravel/n/n6a94aa3c3817",
+    "https://note.com/kirik/n/n08d204e6d973",
+    "https://note.com/mobileprince/n/nbc311398efb4",
+    "https://note.com/ai_insights/n/n3c3323549662",
+    "https://note.com/365medical_tokyo/n/ne3c998de6231",
+    "https://note.com/right_elk1185/n/nfd1d41a6b425"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com AVENCO ROBOTIK VE OTOMASYON SANAYI VE TICARET LIMITED SIRKETI",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com AVENCO ROBOTIK VE OTOMASYON SANAYI VE TICARET LIMITED SIRKETI",
+   "results": [
+    "https://tr.linkedin.com/in/canatakan",
+    "https://tr.linkedin.com/company/arkkontrol-robotik-otomasyon-sistemleri-tic-ltd-sti",
+    "https://tr.linkedin.com/in/efe-m-avc%C4%B1o%C4%9Flu-bab781171",
+    "https://tr.linkedin.com/company/novasmuhendislik",
+    "https://tr.linkedin.com/in/yasin-han%C3%A7er-6a6849141",
+    "https://tr.linkedin.com/in/okan-okumus",
+    "https://tr.linkedin.com/in/emirhanzengino%C4%9Flu190",
+    "https://tr.linkedin.com/in/hasando%C4%9Fanay",
+    "https://tr.linkedin.com/in/metehan-akdemir-1690aa280"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com AVENCO ROBOTIK VE OTOMASYON SANAYI VE TICARET LIMITED SIRKETI",
+   "results": [
+    "https://www.facebook.com/p/KOMPOZ%C4%B0T-MALZEMELER-100064825113350/",
+    "https://www.facebook.com/100064825113350/posts/jelkot-%C3%BCretim-hatalar%C4%B1-ve-%C3%A7%C3%B6z%C3%BCm-%C3%B6nerilerijelkot-kompozit-malzemelerin-%C3%B6zellikle-/1344238135657090/",
+    "https://www.facebook.com/AvencoRobotics/",
+    "https://www.facebook.com/AvencoRobotics/posts/avenco-robots-not-only-successfully-complete-the-milling-process-they-also-enabl/4586504608065212/",
+    "https://www.facebook.com/robotyatirimlari/videos/robotlu-otomasyon-çözümleri-ve-anahtar-teslim-hat-kurulumları-yapan-avenco-robot/853857083392233/",
+    "https://www.facebook.com/robotyatirimlari/posts/avenco-robotik-ve-otomasyonun-bir-endüstriyel-robotu-lübnanda-mimarlık-atölyesin/1191154897716666/",
+    "https://www.facebook.com/stendustriradyo/posts/teknoloji-gündeminin-konuğu-avenco-robotik-ve-otomasyonun-kurucusu-berkay-doğan-/384341942377972/",
+    "https://www.facebook.com/robotyatirimlari/posts/avenco-robotics-automation-robot-yatırımları-zirvesinderobotyatirimlaricomendüst/2000229186809229/",
+    "https://www.facebook.com/trthaber/videos/yerin-altında-fabrikada-veya-gemide-çok-hızlı-şekilde-ürün-oluşturabiliyoravenco/968888115555096/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "AVENCO ROBOTIK VE OTOMASYON SANAYI VE TICARET LIMITED SIRKETI note 社長",
+   "results": [
+    "https://tr.linkedin.com/company/avenco-robotics-automation",
+    "https://avenco.com.tr/en/",
+    "https://www.youtube.com/watch?v=v_T6ah-eSfA",
+    "https://www.instagram.com/avencorobotics/",
+    "https://www.facebook.com/AvencoRobotics/",
+    "https://www.kariyer.net/firma-profil/avenco-robotik-ve-otomasyon-sanayi-103263-101670",
+    "https://www.youtube.com/watch?v=0-bzlmSUO18",
+    "https://avenco.com.tr/",
+    "https://www.facebook.com/trthaber/videos/yerin-alt%C4%B1nda-fabrikada-veya-gemide-%C3%A7ok-h%C4%B1zl%C4%B1-%C5%9Fekilde-%C3%BCr%C3%BCn-olu%C5%9Fturabiliyor-avenc/968888115555096/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "AVENCO ROBOTIK VE OTOMASYON SANAYI VE TICARET LIMITED SIRKETI X 投稿",
+   "results": [
+    "https://tr.linkedin.com/company/avenco-robotics-automation",
+    "https://avenco.com.tr/",
+    "https://www.youtube.com/watch?v=v_T6ah-eSfA",
+    "https://www.instagram.com/avencorobotics/",
+    "https://www.youtube.com/channel/UCOjskvd3CKUhgWkR2swavrg",
+    "https://www.youtube.com/watch?v=DHswDSdE2Hg",
+    "https://www.instagram.com/reel/DMfcFKMT6HQ/",
+    "https://www.facebook.com/SpaceTechnologyPage/videos/avenco-robotics-launches-robotic-3d-thermoplastic-printer/1775239429772450/",
+    "https://www.facebook.com/AvencoRobotics/",
+    "https://avenco.com.tr/en/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

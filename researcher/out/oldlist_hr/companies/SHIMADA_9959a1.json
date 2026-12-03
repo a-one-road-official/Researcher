@@ -1,0 +1,1321 @@
+{
+ "name": "SHIMADA",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AUMS不適合",
+ "researched_at": "2026-12-03T11:42:29.226547+00:00",
+ "official_url": "https://www.shimadashafts.com/",
+ "identified_by": "search:ddgs:google:SHIMADA",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "As the first shaft manufacture in Japan, Shimada Golf Mfg. Co., Ltd. has been producing “made in Japan” steel shaft since 1930. We strive to develop and produce high quality and performance steel shafts for over 80 years as a pioneer in the golf industry in Japan.",
+    "url": "https://www.shimadashafts.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Currently, our steel shafts are produced from a metal pipe with our own drawing processing method which is contrary to the ordinary processing method of other steel shafts processed from a metal plate. This Seamless Processing Method enables to produce spine-free shafts with excellent circularity.",
+    "url": "https://www.shimadashafts.com/",
+    "pass": 1
+   },
+   {
+    "quote": "To maximize its properties, each shaft is heated to 880°C and then reheated to 295°C. Other factors are trade secrets but result in Shimada shafts returning to their natural state quicker than its competitors. The end result is a shaft that feels strong but with a soft feel.",
+    "url": "https://www.shimadashafts.com/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "Up to 4x higher productivity",
+    "url": "https://smd.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "A case study with an automotive-parts manufacturer. A breakthrough in production built on multi-spindle structure plus automation.",
+    "url": "https://smd.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Through our cycle-time-reduction consulting practice,we deliver machines and methods that achieve world-class machining speeds.",
+    "url": "https://smd.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Our unique multi-spindle architecture lets you split your machining process across as many spindles as the machine carriesdelivering exceptional speed and the highest production efficiency.",
+    "url": "https://smd.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Automated operation tailored to your process and budget",
+    "url": "https://smd.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Drawing on a deep portfolio of automation projects, we propose the equipment and systems for unmanned or lean-staffed production that best fit your budget.",
+    "url": "https://smd.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "We manufacture machines with a structure that minimizes non-productive waiting timesuch as setup changes and workpiece loading/unloadingand significantly reduces idle time without chip production.",
+    "url": "https://smd.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "A single machine that does the work of two — two operations in the footprint of one.",
+    "url": "https://smd.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Same footprint and operation as a 2-spindle 2-saddle lathe, with throughput on an entirely different level.",
+    "url": "https://smd.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Eight stations dividing the full process into eight parallel steps.",
+    "url": "https://smd.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "A comprehensive line-up of modular automation systems for every shop-floor scenario.",
+    "url": "https://smd.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "2SI-8 Mk-II 2-spindle 1-turret NC lathe receives the Special Jury Prize at the 54th Machine Industry Design Awards",
+    "url": "https://smd.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Productivity gains proven in the field.",
+    "url": "https://smd.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "6 million parts per month: a mass-production model built on multi-spindle lathes and automation",
+    "url": "https://smd.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "A multi-spindle automatic lathe production model behind stable, high-precision machining",
+    "url": "https://smd.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "High-efficiency mass production with two-parts-per-cycle machining",
+    "url": "https://smd.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "High-efficiency bolt mass production through multi-step consolidation",
+    "url": "https://smd.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Average Productivity Improvement",
+    "url": "https://smd.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "High-efficiency production through process consolidation and automation",
+    "url": "https://smd.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Peak productivity gain",
+    "url": "https://smd.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "A stable mass-production model driven by high-speed machining",
+    "url": "https://smd.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "High-precision mass production with a stable operating model, powered by a multi-spindle automatic lathe",
+    "url": "https://smd.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Up to 75% fewer machines, 4× the productivity",
+    "url": "https://smd.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "High-efficiency automation and 50% headcount reduction in a tight footprint",
+    "url": "https://smd.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Stable production and higher efficiency through automation",
+    "url": "https://smd.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Profile, history and locations",
+    "url": "https://smd.co.jp/en/lineup/",
+    "pass": 3
+   },
+   {
+    "quote": "Message from the president",
+    "url": "https://smd.co.jp/en/lineup/",
+    "pass": 3
+   },
+   {
+    "quote": "A message from our president",
+    "url": "https://smd.co.jp/en/lineup/",
+    "pass": 3
+   },
+   {
+    "quote": "High-precision multi-spindle machines engineered for reliability, speed and efficiency across every industry we serve.",
+    "url": "https://smd.co.jp/en/lineup/",
+    "pass": 3
+   },
+   {
+    "quote": "No products match all of your filters. You may also consider the following.",
+    "url": "https://smd.co.jp/en/lineup/",
+    "pass": 3
+   },
+   {
+    "quote": "Our engineering team will help you select the right machine for your production needs.",
+    "url": "https://smd.co.jp/en/lineup/",
+    "pass": 3
+   },
+   {
+    "quote": "for overseas products (exportable products).",
+    "url": "https://www.shimadaya.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Overseas service products",
+    "url": "https://www.shimadaya.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "(exportable products)",
+    "url": "https://www.shimadaya.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Scrubber 50 Pro to Accelerate",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "precision sheet-metal processing.",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "process was a daunting task.",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "process in areas familiar to the",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Pro from Softbank Robotics, an award-winning autonomous",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Scrubber 50 Pro has a touchscreen with intuitive interfaces that",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "allow users to easily navigate and program the robots. Staff do",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Scrubber 50 Pro is equipped with a state-of-the-art sensing",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Additionally , Scrubber 50 Pro is an eco-friendly cleaning",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "I expect that Scrubber 50 Pro will be",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "come and see the Scrubber 50 Pro,",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The introduction of Scrubber 50 Pro has brought",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "significant benefits to the cleaning process at",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Ms. Momoka Hirama, Marketing and Sales",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Representative of the company , said that they were",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "helpful in making their cleaning process easier and",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Pro would enhance the image of the manufacturing",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "industry and improve the overall perception of the",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "https://smd.co.jp/cms26/wp-content/uploads/2026/07/cropped-1favicon-32x32.png",
+    "url": "https://smd.co.jp/en/case-studies/feed/",
+    "pass": 3
+   },
+   {
+    "quote": "6 million parts per month: a mass-production model built on multi-spindle lathes and automation",
+    "url": "https://smd.co.jp/en/case-studies/feed/",
+    "pass": 3
+   },
+   {
+    "quote": "A multi-spindle automatic lathe production model behind stable, high-precision machining",
+    "url": "https://smd.co.jp/en/case-studies/feed/",
+    "pass": 3
+   },
+   {
+    "quote": "High-efficiency mass production with two-parts-per-cycle machining",
+    "url": "https://smd.co.jp/en/case-studies/feed/",
+    "pass": 3
+   },
+   {
+    "quote": "High-efficiency bolt mass production through multi-step consolidation",
+    "url": "https://smd.co.jp/en/case-studies/feed/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Shimada Shafts | High Performance Golf Shafts from Japan",
+    "url": "https://www.shimadashafts.com/",
+    "pass": 1
+   },
+   {
+    "quote": "As the first shaft manufacture in Japan, Shimada Golf Mfg. Co., Ltd. has been producing “made in Japan” steel shaft since 1930. We strive to develop and produce high quality and performance steel shafts for over 80 years as a pioneer in the golf industry in Japan.",
+    "url": "https://www.shimadashafts.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Shimada Golf KK is one of only two companies in Japan which manufactures steel shafts. Its rival, Nippon, is a subsidiary of a large company, while Shimada is a dedicated family business, passionate about golf and the pursuit of the perfect golf shaft.",
+    "url": "https://www.shimadashafts.com/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社SHIMADA | ネズミ・害虫の捕獲・粘着シート",
+    "url": "https://shimada-co-ltd.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社防除研究所によるクマ対策勉強会を開催",
+    "url": "https://shimada-co-ltd.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "3-1-18 Sawakihama, Mitocho, Toyokawa, Aichi 441-0304, Japan",
+    "url": "https://smd.co.jp/en/lineup/",
+    "pass": 3
+   },
+   {
+    "quote": "クリーンルーム | 株式会社SHIMADA",
+    "url": "https://shimada-co-ltd.co.jp/company/cleanroom/",
+    "pass": 3
+   },
+   {
+    "quote": "日本国内はじめ、海外基準にも適合するグローバルスタンダード対応の生産環境を整えました",
+    "url": "https://shimada-co-ltd.co.jp/company/cleanroom/",
+    "pass": 3
+   },
+   {
+    "quote": "We manufacture frozen noodles in Japan, such as",
+    "url": "https://www.shimadaya.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Factory Introduces",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese manufacturing company",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "東京大学の授業料免除制度を具体的に批判する",
+    "url": "https://note.com/rshimada",
+    "pass": 3
+   },
+   {
+    "quote": "This time, we are featuring the new generation of young Japanese ace candidates, specifically",
+    "url": "https://note.com/goyagdin/n/n8ed0b7467631?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "She also made her first appearance at the All Japan Championships (senior level),",
+    "url": "https://note.com/goyagdin/n/n8ed0b7467631?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Considering that all the top senior skaters were competing with full intensity to qualify for the Olympics at last season's All Japan Championships, finishing 6th as a junior in her first appearance is a truly remarkable achievement.",
+    "url": "https://note.com/goyagdin/n/n8ed0b7467631?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Ami Nakai vs. Mao Shimada: Toward a New Era for Japanese Women's Figure Skating—The Skill Gap and Potential Reflected in 219.74 and 235.44 Points｜Visca Barça",
+    "url": "https://note.com/msnbbc/n/nd54b19bc4adf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Ami Nakai vs. Mao Shimada: Toward a New Era for Japanese Women's Figure Skating—The Skill Gap and Potential Reflected in 219.74 and 235.44 Points",
+    "url": "https://note.com/msnbbc/n/nd54b19bc4adf?hl=en",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Shimada Golf KK is one of only two companies in Japan which manufactures steel shafts. Its rival, Nippon, is a subsidiary of a large company, while Shimada is a dedicated family business, passionate about golf and the pursuit of the perfect golf shaft.",
+    "url": "https://www.shimadashafts.com/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "Our unique multi-spindle architecture lets you split your machining process across as many spindles as the machine carriesdelivering exceptional speed and the highest production efficiency.",
+    "url": "https://smd.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "outside. The employees had to spend",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "employees, such as cleaning.",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "employees and visitors feel good. The robot's",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "cleaning the employees had to do outside their",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Shimada was founded in 1954, it was originally a writing metal body printing machine business. Since then, metal deep drawing has been carried out for more than 65 years. Always focus on developing and selling products based on the technology and experience they have cultivated.",
+    "url": "https://www.ubackup.com/enterprise/customers/shimada.html",
+    "pass": 3
+   },
+   {
+    "quote": "Shimada Shoten Revenue, Funding, Alternatives & Headcount | Dealigence",
+    "url": "https://dealigence.vc/company/shimada-shoten",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "A case study with an automotive-parts manufacturer. A breakthrough in production built on multi-spindle structure plus automation.",
+    "url": "https://smd.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "How to keep your factory running: 7 fully automated line configurations",
+    "url": "https://smd.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "[Case Study] Switching to a multi-spindle automatic lathe doubled productivity",
+    "url": "https://smd.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Empowering Manufacturing Beyond Limits",
+    "url": "https://smd.co.jp/en/lineup/",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Factory Introduces",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Shimada Industrial Co., Ltd. is a",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese manufacturing company",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The factory faced challenges in",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Shimada Industrial Co., Ltd., believed",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "would be essential for factory",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Shimada Industrial Co., Ltd. introduced one unit of Scrubber 50",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "of the manufacturing industry. In that",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "— Wataru Shimada, CEO of Shimada Industrial Co., Ltd.",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Shimada Industrial Co., Ltd.",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "outside immediately , which makes the factory",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "through the factory floor and avoid obstacles and",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Pro would enhance the image of the manufacturing",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Case-Study-Manufacturing-Shimada-Industrial - Gausium New Zealand",
+    "url": "https://gausium.co.nz/document/case-study-workspace/case-study-manufacturing-shimada-industrial/",
+    "pass": 3
+   },
+   {
+    "quote": "Case-Study-Manufacturing-Shimada-Industrial",
+    "url": "https://gausium.co.nz/document/case-study-workspace/case-study-manufacturing-shimada-industrial/",
+    "pass": 3
+   },
+   {
+    "quote": "Empowering Manufacturing Beyond Limits",
+    "url": "https://smd.co.jp/en/case-studies/feed/",
+    "pass": 3
+   },
+   {
+    "quote": "Industry: Manufacturing",
+    "url": "https://www.ubackup.com/enterprise/customers/shimada.html",
+    "pass": 3
+   },
+   {
+    "quote": "As a manufacturer focusing on design and production, shimada has its own unique design concept. The company system saves a large amount of mold information and sales orders. But the company's IT system is too old, and it is difficult to centrally manage data, let alone ensure data security.",
+    "url": "https://www.ubackup.com/enterprise/customers/shimada.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us directly →",
+    "url": "https://smd.co.jp/en/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Shimada Machine Tool — As a machine tool manufacturer, Shimada Machine Tool provides multi-spindle CNC lathes. Our solutions achieve the shortest machining times and the highest productivity.",
+    "url": "https://smd.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社SHIMADA | ネズミ・害虫の捕獲・粘着シート — 製品の購入先に関して SHIMADAの商品はどこで購入できるの？ ネズミ粘着シート 粘着剤に毒性はある？ ／粘着剤の取り方を教えて。 ／粘着面の丸いリングはなに？ 忌避剤 忌避剤（きひざい）ってなに？ ／忌避剤の成分は有害？ luics 粘着シートの交換時期は ...",
+    "url": "https://shimada-co-ltd.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "CNC Multi-Spindle Lathes | Explore Shimada's Machine Tool Lineup — Sep 24, 2026 · Japanese manufacturer of multi-spindle automatic CNC lathes. Compare Shimada 2-, 3-, 4-, 6- and 8-spindle machines built to cut cycle time and lift productivity.",
+    "url": "https://smd.co.jp/en/lineup/",
+    "pass": 3
+   },
+   {
+    "quote": "クリーンルーム | 株式会社SHIMADA — 株式会社SHIMADAでは、粘着シート製造業界に先駆けて自社クリーンルームを導入しています。 高度な衛生管理が必要な医療現場および事業者向けモニタリングキットを、従来よりもさらに「安心・安全」な環境下で製造します。",
+    "url": "https://shimada-co-ltd.co.jp/company/cleanroom/",
+    "pass": 3
+   },
+   {
+    "quote": "島田電機株式会社｜SHIMADA ELECTRIC CO., LTD｜防爆 — TOP 会社案内 防爆試験設備 導入実績 製品のご案内 よくあるご質問 お問合せ>> 防爆試験設備 安全で高機能 取得認証と企業評価 LED防爆 歩み続ける島田電機 新製品のご紹介はコチラ 導入実績 製品のご案内 防爆試験設備",
+    "url": "https://www.shimada-elec.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "SHIMADAYA | English Website — The Official Website of the SHIMADAYA, with information on our Products, Company Information, and Inquiry. SHIMADAYA manufactures and exports frozen noodles such as Udon, Soba, Ramen, and Fried noodles in Japan.",
+    "url": "https://www.shimadaya.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "島田電機株式会社｜SHIMADA ELECTRIC CO., LTD｜防爆 — 島田電機株式会社は防爆機器の専業メーカーとして安全で高機能な防爆製品の供給しています。",
+    "url": "http://www.shimada-elec.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Shimada, Shizuoka - Wikipedia — Shimada (島田市, Shimada-shi) is a city located in Shizuoka Prefecture, Japan. The city covers an area of 315.7 square kilometres (121.9 sq mi). It had an estimated population in September 2023 of 93,724, giving a population density of about 300 persons per km 2. Shimada is located in the Shida Plains of west-central Shizuoka Prefecture.",
+    "url": "https://en.wikipedia.org/wiki/Shimada,_Shizuoka",
+    "pass": 3
+   },
+   {
+    "quote": "Shimada | Samurai, Castle Town, Shizuoka | BritannicaShimoda, Shizuoka - WikipediaShimada, Japan: All You Must Know Before You Go (2026 ...Shimada, Japan | Richmond, CA - Official Website — Shimada, city, Shizuoka ken (prefecture), Honshu, Japan. It lies on the lower Ōi River, opposite the former city of Hamada; in 2005 Hamada was merged administratively into the city of Shimada. The Japanese anim",
+    "url": "https://www.britannica.com/place/Shimada",
+    "pass": 3
+   },
+   {
+    "quote": "Shimada, Japan: All You Must Know Before You Go (2026 ... — What is Shimada known for? What is there to do in Shimada? Shimada Tourism: Tripadvisor has 1,742 reviews of Shimada Hotels, Attractions, and Restaurants making it your best Shimada resource.",
+    "url": "https://www.tripadvisor.com/Tourism-g780859-Shimada_Shizuoka_Prefecture_Tokai_Chubu-Vacations.html",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study-Manufacturing-Shimada Industrial - gausium.co.nz — Shimada Industrial Co., Ltd. is a Japanese manufacturing company that specializes in assembling air conditioning equipment and precision sheet-metal processing.",
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Case-Study-Manufacturing-Shimada-Industrial - Gausium New Zealand — Case-Study-Manufacturing-Shimada-Industrial - Gausium New Zealand Case-Study-Manufacturing-Shimada-Industrial",
+    "url": "https://gausium.co.nz/document/case-study-workspace/case-study-manufacturing-shimada-industrial/",
+    "pass": 3
+   },
+   {
+    "quote": "Case studies - Shimada Machine Tool Drives Co., Ltd. — The post 6 million parts per month: a mass-production model built on multi-spindle lathes and automationappeared first on Shimada Machine Tool Drives Co., Ltd..",
+    "url": "https://smd.co.jp/en/case-studies/feed/",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Stories | Shimada - AOMEI Data Protection — As a manufacturer focusing on design and production, shimada has its own unique design concept. The company system saves a large amount of mold information and sales orders. But the company's IT system is too old, and it is difficult to centrally manage data, let alone ensure data security.",
+    "url": "https://www.ubackup.com/enterprise/customers/shimada.html",
+    "pass": 3
+   },
+   {
+    "quote": "Shimada Shoten Revenue, Funding, Alternatives & Headcount ... — Shimada Shoten - Free Access to Funding, Revenue, Investors, Headcount Trends, Alternatives, Similar Companies, Competitors & Sr. Management data.",
+    "url": "https://dealigence.vc/company/shimada-shoten",
+    "pass": 3
+   },
+   {
+    "quote": "Shimada Appli 2026 Company Profile: Valuation, Funding ... — Information on valuation, funding, cap tables, investors, and executives for Shimada Appli. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/470759-68",
+    "pass": 3
+   },
+   {
+    "quote": "Shimada - Crunchbase Company Profile & Funding — Shimada is a button wholesaler and a trading company specializing in clothing auxiliary materials, and contributed to the improvement and development of clothing culture while increasing the number of products handled.",
+    "url": "https://www.crunchbase.com/organization/shimada",
+    "pass": 3
+   },
+   {
+    "quote": "Shimada Shoten - Crunchbase Company Profile & Funding — Shimada is a trading company specializing in chemicals, with a primary focus on inorganic products such as sulfuric acid. The company is committed to delivering high-quality materials and reliable supply solutions to meet the diverse needs of industrial clients across various sectors.",
+    "url": "https://www.crunchbase.com/organization/shimada-shoten-94e2",
+    "pass": 3
+   },
+   {
+    "quote": "Shimada Foods 2026 Company Profile: Valuation, Investors ... — Information on acquisition, funding, investors, and executives for Shimada Foods. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/1001663-20",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "R. Shimada｜note R. Shimada 生活保護世帯から東大に進学し、数学者になりました。 このアカウントでは自分の経験を共有し、次の世代を励ますことと既存の社会制度の問題点を指摘することを目的とします。",
+    "url": "https://note.com/rshimada",
+    "pass": 3
+   },
+   {
+    "quote": "#17 [2026-2027 Season] New Programs Part 2: Mao Shimada and ... Jul 11, 2026 · This time, we are featuring the new generation of young Japanese ace candidates, specifically the formidable talents Mao Shimada and Mayuko Oka. Oka will be competing as a junior skater again this year, but it is expected that she will likely move up to the senior level from next year onwards.",
+    "url": "https://note.com/goyagdin/n/n8ed0b7467631?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Ami Nakai vs. Mao Shimada: Toward a New Era for Japanese ... Nov 5, 2026 · Here, a presence that cannot be avoided when talking about Japanese women this season is Mao Shimada. Shimada, who advanced to the senior level after winning four consecutive World Junior Championships, made her Grand Prix debut at Skate Canada in November 2026, winning with 82.11 in the SP, 153.33 in the FS, and a total of",
+    "url": "https://note.com/msnbbc/n/nd54b19bc4adf?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "東大の女子学生限定家賃支援が抱える問題点について",
+    "url": "https://note.com/rshimada",
+    "pass": 3
+   },
+   {
+    "quote": "なぜ数学者は特定の有名高校出身者ばかりなのか？",
+    "url": "https://note.com/rshimada",
+    "pass": 3
+   },
+   {
+    "quote": "私が子どもの貧困を解消するために数学者となった理由",
+    "url": "https://note.com/rshimada",
+    "pass": 3
+   },
+   {
+    "quote": "東京大学の授業料免除制度を具体的に批判する",
+    "url": "https://note.com/rshimada",
+    "pass": 3
+   },
+   {
+    "quote": "私が国公立大学の学費値上げに「賛成」の理由",
+    "url": "https://note.com/rshimada",
+    "pass": 3
+   },
+   {
+    "quote": "#17 [2026-2027 Season] New Programs Part 2: Mao Shimada and Mayuko Oka｜lalawhipp",
+    "url": "https://note.com/goyagdin/n/n8ed0b7467631?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "#17 [2026-2027 Season] New Programs Part 2: Mao Shimada and Mayuko Oka",
+    "url": "https://note.com/goyagdin/n/n8ed0b7467631?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Source: From Sankei Shimbun (Shimada, who achieved the first-ever four-time World Junior title, and Oka, who placed 3rd)",
+    "url": "https://note.com/goyagdin/n/n8ed0b7467631?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This time, we are featuring the new generation of young Japanese ace candidates, specifically",
+    "url": "https://note.com/goyagdin/n/n8ed0b7467631?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "the formidable talents Mao Shimada and Mayuko Oka",
+    "url": "https://note.com/goyagdin/n/n8ed0b7467631?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Oka will be competing as a junior skater again this year",
+    "url": "https://note.com/goyagdin/n/n8ed0b7467631?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ", but it is expected that she will likely move up to the senior level from next year onwards.",
+    "url": "https://note.com/goyagdin/n/n8ed0b7467631?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On the other hand, Shimada is a top skater who is already well-known globally, as goes without saying.",
+    "url": "https://note.com/goyagdin/n/n8ed0b7467631?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Ami Nakai vs. Mao Shimada: Toward a New Era for Japanese Women's Figure Skating—The Skill Gap and Potential Reflected in 219.74 and 235.44 Points｜Visca Barça",
+    "url": "https://note.com/msnbbc/n/nd54b19bc4adf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Ami Nakai vs. Mao Shimada: Toward a New Era for Japanese Women's Figure Skating—The Skill Gap and Potential Reflected in 219.74 and 235.44 Points",
+    "url": "https://note.com/msnbbc/n/nd54b19bc4adf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The failed triple axel highlighted the value of the victory",
+    "url": "https://note.com/msnbbc/n/nd54b19bc4adf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A comeback victory in figure skating is not simply about overturning the short program standings in the free skate. It requires not dwelling on the previous day's mistakes, accurately recovering from scoring losses, and even elevating the quality of the entire performance. At the first event of the Grand Prix Series held in Angers, France, from October 23 to 25, 2026, what Ami Nakai showed was a p",
+    "url": "https://note.com/msnbbc/n/nd54b19bc4adf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "However, it is insufficient to explain this result with just the sentence, 'She won by landing a triple axel.' In the SP, her opening triple axel became a single, resulting in no points. Even so, she secured a score in the 70s, and in the free skate, she recorded the highest marks among all participants in both technical elements (80.43 points) and program components (68.65 points). Not letting th",
+    "url": "https://note.com/msnbbc/n/nd54b19bc4adf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Furthermore, it is worth noting that this season comes after she won a bronze medal at the 2026 Milano Cortina Olympics. Compared to her first Grand Prix victory the previous year, the expectations placed on her by those around her and the role she must fulfill have changed. From a position of chasing to a position where victory is expected. Accumulating 219.74 points amidst that change holds a co",
+    "url": "https://note.com/msnbbc/n/nd54b19bc4adf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "SP 70.66 points—The foundation of a score that didn't collapse even when the big move disappeared",
+    "url": "https://note.com/msnbbc/n/nd54b19bc4adf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The breakdown of the SP was 38.41 points for technical elements (TES), 32.25 points for program components (PCS), and no deductions. The opening triple axel became a single, failing to meet the requirements for an axel jump in the short program, resulting in zero points. For a skater who relies on high-difficulty jumps as a source of points, this is by no means a small loss. If she had successfull",
+    "url": "https://note.com/msnbbc/n/nd54b19bc4adf?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "島田慎二 (@SHIMADASHINJI) / X 島田慎二 @SHIMADASHINJI Show translation 日本バスケットボール協会 （JBA）会長・B.LEAGUEコミッショナー 島田のマイク linktr.ee/bbk_shimada インスタ instagram.com/shinji_shimada/ web rikaon.co.jp 千葉 船橋市 note.com/1105shimada Joined March 2010",
+    "url": "https://x.com/SHIMADASHINJI",
+    "pass": 3
+   },
+   {
+    "quote": "Mao Shimada Updates (@shimadaupdates) / X “No matter how many times I fail, I will rise and flap my wings”. ♡ Mao Shimada shares her thoughts on her journey from junior to senior, her mindset as a skater, her short and free programmes for the 2026–27 season and finding inspiration in Milano Cortina 2026. 🎥: ISU",
+    "url": "https://x.com/shimadaupdates",
+    "pass": 3
+   },
+   {
+    "quote": "Shimada Tiger (@ShimadaTiger) / X Shimada Tiger 🐯🍔 10.7K posts Shimada Tiger 🐯🍔 @ShimadaTiger @ Twitch Partner / @ CapcomUSA_ Creator / Art Tag: #shimadart / Icon: @ raisu_two / Header: @ nonono_0329_ Inquiries: shimadatigerch@gmail.com JP SUB: @ shishoutora",
+    "url": "https://x.com/ShimadaTiger",
+    "pass": 3
+   },
+   {
+    "quote": "筒井文那 (@shimada0120) / X さびしいあたたかい気持ちを大事にした絵を描いてます。 作品依頼も承っています！ shimada.docomo@gmail.com fanbox: xzzh3w0i.fanbox.cc",
+    "url": "https://x.com/shimada0120",
+    "pass": 3
+   },
+   {
+    "quote": "嶌田すばる (@subaru_shimada) / X 11/21 (土) 嶌田すばるさん (@subaru_shimada ) SODLAND 2F 15:00〜21:00 OPメニュー1つ解禁！ ！ \"おもてなし乾杯テックス\"解禁です！ ！ 手でやるセ クス、それがテックス！ 手でセ クス、手ックスです！",
+    "url": "https://x.com/subaru_shimada",
+    "pass": 3
+   },
+   {
+    "quote": "島田 麟太朗 (@r_shimada_) / X 愛兎家┊︎ 動画作ってます┊︎ブログもしてます┊︎小説も書きます┊︎その他、色々やってるんで是非見ていってください⭐️毎週火曜日と金曜日にカクヨムで新エピソードを、毎月5の倍数の日にショート動画を投稿しています🎵",
+    "url": "https://x.com/r_shimada_",
+    "pass": 3
+   },
+   {
+    "quote": "Eric Shimada on X: \"たくさん投稿されているわりには、あまり見かけ... たくさん投稿されているわりには、あまり見かけないのは？",
+    "url": "https://x.com/ShimadaEri11956/status/2124675110313619731",
+    "pass": 3
+   },
+   {
+    "quote": "嶌田みちる (@Shimada_michiru) / X 幻想万華鏡アフレコ動画をshortに投稿いたしました🙇♀️ フルで投稿予定の第2話からの進捗です！ フランと魔理沙の勝負がスタートです💫🦇 幼さと狂気をあわせたフランの表情が素敵なシーンになっております🎶 #幻想万華鏡 #東方Project",
+    "url": "https://x.com/Shimada_michiru",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Kei Shimada - Narravity, Inc. | LinkedInMisa Shimada - General Manager & Portfolio President I $1.3B ...Aya Shimada - AI + Human | Innovation & Transformation PM ...SHIMADA SHOJI HK LIMITED - LinkedInTaro Shimada - Toshiba CEO | LinkedInYoko Shimada, DrPH, MHS - The Center for Global Digital ...Shintaro Shimada - Executive Officer, MS&AD Insurance ... View Kei Shimada’s profile on LinkedIn, a prof",
+    "url": "https://www.linkedin.com/in/keishimada",
+    "pass": 3
+   },
+   {
+    "quote": "Misa Shimada - General Manager & Portfolio President I $1.3B ... · Experience: L'Oréal · Location: New York City Metropolitan Area · 500+ connections on LinkedIn. View Misa Shimada’s profile on LinkedIn, a professional community of 1 billion members.",
+    "url": "https://www.linkedin.com/in/misa-shimada",
+    "pass": 3
+   },
+   {
+    "quote": "Aya Shimada - AI + Human | Innovation & Transformation PM ...SHIMADA SHOJI HK LIMITED - LinkedInTaro Shimada - Toshiba CEO | LinkedInYoko Shimada, DrPH, MHS - The Center for Global Digital ...Shintaro Shimada - Executive Officer, MS&AD Insurance ... · 職歴: Culturelabs · 学歴: Columbia University · 場所: 東京都 · LinkedInのつながり500人以上。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでAya Shimadaさんのプロフィールを閲覧しましょう。 Shi",
+    "url": "https://jp.linkedin.com/in/aya-shimada",
+    "pass": 3
+   },
+   {
+    "quote": "SHIMADA SHOJI HK LIMITED - LinkedIn Shimada makes it a point to notice customer needs and work with manufacturers to jointly plan and develop new products. We also provide diverse packages of sewing materials for sale, while...",
+    "url": "https://hk.linkedin.com/company/shimada-shoji-hk-limited",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "島田実業高等専修学校 | Shimada-shi Shizuoka - FacebookTaro Shimada - FacebookAtsushi Shimada - FacebookShimada International Lda | Maputo - FacebookElle Shimada Music - FacebookNOAA Ship Bell M Shimada - FacebookLuna Shimada - Facebook 島田実業高等専修学校, Shimada-shi. 606 followers · 81 talking about this · 40 were here. 創立73年目を迎える小さくとも家族のようなあたたかな雰囲気の学校です Nov 16, 2026 · Taro Shimada. 6,931 followers · 509 talking a",
+    "url": "https://www.facebook.com/shimadajitsugyou/",
+    "pass": 3
+   },
+   {
+    "quote": "Taro Shimada - Facebook Nov 16, 2026 · Taro Shimada. 6,931 followers · 509 talking about this. Digital creator",
+    "url": "https://www.facebook.com/taro.shimada.9/",
+    "pass": 3
+   },
+   {
+    "quote": "Atsushi Shimada - Facebook Nov 16, 2026 · Atsushi Shimada. 2,118 followers · 364 talking about this. 音楽家（ピアニスト&キーボーディスト・弾き語り・作編曲）です。 ライブ告知&レポートと我家の住鳥アメリさんの投稿多め。 友達申請の際は、予めメッセージをお願いいたします。",
+    "url": "https://www.facebook.com/shimalog/",
+    "pass": 3
+   },
+   {
+    "quote": "Shimada International Lda | Maputo - Facebook Shimada International Lda, Maputo. 55 followers. Somos uma empresa da Indústria Transformadora de plásticos, que se dedica a produção de garrafas...",
+    "url": "https://www.facebook.com/61566431198161/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.shimadashafts.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shimadashafts.com/about.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://smd.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shimada-co-ltd.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smd.co.jp/en/lineup/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shimada-co-ltd.co.jp/company/cleanroom/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shimadaya.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.shimada-elec.co.jp/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sumida.com/index.php?lang=jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://products.sumida.com/ProductsInfo/?lang=jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Shimada,_Shizuoka",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Shimoda,_Shizuoka",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://smd.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.britannica.com/place/Shimada",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://gausium.co.nz/document/case-study-workspace/case-study-manufacturing-shimada-industrial/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smd.co.jp/en/case-studies/feed/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ubackup.com/enterprise/customers/shimada.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.verkada.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://dealigence.vc/company/shimada-shoten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/470759-68",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/shimada",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/shimada-shoten-94e2",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/rshimada",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/goyagdin/n/n8ed0b7467631?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/msnbbc/n/nd54b19bc4adf?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/SHIMADASHINJI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/shimadaupdates",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ShimadaTiger",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/shimada0120",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/keishimada",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/misa-shimada",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/aya-shimada",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://hk.linkedin.com/company/shimada-shoji-hk-limited",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/shimadajitsugyou/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/taro.shimada.9/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/shimalog/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61566431198161/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/subaru_shimada",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/r_shimada_",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ShimadaEri11956/status/2124675110313619731",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Shimada_michiru",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SHIMADA",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Shimada_Hajime",
+    "https://en.wikipedia.org/wiki/Mao_Shimada",
+    "https://en.wikipedia.org/wiki/Shimada_(surname)",
+    "https://www.shimadashafts.com/",
+    "https://shimada1887.com/en/",
+    "https://smd.co.jp/en/",
+    "https://overwatch.fandom.com/wiki/Shimada_clan",
+    "https://sbmachinetools.com/kitako.html",
+    "https://grokipedia.com/page/kitaharima_seiya"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "SHIMADA 日本 導入",
+   "results": [
+    "https://smd.co.jp/en/",
+    "https://shimada-co-ltd.co.jp/",
+    "https://smd.co.jp/en/lineup/",
+    "https://shimada-co-ltd.co.jp/company/cleanroom/",
+    "https://www.shimada-elec.co.jp/",
+    "http://www.shimada-elec.co.jp/buyer.html",
+    "https://www.kk-smd.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHIMADA 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.shimadaya.co.jp/en/",
+    "http://www.shimada-elec.co.jp/",
+    "https://www.sumida.com/index.php?lang=jp",
+    "https://products.sumida.com/ProductsInfo/?lang=jp",
+    "https://www.sumita-opt.co.jp/en/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHIMADA Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Shimada,_Shizuoka",
+    "https://en.wikipedia.org/wiki/Shimoda,_Shizuoka",
+    "https://smd.co.jp/en/",
+    "https://www.britannica.com/place/Shimada",
+    "https://www.tripadvisor.com/Tourism-g780859-Shimada_Shizuoka_Prefecture_Tokai_Chubu-Vacations.html",
+    "https://www.ci.richmond.ca.us/1525/Shimada-Japan",
+    "https://www.tripadvisor.com/Attractions-g780859-Activities-Shimada_Shizuoka_Prefecture_Tokai_Chubu.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHIMADA manufacturing customer case study",
+   "results": [
+    "https://gausium.co.nz/wp-content/uploads/2025/03/Case-Study-Manufacturing-Shimada-Industrial.pdf",
+    "https://gausium.co.nz/document/case-study-workspace/case-study-manufacturing-shimada-industrial/",
+    "https://smd.co.jp/en/case-studies/feed/",
+    "https://www.ubackup.com/enterprise/customers/shimada.html",
+    "https://www.isee-shimada.com/application/camshaft-manufacturing",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://smd.co.jp/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHIMADA white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.verkada.com/partners/",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.wiz.io/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHIMADA founded funding employees revenue",
+   "results": [
+    "https://dealigence.vc/company/shimada-shoten",
+    "https://pitchbook.com/profiles/company/470759-68",
+    "https://www.crunchbase.com/organization/shimada",
+    "https://www.crunchbase.com/organization/shimada-shoten-94e2",
+    "https://pitchbook.com/profiles/company/1001663-20",
+    "https://www.zoominfo.com/c/shimada--co-ltd/447016987",
+    "https://app.dealroom.co/companies/shimada_shoten"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SHIMADA",
+   "results": [
+    "https://note.com/rshimada",
+    "https://note.com/goyagdin/n/n8ed0b7467631?hl=en",
+    "https://note.com/aika_shimada",
+    "https://note.com/msnbbc/n/nd54b19bc4adf?hl=en",
+    "https://note.com/haruoshimada",
+    "https://note.com/1105shimada",
+    "https://note.com/shimada10708"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SHIMADA",
+   "results": [
+    "https://x.com/SHIMADASHINJI",
+    "https://x.com/shimadaupdates",
+    "https://x.com/ShimadaTiger",
+    "https://x.com/shimada0120",
+    "https://x.com/shimada_haruka",
+    "https://x.com/shimada_shinsk",
+    "https://x.com/ErinaShimada"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SHIMADA",
+   "results": [
+    "https://www.linkedin.com/in/keishimada",
+    "https://www.linkedin.com/in/misa-shimada",
+    "https://jp.linkedin.com/in/aya-shimada",
+    "https://hk.linkedin.com/company/shimada-shoji-hk-limited",
+    "https://jp.linkedin.com/in/taro-shimada-a993329b",
+    "https://ae.linkedin.com/in/yokoshimada",
+    "https://uk.linkedin.com/in/shintaro-shimada-72b2713a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SHIMADA",
+   "results": [
+    "https://www.facebook.com/shimadajitsugyou/",
+    "https://www.facebook.com/taro.shimada.9/",
+    "https://www.facebook.com/shimalog/",
+    "https://www.facebook.com/61566431198161/",
+    "https://www.facebook.com/elleshimadamusic/",
+    "https://www.facebook.com/NOAAShipBellShimada/",
+    "https://www.facebook.com/djluna.shimada/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHIMADA note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/1105shimada",
+    "https://note.com/shimada_urasa/m/m2a2d1007922c",
+    "https://group.ntt/jp/ir/mgt/management/shimada.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHIMADA X 投稿",
+   "results": [
+    "https://x.com/subaru_shimada",
+    "https://x.com/r_shimada_",
+    "https://x.com/ShimadaEri11956/status/2124675110313619731",
+    "https://x.com/Shimada_michiru",
+    "https://x.com/ProfShimada/status/2127598608866525551",
+    "https://x.com/shimajiro/status/2126445713441563037",
+    "https://x.com/subaru_shimada/status/2116170132615778467"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部43頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部43頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部43頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部43頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部43頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部43頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部43頁・検索13回）"
+ }
+}

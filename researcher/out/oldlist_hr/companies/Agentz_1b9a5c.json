@@ -1,0 +1,1171 @@
+{
+ "name": "Agentz",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-03T11:04:23.835642+00:00",
+ "official_url": "https://www.agentz.ai/",
+ "identified_by": "given",
+ "profile": {
+  "料金": [
+   {
+    "label": "Custom Pricing Tiers",
+    "value": ", , ,",
+    "url": "https://www.agentz.ai/pricing",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Never miss a customer, even from AI apps like ChatGPT and Muse. One AI agent representing your business, your way, with your team in the loop. White-label, zero-touch API deployment for partners.",
+    "url": "https://www.agentz.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "When AI Only Reads Your Website, You Lose Control of the Customer",
+    "url": "https://www.agentz.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Agentz gives you a one-click AI agent that represents your business to consumers and other AI, with full control over content and process, connected to your existing systems of record.",
+    "url": "https://www.agentz.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "When external AI reads your website",
+    "url": "https://www.agentz.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "External AI can fill out website forms, but you can't see what was asked, there's no transcript, and you have no control over the process. Leads go cold before your team follows up.",
+    "url": "https://www.agentz.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing Copy Mistaken for Policy",
+    "url": "https://www.agentz.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Websites hold promotional text, not operational reality. External bots guess pricing, schedules and qualifications, creating expectations you can't fulfill.",
+    "url": "https://www.agentz.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Consumer AI platforms connect to select partner networks, but in most cases they can't reach your private CRM, live schedule or internal tools without an operational layer connecting them.",
+    "url": "https://www.agentz.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Authoritative Representation Across Channels",
+    "url": "https://www.agentz.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing Copy vs. Operational Truth",
+    "url": "https://www.agentz.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Agentz separates your public web text from your business rules. With Curated Control Modes and private, non-website knowledge, your AI agent stays bounded to what you actually offer, charge and schedule.",
+    "url": "https://www.agentz.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Integrates with your CRM, calendar and business software. Keeps staff and customers in the loop with full conversation history, so you keep ownership of every customer relationship and can analyze customer demand and refine your processes.",
+    "url": "https://www.agentz.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "400+ Prewired Integrations",
+    "url": "https://www.agentz.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Built for Partners Serving SMBs, Mid-Market & Enterprise",
+    "url": "https://www.agentz.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "VoIP & UCaaS Providers",
+    "url": "https://www.agentz.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "CRM, Marketing & Call Centers",
+    "url": "https://www.agentz.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "CRM systems, marketing platforms, BPO and contact center providers",
+    "url": "https://www.agentz.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise Platform Integration",
+    "url": "https://www.agentz.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Product and price matching your market & GTM.",
+    "url": "https://www.agentz.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "For voice deployment, partners and resellers. White-label, integrate, bundle, or resell with customized pricing to your GTM.",
+    "url": "https://www.agentz.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Configurable product, white-label, GTM-ready. Built for partners serving SMBs and mid-market.",
+    "url": "https://www.agentz.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Agentz is built exclusively for channel partners. White-label it, bundle it, resell it , under your brand, at your price, to your customers. No development. No revenue share. Just margin.",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "White-Label Ready · Your Pricing · Your Brand · Launch in 5 Minutes",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "VOIP & UCaaS Providers",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Increase engagement, conversion, and resolution with a complementary AI layer. CRM systems, marketing platforms, BPO and contact center providers.",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Serve the 1–500 employee SMB market that needs AI but can't build it themselves. Ideal for IT consultants, managed service providers, and local agencies.",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Buy wholesale, sell at your price. No white-label required. Launch Ready.",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Bundle or upsell Agentz to your existing products and services. Price it matching your target market. No separate billing to manage.",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Fully Configurable Partner Program",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Build product suites, configure pricing tiers, onboard customers, and manage your customers, all from one portal. No development required.",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Product Suite Builder",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Create pricing tiers matching your GTM. Toggle channels, features, and usage limits per tier.",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Your Pricing, Your Margin",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "You set the retail price. Agentz bills you wholesale. Partners typically achieve 40–60% margin on every plan sold.",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Custom onboarding domain, colors, logo, favicon, and welcome emails. One toggle removes all Agentz branding. Customers see only your brand.",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Track onboarding status and performance of your customers. Optional Zoho Analytics upgrade available.",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Fill out the partner intake form. Our team reviews and approves your application.",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Build Product & Pricing",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Agree upon product tiers and pricing matching your target market and GTM.",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "AI Receptionist & AI Assistant Pricing from $29/mo | Agentz",
+    "url": "https://www.agentz.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Flexible Pricing for Businesses & Partners.",
+    "url": "https://www.agentz.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Three flexible paths to deploy Agentz on your terms, support desk services, partner reseller program, or full enterprise platform.",
+    "url": "https://www.agentz.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Wholesale pricing with 40-60% partner margins",
+    "url": "https://www.agentz.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Configurable pricing tiers matching your GTM",
+    "url": "https://www.agentz.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Dedicated onboarding support",
+    "url": "https://www.agentz.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "White-label deployment as a standalone branded product",
+    "url": "https://www.agentz.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "All prices in USD. Annual billing available. Overages billed at per-channel rates. Contact us for volume pricing. * Call US",
+    "url": "https://www.agentz.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing Questions, Answered",
+    "url": "https://www.agentz.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "How does Partner pricing work?",
+    "url": "https://www.agentz.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Industries and primary use cases",
+    "url": "https://www.agentz.ai/smbs/industries-we-support",
+    "pass": 1
+   },
+   {
+    "quote": "Hours and pricing questions, loyalty program info, location routing",
+    "url": "https://www.agentz.ai/smbs/industries-we-support",
+    "pass": 1
+   },
+   {
+    "quote": "Unit availability, pricing, access hours, move-in scheduling",
+    "url": "https://www.agentz.ai/smbs/industries-we-support",
+    "pass": 1
+   },
+   {
+    "quote": "New client intake, consultation booking, practice area routing",
+    "url": "https://www.agentz.ai/smbs/industries-we-support",
+    "pass": 1
+   },
+   {
+    "quote": "Quote requests, project timelines, contractor routing",
+    "url": "https://www.agentz.ai/smbs/industries-we-support",
+    "pass": 1
+   },
+   {
+    "quote": "Ready to stop losing leads?",
+    "url": "https://www.agentz.ai/smbs/industries-we-support",
+    "pass": 1
+   },
+   {
+    "quote": "Agentz was built by operators who spent 20+ years helping small businesses compete. We know the gap between enterprise AI and what SMBs can actually use, because we lived it.",
+    "url": "https://www.agentz.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "The original spark was personal. Our co-founder's wife ran a dental practice. Calls went unanswered while she was with patients. Appointments were missed. Leads were lost. The problem wasn't effort, it was that no tool existed at the right price point, with the right simplicity, for a business that size. So we built one.",
+    "url": "https://www.agentz.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "The businesses serving SMBs already have the relationships. The agencies managing their marketing. The UCaaS providers running their phones. The ITSM platforms handling their helpdesks. These partners have earned the trust it takes to recommend a new tool.",
+    "url": "https://www.agentz.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Our job is to give those partners the best AI platform they can offer their customers, white-labeled, priced to their market, with the margin they need to build a real business around it.",
+    "url": "https://www.agentz.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Every product decision, pricing, white-label, portal design, was made with channel partners in mind.",
+    "url": "https://www.agentz.ai/about",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by businesses and partners",
+    "url": "https://www.agentz.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Agentz was built by operators who spent 20+ years helping small businesses compete. We know the gap between enterprise AI and what SMBs can actually use, because we lived it.",
+    "url": "https://www.agentz.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Built and Guided by Experienced Operators",
+    "url": "https://www.agentz.ai/about",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Never miss a customer, even from AI apps like ChatGPT and Muse. One AI agent representing your business, your way, with your team in the loop. White-label, zero-touch API deployment for partners.",
+    "url": "https://www.agentz.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Agencies & Franchisors",
+    "url": "https://www.agentz.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "White-label, low-touch, fast deploy. Help your customers and business never miss a customer.",
+    "url": "https://www.agentz.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Regional and national agencies, multi-location franchise networks",
+    "url": "https://www.agentz.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "For SaaS platforms, telcos, and technology companies embedding Agentz as an AI engagement layer. OEM, white-label, or API-first deployment at scale.",
+    "url": "https://www.agentz.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Not just a logo swap. Fully white-label solution.",
+    "url": "https://www.agentz.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Plans for every stage, from a free trial to fully white-labeled partner deployments.",
+    "url": "https://www.agentz.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "For voice deployment, partners and resellers. White-label, integrate, bundle, or resell with customized pricing to your GTM.",
+    "url": "https://www.agentz.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Configurable product, white-label, GTM-ready. Built for partners serving SMBs and mid-market.",
+    "url": "https://www.agentz.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "White-Label AI for Channel Partners | Agentz",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "FOR CHANNEL PARTNERS SERVING SMBS 1 TO 500 EMPLOYEES",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Launch Agentz AI Under Your Brand.",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Agentz is built exclusively for channel partners. White-label it, bundle it, resell it , under your brand, at your price, to your customers. No development. No revenue share. Just margin.",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "White-Label Ready · Your Pricing · Your Brand · Launch in 5 Minutes",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Built for Various Channel Partners",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Agencies & Franchisors",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "White-label, low-touch, fast deploy. Add an AI layer to your existing book. Regional and national agencies, multi-location franchise networks.",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Small Business Resellers",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Serve the 1–500 employee SMB market that needs AI but can't build it themselves. Ideal for IT consultants, managed service providers, and local agencies.",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Buy wholesale, sell at your price. No white-label required. Launch Ready.",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "White-Label with Deep Integration",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "White Label Capabilities",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Fully Configurable Partner Program",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Custom onboarding domain, colors, logo, favicon, and welcome emails. One toggle removes all Agentz branding. Customers see only your brand.",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Apply to Become a Partner",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "White-Label Setup (Optional)",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Customize white-label through setup wizard working with the Agentz team.",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "A free trial for a single-location business to a fully white-labeled partner plans.",
+    "url": "https://www.agentz.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Three flexible paths to deploy Agentz on your terms, support desk services, partner reseller program, or full enterprise platform.",
+    "url": "https://www.agentz.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "White-label deployment under your brand",
+    "url": "https://www.agentz.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "OEM licensing, native integration into your platform",
+    "url": "https://www.agentz.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "White-label deployment as a standalone branded product",
+    "url": "https://www.agentz.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "PARTNER & WHITE-LABEL",
+    "url": "https://www.agentz.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Is white-label available on self-serve plans?",
+    "url": "https://www.agentz.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Today Agentz is the SMB-friendly alternative to traditional help desk and contact center platforms, purpose-built for small businesses, franchises, and local businesses, and delivered through the channel partners that already serve them.",
+    "url": "https://www.agentz.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "From day one, Agentz has been built for channel partners, not sold direct to end customers. That's a deliberate choice, not a limitation.",
+    "url": "https://www.agentz.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "The businesses serving SMBs already have the relationships. The agencies managing their marketing. The UCaaS providers running their phones. The ITSM platforms handling their helpdesks. These partners have earned the trust it takes to recommend a new tool.",
+    "url": "https://www.agentz.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Our job is to give those partners the best AI platform they can offer their customers, white-labeled, priced to their market, with the margin they need to build a real business around it.",
+    "url": "https://www.agentz.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Every product decision, pricing, white-label, portal design, was made with channel partners in mind.",
+    "url": "https://www.agentz.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Your Brand, Not Ours",
+    "url": "https://www.agentz.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise Conversational AI Platform, OEM & API | Agentz",
+    "url": "https://www.agentz.ai/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Agentz is a production-ready conversational AI platform built for embedding into enterprise products. OEM deployment, white-label, or API-first integration, voice, SMS, web chat, WhatsApp, and social from one omnichannel engine. Built and refined over six years of platform maturity.",
+    "url": "https://www.agentz.ai/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Deploy Agentz under your brand as a standalone product or bundled add-on. Custom domain, branding, pricing tiers, and partner portal. Your customers never see the Agentz name.",
+    "url": "https://www.agentz.ai/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Add a conversational AI product layer to your voice and communications portfolio. OEM or white-label the full stack, voice AI, SMS, and digital channels, as a recurring revenue add-on for your business customers.",
+    "url": "https://www.agentz.ai/enterprise",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "FOR CHANNEL PARTNERS SERVING SMBS 1 TO 500 EMPLOYEES",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Agentz is built exclusively for channel partners. White-label it, bundle it, resell it , under your brand, at your price, to your customers. No development. No revenue share. Just margin.",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "From Signup to Revenue",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "If your industry is not listed above, it almost certainly still fits. A custom configuration can be created to adapt to your front desk workflows. The common thread is a steady stream of inbound inquiries that follow recognizable patterns.",
+    "url": "https://www.agentz.ai/smbs/industries-we-support",
+    "pass": 1
+   },
+   {
+    "quote": "Discover exactly how much revenue your business is losing to slow response times, then see how Agentz closes the gap.",
+    "url": "https://www.agentz.ai/smbs/industries-we-support",
+    "pass": 1
+   },
+   {
+    "quote": "We started with chat and webforms. Then SMS. Then social channels. Then voice. By the time large language models arrived and the world started calling everything \"AI,\" we had already been building automated customer conversations for years. The car was already built when the engine got better.",
+    "url": "https://www.agentz.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "Embed Agentz conversational AI as a native capability inside your existing product. Your customers experience it as part of what you built, not a separate tool. Deep API access, component-level integration, and platform-native deployment.",
+    "url": "https://www.agentz.ai/enterprise",
+    "pass": 1
+   },
+   {
+    "quote": "Add a conversational AI product layer to your voice and communications portfolio. OEM or white-label the full stack, voice AI, SMS, and digital channels, as a recurring revenue add-on for your business customers.",
+    "url": "https://www.agentz.ai/enterprise",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Custom onboarding domain, colors, logo, favicon, and welcome emails. One toggle removes all Agentz branding. Customers see only your brand.",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Choose Do-It-For-Me or self-serve setup flows. Configure welcome emails, support contacts, and SMS alerts per partner.",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 1
+   },
+   {
+    "quote": "All prices in USD. Annual billing available. Overages billed at per-channel rates. Contact us for volume pricing. * Call US",
+    "url": "https://www.agentz.ai/pricing",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "日本はなぜここまで落ちぶれたのか?失われた30年の全貌",
+    "url": "https://agentz.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の1人あたりの生産性を伸ばすことが私たちのビジョンで、まずは多くの方にお使いいただくことを優先しています",
+    "url": "https://agentz.jp/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Agentz | Agentic AI Front & Support Desk for SMBs — Agentz | Agentic AI Front & Support Desk for SMBs Agentz https://www.agentz.ai",
+    "url": "https://www.agentz.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Agent Z | AIエージェント型ビジネスマッチングプラットフォーム — Agent Z | AIエージェント型ビジネスマッチングプラットフォーム agentz.jp https://agentz.jp",
+    "url": "https://agentz.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Agentz | LinkedIn — Agentz | LinkedIn LinkedIn https://www.linkedin.com > agentzai",
+    "url": "https://www.linkedin.com/company/agentzai",
+    "pass": 3
+   },
+   {
+    "quote": "Terms of Service | Agentz — Terms of Service | Agentz Agentz https://www.agentz.ai > terms",
+    "url": "https://www.agentz.ai/terms",
+    "pass": 3
+   },
+   {
+    "quote": "AgentZ — AgentZ agentz.net https://agentz.net",
+    "url": "https://agentz.net/",
+    "pass": 3
+   },
+   {
+    "quote": "AGENTZ — AI Agents for SMB Growth — AGENTZ — AI Agents for SMB Growth agentz-hd.com http://agentz-hd.com",
+    "url": "http://agentz-hd.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Agentz – Pre-trained Digital Assistant — Agentz – Pre-trained Digital Assistant agentz.io http://agentz.io",
+    "url": "http://agentz.io/",
+    "pass": 3
+   },
+   {
+    "quote": "White - Label AI for Channel Partners - Agentz — White - Label AI for Channel Partners - Agentz Agentz https://www.agentz.ai > partners",
+    "url": "https://www.agentz.ai/partners",
+    "pass": 3
+   },
+   {
+    "quote": "Contact Agentz | Sales, Support & Partner Inquiries — Contact Agentz | Sales, Support & Partner Inquiries Agentz https://www.agentz.ai > Contact",
+    "url": "https://www.agentz.ai/contact?type=enterprise",
+    "pass": 3
+   },
+   {
+    "quote": "AgentZ Launch -A Platform to Build, Run, and Govern AI Agents — AgentZ Launch -A Platform to Build, Run, and Govern AI Agents AccuKnox https://accuknox.com > press-release",
+    "url": "https://accuknox.com/ja/press-release/agentz-zero-trust-agentic-ai-launch",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "agent z (@agentzofficial) / X agent z (@agentzofficial) / X X https://x.com > agentzofficial",
+    "url": "https://x.com/agentzofficial",
+    "pass": 3
+   },
+   {
+    "quote": "agent z - X agent z - X X https://x.com > @agentzofficial",
+    "url": "https://x.com/agentzofficial/status/1925947241887330618",
+    "pass": 3
+   },
+   {
+    "quote": "agent z on X: \"Forever Friends\" / X agent z on X: \"Forever Friends\" / X X https://x.com > @agentzofficial",
+    "url": "https://x.com/agentzofficial/status/2097746533299155341/photo/1",
+    "pass": 3
+   },
+   {
+    "quote": "agent z (@agentzofficial) on X agent z (@agentzofficial) on X X https://x.com > @agentzofficial",
+    "url": "https://x.com/agentzofficial/status/1936530523620536806",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Agentz | LinkedIn Agentz | LinkedIn LinkedIn https://www.linkedin.com > agentzai",
+    "url": "https://www.linkedin.com/company/agentzai",
+    "pass": 3
+   },
+   {
+    "quote": "Micro Agentz | LinkedIn Micro Agentz | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/micro-agentz",
+    "pass": 3
+   },
+   {
+    "quote": "Ketan Shah - Agentz - LinkedIn Ketan Shah - Agentz - LinkedIn LinkedIn https://www.linkedin.com > ketanketan",
+    "url": "https://www.linkedin.com/in/ketanketan",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "AgentZ - Cover Band (@BestcoverbandAgentZ) - Facebook AgentZ - Cover Band (@BestcoverbandAgentZ) - Facebook Facebook https://www.facebook.com > ... > Musician/band",
+    "url": "https://www.facebook.com/BestcoverbandAgentZ/",
+    "pass": 3
+   },
+   {
+    "quote": "Axel & Timo · AgentZ (@deragentz) - Facebook Axel & Timo · AgentZ (@deragentz) - Facebook Facebook https://www.facebook.com > ... > Public figure > Comedian",
+    "url": "https://www.facebook.com/deragentz/",
+    "pass": 3
+   },
+   {
+    "quote": "What I like about you | AgentZ - Cover Band - Facebook What I like about you | AgentZ - Cover Band - Facebook Facebook https://www.facebook.com > ... > Videos",
+    "url": "https://www.facebook.com/BestcoverbandAgentZ/videos/what-i-like-about-you/2835456170014340/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.agentz.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentz.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentz.ai/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentz.ai/smbs/industries-we-support",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentz.ai/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentz.ai/enterprise",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://japan-ai.co.jp/agent/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.knowbe4.com/ja/blog/japan-leads-ai-agent-adoption-now-comes-governance",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://callcenter-japan.com/article/9248/1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sakana.ai/assets/marlin/slides/enterprise-ai-agents-ja.pdf",
+    "status": "http_404",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://agentz.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000048.000046872.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/agentzai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://agentz.net/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://agentz-hd.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.jot.fm/issues/issue_2002_11/column5.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.datamatics.com/resources/case-studies/revolutionizing-a-manufacturing-business-on-agentforce",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://c3.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.salesforce.com/agentforce/customer-stories/?bc=OTH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://accuknox.com/ja/press-release/agentz-zero-trust-agentic-ai-launch",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://spiritt.ai/resources/guides/fastest-growing-ai-agent-startups",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://newmarketpitch.com/blogs/news/ai-sales-agents-funding-trends",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DL8pR2YAV8Fw%26vl%3Dja&q=EgSsyx7QGPiZxdgGIjCAdgoFCawPqcY_4H9Eu4emc732sWUJcMLW16QvX0nfC0umsqx47HuR0EyfokXp7a4yAnJSWgFDYI6_y4ix3rnuZA",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lsvp.com/stories/the-ai-agent-economy-has-a-19-trillion-problem-our-investment-in-paid.md",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/agentzofficial",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/agentzofficial/status/1925947241887330618",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/agentzofficial/status/2097746533299155341/photo/1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/agentzofficial/status/1936530523620536806",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/agentzai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/micro-agentz",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/ketanketan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BestcoverbandAgentZ/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/deragentz/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BestcoverbandAgentZ/videos/what-i-like-about-you/2835456170014340/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Agentz 日本 導入",
+   "results": [
+    "https://japan-ai.co.jp/agent/",
+    "https://www.knowbe4.com/ja/blog/japan-leads-ai-agent-adoption-now-comes-governance",
+    "https://callcenter-japan.com/article/9248/1/",
+    "https://sakana.ai/assets/marlin/slides/enterprise-ai-agents-ja.pdf",
+    "https://japan.zdnet.com/article/35243731/",
+    "https://www.transcosmos-cotra.jp/ai-agent-latest",
+    "https://agentz.jp/",
+    "https://digital-leadx.com/?p=1282",
+    "https://techtarget.itmedia.co.jp/tt/article/2608/20/226082010/",
+    "https://goze.tools/ja/tools/agentz"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Agentz 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.agentz.ai/",
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://agentz.jp/",
+    "https://prtimes.jp/main/html/rd/p/000000048.000046872.html",
+    "https://bizresearch.net/blog/article/140",
+    "https://uzu.buzz/admin/agency",
+    "https://agent-tech.jp/",
+    "https://www.bgent.net/plus/list/keyword/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "https://amoxia.com/useful/ai-reseller-program/",
+    "https://kathalo.com/kathalog/import-business/1027/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Agentz Japan",
+   "results": [
+    "https://www.linkedin.com/company/agentzai",
+    "https://www.agentz.ai/terms",
+    "https://agentz.net/",
+    "http://agentz-hd.com/",
+    "http://agentz.io/",
+    "https://agentz.jp/",
+    "https://www.theworldfolio.com/interviews/how-agent-is-driving-japans-digital-transformation-through-ai-education-and-social-innovation/7388/",
+    "https://agentzofficial.com/",
+    "https://www.facebook.com/aiagentz/",
+    "https://www.agentz.ai/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Agentz manufacturing customer case study",
+   "results": [
+    "https://www.jot.fm/issues/issue_2002_11/column5.pdf",
+    "https://www.datamatics.com/resources/case-studies/revolutionizing-a-manufacturing-business-on-agentforce",
+    "https://c3.ai/customers",
+    "https://www.salesforce.com/agentforce/customer-stories/",
+    "https://www.accelirate.com/agentforce-case-studies/",
+    "https://www.leewayhertz.com/ai-use-cases-in-manufacturing/",
+    "https://www.customertimes.com/ai-agents-in-manufacturing",
+    "https://www.intellectyx.com/ai-agent-useful-case-study-10-real-world-examples-applications/",
+    "https://medium.com/@RC.Adhikari/chapter-4-example-real-world-case-studies-how-companies-build-ai-agent-systems-f3a85be339ee",
+    "https://www.casestudies.com/customer/agentz"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Agentz white label OR reseller OR partner program",
+   "results": [
+    "https://www.agentz.ai/partners",
+    "https://www.agentz.ai/contact?type=enterprise",
+    "https://accuknox.com/ja/press-release/agentz-zero-trust-agentic-ai-launch",
+    "https://www.agentz.ai/",
+    "https://spiritt.ai/resources/guides/white-label-ai-agent-platforms",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://agentzap.ai/partners/reseller-program",
+    "https://www.ringlyn.com/blog/white-label-voice-ai-marketing-agencies/",
+    "https://www.reddit.com/r/AI_Agents/comments/1rf9jok/best_white_label_voice_ai_for_marketing_agencies/",
+    "https://www.agentz.ai/pricing/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Agentz founded funding employees revenue",
+   "results": [
+    "https://spiritt.ai/resources/guides/fastest-growing-ai-agent-startups",
+    "https://newmarketpitch.com/blogs/news/ai-sales-agents-funding-trends",
+    "https://www.youtube.com/watch?v=L8pR2YAV8Fw&vl=ja",
+    "https://lsvp.com/stories/the-ai-agent-economy-has-a-19-trillion-problem-our-investment-in-paid/",
+    "https://marketsplash.com/ai-agent-funding-statistics/",
+    "https://www.youtube.com/watch?v=sIugzOQz7Vk",
+    "https://www.linkedin.com/posts/parasgp_ai-agent-startups-activity-7384118743087509504-iOwv",
+    "https://www.cbinsights.com/research/ai-agent-startups-top-20-revenue/",
+    "https://finance.yahoo.com/technology/ai/articles/enterprise-ai-agent-funding-surges-093104627.html",
+    "https://compworth.com/company/agentz"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Agentz",
+   "results": [
+    "https://note.com/open_zinnia6594/n/nb8afec523fee",
+    "https://note.com/kinpira_pirapira/n/neaec5db55032?hl=en",
+    "https://note.com/kinpira_pirapira/n/n682b116b93e7?hl=en",
+    "https://note.com/shift_tech/n/nbab1494e83ad",
+    "https://note.com/daigo_miyoshi/n/n9f748b3884d5",
+    "https://note.com/givery/n/ne4fe388dba47",
+    "https://note.com/sanbou_bar/n/n296382767810",
+    "https://note.com/enspire/n/n3e6a90059a1f?hl=en",
+    "https://note.com/kinpira_pirapira/n/nfeba1d05cbbd",
+    "https://note.com/amatsuka65homare"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com Agentz",
+   "results": [
+    "https://x.com/agentzofficial",
+    "https://x.com/agentzofficial/status/1925947241887330618",
+    "https://x.com/agentzofficial/status/2097746533299155341/photo/1",
+    "https://x.com/agentzofficial/status/1936530523620536806",
+    "https://x.com/Batman4014YT/status/1596894028855119874",
+    "https://x.com/mstrzei/status/1532601962398728192",
+    "https://x.com/Batman4014YT/status/1893198146022281711",
+    "https://x.com/hashtag/weekendmode",
+    "https://x.com/SingingBLUEs222/status/1877527384301420893",
+    "https://x.com/AgentzZent"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com Agentz",
+   "results": [
+    "https://www.linkedin.com/company/agentzai",
+    "https://www.linkedin.com/company/micro-agentz",
+    "https://www.linkedin.com/in/ketanketan",
+    "https://www.linkedin.com/posts/danidu-weerasinghe-b5615b42_azure-finops-cloudmigration-activity-7528121228759392256-ChwN",
+    "https://in.linkedin.com/company/profit-agentz",
+    "https://in.linkedin.com/company/edagentz",
+    "https://in.linkedin.com/in/arunsivakumar",
+    "https://www.linkedin.com/posts/jeetum_at-reinvent-this-week-david-treadwell-spoke-activity-7402809101669638144--wto",
+    "https://uk.linkedin.com/company/ifinity-plc",
+    "https://www.linkedin.com/company/agentz-lab/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Agentz",
+   "results": [
+    "https://www.facebook.com/BestcoverbandAgentZ/",
+    "https://www.facebook.com/deragentz/",
+    "https://www.facebook.com/BestcoverbandAgentZ/videos/what-i-like-about-you/2835456170014340/",
+    "https://www.facebook.com/ZiggyMarley/posts/you-ready-for-this-agentz-returns-flyrasta-jamesbond-aint-got-shit-on-me-lamsbre/1132506364908284/",
+    "https://www.facebook.com/clubmooloolaba/videos/sunday-session-with-agentz-at-club-mooloolaba-rock-anthems-you-know-songs-you-ca/1436218005299275/",
+    "https://www.facebook.com/BestcoverbandAgentZ/videos/sex-on-fire/446932718004341/",
+    "https://www.facebook.com/theagentz/",
+    "https://www.facebook.com/p/AgentZ-Hilft-61589129348546/",
+    "https://www.facebook.com/BestcoverbandAgentZ/videos/eagle-rock/850525430233513/",
+    "https://www.facebook.com/profile.php/?id=61589129348546"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Agentz note 社長",
+   "results": [
+    "https://note.com/shigeu/m/m6b681f9e0182",
+    "https://note.com/tag/AI%E7%A4%BE%E9%95%B7",
+    "https://x.com/sadaaki",
+    "https://note.com/s_nikagi",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.com/yosuke_m",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://note.com/startup_now0708/n/nbb76c9e2194b",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Agentz X 投稿",
+   "results": [
+    "https://accuknox.com/platform/agentz/",
+    "https://x.com/XAgent_official",
+    "https://agnt.gg/integrations/x",
+    "https://note.com/kishi27/n/nd3568098add1",
+    "https://www.agentz.ai/",
+    "https://www.reddit.com/r/n8n/comments/1prxv82/built_an_ai_agent_that_autoposts_to_xtwitter/?tl=ja",
+    "https://www.youtube.com/watch?v=NjkdqgiuY1k",
+    "https://github.com/anas-aqeel/Agent-X",
+    "https://opentweet.io/build/ai-twitter-persona",
+    "https://x.com/AgentZHQ"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部29頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部29頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部29頁・検索12回）"
+ }
+}

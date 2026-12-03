@@ -1,0 +1,420 @@
+{
+ "name": "ERBEND MAKİNA SANAYİ VE TİCARET A. Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-03T11:36:10.822197+00:00",
+ "official_url": "https://www.erbend.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Click to see our Privacy Policy>",
+    "url": "https://www.erbend.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Established by Orhan Er, who has more than 30 years of experience in the machinery industry, Erbend Makine designs and manufactures high quality machines with its 110 personnel who are experts and qualified in sheet metal processing.",
+    "url": "https://www.erbend.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Continuing its activities in its production facilities with a closed area of 5 thousand m² in Bursa today, Erbend Makine shows its difference and power in the sector with its understanding of “Innovative Bending Technologies”.",
+    "url": "https://www.erbend.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "which operates machines in more than 50 countries, among them the United States, Canada, Sweden, Germany and Australia exports 85 percent of its production.",
+    "url": "https://www.erbend.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "ERBEND offers solutions to its customers for high quality production in many fields such as roof accessories , building facade cladding, professional kitchen equipment, heating – cooling – ventilation systems (HVAC), door – window bodies and frames, elevator and escalator systems, furniture and shelf systems.",
+    "url": "https://www.erbend.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Erbend is preferred with its customer-oriented approach.",
+    "url": "https://www.erbend.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Erbend Makine, which provides solutions according to needs with its special design capability, also provides on-site installation, training and after-sales technical support services to its customers and dealers with its technical service.",
+    "url": "https://www.erbend.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Erbend Makine, which has build its own success story by adding its unique product and service quality to its knowledge in the sector, continues to strengthen its dealership network around the world.",
+    "url": "https://www.erbend.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Price-Quality Performance",
+    "url": "https://www.erbend.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Comparing with our competitors, we guarantee you the best price-quality performance.",
+    "url": "https://www.erbend.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Click to see our Privacy Policy>",
+    "url": "https://www.erbend.com/about/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Erbend is a global manufacturer of high-tech sheet metal folders and shears.",
+    "url": "https://www.erbend.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Erbend is a global manufacturer of high-tech sheet metal folders and shears.",
+    "url": "https://www.erbend.com/about/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ERBEND MAKİNA SANAYİ VE TİCARET A. Ş. | Machineer — Oct 24, 2026 · ERBEND MAKİNA SANAYİ VE TİCARET A. Ş. - Metal İşleme Makineleri - Nilüfer, Bursa. Metal işleme ve yan sanayi firmalarını, ürünlerini ve satın alma taleplerin...",
+    "url": "https://machineer.com.tr/tr/firmalar/erbend-makina",
+    "pass": 3
+   },
+   {
+    "quote": "ERBEND MAKINA SANAYI VE TICARET ANONIM SIRKETIERBEND MAKİNE 20 ÜLKEYE MAKİNALARINI İHRAÇ EDİYORERBEND MAKİNA SANAYİ VE TİCARET A. Ş. - maktekfuari.com — Find company research, competitor information, contact details & financial data for ERBEND MAKINA SANAYI VE TICARET ANONIM SIRKETI of Bursa. Get the latest business insights from Dun & Bradstreet. Jun 25, 2021 · Erbend Makine her geçen gün dünya p",
+    "url": "https://www.dnb.com/business-directory/company-profiles.erbend_makina_sanayi_ve_ticaret_anonim_sirketi.a8f65feb1c205387294c45e9bcee21e6.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.erbend.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.erbend.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.erbend.com/wp-content/uploads/erbend-12.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.erbend.com/wp-content/uploads/erbend-10.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.erbend.com/wp-content/uploads/erbend-9.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.erbend.com/wp-content/uploads/erbend-8.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.erbend.com/wp-content/uploads/erbend-7.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.erbend.com/wp-content/uploads/erbend-6.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.erbend.com/wp-content/uploads/erbend-5.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.erbend.com/wp-content/uploads/erbend-4.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.erbend.com/wp-content/uploads/erbend-3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.erbend.com/wp-content/uploads/erbend-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.erbend_makina_sanayi_ve_ticaret_anonim_sirketi.a8f65feb1c205387294c45e9bcee21e6.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Erbend_Makina_AS_en_13944732.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://machineer.com.tr/tr/firmalar/erbend-makina",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.erbend-usa.com/tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.erbend-usa.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thefabricator.com/directory/showroom/erbend-makine",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/shorts/mfASoocezg8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Erbend_Makina_AS_en_13944732.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.cn/php/company-profile/TR/Erbend_Makina_AS_en_13944732.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datanyze.com/companies/erbend/458506877",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/erbend",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ERBEND MAKİNA SANAYİ VE TİCARET A. Ş. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ERBEND MAKİNA SANAYİ VE TİCARET A. Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://www.dnb.com/business-directory/company-profiles.erbend_makina_sanayi_ve_ticaret_anonim_sirketi.a8f65feb1c205387294c45e9bcee21e6.html",
+    "https://www.emis.com/php/company-profile/TR/Erbend_Makina_AS_en_13944732.html",
+    "https://www.erbend.com/about/",
+    "https://www.importyeti.com/supplier/erbend-makina-sanayi-ve-ticaret",
+    "https://www.erbend.com/",
+    "https://www.youtube.com/watch?v=iUuYFAfYIhE"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ERBEND MAKİNA SANAYİ VE TİCARET A. Ş. Japan",
+   "results": [
+    "https://www.erbend.com/",
+    "https://www.erbend.com/tr/",
+    "https://machineer.com.tr/tr/firmalar/erbend-makina",
+    "https://www.erbend-usa.com/tr/",
+    "https://www.erfab.com/",
+    "http://erbend.herdem.com/anasayfa",
+    "https://www.erbend-usa.com/tr/urunler/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ERBEND MAKİNA SANAYİ VE TİCARET A. Ş. manufacturing customer case study",
+   "results": [
+    "https://www.erbend.com/",
+    "https://www.erbend.com/about/",
+    "https://www.erbend-usa.com/",
+    "https://www.thefabricator.com/directory/showroom/erbend-makine",
+    "https://www.dnb.com/business-directory/company-profiles.erbend_makina_sanayi_ve_ticaret_anonim_sirketi.a8f65feb1c205387294c45e9bcee21e6.html",
+    "https://www.stendustri.com.tr/erbend-makine-20-ulkeye-makinalarini-ihrac-ediyor",
+    "https://www.maktekfuari.com/en/brand/erbend-makina-sanayi-ve-ticaret-a-s"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ERBEND MAKİNA SANAYİ VE TİCARET A. Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.youtube.com/shorts/mfASoocezg8",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.erbend.com/",
+    "https://www.erbend.com/products/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ERBEND MAKİNA SANAYİ VE TİCARET A. Ş. founded funding employees revenue",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Erbend_Makina_AS_en_13944732.html",
+    "https://www.emis.cn/php/company-profile/TR/Erbend_Makina_AS_en_13944732.html",
+    "https://www.datanyze.com/companies/erbend/458506877",
+    "https://www.crunchbase.com/organization/erbend",
+    "https://www.dnb.com/business-directory/company-profiles.erbend_makina_sanayi_ve_ticaret_anonim_sirketi.a8f65feb1c205387294c45e9bcee21e6.html",
+    "https://www.linkedin.com/company/erbendmakine",
+    "https://contactout.com/company/ERBEND-90481"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ERBEND MAKİNA SANAYİ VE TİCARET A. Ş.",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/brave_raven4464",
+    "https://note.com/hatomuneotoko/n/naa4bf911c77e",
+    "https://note.com/nankanshidai/n/n79ce37294e34",
+    "https://note.com/katoras/n/nd910b7492a6d",
+    "https://note.com/social_explorer/n/n7abe50fb1883",
+    "https://note.com/humble_impala934/n/nc82e0dff5a70"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ERBEND MAKİNA SANAYİ VE TİCARET A. Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com ERBEND MAKİNA SANAYİ VE TİCARET A. Ş.",
+   "results": [
+    "https://tr.linkedin.com/company/erbendmakine",
+    "https://tr.linkedin.com/company/erna-maş-maki̇na-ti̇caret-ve-sanayi̇-a-ş",
+    "https://www.linkedin.com/posts/erbendmakine_erbend-caka-cnccaka-activity-7006527042695376896-h4de",
+    "https://www.linkedin.com/company/marbeyazmakinasanayi",
+    "https://tr.linkedin.com/in/erbend-machinery-335008176",
+    "https://tr.linkedin.com/company/bekamak",
+    "https://nl.linkedin.com/posts/erbend_erbend-erfab-cncaka-activity-7006939044525846529-JEvY"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ERBEND MAKİNA SANAYİ VE TİCARET A. Ş.",
+   "results": [
+    "https://www.facebook.com/erbendmakine/",
+    "https://www.facebook.com/erbendmakine/posts/türkiyenin-en-önde-gelen-iç-mimari-tasarımüretim-firması-olan-ve-aynı-zamanda-en/1280937922712898/",
+    "https://www.facebook.com/erbendmakine/posts/883041273842903/",
+    "https://www.facebook.com/profile.php/?id=100067712995745",
+    "https://www.facebook.com/makbendmakina/",
+    "https://www.facebook.com/erbendmakina/photos/1280937462712944/",
+    "https://www.facebook.com/BursaYasam/videos/bursada-meslek-liselilerin-ürettiği-parçaların-kullanılmasıyla-ortaya-çıkan-maki/639032653909827/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ERBEND MAKİNA SANAYİ VE TİCARET A. Ş. note 社長",
+   "results": [
+    "https://www.erbend.com/",
+    "https://www.erbend.com/tr/",
+    "https://www.erbend-usa.com/tr/",
+    "https://machineer.com.tr/tr/firmalar/erbend-makina",
+    "https://www.dnb.com/business-directory/company-profiles.erbend_makina_sanayi_ve_ticaret_anonim_sirketi.a8f65feb1c205387294c45e9bcee21e6.html",
+    "https://www.emis.com/php/company-profile/TR/Erbend_Makina_AS_en_13944732.html",
+    "https://www.erfab.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ERBEND MAKİNA SANAYİ VE TİCARET A. Ş. X 投稿",
+   "results": [
+    "https://www.erbend.com/",
+    "https://www.erbend.com/tr/",
+    "https://www.erbend-usa.com/",
+    "https://www.erbend-usa.com/tr/",
+    "http://erbend.herdem.com/anasayfa",
+    "https://www.emis.com/php/company-profile/TR/Erbend_Makina_AS_en_13944732.html",
+    "https://www.erfab.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部15頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部15頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部15頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部15頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部15頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部15頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部15頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部15頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部15頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部15頁・検索12回）"
+ }
+}

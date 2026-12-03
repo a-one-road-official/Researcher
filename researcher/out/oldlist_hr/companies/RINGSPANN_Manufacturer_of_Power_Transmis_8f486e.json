@@ -1,0 +1,345 @@
+{
+ "name": "RINGSPANN | Manufacturer of Power Transmission Components and Clamping Fixtures",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-03T11:53:11.541117+00:00",
+ "official_url": "https://www.ringspann.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "For more information, please refer to our Privacy Policy.",
+    "url": "https://www.ringspann.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "For more information, please refer to our Privacy Policy",
+    "url": "https://www.ringspann.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "RINGSPANN presents a new series with electromagnetic heavy-duty brakes",
+    "url": "https://www.ringspann.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Innovative coupling tool for efficient product selection",
+    "url": "https://www.ringspann.com/en",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "RINGSPANN | Manufacturer of Power Transmission Components and Clamping Fixtures",
+    "url": "https://www.ringspann.com/en",
+    "pass": 1
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "RINGSPANN (@Ringspann) / Posts / X Sep 7, 2010 · RINGSPANN (@Ringspann) - Posts - We are manufacturer of Power Transmission Components, Clamping Fixtures and Remote Control Systems. ... | X (formerly Twitter)",
+    "url": "https://x.com/Ringspann",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ringspann.com/en",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.ringspanncorp.com/en-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ringspann.jp/jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ringspann.de/en/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ringspann.jp/jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ringspanncorp.com/en-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ringspann.de/en/company/ringspann-companies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ringspanncorp.com/en-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ringspanncorp.com/en-us/service/downloads/product-catalogs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ringspanncorp.com/en-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ringspann.de/en/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ringspanncorp.com/en-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hvhindustrial.com/brand/ringspann",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ringspanncorp.com/en-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.directindustry.com/soc/ringspann-14886.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ringspann.de/en/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Ringspann",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "RINGSPANN | Manufacturer of Power Transmission Components and Clamping Fixtures 日本 導入",
+   "results": [
+    "https://www.ringspann.com/en/",
+    "https://www.ringspanncorp.com/en-us",
+    "https://www.ringspann.jp/jp",
+    "https://www.ringspann.de/en/company/",
+    "https://www.ringspann.de/en/company/ringspann-companies",
+    "https://www.ringspann.com/en/service/downloads/product-catalogues",
+    "https://www.directindustry.com/soc/ringspann-14886.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RINGSPANN | Manufacturer of Power Transmission Components and Clamping Fixtures 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.ringspann.com/en/",
+    "https://www.ringspann.jp/jp",
+    "https://www.ringspanncorp.com/en-us",
+    "https://www.ringspann.de/en/company/ringspann-companies",
+    "https://www.ringspann.com/en/service/downloads/product-catalogues",
+    "https://www.ringspann.de/en/company/",
+    "https://www.directindustry.com/soc/ringspann-14886.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RINGSPANN | Manufacturer of Power Transmission Components and Clamping Fixtures Japan",
+   "results": [
+    "https://www.ringspann.com/en/",
+    "https://www.ringspanncorp.com/en-us",
+    "https://www.ringspann.com/en/service/downloads/product-catalogues",
+    "https://www.ringspanncorp.com/en-us/service/downloads/product-catalogs",
+    "https://www.ringspann.de/en/company/",
+    "https://www.ringspann.jp/jp",
+    "https://www.directindustry.com/prod/ringspann-14886.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RINGSPANN | Manufacturer of Power Transmission Components and Clamping Fixtures manufacturing customer case study",
+   "results": [
+    "https://www.ringspann.com/en/",
+    "https://www.ringspanncorp.com/en-us",
+    "https://www.ringspann.de/en/company/",
+    "https://www.ringspann.com/en/industries/overview",
+    "https://en.industryarena.com/ringspann",
+    "https://info.traceparts.com/testimonial/ringspann/",
+    "https://www.directindustry.com/soc/ringspann-14886.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RINGSPANN | Manufacturer of Power Transmission Components and Clamping Fixtures white label OR reseller OR partner program",
+   "results": [
+    "https://www.ringspann.com/en/",
+    "https://www.ringspanncorp.com/en-us",
+    "https://hvhindustrial.com/brand/ringspann",
+    "https://www.ringspann.com/en/contact/north-and-south-america/usa-canada-mexico",
+    "https://www.ringspann.de/en/company/",
+    "https://www.directindustry.com/soc/ringspann-14886.html",
+    "https://www.ringspann.de/en/company/ringspann-companies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RINGSPANN | Manufacturer of Power Transmission Components and Clamping Fixtures founded funding employees revenue",
+   "results": [
+    "https://www.ringspann.com/en/",
+    "https://www.ringspanncorp.com/en-us",
+    "https://www.directindustry.com/soc/ringspann-14886.html",
+    "https://www.ringspann.de/en/company/",
+    "https://static-files.ringspann.com/U22-100e-Company-Brochure-151124-1773234100-1085.pdf",
+    "https://en.industryarena.com/ringspann",
+    "https://www.linkedin.com/company/ringspann-u-k-ltd-"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com RINGSPANN | Manufacturer of Power Transmission Components and Clamping Fixtures",
+   "results": [
+    "https://www.iqsdirectory.com/articles/fastener.html",
+    "https://www.instagram.com/reel/DfGgdSItua9/",
+    "https://www.emerson.com/is/content/emerson/en/measurement-instrumentation/technical/products/flow-non-intrusive-ultrasonic/documents/doc-flexim-f401-manual.pdf",
+    "https://unece.org/fileadmin/DAM/trans/main/wp29/wp29regs/2018/R129r2e.pdf",
+    "https://www.instagram.com/reel/DetZkTaKdDZ/",
+    "https://ia600902.us.archive.org/26/items/BMWTechnicalTrainingDocuments/ST1505+B58+Engine/B58+Engine.pdf",
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir5628.pdf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com RINGSPANN | Manufacturer of Power Transmission Components and Clamping Fixtures",
+   "results": [
+    "https://x.com/Ringspann",
+    "https://x.com/ringspannukltd",
+    "https://x.com/RingspannNordic",
+    "https://x.com/SIAMRINGSPANN",
+    "https://www.iqsdirectory.com/articles/load-cell.html",
+    "https://www.iqsdirectory.com/articles/die-casting.html",
+    "https://www.instagram.com/reel/DfGgdSItua9/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com RINGSPANN | Manufacturer of Power Transmission Components and Clamping Fixtures",
+   "results": [
+    "https://www.linkedin.com/company/ringspann-corporation/",
+    "https://www.linkedin.com/company/ringspanngmbh",
+    "https://in.linkedin.com/company/ringspann-austria-gmbh",
+    "https://in.linkedin.com/company/ringspann-benelux-b-v-",
+    "https://uk.linkedin.com/in/jeremy-reynolds-6901516a",
+    "https://de.linkedin.com/in/fabian-maurer/en",
+    "https://sg.linkedin.com/company/ringspann-singapore-pte-ltd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com RINGSPANN | Manufacturer of Power Transmission Components and Clamping Fixtures",
+   "results": [
+    "https://www.facebook.com/RINGSPANNInternational/photos/more-flexibility-in-machining-production-and-significantly-reduced-set-up-times-/860170809452773/",
+    "https://www.facebook.com/RINGSPANNInternational/photos_by/",
+    "https://www.facebook.com/RINGSPANNInternational/posts/we-continue-to-growwe-welcome-our-new-subsidiary-ringspann-sudamérica-to-the-rin/5045849158857660/",
+    "https://www.facebook.com/RINGSPANNInternational/posts/we-love-our-one-stop-shop️-especially-because-it-enables-us-to-put-together-opti/2844518675657397/",
+    "https://www.facebook.com/ringspannukltd/",
+    "https://www.facebook.com/ringspannukltd/posts/2005599889737963/",
+    "https://www.facebook.com/RingspannNordic/posts/to-be-a-part-of-ringspann-equals-being-part-of-a-global-family-we-are-represente/2571713609581069/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RINGSPANN | Manufacturer of Power Transmission Components and Clamping Fixtures note 社長",
+   "results": [
+    "https://www.ringspann.com/en/",
+    "https://www.ringspann.com/en/contact/north-and-south-america/usa-canada-mexico",
+    "https://www.ringspanncorp.com/en-us",
+    "https://www.ringspann.de/en/company/",
+    "https://www.directindustry.com/soc/ringspann-14886.html",
+    "https://www.ringspann.de/en/company/ringspann-companies",
+    "https://static-files.ringspann.com/U22-100e-Company-Brochure-151124-1773234100-1085.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RINGSPANN | Manufacturer of Power Transmission Components and Clamping Fixtures X 投稿",
+   "results": [
+    "https://www.ringspann.com/en/",
+    "https://www.ringspanncorp.com/en-us",
+    "https://www.ringspann.de/en/company/",
+    "https://www.ringspann.com/en/contact/north-and-south-america/usa-canada-mexico",
+    "https://www.ringspann.de/en/company/ringspann-companies",
+    "https://www.directindustry.com/soc/ringspann-14886.html",
+    "https://en.industryarena.com/ringspann"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）"
+ }
+}

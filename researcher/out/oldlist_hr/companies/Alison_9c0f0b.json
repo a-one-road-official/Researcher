@@ -1,0 +1,1580 @@
+{
+ "name": "Alison",
+ "aliases": [],
+ "context": "旧営業リスト｜1MqLD1zjg7N8rZHm3ToYiPqE1ZK0U6PVX｜商談中",
+ "researched_at": "2026-12-03T11:01:23.318205+00:00",
+ "official_url": "https://alison.ai",
+ "identified_by": "given",
+ "profile": {
+  "料金": [
+   {
+    "label": "Pricing",
+    "value": "Starter, Pro, and Agencies & Enterprise | Alison.ai",
+    "url": "https://alison.ai/pricing",
+    "pass": 1
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$18.4M",
+    "url": "https://getlatka.com/companies/alison.ai",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Problems and opportunities find you first",
+    "url": "https://alison.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Product walkthroughs and live sessions",
+    "url": "https://alison.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "The art and science of ads that work",
+    "url": "https://alison.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Your browser does not support the video tag.",
+    "url": "https://alison.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "“The team leveled-up our creative process by providing strong recommendations for creative optimizations.”",
+    "url": "https://alison.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "A quality gate between production and budget: every creative scored against your history, brand guidelines, and platform frameworks before a dollar moves. Teams launch with conviction, and wasted spend drops by an average of 40%.",
+    "url": "https://alison.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Post-spend analytics is a commodity. Pre-spend intelligence is not.",
+    "url": "https://alison.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "EVIDENCE ATTACHED · 2 FIXES · +13% PREDICTED",
+    "url": "https://alison.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "SCORED 58, 61 · FIXES PRESCRIBED",
+    "url": "https://alison.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Every live creative, watched continuously. Auto-tagging connects every element to performance in about 90 seconds, freeing the 15-20 hours a week your team spends on manual analysis, and problems reach you while they're still cheap to fix.",
+    "url": "https://alison.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Shift 12% of set spend to CR-081 and refresh the hook. Predicted recovery",
+    "url": "https://alison.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Learnings become deliverables: Smart Briefs and storyboards built automatically from what won, Competitive Intelligence reading the category through the same lens, and Studio taking you from insight to video concept in under an hour instead of 2-3 days of briefing and concepting.",
+    "url": "https://alison.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Not “this video did okay”, but “here is exactly what to make next”.",
+    "url": "https://alison.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "SMART BRIEF · READY FOR PRODUCTION",
+    "url": "https://alison.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "insight to video in under 1 hr",
+    "url": "https://alison.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Ask anything in plain language and get an answer grounded in your spend, not a model's guess. Alison watches continuously and brings you what matters, the fatigue alert, the hidden gem, the competitor move, before you'd have thought to look. Nothing runs without your approval.",
+    "url": "https://alison.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Avg. production cost per creative",
+    "url": "https://alison.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Estimates modeled on avg. 25% lower CPA, ~30% fewer flawed creatives produced, and 6 hrs saved per creative across brief, analysis and reporting.",
+    "url": "https://alison.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Production budget saved",
+    "url": "https://alison.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Flawed concepts caught before production, not after the A/B test.",
+    "url": "https://alison.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "How is Alison.ai different from Ads Manager reporting?",
+    "url": "https://alison.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Ads Manager reports how each creative performed on one platform. Alison.ai compares creatives across every platform you buy on, explains why they performed by the elements inside them, scores new creatives before launch with",
+    "url": "https://alison.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "The ad platforms your team buys on, including Meta, Google, TikTok, Snap, LinkedIn, and Amazon Ads, plus the mobile UA stack. The full list is on the",
+    "url": "https://alison.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Agentic creative intelligence, pre-flight to post-flight.",
+    "url": "https://alison.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Pre-flight testing tools",
+    "url": "https://alison.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Problems and opportunities find you first",
+    "url": "https://alison.ai/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Product walkthroughs and live sessions",
+    "url": "https://alison.ai/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "The art and science of ads that work",
+    "url": "https://alison.ai/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "The last advantage in advertising is the creative.",
+    "url": "https://alison.ai/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "“We recognized that half of marketing budgets are often wasted because companies lack the visibility into which creative elements are truly driving performance.”",
+    "url": "https://alison.ai/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We are guided by values that inspire our team, shape our strategy, and ensure we deliver exceptional results. These principles form the foundation of our business and foster a culture of innovation and excellence.",
+    "url": "https://alison.ai/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We place our customers at the heart of everything we do, prioritizing their success and earning their trust through our actions.",
+    "url": "https://alison.ai/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We are committed to delivering the highest quality user experience, striving for excellence and continuous improvement in our products and services.",
+    "url": "https://alison.ai/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Best Use of AI in Creative Industries, Media and Advertising Winner",
+    "url": "https://alison.ai/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing Data Solution of the Year",
+    "url": "https://alison.ai/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Video Creative Analytics Platinum Winner",
+    "url": "https://alison.ai/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Sales and Marketing Technology Product of the Year",
+    "url": "https://alison.ai/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Agentic creative intelligence, pre-flight to post-flight.",
+    "url": "https://alison.ai/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Pre-flight testing tools",
+    "url": "https://alison.ai/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Ads from performance data",
+    "url": "https://alison.ai/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We're hiring - Alison.ai",
+    "url": "https://alison.ai/company/were-hiring",
+    "pass": 1
+   },
+   {
+    "quote": "Problems and opportunities find you first",
+    "url": "https://alison.ai/company/were-hiring",
+    "pass": 1
+   },
+   {
+    "quote": "Product walkthroughs and live sessions",
+    "url": "https://alison.ai/company/were-hiring",
+    "pass": 1
+   },
+   {
+    "quote": "The art and science of ads that work",
+    "url": "https://alison.ai/company/were-hiring",
+    "pass": 1
+   },
+   {
+    "quote": "Alison sits where data science meets advertising craft: a live model reading millions of creatives, and teams who turn what it learns into products marketers actually use. Both halves need builders.",
+    "url": "https://alison.ai/company/were-hiring",
+    "pass": 1
+   },
+   {
+    "quote": "The problem is genuinely hard",
+    "url": "https://alison.ai/company/were-hiring",
+    "pass": 1
+   },
+   {
+    "quote": "A model improvement becomes a score, a signal, a brief in customers’ hands within weeks, and you watch real campaign results move because of it.",
+    "url": "https://alison.ai/company/were-hiring",
+    "pass": 1
+   },
+   {
+    "quote": "One thing we’ll commit to in print: the values on our",
+    "url": "https://alison.ai/company/were-hiring",
+    "pass": 1
+   },
+   {
+    "quote": "women workforce, and we intend to keep building that way.",
+    "url": "https://alison.ai/company/were-hiring",
+    "pass": 1
+   },
+   {
+    "quote": "Inclusive hiring, pay-equity audits, and measurable leadership goals are policy here, not posters.",
+    "url": "https://alison.ai/company/were-hiring",
+    "pass": 1
+   },
+   {
+    "quote": "Don’t see your role? We hire ahead of the org chart for exceptional people.",
+    "url": "https://alison.ai/company/were-hiring",
+    "pass": 1
+   },
+   {
+    "quote": "Agentic creative intelligence, pre-flight to post-flight.",
+    "url": "https://alison.ai/company/were-hiring",
+    "pass": 1
+   },
+   {
+    "quote": "Pre-flight testing tools",
+    "url": "https://alison.ai/company/were-hiring",
+    "pass": 1
+   },
+   {
+    "quote": "Ads from performance data",
+    "url": "https://alison.ai/company/were-hiring",
+    "pass": 1
+   },
+   {
+    "quote": "Problems and opportunities find you first",
+    "url": "https://alison.ai/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Product walkthroughs and live sessions",
+    "url": "https://alison.ai/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "The art and science of ads that work",
+    "url": "https://alison.ai/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Alison runs creative intelligence across your whole book of business: catch problems before the client’s Monday call, back every recommendation with element-level evidence, and deliver reporting that makes the case for the retainer.",
+    "url": "https://alison.ai/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "per team member weekly and turning every campaign into proof of your value.",
+    "url": "https://alison.ai/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "One prioritized view of what needs attention in every account, instead of twelve logins.",
+    "url": "https://alison.ai/agencies",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by the teams behind",
+    "url": "https://alison.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the teams behind",
+    "url": "https://alison.ai/resources/success",
+    "pass": 1
+   },
+   {
+    "quote": "Ferrara is a leading American candy manufacturer behind Laffy Taffy, Nerds, and SweeTARTS, sold globally.",
+    "url": "https://alison.ai/resources/success/ferrara-laffy-taffy",
+    "pass": 1
+   },
+   {
+    "quote": "Replicate your database to a cloud data warehouse in a few clicks",
+    "url": "https://rivery.io/stories/alison-ai/",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Creative analytics for agencies",
+    "url": "https://alison.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Creative analytics for agencies",
+    "url": "https://alison.ai/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Creative analytics for agencies",
+    "url": "https://alison.ai/company/were-hiring",
+    "pass": 1
+   },
+   {
+    "quote": "Creative intelligence for agencies | Alison.ai",
+    "url": "https://alison.ai/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Deliverables that go out under your brand of thinking: evidence-backed, formatted, and fast.",
+    "url": "https://alison.ai/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Reports, scores, briefs, and storyboards are built to be shared, and agencies fold them into their own deliverables and review cadences.",
+    "url": "https://alison.ai/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "How does pricing work for agencies?",
+    "url": "https://alison.ai/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Plans scale with accounts and volume, and every plan, Agencies & Enterprise included, starts with a 14-day free trial. See the",
+    "url": "https://alison.ai/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Creative analytics for agencies",
+    "url": "https://alison.ai/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing: Starter, Pro, and Agencies & Enterprise | Alison.ai",
+    "url": "https://alison.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Agencies & Enterprise",
+    "url": "https://alison.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "For agencies managing many clients, and enterprise brands at scale.",
+    "url": "https://alison.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Everything in Pro, plus client workspaces and white-label reports",
+    "url": "https://alison.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "White-label reports and decks in your brand",
+    "url": "https://alison.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "It depends on the plan and credit option: $0.099 to $0.094 on Starter, $0.083 to $0.079 on Pro, and from $0.063 on Agencies & Enterprise. Top-ups use your plan’s price per credit.",
+    "url": "https://alison.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "No. They come out of your monthly creatives allowance: up to 250 on Starter, up to 1,000 on Pro, and set to your volume on Agencies & Enterprise. You choose which competitors to track.",
+    "url": "https://alison.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "17% compared with monthly billing. Agencies & Enterprise is annual only.",
+    "url": "https://alison.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Every plan, Agencies & Enterprise included, starts with a free trial: 14 days with 500 credits, 100 creatives and a 30-day lookback. Card required, one trial per company domain, one video included.",
+    "url": "https://alison.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Creative analytics for agencies",
+    "url": "https://alison.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Creative analytics for agencies",
+    "url": "https://alison.ai/resources/success",
+    "pass": 1
+   },
+   {
+    "quote": "Creative analytics for agencies",
+    "url": "https://alison.ai/resources/success/tango-creative-competitor-insights",
+    "pass": 1
+   },
+   {
+    "quote": "Best creative analytics software for agencies in 2026: 6 compared | Alison.ai",
+    "url": "https://alison.ai/resources/blog/best-creative-analytics-software-for-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Best creative analytics software for agencies in 2026: Alison.ai and 5 more compared",
+    "url": "https://alison.ai/resources/blog/best-creative-analytics-software-for-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "The best creative analytics software for agencies in 2026 is Alison.ai. It is the only tool on this list that runs every client account from one view, turns each account’s results into client-ready reports and briefs, and scores the next round of creatives against that client’s own results and the Google, Meta, TikTok, and LinkedIn creative frameworks before they spend.",
+    "url": "https://alison.ai/resources/blog/best-creative-analytics-software-for-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Agencies lose hours every week stitching creative reports together: exporting from each platform, renaming creatives, building the slides, and writing the “what we learned” page by hand for every client. Creative analytics software should remove that work, and then go one step further: tell the team which elements drove the results and what to run next. That is the test this list applies.",
+    "url": "https://alison.ai/resources/blog/best-creative-analytics-software-for-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Creative analytics software for agencies compared",
+    "url": "https://alison.ai/resources/blog/best-creative-analytics-software-for-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "1. Alison.ai: best overall for agencies",
+    "url": "https://alison.ai/resources/blog/best-creative-analytics-software-for-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Best for: performance and creative agencies that want reporting off their team’s plate and a pre-flight, mid-flight, and post-flight answer for every client.",
+    "url": "https://alison.ai/resources/blog/best-creative-analytics-software-for-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "4. Segwise: for app and game agencies",
+    "url": "https://alison.ai/resources/blog/best-creative-analytics-software-for-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "What is creative analytics software for agencies?",
+    "url": "https://alison.ai/resources/blog/best-creative-analytics-software-for-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Alison.ai for agencies",
+    "url": "https://alison.ai/resources/blog/best-creative-analytics-software-for-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Is there free creative analytics software for agencies?",
+    "url": "https://alison.ai/resources/blog/best-creative-analytics-software-for-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Alison.ai is free to start with Flight Check, and agencies can claim a free creative audit on one client account. Atria has a free plan, while Superads, Motion, and Segwise offer trials and Hawky is sales-only.",
+    "url": "https://alison.ai/resources/blog/best-creative-analytics-software-for-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Creative analytics for agencies",
+    "url": "https://alison.ai/resources/blog/best-creative-analytics-software-for-agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Creative analytics for agencies",
+    "url": "https://alison.ai/company/diversity-inclusion",
+    "pass": 1
+   },
+   {
+    "quote": "Creative analytics for agencies",
+    "url": "https://alison.ai/resources/success/ferrara-laffy-taffy",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Alison sees every asset across every placement and ad set, so degradation shows up here weeks before the media report. Signals bring the evidence, the AI-Analyst arrives with the swap already drafted, and accounts run at an average 25% lower CPA and 30% higher ROAS.",
+    "url": "https://alison.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "DNA CARRIED FORWARD · NOT TRAPPED IN A REPORT",
+    "url": "https://alison.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "We’re always looking for outstanding talents to join us. If you’d like to be part of a dynamic team where you can make a real impact, check out our open positions.",
+    "url": "https://alison.ai/company/were-hiring",
+    "pass": 1
+   },
+   {
+    "quote": "arrive with evidence and the recommended move, ready to bring to the client with your name on the thinking.",
+    "url": "https://alison.ai/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "“We were searching for a tool that could facilitate this, yet at that time, such tools were not available. As one of the earliest adopters of Alison’s platform, 365Scores’ trajectory is not just a testament to the effectiveness of the tools, but also a narrative of evolving strategies and unprecedented success.”",
+    "url": "https://alison.ai/resources/success",
+    "pass": 1
+   },
+   {
+    "quote": "– Support the career growth of underrepresented employees by providing structured mentorship and sponsorship opportunities.",
+    "url": "https://alison.ai/company/diversity-inclusion",
+    "pass": 1
+   },
+   {
+    "quote": "– Encourage participation from all employees to promote cross-cultural awareness and allyship in the workplace.",
+    "url": "https://alison.ai/company/diversity-inclusion",
+    "pass": 1
+   },
+   {
+    "quote": "– Maintain an anonymous feedback mechanism for employees to report concerns safely.",
+    "url": "https://alison.ai/company/diversity-inclusion",
+    "pass": 1
+   },
+   {
+    "quote": "Ingram Micro is a platform for professional growth and continuous learning. If you’re an AWS expert seeking to contribute to a global team, we invite you to be a part of our Cloud Services Team. Join Ingram Micro and shape the future of cloud services.",
+    "url": "https://careers.ingrammicro.com/en/blog/sales/alison-white/",
+    "pass": 3
+   },
+   {
+    "quote": "Alison.ai Revenue 2025: $7.9M Est., $18.4M Raised",
+    "url": "https://getlatka.com/companies/alison.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Alison.ai has not published its revenue. GetLatka estimates it at about $7.9M a year (October 2025).",
+    "url": "https://getlatka.com/companies/alison.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Alison.ai CEO, founders & employees",
+    "url": "https://getlatka.com/companies/alison.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Asaf Yanai founded Alison.ai and runs it as CEO. Alison.ai has 72 employees (October 2025, LinkedIn).",
+    "url": "https://getlatka.com/companies/alison.ai",
+    "pass": 3
+   },
+   {
+    "quote": "What is Alison.ai's revenue?",
+    "url": "https://getlatka.com/companies/alison.ai",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Alison.ai's revenue at about",
+    "url": "https://getlatka.com/companies/alison.ai",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Alison.ai have?",
+    "url": "https://getlatka.com/companies/alison.ai",
+    "pass": 3
+   },
+   {
+    "quote": "employees as of October 2025, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/alison.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/alison.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/alison.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Alison: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/Alison",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/Alison",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/Alison",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/Alison",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/Alison",
+    "pass": 3
+   },
+   {
+    "quote": "It's not the 'gently snuggling up' like other Quiet Storm songs, but carries the weight of a resolution to 'fly over no matter what (seriously).' When you listen to it alone late at night, it goes beyond emotional and becomes almost a little scary.",
+    "url": "https://note.com/thomasnano/n/n05e243b410ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The production is intentionally simple. Avoiding the flashy synths and mechanical drums common in late 80s R&B, it centers on minimal bass, soft keyboards, and understated strings. I believe this 'trend-proof structure' of the arrangement is why it doesn't sound dated even 37 years later.",
+    "url": "https://note.com/thomasnano/n/n05e243b410ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Russell Simmons unearthed a demo of the song from 1984 and entrusted it to Alyson—including the way the song 'arrived,' there is a unique sense of inevitability to it.",
+    "url": "https://note.com/thomasnano/n/n05e243b410ac?hl=en",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Reports and alerts delivered to Slack and email.",
+    "url": "https://alison.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Alerts to Slack and email",
+    "url": "https://alison.ai/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Channel Manager - Email Marketing & Push",
+    "url": "https://growjo.com/company/Alison",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/Alison",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/Alison",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "アリソン について - Alison Asia Pacific Ltd — アリソン について - Alison Asia Pacific Ltd Alison Asia Pacific Ltd http://alisonap.com > アリソンについて",
+    "url": "http://alisonap.com/%E3%82%A2%E3%83%AA%E3%82%BD%E3%83%B3%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6?lang=ja",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Stories : Alison AI - Rivery — Customer Stories : Alison AI - Rivery Rivery https://rivery.io > Customers",
+    "url": "https://rivery.io/stories/alison-ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Meet Alison White : Driving Partner Growth with Ingram Micro — Meet Alison White : Driving Partner Growth with Ingram Micro Ingram Micro https://careers.ingrammicro.com > sales",
+    "url": "https://careers.ingrammicro.com/en/blog/sales/alison-white/",
+    "pass": 3
+   },
+   {
+    "quote": "Alison .ai Revenue 2025: $7.9M Est., $18.4M Raised - GetLatka — Alison .ai Revenue 2025: $7.9M Est., $18.4M Raised - GetLatka GetLatka https://getlatka.com > alison",
+    "url": "https://getlatka.com/companies/alison.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Alison 2026 Company Profile: Valuation, Funding & Investors — Alison 2026 Company Profile: Valuation, Funding & Investors PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/99455-95",
+    "pass": 3
+   },
+   {
+    "quote": "Alison : Revenue , Competitors, Alternatives - Growjo — Alison : Revenue , Competitors, Alternatives - Growjo Growjo https://growjo.com > company > Alison",
+    "url": "https://growjo.com/company/Alison",
+    "pass": 3
+   },
+   {
+    "quote": "Alison - Crunchbase Company Profile & Funding — Alison - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > alison",
+    "url": "https://www.crunchbase.com/organization/alison",
+    "pass": 3
+   },
+   {
+    "quote": "Mike Feerick Shares How Alison Started 15 Years Ago — Mike Feerick Shares How Alison Started 15 Years Ago Facebook https://www.facebook.com > ... > Videos",
+    "url": "https://www.facebook.com/AlisonCourses/videos/the-story-behind-how-alison-started/1095069981115458/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Why Alison Williams and the Night of 1989 Hit Home in 2026 Why Alison Williams and the Night of 1989 Hit Home in 2026 note https://note.com > 音楽 > ソウル・R&B",
+    "url": "https://note.com/thomasnano/n/n05e243b410ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Alison 歌詞と対訳｜うたに無くてsongにあるもの…洋楽和訳 ... Alison 歌詞と対訳｜うたに無くてsongにあるもの…洋楽和訳 ... note https://note.com > 音楽 > ポップス",
+    "url": "https://note.com/tsuchiyacircuit/n/na7c3d7f36f2a",
+    "pass": 3
+   },
+   {
+    "quote": "Alison Moyet - [Lyrics Translation] Is This Love - note Alison Moyet - [Lyrics Translation] Is This Love - note note https://note.com > 音楽 > ポップス",
+    "url": "https://note.com/quick_weasel6393/n/nad6b00d5bd17?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Fragility of Perfection. Alison Krauss｜佐々木陵史郎 - note The Fragility of Perfection. Alison Krauss｜佐々木陵史郎 - note note https://note.com > country_guitar",
+    "url": "https://note.com/country_guitar/n/nde81b4c873d3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ALISON - note ALISON - note note https://note.com > alison_airlines",
+    "url": "https://note.com/alison_airlines",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "When you play this song in the Tokyo night, amidst the sound of rain, it doesn't just transport you back to 1989—it strikes directly at your emotions in the 'now'.",
+    "url": "https://note.com/thomasnano/n/n05e243b410ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Alison Krauss continues to weave a sound that is just right—never straying too far from that music, yet not playing straight-ahead bluegrass either. This 'comfort' is surely pleasant for the local American audience, but it is quite remarkable that it is also pleasant for me, living far away in Chuo-ku, Sapporo, Hokkaido, Japan.",
+    "url": "https://note.com/country_guitar/n/nde81b4c873d3?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "The 'Maverick' of Quiet Storm: Why Alison Williams and the Night of 1989 Hit Home in 2026｜コレクター紳士・DJトーマス",
+    "url": "https://note.com/thomasnano/n/n05e243b410ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The 'Maverick' of Quiet Storm: Why Alison Williams and the Night of 1989 Hit Home in 2026",
+    "url": "https://note.com/thomasnano/n/n05e243b410ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The moment you hear those bass harmonics in the intro, the atmosphere of the night changes.",
+    "url": "https://note.com/thomasnano/n/n05e243b410ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When I'm putting together a late-night playlist, I occasionally come across a moment where 'this song alone changes the air.'",
+    "url": "https://note.com/thomasnano/n/n05e243b410ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "is exactly that kind of song.",
+    "url": "https://note.com/thomasnano/n/n05e243b410ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Even though it's lined up on the Quiet Storm shelf, while other songs 'softly dissolve,' this one alone",
+    "url": "https://note.com/thomasnano/n/n05e243b410ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "grabs you by the chest",
+    "url": "https://note.com/thomasnano/n/n05e243b410ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ". Even now, 37 years after its 1989 release.",
+    "url": "https://note.com/thomasnano/n/n05e243b410ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Alison 歌詞と対訳｜うたに無くてsongにあるもの…洋楽和訳で知るsongwritingの魅力",
+    "url": "https://note.com/tsuchiyacircuit/n/na7c3d7f36f2a",
+    "pass": 3
+   },
+   {
+    "quote": "うたに無くてsongにあるもの…洋楽和訳で知るsongwritingの魅力",
+    "url": "https://note.com/tsuchiyacircuit/n/na7c3d7f36f2a",
+    "pass": 3
+   },
+   {
+    "quote": "Alison / written by Elvis Costello",
+    "url": "https://note.com/tsuchiyacircuit/n/na7c3d7f36f2a",
+    "pass": 3
+   },
+   {
+    "quote": "今でこそカントリーといったアメリカンミュージック一辺倒の筆者ですが、20代前半はブリット・ポップの洗礼をリアルタイムで受け、イギリスの音楽ばかり聴いていました。その流れで聴いたパンク・ニューウェイブ世代のシンガー・ソングライター筆頭エルヴィス・コステロの代表曲です。",
+    "url": "https://note.com/tsuchiyacircuit/n/na7c3d7f36f2a",
+    "pass": 3
+   },
+   {
+    "quote": "かつて思いを寄せていたが見向きもされなかった女性と久々に再会。噂では僕の友人と寝たりしたそうだが。今は結婚しているって聞いたけど結婚指輪してないじゃないか。ずいぶんやさぐれていて見るに耐えないね…。",
+    "url": "https://note.com/tsuchiyacircuit/n/na7c3d7f36f2a",
+    "pass": 3
+   },
+   {
+    "quote": "今も思いを寄せる一方で、どうせ自分と一緒にならないなら女性には不幸になって欲しいと心の中では望んでいて、最後は呪詛のように「僕の狙い通りさ」と唱え続ける、ちょっと怖いラブソングという印象です……それではどうぞ！",
+    "url": "https://note.com/tsuchiyacircuit/n/na7c3d7f36f2a",
+    "pass": 3
+   },
+   {
+    "quote": "Oh, it's so funny to be seeing you after so long, girl",
+    "url": "https://note.com/tsuchiyacircuit/n/na7c3d7f36f2a",
+    "pass": 3
+   },
+   {
+    "quote": "And with the way you look, I understand that you are not",
+    "url": "https://note.com/tsuchiyacircuit/n/na7c3d7f36f2a",
+    "pass": 3
+   },
+   {
+    "quote": "[Lyrics Translation] Is This Love - Alison Moyet | Is This Love?｜ミラーハウス",
+    "url": "https://note.com/quick_weasel6393/n/nad6b00d5bd17?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Lyrics Translation] Is This Love - Alison Moyet | Is This Love?",
+    "url": "https://note.com/quick_weasel6393/n/nad6b00d5bd17?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This time, I would like to introduce the lyrics to the incredibly passionate love song \"Is This Love\" by Alison Moyet, along with my own personal interpretation and translation.",
+    "url": "https://note.com/quick_weasel6393/n/nad6b00d5bd17?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Lyrics Translation] Is This Love - Alison Moyet | Entwined bodies, questioning hearts",
+    "url": "https://note.com/quick_weasel6393/n/nad6b00d5bd17?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In a fleeting moment of a restless day",
+    "url": "https://note.com/quick_weasel6393/n/nad6b00d5bd17?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Driven to distraction",
+    "url": "https://note.com/quick_weasel6393/n/nad6b00d5bd17?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I was captured by the game",
+    "url": "https://note.com/quick_weasel6393/n/nad6b00d5bd17?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Fragility of Perfection. Alison Krauss｜佐々木陵史郎",
+    "url": "https://note.com/country_guitar/n/nde81b4c873d3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Fragility of Perfection. Alison Krauss",
+    "url": "https://note.com/country_guitar/n/nde81b4c873d3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Today I am listening to a live album by Alison Krauss and Union Station. With their high performance quality and excellent songs, I think they are the pinnacle of modern bluegrass (if that's what it is) units.",
+    "url": "https://note.com/country_guitar/n/nde81b4c873d3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I don't listen to much recent (meaning since the 2000s) country or bluegrass, so I don't know the details, but Alison Krauss's music has transcended bluegrass to become something more pop-oriented yet beautiful. Bluegrass is supposed to be more earthy and intense to feel 'authentic,' but artists like Alison Krauss and Molly Tuttle, following in the footsteps of musicians like David Grisman and Ton",
+    "url": "https://note.com/country_guitar/n/nde81b4c873d3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Perhaps it isn't very interesting for a creator to keep playing roots music in a roots music format forever, but when I listen to this kind of 'sophisticated' bluegrass, I even find myself feeling nostalgic for the roots—the music of Bill Monroe, or the Celtic and Appalachian country music that preceded it.",
+    "url": "https://note.com/country_guitar/n/nde81b4c873d3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Alison Krauss continues to weave a sound that is just right—never straying too far from that music, yet not playing straight-ahead bluegrass either. This 'comfort' is surely pleasant for the local American audience, but it is quite remarkable that it is also pleasant for me, living far away in Chuo-ku, Sapporo, Hokkaido, Japan.",
+    "url": "https://note.com/country_guitar/n/nde81b4c873d3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Whether it appeals to everyone is another question, but it is certainly made to be much more accessible than original bluegrass music. There is a saying that good medicine tastes bitter, and it is true that music can be like that too; however, music that is neither toxic nor medicinal, and contains a bit of an educational element (intellectual-sounding music), is likely supported by a relatively l",
+    "url": "https://note.com/country_guitar/n/nde81b4c873d3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I also love the music of Jerry Douglas, who plays the Dobro, and I think this is a very good album as well.",
+    "url": "https://note.com/country_guitar/n/nde81b4c873d3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "YouTubeで見れる最高品質の科学系動画まとめ",
+    "url": "https://note.com/alison_airlines",
+    "pass": 3
+   },
+   {
+    "quote": "【薬物エッセイ】教養のある人は教養のある幻覚を見るか？",
+    "url": "https://note.com/alison_airlines",
+    "pass": 3
+   },
+   {
+    "quote": "【薬物記】幻覚キノコ使用者の1日ルーティン大公開",
+    "url": "https://note.com/alison_airlines",
+    "pass": 3
+   },
+   {
+    "quote": "世界各国で流行した現代音楽を聴いてみよう！【世界音楽紹介】",
+    "url": "https://note.com/alison_airlines",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Alison Mastrangelo (@AlisonWSB) / X Alison Mastrangelo (@AlisonWSB) / X X https://x.com > AlisonWSB",
+    "url": "https://x.com/AlisonWSB",
+    "pass": 3
+   },
+   {
+    "quote": "Alison Kosik (@AlisonKosik) / X Alison Kosik (@AlisonKosik) / X X https://x.com > AlisonKosik",
+    "url": "https://x.com/AlisonKosik",
+    "pass": 3
+   },
+   {
+    "quote": "Alison Rosen (@AlisonRosen) / X Alison Rosen (@AlisonRosen) / X X https://x.com > AlisonRosen",
+    "url": "https://x.com/AlisonRosen",
+    "pass": 3
+   },
+   {
+    "quote": "alisonhaislip - X alisonhaislip - X X https://x.com > alisonhaislip",
+    "url": "https://x.com/alisonhaislip",
+    "pass": 3
+   },
+   {
+    "quote": "ALISON on X: \"【エッセイ】キメねこについて｜ ALISON ... ALISON on X: \"【エッセイ】キメねこについて｜ ALISON ... X https://x.com > @ALISON_airlines",
+    "url": "https://x.com/ALISON_airlines/status/1420362647208304647",
+    "pass": 3
+   },
+   {
+    "quote": "Alison (@AlisonL) / X Alison (@AlisonL) / X X https://x.com > AlisonL",
+    "url": "https://x.com/AlisonL",
+    "pass": 3
+   },
+   {
+    "quote": "Alison on X / X Alison on X / X X https://twitter.com > @AlisonL",
+    "url": "https://twitter.com/AlisonL/status/1224069655431655425?ref_src=twsrc%5Etfw",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Alison McCauley - 2x Bestselling Author & AI Keynote Speaker Alison McCauley - 2x Bestselling Author & AI Keynote Speaker LinkedIn https://www.linkedin.com > unblocked",
+    "url": "https://www.linkedin.com/in/unblocked",
+    "pass": 3
+   },
+   {
+    "quote": "Alison | LinkedIn Alison | LinkedIn LinkedIn Ireland https://ie.linkedin.com > alison-learning",
+    "url": "https://ie.linkedin.com/company/alison-learning",
+    "pass": 3
+   },
+   {
+    "quote": "Alison .ai - LinkedIn Alison .ai - LinkedIn LinkedIn https://www.linkedin.com > alison-ai",
+    "url": "https://www.linkedin.com/company/alison-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Alison Taylor - You can't coach your way out of a structural ... Alison Taylor - You can't coach your way out of a structural ... LinkedIn https://www.linkedin.com > alisonpta...",
+    "url": "https://www.linkedin.com/in/alisonptaylor",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Alison - Free Empowerment Platform | Galway - Facebook Alison - Free Empowerment Platform | Galway - Facebook Facebook https://www.facebook.com > ... > Businesses > Education",
+    "url": "https://www.facebook.com/AlisonCourses/",
+    "pass": 3
+   },
+   {
+    "quote": "Alison Krauss (@OfficialAlisonKrauss) - Facebook Alison Krauss (@OfficialAlisonKrauss) - Facebook Facebook https://www.facebook.com > OfficialAlisonKrauss",
+    "url": "https://www.facebook.com/OfficialAlisonKrauss/",
+    "pass": 3
+   },
+   {
+    "quote": "People love asking which Alison courses are free ... - Facebook People love asking which Alison courses are free ... - Facebook Facebook https://www.facebook.com > ... > Videos",
+    "url": "https://www.facebook.com/AlisonCourses/videos/people-love-asking-which-alison-courses-are-free-and-honestly-the-answer-wont-ch/882623074937890/",
+    "pass": 3
+   },
+   {
+    "quote": "All Of It With Alison Stewart (@AllOfItWNYC) - Facebook All Of It With Alison Stewart (@AllOfItWNYC) - Facebook Facebook https://www.facebook.com > ... > Radio station",
+    "url": "https://www.facebook.com/AllOfItWNYC/",
+    "pass": 3
+   },
+   {
+    "quote": "Alison Blaire (@therealdazzler) - Facebook Alison Blaire (@therealdazzler) - Facebook Facebook https://www.facebook.com > ... > ミュージシャン/バンド",
+    "url": "https://www.facebook.com/therealdazzler/?locale=ja_JP",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://alison.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alison.ai/company/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alison.ai/company/were-hiring",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alison.ai/agencies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alison.ai/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alison.ai/resources/success",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alison.ai/resources/success/tango-creative-competitor-insights",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alison.ai/agencies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alison.ai/resources/blog/best-creative-analytics-software-for-agencies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alison.ai/company/diversity-inclusion",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alison.ai/resources/success/ferrara-laffy-taffy",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.aska-acg.com/aska-technos/news/39578",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fullload.bestcarweb.jp/reports/388841",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.allisontransmission.com/ja-jp/applications--products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.netdenjd.com/archives/649621",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aska-acg.com/aska-technos/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.allisontransmission.com/ja-jp/aftermarket-and-channel/channel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aska-acg.com/aska-technos/service/allison",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokyokiki.co.jp/%E4%BC%81%E6%A5%AD%E6%83%85%E5%A0%B1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/c/allisonintokyo",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.instagram.com/jpwithallison/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.allisontransmission.com/ja-jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Anne_Allison",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://rivery.io/stories/alison-ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E961pPKWJpE0P3pLAQQYCaTJDsY7Dl0U2V4N0wzQBarB1a4k18PVn",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/ALLISONTRANSMISSION/videos/allisonquality-how-does-allison-respond-to-quality-issues/778820491786672/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.1factory.com/case-studies.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://careers.ingrammicro.com/en/blog/sales/alison-white/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/alison.ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/99455-95",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Alison",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/alison",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/thomasnano/n/n05e243b410ac?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tsuchiyacircuit/n/na7c3d7f36f2a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/quick_weasel6393/n/nad6b00d5bd17?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/country_guitar/n/nde81b4c873d3?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/AlisonWSB",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AlisonKosik",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AlisonRosen",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/alisonhaislip",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/unblocked",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ie.linkedin.com/company/alison-learning",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/alison-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/alisonptaylor",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AlisonCourses/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/OfficialAlisonKrauss/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AlisonCourses/videos/people-love-asking-which-alison-courses-are-free-and-honestly-the-answer-wont-ch/882623074937890/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AllOfItWNYC/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/alison_airlines",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ALISON_airlines/status/1420362647208304647",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AlisonL",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://twitter.com/AlisonL/status/1224069655431655425?ref_src=twsrc%5Etfw",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/therealdazzler/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/alisonhaislip",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Alison 日本 導入",
+   "results": [
+    "https://www.aska-acg.com/aska-technos/news/39578",
+    "https://fullload.bestcarweb.jp/reports/388841",
+    "https://www.allisontransmission.com/ja-jp/applications--products",
+    "https://www.netdenjd.com/archives/649621",
+    "http://alisonap.com/%E3%82%A2%E3%83%AA%E3%82%BD%E3%83%B3%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6?lang=ja",
+    "https://weekly-net.co.jp/news/135236/",
+    "http://www.excite.co.jp/news/article/Atpress_634480/",
+    "https://www.etas.com/ww/ja/about-etas/newsroom/stories-overview/advancing-diagnostics-for-allison-transmission-with-etas-enabling-secure-and-scalable-service-operations/",
+    "https://newscast.jp/news/6459336",
+    "https://www.haradaeigo.com/eigotaizen/s/alison/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Alison 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.aska-acg.com/aska-technos/company",
+    "https://www.allisontransmission.com/ja-jp/aftermarket-and-channel/channel",
+    "https://www.aska-acg.com/aska-technos/service/allison",
+    "https://www.tokyokiki.co.jp/%E4%BC%81%E6%A5%AD%E6%83%85%E5%A0%B1",
+    "https://www.logi-today.com/612865",
+    "https://www.allisontransmission.com/ja-jp/newsroom/%E8%A8%98%E4%BA%8B/2024/05/24/%E3%82%A2%E3%83%AA%E3%82%BD%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3-%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%92%E6%8B%A1%E5%85%85-%E6%97%A5%E6%9C%AC%E5%85%A8%E5%9B%BD%E3%81%AE%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E6%8B%A0%E7%82%B9%E3%82%9210%E5%B9%B4%E9%96%93%E3%81%A74%E5%80%8D%E5%A2%97",
+    "https://metoree.com/companies/50394/distributors/",
+    "https://www.atpress.ne.jp/news/396074",
+    "https://fullload.bestcarweb.jp/news/365490",
+    "https://ejje.weblio.jp/content/日本法人"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Alison Japan",
+   "results": [
+    "https://www.youtube.com/c/allisonintokyo",
+    "https://www.instagram.com/jpwithallison/",
+    "https://www.allisontransmission.com/ja-jp",
+    "https://en.wikipedia.org/wiki/Anne_Allison",
+    "https://alexy.asian.lsa.umich.edu/",
+    "https://www.facebook.com/allisintokyo/",
+    "https://scholars.duke.edu/person/anne.allison",
+    "https://www.asianstudies.org/asianow-speaks-with-anne-allison/",
+    "https://alison.com/tag/japanese-language",
+    "https://alison.com/course/japanese-for-beginners"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Alison manufacturing customer case study",
+   "results": [
+    "https://rivery.io/stories/alison-ai/",
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E961pPKWJpE0P3pLAQQYCaTJDsY7Dl0U2V4N0wzQBarB1a4k18PVn",
+    "https://www.facebook.com/ALLISONTRANSMISSION/videos/allisonquality-how-does-allison-respond-to-quality-issues/778820491786672/",
+    "https://www.1factory.com/case-studies.html",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.veryableops.com/resources/case-studies",
+    "https://conexusindiana.com/case-study/allison-transmission-building-on-innovation-maufacturer-drives-bus-systems-into-future-with-ev-infrastructure-without-cost/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Alison white label OR reseller OR partner program",
+   "results": [
+    "https://careers.ingrammicro.com/en/blog/sales/alison-white/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://webinone.com/reseller-program",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://wayfront.com/features/resellers",
+    "https://arvani-media.com/blog/white-label-lead-generation-reseller-programs-best-partners-for-agencies-in-2026",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://www.agentz.ai/partners",
+    "https://www.mycompanyworks.com/reseller",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Alison founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/alison.ai",
+    "https://pitchbook.com/profiles/company/99455-95",
+    "https://growjo.com/company/Alison",
+    "https://www.crunchbase.com/organization/alison",
+    "https://www.facebook.com/AlisonCourses/videos/the-story-behind-how-alison-started/1095069981115458/",
+    "https://tracxn.com/d/companies/alison-ai/__6LZRCUqPjfXfidic8EYjU4x2cwTxNLhNtHVEGCAQN10",
+    "https://finder.startupnationcentral.org/company_page/alison-ai",
+    "https://blastpoint.com/2025-inc-female-founders-press-release/",
+    "https://dealroom.co/companies/alison/",
+    "https://compworth.com/company/alison"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com Alison",
+   "results": [
+    "https://note.com/thomasnano/n/n05e243b410ac?hl=en",
+    "https://note.com/tsuchiyacircuit/n/na7c3d7f36f2a",
+    "https://note.com/quick_weasel6393/n/nad6b00d5bd17?hl=en",
+    "https://note.com/country_guitar/n/nde81b4c873d3?hl=en",
+    "https://note.com/vueloo_blog/n/n41a3e6a40ab7?hl=en",
+    "https://note.com/shreddedan/n/nddd32f250fca",
+    "https://note.com/sakagawanagaruru/n/nfa6fae87fa36",
+    "https://note.com/w112459/n/n3cecbe61a8e1",
+    "https://note.com/alisonlanguage/n/n68a6a01fa58e",
+    "https://note.com/ochikata/n/n2bffe8d5702b"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com Alison",
+   "results": [
+    "https://x.com/AlisonWSB",
+    "https://x.com/AlisonKosik",
+    "https://x.com/AlisonRosen",
+    "https://x.com/alisonhaislip",
+    "https://x.com/alibali76",
+    "https://x.com/alisontheperson",
+    "https://x.com/AlisonBechdel",
+    "https://x.com/AlisonL",
+    "https://x.com/ActwithAlison",
+    "https://x.com/aloeson"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com Alison",
+   "results": [
+    "https://www.linkedin.com/in/unblocked",
+    "https://ie.linkedin.com/company/alison-learning",
+    "https://www.linkedin.com/company/alison-ai",
+    "https://www.linkedin.com/in/alisonptaylor",
+    "https://www.linkedin.com/in/alisonjohnston",
+    "https://www.linkedin.com/in/alison-weissbrot-74323466",
+    "https://www.linkedin.com/in/alison-kenworthy-75329a13",
+    "https://www.linkedin.com/in/alisonwhitmire",
+    "https://www.linkedin.com/in/ams09",
+    "https://www.linkedin.com/in/alisonlands"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com Alison",
+   "results": [
+    "https://www.facebook.com/AlisonCourses/",
+    "https://www.facebook.com/OfficialAlisonKrauss/",
+    "https://www.facebook.com/AlisonCourses/videos/people-love-asking-which-alison-courses-are-free-and-honestly-the-answer-wont-ch/882623074937890/",
+    "https://www.facebook.com/AllOfItWNYC/",
+    "https://www.facebook.com/itsalisonogden/",
+    "https://www.facebook.com/alisonmovie/",
+    "https://www.facebook.com/groups/1188407221821458/",
+    "https://www.facebook.com/theAlisonArmstrong/",
+    "https://www.facebook.com/alisudol/",
+    "https://www.facebook.com/freeCoursesAlison/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Alison note 社長",
+   "results": [
+    "https://corporate.alumnote.jp/team/",
+    "https://note.com/alison_airlines",
+    "https://japan.cnet.com/article/35181157/",
+    "https://x.com/ALISON_airlines/status/1420362647208304647",
+    "https://www.nikkei.com/article/DGXZTSJD60201_V11C22A1000000/",
+    "https://www.hilton.com/ja/travel/articles/stay-reel-business-and-pleasure/",
+    "https://note.com/startup_now0708/n/n6e3d9f3f3554",
+    "https://www.jfss.gr.jp/article/1673",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/alyson"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Alison X 投稿",
+   "results": [
+    "https://x.com/AlisonL",
+    "https://twitter.com/AlisonL/status/1224069655431655425?ref_src=twsrc%5Etfw",
+    "https://www.facebook.com/therealdazzler/?locale=ja_JP",
+    "https://x.com/alisonhaislip",
+    "https://www.reddit.com/r/storm/comments/1r9c8m9/storm_voice_actor_alison_sealysmith_discusses_her/",
+    "https://www.instagram.com/x.alison/",
+    "https://www.reddit.com/r/marvelstudios/comments/1eb2x35/alison_reunites_with_hugh_jackman_alongside_ryan/?tl=ja",
+    "https://x.com/itsalisonogden",
+    "https://x.com/ALISON_airlines",
+    "https://www.instagram.com/xyalison/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部46頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部46頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部46頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部46頁・検索12回）"
+ }
+}

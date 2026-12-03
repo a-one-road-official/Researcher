@@ -1,0 +1,389 @@
+{
+ "name": "EA GLOBAL LAZER TEKNOLOJİ MAKİNE SAN. VE TİC. LTD. ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T11:24:59.770682+00:00",
+ "official_url": "https://www.eagloballazer.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Precitec Fokus Kolimasyon",
+    "url": "https://www.eagloballazer.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Precitec Double Nozzle",
+    "url": "https://www.eagloballazer.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Precitec E Serisi Single Nozzle",
+    "url": "https://www.eagloballazer.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Precitec Single Nozzle",
+    "url": "https://www.eagloballazer.com/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.eagloballazer.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.youtube.com/watch?v=e34DH4k4lls",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.instagram.com/eagloballazer/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kariyer.net/firma-profil/ea-global-lazer-teknoloji-423921-489331",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://eagloballazer.com/iletisim",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/eagloballazer/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.eg-resource.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=e34DH4k4lls",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.instagram.com/eagloballazer/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61564526529141/posts/ea-global-lazer-teknoloji-end%C3%BCstriyel-g%C3%BCc%C3%BCn%C3%BCz%C3%BC-g%C3%BC%C3%A7lendiren-%C3%A7%C3%B6z%C3%BCmler-burada-fiber/122185858784484217/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.globalshopsolutions.com/manufacturing-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.athenaswc.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eyelit.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=e34DH4k4lls",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.euroblech.com/en-gb/exhibitor-directory.html?page=10",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/61564526529141/posts/ea-global-lazer-teknoloji-end%C3%BCstriyel-g%C3%BCc%C3%BCn%C3%BCz%C3%BC-g%C3%BC%C3%A7lendiren-%C3%A7%C3%B6z%C3%BCmler-burada-fiber/122185858784484217/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://growjo.com/company/Laser_Digital",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/ea-technology/employees",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://market.us/report/global-laser-processing-market/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dealroom.co/lists/laser-technology-startups/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "EA GLOBAL LAZER TEKNOLOJİ MAKİNE SAN. VE TİC. LTD. ŞTİ. 日本 導入",
+   "results": [
+    "https://www.eagloballazer.com/",
+    "https://www.youtube.com/watch?v=e34DH4k4lls",
+    "https://www.instagram.com/eagloballazer/",
+    "https://www.kariyer.net/firma-profil/ea-global-lazer-teknoloji-423921-489331",
+    "https://www.eaglobals.com/",
+    "https://www.facebook.com/eagloballazer/?locale=tr_TR",
+    "https://eagloballazer.com/iletisim",
+    "https://tr.linkedin.com/in/ay%C5%9Feg%C3%BCl-eyido%C4%9Fan-0b88123a2",
+    "https://www.e-globaledge.com/en/",
+    "https://eagloballazer.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "EA GLOBAL LAZER TEKNOLOJİ MAKİNE SAN. VE TİC. LTD. ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://eagloballazer.com/iletisim",
+    "https://www.instagram.com/eagloballazer/",
+    "https://www.eagloballazer.com/",
+    "https://www.eg-resource.jp/",
+    "https://www.yolo-japan.com/ja/work/company/5058",
+    "https://www.e-globaledge.com/",
+    "https://connectingdna.com/vendor/28594",
+    "https://www.ea-japan.co.jp/",
+    "https://next.gaishishukatsu.com/companies/2878",
+    "https://en.wikipedia.org/wiki/LG"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "EA GLOBAL LAZER TEKNOLOJİ MAKİNE SAN. VE TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "https://www.eagloballazer.com/",
+    "https://www.youtube.com/watch?v=e34DH4k4lls",
+    "https://www.instagram.com/eagloballazer/",
+    "https://www.facebook.com/61564526529141/posts/ea-global-lazer-teknoloji-end%C3%BCstriyel-g%C3%BCc%C3%BCn%C3%BCz%C3%BC-g%C3%BC%C3%A7lendiren-%C3%A7%C3%B6z%C3%BCmler-burada-fiber/122185858784484217/",
+    "https://www.eaglobals.com/",
+    "https://www.sakaeglobal.com/cutting-en.html",
+    "https://eagloballazer.com/iletisim",
+    "https://www.gwklaser.com/",
+    "https://www.hsglaser.com/",
+    "https://eagloballazer.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "EA GLOBAL LAZER TEKNOLOJİ MAKİNE SAN. VE TİC. LTD. ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://www.globalshopsolutions.com/manufacturing-case-studies",
+    "https://www.athenaswc.com/case-studies/",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.eyelit.com/case-studies",
+    "https://www.focusedonmachining.com/customer-case-studies",
+    "https://www.hpe.com/us/en/customer-case-studies.html",
+    "https://www.oracle.com/europe/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.gilcrestmanufacturing.com/case-studies/",
+    "https://www.celestica.com/about-us/who-we-are/case-study",
+    "https://eagloballazer.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "EA GLOBAL LAZER TEKNOLOJİ MAKİNE SAN. VE TİC. LTD. ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://www.eagloballazer.com/",
+    "https://www.youtube.com/watch?v=e34DH4k4lls",
+    "https://www.euroblech.com/en-gb/exhibitor-directory.html?page=10",
+    "https://www.facebook.com/61564526529141/posts/ea-global-lazer-teknoloji-end%C3%BCstriyel-g%C3%BCc%C3%BCn%C3%BCz%C3%BC-g%C3%BC%C3%A7lendiren-%C3%A7%C3%B6z%C3%BCmler-burada-fiber/122185858784484217/",
+    "https://www.ethercat.org/en/vendor_id_list.html",
+    "https://deltalasers.com/partnership/",
+    "https://www.instagram.com/eagloballazer/",
+    "https://web.global-e.com/merchant/clientsdk/1150",
+    "https://product.costar.com/suiteapps/professionals/companies/detail/514178p/summary",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "EA GLOBAL LAZER TEKNOLOJİ MAKİNE SAN. VE TİC. LTD. ŞTİ. founded funding employees revenue",
+   "results": [
+    "https://growjo.com/company/Laser_Digital",
+    "https://www.reveliolabs.com/companies/ea-technology/employees",
+    "https://market.us/report/global-laser-processing-market/",
+    "https://dealroom.co/lists/laser-technology-startups/",
+    "https://bullfincher.io/",
+    "https://ir.scynexis.com/financials/sec-filings/content/9999999997-08-011491/9999999997-08-011491.pdf",
+    "https://www.permanentmarking.com/blog/30-laser-technology-industry-statistics-and-trends-for-2025/",
+    "https://www.gigcapitalglobal.com/companyfilings/317422691.html",
+    "https://www.grandviewresearch.com/industry-analysis/industrial-laser-market-report",
+    "https://en.wikipedia.org/wiki/List_of_largest_technology_companies_by_revenue"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com EA GLOBAL LAZER TEKNOLOJİ MAKİNE SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://note.com/lively_pika8336/n/n5adf36c23e7b",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/chidaism/n/n1e3a1ee69802",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/taida_reizi/n/nce434b91bd49",
+    "https://note.com/quruli/n/n35d2b6cdc37a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com EA GLOBAL LAZER TEKNOLOJİ MAKİNE SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://x.com/jetlazerglobal",
+    "https://x.com/Lazermak",
+    "https://jf.x.com/images/media-preview/2098936850681373036",
+    "https://x.com/eaGlobal",
+    "https://x.com/moskhatos/status/2064987687551963258",
+    "https://x.com/sanayigazetesi",
+    "https://x.com/ea"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com EA GLOBAL LAZER TEKNOLOJİ MAKİNE SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://tr.linkedin.com/in/ay%C5%9Feg%C3%BCl-eyido%C4%9Fan-0b88123a2",
+    "https://tr.linkedin.com/directory/companies/e-1",
+    "https://pt.linkedin.com/company/orcaqs",
+    "https://tr.linkedin.com/in/yildiray-yildirim-a70a981a8",
+    "https://tr.linkedin.com/in/zehraozdemir",
+    "https://tr.linkedin.com/in/kfurkanerdinc",
+    "https://tr.linkedin.com/in/ercan-b%C4%B1y%C4%B1k-583a0592",
+    "https://tr.linkedin.com/in/melih-bi%C3%A7er-4268a8245",
+    "https://tr.linkedin.com/in/mehmet-mert-k%C3%BC%C3%A7%C3%BCk-b80504a0",
+    "https://tr.linkedin.com/in/soner-batmaz-357873324"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com EA GLOBAL LAZER TEKNOLOJİ MAKİNE SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.facebook.com/eagloballazer/",
+    "https://www.facebook.com/eagloballazer/posts/ea-global-lazer-endüstriyel-lazer-teknolojilerinde-makine-satışı-yedek-parça-ted/1058593373748568/",
+    "https://www.facebook.com/eagloballazer/posts/kesintisiz-inovasyonun-anahtarı-ea-global-lazer-teknoloji-detaylı-bilgi-için-️05/216043141336933/",
+    "https://www.facebook.com/eagloballazer/posts/ea-global-lazer-teknoloji-hakkimizda-detaylı-bilgi-için-️0544-321-48360545-321-4/296630769944836/",
+    "https://www.facebook.com/p/Eagloballazer-61564526529141/",
+    "https://www.facebook.com/eagloballazer/posts/lazer-nozzles-pt-f-high-speed-cutting-ve-lazere-dair-her-şey-ea-global-lazer-far/156377243970190/",
+    "https://www.facebook.com/eagloballazer/posts/pratik-yenilikçi-hatasız-çözümler-için-ea-global-lazer-teknoloji-detaylı-bilgi-i/186586304282617/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EA GLOBAL LAZER TEKNOLOJİ MAKİNE SAN. VE TİC. LTD. ŞTİ. note 社長",
+   "results": [
+    "https://www.youtube.com/watch?v=e34DH4k4lls",
+    "https://www.eagloballazer.com/",
+    "https://www.liberallogic.co.jp/en/news/2025-04-20-ea-global-summit/",
+    "https://www.facebook.com/eagloballazer/",
+    "https://www.kariyer.net/firma-profil/ea-global-lazer-teknoloji-423921-489331",
+    "https://www.instagram.com/eagloballazer/",
+    "https://www.ea.com/about",
+    "https://www.maktekfuari.com/brand/ea-global-lazer-teknoloji-makine-san-ve-tic-ltd-sti",
+    "https://www.eatechnology.com/contact",
+    "https://eagloballazer.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "EA GLOBAL LAZER TEKNOLOJİ MAKİNE SAN. VE TİC. LTD. ŞTİ. X 投稿",
+   "results": [
+    "https://www.youtube.com/watch?v=e34DH4k4lls",
+    "https://www.eagloballazer.com/",
+    "https://x.com/iaeaorg/photo",
+    "https://www.facebook.com/eagloballazer/",
+    "https://www.instagram.com/eagloballazer/",
+    "https://www.eaglobals.com/",
+    "https://eagloballazer.com/iletisim",
+    "https://www.instagram.com/p/C4SkpMdNdiu/",
+    "https://www.sec.gov/Archives/edgar/data/1843724/0001628280-23-035587.txt",
+    "https://eagloballazer.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）"
+ }
+}

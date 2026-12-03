@@ -1,0 +1,539 @@
+{
+ "name": "Poltava Diamond Tools Ukraine",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T11:22:21.242371+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Dmitro Belov – Димон – POLTAVA DIAMOND TOOLS | LinkedIn Димон – POLTAVA DIAMOND TOOLS · Досвід: POLTAVA DIAMOND TOOLS · Регіон: Ukraine. Перегляньте профіль Dmitro Belov на LinkedIn, професійній спільноті з одним мільярдом учасників.",
+    "url": "https://ua.linkedin.com/in/dmitro-belov-1a2457185",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.undp.org/ja/japan/press-releases/japan-undp-provide-supplies-parts-repair-sesus-demining-machines",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://global.pdt.tools/de/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.sankei.com/article/20240710-72NJI5RAJFLG7CWVAQULZCPFA4/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.excite.co.jp/news/article/Trafficnews_496967/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://global.pdt.tools/en/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.abrasivetools.eu/about-us?srsltid=AY6E961EBfAzIqP2vAmcxZ_mxtWTZDtpKy6NiXEl8mGZKZh5M1E3-4NC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enex.market/en/manufacturers/poltavskiy-almaznyy-instrument/?srsltid=AY6E963avT89D3EuCowqUl8c27WJ0eatFIT4yGdLpHikp1X5zW3MZGRD",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ebay.com/shop/poltava-diamond-tools?_nkw=poltava+diamond+tools",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://hapstone.pro/poltava-diamond-tools-made-in-ukraine-1?srsltid=AY6E961d30WWsXIgSl4KUVfvxDZRrb_Ny9oj9GiQd0gZY-w5II8sQK32",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sharpeningstones.de/?cPath=70_72_170&cat=c170_PDT-CBN-PDT---Poltava-Diamond-Tools-CBN-for-TSPROF--Kazak--Ruixin-Thoor-170.html&language=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.abrasivetools.eu/about-us?srsltid=AY6E961FjZgn1CXnCQuaBrkVqB67LmAecFSgJ51E6PaUkwrNtAIL0Zme",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=QC05SHi_aQs",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.youtube.com/channel/UC3tUVI8r3Bfr8hb9-KzfCvw",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://global.pdt.tools/en/company-profile/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12735263/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gritomatic.com/blogs/vendors/82111427-poltava-diamond-tools?srsltid=AY6E960wXoWhTzWZgLN8puCOIVu46YvaFWQkgYssjIIzqjCaAQu_jBEd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.abrasivetools.eu/about-us?srsltid=AY6E960JTmE8DRmQFSmhWt7WTm-GOiHA0rtz0pJKSrOf1Bnb61-XKcFG",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/channel/UC3tUVI8r3Bfr8hb9-KzfCvw",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://global.pdt.tools/en/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://enex.market/en/manufacturers/poltavskiy-almaznyy-instrument/?srsltid=AY6E9601Nq6WB8lWMmdkLtw9Ea6bDSZ5PskxGLxmLxyOmAabPh5Kpkey",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://global.pdt.tools/en/company-profile/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.zoominfo.com/c/distar-ltd/1318286453",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Element_Six",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://documents1.worldbank.org/curated/en/099061924125589588/pdf/P177312124626806b1aa081021aad774db2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ua.linkedin.com/in/dmitro-belov-1a2457185",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Poltava Diamond Tools Ukraine",
+   "results": [
+    "https://global.pdt.tools/en/",
+    "https://www.youtube.com/channel/UC3tUVI8r3Bfr8hb9-KzfCvw",
+    "https://hapstone.pro/poltava-diamond-tools-made-in-ukraine-1?srsltid=AY6E961wKtlq4z9h-3E9TUUxpmLhltaQ5-osxiN31ol9KX1hdtd9rXnZ",
+    "https://www.ebay.com/shop/poltava-diamond-tools?_nkw=poltava+diamond+tools",
+    "https://www.sharpeningstones.de/?cPath=70_72_170&cat=c170_PDT-CBN-PDT---Poltava-Diamond-Tools-CBN-for-TSPROF--Kazak--Ruixin-Thoor-170.html&language=en",
+    "https://ua.linkedin.com/company/pdtoolssuperabrasives",
+    "https://www.abrasivetools.eu/about-us?srsltid=AY6E961lDt2eKeBlxjxmVm0Tvf-Pq4KCsivL1zH7KlHNKN6GzHwSc-fe",
+    "https://global.pdt.tools/en/company-profile/",
+    "https://pdt.tools/",
+    "https://www.abrasivetools.eu/pdtools"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "株式会社Poltava Diamond Tools Ukraine",
+   "results": [
+    "https://global.pdt.tools/en/",
+    "https://www.youtube.com/channel/UC3tUVI8r3Bfr8hb9-KzfCvw",
+    "https://enex.market/en/manufacturers/poltavskiy-almaznyy-instrument/?srsltid=AY6E960-Ek2OoaF2b4yw7WYiJf65sgOYXMo_7BRBKHfgrnBY5F940kju",
+    "https://www.abrasivetools.eu/about-us?srsltid=AY6E960LcURLsZnl_sPOV9O4YQeB3corqi9T80wMcqdt9qu4KApHNSH4",
+    "https://www.gritomatic.com/blogs/vendors/82111427-poltava-diamond-tools?srsltid=AY6E962MKTKRgrn7rs56w-1VEwgLQN8FYfNaJgKG1AcyDzw_QNtVpp4I",
+    "https://catalog.expocentr.ru/catalog_e.php?wyst_id=133&stand_id=61242",
+    "https://global.pdt.tools/en/company-profile/",
+    "https://www.ebay.com/shop/poltava-diamond-tools?_nkw=poltava+diamond+tools",
+    "https://www.instagram.com/pdtsales/",
+    "https://pdt.tools/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Poltava Diamond Tools Ukraine 株式会社",
+   "results": [
+    "https://global.pdt.tools/en/",
+    "https://www.youtube.com/channel/UC3tUVI8r3Bfr8hb9-KzfCvw",
+    "https://enex.market/en/manufacturers/poltavskiy-almaznyy-instrument/?srsltid=AY6E963Rpn8IJgTj_ocoTamenTJQL9J8aCLu_wBhSn1DUgqFD0KQR45y",
+    "https://www.abrasivetools.eu/about-us?srsltid=AY6E962UI4_ayCMGhfMooluAIzxceMVDyDUIavvLWeAK784Wd49BOgZt",
+    "https://www.gritomatic.com/blogs/vendors/82111427-poltava-diamond-tools?srsltid=AY6E963D1cOhwbgYjEg-kYiQ9CNZvyf8P03w2YeXS9At53LASTP12s4Q",
+    "https://www.youtube.com/watch?v=QC05SHi_aQs",
+    "https://catalog.expocentr.ru/catalog_e.php?wyst_id=133&stand_id=61242",
+    "https://deltalegen.co.il/brands/pdt/",
+    "https://www.instagram.com/pdtsales/",
+    "https://pdt.tools/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Ｐｏｌｔａｖａ　Ｄｉａｍｏｎｄ　Ｔｏｏｌｓ　Ｕｋｒａｉｎｅ",
+   "results": [
+    "https://global.pdt.tools/en/",
+    "https://www.youtube.com/channel/UC3tUVI8r3Bfr8hb9-KzfCvw",
+    "https://hapstone.pro/poltava-diamond-tools-made-in-ukraine-1?srsltid=AY6E960xUqdfICIBvKjajjvhZVtQjlHi2AknaI4M0lXS-EpYgpndhuEe",
+    "https://www.ebay.com/shop/poltava-diamond-tools?_nkw=poltava+diamond+tools",
+    "https://www.gritomatic.com/collections/poltava-diamond-tools?srsltid=AY6E962cLGdLoWh_yoO_6TazjKfEhONvpfKWSomvxUPN-CDq8JPWcfEu",
+    "https://global.pdt.tools/en/company-profile/",
+    "https://www.abrasivetools.eu/about-us?srsltid=AY6E963gz4POUz6v3Ep8---IaW9CCKwd4ll2El-q4psFJrluor1a7b0i",
+    "https://enex.market/en/manufacturers/poltavskiy-almaznyy-instrument/?srsltid=AY6E963JqjxMuQqlFiG5urfePJ61K6tW55f4rI4R5KY_3A2yr8bJkrGX",
+    "https://catalog.expocentr.ru/catalog_e.php?wyst_id=111&stand_id=46642",
+    "https://diamondtools.poltava.ua/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "PoltavaDiamondToolsUkraine",
+   "results": [
+    "https://global.pdt.tools/en/",
+    "https://www.instagram.com/pdtsales/",
+    "https://www.youtube.com/channel/UC3tUVI8r3Bfr8hb9-KzfCvw",
+    "https://catalog.expocentr.ru/catalog_e.php?wyst_id=133&stand_id=61242",
+    "https://hapstone.pro/poltava-diamond-tools-made-in-ukraine-1?srsltid=AY6E961K1Wsh9wmlE_dIx_f4k1kRq68WyziG0Suy_ZKposgyzwxNhROo",
+    "https://www.youtube.com/watch?v=RAy8olk8cMo",
+    "http://www.pdworld.com/articles/view/premium-diamond-tools-from-ukraine",
+    "https://www.pdtools.shop/",
+    "https://www.youtube.com/watch?v=wMkOUP8DtWs",
+    "https://diamondtools.poltava.ua/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Poltava Diamond Tools Ukraine Japan",
+   "results": [
+    "https://hapstone.pro/poltava-diamond-tools-made-in-ukraine-1?srsltid=AY6E960y7bmRIRMUI4wk5h287QzrCjwuJ21vegSXmzevTyWQpVnXyVhK",
+    "https://www.sharpeningstones.de/?cPath=70_72_170&cat=c170_PDT-CBN-PDT---Poltava-Diamond-Tools-CBN-for-TSPROF--Kazak--Ruixin-Thoor-170.html&language=en",
+    "https://www.abrasivetools.eu/about-us?srsltid=AY6E960iQ9O20Vkrb8Ef0sNwDiwF5GSKKREVIa-SoS64uCmGos01KFZN",
+    "https://www.youtube.com/watch?v=QC05SHi_aQs",
+    "https://www.gritomatic.com/collections/poltava-diamond-tools?srsltid=AY6E960qvGbdzLqVYjQHa7XMrHV-gVfYn01Ih1pWX_FWXLYdVO9LyXqh",
+    "https://global.pdt.tools/en/",
+    "https://www.youtube.com/channel/UC3tUVI8r3Bfr8hb9-KzfCvw",
+    "https://www.ebay.com/shop/poltava-diamond-tools?_nkw=poltava+diamond+tools",
+    "https://ua.linkedin.com/company/pdtoolssuperabrasives"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Poltava Diamond Tools Ukraine 日本",
+   "results": [
+    "https://www.gritomatic.com/collections/poltava-diamond-tools?srsltid=AY6E9600vA1OlccivvD2zhEDzn3Fyk7RSfvdEfmf05LnTeLHwAlKNFlo",
+    "https://global.pdt.tools/en/",
+    "https://www.ebay.com/shop/poltava-diamond-tools?_nkw=poltava+diamond+tools",
+    "https://www.youtube.com/channel/UC3tUVI8r3Bfr8hb9-KzfCvw",
+    "https://hapstone.pro/poltava-diamond-tools-made-in-ukraine-1?srsltid=AY6E963fixJTfW1sRIhCqg_2s5Ja7vlrPMk8Woo7pTcd1wEAd3n2p9OJ",
+    "https://www.sharpeningstones.de/?cPath=70_72_170&cat=c170_PDT-CBN-PDT---Poltava-Diamond-Tools-CBN-for-TSPROF--Kazak--Ruixin-Thoor-170.html&language=en",
+    "https://www.abrasivetools.eu/about-us?srsltid=AY6E963DYloWkrO3nUHELbuol_HQloPawOtRWdIrONDvui2vGRkshP3R",
+    "https://enex.market/en/manufacturers/poltavskiy-almaznyy-instrument/?srsltid=AY6E960YexYaU2ivKnUYVORqnndg7jkqDsDqtA_ZzAARNcoXBRUtwA1l",
+    "https://catalog.expocentr.ru/catalog_e.php?wyst_id=133&stand_id=61242",
+    "https://global.pdt.tools/en/company-profile/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Poltava Diamond Tools Ukraine K.K.",
+   "results": [
+    "https://www.youtube.com/channel/UC3tUVI8r3Bfr8hb9-KzfCvw",
+    "https://global.pdt.tools/en/",
+    "https://www.youtube.com/watch?v=QC05SHi_aQs",
+    "https://www.abrasivetools.eu/about-us?srsltid=AY6E963L_QefRGV9Yw_s7BkoherGBGslgLwFPdayLLOzjT5hRxjIu-wZ",
+    "https://www.gritomatic.com/blogs/vendors/82111427-poltava-diamond-tools?srsltid=AY6E9622l7gtYEnV76qrfd0-4vBpcK2yRMgxvIPZP--H9CExt2Jg1tzE",
+    "https://www.uksg.tools/shop/stones/diamond-stones/?srsltid=AY6E960XexuMTz5wwZFpyHYroNkNDEfx5KX3H6S7n2IIGzZaSoI5WsnQ",
+    "https://hapstone.pro/poltava-diamond-tools-made-in-ukraine-1?srsltid=AY6E963SLNxBN1HVxclSr0wfXdEIx7LDhqa0akCaiunRdv442mwscNVe",
+    "https://enex.market/en/manufacturers/poltavskiy-almaznyy-instrument/?srsltid=AY6E961orpFAW0IHzJH_-cShy2jUn7Frf8k86igv0W_0ibmHpa4cQFJU",
+    "https://global.pdt.tools/en/novosti/diamond-and-cbn-sharpening-stones/",
+    "https://pdt.tools/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Poltava Diamond Tools Ukraine 日本 導入",
+   "results": [
+    "https://www.undp.org/ja/japan/press-releases/japan-undp-provide-supplies-parts-repair-sesus-demining-machines",
+    "https://global.pdt.tools/de/",
+    "https://www.sankei.com/article/20240710-72NJI5RAJFLG7CWVAQULZCPFA4/",
+    "http://www.excite.co.jp/news/article/Trafficnews_496967/",
+    "https://global.pdt.tools/en/company-profile/",
+    "https://pdt.tools/",
+    "https://global.pdt.tools/en/",
+    "https://www.abrasivetools.eu/zai",
+    "https://www.abrasivetools.eu/pdtools",
+    "https://diamondtools.poltava.ua/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "Poltava Diamond Tools Ukraine 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://global.pdt.tools/en/",
+    "https://www.abrasivetools.eu/about-us?srsltid=AY6E961EBfAzIqP2vAmcxZ_mxtWTZDtpKy6NiXEl8mGZKZh5M1E3-4NC",
+    "https://enex.market/en/manufacturers/poltavskiy-almaznyy-instrument/?srsltid=AY6E963avT89D3EuCowqUl8c27WJ0eatFIT4yGdLpHikp1X5zW3MZGRD",
+    "https://www.ebay.com/shop/poltava-diamond-tools?_nkw=poltava+diamond+tools",
+    "https://hapstone.pro/poltava-diamond-tools-made-in-ukraine-1?srsltid=AY6E961R9KOrhzH68GAQ37uSXINwV5RLcVzgypc2wZc0ZPX23MR2JrxC",
+    "https://www.instagram.com/pdtsales/",
+    "https://catalog.expocentr.ru/catalog_e.php?wyst_id=133&stand_id=61242",
+    "https://www.exporthub.com/diamondtoolsplant-114809/",
+    "https://www.facebook.com/superabrasives.tools/",
+    "https://ja.wikipedia.org/wiki/キアゲン"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Poltava Diamond Tools Ukraine Japan",
+   "results": [
+    "https://hapstone.pro/poltava-diamond-tools-made-in-ukraine-1?srsltid=AY6E961d30WWsXIgSl4KUVfvxDZRrb_Ny9oj9GiQd0gZY-w5II8sQK32",
+    "https://www.sharpeningstones.de/?cPath=70_72_170&cat=c170_PDT-CBN-PDT---Poltava-Diamond-Tools-CBN-for-TSPROF--Kazak--Ruixin-Thoor-170.html&language=en",
+    "https://www.abrasivetools.eu/about-us?srsltid=AY6E961FjZgn1CXnCQuaBrkVqB67LmAecFSgJ51E6PaUkwrNtAIL0Zme",
+    "https://www.youtube.com/watch?v=QC05SHi_aQs",
+    "https://www.gritomatic.com/collections/poltava-diamond-tools?srsltid=AY6E963hPDe_jH8pjYCHc79uSFBe_EHjnaffzMAyWT8igldrlpgu0NU6",
+    "https://global.pdt.tools/en/",
+    "https://www.youtube.com/channel/UC3tUVI8r3Bfr8hb9-KzfCvw",
+    "https://www.ebay.com/shop/poltava-diamond-tools?_nkw=poltava+diamond+tools",
+    "https://ua.linkedin.com/company/pdtoolssuperabrasives",
+    "https://global.pdt.tools/en/company-profile/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Poltava Diamond Tools Ukraine manufacturing customer case study",
+   "results": [
+    "https://www.youtube.com/channel/UC3tUVI8r3Bfr8hb9-KzfCvw",
+    "https://global.pdt.tools/en/company-profile/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12735263/",
+    "https://www.gritomatic.com/blogs/vendors/82111427-poltava-diamond-tools?srsltid=AY6E960wXoWhTzWZgLN8puCOIVu46YvaFWQkgYssjIIzqjCaAQu_jBEd",
+    "https://www.abrasivetools.eu/about-us?srsltid=AY6E963CTsNTrwol1J4x2kg0eCihBuWjUsLdFCYRmeBgkmnudybmEzM8",
+    "https://enex.market/en/manufacturers/poltavskiy-almaznyy-instrument/?srsltid=AY6E961HvYtSn8F3dS97ZzAv3pPXQ7LJdBPW9Kmjmul6RDBXDV0hE34H",
+    "https://www.grinding.com/en/news-media/media-library/case-studies/precicut-case-study/",
+    "https://ua.linkedin.com/company/pdtoolssuperabrasives",
+    "https://www.diamonddrives.com/case-studies/",
+    "https://www.facebook.com/superabrasives.tools/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Poltava Diamond Tools Ukraine white label OR reseller OR partner program",
+   "results": [
+    "https://www.abrasivetools.eu/about-us?srsltid=AY6E960JTmE8DRmQFSmhWt7WTm-GOiHA0rtz0pJKSrOf1Bnb61-XKcFG",
+    "https://www.youtube.com/channel/UC3tUVI8r3Bfr8hb9-KzfCvw",
+    "https://global.pdt.tools/en/",
+    "https://enex.market/en/manufacturers/poltavskiy-almaznyy-instrument/?srsltid=AY6E9601Nq6WB8lWMmdkLtw9Ea6bDSZ5PskxGLxmLxyOmAabPh5Kpkey",
+    "https://ua.linkedin.com/company/pdtoolssuperabrasives",
+    "https://novoabrasive.com/en/b2b-partners/",
+    "https://prodiamondtools.com/pages/become-a-distributor",
+    "https://www.instagram.com/pdtsales/",
+    "https://www.gritechtools.com/private-label-diamond-tools-supplier"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Poltava Diamond Tools Ukraine founded funding employees revenue",
+   "results": [
+    "https://global.pdt.tools/en/company-profile/",
+    "https://www.zoominfo.com/c/distar-ltd/1318286453",
+    "https://en.wikipedia.org/wiki/Element_Six",
+    "https://documents1.worldbank.org/curated/en/099061924125589588/pdf/P177312124626806b1aa081021aad774db2.pdf",
+    "https://kredobank.com.ua/public/upload/2e7ea7a778b0abf765d5a8315e2671bb.pdf",
+    "https://www.seco.admin.ch/dam/de/sd-web/dzDYW3SHM2OC/Situation%20in%20der%20Ukraine_2026-05-22.pdf",
+    "https://law.anu.edu.au/files/2025-01/War%20Funders%20and%20Profiteers_Web.pdf",
+    "http://en.kremlin.ru/events/president/news/67828",
+    "https://en.wikipedia.org/wiki/Nvidia",
+    "https://en.wikipedia.org/wiki/Poltava"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com Poltava Diamond Tools Ukraine",
+   "results": [
+    "https://note.com/draft_candidate/m/mc6ed818cf2b4",
+    "https://note.com/fp_tax_note/n/n64645f20c992",
+    "https://note.com/rapid_phlox5979/n/n88c4d6b678a4",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/nufua123/n/nf30612fa30ab",
+    "https://note.com/math_translator/n/n5d2600a29405",
+    "https://note.com/cm_blog/n/nbdaeb58571a2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Poltava Diamond Tools Ukraine",
+   "results": [
+    "https://x.com/ESBU_gov_ua",
+    "https://x.com/mikenov/status/1514035134462312450",
+    "https://x.com/clashreport/status/1912390032259686712",
+    "https://x.com/ukraine_world/status/2113242137907056689",
+    "https://x.com/hashtag/pdtool?f=user",
+    "https://x.com/NOELreports/status/2102329766674121144",
+    "https://x.com/davidlisnard/status/2127750826315731382",
+    "https://x.com/SaskiaBelleman/status/2117983819076940055"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com Poltava Diamond Tools Ukraine",
+   "results": [
+    "https://www.linkedin.com/company/pdtoolssuperabrasives",
+    "https://www.linkedin.com/pub/dir/Diana/Popliuiko",
+    "https://ua.linkedin.com/in/dmitro-belov-1a2457185",
+    "https://ua.linkedin.com/in/victor-cheverdenko-ba3b891b4",
+    "https://in.linkedin.com/posts/pdtools_pdtoolssuperabrasives-diamondtools-pdt-activity-6871082821230882817-Z6k0",
+    "https://in.linkedin.com/company/aadi-techno-tools",
+    "https://uk.linkedin.com/posts/gleb-umbetov-96455a1b2_pdt-pdtools-cbn-activity-7046794522873192450-VTtS"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Poltava Diamond Tools Ukraine",
+   "results": [
+    "https://www.facebook.com/PDTOOLSSUPERABRASIVES/",
+    "https://www.facebook.com/superabrasives.tools/",
+    "https://www.facebook.com/distarltd/",
+    "https://www.facebook.com/Poltava-Diamond-Tools-272854169443382/",
+    "https://www.facebook.com/p/Abrasivetoolseu-100065117255647/",
+    "https://www.facebook.com/PDTOOLSSUPERABRASIVES/posts/pdt-piltavadiamondtools-полтавскийалмазныйинструмент/3934214003269759/",
+    "https://www.facebook.com/superabrasives.tools/posts/компанія-poltava-diamond-tools-прийняла-участь-у-50-й-ювілейній-міжнародній-вист/340587205483128/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Poltava Diamond Tools Ukraine note 社長",
+   "results": [
+    "https://global.pdt.tools/en/company-profile/",
+    "https://ua.linkedin.com/in/victor-cheverdenko-ba3b891b4",
+    "https://ua.linkedin.com/in/ihor-lebedyk-ph-d",
+    "https://www.stonecontact.com/suppliers-181836/poltava-diamond-tools-prjsc",
+    "https://global.pdt.tools/en/",
+    "https://diamondtools.poltava.ua/",
+    "https://opendatabot.ua/c/33804724"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Poltava Diamond Tools Ukraine X 投稿",
+   "results": [
+    "https://pdt.tools/",
+    "https://global.pdt.tools/en/",
+    "https://www.youtube.com/@pdtools-Ukraine",
+    "https://diamondtools.poltava.ua/",
+    "https://pdt.tools/kontakti/",
+    "https://www.instagram.com/pdtools/reel/DVfyevPD-Wv/",
+    "https://www.instagram.com/reel/DVfxsnsjhSk/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）"
+ }
+}

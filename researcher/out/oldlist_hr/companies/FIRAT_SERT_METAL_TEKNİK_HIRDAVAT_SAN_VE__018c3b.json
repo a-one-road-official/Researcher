@@ -1,0 +1,346 @@
+{
+ "name": "FIRAT SERT METAL TEKNİK HIRDAVAT SAN. VE TİC. LTD. ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Materials / Process Technology｜未接触",
+ "researched_at": "2026-12-03T12:02:57.710127+00:00",
+ "official_url": "https://www.firatsertmetal.com.tr/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Sanayi ve CNC sektörüne özel profesyonel çözümler",
+    "url": "https://www.firatsertmetal.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Sanayi tipi profesyonel ekipman ve teknik sarf ürünleri.",
+    "url": "https://www.firatsertmetal.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Dünyaca bilinen profesyonel markalar",
+    "url": "https://www.firatsertmetal.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Based in the İkitelli Organized Industrial Zone in Istanbul, the company provides cutting tools and technical hardware solutions for the machining industry. Led by its own brand, Frayza, its portfolio includes solid carbide end mills, carbide and HSS drills, indexable inserts, turning and grooving tools, threading taps and dies, tool holders, and precision measuring equipment.",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/firat-sert-metal-teknik-hirdavat-san-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "Combining more than 40 years of experience with quality, reliability, and customer-focused service, Fırat Sert Metal delivers high-performance, durable, and efficient solutions. Through its strong supply network and global partnerships, the company continues to strengthen its presence in domestic and international markets.",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/firat-sert-metal-teknik-hirdavat-san-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/firat-sert-metal-teknik-hirdavat-san-ve-tic-ltd-sti",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-Posta: info@firatsertmetal.com.tr",
+    "url": "https://www.firatsertmetal.com.tr/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Based in the İkitelli Organized Industrial Zone in Istanbul, the company provides cutting tools and technical hardware solutions for the machining industry. Led by its own brand, Frayza, its portfolio includes solid carbide end mills, carbide and HSS drills, indexable inserts, turning and grooving tools, threading taps and dies, tool holders, and precision measuring equipment.",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/firat-sert-metal-teknik-hirdavat-san-ve-tic-ltd-sti",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "FIRAT SERT METAL TEKNİK HIRDAVAT SAN. VE TİC. LTD. ŞTİ. — Fırat Sert Metal has been active in the cutting tools industry since 1984. The knowledge and hands-on experience gained over the years were brought under a corporate structure with the establishment of the company in 1997.",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/firat-sert-metal-teknik-hirdavat-san-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "FIRAT SERT METAL TEKNİK HIRDAVAT SAN. VE TİC. LTD. ŞTİ. — İstanbul İkitelli Organize Sanayi Bölgesi’nde faaliyet gösteren Fırat Sert Metal, talaşlı imalat sektörüne yönelik kesici takım ve teknik hırdavat çözümleri sunmaktadır.",
+    "url": "https://www.maktekfuari.com/brand/firat-sert-metal-teknik-hirdavat-san-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "FIRAT SERT METAL TEKNİK HIRDAVAT SAN. VE TİC. LTD. ŞTİ. — Combining more than 40 years of experience with quality, reliability, and customer-focused service, Fırat Sert Metal delivers high-performance, durable, and efficient solutions.",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/firat-sert-metal-teknik-hirdavat-san-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "FIRAT SERT METAL TEKNİK HIRDAVAT SAN. VE TİC. LTD. ŞTİ. — Yıllar içinde edinilen bilgi ve saha deneyimi, 1997 yılında şirketin kurulmasıyla kurumsal bir yapıya taşınmıştır. İstanbul İkitelli Organize Sanayi Bölgesi’nde faaliyet gösteren Fırat Sert Metal, talaşlı imalat sektörüne yönelik kesici takım ve teknik hırdavat çözümleri sunmaktadır.",
+    "url": "https://www.maktekfuari.com/brand/firat-sert-metal-teknik-hirdavat-san-ve-tic-ltd-sti",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.firatsertmetal.com.tr/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://firatsertmetal.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/firat-sert-metal-teknik-hirdavat-san-ve-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/firat-sert-metal-teknik-hirdavat-san-ve-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marketinsidedata.com/en/company/firat-sert-metal/4f0284deff61b430080ce3b2f09bf54f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%AB%E3%83%BB%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%BC%E3%82%B5%E3%82%A4%E3%83%88%E3%83%BB%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://firatsertmetal.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://firatsertmetal.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/firat-sert-metal-teknik-hirdavat-san-ve-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marketinsidedata.com/en/company/firat-sert-metal/4f0284deff61b430080ce3b2f09bf54f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.europages.co.uk/en/company/fırat-sert-metal-teknik-hırdavat-frayza-22378272",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dictionary.cambridge.org/us/dictionary/english/reseller",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "FIRAT SERT METAL TEKNİK HIRDAVAT SAN. VE TİC. LTD. ŞTİ. 日本 導入",
+   "results": [
+    "https://firatsertmetal.com.tr/",
+    "https://www.maktekfuari.com/en/product-detail/brand/firat-sert-metal-teknik-hirdavat-san-ve-tic-ltd-sti",
+    "https://www.maktekfuari.com/brand/firat-sert-metal-teknik-hirdavat-san-ve-tic-ltd-sti",
+    "https://www.marketinsidedata.com/en/company/firat-sert-metal/4f0284deff61b430080ce3b2f09bf54f",
+    "https://www.europages.co.uk/en/company/fırat-sert-metal-teknik-hırdavat-frayza-22378272",
+    "https://tr.linkedin.com/company/firatsertmetal",
+    "https://www.firatteknik.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FIRAT SERT METAL TEKNİK HIRDAVAT SAN. VE TİC. LTD. ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/カーライル・グループ",
+    "https://ja.wikipedia.org/wiki/キーサイト・テクノロジー",
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://firatsertmetal.com.tr/",
+    "https://www.maktekfuari.com/en/product-detail/brand/firat-sert-metal-teknik-hirdavat-san-ve-tic-ltd-sti",
+    "https://www.maktekfuari.com/brand/firat-sert-metal-teknik-hirdavat-san-ve-tic-ltd-sti",
+    "https://www.youtube.com/watch?v=iUuYFAfYIhE"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FIRAT SERT METAL TEKNİK HIRDAVAT SAN. VE TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "https://firatsertmetal.com.tr/",
+    "https://www.maktekfuari.com/en/product-detail/brand/firat-sert-metal-teknik-hirdavat-san-ve-tic-ltd-sti",
+    "https://www.marketinsidedata.com/en/company/firat-sert-metal/4f0284deff61b430080ce3b2f09bf54f",
+    "https://www.europages.co.uk/en/company/fırat-sert-metal-teknik-hırdavat-frayza-22378272",
+    "https://www.maktekfuari.com/brand/firat-sert-metal-teknik-hirdavat-san-ve-tic-ltd-sti",
+    "https://tr.linkedin.com/company/firatsertmetal",
+    "https://www.firatteknik.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FIRAT SERT METAL TEKNİK HIRDAVAT SAN. VE TİC. LTD. ŞTİ. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "FIRAT SERT METAL TEKNİK HIRDAVAT SAN. VE TİC. LTD. ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://dictionary.cambridge.org/us/dictionary/english/reseller",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "https://www.maktekfuari.com/en/product-detail/brand/firat-sert-metal-teknik-hirdavat-san-ve-tic-ltd-sti",
+    "https://medium.com/membership"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FIRAT SERT METAL TEKNİK HIRDAVAT SAN. VE TİC. LTD. ŞTİ. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com FIRAT SERT METAL TEKNİK HIRDAVAT SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://note.com/lively_pika8336/n/n5adf36c23e7b",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/quruli/n/n35d2b6cdc37a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com FIRAT SERT METAL TEKNİK HIRDAVAT SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://x.com/Firat15351412",
+    "https://x.com/firatmakine",
+    "https://jf.x.com/images/media-preview/2118226378315157963",
+    "https://x.com/Firat9232569193",
+    "https://x.com/ds2badlol/status/2127439760578773467",
+    "https://x.com/FiratOzkilinc/status/1565244755520405504",
+    "https://x.com/TRFIAGI/status/2112133966564139335"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com FIRAT SERT METAL TEKNİK HIRDAVAT SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://tr.linkedin.com/in/berke-in-4086b1161",
+    "https://www.linkedin.com/jobs/fırat-sert-metal-teknik-hırdavat-sanayi-ve-ticaret-limited-şirketi-jobs-worldwide",
+    "https://tr.linkedin.com/in/zelal-in-1763ab325",
+    "https://tr.linkedin.com/in/yıldız-in-77040643b",
+    "https://tr.linkedin.com/in/volkankaraalii",
+    "https://tr.linkedin.com/posts/firatsertmetal_maktek-avrasya-2026ya-çok-az-kaldı-activity-7508908014821732354-ePww",
+    "https://tr.linkedin.com/company/firatsertmetal"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com FIRAT SERT METAL TEKNİK HIRDAVAT SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.facebook.com/firatteknikhirdavat/",
+    "https://www.facebook.com/people/fırat-sert-metal/100063722281282/",
+    "https://www.facebook.com/p/fırat-sert-metal-100063722281282/",
+    "https://www.facebook.com/SertMetalHirdnakotomsanticltdsti/posts/1623747044357712/",
+    "https://www.facebook.com/SertMetalHirdnakotomsanticltdsti/about/",
+    "https://www.facebook.com/firathirdavat/",
+    "https://www.facebook.com/sertmetalteknik/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FIRAT SERT METAL TEKNİK HIRDAVAT SAN. VE TİC. LTD. ŞTİ. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "FIRAT SERT METAL TEKNİK HIRDAVAT SAN. VE TİC. LTD. ŞTİ. X 投稿",
+   "results": [
+    "https://firatsertmetal.com.tr/",
+    "https://www.firatteknik.com/",
+    "https://www.maktekfuari.com/en/product-detail/brand/firat-sert-metal-teknik-hirdavat-san-ve-tic-ltd-sti",
+    "https://www.europages.co.uk/en/company/fırat-sert-metal-teknik-hırdavat-frayza-22378272",
+    "https://www.maktekfuari.com/brand/firat-sert-metal-teknik-hirdavat-san-ve-tic-ltd-sti",
+    "https://www.marketinsidedata.com/en/company/firat-sert-metal/4f0284deff61b430080ce3b2f09bf54f",
+    "https://tr.linkedin.com/company/firatsertmetal"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）"
+ }
+}

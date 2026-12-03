@@ -1,0 +1,418 @@
+{
+ "name": "SEZGİNLER MAKİNA SAN. VE TİC. A. Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T11:27:24.341195+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "SEZGİNLER MAKİNA SAN. VE TİC. A. Ş. | Machineer — Oct 13, 2026 · SEZGİNLER MAKİNA SAN. VE TİC. A. Ş. - Takım Tezgahları - Nilüfer, Bursa. Metal işleme ve yan sanayi firmalarını, ürünlerini ve satın alma taleplerini kategor...",
+    "url": "https://machineer.com.tr/tr/firmalar/sezginler-makina",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/sezginlermakina",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://sezginlermakina.com.tr/tr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sezginlermakina.com.tr/tr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sezginlermakina.com.tr/en/hakkimizda",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makinaturkiye.com/en/sezginlermakina/hakkimizda",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://machineer.com.tr/tr/firmalar/sezginler-makina",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/sezginler-makina-as-profile_b7c182c4c178125c",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makinaturkiye.com/en/sezginlermakina/hakkimizda",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.sezginler_makina_sanayi_ve_ticaret_anonim_sirketi.b4635deb4bcd2a529458e64498c56810.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Sezginler_Makina_AS_en_3351120.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SEZGİNLER MAKİNA SAN. VE TİC. A. Ş.",
+   "results": [
+    "https://sezginlermakina.com.tr/tr",
+    "https://sezginlermakina.com.tr/en/iletisim",
+    "https://www.makinaturkiye.com/en/sezginlermakina/hakkimizda",
+    "https://www.emis.com/php/company-profile/TR/Sezginler_Makina_AS_en_3351120.html",
+    "https://www.dnb.com/business-directory/company-profiles.sezginler_makina_sanayi_ve_ticaret_anonim_sirketi.b4635deb4bcd2a529458e64498c56810.html",
+    "https://machineer.com.tr/tr/firmalar/sezginler-makina",
+    "https://www.sezginticaret.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社SEZGİNLER MAKİNA SAN. VE TİC. A. Ş.",
+   "results": [
+    "https://sezginlermakina.com.tr/tr",
+    "https://sezginlermakina.com.tr/en/hakkimizda",
+    "https://www.makinaturkiye.com/en/sezginlermakina/hakkimizda",
+    "https://www.dnb.com/business-directory/company-profiles.sezginler_makina_sanayi_ve_ticaret_anonim_sirketi.b4635deb4bcd2a529458e64498c56810.html",
+    "https://www.emis.com/php/company-profile/TR/Sezginler_Makina_AS_en_3351120.html",
+    "https://www.sezginmak.com/",
+    "https://machineer.com.tr/tr/firmalar/sezginler-makina"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SEZGİNLER MAKİNA SAN. VE TİC. A. Ş. 株式会社",
+   "results": [
+    "https://sezginlermakina.com.tr/tr",
+    "https://sezginlermakina.com.tr/en/hakkimizda",
+    "https://www.emis.com/php/company-profile/TR/Sezginler_Makina_AS_en_3351120.html",
+    "https://www.makinaturkiye.com/en/sezginlermakina/hakkimizda",
+    "https://www.sezginticaret.com.tr/",
+    "https://www.sezginmak.com/",
+    "https://www.dnb.com/business-directory/company-profiles.sezginler_makina_sanayi_ve_ticaret_anonim_sirketi.b4635deb4bcd2a529458e64498c56810.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＳＥＺＧİＮＬＥＲ　ＭＡＫİＮＡ　ＳＡＮ．　ＶＥ　ＴİＣ．　Ａ．　Ş．",
+   "results": [
+    "https://sezginlermakina.com.tr/en",
+    "https://www.sezginticaret.com.tr/",
+    "https://sezginlermakina.com.tr/en/hakkimizda",
+    "https://www.makinaturkiye.com/en/sezginlermakina/hakkimizda",
+    "https://machineer.com.tr/tr/firmalar/sezginler-makina",
+    "https://setmakina.com/",
+    "https://www.cengizmakina.com.tr/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SEZGİNLERMAKİNASAN.VETİC.A.Ş.",
+   "results": [
+    "https://sezginlermakina.com.tr/en/hakkimizda",
+    "https://www.otomotivsanayi.com/en/companies/sezginler-makina-san-ve-tic-a-s",
+    "https://www.emis.com/php/company-profile/TR/Sezginler_Makina_AS_en_3351120.html",
+    "https://www.sezginticaret.com.tr/",
+    "https://sezginlermakina.com.tr/en",
+    "https://machineer.com.tr/tr/firmalar/sezginler-makina",
+    "https://setmakina.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SEZGİNLER MAKİNA SAN. VE TİC. A. Ş. Japan",
+   "results": [
+    "https://sezginlermakina.com.tr/en",
+    "https://sezginlermakina.com.tr/en/hakkimizda",
+    "https://www.sezginticaret.com.tr/",
+    "https://www.makinaturkiye.com/en/sezginlermakina/hakkimizda",
+    "https://machineer.com.tr/tr/firmalar/sezginler-makina",
+    "https://www.sezginmak.com/",
+    "https://www.dnb.com/business-directory/company-profiles.sezginler_makina_sanayi_ve_ticaret_anonim_sirketi.b4635deb4bcd2a529458e64498c56810.html",
+    "https://sezginlermakina.com.tr/tr",
+    "https://www.emis.com/php/company-profile/TR/Sezginler_Makina_AS_en_3351120.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "SEZGİNLER MAKİNA SAN. VE TİC. A. Ş. 日本",
+   "results": [
+    "https://sezginlermakina.com.tr/tr",
+    "https://sezginlermakina.com.tr/en/hakkimizda",
+    "https://www.dnb.com/business-directory/company-profiles.sezginler_makina_sanayi_ve_ticaret_anonim_sirketi.b4635deb4bcd2a529458e64498c56810.html",
+    "https://www.emis.com/php/company-profile/TR/Sezginler_Makina_AS_en_3351120.html",
+    "https://machineer.com.tr/tr/firmalar/sezginler-makina",
+    "https://www.makinaturkiye.com/en/sezginlermakina/hakkimizda",
+    "https://www.sezginticaret.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SEZGİNLER MAKİNA SAN. VE TİC. A. Ş. K.K.",
+   "results": [
+    "https://sezginlermakina.com.tr/tr",
+    "https://sezginlermakina.com.tr/en/hakkimizda",
+    "https://www.emis.com/php/company-profile/TR/Sezginler_Makina_AS_en_3351120.html",
+    "https://www.sezginticaret.com.tr/",
+    "https://www.sezginmak.com/",
+    "https://www.makinaturkiye.com/en/sezginlermakina/hakkimizda",
+    "https://www.dnb.com/business-directory/company-profiles.sezginler_makina_sanayi_ve_ticaret_anonim_sirketi.b4635deb4bcd2a529458e64498c56810.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SEZGİNLER MAKİNA SAN. VE TİC. A. Ş. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SEZGİNLER MAKİNA SAN. VE TİC. A. Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://www.linkedin.com/company/sezginlermakina",
+    "https://sezginlermakina.com.tr/tr",
+    "https://sezginlermakina.com.tr/en/hirdavat",
+    "https://www.maktekfuari.com/en/exhibitor-list/sezginler-makina-san-ve-tic-a-s-146415-3162",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://ja.wikipedia.org/wiki/秦英之"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "SEZGİNLER MAKİNA SAN. VE TİC. A. Ş. Japan",
+   "results": [
+    "https://sezginlermakina.com.tr/tr",
+    "https://sezginlermakina.com.tr/en/hakkimizda",
+    "https://www.makinaturkiye.com/en/sezginlermakina/hakkimizda",
+    "https://machineer.com.tr/tr/firmalar/sezginler-makina",
+    "https://www.sezginticaret.com.tr/",
+    "https://www.dnb.com/business-directory/company-profiles.sezginler_makina_sanayi_ve_ticaret_anonim_sirketi.b4635deb4bcd2a529458e64498c56810.html",
+    "https://www.emis.com/php/company-profile/TR/Sezginler_Makina_AS_en_3351120.html",
+    "https://sezginlermakina.com.tr/en",
+    "https://www.sezginmak.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "SEZGİNLER MAKİNA SAN. VE TİC. A. Ş. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SEZGİNLER MAKİNA SAN. VE TİC. A. Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "https://www.maktekfuari.com/en/brand/sezginler-makina-san-ve-tic-a-s"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SEZGİNLER MAKİNA SAN. VE TİC. A. Ş. founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/sezginler-makina-as-profile_b7c182c4c178125c",
+    "https://www.makinaturkiye.com/en/sezginlermakina/hakkimizda",
+    "https://www.dnb.com/business-directory/company-profiles.sezginler_makina_sanayi_ve_ticaret_anonim_sirketi.b4635deb4bcd2a529458e64498c56810.html",
+    "https://www.emis.com/php/company-profile/TR/Sezginler_Makina_AS_en_3351120.html",
+    "https://www.makinaturkiye.com/en/sezginlermakina",
+    "https://www.cbinsights.com/company/sezginler-makina",
+    "https://tr.linkedin.com/company/sezginlermakina"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SEZGİNLER MAKİNA SAN. VE TİC. A. Ş.",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/nagimys5/n/nabe3b25d342e",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/bold_python7608/n/na72dfe2e1491",
+    "https://note.com/jinbaflow/n/nc8372b84e572"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SEZGİNLER MAKİNA SAN. VE TİC. A. Ş.",
+   "results": [
+    "https://x.com/sezginlermtal",
+    "https://x.com/sezginler",
+    "https://x.com/SMTAL_Uyg_Oteli",
+    "https://x.com/yilmak_makina",
+    "https://x.com/sakaryamem/status/2126319625348485288",
+    "https://x.com/sakaryamem/status/2126283034332950722",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SEZGİNLER MAKİNA SAN. VE TİC. A. Ş.",
+   "results": [
+    "https://tr.linkedin.com/company/set-maki̇na",
+    "https://www.linkedin.com/company/cengizmakina",
+    "https://tr.linkedin.com/company/sevincmakina",
+    "https://tr.linkedin.com/company/sekizli-makine-&-vinc-a-s",
+    "https://www.linkedin.com/company/ceselsanmakina",
+    "https://www.linkedin.com/company/çemtaş-çelik-makine-san--ve-tic--a-ş-",
+    "https://tr.linkedin.com/company/sezginlermakina"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SEZGİNLER MAKİNA SAN. VE TİC. A. Ş.",
+   "results": [
+    "https://www.facebook.com/sezginlermakina/",
+    "https://www.facebook.com/sezginlerotomatiksanziman/",
+    "https://www.facebook.com/sezginlermakina/photos/sıkı-ve-özverili-bir-şekilde-çalışmalarına-devam-ettiğimiz-yeni-e-ticaret-sitemi/811354620997247/",
+    "https://www.facebook.com/sezginler-gıda-san-ve-tic-aş-114273668587619/",
+    "https://www.facebook.com/sezginlermakina/videos/942206663931013/",
+    "https://www.facebook.com/sezgintarimmarket/",
+    "https://www.facebook.com/smysanayi/photos/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SEZGİNLER MAKİNA SAN. VE TİC. A. Ş. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SEZGİNLER MAKİNA SAN. VE TİC. A. Ş. X 投稿",
+   "results": [
+    "https://sezginlermakina.com.tr/tr",
+    "https://sezginlermakina.com.tr/en/iletisim",
+    "https://www.sezginticaret.com.tr/",
+    "https://www.sezginmak.com/",
+    "https://www.emis.com/php/company-profile/TR/Sezginler_Makina_AS_en_3351120.html",
+    "https://www.makinaturkiye.com/en/sezginlermakina/hakkimizda",
+    "https://www.cengizmakina.com.tr/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）"
+ }
+}

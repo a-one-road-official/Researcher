@@ -7,107 +7,155 @@
  ],
  "context": "9 マテリアル ③革新的金属部素材",
  "kind": "market",
- "researched_at": "2026-12-02T07:54:30.835749+00:00",
+ "researched_at": "2026-12-03T10:40:53.692678+00:00",
  "evidence": {
-  "顧客の競合（奪いに来る側）": [
+  "経済（規模・価格・為替）": [
    {
-    "quote": "※競合他社 / 同業者の方からのお申込みなど、当社の判断により、お断りする場合があります",
-    "url": "https://tungaloy.com/jp/online-seminar/tech/difficult-cut-materials/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "競合製品に対するタンガロイの代替品のご提案",
-    "url": "https://tungaloy.com/jp/online-seminar/tech/difficult-cut-materials/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「競合カッタに対するタンガロイの代替品を探す",
-    "url": "https://tungaloy.com/jp/online-seminar/tech/difficult-cut-materials/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Meta、5G対応のAIデバイス「Muse Charm」を米国で発売",
+    "quote": "QIDIが12万円台の大型3Dプリンター発売、反りを抑制する温度設定が特徴",
     "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
     "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "炉を内蔵し銅と鋼を造形する50万円台の卓上の金属3Dプリンター「Mesa 1」がクラファン開始",
+    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "8本のアンテナで同時に受信できる約10万円のSDR「CR-8」",
+    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "世界のデータセンター用フッ素系冷却液市場規模、2026年227百万米ドルから2032年662百万米ドルへ拡大",
+    "url": "https://www.dreamnews.jp/press/0000355962",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "コードレス落ち葉掃除機市場分析レポート：2026年24.90百万米ドル規模、成長率11.3%推移",
+    "url": "https://www.dreamnews.jp/press/0000355962",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "セラミック計量ポンプ市場規模は2026年426百万米ドル、成長率6.8%で拡大予測",
+    "url": "https://www.dreamnews.jp/press/0000355962",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "タンタル ニオブ金属業界動向：2026年の市場規模は1070百万米ドル見込み | QY Research株式会社",
+    "url": "https://www.atpress.ne.jp/news/9272990",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "サージカルソーブレード市場規模は2026年379百万米ドル、成長率4.6%で拡大予測",
+    "url": "https://www.dreamnews.jp/press/0000355962",
+    "pass": 3,
     "first_seen": "2026-12-02"
    },
    {
-    "quote": "広州ショーで占う27年の中国 ｢速成車｣の根絶宣言相次ぐ",
+    "quote": "パッシブな外骨格市場規模分析レポート：2026年は278百万米ドルに到達予測",
+    "url": "https://www.dreamnews.jp/press/0000355962",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "世界のeVTOLプロペラ市場規模、2026年311百万米ドルから2032年453百万米ドルへ拡大",
+    "url": "https://www.dreamnews.jp/press/0000355962",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "共同開発には、物材機構が約50人の研究者と年50億円ほどの研究費を充...",
     "url": "https://www.nikkei.com/article/DGXLZO10276370U6A201C1TJM000/",
     "pass": 3,
     "first_seen": "2026-12-02"
    },
    {
-    "quote": "米国、中国、欧州、インド、ASEAN、グローバルサウスとの関係は、競争・依",
+    "quote": "2 2024年度の一人当たり名目GDPは 519万円",
     "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "重要なのは、単に世界シェアが高いことではない",
+    "quote": "これを2040年度までに倍増（1,037万円）",
     "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "こうした素材・部材について、個別製品の高シェア",
+    "quote": "させると、2040年度の名目GDPは 1,170兆円となる計算",
     "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "素にならない協調データは国内連携することで、日本企業のシェア拡大が効率的",
+    "quote": "長戦略実現ケースで、「2040年度の名目GDPが1,100兆円に迫る水準」を若干上回る水",
     "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "そのうえで、米国のIn-Q-Telのように、政府の技術ニーズと目利きを背景に、",
+    "quote": "4 2025年は約6.6兆円の支払超過",
     "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "現状、研究・産業用に使える計算基盤は米国など",
+    "quote": "3）新陳代謝：価格転嫁が進むなかにあっても、それに安住して変革を先送りするこ",
     "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "GAFAM（米国の大手 IT企業 5社）が約 15年で企業価値を数百兆円規模",
-    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "quote": "3Dプリンターの次はCNC：20万円台の卓上CNC「Makera Z1 Pro」を使い倒す",
+    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "このフライホイールが回り始めると、競合は追いつけない",
-    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "quote": "Bambu Lab、約27万円の3Dスキャナー「S1」の予約を開始",
+    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "44.9％が現預金であり、米国（10.7％）やユーロ圏（31.1％）を大きく上回る12",
-    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "quote": "世界のサーバー用多相電源市場規模、2026年1552百万米ドルから2032年4879百万米ドルへ拡大",
+    "url": "https://www.dreamnews.jp/press/0000355962",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "（2016〜2022年平均）は、日本2.3％、米国8.5％、英国8.7％、韓国3.9％（日本プライ",
-    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "quote": "NFPPナトリウムイオン電池正極材料業界動向：2026年の市場規模は79.78百万米ドル見込み",
+    "url": "https://www.dreamnews.jp/press/0000355962",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "アジアでは中国と日本が精製・加工および電子材料需要の重要拠点となっている",
+    "quote": "金型キャビティセンサーの世界市場規模：2026年は70.72百万米ドルに達する見込み",
+    "url": "https://www.dreamnews.jp/press/0000355962",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "タンタル ニオブ金属業界動向：2026年の市場規模は1070百万米ドル見込み",
     "url": "https://www.atpress.ne.jp/news/9272990",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "北米は半導体、航空宇宙、医療、研究機器向け需要が厚く、欧州は特殊耐火金属や航空宇宙材料に強みを持つ",
+    "quote": "タンタル・ニオブ金属の世界市場は、2025年の10億1,900万米ドルから2026年には10億7,000万米ドルへ拡大し、2026～2032年には年平均成長率（CAGR）5.0％で成長、2032年には14億3,400万米ドルに達すると予測される",
+    "url": "https://www.atpress.ne.jp/news/9272990",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2025年の世界販売量は約5,510トン、平均販売価格は約185米ドル/kg、生産能力は年間約7,200トン、稼働率は約76.5％と推定される",
     "url": "https://www.atpress.ne.jp/news/9272990",
     "pass": 3,
     "first_seen": "2026-12-01"
@@ -119,50 +167,146 @@
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "米国の電力用変圧器：市場シェア分析、業界動向と統計、成長予測（2026年～2031年）",
+    "quote": "世界の焼成アルミナ市場動向、年平均成長率3.7%で拡大継続2026-2032",
     "url": "https://www.atpress.ne.jp/news/9272990",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "固定資産管理ソフトウェア：市場シェア分析、業界動向と統計、成長予測（2026年～2031年）",
+    "quote": "【最新予測】イメージセンサー市場規模、2026年に17440百万米ドルへ｜年平均成長率4.9%で推移予測",
     "url": "https://www.atpress.ne.jp/news/9272990",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "蒸気ボイラーシステム：市場シェア分析、業界動向と統計、成長予測（2026～2031年）",
+    "quote": "【最新予測】酸性ホタル石粉末市場規模、2026年に3173百万米ドルへ｜年平均成長率4.5%で推移予測",
     "url": "https://www.atpress.ne.jp/news/9272990",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "アジア太平洋の機能性キノコ：市場シェア分析、業界動向と統計、成長予測（2026年～2031年）",
+    "quote": "特殊銅張積層板市場規模は2026年6221百万米ドル、成長率9.4%で拡大予測",
     "url": "https://www.atpress.ne.jp/news/9272990",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "きるだけ少ない鋼種の開発, 安価な合金元素の適要であ",
-    "url": "https://tetsutohagane.net/articles/search/files/65/7/KJ00002710245.pdf",
+    "quote": "Bambu Lab、企業向け3Dプリンター「H2D Pro」を発表 高温材料対応で100万円以下",
+    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
     "pass": 3,
-    "first_seen": "2026-11-10"
+    "first_seen": "2026-11-11"
    },
    {
-    "quote": "つて, 耐酸化性 成形性 溶接性に優れた安価な材料",
-    "url": "https://tetsutohagane.net/articles/search/files/65/7/KJ00002710245.pdf",
+    "quote": "CNC工作機械市場の最新予測：2026年に73550百万米ドル規模、成長率5.4%の見通し",
+    "url": "https://www.dreamnews.jp/press/0000355962",
     "pass": 3,
-    "first_seen": "2026-11-10"
+    "first_seen": "2026-11-11"
    },
    {
-    "quote": "を創出 、世界シェアを拡大",
+    "quote": "高冷却能力冷却液分配ユニット市場規模レポート2026：728百万米ドル到達予測、年平均成長率21.8%で拡大",
+    "url": "https://www.dreamnews.jp/press/0000355962",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "世界のカレンダー加工されたPVCソフトフィルム市場動向、年平均成長率5.8%で拡大継続2026-2032",
+    "url": "https://www.dreamnews.jp/press/0000355962",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "予算規模 2014年度:20借円、2015年度 19.798, 2016年度 19億円、 2017年度 20億円 21s e 1558",
     "url": "https://www8.cao.go.jp/cstp/gaiyo/sip/sipkenkyukaihatu11kadai.pdf",
     "pass": 3,
     "first_seen": "2026-11-10"
    },
    {
-    "quote": "服に話しかけて家電を操作、中国の大学が声で動くスマート布を開発",
+    "quote": "予算規模 2014年度:22億円、 2015年度 24.21億円、 2016年度 24.1億円、 2017年度 24億円、 2018年度 20借円",
+    "url": "https://www8.cao.go.jp/cstp/gaiyo/sip/sipkenkyukaihatu11kadai.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "予算規模 2014年度 :36.1億円、2015年度 :388億円、2016年度 37.6 億円 、2017年度 04億円、2018年度 34.0億円",
+    "url": "https://www8.cao.go.jp/cstp/gaiyo/sip/sipkenkyukaihatu11kadai.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "出荷額を2兆円規模に拡大する",
+    "url": "https://www8.cao.go.jp/cstp/gaiyo/sip/sipkenkyukaihatu11kadai.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "予算規模 2014年度 : 33.06億円、2015年度 : 32.7億円、2016年度 : 34.9億円、2017年度 : 36.6億円、 2018年度 : 28.5倍円",
+    "url": "https://www8.cao.go.jp/cstp/gaiyo/sip/sipkenkyukaihatu11kadai.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "水素関連産業を2020年までに国内1兆円産業に成長さはる, エネルギー = | =",
+    "url": "https://www8.cao.go.jp/cstp/gaiyo/sip/sipkenkyukaihatu11kadai.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "予算規模 2014年度 : 61.6億円、 2015年度 : 57億円、2016年度 : 46.6億円、 2017年度 : 46.3億円、 2018年度 : 40.0倍円",
+    "url": "https://www8.cao.go.jp/cstp/gaiyo/sip/sipkenkyukaihatu11kadai.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "アルミ板をボルトで組む部品代約56万円の大型CNC加工機",
     "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "なぜ1万円台でロボットを配るのか？NVIDIAが2兆円で買ったフィジカルAIの中心地、ハギングフェイスの歴史",
+    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "半導体ダイヤフラムバルブ市場規模レポート2026：635百万米ドル到達予測、年平均成長率4.5%で拡大",
+    "url": "https://www.dreamnews.jp/press/0000355962",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "世界のArFおよびKrFフォトレジスト樹脂市場動向、年平均成長率6.2%で拡大継続2026-2032",
+    "url": "https://www.dreamnews.jp/press/0000355962",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "【最新予測】熱変性木材市場規模、2026年に656百万米ドルへ｜年平均成長率7.2%で推移予測",
+    "url": "https://www.dreamnews.jp/press/0000355962",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "航空機エンジン用ニッケル基超合金の世界市場（2026年～2032年）、市場規模（鍛造超合金、鋳造超合金、その他）・分析レポートを発表 | NEWSCAST",
+    "url": "https://newscast.jp/news/9440413",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "航空機エンジン用ニッケル基超合金の世界市場（2026年～2032年）、市場規模（鍛造超合金、鋳造超合金、その他）・分析レポートを発表",
+    "url": "https://newscast.jp/news/9440413",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "世界の航空機エンジン用ニッケル基超合金の市場規模は、2025年の34億7,900万米ドルから2032年には50億1,700万米ドルへと拡大すると予測されており、2026年から2032年にかけて年平均成長率（CAGR）5.5％で成長すると見込まれています",
+    "url": "https://newscast.jp/news/9440413",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "2025年、航空エンジン用ニッケル基超合金の世界生産量は約12,500トンに達し、世界平均市場価格は1トンあたり約28万5,000米ドル、粗利益率は約20%～40%でした",
+    "url": "https://newscast.jp/news/9440413",
     "pass": 3,
     "first_seen": "2026-11-10"
    },
@@ -191,34 +335,22 @@
     "first_seen": "2026-11-10"
    },
    {
-    "quote": "本インサイトレポートは、世界の航空機用ニッケル基超合金の市場動向を包括的に分析し、製品セグメンテーション、企業動向、収益、市場シェア、最新の開発動向、およびM&A活動に関連する主要なトレンドを明らかにします",
+    "quote": "「航空エンジン用ニッケル基超合金の業界予測」では、過去の売上高を検証し、2025年の世界の航空エンジン用ニッケル基超合金の総売上高を分析するとともに、2026年から2032年までの予測売上高について、地域および市場セクター別の包括的な分析を提供しています",
     "url": "https://newscast.jp/news/9440413",
     "pass": 3,
     "first_seen": "2026-11-10"
    },
    {
-    "quote": "本レポートでは、製品タイプ、用途、主要メーカー、主要地域および国別に、航空機用ニッケル基超合金市場の包括的な概要、市場シェア、成長機会を提示します",
-    "url": "https://newscast.jp/news/9440413",
+    "quote": "3Dプリントを駆使して約40万円、AIで歩行を学習する人型ロボットの全設計が公開",
+    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
     "pass": 3,
-    "first_seen": "2026-11-10"
+    "first_seen": "2026-11-09"
    },
    {
-    "quote": "さらに、市場はタイプ（鍛造超合金、鋳造超合金、その他）、材料（Ni–Cr–Fe基、Ni–Mo–Fe基、その他）、および用途（民生用、軍事用）にセグメント化され、それぞれのセグメントにおける2021年から2026年までの売上高、市場シェア、収益、および販売価格の詳細な分析が提供されています",
-    "url": "https://newscast.jp/news/9440413",
+    "quote": "【作例付き】20万円台のCNCが日本上陸、「Makera Z1 Pro」を徹底検証",
+    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
     "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "具体的には、2021年から2026年までの企業ごとの年間売上高、売上高市場シェア、年間収益、収益市場シェア、および販売価格が比較されます",
-    "url": "https://newscast.jp/news/9440413",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "さらに、中国、日本、韓国、東南アジア、インド、オーストラリア、中国台湾といった主要国・地域ごとの市場状況が個別に扱われています",
-    "url": "https://newscast.jp/news/9440413",
-    "pass": 3,
-    "first_seen": "2026-11-10"
+    "first_seen": "2026-11-09"
    },
    {
     "quote": "中国、ソフトバンクGが約8500億円で進めるABBロボット事業買収の中国分を禁止",
@@ -227,80 +359,56 @@
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "山善は、竹中工務店（大阪市中央区）が主体となって9月17日にUR森之宮第2団地（大阪市城東区）で実施した「シェアマイクロモビリティ自律・遠隔牽引実証実験」に、スズキ、ストリーモ（東京都墨田区）、アダワープジャパン（東京都 […]",
-    "url": "https://nihonsanki-shimbun.com/191205object-mmc/",
+    "quote": "世界のG5電子グレードフッ化水素酸市場動向、年平均成長率9.0%で拡大継続2026-2032",
+    "url": "https://www.dreamnews.jp/press/0000355962",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "欧州の航空宇宙・医療・自動車産業からのAM部品調達が本格的な量産フェーズに入っており、日本のサプライヤーには材料・工具・計測の供給機会がある",
+    "quote": "【最新予測】シングルエンドコード市場規模、2026年に391百万米ドルへ｜年平均成長率4.7%で推移予測",
+    "url": "https://www.dreamnews.jp/press/0000355962",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ジヒドロキシメチルプロピオン酸(DMPA)市場分析レポート：2026年96百万米ドル規模、成長率3.2%推移",
+    "url": "https://www.dreamnews.jp/press/0000355962",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ブース設計・施工費・渡航費・宿泊費を含む総コストは、小規模出展（12〜18㎡）でも400〜700万円が目安となる",
     "url": "https://globaldeal.io/finder/ja/articles/formnext-2026-exhibition-guide",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "formnextを「大型3Dプリンターが並ぶ展示会」だと思っている日本企業の担当者は、この展示会を通して欧州AM調達市場への参入機会を見落としている",
-    "url": "https://globaldeal.io/finder/ja/articles/formnext-2026-exhibition-guide",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Key point: formnextに来場する欧州の調達担当者は主に「AM装置を動かすために必要なもの——材料、工具、後処理装置、品質管理システム——を調達する人々」だ",
-    "url": "https://globaldeal.io/finder/ja/articles/formnext-2026-exhibition-guide",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "完成AMシステムのバイヤーではなく、AMシステムの運用インフラを調達する欧州の製造企業が多く来場する",
-    "url": "https://globaldeal.io/finder/ja/articles/formnext-2026-exhibition-guide",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "欧州のAM材料市場では、耐熱合金（Inconel、Ti-6Al-4V）・工具鋼（H13、M2）・ステンレス（316L）の粉末需要が継続している",
-    "url": "https://globaldeal.io/finder/ja/articles/formnext-2026-exhibition-guide",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "欧州AM材料市場への参入において、これらの企業が持つ「冶金技術の深さと品質管理の厳格さ」は中国・韓国系の競合に対して明確な差別化軸だ",
-    "url": "https://globaldeal.io/finder/ja/articles/formnext-2026-exhibition-guide",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "京セラ（ファインセラミクス）、日本ガイシ（アルミナ・窒化ケイ素製品）、クアーズテック（高純度アルミナ）は欧州のAM向けセラミクス部品市場で評価される可能性がある",
-    "url": "https://globaldeal.io/finder/ja/articles/formnext-2026-exhibition-guide",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "注意点：セラミクスAMの量産化はまだ初期段階であり、現時点では「大量受注」よりも「共同開発パートナー探し」として欧州OEMに接触する方が現実的だ",
-    "url": "https://globaldeal.io/finder/ja/articles/formnext-2026-exhibition-guide",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "AMで製造した部品の内部欠陥を非破壊で検査するCT（コンピューター断層撮影）装置の需要が欧州の航空宇宙・自動車向けAM採用に伴い急増している",
-    "url": "https://globaldeal.io/finder/ja/articles/formnext-2026-exhibition-guide",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "日本の計測機器メーカー（島津製作所、東芝IT・コントロールシステム等）は産業用X線CT装置で世界的な実績を持ち、欧州のAMユーザーへの販路開拓余地がある",
-    "url": "https://globaldeal.io/finder/ja/articles/formnext-2026-exhibition-guide",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "山善は、竹中工務店（大阪市中央区）が主体となって9月17日にUR森之宮第2団地（大阪市城東区）で実施した「シェアマイクロモビリティ自律・遠隔牽引実証実験」に、スズキ、ストリーモ（東京都墨田区）、アダワープジャパン（東京都 […]",
-    "url": "https://nihonsanki-shimbun.com/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E8%88%AA%E7%A9%BA%E6%A9%9F%E3%82%84%E8%BB%8A%E5%90%91%E3%81%91%E3%81%A7%E9%9C%80%E8%A6%81%E5%A2%97%E3%80%81%E5%BF%9C%E7%94%A8%E3%81%AE/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "D-3 や NTK S-4 \" といった米国 AISI 規格の 200 番系に",
+    "quote": "た, 2007 年のニッケル価格の高騰も省資源型耐熱材料",
     "url": "https://www.daido.co.jp/common/pdf/pages/technology/journal/backno/2019/90_1/03_technicalreview01_takabayashi.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "航空機エンジン用ニッケル基超合金の世界市場（2026年～2032年）、市場規模（鍛造超合金、鋳造超合金、その他）・分析レポートを発表 | NEWSCAST",
+    "url": "https://newscast.jp/smart/news/9440413",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "航空機エンジン用ニッケル基超合金の世界市場（2026年～2032年）、市場規模（鍛造超合金、鋳造超合金、その他）・分析レポートを発表",
+    "url": "https://newscast.jp/smart/news/9440413",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "世界の航空機エンジン用ニッケル基超合金の市場規模は、2025年の34億7,900万米ドルから2032年には50億1,700万米ドルへと拡大すると予測されており、2026年から2032年にかけて年平均成長率（CAGR）5.5％で成長すると見込まれています",
+    "url": "https://newscast.jp/smart/news/9440413",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "2025年、航空エンジン用ニッケル基超合金の世界生産量は約12,500トンに達し、世界平均市場価格は1トンあたり約28万5,000米ドル、粗利益率は約20%～40%でした",
+    "url": "https://newscast.jp/smart/news/9440413",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
@@ -329,79 +437,67 @@
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "本インサイトレポートは、世界の航空機用ニッケル基超合金の市場動向を包括的に分析し、製品セグメンテーション、企業動向、収益、市場シェア、最新の開発動向、およびM&A活動に関連する主要なトレンドを明らかにします",
+    "quote": "「航空エンジン用ニッケル基超合金の業界予測」では、過去の売上高を検証し、2025年の世界の航空エンジン用ニッケル基超合金の総売上高を分析するとともに、2026年から2032年までの予測売上高について、地域および市場セクター別の包括的な分析を提供しています",
     "url": "https://newscast.jp/smart/news/9440413",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "本レポートでは、製品タイプ、用途、主要メーカー、主要地域および国別に、航空機用ニッケル基超合金市場の包括的な概要、市場シェア、成長機会を提示します",
-    "url": "https://newscast.jp/smart/news/9440413",
+    "quote": "3DプリンターとUVプリンターの複合機HeyGears「G1」、Kickstarterで32万円から",
+    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
     "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-11-07"
    },
    {
-    "quote": "さらに、市場はタイプ（鍛造超合金、鋳造超合金、その他）、材料（Ni–Cr–Fe基、Ni–Mo–Fe基、その他）、および用途（民生用、軍事用）にセグメント化され、それぞれのセグメントにおける2021年から2026年までの売上高、市場シェア、収益、および販売価格の詳細な分析が提供されています",
-    "url": "https://newscast.jp/smart/news/9440413",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "具体的には、2021年から2026年までの企業ごとの年間売上高、売上高市場シェア、年間収益、収益市場シェア、および販売価格が比較されます",
-    "url": "https://newscast.jp/smart/news/9440413",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "さらに、中国、日本、韓国、東南アジア、インド、オーストラリア、中国台湾といった主要国・地域ごとの市場状況が個別に扱われています",
-    "url": "https://newscast.jp/smart/news/9440413",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "AIデータセンター向け液冷市場規模、シェア、動向、2032年までの世界予...",
+    "quote": "結合インダクタ市場規模は2026年440百万米ドル、成長率3.9%で拡大予測",
     "url": "https://www.dreamnews.jp/press/0000355962",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "東陽（愛知県刈谷市、羽賀威一郎社長、0566・23・1040）は、インド・グルグラムに現地法人「PTS Precision Tools Service India Private Limited」を設立し、9月から稼働を […]",
-    "url": "https://nihonsanki-shimbun.com/%E3%80%90innovation%EF%BC%81%E3%80%91%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E3%80%80%E8%88%AA%E7%A9%BA%E3%83%BB%E5%8C%BB%E7%99%82%E5%88%86%E9%87%8E%E3%81%AE%E9%9C%80%E8%A6%81/",
+    "quote": "リーチスタッカー市場規模分析レポート：2026年は549百万米ドルに到達予測",
+    "url": "https://www.dreamnews.jp/press/0000355962",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "世界市場の観点から見ると、航空宇宙およびハイエンド機器の産業クラスターを有する北米と欧州が、ハイエンド特殊ファスナー市場を支配している",
+    "quote": "世界のウェーハレベルエージング試験装置市場規模、2026年401百万米ドルから2032年658百万米ドルへ拡大",
+    "url": "https://www.dreamnews.jp/press/0000355962",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "特殊ファスナーの世界市場（2026年～2032年）、市場規模（合金鋼、高品位ステンレス鋼、ニッケル基超合金、チタン合金、エンジニアリングプラスチック／複合材料）・分析レポートを発表 | 株式会社マーケットリサーチセンター",
     "url": "https://www.atpress.ne.jp/news/3743444",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "アジア太平洋地域（特に中国、日本、韓国）では、自動車、新エネルギー車、建設機械向けの特殊ファスナーが最も急速に成長し、成長の主な原動力となっている",
+    "quote": "特殊ファスナーの世界市場（2026年～2032年）、市場規模（合金鋼、高品位ステンレス鋼、ニッケル基超合金、チタン合金、エンジニアリングプラスチック／複合材料）・分析レポートを発表",
     "url": "https://www.atpress.ne.jp/news/3743444",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "全体として、規制や安全基準の厳格化、航空宇宙・防衛分野の受注回復、新エネルギー車およびエネルギー貯蔵分野の拡大、ならびに過酷な作業環境（深海、極寒、高温、高腐食性環境）で使用される機器の増加により、世界のファスナー産業における特殊ファスナーの価値シェアは今後も拡大し続ける見込みである",
+    "quote": "世界の特殊ファスナー市場規模は、2025年の51億1000万米ドルから2032年には63億1600万米ドルへと拡大すると予測されており、2026年から2032年にかけて年平均成長率（CAGR）3.1％で成長すると見込まれています",
     "url": "https://www.atpress.ne.jp/news/3743444",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "要約すると、認証のハードル、高い信頼性要件、および最終用途における構造の高度化を特徴とする特殊ファスナーは、世界のファスナー産業チェーンにおける価値シェアを引き続き拡大していくでしょう",
+    "quote": "2024年、世界の特殊ファスナーの生産量は36億2000万個に達し、平均販売価格は1トンあたり1.4米ドルでした",
     "url": "https://www.atpress.ne.jp/news/3743444",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "本インサイトレポートは、世界の特殊ファスナー市場の全体像を包括的に分析し、製品セグメンテーション、企業構成、収益、市場シェア、最新動向、M&A活動に関連する主要なトレンドを明らかにします",
+    "quote": "「特殊ファスナー産業予測」では、過去の売上実績を検証し、2025年の世界の特殊ファスナー総売上高を分析するとともに、2026年から2032年までの予測売上高について、地域および市場セクター別の包括的な分析を提供しています",
     "url": "https://www.atpress.ne.jp/news/3743444",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "本レポートでは、製品タイプ、用途、主要メーカー、主要地域および国別に、特殊ファスナー市場の包括的な概要、市場シェア、成長機会を提示しています",
+    "quote": "第2章には、世界の特殊ファスナー市場の概要、2021年から2032年までの世界年間売上、2021年、2025年、2032年における地理的地域および国別の現在と将来の分析が収録されています",
     "url": "https://www.atpress.ne.jp/news/3743444",
     "pass": 3,
     "first_seen": "2026-11-06"
@@ -413,49 +509,43 @@
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "構造形式別では、ボルト/ねじ、ナット、リベット、ワッシャー/止め輪、ねじ込みインサート/スタッド、ピンタイプ別の特殊ファスナーセグメント、およびその売上、収益、販売価格とその市場シェア（2021-2026年）の分析が含まれます",
-    "url": "https://www.atpress.ne.jp/news/3743444",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "製造プロセス別では、冷間圧造/冷間成形、熱間圧造/ダイ鍛造、精密機械加工、積層造形別の特殊ファスナーセグメント、およびその売上、収益、販売価格とその市場シェア（2021-2026年）の分析が示されています",
-    "url": "https://www.atpress.ne.jp/news/3743444",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "さらに、航空宇宙、自動車および鉄道輸送、石油およびガス、建設機械、エレクトロニクスおよび電気、その他の用途別の特殊ファスナーセグメント、およびその売上、収益、販売価格とその市場シェア（2021-2026年）の分析も提供されます",
-    "url": "https://www.atpress.ne.jp/news/3743444",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "米国や英国など５カ国のメーカー７社（日本はＩＨＩ、川崎重工業、三菱重工業の３社）で共同開発した中型旅客機のターボファンエンジンＶ２５００の生産は、エアバス３２０やボーイングＭＤ９０に搭載され、これまでに６０００機にのぼる",
+    "quote": "市場規模は、機械統計にないため不明だが、主な超硬工具、特殊鋼工具メーカーに聞くと、「年間売上高の数％を占める」とするところもあれば、「現在５、６％を占め、航空機向けに加え自動車、家庭用燃料機器向けなど利用範囲が拡大中」とするところもある",
     "url": "https://nihonsanki-shimbun.com/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E8%88%AA%E7%A9%BA%E6%A9%9F%E3%82%84%E8%BB%8A%E5%90%91%E3%81%91%E3%81%A7%E9%9C%80%E8%A6%81%E5%A2%97%E3%80%81%E5%BF%9C%E7%94%A8%E3%81%AE/",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "東陽（愛知県刈谷市、羽賀威一郎社長、0566・23・1040）は、インド・グルグラムに現地法人「PTS Precision Tools Service India Private Limited」を設立し、9月から稼働を […]",
-    "url": "https://nihonsanki-shimbun.com/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E8%88%AA%E7%A9%BA%E6%A9%9F%E3%82%84%E8%BB%8A%E5%90%91%E3%81%91%E3%81%A7%E9%9C%80%E8%A6%81%E5%A2%97%E3%80%81%E5%BF%9C%E7%94%A8%E3%81%AE/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ニオブC-103は、その優れた耐熱性能からエンジンノズルや燃焼室に広く使用されており、例えば米国では、SLM（選別積層造形）法で製造されたC-103合金製エンジンノズルの適用に成功しています",
+    "quote": "ニオブ C-103の世界市場（2026年～2032年）、市場規模（Nb-10Hf-1Ti 合金、Nb-Hf-Ti 耐火合金）・分析レポートを発表",
     "url": "https://www.atpress.ne.jp/news/4875929",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "本インサイトレポートは、世界のニオブC-103市場の包括的な分析を提供し、製品セグメンテーション、企業動向、収益、市場シェア、最新の開発動向、M&A活動に関連する主要なトレンドを明らかにします",
+    "quote": "本資料には、ニオブ C-103の世界市場規模、市場動向、セグメント別予測（Nb-10Hf-1Ti 合金、Nb-Hf-Ti 耐火合金、その他）、関連企業の情報などが盛り込まれています",
     "url": "https://www.atpress.ne.jp/news/4875929",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "本レポートでは、製品タイプ、用途、主要メーカー、主要地域および国別に、ニオブC-103市場の包括的な概要、市場シェア、成長機会を提示します",
+    "quote": "世界のニオブC-103市場規模は、2025年の4,451万米ドルから2032年には8,517万米ドルへと拡大すると予測されており、2026年から2032年にかけて年平均成長率（CAGR）9.6%で成長すると見込まれています",
+    "url": "https://www.atpress.ne.jp/news/4875929",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2025年、世界のニオブC-103の生産量は約35トンに達し、世界平均市場価格は約1,300米ドル/kgでした",
+    "url": "https://www.atpress.ne.jp/news/4875929",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "原材料（高純度ニオブ、ハフニウム、チタン）は総コストの55～65％を占め、世界の鉱石価格や輸入コストに連動していますが、機械的な粉末混合により原材料コストを大幅に削減することが可能です",
+    "url": "https://www.atpress.ne.jp/news/4875929",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "本インサイトレポートは、ニオブC-103の世界的な見通しを形作る主要な市場動向、推進要因、および影響要因を評価し、化学組成、用途、地域、市場規模ごとに予測を細分化することで、新興のビジネスチャンスを浮き彫りにします",
     "url": "https://www.atpress.ne.jp/news/4875929",
     "pass": 3,
     "first_seen": "2026-11-05"
@@ -467,112 +557,130 @@
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "中国市場規模（2021-2026年）",
+    "quote": "カナダ市場規模（2021-2026年）",
     "url": "https://www.atpress.ne.jp/news/4875929",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "韓国市場規模（2021-2026年）",
+    "quote": "メキシコ市場規模（2021-2026年）",
     "url": "https://www.atpress.ne.jp/news/4875929",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "インド市場規模（2021-2026年）",
+    "quote": "ブラジル市場規模（2021-2026年）",
     "url": "https://www.atpress.ne.jp/news/4875929",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "また、化学組成（Nb-10Hf-1Ti合金、Nb-Hf-Ti耐熱合金、その他）、性能カテゴリ（高温耐性合金、高強度延性合金）、製造プロセス（真空アーク溶解（VAR）合金、積層造形（SLM）合金）、およびアプリケーション（航空宇宙・防衛、医療、半導体、エネルギー、その他）ごとのニオブ C-103の販売量、収益、市場シェア、販売価格（2021年から2026年まで）に関する詳細な分析が示されています",
-    "url": "https://www.atpress.ne.jp/news/4875929",
+    "quote": "3.3メーカー別平均価格（2019～2024年）",
+    "url": "https://www.dreamnews.jp/press/0000326042",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "これには、2021年から2026年までの企業別のニオブ C-103年間販売量と市場シェア、年間収益と市場シェア、および企業別の販売価格が含まれます",
-    "url": "https://www.atpress.ne.jp/news/4875929",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "米国、カナダ、メキシコ、ブラジルといった主要国の市場動向が個別に扱われています",
-    "url": "https://www.atpress.ne.jp/news/4875929",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2026年9月、耐火物大手RHI Magnesitaは、インドと米国の鉄鋼需要が市場を支える一方、地域によって需要動向に差があるとの見方を示しました",
+    "quote": "YHResearchの調査によると、世界市場規模は2025年の375億5,000万米ドルから2032年には466億1,000万米ドルへ拡大し、2026～2032年のCAGRは3.2%と予測されています",
     "url": "https://www.dreamnews.jp/press/0000367015",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "同年8月には、RHI MagnesitaとインドのKhemka Refractoriesが、使用済み耐火物の再資源化を目的とする合弁事業「MINPRO」を始動しました",
+    "quote": "3. 世界市場規模と2026年の業界動向",
     "url": "https://www.dreamnews.jp/press/0000367015",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "今後の耐火物市場では、市場規模や主要企業のシェアに加え、製品タイプ別、原材料別、用途別、地域別の需要構造を把握することが重要です",
+    "quote": "YHResearchの予測では、世界市場規模は2025年の375億5,000万米ドル、2026年の386億8,000万米ドルから、2032年には466億1,000万米ドルへ成長する見通しです",
     "url": "https://www.dreamnews.jp/press/0000367015",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "本記事は、YHResearchが発行したレポート「グローバル耐火物のトップ会社の市場シェアおよびランキング 2026」を紹介しています",
+    "quote": "水素製造市場規模は2030年までに2,387.9億ドルに達し、CAGR7.6%で成長",
     "url": "https://www.dreamnews.jp/press/0000367015",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": ", and Chinese producers compete in specific products. Engine makers also produce some materials and parts in-house.",
+    "quote": "Ni-based Superalloys Market Size, Share, Insights, Competitive Landscape, and Forecast 2026 to 2033",
     "url": "https://www.fairfieldmarketresearch.com/report/ni-based-superalloys-market",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "Get a free sample of the report and explore tailored market intelligence designed around your business goals, target regions, competitors, and industry requirements.",
+    "quote": "The global Ni-based superalloys market size is expected to be valued at US$ 10.35 billion in 2026 and projected to reach US$ 18.92 billion by 2033, growing at a CAGR of 9.0% between 2026 and 2033.",
     "url": "https://www.fairfieldmarketresearch.com/report/ni-based-superalloys-market",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "Which region holds the largest Ni-based superalloys market share?",
+    "quote": "US$ 1 billion",
     "url": "https://www.fairfieldmarketresearch.com/report/ni-based-superalloys-market",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "また、当レポートは、関東地方、関西/近畿地方、中部地方、九州・沖縄地方、東北地方、中国地方、北海道地方、四国地方を含む主要な地域市場すべてについて、包括的な分析を提供しています",
+    "quote": "スーパー合金の日本市場（2026年～2034年）、市場規模（航空宇宙、産業用ガスタービン、自動車、石油・ガス、産業用）・分析レポートを発表 | NEWSCAST",
     "url": "https://newscast.jp/news/7875080",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "市場構造、主要企業のポジショニング、主要な成功戦略、競合ダッシュボード、企業評価象限などの競争分析がレポートに含まれています",
+    "quote": "スーパー合金の日本市場（2026年～2034年）、市場規模（航空宇宙、産業用ガスタービン、自動車、石油・ガス、産業用）・分析レポートを発表",
     "url": "https://newscast.jp/news/7875080",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "第4章には日本の超合金市場の概要、市場動向、業界トレンド、競合情報といった導入に関する内容が記載されています",
+    "quote": "日本における超合金市場規模は、2025年に6億9,730万米ドルに達しました",
     "url": "https://newscast.jp/news/7875080",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "第8章には関東、関西/近畿、中部/中京、九州・沖縄、東北、中国、北海道、四国といった地域別の日本の超合金市場の内訳が、それぞれの概要、過去および現在の市場トレンド、基材別内訳、用途別内訳、主要プレイヤー、市場予測と共に記載されています",
+    "quote": "本調査会社は、2034年までに市場が12億9,600万米ドルに達し、2026年から2034年の予測期間中に年平均成長率（CAGR）7.13%を示すと予測しています",
     "url": "https://newscast.jp/news/7875080",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "第9章には競合状況の概要、市場構造、市場プレイヤーの位置付け、上位の勝ち筋戦略、競合ダッシュボード、企業評価象限といった日本の超合金市場の競合状況に関する内容が記載されています",
-    "url": "https://newscast.jp/news/7875080",
+    "quote": "なぜ1万円台でロボットを配るのか？NVIDIAが2兆円で買ったハギングフェイスの歴史",
+    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
     "pass": 3,
-    "first_seen": "2026-11-05"
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "予算5万円で始めるフィジカルAI──ソフトウェアエンジニアのためのロボットアーム「SO-ARM101」入門",
+    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "NVIDIAが2兆円で買収「ハギングフェイス」は、なぜロボットをばらまくのか",
+    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "大学生時代にカジノサークルで稼いだ1億円で起業、世界的ソフトウェアを生み出した男の話",
+    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "世界のニッケル合金市場動向、年平均成長率6.1%で拡大継続2026-2032 | QY Research株式会社のプレスリリース",
+    "url": "https://www.dreamnews.jp/press/0000355962",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "世界のニッケル合金市場動向、年平均成長率6.1%で拡大継続2026-2032",
+    "url": "https://www.dreamnews.jp/press/0000355962",
+    "pass": 3,
+    "first_seen": "2026-11-04"
    },
    {
     "quote": "QYResearch調査チームの最新レポート「ニッケル合金―グローバル市場シェアとランキング、全体の売上と需要予測、2026～2032」によると、ニッケル合金の世界市場は、2025年に10660百万米ドルと推定され、2026年には11240百万米ドルに達すると予測されています",
@@ -581,7 +689,7 @@
     "first_seen": "2026-11-04"
    },
    {
-    "quote": "ニッケル合金市場では、航空宇宙・エネルギー産業が集積する北米および欧州が高付加価値製品市場を牽引する一方、中国、日本、韓国を中心としたアジア地域では半導体、新エネルギー、自動車産業向け需要が急拡大している",
+    "quote": "その後、2026年から2032年にかけて年平均成長率（CAGR）6.1%で推移し、2032年には16040百万米ドルに拡大すると見込まれています",
     "url": "https://www.dreamnews.jp/press/0000355962",
     "pass": 3,
     "first_seen": "2026-11-04"
@@ -593,26 +701,32 @@
     "first_seen": "2026-11-04"
    },
    {
-    "quote": "さらに、米国、韓国、ドイツ、スイス、ポルトガル、中国、インド、インドネシア、ベトナムをはじめとする世界10カ国に調査ネットワークを構築し、現地視点を活かしたグローバル市場調査レポートを展開しています",
+    "quote": "プレスケールフィルム業界動向：2026年の市場規模は192百万米ドル見込み",
     "url": "https://www.dreamnews.jp/press/0000355962",
     "pass": 3,
     "first_seen": "2026-11-04"
    },
    {
-    "quote": "特金グループは、徹底した品質管理のもと、欧州 RoHS指令に適合した製品を供給いたします",
-    "url": "https://mono.ipros.com/cg2/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91/",
+    "quote": "全自動ソフトパックティッシュ包装機の世界市場規模：2026年は391百万米ドルに達する見込み",
+    "url": "https://www.dreamnews.jp/press/0000355962",
     "pass": 3,
     "first_seen": "2026-11-04"
    },
    {
-    "quote": "■超硬刃具と比較し安価なセラミック刃具で低コスト加工を実現",
-    "url": "https://mono.ipros.com/cg2/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91/",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "1986年 東京工業大学にて工学博士を取得；1986年～1989年 米国オークリッジ国立研究所；1989年～1993年 科学技術庁 金属材料技術研究所 研究員；1993年4月 東京工業大学 助教授に着任；2011年～ 同大学 教授；2023年3月 定年；同年4月～ 同大学（現 東京科学大学）および大阪大学 特任教授；専門：金属組織学、金属強度学",
+    "quote": "※本会の維持員社員が同一講座に 3 名以上でお申込みの場合、受講料が正員価格より 25% 割引となります（お申込み前にご相談下さい）",
     "url": "https://jimm.jp/event/online/ondemand/026.html",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "二元 Ti-Al 合金市場規模推移：2026年4461百万米ドルから2032年8322百万米ドルへ拡大 | NEWSCAST",
+    "url": "https://newscast.jp/smart/news/2494475",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "二元 Ti-Al 合金市場規模推移：2026年4461百万米ドルから2032年8322百万米ドルへ拡大",
+    "url": "https://newscast.jp/smart/news/2494475",
     "pass": 3,
     "first_seen": "2026-11-04"
    },
@@ -623,85 +737,43 @@
     "first_seen": "2026-11-04"
    },
    {
-    "quote": "本レポートでは、二元 Ti-Al 合金の世界市場における売上高、販売数量、価格動向、市場シェア、主要企業ランキングを包括的に整理しています",
+    "quote": "二元 Ti-Al 合金の世界市場規模は2025年に4061百万米ドルに達し、2026年には4461百万米ドルに拡大すると予測されております",
     "url": "https://newscast.jp/smart/news/2494475",
     "pass": 3,
     "first_seen": "2026-11-04"
    },
    {
-    "quote": "各社の販売数量、売上高、市場シェアなどを整理し、業界動向を把握するための主要指標を提示しています",
+    "quote": "2026年から2032年の期間においては、11.0%の年平均成長率（CAGR）を維持し、最終的に2032年の市場規模は8322百万ドルに達すると予測されております",
     "url": "https://newscast.jp/smart/news/2494475",
     "pass": 3,
     "first_seen": "2026-11-04"
    },
    {
-    "quote": "◆ 地域別分析対象：北米、欧州、アジア太平洋、ラテンアメリカ、中東・アフリカ",
-    "url": "https://newscast.jp/smart/news/2494475",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "第2章：二元 Ti-Al 合金主要メーカーの競争状況および市場シェア分析（2021～2026）",
-    "url": "https://newscast.jp/smart/news/2494475",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "第3章：製品タイプ別二元 Ti-Al 合金市場規模・価格・シェア分析（2021～2032）",
-    "url": "https://newscast.jp/smart/news/2494475",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "第4章：用途別二元 Ti-Al 合金市場規模・価格・シェア分析（2021～2032）",
-    "url": "https://newscast.jp/smart/news/2494475",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "二元 Ti-Al 合金市場における主要メーカーの売上高、市場シェア、価格動向、競争ポジションを分析します",
-    "url": "https://newscast.jp/smart/news/2494475",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "米国、日本、韓国、中国、ドイツ、インド、スイス、ポルトガルの8カ国に拠点を持ち、世界160ヵ国以上、65,000社以上の企業に産業情報サービスを提供してきました",
-    "url": "https://newscast.jp/smart/news/2494475",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "当社が提供する競合分析、業界分析、市場規模分析、カスタマイズ調査などのサービスは、近年ますます多くの日本企業から高い評価をいただいています",
-    "url": "https://newscast.jp/smart/news/2494475",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "一方で、アジア太平洋地域、特に中国は、堅調な国内需要、政策支援、そして製造基盤の強化を背景に、世界市場の成長を牽引しています",
+    "quote": "耐熱合金の世界市場2025年、グローバル市場規模（鉄系超合金、ニッケル系超合金、コバルト系超合金）・分析レポートを発表 | 株式会社マーケットリサーチセンターのプレスリリース",
     "url": "https://www.dreamnews.jp/press/0000326042",
     "pass": 3,
     "first_seen": "2026-11-04"
    },
    {
-    "quote": "本レポートでは、耐熱合金市場の全体的な規模（販売量：千トン単位）、売上高、種類別・用途別の市場シェアに関するデータを収集・分析しています",
+    "quote": "耐熱合金の世界市場2025年、グローバル市場規模（鉄系超合金、ニッケル系超合金、コバルト系超合金）・分析レポートを発表",
     "url": "https://www.dreamnews.jp/press/0000326042",
     "pass": 3,
     "first_seen": "2026-11-04"
    },
    {
-    "quote": "特に、中国、インド、日本、ドイツ、アメリカなどが注目される市場となっています",
+    "quote": "予測期間中の年平均成長率（CAGR）は5.6％と堅調な伸びが予測されています",
     "url": "https://www.dreamnews.jp/press/0000326042",
     "pass": 3,
     "first_seen": "2026-11-04"
    },
    {
-    "quote": "市場における競合状況を分析し、各企業の市場シェア、技術力、製品ポートフォリオ、顧客基盤、サービス網などを比較しています",
+    "quote": "1.5世界市場規模と予測",
     "url": "https://www.dreamnews.jp/press/0000326042",
     "pass": 3,
     "first_seen": "2026-11-04"
    },
    {
-    "quote": "● アジア太平洋：中国、日本、韓国、インド、東南アジア、オーストラリア",
+    "quote": "1.5.3世界平均価格（2019～2030年）",
     "url": "https://www.dreamnews.jp/press/0000326042",
     "pass": 3,
     "first_seen": "2026-11-04"
@@ -713,55 +785,261 @@
     "first_seen": "2026-11-04"
    },
    {
-    "quote": "3.メーカー別競合環境",
-    "url": "https://www.dreamnews.jp/press/0000326042",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "3.4市場シェア分析（2023年）",
-    "url": "https://www.dreamnews.jp/press/0000326042",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "3.4.1メーカー別出荷額と市場シェア",
-    "url": "https://www.dreamnews.jp/press/0000326042",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "3.4.2上位3社の市場シェア",
-    "url": "https://www.dreamnews.jp/press/0000326042",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "Low-cost easy-to-deform Ni-based superalloys for extreme environments and high-end manufacturing",
-    "url": "https://materialsfutures.org/news/12182",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "Market Share Analysis, 2025",
+    "quote": "Explore the Global Superalloys Market — analysis of key trends, regional growth, top players, and a 10-year forecast from 2026 to 2036.",
     "url": "https://www.futuremarketinsights.com/reports/superalloys-market",
     "pass": 3,
     "first_seen": "2026-11-04"
    },
    {
-    "quote": "Market Share Analysis of Top Players",
+    "quote": "CAGR (2026 to 2036)",
     "url": "https://www.futuremarketinsights.com/reports/superalloys-market",
     "pass": 3,
     "first_seen": "2026-11-04"
    },
    {
-    "quote": "Given the high cost and volatility of key alloying metals such as nickel, cobalt, and chromium, the degree of vertical integration from melting through finished component manufacturing has become an important competitive factor, helping large integrated players such as Precision Castparts Corp. manage cost exposure more effectively than smaller, less-integrated competitors.",
+    "quote": "USD 9.40 billion",
+    "url": "https://www.futuremarketinsights.com/reports/superalloys-market",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "USD 10.20 billion",
+    "url": "https://www.futuremarketinsights.com/reports/superalloys-market",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "USD 23.06 billion",
+    "url": "https://www.futuremarketinsights.com/reports/superalloys-market",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "CAGR. Based on Future Market Insights analysis, the market is set to add an incremental opportunity worth USD 12.86 billion over the forecast period. As per FMI, the procurement landscape for superalloys is being reshaped by evolving specification requirements, regional capacity investments, and shifting end-use demand patterns across established and emerging buyer segments.",
+    "url": "https://www.futuremarketinsights.com/reports/superalloys-market",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "Across tracked geographies, China sets the pace at 11.50% CAGR. India follows at 10.60%. Germany follows at 9.80%. Brazil follows at 8.90%. USA follows at 8.10%. UK follows at 7.20%. Japan follows at 6.40%.",
+    "url": "https://www.futuremarketinsights.com/reports/superalloys-market",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "11.50% compound growth, supported by domestic capacity expansion and rising consumption.",
+    "url": "https://www.futuremarketinsights.com/reports/superalloys-market",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "Top Country Growth Comparison Superalloys Market Cagr (2026 2036)",
+    "url": "https://www.futuremarketinsights.com/reports/superalloys-market",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "Top 10 Superalloys Market Companies 2026 Size & Growth",
+    "url": "https://www.intellectualmarketinsights.com/blogs/superalloys-market",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "USD 7.82 Billion in 2025",
+    "url": "https://www.intellectualmarketinsights.com/blogs/superalloys-market",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "CAGR of 9.00%",
+    "url": "https://www.intellectualmarketinsights.com/blogs/superalloys-market",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "USD 22.44 Billion by 2034",
+    "url": "https://www.intellectualmarketinsights.com/blogs/superalloys-market",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "Market Size (2025)",
+    "url": "https://www.intellectualmarketinsights.com/blogs/superalloys-market",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "USD 7.82 Billion",
+    "url": "https://www.intellectualmarketinsights.com/blogs/superalloys-market",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "Projected Market Size (2034)",
+    "url": "https://www.intellectualmarketinsights.com/blogs/superalloys-market",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "USD 22.44 Billion",
+    "url": "https://www.intellectualmarketinsights.com/blogs/superalloys-market",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "CAGR (2025–2034)",
     "url": "https://www.intellectualmarketinsights.com/blogs/superalloys-market",
     "pass": 3,
     "first_seen": "2026-11-04"
    }
   ],
+  "社会（人・担い手）": [
+   {
+    "quote": "経営人材の選考、性格特性を重視",
+    "url": "https://www.nikkei.com/article/DGXLZO10276370U6A201C1TJM000/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "人口減少と少子高齢化が進み、資源・エネルギーの多くを海外に依存する日本に",
+    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "い代償を伴った半面、企業が技術力、現場力、人材、財務基盤を磨き、家計が厚い",
+    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ではなく、自ら成長分野を見定め、資本と人材を投じ、市場を切り拓く責任があ",
+    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "同時に、重要物資・エネルギー・食料・データ・計算資源、そして人材とい",
+    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "得た付加価値を、次なる技術、人材、設備、地域への投資へと循環させる",
+    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "や業種の壁を越え、投資、市場開拓、データ連携、人材育成、資金循環を自ら進め",
+    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "アップ、アカデミアなど、多様な担い手と共に力を合わせて進めていく",
+    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "て、人材の育成と流動化、リスクマネーの活用、研究開発にも自ら取り組む",
+    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "加価値な機能を国内に残し、海外で得た対価を、国内の雇用・賃金、設備投",
+    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "開発・設備・人材への投資、賃金に振り向ける",
+    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "大学、企業、公的研究機関が共同で研究 人材育成等に取り組む",
+    "url": "https://www8.cao.go.jp/cstp/gaiyo/sip/sipkenkyukaihatu11kadai.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "コノエ、障がい者雇用を新たな戦略に",
+    "url": "https://nihonsanki-shimbun.com/191205object-mmc/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "培ったノウハウで企業支援 障がい者雇用に積極的に取り組んでいるネジ商社のコノエ（大阪府東大阪市、06・6746・1903）は、障がい者雇用に関する優良な中小事業者を厚生労働大臣が認定する「もにす認定」を取得",
+    "url": "https://nihonsanki-shimbun.com/191205object-mmc/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "障害者雇用で働く前に、24職種の仕事を3〜5分で無料体験できる「ためし...",
+    "url": "https://www.dreamnews.jp/press/0000355962",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "コノエ、障がい者雇用を新たな戦略に",
+    "url": "https://nihonsanki-shimbun.com/%E3%80%90innovation%EF%BC%81%E3%80%91%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E3%80%80%E8%88%AA%E7%A9%BA%E3%83%BB%E5%8C%BB%E7%99%82%E5%88%86%E9%87%8E%E3%81%AE%E9%9C%80%E8%A6%81/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "培ったノウハウで企業支援 障がい者雇用に積極的に取り組んでいるネジ商社のコノエ（大阪府東大阪市、06・6746・1903）は、障がい者雇用に関する優良な中小事業者を厚生労働大臣が認定する「もにす認定」を取得",
+    "url": "https://nihonsanki-shimbun.com/%E3%80%90innovation%EF%BC%81%E3%80%91%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E3%80%80%E8%88%AA%E7%A9%BA%E3%83%BB%E5%8C%BB%E7%99%82%E5%88%86%E9%87%8E%E3%81%AE%E9%9C%80%E8%A6%81/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "コノエ、障がい者雇用を新たな戦略に",
+    "url": "https://nihonsanki-shimbun.com/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E8%88%AA%E7%A9%BA%E6%A9%9F%E3%82%84%E8%BB%8A%E5%90%91%E3%81%91%E3%81%A7%E9%9C%80%E8%A6%81%E5%A2%97%E3%80%81%E5%BF%9C%E7%94%A8%E3%81%AE/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "培ったノウハウで企業支援 障がい者雇用に積極的に取り組んでいるネジ商社のコノエ（大阪府東大阪市、06・6746・1903）は、障がい者雇用に関する優良な中小事業者を厚生労働大臣が認定する「もにす認定」を取得",
+    "url": "https://nihonsanki-shimbun.com/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E8%88%AA%E7%A9%BA%E6%A9%9F%E3%82%84%E8%BB%8A%E5%90%91%E3%81%91%E3%81%A7%E9%9C%80%E8%A6%81%E5%A2%97%E3%80%81%E5%BF%9C%E7%94%A8%E3%81%AE/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
   "顧客（金を払う側）": [
+   {
+    "quote": "元GoogleエンジニアがAIチップ技術の企業秘密窃盗で有罪、自社開発目的で2000ページ超を持ち出し",
+    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "メーカーの異なる3Dプリンター8台を1画面で見守る表示器「Open Deck」",
+    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "当社が取り組む産学連携やアクセラレータープログラムなど、当社グループの「共創への取り組み」を紹介するコーナーを設け、当社コア技術や共創先企業などをご紹介いたします",
+    "url": "https://www.jx-nmm.com/exhibition/index.html",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "新たな試みとして当社グループの「共創への取り組み」を紹介するコーナーを設け、当社コア技術や共創先企業などをご紹介致します",
+    "url": "https://www.jx-nmm.com/exhibition/index.html",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "「amie AIチャットボット」導入事例インタビューを公開",
+    "url": "https://www.atpress.ne.jp/news/9272990",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください",
     "url": "https://www.nikkei.com/article/DGXLZO10276370U6A201C1TJM000/",
@@ -1931,27 +2209,1107 @@
     "url": "https://www.dreamnews.jp/press/0000326042",
     "pass": 3,
     "first_seen": "2026-11-04"
+   }
+  ],
+  "政治（法・予算・規制）": [
+   {
+    "quote": "①市場創造に向けた規制改革 ..................................... 42",
+    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "本レポートは、耐熱合金の産業チェーンの発展、市場の現状、主要企業の動向、最新技術、特許、応用分野、そして市場トレンドに関する分析を含んでいます",
+    "quote": "第5章：成長戦略の実現に求められるアクション～企業・政府の役割 ..... 44",
+    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "こうした歴史的転換期において、政府が中長期の国家戦略を明示し、民間が予見",
+    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "には、国家としての大きな方向性を明らかにし、規制、制度、資源制約など民間投",
+    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "し、その実現を政府だけに委ねることはしない",
+    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "第4章で4つの国家資源の課題と対応策、第5章で企業・政府に求められるアクショ",
+    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "本提言は、経営者自らが成長に強くコミットするとともに、政府とも連携して、",
+    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "政府の施策を待つのではなく、",
+    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "加えて、足元の地政学リスクや経済安全保障",
+    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "なお、政府が目標としている成",
+    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "化などによる激しい高温腐食環境と無公害化の規制をと",
+    "url": "https://tetsutohagane.net/articles/search/files/65/7/KJ00002710245.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "予算規模 2014年度:20借円、2015年度 19.798, 2016年度 19億円、 2017年度 20億円 21s e 1558",
+    "url": "https://www8.cao.go.jp/cstp/gaiyo/sip/sipkenkyukaihatu11kadai.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "予算規模 2014年度:22億円、 2015年度 24.21億円、 2016年度 24.1億円、 2017年度 24億円、 2018年度 20借円",
+    "url": "https://www8.cao.go.jp/cstp/gaiyo/sip/sipkenkyukaihatu11kadai.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "予算規模 2014年度 :36.1億円、2015年度 :388億円、2016年度 37.6 億円 、2017年度 04億円、2018年度 34.0億円",
+    "url": "https://www8.cao.go.jp/cstp/gaiyo/sip/sipkenkyukaihatu11kadai.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "予算規模 2014年度 : 33.06億円、2015年度 : 32.7億円、2016年度 : 34.9億円、2017年度 : 36.6億円、 2018年度 : 28.5倍円",
+    "url": "https://www8.cao.go.jp/cstp/gaiyo/sip/sipkenkyukaihatu11kadai.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "予算規模 2014年度 : 61.6億円、 2015年度 : 57億円、2016年度 : 46.6億円、 2017年度 : 46.3億円、 2018年度 : 40.0倍円",
+    "url": "https://www8.cao.go.jp/cstp/gaiyo/sip/sipkenkyukaihatu11kadai.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "中流工程では、溶解・再溶解、インゴットおよびビレットの製造、粉末噴霧、熱処理、ならびに鋳造品、鍛造品、または積層造形によるプリフォームへの成形が行われ、これらは検査および認定試験によって支えられています",
+    "url": "https://newscast.jp/news/9440413",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "培ったノウハウで企業支援 障がい者雇用に積極的に取り組んでいるネジ商社のコノエ（大阪府東大阪市、06・6746・1903）は、障がい者雇用に関する優良な中小事業者を厚生労働大臣が認定する「もにす認定」を取得",
+    "url": "https://nihonsanki-shimbun.com/191205object-mmc/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "JETROの海外展示会出展支援補助金（補助率50%）の活用を検討のこと",
+    "url": "https://globaldeal.io/finder/ja/articles/formnext-2026-exhibition-guide",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "日本の半導体の強みは川上の材料と製造装置にあり、進出のカギは既存のサプライヤー基盤への認定にあります",
+    "url": "https://globaldeal.io/finder/ja/articles/formnext-2026-exhibition-guide",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "of heat-resistant properties have been suppressed. Recently, environmental regulations have become stricter, so heat-resistant",
+    "url": "https://www.daido.co.jp/common/pdf/pages/technology/journal/backno/2019/90_1/03_technicalreview01_takabayashi.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "暗規制強化に対応した動きとして, 燃焼効率の向上に伴",
+    "url": "https://www.daido.co.jp/common/pdf/pages/technology/journal/backno/2019/90_1/03_technicalreview01_takabayashi.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "中流工程では、溶解・再溶解、インゴットおよびビレットの製造、粉末噴霧、熱処理、ならびに鋳造品、鍛造品、または積層造形によるプリフォームへの成形が行われ、これらは検査および認定試験によって支えられています",
+    "url": "https://newscast.jp/smart/news/9440413",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "培ったノウハウで企業支援 障がい者雇用に積極的に取り組んでいるネジ商社のコノエ（大阪府東大阪市、06・6746・1903）は、障がい者雇用に関する優良な中小事業者を厚生労働大臣が認定する「もにす認定」を取得",
+    "url": "https://nihonsanki-shimbun.com/%E3%80%90innovation%EF%BC%81%E3%80%91%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E3%80%80%E8%88%AA%E7%A9%BA%E3%83%BB%E5%8C%BB%E7%99%82%E5%88%86%E9%87%8E%E3%81%AE%E9%9C%80%E8%A6%81/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "全体として、規制や安全基準の厳格化、航空宇宙・防衛分野の受注回復、新エネルギー車およびエネルギー貯蔵分野の拡大、ならびに過酷な作業環境（深海、極寒、高温、高腐食性環境）で使用される機器の増加により、世界のファスナー産業における特殊ファスナーの価値シェアは今後も拡大し続ける見込みである",
+    "url": "https://www.atpress.ne.jp/news/3743444",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "培ったノウハウで企業支援 障がい者雇用に積極的に取り組んでいるネジ商社のコノエ（大阪府東大阪市、06・6746・1903）は、障がい者雇用に関する優良な中小事業者を厚生労働大臣が認定する「もにす認定」を取得",
+    "url": "https://nihonsanki-shimbun.com/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E8%88%AA%E7%A9%BA%E6%A9%9F%E3%82%84%E8%BB%8A%E5%90%91%E3%81%91%E3%81%A7%E9%9C%80%E8%A6%81%E5%A2%97%E3%80%81%E5%BF%9C%E7%94%A8%E3%81%AE/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "DX認定を取得した宮崎AIギルウド、...",
+    "url": "https://www.dreamnews.jp/press/0000326042",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "地政学的リスク、輸出政策、環境規制による生産制限は、調達コストや納期に影響を与えるため、調達先の分散とリサイクル原料の活用が重要です",
+    "url": "https://www.dreamnews.jp/press/0000367015",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "DX認定を取得した宮崎AIギルウド、...",
+    "url": "https://www.dreamnews.jp/press/0000367015",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "弊社自らが経験することで得た”WEBの集客力向上”、”補助金申請支援”をはじめとしたノウハウを惜しまず展開しております",
+    "url": "https://www.imahashi-ss.jp/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "『事業再構築補助金(通常枠)』の採択を受けました(経済産業省)",
+    "url": "https://www.imahashi-ss.jp/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Defense and space propulsion create a strategic revenue pool for Ni-based superalloy producers. Governments are increasing spending on military aircraft, missiles, drones, and space launch systems.",
+    "url": "https://www.fairfieldmarketresearch.com/report/ni-based-superalloys-market",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "use nickel superalloys in turbopumps and combustion chambers, often produced with additive manufacturing. Governments in the",
+    "url": "https://www.fairfieldmarketresearch.com/report/ni-based-superalloys-market",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "fund domestic capacity to reduce reliance on foreign suppliers. Defense ministries, prime contractors, and space companies are the main customers. Long-term government-backed contracts provide stable, high-margin revenue for qualified suppliers.",
+    "url": "https://www.fairfieldmarketresearch.com/report/ni-based-superalloys-market",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "政府機関による軍事費の増加、および材料科学に関する数多くの研究活動が、主に市場成長を牽引しています",
+    "url": "https://newscast.jp/news/7875080",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "機器の耐久性と安全性を確保するための政府規制も、高品質な超合金の採用を促進する上で役割を果たしており、これがもう一つの重要な成長促進要因となっています",
+    "url": "https://newscast.jp/news/7875080",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "予算5万円で始めるフィジカルAI──ソフトウェアエンジニアのためのロボットアーム「SO-ARM101」入門",
+    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "環境規制の強化に対応した低炭素製造プロセスや、スクラップ再資源化による循環型生産体制の整備も企業競争力を左右する重要なテーマとなっている",
+    "url": "https://www.dreamnews.jp/press/0000355962",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "地域別の分析では、北米およびヨーロッパは、政府による技術革新の推進政策や環境・安全への意識向上を背景に、安定した市場拡大を見せています",
     "url": "https://www.dreamnews.jp/press/0000326042",
     "pass": 3,
     "first_seen": "2026-11-04"
    },
    {
-    "quote": "主要な耐熱合金メーカーについて、財務指標、市場での立ち位置、製品戦略、提携・合併などの動向を網羅的に分析しています",
+    "quote": "政府の規制や支援政策、技術革新、消費者の嗜好、そしてサステナビリティ重視の流れが、業界全体の成長ドライバーとして機能しています",
     "url": "https://www.dreamnews.jp/press/0000326042",
     "pass": 3,
     "first_seen": "2026-11-04"
    },
    {
-    "quote": "代表的な企業には以下が含まれます：",
+    "quote": "Government Statistics Portals and Public Data Releases",
+    "url": "https://www.futuremarketinsights.com/reports/superalloys-market",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "航空機エンジン用ニッケル基超合金の世界市場（ 2026年 ... — 航空機エンジン用ニッケル基超合金の世界市場（ 2026年 ... Newscast.jp https://newscast.jp > news",
+    "url": "https://newscast.jp/news/9440413",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "鉄鋼3社と物材機構、超 耐熱合金 など開発へ 基礎研究で連携 — 鉄鋼3社と物材機構、超 耐熱合金 など開発へ 基礎研究で連携 日本経済新聞 https://www.nikkei.com > article",
+    "url": "https://www.nikkei.com/article/DGXLZO10276370U6A201C1TJM000/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Superalloy 718 and Derivatives 2026 - ProgramMaster.org — Superalloy 718 and Derivatives 2026 - ProgramMaster.org programmaster.org https://www.programmaster.org > Up...",
+    "url": "https://www.programmaster.org/PM/PM.nsf/UpcomingSymposia/3937164F8580472985258C2F005919FD?OpenDocument&ParentUNID=25287C85FABFD8CE85258A89004B63C9",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "耐熱合金 - メーカー・企業12社の業務用製品ランキング — 耐熱合金 - メーカー・企業12社の業務用製品ランキング 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 耐熱合金",
+    "url": "https://mono.ipros.com/cg2/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "耐熱合金 - メーカー・企業 12 社の業務用製品ランキング — 耐熱合金 - メーカー・企業 12 社の業務用製品ランキング 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 耐熱合金",
+    "url": "https://mono.ipros.com/cg2/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Superalloy 718 & Derivatives 2026 - Thermo-Calc Software — Superalloy 718 & Derivatives 2026 - Thermo-Calc Software Thermo-Calc Software https://thermocalc.com > Events",
+    "url": "https://thermocalc.com/events/superalloy-718-and-derivatives-2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "航空機エンジン用 ニッケル 基超 合金 の世界市場（ 2026年 ... — 航空機エンジン用 ニッケル 基超 合金 の世界市場（ 2026年 ... Newscast.jp https://newscast.jp > smart > news",
+    "url": "https://newscast.jp/smart/news/9440413",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Ni系 耐熱合金 ( タービン 材)加工 1000㎜以上 - 今橋製作所株式会社 — Ni系 耐熱合金 ( タービン 材)加工 1000㎜以上 - 今橋製作所株式会社 株式会社今橋製作所 https://www.imahashi-ss.jp > news > 2019/03/14 > 製品事...",
+    "url": "https://www.imahashi-ss.jp/news/2019/03/14/%E8%A3%BD%E5%93%81%E4%BA%8B%E4%BE%8B%EF%BC%9A%E3%80%8Eni%E7%B3%BB%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E3%82%BF%E3%83%BC%E3%83%93%E3%83%B3%E6%9D%90%E5%8A%A0%E5%B7%A5%E3%80%801000%E3%8E%9C%E4%BB%A5/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "航空機エンジン用ニッケル基超 合金 の世界市場（ 2026年 ... — 航空機エンジン用ニッケル基超 合金 の世界市場（ 2026年 ... Newscast.jp https://newscast.jp > smart > news",
+    "url": "https://newscast.jp/smart/news/9440413",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "高合金取扱材質 （3） 耐熱合金 — 高合金取扱材質 （3） 耐熱合金 同和鍛造株式会社 PDF https://dowa-forging.co.jp > 2020/10 > metal_03",
+    "url": "https://dowa-forging.co.jp/wp-content/uploads/2020/10/metal_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "耐熱合金 市場の徹底調査レポート：CAGR 10.4% - LinkedIn — 耐熱合金 市場の徹底調査レポート：CAGR 10.4% - LinkedIn LinkedIn https://jp.linkedin.com > pulse > 耐熱合金市場の徹底調...",
+    "url": "https://jp.linkedin.com/pulse/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E5%B8%82%E5%A0%B4%E3%81%AE%E5%BE%B9%E5%BA%95%E8%AA%BF%E6%9F%BB%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88cagr-104%E5%B8%82%E5%A0%B4%E8%A6%8F%E6%A8%A1%E3%82%BB%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%B7%E3%82%A7%E3%82%A22026%E5%B9%B42033%E5%B9%B4%E3%81%AE%E5%88%86%E6%9E%90%E3%82%92%E7%B6%B2%E7%BE%85-tulme",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "GRX-810 is going commercial! NASA's superalloy is now co ... — GRX-810 is going commercial! NASA's superalloy is now co ... Facebook https://www.facebook.com > ... > Videos",
+    "url": "https://www.facebook.com/NASAGlenn/videos/nasa-licenses-superalloy-to-benefit-us-economymp4/1543596422891235/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Comprehensive Superalloy Market Analysis: Growing at 14.9 ... — Comprehensive Superalloy Market Analysis: Growing at 14.9 ... LinkedIn https://www.linkedin.com > pulse > c...",
+    "url": "https://www.linkedin.com/pulse/comprehensive-superalloy-market-analysis-growing-149-ny12e",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "耐熱合金 - メーカー・企業11社の業務用製品ランキング — 耐熱合金 - メーカー・企業11社の業務用製品ランキング 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 耐熱合金",
+    "url": "https://mono.ipros.com/cg2/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "洞察力に富む『 耐熱合金 』市場レポート： 2026年 から2033年 ... — 洞察力に富む『 耐熱合金 』市場レポート： 2026年 から2033年 ... LinkedIn https://jp.linkedin.com > pulse > 洞察力に富む耐熱合金...",
+    "url": "https://jp.linkedin.com/pulse/%E6%B4%9E%E5%AF%9F%E5%8A%9B%E3%81%AB%E5%AF%8C%E3%82%80%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E5%B8%82%E5%A0%B4%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%882026%E5%B9%B4%E3%81%8B%E3%82%892033%E5%B9%B4%E3%81%AB%E3%81%8B%E3%81%91%E3%81%A6%E3%81%AE%E7%94%A3%E6%A5%AD%E6%88%90%E9%95%B7%E5%8F%8E%E7%9B%8A%E3%81%8A%E3%82%88%E3%81%B3123%E3%81%AE%E5%8B%95%E5%90%91%E3%82%92%E5%88%86%E6%9E%90-protocol-pulses-ccwme",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Research group has made a defect-resistant superalloy that ... — Research group has made a defect-resistant superalloy that ... Phys.org https://phys.org > news > 2020-12-gr...",
+    "url": "https://phys.org/news/2020-12-group-defect-resistant-superalloy-d-printed.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "SuperAlloy enters semiconductor pilot production in 3Q26 — SuperAlloy enters semiconductor pilot production in 3Q26 digitimes https://www.digitimes.com > news > s...",
+    "url": "https://www.digitimes.com/news/a20261105PD226/superalloy-production-revenue-2026-profit.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "The Superalloy Products Market Report ( 2026 to 2033 ... — The Superalloy Products Market Report ( 2026 to 2033 ... LinkedIn https://www.linkedin.com > pulse > s...",
+    "url": "https://www.linkedin.com/pulse/superalloy-products-market-report-2026-2033-highlights-bnyae",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Superalloys Conferences 2026 /2027/2028 — Superalloys Conferences 2026 /2027/2028 Conference Index https://conferenceindex.org > superall...",
+    "url": "https://conferenceindex.org/conferences/superalloys",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "AIが数週間で3Dプリント向け 耐熱合金 を6種発見 — AIが数週間で3Dプリント向け 耐熱合金 を6種発見 FabScene https://fabscene.com > 新着記事 > ニュース",
+    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "耐熱合金 - メーカー・企業 11 社の業務用製品ランキング — 耐熱合金 - メーカー・企業 11 社の業務用製品ランキング 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 耐熱合金",
+    "url": "https://mono.ipros.com/cg2/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91/",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "Ni系 耐熱合金 (タービン材)加工 1000㎜以上 - 今橋製作所株式会社 — Ni系 耐熱合金 (タービン材)加工 1000㎜以上 - 今橋製作所株式会社 株式会社今橋製作所 https://www.imahashi-ss.jp > news > 2019/03/14 > 製品事...",
+    "url": "https://www.imahashi-ss.jp/news/2019/03/14/%E8%A3%BD%E5%93%81%E4%BA%8B%E4%BE%8B%EF%BC%9A%E3%80%8Eni%E7%B3%BB%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E3%82%BF%E3%83%BC%E3%83%93%E3%83%B3%E6%9D%90%E5%8A%A0%E5%B7%A5%E3%80%801000%E3%8E%9C%E4%BB%A5/",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "耐熱合金 Market Growth Projections for 2026 - 2033 at 11 ... — 耐熱合金 Market Growth Projections for 2026 - 2033 at 11 ... LinkedIn https://jp.linkedin.com > pulse > 耐熱合金-market-growth...",
+    "url": "https://jp.linkedin.com/pulse/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91-market-growth-projections-2026-2033-11-cagr-analysis-zhl1e",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "耐熱合金 の世界市場2025年、グローバル市場規模（鉄系超合金 — 耐熱合金 の世界市場2025年、グローバル市場規模（鉄系超合金 ドリームニュース https://www.dreamnews.jp > press",
     "url": "https://www.dreamnews.jp/press/0000326042",
     "pass": 3,
     "first_seen": "2026-11-04"
    },
    {
-    "quote": "これらの企業は、航空機用タービン、ジェットエンジン、原子炉、発電所、ガスタービン、石油精製設備、自動車排気系部品など、高温用途向けに幅広い製品を展開しています",
+    "quote": "Superalloy718- 2026 : Home — Superalloy718- 2026 : Home The Minerals, Metals & Materials Society (TMS) https://www.tms.org > Superalloy718...",
+    "url": "https://www.tms.org/Superalloy718-2026",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "11th International Symposium on Superalloy 718 and ... — 11th International Symposium on Superalloy 718 and ... programmaster.org https://www.programmaster.org > Ho...",
+    "url": "https://www.programmaster.org/PM/PM.nsf/Home?OpenForm&ParentUNID=22e30dad42f7c1f085258c2f0057e058",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "Top 10 Superalloys Market Companies 2026 Size & Growth — Top 10 Superalloys Market Companies 2026 Size & Growth Intellectual Market Insights Research https://www.intellectualmarketinsights.com > ...",
+    "url": "https://www.intellectualmarketinsights.com/blogs/superalloys-market",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "Ni-based Superalloys Market Forecast 2026 –2033 — Ni-based Superalloys Market Forecast 2026 –2033 Fairfield Market Research https://www.fairfieldmarketresearch.com > ...",
+    "url": "https://www.fairfieldmarketresearch.com/report/ni-based-superalloys-market",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   }
+  ],
+  "顧客の競合（奪いに来る側）": [
+   {
+    "quote": "※競合他社 / 同業者の方からのお申込みなど、当社の判断により、お断りする場合があります",
+    "url": "https://tungaloy.com/jp/online-seminar/tech/difficult-cut-materials/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "競合製品に対するタンガロイの代替品のご提案",
+    "url": "https://tungaloy.com/jp/online-seminar/tech/difficult-cut-materials/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "「競合カッタに対するタンガロイの代替品を探す",
+    "url": "https://tungaloy.com/jp/online-seminar/tech/difficult-cut-materials/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Meta、5G対応のAIデバイス「Muse Charm」を米国で発売",
+    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "広州ショーで占う27年の中国 ｢速成車｣の根絶宣言相次ぐ",
+    "url": "https://www.nikkei.com/article/DGXLZO10276370U6A201C1TJM000/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "米国、中国、欧州、インド、ASEAN、グローバルサウスとの関係は、競争・依",
+    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "重要なのは、単に世界シェアが高いことではない",
+    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "こうした素材・部材について、個別製品の高シェア",
+    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "素にならない協調データは国内連携することで、日本企業のシェア拡大が効率的",
+    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "そのうえで、米国のIn-Q-Telのように、政府の技術ニーズと目利きを背景に、",
+    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "現状、研究・産業用に使える計算基盤は米国など",
+    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "GAFAM（米国の大手 IT企業 5社）が約 15年で企業価値を数百兆円規模",
+    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "このフライホイールが回り始めると、競合は追いつけない",
+    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "44.9％が現預金であり、米国（10.7％）やユーロ圏（31.1％）を大きく上回る12",
+    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "（2016〜2022年平均）は、日本2.3％、米国8.5％、英国8.7％、韓国3.9％（日本プライ",
+    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "アジアでは中国と日本が精製・加工および電子材料需要の重要拠点となっている",
+    "url": "https://www.atpress.ne.jp/news/9272990",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "北米は半導体、航空宇宙、医療、研究機器向け需要が厚く、欧州は特殊耐火金属や航空宇宙材料に強みを持つ",
+    "url": "https://www.atpress.ne.jp/news/9272990",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "本記事は、QY Research発行のレポート「タンタル ニオブ金属―グローバル市場シェアとランキング、全体の売上と需要予測、2026～2032」に基づき、市場動向および競合分析の概要を解説します",
+    "url": "https://www.atpress.ne.jp/news/9272990",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "米国の電力用変圧器：市場シェア分析、業界動向と統計、成長予測（2026年～2031年）",
+    "url": "https://www.atpress.ne.jp/news/9272990",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "固定資産管理ソフトウェア：市場シェア分析、業界動向と統計、成長予測（2026年～2031年）",
+    "url": "https://www.atpress.ne.jp/news/9272990",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "蒸気ボイラーシステム：市場シェア分析、業界動向と統計、成長予測（2026～2031年）",
+    "url": "https://www.atpress.ne.jp/news/9272990",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "アジア太平洋の機能性キノコ：市場シェア分析、業界動向と統計、成長予測（2026年～2031年）",
+    "url": "https://www.atpress.ne.jp/news/9272990",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "きるだけ少ない鋼種の開発, 安価な合金元素の適要であ",
+    "url": "https://tetsutohagane.net/articles/search/files/65/7/KJ00002710245.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "つて, 耐酸化性 成形性 溶接性に優れた安価な材料",
+    "url": "https://tetsutohagane.net/articles/search/files/65/7/KJ00002710245.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "を創出 、世界シェアを拡大",
+    "url": "https://www8.cao.go.jp/cstp/gaiyo/sip/sipkenkyukaihatu11kadai.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "服に話しかけて家電を操作、中国の大学が声で動くスマート布を開発",
+    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "航空機用ニッケル基超合金の米国市場は、2025年のUS$百万から2032年までにUS$百万へと拡大し、2026年から2032年までのCAGRは%になると推定されています",
+    "url": "https://newscast.jp/news/9440413",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "航空機用ニッケル基超合金の中国市場は、2025年のUS$百万から2032年にはUS$百万へと拡大し、2026年から2032年までのCAGRは%になると推定されています",
+    "url": "https://newscast.jp/news/9440413",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "航空エンジン用ニッケル基超合金の欧州市場は、2025年のX百万米ドルから2032年にはX百万米ドルへと拡大し、2026年から2032年までのCAGRは%になると推定されています",
+    "url": "https://newscast.jp/news/9440413",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "売上高ベースでは、2025年に世界トップ2社が市場シェアの約％を占めました",
+    "url": "https://newscast.jp/news/9440413",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "本インサイトレポートは、世界の航空機用ニッケル基超合金の市場動向を包括的に分析し、製品セグメンテーション、企業動向、収益、市場シェア、最新の開発動向、およびM&A活動に関連する主要なトレンドを明らかにします",
+    "url": "https://newscast.jp/news/9440413",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "本レポートでは、製品タイプ、用途、主要メーカー、主要地域および国別に、航空機用ニッケル基超合金市場の包括的な概要、市場シェア、成長機会を提示します",
+    "url": "https://newscast.jp/news/9440413",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "さらに、市場はタイプ（鍛造超合金、鋳造超合金、その他）、材料（Ni–Cr–Fe基、Ni–Mo–Fe基、その他）、および用途（民生用、軍事用）にセグメント化され、それぞれのセグメントにおける2021年から2026年までの売上高、市場シェア、収益、および販売価格の詳細な分析が提供されています",
+    "url": "https://newscast.jp/news/9440413",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "具体的には、2021年から2026年までの企業ごとの年間売上高、売上高市場シェア、年間収益、収益市場シェア、および販売価格が比較されます",
+    "url": "https://newscast.jp/news/9440413",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "さらに、中国、日本、韓国、東南アジア、インド、オーストラリア、中国台湾といった主要国・地域ごとの市場状況が個別に扱われています",
+    "url": "https://newscast.jp/news/9440413",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "中国、ソフトバンクGが約8500億円で進めるABBロボット事業買収の中国分を禁止",
+    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "山善は、竹中工務店（大阪市中央区）が主体となって9月17日にUR森之宮第2団地（大阪市城東区）で実施した「シェアマイクロモビリティ自律・遠隔牽引実証実験」に、スズキ、ストリーモ（東京都墨田区）、アダワープジャパン（東京都 […]",
+    "url": "https://nihonsanki-shimbun.com/191205object-mmc/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "欧州の航空宇宙・医療・自動車産業からのAM部品調達が本格的な量産フェーズに入っており、日本のサプライヤーには材料・工具・計測の供給機会がある",
+    "url": "https://globaldeal.io/finder/ja/articles/formnext-2026-exhibition-guide",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "formnextを「大型3Dプリンターが並ぶ展示会」だと思っている日本企業の担当者は、この展示会を通して欧州AM調達市場への参入機会を見落としている",
+    "url": "https://globaldeal.io/finder/ja/articles/formnext-2026-exhibition-guide",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Key point: formnextに来場する欧州の調達担当者は主に「AM装置を動かすために必要なもの——材料、工具、後処理装置、品質管理システム——を調達する人々」だ",
+    "url": "https://globaldeal.io/finder/ja/articles/formnext-2026-exhibition-guide",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "完成AMシステムのバイヤーではなく、AMシステムの運用インフラを調達する欧州の製造企業が多く来場する",
+    "url": "https://globaldeal.io/finder/ja/articles/formnext-2026-exhibition-guide",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "欧州のAM材料市場では、耐熱合金（Inconel、Ti-6Al-4V）・工具鋼（H13、M2）・ステンレス（316L）の粉末需要が継続している",
+    "url": "https://globaldeal.io/finder/ja/articles/formnext-2026-exhibition-guide",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "欧州AM材料市場への参入において、これらの企業が持つ「冶金技術の深さと品質管理の厳格さ」は中国・韓国系の競合に対して明確な差別化軸だ",
+    "url": "https://globaldeal.io/finder/ja/articles/formnext-2026-exhibition-guide",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "京セラ（ファインセラミクス）、日本ガイシ（アルミナ・窒化ケイ素製品）、クアーズテック（高純度アルミナ）は欧州のAM向けセラミクス部品市場で評価される可能性がある",
+    "url": "https://globaldeal.io/finder/ja/articles/formnext-2026-exhibition-guide",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "注意点：セラミクスAMの量産化はまだ初期段階であり、現時点では「大量受注」よりも「共同開発パートナー探し」として欧州OEMに接触する方が現実的だ",
+    "url": "https://globaldeal.io/finder/ja/articles/formnext-2026-exhibition-guide",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "AMで製造した部品の内部欠陥を非破壊で検査するCT（コンピューター断層撮影）装置の需要が欧州の航空宇宙・自動車向けAM採用に伴い急増している",
+    "url": "https://globaldeal.io/finder/ja/articles/formnext-2026-exhibition-guide",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "日本の計測機器メーカー（島津製作所、東芝IT・コントロールシステム等）は産業用X線CT装置で世界的な実績を持ち、欧州のAMユーザーへの販路開拓余地がある",
+    "url": "https://globaldeal.io/finder/ja/articles/formnext-2026-exhibition-guide",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "山善は、竹中工務店（大阪市中央区）が主体となって9月17日にUR森之宮第2団地（大阪市城東区）で実施した「シェアマイクロモビリティ自律・遠隔牽引実証実験」に、スズキ、ストリーモ（東京都墨田区）、アダワープジャパン（東京都 […]",
+    "url": "https://nihonsanki-shimbun.com/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E8%88%AA%E7%A9%BA%E6%A9%9F%E3%82%84%E8%BB%8A%E5%90%91%E3%81%91%E3%81%A7%E9%9C%80%E8%A6%81%E5%A2%97%E3%80%81%E5%BF%9C%E7%94%A8%E3%81%AE/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "D-3 や NTK S-4 \" といった米国 AISI 規格の 200 番系に",
+    "url": "https://www.daido.co.jp/common/pdf/pages/technology/journal/backno/2019/90_1/03_technicalreview01_takabayashi.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "航空機用ニッケル基超合金の米国市場は、2025年のUS$百万から2032年までにUS$百万へと拡大し、2026年から2032年までのCAGRは%になると推定されています",
+    "url": "https://newscast.jp/smart/news/9440413",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "航空機用ニッケル基超合金の中国市場は、2025年のUS$百万から2032年にはUS$百万へと拡大し、2026年から2032年までのCAGRは%になると推定されています",
+    "url": "https://newscast.jp/smart/news/9440413",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "航空エンジン用ニッケル基超合金の欧州市場は、2025年のX百万米ドルから2032年にはX百万米ドルへと拡大し、2026年から2032年までのCAGRは%になると推定されています",
+    "url": "https://newscast.jp/smart/news/9440413",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "売上高ベースでは、2025年に世界トップ2社が市場シェアの約％を占めました",
+    "url": "https://newscast.jp/smart/news/9440413",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "本インサイトレポートは、世界の航空機用ニッケル基超合金の市場動向を包括的に分析し、製品セグメンテーション、企業動向、収益、市場シェア、最新の開発動向、およびM&A活動に関連する主要なトレンドを明らかにします",
+    "url": "https://newscast.jp/smart/news/9440413",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "本レポートでは、製品タイプ、用途、主要メーカー、主要地域および国別に、航空機用ニッケル基超合金市場の包括的な概要、市場シェア、成長機会を提示します",
+    "url": "https://newscast.jp/smart/news/9440413",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "さらに、市場はタイプ（鍛造超合金、鋳造超合金、その他）、材料（Ni–Cr–Fe基、Ni–Mo–Fe基、その他）、および用途（民生用、軍事用）にセグメント化され、それぞれのセグメントにおける2021年から2026年までの売上高、市場シェア、収益、および販売価格の詳細な分析が提供されています",
+    "url": "https://newscast.jp/smart/news/9440413",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "具体的には、2021年から2026年までの企業ごとの年間売上高、売上高市場シェア、年間収益、収益市場シェア、および販売価格が比較されます",
+    "url": "https://newscast.jp/smart/news/9440413",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "さらに、中国、日本、韓国、東南アジア、インド、オーストラリア、中国台湾といった主要国・地域ごとの市場状況が個別に扱われています",
+    "url": "https://newscast.jp/smart/news/9440413",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "AIデータセンター向け液冷市場規模、シェア、動向、2032年までの世界予...",
+    "url": "https://www.dreamnews.jp/press/0000355962",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "東陽（愛知県刈谷市、羽賀威一郎社長、0566・23・1040）は、インド・グルグラムに現地法人「PTS Precision Tools Service India Private Limited」を設立し、9月から稼働を […]",
+    "url": "https://nihonsanki-shimbun.com/%E3%80%90innovation%EF%BC%81%E3%80%91%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E3%80%80%E8%88%AA%E7%A9%BA%E3%83%BB%E5%8C%BB%E7%99%82%E5%88%86%E9%87%8E%E3%81%AE%E9%9C%80%E8%A6%81/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "世界市場の観点から見ると、航空宇宙およびハイエンド機器の産業クラスターを有する北米と欧州が、ハイエンド特殊ファスナー市場を支配している",
+    "url": "https://www.atpress.ne.jp/news/3743444",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "アジア太平洋地域（特に中国、日本、韓国）では、自動車、新エネルギー車、建設機械向けの特殊ファスナーが最も急速に成長し、成長の主な原動力となっている",
+    "url": "https://www.atpress.ne.jp/news/3743444",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "全体として、規制や安全基準の厳格化、航空宇宙・防衛分野の受注回復、新エネルギー車およびエネルギー貯蔵分野の拡大、ならびに過酷な作業環境（深海、極寒、高温、高腐食性環境）で使用される機器の増加により、世界のファスナー産業における特殊ファスナーの価値シェアは今後も拡大し続ける見込みである",
+    "url": "https://www.atpress.ne.jp/news/3743444",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "要約すると、認証のハードル、高い信頼性要件、および最終用途における構造の高度化を特徴とする特殊ファスナーは、世界のファスナー産業チェーンにおける価値シェアを引き続き拡大していくでしょう",
+    "url": "https://www.atpress.ne.jp/news/3743444",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "本インサイトレポートは、世界の特殊ファスナー市場の全体像を包括的に分析し、製品セグメンテーション、企業構成、収益、市場シェア、最新動向、M&A活動に関連する主要なトレンドを明らかにします",
+    "url": "https://www.atpress.ne.jp/news/3743444",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "本レポートでは、製品タイプ、用途、主要メーカー、主要地域および国別に、特殊ファスナー市場の包括的な概要、市場シェア、成長機会を提示しています",
+    "url": "https://www.atpress.ne.jp/news/3743444",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "また、合金鋼、高品位ステンレス鋼、ニッケル基超合金、チタン合金、エンジニアリングプラスチック/複合材料などのタイプ別の特殊ファスナーセグメント、およびタイプ別の売上、収益、販売価格とその市場シェア（2021-2026年）の分析が含まれます",
+    "url": "https://www.atpress.ne.jp/news/3743444",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "構造形式別では、ボルト/ねじ、ナット、リベット、ワッシャー/止め輪、ねじ込みインサート/スタッド、ピンタイプ別の特殊ファスナーセグメント、およびその売上、収益、販売価格とその市場シェア（2021-2026年）の分析が含まれます",
+    "url": "https://www.atpress.ne.jp/news/3743444",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "製造プロセス別では、冷間圧造/冷間成形、熱間圧造/ダイ鍛造、精密機械加工、積層造形別の特殊ファスナーセグメント、およびその売上、収益、販売価格とその市場シェア（2021-2026年）の分析が示されています",
+    "url": "https://www.atpress.ne.jp/news/3743444",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "さらに、航空宇宙、自動車および鉄道輸送、石油およびガス、建設機械、エレクトロニクスおよび電気、その他の用途別の特殊ファスナーセグメント、およびその売上、収益、販売価格とその市場シェア（2021-2026年）の分析も提供されます",
+    "url": "https://www.atpress.ne.jp/news/3743444",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "米国や英国など５カ国のメーカー７社（日本はＩＨＩ、川崎重工業、三菱重工業の３社）で共同開発した中型旅客機のターボファンエンジンＶ２５００の生産は、エアバス３２０やボーイングＭＤ９０に搭載され、これまでに６０００機にのぼる",
+    "url": "https://nihonsanki-shimbun.com/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E8%88%AA%E7%A9%BA%E6%A9%9F%E3%82%84%E8%BB%8A%E5%90%91%E3%81%91%E3%81%A7%E9%9C%80%E8%A6%81%E5%A2%97%E3%80%81%E5%BF%9C%E7%94%A8%E3%81%AE/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "東陽（愛知県刈谷市、羽賀威一郎社長、0566・23・1040）は、インド・グルグラムに現地法人「PTS Precision Tools Service India Private Limited」を設立し、9月から稼働を […]",
+    "url": "https://nihonsanki-shimbun.com/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E8%88%AA%E7%A9%BA%E6%A9%9F%E3%82%84%E8%BB%8A%E5%90%91%E3%81%91%E3%81%A7%E9%9C%80%E8%A6%81%E5%A2%97%E3%80%81%E5%BF%9C%E7%94%A8%E3%81%AE/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ニオブC-103は、その優れた耐熱性能からエンジンノズルや燃焼室に広く使用されており、例えば米国では、SLM（選別積層造形）法で製造されたC-103合金製エンジンノズルの適用に成功しています",
+    "url": "https://www.atpress.ne.jp/news/4875929",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "本インサイトレポートは、世界のニオブC-103市場の包括的な分析を提供し、製品セグメンテーション、企業動向、収益、市場シェア、最新の開発動向、M&A活動に関連する主要なトレンドを明らかにします",
+    "url": "https://www.atpress.ne.jp/news/4875929",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "本レポートでは、製品タイプ、用途、主要メーカー、主要地域および国別に、ニオブC-103市場の包括的な概要、市場シェア、成長機会を提示します",
+    "url": "https://www.atpress.ne.jp/news/4875929",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "米国市場規模（2021-2026年）",
+    "url": "https://www.atpress.ne.jp/news/4875929",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "中国市場規模（2021-2026年）",
+    "url": "https://www.atpress.ne.jp/news/4875929",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "韓国市場規模（2021-2026年）",
+    "url": "https://www.atpress.ne.jp/news/4875929",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "インド市場規模（2021-2026年）",
+    "url": "https://www.atpress.ne.jp/news/4875929",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "また、化学組成（Nb-10Hf-1Ti合金、Nb-Hf-Ti耐熱合金、その他）、性能カテゴリ（高温耐性合金、高強度延性合金）、製造プロセス（真空アーク溶解（VAR）合金、積層造形（SLM）合金）、およびアプリケーション（航空宇宙・防衛、医療、半導体、エネルギー、その他）ごとのニオブ C-103の販売量、収益、市場シェア、販売価格（2021年から2026年まで）に関する詳細な分析が示されています",
+    "url": "https://www.atpress.ne.jp/news/4875929",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "これには、2021年から2026年までの企業別のニオブ C-103年間販売量と市場シェア、年間収益と市場シェア、および企業別の販売価格が含まれます",
+    "url": "https://www.atpress.ne.jp/news/4875929",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "米国、カナダ、メキシコ、ブラジルといった主要国の市場動向が個別に扱われています",
+    "url": "https://www.atpress.ne.jp/news/4875929",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2026年9月、耐火物大手RHI Magnesitaは、インドと米国の鉄鋼需要が市場を支える一方、地域によって需要動向に差があるとの見方を示しました",
+    "url": "https://www.dreamnews.jp/press/0000367015",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "同年8月には、RHI MagnesitaとインドのKhemka Refractoriesが、使用済み耐火物の再資源化を目的とする合弁事業「MINPRO」を始動しました",
+    "url": "https://www.dreamnews.jp/press/0000367015",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "今後の耐火物市場では、市場規模や主要企業のシェアに加え、製品タイプ別、原材料別、用途別、地域別の需要構造を把握することが重要です",
+    "url": "https://www.dreamnews.jp/press/0000367015",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "本記事は、YHResearchが発行したレポート「グローバル耐火物のトップ会社の市場シェアおよびランキング 2026」を紹介しています",
+    "url": "https://www.dreamnews.jp/press/0000367015",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": ", and Chinese producers compete in specific products. Engine makers also produce some materials and parts in-house.",
+    "url": "https://www.fairfieldmarketresearch.com/report/ni-based-superalloys-market",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Get a free sample of the report and explore tailored market intelligence designed around your business goals, target regions, competitors, and industry requirements.",
+    "url": "https://www.fairfieldmarketresearch.com/report/ni-based-superalloys-market",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Which region holds the largest Ni-based superalloys market share?",
+    "url": "https://www.fairfieldmarketresearch.com/report/ni-based-superalloys-market",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "また、当レポートは、関東地方、関西/近畿地方、中部地方、九州・沖縄地方、東北地方、中国地方、北海道地方、四国地方を含む主要な地域市場すべてについて、包括的な分析を提供しています",
+    "url": "https://newscast.jp/news/7875080",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "市場構造、主要企業のポジショニング、主要な成功戦略、競合ダッシュボード、企業評価象限などの競争分析がレポートに含まれています",
+    "url": "https://newscast.jp/news/7875080",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "第4章には日本の超合金市場の概要、市場動向、業界トレンド、競合情報といった導入に関する内容が記載されています",
+    "url": "https://newscast.jp/news/7875080",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "第8章には関東、関西/近畿、中部/中京、九州・沖縄、東北、中国、北海道、四国といった地域別の日本の超合金市場の内訳が、それぞれの概要、過去および現在の市場トレンド、基材別内訳、用途別内訳、主要プレイヤー、市場予測と共に記載されています",
+    "url": "https://newscast.jp/news/7875080",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "第9章には競合状況の概要、市場構造、市場プレイヤーの位置付け、上位の勝ち筋戦略、競合ダッシュボード、企業評価象限といった日本の超合金市場の競合状況に関する内容が記載されています",
+    "url": "https://newscast.jp/news/7875080",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "QYResearch調査チームの最新レポート「ニッケル合金―グローバル市場シェアとランキング、全体の売上と需要予測、2026～2032」によると、ニッケル合金の世界市場は、2025年に10660百万米ドルと推定され、2026年には11240百万米ドルに達すると予測されています",
+    "url": "https://www.dreamnews.jp/press/0000355962",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "ニッケル合金市場では、航空宇宙・エネルギー産業が集積する北米および欧州が高付加価値製品市場を牽引する一方、中国、日本、韓国を中心としたアジア地域では半導体、新エネルギー、自動車産業向け需要が急拡大している",
+    "url": "https://www.dreamnews.jp/press/0000355962",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "本記事は、QY Research発行のレポート「ニッケル合金―グローバル市場シェアとランキング、全体の売上と需要予測、2026～2032」に基づき、市場動向および競合分析の概要を解説します",
+    "url": "https://www.dreamnews.jp/press/0000355962",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "さらに、米国、韓国、ドイツ、スイス、ポルトガル、中国、インド、インドネシア、ベトナムをはじめとする世界10カ国に調査ネットワークを構築し、現地視点を活かしたグローバル市場調査レポートを展開しています",
+    "url": "https://www.dreamnews.jp/press/0000355962",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "特金グループは、徹底した品質管理のもと、欧州 RoHS指令に適合した製品を供給いたします",
+    "url": "https://mono.ipros.com/cg2/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91/",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "■超硬刃具と比較し安価なセラミック刃具で低コスト加工を実現",
+    "url": "https://mono.ipros.com/cg2/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91/",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "1986年 東京工業大学にて工学博士を取得；1986年～1989年 米国オークリッジ国立研究所；1989年～1993年 科学技術庁 金属材料技術研究所 研究員；1993年4月 東京工業大学 助教授に着任；2011年～ 同大学 教授；2023年3月 定年；同年4月～ 同大学（現 東京科学大学）および大阪大学 特任教授；専門：金属組織学、金属強度学",
+    "url": "https://jimm.jp/event/online/ondemand/026.html",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "QY Research株式会社は「二元 Ti-Al 合金―グローバル市場シェアとランキング、全体の売上と需要予測、2026～2032」の調査レポートを発表しました",
+    "url": "https://newscast.jp/smart/news/2494475",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "本レポートでは、二元 Ti-Al 合金の世界市場における売上高、販売数量、価格動向、市場シェア、主要企業ランキングを包括的に整理しています",
+    "url": "https://newscast.jp/smart/news/2494475",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "各社の販売数量、売上高、市場シェアなどを整理し、業界動向を把握するための主要指標を提示しています",
+    "url": "https://newscast.jp/smart/news/2494475",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "◆ 地域別分析対象：北米、欧州、アジア太平洋、ラテンアメリカ、中東・アフリカ",
+    "url": "https://newscast.jp/smart/news/2494475",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "第2章：二元 Ti-Al 合金主要メーカーの競争状況および市場シェア分析（2021～2026）",
+    "url": "https://newscast.jp/smart/news/2494475",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "第3章：製品タイプ別二元 Ti-Al 合金市場規模・価格・シェア分析（2021～2032）",
+    "url": "https://newscast.jp/smart/news/2494475",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "第4章：用途別二元 Ti-Al 合金市場規模・価格・シェア分析（2021～2032）",
+    "url": "https://newscast.jp/smart/news/2494475",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "二元 Ti-Al 合金市場における主要メーカーの売上高、市場シェア、価格動向、競争ポジションを分析します",
+    "url": "https://newscast.jp/smart/news/2494475",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "米国、日本、韓国、中国、ドイツ、インド、スイス、ポルトガルの8カ国に拠点を持ち、世界160ヵ国以上、65,000社以上の企業に産業情報サービスを提供してきました",
+    "url": "https://newscast.jp/smart/news/2494475",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "当社が提供する競合分析、業界分析、市場規模分析、カスタマイズ調査などのサービスは、近年ますます多くの日本企業から高い評価をいただいています",
+    "url": "https://newscast.jp/smart/news/2494475",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "一方で、アジア太平洋地域、特に中国は、堅調な国内需要、政策支援、そして製造基盤の強化を背景に、世界市場の成長を牽引しています",
+    "url": "https://www.dreamnews.jp/press/0000326042",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "本レポートでは、耐熱合金市場の全体的な規模（販売量：千トン単位）、売上高、種類別・用途別の市場シェアに関するデータを収集・分析しています",
+    "url": "https://www.dreamnews.jp/press/0000326042",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "特に、中国、インド、日本、ドイツ、アメリカなどが注目される市場となっています",
     "url": "https://www.dreamnews.jp/press/0000326042",
     "pass": 3,
     "first_seen": "2026-11-04"
@@ -1961,9 +3319,153 @@
     "url": "https://www.dreamnews.jp/press/0000326042",
     "pass": 3,
     "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "● アジア太平洋：中国、日本、韓国、インド、東南アジア、オーストラリア",
+    "url": "https://www.dreamnews.jp/press/0000326042",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "（以下、すべての企業について共通構成：企業情報、主力事業、耐熱合金製品とサービス、販売数量・平均価格・収益・粗利率・市場シェア（2019～2024）、最新動向）",
+    "url": "https://www.dreamnews.jp/press/0000326042",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "3.メーカー別競合環境",
+    "url": "https://www.dreamnews.jp/press/0000326042",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "3.4市場シェア分析（2023年）",
+    "url": "https://www.dreamnews.jp/press/0000326042",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "3.4.1メーカー別出荷額と市場シェア",
+    "url": "https://www.dreamnews.jp/press/0000326042",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "3.4.2上位3社の市場シェア",
+    "url": "https://www.dreamnews.jp/press/0000326042",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "Low-cost easy-to-deform Ni-based superalloys for extreme environments and high-end manufacturing",
+    "url": "https://materialsfutures.org/news/12182",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "Market Share Analysis, 2025",
+    "url": "https://www.futuremarketinsights.com/reports/superalloys-market",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "Market Share Analysis of Top Players",
+    "url": "https://www.futuremarketinsights.com/reports/superalloys-market",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "Given the high cost and volatility of key alloying metals such as nickel, cobalt, and chromium, the degree of vertical integration from melting through finished component manufacturing has become an important competitive factor, helping large integrated players such as Precision Castparts Corp. manage cost exposure more effectively than smaller, less-integrated competitors.",
+    "url": "https://www.intellectualmarketinsights.com/blogs/superalloys-market",
+    "pass": 3,
+    "first_seen": "2026-11-04"
    }
   ],
   "技術（新しい技術・実証）": [
+   {
+    "quote": "ロボットが滑っても転ばない、ディズニーが「足の感覚」を学習させる技術を開発",
+    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ポケモンGOの位置データ300億枚がデリバリーロボットのGPS代替インフラに、Niantic SpatialがCoco Roboticsと提携",
+    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "日本のAIデータセンター向け半導体市場：AIインフラブーム、GPUの拡大、...",
+    "url": "https://www.dreamnews.jp/press/0000355962",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Aichi Sky Exp（愛知県国際展示場）",
+    "url": "https://www.jx-nmm.com/exhibition/index.html",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ロボット義手用およびカテーテル向け高屈曲性圧延銅箔（HA,HA-V2）",
+    "url": "https://www.jx-nmm.com/exhibition/index.html",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "3Dプリンタ用表面処理銅粉",
+    "url": "https://www.jx-nmm.com/exhibition/index.html",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "次世代3Dプリンタ展",
+    "url": "https://www.jx-nmm.com/exhibition/index.html",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "関西ロボットワールド2025",
+    "url": "https://www.jx-nmm.com/exhibition/index.html",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "The Electronic Components and Technology Conference (ECTC) 2025",
+    "url": "https://www.jx-nmm.com/exhibition/index.html",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "3Dプリンター用表面処理銅粉",
+    "url": "https://www.jx-nmm.com/exhibition/index.html",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Trade Fair Center Messe München",
+    "url": "https://www.jx-nmm.com/exhibition/index.html",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "プリンテッドエレクトロニクス微細配線用銅インク、人工光合成用光触媒、水素液化機向け磁気冷凍用磁性球といった開発品もあわせて展示いたします",
+    "url": "https://www.jx-nmm.com/exhibition/index.html",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "3D電磁波シールド材料、3Dプリンター金属粉、高機能銅合金箔をはじめ、化合物半導体や二次電池用ニオブ化合物など、様々な金属・セラミックス材料を出展いたします",
+    "url": "https://www.jx-nmm.com/exhibition/index.html",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "「amie AIチャットボット」導入事例インタビューを公開",
+    "url": "https://www.atpress.ne.jp/news/9272990",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "Gabbyは、転削、穴あけ、旋削、溝入れおよび関連する切削加工用途について、一般的なガイダンスと製品のご提案を行うAIアシスタントです",
     "url": "https://tungaloy.com/jp/online-seminar/tech/difficult-cut-materials/",
@@ -3079,502 +4581,6 @@
     "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
     "pass": 3,
     "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "近年はγ'析出強化技術や単結晶・一方向凝固技術、高純度溶解技術の進歩により、800℃を超える高温環境でも長期間使用できる製品開発が進み、積層造形（3Dプリンティング）との組み合わせによる高付加価値部材の実用化も加速している",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "ニッケル合金は航空宇宙、エネルギー、化学プラント、新エネルギー、自動車など幅広い産業で不可欠な基幹材料であり、近年はAIサーバー向け設備や水素関連インフラへの採用も進んでいる",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "航空機需要の回復に伴い、次世代エンジンや保守・交換部品向けの耐熱合金需要が増加している",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "特に積層造形技術を活用した複雑形状部品の製造は、材料歩留まりの改善と製造期間短縮を実現する技術として注目されている",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "主要メーカーにはVDM Metals、Special Metals Corporation、ArcelorMittal、Carpenter Technology、Aperam（Imphy Alloys）、ATI、Proterial Metals、Nippon Yakin、Sumitomo、Haynes Internationalなどが挙げられ、高性能耐熱合金や特殊用途材料の開発競争が続いている",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "今後は航空宇宙・水素エネルギー・半導体製造装置向け高機能材料が市場成長を牽引するとともに、積層造形対応材料や高リサイクル性合金への研究開発が、新たな競争優位性を生み出す重要な要素になると考えられる",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "E-mail：japan@qyresearch.com",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "GMKtec、Ryzen AI Max+ PRO 495搭載ミニワークステーション「EVO-X5 Pro...",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "大同特殊鋼が開発した『DSA3015』は、析出硬化型オーステナイト系の",
-    "url": "https://mono.ipros.com/cg2/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91/",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "東北大学、日本発条、 SII 、エイワが共同で耐熱バネ用材料として開発した合金です！",
-    "url": "https://mono.ipros.com/cg2/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91/",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "当社は、従来からの超硬刃具に加え、セラミック刃具による自社開発の",
-    "url": "https://mono.ipros.com/cg2/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91/",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "■5軸加工機と自社開発の小径工具で高精度に加工",
-    "url": "https://mono.ipros.com/cg2/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91/",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "耐熱材料は、その耐熱性向上・長寿命化に向けた長年の研究開発により、火力発電タービン・航空機エンジン等の熱機関や化学石油プラント等の反応装置の効率向上にこれまで貢献してきました",
-    "url": "https://jimm.jp/event/online/ondemand/026.html",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "E-mail: meeting@jimm.jp",
-    "url": "https://jimm.jp/event/online/ondemand/026.html",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   }
-  ],
-  "検索結果の抜粋": [
-   {
-    "quote": "鉄鋼3社と物材機構、超 耐熱合金 など開発へ 基礎研究で連携 — 鉄鋼3社と物材機構、超 耐熱合金 など開発へ 基礎研究で連携 日本経済新聞 https://www.nikkei.com > article",
-    "url": "https://www.nikkei.com/article/DGXLZO10276370U6A201C1TJM000/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Superalloy 718 and Derivatives 2026 - ProgramMaster.org — Superalloy 718 and Derivatives 2026 - ProgramMaster.org programmaster.org https://www.programmaster.org > Up...",
-    "url": "https://www.programmaster.org/PM/PM.nsf/UpcomingSymposia/3937164F8580472985258C2F005919FD?OpenDocument&ParentUNID=25287C85FABFD8CE85258A89004B63C9",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "耐熱合金 - メーカー・企業12社の業務用製品ランキング — 耐熱合金 - メーカー・企業12社の業務用製品ランキング 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 耐熱合金",
-    "url": "https://mono.ipros.com/cg2/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "耐熱合金 - メーカー・企業 12 社の業務用製品ランキング — 耐熱合金 - メーカー・企業 12 社の業務用製品ランキング 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 耐熱合金",
-    "url": "https://mono.ipros.com/cg2/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Superalloy 718 & Derivatives 2026 - Thermo-Calc Software — Superalloy 718 & Derivatives 2026 - Thermo-Calc Software Thermo-Calc Software https://thermocalc.com > Events",
-    "url": "https://thermocalc.com/events/superalloy-718-and-derivatives-2026/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "航空機エンジン用 ニッケル 基超 合金 の世界市場（ 2026年 ... — 航空機エンジン用 ニッケル 基超 合金 の世界市場（ 2026年 ... Newscast.jp https://newscast.jp > smart > news",
-    "url": "https://newscast.jp/smart/news/9440413",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Ni系 耐熱合金 ( タービン 材)加工 1000㎜以上 - 今橋製作所株式会社 — Ni系 耐熱合金 ( タービン 材)加工 1000㎜以上 - 今橋製作所株式会社 株式会社今橋製作所 https://www.imahashi-ss.jp > news > 2019/03/14 > 製品事...",
-    "url": "https://www.imahashi-ss.jp/news/2019/03/14/%E8%A3%BD%E5%93%81%E4%BA%8B%E4%BE%8B%EF%BC%9A%E3%80%8Eni%E7%B3%BB%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E3%82%BF%E3%83%BC%E3%83%93%E3%83%B3%E6%9D%90%E5%8A%A0%E5%B7%A5%E3%80%801000%E3%8E%9C%E4%BB%A5/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "航空機エンジン用ニッケル基超 合金 の世界市場（ 2026年 ... — 航空機エンジン用ニッケル基超 合金 の世界市場（ 2026年 ... Newscast.jp https://newscast.jp > smart > news",
-    "url": "https://newscast.jp/smart/news/9440413",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "高合金取扱材質 （3） 耐熱合金 — 高合金取扱材質 （3） 耐熱合金 同和鍛造株式会社 PDF https://dowa-forging.co.jp > 2020/10 > metal_03",
-    "url": "https://dowa-forging.co.jp/wp-content/uploads/2020/10/metal_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "耐熱合金 市場の徹底調査レポート：CAGR 10.4% - LinkedIn — 耐熱合金 市場の徹底調査レポート：CAGR 10.4% - LinkedIn LinkedIn https://jp.linkedin.com > pulse > 耐熱合金市場の徹底調...",
-    "url": "https://jp.linkedin.com/pulse/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E5%B8%82%E5%A0%B4%E3%81%AE%E5%BE%B9%E5%BA%95%E8%AA%BF%E6%9F%BB%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88cagr-104%E5%B8%82%E5%A0%B4%E8%A6%8F%E6%A8%A1%E3%82%BB%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%B7%E3%82%A7%E3%82%A22026%E5%B9%B42033%E5%B9%B4%E3%81%AE%E5%88%86%E6%9E%90%E3%82%92%E7%B6%B2%E7%BE%85-tulme",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "GRX-810 is going commercial! NASA's superalloy is now co ... — GRX-810 is going commercial! NASA's superalloy is now co ... Facebook https://www.facebook.com > ... > Videos",
-    "url": "https://www.facebook.com/NASAGlenn/videos/nasa-licenses-superalloy-to-benefit-us-economymp4/1543596422891235/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Comprehensive Superalloy Market Analysis: Growing at 14.9 ... — Comprehensive Superalloy Market Analysis: Growing at 14.9 ... LinkedIn https://www.linkedin.com > pulse > c...",
-    "url": "https://www.linkedin.com/pulse/comprehensive-superalloy-market-analysis-growing-149-ny12e",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "耐熱合金 - メーカー・企業11社の業務用製品ランキング — 耐熱合金 - メーカー・企業11社の業務用製品ランキング 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 耐熱合金",
-    "url": "https://mono.ipros.com/cg2/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "洞察力に富む『 耐熱合金 』市場レポート： 2026年 から2033年 ... — 洞察力に富む『 耐熱合金 』市場レポート： 2026年 から2033年 ... LinkedIn https://jp.linkedin.com > pulse > 洞察力に富む耐熱合金...",
-    "url": "https://jp.linkedin.com/pulse/%E6%B4%9E%E5%AF%9F%E5%8A%9B%E3%81%AB%E5%AF%8C%E3%82%80%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E5%B8%82%E5%A0%B4%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%882026%E5%B9%B4%E3%81%8B%E3%82%892033%E5%B9%B4%E3%81%AB%E3%81%8B%E3%81%91%E3%81%A6%E3%81%AE%E7%94%A3%E6%A5%AD%E6%88%90%E9%95%B7%E5%8F%8E%E7%9B%8A%E3%81%8A%E3%82%88%E3%81%B3123%E3%81%AE%E5%8B%95%E5%90%91%E3%82%92%E5%88%86%E6%9E%90-protocol-pulses-ccwme",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Research group has made a defect-resistant superalloy that ... — Research group has made a defect-resistant superalloy that ... Phys.org https://phys.org > news > 2020-12-gr...",
-    "url": "https://phys.org/news/2020-12-group-defect-resistant-superalloy-d-printed.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "SuperAlloy enters semiconductor pilot production in 3Q26 — SuperAlloy enters semiconductor pilot production in 3Q26 digitimes https://www.digitimes.com > news > s...",
-    "url": "https://www.digitimes.com/news/a20261105PD226/superalloy-production-revenue-2026-profit.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "The Superalloy Products Market Report ( 2026 to 2033 ... — The Superalloy Products Market Report ( 2026 to 2033 ... LinkedIn https://www.linkedin.com > pulse > s...",
-    "url": "https://www.linkedin.com/pulse/superalloy-products-market-report-2026-2033-highlights-bnyae",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Superalloys Conferences 2026 /2027/2028 — Superalloys Conferences 2026 /2027/2028 Conference Index https://conferenceindex.org > superall...",
-    "url": "https://conferenceindex.org/conferences/superalloys",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "AIが数週間で3Dプリント向け 耐熱合金 を6種発見 — AIが数週間で3Dプリント向け 耐熱合金 を6種発見 FabScene https://fabscene.com > 新着記事 > ニュース",
-    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "耐熱合金 - メーカー・企業 11 社の業務用製品ランキング — 耐熱合金 - メーカー・企業 11 社の業務用製品ランキング 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 耐熱合金",
-    "url": "https://mono.ipros.com/cg2/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91/",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "Ni系 耐熱合金 (タービン材)加工 1000㎜以上 - 今橋製作所株式会社 — Ni系 耐熱合金 (タービン材)加工 1000㎜以上 - 今橋製作所株式会社 株式会社今橋製作所 https://www.imahashi-ss.jp > news > 2019/03/14 > 製品事...",
-    "url": "https://www.imahashi-ss.jp/news/2019/03/14/%E8%A3%BD%E5%93%81%E4%BA%8B%E4%BE%8B%EF%BC%9A%E3%80%8Eni%E7%B3%BB%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E3%82%BF%E3%83%BC%E3%83%93%E3%83%B3%E6%9D%90%E5%8A%A0%E5%B7%A5%E3%80%801000%E3%8E%9C%E4%BB%A5/",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "耐熱合金 Market Growth Projections for 2026 - 2033 at 11 ... — 耐熱合金 Market Growth Projections for 2026 - 2033 at 11 ... LinkedIn https://jp.linkedin.com > pulse > 耐熱合金-market-growth...",
-    "url": "https://jp.linkedin.com/pulse/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91-market-growth-projections-2026-2033-11-cagr-analysis-zhl1e",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "耐熱合金 の世界市場2025年、グローバル市場規模（鉄系超合金 — 耐熱合金 の世界市場2025年、グローバル市場規模（鉄系超合金 ドリームニュース https://www.dreamnews.jp > press",
-    "url": "https://www.dreamnews.jp/press/0000326042",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "Superalloy718- 2026 : Home — Superalloy718- 2026 : Home The Minerals, Metals & Materials Society (TMS) https://www.tms.org > Superalloy718...",
-    "url": "https://www.tms.org/Superalloy718-2026",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "11th International Symposium on Superalloy 718 and ... — 11th International Symposium on Superalloy 718 and ... programmaster.org https://www.programmaster.org > Ho...",
-    "url": "https://www.programmaster.org/PM/PM.nsf/Home?OpenForm&ParentUNID=22e30dad42f7c1f085258c2f0057e058",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "Top 10 Superalloys Market Companies 2026 Size & Growth — Top 10 Superalloys Market Companies 2026 Size & Growth Intellectual Market Insights Research https://www.intellectualmarketinsights.com > ...",
-    "url": "https://www.intellectualmarketinsights.com/blogs/superalloys-market",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "Ni-based Superalloys Market Forecast 2026 –2033 — Ni-based Superalloys Market Forecast 2026 –2033 Fairfield Market Research https://www.fairfieldmarketresearch.com > ...",
-    "url": "https://www.fairfieldmarketresearch.com/report/ni-based-superalloys-market",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   }
-  ],
-  "政治（法・予算・規制）": [
-   {
-    "quote": "①市場創造に向けた規制改革 ..................................... 42",
-    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "第5章：成長戦略の実現に求められるアクション～企業・政府の役割 ..... 44",
-    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "こうした歴史的転換期において、政府が中長期の国家戦略を明示し、民間が予見",
-    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "には、国家としての大きな方向性を明らかにし、規制、制度、資源制約など民間投",
-    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "し、その実現を政府だけに委ねることはしない",
-    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "第4章で4つの国家資源の課題と対応策、第5章で企業・政府に求められるアクショ",
-    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "本提言は、経営者自らが成長に強くコミットするとともに、政府とも連携して、",
-    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "政府の施策を待つのではなく、",
-    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "加えて、足元の地政学リスクや経済安全保障",
-    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "なお、政府が目標としている成",
-    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "化などによる激しい高温腐食環境と無公害化の規制をと",
-    "url": "https://tetsutohagane.net/articles/search/files/65/7/KJ00002710245.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "予算規模 2014年度:20借円、2015年度 19.798, 2016年度 19億円、 2017年度 20億円 21s e 1558",
-    "url": "https://www8.cao.go.jp/cstp/gaiyo/sip/sipkenkyukaihatu11kadai.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "予算規模 2014年度:22億円、 2015年度 24.21億円、 2016年度 24.1億円、 2017年度 24億円、 2018年度 20借円",
-    "url": "https://www8.cao.go.jp/cstp/gaiyo/sip/sipkenkyukaihatu11kadai.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "予算規模 2014年度 :36.1億円、2015年度 :388億円、2016年度 37.6 億円 、2017年度 04億円、2018年度 34.0億円",
-    "url": "https://www8.cao.go.jp/cstp/gaiyo/sip/sipkenkyukaihatu11kadai.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "予算規模 2014年度 : 33.06億円、2015年度 : 32.7億円、2016年度 : 34.9億円、2017年度 : 36.6億円、 2018年度 : 28.5倍円",
-    "url": "https://www8.cao.go.jp/cstp/gaiyo/sip/sipkenkyukaihatu11kadai.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "予算規模 2014年度 : 61.6億円、 2015年度 : 57億円、2016年度 : 46.6億円、 2017年度 : 46.3億円、 2018年度 : 40.0倍円",
-    "url": "https://www8.cao.go.jp/cstp/gaiyo/sip/sipkenkyukaihatu11kadai.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "中流工程では、溶解・再溶解、インゴットおよびビレットの製造、粉末噴霧、熱処理、ならびに鋳造品、鍛造品、または積層造形によるプリフォームへの成形が行われ、これらは検査および認定試験によって支えられています",
-    "url": "https://newscast.jp/news/9440413",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "培ったノウハウで企業支援 障がい者雇用に積極的に取り組んでいるネジ商社のコノエ（大阪府東大阪市、06・6746・1903）は、障がい者雇用に関する優良な中小事業者を厚生労働大臣が認定する「もにす認定」を取得",
-    "url": "https://nihonsanki-shimbun.com/191205object-mmc/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "JETROの海外展示会出展支援補助金（補助率50%）の活用を検討のこと",
-    "url": "https://globaldeal.io/finder/ja/articles/formnext-2026-exhibition-guide",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "日本の半導体の強みは川上の材料と製造装置にあり、進出のカギは既存のサプライヤー基盤への認定にあります",
-    "url": "https://globaldeal.io/finder/ja/articles/formnext-2026-exhibition-guide",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "of heat-resistant properties have been suppressed. Recently, environmental regulations have become stricter, so heat-resistant",
-    "url": "https://www.daido.co.jp/common/pdf/pages/technology/journal/backno/2019/90_1/03_technicalreview01_takabayashi.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "暗規制強化に対応した動きとして, 燃焼効率の向上に伴",
-    "url": "https://www.daido.co.jp/common/pdf/pages/technology/journal/backno/2019/90_1/03_technicalreview01_takabayashi.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "中流工程では、溶解・再溶解、インゴットおよびビレットの製造、粉末噴霧、熱処理、ならびに鋳造品、鍛造品、または積層造形によるプリフォームへの成形が行われ、これらは検査および認定試験によって支えられています",
-    "url": "https://newscast.jp/smart/news/9440413",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "培ったノウハウで企業支援 障がい者雇用に積極的に取り組んでいるネジ商社のコノエ（大阪府東大阪市、06・6746・1903）は、障がい者雇用に関する優良な中小事業者を厚生労働大臣が認定する「もにす認定」を取得",
-    "url": "https://nihonsanki-shimbun.com/%E3%80%90innovation%EF%BC%81%E3%80%91%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E3%80%80%E8%88%AA%E7%A9%BA%E3%83%BB%E5%8C%BB%E7%99%82%E5%88%86%E9%87%8E%E3%81%AE%E9%9C%80%E8%A6%81/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "全体として、規制や安全基準の厳格化、航空宇宙・防衛分野の受注回復、新エネルギー車およびエネルギー貯蔵分野の拡大、ならびに過酷な作業環境（深海、極寒、高温、高腐食性環境）で使用される機器の増加により、世界のファスナー産業における特殊ファスナーの価値シェアは今後も拡大し続ける見込みである",
-    "url": "https://www.atpress.ne.jp/news/3743444",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "培ったノウハウで企業支援 障がい者雇用に積極的に取り組んでいるネジ商社のコノエ（大阪府東大阪市、06・6746・1903）は、障がい者雇用に関する優良な中小事業者を厚生労働大臣が認定する「もにす認定」を取得",
-    "url": "https://nihonsanki-shimbun.com/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E8%88%AA%E7%A9%BA%E6%A9%9F%E3%82%84%E8%BB%8A%E5%90%91%E3%81%91%E3%81%A7%E9%9C%80%E8%A6%81%E5%A2%97%E3%80%81%E5%BF%9C%E7%94%A8%E3%81%AE/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "DX認定を取得した宮崎AIギルウド、...",
-    "url": "https://www.dreamnews.jp/press/0000326042",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "地政学的リスク、輸出政策、環境規制による生産制限は、調達コストや納期に影響を与えるため、調達先の分散とリサイクル原料の活用が重要です",
-    "url": "https://www.dreamnews.jp/press/0000367015",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "DX認定を取得した宮崎AIギルウド、...",
-    "url": "https://www.dreamnews.jp/press/0000367015",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "弊社自らが経験することで得た”WEBの集客力向上”、”補助金申請支援”をはじめとしたノウハウを惜しまず展開しております",
-    "url": "https://www.imahashi-ss.jp/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "『事業再構築補助金(通常枠)』の採択を受けました(経済産業省)",
-    "url": "https://www.imahashi-ss.jp/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Defense and space propulsion create a strategic revenue pool for Ni-based superalloy producers. Governments are increasing spending on military aircraft, missiles, drones, and space launch systems.",
-    "url": "https://www.fairfieldmarketresearch.com/report/ni-based-superalloys-market",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "use nickel superalloys in turbopumps and combustion chambers, often produced with additive manufacturing. Governments in the",
-    "url": "https://www.fairfieldmarketresearch.com/report/ni-based-superalloys-market",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "fund domestic capacity to reduce reliance on foreign suppliers. Defense ministries, prime contractors, and space companies are the main customers. Long-term government-backed contracts provide stable, high-margin revenue for qualified suppliers.",
-    "url": "https://www.fairfieldmarketresearch.com/report/ni-based-superalloys-market",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "政府機関による軍事費の増加、および材料科学に関する数多くの研究活動が、主に市場成長を牽引しています",
-    "url": "https://newscast.jp/news/7875080",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "機器の耐久性と安全性を確保するための政府規制も、高品質な超合金の採用を促進する上で役割を果たしており、これがもう一つの重要な成長促進要因となっています",
-    "url": "https://newscast.jp/news/7875080",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "予算5万円で始めるフィジカルAI──ソフトウェアエンジニアのためのロボットアーム「SO-ARM101」入門",
-    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "環境規制の強化に対応した低炭素製造プロセスや、スクラップ再資源化による循環型生産体制の整備も企業競争力を左右する重要なテーマとなっている",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "地域別の分析では、北米およびヨーロッパは、政府による技術革新の推進政策や環境・安全への意識向上を背景に、安定した市場拡大を見せています",
-    "url": "https://www.dreamnews.jp/press/0000326042",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "政府の規制や支援政策、技術革新、消費者の嗜好、そしてサステナビリティ重視の流れが、業界全体の成長ドライバーとして機能しています",
-    "url": "https://www.dreamnews.jp/press/0000326042",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "Government Statistics Portals and Public Data Releases",
-    "url": "https://www.futuremarketinsights.com/reports/superalloys-market",
-    "pass": 3,
-    "first_seen": "2026-11-04"
    }
   ],
   "SNS・note（LinkedIn・検索結果の抜粋）": [
@@ -3613,964 +4619,6 @@
     "url": "https://www.linkedin.com/pulse/why-use-nickel-base-superalloys-heat-corrosion-resistance-sable",
     "pass": 3,
     "first_seen": "2026-11-04"
-   }
-  ],
-  "経済（規模・価格・為替）": [
-   {
-    "quote": "サージカルソーブレード市場規模は2026年379百万米ドル、成長率4.6%で拡大予測",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "パッシブな外骨格市場規模分析レポート：2026年は278百万米ドルに到達予測",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "世界のeVTOLプロペラ市場規模、2026年311百万米ドルから2032年453百万米ドルへ拡大",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "共同開発には、物材機構が約50人の研究者と年50億円ほどの研究費を充...",
-    "url": "https://www.nikkei.com/article/DGXLZO10276370U6A201C1TJM000/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "2 2024年度の一人当たり名目GDPは 519万円",
-    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "これを2040年度までに倍増（1,037万円）",
-    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "させると、2040年度の名目GDPは 1,170兆円となる計算",
-    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "長戦略実現ケースで、「2040年度の名目GDPが1,100兆円に迫る水準」を若干上回る水",
-    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "4 2025年は約6.6兆円の支払超過",
-    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "3）新陳代謝：価格転嫁が進むなかにあっても、それに安住して変革を先送りするこ",
-    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "3Dプリンターの次はCNC：20万円台の卓上CNC「Makera Z1 Pro」を使い倒す",
-    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Bambu Lab、約27万円の3Dスキャナー「S1」の予約を開始",
-    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "世界のサーバー用多相電源市場規模、2026年1552百万米ドルから2032年4879百万米ドルへ拡大",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "NFPPナトリウムイオン電池正極材料業界動向：2026年の市場規模は79.78百万米ドル見込み",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "金型キャビティセンサーの世界市場規模：2026年は70.72百万米ドルに達する見込み",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "タンタル ニオブ金属業界動向：2026年の市場規模は1070百万米ドル見込み",
-    "url": "https://www.atpress.ne.jp/news/9272990",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "タンタル・ニオブ金属の世界市場は、2025年の10億1,900万米ドルから2026年には10億7,000万米ドルへ拡大し、2026～2032年には年平均成長率（CAGR）5.0％で成長、2032年には14億3,400万米ドルに達すると予測される",
-    "url": "https://www.atpress.ne.jp/news/9272990",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "2025年の世界販売量は約5,510トン、平均販売価格は約185米ドル/kg、生産能力は年間約7,200トン、稼働率は約76.5％と推定される",
-    "url": "https://www.atpress.ne.jp/news/9272990",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "本記事は、QY Research発行のレポート「タンタル ニオブ金属―グローバル市場シェアとランキング、全体の売上と需要予測、2026～2032」に基づき、市場動向および競合分析の概要を解説します",
-    "url": "https://www.atpress.ne.jp/news/9272990",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "世界の焼成アルミナ市場動向、年平均成長率3.7%で拡大継続2026-2032",
-    "url": "https://www.atpress.ne.jp/news/9272990",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "【最新予測】イメージセンサー市場規模、2026年に17440百万米ドルへ｜年平均成長率4.9%で推移予測",
-    "url": "https://www.atpress.ne.jp/news/9272990",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "【最新予測】酸性ホタル石粉末市場規模、2026年に3173百万米ドルへ｜年平均成長率4.5%で推移予測",
-    "url": "https://www.atpress.ne.jp/news/9272990",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "特殊銅張積層板市場規模は2026年6221百万米ドル、成長率9.4%で拡大予測",
-    "url": "https://www.atpress.ne.jp/news/9272990",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Bambu Lab、企業向け3Dプリンター「H2D Pro」を発表 高温材料対応で100万円以下",
-    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "CNC工作機械市場の最新予測：2026年に73550百万米ドル規模、成長率5.4%の見通し",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "高冷却能力冷却液分配ユニット市場規模レポート2026：728百万米ドル到達予測、年平均成長率21.8%で拡大",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "世界のカレンダー加工されたPVCソフトフィルム市場動向、年平均成長率5.8%で拡大継続2026-2032",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "予算規模 2014年度:20借円、2015年度 19.798, 2016年度 19億円、 2017年度 20億円 21s e 1558",
-    "url": "https://www8.cao.go.jp/cstp/gaiyo/sip/sipkenkyukaihatu11kadai.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "予算規模 2014年度:22億円、 2015年度 24.21億円、 2016年度 24.1億円、 2017年度 24億円、 2018年度 20借円",
-    "url": "https://www8.cao.go.jp/cstp/gaiyo/sip/sipkenkyukaihatu11kadai.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "予算規模 2014年度 :36.1億円、2015年度 :388億円、2016年度 37.6 億円 、2017年度 04億円、2018年度 34.0億円",
-    "url": "https://www8.cao.go.jp/cstp/gaiyo/sip/sipkenkyukaihatu11kadai.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "出荷額を2兆円規模に拡大する",
-    "url": "https://www8.cao.go.jp/cstp/gaiyo/sip/sipkenkyukaihatu11kadai.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "予算規模 2014年度 : 33.06億円、2015年度 : 32.7億円、2016年度 : 34.9億円、2017年度 : 36.6億円、 2018年度 : 28.5倍円",
-    "url": "https://www8.cao.go.jp/cstp/gaiyo/sip/sipkenkyukaihatu11kadai.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "水素関連産業を2020年までに国内1兆円産業に成長さはる, エネルギー = | =",
-    "url": "https://www8.cao.go.jp/cstp/gaiyo/sip/sipkenkyukaihatu11kadai.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "予算規模 2014年度 : 61.6億円、 2015年度 : 57億円、2016年度 : 46.6億円、 2017年度 : 46.3億円、 2018年度 : 40.0倍円",
-    "url": "https://www8.cao.go.jp/cstp/gaiyo/sip/sipkenkyukaihatu11kadai.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "アルミ板をボルトで組む部品代約56万円の大型CNC加工機",
-    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "なぜ1万円台でロボットを配るのか？NVIDIAが2兆円で買ったフィジカルAIの中心地、ハギングフェイスの歴史",
-    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "半導体ダイヤフラムバルブ市場規模レポート2026：635百万米ドル到達予測、年平均成長率4.5%で拡大",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "世界のArFおよびKrFフォトレジスト樹脂市場動向、年平均成長率6.2%で拡大継続2026-2032",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "【最新予測】熱変性木材市場規模、2026年に656百万米ドルへ｜年平均成長率7.2%で推移予測",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "航空機エンジン用ニッケル基超合金の世界市場（2026年～2032年）、市場規模（鍛造超合金、鋳造超合金、その他）・分析レポートを発表 | NEWSCAST",
-    "url": "https://newscast.jp/news/9440413",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "航空機エンジン用ニッケル基超合金の世界市場（2026年～2032年）、市場規模（鍛造超合金、鋳造超合金、その他）・分析レポートを発表",
-    "url": "https://newscast.jp/news/9440413",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "世界の航空機エンジン用ニッケル基超合金の市場規模は、2025年の34億7,900万米ドルから2032年には50億1,700万米ドルへと拡大すると予測されており、2026年から2032年にかけて年平均成長率（CAGR）5.5％で成長すると見込まれています",
-    "url": "https://newscast.jp/news/9440413",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "2025年、航空エンジン用ニッケル基超合金の世界生産量は約12,500トンに達し、世界平均市場価格は1トンあたり約28万5,000米ドル、粗利益率は約20%～40%でした",
-    "url": "https://newscast.jp/news/9440413",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "航空機用ニッケル基超合金の米国市場は、2025年のUS$百万から2032年までにUS$百万へと拡大し、2026年から2032年までのCAGRは%になると推定されています",
-    "url": "https://newscast.jp/news/9440413",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "航空機用ニッケル基超合金の中国市場は、2025年のUS$百万から2032年にはUS$百万へと拡大し、2026年から2032年までのCAGRは%になると推定されています",
-    "url": "https://newscast.jp/news/9440413",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "航空エンジン用ニッケル基超合金の欧州市場は、2025年のX百万米ドルから2032年にはX百万米ドルへと拡大し、2026年から2032年までのCAGRは%になると推定されています",
-    "url": "https://newscast.jp/news/9440413",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "売上高ベースでは、2025年に世界トップ2社が市場シェアの約％を占めました",
-    "url": "https://newscast.jp/news/9440413",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "「航空エンジン用ニッケル基超合金の業界予測」では、過去の売上高を検証し、2025年の世界の航空エンジン用ニッケル基超合金の総売上高を分析するとともに、2026年から2032年までの予測売上高について、地域および市場セクター別の包括的な分析を提供しています",
-    "url": "https://newscast.jp/news/9440413",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "3Dプリントを駆使して約40万円、AIで歩行を学習する人型ロボットの全設計が公開",
-    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "【作例付き】20万円台のCNCが日本上陸、「Makera Z1 Pro」を徹底検証",
-    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "中国、ソフトバンクGが約8500億円で進めるABBロボット事業買収の中国分を禁止",
-    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "世界のG5電子グレードフッ化水素酸市場動向、年平均成長率9.0%で拡大継続2026-2032",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "【最新予測】シングルエンドコード市場規模、2026年に391百万米ドルへ｜年平均成長率4.7%で推移予測",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ジヒドロキシメチルプロピオン酸(DMPA)市場分析レポート：2026年96百万米ドル規模、成長率3.2%推移",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ブース設計・施工費・渡航費・宿泊費を含む総コストは、小規模出展（12〜18㎡）でも400〜700万円が目安となる",
-    "url": "https://globaldeal.io/finder/ja/articles/formnext-2026-exhibition-guide",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "た, 2007 年のニッケル価格の高騰も省資源型耐熱材料",
-    "url": "https://www.daido.co.jp/common/pdf/pages/technology/journal/backno/2019/90_1/03_technicalreview01_takabayashi.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "航空機エンジン用ニッケル基超合金の世界市場（2026年～2032年）、市場規模（鍛造超合金、鋳造超合金、その他）・分析レポートを発表 | NEWSCAST",
-    "url": "https://newscast.jp/smart/news/9440413",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "航空機エンジン用ニッケル基超合金の世界市場（2026年～2032年）、市場規模（鍛造超合金、鋳造超合金、その他）・分析レポートを発表",
-    "url": "https://newscast.jp/smart/news/9440413",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "世界の航空機エンジン用ニッケル基超合金の市場規模は、2025年の34億7,900万米ドルから2032年には50億1,700万米ドルへと拡大すると予測されており、2026年から2032年にかけて年平均成長率（CAGR）5.5％で成長すると見込まれています",
-    "url": "https://newscast.jp/smart/news/9440413",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "2025年、航空エンジン用ニッケル基超合金の世界生産量は約12,500トンに達し、世界平均市場価格は1トンあたり約28万5,000米ドル、粗利益率は約20%～40%でした",
-    "url": "https://newscast.jp/smart/news/9440413",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "航空機用ニッケル基超合金の米国市場は、2025年のUS$百万から2032年までにUS$百万へと拡大し、2026年から2032年までのCAGRは%になると推定されています",
-    "url": "https://newscast.jp/smart/news/9440413",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "航空機用ニッケル基超合金の中国市場は、2025年のUS$百万から2032年にはUS$百万へと拡大し、2026年から2032年までのCAGRは%になると推定されています",
-    "url": "https://newscast.jp/smart/news/9440413",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "航空エンジン用ニッケル基超合金の欧州市場は、2025年のX百万米ドルから2032年にはX百万米ドルへと拡大し、2026年から2032年までのCAGRは%になると推定されています",
-    "url": "https://newscast.jp/smart/news/9440413",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "売上高ベースでは、2025年に世界トップ2社が市場シェアの約％を占めました",
-    "url": "https://newscast.jp/smart/news/9440413",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "「航空エンジン用ニッケル基超合金の業界予測」では、過去の売上高を検証し、2025年の世界の航空エンジン用ニッケル基超合金の総売上高を分析するとともに、2026年から2032年までの予測売上高について、地域および市場セクター別の包括的な分析を提供しています",
-    "url": "https://newscast.jp/smart/news/9440413",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "3DプリンターとUVプリンターの複合機HeyGears「G1」、Kickstarterで32万円から",
-    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "結合インダクタ市場規模は2026年440百万米ドル、成長率3.9%で拡大予測",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "リーチスタッカー市場規模分析レポート：2026年は549百万米ドルに到達予測",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "世界のウェーハレベルエージング試験装置市場規模、2026年401百万米ドルから2032年658百万米ドルへ拡大",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "特殊ファスナーの世界市場（2026年～2032年）、市場規模（合金鋼、高品位ステンレス鋼、ニッケル基超合金、チタン合金、エンジニアリングプラスチック／複合材料）・分析レポートを発表 | 株式会社マーケットリサーチセンター",
-    "url": "https://www.atpress.ne.jp/news/3743444",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "特殊ファスナーの世界市場（2026年～2032年）、市場規模（合金鋼、高品位ステンレス鋼、ニッケル基超合金、チタン合金、エンジニアリングプラスチック／複合材料）・分析レポートを発表",
-    "url": "https://www.atpress.ne.jp/news/3743444",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "世界の特殊ファスナー市場規模は、2025年の51億1000万米ドルから2032年には63億1600万米ドルへと拡大すると予測されており、2026年から2032年にかけて年平均成長率（CAGR）3.1％で成長すると見込まれています",
-    "url": "https://www.atpress.ne.jp/news/3743444",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2024年、世界の特殊ファスナーの生産量は36億2000万個に達し、平均販売価格は1トンあたり1.4米ドルでした",
-    "url": "https://www.atpress.ne.jp/news/3743444",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "「特殊ファスナー産業予測」では、過去の売上実績を検証し、2025年の世界の特殊ファスナー総売上高を分析するとともに、2026年から2032年までの予測売上高について、地域および市場セクター別の包括的な分析を提供しています",
-    "url": "https://www.atpress.ne.jp/news/3743444",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "第2章には、世界の特殊ファスナー市場の概要、2021年から2032年までの世界年間売上、2021年、2025年、2032年における地理的地域および国別の現在と将来の分析が収録されています",
-    "url": "https://www.atpress.ne.jp/news/3743444",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "また、合金鋼、高品位ステンレス鋼、ニッケル基超合金、チタン合金、エンジニアリングプラスチック/複合材料などのタイプ別の特殊ファスナーセグメント、およびタイプ別の売上、収益、販売価格とその市場シェア（2021-2026年）の分析が含まれます",
-    "url": "https://www.atpress.ne.jp/news/3743444",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "市場規模は、機械統計にないため不明だが、主な超硬工具、特殊鋼工具メーカーに聞くと、「年間売上高の数％を占める」とするところもあれば、「現在５、６％を占め、航空機向けに加え自動車、家庭用燃料機器向けなど利用範囲が拡大中」とするところもある",
-    "url": "https://nihonsanki-shimbun.com/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E8%88%AA%E7%A9%BA%E6%A9%9F%E3%82%84%E8%BB%8A%E5%90%91%E3%81%91%E3%81%A7%E9%9C%80%E8%A6%81%E5%A2%97%E3%80%81%E5%BF%9C%E7%94%A8%E3%81%AE/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ニオブ C-103の世界市場（2026年～2032年）、市場規模（Nb-10Hf-1Ti 合金、Nb-Hf-Ti 耐火合金）・分析レポートを発表",
-    "url": "https://www.atpress.ne.jp/news/4875929",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "本資料には、ニオブ C-103の世界市場規模、市場動向、セグメント別予測（Nb-10Hf-1Ti 合金、Nb-Hf-Ti 耐火合金、その他）、関連企業の情報などが盛り込まれています",
-    "url": "https://www.atpress.ne.jp/news/4875929",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "世界のニオブC-103市場規模は、2025年の4,451万米ドルから2032年には8,517万米ドルへと拡大すると予測されており、2026年から2032年にかけて年平均成長率（CAGR）9.6%で成長すると見込まれています",
-    "url": "https://www.atpress.ne.jp/news/4875929",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2025年、世界のニオブC-103の生産量は約35トンに達し、世界平均市場価格は約1,300米ドル/kgでした",
-    "url": "https://www.atpress.ne.jp/news/4875929",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "原材料（高純度ニオブ、ハフニウム、チタン）は総コストの55～65％を占め、世界の鉱石価格や輸入コストに連動していますが、機械的な粉末混合により原材料コストを大幅に削減することが可能です",
-    "url": "https://www.atpress.ne.jp/news/4875929",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "本インサイトレポートは、ニオブC-103の世界的な見通しを形作る主要な市場動向、推進要因、および影響要因を評価し、化学組成、用途、地域、市場規模ごとに予測を細分化することで、新興のビジネスチャンスを浮き彫りにします",
-    "url": "https://www.atpress.ne.jp/news/4875929",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "米国市場規模（2021-2026年）",
-    "url": "https://www.atpress.ne.jp/news/4875929",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "カナダ市場規模（2021-2026年）",
-    "url": "https://www.atpress.ne.jp/news/4875929",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "メキシコ市場規模（2021-2026年）",
-    "url": "https://www.atpress.ne.jp/news/4875929",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ブラジル市場規模（2021-2026年）",
-    "url": "https://www.atpress.ne.jp/news/4875929",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "3.3メーカー別平均価格（2019～2024年）",
-    "url": "https://www.dreamnews.jp/press/0000326042",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "YHResearchの調査によると、世界市場規模は2025年の375億5,000万米ドルから2032年には466億1,000万米ドルへ拡大し、2026～2032年のCAGRは3.2%と予測されています",
-    "url": "https://www.dreamnews.jp/press/0000367015",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "3. 世界市場規模と2026年の業界動向",
-    "url": "https://www.dreamnews.jp/press/0000367015",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "YHResearchの予測では、世界市場規模は2025年の375億5,000万米ドル、2026年の386億8,000万米ドルから、2032年には466億1,000万米ドルへ成長する見通しです",
-    "url": "https://www.dreamnews.jp/press/0000367015",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "水素製造市場規模は2030年までに2,387.9億ドルに達し、CAGR7.6%で成長",
-    "url": "https://www.dreamnews.jp/press/0000367015",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Ni-based Superalloys Market Size, Share, Insights, Competitive Landscape, and Forecast 2026 to 2033",
-    "url": "https://www.fairfieldmarketresearch.com/report/ni-based-superalloys-market",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "The global Ni-based superalloys market size is expected to be valued at US$ 10.35 billion in 2026 and projected to reach US$ 18.92 billion by 2033, growing at a CAGR of 9.0% between 2026 and 2033.",
-    "url": "https://www.fairfieldmarketresearch.com/report/ni-based-superalloys-market",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "US$ 1 billion",
-    "url": "https://www.fairfieldmarketresearch.com/report/ni-based-superalloys-market",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "スーパー合金の日本市場（2026年～2034年）、市場規模（航空宇宙、産業用ガスタービン、自動車、石油・ガス、産業用）・分析レポートを発表 | NEWSCAST",
-    "url": "https://newscast.jp/news/7875080",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "スーパー合金の日本市場（2026年～2034年）、市場規模（航空宇宙、産業用ガスタービン、自動車、石油・ガス、産業用）・分析レポートを発表",
-    "url": "https://newscast.jp/news/7875080",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "日本における超合金市場規模は、2025年に6億9,730万米ドルに達しました",
-    "url": "https://newscast.jp/news/7875080",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "本調査会社は、2034年までに市場が12億9,600万米ドルに達し、2026年から2034年の予測期間中に年平均成長率（CAGR）7.13%を示すと予測しています",
-    "url": "https://newscast.jp/news/7875080",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "なぜ1万円台でロボットを配るのか？NVIDIAが2兆円で買ったハギングフェイスの歴史",
-    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "予算5万円で始めるフィジカルAI──ソフトウェアエンジニアのためのロボットアーム「SO-ARM101」入門",
-    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "NVIDIAが2兆円で買収「ハギングフェイス」は、なぜロボットをばらまくのか",
-    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "大学生時代にカジノサークルで稼いだ1億円で起業、世界的ソフトウェアを生み出した男の話",
-    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "世界のニッケル合金市場動向、年平均成長率6.1%で拡大継続2026-2032 | QY Research株式会社のプレスリリース",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "世界のニッケル合金市場動向、年平均成長率6.1%で拡大継続2026-2032",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "QYResearch調査チームの最新レポート「ニッケル合金―グローバル市場シェアとランキング、全体の売上と需要予測、2026～2032」によると、ニッケル合金の世界市場は、2025年に10660百万米ドルと推定され、2026年には11240百万米ドルに達すると予測されています",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "その後、2026年から2032年にかけて年平均成長率（CAGR）6.1%で推移し、2032年には16040百万米ドルに拡大すると見込まれています",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "本記事は、QY Research発行のレポート「ニッケル合金―グローバル市場シェアとランキング、全体の売上と需要予測、2026～2032」に基づき、市場動向および競合分析の概要を解説します",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "プレスケールフィルム業界動向：2026年の市場規模は192百万米ドル見込み",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "全自動ソフトパックティッシュ包装機の世界市場規模：2026年は391百万米ドルに達する見込み",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "※本会の維持員社員が同一講座に 3 名以上でお申込みの場合、受講料が正員価格より 25% 割引となります（お申込み前にご相談下さい）",
-    "url": "https://jimm.jp/event/online/ondemand/026.html",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "二元 Ti-Al 合金市場規模推移：2026年4461百万米ドルから2032年8322百万米ドルへ拡大 | NEWSCAST",
-    "url": "https://newscast.jp/smart/news/2494475",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "二元 Ti-Al 合金市場規模推移：2026年4461百万米ドルから2032年8322百万米ドルへ拡大",
-    "url": "https://newscast.jp/smart/news/2494475",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "QY Research株式会社は「二元 Ti-Al 合金―グローバル市場シェアとランキング、全体の売上と需要予測、2026～2032」の調査レポートを発表しました",
-    "url": "https://newscast.jp/smart/news/2494475",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "二元 Ti-Al 合金の世界市場規模は2025年に4061百万米ドルに達し、2026年には4461百万米ドルに拡大すると予測されております",
-    "url": "https://newscast.jp/smart/news/2494475",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "2026年から2032年の期間においては、11.0%の年平均成長率（CAGR）を維持し、最終的に2032年の市場規模は8322百万ドルに達すると予測されております",
-    "url": "https://newscast.jp/smart/news/2494475",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "耐熱合金の世界市場2025年、グローバル市場規模（鉄系超合金、ニッケル系超合金、コバルト系超合金）・分析レポートを発表 | 株式会社マーケットリサーチセンターのプレスリリース",
-    "url": "https://www.dreamnews.jp/press/0000326042",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "耐熱合金の世界市場2025年、グローバル市場規模（鉄系超合金、ニッケル系超合金、コバルト系超合金）・分析レポートを発表",
-    "url": "https://www.dreamnews.jp/press/0000326042",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "予測期間中の年平均成長率（CAGR）は5.6％と堅調な伸びが予測されています",
-    "url": "https://www.dreamnews.jp/press/0000326042",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "1.5世界市場規模と予測",
-    "url": "https://www.dreamnews.jp/press/0000326042",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "1.5.3世界平均価格（2019～2030年）",
-    "url": "https://www.dreamnews.jp/press/0000326042",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "（以下、すべての企業について共通構成：企業情報、主力事業、耐熱合金製品とサービス、販売数量・平均価格・収益・粗利率・市場シェア（2019～2024）、最新動向）",
-    "url": "https://www.dreamnews.jp/press/0000326042",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "Explore the Global Superalloys Market — analysis of key trends, regional growth, top players, and a 10-year forecast from 2026 to 2036.",
-    "url": "https://www.futuremarketinsights.com/reports/superalloys-market",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "CAGR (2026 to 2036)",
-    "url": "https://www.futuremarketinsights.com/reports/superalloys-market",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "USD 9.40 billion",
-    "url": "https://www.futuremarketinsights.com/reports/superalloys-market",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "USD 10.20 billion",
-    "url": "https://www.futuremarketinsights.com/reports/superalloys-market",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "USD 23.06 billion",
-    "url": "https://www.futuremarketinsights.com/reports/superalloys-market",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "CAGR. Based on Future Market Insights analysis, the market is set to add an incremental opportunity worth USD 12.86 billion over the forecast period. As per FMI, the procurement landscape for superalloys is being reshaped by evolving specification requirements, regional capacity investments, and shifting end-use demand patterns across established and emerging buyer segments.",
-    "url": "https://www.futuremarketinsights.com/reports/superalloys-market",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "Across tracked geographies, China sets the pace at 11.50% CAGR. India follows at 10.60%. Germany follows at 9.80%. Brazil follows at 8.90%. USA follows at 8.10%. UK follows at 7.20%. Japan follows at 6.40%.",
-    "url": "https://www.futuremarketinsights.com/reports/superalloys-market",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "11.50% compound growth, supported by domestic capacity expansion and rising consumption.",
-    "url": "https://www.futuremarketinsights.com/reports/superalloys-market",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "Top Country Growth Comparison Superalloys Market Cagr (2026 2036)",
-    "url": "https://www.futuremarketinsights.com/reports/superalloys-market",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "Top 10 Superalloys Market Companies 2026 Size & Growth",
-    "url": "https://www.intellectualmarketinsights.com/blogs/superalloys-market",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "USD 7.82 Billion in 2025",
-    "url": "https://www.intellectualmarketinsights.com/blogs/superalloys-market",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "CAGR of 9.00%",
-    "url": "https://www.intellectualmarketinsights.com/blogs/superalloys-market",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "USD 22.44 Billion by 2034",
-    "url": "https://www.intellectualmarketinsights.com/blogs/superalloys-market",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "Market Size (2025)",
-    "url": "https://www.intellectualmarketinsights.com/blogs/superalloys-market",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "USD 7.82 Billion",
-    "url": "https://www.intellectualmarketinsights.com/blogs/superalloys-market",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "Projected Market Size (2034)",
-    "url": "https://www.intellectualmarketinsights.com/blogs/superalloys-market",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "USD 22.44 Billion",
-    "url": "https://www.intellectualmarketinsights.com/blogs/superalloys-market",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "CAGR (2025–2034)",
-    "url": "https://www.intellectualmarketinsights.com/blogs/superalloys-market",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   }
-  ],
-  "社会（人・担い手）": [
-   {
-    "quote": "経営人材の選考、性格特性を重視",
-    "url": "https://www.nikkei.com/article/DGXLZO10276370U6A201C1TJM000/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "人口減少と少子高齢化が進み、資源・エネルギーの多くを海外に依存する日本に",
-    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "い代償を伴った半面、企業が技術力、現場力、人材、財務基盤を磨き、家計が厚い",
-    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ではなく、自ら成長分野を見定め、資本と人材を投じ、市場を切り拓く責任があ",
-    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "同時に、重要物資・エネルギー・食料・データ・計算資源、そして人材とい",
-    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "得た付加価値を、次なる技術、人材、設備、地域への投資へと循環させる",
-    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "や業種の壁を越え、投資、市場開拓、データ連携、人材育成、資金循環を自ら進め",
-    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "アップ、アカデミアなど、多様な担い手と共に力を合わせて進めていく",
-    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "て、人材の育成と流動化、リスクマネーの活用、研究開発にも自ら取り組む",
-    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "加価値な機能を国内に残し、海外で得た対価を、国内の雇用・賃金、設備投",
-    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "開発・設備・人材への投資、賃金に振り向ける",
-    "url": "https://www.doyukai.or.jp/policyproposals/uploads/docs/20261126b.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "大学、企業、公的研究機関が共同で研究 人材育成等に取り組む",
-    "url": "https://www8.cao.go.jp/cstp/gaiyo/sip/sipkenkyukaihatu11kadai.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "コノエ、障がい者雇用を新たな戦略に",
-    "url": "https://nihonsanki-shimbun.com/191205object-mmc/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "培ったノウハウで企業支援 障がい者雇用に積極的に取り組んでいるネジ商社のコノエ（大阪府東大阪市、06・6746・1903）は、障がい者雇用に関する優良な中小事業者を厚生労働大臣が認定する「もにす認定」を取得",
-    "url": "https://nihonsanki-shimbun.com/191205object-mmc/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "障害者雇用で働く前に、24職種の仕事を3〜5分で無料体験できる「ためし...",
-    "url": "https://www.dreamnews.jp/press/0000355962",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "コノエ、障がい者雇用を新たな戦略に",
-    "url": "https://nihonsanki-shimbun.com/%E3%80%90innovation%EF%BC%81%E3%80%91%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E3%80%80%E8%88%AA%E7%A9%BA%E3%83%BB%E5%8C%BB%E7%99%82%E5%88%86%E9%87%8E%E3%81%AE%E9%9C%80%E8%A6%81/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "培ったノウハウで企業支援 障がい者雇用に積極的に取り組んでいるネジ商社のコノエ（大阪府東大阪市、06・6746・1903）は、障がい者雇用に関する優良な中小事業者を厚生労働大臣が認定する「もにす認定」を取得",
-    "url": "https://nihonsanki-shimbun.com/%E3%80%90innovation%EF%BC%81%E3%80%91%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E3%80%80%E8%88%AA%E7%A9%BA%E3%83%BB%E5%8C%BB%E7%99%82%E5%88%86%E9%87%8E%E3%81%AE%E9%9C%80%E8%A6%81/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "コノエ、障がい者雇用を新たな戦略に",
-    "url": "https://nihonsanki-shimbun.com/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E8%88%AA%E7%A9%BA%E6%A9%9F%E3%82%84%E8%BB%8A%E5%90%91%E3%81%91%E3%81%A7%E9%9C%80%E8%A6%81%E5%A2%97%E3%80%81%E5%BF%9C%E7%94%A8%E3%81%AE/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "培ったノウハウで企業支援 障がい者雇用に積極的に取り組んでいるネジ商社のコノエ（大阪府東大阪市、06・6746・1903）は、障がい者雇用に関する優良な中小事業者を厚生労働大臣が認定する「もにす認定」を取得",
-    "url": "https://nihonsanki-shimbun.com/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E8%88%AA%E7%A9%BA%E6%A9%9F%E3%82%84%E8%BB%8A%E5%90%91%E3%81%91%E3%81%A7%E9%9C%80%E8%A6%81%E5%A2%97%E3%80%81%E5%BF%9C%E7%94%A8%E3%81%AE/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
    }
   ],
   "顧客の顧客（発注元が求めること）": [
@@ -5272,22 +5320,32 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://www.nikkei.com/article/DGXZQOUC0402U0U5A201C2000000/",
+    "url": "https://j-net21.smrj.go.jp/special/vibrant/20250812.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.leeko.com/leenko/news/newsLetterView.do?lang=JP&newsletterNo=",
+    "url": "https://www.nisshin-oillio.com/company/news/down2.php?attach_id=1594&uid=8734",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://www.secotools.com/article/n10_tips_on_machining_heat_resistant_superalloys__?language=ja",
+    "url": "https://www.azbil.com/jp/ir/library/annual/__icsFiles/afieldfile/2026/09/03/report2025.pdf",
     "status": "ok",
-    "method": "browser"
+    "method": "pdf"
    },
    {
-    "url": "https://initialpoint88.co.jp/message/2016/0518.html",
+    "url": "https://ir.mmc.co.jp/ja/ir/news/news20240731102956.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/cg2/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.proterial.com/products/aircraft_energy/heatresist/",
     "status": "ok",
     "method": "http"
    },
@@ -5297,17 +5355,7 @@
     "method": "http"
    },
    {
-    "url": "https://diamond.jp/articles/-/388959",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://monoken.yamazen.co.jp/blog/articles/labor-shortage/manufacturing-labor-shortage",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://tungaloy.com/jp/online-seminar/tech/difficult-cut-materials/",
+    "url": "https://www.daido.co.jp/products/superalloy/heat/",
     "status": "ok",
     "method": "http"
    },
@@ -5332,12 +5380,17 @@
     "method": "http"
    },
    {
-    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
+    "url": "https://www.dreamnews.jp/press/0000370504",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.dreamnews.jp/press/0000370504",
+    "url": "https://www.japanmetal.com/2026/12/01",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
     "status": "ok",
     "method": "http"
    },
@@ -5347,17 +5400,12 @@
     "method": "http"
    },
    {
-    "url": "https://www.japanmetal.com/2026/12/01",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://mono.ipros.com/cg2/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://waj.co.jp/exhibitions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unitika.co.jp/news/group/_2026.html?referrer=top&category=group",
     "status": "ok",
     "method": "http"
    },
@@ -5367,14 +5415,39 @@
     "method": "http"
    },
    {
-    "url": "https://newscast.jp/smart/news/5024230",
+    "url": "https://webdesk.jsa.or.jp/pdf/dev/md_7064.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.chugai.co.jp/9016/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.nikkan.co.jp/articles/view/798049",
+    "url": "https://pr.mono.ipros.com/fujimiinc/product/detail/2001546843/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jx-nmm.com/exhibition/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.riken-heat-techno.co.jp/news/2611/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thk.com/jp/ja/news/event/article-09122025-1.html",
     "status": "ok",
     "method": "browser"
+   },
+   {
+    "url": "https://www.cj-exhibition.com/",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://www.mino-ceramic.co.jp/topics/detail/new_function_materials_2026dec/",
@@ -5382,32 +5455,12 @@
     "method": "http"
    },
    {
-    "url": "https://www.nyk.co.jp/news/",
-    "status": "network_error:ConnectTimeout",
-    "method": "http"
-   },
-   {
-    "url": "https://www.atpress.ne.jp/news/6365793",
+    "url": "https://www.mmtc.co.jp/news/2026/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://nihonsanki-shimbun.com/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E8%88%AA%E7%A9%BA%E6%A9%9F%E3%82%84%E8%BB%8A%E5%90%91%E3%81%91%E3%81%A7%E9%9C%80%E8%A6%81%E5%A2%97%E3%80%81%E5%BF%9C%E7%94%A8%E3%81%AE/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://pub.confit.atlas.jp/ja/event/jimm2026spring/session/2E01-11",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.nikkei.com/article/DGXLZO10276370U6A201C1TJM000/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://spap.jst.go.jp/oceania/news/260402/topic_no_01.html",
+    "url": "https://rigid-consulting.com/column/chuzo-hojokin/",
     "status": "ok",
     "method": "http"
    },
@@ -5417,14 +5470,9 @@
     "method": "pdf"
    },
    {
-    "url": "https://rigid-consulting.com/column/chuzo-hojokin/",
+    "url": "https://www.atpress.ne.jp/news/9272990",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://www.fujidie.co.jp/storage/extra/file/20260528_presentation_material.pdf",
-    "status": "ok",
-    "method": "pdf"
    },
    {
     "url": "https://www2.jpx.co.jp/disc/49730/140120260424510193.pdf",
@@ -5432,22 +5480,22 @@
     "method": "pdf"
    },
    {
-    "url": "https://hojokin-joseikin.com/2037/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://portal.monodukuri-hojo.jp/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://tai-gen.com/shinjigyou-monodukuri/forging-aerospace/",
+    "url": "https://www.success-tech.jp/column/chittoku-news-16-2026-12",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.chusho.meti.go.jp/koukai/hojyokin/index.html",
+    "url": "https://wisdomworks.jp/hojokin_hikaku/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hojokin-navi.co.jp/monozukuri-subsidy-complete-guide-2026/",
     "status": "ok",
     "method": "http"
    },
@@ -5457,19 +5505,19 @@
     "method": "browser"
    },
    {
-    "url": "https://www.nikkan.co.jp/articles/view/784107",
+    "url": "https://www.nikkan.co.jp/spaces/view/89958",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://www.nikkan.co.jp/spaces/view/89934",
+    "url": "https://www.nikkan.co.jp/spaces/view/89943",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://www.nikkan.co.jp/top-layouts/index/2026-12-01",
+    "url": "https://www.japanmetal.com/2026/12/02",
     "status": "ok",
-    "method": "browser"
+    "method": "http"
    },
    {
     "url": "https://www.linkedin.com/company/superalloy-manufacturing-solutions-corporation",
@@ -5492,16 +5540,16 @@
   {
    "query": "耐熱合金 人手不足 受注 断る",
    "results": [
-    "https://www.nikkei.com/article/DGXZQOUC0402U0U5A201C2000000/",
-    "https://www.leeko.com/leenko/news/newsLetterView.do?lang=JP&newsletterNo=",
-    "https://www.secotools.com/article/n10_tips_on_machining_heat_resistant_superalloys__?language=ja",
-    "https://initialpoint88.co.jp/message/2016/0518.html",
-    "https://www.nk-net.co.jp/itami/assets/files/newsletter/194.pdf",
-    "https://www.toagosei.co.jp/news/old/ir/backnumber/n020130_3.html",
-    "https://www.chusho.meti.go.jp/keiei/sapoin/senryaku/download/H251C.pdf",
-    "https://www.musashi-l.com/jimo-crew/blog/92/",
+    "https://j-net21.smrj.go.jp/special/vibrant/20250812.html",
+    "https://www.nisshin-oillio.com/company/news/down2.php?attach_id=1594&uid=8734",
+    "https://www.azbil.com/jp/ir/library/annual/__icsFiles/afieldfile/2026/09/03/report2025.pdf",
+    "https://ir.mmc.co.jp/ja/ir/news/news20240731102956.html",
+    "https://biz.chunichi.co.jp/news/article/60/134207/?print_flg=1",
+    "https://www.jetro.go.jp/ext_images/jfile/report/05000420/05000420_001_BUP_0.pdf",
+    "https://www.dbj.jp/investigate/archive/area/tokai_s/pdf/tokai2.pdf",
     "https://note.com/bright_dog6230/n/n29f11c7f99c4",
-    "https://newji.ai/procurement-purchasing/procurement-strategy-for-refractaloy-heat-resistant-alloys-keys-to-cost-reduction-and-quality-assurance/"
+    "https://www.musashi-l.com/jimo-crew/blog/92/",
+    "https://forbesjapan.com/articles/detail/93940"
    ],
    "engines": [
     "ddgs:google",
@@ -5512,22 +5560,22 @@
   {
    "query": "耐熱合金 受注残 人手不足",
    "results": [
+    "https://mono.ipros.com/cg2/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91/",
+    "https://www.proterial.com/products/aircraft_energy/heatresist/",
     "https://www.mmc-carbide.com/jp/technical_information/article/kikai_2023_02",
-    "https://diamond.jp/articles/-/388959",
-    "https://monoken.yamazen.co.jp/blog/articles/labor-shortage/manufacturing-labor-shortage",
-    "https://tungaloy.com/jp/online-seminar/tech/difficult-cut-materials/",
-    "https://monoque.jp/contents/3a18beeee775cbe61177953a431aedda36b91831/",
-    "https://www.nikken-totalsourcing.jp/business/tsunagu/column/204/",
-    "https://www.secotools.com/article/n10_tips_on_machining_heat_resistant_superalloys__?language=ja",
-    "https://www.fiweek.jp/hub/ja-jp/blog/article02-iob.html",
-    "https://www.ricoh.co.jp/service/remote-field/column/article-manufacturing-industry",
+    "https://www.daido.co.jp/products/superalloy/heat/",
+    "https://pps-net.org/glossary/172976",
+    "https://tetsutohagane.net/articles/search/files/65/7/KJ00002710245.pdf",
+    "https://www.isij.or.jp/event/event2026/20260923-2.html",
+    "https://nihonsanki-shimbun.com/%E3%80%90innovation%EF%BC%81%E3%80%91%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E3%80%80%E8%88%AA%E7%A9%BA%E3%83%BB%E5%8C%BB%E7%99%82%E5%88%86%E9%87%8E%E3%81%AE%E9%9C%80%E8%A6%81/",
+    "https://www.nims.go.jp/chikara/column/superalloy.html",
     "https://lean-operation.com/media/management/manufacturingindustry/"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 16
   },
   {
    "query": "耐熱合金 人手不足 損失 億円",
@@ -5537,14 +5585,14 @@
     "https://www.mk.co.kr/jp/world/11463597",
     "https://note.com/fujimotomasao/n/n4d12358b6ce8",
     "https://www.nikkei.com/article/DGXZQOCD3097Z0Q5A930C2000000/",
-    "https://www.jfc.go.jp/n/findings/pdf/soukenrepo_24_06_21.pdf",
+    "https://monoken.yamazen.co.jp/blog/articles/labor-shortage/manufacturing-labor-shortage",
     "https://ma-japan.info/archives/157979",
     "https://www.jsri.or.jp/publication/periodical/review/6602_02/",
     "https://www.nipponsteel.com/ir/management/risk.html",
     "https://www.marketresearch.co.jp/mrc/global-heat-resisting-alloys-market-2025/"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -5552,19 +5600,19 @@
   {
    "query": "耐熱合金 ニュース 2026年12月",
    "results": [
-    "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
     "https://www.dreamnews.jp/press/0000370504",
-    "https://news.nicovideo.jp/watch/nw20057256?news_ref=watch_20_nw18992670",
     "https://www.japanmetal.com/2026/12/01",
-    "https://newscast.jp/smart/news/3695717",
+    "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
+    "https://news.nicovideo.jp/watch/nw20057256?news_ref=watch_20_nw18992670",
+    "http://www.unitika.co.jp/news/group/_2026.html",
     "https://www.itochu.co.jp/ja/news/metal/2026/index.html",
-    "https://www.unitika.co.jp/news/group/_2026.html?referrer=top&category=group",
-    "https://spap.jst.go.jp/oceania/news/260402/topic_no_01.html",
-    "https://www.atpress.ne.jp/news/5024230",
+    "https://newscast.jp/smart/news/3695717",
+    "https://www.nyk.co.jp/news/",
+    "https://www.atpress.ne.jp/news/4375268",
     "https://www.marketresearch.co.jp/mrc/global-heat-resisting-alloys-market-2025/"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -5575,12 +5623,12 @@
     "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
     "https://mono.ipros.com/cg2/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91/",
     "https://waj.co.jp/exhibitions/",
+    "https://www.unitika.co.jp/news/group/_2026.html?referrer=top&category=group",
     "https://www.dreamnews.jp/press/0000355962",
-    "https://newscast.jp/smart/news/5024230",
-    "https://jpcb.jp/pickup/?m=detail&pkid=731",
-    "https://spap.jst.go.jp/oceania/news/260402/topic_no_01.html",
-    "https://compass.labbase.jp/company/234/recruit/57908",
+    "https://webdesk.jsa.or.jp/pdf/dev/md_7064.pdf",
     "https://www.atpress.ne.jp/news/5470297",
+    "https://www.csj.or.jp/conference/2026a/",
+    "https://spap.jst.go.jp/oceania/news/260402/topic_no_01.html",
     "https://blog.met3dp.com/ja/blog/heat-resistant-alloy-additive-manufacturing-in-2026-industrial-best-practices/"
    ],
    "engines": [
@@ -5592,56 +5640,16 @@
   {
    "query": "耐熱合金 受注 2026年12月",
    "results": [
-    "https://www.nikkan.co.jp/articles/view/798049",
-    "https://www.mino-ceramic.co.jp/topics/detail/new_function_materials_2026dec/",
-    "https://www.nyk.co.jp/news/",
-    "https://www.atpress.ne.jp/news/6365793",
-    "http://www.excite.co.jp/news/article/Dreamnews_0000370504/",
-    "https://www.nikkei.com/article/DGXLZO10276370U6A201C1TJM000/",
-    "https://www.nipponsteel.com/ir/library/strategy/pdf/20251212_200.pdf",
-    "https://www.fujidie.co.jp/storage/extra/file/20260528_presentation_material.pdf",
-    "https://www.jsw.co.jp/news/news_file/file/news_20260713.pdf",
-    "https://www.marketresearch.co.jp/mrc/global-heat-resisting-alloys-market-2025/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "耐熱合金 提携 2026年12月",
-   "results": [
-    "https://mono.ipros.com/cg2/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91/",
-    "https://nihonsanki-shimbun.com/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E8%88%AA%E7%A9%BA%E6%A9%9F%E3%82%84%E8%BB%8A%E5%90%91%E3%81%91%E3%81%A7%E9%9C%80%E8%A6%81%E5%A2%97%E3%80%81%E5%BF%9C%E7%94%A8%E3%81%AE/",
-    "https://pub.confit.atlas.jp/ja/event/jimm2026spring/session/2E01-11",
-    "https://www.nikkei.com/article/DGXLZO10276370U6A201C1TJM000/",
-    "https://spap.jst.go.jp/oceania/news/260402/topic_no_01.html",
-    "https://www.fujidie.co.jp/storage/extra/file/20260528_presentation_material.pdf",
-    "https://newscast.jp/smart/news/3695717",
-    "https://www.itochu.co.jp/ja/news/metal/2026/index.html",
-    "https://www.dreamnews.jp/press/0000370504",
-    "https://www.marketresearch.co.jp/mrc/global-heat-resisting-alloys-market-2025/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "耐熱合金 設備投資 2026年12月",
-   "results": [
+    "https://waj.co.jp/exhibitions/",
     "https://www.dreamnews.jp/press/0000355962",
-    "https://www.smm.co.jp/ir/event/roadshow/pdf/2026/261117_setsumeikai.pdf",
-    "https://rigid-consulting.com/column/chuzo-hojokin/",
-    "https://www.fujidie.co.jp/storage/extra/file/20260528_presentation_material.pdf",
-    "https://www2.jpx.co.jp/disc/49730/140120260424510193.pdf",
-    "https://www.daido.co.jp/common/pdf/pages/ir/library/presentation/261029_setsumeikai.pdf",
-    "https://www.atpress.ne.jp/news/6803759",
-    "https://www.tdk.com/system/files/20264q_0mqf56xw_ja.pdf",
-    "http://www.excite.co.jp/news/article/Dreamnews_0000355962/",
-    "https://blog.met3dp.com/ja/blog/heat-resistant-alloy-additive-manufacturing-in-2026-industrial-best-practices/"
+    "https://www.chugai.co.jp/9016/",
+    "https://pr.mono.ipros.com/fujimiinc/product/detail/2001546843/",
+    "https://www.jx-nmm.com/exhibition/index.html",
+    "https://www.riken-heat-techno.co.jp/news/2611/",
+    "https://www.mino-ceramic.co.jp/topics/detail/new_function_materials_2026dec/",
+    "https://www.atpress.ne.jp/news/6365793",
+    "https://sekineseal.co.jp/news/neo-functional-material-2026/",
+    "https://www.marketresearch.co.jp/mrc/global-heat-resisting-alloys-market-2025/"
    ],
    "engines": [
     "ddgs:yahoo",
@@ -5650,17 +5658,57 @@
    "n_hits": 16
   },
   {
+   "query": "耐熱合金 提携 2026年12月",
+   "results": [
+    "https://www.dreamnews.jp/press/0000355962",
+    "https://www.riken-heat-techno.co.jp/news/2611/",
+    "https://pr.mono.ipros.com/fujimiinc/product/detail/2001546843/",
+    "https://www.thk.com/jp/ja/news/event/article-09122025-1.html",
+    "https://www.cj-exhibition.com/",
+    "https://www.mino-ceramic.co.jp/topics/detail/new_function_materials_2026dec/",
+    "https://www.mmtc.co.jp/news/2026/",
+    "https://www.low-cf.jp/east/exhibition_info_2026dec.html",
+    "https://www.atpress.ne.jp/news/6365793",
+    "https://www.marketresearch.co.jp/mrc/global-heat-resisting-alloys-market-2025/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "耐熱合金 設備投資 2026年12月",
+   "results": [
+    "https://www.dreamnews.jp/press/0000355962",
+    "https://rigid-consulting.com/column/chuzo-hojokin/",
+    "https://www.smm.co.jp/ir/event/roadshow/pdf/2026/261117_setsumeikai.pdf",
+    "https://www.atpress.ne.jp/news/9272990",
+    "https://www2.jpx.co.jp/disc/49730/140120260424510193.pdf",
+    "https://www.fujidie.co.jp/storage/extra/file/20260528_presentation_material.pdf",
+    "https://www.daido.co.jp/common/pdf/pages/ir/library/presentation/261029_setsumeikai.pdf",
+    "https://jp.linkedin.com/pulse/%E5%9B%BD%E5%86%85%E3%82%BB%E3%83%A1%E3%83%B3%E3%83%88%E7%82%AD%E5%8C%96%E7%89%A9%E3%81%AE%E5%88%87%E5%89%8A%E5%B7%A5%E5%85%B7%E5%B8%82%E5%A0%B4%E3%81%AE%E7%8F%BE%E7%8A%B6%E3%81%A8%E4%BB%8A%E5%BE%8C-brantrixv-srmwe",
+    "http://www.excite.co.jp/news/article/Dreamnews_0000355962/",
+    "https://www.marketresearch.co.jp/mrc/global-heat-resisting-alloys-market-2025/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
    "query": "耐熱合金 補助金 採択 2026年12月",
    "results": [
-    "https://hojokin-joseikin.com/2037/",
     "https://portal.monodukuri-hojo.jp/",
-    "https://tai-gen.com/shinjigyou-monodukuri/forging-aerospace/",
-    "https://www.chusho.meti.go.jp/koukai/hojyokin/index.html",
-    "https://shoryokuka.smrj.go.jp/",
-    "https://rigid-consulting.com/column/seizo-setsubi-matome/",
-    "https://hojokin-dx.com/articles/monodukuri-hojokin-23rd-changes-guide-2026/",
-    "https://www.sme-support.co.jp/column/p1242/",
+    "https://www.success-tech.jp/column/chittoku-news-16-2026-12",
+    "https://rigid-consulting.com/column/chuzo-hojokin/",
+    "https://wisdomworks.jp/hojokin_hikaku/",
+    "https://hojokin-navi.co.jp/monozukuri-subsidy-complete-guide-2026/",
+    "https://www.meti.go.jp/information/publicoffer/saitaku.html",
     "https://ichidokiri.co.jp/column/metal-energy-saving-subsidy/",
+    "https://shiomi-gyosei.com/%E8%A3%9C%E5%8A%A9%E9%87%91%E3%83%BB%E5%8A%A9%E6%88%90%E9%87%91%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/shinmono2026/",
+    "https://cm-ssc.jp/r8_02/index.html",
     "https://rad-st.jp/subsidy-2026-november-23-update/"
    ],
    "engines": [
@@ -5673,35 +5721,35 @@
    "query": "耐熱合金 日刊工業新聞 2026年12月",
    "results": [
     "https://www.nikkan.co.jp/",
+    "https://www.nikkan.co.jp/spaces/view/89958",
+    "https://www.nikkan.co.jp/spaces/view/89943",
+    "https://www.japanmetal.com/2026/12/02",
+    "https://www.nikkan.co.jp/spaces/view/89944",
     "https://www.nikkan.co.jp/articles/view/784107",
-    "https://www.nikkan.co.jp/spaces/view/89934",
-    "https://www.nikkan.co.jp/articles/view/798049",
-    "https://www.japanmetal.com/2026/12/01",
-    "https://www.nikkan.co.jp/top-layouts/index/2026-12-01",
     "https://www.japanmetaldaily.com/",
+    "https://www.nikkan.co.jp/articles/view/798049",
     "https://www.pcgtexas.co.jp/tiny/news.php?pid=wk3kc3x1",
-    "https://www.mrj.jp/",
-    "https://www.nikkan.co.jp/spaces/view/89942"
+    "https://www.nikkan.co.jp/spaces/view/89971"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 15
   },
   {
    "query": "superalloy news 2026年12月",
    "results": [
-    "https://www.stainless.club/industry-news/read/alloy-surcharge-forecast.html",
-    "https://www.tms.org/Superalloy718-2026",
     "https://aerospaceamerica.aiaa.org/departments/nasas-new-superalloy/",
+    "https://www.tms.org/Superalloy718-2026",
     "https://www.eurekalert.org/news-releases/1078487",
-    "https://www.programmaster.org/PM/PM.nsf/UpcomingSymposia/3937164F8580472985258C2F005919FD?OpenDocument&ParentUNID=25287C85FABFD8CE85258A89004B63C9",
-    "https://www.superalloy.tw/en/category/news/",
-    "https://finance.yahoo.com/markets/articles/global-spherical-superalloy-powder-market-150900029.html",
-    "https://www.nsf.gov/news/superalloys-resist-wear-nearly-forge-level-heat-using-new",
-    "https://www.digitimes.com/news/a20260305PD218/superalloy-aluminum-2026-growth-semiconductors.html",
-    "https://alloyindex.com/news/alloy-247-price-trend-what-superalloy-cost-signals-mean-in-2026/"
+    "https://thermocalc.com/events/superalloy-718-and-derivatives-2026/",
+    "https://www.programmaster.org/PM/PM.nsf/Home?OpenForm&ParentUNID=22e30dad42f7c1f085258c2f0057e058",
+    "https://www.fabbaloo.com/news/will-the-real-superalloy-please-stand-up",
+    "https://www.exterrajsc.com/p/inconel-718-at-2832-weeks",
+    "https://www.instagram.com/reel/DfccfkInABt/",
+    "https://www.sciencedaily.com/releases/2025/10/251023031622.htm",
+    "https://pmarketresearch.com/worldwide-superalloy-market-research/"
    ],
    "engines": [
     "ddgs:google",
@@ -5712,15 +5760,15 @@
   {
    "query": "superalloy Japan 2026年12月",
    "results": [
-    "https://www.semiconjapan.org/en",
+    "https://www.semiconjapan.org/jp/news-press/blogs/semiconjapan2026-perspectives-on-the-future-3",
+    "https://www.atpress.ne.jp/news/3299928",
     "https://globaldeal.io/finder/ja/articles/semicon-japan-2026-exhibition-guide",
-    "https://www.tokyoinst.co.jp/event/event-9270/",
-    "https://www.tomoegawa.co.jp/topic/2026/topic20261116-2.html",
-    "https://www.programmaster.org/PM/PM.nsf/Home?OpenForm&ParentUNID=22e30dad42f7c1f085258c2f0057e058",
-    "https://www.surtech.jp/su2026dec/event.html",
-    "https://www.jx-nmm.com/exhibition/index.html",
-    "https://www.tms.org/Superalloy718-2026",
-    "https://pr.mono.ipros.com/hiwin/news/detail/202994/",
+    "https://newscast.jp/news/9440413",
+    "https://www.tms.org/portal/portal/Meetings___Events/TMS_Meetings___Events/Global_Meetings_Calendar.aspx",
+    "https://jp.linkedin.com/pulse/%E3%83%8B%E3%83%83%E3%82%B1%E3%83%AB%E3%83%8B%E3%82%AA%E3%83%96%E3%83%91%E3%82%A6%E3%83%80%E3%83%BC%E5%9B%BD%E5%86%85%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E3%81%A8%E3%82%B7%E3%82%A7%E3%82%A2-helix-market-scan-wftee",
+    "https://www.daido.co.jp/en/common/pdf/pages/ir/library/presentation/briefing2026.pdf",
+    "https://conferenceindex.org/conferences/superalloys",
+    "https://www.gdm.or.jp/pressrelease/2026/1108/659610",
     "https://www.imarcgroup.com/japan-superalloys-market"
    ],
    "engines": [
@@ -5764,7 +5812,7 @@
     "https://x.com/naga_888888/status/2109903779881681258"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -5777,250 +5825,194 @@
     "https://www.linkedin.com/company/superalloy-interactive",
     "https://www.linkedin.com/in/greg-gardiner-265141190",
     "https://www.linkedin.com/company/superalloy",
-    "https://www.linkedin.com/pulse/global-players-superalloy-nuclear-market-positions-intryxac-7h7lc",
     "https://www.linkedin.com/pulse/tungsten-carbide-vs-superalloy-shijin-lei",
     "https://www.linkedin.com/pulse/vim-b52-superalloy-recycler-danieli-s7abe",
     "https://in.linkedin.com/company/fas10",
-    "https://tw.linkedin.com/company/superalloy-tw"
+    "https://uk.linkedin.com/company/jiangsu-longda-superalloy-uk-europe",
+    "https://www.linkedin.com/in/joel-johnsonbaugh-09a36a110"
    ],
    "engines": [
     "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 13
+   "n_hits": 14
   }
  ],
  "missing": {
   "痛み・損（深さの印）": "記載なし（読んだ43頁・検索15回）"
  },
  "new_this_run": {
-  "顧客の競合（奪いに来る側）": [
+  "経済（規模・価格・為替）": [
    {
-    "quote": "※競合他社 / 同業者の方からのお申込みなど、当社の判断により、お断りする場合があります",
-    "url": "https://tungaloy.com/jp/online-seminar/tech/difficult-cut-materials/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "競合製品に対するタンガロイの代替品のご提案",
-    "url": "https://tungaloy.com/jp/online-seminar/tech/difficult-cut-materials/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「競合カッタに対するタンガロイの代替品を探す",
-    "url": "https://tungaloy.com/jp/online-seminar/tech/difficult-cut-materials/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Meta、5G対応のAIデバイス「Muse Charm」を米国で発売",
+    "quote": "QIDIが12万円台の大型3Dプリンター発売、反りを抑制する温度設定が特徴",
     "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "広州ショーで占う27年の中国 ｢速成車｣の根絶宣言相次ぐ",
-    "url": "https://www.nikkei.com/article/DGXLZO10276370U6A201C1TJM000/",
+    "quote": "炉を内蔵し銅と鋼を造形する50万円台の卓上の金属3Dプリンター「Mesa 1」がクラファン開始",
+    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "8本のアンテナで同時に受信できる約10万円のSDR「CR-8」",
+    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "世界のデータセンター用フッ素系冷却液市場規模、2026年227百万米ドルから2032年662百万米ドルへ拡大",
+    "url": "https://www.dreamnews.jp/press/0000355962",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "コードレス落ち葉掃除機市場分析レポート：2026年24.90百万米ドル規模、成長率11.3%推移",
+    "url": "https://www.dreamnews.jp/press/0000355962",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "セラミック計量ポンプ市場規模は2026年426百万米ドル、成長率6.8%で拡大予測",
+    "url": "https://www.dreamnews.jp/press/0000355962",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "タンタル ニオブ金属業界動向：2026年の市場規模は1070百万米ドル見込み | QY Research株式会社",
+    "url": "https://www.atpress.ne.jp/news/9272990",
+    "pass": 3,
+    "first_seen": "2026-12-03"
    }
   ],
   "顧客（金を払う側）": [
    {
-    "quote": "企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください",
-    "url": "https://www.nikkei.com/article/DGXLZO10276370U6A201C1TJM000/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "住友精密、水素航空機エンジン用の熱交換器開発 川重に納入",
-    "url": "https://www.nikkei.com/article/DGXLZO10276370U6A201C1TJM000/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ガスタービンとは データセンター向け電力需要増で受注好調",
-    "url": "https://www.nikkei.com/article/DGXLZO10276370U6A201C1TJM000/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "技術（新しい技術・実証）": [
-   {
-    "quote": "Gabbyは、転削、穴あけ、旋削、溝入れおよび関連する切削加工用途について、一般的なガイダンスと製品のご提案を行うAIアシスタントです",
-    "url": "https://tungaloy.com/jp/online-seminar/tech/difficult-cut-materials/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Tungaloyは、AIが生成した提案の使用に起因する加工結果、機械の損傷、工具性能、生産結果などを含む（ただしこれらに限定されない）いかなる損害についても、一切の責任を負いません",
-    "url": "https://tungaloy.com/jp/online-seminar/tech/difficult-cut-materials/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "東京大学ら、運動中の筋肉の動きを記録できる「着る計測器」を開発",
+    "quote": "元GoogleエンジニアがAIチップ技術の企業秘密窃盗で有罪、自社開発目的で2000ページ超を持ち出し",
     "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "日本の半導体製造装置市場：売上高48.2％増、AI半導体の拡大、先端ファ...",
-    "url": "https://www.dreamnews.jp/press/0000355962",
+    "quote": "メーカーの異なる3Dプリンター8台を1画面で見守る表示器「Open Deck」",
+    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "日本の活性炭市場：AIデータセンター、半導体製造、高度水処理が収益性...",
-    "url": "https://www.dreamnews.jp/press/0000355962",
+    "quote": "当社が取り組む産学連携やアクセラレータープログラムなど、当社グループの「共創への取り組み」を紹介するコーナーを設け、当社コア技術や共創先企業などをご紹介いたします",
+    "url": "https://www.jx-nmm.com/exhibition/index.html",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "超微細や大型化など加工の変化に加え、自動化、省人化の要求が加速するなどユーザーニーズは多様化している",
-    "url": "https://nihonsanki-shimbun.com/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E8%88%AA%E7%A9%BA%E6%A9%9F%E3%82%84%E8%BB%8A%E5%90%91%E3%81%91%E3%81%A7%E9%9C%80%E8%A6%81%E5%A2%97%E3%80%81%E5%BF%9C%E7%94%A8%E3%81%AE/",
+    "quote": "新たな試みとして当社グループの「共創への取り組み」を紹介するコーナーを設け、当社コア技術や共創先企業などをご紹介致します",
+    "url": "https://www.jx-nmm.com/exhibition/index.html",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "卸商社はこうした要望に応えるため、販売店やユーザから集まる豊富な情報を活かし、商品開発を強化している",
-    "url": "https://nihonsanki-shimbun.com/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E8%88%AA%E7%A9%BA%E6%A9%9F%E3%82%84%E8%BB%8A%E5%90%91%E3%81%91%E3%81%A7%E9%9C%80%E8%A6%81%E5%A2%97%E3%80%81%E5%BF%9C%E7%94%A8%E3%81%AE/",
+    "quote": "「amie AIチャットボット」導入事例インタビューを公開",
+    "url": "https://www.atpress.ne.jp/news/9272990",
     "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ヤマザキマザックがABEJAと業務提携、フィジカルAI実装に向けて共同開発",
-    "url": "https://nihonsanki-shimbun.com/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E8%88%AA%E7%A9%BA%E6%A9%9F%E3%82%84%E8%BB%8A%E5%90%91%E3%81%91%E3%81%A7%E9%9C%80%E8%A6%81%E5%A2%97%E3%80%81%E5%BF%9C%E7%94%A8%E3%81%AE/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ヤマザキマザック（愛知県丹羽郡大口町、0587・95・9317）はAIプラットフォームを手掛けるABEJA（東京都）と業務連携を開始し、製造現場におけるフィジカルAIの実装に向けて共同開発を行う",
-    "url": "https://nihonsanki-shimbun.com/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E8%88%AA%E7%A9%BA%E6%A9%9F%E3%82%84%E8%BB%8A%E5%90%91%E3%81%91%E3%81%A7%E9%9C%80%E8%A6%81%E5%A2%97%E3%80%81%E5%BF%9C%E7%94%A8%E3%81%AE/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "(1. 早稲田大学、2. 国立研究開発法人 物質・材料研究機構)",
-    "url": "https://pub.confit.atlas.jp/ja/event/jimm2026spring/session/2E01-11",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "(1. 国立研究開発法人 物質・材料研究機構)",
-    "url": "https://pub.confit.atlas.jp/ja/event/jimm2026spring/session/2E01-11",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "[技術賞受賞講演]環境改善に貢献する各種耐熱鋼および耐熱合金の開発",
-    "url": "https://pub.confit.atlas.jp/ja/event/jimm2026spring/session/2E01-11",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "IN738LCレーザ粉末床積層造形体に生じる割れ分布の熱処理温度依存性",
-    "url": "https://pub.confit.atlas.jp/ja/event/jimm2026spring/session/2E01-11",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "鉄鋼3社と物材機構、超耐熱合金など開発へ 基礎研究で連携 - 日本経済新聞",
-    "url": "https://www.nikkei.com/article/DGXLZO10276370U6A201C1TJM000/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "は物質・材料研究機構と共同で、超耐熱合金などの開発に乗り出す",
-    "url": "https://www.nikkei.com/article/DGXLZO10276370U6A201C1TJM000/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "共同開発には、物材機構が約50人の研究者と年50億円ほどの研究費を充...",
-    "url": "https://www.nikkei.com/article/DGXLZO10276370U6A201C1TJM000/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "住友精密、水素航空機エンジン用の熱交換器開発 川重に納入",
-    "url": "https://www.nikkei.com/article/DGXLZO10276370U6A201C1TJM000/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "AT＆TはAIコストを最大9割減、ルーティング基盤を開発",
-    "url": "https://www.nikkei.com/article/DGXLZO10276370U6A201C1TJM000/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-03"
    }
   ],
   "検索結果の抜粋": [
    {
-    "quote": "鉄鋼3社と物材機構、超 耐熱合金 など開発へ 基礎研究で連携 — 鉄鋼3社と物材機構、超 耐熱合金 など開発へ 基礎研究で連携 日本経済新聞 https://www.nikkei.com > article",
-    "url": "https://www.nikkei.com/article/DGXLZO10276370U6A201C1TJM000/",
+    "quote": "航空機エンジン用ニッケル基超合金の世界市場（ 2026年 ... — 航空機エンジン用ニッケル基超合金の世界市場（ 2026年 ... Newscast.jp https://newscast.jp > news",
+    "url": "https://newscast.jp/news/9440413",
     "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Superalloy 718 and Derivatives 2026 - ProgramMaster.org — Superalloy 718 and Derivatives 2026 - ProgramMaster.org programmaster.org https://www.programmaster.org > Up...",
-    "url": "https://www.programmaster.org/PM/PM.nsf/UpcomingSymposia/3937164F8580472985258C2F005919FD?OpenDocument&ParentUNID=25287C85FABFD8CE85258A89004B63C9",
-    "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-03"
    }
   ],
-  "経済（規模・価格・為替）": [
+  "技術（新しい技術・実証）": [
    {
-    "quote": "サージカルソーブレード市場規模は2026年379百万米ドル、成長率4.6%で拡大予測",
+    "quote": "ロボットが滑っても転ばない、ディズニーが「足の感覚」を学習させる技術を開発",
+    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ポケモンGOの位置データ300億枚がデリバリーロボットのGPS代替インフラに、Niantic SpatialがCoco Roboticsと提携",
+    "url": "https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "日本のAIデータセンター向け半導体市場：AIインフラブーム、GPUの拡大、...",
     "url": "https://www.dreamnews.jp/press/0000355962",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "パッシブな外骨格市場規模分析レポート：2026年は278百万米ドルに到達予測",
-    "url": "https://www.dreamnews.jp/press/0000355962",
+    "quote": "Aichi Sky Exp（愛知県国際展示場）",
+    "url": "https://www.jx-nmm.com/exhibition/index.html",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "世界のeVTOLプロペラ市場規模、2026年311百万米ドルから2032年453百万米ドルへ拡大",
-    "url": "https://www.dreamnews.jp/press/0000355962",
+    "quote": "ロボット義手用およびカテーテル向け高屈曲性圧延銅箔（HA,HA-V2）",
+    "url": "https://www.jx-nmm.com/exhibition/index.html",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "共同開発には、物材機構が約50人の研究者と年50億円ほどの研究費を充...",
-    "url": "https://www.nikkei.com/article/DGXLZO10276370U6A201C1TJM000/",
+    "quote": "3Dプリンタ用表面処理銅粉",
+    "url": "https://www.jx-nmm.com/exhibition/index.html",
     "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "社会（人・担い手）": [
+    "first_seen": "2026-12-03"
+   },
    {
-    "quote": "経営人材の選考、性格特性を重視",
-    "url": "https://www.nikkei.com/article/DGXLZO10276370U6A201C1TJM000/",
+    "quote": "次世代3Dプリンタ展",
+    "url": "https://www.jx-nmm.com/exhibition/index.html",
     "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "顧客の顧客（発注元が求めること）": [
+    "first_seen": "2026-12-03"
+   },
    {
-    "quote": "超微細や大型化など加工の変化に加え、自動化、省人化の要求が加速するなどユーザーニーズは多様化している",
-    "url": "https://nihonsanki-shimbun.com/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E8%88%AA%E7%A9%BA%E6%A9%9F%E3%82%84%E8%BB%8A%E5%90%91%E3%81%91%E3%81%A7%E9%9C%80%E8%A6%81%E5%A2%97%E3%80%81%E5%BF%9C%E7%94%A8%E3%81%AE/",
+    "quote": "関西ロボットワールド2025",
+    "url": "https://www.jx-nmm.com/exhibition/index.html",
     "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "自社の競合（商社・代理店・仲介）": [
+    "first_seen": "2026-12-03"
+   },
    {
-    "quote": "卸商社はこうした要望に応えるため、販売店やユーザから集まる豊富な情報を活かし、商品開発を強化している",
-    "url": "https://nihonsanki-shimbun.com/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E8%88%AA%E7%A9%BA%E6%A9%9F%E3%82%84%E8%BB%8A%E5%90%91%E3%81%91%E3%81%A7%E9%9C%80%E8%A6%81%E5%A2%97%E3%80%81%E5%BF%9C%E7%94%A8%E3%81%AE/",
+    "quote": "The Electronic Components and Technology Conference (ECTC) 2025",
+    "url": "https://www.jx-nmm.com/exhibition/index.html",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "3Dプリンター用表面処理銅粉",
+    "url": "https://www.jx-nmm.com/exhibition/index.html",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Trade Fair Center Messe München",
+    "url": "https://www.jx-nmm.com/exhibition/index.html",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "プリンテッドエレクトロニクス微細配線用銅インク、人工光合成用光触媒、水素液化機向け磁気冷凍用磁性球といった開発品もあわせて展示いたします",
+    "url": "https://www.jx-nmm.com/exhibition/index.html",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "3D電磁波シールド材料、3Dプリンター金属粉、高機能銅合金箔をはじめ、化合物半導体や二次電池用ニオブ化合物など、様々な金属・セラミックス材料を出展いたします",
+    "url": "https://www.jx-nmm.com/exhibition/index.html",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "「amie AIチャットボット」導入事例インタビューを公開",
+    "url": "https://www.atpress.ne.jp/news/9272990",
+    "pass": 3,
+    "first_seen": "2026-12-03"
    }
   ]
  },
- "runs": 10,
+ "runs": 11,
  "first_researched_at": "2026-11-04T01:04:12.723858+00:00"
 }

@@ -1,0 +1,465 @@
+{
+ "name": "GUNNAR AG",
+ "aliases": [],
+ "context": "旧営業リスト｜COMPOSITE_CUTTING_AUTOMATION｜未接触",
+ "researched_at": "2026-12-03T10:44:21.646712+00:00",
+ "official_url": "https://gunnar-int.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "GUNNAR is proud member of several associations with relations to our key markets.",
+    "url": "https://gunnar-int.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Professional Picture Framers Association",
+    "url": "https://gunnar-int.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "We have deep market knowledge, allowing us to deliver innovative and highly reliable precision cutting products that really meet customer and core market needs.",
+    "url": "https://gunnar-int.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "With their combined experience, they started their vision for the world’s first computerized mat cutter. The goal was to improve efficiency and accuracy of this otherwise tedious and manual task. Official development of the first GUNNAR computerized mat cutter was started 1991. Later in 1992, the first prototype was finally built and production of computerized mat cutting machinery started.",
+    "url": "https://gunnar-int.com/company/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Swiss Aerospace Cluster SAC",
+    "url": "https://gunnar-int.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Automatic industrial cutting system, built from 2009 until 2018",
+    "url": "https://gunnar-int.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Automatic industrial cutting system, built from 2018 until today",
+    "url": "https://gunnar-int.com/company/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "advanced cutting solutions | contact - Gunnar AG — advanced cutting solutions | contact - Gunnar AG Gunnar AG https://gunnar-int.com > contact",
+    "url": "https://gunnar-int.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Gunnar AG | advanced cutting solutions | home — Gunnar AG | advanced cutting solutions | home Gunnar AG https://gunnar-int.com",
+    "url": "https://gunnar-int.com/",
+    "pass": 3
+   },
+   {
+    "quote": "advanced cutting solutions | company - Gunnar AG — advanced cutting solutions | company - Gunnar AG Gunnar AG https://gunnar-int.com > company",
+    "url": "https://gunnar-int.com/company/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Gunnar Henderson is slumping yet again. 2-for-20, last 5 games. Gunnar Henderson is slumping yet again. 2-for-20, last 5 games. X https://x.com > @DanClarkSports",
+    "url": "https://x.com/DanClarkSports/status/2093067149535588588",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Gunnar Dinkla - Regional Agronomist at Ag Ingenuity Partners Gunnar Dinkla - Regional Agronomist at Ag Ingenuity Partners LinkedIn https://www.linkedin.com > gunnardi...",
+    "url": "https://www.linkedin.com/in/gunnardinkla",
+    "pass": 3
+   },
+   {
+    "quote": "Gunnar Groebler - CEO at Salzgitter AG - LinkedIn Gunnar Groebler - CEO at Salzgitter AG - LinkedIn LinkedIn https://de.linkedin.com > gunnar-groe...",
+    "url": "https://de.linkedin.com/in/gunnar-groebler/en",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://gunnar-int.com/home/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gunnar-int.com/company/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.gunnarenergyservices.com/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gunnarenergyservices.com/jp/news/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/GunnarJapan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39719507/",
+    "status": "http_203",
+    "method": "http"
+   },
+   {
+    "url": "http://www.gunnar-japan.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1856",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://guntherwerks.com/ja/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gainare.co.jp/wp-admin/*",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "http://www.gunnar-japan.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/gunnar-advanced-cutting-solutions",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.factory-twin.com/casestudies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.agentz.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/joseph-gunnar--co-llc/57920547",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/gunnar-advanced-cutting-solutions",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://bullfincher.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/DanClarkSports/status/2093067149535588588",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/gunnardinkla",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/gunnar-groebler/en",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "GUNNAR AG 日本 導入",
+   "results": [
+    "https://www.gunnarenergyservices.com/jp",
+    "https://www.gunnarenergyservices.com/jp/news/",
+    "https://www.facebook.com/GunnarJapan/",
+    "https://pubmed.ncbi.nlm.nih.gov/39719507/",
+    "http://www.gunnar-japan.co.jp/",
+    "https://www.negitaku.org/news/n-17545",
+    "https://www.gartner.co.jp/ja",
+    "https://www.instagram.com/gannarjapan/",
+    "https://www.gunnarenergyservices.com/jp/case-studies/",
+    "https://gunnar-int.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "GUNNAR AG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "http://www.gunnar-japan.co.jp/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1856",
+    "https://guntherwerks.com/ja/contact/",
+    "https://www.gainare.co.jp/wp-admin/*",
+    "https://www.euglena.jp/businessrd/healthcare/partner/",
+    "https://www.gunze.co.jp/products/insurance/",
+    "http://www.gunnar-japan.co.jp/modules/company/index.php?content_id=1",
+    "https://www.gunsan.co.jp/about/thoughts.html",
+    "https://www.bgent.net/plus/article/7044"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "GUNNAR AG Japan",
+   "results": [
+    "https://gunnar-int.com/contact/",
+    "http://www.gunnar-japan.co.jp/",
+    "https://gunnar-int.com/",
+    "https://www.linkedin.com/company/gunnar-advanced-cutting-solutions",
+    "http://www.gunnar-japan.co.jp/modules/products/index.php?content_id=5",
+    "https://soygrowers.com/news-releases/asa-honors-gunnar-lynum-with-pinnacle-award-asas-highest-honor/",
+    "https://gunnar-int.com/company/",
+    "https://folkgraphis.com/gunnar/",
+    "https://www.directindustry.com/prod/gunnar-ag/product-193225-2416891.html",
+    "http://gunnar-japan.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "GUNNAR AG manufacturing customer case study",
+   "results": [
+    "https://www.factory-twin.com/casestudies",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://gunnar-int.com/",
+    "https://www.factbird.com/resources/case-studies",
+    "https://markforged.com/resources/case-studies",
+    "https://www.cognizant.com/us/en/case-studies",
+    "https://www.hpe.com/us/en/customer-case-studies.html",
+    "https://www.hagerman.com/resources/success-stories",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.casestudies.com/company/pensar/case-study/gunnar-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "GUNNAR AG white label OR reseller OR partner program",
+   "results": [
+    "https://gunnar-int.com/company/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://www.agentz.ai/partners",
+    "https://webinone.com/reseller-program",
+    "https://wayfront.com/features/resellers",
+    "https://suitedash.com/white-label-software-to-resell/",
+    "https://www.linkedin.com/company/gunnar-advanced-cutting-solutions",
+    "https://boomerangme.com/blog/white-label-saas-software-for-resellers-and-agencies-the-ultimate-guide",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "GUNNAR AG founded funding employees revenue",
+   "results": [
+    "https://gunnar-int.com/",
+    "https://www.zoominfo.com/c/joseph-gunnar--co-llc/57920547",
+    "https://www.linkedin.com/company/gunnar-advanced-cutting-solutions",
+    "https://bullfincher.io/",
+    "https://escp.eu/faculty-research/faculty-members/graef-gunnar",
+    "https://qorvis.com/qorvis-engages-gunnar-hansen-to-serve-as-interim-chief-financial-officer/",
+    "https://www.josephgunnar.com/investment-banking/transactions",
+    "https://www.aurubis.com/en/about-us/management/supervisory-board/cv-gunnar-groebler",
+    "https://dealroom.co/news/162188-aatmunn-raises-up-to-8m-to-scale-its-industrial-data-platform/",
+    "https://www.konaequity.com/company/gunnar-4019008715/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com GUNNAR AG",
+   "results": [
+    "https://note.com/grand_design/n/n900494ae3a28",
+    "https://note.com/nn1112/n/n1c1d6622ab63",
+    "https://note.com/nn1112/n/ncfd4011c25b4",
+    "https://note.com/nn1112/n/n44a32f24f040",
+    "https://note.com/american_stock/n/na1a49662800a",
+    "https://note.com/inqbee/n/n717a267953a1",
+    "https://note.com/terrakei07",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/diparururun",
+    "https://note.com/npaka"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:x.com GUNNAR AG",
+   "results": [
+    "https://x.com/afkostka/status/2085845129127178642",
+    "https://x.com/ByMattWeyrich/status/2087597032139522380",
+    "https://x.com/ManUnitedZone/status/2116893694150287549",
+    "https://x.com/DanClarkSports/status/2093067149535588588",
+    "https://x.com/ChrisKirschner/status/2090210965702774858",
+    "https://x.com/JaredStillman/status/2091692499362599275",
+    "https://x.com/KOMSA_AG",
+    "https://x.com/RichDubroffMLB/status/2087354985814032657",
+    "https://x.com/DhananiZain/status/2086614303012954214",
+    "https://x.com/GunnarEnergySer"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com GUNNAR AG",
+   "results": [
+    "https://www.linkedin.com/company/gunnar-advanced-cutting-solutions",
+    "https://www.linkedin.com/in/gunnardinkla",
+    "https://de.linkedin.com/in/gunnar-groebler/en",
+    "https://ch.linkedin.com/in/potential2grow",
+    "https://de.linkedin.com/in/gunnar-brendler-28089a176",
+    "https://ch.linkedin.com/in/gunnarwalter",
+    "https://ch.linkedin.com/in/gunnar-von-hansen-b9264367",
+    "https://www.linkedin.com/in/gunnar-petersen-070532231",
+    "https://be.linkedin.com/in/gunnar-cousserier-a10730131",
+    "https://de.linkedin.com/company/gunnar-advanced-cutting-solutions"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:facebook.com GUNNAR AG",
+   "results": [
+    "https://www.facebook.com/GUNNARCMC/",
+    "https://www.facebook.com/100086688428200/posts/what-a-busy-and-exciting-week-for-gunnar-frank-he-traveled-to-indianapolis-with/1106378232261781/",
+    "https://www.facebook.com/FreshOffTheClock/videos/-gunnar-tdchilhowie-rb-gunnar-milhorne-punches-his-way-in-for-a-2yd-td-against-p/1505048704814130/",
+    "https://www.facebook.com/gunnar.dinter/",
+    "https://www.facebook.com/gunnar.sterne/",
+    "https://www.facebook.com/gunnar.james.351/",
+    "https://www.facebook.com/gunnar.brown.50/",
+    "https://www.facebook.com/gunterisdschools/posts/congratulations-to-our-ffa-students-who-competed-at-the-red-river-valley-fair-pu/2501307303249732/",
+    "https://www.facebook.com/FreshOffTheClock/videos/gunnars-going-off-chilhowie-rb-gunnar-milhorne-finds-the-sideline-and-hes-in-ag/1516049130489821/",
+    "https://www.facebook.com/gunnar.ag1/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "GUNNAR AG note 社長",
+   "results": [
+    "https://gunnar-int.com/disclaimer/",
+    "https://www.linkedin.com/in/gunnarlink",
+    "https://www.cliffordchance.com/people_and_places/people/partners/de/gunnar_sachs.html",
+    "https://en.wikipedia.org/wiki/Gunnar_S%C3%A4ve-S%C3%B6derbergh",
+    "https://www.instagram.com/p/DUqsz5wERMq/",
+    "https://gunnar.co.uk/privacy-policy",
+    "https://www.youtube.com/@essentiallyintentional",
+    "https://x.com/holmisthename",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://gunnar-int.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "GUNNAR AG X 投稿",
+   "results": [
+    "https://x.com/G17Esiason",
+    "https://www.instagram.com/irongun.x/",
+    "https://www.facebook.com/p/Gunnar-Zuke-61579202601732/",
+    "https://www.youtube.com/channel/UCvisVWHgj1C46QO_JKH7cjA",
+    "https://www.facebook.com/gunnargehl/videos/gunnars-back-with-his-second-live-performance-at-tmrw-hq-entitled-art-of-staying/1373602237048143/",
+    "https://bsky.app/profile/cubguns.bsky.social",
+    "https://x.com/gunnargehl",
+    "https://www.reddit.com/r/GunnarTV/comments/1isvrnv/for_the_love_of_god_what_happened_gunnar/",
+    "https://www.tiktok.com/@cubguns",
+    "https://x.com/artofgunnar"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索12回）"
+ }
+}

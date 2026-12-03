@@ -1,0 +1,310 @@
+{
+ "name": "ABKTEKNİK İMALAT VE MÜH ÇÖZÜMLERİ LTD.ŞTİ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T11:15:21.793847+00:00",
+ "official_url": "https://www.abkteknik.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Projeniz İçin Teklif Alın",
+    "url": "https://www.abkteknik.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SOLIDWORKS CAM, CAMWorks ve DELMIA Robot Programmer İLE CNC, Talaşlı İmalat ve ROBOTİK Hatlarınızı Tam KAPASİTE İLE YÖNETİN.",
+    "url": "https://www.abkteknik.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Profesyonel 2D taslak çizimi ve 3D modelleme çözümü.",
+    "url": "https://www.abkteknik.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SOLIDWORKS Robot Programmer",
+    "url": "https://www.abkteknik.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yazılımdan Fazlası: Projenize Özel Esnek Çözümler",
+    "url": "https://www.abkteknik.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bu çerezler internet sitemiz aracılığıyla reklam ortaklarımızın yerleştirdikleri çerezler olup üçüncü taraf çerezlerdir. Bu çerezler iş ortaklarımız tarafından ilgi alanlarınıza göre profilinizin çıkarılması ve size ilgili reklamlar göstermek üzere kullanılmaktadır.",
+    "url": "https://www.abkteknik.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ölçeklenebilir çözümlerimizle projeniz için doğru yatırımı yapın.",
+    "url": "https://www.abkteknik.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Production",
+    "url": "https://www.abkteknik.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CAM & CNC Post-Processor Geliştirme",
+    "url": "https://www.abkteknik.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Üretim Alanı Yerleşim Analizi ve Proje Hizmetleri",
+    "url": "https://www.abkteknik.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Robot Programlama ve Robotlu Sistemler Geliştirilmesi",
+    "url": "https://www.abkteknik.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/brand/abkteknik-imalat-ve-muh-cozumleri-ltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/brand/abkteknik-imalat-ve-muh-cozumleri-ltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/abkteknik-imalat-ve-muh-cozumleri-ltdsti",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "SOLIDWORKS Factory Simulation",
+    "url": "https://www.abkteknik.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Production",
+    "url": "https://www.abkteknik.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial software technologies (IoT, CAD, CAM, PLM, MES, RPA, AI, AR/VR, sensor fusion, machine vision, ERP/MRP, etc.)",
+    "url": "https://www.maktekfuari.com/en/brand/abkteknik-imalat-ve-muh-cozumleri-ltdsti",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ABKTEKNİK İMALAT VE MÜH ÇÖZÜMLERİ LTD.ŞTİ — Contact +902125493981 Mall Of Istanbul The Office Plaza Ziya Gökalp Mah. Süleyman Demirel Bulvarı No: 7 Kat: 23 D: 162 34490 https://www.abkteknik.com/ Return to Participant List",
+    "url": "https://www.maktekfuari.com/en/brand/abkteknik-imalat-ve-muh-cozumleri-ltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "ABKTEKNİK İMALAT VE MÜH ÇÖZÜMLERİ LTD.ŞTİ — ABKTeknik İmalat ve Mühendislik Çözümleri Ltd. Şti., CAD / CAM / CAE alanında 20 yılı aşkın deneyimiyle mühendislik ve üretim süreçlerine değer katan çözümler sunmaktadır.",
+    "url": "https://www.maktekfuari.com/brand/abkteknik-imalat-ve-muh-cozumleri-ltdsti",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.abkteknik.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%A2%85%E6%BE%A4%E9%AB%98%E6%98%8E",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wwdjapan.com/articles/2354732",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marriott.com/ja/marriott/aboutmarriott.mi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Abkteknik_Imalat_Ve_Muhendislik_Cozumleri_Ltd_Sti_en_3747611.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/abkteknik-imalat-ve-muh-cozumleri-ltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://resellerzone.pappelina.com/login?ReturnUrl=%2F",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.google.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://translate.google.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://api.whatsapp.com/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ABKTEKNİK İMALAT VE MÜH ÇÖZÜMLERİ LTD.ŞTİ 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ABKTEKNİK İMALAT VE MÜH ÇÖZÜMLERİ LTD.ŞTİ 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/コーニング_(企業)",
+    "https://ja.wikipedia.org/wiki/梅澤高明",
+    "https://www.wwdjapan.com/articles/2354732",
+    "https://www.marriott.com/ja/marriott/aboutmarriott.mi",
+    "https://www.qt.io/ja-jp/group",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.xylem.com/ja-jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ABKTEKNİK İMALAT VE MÜH ÇÖZÜMLERİ LTD.ŞTİ Japan",
+   "results": [
+    "https://www.abkteknik.com/",
+    "https://www.abkteknik.com/hakkimizda/",
+    "https://www.emis.com/php/company-profile/TR/Abkteknik_Imalat_Ve_Muhendislik_Cozumleri_Ltd_Sti_en_3747611.html",
+    "https://www.maktekfuari.com/en/brand/abkteknik-imalat-ve-muh-cozumleri-ltdsti",
+    "https://www.maktekfuari.com/brand/abkteknik-imalat-ve-muh-cozumleri-ltdsti",
+    "https://tr.linkedin.com/company/abkteknik",
+    "https://www.facebook.com/abkteknik/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ABKTEKNİK İMALAT VE MÜH ÇÖZÜMLERİ LTD.ŞTİ manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ABKTEKNİK İMALAT VE MÜH ÇÖZÜMLERİ LTD.ŞTİ white label OR reseller OR partner program",
+   "results": [
+    "https://resellerzone.pappelina.com/",
+    "https://www.google.com/",
+    "https://translate.google.com/",
+    "https://wa.me/",
+    "https://www.startpage.com/",
+    "https://maps.google.com/",
+    "https://www.murray.senate.gov/senator-murray-launches-public-health-for-america-working-group-to-determine-what-comes-next-after-trump-rfk-jr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ABKTEKNİK İMALAT VE MÜH ÇÖZÜMLERİ LTD.ŞTİ founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com ABKTEKNİK İMALAT VE MÜH ÇÖZÜMLERİ LTD.ŞTİ",
+   "results": [
+    "https://note.com/topic/language_learning",
+    "https://note.com/",
+    "https://note.com/tak661/n/n0e5d78f6563b",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/draft_candidate/m/mc6ed818cf2b4",
+    "https://note.com/end_hamaokanp/n/n86a8ede22413"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ABKTEKNİK İMALAT VE MÜH ÇÖZÜMLERİ LTD.ŞTİ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com ABKTEKNİK İMALAT VE MÜH ÇÖZÜMLERİ LTD.ŞTİ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com ABKTEKNİK İMALAT VE MÜH ÇÖZÜMLERİ LTD.ŞTİ",
+   "results": [
+    "https://www.facebook.com/abkteknik/",
+    "https://www.facebook.com/abkteknik/posts/1790875241088499/",
+    "https://www.facebook.com/abkteknik/posts/1052150920001141/",
+    "https://www.facebook.com/abkteknik/posts/1195197093989653/",
+    "https://www.facebook.com/abkteknik/reels/",
+    "https://www.facebook.com/abkteknik/posts/1587216201454405/",
+    "https://www.facebook.com/pages/ABKTeknik-İmalat-ve-Mühendislik-Çözümleri-Ltd-Şti/130796070297589/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ABKTEKNİK İMALAT VE MÜH ÇÖZÜMLERİ LTD.ŞTİ note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ABKTEKNİK İMALAT VE MÜH ÇÖZÜMLERİ LTD.ŞTİ X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）"
+ }
+}

@@ -8,7 +8,7 @@
  ],
  "context": "分析の型",
  "kind": "market",
- "researched_at": "2026-12-01T17:37:00.482613+00:00",
+ "researched_at": "2026-12-03T10:54:57.165581+00:00",
  "evidence": {
   "一次情報の探し方": [
    {
@@ -170,20 +170,6 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "検索結果の抜粋": [
-   {
-    "quote": "コンサル のリサーチ実務どうやるの？4つのステップを実例 ... — コンサル のリサーチ実務どうやるの？4つのステップを実例 ... ラリーグロース株式会社 https://note.rallygrowth.co.jp > おすすめ",
-    "url": "https://note.rallygrowth.co.jp/recommend/consultant-research/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "コンサルのリサーチ実務どうやるの？4つのステップを実例交え解説！ -... — Nov 12, 2023 · この記事を読めば、リサーチの種類や方法から具体的なリサーチの事例について理解が深まっていくはずです。 ぜひ、最後まで読んでお役立てください。 【記事監修】安孫子 悠介 コンサルティングファームRally Growth株式会社の取締役。",
-    "url": "https://note.rallygrowth.co.jp/recommend/consultant-research/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "実例": [
    {
     "quote": "そして最終的に、その結果を意思決定に活かすための示唆へとつなげていきます",
@@ -331,6 +317,70 @@
    },
    {
     "quote": "という想定で、デスクトップリサーチを行った事例をご紹介します",
+    "url": "https://note.rallygrowth.co.jp/recommend/consultant-research/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "コンサル のリサーチ実務どうやるの？4つのステップを実例 ... — コンサル のリサーチ実務どうやるの？4つのステップを実例 ... ラリーグロース株式会社 https://note.rallygrowth.co.jp > おすすめ",
+    "url": "https://note.rallygrowth.co.jp/recommend/consultant-research/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "コンサルのリサーチ実務どうやるの？4つのステップを実例交え解説！ -... — Nov 12, 2023 · この記事を読めば、リサーチの種類や方法から具体的なリサーチの事例について理解が深まっていくはずです。 ぜひ、最後まで読んでお役立てください。 【記事監修】安孫子 悠介 コンサルティングファームRally Growth株式会社の取締役。",
+    "url": "https://note.rallygrowth.co.jp/recommend/consultant-research/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "確証バイアスとは、「自分が立てた仮説を支持する情報ばかりに注目してしまい、仮説の反証データを見逃す危険」のことを指します",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "また、特定の情報を先に提示することで、その後の回答に影響を与えてしまう「順序バイアス」にも注意が必要です",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "また、設計として、質問を「①ニーズの特定」⇒「②使いやすさの評価」の順にすることで、回答者のバイアスを防いでいます",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "このように、質問の順序や表現といった回答者の心理にまで配慮した設計を行うことで、初めてバイアスを軽減させたデータを集めることが可能になります",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "● 仮説の立て方を誤り、調査を失敗したことがある",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "アンケートを作るにあたり、よくある失敗例と失敗しないための……",
+    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "入社後すぐにアナリストとして任されることが多い「デスクリサーチ」を例に方法と注意すべきポイントを解説",
+    "url": "https://note.rallygrowth.co.jp/recommend/consultant-research/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "次世代のマテハン「物流ロボット」を解説！導入のメリットと注意点",
     "url": "https://note.rallygrowth.co.jp/recommend/consultant-research/",
     "pass": 3,
     "first_seen": "2026-11-05"
@@ -517,135 +567,75 @@
     "pass": 3,
     "first_seen": "2026-11-05"
    }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "確証バイアスとは、「自分が立てた仮説を支持する情報ばかりに注目してしまい、仮説の反証データを見逃す危険」のことを指します",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "また、特定の情報を先に提示することで、その後の回答に影響を与えてしまう「順序バイアス」にも注意が必要です",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "また、設計として、質問を「①ニーズの特定」⇒「②使いやすさの評価」の順にすることで、回答者のバイアスを防いでいます",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "このように、質問の順序や表現といった回答者の心理にまで配慮した設計を行うことで、初めてバイアスを軽減させたデータを集めることが可能になります",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "● 仮説の立て方を誤り、調査を失敗したことがある",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "アンケートを作るにあたり、よくある失敗例と失敗しないための……",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "入社後すぐにアナリストとして任されることが多い「デスクリサーチ」を例に方法と注意すべきポイントを解説",
-    "url": "https://note.rallygrowth.co.jp/recommend/consultant-research/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "次世代のマテハン「物流ロボット」を解説！導入のメリットと注意点",
-    "url": "https://note.rallygrowth.co.jp/recommend/consultant-research/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/paguinu/n/n65c08390a266",
-    "status": "ok",
+    "url": "https://www.getzinfoz.com/construction-companies-trichy/thuvakudi",
+    "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://note.com/kenta_19811025/n/ncf6f624939ac",
-    "status": "ok",
+    "url": "https://www.clickedindia.net/Thuvakudi.htm",
+    "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://note.com/jigyosyokei_/n/nd5c9a5beddaf",
+    "url": "https://in.linkedin.com/in/kumaran-thuvakudi-a6659331",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.indiamart.com/precision-automation-thuvakudi/aboutus.html",
     "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://qorpiq.com/company/thuvakudi-manufacturing-federation/U74999TN2016NPL111923",
+    "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://note.com/nahouemura/n/n1cb5a7682306",
-    "status": "ok",
+    "url": "https://in.jooble.org/jobs/Thuvakudi",
+    "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://note.com/medical_shift/n/n6302c7c13ead",
-    "status": "ok",
-    "method": "http"
+    "url": "https://www.linkedin.com/company/links-technology",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
-    "url": "https://note.com/pogohopper8/n/n72c53042f427",
-    "status": "ok",
-    "method": "http"
+    "url": "https://uk.linkedin.com/company/pinnacait",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
-    "url": "https://note.com/tsunobuchi/n/n14a67db1074a",
-    "status": "ok",
-    "method": "http"
+    "url": "https://pk.linkedin.com/company/hillcrest-solutions-pvt-ltd",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
-    "url": "https://note.com/chucon/n/n6d87843d2f04",
-    "status": "ok",
-    "method": "http"
+    "url": "https://www.linkedin.com/company/dns-solutions",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
-    "url": "https://note.com/tsuchi_moto_/n/na53114005c32",
-    "status": "ok",
-    "method": "http"
+    "url": "https://in.linkedin.com/company/pc-solutions-pvt-ltd",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
-    "url": "https://note.com/domonjo01/n/n601f9db21891",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://stig.pp.u-tokyo.ac.jp/pdf/WP202403_1.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://assets.kpmg.com/content/dam/kpmgsites/jp/pdf/2020/jp-kpi44.pdf",
-    "status": "ok",
-    "method": "pdf"
+    "url": "https://ca.linkedin.com/company/subnet-solutions-inc",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
     "url": "https://note.rallygrowth.co.jp/recommend/consultant-research/",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://www.arts-crafts.co.jp/post-16243/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://proffit.jp/column/1/1jdMa6mA",
-    "status": "ok",
-    "method": "browser"
    },
    {
     "url": "https://note.com/ulcons/n/n4e5578444b56",
@@ -653,72 +643,82 @@
     "method": "http"
    },
    {
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
+    "url": "https://www.labz-inc.com/post/%E4%BB%AE%E8%AA%AC%E6%80%9D%E8%80%83%E3%81%A8%E3%81%AF%EF%BC%9F%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%81%A7%E4%BD%BF%E3%81%88%E3%82%8B%E4%BB%AE%E8%AA%AC%E3%81%AE%E7%AB%8B%E3%81%A6%E6%96%B9%E3%83%BB%E6%A4%9C%E8%A8%BC%E6%96%B9%E6%B3%95%E3%82%92%E8%A7%A3%E8%AA%AC/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://kanataw.com/knowledge/all/becoming-a-consultant/consultant-work-technique/information-gathering/",
+    "url": "https://note.com/kfurusawa/n/nf281ee09554d",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.npo-homepage.go.jp/uploads/social-impact-hyouka-chousa-4.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://koueki.jp/itaku/images/170905seidofukyu.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://kohokyo.or.jp/files/research/report/docs/nonprofit-choice_2017.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.jfc.or.jp/wp-content/uploads/2022/05/10PT_appendix.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://press.etic.or.jp//covid-19_etic_analysis-report_2.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://openjicareport.jica.go.jp/pdf/11973260_01.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://methodologyhub.com/methods/research-hypothesis/",
+    "url": "https://constep.jp/column/2833",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://answerthis.io/blog/how-to-write-a-hypothesis",
+    "url": "https://co-osk.work/entry/2026/08/10/194700",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.preciseresearchsolutions.com/blog/desk-research-what-it-is-methods-and-when-to-use-it",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.linkedin.com/pulse/how-develop-strong-research-hypothesis-dr-naureen-aleem-0bvnf",
+    "url": "https://in.linkedin.com/in/kurian-mathew-9b09435",
     "status": "robots_disallowed",
     "method": ""
    },
    {
-    "url": "https://pptpowertools.com/approach-to-hypothesis-testing-in-consulting-with-slide-examples/",
+    "url": "https://in.linkedin.com/in/adv-hana-ameen",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/asian-institute-for-alternative-dispute-resolution/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/showcase/alternative-dispute-resolution-adr-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://hk.linkedin.com/in/anel-idriz-8a438151",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/disputeresolutionagency",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/consulting",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://centricconsulting.com/locations/charlotte/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://firmsconsulting.com/hypothesis-testing-process-helps-frame-the-study/",
+    "url": "https://consulting.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ccrconsultinggroup.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://qcconsultinggroup.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://cabinco.com/",
     "status": "ok",
     "method": "http"
    }
@@ -728,526 +728,214 @@
   {
    "query": "コンサルの調べ方（目的・予想の仮説・公益社団法人の調査報告） site:note.com",
    "results": [
-    "https://note.com/paguinu/n/n65c08390a266",
-    "https://note.com/kenta_19811025/n/ncf6f624939ac",
-    "https://note.com/jigyosyokei_/n/nd5c9a5beddaf",
-    "https://note.com/nahouemura/n/n1cb5a7682306",
-    "https://note.com/medical_shift/n/n6302c7c13ead",
-    "https://note.com/pogohopper8/n/n72c53042f427",
-    "https://note.com/medical_shift/n/n03a2c03a98e5",
-    "https://note.com/apt_llama7244/n/nada684f14504",
-    "https://note.com/scrummasudar/n/n7c9431c64042",
-    "https://note.com/mikanvoller/n/n015e335eb071"
+    "https://www.getzinfoz.com/construction-companies-trichy/thuvakudi",
+    "https://www.clickedindia.net/Thuvakudi.htm",
+    "https://in.linkedin.com/in/kumaran-thuvakudi-a6659331",
+    "https://www.indiamart.com/precision-automation-thuvakudi/aboutus.html",
+    "https://qorpiq.com/company/thuvakudi-manufacturing-federation/U74999TN2016NPL111923",
+    "https://in.jooble.org/jobs/Thuvakudi",
+    "https://wanderlog.com/place/details/13501272/thuvakudi",
+    "https://www.reddit.com/r/ABraThatFits/comments/367p5b/recommendations_comparable_brands_to_elomi_bijou/",
+    "https://www.amazon.com/Womens-Swimsuits-Cover-Ups-Elomi-Clothing/s?rh=n:1046622,p_4:Elomi",
+    "https://www.amazon.com/stores/Elomi/page/A02C7739-E919-4A9E-97BE-E89ADDC53DAA"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:google",
+    "ddgs:yahoo"
    ],
-   "n_hits": 10
+   "n_hits": 17
   },
   {
    "query": "コンサルの調べ方（目的・予想の仮説・公益社団法人の調査報告） note",
    "results": [
-    "https://note.com/tsunobuchi/n/n14a67db1074a",
-    "https://note.com/chucon/n/n6d87843d2f04",
-    "https://note.com/tsuchi_moto_/n/na53114005c32",
-    "https://note.com/domonjo01/n/n601f9db21891",
-    "https://stig.pp.u-tokyo.ac.jp/pdf/WP202403_1.pdf",
-    "https://assets.kpmg.com/content/dam/kpmgsites/jp/pdf/2020/jp-kpi44.pdf",
-    "https://cosuke.coopkyosai.coop/download/dlfiles/paper_pdf_31.pdf",
-    "https://www.meti.go.jp/meti_lib/report/2022FY/000634.pdf",
-    "https://note.com/ecfa/n/ncebb4cb1174d",
-    "https://note.com/kfurusawa/n/nf281ee09554d"
+    "https://www.linkedin.com/company/links-technology",
+    "https://uk.linkedin.com/company/pinnacait",
+    "https://pk.linkedin.com/company/hillcrest-solutions-pvt-ltd",
+    "https://www.linkedin.com/company/dns-solutions",
+    "https://in.linkedin.com/company/pc-solutions-pvt-ltd",
+    "https://ca.linkedin.com/company/subnet-solutions-inc",
+    "https://in.linkedin.com/company/infogain",
+    "https://business.linkedin.com/hire/customer/admin-center",
+    "https://ge.linkedin.com/company/logisticssolutionsge",
+    "https://uk.linkedin.com/"
    ],
    "engines": [
     "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 20
   },
   {
    "query": "コンサルの調べ方（目的・予想の仮説・公益社団法人の調査報告） やり方",
    "results": [
     "https://note.rallygrowth.co.jp/recommend/consultant-research/",
-    "https://www.arts-crafts.co.jp/post-16243/",
-    "https://proffit.jp/column/1/1jdMa6mA",
     "https://note.com/ulcons/n/n4e5578444b56",
-    "https://stig.pp.u-tokyo.ac.jp/pdf/WP202403_1.pdf",
-    "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "https://kanataw.com/knowledge/all/becoming-a-consultant/consultant-work-technique/information-gathering/",
-    "https://www.movin.co.jp/consul/presentation/presentationtop.html",
-    "https://openjicareport.jica.go.jp/pdf/11679818_01.pdf",
-    "https://co-osk.work/entry/2026/08/10/194700"
+    "https://www.labz-inc.com/post/仮説思考とは？ビジネスで使える仮説の立て方・検証方法を解説/",
+    "https://note.com/kfurusawa/n/nf281ee09554d",
+    "https://constep.jp/column/2833",
+    "https://co-osk.work/entry/2026/08/10/194700",
+    "https://renue.co.jp/posts/consulting-strategy-department-guide",
+    "https://book.st-hakky.com/purpose/research-design-and-hypothesis-testing-methods",
+    "https://constep.jp/column/2819",
+    "https://k-iconsulting.jp/column/detail/20251231055440/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 14
+   "n_hits": 10
   },
   {
    "query": "コンサルの調べ方（目的・予想の仮説・公益社団法人の調査報告） 事例",
    "results": [
-    "https://note.com/tsunobuchi/n/n14a67db1074a",
-    "https://www.npo-homepage.go.jp/uploads/social-impact-hyouka-chousa-4.pdf",
-    "https://stig.pp.u-tokyo.ac.jp/pdf/WP202403_1.pdf",
-    "https://koueki.jp/itaku/images/170905seidofukyu.pdf",
-    "https://kohokyo.or.jp/files/research/report/docs/nonprofit-choice_2017.pdf",
-    "https://www.jfc.or.jp/wp-content/uploads/2022/05/10PT_appendix.pdf",
-    "https://www.etic.or.jp/press/covid-19_etic_analysis-report_2.pdf",
-    "https://openjicareport.jica.go.jp/pdf/11973260_01.pdf",
-    "https://assets.kpmg.com/content/dam/kpmgsites/jp/pdf/2020/jp-kpi44.pdf",
-    "https://note.rallygrowth.co.jp/recommend/consultant-research/"
+    "https://in.linkedin.com/in/kurian-mathew-9b09435",
+    "https://in.linkedin.com/in/adv-hana-ameen",
+    "https://www.linkedin.com/company/asian-institute-for-alternative-dispute-resolution/",
+    "https://www.linkedin.com/showcase/alternative-dispute-resolution-adr-",
+    "https://hk.linkedin.com/in/anel-idriz-8a438151",
+    "https://uk.linkedin.com/company/disputeresolutionagency",
+    "https://www.justdial.com/Kannur/Lawyers-For-Alternative-Dispute-Resolution-in-Kannur-South/nct-12153135",
+    "https://www.xnxx.com/search/melissa+moore",
+    "https://xnxx.health/search/melissa+moore",
+    "https://xnxx.health/search/melissa-moore"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing",
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 11
   },
   {
    "query": "consulting desk research hypothesis expected answer association reports",
    "results": [
-    "https://methodologyhub.com/methods/research-hypothesis/",
-    "https://answerthis.io/blog/how-to-write-a-hypothesis",
-    "https://www.preciseresearchsolutions.com/blog/desk-research-what-it-is-methods-and-when-to-use-it",
-    "https://www.linkedin.com/pulse/how-develop-strong-research-hypothesis-dr-naureen-aleem-0bvnf",
-    "https://pptpowertools.com/approach-to-hypothesis-testing-in-consulting-with-slide-examples/",
-    "https://firmsconsulting.com/hypothesis-testing-process-helps-frame-the-study/",
-    "https://www.myconsultingoffer.org/case-study-interview-prep/hypothesis-driven-approach/",
-    "https://www.empirio.ai/en-GB/learn/formulating-research-question-hypothesis",
-    "https://www.theanalystacademy.com/strategy-hypothesis-driven-approach/",
-    "https://www.preplounge.com/en/case-interview-basics/the-role-of-the-hypothesis-in-consulting"
+    "https://www.merriam-webster.com/dictionary/consulting",
+    "https://centricconsulting.com/locations/charlotte/",
+    "https://consulting.com/",
+    "https://ccrconsultinggroup.com/",
+    "https://qcconsultinggroup.com/",
+    "https://cabinco.com/",
+    "https://www.croixstone.consulting/",
+    "https://www.consulthla.com/",
+    "https://prosidian.com/",
+    "https://www.deloitte.com/us/en/services/consulting..html"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 15
+   "n_hits": 10
   },
   {
    "query": "site:note.com コンサルの調べ方（目的・予想の仮説・公益社団法人の調査報告）",
    "results": [
-    "https://note.com/nahouemura/n/n1cb5a7682306",
-    "https://note.com/tsunobuchi/n/n5100dbf82075",
-    "https://note.com/medical_shift/n/n6302c7c13ead",
-    "https://note.com/anozaki/n/n8373b7aa9879",
-    "https://note.com/kenta_19811025/n/ncf6f624939ac",
-    "https://note.com/tag/%E4%BC%81%E6%A5%AD%E8%AA%BF%E6%9F%BB",
-    "https://note.com/apt_llama7244/n/nada684f14504",
-    "https://note.com/gentle_serval947/n/nc9c0d339a9c9",
-    "https://note.com/dattenesodane/n/nd878543263eb",
-    "https://note.com/medical_shift/n/n03a2c03a98e5"
+    "https://www.bndestem.nl/binnenland/ruim-6-700-mannen-stonden-al-dna-af-in-onderzoek-naar-dood-nicky-verstappen~a91a9682/117888491/",
+    "https://www.hln.be/buitenland/oproep-aan-8-080-mannen-in-nederland-om-dna-af-te-staan-in-moordonderzoek~a36b2fff/57061135/",
+    "https://www.nieuwsblad.be/binnenland/geen-doorbraak-in-moorddossiers-kim-ken-en-tania-na-afname-118-dna-stalen-in-tweede-ronde-wordt-opnieuw-honderdtal-mannen-uitgenodigd/156392044.html",
+    "https://www.om.nl/actueel/nieuws/2025/02/18/dna-materiaal-grootschalig-dna-onderzoek-nicky-verstappen-vernietigd",
+    "https://www.l1.nl/nieuws/2504210/l1nws-politie-en-justitie-roepen-duizend-mannen-extra-op-voor-dna-onderzoek-nicky-verstappen",
+    "https://nos.nl/artikel/2641043-doorbraken-in-oude-zaken-dankzij-nieuw-dna-onderzoek-we-hebben-goud-in-handen",
+    "https://www.dekrantenkoppen.be/detail/2500213/150-mannen-moeten-opnieuw-dna-afstaan-in-onopgeloste-moordzaak-ingrid-caeckaert.html",
+    "https://www.ad.nl/binnenland/verkrachters-dachten-er-na-30-jaar-mee-weg-te-komen-via-het-dna-van-hun-achterneven-pakt-de-politie-ze-alsnog~a4f76f0c/",
+    "https://www.dekrantenkoppen.be/detail/2500117/150-mannen-moeten-opnieuw-dna-test-afleggen-in-hoop-op-doorbraak-in-cold-case-ingrid-caeckaert.html",
+    "https://www.tiktok.com/@nosstories/video/7712441692774829351"
    ],
    "engines": [
+    "ddgs:bing",
     "ddgs:google",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 17
+   "n_hits": 27
   },
   {
    "query": "site:x.com コンサルの調べ方（目的・予想の仮説・公益社団法人の調査報告）",
    "results": [
-    "https://x.com/AKHYSH/with_replies",
-    "https://x.com/J_Matsugami/status/2065946323208249548",
-    "https://x.com/coach_kubota/status/2118164233326330244",
-    "https://x.com/kanawakakasuga/status/2116847720279466167",
-    "https://x.com/MacopeninSUTABA/status/2097883259686318238",
-    "https://x.com/wakelish/status/2103042737075544112",
-    "https://x.com/Nextbook121145/status/2120464159276196333",
-    "https://x.com/daisuke_wakui/status/2116674327718641903"
+    "https://forums.primetimer.com/forum/485-commercials",
+    "https://forums.primetimer.com/topic/134906-ghosts-comparing-the-characters-history-humour-in-the-uk-and-us-comedies/",
+    "https://forums.primetimer.com/forum/378-big-brother/",
+    "https://forums.primetimer.com/forum/4883-ghosts-us/",
+    "https://forums.primetimer.com/forum/472-the-view/",
+    "https://forums.primetimer.com/topic/41266-game-of-thrones-seasons-1-7-non-english-parts-subtitles/",
+    "https://forums.primetimer.com/forum/1712-chicago-med/",
+    "https://forums.primetimer.com/forum/471-sister-wives/",
+    "https://forums.primetimer.com/",
+    "https://forums.primetimer.com/forum/407-outlander/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 8
+   "n_hits": 10
   },
   {
    "query": "site:linkedin.com コンサルの調べ方（目的・予想の仮説・公益社団法人の調査報告）",
    "results": [
-    "https://jp.linkedin.com/in/shohei-hayashi",
-    "https://jp.linkedin.com/in/ryokokikuchi",
-    "https://jp.linkedin.com/in/hiroki-ishiga-8671361b9",
-    "https://jp.linkedin.com/in/daisukeito1215",
-    "https://jp.linkedin.com/in/sunverdir",
-    "https://jp.linkedin.com/pulse/学びの窓-64-仮説と想定-誠一郎-眞部-blw1c",
-    "https://jp.linkedin.com/posts/e-ras-kozai-shinsuke_コンサルタント-仮説思考-中小企業dx-activity-7438383549612933120-wZQ7",
-    "https://www.linkedin.com/feed/update/urn:li:activity:7117457804117905408/",
-    "https://www.linkedin.com/feed/update/urn:li:activity:7194956471955070976/",
-    "https://jp.linkedin.com/pulse/understanding-predictions-hypotheses-forecasts-key-ana-paterra-ph-d--sfpqc?tl=ja"
+    "https://www.payscale.com/research/US/Degree=Bachelor's_Degree,_Accounting/Salary",
+    "https://www.bls.gov/ooh/business-and-financial/accountants-and-auditors.htm",
+    "https://www.payscale.com/research/US/Degree=Bachelor's_Degree,_Accounting_&_Finance/Salary",
+    "https://course.careers/career-guides/accounting-salary-complete-breakdown-2026-data",
+    "https://www.ziprecruiter.com/Salaries/Bachelors-Accounting-Salary",
+    "https://www.ziprecruiter.com/Salaries/Accounting-Bachelors-Degree-Salary",
+    "https://www.indeed.com/career-advice/pay-salary/salary-for-accounting-degree",
+    "https://www.allbusinessschools.com/accounting/salary/",
+    "https://www.salary.com/research/salary/opening/accountant-salary",
+    "https://www.zippia.com/accounting-major/salary/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 12
+   "n_hits": 10
   },
   {
    "query": "site:facebook.com コンサルの調べ方（目的・予想の仮説・公益社団法人の調査報告）",
-   "results": [
-    "https://www.facebook.com/daishi.yasa/",
-    "https://www.facebook.com/consul.global/",
-    "https://www.facebook.com/makoto.arakida.9/posts/わかりませんがngなコンサル業界で使える仮説思考の立て方鍛え方/29032475016393980/",
-    "https://www.facebook.com/1jcer/",
-    "https://www.facebook.com/kizukai.cs/videos/打ち手を提案する仮説検証型コンサルティングプラットフォームuchite/1029219447226723/",
-    "https://www.facebook.com/tanabeconsulting/posts/統合報告書tcg-report-2025を発行いたしました当社グループの持続的成長事業戦略価値創造ストーリーこれらを支える経営基盤について財務非財務の両面から分/1294359296047108/",
-    "https://www.facebook.com/gekidankyogikai/posts/やってみようプロジェクト今年度の調査研究報告書を発行いたしました本事業は生きづらさを抱えている人々が居場所を見出すために演劇的手法を用いたワークショップを実施し/2841410559228671/",
-    "https://www.facebook.com/minshokyo/posts/採用における人材サービスの利用に関するアンケート調査厚生労働省実施への-ご協力のお願い厚生労働省が職業紹介事業募集情報等提供事業等の適正な運営を確保するための今/1030271139595902/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 8
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "コンサルの調べ方（目的・予想の仮説・公益社団法人の調査報告） note 社長",
-   "results": [
-    "https://note.com/tsunobuchi/n/n14a67db1074a",
-    "https://note.com/chucon/n/n6d87843d2f04",
-    "https://note.com/domonjo01/n/n426e143256d1",
-    "https://stig.pp.u-tokyo.ac.jp/pdf/WP202403_1.pdf",
-    "https://note.com/domonjo01/n/n601f9db21891",
-    "https://note.com/apple_ringo/n/nc5b46071405a",
-    "https://www.mext.go.jp/content/2020330-mxt_kanseisk01-100000155_1.pdf",
-    "https://note.com/motohiro0215/n/n355c48bb1606",
-    "https://www.npobp.or.jp/2024report",
-    "https://note.com/kfurusawa/n/nf281ee09554d"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "コンサルの調べ方（目的・予想の仮説・公益社団法人の調査報告） X 投稿",
    "results": [
-    "https://www.tiglon-partners.com/knowledge/a10bb00000055sdyaa/21453/",
-    "https://note.rallygrowth.co.jp/recommend/consultant-research/",
-    "https://note.com/sera_sera_sera8/n/ndbfc6a154457",
-    "https://www.movin.co.jp/consul/consul_think/kasetsu.html",
-    "https://www.arts-crafts.co.jp/post-16243/",
-    "https://stock-sun.com/service/x-consulting/",
-    "https://www.fsa.go.jp/common/about/research/20250402/20250402.html",
-    "https://x.com/i/trending/2116463054284276028",
-    "https://www.hottolink.co.jp/service/twitter/consulting/",
-    "https://note.com/kfurusawa/n/nf281ee09554d"
+    "https://en.wikipedia.org/wiki/Memphis_Riverline_Hotel",
+    "https://www.marriott.com/en-us/hotels/memdm-memphis-riverline-hotel/overview/",
+    "https://www.tripadvisor.com/Hotel_Review-g55197-d98039-Reviews-Memphis_Riverline_Hotel-Memphis_Tennessee.html",
+    "https://www.booking.com/hotel/us/memphis-riverline-hotel.html",
+    "https://www.pleasantholidays.com/usa/tennessee/memphis/memphis-riverline-hotel",
+    "https://www.memphistravel.com/hotels-lodging/memphis-riverline-hotel",
+    "https://memphishotels.info/riverline/",
+    "https://www.marriott.com/en-us/hotels/memdm-memphis-riverline-hotel/rooms/",
+    "https://www.agoda.com/memphis-riverline-hotel/hotel/memphis-tn-us.html",
+    "https://4star-hotels.com/memphis-riverline-hotel/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing",
+    "ddgs:yahoo"
    ],
-   "n_hits": 15
+   "n_hits": 13
   },
   {
    "query": "consulting desk research hypothesis expected answer association reports site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/how-develop-strong-research-hypothesis-dr-naureen-aleem-0bvnf",
-    "https://www.linkedin.com/posts/dr-hillary-shikokoti-a521b7229_understanding-chi-square-for-a-thesis-the-activity-7378127572439666688-xZ4K",
-    "https://www.linkedin.com/company/bain-and-company",
-    "https://www.linkedin.com/company/kornferry",
-    "https://www.linkedin.com/pulse/how-ai-actually-transforming-consulting-work-tools-your-soriano-nrjmc",
-    "https://business.linkedin.com/learn/resources/workplace-learning-report",
-    "https://www.linkedin.com/company/turnberrysolutions",
-    "https://www.linkedin.com/company/managedsolution",
-    "https://www.linkedin.com/company/lekconsulting",
-    "https://www.linkedin.com/company/research-solutions"
+    "https://www.merriam-webster.com/dictionary/consulting",
+    "https://prosidian.com/",
+    "https://centricconsulting.com/locations/charlotte/",
+    "https://consulting.com/",
+    "https://ccrconsultinggroup.com/",
+    "https://qcconsultinggroup.com/",
+    "https://cabinco.com/",
+    "https://www.croixstone.consulting/",
+    "https://www.consulthla.com/",
+    "https://www.deloitte.com/us/en/services/consulting..html"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 17
+   "n_hits": 10
   }
  ],
  "missing": {},
- "new_this_run": {
-  "突き合わせ・推定": [
-   {
-    "quote": "調査における仮説とは？仮説を調査に落とし込む3つのポイントを紹介 - 【公式】| 市場調査・マーケティングリサーチ会社のアスマーク",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "調査における仮説とは？仮説を調査に落とし込む3つのポイントを紹介",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "そのためには、調査を始める前に仮説を明確にすることが欠かせません",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "調査における仮説とは、過去の知見や分析をもとに導き出される「",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "「仮説」を調査に落とし込むための調査設計のポイントは次の3つです",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "＜無料ダウンロード＞ マーケ戦略をシャープにする「正しい仮説の立案・検証方法」",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "本紙では、リサーチ仮説の立案から検証に至るまでの実務的プロセスで解説いたします",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "企画設計の内容を検証するために必要な調査項目や設問、選択肢を具体的に作成します",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "アンケート調査の本質は、この仮説を検証することにあります",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "また、仮説は調査の方向性を定めるだけでなく、得られた結果をどのように解釈するか、その",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "言い換えれば、仮説は「",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ほかにも、仮説があることで、マーケティング戦略全体の意思決定もスムーズになります",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "仮説の例として、とある企業で「商品の売れ行きが落ちている」という課題がある場合を考えていきます",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "この課題に対する仮説とは、",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "たとえば、過去の知見から「パッケージが奇抜すぎること」が原因として考えられる場合には、「パッケージデザインが奇抜すぎるから、売れ行きが落ちているのではないか？」といった仮説を立てることができます",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "そして最終的に、その結果を意思決定に活かすための示唆へとつなげていきます",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "また、仮説は調査の方向性を定めるだけでなく、得られた結果をどのように解釈するか、その",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "その結果、調査に不要な設問を減らすことができ、",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "仮に、調査によって下表のような結果が得られたとします",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "この結果の場合、当初の仮説とは異なる事実が浮かび上がります",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "調査の結果、「ターゲット層は週に3回以上利用したいと思っている」というデータ（行動意向）は得られるかもしれません",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "抽象的な内容ではなく、特定の要因と結果の関係が具体的に示されていること",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "これら3つのポイントを満たした質の高い仮説を立て、「調査設計の3つのポイント」で紹介したことを実践し、得られた結果を丁寧に検証していくことが大切です",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "調査設計における仮説は、単なる推測ではなく、調査の方向性を定義し、結果の解釈に一貫性を与える基盤となります",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ユーザビリティテストをモニターに依頼する方法とは？メリットや事例まで紹介",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "＜無料ダウンロード＞ マーケ戦略をシャープにする「正しい仮説の立案・検証方法」",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "弊社が日常的に行っている定量調査、なかでもWebアンケート調査を例に、基本的な進め方を解説していきます",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "＜関連コラム＞ アンケート調査とは？意味や特徴、目的、手順について基礎からご紹介",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "＜無料視聴＞ 調査の”設計”に必要な仮説思考と検証方法",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "このコラムでは、定性調査と定量調査の基本的な違いと役割についてや、活用方法、組み合わせが生み出すシナジーなどについて解説します",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "＜無料ダウンロード＞ アンケート調査を成功させるコツ",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "アンケート調査を成功させるコツをレポートにまとめました",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "この記事では、マーケティングにおける商品開発とは何かについて、その進め方や活用できるフレームワーク、さらには成功に導くための重要ポイントなどを解説します",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "また、大学等の教育機関へ1万人規模の実証データを提供し、PBL（課題解決型学習）教育の支援も行っています",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "マーケ戦略をシャープにする「正しい仮説の立案・検証方法」",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "本紙では、リサーチにおける「仮説」の立案方法と検証のプロセスに焦点を当て、「消費者ニーズに基づく製品開発」に活きる、「仮説構築」のノウハウとコツをご紹介",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "アンケート調査とは？意味や特徴、目的、手順について基礎からご紹介",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "生活者の声を聞き、それを分析し、生活者のニーズとして、商品開発やプロモーション活動を検討する前に把握しておくことで、生活者に受け入れられる可能性がより高い商品・サービスを開発することができ、より受け入れられやすい方法で販売することもできます",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "これまで数多くのリサーチ課題を解決に導いてきたアスマークが、マーケティングリサーチの基礎を3つのステップ（マーケティングプロセスと仮説設計編・リサーチ設計編・調査票作成編）に分けてレクチャー",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "● 「コンセプト調査」のやり方が分からない",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "確証バイアスとは、「自分が立てた仮説を支持する情報ばかりに注目してしまい、仮説の反証データを見逃す危険」のことを指します",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "また、特定の情報を先に提示することで、その後の回答に影響を与えてしまう「順序バイアス」にも注意が必要です",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "また、設計として、質問を「①ニーズの特定」⇒「②使いやすさの評価」の順にすることで、回答者のバイアスを防いでいます",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "このように、質問の順序や表現といった回答者の心理にまで配慮した設計を行うことで、初めてバイアスを軽減させたデータを集めることが可能になります",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "● 仮説の立て方を誤り、調査を失敗したことがある",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "アンケートを作るにあたり、よくある失敗例と失敗しないための……",
-    "url": "https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ]
- },
- "runs": 26,
+ "new_this_run": {},
+ "runs": 27,
  "first_researched_at": "2026-11-05T05:08:43.185057+00:00"
 }

@@ -1,0 +1,433 @@
+{
+ "name": "RAS REINHARDT MASCHINEBAU GMBH",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-03T11:41:39.697692+00:00",
+ "official_url": "https://www.ras-online.de/en/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Folding Machines & Sheet Metal Processing | RAS",
+    "url": "https://www.ras-online.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "ProfileCenter Software",
+    "url": "https://www.ras-online.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision you can trust.",
+    "url": "https://www.ras-online.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "We find the machine that fits your production.",
+    "url": "https://www.ras-online.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": ", complemented by software for programming and automation. Our Product Finder shows you in just a few clicks which machine suits your parts.",
+    "url": "https://www.ras-online.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Bent precisely and gently on the material, from the first part to the last.",
+    "url": "https://www.ras-online.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "less bending time for enclosure cabinets, compared with press brakes",
+    "url": "https://www.ras-online.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "less setup time compared with press brakes",
+    "url": "https://www.ras-online.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "What do you want to produce?",
+    "url": "https://www.ras-online.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Precise blanks for your downstream processes.",
+    "url": "https://www.ras-online.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "With SMARTcut, PRIMEcut and POWERcut2 you cut sheet metal straight and precisely, even in large formats.",
+    "url": "https://www.ras-online.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Everything for your ventilation and duct production.",
+    "url": "https://www.ras-online.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven RAS quality at attractive prices.",
+    "url": "https://www.ras-online.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "View the production line",
+    "url": "https://www.ras-online.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "New for your production",
+    "url": "https://www.ras-online.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "AI-based failure prediction for the Multibend-Center: detect critical developments before a failure occurs.",
+    "url": "https://www.ras-online.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Production line with Euromac",
+    "url": "https://www.ras-online.de/en/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "From the first consultation to service, personal and direct from the manufacturer. In Germany, France and the USA.",
+    "url": "https://www.ras-online.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Checked by the manufacturer",
+    "url": "https://www.ras-online.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Fully overhauled RAS machines, straight from the manufacturer. See which machines are currently available.",
+    "url": "https://www.ras-online.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "View the production line",
+    "url": "https://www.ras-online.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Production line with Euromac",
+    "url": "https://www.ras-online.de/en/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ras-online.de/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%87%E3%83%83%E3%82%AF_(%E9%9B%BB%E6%A9%9F%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ras-systems.com/ras_agency/ras-reinhardt-maschinenbau-gmbh/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pdf.directindustry.com/ja/pdf/ras-reinhardt-maschinenbau-gmbh-19502.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.diedeutscheindustrie.de/firma/ras+reinhardt+maschinenbau+gmbh+ras+reinhardt+maschinenbau+gmbh/4004083/54345/eng",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/ras-reinhardt-maschinenbau-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ras-systems.com/ras_agency/ras-reinhardt-maschinenbau-gmbh/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.directindustry.com/soc/ras-reinhardt-maschinenbau-gmbh-19502.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ras-systems.com/ras_agency/ras-reinhardt-maschinenbau-gmbh/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.blechexpo-messe.de/en/Exhibitor-Index/60218-ras-reinhardt-maschinenbau/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ismr.net/strong-focus",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.salesforce.com/partners/become-a-partner/?bc=OTH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/ras-reinhardt-maschinenbau-gmbh/430549505",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/ras-reinhardt-maschinenbau-gmbh-profile_b44570c0fa643a12",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://firmendata.com/de/unternehmen/stuttgart/HRB240228/ras-reinhardt-maschinenbau-gmbh",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northdata.com/RAS+Reinhardt+Maschinenbau+GmbH,+Sindelfingen/Amtsgericht+Stuttgart+HRB+240228",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "RAS REINHARDT MASCHINEBAU GMBH 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ニデック_(電機メーカー)",
+    "https://www.ras-online.de/en/",
+    "https://ras-systems.com/ras_agency/ras-reinhardt-maschinenbau-gmbh/",
+    "https://pdf.directindustry.com/ja/pdf/ras-reinhardt-maschinenbau-gmbh-19502.html",
+    "https://www.ras-online.de/",
+    "https://www.directindustry.com/soc/ras-reinhardt-maschinenbau-gmbh-19502.html",
+    "https://reinhard.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RAS REINHARDT MASCHINEBAU GMBH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.ras-online.de/en/",
+    "https://www.ras-online.de/",
+    "https://www.diedeutscheindustrie.de/firma/ras+reinhardt+maschinenbau+gmbh+ras+reinhardt+maschinenbau+gmbh/4004083/54345/eng",
+    "https://www.linkedin.com/company/ras-reinhardt-maschinenbau-gmbh",
+    "https://ras-systems.com/",
+    "https://www.maktekfuari.com/en/brand/ras-reinhardt-maschinebau-gmbh",
+    "https://ras-systems.com/ras_agency/ras-reinhardt-maschinenbau-gmbh/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RAS REINHARDT MASCHINEBAU GMBH Japan",
+   "results": [
+    "https://www.ras-online.de/en/",
+    "https://ras-systems.com/ras_agency/ras-reinhardt-maschinenbau-gmbh/",
+    "https://www.ras-online.de/en/contact/contact/",
+    "https://www.directindustry.com/soc/ras-reinhardt-maschinenbau-gmbh-19502.html",
+    "https://www.directindustry.com/prod/ras-reinhardt-maschinenbau-gmbh-19502.html",
+    "https://www.dnb.com/business-directory/company-profiles.ras_reinhardt_maschinenbau_gmbh.a0011d5bb6a8f543bd88a0b6cd3e38d6.html",
+    "https://hostechbytusid.com/en/brand/ras-reinhardt-maschinebau-gmbh"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RAS REINHARDT MASCHINEBAU GMBH manufacturing customer case study",
+   "results": [
+    "https://www.ras-online.de/en/press/",
+    "https://ras-systems.com/ras_agency/ras-reinhardt-maschinenbau-gmbh/",
+    "https://www.blechexpo-messe.de/en/Exhibitor-Index/60218-ras-reinhardt-maschinenbau/",
+    "https://ismr.net/strong-focus",
+    "https://www.provenexpert.com/de-de/ras-reinhardt-maschinenbau-gmbh/",
+    "https://www.linkedin.com/posts/ras-reinhardt-maschinenbau-gmbh_casestudy-miele-sheetmetal-activity-7379067680647172098-yPGH",
+    "https://www.ras-online.de/en/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RAS REINHARDT MASCHINEBAU GMBH white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.autodesk.com/support/partners",
+    "https://www.databricks.com/partners/partner-program",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RAS REINHARDT MASCHINEBAU GMBH founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/ras-reinhardt-maschinenbau-gmbh/430549505",
+    "https://rocketreach.co/ras-reinhardt-maschinenbau-gmbh-profile_b44570c0fa643a12",
+    "https://firmendata.com/de/unternehmen/stuttgart/HRB240228/ras-reinhardt-maschinenbau-gmbh",
+    "https://www.northdata.com/RAS+Reinhardt+Maschinenbau+GmbH,+Sindelfingen/Amtsgericht+Stuttgart+HRB+240228",
+    "https://die-deutsche-wirtschaft.de/unternehmen/ras-reinhardt-maschinenbau-gmbh-sindelfingen/",
+    "https://app.implisense.com/en/companies/ras-reinhardt-maschinenbau-gmbh-sindelfingen--DEGC591GZ570",
+    "https://www.crunchbase.com/organization/ras-reinhardt-maschinenbau-gmbh"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com RAS REINHARDT MASCHINEBAU GMBH",
+   "results": [
+    "https://note.com/madayumiko_0516",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/suzukan01/n/n03dd42e7794c",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/cgbeginner/n/n5856d402f125"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com RAS REINHARDT MASCHINEBAU GMBH",
+   "results": [
+    "https://x.com/RAS_online",
+    "https://x.com/reinpk",
+    "https://x.com/",
+    "https://jf.x.com/images/media-preview/2108980885479633075",
+    "https://x.com/RedboxWire/status/2108516016838074662",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://help.x.com/en/using-x/download-the-x-app"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com RAS REINHARDT MASCHINEBAU GMBH",
+   "results": [
+    "https://www.linkedin.com/company/ras-reinhardt-maschinenbau-gmbh",
+    "https://fr.linkedin.com/company/ras-reinhardt-maschinenbau-gmbh",
+    "https://www.linkedin.com/posts/ras-reinhardt-maschinenbau-gmbh_multibendcenter-setuptime-sheetmetal-activity-7533471779554562049-1ffE",
+    "https://de.linkedin.com/in/joachim-k-183501200",
+    "https://de.linkedin.com/posts/ras-reinhardt-maschinenbau-gmbh_marius-griesbaum-deutschland-berufliches-activity-7533094074145476609-sViu",
+    "https://www.linkedin.com/posts/ras-reinhardt-maschinenbau-gmbh_versatile-solutions-from-ras-activity-7447557599945875457-KkTo",
+    "https://www.linkedin.com/company/ras-france"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com RAS REINHARDT MASCHINEBAU GMBH",
+   "results": [
+    "https://www.facebook.com/RASonline/",
+    "https://www.facebook.com/people/RAS-Reinhardt-Maschinenbau-GmbH/100090114874514/",
+    "https://www.facebook.com/61576842211926/",
+    "https://www.facebook.com/p/RAS-Reinhardt-Maschinenbau-GmbH-Sales-61576842211926/",
+    "https://www.facebook.com/RAS-Reinhardt-Maschinenbau-GmbH-114232621921902/",
+    "https://www.facebook.com/RASonline/posts/willkommen-zurück-in-2023-das-team-der-ras-reinhardt-maschinenbau-gmbh-ist-ab-he/6000739963290327/",
+    "https://www.facebook.com/reel/241103435667515/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RAS REINHARDT MASCHINEBAU GMBH note 社長",
+   "results": [
+    "https://www.ras-online.de/en/",
+    "https://www.ras-online.de/en/company/ras-germany/",
+    "https://ismr.net/strong-focus",
+    "https://firmeneintrag.creditreform.de/71065/7330002578/RAS_REINHARDT_MASCHINENBAU_GMBH",
+    "https://die-deutsche-wirtschaft.de/unternehmen/ras-reinhardt-maschinenbau-gmbh-sindelfingen/",
+    "https://de.linkedin.com/company/ras-reinhardt-maschinenbau-gmbh",
+    "https://www.directindustry.com/soc/ras-reinhardt-maschinenbau-gmbh-19502.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RAS REINHARDT MASCHINEBAU GMBH X 投稿",
+   "results": [
+    "https://www.ras-online.de/en/",
+    "https://www.ras-online.de/",
+    "https://ras-systems.com/ras_agency/ras-reinhardt-maschinenbau-gmbh/",
+    "https://www.facebook.com/RASonline/",
+    "https://www.instagram.com/reel/DgHvsZ6jUqt/",
+    "https://www.directindustry.com/soc/ras-reinhardt-maschinenbau-gmbh-19502.html",
+    "https://www.linkedin.com/company/ras-reinhardt-maschinenbau-gmbh"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）"
+ }
+}
