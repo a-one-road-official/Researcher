@@ -11,7 +11,7 @@
 ## 流れ
 - 手動実行のみ：`.github/workflows/tamra_craft_makers.yml`（workflow_dispatch。4本×60分上限＋まとめ15分。有料AI APIなし）
 - 段階A `build_tamra_craft_makers.py`：検索語（加工法×製品名・商工会議所・共同出店・EC・市区別。数は _queries() の出力）（加工法×製品名 90、自社ブランド系・媒体・クラファン・ふるさと納税・展示会・自治体認定・Global Kitchen Japan・JETRO、7地域×物の種類）→ `out/tamra_craft_makers/evidence/*.csv`
-- 段階B `summarize`：`candidates.csv`（状態＝候補／要確認＋理由）と `inputs/tamra_craft_makers.csv`（手本の大矢製作所を先頭に固定）
+- 段階B `summarize`：`candidates.csv`（状態＝候補／要確認＋理由）と `inputs/tamra_craft_makers.csv`（種は入れない。検索で出た組織だけ）
 - 第2段：`topics/tamra_craft_makers.yaml` を control.yaml で `run: true` にすると、1社ずつ公式サイト→PDF・画像→外部の三重確認
 - `export`：`out/tamra_craft_makers/makers.csv`（依頼書12列＋判定・要確認の理由・確認の回数）
 
@@ -22,6 +22,9 @@
 - 水増ししない：検索語の数は件数の目標ではない。
 
 ## 既知の限界（【仮説】）
-- 組織名は正規表現で抜くため、ブランド名だけで出る会社（社名が文中にない）は取りこぼす。第2段の手本（OHYA）のように販売会社名・ブランド名で別途検索するには、候補の別名（aliases）を人手か次の改修で足す。
+- 組織名は正規表現で抜くため、ブランド名だけで出る会社（社名が文中にない）は取りこぼす。製造会社と販売会社が別名のとき（作る会社と売る会社が別）の束ねは、候補の別名（aliases）を次の改修で足す。
 - 公式ショップがJS描画の場合は、ヘッドレスChromium（fetch.py）に依存。価格・海外発送・決済方法は第2段の引用に出た範囲だけ。
 - 7地域の判定は文中の地名一致（市名は主要都市のみ）。取りこぼしは「要確認」側に残る。
+
+## 合格条件
+種の社名・製品名を入力にも検索語にも入れず素で回し、`accept`（ワークフロー末尾で実行・`out/tamra_craft_makers/ACCEPT.md`）が評価用2件とも PASS になること。FAILなら、取りこぼした理由を見て検索語の型（商工会議所・共同出店・EC・加工法）を直す。評価用の語は検索語に入れない。

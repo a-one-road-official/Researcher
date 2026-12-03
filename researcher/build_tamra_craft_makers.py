@@ -11,7 +11,8 @@
      「記載なし」は三重確認が済んだものだけ。迷う会社は外さず「要確認」＋理由を書く。
 同名の別会社（社名だけで判定しない）・作る会社と売る会社が別・表記ゆれ（製作所/制作所）は aliases と照合列で扱う。
 時間切れでも途中から再開する（done_queries.txt / done_urls.txt）。手動実行のみ。
-使い方：python -m researcher.build_tamra_craft_makers [check|summarize|export]
+使い方：python -m researcher.build_tamra_craft_makers [check|summarize|export|accept]
+合格条件：種の社名・製品名を入力に入れず（検索語にも入れず）素で回して、accept が評価用2件とも PASS を出すこと。
 """
 from __future__ import annotations
 
@@ -60,8 +61,7 @@ GENERIC = [
     "ファクトリーブランド 町工場 発売", "産地ブランド 町工場 新商品 発売", "ライフスタイルブランド 製作所 発売 税込",
     "新商品 町工場 自社製品 税込 発売", "自社ブランド 製作所 酒器", "自社ブランド 工業 調理道具", "自社ブランド 鉄工所 キッチン",
     "自社ブランド 漆器 職人 町工場", "自社ブランド 刃物 町工場 直販", "自社ブランド 革製品 工房 町工場",
-    "自社製品 立ち上げ 製作所 100年先", "ものづくり 100年先 ブランド 製作所 おちょこ",
-]
+    ]
 SOURCES = [
     "PR TIMES 町工場 自社ブランド", "prtimes.jp 製作所 ブランド 発売 税込", "ASCII.jp 町工場 自社ブランド", "VOIX 町工場 ブランド",
     "Makuake 町工場 自社ブランド 製造業", "CAMPFIRE 町工場 自社ブランド", "GREEN FUNDING 町工場 自社製品",
@@ -217,14 +217,6 @@ def check_main() -> int:
     return 0 if set(mine) <= _read_set(DONEQ) else 1
 
 
-# 手本（依頼書 §4。人手で確認済み）。第2段の起点として必ず入れる。製造会社と販売会社は別名で束ねる
-SEED = [{
-    "name": "株式会社大矢製作所", "url": "https://shop.ohya-seisakujyo.com",
-    "aliases": "株式会社OHYA;OHYA;大矢制作所;大矢製作所;Ohya;ohya-seisakujyo",
-    "context": "seed:依頼書手本 川崎市川崎区東田町11-5（OHYA）ヘラ絞り・摩擦圧接。同名の別会社（埼玉・和光市のおろし金／新潟・燕のOhya Seisakusho）と混同しない。所在地・代表者・法人番号・製品で照合",
-}]
-
-
 def _load_ev() -> list[dict]:
     rows = []
     for p in sorted(EV_DIR.glob("[0-9]*.csv")):
@@ -262,10 +254,10 @@ def _summarize() -> int:
         w = csv.DictWriter(f, fieldnames=["組織名", "状態", "要確認の理由", "地域(文中)", "自社ブランドの言い方", "価格の出現", "出典ページ数", "最初の引用", "出典URL"])
         w.writeheader()
         w.writerows(cand_rows)
-    # 第2段の入力（手本は固定で先頭）。社名キーで重複を除く
+    # 第2段の入力。検索で出た組織だけ（種の社名・製品名は一切埋め込まない＝素で回して拾えるかを見る）。社名キーで重複を除く
     INPUT.parent.mkdir(parents=True, exist_ok=True)
-    seen = {norm(s["name"]) for s in SEED}
-    rows = [dict(s) for s in SEED]
+    seen = set()
+    rows = []
     for c in cand_rows:
         k = norm(c["組織名"])
         if k in seen:
@@ -291,6 +283,22 @@ def _first(rec: dict, section: str, key: str) -> dict:
 
 def _quotes(rec: dict, key: str, n: int = 3) -> list[dict]:
     return ((rec.get("evidence") or {}).get(key) or [])[:n]
+
+
+def accept_main() -> int:
+    """合格判定：種を一切入れずに素で回して、評価用の2件が候補に出たか。検索語には入れていない（ここだけが知っている）。"""
+    txt = ""
+    for p in [CANDS] + sorted(EV_DIR.glob("[0-9]*.csv")):
+        if p.exists():
+            txt += p.read_text(encoding="utf-8")
+    t = norm(txt)
+    checks = {"OHYA": bool(re.search(r"OHYA|大矢製[作造]所", t)),
+              "極薄フライパン": bool(re.search(r"極薄[^。\n]{0,20}フライパン|フライパン[^。\n]{0,20}極薄", t))}
+    for k, v in checks.items():
+        print(f"{k}: {'PASS' if v else 'FAIL'}")
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "ACCEPT.md").write_text("\n".join(f"- {k}: {'PASS' if v else 'FAIL'}" for k, v in checks.items()) + "\n", encoding="utf-8")
+    return 0 if all(checks.values()) else 1
 
 
 def _export() -> int:
@@ -354,5 +362,5 @@ def _export() -> int:
 
 if __name__ == "__main__":
     a = sys.argv[1:]
-    sys.exit(check_main() if "check" in a else _summarize() if "summarize" in a else _export() if "export" in a
+    sys.exit(check_main() if "check" in a else accept_main() if "accept" in a else _summarize() if "summarize" in a else _export() if "export" in a
              else main(float(os.environ.get("TC_DEADLINE_S", 3 * 3600))))
