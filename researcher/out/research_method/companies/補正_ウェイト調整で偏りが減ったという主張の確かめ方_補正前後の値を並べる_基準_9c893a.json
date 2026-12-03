@@ -8,13 +8,58 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-12-01T19:34:41.550485+00:00",
+ "researched_at": "2026-12-03T15:55:49.339963+00:00",
  "evidence": {},
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/deta_passion/n/n33ccf31252f8",
+    "url": "https://www.issoh.co.jp/column/details/5568/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.widexpro.com/-/media/widex/ja-jp/document-library/article/widex_press_jp/widexpress-47-further-improvements-to-widex-moment_jp.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://bellcurve.jp/statistics/course/5929.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.esri.cao.go.jp/jp/stat/report/report_5.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.microsoft.com/ja-jp/area/biz/smb/column-excel-stdev",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rde.ac/journal/view.php?doi=10.5395/rde.2010.35.2.126",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.justsystems.com/jp/marketing-research/article/swot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.env.go.jp/water/teishitsu-chousa/02_1-3.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.stat.go.jp/data/cpi/4-1.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nan.ac/solutions/23743",
     "status": "ok",
     "method": "http"
    },
@@ -24,22 +69,12 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/qiqumo/n/n58ff2115ede0",
+    "url": "https://www.esri.cao.go.jp/jp/stat/report/report_2_3.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
-    "url": "https://note.com/ktgwyy/n/ncc53e82c7939",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/globis_engineers/n/n5dc591dc8551",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/marketer_ojt/n/n989dd3d4a9c6",
+    "url": "https://gmo-research.ai/research-column/weighted-sampling",
     "status": "ok",
     "method": "http"
    },
@@ -49,59 +84,44 @@
     "method": "http"
    },
    {
-    "url": "https://www.esri.cao.go.jp/jp/stat/report/report_2_3.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
     "url": "https://www.jstage.jst.go.jp/article/arepj/63/0/63_322/_pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.tomagamediary.com/entry/yoron-survey-weighting",
+    "url": "https://note.com/qiqumo/n/n58ff2115ede0",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.issoh.co.jp/column/details/5568/",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK621605/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://casrai.org/guides/non-response-bias",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mtab.com/blog/nonresponse-bias",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://manuelgarcia.info/guides/research/guide/nonresponse-bias",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bls.gov/osmr/research-papers/2018/st180130.htm",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://gmo-research.ai/research-column/weighted-sampling",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://acf.gov/sites/default/files/documents/opre/opre_digging_deeper_aug2024.pdf",
+    "url": "https://assets-eu.researchsquare.com/files/rs-10555816/v1_covered_aa9a91c7-b5ac-4411-a25e-081e7d500ffb.pdf?c=1790145568",
     "status": "ok",
     "method": "pdf"
-   },
-   {
-    "url": "https://www.bls.gov/osmr/research-papers/2018/pdf/st180130.pdf",
-    "status": "http_403",
-    "method": "pdf"
-   },
-   {
-    "url": "https://cran.r-project.org/web/packages/nrba/nrba.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://statspolicy.gov/assets/fcsm/files/docs/FCSM+NRBA+Report+062623.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.gesis.org/fileadmin/admin/Dateikatalog/pdf/guidelines/nonresponse_bias_analysis_felderer_2024.pdf",
-    "status": "http_403",
-    "method": "pdf"
-   },
-   {
-    "url": "https://cran.r-project.org/web/packages/svrep/vignettes/nonresponse-adjustments.html",
-    "status": "ok",
-    "method": "http"
    }
   ]
  },
@@ -109,194 +129,250 @@
   {
    "query": "補正・ウェイト調整で偏りが減ったという主張の確かめ方（補正前後の値を並べる・基準となる外部の値との比較・数字の無い宣言を信じない）と、デスクリサーチの手順を書く調査会社のコラム（crexgroup の調査手法コラムなど） site:note.com",
    "results": [
-    "https://note.com/deta_passion/n/n33ccf31252f8",
-    "https://note.com/komeyaukon/n/n9cbceb3d088c",
-    "https://note.com/qiqumo/n/n58ff2115ede0",
-    "https://note.com/ktgwyy/n/ncc53e82c7939",
-    "https://note.com/globis_engineers/n/n5dc591dc8551",
-    "https://note.com/marketer_ojt/n/n989dd3d4a9c6",
-    "https://note.com/apollo132/n/n312014a03db8"
+    "https://www.issoh.co.jp/column/details/5568/",
+    "https://www.widexpro.com/-/media/widex/ja-jp/document-library/article/widex_press_jp/widexpress-47-further-improvements-to-widex-moment_jp.pdf",
+    "https://bellcurve.jp/statistics/course/5929.html",
+    "https://www.esri.cao.go.jp/jp/stat/report/report_5.pdf",
+    "https://www.microsoft.com/ja-jp/area/biz/smb/column-excel-stdev",
+    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
+    "https://www.env.go.jp/water/teishitsu-chousa/02_1-3.pdf",
+    "https://www.stat.go.jp/data/cpi/4-1.htm",
+    "https://nan.ac/solutions/23743",
+    "https://note.com/deta_passion/n/n33ccf31252f8"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "補正・ウェイト調整で偏りが減ったという主張の確かめ方（補正前後の値を並べる・基準となる外部の値との比較・数字の無い宣言を信じない）と、デスクリサーチの手順を書く調査会社のコラム（crexgroup の調査手法コラムなど） note",
    "results": [
-    "https://note.com/komeyaukon/n/n9cbceb3d088c",
-    "https://metricgate.com/blogs/ja/weighting-survey-data/",
-    "https://www.esri.cao.go.jp/jp/stat/report/report_2_3.pdf",
-    "https://note.com/qiqumo/n/n58ff2115ede0",
-    "https://www.jstage.jst.go.jp/article/arepj/63/0/63_322/_pdf",
-    "https://www.tomagamediary.com/entry/yoron-survey-weighting",
-    "https://www.issoh.co.jp/column/details/5568/"
+    "https://www.issoh.co.jp/column/details/5568/",
+    "https://bellcurve.jp/statistics/course/5929.html",
+    "https://www.esri.cao.go.jp/jp/stat/report/report_5.pdf",
+    "https://www.microsoft.com/ja-jp/area/biz/smb/column-excel-stdev",
+    "https://www.justsystems.com/jp/marketing-research/article/swot/",
+    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
+    "https://www.env.go.jp/water/teishitsu-chousa/02_1-3.pdf",
+    "https://www.stat.go.jp/data/cpi/4-1.htm",
+    "https://nan.ac/solutions/23743",
+    "https://note.com/komeyaukon/n/n9cbceb3d088c"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "補正・ウェイト調整で偏りが減ったという主張の確かめ方（補正前後の値を並べる・基準となる外部の値との比較・数字の無い宣言を信じない）と、デスクリサーチの手順を書く調査会社のコラム（crexgroup の調査手法コラムなど） やり方",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.issoh.co.jp/column/details/5568/",
+    "https://www.widexpro.com/-/media/widex/ja-jp/document-library/article/widex_press_jp/widexpress-47-further-improvements-to-widex-moment_jp.pdf",
+    "https://bellcurve.jp/statistics/course/5929.html",
+    "https://www.esri.cao.go.jp/jp/stat/report/report_5.pdf",
+    "https://www.microsoft.com/ja-jp/area/biz/smb/column-excel-stdev",
+    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
+    "https://www.env.go.jp/water/teishitsu-chousa/02_1-3.pdf",
+    "https://www.stat.go.jp/data/cpi/4-1.htm",
+    "https://nan.ac/solutions/23743",
+    "https://gmo-research.ai/research-column/weighted-sampling"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
   },
   {
    "query": "補正・ウェイト調整で偏りが減ったという主張の確かめ方（補正前後の値を並べる・基準となる外部の値との比較・数字の無い宣言を信じない）と、デスクリサーチの手順を書く調査会社のコラム（crexgroup の調査手法コラムなど） 事例",
    "results": [
-    "https://metricgate.com/blogs/ja/weighting-survey-data/",
-    "https://www.esri.cao.go.jp/jp/stat/report/report_2_3.pdf",
-    "https://note.com/komeyaukon/n/n9cbceb3d088c",
-    "https://www.jstage.jst.go.jp/article/arepj/63/0/63_322/_pdf",
-    "https://www.tomagamediary.com/entry/yoron-survey-weighting",
     "https://www.issoh.co.jp/column/details/5568/",
-    "https://gmo-research.ai/research-column/weighted-sampling"
+    "https://bellcurve.jp/statistics/course/5929.html",
+    "https://www.esri.cao.go.jp/jp/stat/report/report_5.pdf",
+    "https://www.microsoft.com/ja-jp/area/biz/smb/column-excel-stdev",
+    "https://www.justsystems.com/jp/marketing-research/article/swot/",
+    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
+    "https://www.env.go.jp/water/teishitsu-chousa/02_1-3.pdf",
+    "https://www.stat.go.jp/data/cpi/4-1.htm",
+    "https://nan.ac/solutions/23743",
+    "https://www.esri.cao.go.jp/jp/stat/report/report_2_3.pdf"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "verifying claims that weighting reduced nonresponse bias benchmark comparison desk research guide",
    "results": [
-    "https://acf.gov/sites/default/files/documents/opre/opre_digging_deeper_aug2024.pdf",
-    "https://www.bls.gov/osmr/research-papers/2018/pdf/st180130.pdf",
-    "https://cran.r-project.org/web/packages/nrba/nrba.pdf",
-    "https://statspolicy.gov/assets/fcsm/files/docs/FCSM+NRBA+Report+062623.pdf",
-    "https://www.gesis.org/fileadmin/admin/Dateikatalog/pdf/guidelines/nonresponse_bias_analysis_felderer_2024.pdf",
-    "https://cran.r-project.org/web/packages/svrep/vignettes/nonresponse-adjustments.html",
-    "https://journals.sagepub.com/doi/10.1177/0282423X261425800"
+    "https://www.ncbi.nlm.nih.gov/books/NBK621605/",
+    "https://casrai.org/guides/non-response-bias",
+    "https://mtab.com/blog/nonresponse-bias",
+    "https://manuelgarcia.info/guides/research/guide/nonresponse-bias",
+    "https://www.bls.gov/osmr/research-papers/2018/st180130.htm",
+    "https://www.researchsquare.com/article/rs-10555816/latest.pdf",
+    "https://www.qualtrics.com/articles/strategy-research/survey-errors/",
+    "https://www.sogolytics.com/learning-center/consumer-research/non-response-bias/",
+    "https://pubrica.com/academy/data-collection/managing-bias-in-data-collection/",
+    "https://acf.gov/sites/default/files/documents/opre/opre_digging_deeper_aug2024.pdf"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "site:note.com 補正・ウェイト調整で偏りが減ったという主張の確かめ方（補正前後の値を並べる・基準となる外部の値との比較・数字の無い宣言を信じない）と、デスクリサーチの手順を書く調査会社のコラム（crexgroup の調査手法コラムなど）",
    "results": [
-    "https://note.com/deta_passion/n/n33ccf31252f8",
-    "https://note.com/komeyaukon/n/n9cbceb3d088c",
-    "https://note.com/qiqumo/n/n58ff2115ede0",
-    "https://note.com/ktgwyy/n/ncc53e82c7939",
-    "https://note.com/globis_engineers/n/n5dc591dc8551",
-    "https://note.com/ngshm/n/nebb5d320387d",
-    "https://note.com/marketer_ojt/n/n989dd3d4a9c6"
+    "https://note.com/yukidanna/n/nc1c08a301357",
+    "https://note.com/kagawatomo/n/n440587280f3f",
+    "https://note.com/epolicy_actvst/n/n4fb34ca1fddc",
+    "https://note.com/mminamig/n/n9f6bbd8e709b",
+    "https://note.com/to_maechan/n/n3cb03bceec2e",
+    "https://note.com/doipoline/n/n4f00ebb1be4a",
+    "https://note.com/k_mokkan/n/nd47fba7e371d",
+    "https://note.com/bodyworklab/n/nc44581874d39",
+    "https://note.com/satoruhiguchi/n/n3c9284227d45",
+    "https://note.com/epolicy_actvst/n/nca89858e3caf"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:x.com 補正・ウェイト調整で偏りが減ったという主張の確かめ方（補正前後の値を並べる・基準となる外部の値との比較・数字の無い宣言を信じない）と、デスクリサーチの手順を書く調査会社のコラム（crexgroup の調査手法コラムなど）",
    "results": [
-    "https://x.com/TEL08091904870/status/2067100189694021652",
-    "https://x.com/takeminakata_11/status/2079025814017044957",
-    "https://x.com/hoshuto_jp_414/status/2022492973536367073",
-    "https://x.com/Kazuyuki2636/status/2065605966675206616",
-    "https://x.com/santa__oj/status/2038418032578711672",
-    "https://x.com/d_nakamuran/status/2105310050000736272",
-    "https://x.com/ponsuka234730/status/2126202681022988367"
+    "https://x.com/fujikawa/status/2109777613304799610",
+    "https://x.com/KagawaTomo/article/2069711549241930193",
+    "https://x.com/KagawaTomo/status/2122501829812777216",
+    "https://x.com/Ryoikebe_Nurse",
+    "https://x.com/fujikawa/status/2111593143984586773",
+    "https://x.com/i/status/2097808992601014755",
+    "https://x.com/KagawaTomo/status/2126945832121360759",
+    "https://x.com/kuroyasu99",
+    "https://x.com/KagawaTomo/status/2126611188414869961",
+    "https://x.com/MLB_Connection/status/2123813159941419421"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:linkedin.com 補正・ウェイト調整で偏りが減ったという主張の確かめ方（補正前後の値を並べる・基準となる外部の値との比較・数字の無い宣言を信じない）と、デスクリサーチの手順を書く調査会社のコラム（crexgroup の調査手法コラムなど）",
    "results": [
+    "https://jp.linkedin.com/pulse/reinforcement-learning-large-language-models-walid-negm-hk6qc?tl=ja",
+    "https://jp.linkedin.com/pulse/constant-temperature-humidity-test-chambers-key-reliable-product-ukegc?tl=ja",
+    "https://jp.linkedin.com/in/yokoyamadaiki",
     "https://www.linkedin.com/posts/kazu098_iq-wais-activity-7199695266491375616-12jP",
     "https://jp.linkedin.com/pulse/difference-between-outlier-skewness-how-control-them-model-hounmenou-mksre?tl=ja",
     "https://jp.linkedin.com/learning/data-science-foundations-fundamentals-22851503/4518082",
     "https://www.linkedin.com/feed/update/urn:li:activity:7516650975860781056/",
-    "https://jp.linkedin.com/learning/artificial-intelligence-foundations-machine-learning-16412054/3202367",
     "https://jp.linkedin.com/pulse/crucial-role-data-cleansing-balanced-training-building-pareek-6cvbc?tl=ja",
-    "https://jp.linkedin.com/learning/lightroom-6-classic-cc-2015-essential-training/536811"
+    "https://jp.linkedin.com/pulse/hidden-bias-ai-how-flawed-data-statistics-reinforce-ghafor-hassan-ctfve?tl=ja",
+    "https://jp.linkedin.com/pulse/determining-central-tendency-case-skewed-distribution-sachdev?tl=ja"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 10
   },
   {
    "query": "site:facebook.com 補正・ウェイト調整で偏りが減ったという主張の確かめ方（補正前後の値を並べる・基準となる外部の値との比較・数字の無い宣言を信じない）と、デスクリサーチの手順を書く調査会社のコラム（crexgroup の調査手法コラムなど）",
    "results": [
-    "https://www.facebook.com/groups/239405106183084/posts/24155437964153130/",
-    "https://www.facebook.com/groups/157604524284708/posts/26525214850430316/",
-    "https://www.facebook.com/callawaygolf.jp/videos/西村優菜プロのlpgaツアー初優勝を支えたクラブセッティング-今回はその中からtrtlパターにフォーカス-ウェイト調整によるフィーリングの違いやchome-to/1381474914065382/",
-    "https://www.facebook.com/groups/729243250460586/posts/5874736319244561/",
-    "https://www.facebook.com/katagiri0296552111/videos/タイヤバランサーの必要性タイヤホイールを回転させ重さの偏りを測りを数値化し足りない部分にバランスウェイトという小さなオモリを付け回転時の遠心力が均一に調整します/1011766678316420/",
-    "https://www.facebook.com/PINGGOLFJapan/videos/左へのミスが気になる方へクラブ調整で左へのミスを抑える方法を2つご紹介方法1スリーブ位置をフラットポジションへ変更①-付属レンチでシャフトを外す②-スリーブ位置/1310952554581609/",
-    "https://www.facebook.com/OkazakiYachts/videos/1分でわかる船の豆知識トリムって何こんにちはオカザキヨットです船にまつわるさまざまなご質問にお答えするシリーズ1分でわかる船の豆知識横浜と西宮の営業担当秋本牧野/1753457495934187/"
+    "https://www.facebook.com/groups/agribusnavi/posts/3208909909326366/",
+    "https://www.facebook.com/porsche.autoengineering/",
+    "https://www.facebook.com/tofukeitai/posts/sharp-aquos-sense-10-%E6%97%A5%E6%9C%AC%E5%88%B0%E8%B2%A8%E5%B7%B2%E8%A8%82%E5%AE%A2%E6%88%B8%E6%9C%80%E5%BF%AB%E6%9C%AC%E6%9C%8817%E5%8F%B7%E5%8F%96%E8%B2%A8%E5%A6%8215%E5%8F%B7%E6%97%A9%E5%88%B0%E4%BC%9A%E5%8F%A6%E8%A1%8C%E9%80%9A%E7%9F%A56128gb8256gb-%E8%BF%8E%E6%8E%A5%E5%8F%97%E9%A0%90%E8%A8%82%E6%9C%80%E5%BE%8C%E4%BB%8A%E6%97%A5%E4%BA%866%E8%89%B2%E5%90%8C%E4%BE%A1%E6%9C%AC%E5%BA%97%E8%B3%BC%E8%B2%B7/1287273200106388/",
+    "https://www.facebook.com/groups/548266103946448/",
+    "https://www.facebook.com/fujitaltd/",
+    "https://www.facebook.com/groups/233899196696841/posts/26226078423718896/",
+    "https://www.facebook.com/groups/233899196696841/posts/26724750007185066/",
+    "https://www.facebook.com/groups/233899196696841/",
+    "https://www.facebook.com/100063918820643/posts/%E9%A3%BC%E3%81%84%E4%B8%BB%E3%81%8C%E3%82%88%E3%81%8F%E8%AA%A4%E8%A7%A3%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E9%B3%A5%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E6%83%85%E5%A0%B1%E3%81%AB%E6%8E%92%E5%8D%B5%E3%81%8B%E3%82%89%E7%94%A3%E5%8D%B5%E3%81%BE%E3%81%A7%E3%81%AE%E6%99%82%E9%96%93%E7%B5%8C%E9%81%8E%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E4%BD%95%E6%97%A5%E9%96%93%E3%82%82%E7%BD%B9%E3%81%A3%E3%81%A6%E3%81%8A%E8%85%B9%E3%81%AE%E4%B8%AD%E3%81%A7%E5%8D%B5%E3%81%8C%E9%80%A0%E3%82%89%E3%82%8C%E3%82%8B%E3%82%8F%E3%81%91%E3%81%A7%E3%81%AF%E3%81%82%E3%82%8A%E3%81%BE%E3%81%9B%E3%82%93%E5%8D%B5%E3%81%AE%E5%AE%B9%E7%A9%8D%E3%81%AF%E8%85%B9%E5%AE%B9%E7%A9%8D%E3%81%AB%E6%AF%94%E8%BC%83%E3%81%97%E3%81%A6%E3%81%82%E3%81%BE/4865336313533706/",
+    "https://www.facebook.com/groups/974399833046924/posts/2234006430419585/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "補正・ウェイト調整で偏りが減ったという主張の確かめ方（補正前後の値を並べる・基準となる外部の値との比較・数字の無い宣言を信じない）と、デスクリサーチの手順を書く調査会社のコラム（crexgroup の調査手法コラムなど） note 社長",
    "results": [
-    "https://metricgate.com/blogs/ja/weighting-survey-data/",
-    "https://note.com/komeyaukon/n/n9cbceb3d088c",
-    "https://www.esri.cao.go.jp/jp/stat/report/report_2_3.pdf",
-    "https://www.jstage.jst.go.jp/article/arepj/63/0/63_322/_pdf",
-    "https://note.com/qiqumo/n/n58ff2115ede0",
-    "https://www.tomagamediary.com/entry/yoron-survey-weighting",
-    "https://gmo-research.ai/research-column/weighted-sampling"
+    "https://www.issoh.co.jp/column/details/5568/",
+    "https://bellcurve.jp/statistics/course/5929.html",
+    "https://www.esri.cao.go.jp/jp/stat/report/report_5.pdf",
+    "https://www.microsoft.com/ja-jp/area/biz/smb/column-excel-stdev",
+    "https://www.justsystems.com/jp/marketing-research/article/swot/",
+    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
+    "https://www.env.go.jp/water/teishitsu-chousa/02_1-3.pdf",
+    "https://www.stat.go.jp/data/cpi/4-1.htm",
+    "https://nan.ac/solutions/23743"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "補正・ウェイト調整で偏りが減ったという主張の確かめ方（補正前後の値を並べる・基準となる外部の値との比較・数字の無い宣言を信じない）と、デスクリサーチの手順を書く調査会社のコラム（crexgroup の調査手法コラムなど） X 投稿",
    "results": [
-    "https://metricgate.com/blogs/ja/weighting-survey-data/",
-    "https://www.esri.cao.go.jp/jp/stat/report/report_2_3.pdf",
-    "https://note.com/komeyaukon/n/n9cbceb3d088c",
-    "https://www.jstage.jst.go.jp/article/arepj/63/0/63_322/_pdf",
-    "https://www.tomagamediary.com/entry/yoron-survey-weighting",
-    "https://gmo-research.ai/research-column/weighted-sampling",
-    "https://www.ism.ac.jp/editsec/toukei/pdf/58-1-025.pdf"
+    "https://www.youtube.com/watch?v=dLCmC26lriU",
+    "https://www.asmarq.co.jp/column/column-cat/glossary/analysis2/word0077/",
+    "https://www.cross-m.co.jp/column/marketing/util70",
+    "https://www.reddit.com/r/AskStatistics/comments/rj3j40/in_a_dunntest_should_i_look_at_unadjusted_or/?tl=ja",
+    "https://www.med.osaka-u.ac.jp/pub/kid/clinicaljournalclub1.html",
+    "https://www.jpma.or.jp/information/evaluation/results/allotment/jtrngf0000001cuh-att/KT1_V1.1.pdf",
+    "https://www.jcroa.or.jp/wp-content/uploads/2025/11/070bb57caf22fbe7c206ee4e85e2603b.pdf",
+    "https://www.esri.cao.go.jp/jp/stat/report/report_5.pdf",
+    "https://www.maff.go.jp/j/syouan/seisaku/data_reliance/pdf/validation_2025.pdf",
+    "https://metricgate.com/blogs/ja/weighting-survey-data/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "verifying claims that weighting reduced nonresponse bias benchmark comparison desk research guide site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/behnam-ebrahimi-7b417473_nistsematech-e-handbook-of-statistical-methods-activity-7502290761959464960-cx84",
-    "https://www.linkedin.com/posts/doc2form_most-teams-make-the-mistake-of-treating-a-activity-7478432393658335232-IOF8",
-    "https://www.linkedin.com/advice/0/how-can-you-improve-validity-your-research-accounting",
-    "https://www.linkedin.com/posts/aapor_reducing-survey-nonresponse-insights-from-activity-7224406635367055362-4O62",
-    "https://www.linkedin.com/posts/joachim-schork_statistics-rstats-surveystatistics-activity-7517977467220033536-yXFS",
-    "https://www.linkedin.com/posts/instats1_nonresponse-in-social-surveys-free-seminar-activity-7505867054928003072-3ule",
-    "https://www.linkedin.com/top-content/employee-experience/employee-satisfaction-surveys/addressing-survey-bias/"
+    "https://www.linkedin.com/in/jennifer-kali",
+    "https://www.linkedin.com/in/jihyeonkwon",
+    "https://www.linkedin.com/in/jaime-shaw-8809889",
+    "https://www.linkedin.com/in/ismail-nooraddini-379a9729",
+    "https://www.linkedin.com/in/jacklee838",
+    "https://www.linkedin.com/in/zhiyuan-jin-82205a173",
+    "https://ng.linkedin.com/in/kayodesamson1984",
+    "https://kz.linkedin.com/in/nurimanov/en",
+    "https://pk.linkedin.com/in/bilal-khan-5204a221",
+    "https://www.linkedin.com/in/cemarg"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   }
  ],
  "missing": {
-  "手順・やり方": "記載なし（読んだ18頁・検索12回）",
-  "突き合わせ・推定": "記載なし（読んだ18頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ18頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ18頁・検索12回）",
-  "実例": "記載なし（読んだ18頁・検索12回）"
+  "手順・やり方": "記載なし（読んだ22頁・検索12回）",
+  "突き合わせ・推定": "記載なし（読んだ22頁・検索12回）",
+  "一次情報の探し方": "記載なし（読んだ22頁・検索12回）",
+  "失敗・落とし穴": "記載なし（読んだ22頁・検索12回）",
+  "実例": "記載なし（読んだ22頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 6,
+ "runs": 7,
  "first_researched_at": "2026-11-08T07:53:08.957834+00:00"
 }

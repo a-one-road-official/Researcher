@@ -8,16 +8,8 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-12-01T20:30:18.144395+00:00",
+ "researched_at": "2026-12-03T15:50:20.224211+00:00",
  "evidence": {
-  "突き合わせ・推定": [
-   {
-    "quote": "peppereffect measurement, September 2026. Medians, not averages. Quartile spread on the full set: current visits per employee 38 at the 25th percentile, 135 median, 577 at the 75th. Our figures are estimated monthly organic visits, which is close to but not identical with a GA4 session count.",
-    "url": "https://peppereffect.com/blog/revenue-per-employee-benchmarks",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "実例": [
    {
     "quote": "Schedule a 1:1 conversation today to support multi-user enterprise, academic, and non-profit use cases.",
@@ -82,6 +74,14 @@
    {
     "quote": "TAM, SAM, and SOM: Definitions, Formulas, and Examples",
     "url": "https://bizminer.com/revenue-per-employee-benchmarks/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "peppereffect measurement, September 2026. Medians, not averages. Quartile spread on the full set: current visits per employee 38 at the 25th percentile, 135 median, 577 at the 75th. Our figures are estimated monthly organic visits, which is close to but not identical with a GA4 session count.",
+    "url": "https://peppereffect.com/blog/revenue-per-employee-benchmarks",
     "pass": 3,
     "first_seen": "2026-11-05"
    }
@@ -245,34 +245,64 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/_takumi_inoue_/n/nd615f1ed45df",
+    "url": "https://note.com/144292/n/n643ae87761cc",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/open_azalea2045/n/n283b06cf39bc",
+    "url": "https://note.com/tsu2ura2/n/nb6f241dd1b17",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/open_azalea2045/n/nda4b101cfee3",
+    "url": "https://note.com/markeducation/n/n90132f936d08",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kkatada/n/nc2e4f1273091",
+    "url": "https://note.com/company_scope/n/ne394bcd2de10",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.nri.com/content/900036375.pdf",
+    "url": "https://note.com/gyokai_zukan/n/n3bfa566b19da",
     "status": "ok",
-    "method": "pdf"
+    "method": "browser"
    },
    {
-    "url": "https://sigfin.org/file/SIG-FIN25.pdf",
+    "url": "https://note.com/shikosakugo_log/n/n021c27d4df84",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
+   },
+   {
+    "url": "https://podcasts.apple.com/us/podcast/%E7%AC%AC73%E5%9B%9E-%E9%9D%9E%E4%B8%8A%E5%A0%B4%E6%A0%AA%E5%BC%8F%E3%81%AE%E5%85%B7%E4%BD%93%E7%9A%84%E3%81%AA%E8%A9%95%E4%BE%A1%E6%96%B9%E6%B3%95%E3%81%AB%E8%B8%8F%E3%81%BF%E8%BE%BC%E3%82%93%E3%81%A7%E3%81%BF%E3%82%88%E3%81%86/id1825019417?i=1000777474014&l=ru",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bizminer.com/industry-financial-benchmarks/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/buchok_dojo/n/na5fb3f1d0c54",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ohnocpa/n/nacea5a0f49db",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zeiken.co.jp/special/hijokabu/8.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/poco_c/n/n4501d97a592c",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://legacy.ne.jp/knowledge/before/jigyo-shokei-before/691-hijyoujyoukabushiki-hyoukahouhou-sanshutsuhouhou-kaisetsu/",
@@ -295,17 +325,12 @@
     "method": "http"
    },
    {
+    "url": "https://bizminer.com/category/uncategorized/page/4/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://www.vortex-net.com/v-column/post-6505/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://bizminer.com/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://bizminer.com/market-and-industry-research/",
     "status": "ok",
     "method": "http"
    },
@@ -313,6 +338,11 @@
     "url": "https://www.rieti.go.jp/jp/publications/dp/09j005.pdf",
     "status": "ok",
     "method": "pdf"
+   },
+   {
+    "url": "https://www.morihamada.com/ja/insights/newsletters/o66093",
+    "status": "ok",
+    "method": "browser"
    },
    {
     "url": "https://www.spglobal.com/market-intelligence/jp/solutions/products/private-company-data",
@@ -335,12 +365,12 @@
     "method": "http"
    },
    {
-    "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/Employee.html",
+    "url": "https://www.hrbench.com/resource/learn/revenue-per-employee",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.hrbench.com/resource/learn/revenue-per-employee",
+    "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/Employee.html",
     "status": "ok",
     "method": "http"
    },
@@ -369,24 +399,37 @@
  "search_log": [
   {
    "query": "非上場の1人あたり売上の業種別ベンチマーク（BizMiner ほか） site:note.com",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://note.com/144292/n/n643ae87761cc",
+    "https://note.com/tsu2ura2/n/nb6f241dd1b17",
+    "https://note.com/markeducation/n/n90132f936d08",
+    "https://note.com/company_scope/n/ne394bcd2de10",
+    "https://note.com/gyokai_zukan/n/n3bfa566b19da",
+    "https://note.com/shikosakugo_log/n/n021c27d4df84",
+    "https://note.com/kempei_monna/n/n7f8d3eee3b80"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "非上場の1人あたり売上の業種別ベンチマーク（BizMiner ほか） note",
    "results": [
-    "https://note.com/_takumi_inoue_/n/nd615f1ed45df",
-    "https://note.com/open_azalea2045/n/n283b06cf39bc",
-    "https://note.com/open_azalea2045/n/nda4b101cfee3",
-    "https://note.com/kkatada/n/nc2e4f1273091",
-    "https://www.nri.com/content/900036375.pdf",
-    "https://sigfin.org/file/SIG-FIN25.pdf"
+    "https://podcasts.apple.com/us/podcast/%E7%AC%AC73%E5%9B%9E-%E9%9D%9E%E4%B8%8A%E5%A0%B4%E6%A0%AA%E5%BC%8F%E3%81%AE%E5%85%B7%E4%BD%93%E7%9A%84%E3%81%AA%E8%A9%95%E4%BE%A1%E6%96%B9%E6%B3%95%E3%81%AB%E8%B8%8F%E3%81%BF%E8%BE%BC%E3%82%93%E3%81%A7%E3%81%BF%E3%82%88%E3%81%86/id1825019417?i=1000777474014&l=ru",
+    "https://bizminer.com/industry-financial-benchmarks/",
+    "https://note.com/buchok_dojo/n/na5fb3f1d0c54",
+    "https://note.com/ohnocpa/n/nacea5a0f49db",
+    "https://www.zeiken.co.jp/special/hijokabu/8.html",
+    "https://note.com/poco_c/n/n4501d97a592c",
+    "https://www.jpx.co.jp/listing/stocks/new/co3pgt0000001sxv-att/12note-1s.pdf",
+    "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "https://gsr-consulting.com/archives/28758"
    ],
    "engines": [
     "yahoo_jp"
    ],
-   "n_hits": 6
+   "n_hits": 9
   },
   {
    "query": "非上場の1人あたり売上の業種別ベンチマーク（BizMiner ほか） やり方",
@@ -395,10 +438,10 @@
     "https://osd-souzoku.jp/column/business-succession/private-company-valuation/p1609/",
     "https://www.ht-tax.or.jp/navi/determine-company-size",
     "https://tomorrowstax.com/knowledge/201608151190/",
+    "https://bizminer.com/category/uncategorized/page/4/",
     "https://www.vortex-net.com/v-column/post-6505/",
-    "https://bizminer.com/",
     "https://prust.jp/column/unlisted-share-valuation-methods/",
-    "https://www.s-tec.co.uk/profile-income/hijoujoukabushikihyouka-65076/",
+    "https://dig-group.co.jp/souzoku/what-is-the-comparable-industry-standard-value-method-for-valuing-unlisted-stocks-well-explain-how-to-calculate-it/",
     "https://chester-tax.com/contents/unlisted/unlisted2-1.html"
    ],
    "engines": [
@@ -409,15 +452,15 @@
   {
    "query": "非上場の1人あたり売上の業種別ベンチマーク（BizMiner ほか） 事例",
    "results": [
-    "https://bizminer.com/market-and-industry-research/",
     "https://www.rieti.go.jp/jp/publications/dp/09j005.pdf",
+    "https://www.morihamada.com/ja/insights/newsletters/o66093",
     "https://www.spglobal.com/market-intelligence/jp/solutions/products/private-company-data",
     "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
     "https://www.marr.jp/genre/other/pr/entry/62541",
     "https://www.g-search.or.jp/column/trend/unlisted-company/",
     "https://www.jsda.or.jp/about/kaigi/chousa/startup/file/startup_siryo4_0130.pdf",
-    "https://www.fortunebusinessinsights.com/dataSVG?slug=-107431&report_id=107431&locale=jp",
-    "https://www.indb.co.jp/insight_cat/ranking/"
+    "https://www.indb.co.jp/insight_cat/ranking/",
+    "https://www.fortunebusinessinsights.com/dataSVG?slug=-107431&report_id=107431&locale=jp"
    ],
    "engines": [
     "yahoo_jp"
@@ -427,32 +470,54 @@
   {
    "query": "revenue per employee benchmark by industry and size private companies",
    "results": [
-    "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/Employee.html",
     "https://www.hrbench.com/resource/learn/revenue-per-employee",
+    "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/Employee.html",
     "https://www.saas-capital.com/blog-posts/revenue-per-employee-benchmarks-for-private-saas-companies/",
     "https://peppereffect.com/blog/revenue-per-employee-benchmarks",
     "https://www.venasolutions.com/blog/average-revenue-per-employee",
     "https://www.benchmarkit.ai/saas-talk-1/revenue-per-employee",
     "https://tractian.com/en/glossary/revenue-per-employee",
     "https://www.linkedin.com/top-content/retail-merchandising/retail-performance-metrics/revenue-per-employee-statistics/",
-    "https://www.thesaascfo.com/arr-per-employee-benchmarks/"
+    "https://www.thesaascfo.com/arr-per-employee-benchmarks/",
+    "https://bizminer.com/revenue-per-employee-benchmarks/"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 13
   },
   {
    "query": "site:note.com 非上場の1人あたり売上の業種別ベンチマーク（BizMiner ほか）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://note.com/144292/n/n643ae87761cc",
+    "https://note.com/tsu2ura2/n/nb6f241dd1b17",
+    "https://note.com/gyokai_zukan/n/n3bfa566b19da",
+    "https://note.com/company_scope/n/ne394bcd2de10",
+    "https://note.com/markeducation/n/n90132f936d08",
+    "https://note.com/kempei_monna/n/n7f8d3eee3b80",
+    "https://note.com/shikosakugo_log/n/n021c27d4df84"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
   },
   {
    "query": "site:x.com 非上場の1人あたり売上の業種別ベンチマーク（BizMiner ほか）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://x.com/kazumono_com/status/2105595576888991769",
+    "https://x.com/ax_supporter/status/2112462690077512058",
+    "https://x.com/edinetdb/status/2105924140624716028",
+    "https://x.com/nikkei_business/status/2110461979156738148",
+    "https://x.com/chillpanda_ceo/status/2126590874482315270",
+    "https://x.com/TANANY_VC/status/2027137579171356846",
+    "https://x.com/MoneyHack4649/status/2110137253444092371"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "site:linkedin.com 非上場の1人あたり売上の業種別ベンチマーク（BizMiner ほか）",
@@ -462,22 +527,32 @@
   },
   {
    "query": "site:facebook.com 非上場の1人あたり売上の業種別ベンチマーク（BizMiner ほか）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.facebook.com/bizminer/",
+    "https://www.facebook.com/bizminer/posts/we-officially-released-our-industry-financial-report-20-on-friday-november-2nd-y/1202972676535191/",
+    "https://www.facebook.com/bizminer/posts/is-your-industry-market-saturated-or-underserved-our-market-penetration-metrics-/1188227261343066/",
+    "https://www.facebook.com/bizminer/posts/big-announcement-from-bizminer-the-next-chapter-of-our-storybusinessacquisition-/1751716451660808/",
+    "https://www.facebook.com/bizminer/posts/2315858791913235/",
+    "https://www.facebook.com/itworkstyle/posts/創業から１０年もたたずに企業価値が１０億ドル約１２４０億円を超える巨大な非上場ベンチャー企業が米国シリコンバレーで続々と生まれていますが上場せずに非上場のままで/1174273569254720/",
+    "https://www.facebook.com/boehringerJP/posts/-入山章栄-氏が迫る-非上場企業の強み世界の経営理論に精通する入山章栄氏早稲田大学ビジネススクール教授と荻村正孝-日本ベーリンガーインゲルハイム-株式会社-代表/1080703100734951/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "非上場の1人あたり売上の業種別ベンチマーク（BizMiner ほか） note 社長",
    "results": [
+    "https://www.youtube.com/watch?v=SuQtDiEbD_U&vl=ja",
+    "https://podcasts.apple.com/us/podcast/%E7%AC%AC73%E5%9B%9E-%E9%9D%9E%E4%B8%8A%E5%A0%B4%E6%A0%AA%E5%BC%8F%E3%81%AE%E5%85%B7%E4%BD%93%E7%9A%84%E3%81%AA%E8%A9%95%E4%BE%A1%E6%96%B9%E6%B3%95%E3%81%AB%E8%B8%8F%E3%81%BF%E8%BE%BC%E3%82%93%E3%81%A7%E3%81%BF%E3%82%88%E3%81%86/id1825019417?i=1000777474014&l=ru",
+    "https://note.com/buchok_dojo/n/na5fb3f1d0c54",
+    "https://note.com/ohnocpa/n/nacea5a0f49db",
+    "https://www.jpx.co.jp/listing/stocks/new/co3pgt0000001sxv-att/12note-1s.pdf",
+    "https://www.zeiken.co.jp/special/hijokabu/5_1.html",
+    "https://www.orbis.com/commentaries/quarterly/2021/q1/jp-global",
     "https://note.com/fundinno/n/n1062be2c0eac",
-    "https://note.com/_takumi_inoue_/n/nd615f1ed45df",
-    "https://note.com/kagawatomo/n/n41abb6bcd142",
-    "https://www.fortunebusinessinsights.com/dataSVG?slug=-107431&report_id=107431&locale=jp",
-    "https://www.youtube.com/watch?v=BOKCVNUiE_Y",
-    "https://kazumono.com/articles/jishakabu-takai/",
-    "https://note.com/kashiman/n/n082c56c1054a",
-    "https://business.nikkei.com/atcl/gen/19/00128/122200037/",
-    "https://diamond.jp/articles/-/398492"
+    "https://persona-corporate.co.jp/blog/ceo/essence-of-corporate-value-for-unlisted-ceo/"
    ],
    "engines": [
     "yahoo_jp"
@@ -488,13 +563,13 @@
    "query": "非上場の1人あたり売上の業種別ベンチマーク（BizMiner ほか） X 投稿",
    "results": [
     "https://www.spglobal.com/market-intelligence/jp/solutions/products/private-company-data",
-    "https://www.marr.jp/genre/other/pr/entry/62541",
     "https://www.fortunebusinessinsights.com/dataSVG?slug=-107431&report_id=107431&locale=jp",
     "https://www.g-search.or.jp/column/trend/unlisted-company/",
     "https://global.morningstar.com/ja/funds/3-ways-private-companies-are-reshaping-public-markets",
     "https://www.accenture.com/ja/industries/private-equity?country=jp",
-    "https://dc.jpx-jquants.com/ja/product?assetTypes=%E7%8F%BE%E7%89%A9%E6%83%85%E5%A0%B1%2C%E3%81%9D%E3%81%AE%E4%BB%96%2C%E9%87%91%E8%9E%8D%E3%83%87%E3%83%AA%E3%83%90%E3%83%86%E3%82%A3%E3%83%96%E6%83%85%E5%A0%B1&dateTypes=%E4%B8%80%E5%88%86%E8%B6%B3%2C%E7%B5%B1%E8%A8%88%E6%83%85%E5%A0%B1%E7%AD%89&assetType2s=CB%2C%E6%A0%AA%E5%BC%8F",
     "https://www.nri.com/jp/media/column/financial_business_trends/files/20260330kaneko-3.html",
+    "https://dc.jpx-jquants.com/ja/product?assetTypes=%E7%8F%BE%E7%89%A9%E6%83%85%E5%A0%B1%2C%E3%81%9D%E3%81%AE%E4%BB%96%2C%E9%87%91%E8%9E%8D%E3%83%87%E3%83%AA%E3%83%90%E3%83%86%E3%82%A3%E3%83%96%E6%83%85%E5%A0%B1&dateTypes=%E4%B8%80%E5%88%86%E8%B6%B3%2C%E7%B5%B1%E8%A8%88%E6%83%85%E5%A0%B1%E7%AD%89&assetType2s=CB%2C%E6%A0%AA%E5%BC%8F",
+    "https://www.msn.com/ja-jp/money/watchlist?id=alvt77&tab=TopLosers&ocid=namdhp",
     "https://strainer.jp/"
    ],
    "engines": [
@@ -512,36 +587,22 @@
     "https://www.linkedin.com/pulse/2026-saas-benchmarks-report-ryan-allis-14kbf",
     "https://www.linkedin.com/posts/matt-schulman-15911861_how-large-should-your-hr-recruitment-teams-activity-7407781771288698880-25Xc",
     "https://www.linkedin.com/posts/matt-schulman-15911861_target-bonus-benchmarks-by-level-public-activity-7433511323373744128-P2JJ",
-    "https://www.linkedin.com/company/spglobal",
     "https://www.linkedin.com/posts/matt-schulman-15911861_how-large-should-your-hr-recruitment-teams-activity-7448716507465003008-BDIe",
-    "https://www.linkedin.com/posts/matt-schulman-15911861_the-latest-hrbpfte-ratios-by-company-stagewill-activity-7420484873271926784-gugC"
+    "https://www.linkedin.com/posts/matt-schulman-15911861_the-latest-hrbpfte-ratios-by-company-stagewill-activity-7420484873271926784-gugC",
+    "https://www.linkedin.com/company/spglobal"
    ],
    "engines": [
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 16
   }
  ],
  "missing": {
-  "一次情報の探し方": "記載なし（読んだ24頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ24頁・検索12回）"
+  "一次情報の探し方": "記載なし（読んだ30頁・検索12回）",
+  "失敗・落とし穴": "記載なし（読んだ30頁・検索12回）"
  },
- "new_this_run": {
-  "実例": [
-   {
-    "quote": "Schedule a 1:1 conversation today to support multi-user enterprise, academic, and non-profit use cases.",
-    "url": "https://bizminer.com/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Solutions for your use case",
-    "url": "https://bizminer.com/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ]
- },
- "runs": 26,
+ "new_this_run": {},
+ "runs": 27,
  "first_researched_at": "2026-11-05T05:11:17.178031+00:00"
 }

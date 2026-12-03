@@ -1,0 +1,385 @@
+{
+ "name": "BOĞAZİÇİ YAZILIM ANONİM ŞİRKETİ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T15:39:47.596312+00:00",
+ "official_url": "https://www.bogaziciyazilim.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Skip to primary navigation",
+    "url": "https://www.bogaziciyazilim.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Polarion, yazılım geliştirme projelerinde gereksinim yönetimi, test yönetimi ve iş takibi gibi süreçleri entegre bir şekilde yürüten güçlü bir Uygulama Yaşam Döngüsü Yönetimi (ALM) platformudur.",
+    "url": "https://www.bogaziciyazilim.com/",
+    "pass": 1
+   },
+   {
+    "quote": "NX, ürün tasarımı, mühendislik ve üretim süreçlerini tek bir platformda birleştiren kapsamlı bir CAD/CAM/CAE yazılımı olarak, özellikle büyük ve kompleks projelerde tercih edilen sektör lideri bir çözümdür.",
+    "url": "https://www.bogaziciyazilim.com/",
+    "pass": 1
+   },
+   {
+    "quote": "NX CAM’de Yapay Zeka Destekli Programlama: CAM Programcısının Yeni Akıllı Ortağı",
+    "url": "https://www.bogaziciyazilim.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Detaylı bilgi almak için lütfen formu doldurunuz. Formu doldurmanız ardından 2 saat içinde, satış ekibimiz proje detaylarını vermek üzere sizlere geri dönüş yapacaktır.",
+    "url": "https://www.bogaziciyazilim.com/",
+    "pass": 1
+   },
+   {
+    "quote": ", Siemens Digital Industries Software’in Türkiye’deki tek yetkili distribütörüdür. NX, Solid Edge, Teamcenter, Tecnomatix, Simcenter ve Polarion çözümlerinin lisans satışı, kurumsal eğitimi, proje danışmanlığı ve teknik desteği 1991’den bu yana İstanbul ve Ankara ofislerimizden sunulmaktadır.",
+    "url": "https://www.bogaziciyazilim.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Skip to primary navigation",
+    "url": "https://www.bogaziciyazilim.com/siemens-digital-industries-software/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.bogaziciyazilim.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bogaziciyazilim.com/siemens-digital-industries-software/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.linkedin.com/company/bogazici-yazilim",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://bilgiislem.bogazici.edu.tr/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/de-de/ecosystem/bogazici-yazilim-anonim-sirketi/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bogazici.com.tr/dagitim/iletisim",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bogaziciteknoloji.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.heibonsha.co.jp/company/index.php?company_category_no=1135&changeview=pc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://boe.co.jp/cn/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/company/bogazici-yazilim",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.instagram.com/bogazici.yazilim/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.siemens.com/de-de/ecosystem/bogazici-yazilim-anonim-sirketi/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-gb/products/nx-manufacturing/customer-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indx.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sepasoft.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/bogazici-yazilim",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://talentportal.disw.siemens.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/bogazici-yazilim",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://bogaziciventures.com/storage/01KX0SW7MYMZP88NKW3FZE4EF3.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://bullfincher.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://startinturkiye.gov.tr/en/funds/bogazici-ventures-synergy",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BOĞAZİÇİ YAZILIM ANONİM ŞİRKETİ 日本 導入",
+   "results": [
+    "https://www.linkedin.com/company/bogazici-yazilim",
+    "https://www.bogaziciyazilim.com/",
+    "https://bilgiislem.bogazici.edu.tr/en",
+    "https://www.siemens.com/de-de/ecosystem/bogazici-yazilim-anonim-sirketi/",
+    "https://www.rekabet.gov.tr/tr/Guncel/siemens-bogazici-yazilim-ve-7-bayi-hakki-9d80d6cdace1f111a671005056854155",
+    "https://www.maktekfuari.com/brand/bogazici-yazilim-anonim-sirketi",
+    "https://bogaziciteknopark.com/",
+    "https://www.bogazicitechnology.com/services",
+    "https://bogazicitr.com/hakkimizda/?srsltid=AY6E961LOFaemjNplOAkciyyP7pzFECVUKZYTku2uAIf8o0qjM3k4iaZ"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BOĞAZİÇİ YAZILIM ANONİM ŞİRKETİ 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.bogazici.com.tr/dagitim/iletisim",
+    "https://www.bogaziciteknoloji.com/",
+    "https://www.heibonsha.co.jp/company/index.php?company_category_no=1135&changeview=pc",
+    "https://boe.co.jp/cn/",
+    "https://br-campus.jp/companies/449/obs",
+    "https://gsolution.jp/index.php",
+    "https://bbtalkin.jp/shop/",
+    "https://compalyze.co.jp/api/company/9040005016830/export",
+    "https://www.logizard-zero.com/overseas/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BOĞAZİÇİ YAZILIM ANONİM ŞİRKETİ Japan",
+   "results": [
+    "https://www.linkedin.com/company/bogazici-yazilim",
+    "https://www.bogaziciyazilim.com/",
+    "https://www.instagram.com/bogazici.yazilim/",
+    "https://www.siemens.com/de-de/ecosystem/bogazici-yazilim-anonim-sirketi/",
+    "https://bogazici.edu.tr/tr/pages/yazilim-muhendisligi-yuksek-lisans-programi/1087",
+    "https://www.turkiyesolidedge.com/hakkimizda/",
+    "https://www.instagram.com/bogazici.yazilim/reels/",
+    "https://www.youtube.com/user/BogaziciYazilim",
+    "https://www.bogaziciproje.com.tr/en"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BOĞAZİÇİ YAZILIM ANONİM ŞİRKETİ manufacturing customer case study",
+   "results": [
+    "https://www.siemens.com/en-gb/products/nx-manufacturing/customer-case-studies/",
+    "https://indx.com/case-studies",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.sepasoft.com/case-studies/",
+    "https://o9solutions.com/case-studies/industrial-manufacturer",
+    "https://appliedmfg.com/case-studies/",
+    "https://convergixautomation.com/case-studies",
+    "https://www.fanuc.eu/eu-en/case-studies",
+    "https://www.elisaindustriq.com/resources/customer-stories"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BOĞAZİÇİ YAZILIM ANONİM ŞİRKETİ white label OR reseller OR partner program",
+   "results": [
+    "https://www.linkedin.com/company/bogazici-yazilim",
+    "https://www.bogaziciyazilim.com/",
+    "https://talentportal.disw.siemens.com/en",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.instagram.com/bogazici.yazilim/",
+    "https://getquantic.com/become-white-label-software-reseller/",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://webinone.com/reseller-program"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BOĞAZİÇİ YAZILIM ANONİM ŞİRKETİ founded funding employees revenue",
+   "results": [
+    "https://www.linkedin.com/company/bogazici-yazilim",
+    "https://bogaziciventures.com/storage/01KX0SW7MYMZP88NKW3FZE4EF3.pdf",
+    "https://bullfincher.io/",
+    "https://startinturkiye.gov.tr/funds/bogazici-ventures-synergy",
+    "https://www.sec.gov/Archives/edgar/data/1513845/000110465925050975/tm2515580d1_ex99-2.htm",
+    "https://www.sngular.com/insights/466/sngular-increased-its-ebitda-by-18-5-to-14-23-million-with-revenue-growing-10-to-117-9-million",
+    "https://www.vestbee.com/vc-list/bogazici-ventures",
+    "https://getlatka.com/blog/zenbusiness-revenue",
+    "https://cdn.logo.com.tr/files/logocomtr/Uploads/Documents/logo-integrated-annual-report-24.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com BOĞAZİÇİ YAZILIM ANONİM ŞİRKETİ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com BOĞAZİÇİ YAZILIM ANONİM ŞİRKETİ",
+   "results": [
+    "https://x.com/RekabetKurumu",
+    "https://x.com/yamankaya/status/2026699076171972776",
+    "https://x.com/yazparov/status/1861773428627226746"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 3
+  },
+  {
+   "query": "site:linkedin.com BOĞAZİÇİ YAZILIM ANONİM ŞİRKETİ",
+   "results": [
+    "https://www.linkedin.com/company/bogazici-yazilim",
+    "https://tr.linkedin.com/company/bogazici-yazilim",
+    "https://tr.linkedin.com/in/bartu-%C5%9Fenel/tr",
+    "https://tr.linkedin.com/in/beril-atilla-15704568/tr",
+    "https://tr.linkedin.com/company/bogazicifotokopi",
+    "https://tr.linkedin.com/in/bekir-kutlu-10620120b",
+    "https://tr.linkedin.com/in/okan-akat-988019135",
+    "https://tr.linkedin.com/company/bogazicisavunma",
+    "https://tr.linkedin.com/company/armadayazilim",
+    "https://www.linkedin.com/company/turkish-competition-authority/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com BOĞAZİÇİ YAZILIM ANONİM ŞİRKETİ",
+   "results": [
+    "https://www.facebook.com/groups/413864736650077/posts/1702558197780718/",
+    "https://www.facebook.com/panelectric.tr/",
+    "https://www.facebook.com/finansparam/posts/tamirciden-borsa-imparatorlu%C4%9Funa-ilhami-suayd%C4%B1n%C4%B1n-hik%C3%A2yesi-1987de-175-bin-lirayl/1118988724017892/",
+    "https://www.facebook.com/finansparam/posts/50-metrekare-seyahat-acentesinden-merit-royalee-besim-tibukun-hikayesibesim-tibu/1017661960817236/",
+    "https://www.facebook.com/groups/1387556335738459/posts/1580986233062134/",
+    "https://www.facebook.com/finansparam/posts/murat-%C3%BClkerin-hik%C3%A2yesi-bug%C3%BCn-yakla%C5%9F%C4%B1k-80-bin-%C3%A7al%C4%B1%C5%9Fan%C4%B1-45-fabrikas%C4%B1-ve-300%C3%BC-a%C5%9Fk%C4%B1n/1124549580128473/",
+    "https://www.facebook.com/finansparam/posts/akfen-ve-hamdi-ak%C4%B1n%C4%B1n-hikayesi-fenerbah%C3%A7enin-eski-asba%C5%9Fkan%C4%B1-ve-bug%C3%BCn-5-k%C4%B1tada-12/1102524422330989/",
+    "https://www.facebook.com/finansparam/posts/abdurrahim-albayrak-ve-alturun-hikayesi-abdurrahim-albayrak-1954te-rizede-do%C4%9Fdu/1010974584819307/",
+    "https://www.facebook.com/finansparam/posts/polyesterden-toyotaya-%C3%B6zdemir-sabanc%C4%B1n%C4%B1n-hik%C3%A2yesi-sabanc%C4%B1-ailesinin-otomotiv-ve/1108969091686522/",
+    "https://www.facebook.com/denizkiziyelkenkupasi/?locale=tr_TR"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "BOĞAZİÇİ YAZILIM ANONİM ŞİRKETİ note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://note.com/sadaaki",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://note.jp/n/n51b6ea4b0bd6"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "BOĞAZİÇİ YAZILIM ANONİM ŞİRKETİ X 投稿",
+   "results": [
+    "https://x.com/UniBogazici",
+    "https://www.linkedin.com/company/bogazici-yazilim",
+    "https://bilgiislem.bogazici.edu.tr/en/announcements/transition-of-email-addresses-to-bogaziciedut/2500",
+    "https://revenuebase.ai/companies/profiles/bogaziciyazilim",
+    "https://x.com/hashtag/Bo%C4%9Fazi%C3%A7i",
+    "https://www.instagram.com/p/Df9ifY2iF6C/",
+    "https://www.bogaziciyazilim.com/",
+    "https://rocketreach.co/bogazici-yazilim-profile_b5c43a7ff42e0d94",
+    "https://www.siemens.com/zh-cn/ecosystem/bogazici-yazilim-anonim-sirketi/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索12回）"
+ }
+}

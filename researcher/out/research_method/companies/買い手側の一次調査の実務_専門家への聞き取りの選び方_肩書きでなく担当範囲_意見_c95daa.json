@@ -8,8 +8,16 @@
  ],
  "context": "聞き取り・評価",
  "kind": "market",
- "researched_at": "2026-12-01T19:27:17.649625+00:00",
+ "researched_at": "2026-12-03T15:51:44.505787+00:00",
  "evidence": {
+  "突き合わせ・推定": [
+   {
+    "quote": "Expect more bundled offerings-expert calls combined with surveys and channel checks on one platform-with greater focus on triangulation rather than single-source anecdotes. This is how teams generate strategic decisions backed by convergent evidence.",
+    "url": "https://insights.woozleresearch.com/blog/expert-calls-how-modern-deal-teams-turn-conversations-into-conviction/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
   "手順・やり方": [
    {
     "quote": "This article covers the legal framework behind expert network compliance, the specific risks you face, the controls you should expect from any vendor, and the questions you should ask before signing anything.",
@@ -90,48 +98,6 @@
     "first_seen": "2026-11-09"
    }
   ],
-  "一次情報の探し方": [
-   {
-    "quote": "Expert network calls give faster, sharper views on market trends and market shifts than filings, earnings calls, or AI-generated summaries alone.",
-    "url": "https://insights.woozleresearch.com/blog/expert-calls-how-modern-deal-teams-turn-conversations-into-conviction/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "By 2026, public filings, transcripts, and AI-generated summaries are commoditized. Over",
-    "url": "https://insights.woozleresearch.com/blog/expert-calls-how-modern-deal-teams-turn-conversations-into-conviction/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "with procurement heads, CIOs, and budget owners reveal renewal drivers, RFP dynamics, switching costs, and business models that shape competitive dynamics in ways filings never capture.",
-    "url": "https://insights.woozleresearch.com/blog/expert-calls-how-modern-deal-teams-turn-conversations-into-conviction/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "Information Quality and Conflict-Driven Bias",
-    "url": "https://fieldsignalhq.com/resources/blog/expert-network-compliance-standards-risks-and-vendor-vetting",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "AI speeds search and synthesis across many transcripts but does not replace research design, bias detection, or MNPI control. Analysts should always verify key datapoints directly in transcripts before incorporating them into investment memos.",
-    "url": "https://insights.woozleresearch.com/blog/expert-calls-how-modern-deal-teams-turn-conversations-into-conviction/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "Expect more bundled offerings-expert calls combined with surveys and channel checks on one platform-with greater focus on triangulation rather than single-source anecdotes. This is how teams generate strategic decisions backed by convergent evidence.",
-    "url": "https://insights.woozleresearch.com/blog/expert-calls-how-modern-deal-teams-turn-conversations-into-conviction/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
   "実例": [
    {
     "quote": "Regulators started paying close attention to expert networks after a wave of enforcement actions between 2009 and 2012. Cases like",
@@ -199,6 +165,40 @@
     "pass": 3,
     "first_seen": "2026-11-09"
    }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "Expert network calls give faster, sharper views on market trends and market shifts than filings, earnings calls, or AI-generated summaries alone.",
+    "url": "https://insights.woozleresearch.com/blog/expert-calls-how-modern-deal-teams-turn-conversations-into-conviction/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "By 2026, public filings, transcripts, and AI-generated summaries are commoditized. Over",
+    "url": "https://insights.woozleresearch.com/blog/expert-calls-how-modern-deal-teams-turn-conversations-into-conviction/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "with procurement heads, CIOs, and budget owners reveal renewal drivers, RFP dynamics, switching costs, and business models that shape competitive dynamics in ways filings never capture.",
+    "url": "https://insights.woozleresearch.com/blog/expert-calls-how-modern-deal-teams-turn-conversations-into-conviction/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "Information Quality and Conflict-Driven Bias",
+    "url": "https://fieldsignalhq.com/resources/blog/expert-network-compliance-standards-risks-and-vendor-vetting",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "AI speeds search and synthesis across many transcripts but does not replace research design, bias detection, or MNPI control. Analysts should always verify key datapoints directly in transcripts before incorporating them into investment memos.",
+    "url": "https://insights.woozleresearch.com/blog/expert-calls-how-modern-deal-teams-turn-conversations-into-conviction/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
   ]
  },
  "figures": {},
@@ -221,23 +221,28 @@
    },
    {
     "url": "https://note.com/scrummasudar/n/n7c9431c64042",
-    "status": "network_error:ReadTimeout",
+    "status": "ok",
     "method": "http"
    },
    {
     "url": "https://note.com/610_mto/n/n5fe57e207f7b",
-    "status": "network_error:ReadTimeout",
+    "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/konkon4192/n/nc04b0ed3a10f",
-    "status": "network_error:ReadTimeout",
+    "url": "https://note.com/bearcapital/n/n4f3d135558b3",
+    "status": "ok",
     "method": "http"
    },
    {
     "url": "https://note.com/nagi_edumny/n/nc5acd7bb9ecf",
     "status": "ok",
-    "method": "browser"
+    "method": "http"
+   },
+   {
+    "url": "https://www.hiresteve.ai/ja/blog/win-loss-interviews-japan",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://ainomura.com/wp-content/uploads/2022/01/pr01.pdf",
@@ -250,52 +255,42 @@
     "method": "http"
    },
    {
-    "url": "https://nihon-teikei.co.jp/ma-advisor-due-diligence-seller-preparation-guide/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://researchmap.jp/mkitahar/misc/15708045",
+    "url": "https://researchmap.jp/ykkr0601/presentations/40558313",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://squaregroup.co.jp/column/%E3%80%90%E3%82%B3%E3%83%A9%E3%83%A0%E3%80%91%E3%83%87%E3%83%A5%E3%83%BC%E3%83%BB%E3%83%87%E3%82%A3%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E3%81%A8%E5%AE%9F%E5%8B%99%E4%B8%8A%E3%81%AE%E7%95%99/",
+    "url": "https://maonline.jp/articles/book266",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://login.microsoftonline.com/b3865172-9887-4b3a-89ff-95a35b92f4c3/saml2?SAMLRequest=hVJNb5wwFPwryHcw2BDAWjbaZFV1pXysAskhl8h4H1lXxqa2Sdp%2FX2c%2FqvSSXu15M29m3uLy16iiN7BOGt2gLElRBFqYndSvDXrsvsUVulwuHB8Vmdhq9nv9AD9ncD4Kg9qx40%2BDZquZ4U46pvkIjnnB2tXtDSNJyiZrvBFGoWjlHFgfpK6NdvMItgX7JgU8Ptw0aO%2F95BjGksvdlEievHMHO578mHB4wIFlkArwYQn8QU7w9r7tcNveo2gdVpKa%2B4ONM5Myr1InoxTWODN4o5XUkAgz4p5WF0VWkriuqjLOe8rjqh6GuC44LfqaDLmg%2BOANRZt1g16AUCqKqqZC1CTjRZ7XGZRpIElzUvY0wJybYaOd59o3iKTkIs5InGZdVjOasYImeZk9o2h7SuNK6mPKX0XXH0GOfe%2B6bfxhF0VP57YCAJ26YQd1%2B7mUr4n5uQm0%2FE%2Fubi%2F73ijw%2BwX%2BrPX3Ku4C%2BWa9NUqK39FKKfN%2BbYF7aJC3MyC8PM39ez%2FLPw%3D%3D&RelayState=e1s1",
+    "url": "https://elib.maruzen.co.jp/elib/html/GuestLogin?1",
     "status": "ok",
-    "method": "browser"
+    "method": "http"
    },
    {
-    "url": "https://csajc1.sharepoint.com/:b:/s/CSAJapanMaterial/IQAIerN7mZ2jQqS7Il2BoEOqAXqGyJfee-dde-jxoZKcbEI?e=scdVCL",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://www.mext.go.jp/a_menu/shotou/sankou/__icsFiles/afieldfile/2019/08/02/1419840-2.pdf",
+    "status": "ok",
+    "method": "pdf"
    },
    {
-    "url": "https://fdslive.oup.com/www.oup.com/academic/pdf/online/Japan_r&p_author_guide.pdf",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://www.kanazawa-gu.ac.jp/wp-content/uploads/2025/02/kgu_kiyou202503.pdf",
+    "status": "ok",
+    "method": "pdf"
    },
    {
-    "url": "https://app.harutaka.jp/interview/questions/258657",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://www.chubu.ac.jp/news/wp-content/uploads/sites/3/2026/10/university-activitiesuniversity-educationpublication-17.pdf",
+    "status": "ok",
+    "method": "pdf"
    },
    {
-    "url": "https://www.itkaigo.jp/mamoru/assignments",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://openjicareport.jica.go.jp/pdf/11791928_02.pdf",
+    "status": "ok",
+    "method": "pdf"
    },
    {
-    "url": "https://moshi.sawakenweb.com/user/lectures/1766/detail",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://joblit.jp/manuscript/13449",
+    "url": "https://www.thebloggingshortcut.com/why-i-love-the-genesis-framework-how-to-install-it-on-your-wordpress-blog/",
     "status": "ok",
     "method": "http"
    },
@@ -305,14 +300,24 @@
     "method": "pdf"
    },
    {
+    "url": "https://debono.co.jp/media/ai-usecase/rfq-spec-interview/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
     "url": "https://issue-inc.com/download/business-dd-kihon/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://resory.jp/column/expert-interview-not-recommended",
+    "url": "https://nihon-teikei.co.jp/ma-advisor-due-diligence-seller-preparation-guide/",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://researchmap.jp/waoe/misc/48628107/attachment_file.pdf",
+    "status": "http_403",
+    "method": "pdf"
    },
    {
     "url": "https://base-one.jp/column-ma-practical-guide-5/",
@@ -320,39 +325,34 @@
     "method": "http"
    },
    {
-    "url": "https://researchmap.jp/takamitsu_iizuka/misc/43908731/attachment_file.pdf",
-    "status": "http_403",
-    "method": "pdf"
-   },
-   {
     "url": "https://www.thirdbridge.com/en-us/about-us/media/perspectives/primary-research-guide-for-investors-and-consultants",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://weconvene.com/buy-side-research-playbook-process-access-workflow-guide/",
+    "url": "https://fieldsignalhq.com/resources/blog/sell-side-research-how-it-works-and-where-it-s-going",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.investopedia.com/articles/financialcareers/11/sell-side-buy-side-analysts.asp",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://analystsolutions.com/5-things-buy-side-analysts-value-sell-side-analysts/",
+    "url": "https://nextyn.com/articles/reusable-primary-research",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2458544",
+    "url": "https://faculty.marshall.usc.edu/Gerard-Hoberg/CETAFE/papers/paper8.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13292522/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3957601",
     "status": "ok",
     "method": "browser"
-   },
-   {
-    "url": "https://www.woozleresearch.com/primary-research-for-investment-professionals-an-in-depth-guide/",
-    "status": "ok",
-    "method": "http"
    }
   ]
  },
@@ -365,91 +365,84 @@
     "https://note.com/satsukishigoto/n/na1ecbdf37c70",
     "https://note.com/scrummasudar/n/n7c9431c64042",
     "https://note.com/610_mto/n/n5fe57e207f7b",
-    "https://note.com/konkon4192/n/nc04b0ed3a10f",
     "https://note.com/bearcapital/n/n4f3d135558b3",
     "https://note.com/nyomu_cat/n/nc83d1a8f6a83",
     "https://note.com/z_hortulanus/n/nb0bfede95674",
+    "https://note.com/flyhigh1999/n/nc27a93d2232b",
     "https://note.com/northbell_jp/n/n189e366a89ba"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 15
   },
   {
    "query": "買い手側の一次調査の実務（専門家への聞き取りの選び方・肩書きでなく担当範囲・意見より事実・辞めた経緯の偏り・In Practise の書き起こし） note",
    "results": [
+    "https://www.youtube.com/watch?v=qK_isp7ORHE",
     "https://note.com/nagi_edumny/n/nc5acd7bb9ecf",
+    "https://www.hiresteve.ai/ja/blog/win-loss-interviews-japan",
     "https://ainomura.com/wp-content/uploads/2022/01/pr01.pdf",
     "https://note.com/btobmarketing/n/n79564c54fbc7",
-    "https://nihon-teikei.co.jp/ma-advisor-due-diligence-seller-preparation-guide/",
-    "https://researchmap.jp/mkitahar/misc/15708045",
+    "https://researchmap.jp/ykkr0601/presentations/40558313",
+    "https://maonline.jp/articles/book266",
     "https://squaregroup.co.jp/column/%E3%80%90%E3%82%B3%E3%83%A9%E3%83%A0%E3%80%91%E3%83%87%E3%83%A5%E3%83%BC%E3%83%BB%E3%83%87%E3%82%A3%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E3%81%A8%E5%AE%9F%E5%8B%99%E4%B8%8A%E3%81%AE%E7%95%99/",
-    "https://note.com/maco0411/n/na61cff63b197",
-    "https://www.deel.com/ja/blog/unexpected-questions-investors-will-ask-you/",
-    "https://assist-info.a10.401.works/_file/ja/article/19/dlfile/2/",
-    "https://mitsukijapan.com/ma/column/due-diligence-process/"
+    "https://www.deel.com/ja/blog/unexpected-questions-investors-will-ask-you/"
    ],
    "engines": [
-    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
   },
   {
    "query": "買い手側の一次調査の実務（専門家への聞き取りの選び方・肩書きでなく担当範囲・意見より事実・辞めた経緯の偏り・In Practise の書き起こし） やり方",
    "results": [
-    "https://waseda-jp.libguides.com/47316866",
-    "https://csajc1.sharepoint.com/:b:/s/CSAJapanMaterial/IQAIerN7mZ2jQqS7Il2BoEOqAXqGyJfee-dde-jxoZKcbEI?e=scdVCL",
-    "https://fdslive.oup.com/www.oup.com/academic/pdf/online/Japan_r&p_author_guide.pdf",
-    "https://app.harutaka.jp/interview/questions/258657",
-    "https://www.itkaigo.jp/mamoru/assignments",
-    "https://moshi.sawakenweb.com/user/lectures/1766/detail",
-    "https://m.nomura-ir.co.jp/seminars/view/5577",
-    "https://pcojapan-online.com/uploads/keynote.pdf",
-    "https://jicpa.or.jp/specialized_field/publication/files/2-3-32-2a-20130722.pdf",
-    "https://mitsukijapan.com/ma/column/due-diligence-process/"
+    "https://elib.maruzen.co.jp/elib/html/BookDetail/Id/3000217281",
+    "https://www.mext.go.jp/a_menu/shotou/sankou/__icsFiles/afieldfile/2019/08/02/1419840-2.pdf",
+    "https://www.kanazawa-gu.ac.jp/wp-content/uploads/2025/02/kgu_kiyou202503.pdf",
+    "https://www.chubu.ac.jp/news/wp-content/uploads/sites/3/2026/10/university-activitiesuniversity-educationpublication-17.pdf",
+    "https://openjicareport.jica.go.jp/pdf/11791928_02.pdf",
+    "https://www.thebloggingshortcut.com/why-i-love-the-genesis-framework-how-to-install-it-on-your-wordpress-blog/",
+    "https://a.hatena.ne.jp/lovelovedog/?sid=20b95348f45cd373",
+    "http://www.yuumediatown.com/diary/mt001/archives/2020_04.html"
    ],
    "engines": [
-    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 8
   },
   {
    "query": "買い手側の一次調査の実務（専門家への聞き取りの選び方・肩書きでなく担当範囲・意見より事実・辞めた経緯の偏り・In Practise の書き起こし） 事例",
    "results": [
+    "https://www.youtube.com/watch?v=hl7PR8H-rH8",
     "https://ainomura.com/wp-content/uploads/2022/01/pr01.pdf",
-    "https://nihon-teikei.co.jp/ma-advisor-due-diligence-seller-preparation-guide/",
-    "https://joblit.jp/manuscript/13449",
     "https://dl.ndl.go.jp/view/prepareDownload?itemId=info%3Andljp%2Fpid%2F8689870&contentNo=1",
+    "https://debono.co.jp/media/ai-usecase/rfq-spec-interview/",
     "https://issue-inc.com/download/business-dd-kihon/",
-    "https://resory.jp/column/expert-interview-not-recommended",
-    "https://base-one.jp/column-ma-practical-guide-5/",
-    "https://researchmap.jp/takamitsu_iizuka/misc/43908731/attachment_file.pdf",
-    "https://assist-info.a10.401.works/_file/ja/article/19/dlfile/2/",
-    "https://mitsukijapan.com/ma/column/due-diligence-process/"
+    "https://nihon-teikei.co.jp/ma-advisor-due-diligence-seller-preparation-guide/",
+    "https://researchmap.jp/waoe/misc/48628107/attachment_file.pdf",
+    "https://maonline.jp/articles/book266",
+    "https://base-one.jp/column-ma-practical-guide-5/"
    ],
    "engines": [
-    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
   },
   {
    "query": "buy-side primary research expert calls vetting by responsibility facts over opinions In Practise fieldwork",
    "results": [
     "https://www.thirdbridge.com/en-us/about-us/media/perspectives/primary-research-guide-for-investors-and-consultants",
-    "https://weconvene.com/buy-side-research-playbook-process-access-workflow-guide/",
-    "https://www.investopedia.com/articles/financialcareers/11/sell-side-buy-side-analysts.asp",
-    "https://analystsolutions.com/5-things-buy-side-analysts-value-sell-side-analysts/",
-    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2458544",
-    "https://www.woozleresearch.com/primary-research-for-investment-professionals-an-in-depth-guide/",
-    "https://www.alpha-sense.com/blog/trends/sell-side-vs-buy-side-research/",
-    "https://www.corbinadvisors.com/research/",
-    "https://primaryinsight.com/",
-    "https://cleverx.com/blog/private-equity-due-diligence-research-expert-calls-and-primary-data"
+    "https://fieldsignalhq.com/resources/blog/sell-side-research-how-it-works-and-where-it-s-going",
+    "https://nextyn.com/articles/reusable-primary-research",
+    "https://faculty.marshall.usc.edu/Gerard-Hoberg/CETAFE/papers/paper8.pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13292522/",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3957601",
+    "https://www.roundtablegroup.com/the-experienced-expert/who-owns-the-opinion-the-line-between-expert-judgment-and-outside-assistance/",
+    "https://magistralconsulting.com/buy-side-research-analysis-unveiling-lucrative-investment-opportunities/",
+    "https://www.ibanet.org/article/e66ea8e9-5bb5-483b-8443-33d81e2049e2",
+    "https://cleverx.com/blog/private-equity-due-diligence-research-expert-calls-and-primary-data/"
    ],
    "engines": [
     "ddgs:google",
@@ -460,16 +453,16 @@
   {
    "query": "site:note.com 買い手側の一次調査の実務（専門家への聞き取りの選び方・肩書きでなく担当範囲・意見より事実・辞めた経緯の偏り・In Practise の書き起こし）",
    "results": [
-    "https://note.com/northbell_jp/n/n189e366a89ba",
     "https://note.com/flyhigh1999/n/nc27a93d2232b",
+    "https://note.com/northbell_jp/n/n189e366a89ba",
     "https://note.com/azure_soken/n/ndf119588cd88",
-    "https://note.com/agentbest/n/n9850fce8686b",
-    "https://note.com/ma_mado/n/n8869b9db1f1f",
-    "https://note.com/ma_mado/n/nde69f4b16a71",
-    "https://note.com/pe_gogo/n/n6e77c2589bac"
+    "https://note.com/hanamush/n/n0337d9af2920",
+    "https://note.com/pe_gogo/n/n6e77c2589bac",
+    "https://note.com/hanamush/n/n5aa49aed410f",
+    "https://note.com/agentbest/n/n9850fce8686b"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
@@ -482,7 +475,7 @@
     "https://x.com/cpa_yamada/status/2126081061193183603",
     "https://x.com/momobase_niyama/status/2126099660175794201",
     "https://x.com/chieko_maai/status/2053110695550734529",
-    "https://x.com/chieko_maai/status/2052757008584163402"
+    "https://x.com/tmaeno/status/2115563874615533573"
    ],
    "engines": [
     "ddgs:google"
@@ -491,30 +484,20 @@
   },
   {
    "query": "site:linkedin.com 買い手側の一次調査の実務（専門家への聞き取りの選び方・肩書きでなく担当範囲・意見より事実・辞めた経緯の偏り・In Practise の書き起こし）",
-   "results": [
-    "https://www.linkedin.com/posts/mariko-nishizawa-a60706b2_福島原発事故後の飯舘村住民への聞き取り調査から検証する緊急時の専門家の関わり方-activity-7425077293473161216-WCYP",
-    "https://jp.linkedin.com/pulse/what-business-research-methods-comprehensive-guide-primary-gxeqf?tl=ja",
-    "https://jp.linkedin.com/pulse/insightful-approach-primary-market-research-philomathresearch?tl=ja",
-    "https://www.linkedin.com/pulse/調査報告書日本とインドのエンタープライズ購買制度から読む買い手が気にしていること-ayako-iuchi-wjyoc/",
-    "https://jp.linkedin.com/pulse/primary-market-research-when-use-look-elsewhere-np6lc?tl=ja",
-    "https://jp.linkedin.com/pulse/primary-vs-secondary-market-research-types-sources-examples-?tl=ja",
-    "https://jp.linkedin.com/pulse/why-b2b-buyers-now-prefer-anonymous-research-before-engaging-sheikh-1ffpf?tl=ja"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:facebook.com 買い手側の一次調査の実務（専門家への聞き取りの選び方・肩書きでなく担当範囲・意見より事実・辞めた経緯の偏り・In Practise の書き起こし）",
    "results": [
     "https://www.facebook.com/public/専門家による聞き取り調査で浮かび上がる/",
     "https://www.facebook.com/JMRAoffice/posts/セミナーのご案内実務に役立つ定性調査企画力養成講座オンライン講座企画は調査全体の羅針盤です的確な調査企画なしに役立つ結果はあり得ません本講座は何が本当の課題なの/3707347582709974/",
+    "https://www.facebook.com/japan.marketing.academy/photos/マーケティングジャーナル紹介-山本晶二次流通市場が一次流通市場における購買に及ぼす影響-フリマアプリやオークションサイトの成長により消費者は一次流通市場で購入し/4259120207436767/",
+    "https://www.facebook.com/Latestbusinessbooks/photos/消費者に起きている変化-先日の投稿で-①マーケティングの３分の２は-すでに売り手側によるものではなかった-そして-②買い手主導のマーケティングでは効果のない80/1622917287876977/",
     "https://www.facebook.com/MandABANKofficial/posts/maを検討している方ならddと聞けば買い手が行う調査をイメージされるでしょうしかし買い手がすることだと悠長に構えているとアラばかり指摘されることにもなりかねませ/3091830040908269/",
     "https://www.facebook.com/sekigakusha/photos/1からのマーケティング交換パラダイムと関係性パラダイムとは-マーケティングパラダイムとはマーケティングの実務家や研究者が共有するマーケティングについて考え方認識/842763232522918/",
-    "https://www.facebook.com/Latestbusinessbooks/photos/消費者に起きている変化-先日の投稿で-①マーケティングの３分の２は-すでに売り手側によるものではなかった-そして-②買い手主導のマーケティングでは効果のない80/1622917287876977/",
-    "https://www.facebook.com/saitoma1/posts/サイト売買は売り手女性30買い手会社員30この度サイトマではサイトマで実際に売買されたお客様売り手と買い手を調査しました調査概要調査方法サイトマで売買成約された/1979727988873065/",
-    "https://www.facebook.com/japan.marketing.academy/photos/マーケティングジャーナル紹介-山本晶二次流通市場が一次流通市場における購買に及ぼす影響-フリマアプリやオークションサイトの成長により消費者は一次流通市場で購入し/4259120207436767/"
+    "https://www.facebook.com/itscobuy/posts/認識と真実-買い手信頼度調査から抽出したサプライヤーの７つの本音-procurious-cobuy-httpswwwprocuriouscomblogprocu/1391689650862275/"
    ],
    "engines": [
     "ddgs:google"
@@ -524,56 +507,52 @@
   {
    "query": "買い手側の一次調査の実務（専門家への聞き取りの選び方・肩書きでなく担当範囲・意見より事実・辞めた経緯の偏り・In Practise の書き起こし） note 社長",
    "results": [
-    "https://note.com/nagi_edumny/n/nc5acd7bb9ecf",
+    "https://moshi.sawakenweb.com/user/lectures/1714/detail",
+    "https://dl.ndl.go.jp/view/prepareDownload?itemId=info%3Andljp%2Fpid%2F8689870&contentNo=1",
     "https://ainomura.com/wp-content/uploads/2022/01/pr01.pdf",
-    "https://note.com/btobmarketing/n/n79564c54fbc7",
-    "https://nihon-teikei.co.jp/ma-advisor-due-diligence-seller-preparation-guide/",
-    "https://researchmap.jp/mkitahar/misc/15708045",
-    "https://squaregroup.co.jp/column/%E3%80%90%E3%82%B3%E3%83%A9%E3%83%A0%E3%80%91%E3%83%87%E3%83%A5%E3%83%BC%E3%83%BB%E3%83%87%E3%82%A3%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E3%81%A8%E5%AE%9F%E5%8B%99%E4%B8%8A%E3%81%AE%E7%95%99/",
-    "https://note.com/maco0411/n/na61cff63b197",
-    "https://www.deel.com/ja/blog/unexpected-questions-investors-will-ask-you/",
-    "https://assist-info.a10.401.works/_file/ja/article/19/dlfile/2/",
-    "https://www.platinumpartners.jp/column-buy-dd.html"
+    "https://substack.com/@onigirijapaneseteacher/reads",
+    "https://note.com/t_isomatsu/n/n22b96dc1a9c8?hl=en",
+    "https://www.fsa.go.jp/singi/vc/siryou/20261130/01.pdf",
+    "https://oipub.com/papers?author=Keiki%20Takeda&pageNum=1&pageSize=10",
+    "https://www.rakuten.ne.jp/gold/loupe-studio/evidence/images/tim-2016/evidence-tim_201602.pdf",
+    "https://www.meti.go.jp/policy/economy/keiei_innovation/keizaihousei/pdf/20200731003-1.pdf"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
   },
   {
    "query": "買い手側の一次調査の実務（専門家への聞き取りの選び方・肩書きでなく担当範囲・意見より事実・辞めた経緯の偏り・In Practise の書き起こし） X 投稿",
    "results": [
-    "https://jp.staaruniversity.com/publications",
-    "https://scholar.google.co.jp/citations?user=n3NTX30AAAAJ&hl=ja",
-    "https://m.nomura-ir.co.jp/seminars/view/5642",
-    "https://www.keio.ac.jp/en/researcher/100011510/published-papers/",
-    "https://masashihino.github.io/how_to/",
-    "https://www.morihamada.com/ja/insights/publications/148291",
-    "https://www.boujitsu.com/columnengexample/10324.html",
-    "https://scholar.google.com/citations?user=_xcrEfUAAAAJ&hl=ja",
+    "https://www.youtube.com/watch?v=qdzRZ1AnGkg",
+    "https://www.youtube.com/watch?v=iZFinpy6Hq4",
+    "https://ainomura.com/wp-content/uploads/2022/01/pr01.pdf",
+    "https://squaregroup.co.jp/column/%E3%80%90%E3%82%B3%E3%83%A9%E3%83%A0%E3%80%91%E3%83%87%E3%83%A5%E3%83%BC%E3%83%BB%E3%83%87%E3%82%A3%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E3%81%A8%E5%AE%9F%E5%8B%99%E4%B8%8A%E3%81%AE%E7%95%99/",
     "https://dl.ndl.go.jp/view/prepareDownload?itemId=info%3Andljp%2Fpid%2F8689870&contentNo=1",
-    "https://mitsukijapan.com/ma/column/due-diligence-process/"
+    "https://nihon-teikei.co.jp/ma-advisor-in-real-life-negotiation-guide/",
+    "https://maonline.jp/articles/book266",
+    "https://dprofessions.co.jp/%E4%BC%81%E6%A5%AD%E6%B3%95%E5%8B%99/%E7%9F%A5%E7%9A%84%E8%B2%A1%E7%94%A3%E6%B3%95%E5%8B%99%E7%89%B9%E8%A8%B1%E5%AE%9F%E7%94%A8%E6%96%B0%E6%A1%88%E6%84%8F%E5%8C%A0/%E7%89%B9%E8%A8%B1%E8%AA%BF%E6%9F%BB%E3%82%AF%E3%83%AA%E3%82%A2%E3%83%A9%E3%83%B3%E3%82%B9/AI%E7%89%B9%E8%A8%B1%E8%AA%BF%E6%9F%BB%E3%83%84%E3%83%BC%E3%83%AB%E3%81%AE%E6%B4%BB%E7%94%A8%E3%81%A8%E9%99%90%E7%95%8C/",
+    "https://www.youtube.com/watch?v=qK_isp7ORHE"
    ],
    "engines": [
-    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
   },
   {
    "query": "buy-side primary research expert calls vetting by responsibility facts over opinions In Practise fieldwork site:linkedin.com",
    "results": [
     "https://uk.linkedin.com/company/woozle-research",
+    "https://www.linkedin.com/company/crossoverresearch",
     "https://uk.linkedin.com/in/luke-dormehl-430a0723",
     "https://www.linkedin.com/in/nick-rosato-7865a910",
     "https://www.linkedin.com/in/stu-flynn-22875065",
-    "https://www.linkedin.com/in/stephen-salandra-cfa-7377893b",
+    "https://www.linkedin.com/in/russell-cohen",
     "https://www.linkedin.com/in/richard-zheng-b3a2b65b",
+    "https://www.linkedin.com/in/ivanalahcanski",
     "https://www.linkedin.com/in/tackoh",
-    "https://www.linkedin.com/in/rrrrrj",
-    "https://www.linkedin.com/in/joshemington",
-    "https://www.linkedin.com/in/michael-ferrari-1993052"
+    "https://www.linkedin.com/pulse/hot-knife-through-butter-lessons-learned-building-tegus-bob-casey-ozwbc"
    ],
    "engines": [
     "ddgs:google",
@@ -584,6 +563,6 @@
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 5,
+ "runs": 6,
  "first_researched_at": "2026-11-08T14:51:49.757375+00:00"
 }

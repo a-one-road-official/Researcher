@@ -1,0 +1,556 @@
+{
+ "name": "TS International Korea Ltd.",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-03T15:58:46.487384+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Supply Chain Data Of Ts International Korea Co Ltd Company ... — Supply Chain Data Of Ts International Korea Co Ltd Company ... Trademo https://www.trademo.com > companies",
+    "url": "https://www.trademo.com/companies/ts-international-korea-co-ltd/30479816",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "TS International korea (Triumph) - Facebook Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/TS-International-korea-Triumph-173584332653568/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://tsinteco.co.jp/international/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://orise.orau.gov/reacts/symposium/agenda.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sites.lsa.umich.edu/tseliotsociety/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.suny.edu/media/suny/content-assets/documents/international-student/InternationalCountryCodes.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://tsinteco.co.jp/international/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tsintl.tradekorea.com/main.do",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ts-international.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tsint.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tsintl.tradekorea.com/main.do",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trademo.com/companies/ts-international-korea-co-ltd/30479816",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ts-international.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tsinteco.co.jp/international/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.piie.com/publications/chapters_preview/356/mann-apecapp4b.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://asianinsiders.com/case-study/solving-regulatory-issues-in-south-korea/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gmfus.org/news/south-korea-case-study-us-techno-economic-statecraft",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trade.gov/country-commercial-guides/south-korea-manufacturing-technology-smart-factory",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wayfront.com/features/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trumpia.com/partner-programs/reseller-resources",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.privateequityinternational.com/institution-profiles/ts-investment.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/163228-06",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.investkorea.org/ik-en/cntnts/i-325/web.do",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.globaldata.com/company-profile/ts-corp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.facebook.com/TS-International-korea-Triumph-173584332653568/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "TS International Korea",
+   "results": [
+    "https://tsintl.tradekorea.com/",
+    "https://www.trademo.com/companies/ts-international-korea-co-ltd/30479816",
+    "https://www.emis.com/php/company-profile/KR/Ts_International_Co_Ltd__Seongnam__en_23472697.html",
+    "https://www.facebook.com/pages/TS-International-Korea/233607880170833",
+    "https://www.ts.co.kr/eng/com/com02.php",
+    "https://www.globaldata.com/company-profile/ts-corp/locations/",
+    "https://www.emis.com/php/company-profile/KR/Ts_International_Co_Ltd__Pyeongtaek__en_23481656.html",
+    "https://www.feedstrategy.com/top-feed-companies/company/ts-corp",
+    "https://tscopo.com/",
+    "https://www.emis.com/php/company-profile/KR/Ts_International_Co_Ltd_en_23472697.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "株式会社TS International Korea",
+   "results": [
+    "https://tsintl.tradekorea.com/",
+    "https://tsinteco.co.jp/international/",
+    "https://www.ts-international.co.jp/",
+    "http://www.tsint.jp/",
+    "https://www.privateequityinternational.com/institution-profiles/ts-investment.html",
+    "https://tsi.gr.jp/",
+    "https://www2.jpx.co.jp/disc/26560/140120230720524858.pdf",
+    "https://tscopo.com/",
+    "https://www.globaldata.com/company-profile/ts-corp/locations/",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=IZ8215"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "TS International Korea 株式会社",
+   "results": [
+    "https://tsintl.tradekorea.com/",
+    "https://tsinteco.co.jp/international/",
+    "https://tscopo.com/",
+    "https://www.ts-international.co.jp/en/",
+    "https://www.globaldata.com/company-profile/ts-corp/locations/",
+    "https://www.koba.or.jp/member/member_list.php?mb_id=0352173434",
+    "http://www.tsint.jp/",
+    "https://www.ts.co.kr/eng/busi/bis01_1.php",
+    "https://www.importinfo.com/ts-frame-co-ltd"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "ＴＳ　Ｉｎｔｅｒｎａｔｉｏｎａｌ　Ｋｏｒｅａ",
+   "results": [
+    "https://tsintl.tradekorea.com/",
+    "https://www.trademo.com/companies/ts-international-korea-co-ltd/30479816",
+    "https://www.emis.com/php/company-profile/KR/Ts_International_Co_Ltd__Seongnam__en_23472697.html",
+    "https://www.facebook.com/pages/TS-International-Korea/233607880170833",
+    "https://www.ts.co.kr/eng/com/com02.php",
+    "https://www.globaldata.com/company-profile/ts-corp/locations/",
+    "https://www.feedstrategy.com/top-feed-companies/company/ts-corp",
+    "https://tscopo.com/",
+    "https://www.youtube.com/channel/UCmP7BGX-vaeSwj7Z2FjQ0Ug",
+    "https://www.tsinternational.co.kr/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "TSInternationalKorea",
+   "results": [
+    "https://www.trade.gov/south-korea-contact-us",
+    "https://tsintl.tradekorea.com/",
+    "https://www.tcis.or.kr/",
+    "https://www.youtube.com/watch?v=L9ziPkLzI-k",
+    "https://seinternational.co.kr/",
+    "https://www.tcs-asia.org/",
+    "https://www.utoronto.ca/news/u-t-s-centre-study-korea-takes-centre-stage-south-korean-superstars-tiff",
+    "https://en.wikipedia.org/wiki/Taejon_Christian_International_School",
+    "https://www.teesglobal.co.uk/",
+    "https://www.emis.com/php/company-profile/KR/Ts_International_Co_Ltd_en_23472697.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "TS International Korea Japan",
+   "results": [
+    "https://tsintl.tradekorea.com/",
+    "https://www.trademo.com/companies/ts-international-korea-co-ltd/30479816",
+    "https://www.ts-international.co.jp/en/",
+    "https://tsinteco.co.jp/international/en/",
+    "http://www.tsint.jp/",
+    "https://www.tcs-asia.org/",
+    "https://www.globaldata.com/company-profile/ts-corp/",
+    "https://www.emis.com/php/company-profile/KR/Ts_International_Co_Ltd__Seongnam__en_23472697.html",
+    "https://www.ts.co.kr/eng/com/com02.php",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=IZ8215"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "TS International Korea 日本",
+   "results": [
+    "https://tsinteco.co.jp/international/",
+    "https://tsintl.tradekorea.com/",
+    "https://www.ts-international.co.jp/en/",
+    "http://www.tsint.jp/",
+    "https://www.japanyello.com/company/157910/TS_International_Co_Ltd",
+    "https://sourcing.hktdc.com/en/Supplier-Store-Directory/T-S-International-Company-Limited/1X03G9BY",
+    "https://tsinteco.co.jp/international/en/",
+    "https://compalyze.co.jp/company/4010002012220",
+    "https://www.tstech.co.jp/english/company/",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=IZ8215"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "TS International Korea K.K.",
+   "results": [
+    "https://tsintl.tradekorea.com/",
+    "https://tsinternational.co.kr/shopinfo/company.html",
+    "http://www.tsint.jp/contact.html",
+    "https://www.ts-international.co.jp/en/art",
+    "https://www.koba.or.jp/member/member_list.php?mb_id=0352173434",
+    "https://www.instagram.com/t.s.international/",
+    "https://www.amazon.com/stores/TSShampoo/page/32ECB079-158A-41A2-9B7D-B12180E467A4",
+    "https://www.ts.co.kr/eng/com/com02.php",
+    "https://www.bloomberg.com/profile/company/TSINTZ:JP",
+    "https://www.emis.com/php/company-profile/KR/Ts_International_Co_Ltd_en_23472697.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "TS International Korea 日本 導入",
+   "results": [
+    "https://tsinteco.co.jp/international/",
+    "https://orise.orau.gov/reacts/symposium/agenda.html",
+    "https://sites.lsa.umich.edu/tseliotsociety/",
+    "https://www.suny.edu/media/suny/content-assets/documents/international-student/InternationalCountryCodes.pdf",
+    "https://www.privateequityinternational.com/institution-profiles/ts-investment.html",
+    "https://www.tslines.com/th/about",
+    "https://www.mastkd.com/2026/06/ts-taekwondo-and-the-korean-method-behind-world-class-poomsae/",
+    "https://tsi.gr.jp/greeting/",
+    "https://compalyze.co.jp/company/4010002012220",
+    "https://www.ts-international.co.jp/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "TS International Korea 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://tsinteco.co.jp/international/",
+    "https://tsintl.tradekorea.com/",
+    "https://www.ts-international.co.jp/en/",
+    "http://www.tsint.jp/",
+    "https://tsi.gr.jp/company/",
+    "https://www.koba.or.jp/member/member_list.php?mb_id=0352173434",
+    "https://www.batop.de/japanese/sales-offices_jp.html",
+    "https://www.japanyello.com/company/157910/TS_International_Co_Ltd",
+    "http://www.ts-korea.com/",
+    "https://en.wikipedia.org/wiki/King_Kong"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "TS International Korea Japan",
+   "results": [
+    "https://tsintl.tradekorea.com/",
+    "https://www.trademo.com/companies/ts-international-korea-co-ltd/30479816",
+    "https://www.ts-international.co.jp/en/",
+    "https://tsinteco.co.jp/international/en/",
+    "http://www.tsint.jp/",
+    "https://www.tcs-asia.org/",
+    "https://www.globaldata.com/company-profile/ts-corp/",
+    "https://www.emis.com/php/company-profile/KR/Ts_International_Co_Ltd__Seongnam__en_23472697.html",
+    "https://www.ts.co.kr/eng/com/com02.php",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=IZ8215"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "TS International Korea manufacturing customer case study",
+   "results": [
+    "https://www.piie.com/publications/chapters_preview/356/mann-apecapp4b.pdf",
+    "https://asianinsiders.com/case-study/solving-regulatory-issues-in-south-korea/",
+    "https://www.gmfus.org/news/south-korea-case-study-us-techno-economic-statecraft",
+    "https://www.trade.gov/country-commercial-guides/south-korea-manufacturing-technology-smart-factory",
+    "https://www.ifri.org/sites/default/files/migrated_files/documents/atoms/files/nicolas_valuechainskorea_2023.pdf",
+    "https://www.tadanow.com/resources/case-studies-collection",
+    "https://www.intralinkgroup.com/results/case-studies",
+    "https://www.rittal.com/us-en_US/Solutions/Case-studies",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://assets.ctfassets.net/h83dujey17us/b4BzuS1U3ZKjt4ThO5hWI/028efcf382c5bfb6730497b9bee1ff4e/TS_Manufacturing__Case_Study_10-06-2024.pdf"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "TS International Korea white label OR reseller OR partner program",
+   "results": [
+    "https://webinone.com/reseller-program",
+    "https://wayfront.com/features/resellers",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.trumpia.com/partner-programs/reseller-resources",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://www.globalitvision.com/partner-program/",
+    "https://www.tsfactory.com/partners/partner_program.php",
+    "https://bidscube.com/blog/how-to-choose-white-label-reseller-program/",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "TS International Korea founded funding employees revenue",
+   "results": [
+    "https://www.privateequityinternational.com/institution-profiles/ts-investment.html",
+    "https://pitchbook.com/profiles/company/163228-06",
+    "https://www.investkorea.org/ik-en/cntnts/i-325/web.do",
+    "https://www.globaldata.com/company-profile/ts-corp/",
+    "https://sg.finance.yahoo.com/news/south-korea-tax-revenue-hit-182516689.html",
+    "https://www.youtube.com/watch?v=tamnLn9UNds",
+    "https://www.reuters.com/world/asia-pacific/south-koreas-lee-says-success-business-should-be-shared-plans-surplus-tax-2026-06-08/",
+    "https://www.emis.com/php/company-profile/KR/Ts_Corporation__1218107309__en_3109204.html",
+    "https://finance.biggo.com/news/0258c56a-6f61-416b-b1a9-5651bfaa2b02",
+    "https://www.emis.com/php/company-profile/KR/Ts_International_Korea_Co_Ltd_en_13888087.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com TS International Korea",
+   "results": [
+    "https://note.com/tomhigu/n/nbc1990bd7388",
+    "https://note.com/nnakanpasar/n/n9daa26c7b9fd?hl=en",
+    "https://note.com/kankoku_mania/n/n3d7c36e245bb?hl=en",
+    "https://note.com/kankoku_mania/n/naaa90c601fb0?hl=en",
+    "https://note.com/1105shimada/n/nba98f3f4af14?hl=en",
+    "https://note.com/zz08/n/nba763e331e2d?hl=en",
+    "https://note.com/rookwood/n/nd7ba4b261f49?hl=en",
+    "https://note.com/novis/n/n3e21ad4edefc?hl=en",
+    "https://note.com/aicafe/n/nd59d36055c43?hl=en",
+    "https://note.com/mrcj/n/n713ff1d3a64f?hl=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com TS International Korea",
+   "results": [
+    "https://x.com/gengacademy",
+    "https://x.com/GXSscouting/status/2124251420832502216?lang=ar",
+    "https://x.com/haventicketing/status/2123040596285894997",
+    "https://x.com/BTSMerchUpdates/status/1724965059942621495",
+    "https://x.com/TheKoreaHerald/status/2112774814457078051",
+    "https://x.com/TheKoreaHerald/with_replies",
+    "https://x.com/WorldNuclear",
+    "https://x.com/EmbassyofKorea",
+    "https://x.com/fia",
+    "https://x.com/kiwacermet"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com TS International Korea",
+   "results": [
+    "https://kr.linkedin.com/in/ts-international-531885323",
+    "https://kr.linkedin.com/company/ts-international-pk",
+    "https://www.linkedin.com/company/ts-international-srl",
+    "https://www.linkedin.com/company/ts-investment",
+    "https://in.linkedin.com/company/ts-international-solutions",
+    "https://ca.linkedin.com/company/ts-global-inc",
+    "https://sg.linkedin.com/in/ts-taeseok-park-b9978628a"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com TS International Korea",
+   "results": [
+    "https://www.facebook.com/TS-International-korea-Triumph-173584332653568/",
+    "https://www.facebook.com/TS-International-116546522263212/",
+    "https://www.facebook.com/p/TS-International-Trade-CoLTD-61578297302026/",
+    "https://www.facebook.com/tourseoulkorea/",
+    "https://www.facebook.com/tstrillion/",
+    "https://www.facebook.com/TSINTERNATIONAL.BIZ/",
+    "https://www.facebook.com/transparencyinternationalkorea/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TS International Korea note 社長",
+   "results": [
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=IZ8215",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=JL1922",
+    "https://databasesets.com/company/KR_00834425",
+    "https://www.emis.com/php/company-profile/KR/Ts_International_Co_Ltd_en_23472697.html",
+    "https://cookiedeal.io/company-search/2110479051/TS-International",
+    "https://www.webify.kr/기업/company/티에스인터내셔날코리아(주)",
+    "https://www.saramin.co.kr/zf_user/company-info/view/csn/SnJYTFY3V3pMRGx3cGcwWGlJenJHZz09/company_nm/티에스인터내셔날코리아(주)"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TS International Korea X 投稿",
+   "results": [
+    "https://en.wikipedia.org/wiki/Miss_International_Queen",
+    "https://www.instagram.com/t.s.international/",
+    "https://tsfap.com/ko/categories/korean/",
+    "https://x.com/tslovescox",
+    "https://x.com/7721_5645",
+    "https://www.tsinternational.co.kr/",
+    "https://www.cdc.gov/epiinfo/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）"
+ }
+}

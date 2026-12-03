@@ -1,0 +1,376 @@
+{
+ "name": "SJ HIGH TECHNOLOGY COMPANY",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-03T16:50:34.067384+00:00",
+ "official_url": "https://sjcom.com.tw/",
+ "identified_by": "search:ddgs:google:SJ HIGH TECHNOLOGY COMPANY",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "森積科技 - 高溫爐 烘箱 熱處理 精密設備 — 森積科技有限公司 SJ High Technology Company +886 2-8797-7222 +886 2-8797-2525 sj@sjcom.com.tw",
+    "url": "https://www.sjcom.com.tw/",
+    "pass": 3
+   },
+   {
+    "quote": "SJ High Tech. Co. Ltd Company Profile | Cheonan, Chungnam ...SIJテクノロジ インクジェット 微細描画 | 高粘度インク 吐出 | 非接...光通信の技術をつなぎ、研究を支え、社会を動かす。| 株式会社ハイテ...SJ Tech Co., Ltd. - Company Infomation - tradekorea.comHot Sales - 森積科技 — Find company research, competitor information, contact details & financial data for SJ High Tech. Co. Ltd of Cheonan, Chungnam. Get the latest business insights from Dun & Bradstreet. インクジ",
+    "url": "https://www.dnb.com/business-directory/company-profiles.sj_high_tech_co_ltd.97afd79d1095428f61ce1c905b048066.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "SJ High Technology Company 森積科技有限公司 | LinkedIn SJ has been in business for over 15 years and now represents a company in solving your heat treatment needs. Our success has been driven by our technology innovations, tooling capability ...",
+    "url": "https://www.linkedin.com/company/sjcom-tw",
+    "pass": 3
+   },
+   {
+    "quote": "Perry Lin - SJ High Technology Company 森積科技有限公司工程師 | L...SJGroup - LinkedInSJ INFOTECH | LinkedInSJTech - LinkedIn SJ High Technology Company 森積科技有限公司工程師 · 工作經歷：SJ High Technology Company 森積科技有限公司 · 地點：臺北市 · 5 位 LinkedIn 聯絡人。 上 LinkedIn 查看Perry Lin的個人檔案，LinkedIn 是擁有 10 億會員的專業社群。 SJGroup | 169 followers on LinkedIn. Global & Bespoke Talent Partner specialising in Life Sciences, Technology & Enginee",
+    "url": "https://tw.linkedin.com/in/perry-lin-699866189",
+    "pass": 3
+   },
+   {
+    "quote": "SJ High Technology Company 森積科技有限公司 - LinkedIn SJ has been in business for over 15 years and now represents a company in solving your heat treatment needs. Our success has been driven by our technology innovations, tooling capability ...",
+    "url": "https://www.linkedin.com/company/sjcom-tw",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://sjcom.com.tw/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sjcom.com.tw/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://www.sj-hightech.com/en/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://sj-hightech.com/jp/company01.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sjcom.com.tw/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.high-tech.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://sj-hightech.com/en/company01.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.sj_high_tech_co_ltd.97afd79d1095428f61ce1c905b048066.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "http://sj-hightech.com/jp/company01.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://sjseal.tradekorea.com/company.do",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sjinnovation.com/case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/icomera/case-study/sj-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://sjinsights.net/case-histories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/topright/case-study/sj-pharmaceuticals-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.t-mobile.com/business/partner-recruitment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.g2.com/what-is-a-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/SJ_Technologies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/stocks/sj/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/sj-technologies-profile_b5eb272af42e846f",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/sj-tech/__DI3E1feAm74rPT89wze7ZKlM543cgGcAsebyrjZfWcg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/sjcom-tw",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tw.linkedin.com/in/perry-lin-699866189",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/sjcom-tw",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SJ HIGH TECHNOLOGY COMPANY",
+   "results": [
+    "http://sj-hightech.com/en/company01.html",
+    "https://sjseal.tradekorea.com/company.do",
+    "https://www.linkedin.com/company/sjcom-tw",
+    "http://www.sj-hightech.com/en/",
+    "https://sjcom.com.tw/en/index.html",
+    "https://www.sjcom.com.tw/",
+    "https://www.sjtech87.co.kr/eng/index.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SJ HIGH TECHNOLOGY COMPANY 日本 導入",
+   "results": [
+    "http://www.sj-hightech.com/en/",
+    "http://sj-hightech.com/jp/company01.html",
+    "https://www.sjcom.com.tw/",
+    "https://www.high-tech.co.jp/",
+    "https://sijtechnology.com/",
+    "https://www.sandj.co.jp/case/",
+    "https://prtimes.jp/main/html/rd/p/000000001.000192563.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SJ HIGH TECHNOLOGY COMPANY 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SJ HIGH TECHNOLOGY COMPANY Japan",
+   "results": [
+    "http://sj-hightech.com/en/company01.html",
+    "https://www.dnb.com/business-directory/company-profiles.sj_high_tech_co_ltd.97afd79d1095428f61ce1c905b048066.html",
+    "http://sj-hightech.com/jp/company01.html",
+    "https://sjseal.tradekorea.com/company.do",
+    "https://www.high-tech.co.jp/",
+    "https://sjcom.com.tw/en/index.html",
+    "https://sijtechnology.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SJ HIGH TECHNOLOGY COMPANY manufacturing customer case study",
+   "results": [
+    "https://sjinnovation.com/case-study",
+    "https://www.casestudies.com/company/icomera/case-study/sj-customer-case-study",
+    "https://sjinsights.net/case-histories/",
+    "https://www.casestudies.com/company/topright/case-study/sj-pharmaceuticals-customer-case-study",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.researchgate.net/publication/296915270_Implementation_of_Six_Sigma_in_a_Manufacturing_Process_A_Case_Study",
+    "https://sjinnovation.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SJ HIGH TECHNOLOGY COMPANY white label OR reseller OR partner program",
+   "results": [
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://www.sap.com/partners/partner-program",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.fortinet.com/partners/partner-program/become-a-fortinet-partner"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SJ HIGH TECHNOLOGY COMPANY founded funding employees revenue",
+   "results": [
+    "https://growjo.com/company/SJ_Technologies",
+    "https://stockanalysis.com/stocks/sj/revenue/",
+    "https://rocketreach.co/sj-technologies-profile_b5eb272af42e846f",
+    "https://tracxn.com/d/companies/sj-tech/__DI3E1feAm74rPT89wze7ZKlM543cgGcAsebyrjZfWcg",
+    "https://www.crunchbase.com/organization/sj-technologies",
+    "https://stockanalysis.com/stocks/sj/financials/",
+    "https://compworth.com/company/sj-technologies"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SJ HIGH TECHNOLOGY COMPANY",
+   "results": [
+    "https://note.com/akibareport/n/n556ebfd27801",
+    "https://note.com/scenario_video/all",
+    "https://note.com/pure_shrew6292/n/n99578aaae1ed",
+    "https://note.com/dorahuttofan/n/n85000d5eda91",
+    "https://note.com/yucky_39/n/n93507c1e3026",
+    "https://note.com/ai__worker/n/n03e2a37a51dd",
+    "https://note.com/fair_mink5040/n/n87fec8f44750"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SJ HIGH TECHNOLOGY COMPANY",
+   "results": [
+    "https://jf.x.com/images/media-preview/2116081743510065534",
+    "https://x.com/sj_highquality",
+    "https://x.com/sj2003tech",
+    "https://x.com/SJTECHTIPS1/with_replies",
+    "https://x.com/sjinnovation",
+    "https://x.com/SJTechOnline1",
+    "https://x.com/SJTechGaming"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SJ HIGH TECHNOLOGY COMPANY",
+   "results": [
+    "https://www.linkedin.com/company/sjcom-tw",
+    "https://in.linkedin.com/company/sj-technologiesin",
+    "https://tw.linkedin.com/in/perry-lin-699866189",
+    "https://uk.linkedin.com/company/sjgroupglobal",
+    "https://uk.linkedin.com/company/sjtechpartners",
+    "https://www.linkedin.com/company/sj-technologies",
+    "https://in.linkedin.com/company/sj-infotech"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SJ HIGH TECHNOLOGY COMPANY",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SJ HIGH TECHNOLOGY COMPANY note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.findcompany.com.tw/SJ+HIGH+TECHNOLOGY+COMPANY",
+    "https://www.twincn.com/item.aspx?no=12791154",
+    "http://sj-hightech.com/en/company01.html",
+    "https://www.findcompany.com.tw/index.php/en/SJ+HIGH+TECHNOLOGY+COMPANY",
+    "http://www.sj-hightech.com/en/",
+    "https://www.sjcom.com.tw/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SJ HIGH TECHNOLOGY COMPANY X 投稿",
+   "results": [
+    "https://www.signalhire.com/companies/sj-high-technology-company-senjikejiyouxiangongsi",
+    "https://www.linkedin.com/company/sjcom-tw",
+    "http://www.sj-hightech.com/en/company06.html",
+    "http://www.sj-hightech.com/en/",
+    "https://www.sjcom.com.tw/",
+    "https://sjcom.com.tw/en/index.html",
+    "https://www.linkedin.com/company/sj-technologies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索13回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索13回）",
+  "製造業の実績": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索13回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部23頁・検索13回）"
+ }
+}

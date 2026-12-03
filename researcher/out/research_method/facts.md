@@ -2978,8 +2978,8 @@
   - 「TAM, SAM, and SOM: Definitions, Formulas, and Examples」（https://bizminer.com/revenue-per-employee-benchmarks/）
 - 検索結果の抜粋：
   - 「Revenue Per Employee Benchmarks : 2026 Ranges by Industry — Revenue Per Employee Benchmarks : 2026 Ranges by Industry Bizminer https://bizminer.com > revenue-per-e...」（https://bizminer.com/revenue-per-employee-benchmarks/）
-- 一次情報の探し方：記載なし（読んだ24頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ24頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
 
 ## 出どころと取り方を分ける証拠の記録（Altss OSINT 検証基準・ICD 203）（OSINT evidence provenance origin vs collection method ICD 203 likelihood language）
 - 文脈：突き合わせ
@@ -3339,7 +3339,7 @@
   - 「, Quadratic helps users to identify stale data right from their spreadsheet interface. Suppose you’re working with large amounts of data for analysis and you quickly want to identify some stale data that is no longer relevant, you can do so by passing a text prompt in the Quadratic spreadsheet chat. Here’s an example:」（https://www.quadratichq.com/blog/stale-data-how-to-identify-prevent-and-overcome-data-decay）
 - 検索結果の抜粋：
   - 「Decision log: template, examples, and best practices [2026]Data Refresh in Power BI - How to Keep Your Reports From ...Keep a Decision Log with Clear Revisit Conditions - BiNotePadsWhy English? Recovery Data-Release Rollback NoticesDecision Log Refresh Plan - YogoQ CoreHow to create Data Refresh Rules for Stale CI's - ServiceNow — A decision log is a record of all the important decisions your team」（https://monday.com/blog/project-management/decision-log/）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ20頁・検索12回）
 
 ## 統計の時系列の接続（遡及推計・断層の扱い・調査の切り替わり）（statistical time series break linking retropolation official statistics）
 - 文脈：突き合わせ・失敗
@@ -4457,6 +4457,8 @@
 ## 非上場の売上を2つの切り口の幅で出す実務（人数×1人あたりと、人件費÷人件費の割合・幅が重ならないときの扱い）（private company revenue estimate payroll method revenue per employee range overlap）
 - 文脈：推定
 - 手順・やり方：
+  - 「How to check a revenue estimate from a data provider」（https://nodior.com/private-company-revenue-estimation）
+  - 「Ask for the sources company by company, with links and dates. A method page that describes the whole database doesn't explain why one contractor shows $8 million.」（https://nodior.com/private-company-revenue-estimation）
   - 「How to Estimate Private Company Revenue for M&A | Nodior」（https://nodior.com/private-company-revenue-estimation）
   - 「To estimate a private company's revenue, collect several independent public signals of its size: headcount from job ads, staff pages and benefit-plan filings, plus licenses, permits, fleet and locations. Multiply headcount by a revenue-per-employee band typical for the industry, check it against a second method such as payroll, and report a range with a confidence level.」（https://nodior.com/private-company-revenue-estimation）
   - 「To turn signals into dollars, use two methods that rely on different inputs, and let the range cover both.」（https://nodior.com/private-company-revenue-estimation）
@@ -4467,6 +4469,7 @@
   - 「For a handful of companies, you can do this yourself with the steps above. None of the data is secret. It takes time to find, date and cross-check.」（https://nodior.com/private-company-revenue-estimation）
   - 「It's a good starting point, but public headcounts are often wrong for field-heavy companies, and the right band depends on the service mix. Check it against a second method, such as payroll, permit volume or fleet size.」（https://nodior.com/private-company-revenue-estimation）
 - 突き合わせ・推定：
+  - 「How to check a revenue estimate from a data provider」（https://nodior.com/private-company-revenue-estimation）
   - 「How to Estimate Private Company Revenue for M&A | Nodior」（https://nodior.com/private-company-revenue-estimation）
   - 「To estimate a private company's revenue, collect several independent public signals of its size: headcount from job ads, staff pages and benefit-plan filings, plus licenses, permits, fleet and locations. Multiply headcount by a revenue-per-employee band typical for the industry, check it against a second method such as payroll, and report a range with a confidence level.」（https://nodior.com/private-company-revenue-estimation）
   - 「For a payroll-based check, estimate payroll from headcount and public wage data for the trade and region. Then divide by the share of revenue that payroll usually takes in that kind of business. Permit volume or fleet size can add a further check.」（https://nodior.com/private-company-revenue-estimation）
@@ -4481,6 +4484,9 @@
   - 「Can you estimate revenue for a company with almost no online presence?」（https://nodior.com/private-company-revenue-estimation）
   - 「Often, yes. Licenses, permits, vehicle registrations and benefit-plan filings exist whether or not a company markets itself. When the record is thin, we mark the estimate low confidence instead of guessing.」（https://nodior.com/private-company-revenue-estimation）
 - 一次情報の探し方：
+  - 「Most revenue figures for private companies come from a database or a research vendor, and you have no filing to compare them with. You can still test them. Ask the provider these questions before you rank targets on its numbers.」（https://nodior.com/private-company-revenue-estimation）
+  - 「For field-heavy trades, a count taken from professional profiles runs low. Ask whether the provider checks it against a filing or a job ad.」（https://nodior.com/private-company-revenue-estimation）
+  - 「Start with the latest benefit-plan filing, which reports how many people are in the plan. Add team-size claims from job ads and the staff page on the company's site. Use at least two sources that don't copy each other, and check their dates. Licenses, permits and listed branch addresses show where the company operates.」（https://nodior.com/private-company-revenue-estimation）
   - 「To estimate a private company's revenue, collect several independent public signals of its size: headcount from job ads, staff pages and benefit-plan filings, plus licenses, permits, fleet and locations. Multiply headcount by a revenue-per-employee band typical for the industry, check it against a second method such as payroll, and report a range with a confidence level.」（https://nodior.com/private-company-revenue-estimation）
   - 「Public companies report revenue every quarter. Private companies in the US have no such duty. State annual reports name officers and a registered agent, rarely revenue, and tax filings stay confidential.」（https://nodior.com/private-company-revenue-estimation）
   - 「Payroll and benefit-plan filings」（https://nodior.com/private-company-revenue-estimation）
@@ -4493,7 +4499,7 @@
 - 実例：
   - 「Worked example: a commercial HVAC company」（https://nodior.com/private-company-revenue-estimation）
   - 「The example is a commercial HVAC contractor serving two counties in one metro area, with service contracts, repairs and equipment replacement.」（https://nodior.com/private-company-revenue-estimation）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ29頁・検索12回）
 
 ## 統計の系列の末端と改訂（速報の値がのちに動く・リアルタイムの推計と事後の推計の差）の扱い方（real-time data revision end-point problem trend estimate statistics）
 - 文脈：点検
@@ -10373,22 +10379,29 @@
 ## 空の検索結果・取れない本文の原因を層に分けて切り分ける実務（検索語・取得・抜き出し・答えの層・RAGとデータジャーナリズムの失敗記録）（diagnosing empty search results retrieval vs extraction failure data journalism data diary）
 - 文脈：手法
 - 手順・やり方：
-  - 「RAGは、生成AIが回答を作る前に社内文書などを検索し、見つけた情報を基に回答する方法です」（https://www.kotora.jp/c/221706/）
-  - 「本記事では、RAGの基本的な仕組み、ほかの生成AI活用方法との違い、社内活用の進め方を解説します」（https://www.kotora.jp/c/221706/）
-  - 「社内規程、手順書、商品資料、技術文書、議事録など、組織内で保有する情報を回答に活用できる点が特徴です」（https://www.kotora.jp/c/221706/）
-  - 「RAGという考え方は2020年に提案され、その後、最新情報や専門性の高い情報を扱うための方法として広く利用されるようになりました」（https://www.kotora.jp/c/221706/）
-  - 「たとえば「出張申請はいつまでに提出する必要がありますか」と質問された場合、RAGは社内規程や申請手順書から該当部分を探します」（https://www.kotora.jp/c/221706/）
-  - 「たとえば、申請手順、提出期限、必要な添付書類が別々の文書にある場合でも、RAGはそれぞれの内容を参照しながら、必要な手順を順番に説明できます」（https://www.kotora.jp/c/221706/）
-  - 「RAGの品質はAIの性能だけでなく、参照する文書の品質と管理方法に大きく左右されます」（https://www.kotora.jp/c/221706/）
-  - 「規程であれば条項単位、手順書であれば作業単位、仕様書であれば機能や条件ごとに分ける方法が考えられます」（https://www.kotora.jp/c/221706/）
-  - 「分割した箇所の前後を一部重ねることで、文脈が途切れにくくする方法もあります」（https://www.kotora.jp/c/221706/）
-  - 「RAGでは、文章を数値の並びに変換し、意味の近さを比較する検索方法がよく使われます」（https://www.kotora.jp/c/221706/）
-  - 「たとえば、質問に「休暇の申請方法」と書かれていて、文書側に「休業日の届出手順」と書かれている場合でも、意味が近いと判断されれば関連文書として見つかる可能性があります」（https://www.kotora.jp/c/221706/）
-  - 「そのため、質問の種類に応じて別の検索方法と組み合わせることが有効です」（https://www.kotora.jp/c/221706/）
-  - 「キーワード検索は、質問に含まれる単語と同じ単語を含む文書を探す方法です」（https://www.kotora.jp/c/221706/）
-  - 「意味検索は、文章全体の内容が近い文書を探す方法です」（https://www.kotora.jp/c/221706/）
-  - 「キーワード検索と意味検索を組み合わせる方法は、ハイブリッド検索と呼ばれます」（https://www.kotora.jp/c/221706/）
+  - 「一方で、型番、エラーコード、社内の略語のように、文字列が一致することが大事な検索は苦手です」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
+  - 「「検索結果の10件目あたりには正解があるのに、上位3件に入らない」という状態なら、効果が出やすい方法です」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
+  - 「型番、エラーコード、社内の略語など、文字列の一致が大事な質問が多いときです」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
+  - 「RAGの精度を左右するデータクレンジングとは？手順・実践ノウハウ・失敗パターンを徹底解説 - DATA VIZ LAB｜データビズラボ」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「RAGの精度を左右するデータクレンジングとは？手順・実践ノウハウ・失敗パターンを徹底解説」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「本記事では、RAGにおけるデータクレンジングの基礎から処理項目、進め方、実践ノウハウ、失敗パターン、業界別事例、ツールまでを実務目線で整理しました」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「重複データの削除：同一内容ファイル・改訂版の整理方法」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「RAGデータクレンジングの進め方：5つのステップ」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「ステップ1：データの棚卸し：対象ドキュメントの洗い出しと分類」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「ステップ2：信頼性評価：ソースのスコアリングと取捨選択」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「ステップ3：形式変換：PDF・Excelからテキストへの抽出処理」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「ステップ4：クレンジング処理の実施：自動化と手動対応の使い分け」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「ステップ5：効果検証：精度評価とフィードバックループの構築」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「メタデータ付与で検索精度を上げるコツ：作成日・カテゴリ・タグの活用」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「顧客マスタの名寄せや住所の正規化、Excelに混在する全角半角の統一などが、典型的な作業例として挙げられるでしょう」（https://data-viz-lab.com/rag-data-cleansing）
 - 突き合わせ・推定：
+  - 「ハルシネーションの抑制：古い情報・矛盾データの排除」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「ステップ5：効果検証：精度評価とフィードバックループの構築」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「ハルシネーションの多くは、LLM単体の問題というより、検索結果として渡された情報が矛盾していたり古かったりすることに引きずられて発生しています」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「矛盾が構造的に生まれない状態を作るほうが、プロンプトで「最新の情報を使って」と書くより、何倍も効果があるといえます」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「ただし誤訂正のリスクもあるため、原本を保持しつつ修正履歴を残し、後から検証できる形で運用するのが安全でしょう」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「ここからは、実務で再現しやすいように、棚卸しから効果検証までの5ステップに分けて進め方を紹介します」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「クレンジングは一度きりの作業ではなく、棚卸し・信頼性評価・形式変換・処理実施・効果検証のサイクルを回す継続的な運用業務として位置づけていきましょう」（https://data-viz-lab.com/rag-data-cleansing）
   - 「また、出典に古い文書が含まれていないか、改定版と矛盾していないかも確認しなければなりません」（https://www.kotora.jp/c/221706/）
   - 「技術部門では、仕様書、設計書、運用手順、障害対応記録、検証結果など、多くの専門資料を参照します」（https://www.kotora.jp/c/221706/）
   - 「RAGは登録された文書を基に回答するため、古い規程、重複した資料、内容が矛盾する文書が残っていると、誤った回答につながる可能性があります」（https://www.kotora.jp/c/221706/）
@@ -10397,61 +10410,54 @@
   - 「本記事では具体的な使い方・料金プラン・つまずきやすいポイントと対処法を実際に検証した視点でまとめました」（https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/）
   - 「ローカルLLMで社内PDFを検索できる環境を作り、ここ数回はRAGの精度を検証しています」（https://note.com/naoyuki_fujita/n/ne74a9fe6682b）
   - 「前回までの検証で、少し困った状態になっていました」（https://note.com/naoyuki_fujita/n/ne74a9fe6682b）
-  - 「今回の検証では、検索前のクエリ書き換えと、その後のThinkingという、別々の場所に不安定さの原因があることが分かりました」（https://note.com/naoyuki_fujita/n/ne74a9fe6682b）
-  - 「引用先を開けず、検証できない」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
-  - 「答えがない、矛盾している、正式版が不明なら、根拠層の問題です」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
-  - 「複数の文書が矛盾する場合は、結論を断定せず、文書名と相違点を示してください」（https://note.com/ai__worker/n/n139e4f11e738）
-  - 「検索結果、出典表示、回答後の検証、人の承認を組み合わせます」（https://note.com/ai__worker/n/n139e4f11e738）
-  - 「回答範囲、根拠表示、答えがない場合、矛盾時の処理に絞ります」（https://note.com/ai__worker/n/n139e4f11e738）
-  - 「検索だけで解決しようとせず、計算や照合は専用の処理へ任せるほうが安定することがあります」（https://note.com/ai__worker/n/n139e4f11e738）
 - 一次情報の探し方：
-  - 「プリンシパルエンジニア/企業の採用活動を自動化・効率化するIT企業/年収：1600万円～/東京都」（https://www.kotora.jp/c/221706/）
-  - 「簡単無料登録で、各業界を熟知したキャリアコンサルタントが非公開求人など多数のハイクラス求人からあなたの最新のポジションを紹介します」（https://www.kotora.jp/c/221706/）
-  - 「人事部門では、採用、育成、評価、労務、社内コミュニケーションなど、幅広い業務を限られた人数で担うケースが少なくありません」（https://www.kotora.jp/c/221706/）
-  - 「キャリア相談（無料）を受ける、経験にマッチした求人案件を受信する」（https://www.kotora.jp/c/221706/）
-  - 「求人企業とコトラのコンサルタントによるインタビュー記事を読む」（https://www.kotora.jp/c/221706/）
-  - 「専門コンサルタントが、開発・ファンド・売買等の非公開求人をご案内します」（https://www.kotora.jp/c/221706/）
-  - 「プロフェッショナルのための求人情報/業界情報を配信」（https://www.kotora.jp/c/221706/）
-  - 「ローカルLLMで社内PDFを検索できる環境を作り、ここ数回はRAGの精度を検証しています」（https://note.com/naoyuki_fujita/n/ne74a9fe6682b）
-  - 「人間がPDFを見れば、迷うような質問ではありません」（https://note.com/naoyuki_fujita/n/ne74a9fe6682b）
-  - 「最初に就業規則を読ませたときは、PDFに書いてある始業時刻すらまともに答えてくれませんでした」（https://note.com/naoyuki_fujita/n/ne74a9fe6682b）
-  - 「公的な標準ではなく、技術担当者だけでなく文書責任者や現場担当者も、原因を共通言語で確認するための整理方法です」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
-  - 「よくあるのは、共有フォルダの一部だけを取り込んだ、PDFは入っているが社内Wikiは対象外、添付資料を取得していない、といった状態です」（https://note.com/ai__worker/n/n139e4f11e738）
-  - 「PDFの見た目では隣にある表や注記が、抽出後のテキストでは離れていることもあります」（https://note.com/ai__worker/n/n139e4f11e738）
-  - 「PDFの表、注記、画像が正しく抽出されている」（https://note.com/ai__worker/n/n139e4f11e738）
-  - 「：古い文書、重複、表、PDF、権限、版数は整理されているか」（https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/）
+  - 「特にPDFやExcelでは、次のような崩れが起きやすいです」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
+  - 「図の中の文字やスキャンしたPDFが、そもそもテキストになっていない」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
+  - 「企業データ特有の課題：PDF・Excel・議事録など非構造化データの壁」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「ステップ3：形式変換：PDF・Excelからテキストへの抽出処理」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「ファイル形式別の対処法：PDF・Excel・Word・議事録のクレンジング術」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「OCR・文書解析ツール：スキャンPDFのテキスト化」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「RAG文脈のデータクレンジングは、従来の構造化データを中心とした作業よりも対象範囲が広く、PDFマニュアルや議事録、Wikiのページ、メールの本文など非構造化データが主役になります」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「統計やAIの世界で長く語られてきた「Garbage In, Garbage Out（ゴミを入れればゴミが出る）」という原則は、RAGでもそのまま当てはまる法則です」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「実態としては、共有サーバーに散らばったPDFのマニュアル、Excelで作られた手順書、議事録のWordファイル、Teamsチャットのログといった非構造化データが大半を占めているのではないでしょうか」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「クレンジングによって信頼できる一次情報だけを残し、補助資料にはメタデータで優先度を下げる設定をしておくと、同じLLMでも体感精度が大きく向上します」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「残すべき一次情報を明確に定義し、古いバージョンはアーカイブ領域に隔離する運用ルールまで合わせて設計しておきましょう」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「PDFやWord文書をテキスト抽出すると、本来不要なページ番号、ヘッダー、フッター、透かし文字、白色の隠しテキストなどが混入しがちです」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「評価軸としては「一次情報か二次情報か」「改訂管理されているか」「所管部門が明確か」「更新日が妥当か」といった観点が扱いやすいでしょう」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「将来的に一次情報を拡充したタイミングで、スコア基準をチューニングしやすくなる点もメリットです」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「PDFならPyMuPDFやpdfplumber、ExcelならopenpyxlやPandas、WordならPython-docxといったように、形式ごとに適したライブラリを選んでいきましょう」（https://data-viz-lab.com/rag-data-cleansing）
 - 失敗・落とし穴：
-  - 「一方で、正解となる文書が存在しない課題、正確な計算や厳密な判定が必要な課題、最終的な意思決定を任せる課題には注意が必要です」（https://www.kotora.jp/c/221706/）
-  - 「RAG導入で失敗しないための注意点と進め方」（https://www.kotora.jp/c/221706/）
-  - 「プロンプトのコツ・無料プランの制限（50クレジット/日・商用不可）・Proプラン料金比較・よくある失敗まで、実際に試してわかったことをまとめた」（https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/）
-  - 「すると、失敗したケースでは肝心の第11条第2項がSourceに入っていません」（https://note.com/naoyuki_fujita/n/ne74a9fe6682b）
-  - 「この一連の処理の中で、どこが失敗しているのかを切り分けないと、本当の原因にはなかなかたどり着けません」（https://note.com/naoyuki_fujita/n/ne74a9fe6682b）
-  - 「RAG導入でよくある失敗7選｜社内文書検索AIが答えられない原因と改善方法｜AIよろず室」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
-  - 「RAG導入でよくある失敗7選｜社内文書検索AIが答えられない原因と改善方法」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
-  - 「RAGの失敗は、少なくとも次の5層へ分けて確認します」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
-  - 「：改定・削除・同期・失敗報告が回っているか」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
-  - 「この記事では、RAG導入で起きやすい7つの失敗、原因の切り分け方、コピペできる失敗記録と再試験の方法を解説します」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
-  - 「同じ問題を再発させない失敗記録テンプレート」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
-  - 「RAGの失敗を「5層」へ分ける」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
-  - 「そのため、回答が間違っていても、失敗地点は一つではありません」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
-  - 「回答内容が正しくても、見せてはいけない情報を返したら失敗です」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
-  - 「一度の精度テストではなく、改定・失敗・製品変更後に再試験する仕組みが必要です」（https://note.com/aiyoroz/n/nbe2e49bb97c1）
+  - 「RAGの精度が上がらないときは、プロンプトを直す前に、検索と生成のどちらで失敗しているかを切り分けます」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
+  - 「実際には検索側で失敗していることが多く、元データ、チャンク、検索方式の順に見直すと、効果の大きいところから手を付けられます」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
+  - 「根拠を示させると、利用者が原文で確かめられるだけでなく、開発側も間違いの原因を追いやすくなります」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
+  - 「検索側で失敗している場合は、解決しないことが多いです」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
+  - 「RAGの改善は、「どこで失敗しているか」を見つけられれば半分は終わっています」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
+  - 「RAGの精度を左右するデータクレンジングとは？手順・実践ノウハウ・失敗パターンを徹底解説 - DATA VIZ LAB｜データビズラボ」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「RAGの精度を左右するデータクレンジングとは？手順・実践ノウハウ・失敗パターンを徹底解説」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「本記事では、RAGにおけるデータクレンジングの基礎から処理項目、進め方、実践ノウハウ、失敗パターン、業界別事例、ツールまでを実務目線で整理しました」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「RAGデータクレンジングでよくある失敗パターン」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「失敗1：人間向けレイアウトのまま読み込ませてしまう」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「失敗2：表や図のテキスト化を軽視して情報が欠落する」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「失敗3：表記揺れを放置して検索ヒット率が下がる」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「失敗4：一度きりのクレンジングで運用を止めてしまう」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「失敗5：データ整備にかかる工数を過小評価する」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「Excelやスライドの原稿にも、コメント、修正履歴、装飾のための罫線・矢印がテキスト化されて残ってしまうことがあるので注意が必要です」（https://data-viz-lab.com/rag-data-cleansing）
 - 実例：
-  - 「生成AIを社内で活用する際、「就業規程の該当箇所を教えてほしい」「過去の提案資料から似た事例を探したい」といった質問に、根拠を示しながら答えられる仕組みが求められます」（https://www.kotora.jp/c/221706/）
-  - 「検索結果から、質問への回答に役立ちそうな文章の一部を取り出します」（https://www.kotora.jp/c/221706/）
-  - 「検索結果に不要な情報が多すぎると、AIが重要な記載を見落とすことがあります」（https://www.kotora.jp/c/221706/）
-  - 「生成AIは、質問と検索結果を受け取り、自然な文章として回答を作成します」（https://www.kotora.jp/c/221706/）
-  - 「ただし、生成AIは検索結果を誤って解釈したり、資料にない情報を補ってしまったりする可能性があります」（https://www.kotora.jp/c/221706/）
-  - 「両方の検索結果を統合し、より関連度の高い文書を選びます」（https://www.kotora.jp/c/221706/）
-  - 「たとえば、特定の製品型番を指定した質問ではキーワード検索を重視し、利用方法やトラブルの相談では意味検索の結果も活用するといった設計ができます」（https://www.kotora.jp/c/221706/）
-  - 「実際の質問を使って、どの方法で必要な文書を見つけられているかを確認し、結果の順位付けや文書の分け方を調整する必要があります」（https://www.kotora.jp/c/221706/）
-  - 「利用者は検索結果を開き、自分で必要な情報を読み取ります」（https://www.kotora.jp/c/221706/）
-  - 「RAGは、検索結果を基に生成AIが回答をまとめます」（https://www.kotora.jp/c/221706/）
-  - 「検索結果を読み込んで答えを組み立てる作業を減らせるため、情報収集にかかる時間の短縮が期待できます」（https://www.kotora.jp/c/221706/）
-  - 「また、誤った回答が発生した場合も、検索結果に問題があったのか、文書内容が古かったのか、AIの解釈に問題があったのかを切り分けやすくなります」（https://www.kotora.jp/c/221706/）
-  - 「技術部門では、仕様書、設計書、運用手順、障害対応記録、検証結果など、多くの専門資料を参照します」（https://www.kotora.jp/c/221706/）
-  - 「検索結果に旧版と新版が混在すれば、生成AIが古い情報を参照するおそれがあります」（https://www.kotora.jp/c/221706/）
-  - 「文書ごとに作成日、更新日、版数、管理部門、公開範囲などの情報を付与すると、検索結果の制御や運用管理に役立ちます」（https://www.kotora.jp/c/221706/）
+  - 「最初に、間違った回答ごとに、LLMに渡した検索結果をログで確かめます」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
+  - 「ポイント1：検索結果を見て切り分ける」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
+  - 「RAGは「関連する文書を検索する」と「検索結果をもとにLLMが回答を書く」の2段階で動いています」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
+  - 「そこで、BM25などのキーワード検索とベクトル検索を両方実行し、結果を合わせます」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
+  - 「ポイント5：検索結果を並べ替える（リランキング）」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
+  - 「「検索結果の10件目あたりには正解があるのに、上位3件に入らない」という状態なら、効果が出やすい方法です」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
+  - 「まずは間違った回答を5件選び、それぞれの検索結果を開いてみてください」（https://note.com/agile_harte8279/n/n3a7c02bb2085）
+  - 「本記事では、RAGにおけるデータクレンジングの基礎から処理項目、進め方、実践ノウハウ、失敗パターン、業界別事例、ツールまでを実務目線で整理しました」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「自治体での事例：問い合わせ業務へのRAG導入と法令データ整備」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「金融業界での事例：社内文書検索における高正答率の実現」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「製造業での事例：技術ドキュメント・マニュアルのクレンジング」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「カスタマーサポート部門での事例：FAQ・対応履歴の標準化」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「検索ミス：表記揺れや不要記号の影響で、本来ヒットすべき文書が検索結果から漏れる」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「企業のナレッジは、整ったデータベースに綺麗に格納されているケースの方が稀です」（https://data-viz-lab.com/rag-data-cleansing）
+  - 「筆者が現場で関わったケースでも、モデル変更よりソース整理の方が精度向上効果が大きかった例は少なくありません」（https://data-viz-lab.com/rag-data-cleansing）
 
 ## 法人番号を主キーにした名寄せの実務（検査用の数字・個人事業主と外資の欠け・社名変更と移転の追い方・gBizINFO との突き合わせ）（corporate number master key entity resolution Japan check digit gBizINFO）
 - 文脈：手法
@@ -14658,11 +14664,11 @@
 
 ## 補正・ウェイト調整で偏りが減ったという主張の確かめ方（補正前後の値を並べる・基準となる外部の値との比較・数字の無い宣言を信じない）と、デスクリサーチの手順を書く調査会社のコラム（crexgroup の調査手法コラムなど）（verifying claims that weighting reduced nonresponse bias benchmark comparison desk research guide）
 - 文脈：突き合わせ
-- 手順・やり方：記載なし（読んだ18頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ18頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ18頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ18頁・検索12回）
-- 実例：記載なし（読んだ18頁・検索12回）
+- 手順・やり方：記載なし（読んだ22頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ22頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ22頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ22頁・検索12回）
+- 実例：記載なし（読んだ22頁・検索12回）
 
 ## 統計を自分で加工して読む製造業の実務家の連載（基準年=100の指数化・規模別の分解・退出による平均の上がり・本文の丸め語と表の値の差）（practitioner columns re-analysing manufacturing statistics index base year survivorship）
 - 文脈：統計の読み方
@@ -16917,9 +16923,9 @@
   - 「upwardly biased performance picture」（https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias）
   - 「, often by 20-40% in equity strategies and even more dramatically in credit or distressed asset universes. The bias is particularly pernicious because it compounds over longer backtesting horizons, as the cumulative probability of failure increases with time.」（https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias）
   - 「How does survivorship bias affect Sharpe ratio calculations?」（https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias）
-- 突き合わせ・推定：記載なし（読んだ22頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ22頁・検索12回）
-- 実例：記載なし（読んだ22頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
+- 実例：記載なし（読んだ30頁・検索12回）
 
 ## 二国間の貿易統計の食い違いの分析手順（UN Comtrade・ミラー統計・CIF/FOB・再輸出・数量と単価の点検）（bilateral trade asymmetry analysis guidelines UN Comtrade mirror statistics）
 - 文脈：突き合わせ

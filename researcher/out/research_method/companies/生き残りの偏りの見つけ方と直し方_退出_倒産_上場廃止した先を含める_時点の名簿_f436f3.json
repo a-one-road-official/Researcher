@@ -8,22 +8,8 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-12-01T19:27:20.892478+00:00",
+ "researched_at": "2026-12-03T15:36:39.075919+00:00",
  "evidence": {
-  "手順・やり方": [
-   {
-    "quote": "A comparative analysis of survivorship bias against other critical data and methodological flaws that distort backtesting performance metrics.",
-    "url": "https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "and tests them on a subsequent out-of-sample period to simulate live deployment. This method helps detect survivorship bias by forcing the strategy to adapt to changing market compositions. The process creates multiple",
-    "url": "https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
   "失敗・落とし穴": [
    {
     "quote": "Survivorship Bias in Backtesting: Definition & Mitigation | Inference Systems",
@@ -111,6 +97,20 @@
    },
    {
     "quote": "How does survivorship bias affect Sharpe ratio calculations?",
+    "url": "https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "A comparative analysis of survivorship bias against other critical data and methodological flaws that distort backtesting performance metrics.",
+    "url": "https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "and tests them on a subsequent out-of-sample period to simulate live deployment. This method helps detect survivorship bias by forcing the strategy to adapt to changing market compositions. The process creates multiple",
     "url": "https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias",
     "pass": 3,
     "first_seen": "2026-12-01"
@@ -126,107 +126,147 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/shunsuke_taka/n/n3e00a01bb5df",
+    "url": "https://note.com/kabutabi2000/n/n3e72bd5992c5",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tatsuya_sabato/n/nbf30b29f665f",
+    "url": "https://note.com/misawatakanori/n/nbbb9119c55bb",
     "status": "ok",
     "method": "http"
    },
    {
     "url": "https://note.com/umaki11/n/na6f864945da7",
-    "status": "network_error:ReadTimeout",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/kabutabi2000/n/n3e72bd5992c5",
-    "status": "network_error:ReadTimeout",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/pure_ixia8274/n/ned296dccf5bc",
-    "status": "network_error:ReadTimeout",
-    "method": "http"
-   },
-   {
-    "url": "https://jp-value-lab.github.io/jp-value-notes/2026/07/survivorship-bias/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://quantest.andgenie.jp/ja/blog/survivorship-bias/",
+    "url": "https://note.com/shunsuke_taka/n/n3e00a01bb5df",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://kabu.bridge-salon.jp/delisting/",
+    "url": "https://note.com/aoba_warashi/n/nf8b4877cca0d",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://senryakutaro.com/blog/delisting-what-happens/",
+    "url": "https://researchmap.jp/nakashimay/presentations/55368050",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://nan.ac/solutions/24072",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.invest-concierge.com/posts/delisted-stock-actions-tax-filing",
+    "url": "https://www.saa.or.jp/dc/sale/apps/journal/JournalShowDetail.do?goDownload=&itmNo=39000",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://moshi.sawakenweb.com/user/lectures/1766/detail",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.naganokenshin.jp/img/solution/pdf_solution_04.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://note.com/leal_daphne926/n/ne58026bc7d0c",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://jioinc.jp/investleaders/basic_delisting/",
+    "url": "https://www.intage.co.jp/gallery/statistical-dataunderstanding/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://money-magazine.org/stock-bankruptcy-delisting/",
+    "url": "https://www.esri.cao.go.jp/jp/stat/report/report_2_1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://surveroid.jp/mr-journal/statistics/50Nq8",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www1.doshisha.ac.jp/~bukka/lecture/computer/resume/chap14.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sbj.or.jp/wp-content/uploads/file/sbj/9502/9502_tokei_kaiseki.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.ier.hit-u.ac.jp/~kitamura/lecture/Hit/04Statsys2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.taikou-reform.com/content/1789",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.money-navi.net/invest/company-bankruptcy-delisting.html",
+    "url": "https://www.exgrowthjp.com/knowledge/management-kpi",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.cashbackisl.com/jp/delisting-stock-guide/",
+    "url": "https://researchmap.jp/weilintu/presentations/36260572/attachment_file.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jmag-international.com/jp/images/loss_analysis/worksheet_01.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ngc.nikkei.com/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://eternalcollegest.com/kabukusa/delisting-stock/",
+    "url": "https://www.fsa.go.jp/singi/impact/gijiroku/20230222.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://tradepolaris.com/research/point-in-time-data-and-survivorship-bias",
+    "url": "https://algoseek.com/blog/data-guides/survivorship-bias-in-backtesting-what-to-ask-a-data-vendor/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://powakadata.com/survivorship-bias-backtesting.html",
+    "url": "https://developer.stockfit.io/blog/survivorship-bias-backtesting",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://python.financial/concepts/survivorship-bias/",
+    "url": "https://riskhub.org/blogs/survivorship-bias-in-quantitative-analysis",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://finzdata.com/research/survivorship-bias-backtest-case-study",
+    "url": "https://eodhd.com/financial-academy/financial-faq/survivorship-bias-free-financial-analysis",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias",
-    "status": "ok",
+    "url": "https://hikmahtechnologies.com/blog/survivorship-bias-in-backtesting/",
+    "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://parallax.chicago.global/blog/survivorship-bias-delisting-returns-factor-backtests",
+    "url": "https://www.quantrocket.com/blog/survivorship-bias/",
     "status": "ok",
     "method": "http"
    }
@@ -237,12 +277,12 @@
    "query": "生き残りの偏りの見つけ方と直し方（退出・倒産・上場廃止した先を含める・時点の名簿・偏りの大きさの測り方） site:note.com",
    "results": [
     "https://note.com/tatsuya_sabato/n/n1f22cca6103c",
-    "https://note.com/shunsuke_taka/n/n3e00a01bb5df",
-    "https://note.com/tatsuya_sabato/n/nbf30b29f665f",
-    "https://note.com/umaki11/n/na6f864945da7",
     "https://note.com/kabutabi2000/n/n3e72bd5992c5",
-    "https://note.com/pure_ixia8274/n/ned296dccf5bc",
-    "https://note.com/okane_koubou/n/n72fa5dcc0608"
+    "https://note.com/misawatakanori/n/nbbb9119c55bb",
+    "https://note.com/umaki11/n/na6f864945da7",
+    "https://note.com/shunsuke_taka/n/n3e00a01bb5df",
+    "https://note.com/aoba_warashi/n/nf8b4877cca0d",
+    "https://note.com/tatsuya_sabato/n/nbf30b29f665f"
    ],
    "engines": [
     "ddgs:google"
@@ -252,13 +292,93 @@
   {
    "query": "生き残りの偏りの見つけ方と直し方（退出・倒産・上場廃止した先を含める・時点の名簿・偏りの大きさの測り方） note",
    "results": [
-    "https://jp-value-lab.github.io/jp-value-notes/2026/07/survivorship-bias/",
-    "https://quantest.andgenie.jp/ja/blog/survivorship-bias/",
-    "https://note.com/pure_ixia8274/n/ned296dccf5bc",
-    "https://kabu.bridge-salon.jp/delisting/",
-    "https://senryakutaro.com/blog/delisting-what-happens/",
-    "https://www.invest-concierge.com/posts/delisted-stock-actions-tax-filing",
-    "https://jioinc.jp/investleaders/basic_delisting/"
+    "https://researchmap.jp/nakashimay/presentations/55368050",
+    "https://nan.ac/solutions/24072",
+    "https://www.saa.or.jp/dc/sale/apps/journal/JournalShowDetail.do?goDownload=&itmNo=39000",
+    "https://moshi.sawakenweb.com/user/lectures/1766/detail",
+    "https://www.naganokenshin.jp/img/solution/pdf_solution_04.pdf",
+    "https://note.com/leal_daphne926/n/ne58026bc7d0c",
+    "https://note.com/son_jon/n/n4f2b91d7f582",
+    "https://nisimino.exblog.jp/36652685/",
+    "https://itokumi.com/html/07.html",
+    "https://www.murc.jp/wp-json/wp/v2/column_reports/94038"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "生き残りの偏りの見つけ方と直し方（退出・倒産・上場廃止した先を含める・時点の名簿・偏りの大きさの測り方） やり方",
+   "results": [
+    "https://www.intage.co.jp/gallery/statistical-dataunderstanding/",
+    "https://www.esri.cao.go.jp/jp/stat/report/report_2_1.pdf",
+    "https://surveroid.jp/mr-journal/statistics/50Nq8",
+    "https://www1.doshisha.ac.jp/~bukka/lecture/computer/resume/chap14.pdf",
+    "https://www.sbj.or.jp/wp-content/uploads/file/sbj/9502/9502_tokei_kaiseki.pdf",
+    "https://www.ier.hit-u.ac.jp/~kitamura/lecture/Hit/04Statsys2.pdf",
+    "https://nan.ac/solutions/23743",
+    "https://bellcurve.jp/statistics/course/12929.html",
+    "https://researchmap.jp/weilintu/presentations/36260572/attachment_file.pdf",
+    "https://metricgate.com/blogs/ja/outlier-removal-when-is-it-ok/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "生き残りの偏りの見つけ方と直し方（退出・倒産・上場廃止した先を含める・時点の名簿・偏りの大きさの測り方） 事例",
+   "results": [
+    "https://www.taikou-reform.com/content/1789",
+    "https://nan.ac/solutions/24072",
+    "https://www.exgrowthjp.com/knowledge/management-kpi",
+    "https://www.naganokenshin.jp/img/solution/pdf_solution_04.pdf",
+    "https://researchmap.jp/weilintu/presentations/36260572/attachment_file.pdf",
+    "https://www.jmag-international.com/jp/images/loss_analysis/worksheet_01.pdf",
+    "https://ngc.nikkei.com/",
+    "https://www.fsa.go.jp/singi/impact/gijiroku/20230222.html",
+    "https://www.tdb.co.jp/newsroom/seminar/xrdkwkkqq8/",
+    "https://www.saa.or.jp/dc/sale/apps/journal/JournalShowDetail.do?goDownload=&itmNo=39000"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "survivorship bias detection correction point-in-time universe delisted firms",
+   "results": [
+    "https://algoseek.com/blog/data-guides/survivorship-bias-in-backtesting-what-to-ask-a-data-vendor/",
+    "https://developer.stockfit.io/blog/survivorship-bias-backtesting",
+    "https://riskhub.org/blogs/survivorship-bias-in-quantitative-analysis",
+    "https://eodhd.com/financial-academy/financial-faq/survivorship-bias-free-financial-analysis",
+    "https://hikmahtechnologies.com/blog/survivorship-bias-in-backtesting/",
+    "https://www.quantrocket.com/blog/survivorship-bias/",
+    "https://medium.com/data-science-collective/survivorship-bias-for-humans-how-to-spot-the-data-that-isnt-there-973dff1a8a00",
+    "https://investviable.com/blog/survivorship-bias-stock-screens",
+    "https://www.reddit.com/r/algotrading/comments/1x2frbt/survivorship_bias_can_really_wreck_a_backtest/",
+    "https://powakadata.com/survivorship-bias-backtesting.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 生き残りの偏りの見つけ方と直し方（退出・倒産・上場廃止した先を含める・時点の名簿・偏りの大きさの測り方）",
+   "results": [
+    "https://note.com/tatsuya_sabato/n/n1f22cca6103c",
+    "https://note.com/misawatakanori/n/nbbb9119c55bb",
+    "https://note.com/umaki11/n/na6f864945da7",
+    "https://note.com/toreru_r/n/n49f6c616ad7e",
+    "https://note.com/kabutabi2000/n/n3e72bd5992c5",
+    "https://note.com/tatsuya_sabato/n/n42f60e63871f",
+    "https://note.com/shunsuke_taka/n/n3e00a01bb5df"
    ],
    "engines": [
     "ddgs:google"
@@ -266,82 +386,18 @@
    "n_hits": 7
   },
   {
-   "query": "生き残りの偏りの見つけ方と直し方（退出・倒産・上場廃止した先を含める・時点の名簿・偏りの大きさの測り方） やり方",
-   "results": [
-    "https://jp-value-lab.github.io/jp-value-notes/2026/07/survivorship-bias/",
-    "https://jioinc.jp/investleaders/basic_delisting/",
-    "https://www.invest-concierge.com/posts/delisted-stock-actions-tax-filing",
-    "https://money-magazine.org/stock-bankruptcy-delisting/",
-    "https://kabu.bridge-salon.jp/delisting/",
-    "https://quantest.andgenie.jp/ja/blog/survivorship-bias/",
-    "https://www.money-navi.net/invest/company-bankruptcy-delisting.html"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "生き残りの偏りの見つけ方と直し方（退出・倒産・上場廃止した先を含める・時点の名簿・偏りの大きさの測り方） 事例",
-   "results": [
-    "https://jp-value-lab.github.io/jp-value-notes/2026/07/survivorship-bias/",
-    "https://jioinc.jp/investleaders/basic_delisting/",
-    "https://kabu.bridge-salon.jp/delisting/",
-    "https://www.invest-concierge.com/posts/delisted-stock-actions-tax-filing",
-    "https://money-magazine.org/stock-bankruptcy-delisting/",
-    "https://www.cashbackisl.com/jp/delisting-stock-guide/",
-    "https://eternalcollegest.com/kabukusa/delisting-stock/"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "survivorship bias detection correction point-in-time universe delisted firms",
-   "results": [
-    "https://tradepolaris.com/research/point-in-time-data-and-survivorship-bias",
-    "https://powakadata.com/survivorship-bias-backtesting.html",
-    "https://python.financial/concepts/survivorship-bias/",
-    "https://finzdata.com/research/survivorship-bias-backtest-case-study",
-    "https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias",
-    "https://parallax.chicago.global/blog/survivorship-bias-delisting-returns-factor-backtests",
-    "https://portfolioboss.com/backtesting/survivorship-bias/"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:note.com 生き残りの偏りの見つけ方と直し方（退出・倒産・上場廃止した先を含める・時点の名簿・偏りの大きさの測り方）",
-   "results": [
-    "https://note.com/tatsuya_sabato/n/n1f22cca6103c",
-    "https://note.com/umaki11/n/na6f864945da7",
-    "https://note.com/shunsuke_taka/n/n3e00a01bb5df",
-    "https://note.com/misawatakanori/n/nbbb9119c55bb",
-    "https://note.com/kabutabi2000/n/n3e72bd5992c5",
-    "https://note.com/tatsuya_sabato/n/n42f60e63871f",
-    "https://note.com/pure_ixia8274/n/ned296dccf5bc"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
    "query": "site:x.com 生き残りの偏りの見つけ方と直し方（退出・倒産・上場廃止した先を含める・時点の名簿・偏りの大きさの測り方）",
    "results": [
-    "https://x.com/hidemaru1976/status/2126542800011571318",
     "https://x.com/sarytan_Gourme/status/2121054265280192781",
-    "https://x.com/itaku_labo_ceo/status/2036209962763076064",
-    "https://x.com/asakura_yusuke/article/2077527980344267185",
     "https://x.com/shitoshi7/status/2110836197534917049",
-    "https://x.com/hirokikawakami/status/2023172910672916826",
+    "https://x.com/asakura_yusuke/article/2077527980344267185",
+    "https://x.com/ekplabz/status/2126205701391601790",
+    "https://x.com/yell_holdings/status/2031834184336208368",
+    "https://x.com/itaku_labo_ceo/status/2036209962763076064",
     "https://x.com/wsyfqfT4lD53719/status/2085982183211327650"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
@@ -349,15 +405,15 @@
    "query": "site:linkedin.com 生き残りの偏りの見つけ方と直し方（退出・倒産・上場廃止した先を含める・時点の名簿・偏りの大きさの測り方）",
    "results": [
     "https://news.linkedin.com/2026/linkedin-research-gen-z-professionals-are-becoming-key-business-decision-makers-yet-72-lack-confidence-to-turn-contacts-into-career-opportunities",
-    "https://jp.linkedin.com/pulse/plan-exit-versus-jim-tax-xsc3e?tl=ja",
     "https://jp.linkedin.com/pulse/unveiling-bias-signs-youre-making-biased-decisions-outme?tl=ja",
-    "https://jp.linkedin.com/pulse/dark-side-hr-how-bias-favoritism-can-destroy-trust-vanya-goel-ggclc?tl=ja",
+    "https://jp.linkedin.com/in/明仁-竹内-コンサル",
     "https://www.linkedin.com/posts/日出夫-中川-724339289_私は昨年2022年8月に60余年続いた会社を法的整理をしました併せて個人破産-activity-7098464159406673920-HY72",
     "https://www.linkedin.com/posts/masatominei_ファミマ足立cmoに聞く上場ベンチャーが成長の踊り場から脱し再成長するための-activity-7094126543555231744-IeVh",
-    "https://jp.linkedin.com/in/明仁-竹内-コンサル"
+    "https://jp.linkedin.com/pulse/dark-side-hr-how-bias-favoritism-can-destroy-trust-vanya-goel-ggclc?tl=ja",
+    "https://jp.linkedin.com/posts/york-date_ベテランも陥る客観性の錯覚納得感のある採用評価を実現する-セミナーベテラン-activity-7467920800164114432-cVVN"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo"
    ],
    "n_hits": 7
   },
@@ -366,179 +422,84 @@
    "results": [
     "https://www.facebook.com/yasuhito.morimoto/posts/大倒産時代の航路の探し方前編がついに公開されましたよ先日ここで書いていた村上-茂久さんの最新本最高の教訓-倒産について私が疑問に思ったことをあれこれ聞かせてもら/28652846634349717/",
     "https://www.facebook.com/yasuhito.morimoto/posts/大倒産時代の航路の探し方昨日の夜の話この6月に最高の教訓-倒産を新たに出版された-村上-茂久-さんと先日一緒にhrbpのイベントに顔を出してきた実際に今hrbp/28298396643128053/",
-    "https://www.facebook.com/keigo.sasa/videos/赤字でも会社はすぐに倒産するわけではありません経営危機から立て直すために経営者が取るべき行動や生還した会社に共通する考え方を解説しました/1012462814993207/",
     "https://www.facebook.com/matsuo.akihito/posts/少子化なのに教育費は増えているそれでも塾の倒産が止まらないma上場廃止aiで始まった教育業界の大再編昨日youtube動画のpivotで塾業界の大再編について取/28014152888204879/",
+    "https://www.facebook.com/keigo.sasa/videos/赤字でも会社はすぐに倒産するわけではありません経営危機から立て直すために経営者が取るべき行動や生還した会社に共通する考え方を解説しました/1012462814993207/",
+    "https://www.facebook.com/groups/yaoki/posts/1907176619886952/",
     "https://www.facebook.com/doshinweb/videos/解説動画上場か非上場か北海道企業の新たな生存戦略-動画本編はこちらhttpswwwhokkaido-npcojparticle1345884-北海道内の企業で上/2858023651226533/",
-    "https://www.facebook.com/chiyoshi.nakahora/videos/黒字なのに倒産する経営者にとってこれほど怖いことはありません実際倒産する企業の約半数は黒字の状態だと言われています利益が出ているのになぜ資金が尽きてしまうのかそ/1676426023396489/",
-    "https://www.facebook.com/groups/yaoki/posts/1907176619886952/"
+    "https://www.facebook.com/chiyoshi.nakahora/videos/黒字なのに倒産する経営者にとってこれほど怖いことはありません実際倒産する企業の約半数は黒字の状態だと言われています利益が出ているのになぜ資金が尽きてしまうのかそ/1676426023396489/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
   {
    "query": "生き残りの偏りの見つけ方と直し方（退出・倒産・上場廃止した先を含める・時点の名簿・偏りの大きさの測り方） note 社長",
    "results": [
-    "https://jp-value-lab.github.io/jp-value-notes/2026/07/survivorship-bias/",
-    "https://jioinc.jp/investleaders/basic_delisting/",
-    "https://www.invest-concierge.com/posts/delisted-stock-actions-tax-filing",
-    "https://quantest.andgenie.jp/ja/blog/survivorship-bias/",
-    "https://kabu.bridge-salon.jp/delisting/",
-    "https://money-magazine.org/stock-bankruptcy-delisting/",
-    "https://www.money-navi.net/invest/company-bankruptcy-delisting.html"
+    "https://note.com/trex_ai/n/na37bd8abcbab",
+    "https://note.com/cozy_pansy3855/n/nc450641539c5",
+    "https://standard.or.jp/column/listed-company-bankruptcy-case-study/",
+    "https://hosei.ecats-library.jp/da/repository/00003820/55.pdf",
+    "https://researchmap.jp/kyoshimi/presentations/41068100",
+    "https://k5.net-research.jp/e/1346034/index.php",
+    "https://wm.moneycanvas.bk.mufg.jp/om/magazine/column/68/",
+    "https://note.com/emkey/n/n857a10d97e5c",
+    "https://www.murc.jp/wp-json/wp/v2/column_reports/94038/revisions",
+    "https://www.mql5.com/ja/publish/1/1/43152409"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "生き残りの偏りの見つけ方と直し方（退出・倒産・上場廃止した先を含める・時点の名簿・偏りの大きさの測り方） X 投稿",
    "results": [
-    "https://jp-value-lab.github.io/jp-value-notes/2026/07/survivorship-bias/",
-    "https://jioinc.jp/investleaders/basic_delisting/",
-    "https://www.invest-concierge.com/posts/delisted-stock-actions-tax-filing",
-    "https://money-magazine.org/stock-bankruptcy-delisting/",
-    "https://quantest.andgenie.jp/ja/blog/survivorship-bias/",
-    "https://kabu.bridge-salon.jp/delisting/",
-    "https://www.cashbackisl.com/jp/delisting-stock-guide/"
+    "https://jp.weforum.org/stories/leadership/people-who-think-further-into-the-future-less-likely-to-take-risks",
+    "https://nan.ac/solutions/24072",
+    "https://www.taikou-reform.com/content/1789",
+    "https://db-event.jpn.org/deim2019/post/papers/10.pdf",
+    "https://www.erca.go.jp/suishinhi/seika/db/pdf/end_presentation/3-2103.pdf",
+    "https://www.saa.or.jp/dc/sale/apps/journal/JournalShowDetail.do?goDownload=&itmNo=39000",
+    "https://note.com/reading_monkey/n/ncf0dd10190ca",
+    "https://www.stat.go.jp/training/2kenkyu/research/pdf/resear40.pdf",
+    "https://www.reddit.com/r/analytics/comments/zqm5uw/how_to_handle_lots_of_missingnull_values_in_data/?tl=ja",
+    "https://www.ism.ac.jp/editsec/toukei/pdf/65-1-all.pdf"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "survivorship bias detection correction point-in-time universe delisted firms site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/mohammadzafari_machinelearning-quantitativefinance-financialdatascience-activity-7513194495816159233-r6Qs",
-    "https://www.linkedin.com/posts/vaquerohq_vaquero-quantresearch-backtesting-activity-7498332180851535872-LvVS",
-    "https://de.linkedin.com/advice/3/how-can-you-avoid-survivorship-bias-when-backtesting-f7hxc?lang=de",
-    "https://www.linkedin.com/posts/quantdev_estimating-on-the-names-that-survived-to-activity-7495404683440619520-JL2r",
-    "https://www.linkedin.com/feed/update/urn:li:activity:7525940085578477568/",
-    "https://www.linkedin.com/posts/mohammed-arshad-ansari_algotrading-python-backtesting-activity-7519253774138355717-PPQ2",
-    "https://www.linkedin.com/pulse/survivorship-bias-look-ahead-corporate-action-index-one-sri-rangan-jjgde"
+    "https://www.linkedin.com/advice/3/how-can-you-avoid-survivorship-bias-when-backtesting-f7hxc",
+    "https://www.linkedin.com/pulse/backtesting-101-how-know-strategy-actually-works-sharpely-in-jukcf",
+    "https://www.linkedin.com/posts/rmp99_how-to-build-a-markov-chain-regime-switching-activity-7409669219690180608-ksqo",
+    "https://bg.linkedin.com/in/hristo-sv-hristov",
+    "https://in.linkedin.com/company/mintingm",
+    "https://www.linkedin.com/in/dominikzhang",
+    "https://ca.linkedin.com/in/3moheb",
+    "https://www.linkedin.com/company/vaquerohq",
+    "https://uk.linkedin.com/in/siyuan-zou-51a371221",
+    "https://www.linkedin.com/in/andyreimann"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   }
  ],
  "missing": {
-  "突き合わせ・推定": "記載なし（読んだ22頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ22頁・検索12回）",
-  "実例": "記載なし（読んだ22頁・検索12回）"
+  "突き合わせ・推定": "記載なし（読んだ30頁・検索12回）",
+  "一次情報の探し方": "記載なし（読んだ30頁・検索12回）",
+  "実例": "記載なし（読んだ30頁・検索12回）"
  },
- "new_this_run": {
-  "手順・やり方": [
-   {
-    "quote": "A comparative analysis of survivorship bias against other critical data and methodological flaws that distort backtesting performance metrics.",
-    "url": "https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "and tests them on a subsequent out-of-sample period to simulate live deployment. This method helps detect survivorship bias by forcing the strategy to adapt to changing market compositions. The process creates multiple",
-    "url": "https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "Survivorship Bias in Backtesting: Definition & Mitigation | Inference Systems",
-    "url": "https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "What Is Survivorship Bias?",
-    "url": "https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Core Characteristics of Survivorship Bias",
-    "url": "https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Index Composition Bias",
-    "url": "https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "survivorship-biased sample",
-    "url": "https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Survivorship bias is particularly pernicious in",
-    "url": "https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Quantifying the Bias Magnitude",
-    "url": "https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Academic research demonstrates that survivorship bias adds approximately",
-    "url": "https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "to backtested US equity returns, with larger effects in small-cap universes and emerging markets where delisting rates are higher. The bias is",
-    "url": "https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Addressing the most common questions about how survivorship bias distorts backtesting results and the engineering practices required to eliminate this silent portfolio killer from quantitative research pipelines.",
-    "url": "https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "What is survivorship bias in backtesting?",
-    "url": "https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Survivorship bias is a",
-    "url": "https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "upwardly biased performance picture",
-    "url": "https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": ", often by 20-40% in equity strategies and even more dramatically in credit or distressed asset universes. The bias is particularly pernicious because it compounds over longer backtesting horizons, as the cumulative probability of failure increases with time.",
-    "url": "https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "How does survivorship bias affect Sharpe ratio calculations?",
-    "url": "https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ]
- },
- "runs": 3,
+ "new_this_run": {},
+ "runs": 4,
  "first_researched_at": "2026-11-09T08:39:19.999426+00:00"
 }

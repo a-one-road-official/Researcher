@@ -8,9 +8,15 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-12-01T20:27:18.570816+00:00",
+ "researched_at": "2026-12-03T15:59:20.042435+00:00",
  "evidence": {
   "突き合わせ・推定": [
+   {
+    "quote": "How to check a revenue estimate from a data provider",
+    "url": "https://nodior.com/private-company-revenue-estimation",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "How to Estimate Private Company Revenue for M&A | Nodior",
     "url": "https://nodior.com/private-company-revenue-estimation",
@@ -90,21 +96,93 @@
     "first_seen": "2026-11-09"
    }
   ],
-  "実例": [
+  "一次情報の探し方": [
    {
-    "quote": "Worked example: a commercial HVAC company",
+    "quote": "Most revenue figures for private companies come from a database or a research vendor, and you have no filing to compare them with. You can still test them. Ask the provider these questions before you rank targets on its numbers.",
+    "url": "https://nodior.com/private-company-revenue-estimation",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "For field-heavy trades, a count taken from professional profiles runs low. Ask whether the provider checks it against a filing or a job ad.",
+    "url": "https://nodior.com/private-company-revenue-estimation",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Start with the latest benefit-plan filing, which reports how many people are in the plan. Add team-size claims from job ads and the staff page on the company's site. Use at least two sources that don't copy each other, and check their dates. Licenses, permits and listed branch addresses show where the company operates.",
+    "url": "https://nodior.com/private-company-revenue-estimation",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "To estimate a private company's revenue, collect several independent public signals of its size: headcount from job ads, staff pages and benefit-plan filings, plus licenses, permits, fleet and locations. Multiply headcount by a revenue-per-employee band typical for the industry, check it against a second method such as payroll, and report a range with a confidence level.",
     "url": "https://nodior.com/private-company-revenue-estimation",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "The example is a commercial HVAC contractor serving two counties in one metro area, with service contracts, repairs and equipment replacement.",
+    "quote": "Public companies report revenue every quarter. Private companies in the US have no such duty. State annual reports name officers and a registered agent, rarely revenue, and tax filings stay confidential.",
+    "url": "https://nodior.com/private-company-revenue-estimation",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Payroll and benefit-plan filings",
+    "url": "https://nodior.com/private-company-revenue-estimation",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Use at least two sources that don't depend on each other. A benefit-plan filing and a job ad are independent. A staff page and a profile copied from it count once. Decide whether regular subcontractors are in the count.",
+    "url": "https://nodior.com/private-company-revenue-estimation",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Two signals agree, or one strong signal carries the estimate, such as a recent benefit-plan filing.",
+    "url": "https://nodior.com/private-company-revenue-estimation",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "the latest retirement-plan filing reports 52 participants.",
+    "url": "https://nodior.com/private-company-revenue-estimation",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Only 14 people list the company as their employer on a professional network. Taken alone, that points to about $2 million in revenue. The cause is known: field technicians rarely keep such profiles. The benefit-plan filing and the job ads are independent and agree, so the profile count is set aside and the gap is noted next to the estimate.",
+    "url": "https://nodior.com/private-company-revenue-estimation",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "A three-year-old filing or a job ad posted before a branch closed describes a different company.",
+    "url": "https://nodior.com/private-company-revenue-estimation",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Often, yes. Licenses, permits, vehicle registrations and benefit-plan filings exist whether or not a company markets itself. When the record is thin, we mark the estimate low confidence instead of guessing.",
     "url": "https://nodior.com/private-company-revenue-estimation",
     "pass": 3,
     "first_seen": "2026-11-09"
    }
   ],
   "手順・やり方": [
+   {
+    "quote": "How to check a revenue estimate from a data provider",
+    "url": "https://nodior.com/private-company-revenue-estimation",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Ask for the sources company by company, with links and dates. A method page that describes the whole database doesn't explain why one contractor shows $8 million.",
+    "url": "https://nodior.com/private-company-revenue-estimation",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "How to Estimate Private Company Revenue for M&A | Nodior",
     "url": "https://nodior.com/private-company-revenue-estimation",
@@ -160,57 +238,15 @@
     "first_seen": "2026-11-09"
    }
   ],
-  "一次情報の探し方": [
+  "実例": [
    {
-    "quote": "To estimate a private company's revenue, collect several independent public signals of its size: headcount from job ads, staff pages and benefit-plan filings, plus licenses, permits, fleet and locations. Multiply headcount by a revenue-per-employee band typical for the industry, check it against a second method such as payroll, and report a range with a confidence level.",
+    "quote": "Worked example: a commercial HVAC company",
     "url": "https://nodior.com/private-company-revenue-estimation",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "Public companies report revenue every quarter. Private companies in the US have no such duty. State annual reports name officers and a registered agent, rarely revenue, and tax filings stay confidential.",
-    "url": "https://nodior.com/private-company-revenue-estimation",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Payroll and benefit-plan filings",
-    "url": "https://nodior.com/private-company-revenue-estimation",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Use at least two sources that don't depend on each other. A benefit-plan filing and a job ad are independent. A staff page and a profile copied from it count once. Decide whether regular subcontractors are in the count.",
-    "url": "https://nodior.com/private-company-revenue-estimation",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Two signals agree, or one strong signal carries the estimate, such as a recent benefit-plan filing.",
-    "url": "https://nodior.com/private-company-revenue-estimation",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "the latest retirement-plan filing reports 52 participants.",
-    "url": "https://nodior.com/private-company-revenue-estimation",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Only 14 people list the company as their employer on a professional network. Taken alone, that points to about $2 million in revenue. The cause is known: field technicians rarely keep such profiles. The benefit-plan filing and the job ads are independent and agree, so the profile count is set aside and the gap is noted next to the estimate.",
-    "url": "https://nodior.com/private-company-revenue-estimation",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "A three-year-old filing or a job ad posted before a branch closed describes a different company.",
-    "url": "https://nodior.com/private-company-revenue-estimation",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Often, yes. Licenses, permits, vehicle registrations and benefit-plan filings exist whether or not a company markets itself. When the record is thin, we mark the estimate low confidence instead of guessing.",
+    "quote": "The example is a commercial HVAC contractor serving two counties in one metro area, with service contracts, repairs and equipment replacement.",
     "url": "https://nodior.com/private-company-revenue-estimation",
     "pass": 3,
     "first_seen": "2026-11-09"
@@ -251,7 +287,12 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/kurihara_y_dyla/n/nad0810728d22",
+    "url": "https://oshima-office.jp/trivia/%E4%BA%BA%E4%BB%B6%E8%B2%BB%E3%81%AE%E6%9C%AC%E8%B3%AA%EF%BC%9A%E3%81%AA%E3%81%9C%E3%80%8C%E5%A3%B2%E4%B8%8A%E3%80%8D%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E3%80%8C%E9%99%90%E7%95%8C%E5%88%A9%E7%9B%8A/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/e_ras_kozai/n/n2133799189af",
     "status": "ok",
     "method": "http"
    },
@@ -261,7 +302,7 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/sota_katagiri/n/nd2dee2be50fc",
+    "url": "https://note.com/shigoto_ai_plus/n/n0eb2961f11c4",
     "status": "ok",
     "method": "http"
    },
@@ -271,32 +312,17 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.works-i.com/works/item/w_129.pdf",
+    "url": "https://www5.cao.go.jp/j-j/wp/wp-je25/pdf/p030002.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://note.com/hearty_vole6365/n/nc6b017a9987b",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://openjicareport.jica.go.jp/pdf/1000043852_02.pdf",
+    "url": "https://assets.kpmg.com/content/dam/kpmgsites/jp/pdf/2019/jp-kpi39.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://gapinc.service-now.com/kb_view.do?sysparm_article=KB0115645",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://www.epi.inc/insights/work/tomakomai/",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.smrj.go.jp/supporter/training/fbrion0000004bro-att/R3fy_shoukibo-gyoumuhikkei.pdf",
+    "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/ja-jp/services/workforce/documents/ey-new-organization-hr-management-2021.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -306,47 +332,47 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.super.or.jp/wp/wp-content/uploads/2024/02/NSAJ-Supermarket-hakusho2024.pdf",
+    "url": "https://www.smrj.go.jp/supporter/training/fbrion0000004bro-att/R3fy_shoukibo-gyoumuhikkei.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://sharedine.me/media/know-how/labor-cost-percentage",
-    "status": "http_503",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/499",
+    "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://biz.moneyforward.com/erp/basic/5446/",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.meti.go.jp/policy/economy/jinteki_shihon/pdf/toprunners.pdf",
+    "url": "https://www.waseda.jp/fcom/soc/assets/uploads/2026/10/Introduction_to_Commerce_all.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://shinjigyou-shinshutsu.smrj.go.jp/faq",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://openjicareport.jica.go.jp/pdf/11681939_09.PDF",
+    "url": "https://www.soumu.go.jp/main_content/000476259.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.gpif.go.jp/operation/keieiiinkai1914.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.scoro.com/blog/revenue-per-employee/",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/312",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://bizminer.com/revenue-per-employee-benchmarks/",
+    "url": "https://www.mlit.go.jp/common/001205703.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.doyukai.or.jp/whitepaper/articles/pdf/no17/130424_06.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.rieti.go.jp/jp/about/Highlight_67/Highlight_67.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://nodior.com/private-company-revenue-estimation",
     "status": "ok",
     "method": "http"
    },
@@ -356,17 +382,22 @@
     "method": "http"
    },
    {
-    "url": "https://kissmetrics.io/glossary/revenue-per-employee",
+    "url": "https://bizminer.com/revenue-per-employee-benchmarks/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.indeed.com/hire/c/info/revenue-per-employee",
+    "url": "https://www.scoro.com/blog/revenue-per-employee/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.sphereinc.com/revenue-per-employee",
+    "url": "https://www.insightful.io/blog/revenue-per-employee",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wallstreetprep.com/knowledge/revenue-per-employee/",
     "status": "ok",
     "method": "http"
    }
@@ -384,24 +415,26 @@
     "https://note.com/tdbcaree/n/n20e5fdd6970d",
     "https://note.com/epolicy_actvst/n/n4fb34ca1fddc",
     "https://note.com/aoyamacpa/n/nd93b47355c1f",
-    "https://note.com/hrm_selevari/n/nefa056a0ceb0"
+    "https://note.com/hrm_selevari/n/nefa056a0ceb0",
+    "https://note.com/miraikyoso/n/n71f274a532d8"
    ],
    "engines": [
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 16
   },
   {
    "query": "非上場の売上を2つの切り口の幅で出す実務（人数×1人あたりと、人件費÷人件費の割合・幅が重ならないときの扱い） note",
    "results": [
-    "https://note.com/kurihara_y_dyla/n/nad0810728d22",
+    "https://oshima-office.jp/trivia/%E4%BA%BA%E4%BB%B6%E8%B2%BB%E3%81%AE%E6%9C%AC%E8%B3%AA%EF%BC%9A%E3%81%AA%E3%81%9C%E3%80%8C%E5%A3%B2%E4%B8%8A%E3%80%8D%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E3%80%8C%E9%99%90%E7%95%8C%E5%88%A9%E7%9B%8A/",
+    "https://note.com/e_ras_kozai/n/n2133799189af",
     "https://biz.moneyforward.com/accounting/basic/14252/",
-    "https://note.com/sota_katagiri/n/nd2dee2be50fc",
+    "https://note.com/shigoto_ai_plus/n/n0eb2961f11c4",
     "https://www.chusho.meti.go.jp/pamflet/hakusyo/2025/PDF/chusho/04Hakusyo_part2_chap2_web.pdf",
-    "https://www.works-i.com/works/item/w_129.pdf",
-    "https://note.com/hearty_vole6365/n/nc6b017a9987b",
-    "https://selection.funaisoken.co.jp/blogs/column/column-1837",
-    "https://www.mhlw.go.jp/content/12200000/001578807.pdf"
+    "https://www5.cao.go.jp/j-j/wp/wp-je25/pdf/p030002.pdf",
+    "https://note.com/insyoku_no2/n/ncd0a03dc1c4b",
+    "https://jicpa.or.jp/specialized_field/publication/files/2-3-57-2a-20160621.pdf"
    ],
    "engines": [
     "yahoo_jp"
@@ -411,15 +444,15 @@
   {
    "query": "非上場の売上を2つの切り口の幅で出す実務（人数×1人あたりと、人件費÷人件費の割合・幅が重ならないときの扱い） やり方",
    "results": [
-    "https://openjicareport.jica.go.jp/pdf/1000043852_02.pdf",
-    "https://gapinc.service-now.com/kb_view.do?sysparm_article=KB0115645",
-    "https://www.epi.inc/insights/work/tomakomai/",
-    "https://www.smrj.go.jp/supporter/training/fbrion0000004bro-att/R3fy_shoukibo-gyoumuhikkei.pdf",
-    "https://www.chusho.meti.go.jp/pamflet/hakusyo/2026/PDF/chusho/00Hakusyo_zentai.pdf",
-    "https://www.super.or.jp/wp/wp-content/uploads/2024/02/NSAJ-Supermarket-hakusho2024.pdf",
-    "https://corporate.wowow.co.jp/ir/library/presentations/pdf/2137.pdf",
+    "https://assets.kpmg.com/content/dam/kpmgsites/jp/pdf/2019/jp-kpi39.pdf",
     "https://www.ey.com/content/dam/ey-unified-site/ey-com/ja-jp/services/workforce/documents/ey-new-organization-hr-management-2021.pdf",
-    "https://www.revic.co.jp/pdf/publication/kodokaguide.pdf"
+    "https://www.chusho.meti.go.jp/pamflet/hakusyo/2026/PDF/chusho/00Hakusyo_zentai.pdf",
+    "https://www.smrj.go.jp/supporter/training/fbrion0000004bro-att/R3fy_shoukibo-gyoumuhikkei.pdf",
+    "https://nano.globis.ac.jp/r/digital-glossary/article/499",
+    "https://www.waseda.jp/fcom/soc/assets/uploads/2026/10/Introduction_to_Commerce_all.pdf",
+    "https://www.itoki.jp/company/ir/accounts/anual/assets/pdf/accounts_annual_2025_00.pdf",
+    "https://www.mlit.go.jp/common/001205703.pdf",
+    "https://whitch.jp/media/ai-marketing/"
    ],
    "engines": [
     "yahoo_jp"
@@ -429,32 +462,15 @@
   {
    "query": "非上場の売上を2つの切り口の幅で出す実務（人数×1人あたりと、人件費÷人件費の割合・幅が重ならないときの扱い） 事例",
    "results": [
-    "https://sharedine.me/media/know-how/labor-cost-percentage",
-    "https://biz.moneyforward.com/erp/basic/5446/",
-    "https://www.meti.go.jp/policy/economy/jinteki_shihon/pdf/toprunners.pdf",
-    "https://shinjigyou-shinshutsu.smrj.go.jp/faq",
-    "https://openjicareport.jica.go.jp/pdf/11681939_09.PDF",
-    "https://www.works-i.com/works/item/w_129.pdf",
-    "https://www.gpif.go.jp/operation/keieiiinkai1914.pdf",
-    "https://app.harutaka.jp/interview/questions/258658"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 8
-  },
-  {
-   "query": "private company revenue estimate payroll method revenue per employee range overlap",
-   "results": [
-    "https://www.scoro.com/blog/revenue-per-employee/",
-    "https://bizminer.com/revenue-per-employee-benchmarks/",
-    "https://www.hrbench.com/resource/learn/revenue-per-employee",
-    "https://kissmetrics.io/glossary/revenue-per-employee",
-    "https://www.indeed.com/hire/c/info/revenue-per-employee",
-    "https://www.sphereinc.com/revenue-per-employee",
-    "https://www.youtube.com/watch?v=On5P5-IXwJo",
-    "https://medium.com/@scottsylvanbell/why-revenue-per-employee-is-the-scalability-metric-that-predicts-everything-63d4a8c10b66",
-    "https://www.capterra.com/resources/calculate-revenue-per-employee/"
+    "https://www.chusho.meti.go.jp/pamflet/hakusyo/2026/PDF/chusho/00Hakusyo_zentai.pdf",
+    "https://www.ey.com/content/dam/ey-unified-site/ey-com/ja-jp/services/workforce/documents/ey-new-organization-hr-management-2021.pdf",
+    "https://assets.kpmg.com/content/dam/kpmgsites/jp/pdf/2019/jp-kpi39.pdf",
+    "https://www.smrj.go.jp/supporter/training/fbrion0000004bro-att/R3fy_shoukibo-gyoumuhikkei.pdf",
+    "https://www.soumu.go.jp/main_content/000476259.pdf",
+    "https://nano.globis.ac.jp/r/digital-glossary/article/312",
+    "https://www.mlit.go.jp/common/001205703.pdf",
+    "https://www.doyukai.or.jp/whitepaper/articles/pdf/no17/130424_06.pdf",
+    "https://www.rieti.go.jp/jp/about/Highlight_67/Highlight_67.pdf"
    ],
    "engines": [
     "yahoo_jp"
@@ -462,100 +478,199 @@
    "n_hits": 9
   },
   {
-   "query": "site:note.com 非上場の売上を2つの切り口の幅で出す実務（人数×1人あたりと、人件費÷人件費の割合・幅が重ならないときの扱い）",
+   "query": "private company revenue estimate payroll method revenue per employee range overlap",
    "results": [
-    "https://note.com/shigoto_ai_me/n/n23a186939ce1",
-    "https://note.com/bizgram/n/n5bde4d5402d1",
-    "https://note.com/xoperation/n/n93109494872d",
-    "https://note.com/610_mto/n/n5fe57e207f7b",
-    "https://note.com/rtrtrtrt/n/nf07c4b5d8ef9",
-    "https://note.com/picasso_armor/n/n43d92f28bdd3?magazine_key=m110368b89ec8",
-    "https://note.com/zum_ism/n/n95a214855ce7",
-    "https://note.com/loyal_ivy9071/n/nf5e9824eb19a",
-    "https://note.com/loyal_ivy9071/n/n0a90841cffa5",
-    "https://note.com/itoisake/n/n8c96576751e9"
+    "https://nodior.com/private-company-revenue-estimation",
+    "https://www.hrbench.com/resource/learn/revenue-per-employee",
+    "https://bizminer.com/revenue-per-employee-benchmarks/",
+    "https://www.scoro.com/blog/revenue-per-employee/",
+    "https://www.insightful.io/blog/revenue-per-employee",
+    "https://www.wallstreetprep.com/knowledge/revenue-per-employee/",
+    "https://kissmetrics.io/glossary/revenue-per-employee",
+    "https://www.greatplacetowork.com/resources/blog/understanding-revenue-per-employee-what-is-a-good-revenue-per-employee-ratio-how-to-calculate-it",
+    "https://www.sphereinc.com/revenue-per-employee",
+    "https://grata.com/resources/how-to-accurately-estimate-private-company-revenue"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 非上場の売上を2つの切り口の幅で出す実務（人数×1人あたりと、人件費÷人件費の割合・幅が重ならないときの扱い）",
+   "results": [
+    "https://note.com/bizgram/n/n5bde4d5402d1",
+    "https://note.com/rtrtrtrt/n/nf07c4b5d8ef9",
+    "https://note.com/zum_ism/n/n95a214855ce7",
+    "https://note.com/xeraiye/n/nc22d91840c44",
+    "https://note.com/610_mto/n/n5fe57e207f7b",
+    "https://note.com/xoperation/n/n93109494872d",
+    "https://note.com/ocaml/n/n2c027478b941",
+    "https://note.com/ocaml/n/n8f68d0fce028",
+    "https://note.com/ocaml/n/n4d424f50147b",
+    "https://note.com/dakudhigura/n/n55af22458dd3"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
   },
   {
    "query": "site:x.com 非上場の売上を2つの切り口の幅で出す実務（人数×1人あたりと、人件費÷人件費の割合・幅が重ならないときの扱い）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://x.com/kazumono_com/status/2105595576888991769",
+    "https://x.com/fpfinance12/status/2059652560215302474",
+    "https://x.com/PwC_Japan/status/2115949357208138036",
+    "https://x.com/nikkei/status/2090171118812340632",
+    "https://x.com/aidatapartner/status/2090259671466607101",
+    "https://x.com/cpa_core_career/status/2109510624879235299",
+    "https://x.com/chester_PR_info/status/2100094404765814997"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "site:linkedin.com 非上場の売上を2つの切り口の幅で出す実務（人数×1人あたりと、人件費÷人件費の割合・幅が重ならないときの扱い）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://es.linkedin.com/in/jaime-santo-domingo-mayoral-01a73a2a",
+    "https://jp.linkedin.com/in/瞬-髙倉-b4b28141a",
+    "https://www.linkedin.com/pulse/日本のバイオベンチャーの企業価値評価ー評価手法と主要概念ー-takuya-kano-e7dnc",
+    "https://jp.linkedin.com/posts/hidetoshitakano_ノースサンドのipoやばすぎて笑った-ベイカレント出身の前田さんが創業したit-activity-7386585267752787968-5oHh",
+    "https://www.linkedin.com/posts/徹-高島-09388247_タイムマネジメント-売上最大化-activity-7078943552029822976-UYuy",
+    "https://jp.linkedin.com/posts/kotarofuruno_卸商社6社の粗利率低い社と高い社で4倍-上場している卸商社6社の決算資料-activity-7517634883779899392-HUzF",
+    "https://jp.linkedin.com/posts/yoshihiroenami_配当金を出すときに忘れがちな注意点３選-非上場会社で社長兼株主だと自由に配当を-activity-7378367978544951296-VT1m"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "site:facebook.com 非上場の売上を2つの切り口の幅で出す実務（人数×1人あたりと、人件費÷人件費の割合・幅が重ならないときの扱い）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.facebook.com/NewsPicksStudios/videos/見たい数字を経営の意思決定に/4023735337763871/",
+    "https://www.facebook.com/mikagecpa/posts/具体例付消費税課税売上割合の計算方法-輸出売上非課税売上の内容は値引返品貸倒等の取扱い消費税納税額の計算にあたり課税売上割合という概念が関係します聞いたことある/2361347840666217/",
+    "https://www.facebook.com/higinbk.co.jp/posts/1127941051007001/",
+    "https://www.facebook.com/MarketingShower/posts/ミクロ売上分析microsales-analysis売上を製品や地域などの切り口で分解してそれぞれでの目標達成状況で評価して売上に関する問題がどこにあるかを特定/2518272111582398/",
+    "https://www.facebook.com/tb.net.jp/photos/5分でわかる売上アップのデータ分析シリーズの新たな記事既存顧客層を把握し優良顧客の増加を目指すを公開しました-いよいよシリーズの最終回6回目となる今回は売上アッ/1122344306587682/",
+    "https://www.facebook.com/NewsPicksStudios/videos/見たい数字を経営の意思決定に/1132783659719527/",
+    "https://www.facebook.com/asadakaikei.co.jp/photos/非上場株式評価の改正-非上場の株式は一般に売れないにも関わらず評価が高くなってしまうのが相続や贈与での悩みどころです評価が高くなるのは会社を支配できるというプレ/1743207092363119/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "非上場の売上を2つの切り口の幅で出す実務（人数×1人あたりと、人件費÷人件費の割合・幅が重ならないときの扱い） note 社長",
    "results": [
-    "https://oshima-office.jp/trivia/%E4%BA%BA%E4%BB%B6%E8%B2%BB%E3%81%AE%E6%9C%AC%E8%B3%AA%EF%BC%9A%E3%81%AA%E3%81%9C%E3%80%8C%E5%A3%B2%E4%B8%8A%E3%80%8D%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E3%80%8C%E9%99%90%E7%95%8C%E5%88%A9%E7%9B%8A/",
-    "https://note.com/e_ras_kozai/n/n2133799189af",
-    "https://biz.moneyforward.com/accounting/basic/14252/",
-    "https://note.com/insyoku_no2/n/ncd0a03dc1c4b",
-    "https://www.meti.go.jp/report/tsuhaku2017/2017honbun/i2310000.html",
-    "https://note.com/kazukisekine/n/n22a4ca38dbfd",
-    "https://tenpo-syukyaku.com/2020/08/15/%E5%83%8D%E3%81%8D%E6%96%B9%E6%94%B9%E9%9D%A9%E3%81%A7%E4%B8%8A%E6%98%87%E3%81%97%E3%81%9F%E4%BA%BA%E4%BB%B6%E8%B2%BB%E3%81%AF%E3%81%84%E3%81%8F%E3%82%89%E3%81%AE%E5%A3%B2%E4%B8%8A%E3%81%A7%E3%82%AB/",
-    "https://selection.funaisoken.co.jp/blogs/column/column-1837"
+    "https://note.com/consulting_lab15/n/n6786a17f7eb2",
+    "https://nano.globis.ac.jp/r/digital-glossary/article/312",
+    "https://note.com/bizgram/n/n5bde4d5402d1",
+    "https://note.com/xoperation/n/n93109494872d",
+    "https://ameblo.jp/yuyumi0320/entry-12965009646.html",
+    "https://nano.globis.ac.jp/r/digital-glossary/article/1476",
+    "https://nano.globis.ac.jp/r/digital-glossary/article/277",
+    "https://www.issoh.co.jp/column/details/19960/",
+    "https://coconala.com/blogs/6364910/834059",
+    "https://note.com/s_toyama/n/ne555ba0831ee"
    ],
    "engines": [
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 8
+   "n_hits": 14
   },
   {
    "query": "非上場の売上を2つの切り口の幅で出す実務（人数×1人あたりと、人件費÷人件費の割合・幅が重ならないときの扱い） X 投稿",
    "results": [
-    "https://openjicareport.jica.go.jp/pdf/1000043852_02.pdf",
-    "https://www.works-i.com/works/item/w_129.pdf",
-    "https://app.harutaka.jp/interview/questions/258658",
-    "https://nan.ac/solutions/23743",
-    "https://www.super.or.jp/wp/wp-content/uploads/2024/02/NSAJ-Supermarket-hakusho2024.pdf",
-    "https://www.fsa.go.jp/news/r7/hoken/20250828/01.pdf",
     "https://www.ey.com/content/dam/ey-unified-site/ey-com/ja-jp/services/workforce/documents/ey-new-organization-hr-management-2021.pdf",
-    "https://juas.or.jp/cms/media/2025/04/JUAS_IT2025.pdf"
+    "https://www.jfc.go.jp/n/findings/pdf/tyousa_gttupou_1609.pdf",
+    "https://www.itoki.jp/company/ir/accounts/anual/assets/pdf/accounts_annual_2025_00.pdf",
+    "https://note.com/crisp_shrew1305/n/n71dc2c5c8035",
+    "https://www.kansa.or.jp/wp-content/uploads/support/el001_191126_4.pdf",
+    "https://www.toyota-tsusho.com/ir/library/integrated-report/pdf/ar2024_all_a4.pdf",
+    "https://www.fsa.go.jp/news/r7/hoken/20250828/01.pdf",
+    "https://www.mext.go.jp/content/260918_mxt_kiban01-100000129_02.pdf",
+    "https://www.jil.go.jp/institute/reports/2015/documents/0171_06.pdf"
    ],
    "engines": [
     "yahoo_jp"
    ],
-   "n_hits": 8
+   "n_hits": 9
   },
   {
    "query": "private company revenue estimate payroll method revenue per employee range overlap site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/company/irs",
-    "https://www.linkedin.com/company/adp",
-    "https://www.linkedin.com/company/paychex",
-    "https://www.linkedin.com/in/stustory",
     "https://www.linkedin.com/top-content/recruitment-hr/compensation-and-benefits-planning/",
-    "https://www.linkedin.com/company/system-six",
+    "https://www.linkedin.com/in/jerry-lovatt",
+    "https://www.linkedin.com/posts/soham-bhilare-0bb407115_bau-workday-sap-activity-7507341485160247296-dFdL",
     "https://www.linkedin.com/posts/soham-bhilare-0bb407115_bau-workday-sap-activity-7507669374216945664-8GLg",
-    "https://www.linkedin.com/company/workday",
-    "https://www.linkedin.com/in/thomaswmalloy",
-    "https://www.linkedin.com/company/safeguard-globl"
+    "https://uk.linkedin.com/in/scott-bordoni",
+    "https://uk.linkedin.com/in/paulcampbell-fca",
+    "https://www.linkedin.com/pulse/revenue-per-employee-lets-talk-numbers-strategy-bobby-kimani-wpnuf",
+    "https://www.linkedin.com/pulse/revenue-per-employee-number-explains-why-hiring-isnt-raising-bennett-lf6nc",
+    "https://pe.linkedin.com/pulse/comprehensive-guide-establishing-payroll-small-businesses-united-1q3xc",
+    "https://www.linkedin.com/pulse/revenue-per-employee-most-overlooked-metric-scaling-gary-macdermid-ru9ac/"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 13
   }
  ],
  "missing": {
-  "失敗・落とし穴": "記載なし（読んだ30頁・検索12回）"
+  "失敗・落とし穴": "記載なし（読んだ29頁・検索12回）"
  },
- "new_this_run": {},
- "runs": 20,
+ "new_this_run": {
+  "突き合わせ・推定": [
+   {
+    "quote": "How to check a revenue estimate from a data provider",
+    "url": "https://nodior.com/private-company-revenue-estimation",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "Most revenue figures for private companies come from a database or a research vendor, and you have no filing to compare them with. You can still test them. Ask the provider these questions before you rank targets on its numbers.",
+    "url": "https://nodior.com/private-company-revenue-estimation",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "For field-heavy trades, a count taken from professional profiles runs low. Ask whether the provider checks it against a filing or a job ad.",
+    "url": "https://nodior.com/private-company-revenue-estimation",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Start with the latest benefit-plan filing, which reports how many people are in the plan. Add team-size claims from job ads and the staff page on the company's site. Use at least two sources that don't copy each other, and check their dates. Licenses, permits and listed branch addresses show where the company operates.",
+    "url": "https://nodior.com/private-company-revenue-estimation",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "How to check a revenue estimate from a data provider",
+    "url": "https://nodior.com/private-company-revenue-estimation",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Ask for the sources company by company, with links and dates. A method page that describes the whole database doesn't explain why one contractor shows $8 million.",
+    "url": "https://nodior.com/private-company-revenue-estimation",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ]
+ },
+ "runs": 21,
  "first_researched_at": "2026-11-05T16:50:39.740528+00:00"
 }

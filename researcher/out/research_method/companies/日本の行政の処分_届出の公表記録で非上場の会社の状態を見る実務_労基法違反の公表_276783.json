@@ -10,38 +10,124 @@
  ],
  "context": "探し先",
  "kind": "market",
- "researched_at": "2026-12-01T20:30:54.869579+00:00",
+ "researched_at": "2026-12-03T16:04:43.563505+00:00",
  "evidence": {
-  "失敗・落とし穴": [
+  "突き合わせ・推定": [
    {
-    "quote": "宅地建物取引業者のページでは、都道府県知事の処分も対象としつつ、このサイトで情報を公開していない自治体もあり、多くの府県は自前のサイトで公開していると注意書きがあります",
+    "quote": "公開情報を突き合わせて、ネット上の情報を確かめる方法を発信しています",
     "url": "https://note.com/joshima_s/n/nfbbe7faf72a4",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "ただし同じページで、警告書を出した時点の状況であって現在の状況を示すものではないこと、名称や所在地が現在のものとは限らないことが注意書きされています",
-    "url": "https://note.com/joshima_s/n/nfbbe7faf72a4",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "国土交通省の自動車運送事業者のページや、金融庁の無登録業者のページにも注意書きがあるとおり、公表されている情報は処分や警告をした時点のものです",
-    "url": "https://note.com/joshima_s/n/nfbbe7faf72a4",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "消費者庁の執行状況のページでも、似た名前の別会社と間違えないよう、所在地なども確かめるよう注意書きがあります",
-    "url": "https://note.com/joshima_s/n/nfbbe7faf72a4",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "注意点が2つあります",
+    "quote": "商号変更した会社は旧社名で引く必要があり、金融庁の事例集のように法人番号が併記されていれば番号で照合できます",
     "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
     "pass": 3,
     "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "自社データベース（金融庁「行政処分事例集」令和8年6月30日時点の2,816行を集計し、併記された法人番号711件を、国税庁法人番号公表サイトの全件データを取り込んだ5,791,529件に対して2026年9月12日に照合",
+    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "会社の行政処分を調べる方法 — 公表先は業種ごとにバラバラで、登記簿にも法人番号にも一切載りません｜しょくばログ",
+    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "会社の行政処分を調べる方法 — 公表先は業種ごとにバラバラで、登記簿にも法人番号にも一切載りません",
+    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "会社の行政処分を全業種まとめて検索できる公的な窓口はありません",
+    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "行政処分の有無は、登記簿にも、国税庁の法人番号公表サイトにも、一切載りません",
+    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "営業停止を命じられても、許可を取り消されても、会社の登記は何も変わらないからです",
+    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "業務廃止を命じられた491社のうち、登記が閉鎖されているのは21社だけ",
+    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "求人票や会社概要の「業界No.1」「実績◯万件」といった表記が本当かを確かめる文脈では、",
+    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "登記記録が閉鎖済みは44社（6.2%）",
+    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "、内訳は清算の結了等30社・合併による解散等10社・登記官による閉鎖4社",
+    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "残り666社（93.8%）は登記が生きています",
+    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "：株式会社491社・合同会社176社・有限会社22社・その他の設立登記法人17社・外国会社等4社",
+    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "業務廃止命令を受けた会社で法人番号が分かる491社をうちのデータベースに当てると、490社がヒットし、登記記録が閉鎖されているのは21社（4.3%）だけ",
+    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "金融庁から「業務をやめなさい」「登録を取り消す」と言われた会社の9割以上が、登記の上では今も普通に存在しています",
+    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "これが「行政処分は登記簿にも法人番号にも載らない」の実態です",
+    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "登記簿は会社の骨格（商号・本店・目的・資本金・役員）を公示する書類で、",
+    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "There is no avenue for this, other than the filing of a motion to dismiss a warrant authorising search and seizure, arrest or detention. Because of the secrecy of investigations, it is difficult to file a motion to challenge ongoing investigations before the courts.",
+    "url": "https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/japan-challenges-and-solutions-cross-border-investigations",
+    "pass": 3,
+    "first_seen": "2026-11-08"
    }
   ],
   "手順・やり方": [
@@ -182,124 +268,6 @@
     "url": "https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/japan-challenges-and-solutions-cross-border-investigations",
     "pass": 3,
     "first_seen": "2026-11-08"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "会社の行政処分を調べる方法 — 公表先は業種ごとにバラバラで、登記簿にも法人番号にも一切載りません｜しょくばログ",
-    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "会社の行政処分を調べる方法 — 公表先は業種ごとにバラバラで、登記簿にも法人番号にも一切載りません",
-    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "会社の行政処分を全業種まとめて検索できる公的な窓口はありません",
-    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "行政処分の有無は、登記簿にも、国税庁の法人番号公表サイトにも、一切載りません",
-    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "営業停止を命じられても、許可を取り消されても、会社の登記は何も変わらないからです",
-    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "業務廃止を命じられた491社のうち、登記が閉鎖されているのは21社だけ",
-    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "求人票や会社概要の「業界No.1」「実績◯万件」といった表記が本当かを確かめる文脈では、",
-    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "登記記録が閉鎖済みは44社（6.2%）",
-    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "、内訳は清算の結了等30社・合併による解散等10社・登記官による閉鎖4社",
-    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "残り666社（93.8%）は登記が生きています",
-    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "：株式会社491社・合同会社176社・有限会社22社・その他の設立登記法人17社・外国会社等4社",
-    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "業務廃止命令を受けた会社で法人番号が分かる491社をうちのデータベースに当てると、490社がヒットし、登記記録が閉鎖されているのは21社（4.3%）だけ",
-    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "金融庁から「業務をやめなさい」「登録を取り消す」と言われた会社の9割以上が、登記の上では今も普通に存在しています",
-    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "これが「行政処分は登記簿にも法人番号にも載らない」の実態です",
-    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "登記簿は会社の骨格（商号・本店・目的・資本金・役員）を公示する書類で、",
-    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "There is no avenue for this, other than the filing of a motion to dismiss a warrant authorising search and seizure, arrest or detention. Because of the secrecy of investigations, it is difficult to file a motion to challenge ongoing investigations before the courts.",
-    "url": "https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/japan-challenges-and-solutions-cross-border-investigations",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "公開情報を突き合わせて、ネット上の情報を確かめる方法を発信しています",
-    "url": "https://note.com/joshima_s/n/nfbbe7faf72a4",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "商号変更した会社は旧社名で引く必要があり、金融庁の事例集のように法人番号が併記されていれば番号で照合できます",
-    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "自社データベース（金融庁「行政処分事例集」令和8年6月30日時点の2,816行を集計し、併記された法人番号711件を、国税庁法人番号公表サイトの全件データを取り込んだ5,791,529件に対して2026年9月12日に照合",
-    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
-    "pass": 3,
-    "first_seen": "2026-11-09"
    }
   ],
   "実例": [
@@ -495,354 +463,7 @@
     "pass": 3,
     "first_seen": "2026-11-08"
    }
-  ]
- },
- "figures": {},
- "checked": {
-  "pass3": [
-   {
-    "url": "https://note.com/nh1981/n/nc05c6b69749f",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/itlawyer/n/n742c93e8e97e",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/nippon_ishin/n/n59bd66b30ef0",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/gram14/n/nae94b70fb6a8",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/hourei_ch/n/n6f29d393d519",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tag/%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/zaimani_com/n/n55c23417fd36",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://media.denshi-kessan-koukoku.com/columns/hijojo-kigyou-kaishaho-kessan-koukoku/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/fdi/260916_koukaiyou_publiccomment.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://note.com/joshima_s/n/nfbbe7faf72a4",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.fsa.go.jp/common/law/guide/kinyushohin/index.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.jpx.co.jp/listing/stocks/new/co3pgt0000001sxv-att/12note-1s.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://dprofessions.co.jp/%E4%BC%81%E6%A5%AD%E6%B3%95%E5%8B%99/IPO%E4%B8%8A%E5%A0%B4%E6%BA%96%E5%82%99/%E4%B8%8A%E5%A0%B4%E5%AF%A9%E6%9F%BB%E3%81%AE%E6%B3%95%E5%8B%99%E8%AB%96%E7%82%B9/%E9%81%8E%E5%8E%BB%E3%81%AE%E6%B3%95%E4%BB%A4%E9%81%95%E5%8F%8D%E8%A1%8C%E6%94%BF%E5%87%A6%E5%88%86%E3%81%AE%E9%96%8B%E7%A4%BA%E5%AF%BE%E5%BF%9C/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/isa99999/n/n7aadf977f2e7",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://laws.e-gov.go.jp/law/348M50000040005/",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.kansa.or.jp/wp-content/uploads/support/el009_091002b.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-tanshin-kessan-koukoku-chigai/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://corporate-a-lawoffice.com/crsm-accounting-fraud-response/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.jpx.co.jp/regulation/preventing/insider/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.jftc.go.jp/houdou/panfu_files/katsudou.pdf",
-    "status": "http_403",
-    "method": "pdf"
-   },
-   {
-    "url": "https://jicpa.or.jp/specialized_field/publication/files/2-3-40-2-20110107.pdf",
-    "status": "http_403",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.kansa.or.jp/wp-content/uploads/support/el_staff111127-6.doc",
-    "status": "ok",
-    "method": "table"
-   },
-   {
-    "url": "https://www.meti.go.jp/shingikai/economy/corporate_information/pdf/001_a_04_00.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.sp-network.co.jp/column-report/column/scandal/no004.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/japan-challenges-and-solutions-cross-border-investigations",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://signon.thomsonreuters.com?productid=PLCUK&viewproductid=UKPL&lr=0&culture=en-GB&returnto=https%3a%2f%2fuk.practicallaw.thomsonreuters.com%2fCosi%2fSignOn%3fredirectTo%3d%252f1-519-3917%253ftransitionType%253dDefault%2526contextData%253d(sc.Default)%2526firstPage%253dtrue&tracetoken=1201261433120ofUspYD6U4T4deRRqINTjbepUBuAMLhKlPGQeLTo5q6T89f4ngyUCZg4ORN_qqtZ2EdHdsgY36rMI_ykil7UJ9l34me4vs_fqxVt65foOw3mbksRR8TWL2z77r5WUg1kUCEpzIaWgj4SaRU76pmg-5giH6cT1vV1cRYh80ZFpnfs0Qw_YODK3K7LHiV4Zv4Pe6qgWVvnU7R0i-Due-Ln1DV1nlE0ZCDgQIrqUMl0L23wTPE6s1uXLxWF8tW0i7uQbOGh2YjJVprFeOT8Rn2u8lDKfbZH86SHjmnHr4RduU5uF8znfZXsmKkjaWU2xE7i5praFtuiTPqietkvpV5WYfWfUBsSiiUOqz4uDz2PED5GcDLT_JnL7DoSvYGEEjV7",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/3902/en",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.nagashima.com/eng/lp/overseas_regulatory_scrutiny/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://digitalcommons.law.uw.edu/wilj/vol33/iss1/3/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://lrn.com/blog/japans-compliance-reckoning-what-the-data-says-and-what-compliance-officers-need-to-do-about-it",
-    "status": "ok",
-    "method": "http"
-   }
-  ]
- },
- "search_log": [
-  {
-   "query": "日本の行政の処分・届出の公表記録で非上場の会社の状態を見る実務（労基法違反の公表事案・下請法の勧告・国交省ネガティブ情報・PRTR・動産譲渡登記・届出の不在を証明にしない・4-115） site:note.com",
-   "results": [
-    "https://note.com/nh1981/n/nc05c6b69749f",
-    "https://note.com/itlawyer/n/n742c93e8e97e",
-    "https://note.com/nippon_ishin/n/n59bd66b30ef0",
-    "https://note.com/gram14/n/nae94b70fb6a8",
-    "https://note.com/hourei_ch/n/n6f29d393d519",
-    "https://note.com/tag/%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A",
-    "https://note.com/kagawatomo/n/n0881a758d4a5",
-    "https://note.com/paguinu/n/n65c08390a266",
-    "https://note.com/fintertech/n/nd2000306c202",
-    "https://note.com/kswg_134/n/nec134dee6aa2"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 10
-  },
-  {
-   "query": "日本の行政の処分・届出の公表記録で非上場の会社の状態を見る実務（労基法違反の公表事案・下請法の勧告・国交省ネガティブ情報・PRTR・動産譲渡登記・届出の不在を証明にしない・4-115） note",
-   "results": [
-    "https://note.com/zaimani_com/n/n55c23417fd36",
-    "https://media.denshi-kessan-koukoku.com/columns/hijojo-kigyou-kaishaho-kessan-koukoku/",
-    "https://note.com/tag/%E6%B1%BA%E7%AE%97%E5%85%AC%E5%91%8A",
-    "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/fdi/260916_koukaiyou_publiccomment.pdf",
-    "https://note.com/joshima_s/n/nfbbe7faf72a4",
-    "https://www.fsa.go.jp/common/law/guide/kinyushohin/index.html",
-    "https://www.jpx.co.jp/listing/stocks/new/co3pgt0000001sxv-att/12note-1s.pdf",
-    "https://note.com/pure_accountant/n/n8ea3a6f37262",
-    "https://jicpa.or.jp/about/activity/report/pdf/j-43jigyouhoukoku.pdf"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "日本の行政の処分・届出の公表記録で非上場の会社の状態を見る実務（労基法違反の公表事案・下請法の勧告・国交省ネガティブ情報・PRTR・動産譲渡登記・届出の不在を証明にしない・4-115） やり方",
-   "results": [
-    "https://dprofessions.co.jp/%E4%BC%81%E6%A5%AD%E6%B3%95%E5%8B%99/IPO%E4%B8%8A%E5%A0%B4%E6%BA%96%E5%82%99/%E4%B8%8A%E5%A0%B4%E5%AF%A9%E6%9F%BB%E3%81%AE%E6%B3%95%E5%8B%99%E8%AB%96%E7%82%B9/%E9%81%8E%E5%8E%BB%E3%81%AE%E6%B3%95%E4%BB%A4%E9%81%95%E5%8F%8D%E8%A1%8C%E6%94%BF%E5%87%A6%E5%88%86%E3%81%AE%E9%96%8B%E7%A4%BA%E5%AF%BE%E5%BF%9C/",
-    "https://note.com/isa99999/n/n7aadf977f2e7",
-    "https://laws.e-gov.go.jp/law/348M50000040005/",
-    "https://www.kansa.or.jp/wp-content/uploads/support/el009_091002b.pdf",
-    "https://media.denshi-kessan-koukoku.com/columns/kessan-tanshin-kessan-koukoku-chigai/",
-    "https://corporate-a-lawoffice.com/crsm-accounting-fraud-response/",
-    "https://www.morihamada.com/ja/people/masayuki-ishibashi",
-    "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/fdi/260916_koukaiyou_publiccomment.pdf",
-    "https://www.jsri.or.jp/publish/record/pdf/044.pdf"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "日本の行政の処分・届出の公表記録で非上場の会社の状態を見る実務（労基法違反の公表事案・下請法の勧告・国交省ネガティブ情報・PRTR・動産譲渡登記・届出の不在を証明にしない・4-115） 事例",
-   "results": [
-    "https://dprofessions.co.jp/%E4%BC%81%E6%A5%AD%E6%B3%95%E5%8B%99/IPO%E4%B8%8A%E5%A0%B4%E6%BA%96%E5%82%99/%E4%B8%8A%E5%A0%B4%E5%AF%A9%E6%9F%BB%E3%81%AE%E6%B3%95%E5%8B%99%E8%AB%96%E7%82%B9/%E9%81%8E%E5%8E%BB%E3%81%AE%E6%B3%95%E4%BB%A4%E9%81%95%E5%8F%8D%E8%A1%8C%E6%94%BF%E5%87%A6%E5%88%86%E3%81%AE%E9%96%8B%E7%A4%BA%E5%AF%BE%E5%BF%9C/",
-    "https://www.jpx.co.jp/regulation/preventing/insider/",
-    "https://www.jftc.go.jp/houdou/panfu_files/katsudou.pdf",
-    "https://www.fsa.go.jp/common/law/guide/kinyushohin/index.html",
-    "https://jicpa.or.jp/specialized_field/publication/files/2-3-40-2-20110107.pdf",
-    "https://www.kansa.or.jp/wp-content/uploads/support/el_staff111127-6.doc",
-    "https://www.meti.go.jp/shingikai/economy/corporate_information/pdf/001_a_04_00.pdf",
-    "https://www.sp-network.co.jp/column-report/column/scandal/no004.html",
-    "https://regbase.jp/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "using regulatory enforcement and filing records to investigate private companies Japan",
-   "results": [
-    "https://globalinvestigationsreview.com/guide/the-practitioners-guide-global-investigations/2027/article/japan-challenges-and-solutions-cross-border-investigations",
-    "https://uk.practicallaw.thomsonreuters.com/1-519-3917?transitionType=Default&contextData=(sc.Default)",
-    "https://www.japaneselawtranslation.go.jp/en/laws/view/3902/en",
-    "https://www.nagashima.com/eng/lp/overseas_regulatory_scrutiny/",
-    "https://digitalcommons.law.uw.edu/wilj/vol33/iss1/3/",
-    "https://lrn.com/blog/japans-compliance-reckoning-what-the-data-says-and-what-compliance-officers-need-to-do-about-it",
-    "https://regbase.jp/en/guides/japan-private-company-due-diligence",
-    "https://www.amt-law.com/en/practices/government-investigation-crisis-management/global-compliance/",
-    "https://www.jdsupra.com/legalnews/japan-tightens-data-privacy-rules-and-3191543/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "site:note.com 日本の行政の処分・届出の公表記録で非上場の会社の状態を見る実務（労基法違反の公表事案・下請法の勧告・国交省ネガティブ情報・PRTR・動産譲渡登記・届出の不在を証明にしない・4-115）",
-   "results": [
-    "https://note.com/itlawyer/n/n742c93e8e97e",
-    "https://note.com/nh1981/n/nc05c6b69749f",
-    "https://note.com/tatsuya_sabato/n/n006aab959804",
-    "https://note.com/kagawatomo/n/n0881a758d4a5",
-    "https://note.com/kswg_134/n/nec134dee6aa2",
-    "https://note.com/itlawyer/n/nd8807eca364f",
-    "https://note.com/paguinu/n/n65c08390a266",
-    "https://note.com/epolicy_actvst/n/ne05dfb49e04e",
-    "https://note.com/hirotsuchida/n/n6a516627a238",
-    "https://note.com/humble_crane7701/n/n0570c7856767"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 10
-  },
-  {
-   "query": "site:x.com 日本の行政の処分・届出の公表記録で非上場の会社の状態を見る実務（労基法違反の公表事案・下請法の勧告・国交省ネガティブ情報・PRTR・動産譲渡登記・届出の不在を証明にしない・4-115）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
-   "query": "site:linkedin.com 日本の行政の処分・届出の公表記録で非上場の会社の状態を見る実務（労基法違反の公表事案・下請法の勧告・国交省ネガティブ情報・PRTR・動産譲渡登記・届出の不在を証明にしない・4-115）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
-   "query": "site:facebook.com 日本の行政の処分・届出の公表記録で非上場の会社の状態を見る実務（労基法違反の公表事案・下請法の勧告・国交省ネガティブ情報・PRTR・動産譲渡登記・届出の不在を証明にしない・4-115）",
-   "results": [
-    "https://www.facebook.com/kkpartners/",
-    "https://www.facebook.com/groups/325141627499796/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 2
-  },
-  {
-   "query": "日本の行政の処分・届出の公表記録で非上場の会社の状態を見る実務（労基法違反の公表事案・下請法の勧告・国交省ネガティブ情報・PRTR・動産譲渡登記・届出の不在を証明にしない・4-115） note 社長",
-   "results": [
-    "https://note.com/zaimani_com/n/n55c23417fd36",
-    "https://note.com/tag/%E9%9D%9E%E4%B8%8A%E5%A0%B4%E4%BC%9A%E7%A4%BE",
-    "https://media.denshi-kessan-koukoku.com/columns/hijojo-kigyou-kaishaho-kessan-koukoku/",
-    "https://note.com/joshima_s/n/nfbbe7faf72a4",
-    "https://www.jpx.co.jp/listing/stocks/new/co3pgt0000001sxv-att/12note-1s.pdf",
-    "https://www.nikkei.com/article/DGXZQOUA100FR0Q6A011C2000000/",
-    "https://www.jkeiei.co.jp/m/",
-    "https://note.com/nh1981/n/nc05c6b69749f",
-    "https://jicpa.or.jp/about/activity/report/pdf/j-43jigyouhoukoku.pdf"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "日本の行政の処分・届出の公表記録で非上場の会社の状態を見る実務（労基法違反の公表事案・下請法の勧告・国交省ネガティブ情報・PRTR・動産譲渡登記・届出の不在を証明にしない・4-115） X 投稿",
-   "results": [
-    "https://note.com/joshima_s/n/nfbbe7faf72a4",
-    "https://x.com/shiki_jp/article/2122634591446220933/media/2122631068063072256",
-    "https://mainichi.jp/articles/20260817/k00/00m/040/128000c",
-    "https://www.sankei.com/article/20260724-O3QTIZGL7VNW3KRCRAWDNKJAY4/",
-    "https://ryukyushimpo.jp/newspaper/entry-5403875.html",
-    "https://www.asahi.com/articles/DA3S16497965.html",
-    "https://legal-gpt.com/sns-misconduct-response/",
-    "https://news.tv-asahi.co.jp/news_politics/articles/000521515.html"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 8
-  },
-  {
-   "query": "using regulatory enforcement and filing records to investigate private companies Japan site:linkedin.com",
-   "results": [
-    "https://www.linkedin.com/in/noah-solowiejczyk-55225b285",
-    "https://www.linkedin.com/posts/nyu-pollack-center-for-law-business_sec-enforcement-public-companies-and-subsidiaries-activity-7526708986490916864-_GRY",
-    "https://www.linkedin.com/in/samantha-grunberg-90445480",
-    "https://www.linkedin.com/in/keithconstance",
-    "https://www.linkedin.com/in/audrey-karman-02186b92",
-    "https://www.linkedin.com/in/angela-papalaskaris-528a0826",
-    "https://www.linkedin.com/in/michaeldaleburns",
-    "https://pk.linkedin.com/in/hammad-javed-7bb9431b",
-    "https://www.linkedin.com/top-content/finance/regulatory-impacts-on-businesses/essential-information-on-cta-compliance-for-businesses/",
-    "https://uk.linkedin.com/in/joe-hewton-6a968240"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 10
-  }
- ],
- "missing": {},
- "new_this_run": {
+  ],
   "失敗・落とし穴": [
    {
     "quote": "宅地建物取引業者のページでは、都道府県知事の処分も対象としつつ、このサイトで情報を公開していない自治体もあり、多くの府県は自前のサイトで公開していると注意書きがあります",
@@ -867,51 +488,316 @@
     "url": "https://note.com/joshima_s/n/nfbbe7faf72a4",
     "pass": 3,
     "first_seen": "2026-12-01"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "事業者名、処分の内容、取引の類型、違反行為、処分をした行政庁、処分日などで絞り込めます",
-    "url": "https://note.com/joshima_s/n/nfbbe7faf72a4",
-    "pass": 3,
-    "first_seen": "2026-12-01"
    },
    {
-    "quote": "業種ごとの許認可と行政処分の確認先を、5つのステップで確かめる手順にまとめた解説です",
-    "url": "https://note.com/joshima_s/n/nfbbe7faf72a4",
+    "quote": "注意点が2つあります",
+    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
     "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "公開情報を突き合わせて、ネット上の情報を確かめる方法を発信しています",
-    "url": "https://note.com/joshima_s/n/nfbbe7faf72a4",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "公開情報を突き合わせて、ネット上の情報を確かめる方法を発信しています",
-    "url": "https://note.com/joshima_s/n/nfbbe7faf72a4",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "消費者庁｜特定商取引法ガイド 執行事例の検索",
-    "url": "https://note.com/joshima_s/n/nfbbe7faf72a4",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "公表先と掲載期間を知っておくと、「検索して出てこなかった」という結果を、正しい重さで受け止められるようになります",
-    "url": "https://note.com/joshima_s/n/nfbbe7faf72a4",
-    "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-09"
    }
   ]
  },
- "runs": 4,
+ "figures": {},
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://note.com/nh1981/n/nc05c6b69749f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/teikoku_number_1/n/nf46c375779ae",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/nekooishii/n/nfb59c7f8512f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/aerotanz/n/n3c61a47e1efb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/alarmbox/n/n9acdea7eb131",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/irshukatsu/n/n9fd752118742",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://regbase.jp/enforcement",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://regbase.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://shiraberu-note.com/administrative-disposition-search/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blog.roborobo.co.jp/compliance/search-administrative-action-history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanpou.ai/guide",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.data-max.co.jp/article/81831",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fsa.go.jp/status/s_jirei/kouhyou.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fsa.go.jp/status/s_jirei/use00.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fudosan-arukikata.com/shobun-search/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://regbase.jp/en/enforcement",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://regbase.jp/en/japanese-regulatory-enforcement",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.lexology.com/library/detail.aspx?g=bae7c8be-7c8a-44ae-8e1a-5eca2d1eef28",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lexology.com/library/detail.aspx?g=6b371b69-9894-4235-8a00-eb221fcd47f8",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ohebashi.com/en/practice/b5-1.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://regactions.com/blog/sesc-fines-enforcement-guide",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "日本の行政の処分・届出の公表記録で非上場の会社の状態を見る実務（労基法違反の公表事案・下請法の勧告・国交省ネガティブ情報・PRTR・動産譲渡登記・届出の不在を証明にしない・4-115） site:note.com",
+   "results": [
+    "https://note.com/nh1981/n/nc05c6b69749f",
+    "https://note.com/teikoku_number_1/n/nf46c375779ae",
+    "https://note.com/nekooishii/n/nfb59c7f8512f",
+    "https://note.com/aerotanz/n/n3c61a47e1efb",
+    "https://note.com/alarmbox/n/n9acdea7eb131",
+    "https://note.com/irshukatsu/n/n9fd752118742",
+    "https://note.com/joshima_s/n/nf7b375482338"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日本の行政の処分・届出の公表記録で非上場の会社の状態を見る実務（労基法違反の公表事案・下請法の勧告・国交省ネガティブ情報・PRTR・動産譲渡登記・届出の不在を証明にしない・4-115） note",
+   "results": [
+    "https://regbase.jp/enforcement",
+    "https://regbase.jp/",
+    "https://note.com/nh1981/n/nc05c6b69749f",
+    "https://shiraberu-note.com/administrative-disposition-search/",
+    "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
+    "https://note.com/teikoku_number_1/n/nf46c375779ae",
+    "https://blog.roborobo.co.jp/compliance/search-administrative-action-history/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日本の行政の処分・届出の公表記録で非上場の会社の状態を見る実務（労基法違反の公表事案・下請法の勧告・国交省ネガティブ情報・PRTR・動産譲渡登記・届出の不在を証明にしない・4-115） やり方",
+   "results": [
+    "https://regbase.jp/enforcement",
+    "https://regbase.jp/",
+    "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
+    "https://blog.roborobo.co.jp/compliance/search-administrative-action-history/",
+    "https://shiraberu-note.com/administrative-disposition-search/",
+    "https://kanpou.ai/guide",
+    "https://www.data-max.co.jp/article/81831"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日本の行政の処分・届出の公表記録で非上場の会社の状態を見る実務（労基法違反の公表事案・下請法の勧告・国交省ネガティブ情報・PRTR・動産譲渡登記・届出の不在を証明にしない・4-115） 事例",
+   "results": [
+    "https://regbase.jp/enforcement",
+    "https://regbase.jp/",
+    "https://www.fsa.go.jp/status/s_jirei/kouhyou.html",
+    "https://www.fsa.go.jp/status/s_jirei/use00.html",
+    "https://www.data-max.co.jp/article/81831",
+    "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
+    "https://fudosan-arukikata.com/shobun-search/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "using regulatory enforcement and filing records to investigate private companies Japan",
+   "results": [
+    "https://regbase.jp/en/enforcement",
+    "https://regbase.jp/en/japanese-regulatory-enforcement",
+    "https://www.lexology.com/library/detail.aspx?g=bae7c8be-7c8a-44ae-8e1a-5eca2d1eef28",
+    "https://www.lexology.com/library/detail.aspx?g=6b371b69-9894-4235-8a00-eb221fcd47f8",
+    "https://www.ohebashi.com/en/practice/b5-1.php",
+    "https://regactions.com/blog/sesc-fines-enforcement-guide",
+    "https://www.aoshearman.com/en/insights/cross-border-white-collar-crime-and-investigations-review-2026/japan-tightens-data-privacy-rules-and-expands-cross-border-enforcement-raising-compliance-risks"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 日本の行政の処分・届出の公表記録で非上場の会社の状態を見る実務（労基法違反の公表事案・下請法の勧告・国交省ネガティブ情報・PRTR・動産譲渡登記・届出の不在を証明にしない・4-115）",
+   "results": [
+    "https://note.com/isa99999/n/n7aadf977f2e7",
+    "https://note.com/nh1981/n/nc05c6b69749f",
+    "https://note.com/teikoku_number_1/n/nf46c375779ae",
+    "https://note.com/nekooishii/n/nfb59c7f8512f",
+    "https://note.com/aerotanz/n/n3c61a47e1efb",
+    "https://note.com/irshukatsu/n/n9fd752118742",
+    "https://note.com/alarmbox/n/n9acdea7eb131"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 日本の行政の処分・届出の公表記録で非上場の会社の状態を見る実務（労基法違反の公表事案・下請法の勧告・国交省ネガティブ情報・PRTR・動産譲渡登記・届出の不在を証明にしない・4-115）",
+   "results": [
+    "https://jf.x.com/images/media-preview/2069793997413818429",
+    "https://jf.x.com/images/media-preview/2109388429377335529",
+    "https://x.com/searched_press/article/2111810601504973137",
+    "https://x.com/PwC_Japan/status/2115949357208138036",
+    "https://x.com/i/trending/2100450120487571858",
+    "https://x.com/meti_chusho/status/2100496154853323042",
+    "https://x.com/Chiko_goitsu_/status/2097281531568140770"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 日本の行政の処分・届出の公表記録で非上場の会社の状態を見る実務（労基法違反の公表事案・下請法の勧告・国交省ネガティブ情報・PRTR・動産譲渡登記・届出の不在を証明にしない・4-115）",
+   "results": [
+    "https://jp.linkedin.com/posts/範人-吉田-62612a267_psepsマーク義務違反取り締まり強化へ12月から社名公表開始-中国輸入-activity-7394891643990179840-JIY3",
+    "https://jp.linkedin.com/posts/daiki-iwai-157454a9_客観的証拠の更なる公表と公表内容に関する信頼性の更なる高まり懲戒解雇発令-activity-7419925531632144384-ilpE",
+    "https://jp.linkedin.com/pulse/非上場企業の中期経営計画-100億宣言という制度が思った以上に面白い-貴文-村上-y1szc",
+    "https://jp.linkedin.com/pulse/相次ぐ日本企業の情報漏えい2026年異常事態の実像と委託構造の死角-seekersbase-agqac",
+    "https://jp.linkedin.com/pulse/日本会社法452条剰余金についてのその他の処分の理解メモ書き-liu-yi-kpbxc",
+    "https://jp.linkedin.com/in/nishiokarie",
+    "https://jp.linkedin.com/posts/ari-jp_投資家が評価しているグロース上場企業の取組み事例集の公表について-日本取引所グループ-activity-7410207710396375040-y5ux"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 日本の行政の処分・届出の公表記録で非上場の会社の状態を見る実務（労基法違反の公表事案・下請法の勧告・国交省ネガティブ情報・PRTR・動産譲渡登記・届出の不在を証明にしない・4-115）",
+   "results": [
+    "https://www.facebook.com/100076966636174/posts/️高市早苗総理大臣から日本電気株式会社の会社更生法の申請についての公表①高市早苗総理大臣から日本電気株式会社の会社更生法の申請について公表した②日本電気株式会社/1121911620384382/",
+    "https://www.facebook.com/kanadepartnership/posts/監査法人に対する金融庁の処分が続いています2022年に3法人が処分され2023年12月の太陽有限責任監査法人への処分により2023年も3件となりました-個々の事/376260545160642/",
+    "https://www.facebook.com/Toshiaki.Ishioka/posts/やはり行政の進行は極めていい加減であった記録写真の日時データーは改ざんされていたし完成検査もされていなかった建設業法令遵守ガイドラインを逸脱した事犯が多数含まれ/1036355456556453/",
+    "https://www.facebook.com/groups/325141627499796/permalink/34764746083112577/",
+    "https://www.facebook.com/seikeitohoku/posts/郡山市田村町糠塚地区で計画中の産業廃棄物最終処分場計画前号では今年2月に郡山市から設置許可を受けたにもかかわらず半年以上経った今も工事が始まらない裏事情をリポー/503394950422701/",
+    "https://www.facebook.com/kanno.office/posts/消防関係の届出と改正行政書士法令和８年１月１日から改正された行政書士法が施行されました行政書士又は行政書士でない者の業務の制限官公署に提出する書類電磁的記録を含/1192485809734837/",
+    "https://www.facebook.com/jinjibu.jp/posts/1421206253338845/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日本の行政の処分・届出の公表記録で非上場の会社の状態を見る実務（労基法違反の公表事案・下請法の勧告・国交省ネガティブ情報・PRTR・動産譲渡登記・届出の不在を証明にしない・4-115） note 社長",
+   "results": [
+    "https://regbase.jp/enforcement",
+    "https://regbase.jp/",
+    "https://note.com/nh1981/n/nc05c6b69749f",
+    "https://shudansosho.com/check/",
+    "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
+    "https://shiraberu-note.com/administrative-disposition-search/",
+    "https://www.data-max.co.jp/article/81831"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日本の行政の処分・届出の公表記録で非上場の会社の状態を見る実務（労基法違反の公表事案・下請法の勧告・国交省ネガティブ情報・PRTR・動産譲渡登記・届出の不在を証明にしない・4-115） X 投稿",
+   "results": [
+    "https://regbase.jp/enforcement",
+    "https://regbase.jp/",
+    "https://shokubalog.com/articles/kaisha-gyosei-shobun-shirabe-kata",
+    "https://www.data-max.co.jp/article/81831",
+    "https://blog.roborobo.co.jp/compliance/search-administrative-action-history/",
+    "https://www.fsa.go.jp/status/s_jirei/kouhyou.html",
+    "https://shiraberu-note.com/administrative-disposition-search/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "using regulatory enforcement and filing records to investigate private companies Japan site:linkedin.com",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {},
+ "new_this_run": {},
+ "runs": 5,
  "first_researched_at": "2026-11-08T22:42:36.058294+00:00"
 }

@@ -1,0 +1,1488 @@
+{
+ "name": "Highbyte",
+ "aliases": [],
+ "context": "旧営業リスト｜1rsushnB5fCYzuzBAEtSySkJmjLhM3SRT｜返信あり",
+ "researched_at": "2026-12-03T16:24:52.431865+00:00",
+ "official_url": "https://www.highbyte.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Enterprise Administration",
+    "url": "https://www.highbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Predictive Asset Maintenance",
+    "url": "https://www.highbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial AI requires more than data access. Unlock the value of your operations data with HighByte Intelligence Hub, the edge-native, no-code DataOps software that curates, models, and delivers AI-ready data across your enterprise.",
+    "url": "https://www.highbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how meal-kit manufacturer Gousto is using HighByte Intelligence Hub to improve operational efficiency and reduce operating costs.",
+    "url": "https://www.highbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"HighByte Intelligence Hub has revolutionized our operational landscape, providing a seamless abstraction layer across our diverse array of operational systems.”",
+    "url": "https://www.highbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "No more custom code or troubleshooting broken integrations. Just a proven, maintainable solution to speed integration time and accelerate analytics.",
+    "url": "https://www.highbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Contextualized data is essential for Industry 4.0. Deploy HighByte Intelligence Hub at the Edge to model, transform, and prepare plant floor data for analysis in the Cloud, while empowering OT teams with a no-code interface.",
+    "url": "https://www.highbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Get all the components to construct and leverage a Unified Namespace (UNS) to provide subscribing business applications with consistent, real-time industrial data through a single application.",
+    "url": "https://www.highbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Use Pipelines in the Intelligence Hub to process and flow modeled industrial data to diverse applications, adapting data presentation and delivery for target systems. Use the most robust, no-code data engineering toolset on the market.",
+    "url": "https://www.highbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise Administration",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Predictive Asset Maintenance",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "HighByte partners with best-in-class technology providers and distributors to deliver innovative solutions around the world.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Cloud service, analytic, and connectivity solution providers partner with HighByte to ensure the data you’re sending to the Cloud and other IT systems is contextualized, standardized, and ready to use.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "HighByte Intelligence Hub enables plant floor engineers to securely collect, merge, model, and flow industrial data to and from enterprise systems on AWS without writing or maintaining code.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "When combined, HiveMQ and HighByte Intelligence Hub deliver a complete, easy to deploy, accessible, and structured enterprise-grade unified namespace (UNS) to power your Smart Factory.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "HighByte Intelligence Hub easily integrates with InfluxDB using the database’s native REST API and line protocol to collect and model the raw data required for OEE calculation.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "When combined with Kepware's vast library of industrial drivers and protocol translation, HighByte Intelligence Hub provides a complete solution for connectivity, contextualization, and conditioning at the Edge.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "HighByte and MaintainX transform machine data into smart maintenance actions, bridging industrial intelligence with real-time execution to improve uptime.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "HighByte Intelligence Hub enables companies to efficiently scale and standardize Tulip Platform adoption across their site and enterprise by providing a low-code DataOps platform for data collection and standardization.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "ASP Dijital is a dynamic, solution-oriented industrial IT engineering company that provides digital transformation products and services to industrial processes.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "EFA Automazione S.p.A. delivers products, solutions, and services aimed at exchanging data between IT/OT, an essential element for the realization of digital transformation projects.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Infoportal specializes in automation, process control, information technologies, development and consulting for quality, efficiency, and production.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Metronik is a trusted provider of automation, digitalization, and manufacturing IT solutions, headquartered in Ljubljana, Slovenia.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Novotek delivers innovative solutions and products for manufacturing companies that allow them to connect, digitalize and optimize their production processes.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "PackIOT provides a production analytics SAAS solution that complements HighByte Intelligence Hub and uniquely positions PackIOT to offer customers a complete solution for data modeling and analytics.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Sarla Advantech is an ATS global group company and is an independent solution provider. They provide products, solutions, and services for all three levels of the automation pyramid: control, execution, and information.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Vertix is a Peruvian company specializing in Digital Transformation for industry, offering solutions in IoT, OEE, advanced analytics, machine learning, and more. Vertix provides high-value integrations that optimize processes and improve operational efficiency.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "HighByte works with proven integration partners to provide best-in-class consulting and integration services.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Cognizant is a global IT consulting and outsourcing company, providing services like digital strategy, cloud solutions, and business process outsourcing, with a focus on helping clients modernize technology and transform experiences.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Deloitte provides global systems integration services to help businesses manage complex technology challenges by integrating systems and technologies, offering advisory and implementation services, and focusing on business-centric, value-driven solutions.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "is a Polish technology company providing tailored Industry 4.0 solutions to manufacturing enterprises across Central Europe.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Skellig Automation provides premier Life Sciences automation, MES, digital transformation, and project management services.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "SoftServe is an advanced software engineering & systems integration company implementing cutting-edge software solutions for its clients making them more profitable and more competitive.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Streamline Control is a North American provider of industrial control systems and operational technology services. Specializing in SCADA integration, IIoT, and industrial analytics, the company serves the oil and gas, utilities, manufacturing, and renewable energy sectors.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise Administration",
+    "url": "https://www.highbyte.com/company/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "Predictive Asset Maintenance",
+    "url": "https://www.highbyte.com/company/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "HighByte Intelligence Hub enables plant floor engineers to securely connect, merge, model, and flow industrial data to enterprise systems on AWS without writing or maintaining code.",
+    "url": "https://www.highbyte.com/company/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "HighByte Intelligence Hub is the proven, edge-native DataOps solution built for industrial data.",
+    "url": "https://www.highbyte.com/company/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "Run HighByte Intelligence Hub at the Edge to bridge the gap between Operational Technology (OT) and Information Technology (IT) teams and systems. Once deployed on-premises, OT users can use the solution to easily integrate industrial information across many systems and maintain these integrations throughout the life of the factory.",
+    "url": "https://www.highbyte.com/company/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "The AWS Competency Partner Program is designed to identify, validate, and promote partners with AWS technical expertise and proven customer success. To achieve an AWS Specialization, Partners must complete rigorous technical assessments and provide multiple customer success examples. HighByte has achieved two of these competencies as an AWS Partner.",
+    "url": "https://www.highbyte.com/company/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "In 2026, HighByte achieved the AWS AI Competency in the Agentic AI Tools category, demonstrating technical proficiency and proven customer success supporting Industrial AI projects at scale. HighByte Intelligence Hub provides the data foundation necessary for agentic AI use cases that power asset maintenance and quality inspection.",
+    "url": "https://www.highbyte.com/company/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "HighByte Intelligence Hub is purpose-built to model and manage plant floor data at the Edge. The software enables manufacturers to securely connect, merge, model, and flow industrial data to enterprise systems on AWS without writing or maintaining code. Deploy the Intelligence Hub on any Linux or Windows PC or by using Docker or Kubernetes.",
+    "url": "https://www.highbyte.com/company/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "can also connect bi-directionally to AWS IoT Core and AWS IoT Greengrass through the MQTT connection to consume data from the Cloud and publish modeled information back to on-premises systems. For large datasets, publish to warm-tier storage in Amazon S3 via natively supported buffered ingestion to",
+    "url": "https://www.highbyte.com/company/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "Purchase HighByte Intelligence Hub directly from AWS Marketplace using pre-committed AWS Enterprise Discount Program spend. The Intelligence Hub is available as a container image for streamlined procurement, deployment, and upgrades at scale.",
+    "url": "https://www.highbyte.com/company/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "This guidance published by AWS demonstrates how to create an enterprise-governed model in HighByte, ingest real-time, historical, and transactional data at scale from edge and cloud data sources into Snowflake, and interface with applications using REST APIs.",
+    "url": "https://www.highbyte.com/company/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "This Guidance published by AWS explains how to establish and maintain enterprise-governed asset models across remote sites. Use this Guidance to achieve a Unified Namespace (UNS) with HighByte and AWS.",
+    "url": "https://www.highbyte.com/company/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "The native integration available now in HighByte Intelligence Hub makes it easier to build an open, transactional data lake for industrial data and optimize the management, performance, and storage of tabular data for analytics workloads with Amazon S3 Tables.",
+    "url": "https://www.highbyte.com/company/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how the Intelligence Hub simplifies the process of sending usable data to the extensive cloud-based services on AWS and back to the factory floor for actionable execution.",
+    "url": "https://www.highbyte.com/company/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise Administration",
+    "url": "https://www.highbyte.com/company/partners/databricks",
+    "pass": 1
+   },
+   {
+    "quote": "Predictive Asset Maintenance",
+    "url": "https://www.highbyte.com/company/partners/databricks",
+    "pass": 1
+   },
+   {
+    "quote": "HighByte Intelligence Hub is the bridge between factory data and AI-ready analytics in the Databricks Data Intelligence Platform. Discover, contextualize, and deliver industrial data to improve operations at scale.",
+    "url": "https://www.highbyte.com/company/partners/databricks",
+    "pass": 1
+   },
+   {
+    "quote": "“HighByte Intelligence Hub has revolutionized our operational landscape, providing",
+    "url": "https://www.highbyte.com/company/partners/databricks",
+    "pass": 1
+   },
+   {
+    "quote": "The Intelligence Hub enables industrial AI by delivering contextualized datasets to Databricks that support use cases such as process optimization, predictive maintenance, and downtime reduction.",
+    "url": "https://www.highbyte.com/company/partners/databricks",
+    "pass": 1
+   },
+   {
+    "quote": "The Intelligence Hub prepares and delivers industrial data to Databricks to support real-time visibility across the supply chain, improving demand forecasting, logistics coordination, and supplier collaboration.",
+    "url": "https://www.highbyte.com/company/partners/databricks",
+    "pass": 1
+   },
+   {
+    "quote": "How Gousto reduces food waste and increases workforce productivity",
+    "url": "https://www.highbyte.com/company/partners/databricks",
+    "pass": 1
+   },
+   {
+    "quote": "See how Gousto built a Unified Namespace (UNS) with HighByte Intelligence Hub to contextualize factory data and deliver it to enterprise systems—including Databricks—to improve OEE, move from reactive to proactive maintenance, and build simulation twins for better forecasting and capital investments.",
+    "url": "https://www.highbyte.com/company/partners/databricks",
+    "pass": 1
+   },
+   {
+    "quote": "AI-Ready Industrial DataOps, Enterprise-Grade Reliability",
+    "url": "https://www.highbyte.com/company/partners/databricks",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how the Intelligence Hub prepares read-to-use industrial data for Databricks, an enterprise data platform for analytics, AI, and lakehouse solutions. With native Databricks connectivity, teams can discover and use data for Industry 4.0 use cases at the plant and enterprise level.",
+    "url": "https://www.highbyte.com/company/partners/databricks",
+    "pass": 1
+   },
+   {
+    "quote": "This guide explains how to configure the Databricks Client connector in HighByte Intelligence Hub to securely publish contextualized datasets to a Databricks workspace. Learn best practices for connection setup, authentication, and output settings, including catalog, schema, and file paths.",
+    "url": "https://www.highbyte.com/company/partners/databricks",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise Administration",
+    "url": "https://www.highbyte.com/company/partners/siemens",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "HighByte | Industrial DataOps Software | AI Infrastructure",
+    "url": "https://www.highbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Show submenu for Introduction to Industrial DataOps",
+    "url": "https://www.highbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Introduction to Industrial DataOps",
+    "url": "https://www.highbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Show submenu for Industrial AI",
+    "url": "https://www.highbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Show submenu for Industrial APIs",
+    "url": "https://www.highbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Educational resources to inform your industrial data strategy.",
+    "url": "https://www.highbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Data Maturity Model",
+    "url": "https://www.highbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Join data leaders at this one-day event series featuring expert talks, demos, and networking to advance your industrial data strategy.",
+    "url": "https://www.highbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Build Your Industrial AI Foundation on DataOps",
+    "url": "https://www.highbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial AI requires more than data access. Unlock the value of your operations data with HighByte Intelligence Hub, the edge-native, no-code DataOps software that curates, models, and delivers AI-ready data across your enterprise.",
+    "url": "https://www.highbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how meal-kit manufacturer Gousto is using HighByte Intelligence Hub to improve operational efficiency and reduce operating costs.",
+    "url": "https://www.highbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Worldwide Industrial DataOps Platforms 2026 Vendor Assessment",
+    "url": "https://www.highbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "In 2026, IDC named HighByte a Leader in the IDC MarketScape: Worldwide Industrial DataOps Platforms 2026 Vendor Assessment. Download the excerpt to learn how IDC evaluated the Industrial DataOps market and the capabilities that positioned HighByte as a Leader.",
+    "url": "https://www.highbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Modeled Industrial Data with Context",
+    "url": "https://www.highbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Contextualized data is essential for Industry 4.0. Deploy HighByte Intelligence Hub at the Edge to model, transform, and prepare plant floor data for analysis in the Cloud, while empowering OT teams with a no-code interface.",
+    "url": "https://www.highbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Get all the components to construct and leverage a Unified Namespace (UNS) to provide subscribing business applications with consistent, real-time industrial data through a single application.",
+    "url": "https://www.highbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Use Pipelines in the Intelligence Hub to process and flow modeled industrial data to diverse applications, adapting data presentation and delivery for target systems. Use the most robust, no-code data engineering toolset on the market.",
+    "url": "https://www.highbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "DataOps: The Missing Link in Your Industrial Data Architecture",
+    "url": "https://www.highbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial DataOps software can revolutionize data architecture for companies that embrace Industry 4.0, Digital Transformation, and Smart Manufacturing. Is your company ready?",
+    "url": "https://www.highbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We are committed to equipping manufacturers with the essential data infrastructure for Industrial Transformation.",
+    "url": "https://www.highbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The company's founding team has worked together since 2012 and has more than 50 years of combined experience innovating and delivering software to the industrial automation market.",
+    "url": "https://www.highbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Show submenu for Introduction to Industrial DataOps",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Introduction to Industrial DataOps",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Show submenu for Industrial AI",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Show submenu for Industrial APIs",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Educational resources to inform your industrial data strategy.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Data Maturity Model",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Join data leaders at this one-day event series featuring expert talks, demos, and networking to advance your industrial data strategy.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "HighByte Intelligence Hub enables plant floor engineers to securely collect, merge, model, and flow industrial data to and from enterprise systems on AWS without writing or maintaining code.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "HighByte Intelligence Hub bridges factory data and AI-ready analytics in the Databricks Data Intelligence Platform without writing or maintaining code.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "When combined, HiveMQ and HighByte Intelligence Hub deliver a complete, easy to deploy, accessible, and structured enterprise-grade unified namespace (UNS) to power your Smart Factory.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "HighByte Intelligence Hub integrates natively with Ignition by Inductive Automation to model, govern, and scale industrial data across sites—supporting real-time operations and analytics.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "When combined with Kepware's vast library of industrial drivers and protocol translation, HighByte Intelligence Hub provides a complete solution for connectivity, contextualization, and conditioning at the Edge.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "HighByte and MaintainX transform machine data into smart maintenance actions, bridging industrial intelligence with real-time execution to improve uptime.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "HighByte Intelligence Hub enables global industrials to securely collect, contextualize, and deliver operational data to and from Azure IoT Edge and cloud services without writing or maintaining code.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "HighByte Intelligence Hub integrates natively with Siemens Industrial Edge to connect, contextualize, and deliver OT and IT data—enabling AI models, agents, and applications at scale.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "HighByte Intelligence Hub delivers modeled and contextualized industrial datasets to Snowflake via Amazon S3 or direct integration to analyze and unlock insights from high-volume manufacturing data.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "ASP Dijital is a dynamic, solution-oriented industrial IT engineering company that provides digital transformation products and services to industrial processes.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Metronik is a trusted provider of automation, digitalization, and manufacturing IT solutions, headquartered in Ljubljana, Slovenia.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Novotek delivers innovative solutions and products for manufacturing companies that allow them to connect, digitalize and optimize their production processes.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "The following partners have industry expertise and trained HighByte resources ready to support the design and deployment of Industrial DataOps at your organization.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "is a data systems integrator that helps manufacturing companies get the right data to the right people at the right time by connecting the manufacturing plant with the rest of the business.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Goodtech AS is a leading system integrator in the Nordic region with skilled engineers and specialists who leverage their experience and expertise to enhance industrial efficiency for their clients.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "is a Polish technology company providing tailored Industry 4.0 solutions to manufacturing enterprises across Central Europe.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Concept Reply is a Reply Group company specializing in IoT solutions, advising and supporting customers in manufacturing and smart infrastructure, with expertise in IoT strategy, application development, and end-to-end solution implementation.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Streamline Control is a North American provider of industrial control systems and operational technology services. Specializing in SCADA integration, IIoT, and industrial analytics, the company serves the oil and gas, utilities, manufacturing, and renewable energy sectors.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Show submenu for Introduction to Industrial DataOps",
+    "url": "https://www.highbyte.com/company/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "Introduction to Industrial DataOps",
+    "url": "https://www.highbyte.com/company/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "Show submenu for Industrial AI",
+    "url": "https://www.highbyte.com/company/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "Show submenu for Industrial APIs",
+    "url": "https://www.highbyte.com/company/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "Educational resources to inform your industrial data strategy.",
+    "url": "https://www.highbyte.com/company/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Data Maturity Model",
+    "url": "https://www.highbyte.com/company/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "Join data leaders at this one-day event series featuring expert talks, demos, and networking to advance your industrial data strategy.",
+    "url": "https://www.highbyte.com/company/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "HighByte Intelligence Hub enables plant floor engineers to securely connect, merge, model, and flow industrial data to enterprise systems on AWS without writing or maintaining code.",
+    "url": "https://www.highbyte.com/company/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "HighByte Intelligence Hub is the proven, edge-native DataOps solution built for industrial data.",
+    "url": "https://www.highbyte.com/company/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "Run HighByte Intelligence Hub at the Edge to bridge the gap between Operational Technology (OT) and Information Technology (IT) teams and systems. Once deployed on-premises, OT users can use the solution to easily integrate industrial information across many systems and maintain these integrations throughout the life of the factory.",
+    "url": "https://www.highbyte.com/company/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "Get Data From the Factory Into AWS",
+    "url": "https://www.highbyte.com/company/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "Get Data From AWS Into the Factory",
+    "url": "https://www.highbyte.com/company/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing and Industrial Software Competency",
+    "url": "https://www.highbyte.com/company/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "HighByte was recognized with the AWS Manufacturing and Industrial Software Competency in the Smart Manufacturing category. This designation establishes HighByte as a leading AWS partner in the industrial space and positions the Intelligence Hub as a highly capable DataOps solution for AWS deployments.",
+    "url": "https://www.highbyte.com/company/partners/aws",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "\"HighByte Intelligence Hub has revolutionized our operational landscape, providing a seamless abstraction layer across our diverse array of operational systems.”",
+    "url": "https://www.highbyte.com/",
+    "pass": 1
+   },
+   {
+    "quote": "a seamless abstraction layer across our diverse array of operational systems. With the ability to rapidly ingest and model data from over 40 PLC devices, we've witnessed a transformative shift in our industrial DataOps capabilities.”",
+    "url": "https://www.highbyte.com/company/partners/databricks",
+    "pass": 1
+   },
+   {
+    "quote": "In this customer spotlight, David Garrison shares how National Grid modernized its data pipeline architecture using HighByte Intelligence Hub and Snowflake to transition from batch to real-time data processing.",
+    "url": "https://www.highbyte.com/company/partners/snowflake",
+    "pass": 1
+   },
+   {
+    "quote": "has more than 70 years of combined experience delivering software to the industrial automation market. Co-founders Tony Paine, John Harrington, and Torey Penrod-Cambra have worked together since 2012, previously in key leadership roles at Kepware, an industrial software company that was acquired by PTC in 2016.",
+    "url": "https://www.highbyte.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We’re driven by our core values of commitment, collaboration, honesty, and curiosity—fostering these values in our employees and partners.",
+    "url": "https://www.highbyte.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We invest in the communities where we work. HighByte sponsors and supports the Girls Who Code summer camp in Maine every year, our employees volunteer with Junior Achievement of Maine, and we run an annual food drive with a company donation match.",
+    "url": "https://www.highbyte.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "The health and well-being of our employees is paramount. That is why we work hard to provide all eligible employees with quality benefits and the opportunity to celebrate our successes throughout the year.",
+    "url": "https://www.highbyte.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We think we’re building something special here at HighByte, but you don’t have to take our word for it. Check out what some of our employees have to say.",
+    "url": "https://www.highbyte.com/company/careers",
+    "pass": 1
+   },
+   {
+    "quote": "In this customer spotlight, David Garrison shares how National Grid modernized its data pipeline architecture using HighByte Intelligence Hub and Snowflake to transition from batch to real-time data processing.",
+    "url": "https://www.highbyte.com/customers/meet-our-customers",
+    "pass": 1
+   },
+   {
+    "quote": "More machine original equipment manufacturers (OEMs) are offering predictive maintenance as a service to differentiate themselves from their competition. By offering IIoT-enabled maintenance services, OEMs unlock an ongoing revenue stream that ensures maximum uptime for customers. To streamline and aggregate the high volume of sensor-fed, real-time data, OEMs need cloud services. According to",
+    "url": "https://www.highbyte.com/customers/use-cases/oem-cloud-services",
+    "pass": 1
+   },
+   {
+    "quote": "As OEMs expand through mergers or acquisitions, they often find themselves managing a larger portfolio of machines and legacy equipment. As a result, an OEM may need to manage a wide variety of control system models with unique standards and datasets for new and legacy equipment across greenfield and brownfield sites. This creates challenges around data uniformity in the Cloud.",
+    "url": "https://www.highbyte.com/customers/use-cases/oem-cloud-services",
+    "pass": 1
+   },
+   {
+    "quote": "An attendee of DataOps Day Atlanta shares the day’s recurring lesson: the biggest barrier to scaling Industrial AI isn’t the model, it’s trust in the data, the systems, and how people actually use them. Read the full recap for highlights from the keynote, customer stories, live demos, and a panel on bringing IT and OT teams together.",
+    "url": "https://www.highbyte.com/company/events/dataops-days-2026",
+    "pass": 1
+   },
+   {
+    "quote": "launched an IT-OT convergence initiative as part of its broader",
+    "url": "https://www.highbyte.com/hubfs/marketing-assets/HighByte-ConocoPhillips-Case-Study.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "John Harrington Chief Product Oﬃcer at HighByte",
+    "url": "https://www.highbyte.com/hubfs/marketing-assets/HighByte-ConocoPhillips-Case-Study.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "PRODUCTION WEATHERREVENUEMAINTENANCEENVIRONMENTAL PRODUCTION",
+    "url": "https://www.highbyte.com/hubfs/marketing-assets/HighByte-ConocoPhillips-Case-Study.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Siemens Gamesa, part of",
+    "url": "https://www.highbyte.com/hubfs/marketing-assets/HighByte-Siemens-Gamesa-Case-Study.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "John Harrington、HighByteの共同創業者兼最高製品責任者 — インタビューシリーズ – Unite.AI",
+    "url": "https://www.unite.ai/ja/john-harrington-co-founder-chief-product-officer-of-highbyte-interview-series/",
+    "pass": 3
+   },
+   {
+    "quote": "John Harrington、HighByteの共同創業者兼最高製品責任者 — インタビューシリーズ",
+    "url": "https://www.unite.ai/ja/john-harrington-co-founder-chief-product-officer-of-highbyte-interview-series/",
+    "pass": 3
+   },
+   {
+    "quote": "Barr Moses、Monte Carloの共同創業者兼CEO — インタビューシリーズ",
+    "url": "https://www.unite.ai/ja/john-harrington-co-founder-chief-product-officer-of-highbyte-interview-series/",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Technology & Channel Partners | HighByte",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 1
+   },
+   {
+    "quote": "The AWS Competency Partner Program is designed to identify, validate, and promote partners with AWS technical expertise and proven customer success. To achieve an AWS Specialization, Partners must complete rigorous technical assessments and provide multiple customer success examples. HighByte has achieved two of these competencies as an AWS Partner.",
+    "url": "https://www.highbyte.com/company/partners/aws",
+    "pass": 1
+   },
+   {
+    "quote": "HighByte works with trusted channel partners to provide exceptional training, pre-sales, and post-sales support to customers in their regions.",
+    "url": "https://www.highbyte.com/customers/meet-our-customers",
+    "pass": 1
+   },
+   {
+    "quote": "As OEMs introduce new IIoT services to their products as value adds, they must consider the cloud requirements to guarantee service without losing ROI. HighByte Intelligence Hub can help OEMs streamline and aggregate high volumes of sensor-fed, real-time data for the cloud, while minimizing unnecessary cloud costs.",
+    "url": "https://www.highbyte.com/customers/use-cases",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how a food & beverage OEM used the Intelligence Hub to streamline and standardize their data publishing to the Azure cloud, delivering a 45% reduction in cloud data transactions per machine.",
+    "url": "https://www.highbyte.com/customers/use-cases",
+    "pass": 1
+   },
+   {
+    "quote": "OEM Cloud Services | Use Cases | HighByte",
+    "url": "https://www.highbyte.com/customers/use-cases/oem-cloud-services",
+    "pass": 1
+   },
+   {
+    "quote": "Normalize and optimize OEM data for cloud consumption and customer services.",
+    "url": "https://www.highbyte.com/customers/use-cases/oem-cloud-services",
+    "pass": 1
+   },
+   {
+    "quote": "More machine original equipment manufacturers (OEMs) are offering predictive maintenance as a service to differentiate themselves from their competition. By offering IIoT-enabled maintenance services, OEMs unlock an ongoing revenue stream that ensures maximum uptime for customers. To streamline and aggregate the high volume of sensor-fed, real-time data, OEMs need cloud services. According to",
+    "url": "https://www.highbyte.com/customers/use-cases/oem-cloud-services",
+    "pass": 1
+   },
+   {
+    "quote": "To derive usable insights from multiple machines, OEMs must first normalize the data before moving it to the cloud.",
+    "url": "https://www.highbyte.com/customers/use-cases/oem-cloud-services",
+    "pass": 1
+   },
+   {
+    "quote": "OEMs offering machine monitoring and predictive maintenance as a service need to control their cloud-related costs as they publish more data to the Cloud.",
+    "url": "https://www.highbyte.com/customers/use-cases/oem-cloud-services",
+    "pass": 1
+   },
+   {
+    "quote": "As OEMs expand through mergers or acquisitions, they often find themselves managing a larger portfolio of machines and legacy equipment. As a result, an OEM may need to manage a wide variety of control system models with unique standards and datasets for new and legacy equipment across greenfield and brownfield sites. This creates challenges around data uniformity in the Cloud.",
+    "url": "https://www.highbyte.com/customers/use-cases/oem-cloud-services",
+    "pass": 1
+   },
+   {
+    "quote": "To address scalability requirements, data models, connections, flows, and other project components in the Intelligence Hub can be templatized for easy adaptation and reuse. OEMs can leverage external metadata sources to streamline configuration and scale deployments.",
+    "url": "https://www.highbyte.com/customers/use-cases/oem-cloud-services",
+    "pass": 1
+   },
+   {
+    "quote": "A food and beverage OEM offered a machine monitoring and predictive maintenance service to their customers by streaming machine data to Azure IoT Hub. While providing a valuable service for their customers, this service platform was a technical and commercial challenge for the OEM to manage.",
+    "url": "https://www.highbyte.com/customers/use-cases/oem-cloud-services",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "HighByte | Industrial DataOps Software | AI Infrastructure — HighByte partners with best-in-class distributors, system integrators, and technology partners to ensure customers are well supported no matter their geography or use case.",
+    "url": "https://www.highbyte.com/",
+    "pass": 3
+   },
+   {
+    "quote": "製造現場をHighByte UNSに接続する | Siemens — 安全なローカルデータ収集のためのSiemens Industrial Edge と、セマンティック統合レイヤーとしてのHighByte Intelligence Hub を組み合わせることで、メーカーは企業全体でデータの一貫性、スケーラビリティ、ガバナンスを保証する統合名前空間（UNS）を実装できます。",
+    "url": "https://www.siemens.com/ja-jp/content/architecture-hub/highbyte/",
+    "pass": 3
+   },
+   {
+    "quote": "HighByte - Siemens — 入手可能な製品 HighByte Intelligence Hub HHighByte Intelligence Hub は、データモデリング、オーケストレーション、ガバナンスのために特別に設計された産業用DataOpsソフトウェアソリューションです。",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/highbyte/",
+    "pass": 3
+   },
+   {
+    "quote": "John Harrington、HighByteの共同創業者兼最高製品責任者 — インタビ... — Nov 24, 2026 · John Harrington氏はHighByteの共同創業者兼最高製品責任者で、製品管理や顧客・パートナーの成功支援を含む事業戦略と製品戦略を統括しています。製造現場のオペレーションと産業用ソフトウェアの両方に携わってきた経験から、工場現場のデータ活用に伴う課題と、企業全体でデータを連携さ ...",
+    "url": "https://www.unite.ai/ja/john-harrington-co-founder-chief-product-officer-of-highbyte-interview-series/",
+    "pass": 3
+   },
+   {
+    "quote": "注目の海外スタートアップ企業：HighByte｜コーチングオフィスTK — Jun 16, 2024 · HighByteは、産業企業が直面するデータアーキテクチャと統合の課題を解決するためのDataOpsソフトウェアを開発しているポートランドに本拠を置く企業です。",
+    "url": "https://note.com/gentle_knot409/n/n30e232112edb",
+    "pass": 3
+   },
+   {
+    "quote": "Careers | Join Our Team | HighByte — Join our team to impact the global manufacturing technology market. Apply now!",
+    "url": "https://www.highbyte.com/company/careers",
+    "pass": 3
+   },
+   {
+    "quote": "HighByte | Industrial DataOps Software | AI Infrastructure — Architect your digital transformation and AI use cases with proven Industrial DataOps software from HighByte. Let's make your industrial data useful.",
+    "url": "https://www.highbyte.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Technology & Channel Partners | HighByte — View the technology and channel partners that help HighByte deliver innovative solutions around the world.",
+    "url": "https://www.highbyte.com/company/partners",
+    "pass": 3
+   },
+   {
+    "quote": "HighByte - Siemens — HighByteは、製造業者や産業企業がデジタル変革の際に直面するデータアーキテクチャと統合の課題に取り組む産業用ソフトウェア企業です。 同社の実績のある産業用DataOpsソフトウェアであるHHighByte Intelligence Hub は、コードレスインターフェイスを使用して、モデル化されたすぐに使用できるデータをクラウドに提供します。 これにより、統合時間が短縮され、分析とAIの採用が加速されます。 Intelligence Hubは、自動車、エネルギー、食品・飲料、ライフサイエンス、鉱業、金属など、さまざまな垂直市場の数十か国で展開されています。 Novotekはドイツとスウェーデンの認定再販業者として活動しています。",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/highbyte/",
+    "pass": 3
+   },
+   {
+    "quote": "HighByte – Funding, Acquisitions & Key Rivals – 2026 — With growing operations, HighByte reportedly earns $6.8M per year. HighByte's revenue per team member is projected at $135.7K. HighByte’s total disclosed funding to date is $20M. The team size at HighByte is estimated to be around 50+. HighByte's workforce grew by approximately 43% year-over-year.",
+    "url": "https://compworth.com/company/highbyte",
+    "pass": 3
+   },
+   {
+    "quote": "HighByte 2026 Company Profile: Valuation, Funding & Investors ...HighByte - Overview, News & Similar companies | ZoomInfo.comHighByte - 2026 Company Profile, Funding & Competitors - TracxnHow Highbyte Gets Visitors (June 2026) | ReviewBoltHighByte: Revenue, Competitors, Alternatives - GrowjoHighByte Revenue History: Bootstrapped (2023) - getlatka.com — Information on valuation, funding, cap tables",
+    "url": "https://pitchbook.com/profiles/company/343303-39",
+    "pass": 3
+   },
+   {
+    "quote": "HighByte - Overview, News & Similar companies | ZoomInfo.com — Gather financial insights about HighByte, including details on funding rounds, investors, total funding, and acquisitions, to gain a comprehensive understanding of their financial strategy.",
+    "url": "https://www.zoominfo.com/c/highbyte-inc/468289245",
+    "pass": 3
+   },
+   {
+    "quote": "HighByte - 2026 Company Profile, Funding & Competitors - TracxnHow Highbyte Gets Visitors (June 2026) | ReviewBoltHighByte: Revenue, Competitors, Alternatives - GrowjoHighByte Revenue History: Bootstrapped (2023) - getlatka.com — Nov 21, 2026 · HighByte is a series A company based in Portland (United States), founded in 2018. It operates as a Developer of industrial data operations software for da",
+    "url": "https://tracxn.com/d/companies/highbyte/__Ncg1FCxbvimkgIENmaNydlXxqTiMfP7S7VW7nw-CNQI",
+    "pass": 3
+   },
+   {
+    "quote": "How Highbyte Gets Visitors (June 2026) | ReviewBolt — What does Highbyte do? Architect your digital transformation with proven Industrial DataOps software from HighByte. Let's make your industrial data useful.",
+    "url": "https://reviewbolt.com/r/highbyte.com",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "注目の海外スタートアップ企業：HighByte｜コーチングオフィスTK Jun 16, 2024 · HighByteは、産業企業が直面するデータアーキテクチャと統合の課題を解決するためのDataOpsソフトウェアを開発しているポートランドに本拠を置く企業です。",
+    "url": "https://note.com/gentle_knot409/n/n30e232112edb",
+    "pass": 3
+   },
+   {
+    "quote": "Featured Overseas Startup: HighByte｜コーチングオフィスTK Jun 16, 2024 · HighByte's business model aims to be the key for industrial companies to overcome challenges in digital transformation and transition from pilot stages to full-scale production.",
+    "url": "https://note.com/gentle_knot409/n/n30e232112edb?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "注目の海外スタートアップ企業：HighByte｜コーチングオフィスTK",
+    "url": "https://note.com/gentle_knot409/n/n30e232112edb",
+    "pass": 3
+   },
+   {
+    "quote": "注目の海外スタートアップ企業：HighByte",
+    "url": "https://note.com/gentle_knot409/n/n30e232112edb",
+    "pass": 3
+   },
+   {
+    "quote": "HighByteは、産業企業が直面するデータアーキテクチャと統合の課題を解決するためのDataOpsソフトウェアを開発しているポートランドに本拠を置く企業です。彼らのビジネスモデルは、以下のような特徴を持っています1",
+    "url": "https://note.com/gentle_knot409/n/n30e232112edb",
+    "pass": 3
+   },
+   {
+    "quote": "：産業データを目的に合わせて整え、スケーラブルなアーキテクチャを構築するためのデータエンジニアリングの実践を適用します。",
+    "url": "https://note.com/gentle_knot409/n/n30e232112edb",
+    "pass": 3
+   },
+   {
+    "quote": "：Industrial DataOpsは、データの品質を向上させ、企業全体でのデータ利用の準備に費やされる時間を短縮する新しいアプローチです。",
+    "url": "https://note.com/gentle_knot409/n/n30e232112edb",
+    "pass": 3
+   },
+   {
+    "quote": "：エッジでデプロイされたソフトウェアは、リアルタイム、トランザクショナル、タイムシリーズデータを単一のペイロードに統合し、消費アプリケーションに流します。",
+    "url": "https://note.com/gentle_knot409/n/n30e232112edb",
+    "pass": 3
+   },
+   {
+    "quote": "：ユーザーは、コードを書くことなく、またはコードのメンテナンスを行うことなく、貴重な産業データをITシステムへ安全に接続、モデル化、条件付け、流すことができます。",
+    "url": "https://note.com/gentle_knot409/n/n30e232112edb",
+    "pass": 3
+   },
+   {
+    "quote": "HighByteのビジネスモデルは、産業企業がデジタル変革における課題を克服し、パイロット段階から本格的な生産へと移行するための鍵となることを目指しています。このようなDataOpsソリューションは、データの相互運用性に関する問題や、産業データをクラウドやビジネスインテリジェンスプラットフォームに移動するためのカスタムスクリプトの作成とメンテナンス、分析のためのデータの準備に費やされる時間の削減など、産業企業が直面する多くの問題を解決することを目的としています。また、エッジネイティブで軽量かつスケーラブルなシステムに依存しないWebベースのソリューションを提供しています。これにより、産業4.0、デジタルトランスフォーメーション、スマート製造を採用する産業企業のデータアーキテクチャのニーズに応えています。",
+    "url": "https://note.com/gentle_knot409/n/n30e232112edb",
+    "pass": 3
+   },
+   {
+    "quote": "Featured Overseas Startup: HighByte｜コーチングオフィスTK",
+    "url": "https://note.com/gentle_knot409/n/n30e232112edb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Featured Overseas Startup: HighByte",
+    "url": "https://note.com/gentle_knot409/n/n30e232112edb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "HighByte is a Portland-based company that develops DataOps software to solve the data architecture and integration challenges faced by industrial companies. Their business model has the following characteristics",
+    "url": "https://note.com/gentle_knot409/n/n30e232112edb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Data Operations",
+    "url": "https://note.com/gentle_knot409/n/n30e232112edb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ": Applies data engineering practices to organize industrial data for its intended purpose and build scalable architectures.",
+    "url": "https://note.com/gentle_knot409/n/n30e232112edb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Data Integration and Security",
+    "url": "https://note.com/gentle_knot409/n/n30e232112edb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ": Industrial DataOps is a new approach that improves data quality and reduces the time spent preparing data for enterprise-wide use.",
+    "url": "https://note.com/gentle_knot409/n/n30e232112edb?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ": Software deployed at the edge integrates real-time, transactional, and time-series data into a single payload and streams it to consuming applications.",
+    "url": "https://note.com/gentle_knot409/n/n30e232112edb?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "HighByte (@HighByteInc) / Posts / X In this clip from @AssemblyMag Audible, HighByte CTO Aron Semle explains how fragmented industrial data creates the \"Roomba problem\" and why interoperability is becoming critical for automation, autonomous systems, and AI initiatives.",
+    "url": "https://x.com/HighByteInc",
+    "pass": 3
+   },
+   {
+    "quote": "Christer Cederborg (@Highbyte) / Posts / X Christer Cederborg (@Highbyte) - Posts - Software developer mainly in the .NET space, with interests in DevOps, cloud computing, application ... | X (formerly Twitter)",
+    "url": "https://x.com/HighByte",
+    "pass": 3
+   },
+   {
+    "quote": "The @hannover_messe excitement is building! HighByte ... HighByte returns this year with a bigger footprint and our partner ecosystem at the center. Beginning 20 April, visit us in the @awscloud booth in Hall 15 to see a live demo of the Intelligence Hub and learn how we're collaborating with AWS and mutual ecosystem partners to deliver AI-ready industrial data at scale.",
+    "url": "https://x.com/HighByteInc/status/2041171137871122749",
+    "pass": 3
+   },
+   {
+    "quote": "️ A new edition of the #HighByte Resource Round-Up ... 🗞️ A new edition of the #HighByte Resource Round-Up newsletter is ready for you! 💡 Get expert perspectives on scaling data architectures for agent-driven environments, insights on emerging standards like #i3X, and guidance on building the contextualized data foundation required for modern analytics and automation.",
+    "url": "https://x.com/HighByteInc/status/2036806031615918100",
+    "pass": 3
+   },
+   {
+    "quote": "HighByte (@HighByteInc) / Posts / X In this recent @FoodEng article, HighByte CTO Aron Semle shares how contextualized industrial data is helping manufacturers move beyond retrospective reporting to real-time operational insights, advanced analytics, and AI-driven decision-making.",
+    "url": "https://x.com/HighByteInc",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "HighByte - LinkedIn HighByte | 17,320 followers on LinkedIn. Making industrial data useful | HighByte is an industrial software company founded in 2018 in Portland, Maine USA.",
+    "url": "https://www.linkedin.com/company/highbyte",
+    "pass": 3
+   },
+   {
+    "quote": "HighByte Intelligence Hub - LinkedIn About HighByte Intelligence Hub is a DataOps software solution purpose-built for industrial data.",
+    "url": "https://www.linkedin.com/products/highbyte-intelligence-hub",
+    "pass": 3
+   },
+   {
+    "quote": "Tony Paine - HighByte | LinkedInAron Semle - HighByte | LinkedInJohn Harrington - HighByte | LinkedInHighbyte Jobs in United States (10,000+ Open Roles) | LinkedInTorey Penrod-Cambra - Co-Founder & Chief Communications ... Experience: HighByte · Education: University of Maine Online · Location: Portland, Maine Metropolitan Area · 500+ connections on LinkedIn. · Experience: HighByte · Education: Un",
+    "url": "https://www.linkedin.com/in/tonypaine",
+    "pass": 3
+   },
+   {
+    "quote": "Aron Semle - HighByte | LinkedInJohn Harrington - HighByte | LinkedInHighbyte Jobs in United States (10,000+ Open Roles) | LinkedInTorey Penrod-Cambra - Co-Founder & Chief Communications ... · Experience: HighByte · Education: University of Maine · Location: Portland · 500+ connections on LinkedIn. View Aron Semle’s profile on LinkedIn, a professional community of 1 billion... · Experience: HighBy",
+    "url": "https://www.linkedin.com/in/aron-semle-9a837910",
+    "pass": 3
+   },
+   {
+    "quote": "Tony Paine - HighByte | LinkedInTony Paine with HighByte - Industrial TalkTony Paine of HighByte - The Tech TribuneTony Paine - Co-Founder & Chief Executive Officer @ HighByte ...John Harrington, Co-Founder & Chief Product Officer of ... Experience: HighByte · Education: University of Maine Online · Location: Portland, Maine Metropolitan Area · 500+ connections on LinkedIn. View Tony Paine’s profi",
+    "url": "https://www.linkedin.com/in/tonypaine",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "New Product Alert! HighByte... - Quality Magazine | Facebook Aug 28, 2026 · New Product Alert! HighByte Intelligence Hub version 4.5 bridges these silos with the new Modeling Agent, an in-app agent that connects to a user's large...",
+    "url": "https://www.facebook.com/QualityMagazine/posts/new-product-alert-highbyte-intelligence-hub-version-45-bridges-these-silos-with-/1444736807702193/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.highbyte.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.highbyte.com/company/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.highbyte.com/company/partners/aws",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.highbyte.com/company/partners/databricks",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.highbyte.com/company/partners/siemens",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.highbyte.com/company/partners/snowflake",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.highbyte.com/news/press-releases/highbyte-announces-partnership-with-databricks-to-unlock-dormant-data",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.highbyte.com/customers/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.highbyte.com/company/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.highbyte.com/company/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.highbyte.com/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.highbyte.com/customers/meet-our-customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.highbyte.com/customers/use-cases",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.highbyte.com/customers/use-cases/electronic-batch-reporting",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.highbyte.com/customers/use-cases/first-pass-yield",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.highbyte.com/customers/use-cases/predictive-asset-maintenance",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.highbyte.com/company/partners/distributors-novotek",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.highbyte.com/customers/use-cases/oem-cloud-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.highbyte.com/customers/customer-reference-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.highbyte.com/company/events/dataops-days-2026",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.highbyte.com/hubfs/marketing-assets/HighByte-ConocoPhillips-Case-Study.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.highbyte.com/hubfs/marketing-assets/HighByte-Siemens-Gamesa-Case-Study.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.highbyte.com/hubfs/Meet%20Our%20Customers.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.highbyte.com/hs-fs/hubfs/ManufacturingandIndustrialComp_badge_2026-1.png?width=120&height=120&name=ManufacturingandIndustrialComp_badge_2026-1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.highbyte.com/hs-fs/hubfs/ManufacturingandIndustrialComp_badge_2026.png?width=120&height=120&name=ManufacturingandIndustrialComp_badge_2026.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.highbyte.com/hs-fs/hubfs/HB-Siemens-Partnership-1920px.png?width=1920&height=1123&name=HB-Siemens-Partnership-1920px.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.siemens.com/ja-jp/content/architecture-hub/highbyte/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/ecosystem/highbyte/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.unite.ai/ja/john-harrington-co-founder-chief-product-officer-of-highbyte-interview-series/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://companydata.tsujigawa.com/company/3010401144474/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hinaka.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unite.ai/ja/john-harrington-co-founder-chief-product-officer-of-highbyte-interview-series/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/ecosystem/highbyte/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.t-mobile.com/business/partner-recruitment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/highbyte",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/343303-39",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/highbyte-inc/468289245",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/highbyte/__Ncg1FCxbvimkgIENmaNydlXxqTiMfP7S7VW7nw-CNQI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/gentle_knot409/n/n30e232112edb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gentle_knot409/n/n30e232112edb?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/HighByteInc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/HighByte",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/HighByteInc/status/2041171137871122749",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/HighByteInc/status/2036806031615918100",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/highbyte",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/highbyte-intelligence-hub",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/tonypaine",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/aron-semle-9a837910",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/QualityMagazine/posts/new-product-alert-highbyte-intelligence-hub-version-45-bridges-these-silos-with-/1444736807702193/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/tonypaine",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/HighByteInc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/HighByte",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Highbyte 日本 導入",
+   "results": [
+    "https://www.highbyte.com/",
+    "https://www.siemens.com/ja-jp/content/architecture-hub/highbyte/",
+    "https://www.siemens.com/ja-jp/ecosystem/highbyte/",
+    "https://www.unite.ai/ja/john-harrington-co-founder-chief-product-officer-of-highbyte-interview-series/",
+    "https://note.com/gentle_knot409/n/n30e232112edb",
+    "https://www.highbyte.com/company/partners",
+    "https://www.moomoo.com/ja/news/post/33364431/highbyte-releases-industrial-dataops-solution-with-native-connectivity-to-the?level=1&data_ticket=1789779587910502"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Highbyte 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.highbyte.com/company/careers",
+    "https://companydata.tsujigawa.com/company/3010401144474/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://hinaka.jp/",
+    "https://jp.ext.hp.com/hp-information/",
+    "https://interblue.co.jp/",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Highbyte Japan",
+   "results": [
+    "https://www.highbyte.com/",
+    "https://www.highbyte.com/company/partners",
+    "https://www.unite.ai/ja/john-harrington-co-founder-chief-product-officer-of-highbyte-interview-series/",
+    "https://www.siemens.com/ja-jp/ecosystem/highbyte/",
+    "https://note.com/gentle_knot409/n/n30e232112edb",
+    "https://jp.linkedin.com/company/highbyte",
+    "https://support.highbyte.com/kb/introductions/self-enablement/the-highbyte-website"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Highbyte manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Highbyte white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://www.logicmonitor.com/partners",
+    "https://upcloud.com/partner-program/",
+    "https://www.canva.com/partners/reseller/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Highbyte founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/highbyte",
+    "https://pitchbook.com/profiles/company/343303-39",
+    "https://www.zoominfo.com/c/highbyte-inc/468289245",
+    "https://tracxn.com/d/companies/highbyte/__Ncg1FCxbvimkgIENmaNydlXxqTiMfP7S7VW7nw-CNQI",
+    "https://reviewbolt.com/r/highbyte.com",
+    "https://growjo.com/company/HighByte",
+    "https://getlatka.com/companies/highbyte.com"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Highbyte",
+   "results": [
+    "https://note.com/gentle_knot409/n/n30e232112edb",
+    "https://note.com/gentle_knot409/n/n30e232112edb?hl=en",
+    "https://note.com/dashboard",
+    "https://note.com/0xgu/n/ncb8d55fcf82f?hl=en",
+    "https://note.com/suzukan01/n/n03dd42e7794c",
+    "https://note.com/vast_spirea9834/n/ndf5474a652d0",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Highbyte",
+   "results": [
+    "https://x.com/HighByteInc",
+    "https://x.com/HighByte",
+    "https://x.com/HighByteInc/status/2041171137871122749",
+    "https://x.com/HighByteInc/status/2036806031615918100",
+    "https://x.com/HighByteInc/status/2120911715093143656",
+    "https://x.com/HighByteInc/status/2082119582379065817",
+    "https://x.com/so_ref/status/1473329800790122497"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Highbyte",
+   "results": [
+    "https://www.linkedin.com/company/highbyte",
+    "https://www.linkedin.com/products/highbyte-intelligence-hub",
+    "https://www.linkedin.com/in/tonypaine",
+    "https://www.linkedin.com/in/aron-semle-9a837910",
+    "https://www.linkedin.com/in/john-harrington-142906a",
+    "https://www.linkedin.com/jobs/highbyte-jobs",
+    "https://www.linkedin.com/in/toreypenrod"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Highbyte",
+   "results": [
+    "https://www.facebook.com/HighByte/",
+    "https://www.facebook.com/QualityMagazine/posts/new-product-alert-highbyte-intelligence-hub-version-45-bridges-these-silos-with-/1444736807702193/",
+    "https://lite.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/SmartManufacturingExperience/photos/highbyte-is-a-bronze-sponsor-of-the-best-of-smx-highbyte-is-an-industrial-softwa/3408829245904289/",
+    "https://business.facebook.com/groups/lorawan/",
+    "https://developers.facebook.com/documentation/business-messaging/instagram-messaging/features/send-message/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Highbyte note 社長",
+   "results": [
+    "https://www.highbyte.com/company/leadership-team",
+    "https://www.highbyte.com/blog/author/tony-paine",
+    "https://www.linkedin.com/in/tonypaine",
+    "https://industrialtalk.com/episodes/tony-paine-with-highbyte/",
+    "https://thetechtribune.com/tony-paine-of-highbyte/",
+    "https://www.crunchbase.com/person/tony-paine",
+    "https://www.unite.ai/john-harrington-co-founder-chief-product-officer-of-highbyte-interview-series/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Highbyte X 投稿",
+   "results": [
+    "https://x.com/HighByteInc",
+    "https://x.com/HighByte",
+    "https://www.highbyte.com/",
+    "https://www.highbyte.com/blog",
+    "https://guide.highbyte.com/release/",
+    "https://support.highbyte.com/kb/references/architectures/körber-pas-x-msi-interface-via-web-services",
+    "https://hyperbyte.top/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像6件／外部30頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像6件／外部30頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像6件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像6件／外部30頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像6件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像6件／外部30頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式20頁／PDF・画像6件／外部30頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式20頁／PDF・画像6件／外部30頁・検索12回）"
+ }
+}

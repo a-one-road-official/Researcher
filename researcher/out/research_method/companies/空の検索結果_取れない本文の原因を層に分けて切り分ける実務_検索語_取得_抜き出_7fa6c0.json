@@ -9,185 +9,51 @@
  ],
  "context": "手法",
  "kind": "market",
- "researched_at": "2026-12-01T19:23:55.521628+00:00",
+ "researched_at": "2026-12-03T15:44:43.838968+00:00",
  "evidence": {
-  "一次情報の探し方": [
-   {
-    "quote": "プリンシパルエンジニア/企業の採用活動を自動化・効率化するIT企業/年収：1600万円～/東京都",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "簡単無料登録で、各業界を熟知したキャリアコンサルタントが非公開求人など多数のハイクラス求人からあなたの最新のポジションを紹介します",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "人事部門では、採用、育成、評価、労務、社内コミュニケーションなど、幅広い業務を限られた人数で担うケースが少なくありません",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "キャリア相談（無料）を受ける、経験にマッチした求人案件を受信する",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "求人企業とコトラのコンサルタントによるインタビュー記事を読む",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "専門コンサルタントが、開発・ファンド・売買等の非公開求人をご案内します",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "プロフェッショナルのための求人情報/業界情報を配信",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ローカルLLMで社内PDFを検索できる環境を作り、ここ数回はRAGの精度を検証しています",
-    "url": "https://note.com/naoyuki_fujita/n/ne74a9fe6682b",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "人間がPDFを見れば、迷うような質問ではありません",
-    "url": "https://note.com/naoyuki_fujita/n/ne74a9fe6682b",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "最初に就業規則を読ませたときは、PDFに書いてある始業時刻すらまともに答えてくれませんでした",
-    "url": "https://note.com/naoyuki_fujita/n/ne74a9fe6682b",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "公的な標準ではなく、技術担当者だけでなく文書責任者や現場担当者も、原因を共通言語で確認するための整理方法です",
-    "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "よくあるのは、共有フォルダの一部だけを取り込んだ、PDFは入っているが社内Wikiは対象外、添付資料を取得していない、といった状態です",
-    "url": "https://note.com/ai__worker/n/n139e4f11e738",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "PDFの見た目では隣にある表や注記が、抽出後のテキストでは離れていることもあります",
-    "url": "https://note.com/ai__worker/n/n139e4f11e738",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "PDFの表、注記、画像が正しく抽出されている",
-    "url": "https://note.com/ai__worker/n/n139e4f11e738",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "：古い文書、重複、表、PDF、権限、版数は整理されているか",
-    "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "PDFや規程文書では、ページ番号・章番号をメタデータ化する",
-    "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "一次情報から言えるのは、RAG評価と運用の実務化が急速に進んでいるということです",
-    "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "一方で、これらの一次情報が示しているのは「すべてのRAGを高度化せよ」という話ではありません",
-    "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "（例：PDF100ページ → 500文字ずつのブロックに切り分け）",
-    "url": "https://note.com/rally_ai/n/n91367ab099aa",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "PDFから抽出したテキストには、ゴミが混じっていることが多い",
-    "url": "https://note.com/rally_ai/n/n91367ab099aa",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "PDFからのテキスト抽出には、精度の高いライブラリ（pymupdf、pdfplumber）を使う",
-    "url": "https://note.com/rally_ai/n/n91367ab099aa",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "XR-200_manual.pdf",
-    "url": "https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "スキャンした画像だけのPDF、図版に文字が埋め込まれた資料、複雑な結合セルを含む表は、取り込めてもチャンクの中身が空に近くなります",
-    "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "文書分割・PDF読み取り・鮮度・検索方式・権限・リランキング・評価を",
-    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "RAGでは、PDFやWord、社内マニュアルなどを、そのまま検索するわけではありません",
-    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "理由2：PDFや表を正しく読み取れていない",
-    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "システム上は登録済みでも、PDFの読み取り順序が崩れている／2段組みの文章が混ざっている／表の行と列の関係が失われている／ヘッダーやフッターが本文に混入している／スキャンPDFを文字として認識できていない／図表内の重要情報が欠落している／箇条書きの階層構造が失われている、という状態になっていることがあります",
-    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "登録文書は最新版か／古い・重複文書が残っていないか／PDFや表を正しく読み取れているか／管理責任者が決まっているか／公開日・改訂日が設定されているか",
-    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "PDF、表、スキャン画像、複数段組の文書は、テキスト抽出の時点で崩れることがあります",
-    "url": "https://www.convergence-lab.com/blog/2026-08-09-rag-retrieval-before-model/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
   "突き合わせ・推定": [
+   {
+    "quote": "ハルシネーションの抑制：古い情報・矛盾データの排除",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ステップ5：効果検証：精度評価とフィードバックループの構築",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ハルシネーションの多くは、LLM単体の問題というより、検索結果として渡された情報が矛盾していたり古かったりすることに引きずられて発生しています",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "矛盾が構造的に生まれない状態を作るほうが、プロンプトで「最新の情報を使って」と書くより、何倍も効果があるといえます",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ただし誤訂正のリスクもあるため、原本を保持しつつ修正履歴を残し、後から検証できる形で運用するのが安全でしょう",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ここからは、実務で再現しやすいように、棚卸しから効果検証までの5ステップに分けて進め方を紹介します",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "クレンジングは一度きりの作業ではなく、棚卸し・信頼性評価・形式変換・処理実施・効果検証のサイクルを回す継続的な運用業務として位置づけていきましょう",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "また、出典に古い文書が含まれていないか、改定版と矛盾していないかも確認しなければなりません",
     "url": "https://www.kotora.jp/c/221706/",
@@ -399,34 +265,226 @@
     "first_seen": "2026-11-07"
    }
   ],
-  "失敗・落とし穴": [
+  "手順・やり方": [
    {
-    "quote": "一方で、正解となる文書が存在しない課題、正確な計算や厳密な判定が必要な課題、最終的な意思決定を任せる課題には注意が必要です",
+    "quote": "一方で、型番、エラーコード、社内の略語のように、文字列が一致することが大事な検索は苦手です",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "「検索結果の10件目あたりには正解があるのに、上位3件に入らない」という状態なら、効果が出やすい方法です",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "型番、エラーコード、社内の略語など、文字列の一致が大事な質問が多いときです",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "RAGの精度を左右するデータクレンジングとは？手順・実践ノウハウ・失敗パターンを徹底解説 - DATA VIZ LAB｜データビズラボ",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "RAGの精度を左右するデータクレンジングとは？手順・実践ノウハウ・失敗パターンを徹底解説",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "本記事では、RAGにおけるデータクレンジングの基礎から処理項目、進め方、実践ノウハウ、失敗パターン、業界別事例、ツールまでを実務目線で整理しました",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "重複データの削除：同一内容ファイル・改訂版の整理方法",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "RAGデータクレンジングの進め方：5つのステップ",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ステップ1：データの棚卸し：対象ドキュメントの洗い出しと分類",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ステップ2：信頼性評価：ソースのスコアリングと取捨選択",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ステップ3：形式変換：PDF・Excelからテキストへの抽出処理",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ステップ4：クレンジング処理の実施：自動化と手動対応の使い分け",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ステップ5：効果検証：精度評価とフィードバックループの構築",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "メタデータ付与で検索精度を上げるコツ：作成日・カテゴリ・タグの活用",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "顧客マスタの名寄せや住所の正規化、Excelに混在する全角半角の統一などが、典型的な作業例として挙げられるでしょう",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ここからは、データ品質が回答精度を決めてしまう理由、クレンジング不足で発生する典型的な問題、そして企業データ特有の難しさを掘り下げていきます",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "実態としては、共有サーバーに散らばったPDFのマニュアル、Excelで作られた手順書、議事録のWordファイル、Teamsチャットのログといった非構造化データが大半を占めているのではないでしょうか",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ここからは、実務で再現しやすいように、棚卸しから効果検証までの5ステップに分けて進め方を紹介します",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "RAGは、生成AIが回答を作る前に社内文書などを検索し、見つけた情報を基に回答する方法です",
     "url": "https://www.kotora.jp/c/221706/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "RAG導入で失敗しないための注意点と進め方",
+    "quote": "本記事では、RAGの基本的な仕組み、ほかの生成AI活用方法との違い、社内活用の進め方を解説します",
     "url": "https://www.kotora.jp/c/221706/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "プロンプトのコツ・無料プランの制限（50クレジット/日・商用不可）・Proプラン料金比較・よくある失敗まで、実際に試してわかったことをまとめた",
+    "quote": "社内規程、手順書、商品資料、技術文書、議事録など、組織内で保有する情報を回答に活用できる点が特徴です",
+    "url": "https://www.kotora.jp/c/221706/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "RAGという考え方は2020年に提案され、その後、最新情報や専門性の高い情報を扱うための方法として広く利用されるようになりました",
+    "url": "https://www.kotora.jp/c/221706/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "たとえば「出張申請はいつまでに提出する必要がありますか」と質問された場合、RAGは社内規程や申請手順書から該当部分を探します",
+    "url": "https://www.kotora.jp/c/221706/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "たとえば、申請手順、提出期限、必要な添付書類が別々の文書にある場合でも、RAGはそれぞれの内容を参照しながら、必要な手順を順番に説明できます",
+    "url": "https://www.kotora.jp/c/221706/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "RAGの品質はAIの性能だけでなく、参照する文書の品質と管理方法に大きく左右されます",
+    "url": "https://www.kotora.jp/c/221706/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "規程であれば条項単位、手順書であれば作業単位、仕様書であれば機能や条件ごとに分ける方法が考えられます",
+    "url": "https://www.kotora.jp/c/221706/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "分割した箇所の前後を一部重ねることで、文脈が途切れにくくする方法もあります",
+    "url": "https://www.kotora.jp/c/221706/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "RAGでは、文章を数値の並びに変換し、意味の近さを比較する検索方法がよく使われます",
+    "url": "https://www.kotora.jp/c/221706/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "たとえば、質問に「休暇の申請方法」と書かれていて、文書側に「休業日の届出手順」と書かれている場合でも、意味が近いと判断されれば関連文書として見つかる可能性があります",
+    "url": "https://www.kotora.jp/c/221706/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "そのため、質問の種類に応じて別の検索方法と組み合わせることが有効です",
+    "url": "https://www.kotora.jp/c/221706/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "キーワード検索は、質問に含まれる単語と同じ単語を含む文書を探す方法です",
+    "url": "https://www.kotora.jp/c/221706/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "意味検索は、文章全体の内容が近い文書を探す方法です",
+    "url": "https://www.kotora.jp/c/221706/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "キーワード検索と意味検索を組み合わせる方法は、ハイブリッド検索と呼ばれます",
+    "url": "https://www.kotora.jp/c/221706/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2026年最新のおすすめ拡張機能10選と料金、仕事を効率化する使い方を解説します",
     "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "すると、失敗したケースでは肝心の第11条第2項がSourceに入っていません",
-    "url": "https://note.com/naoyuki_fujita/n/ne74a9fe6682b",
+    "quote": "Claude Codeの使い方｜始め方からつまずき対処・料金の選び方まで",
+    "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "この一連の処理の中で、どこが失敗しているのかを切り分けないと、本当の原因にはなかなかたどり着けません",
-    "url": "https://note.com/naoyuki_fujita/n/ne74a9fe6682b",
+    "quote": "Claude Codeの使い方を初心者向けに解説",
+    "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Windsurf IDEの使い方｜Cursorとの違いと日本語設定のポイント",
+    "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
@@ -443,13 +501,25 @@
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "RAGの失敗は、少なくとも次の5層へ分けて確認します",
+    "quote": "※RAG製品の検索方法、分割方法、権限、同期、評価機能は異なり、仕様も変わります",
     "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "：改定・削除・同期・失敗報告が回っているか",
+    "quote": "本記事は特定製品の障害対応手順ではなく、中小企業が原因を整理するための一般的な実務手順です",
+    "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "AIよろず室では、この順序で調べる方法を「RAG故障診断・5層」と呼んでいます",
+    "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "公的な標準ではなく、技術担当者だけでなく文書責任者や現場担当者も、原因を共通言語で確認するための整理方法です",
     "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
     "pass": 3,
     "first_seen": "2026-11-07"
@@ -461,337 +531,301 @@
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "同じ問題を再発させない失敗記録テンプレート",
+    "quote": "この場合は、回答指示、渡す文脈の量、モデル、出力形式、人の確認方法を見直します",
     "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "RAGの失敗を「5層」へ分ける",
+    "quote": "例えば「領収書を紛失した場合の申請方法」を社員が質問しても、規程には通常時の提出方法しか書かれていないことがあります",
     "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "そのため、回答が間違っていても、失敗地点は一つではありません",
+    "quote": "AIへ登録する文書の選び方は、RAG導入判断記事からつながる文書整理手順で確認できます",
     "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "回答内容が正しくても、見せてはいけない情報を返したら失敗です",
+    "quote": "製品ごとに確認方法は異なりますが、検索結果だけを観察できるなら、原因を切り分けやすくなります",
     "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "一度の精度テストではなく、改定・失敗・製品変更後に再試験する仕組みが必要です",
+    "quote": "暗黙知しかない場合は、担当者への聞き取りから、業務責任者が確認した手順へ変えます",
     "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "RAG導入でよくある失敗7選",
-    "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "失敗1：答えが文書にないのに、AIへ答えさせる",
-    "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "最も基本的ですが、見落とされやすい失敗です",
-    "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "失敗2：旧版・草案・重複文書を同時に検索する",
-    "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "失敗3：正しい文書があるのに、検索結果へ出ない",
-    "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "✅ 元データ、分割、検索、生成、権限、評価のどこで失敗したかを分けると、直す場所が見えます",
+    "quote": "RAGの回答精度が上がらない原因は？検索・データ・生成を見直す改善手順【2026年8月最新】｜株式会社AIworker",
     "url": "https://note.com/ai__worker/n/n139e4f11e738",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "1つ目｜失敗した質問を集める",
+    "quote": "RAGの回答精度が上がらない原因は？検索・データ・生成を見直す改善手順【2026年8月最新】",
     "url": "https://note.com/ai__worker/n/n139e4f11e738",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "3つ目｜失敗を工程へ割り当てる",
+    "quote": "精度が出ない原因を工程別に切り分け、改善前後を同じ条件で比較する方法",
     "url": "https://note.com/ai__worker/n/n139e4f11e738",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "失敗を「回答が悪い」でまとめず、担当する工程を決めます",
+    "quote": "必要な文書が登録されていなければ、検索方法を変えても正解には届きません",
     "url": "https://note.com/ai__worker/n/n139e4f11e738",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "月次や文書更新時に、失敗質問をテストセットへ追加する運用が現実的です",
+    "quote": "そのため、企業内検索では次の方法を比較します",
     "url": "https://note.com/ai__worker/n/n139e4f11e738",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "検索結果が同じなら、文章が自然になるだけで誤りが見つけにくくなることもあります",
+    "quote": "原因6｜回答指示が検索結果の使い方を定めていない",
     "url": "https://note.com/ai__worker/n/n139e4f11e738",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "まず検索結果を確認し、正しい情報が渡っているのに回答生成で失敗している場合にモデルを比較します",
+    "quote": "業務によっては、RAG以外の方法が適しています",
     "url": "https://note.com/ai__worker/n/n139e4f11e738",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "社内規程の案内と、契約判断や医療情報の補助では誤りの影響が違います",
+    "quote": "データ抽出、複雑な権限、検索基盤、評価自動化まで関わる場合は、外部支援を使いながら社内へ手順と判断基準を残す方法が現実的です",
     "url": "https://note.com/ai__worker/n/n139e4f11e738",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "質問の種類ごとに、許容できる誤り、人の確認、回答を止める条件を決めてください",
+    "quote": "利用者向けには、質問の作り方、出典の確認、誤回答を見つけたときの報告方法を扱います",
     "url": "https://note.com/ai__worker/n/n139e4f11e738",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "A. 評価件数を増やす補助にはなりますが、業務上の正解、適用条件、権限、重大な誤りは担当者が確認します",
+    "quote": "研修後も、確認手順と評価用のひな型が社内に残る形にします",
     "url": "https://note.com/ai__worker/n/n139e4f11e738",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "AIネイティブX伴走｜失敗ログから改善サイクルを回す",
+    "quote": "構成と評価方法を文書化し、社内で改善を続けられる状態を目指します",
     "url": "https://note.com/ai__worker/n/n139e4f11e738",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "現場の質問と失敗ログを集め、データ、検索、回答、権限のどこを直すべきかを一緒に判断します",
+    "quote": "「RAGへ資料を入れたのに回答が安定しない」「PoCを本番へ進めてよいか判断できない」「ベンダーへ何を修正依頼すればよいか分からない」という場合は、現在の質問、検索結果、回答、参照データ、権限、評価方法を確認し、最初に直す工程を整理します",
     "url": "https://note.com/ai__worker/n/n139e4f11e738",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "RAG精度改善ガイド｜評価指標で失敗原因を切り分ける【2026年版】",
+    "quote": "PMやCxOには「投資判断の材料」、エンジニアには「明日から使える診断手順」を提供する構成です",
     "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "PoCでは動いたのに本番では使えない――その失敗は、LLMの性能不足ではなく、元データ、チャンク、検索、評価、ログのどこかに潜む見えない故障である",
+    "quote": "2024〜2026年にかけて、RagasやDeepEvalなどのRAG評価フレームワークが整備され、「評価せずに改善する」こと自体がリスクになりつつあります",
     "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "「どの工程で失敗しているか」を評価指標とログで切り分け、データ → 検索 → 生成 → 評価 → 運用の順に直す",
+    "quote": "型番、固有名詞、規程番号を取りこぼす",
     "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "：いきなりGraphRAGやAgentic RAGに進むのではなく、まずClassic / Hybrid RAGの失敗原因を特定し、必要な範囲だけ高度化します",
+    "quote": "2026年時点では、Ragasで評価指標やゴールデンデータセットを設計し、DeepEvalのようなpytestライクな評価フレームワークでCI/CDに組み込む、という併用パターンも広がっています",
     "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "この失敗は、特別なものではありません",
+    "quote": "型番、規程番号、固有名詞を取りこぼす",
     "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "本番ログを見ても、どこで失敗したか分からない",
+    "quote": "ベクトル検索は、意味的に近い文書を探すのに強い一方、型番、規程番号、製品コード、顧客名などの完全一致検索には弱い場合があります",
     "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "RAGパイプラインのどの工程で失敗しているかを診断し、測定し、順番に直すこと",
+    "quote": "製品型番や規程番号を取りこぼす場合は、キーワード検索を併用する",
     "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "本記事では、その中でも特に「精度改善・評価・失敗原因の切り分け」に絞って解説します",
+    "quote": "RagasはQuick Startで評価プロジェクトを生成する流れを整備し、DeepEvalはpytest型の評価実行やCI/CD統合を前面に出しています",
     "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "RAGの失敗原因は、生成モデルよりも前段のデータ・検索・評価設計に潜んでいることが多いです",
+    "quote": "本記事では、RAGの精度が出ない原因を、評価指標と工程別に切り分ける方法を解説しました",
     "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "しかし、実際にはLLMより前の工程で失敗しているケースが少なくありません",
-    "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "表1：RAGの精度が出ない7つの失敗原因",
-    "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "PoCでは良いが、現場質問で失敗する",
-    "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "実質問、検索クエリ、取得チャンク、失敗理由",
-    "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Observability、失敗分類、改善ループ",
-    "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "表2：症状別・RAG失敗原因の診断表",
-    "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "文字数での機械的な切り分けはよくある失敗だ",
+    "quote": "③ Step-Back Prompting",
     "url": "https://note.com/rally_ai/n/n91367ab099aa",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "RAG（検索拡張生成）の失敗を調べていくと、面白い数字が出てきます",
+    "quote": "「製品Xのバグ修正方法」→「製品Xのアーキテクチャ」で検索することで、",
+    "url": "https://note.com/rally_ai/n/n91367ab099aa",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "評価方法：LLMに「このチャンクはこの質問に関連していますか？」と採点させる",
+    "url": "https://note.com/rally_ai/n/n91367ab099aa",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "評価方法：LLMに「この回答はこのチャンクから導けますか？」と採点させる",
+    "url": "https://note.com/rally_ai/n/n91367ab099aa",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "評価方法：LLMに「この回答は質問に答えていますか？」と採点させる",
+    "url": "https://note.com/rally_ai/n/n91367ab099aa",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "RAGASというオープンソースフレームワークを使うと、これらの指標を自動計算できる",
+    "url": "https://note.com/rally_ai/n/n91367ab099aa",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "もうちょっと分解すると、RAGは3ステップで動いています",
     "url": "https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "検索が失敗するとき、犯人はだいたいこの4人のどれかです",
+    "quote": "— 質問も埋め込みに変換して、意味が近いチャンクを座標の近さで探す方法",
     "url": "https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "注意点として、リランクは",
+    "quote": "意味は分からないけど、固有名詞や型番の「完全一致」に強い",
     "url": "https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "次のチャンク分割の結果を見て、検索が失敗しそうな箇所を指摘してください",
+    "quote": "犯人2: 固有名詞・型番に弱い",
     "url": "https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "プロンプト3: 検索失敗のトリアージ（犯人を切り分ける）",
+    "quote": "「XR-200」みたいな型番、これベクトル検索がいちばん苦手なやつです",
     "url": "https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "失敗事例のトリアージ、原因の要約",
+    "quote": "ここでのコツは、",
     "url": "https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "そして、正直に落とし穴も置いておきます",
+    "quote": "これがあると、後で「出典を明記する」「製品ごとに絞り込む（＝犯人2の型番問題の予防にもなる）」「親チャンクをたどって前後の文脈を補う」といったことが全部できるようになります",
     "url": "https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "RAGの評価に正面から向き合う ― 検索と生成、どちらが失敗したかをMLflowで切り分ける #生成AI - Qiita",
+    "quote": "次は犯人2（固有名詞・型番に弱い）を退治します",
+    "url": "https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "「XR-200」みたいな型番はBM25がガッチリ拾い、「返品したいんだけど」みたいな言い回しはベクトルが意味で拾う",
+    "url": "https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "1. 中核となる検索キーワード（固有名詞・型番はそのまま残す）",
+    "url": "https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "- 固有名詞・型番が検索で拾える形で残っているか",
+    "url": "https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "という記事で、検索 (retrieval) 単体の品質をDCG@10などのランキングメトリクスで測る方法を紹介しました",
     "url": "https://qiita.com/taka_yayoi/items/2aec55e33bbb85a6d947",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "RAGの評価に正面から向き合う ― 検索と生成、どちらが失敗したかをMLflowで切り分ける",
+    "quote": "つまり、RAG関数をトレースする際に「どこが検索ステップか」をMLflowに認識させておく必要があります",
     "url": "https://qiita.com/taka_yayoi/items/2aec55e33bbb85a6d947",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "検索が完璧でも、LLMが取得文脈を無視してハルシネーションを起こせばRAGとしては失敗です",
+    "quote": "ポイントは、検索ステップを",
     "url": "https://qiita.com/taka_yayoi/items/2aec55e33bbb85a6d947",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "# 注意: query_text での検索は、Databricksが埋め込みを計算する",
+    "quote": "生成ステップでは、取得した文脈のみに基づいて回答するよう指示します",
     "url": "https://qiita.com/taka_yayoi/items/2aec55e33bbb85a6d947",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "スコアラーの本当の価値は、失敗したときに「検索と生成のどちらが原因か」を切り分けられる点にあります",
+    "quote": "そのためには、RAG関数の検索ステップを",
     "url": "https://qiita.com/taka_yayoi/items/2aec55e33bbb85a6d947",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "わざと失敗する2つのケースで確かめます",
-    "url": "https://qiita.com/taka_yayoi/items/2aec55e33bbb85a6d947",
+    "quote": "原因はチャンク分割・インデックス方法・検索方式・Top Kとスコア閾値・元資料の5か所にほぼ集約されます",
+    "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "ケースA: 検索の失敗 (インデックスに情報が無い)",
-    "url": "https://qiita.com/taka_yayoi/items/2aec55e33bbb85a6d947",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "第二に、検索が失敗するとスコアが連鎖して崩れるということ",
-    "url": "https://qiita.com/taka_yayoi/items/2aec55e33bbb85a6d947",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ケースB: 生成の失敗 (取得文脈を無視する)",
-    "url": "https://qiita.com/taka_yayoi/items/2aec55e33bbb85a6d947",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ケースAのように検索が失敗するとsufficiencyが0になり、土台が崩れるので下流のgroundednessもrelevanceも連鎖して0に落ちます",
-    "url": "https://qiita.com/taka_yayoi/items/2aec55e33bbb85a6d947",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "実際にやりがちな失敗例3つ",
+    "quote": "原因2：インデックス方法と検索方式の選択ミス",
     "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
     "pass": 3,
     "first_seen": "2026-11-07"
@@ -803,13 +837,61 @@
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "AI副業のおすすめツールと稼ぎ方を、副業タイプ別の現実的な月収レンジ・必要ツール・よくある失敗7つまで具体的に解説",
+    "quote": "Difyのインデックス方法には高品質（High Quality）と経済的（Economical）があります",
     "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "無料プランの制限・料金・商用利用の注意点・よくあるつまずきと対処法まで実際に試してわかったことをまとめました",
+    "quote": "：型番・法令名・固有名詞など、文字列一致が重要な資料向き",
+    "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Dify公式ドキュメント（インデックス方法と検索設定）",
+    "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Difyワークフローの使い方（LLMを組み合わせる手順）",
+    "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "編集部で切り分け手順を組み立てるにあたり、改善効果と作業の手間を5点満点で整理しました（数値は実務での体感を指標化したもので、公式の指標ではありません）",
+    "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Difyとn8nを連携する手順",
+    "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "設定を1つずつ変えて比較する習慣をつければ、別の資料でも同じ手順で立て直せるようになります",
+    "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Difyの使い方入門（ノーコードでAIアプリを作る方法）",
+    "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Bolt.newの使い方｜コードなしでWebアプリを作る手順と実際の限界【2026年版】",
+    "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Bolt.newでコードなしでWebアプリを作る手順を解説",
     "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
     "pass": 3,
     "first_seen": "2026-11-07"
@@ -827,97 +909,271 @@
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "sufficiencyが低ければまず検索を疑います (上の失敗ケースAのように下流のスコアも巻き込まれて落ちます)",
-    "url": "https://qiita.com/taka_yayoi/items/2aec55e33bbb85a6d947",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "RAGの失敗は「検索が悪い」のか「生成が悪い」のかで打ち手が正反対になりますが、",
-    "url": "https://qiita.com/taka_yayoi/items/2aec55e33bbb85a6d947",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "検索失敗と捏造を分けて測る ― LLM-as-Judge で効果を可視化する",
+    "quote": "重い検証ステップを足すのではなく、そもそも出典からはみ出せない構造に組み替えた",
     "url": "https://recruit.group.gmo/engineer/jisedai/blog/evidence-first-rag-grounding/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "規程・コンプライアンス・契約のように、「誰が」「どの条件で」「何の例外つきで」という限定が意味を決める領域では、この種の「もっともらしい誤り」が一番のリスクになります",
+    "quote": "回答を一度生成して、その後で「各文が、ちゃんと根拠に裏付けられているか？」を別ステップでチェックする",
     "url": "https://recruit.group.gmo/engineer/jisedai/blog/evidence-first-rag-grounding/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "5. 検索失敗と捏造を分けて測る ― LLM-as-Judge で効果を可視化する",
+    "quote": "evidence-first のやり方にはひとつ大事な前提があります",
     "url": "https://recruit.group.gmo/engineer/jisedai/blog/evidence-first-rag-grounding/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "ポイントは「検索失敗」と「捏造」を分けること",
+    "quote": "検索や回答生成のやり方を変えるたびに、本当に良くなったかを何かしら定量的に計測できないと改善のサイクルは回りません",
     "url": "https://recruit.group.gmo/engineer/jisedai/blog/evidence-first-rag-grounding/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "けれどこの二値は、性質がまったく違う2つの失敗を、同じ箱に潰してしまいます",
-    "url": "https://recruit.group.gmo/engineer/jisedai/blog/evidence-first-rag-grounding/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "検索失敗だが、結果的に正しい",
-    "url": "https://recruit.group.gmo/engineer/jisedai/blog/evidence-first-rag-grounding/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "そして、この「検索失敗（補完）」と「捏造」を分ける軸は、第3章の evidence-first と一直線につながります",
-    "url": "https://recruit.group.gmo/engineer/jisedai/blog/evidence-first-rag-grounding/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "多少の取りこぼしを許容してでも、誤りと捏造を抑える",
-    "url": "https://recruit.group.gmo/engineer/jisedai/blog/evidence-first-rag-grounding/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "特に、表形式の料金表、仕様書、契約条件、業務フローは注意が必要です",
+    "quote": "RAGを導入したのに回答精度が上がらない理由｜文書分割・権限・評価の改善方法｜カトルセ",
     "url": "https://catorce.jp/st/knowledge-rag-accuracy",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "利用ログから失敗パターンを発見し、文書・検索・権限・回答ルールを継続的に改善する",
+    "quote": "理由1：文書の分割方法が適切ではない",
     "url": "https://catorce.jp/st/knowledge-rag-accuracy",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "文書管理システムと検索インデックスの同期、更新失敗の監視、削除済み文書の検索除外を、RAGの機能ではなくデータ運用の責任として扱います",
+    "quote": "一定文字数で機械的に分割するだけでなく、見出し単位／章・節単位／質問と回答のセット／規定本文と例外条件／表のタイトルと内容／製品名・型番と仕様／業務手順の開始から完了まで、といった構造を考慮します",
+    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "製品型番・エラーコード・契約番号・部品番号・プラン名・社内制度の正式名称・固有の略語・人名や部署名などです",
+    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "「AB-1200」と「AB-120O」のような型番は、意味的には近く見えても、業務上はまったく別の製品かもしれません",
+    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "意味の近い内容を探す→ベクトル検索／型番や正式名称を探す→キーワード検索／特定部署や年度に絞る→メタデータフィルター／複数結果を並べ替える→リランキング／複雑な質問を分解する→クエリ分解／略語を正式名称に変換する→クエリ書き換え",
+    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "例えば「A商品の2026年度の保証期間と、故障時の申請方法を教えて」という質問には保証規定と申請マニュアルの両方が必要で、一回の検索ではなく質問を複数の検索クエリに分解する設計が必要になることもあります",
+    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "また、単純に上位のチャンクだけを渡すのではなく、前後の文章や親階層の情報を追加する方法もあります",
+    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "検索時には小さな子チャンクを使い、最終的にはより広い親チャンクに置き換える「階層型チャンク」で、検索の細かさと回答に必要な文脈の両立を図る手法もあります",
+    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "RAGの回答精度を改善する7ステップ",
+    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ステップ7で設定するルールの例：検索結果にない情報は推測しない／根拠となる文書名を表示する／複数の文書が矛盾する場合はその旨を伝える／情報が不足する場合は追加質問を行う／回答できない場合は担当部署を案内する／数値・日付・型番を省略しない／結論・根拠・手順の順に回答する",
+    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "文書の読み取り、メタデータ、検索方法、リランキング、権限、プロンプトも含めて評価する必要があります",
+    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "正解文書が検索結果に含まれるか／キーワード検索とベクトル検索を使い分けているか／型番や固有名詞を正確に検索できるか／メタデータで絞り込めるか／リランキングを行っているか",
+    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "運用設計まで含めて外に出す判断をするなら、発注前に見ておきたいのは進め方と費用の変わり方です",
+    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "RAG開発の依頼先を探している方向けに、対応領域と進め方をまとめたページ",
+    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "たとえば、社内規程の「出張費精算」の質問に対して、検索が「休暇申請」や「経費システムの操作手順」だけを渡したとします",
     "url": "https://www.convergence-lab.com/blog/2026-08-09-rag-retrieval-before-model/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "失敗の多くは、LLMの前に起きている",
+    "quote": "MicrosoftのRAG設計ガイドでも、意味的に関連する内容を含むチャンクに分割すること、文書の構造に応じた分割方法を選ぶことが重要だと説明されています",
     "url": "https://www.convergence-lab.com/blog/2026-08-09-rag-retrieval-before-model/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "運用中の失敗例こそ、次の改善に最も役立つテストケースです",
+    "quote": "一方で、製品型番、契約番号、エラーコード、規程番号、固有の略語など、文字列が完全一致することに意味がある質問では、キーワード検索の方が強い場合があります",
     "url": "https://www.convergence-lab.com/blog/2026-08-09-rag-retrieval-before-model/",
     "pass": 3,
     "first_seen": "2026-11-07"
    }
   ],
   "実例": [
+   {
+    "quote": "最初に、間違った回答ごとに、LLMに渡した検索結果をログで確かめます",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ポイント1：検索結果を見て切り分ける",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "RAGは「関連する文書を検索する」と「検索結果をもとにLLMが回答を書く」の2段階で動いています",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "そこで、BM25などのキーワード検索とベクトル検索を両方実行し、結果を合わせます",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ポイント5：検索結果を並べ替える（リランキング）",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "「検索結果の10件目あたりには正解があるのに、上位3件に入らない」という状態なら、効果が出やすい方法です",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "まずは間違った回答を5件選び、それぞれの検索結果を開いてみてください",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "本記事では、RAGにおけるデータクレンジングの基礎から処理項目、進め方、実践ノウハウ、失敗パターン、業界別事例、ツールまでを実務目線で整理しました",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "自治体での事例：問い合わせ業務へのRAG導入と法令データ整備",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "金融業界での事例：社内文書検索における高正答率の実現",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "製造業での事例：技術ドキュメント・マニュアルのクレンジング",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "カスタマーサポート部門での事例：FAQ・対応履歴の標準化",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "検索ミス：表記揺れや不要記号の影響で、本来ヒットすべき文書が検索結果から漏れる",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "企業のナレッジは、整ったデータベースに綺麗に格納されているケースの方が稀です",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "筆者が現場で関わったケースでも、モデル変更よりソース整理の方が精度向上効果が大きかった例は少なくありません",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ハルシネーションの多くは、LLM単体の問題というより、検索結果として渡された情報が矛盾していたり古かったりすることに引きずられて発生しています",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "検索結果の中に新旧のバージョンが混在していると、LLMは双方を辻褄合わせしようとして、現実には存在しないルールを生成してしまうことがあります",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "企業名、製品名、部署名、業界特有の専門用語などを、辞書ベースで正式表記に寄せていくと、検索と生成の両面で一貫した結果が得られやすくなります",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "これらはRAGから見ると本文の一部と区別がつかず、検索ノイズとして検索結果を濁す原因になります",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "社内文書には、タイトルや日付、作成者といった基本情報が欠けているケースがそれなりにあります",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Webページをスクレイピングして取り込むケースでは、ナビゲーション、広告、サイドバー、フッターなどが本文と混ざることがあります",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "結果を一覧化して、RAGの検索対象にする・しないを明確に色分けするだけでも、後工程の設計がぐっと楽になります",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "生成AIを社内で活用する際、「就業規程の該当箇所を教えてほしい」「過去の提案資料から似た事例を探したい」といった質問に、根拠を示しながら答えられる仕組みが求められます",
     "url": "https://www.kotora.jp/c/221706/",
@@ -1591,118 +1847,142 @@
     "first_seen": "2026-11-07"
    }
   ],
-  "手順・やり方": [
+  "失敗・落とし穴": [
    {
-    "quote": "RAGは、生成AIが回答を作る前に社内文書などを検索し、見つけた情報を基に回答する方法です",
+    "quote": "RAGの精度が上がらないときは、プロンプトを直す前に、検索と生成のどちらで失敗しているかを切り分けます",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "実際には検索側で失敗していることが多く、元データ、チャンク、検索方式の順に見直すと、効果の大きいところから手を付けられます",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "根拠を示させると、利用者が原文で確かめられるだけでなく、開発側も間違いの原因を追いやすくなります",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "検索側で失敗している場合は、解決しないことが多いです",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "RAGの改善は、「どこで失敗しているか」を見つけられれば半分は終わっています",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "RAGの精度を左右するデータクレンジングとは？手順・実践ノウハウ・失敗パターンを徹底解説 - DATA VIZ LAB｜データビズラボ",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "RAGの精度を左右するデータクレンジングとは？手順・実践ノウハウ・失敗パターンを徹底解説",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "本記事では、RAGにおけるデータクレンジングの基礎から処理項目、進め方、実践ノウハウ、失敗パターン、業界別事例、ツールまでを実務目線で整理しました",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "RAGデータクレンジングでよくある失敗パターン",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "失敗1：人間向けレイアウトのまま読み込ませてしまう",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "失敗2：表や図のテキスト化を軽視して情報が欠落する",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "失敗3：表記揺れを放置して検索ヒット率が下がる",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "失敗4：一度きりのクレンジングで運用を止めてしまう",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "失敗5：データ整備にかかる工数を過小評価する",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Excelやスライドの原稿にも、コメント、修正履歴、装飾のための罫線・矢印がテキスト化されて残ってしまうことがあるので注意が必要です",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "RAGを導入した企業が陥りがちな失敗には、共通するパターンがあります",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ここからは、現場で繰り返し目にする5つの失敗を取り上げ、それぞれの回避策も合わせて紹介していきましょう",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ここまで、RAGにおけるデータクレンジングの意義、処理項目、進め方、実践ノウハウ、失敗パターン、業界事例、ツール選定まで幅広く見てきました",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "一方で、正解となる文書が存在しない課題、正確な計算や厳密な判定が必要な課題、最終的な意思決定を任せる課題には注意が必要です",
     "url": "https://www.kotora.jp/c/221706/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "本記事では、RAGの基本的な仕組み、ほかの生成AI活用方法との違い、社内活用の進め方を解説します",
+    "quote": "RAG導入で失敗しないための注意点と進め方",
     "url": "https://www.kotora.jp/c/221706/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "社内規程、手順書、商品資料、技術文書、議事録など、組織内で保有する情報を回答に活用できる点が特徴です",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "RAGという考え方は2020年に提案され、その後、最新情報や専門性の高い情報を扱うための方法として広く利用されるようになりました",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "たとえば「出張申請はいつまでに提出する必要がありますか」と質問された場合、RAGは社内規程や申請手順書から該当部分を探します",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "たとえば、申請手順、提出期限、必要な添付書類が別々の文書にある場合でも、RAGはそれぞれの内容を参照しながら、必要な手順を順番に説明できます",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "RAGの品質はAIの性能だけでなく、参照する文書の品質と管理方法に大きく左右されます",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "規程であれば条項単位、手順書であれば作業単位、仕様書であれば機能や条件ごとに分ける方法が考えられます",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "分割した箇所の前後を一部重ねることで、文脈が途切れにくくする方法もあります",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "RAGでは、文章を数値の並びに変換し、意味の近さを比較する検索方法がよく使われます",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "たとえば、質問に「休暇の申請方法」と書かれていて、文書側に「休業日の届出手順」と書かれている場合でも、意味が近いと判断されれば関連文書として見つかる可能性があります",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "そのため、質問の種類に応じて別の検索方法と組み合わせることが有効です",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "キーワード検索は、質問に含まれる単語と同じ単語を含む文書を探す方法です",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "意味検索は、文章全体の内容が近い文書を探す方法です",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "キーワード検索と意味検索を組み合わせる方法は、ハイブリッド検索と呼ばれます",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "2026年最新のおすすめ拡張機能10選と料金、仕事を効率化する使い方を解説します",
+    "quote": "プロンプトのコツ・無料プランの制限（50クレジット/日・商用不可）・Proプラン料金比較・よくある失敗まで、実際に試してわかったことをまとめた",
     "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Claude Codeの使い方｜始め方からつまずき対処・料金の選び方まで",
-    "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
+    "quote": "すると、失敗したケースでは肝心の第11条第2項がSourceに入っていません",
+    "url": "https://note.com/naoyuki_fujita/n/ne74a9fe6682b",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Claude Codeの使い方を初心者向けに解説",
-    "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Windsurf IDEの使い方｜Cursorとの違いと日本語設定のポイント",
-    "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
+    "quote": "この一連の処理の中で、どこが失敗しているのかを切り分けないと、本当の原因にはなかなかたどり着けません",
+    "url": "https://note.com/naoyuki_fujita/n/ne74a9fe6682b",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
@@ -1719,25 +1999,13 @@
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "※RAG製品の検索方法、分割方法、権限、同期、評価機能は異なり、仕様も変わります",
+    "quote": "RAGの失敗は、少なくとも次の5層へ分けて確認します",
     "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "本記事は特定製品の障害対応手順ではなく、中小企業が原因を整理するための一般的な実務手順です",
-    "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "AIよろず室では、この順序で調べる方法を「RAG故障診断・5層」と呼んでいます",
-    "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "公的な標準ではなく、技術担当者だけでなく文書責任者や現場担当者も、原因を共通言語で確認するための整理方法です",
+    "quote": "：改定・削除・同期・失敗報告が回っているか",
     "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
     "pass": 3,
     "first_seen": "2026-11-07"
@@ -1749,301 +2017,337 @@
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "この場合は、回答指示、渡す文脈の量、モデル、出力形式、人の確認方法を見直します",
+    "quote": "同じ問題を再発させない失敗記録テンプレート",
     "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "例えば「領収書を紛失した場合の申請方法」を社員が質問しても、規程には通常時の提出方法しか書かれていないことがあります",
+    "quote": "RAGの失敗を「5層」へ分ける",
     "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "AIへ登録する文書の選び方は、RAG導入判断記事からつながる文書整理手順で確認できます",
+    "quote": "そのため、回答が間違っていても、失敗地点は一つではありません",
     "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "製品ごとに確認方法は異なりますが、検索結果だけを観察できるなら、原因を切り分けやすくなります",
+    "quote": "回答内容が正しくても、見せてはいけない情報を返したら失敗です",
     "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "暗黙知しかない場合は、担当者への聞き取りから、業務責任者が確認した手順へ変えます",
+    "quote": "一度の精度テストではなく、改定・失敗・製品変更後に再試験する仕組みが必要です",
     "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "RAGの回答精度が上がらない原因は？検索・データ・生成を見直す改善手順【2026年8月最新】｜株式会社AIworker",
+    "quote": "RAG導入でよくある失敗7選",
+    "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "失敗1：答えが文書にないのに、AIへ答えさせる",
+    "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "最も基本的ですが、見落とされやすい失敗です",
+    "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "失敗2：旧版・草案・重複文書を同時に検索する",
+    "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "失敗3：正しい文書があるのに、検索結果へ出ない",
+    "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "✅ 元データ、分割、検索、生成、権限、評価のどこで失敗したかを分けると、直す場所が見えます",
     "url": "https://note.com/ai__worker/n/n139e4f11e738",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "RAGの回答精度が上がらない原因は？検索・データ・生成を見直す改善手順【2026年8月最新】",
+    "quote": "1つ目｜失敗した質問を集める",
     "url": "https://note.com/ai__worker/n/n139e4f11e738",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "精度が出ない原因を工程別に切り分け、改善前後を同じ条件で比較する方法",
+    "quote": "3つ目｜失敗を工程へ割り当てる",
     "url": "https://note.com/ai__worker/n/n139e4f11e738",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "必要な文書が登録されていなければ、検索方法を変えても正解には届きません",
+    "quote": "失敗を「回答が悪い」でまとめず、担当する工程を決めます",
     "url": "https://note.com/ai__worker/n/n139e4f11e738",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "そのため、企業内検索では次の方法を比較します",
+    "quote": "月次や文書更新時に、失敗質問をテストセットへ追加する運用が現実的です",
     "url": "https://note.com/ai__worker/n/n139e4f11e738",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "原因6｜回答指示が検索結果の使い方を定めていない",
+    "quote": "検索結果が同じなら、文章が自然になるだけで誤りが見つけにくくなることもあります",
     "url": "https://note.com/ai__worker/n/n139e4f11e738",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "業務によっては、RAG以外の方法が適しています",
+    "quote": "まず検索結果を確認し、正しい情報が渡っているのに回答生成で失敗している場合にモデルを比較します",
     "url": "https://note.com/ai__worker/n/n139e4f11e738",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "データ抽出、複雑な権限、検索基盤、評価自動化まで関わる場合は、外部支援を使いながら社内へ手順と判断基準を残す方法が現実的です",
+    "quote": "社内規程の案内と、契約判断や医療情報の補助では誤りの影響が違います",
     "url": "https://note.com/ai__worker/n/n139e4f11e738",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "利用者向けには、質問の作り方、出典の確認、誤回答を見つけたときの報告方法を扱います",
+    "quote": "質問の種類ごとに、許容できる誤り、人の確認、回答を止める条件を決めてください",
     "url": "https://note.com/ai__worker/n/n139e4f11e738",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "研修後も、確認手順と評価用のひな型が社内に残る形にします",
+    "quote": "A. 評価件数を増やす補助にはなりますが、業務上の正解、適用条件、権限、重大な誤りは担当者が確認します",
     "url": "https://note.com/ai__worker/n/n139e4f11e738",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "構成と評価方法を文書化し、社内で改善を続けられる状態を目指します",
+    "quote": "AIネイティブX伴走｜失敗ログから改善サイクルを回す",
     "url": "https://note.com/ai__worker/n/n139e4f11e738",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "「RAGへ資料を入れたのに回答が安定しない」「PoCを本番へ進めてよいか判断できない」「ベンダーへ何を修正依頼すればよいか分からない」という場合は、現在の質問、検索結果、回答、参照データ、権限、評価方法を確認し、最初に直す工程を整理します",
+    "quote": "現場の質問と失敗ログを集め、データ、検索、回答、権限のどこを直すべきかを一緒に判断します",
     "url": "https://note.com/ai__worker/n/n139e4f11e738",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "PMやCxOには「投資判断の材料」、エンジニアには「明日から使える診断手順」を提供する構成です",
+    "quote": "RAG精度改善ガイド｜評価指標で失敗原因を切り分ける【2026年版】",
     "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "2024〜2026年にかけて、RagasやDeepEvalなどのRAG評価フレームワークが整備され、「評価せずに改善する」こと自体がリスクになりつつあります",
+    "quote": "PoCでは動いたのに本番では使えない――その失敗は、LLMの性能不足ではなく、元データ、チャンク、検索、評価、ログのどこかに潜む見えない故障である",
     "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "型番、固有名詞、規程番号を取りこぼす",
+    "quote": "「どの工程で失敗しているか」を評価指標とログで切り分け、データ → 検索 → 生成 → 評価 → 運用の順に直す",
     "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "2026年時点では、Ragasで評価指標やゴールデンデータセットを設計し、DeepEvalのようなpytestライクな評価フレームワークでCI/CDに組み込む、という併用パターンも広がっています",
+    "quote": "：いきなりGraphRAGやAgentic RAGに進むのではなく、まずClassic / Hybrid RAGの失敗原因を特定し、必要な範囲だけ高度化します",
     "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "型番、規程番号、固有名詞を取りこぼす",
+    "quote": "この失敗は、特別なものではありません",
     "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "ベクトル検索は、意味的に近い文書を探すのに強い一方、型番、規程番号、製品コード、顧客名などの完全一致検索には弱い場合があります",
+    "quote": "本番ログを見ても、どこで失敗したか分からない",
     "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "製品型番や規程番号を取りこぼす場合は、キーワード検索を併用する",
+    "quote": "RAGパイプラインのどの工程で失敗しているかを診断し、測定し、順番に直すこと",
     "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "RagasはQuick Startで評価プロジェクトを生成する流れを整備し、DeepEvalはpytest型の評価実行やCI/CD統合を前面に出しています",
+    "quote": "本記事では、その中でも特に「精度改善・評価・失敗原因の切り分け」に絞って解説します",
     "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "本記事では、RAGの精度が出ない原因を、評価指標と工程別に切り分ける方法を解説しました",
+    "quote": "RAGの失敗原因は、生成モデルよりも前段のデータ・検索・評価設計に潜んでいることが多いです",
     "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "③ Step-Back Prompting",
+    "quote": "しかし、実際にはLLMより前の工程で失敗しているケースが少なくありません",
+    "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "表1：RAGの精度が出ない7つの失敗原因",
+    "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "PoCでは良いが、現場質問で失敗する",
+    "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "実質問、検索クエリ、取得チャンク、失敗理由",
+    "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Observability、失敗分類、改善ループ",
+    "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "表2：症状別・RAG失敗原因の診断表",
+    "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "文字数での機械的な切り分けはよくある失敗だ",
     "url": "https://note.com/rally_ai/n/n91367ab099aa",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "「製品Xのバグ修正方法」→「製品Xのアーキテクチャ」で検索することで、",
-    "url": "https://note.com/rally_ai/n/n91367ab099aa",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "評価方法：LLMに「このチャンクはこの質問に関連していますか？」と採点させる",
-    "url": "https://note.com/rally_ai/n/n91367ab099aa",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "評価方法：LLMに「この回答はこのチャンクから導けますか？」と採点させる",
-    "url": "https://note.com/rally_ai/n/n91367ab099aa",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "評価方法：LLMに「この回答は質問に答えていますか？」と採点させる",
-    "url": "https://note.com/rally_ai/n/n91367ab099aa",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "RAGASというオープンソースフレームワークを使うと、これらの指標を自動計算できる",
-    "url": "https://note.com/rally_ai/n/n91367ab099aa",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "もうちょっと分解すると、RAGは3ステップで動いています",
+    "quote": "RAG（検索拡張生成）の失敗を調べていくと、面白い数字が出てきます",
     "url": "https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "— 質問も埋め込みに変換して、意味が近いチャンクを座標の近さで探す方法",
+    "quote": "検索が失敗するとき、犯人はだいたいこの4人のどれかです",
     "url": "https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "意味は分からないけど、固有名詞や型番の「完全一致」に強い",
+    "quote": "注意点として、リランクは",
     "url": "https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "犯人2: 固有名詞・型番に弱い",
+    "quote": "次のチャンク分割の結果を見て、検索が失敗しそうな箇所を指摘してください",
     "url": "https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "「XR-200」みたいな型番、これベクトル検索がいちばん苦手なやつです",
+    "quote": "プロンプト3: 検索失敗のトリアージ（犯人を切り分ける）",
     "url": "https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "ここでのコツは、",
+    "quote": "失敗事例のトリアージ、原因の要約",
     "url": "https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "これがあると、後で「出典を明記する」「製品ごとに絞り込む（＝犯人2の型番問題の予防にもなる）」「親チャンクをたどって前後の文脈を補う」といったことが全部できるようになります",
+    "quote": "そして、正直に落とし穴も置いておきます",
     "url": "https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "次は犯人2（固有名詞・型番に弱い）を退治します",
-    "url": "https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "「XR-200」みたいな型番はBM25がガッチリ拾い、「返品したいんだけど」みたいな言い回しはベクトルが意味で拾う",
-    "url": "https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "1. 中核となる検索キーワード（固有名詞・型番はそのまま残す）",
-    "url": "https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "- 固有名詞・型番が検索で拾える形で残っているか",
-    "url": "https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "という記事で、検索 (retrieval) 単体の品質をDCG@10などのランキングメトリクスで測る方法を紹介しました",
+    "quote": "RAGの評価に正面から向き合う ― 検索と生成、どちらが失敗したかをMLflowで切り分ける #生成AI - Qiita",
     "url": "https://qiita.com/taka_yayoi/items/2aec55e33bbb85a6d947",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "つまり、RAG関数をトレースする際に「どこが検索ステップか」をMLflowに認識させておく必要があります",
+    "quote": "RAGの評価に正面から向き合う ― 検索と生成、どちらが失敗したかをMLflowで切り分ける",
     "url": "https://qiita.com/taka_yayoi/items/2aec55e33bbb85a6d947",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "ポイントは、検索ステップを",
+    "quote": "検索が完璧でも、LLMが取得文脈を無視してハルシネーションを起こせばRAGとしては失敗です",
     "url": "https://qiita.com/taka_yayoi/items/2aec55e33bbb85a6d947",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "生成ステップでは、取得した文脈のみに基づいて回答するよう指示します",
+    "quote": "# 注意: query_text での検索は、Databricksが埋め込みを計算する",
     "url": "https://qiita.com/taka_yayoi/items/2aec55e33bbb85a6d947",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "そのためには、RAG関数の検索ステップを",
+    "quote": "スコアラーの本当の価値は、失敗したときに「検索と生成のどちらが原因か」を切り分けられる点にあります",
     "url": "https://qiita.com/taka_yayoi/items/2aec55e33bbb85a6d947",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "原因はチャンク分割・インデックス方法・検索方式・Top Kとスコア閾値・元資料の5か所にほぼ集約されます",
-    "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
+    "quote": "わざと失敗する2つのケースで確かめます",
+    "url": "https://qiita.com/taka_yayoi/items/2aec55e33bbb85a6d947",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "原因2：インデックス方法と検索方式の選択ミス",
+    "quote": "ケースA: 検索の失敗 (インデックスに情報が無い)",
+    "url": "https://qiita.com/taka_yayoi/items/2aec55e33bbb85a6d947",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "第二に、検索が失敗するとスコアが連鎖して崩れるということ",
+    "url": "https://qiita.com/taka_yayoi/items/2aec55e33bbb85a6d947",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ケースB: 生成の失敗 (取得文脈を無視する)",
+    "url": "https://qiita.com/taka_yayoi/items/2aec55e33bbb85a6d947",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ケースAのように検索が失敗するとsufficiencyが0になり、土台が崩れるので下流のgroundednessもrelevanceも連鎖して0に落ちます",
+    "url": "https://qiita.com/taka_yayoi/items/2aec55e33bbb85a6d947",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "実際にやりがちな失敗例3つ",
     "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
     "pass": 3,
     "first_seen": "2026-11-07"
@@ -2055,61 +2359,13 @@
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "Difyのインデックス方法には高品質（High Quality）と経済的（Economical）があります",
+    "quote": "AI副業のおすすめツールと稼ぎ方を、副業タイプ別の現実的な月収レンジ・必要ツール・よくある失敗7つまで具体的に解説",
     "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "：型番・法令名・固有名詞など、文字列一致が重要な資料向き",
-    "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Dify公式ドキュメント（インデックス方法と検索設定）",
-    "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Difyワークフローの使い方（LLMを組み合わせる手順）",
-    "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "編集部で切り分け手順を組み立てるにあたり、改善効果と作業の手間を5点満点で整理しました（数値は実務での体感を指標化したもので、公式の指標ではありません）",
-    "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Difyとn8nを連携する手順",
-    "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "設定を1つずつ変えて比較する習慣をつければ、別の資料でも同じ手順で立て直せるようになります",
-    "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Difyの使い方入門（ノーコードでAIアプリを作る方法）",
-    "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Bolt.newの使い方｜コードなしでWebアプリを作る手順と実際の限界【2026年版】",
-    "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Bolt.newでコードなしでWebアプリを作る手順を解説",
+    "quote": "無料プランの制限・料金・商用利用の注意点・よくあるつまずきと対処法まで実際に試してわかったことをまとめました",
     "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
     "pass": 3,
     "first_seen": "2026-11-07"
@@ -2127,426 +2383,199 @@
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "重い検証ステップを足すのではなく、そもそも出典からはみ出せない構造に組み替えた",
+    "quote": "sufficiencyが低ければまず検索を疑います (上の失敗ケースAのように下流のスコアも巻き込まれて落ちます)",
+    "url": "https://qiita.com/taka_yayoi/items/2aec55e33bbb85a6d947",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "RAGの失敗は「検索が悪い」のか「生成が悪い」のかで打ち手が正反対になりますが、",
+    "url": "https://qiita.com/taka_yayoi/items/2aec55e33bbb85a6d947",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "検索失敗と捏造を分けて測る ― LLM-as-Judge で効果を可視化する",
     "url": "https://recruit.group.gmo/engineer/jisedai/blog/evidence-first-rag-grounding/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "回答を一度生成して、その後で「各文が、ちゃんと根拠に裏付けられているか？」を別ステップでチェックする",
+    "quote": "規程・コンプライアンス・契約のように、「誰が」「どの条件で」「何の例外つきで」という限定が意味を決める領域では、この種の「もっともらしい誤り」が一番のリスクになります",
     "url": "https://recruit.group.gmo/engineer/jisedai/blog/evidence-first-rag-grounding/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "evidence-first のやり方にはひとつ大事な前提があります",
+    "quote": "5. 検索失敗と捏造を分けて測る ― LLM-as-Judge で効果を可視化する",
     "url": "https://recruit.group.gmo/engineer/jisedai/blog/evidence-first-rag-grounding/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "検索や回答生成のやり方を変えるたびに、本当に良くなったかを何かしら定量的に計測できないと改善のサイクルは回りません",
+    "quote": "ポイントは「検索失敗」と「捏造」を分けること",
     "url": "https://recruit.group.gmo/engineer/jisedai/blog/evidence-first-rag-grounding/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "RAGを導入したのに回答精度が上がらない理由｜文書分割・権限・評価の改善方法｜カトルセ",
+    "quote": "けれどこの二値は、性質がまったく違う2つの失敗を、同じ箱に潰してしまいます",
+    "url": "https://recruit.group.gmo/engineer/jisedai/blog/evidence-first-rag-grounding/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "検索失敗だが、結果的に正しい",
+    "url": "https://recruit.group.gmo/engineer/jisedai/blog/evidence-first-rag-grounding/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "そして、この「検索失敗（補完）」と「捏造」を分ける軸は、第3章の evidence-first と一直線につながります",
+    "url": "https://recruit.group.gmo/engineer/jisedai/blog/evidence-first-rag-grounding/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "多少の取りこぼしを許容してでも、誤りと捏造を抑える",
+    "url": "https://recruit.group.gmo/engineer/jisedai/blog/evidence-first-rag-grounding/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "特に、表形式の料金表、仕様書、契約条件、業務フローは注意が必要です",
     "url": "https://catorce.jp/st/knowledge-rag-accuracy",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "理由1：文書の分割方法が適切ではない",
+    "quote": "利用ログから失敗パターンを発見し、文書・検索・権限・回答ルールを継続的に改善する",
     "url": "https://catorce.jp/st/knowledge-rag-accuracy",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "一定文字数で機械的に分割するだけでなく、見出し単位／章・節単位／質問と回答のセット／規定本文と例外条件／表のタイトルと内容／製品名・型番と仕様／業務手順の開始から完了まで、といった構造を考慮します",
-    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "製品型番・エラーコード・契約番号・部品番号・プラン名・社内制度の正式名称・固有の略語・人名や部署名などです",
-    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "「AB-1200」と「AB-120O」のような型番は、意味的には近く見えても、業務上はまったく別の製品かもしれません",
-    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "意味の近い内容を探す→ベクトル検索／型番や正式名称を探す→キーワード検索／特定部署や年度に絞る→メタデータフィルター／複数結果を並べ替える→リランキング／複雑な質問を分解する→クエリ分解／略語を正式名称に変換する→クエリ書き換え",
-    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "例えば「A商品の2026年度の保証期間と、故障時の申請方法を教えて」という質問には保証規定と申請マニュアルの両方が必要で、一回の検索ではなく質問を複数の検索クエリに分解する設計が必要になることもあります",
-    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "また、単純に上位のチャンクだけを渡すのではなく、前後の文章や親階層の情報を追加する方法もあります",
-    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "検索時には小さな子チャンクを使い、最終的にはより広い親チャンクに置き換える「階層型チャンク」で、検索の細かさと回答に必要な文脈の両立を図る手法もあります",
-    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "RAGの回答精度を改善する7ステップ",
-    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ステップ7で設定するルールの例：検索結果にない情報は推測しない／根拠となる文書名を表示する／複数の文書が矛盾する場合はその旨を伝える／情報が不足する場合は追加質問を行う／回答できない場合は担当部署を案内する／数値・日付・型番を省略しない／結論・根拠・手順の順に回答する",
-    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "文書の読み取り、メタデータ、検索方法、リランキング、権限、プロンプトも含めて評価する必要があります",
-    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "正解文書が検索結果に含まれるか／キーワード検索とベクトル検索を使い分けているか／型番や固有名詞を正確に検索できるか／メタデータで絞り込めるか／リランキングを行っているか",
-    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "運用設計まで含めて外に出す判断をするなら、発注前に見ておきたいのは進め方と費用の変わり方です",
-    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "RAG開発の依頼先を探している方向けに、対応領域と進め方をまとめたページ",
-    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "たとえば、社内規程の「出張費精算」の質問に対して、検索が「休暇申請」や「経費システムの操作手順」だけを渡したとします",
+    "quote": "文書管理システムと検索インデックスの同期、更新失敗の監視、削除済み文書の検索除外を、RAGの機能ではなくデータ運用の責任として扱います",
     "url": "https://www.convergence-lab.com/blog/2026-08-09-rag-retrieval-before-model/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "MicrosoftのRAG設計ガイドでも、意味的に関連する内容を含むチャンクに分割すること、文書の構造に応じた分割方法を選ぶことが重要だと説明されています",
+    "quote": "失敗の多くは、LLMの前に起きている",
     "url": "https://www.convergence-lab.com/blog/2026-08-09-rag-retrieval-before-model/",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "一方で、製品型番、契約番号、エラーコード、規程番号、固有の略語など、文字列が完全一致することに意味がある質問では、キーワード検索の方が強い場合があります",
+    "quote": "運用中の失敗例こそ、次の改善に最も役立つテストケースです",
     "url": "https://www.convergence-lab.com/blog/2026-08-09-rag-retrieval-before-model/",
     "pass": 3,
     "first_seen": "2026-11-07"
    }
-  ]
- },
- "figures": {},
- "checked": {
-  "pass3": [
-   {
-    "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/ai__worker/n/n139e4f11e738",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/jun_ichikawa/n/n2e7bcc50af07",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/witty_weasel4527/n/n3a6755475d7f",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/stock_value0407/n/n99d81a7b307c",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://note.com/tank_ai/n/nb4b3428200c8",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://t-cr.jp/article/vgg1jc2tilpnwcv",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://hitsuji-nemuru.com/retrieval-augmented-generation/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.info-brdg.co.jp/column/column_7.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.kotora.jp/c/221706/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.siteonefinder.com/site-search-accuracy",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://writers-hub.co.jp/blog/seo-page-analysis-five-layers",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://qiita.com/blinkgroup_jp/items/8bbd2dce45cfc2892254",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.newscatcherapi.com/blog-posts/structured-extraction-from-web-search-results",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.scrapeless.com/en/wiki/why-is-my-scraper-returning-empty-results",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://webscraper.io/blog/200-ok-but-no-data-diagnosing-incorrect-page-responses",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://web-alert.io/blog/site-search-endpoint-monitoring-empty-results-guide",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://inferensys.com/prompts/retrieval-query-rewriting-and-expansion/query-relaxation-and-generalization-prompts/empty-result-set-root-cause-analysis-prompt",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.context.dev/blog/web-scraper-empty-results",
-    "status": "ok",
-    "method": "http"
-   }
-  ]
- },
- "search_log": [
-  {
-   "query": "空の検索結果・取れない本文の原因を層に分けて切り分ける実務（検索語・取得・抜き出し・答えの層・RAGとデータジャーナリズムの失敗記録） site:note.com",
-   "results": [
-    "https://note.com/aiyoroz/n/nbe2e49bb97c1",
-    "https://note.com/ai__worker/n/n139e4f11e738",
-    "https://note.com/jun_ichikawa/n/n2e7bcc50af07",
-    "https://note.com/witty_weasel4527/n/n3a6755475d7f",
-    "https://note.com/stock_value0407/n/n99d81a7b307c",
-    "https://note.com/tank_ai/n/nb4b3428200c8",
-    "https://note.com/imaizumi_tv/n/n24175723f4ec"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "空の検索結果・取れない本文の原因を層に分けて切り分ける実務（検索語・取得・抜き出し・答えの層・RAGとデータジャーナリズムの失敗記録） note",
-   "results": [
-    "https://note.com/aiyoroz/n/nbe2e49bb97c1",
-    "https://note.com/ai__worker/n/n139e4f11e738",
-    "https://t-cr.jp/article/vgg1jc2tilpnwcv",
-    "https://www.youtube.com/watch?v=dP56CeGqOlg",
-    "https://hitsuji-nemuru.com/retrieval-augmented-generation/",
-    "https://www.info-brdg.co.jp/column/column_7.html",
-    "https://www.kotora.jp/c/221706/"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "空の検索結果・取れない本文の原因を層に分けて切り分ける実務（検索語・取得・抜き出し・答えの層・RAGとデータジャーナリズムの失敗記録） やり方",
-   "results": [
-    "https://note.com/aiyoroz/n/nbe2e49bb97c1",
-    "https://note.com/ai__worker/n/n139e4f11e738",
-    "https://www.info-brdg.co.jp/column/column_7.html",
-    "https://t-cr.jp/article/vgg1jc2tilpnwcv",
-    "https://www.youtube.com/watch?v=dP56CeGqOlg",
-    "https://www.siteonefinder.com/site-search-accuracy",
-    "https://writers-hub.co.jp/blog/seo-page-analysis-five-layers"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "空の検索結果・取れない本文の原因を層に分けて切り分ける実務（検索語・取得・抜き出し・答えの層・RAGとデータジャーナリズムの失敗記録） 事例",
-   "results": [
-    "https://note.com/aiyoroz/n/nbe2e49bb97c1",
-    "https://note.com/ai__worker/n/n139e4f11e738",
-    "https://qiita.com/blinkgroup_jp/items/8bbd2dce45cfc2892254",
-    "https://www.info-brdg.co.jp/column/column_7.html",
-    "https://t-cr.jp/article/vgg1jc2tilpnwcv",
-    "https://www.siteonefinder.com/site-search-accuracy",
-    "https://www.youtube.com/watch?v=dP56CeGqOlg"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "diagnosing empty search results retrieval vs extraction failure data journalism data diary",
-   "results": [
-    "https://www.newscatcherapi.com/blog-posts/structured-extraction-from-web-search-results",
-    "https://www.scrapeless.com/en/wiki/why-is-my-scraper-returning-empty-results",
-    "https://webscraper.io/blog/200-ok-but-no-data-diagnosing-incorrect-page-responses",
-    "https://web-alert.io/blog/site-search-endpoint-monitoring-empty-results-guide",
-    "https://inferensys.com/prompts/retrieval-query-rewriting-and-expansion/query-relaxation-and-generalization-prompts/empty-result-set-root-cause-analysis-prompt",
-    "https://www.context.dev/blog/web-scraper-empty-results",
-    "https://www.context.dev/blog/scraper-monitoring-in-production"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:note.com 空の検索結果・取れない本文の原因を層に分けて切り分ける実務（検索語・取得・抜き出し・答えの層・RAGとデータジャーナリズムの失敗記録）",
-   "results": [
-    "https://note.com/tank_ai/n/nb4b3428200c8",
-    "https://note.com/stig/n/n786bb3aa4f6f",
-    "https://note.com/aiyoroz/n/nbe2e49bb97c1",
-    "https://note.com/ai__worker/n/n139e4f11e738",
-    "https://note.com/jun_ichikawa/n/n2e7bcc50af07",
-    "https://note.com/witty_weasel4527/n/n3a6755475d7f",
-    "https://note.com/stock_value0407/n/n99d81a7b307c"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:x.com 空の検索結果・取れない本文の原因を層に分けて切り分ける実務（検索語・取得・抜き出し・答えの層・RAGとデータジャーナリズムの失敗記録）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
-   "query": "site:linkedin.com 空の検索結果・取れない本文の原因を層に分けて切り分ける実務（検索語・取得・抜き出し・答えの層・RAGとデータジャーナリズムの失敗記録）",
-   "results": [
-    "https://jp.linkedin.com/pulse/linkedin検索を攻略人企業投稿の効率的な探し方とコツを整理-嘉一-中島-h75hc",
-    "https://jp.linkedin.com/pulse/linkedin検索で1000件以上の検索結果にアクセスする方法-riku-hamaguchi",
-    "https://www.linkedin.com/help/linkedin/answer/a523136?lang=ja",
-    "https://www.linkedin.com/help/linkedin/answer/a525054?lang=ja",
-    "https://www.linkedin.com/help/learning/answer/a1376045?lang=ja-JP",
-    "https://jp.linkedin.com/pulse/why-images-disappear-from-search-results-how-fix-vishal-sahani-0wgzc?tl=ja",
-    "https://jp.linkedin.com/pulse/部門や雇用形態役職など様々なセグメントで分けて結果を確認しながら推移での分析-md-phd-tamura"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:facebook.com 空の検索結果・取れない本文の原因を層に分けて切り分ける実務（検索語・取得・抜き出し・答えの層・RAGとデータジャーナリズムの失敗記録）",
-   "results": [
-    "https://www.facebook.com/marketplace/item/26900348332936251/",
-    "https://www.facebook.com/knd.sayaka/photos/アメブロ新機能検索強化サポートの神活用術ブログ書こうと思ってアメブロの新規作成画面を開いたら-なんだか見慣れない項目が目に入ってフリーズ-最近-検索強化サポート/1277782570368258/",
-    "https://www.facebook.com/reel/1957169018549640/",
-    "https://www.facebook.com/zhong.c.yifu/posts/2026512地方衰退の一番の原因は人口減少ではない山口の超富裕層が住民税43億円をまるっと抱えて移住した理由お名前はジェームズ文護さん齋藤文護齋藤james文/28191257917126486/",
-    "https://www.facebook.com/reel/1796373151049338/",
-    "https://www.facebook.com/rishougakkai/posts/4h4tで原因検索心停止のアセスメントポイント好評発売中の新刊書籍あなたの心にビビッと届く臨床心電図判読上達ハートフルガイドbook本の中では万が一急変に遭遇し/2198082750350682/",
-    "https://www.facebook.com/yumasterinvestment/posts/aaoi-管理層頻繁賣股原因不排除是-80-薪酬綁定股價的股權關係比如年薪200萬港幣只有現金出糧40萬港幣高層未必夠過一些好一點生活所以需要股價上漲時候賣股票/1639449424856302/"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "空の検索結果・取れない本文の原因を層に分けて切り分ける実務（検索語・取得・抜き出し・答えの層・RAGとデータジャーナリズムの失敗記録） note 社長",
-   "results": [
-    "https://note.com/aiyoroz/n/nbe2e49bb97c1",
-    "https://note.com/ai__worker/n/n139e4f11e738",
-    "https://t-cr.jp/article/vgg1jc2tilpnwcv",
-    "https://www.youtube.com/watch?v=dP56CeGqOlg",
-    "https://qiita.com/yomogi_enginner/items/9136687e09d860ccc8fa",
-    "https://www.info-brdg.co.jp/column/column_7.html",
-    "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "空の検索結果・取れない本文の原因を層に分けて切り分ける実務（検索語・取得・抜き出し・答えの層・RAGとデータジャーナリズムの失敗記録） X 投稿",
-   "results": [
-    "https://note.com/aiyoroz/n/nbe2e49bb97c1",
-    "https://note.com/ai__worker/n/n139e4f11e738",
-    "https://www.info-brdg.co.jp/column/column_7.html",
-    "https://www.siteonefinder.com/site-search-accuracy",
-    "https://www.youtube.com/watch?v=dP56CeGqOlg",
-    "https://t-cr.jp/article/vgg1jc2tilpnwcv",
-    "https://aine.scala-com.jp/note/topics/zero_hit_2026"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "diagnosing empty search results retrieval vs extraction failure data journalism data diary site:linkedin.com",
-   "results": [
-    "https://www.linkedin.com/advice/1/how-can-you-quickly-fix-data-extraction-errors-hceve",
-    "https://www.linkedin.com/pulse/anatomy-rag-failure-common-pitfalls-diagnostic-joaquin-marques-us0xe",
-    "https://www.linkedin.com/advice/3/what-best-ways-monitor-troubleshoot-data-extraction",
-    "https://www.linkedin.com/pulse/screenshot-failed-retrieval-result-vs-successful-one-jayaraman-m-cfivc",
-    "https://www.linkedin.com/pulse/when-dashboards-go-dark-troubleshooting-data-pipeline-nabeel-mansoor-mez3c/",
-    "https://www.linkedin.com/pulse/15-real-world-data-pipeline-issues-how-solve-them-like-solon-das-pc7qc",
-    "https://www.linkedin.com/posts/jathin-darsi-2752ba1a0_civi-a-framework-for-diagnosing-search-agent-activity-7505006976230305792-Gwev"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  }
- ],
- "missing": {},
- "new_this_run": {
+  ],
   "一次情報の探し方": [
+   {
+    "quote": "特にPDFやExcelでは、次のような崩れが起きやすいです",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "図の中の文字やスキャンしたPDFが、そもそもテキストになっていない",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "企業データ特有の課題：PDF・Excel・議事録など非構造化データの壁",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ステップ3：形式変換：PDF・Excelからテキストへの抽出処理",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ファイル形式別の対処法：PDF・Excel・Word・議事録のクレンジング術",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "OCR・文書解析ツール：スキャンPDFのテキスト化",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "RAG文脈のデータクレンジングは、従来の構造化データを中心とした作業よりも対象範囲が広く、PDFマニュアルや議事録、Wikiのページ、メールの本文など非構造化データが主役になります",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "統計やAIの世界で長く語られてきた「Garbage In, Garbage Out（ゴミを入れればゴミが出る）」という原則は、RAGでもそのまま当てはまる法則です",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "実態としては、共有サーバーに散らばったPDFのマニュアル、Excelで作られた手順書、議事録のWordファイル、Teamsチャットのログといった非構造化データが大半を占めているのではないでしょうか",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "クレンジングによって信頼できる一次情報だけを残し、補助資料にはメタデータで優先度を下げる設定をしておくと、同じLLMでも体感精度が大きく向上します",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "残すべき一次情報を明確に定義し、古いバージョンはアーカイブ領域に隔離する運用ルールまで合わせて設計しておきましょう",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "PDFやWord文書をテキスト抽出すると、本来不要なページ番号、ヘッダー、フッター、透かし文字、白色の隠しテキストなどが混入しがちです",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "評価軸としては「一次情報か二次情報か」「改訂管理されているか」「所管部門が明確か」「更新日が妥当か」といった観点が扱いやすいでしょう",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "将来的に一次情報を拡充したタイミングで、スコア基準をチューニングしやすくなる点もメリットです",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "PDFならPyMuPDFやpdfplumber、ExcelならopenpyxlやPandas、WordならPython-docxといったように、形式ごとに適したライブラリを選んでいきましょう",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "画像PDFやスキャン文書はOCRが必要になりますが、OCRの精度はそのまま検索精度に効いてくるので、安易に一括変換するのではなく、サンプル出力の品質を人手で確認する工程を挟むのが無難です",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "PDFは抽出ライブラリによって結果が大きく異なり、表やレイアウトを含む資料では複数エンジンを試して比較するのが定石です",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "プリンシパルエンジニア/企業の採用活動を自動化・効率化するIT企業/年収：1600万円～/東京都",
     "url": "https://www.kotora.jp/c/221706/",
@@ -2588,239 +2617,1023 @@
     "url": "https://www.kotora.jp/c/221706/",
     "pass": 3,
     "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ローカルLLMで社内PDFを検索できる環境を作り、ここ数回はRAGの精度を検証しています",
+    "url": "https://note.com/naoyuki_fujita/n/ne74a9fe6682b",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "人間がPDFを見れば、迷うような質問ではありません",
+    "url": "https://note.com/naoyuki_fujita/n/ne74a9fe6682b",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "最初に就業規則を読ませたときは、PDFに書いてある始業時刻すらまともに答えてくれませんでした",
+    "url": "https://note.com/naoyuki_fujita/n/ne74a9fe6682b",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "公的な標準ではなく、技術担当者だけでなく文書責任者や現場担当者も、原因を共通言語で確認するための整理方法です",
+    "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "よくあるのは、共有フォルダの一部だけを取り込んだ、PDFは入っているが社内Wikiは対象外、添付資料を取得していない、といった状態です",
+    "url": "https://note.com/ai__worker/n/n139e4f11e738",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "PDFの見た目では隣にある表や注記が、抽出後のテキストでは離れていることもあります",
+    "url": "https://note.com/ai__worker/n/n139e4f11e738",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "PDFの表、注記、画像が正しく抽出されている",
+    "url": "https://note.com/ai__worker/n/n139e4f11e738",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "：古い文書、重複、表、PDF、権限、版数は整理されているか",
+    "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "PDFや規程文書では、ページ番号・章番号をメタデータ化する",
+    "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "一次情報から言えるのは、RAG評価と運用の実務化が急速に進んでいるということです",
+    "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "一方で、これらの一次情報が示しているのは「すべてのRAGを高度化せよ」という話ではありません",
+    "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "（例：PDF100ページ → 500文字ずつのブロックに切り分け）",
+    "url": "https://note.com/rally_ai/n/n91367ab099aa",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "PDFから抽出したテキストには、ゴミが混じっていることが多い",
+    "url": "https://note.com/rally_ai/n/n91367ab099aa",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "PDFからのテキスト抽出には、精度の高いライブラリ（pymupdf、pdfplumber）を使う",
+    "url": "https://note.com/rally_ai/n/n91367ab099aa",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "XR-200_manual.pdf",
+    "url": "https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "スキャンした画像だけのPDF、図版に文字が埋め込まれた資料、複雑な結合セルを含む表は、取り込めてもチャンクの中身が空に近くなります",
+    "url": "https://ai-tool-lab.info/dify-knowledge-accuracy-not-improving-fix/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "文書分割・PDF読み取り・鮮度・検索方式・権限・リランキング・評価を",
+    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "RAGでは、PDFやWord、社内マニュアルなどを、そのまま検索するわけではありません",
+    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "理由2：PDFや表を正しく読み取れていない",
+    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "システム上は登録済みでも、PDFの読み取り順序が崩れている／2段組みの文章が混ざっている／表の行と列の関係が失われている／ヘッダーやフッターが本文に混入している／スキャンPDFを文字として認識できていない／図表内の重要情報が欠落している／箇条書きの階層構造が失われている、という状態になっていることがあります",
+    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "登録文書は最新版か／古い・重複文書が残っていないか／PDFや表を正しく読み取れているか／管理責任者が決まっているか／公開日・改訂日が設定されているか",
+    "url": "https://catorce.jp/st/knowledge-rag-accuracy",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "PDF、表、スキャン画像、複数段組の文書は、テキスト抽出の時点で崩れることがあります",
+    "url": "https://www.convergence-lab.com/blog/2026-08-09-rag-retrieval-before-model/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
    }
-  ],
+  ]
+ },
+ "figures": {},
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://note.com/dakudhigura/n/n69f40c701fb3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ai__worker/n/n139e4f11e738",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/jun_ichikawa/n/n2e7bcc50af07",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/shanaiai/n/nfeb7fd826f27",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/akira_tomasu/n/nbc7e5742c2df",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/fond_ivy2679/n/nbd2e351e572e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://zenn.dev/microsoft/articles/rag_textbook",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/daigo_miyoshi/n/n4f1f671d160e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://qiita.com/Marron-chan/items/8b3a1febb516dc93bbd2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jst.go.jp/crds/pdf/2025/SY/CRDS-FY2025-SY-03.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.cirje.e.u-tokyo.ac.jp/research/reports/R-15-1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://huggingface.co/nlp-waseda/roberta-base-japanese-with-auto-jumanpp/raw/00d40f3d2436822719699f0082a55fb9f36aca58/vocab.txt",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://core.ac.uk/download/234727868.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jabes1993.org/%E7%B5%8C%E5%96%B6%E5%80%AB%E7%90%86%E5%AD%A6%E4%BC%9A%E8%AA%8C_%E7%AC%AC31%E5%8F%B7.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://opac.ll.chiba-u.jp/da/curator/900120516/dissertation_gist_202203.pdf",
+    "status": "network_error:ConnectTimeout",
+    "method": "pdf"
+   },
+   {
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nocode-sol.co.jp/blog/rag-failure-7-cases/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aquallc.jp/rag-failure-causes/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://qiita.com/s-itou/items/c6dbcab28bcd96d73eb2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aitc.dentsusoken.com/column/retrieval-augmented_generation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.i4s.co.jp/latch/news/rag-wrong-answers.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8361807/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://link.springer.com/article/10.1186/s40537-019-0254-8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://guides.library.cornell.edu/evidence-synthesis/data-extraction",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.researchgate.net/publication/344770522_Development_testing_and_use_of_data_extraction_forms_in_systematic_reviews_a_review_of_methodological_guidance",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://dl.acm.org/doi/full/10.1145/3815119",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "空の検索結果・取れない本文の原因を層に分けて切り分ける実務（検索語・取得・抜き出し・答えの層・RAGとデータジャーナリズムの失敗記録） site:note.com",
+   "results": [
+    "https://note.com/dakudhigura/n/n69f40c701fb3",
+    "https://note.com/aiyoroz/n/nbe2e49bb97c1",
+    "https://note.com/ai__worker/n/n139e4f11e738",
+    "https://note.com/jun_ichikawa/n/n2e7bcc50af07",
+    "https://note.com/shanaiai/n/nfeb7fd826f27",
+    "https://note.com/akira_tomasu/n/nbc7e5742c2df",
+    "https://note.com/witty_weasel4527/n/n3a6755475d7f",
+    "https://note.com/luke_ai_lab/n/n0b921c974c08"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "空の検索結果・取れない本文の原因を層に分けて切り分ける実務（検索語・取得・抜き出し・答えの層・RAGとデータジャーナリズムの失敗記録） note",
+   "results": [
+    "https://note.com/fond_ivy2679/n/nbd2e351e572e",
+    "https://zenn.dev/microsoft/articles/rag_textbook",
+    "https://note.com/daigo_miyoshi/n/n4f1f671d160e",
+    "https://qiita.com/Marron-chan/items/8b3a1febb516dc93bbd2",
+    "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
+    "https://note.com/otss/n/nd51fa4dd30ab",
+    "https://note.com/ilujapan/n/nabff7a5a4710",
+    "https://note.com/kasanare/n/nbf2db7b7895d"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "空の検索結果・取れない本文の原因を層に分けて切り分ける実務（検索語・取得・抜き出し・答えの層・RAGとデータジャーナリズムの失敗記録） やり方",
+   "results": [
+    "https://www.youtube.com/watch?v=K25WaE1QZ3A",
+    "https://www.jst.go.jp/crds/pdf/2025/SY/CRDS-FY2025-SY-03.pdf",
+    "https://www.cirje.e.u-tokyo.ac.jp/research/reports/R-15-1.pdf",
+    "https://huggingface.co/nlp-waseda/roberta-base-japanese-with-auto-jumanpp/raw/00d40f3d2436822719699f0082a55fb9f36aca58/vocab.txt",
+    "https://core.ac.uk/download/234727868.pdf",
+    "https://www.jabes1993.org/%E7%B5%8C%E5%96%B6%E5%80%AB%E7%90%86%E5%AD%A6%E4%BC%9A%E8%AA%8C_%E7%AC%AC31%E5%8F%B7.pdf",
+    "https://opac.ll.chiba-u.jp/da/curator/900120516/dissertation_gist_202203.pdf",
+    "https://jafee.sakura.ne.jp/proceedings/proceedings_No27-1.pdf",
+    "https://www.academia.edu/3166101/Insights_and_Implications_from_English_Medium_Programs_Regarding_English_Support_Classes",
+    "https://note.com/ai__worker/n/n139e4f11e738"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "空の検索結果・取れない本文の原因を層に分けて切り分ける実務（検索語・取得・抜き出し・答えの層・RAGとデータジャーナリズムの失敗記録） 事例",
+   "results": [
+    "https://zenn.dev/microsoft/articles/rag_textbook",
+    "https://data-viz-lab.com/rag-data-cleansing",
+    "https://nocode-sol.co.jp/blog/rag-failure-7-cases/",
+    "https://www.aquallc.jp/rag-failure-causes/",
+    "https://qiita.com/s-itou/items/c6dbcab28bcd96d73eb2",
+    "https://aitc.dentsusoken.com/column/retrieval-augmented_generation/",
+    "https://www.i4s.co.jp/latch/news/rag-wrong-answers.html",
+    "https://scholarcompass.net/columns/126",
+    "https://enterprisezine.jp/article/detail/19496",
+    "https://note.com/aiyoroz/n/nbe2e49bb97c1"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "diagnosing empty search results retrieval vs extraction failure data journalism data diary",
+   "results": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8361807/",
+    "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05",
+    "https://link.springer.com/article/10.1186/s40537-019-0254-8",
+    "https://guides.library.cornell.edu/evidence-synthesis/data-extraction",
+    "https://www.researchgate.net/publication/344770522_Development_testing_and_use_of_data_extraction_forms_in_systematic_reviews_a_review_of_methodological_guidance",
+    "https://dl.acm.org/doi/full/10.1145/3815119",
+    "https://library-guides.imperial.ac.uk/systematic-review/data_extraction",
+    "https://gijn.org/resource/free-game-changing-data-extraction-tools-that-require-no-coding-skills/",
+    "https://aclanthology.org/O98-4002.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com 空の検索結果・取れない本文の原因を層に分けて切り分ける実務（検索語・取得・抜き出し・答えの層・RAGとデータジャーナリズムの失敗記録）",
+   "results": [
+    "https://note.com/ayako_iuchi/n/n8037e069dd84",
+    "https://note.com/kunugiyama123/n/n6f8a83258032",
+    "https://note.com/ocaml/n/n2c027478b941",
+    "https://note.com/nice_macaw601/n/n711145c7c539",
+    "https://note.com/ezuremanagement/n/ne844b7c1197b",
+    "https://note.com/dakudhigura/n/n69f40c701fb3",
+    "https://note.com/aiyoroz/n/nbe2e49bb97c1",
+    "https://note.com/ai__worker/n/n139e4f11e738",
+    "https://note.com/jun_ichikawa/n/n2e7bcc50af07",
+    "https://note.com/akira_tomasu/n/nbc7e5742c2df"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:x.com 空の検索結果・取れない本文の原因を層に分けて切り分ける実務（検索語・取得・抜き出し・答えの層・RAGとデータジャーナリズムの失敗記録）",
+   "results": [
+    "https://x.com/1yuno239121/status/2116877921348632617",
+    "https://x.com/senraimkds/status/2106341270293815522",
+    "https://help.x.com/ja/rules-and-policies/x-search-policies",
+    "https://help.x.com/ja/using-x/x-advanced-search",
+    "https://x.com/keita_roboin/status/2028015763328778593",
+    "https://x.com/i/trending/2069795756161355877",
+    "https://x.com/Copilot_biz/status/2104094261667098831"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 空の検索結果・取れない本文の原因を層に分けて切り分ける実務（検索語・取得・抜き出し・答えの層・RAGとデータジャーナリズムの失敗記録）",
+   "results": [
+    "https://jp.linkedin.com/pulse/linkedin検索を攻略人企業投稿の効率的な探し方とコツを整理-嘉一-中島-h75hc",
+    "https://jp.linkedin.com/pulse/linkedin検索で1000件以上の検索結果にアクセスする方法-riku-hamaguchi",
+    "https://www.linkedin.com/help/linkedin/answer/a525054?lang=ja",
+    "https://www.linkedin.com/help/learning/answer/a1376045?lang=ja-JP",
+    "https://cn.linkedin.com/posts/twjohnwu_最近解了一個-bug-照慣例重現問題把-log-和錯誤訊息丟給-ai-它很快產出了一整篇分析-activity-7462511803793743872-uOxY",
+    "https://jp.linkedin.com/pulse/why-images-disappear-from-search-results-how-fix-vishal-sahani-0wgzc?tl=ja",
+    "https://jp.linkedin.com/pulse/部門や雇用形態役職など様々なセグメントで分けて結果を確認しながら推移での分析-md-phd-tamura"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 空の検索結果・取れない本文の原因を層に分けて切り分ける実務（検索語・取得・抜き出し・答えの層・RAGとデータジャーナリズムの失敗記録）",
+   "results": [
+    "https://www.facebook.com/help/103764609715185/",
+    "https://www.facebook.com/LouisvilleHammerheads/",
+    "https://www.facebook.com/knd.sayaka/photos/アメブロ新機能検索強化サポートの神活用術ブログ書こうと思ってアメブロの新規作成画面を開いたら-なんだか見慣れない項目が目に入ってフリーズ-最近-検索強化サポート/1277782570368258/",
+    "https://www.facebook.com/reel/1796373151049338/",
+    "https://www.facebook.com/zhong.c.yifu/posts/2026512地方衰退の一番の原因は人口減少ではない山口の超富裕層が住民税43億円をまるっと抱えて移住した理由お名前はジェームズ文護さん齋藤文護齋藤james文/28191257917126486/",
+    "https://www.facebook.com/chunichisports/posts/中日土田龍空9回気迫の素手キャッチダイビングスロー-右腰強打もプレー続行打撃で結果が出てないので守備でカバーしていくしかない記事はこちらをクリック/1370894598356129/",
+    "https://www.facebook.com/rishougakkai/posts/4h4tで原因検索心停止のアセスメントポイント好評発売中の新刊書籍あなたの心にビビッと届く臨床心電図判読上達ハートフルガイドbook本の中では万が一急変に遭遇し/2198082750350682/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "空の検索結果・取れない本文の原因を層に分けて切り分ける実務（検索語・取得・抜き出し・答えの層・RAGとデータジャーナリズムの失敗記録） note 社長",
+   "results": [
+    "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "https://note.com/otss/n/n8e570beae548",
+    "https://note.com/kasanare/n/nbf2db7b7895d",
+    "https://enterprisezine.jp/article/detail/19496",
+    "https://note.com/ilujapan/n/nabff7a5a4710",
+    "https://www.ibm.com/jp-ja/think/insights/thinking-with-ai-question-structure",
+    "https://medical-science-labo.jp/rag001/",
+    "https://diamond.jp/articles/-/388569",
+    "https://note.com/vjra/n/n9016f0043965"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "空の検索結果・取れない本文の原因を層に分けて切り分ける実務（検索語・取得・抜き出し・答えの層・RAGとデータジャーナリズムの失敗記録） X 投稿",
+   "results": [
+    "https://zenn.dev/microsoft/articles/rag_textbook",
+    "https://www.reddit.com/r/Rag/comments/1x9tvok/why_does_rag_still_give_wrong_answers_even_when/?tl=ja",
+    "https://note.com/fond_ivy2679/n/nbd2e351e572e",
+    "https://qiita.com/Marron-chan/items/8b3a1febb516dc93bbd2",
+    "https://github.com/yamamoto-ryuzo/portal/blob/main/books/rag-multiagent-build/2_ssot_strategy.md",
+    "https://aitc.dentsusoken.com/column/retrieval-augmented_generation/",
+    "https://arpable.com/artificial-intelligence/rag/rag-performance-improvement-strategies/",
+    "https://dev.classmethod.jp/articles/why-rag-fails-graph-perspective/",
+    "https://enterprisezine.jp/article/detail/19496",
+    "https://note.com/aiyoroz/n/nbe2e49bb97c1"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "diagnosing empty search results retrieval vs extraction failure data journalism data diary site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/posts/douglasflora_a-scalable-method-for-validated-data-extraction-activity-7516221025961857024-lOla",
+    "https://ca.linkedin.com/in/mehdihabibzadeh",
+    "https://www.linkedin.com/in/fredtrotter",
+    "https://www.linkedin.com/in/soheilmoosavi",
+    "https://www.linkedin.com/in/hanlinmok",
+    "https://it.linkedin.com/in/deirdrebeecher",
+    "https://ca.linkedin.com/in/divyash-kumbhani",
+    "https://www.linkedin.com/in/ashutosh1919",
+    "https://www.linkedin.com/in/cekahn",
+    "https://www.linkedin.com/in/kashishlalwani13"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  }
+ ],
+ "missing": {},
+ "new_this_run": {
   "突き合わせ・推定": [
    {
-    "quote": "また、出典に古い文書が含まれていないか、改定版と矛盾していないかも確認しなければなりません",
-    "url": "https://www.kotora.jp/c/221706/",
+    "quote": "ハルシネーションの抑制：古い情報・矛盾データの排除",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "技術部門では、仕様書、設計書、運用手順、障害対応記録、検証結果など、多くの専門資料を参照します",
-    "url": "https://www.kotora.jp/c/221706/",
+    "quote": "ステップ5：効果検証：精度評価とフィードバックループの構築",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "RAGは登録された文書を基に回答するため、古い規程、重複した資料、内容が矛盾する文書が残っていると、誤った回答につながる可能性があります",
-    "url": "https://www.kotora.jp/c/221706/",
+    "quote": "ハルシネーションの多くは、LLM単体の問題というより、検索結果として渡された情報が矛盾していたり古かったりすることに引きずられて発生しています",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "まずは対象部門や対象業務を絞り、小さな範囲で検証することが有効です",
-    "url": "https://www.kotora.jp/c/221706/",
+    "quote": "矛盾が構造的に生まれない状態を作るほうが、プロンプトで「最新の情報を使って」と書くより、何倍も効果があるといえます",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "検証では、回答の自然さだけで評価するのではなく、正しい文書を検索できたか、回答に根拠があるか、誤った案内をしていないかを分けて確認することが重要です",
-    "url": "https://www.kotora.jp/c/221706/",
+    "quote": "ただし誤訂正のリスクもあるため、原本を保持しつつ修正履歴を残し、後から検証できる形で運用するのが安全でしょう",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
     "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "一方で、正解となる文書が存在しない課題、正確な計算や厳密な判定が必要な課題、最終的な意思決定を任せる課題には注意が必要です",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "RAG導入で失敗しないための注意点と進め方",
-    "url": "https://www.kotora.jp/c/221706/",
+    "quote": "ここからは、実務で再現しやすいように、棚卸しから効果検証までの5ステップに分けて進め方を紹介します",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
     "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "生成AIを社内で活用する際、「就業規程の該当箇所を教えてほしい」「過去の提案資料から似た事例を探したい」といった質問に、根拠を示しながら答えられる仕組みが求められます",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "検索結果から、質問への回答に役立ちそうな文章の一部を取り出します",
-    "url": "https://www.kotora.jp/c/221706/",
+    "quote": "クレンジングは一度きりの作業ではなく、棚卸し・信頼性評価・形式変換・処理実施・効果検証のサイクルを回す継続的な運用業務として位置づけていきましょう",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
     "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "検索結果に不要な情報が多すぎると、AIが重要な記載を見落とすことがあります",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "生成AIは、質問と検索結果を受け取り、自然な文章として回答を作成します",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ただし、生成AIは検索結果を誤って解釈したり、資料にない情報を補ってしまったりする可能性があります",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "両方の検索結果を統合し、より関連度の高い文書を選びます",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "たとえば、特定の製品型番を指定した質問ではキーワード検索を重視し、利用方法やトラブルの相談では意味検索の結果も活用するといった設計ができます",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "実際の質問を使って、どの方法で必要な文書を見つけられているかを確認し、結果の順位付けや文書の分け方を調整する必要があります",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "利用者は検索結果を開き、自分で必要な情報を読み取ります",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "RAGは、検索結果を基に生成AIが回答をまとめます",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "検索結果を読み込んで答えを組み立てる作業を減らせるため、情報収集にかかる時間の短縮が期待できます",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "また、誤った回答が発生した場合も、検索結果に問題があったのか、文書内容が古かったのか、AIの解釈に問題があったのかを切り分けやすくなります",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "技術部門では、仕様書、設計書、運用手順、障害対応記録、検証結果など、多くの専門資料を参照します",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "検索結果に旧版と新版が混在すれば、生成AIが古い情報を参照するおそれがあります",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "文書ごとに作成日、更新日、版数、管理部門、公開範囲などの情報を付与すると、検索結果の制御や運用管理に役立ちます",
-    "url": "https://www.kotora.jp/c/221706/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    }
   ],
   "手順・やり方": [
    {
-    "quote": "RAGは、生成AIが回答を作る前に社内文書などを検索し、見つけた情報を基に回答する方法です",
-    "url": "https://www.kotora.jp/c/221706/",
+    "quote": "一方で、型番、エラーコード、社内の略語のように、文字列が一致することが大事な検索は苦手です",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "本記事では、RAGの基本的な仕組み、ほかの生成AI活用方法との違い、社内活用の進め方を解説します",
-    "url": "https://www.kotora.jp/c/221706/",
+    "quote": "「検索結果の10件目あたりには正解があるのに、上位3件に入らない」という状態なら、効果が出やすい方法です",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "社内規程、手順書、商品資料、技術文書、議事録など、組織内で保有する情報を回答に活用できる点が特徴です",
-    "url": "https://www.kotora.jp/c/221706/",
+    "quote": "型番、エラーコード、社内の略語など、文字列の一致が大事な質問が多いときです",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "RAGという考え方は2020年に提案され、その後、最新情報や専門性の高い情報を扱うための方法として広く利用されるようになりました",
-    "url": "https://www.kotora.jp/c/221706/",
+    "quote": "RAGの精度を左右するデータクレンジングとは？手順・実践ノウハウ・失敗パターンを徹底解説 - DATA VIZ LAB｜データビズラボ",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "たとえば「出張申請はいつまでに提出する必要がありますか」と質問された場合、RAGは社内規程や申請手順書から該当部分を探します",
-    "url": "https://www.kotora.jp/c/221706/",
+    "quote": "RAGの精度を左右するデータクレンジングとは？手順・実践ノウハウ・失敗パターンを徹底解説",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "たとえば、申請手順、提出期限、必要な添付書類が別々の文書にある場合でも、RAGはそれぞれの内容を参照しながら、必要な手順を順番に説明できます",
-    "url": "https://www.kotora.jp/c/221706/",
+    "quote": "本記事では、RAGにおけるデータクレンジングの基礎から処理項目、進め方、実践ノウハウ、失敗パターン、業界別事例、ツールまでを実務目線で整理しました",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "RAGの品質はAIの性能だけでなく、参照する文書の品質と管理方法に大きく左右されます",
-    "url": "https://www.kotora.jp/c/221706/",
+    "quote": "重複データの削除：同一内容ファイル・改訂版の整理方法",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "規程であれば条項単位、手順書であれば作業単位、仕様書であれば機能や条件ごとに分ける方法が考えられます",
-    "url": "https://www.kotora.jp/c/221706/",
+    "quote": "RAGデータクレンジングの進め方：5つのステップ",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "分割した箇所の前後を一部重ねることで、文脈が途切れにくくする方法もあります",
-    "url": "https://www.kotora.jp/c/221706/",
+    "quote": "ステップ1：データの棚卸し：対象ドキュメントの洗い出しと分類",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "RAGでは、文章を数値の並びに変換し、意味の近さを比較する検索方法がよく使われます",
-    "url": "https://www.kotora.jp/c/221706/",
+    "quote": "ステップ2：信頼性評価：ソースのスコアリングと取捨選択",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "たとえば、質問に「休暇の申請方法」と書かれていて、文書側に「休業日の届出手順」と書かれている場合でも、意味が近いと判断されれば関連文書として見つかる可能性があります",
-    "url": "https://www.kotora.jp/c/221706/",
+    "quote": "ステップ3：形式変換：PDF・Excelからテキストへの抽出処理",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "そのため、質問の種類に応じて別の検索方法と組み合わせることが有効です",
-    "url": "https://www.kotora.jp/c/221706/",
+    "quote": "ステップ4：クレンジング処理の実施：自動化と手動対応の使い分け",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "キーワード検索は、質問に含まれる単語と同じ単語を含む文書を探す方法です",
-    "url": "https://www.kotora.jp/c/221706/",
+    "quote": "ステップ5：効果検証：精度評価とフィードバックループの構築",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "意味検索は、文章全体の内容が近い文書を探す方法です",
-    "url": "https://www.kotora.jp/c/221706/",
+    "quote": "メタデータ付与で検索精度を上げるコツ：作成日・カテゴリ・タグの活用",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "キーワード検索と意味検索を組み合わせる方法は、ハイブリッド検索と呼ばれます",
-    "url": "https://www.kotora.jp/c/221706/",
+    "quote": "顧客マスタの名寄せや住所の正規化、Excelに混在する全角半角の統一などが、典型的な作業例として挙げられるでしょう",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ここからは、データ品質が回答精度を決めてしまう理由、クレンジング不足で発生する典型的な問題、そして企業データ特有の難しさを掘り下げていきます",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "実態としては、共有サーバーに散らばったPDFのマニュアル、Excelで作られた手順書、議事録のWordファイル、Teamsチャットのログといった非構造化データが大半を占めているのではないでしょうか",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ここからは、実務で再現しやすいように、棚卸しから効果検証までの5ステップに分けて進め方を紹介します",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "最初に、間違った回答ごとに、LLMに渡した検索結果をログで確かめます",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ポイント1：検索結果を見て切り分ける",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "RAGは「関連する文書を検索する」と「検索結果をもとにLLMが回答を書く」の2段階で動いています",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "そこで、BM25などのキーワード検索とベクトル検索を両方実行し、結果を合わせます",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ポイント5：検索結果を並べ替える（リランキング）",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "「検索結果の10件目あたりには正解があるのに、上位3件に入らない」という状態なら、効果が出やすい方法です",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "まずは間違った回答を5件選び、それぞれの検索結果を開いてみてください",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "本記事では、RAGにおけるデータクレンジングの基礎から処理項目、進め方、実践ノウハウ、失敗パターン、業界別事例、ツールまでを実務目線で整理しました",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "自治体での事例：問い合わせ業務へのRAG導入と法令データ整備",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "金融業界での事例：社内文書検索における高正答率の実現",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "製造業での事例：技術ドキュメント・マニュアルのクレンジング",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "カスタマーサポート部門での事例：FAQ・対応履歴の標準化",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "検索ミス：表記揺れや不要記号の影響で、本来ヒットすべき文書が検索結果から漏れる",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "企業のナレッジは、整ったデータベースに綺麗に格納されているケースの方が稀です",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "筆者が現場で関わったケースでも、モデル変更よりソース整理の方が精度向上効果が大きかった例は少なくありません",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ハルシネーションの多くは、LLM単体の問題というより、検索結果として渡された情報が矛盾していたり古かったりすることに引きずられて発生しています",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "検索結果の中に新旧のバージョンが混在していると、LLMは双方を辻褄合わせしようとして、現実には存在しないルールを生成してしまうことがあります",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "企業名、製品名、部署名、業界特有の専門用語などを、辞書ベースで正式表記に寄せていくと、検索と生成の両面で一貫した結果が得られやすくなります",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "これらはRAGから見ると本文の一部と区別がつかず、検索ノイズとして検索結果を濁す原因になります",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "社内文書には、タイトルや日付、作成者といった基本情報が欠けているケースがそれなりにあります",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Webページをスクレイピングして取り込むケースでは、ナビゲーション、広告、サイドバー、フッターなどが本文と混ざることがあります",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "結果を一覧化して、RAGの検索対象にする・しないを明確に色分けするだけでも、後工程の設計がぐっと楽になります",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "RAGの精度が上がらないときは、プロンプトを直す前に、検索と生成のどちらで失敗しているかを切り分けます",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "実際には検索側で失敗していることが多く、元データ、チャンク、検索方式の順に見直すと、効果の大きいところから手を付けられます",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "根拠を示させると、利用者が原文で確かめられるだけでなく、開発側も間違いの原因を追いやすくなります",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "検索側で失敗している場合は、解決しないことが多いです",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "RAGの改善は、「どこで失敗しているか」を見つけられれば半分は終わっています",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "RAGの精度を左右するデータクレンジングとは？手順・実践ノウハウ・失敗パターンを徹底解説 - DATA VIZ LAB｜データビズラボ",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "RAGの精度を左右するデータクレンジングとは？手順・実践ノウハウ・失敗パターンを徹底解説",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "本記事では、RAGにおけるデータクレンジングの基礎から処理項目、進め方、実践ノウハウ、失敗パターン、業界別事例、ツールまでを実務目線で整理しました",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "RAGデータクレンジングでよくある失敗パターン",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "失敗1：人間向けレイアウトのまま読み込ませてしまう",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "失敗2：表や図のテキスト化を軽視して情報が欠落する",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "失敗3：表記揺れを放置して検索ヒット率が下がる",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "失敗4：一度きりのクレンジングで運用を止めてしまう",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "失敗5：データ整備にかかる工数を過小評価する",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Excelやスライドの原稿にも、コメント、修正履歴、装飾のための罫線・矢印がテキスト化されて残ってしまうことがあるので注意が必要です",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "RAGを導入した企業が陥りがちな失敗には、共通するパターンがあります",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ここからは、現場で繰り返し目にする5つの失敗を取り上げ、それぞれの回避策も合わせて紹介していきましょう",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ここまで、RAGにおけるデータクレンジングの意義、処理項目、進め方、実践ノウハウ、失敗パターン、業界事例、ツール選定まで幅広く見てきました",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "特にPDFやExcelでは、次のような崩れが起きやすいです",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "図の中の文字やスキャンしたPDFが、そもそもテキストになっていない",
+    "url": "https://note.com/agile_harte8279/n/n3a7c02bb2085",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "企業データ特有の課題：PDF・Excel・議事録など非構造化データの壁",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ステップ3：形式変換：PDF・Excelからテキストへの抽出処理",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ファイル形式別の対処法：PDF・Excel・Word・議事録のクレンジング術",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "OCR・文書解析ツール：スキャンPDFのテキスト化",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "RAG文脈のデータクレンジングは、従来の構造化データを中心とした作業よりも対象範囲が広く、PDFマニュアルや議事録、Wikiのページ、メールの本文など非構造化データが主役になります",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "統計やAIの世界で長く語られてきた「Garbage In, Garbage Out（ゴミを入れればゴミが出る）」という原則は、RAGでもそのまま当てはまる法則です",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "実態としては、共有サーバーに散らばったPDFのマニュアル、Excelで作られた手順書、議事録のWordファイル、Teamsチャットのログといった非構造化データが大半を占めているのではないでしょうか",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "クレンジングによって信頼できる一次情報だけを残し、補助資料にはメタデータで優先度を下げる設定をしておくと、同じLLMでも体感精度が大きく向上します",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "残すべき一次情報を明確に定義し、古いバージョンはアーカイブ領域に隔離する運用ルールまで合わせて設計しておきましょう",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "PDFやWord文書をテキスト抽出すると、本来不要なページ番号、ヘッダー、フッター、透かし文字、白色の隠しテキストなどが混入しがちです",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "評価軸としては「一次情報か二次情報か」「改訂管理されているか」「所管部門が明確か」「更新日が妥当か」といった観点が扱いやすいでしょう",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "将来的に一次情報を拡充したタイミングで、スコア基準をチューニングしやすくなる点もメリットです",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "PDFならPyMuPDFやpdfplumber、ExcelならopenpyxlやPandas、WordならPython-docxといったように、形式ごとに適したライブラリを選んでいきましょう",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "画像PDFやスキャン文書はOCRが必要になりますが、OCRの精度はそのまま検索精度に効いてくるので、安易に一括変換するのではなく、サンプル出力の品質を人手で確認する工程を挟むのが無難です",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "PDFは抽出ライブラリによって結果が大きく異なり、表やレイアウトを含む資料では複数エンジンを試して比較するのが定石です",
+    "url": "https://data-viz-lab.com/rag-data-cleansing",
+    "pass": 3,
+    "first_seen": "2026-12-03"
    }
   ]
  },
- "runs": 11,
+ "runs": 12,
  "first_researched_at": "2026-11-07T02:56:00.633797+00:00"
 }

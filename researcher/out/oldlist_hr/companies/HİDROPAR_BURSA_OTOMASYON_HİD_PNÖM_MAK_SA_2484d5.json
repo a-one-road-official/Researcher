@@ -1,0 +1,335 @@
+{
+ "name": "HİDROPAR BURSA OTOMASYON HİD. PNÖM. MAK. SAN. TİC. A. Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T16:13:00.376859+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Otomasyon teknolojileri alanında faaliyet gösteren Hidropar Bursa 2004 yılı Haziran ayında kurulmuştur. Kuruluş tarihinden bu yana firmamız proje, satış ve servis konularında bayiliğini yaptığı markaların üstün teknolojisini ve tecrübesini müşterisine aktarıyor ve çözüm sunuyor.",
+    "url": "https://www.otomotivsanayi.com/en/firmalar/hidropar-bursa-otomasyon-hid-pnom-mak-san-tic-a-s",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "TURKISH AUTOMOTIVE DIRECTORY · 4,260 REGISTERED COMPANIES",
+    "url": "https://www.otomotivsanayi.com/en/firmalar/hidropar-bursa-otomasyon-hid-pnom-mak-san-tic-a-s",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "No capabilities listed.",
+    "url": "https://www.otomotivsanayi.com/en/firmalar/hidropar-bursa-otomasyon-hid-pnom-mak-san-tic-a-s",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "HİDROPAR BURSA OTOMASYON HİD. PNÖM. MAK. SAN. TİC. A. Ş. — Otomasyon teknolojileri alanında faaliyet gösteren Hidropar Bursa 2004 yılı Haziran ayında kurulmuştur. Kuruluş tarihinden bu yana firmamız proje, satış...",
+    "url": "https://www.otomotivsanayi.com/en/companies/hidropar-bursa-otomasyon-hid-pnom-mak-san-tic-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "HIDROPAR BURSA OTOMASYON HIDROLIK PNOMATIK MAKINA SANAYI VE ...Hidropar Bursa | Rexroth DistribütörüHidrosamHidropar Bursa Otomasyon Hidrolik Pnomatik Makina A.S ...Hidropar Bursa Otomasyon Hidrolik Pnömatik Makina San. Tic. A ...HİDROPAR BURSA OTOMASYON HİD. PNÖM. MAK. SAN. TİC. A. Ş.HİDROPAR BURSA OTOMASYON HİD. PNÖM. MAK. SAN. TİC. A. Ş. — Find company research, competitor information, contact ",
+    "url": "https://www.dnb.com/business-directory/company-profiles.hidropar_bursa_otomasyon_hidrolik_pnomatik_makina_sanayi_ve_ticaret_anonim_sirketi.576a2460ffedaf4e2d1b185e99cb8541.html",
+    "pass": 3
+   },
+   {
+    "quote": "HİDROPAR BURSA OTOMASYON HİD. PNÖM. MAK. SAN. TİC. A. Ş. — It also delivers turnkey solutions through services like hydraulic projects, service and maintenance, and custom machine manufacturing. With its stock in Bursa and a direct Japan-Turkey shipping line, it offers fast delivery.",
+    "url": "https://www.maktekfuari.com/en/brand/hidropar-bursa-otomasyon-hid-pnom-mak-san-tic-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "HIDROPAR BURSA OTOMASYON HIDROLIK PNOMATIK MAKINA SANAYI VE ...Hidropar Bursa Otomasyon Hidrolik Pnömatik Makina San. Tic. A ...Reseller - WikipediaHİDROPAR BURSA OTOMASYON HİD. PNÖM. MAK. SAN. TİC. A. Ş.Value-added reseller - WikipediaOtomasyon Servis - Hidropar Bursa — Find company research, competitor information, contact details & financial data for HIDROPAR BURSA OTOMASYON HIDROLIK PNOMATIK M",
+    "url": "https://www.dnb.com/business-directory/company-profiles.hidropar_bursa_otomasyon_hidrolik_pnomatik_makina_sanayi_ve_ticaret_anonim_sirketi.576a2460ffedaf4e2d1b185e99cb8541.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.otomotivsanayi.com/en/firmalar/hidropar-bursa-otomasyon-hid-pnom-mak-san-tic-a-s",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hidroparbursa.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.hidropar_bursa_otomasyon_hidrolik_pnomatik_makina_sanayi_ve_ticaret_anonim_sirketi.576a2460ffedaf4e2d1b185e99cb8541.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://hidroparbursa.com.tr/tr/iletisim/bilgileri",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.hidropar_bursa_otomasyon_hidrolik_pnomatik_makina_sanayi_ve_ticaret_anonim_sirketi.576a2460ffedaf4e2d1b185e99cb8541.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://hidroparbursa.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Hidropar_Bursa_Otomasyon_Hidrolik_Pnomatik_Makina_AS_en_13944178.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/hidropar-bursa-otomasyon-hidrolik-pnomatik-makina-san-tic-as-management_b43ff0fbc1e08472",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hidroparbursa.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.hidropar_bursa_otomasyon_hidrolik_pnomatik_makina_sanayi_ve_ticaret_anonim_sirketi.576a2460ffedaf4e2d1b185e99cb8541.html",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HİDROPAR BURSA OTOMASYON HİD. PNÖM. MAK. SAN. TİC. A. Ş.",
+   "results": [
+    "https://hidroparbursa.com.tr/",
+    "https://hidroparbursa.com.tr/tr/iletisim/bilgileri",
+    "https://www.otomotivsanayi.com/tr/firmalar/hidropar-bursa-otomasyon-hid-pnom-mak-san-tic-a-s",
+    "https://www.maktekfuari.com/en/brand/hidropar-bursa-otomasyon-hid-pnom-mak-san-tic-a-s",
+    "https://www.maktekfuari.com/brand/hidropar-bursa-otomasyon-hid-pnom-mak-san-tic-a-s",
+    "https://tr.linkedin.com/company/hidropar-bursa-otomasyon-hidrolik-pnömatik-makina-san-tic-a-ş",
+    "https://www.dnb.com/business-directory/company-profiles.hidropar_bursa_otomasyon_hidrolik_pnomatik_makina_sanayi_ve_ticaret_anonim_sirketi.576a2460ffedaf4e2d1b185e99cb8541.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社HİDROPAR BURSA OTOMASYON HİD. PNÖM. MAK. SAN. TİC. A. Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "HİDROPAR BURSA OTOMASYON HİD. PNÖM. MAK. SAN. TİC. A. Ş. 株式会社",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ＨİＤＲＯＰＡＲ　ＢＵＲＳＡ　ＯＴＯＭＡＳＹＯＮ　ＨİＤ．　ＰＮÖＭ．　ＭＡＫ．　ＳＡＮ．　ＴİＣ．　Ａ．　Ş．",
+   "results": [
+    "https://hidroparbursa.com.tr/",
+    "https://www.otomotivsanayi.com/tr/firmalar/hidropar-bursa-otomasyon-hid-pnom-mak-san-tic-a-s",
+    "https://www.maktekfuari.com/en/brand/hidropar-bursa-otomasyon-hid-pnom-mak-san-tic-a-s",
+    "https://hidroparbursa.com.tr/tr/iletisim/bilgileri",
+    "https://tr.linkedin.com/company/hidropar-bursa-otomasyon-hidrolik-pnömatik-makina-san-tic-a-ş",
+    "https://www.maktekfuari.com/brand/hidropar-bursa-otomasyon-hid-pnom-mak-san-tic-a-s",
+    "https://yandex.com.tr/maps/org/hidropar_bursa/236463030680/",
+    "https://www.dnb.com/business-directory/company-profiles.hidropar_bursa_otomasyon_hidrolik_pnomatik_makina_sanayi_ve_ticaret_anonim_sirketi.576a2460ffedaf4e2d1b185e99cb8541.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "HİDROPARBURSAOTOMASYONHİD.PNÖM.MAK.SAN.TİC.A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "HİDROPAR BURSA OTOMASYON HİD. PNÖM. MAK. SAN. TİC. A. Ş. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "HİDROPAR BURSA OTOMASYON HİD. PNÖM. MAK. SAN. TİC. A. Ş. 日本",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "HİDROPAR BURSA OTOMASYON HİD. PNÖM. MAK. SAN. TİC. A. Ş. K.K.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "HİDROPAR BURSA OTOMASYON HİD. PNÖM. MAK. SAN. TİC. A. Ş. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "HİDROPAR BURSA OTOMASYON HİD. PNÖM. MAK. SAN. TİC. A. Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.otomotivsanayi.com/en/companies/hidropar-bursa-otomasyon-hid-pnom-mak-san-tic-a-s",
+    "https://hidroparbursa.com.tr/",
+    "https://www.dnb.com/business-directory/company-profiles.hidropar_bursa_otomasyon_hidrolik_pnomatik_makina_sanayi_ve_ticaret_anonim_sirketi.576a2460ffedaf4e2d1b185e99cb8541.html",
+    "https://hidroparbursa.com.tr/tr/iletisim/bilgileri",
+    "https://www.linkedin.com/company/hidropar-bursa-otomasyon-hidrolik-pnömatik-makina-san-tic-a-ş",
+    "https://www.signalhire.com/companies/hidropar-bursa-otomasyon-hidrolik-pnomatik-makina-san-tic-a-s",
+    "https://aeroleads.com/c/hidropar-bursa-otomasyon-hidrolik-pnömatik-makina-san-tic-a-ş"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HİDROPAR BURSA OTOMASYON HİD. PNÖM. MAK. SAN. TİC. A. Ş. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "HİDROPAR BURSA OTOMASYON HİD. PNÖM. MAK. SAN. TİC. A. Ş. manufacturing customer case study",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.hidropar_bursa_otomasyon_hidrolik_pnomatik_makina_sanayi_ve_ticaret_anonim_sirketi.576a2460ffedaf4e2d1b185e99cb8541.html",
+    "https://hidroparbursa.com.tr/",
+    "https://www.emis.com/php/company-profile/TR/Hidropar_Bursa_Otomasyon_Hidrolik_Pnomatik_Makina_AS_en_13944178.html",
+    "https://rocketreach.co/hidropar-bursa-otomasyon-hidrolik-pnomatik-makina-san-tic-as-management_b43ff0fbc1e08472",
+    "https://www.maktekfuari.com/en/brand/hidropar-bursa-otomasyon-hid-pnom-mak-san-tic-a-s",
+    "https://www.otomotivsanayi.com/en/companies/hidropar-bursa-otomasyon-hid-pnom-mak-san-tic-a-s",
+    "https://www.hidrosam.com.tr/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HİDROPAR BURSA OTOMASYON HİD. PNÖM. MAK. SAN. TİC. A. Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://hidroparbursa.com.tr/",
+    "https://www.dnb.com/business-directory/company-profiles.hidropar_bursa_otomasyon_hidrolik_pnomatik_makina_sanayi_ve_ticaret_anonim_sirketi.576a2460ffedaf4e2d1b185e99cb8541.html",
+    "https://aeroleads.com/c/hidropar-bursa-otomasyon-hidrolik-pnömatik-makina-san-tic-a-ş",
+    "https://www.otomotivsanayi.com/tr/firmalar/hidropar-bursa-otomasyon-hid-pnom-mak-san-tic-a-s",
+    "https://hidroparbursa.com.tr/tr/hizmet/otomasyon-servis/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HİDROPAR BURSA OTOMASYON HİD. PNÖM. MAK. SAN. TİC. A. Ş. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com HİDROPAR BURSA OTOMASYON HİD. PNÖM. MAK. SAN. TİC. A. Ş.",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/suesama/n/n21cd4a578bce",
+    "https://note.com/rich_zinnia7311/n/n9eecb784ff75",
+    "https://note.com/machi_honya/n/ncaf04362908b",
+    "https://note.com/world_brekky_lab/n/nd8e7a9a86ea8",
+    "https://note.com/matsuda_mdfarm/n/n579f66efa982",
+    "https://note.com/choo/n/nf2a81eced17b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com HİDROPAR BURSA OTOMASYON HİD. PNÖM. MAK. SAN. TİC. A. Ş.",
+   "results": [
+    "https://x.com/hidroparbursa",
+    "https://jf.x.com/images/media-preview/2122525885781733414",
+    "https://x.com/BorsaGenci777/status/2089251408906174831",
+    "https://x.com/Gorkem_001/status/2073710758152507771",
+    "https://x.com/PiyasaTturkiye/status/2070161688184107210",
+    "https://x.com/hidroparbursa/status/1699061751894159492",
+    "https://x.com/Beefeater_Fella/status/1827082347377758519"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com HİDROPAR BURSA OTOMASYON HİD. PNÖM. MAK. SAN. TİC. A. Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com HİDROPAR BURSA OTOMASYON HİD. PNÖM. MAK. SAN. TİC. A. Ş.",
+   "results": [
+    "https://www.facebook.com/p/Nilüfer-Hidropar-100063806241251/",
+    "https://www.facebook.com/Hidropar-Bursa-AŞ-106165978814985/",
+    "https://www.facebook.com/Nilüfer-Hidropar-107599210808292/",
+    "https://www.facebook.com/HidroparIstanbul/",
+    "https://www.facebook.com/HidroparIstanbul/posts/975171635920378/",
+    "https://www.facebook.com/pnopar/",
+    "https://www.facebook.com/groups/bursaotomasyon/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HİDROPAR BURSA OTOMASYON HİD. PNÖM. MAK. SAN. TİC. A. Ş. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "HİDROPAR BURSA OTOMASYON HİD. PNÖM. MAK. SAN. TİC. A. Ş. X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）"
+ }
+}

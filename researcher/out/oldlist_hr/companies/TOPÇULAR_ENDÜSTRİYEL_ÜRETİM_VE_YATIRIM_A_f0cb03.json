@@ -1,0 +1,315 @@
+{
+ "name": "TOPÇULAR ENDÜSTRİYEL ÜRETİM VE YATIRIM A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-03T16:31:15.613198+00:00",
+ "official_url": "https://topcular.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Full Jeneratör, Middle East Energy Dubai 2026’da Sektör Profesyonelleriyle Buluştu",
+    "url": "https://topcular.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Topçular manufactures diesel generator sets at its facilities in Istanbul and band saw machines at its facilities in Konya. With a broad product portfolio that includes CNC machines, conventional lathes, and metalworking machinery, the company provides solutions for a wide range of industrial needs.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/topcular-endustriyel-uretim-ve-yatirim-as-145484-3162",
+    "pass": 3
+   },
+   {
+    "quote": "Operating under Topçu Holding A.Ş. since 2020, Topçular Endüstriyel brings its manufacturing strength to more than 50 countries through its robust production infrastructure, engineering expertise, extensive supply network, and after-sales services, continuing to create value for industry with its vision of being the power behind production.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/topcular-endustriyel-uretim-ve-yatirim-as-145484-3162",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/topcular-endustriyel-uretim-ve-yatirim-as-145484-3162",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "With over 100 years of commercial experience, Topçular is a well-established industrial brand that has contributed to the development of Turkish industry. Founded in Istanbul in 1960, Topçular today combines its manufacturing, sales, and engineering capabilities across the energy and machine tools sectors.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/topcular-endustriyel-uretim-ve-yatirim-as-145484-3162",
+    "pass": 3
+   },
+   {
+    "quote": "Topçular manufactures diesel generator sets at its facilities in Istanbul and band saw machines at its facilities in Konya. With a broad product portfolio that includes CNC machines, conventional lathes, and metalworking machinery, the company provides solutions for a wide range of industrial needs.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/topcular-endustriyel-uretim-ve-yatirim-as-145484-3162",
+    "pass": 3
+   },
+   {
+    "quote": "Operating under Topçu Holding A.Ş. since 2020, Topçular Endüstriyel brings its manufacturing strength to more than 50 countries through its robust production infrastructure, engineering expertise, extensive supply network, and after-sales services, continuing to create value for industry with its vision of being the power behind production.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/topcular-endustriyel-uretim-ve-yatirim-as-145484-3162",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "TOPÇULAR ENDÜSTRİYEL ÜRETİM VE YATIRIM A.Ş. — Founded in Istanbul in 1960, Topçular today combines its manufacturing, sales, and engineering capabilities across the energy and machine tools sectors. Topçular manufactures diesel generator sets at its facilities in Istanbul and band saw machines at its facilities in Konya.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/topcular-endustriyel-uretim-ve-yatirim-as-145484-3162",
+    "pass": 3
+   },
+   {
+    "quote": "TOPÇULAR ENDÜSTRİYEL ÜRETİM VE YATIRIM A.Ş. - Maktek Konya — Topçular Endüstriyel Üretim ve Yatırım A.Ş., established in 2017, produces under the brands Full for diesel generators, Ozco for bandsaw machines, Biglift for pallet trucks and stackers, and Factor for tillers.",
+    "url": "https://maktekkonya.com/en/exhibitor-list/topcular-endustriyel-uretim-ve-yatirim-as-163063-3264",
+    "pass": 3
+   },
+   {
+    "quote": "TOPÇULAR ENDÜSTRİYEL ÜRETİM VE YATIRIM A.Ş. - Maktek Konya — Topçular Endüstriyel Üretim ve Yatırım A.Ş, 2017’den itibaren dizel jeneratörlerde Full, şerit testere makinalarında Ozco, transpalet ve istif makinelerinde Biglift, çapalama makinelerinde Factor markasıyla üretimlerini sürdürmektedir.",
+    "url": "https://maktekkonya.com/product-detail/brand/topcular-endustriyel-uretim-ve-yatirim-as",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://topcular.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/company_scope/n/n5ea004254df4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pwc.com/jp/ja/careers/assurance/cpa/tokyo.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jotun.com/globalassets-b2b/corporate/media/publications/jotun-annual-report-2025.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Topcular_Endustriyel_Uretim_Ve_Yatirim_AS_en_3324973.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/topcular-endustriyel-uretim-ve-yatirim-as-145484-3162",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/topcular-endustriyel-uretim-ve-yatirim-as-145484-3162",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://maktekkonya.com/en/exhibitor-list/topcular-endustriyel-uretim-ve-yatirim-as-163063-3264",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.gartner.com/reviews/market/software-resellers",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "TOPÇULAR ENDÜSTRİYEL ÜRETİM VE YATIRIM A.Ş. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "TOPÇULAR ENDÜSTRİYEL ÜRETİM VE YATIRIM A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://note.com/company_scope/n/n5ea004254df4",
+    "https://www.pwc.com/jp/ja/careers/assurance/cpa/tokyo.html",
+    "https://www.jotun.com/globalassets-b2b/corporate/media/publications/jotun-annual-report-2025.pdf",
+    "https://www.americanexpress.com/ja-jp/company/",
+    "https://www.itochu.co.jp/ja/news/press/2026/260205.html",
+    "https://www.jll.com/ja-jp/about-jll/japan-information"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TOPÇULAR ENDÜSTRİYEL ÜRETİM VE YATIRIM A.Ş. Japan",
+   "results": [
+    "https://topcular.com/",
+    "https://topcular.com/en-US",
+    "https://www.emis.com/php/company-profile/TR/Topcular_Endustriyel_Uretim_Ve_Yatirim_AS_en_3324973.html",
+    "https://www.maktekfuari.com/en/exhibitor-list/topcular-endustriyel-uretim-ve-yatirim-as-145484-3162",
+    "https://www.topcuholding.com/en-US",
+    "https://topcuholding.com/",
+    "https://www.ozcomakina.com/tr-TR/iletisim"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TOPÇULAR ENDÜSTRİYEL ÜRETİM VE YATIRIM A.Ş. manufacturing customer case study",
+   "results": [
+    "https://topcular.com/",
+    "https://topcular.com/en-US/hakkimizda",
+    "https://www.maktekfuari.com/en/exhibitor-list/topcular-endustriyel-uretim-ve-yatirim-as-145484-3162",
+    "https://maktekkonya.com/en/exhibitor-list/topcular-endustriyel-uretim-ve-yatirim-as-163063-3264",
+    "https://maktekkonya.com/product-detail/brand/topcular-endustriyel-uretim-ve-yatirim-as",
+    "https://www.maktekfuari.com/katilimci-listesi/topcular-endustriyel-uretim-ve-yatirim-as-145484-3162",
+    "https://tr.linkedin.com/company/topcular-endustriyel"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TOPÇULAR ENDÜSTRİYEL ÜRETİM VE YATIRIM A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://www.gartner.com/reviews/market/software-resellers",
+    "https://partnerexchange.att.com/apex/PortalDesign_ContactUsUnauth",
+    "https://translate.google.com/",
+    "https://wa.me/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TOPÇULAR ENDÜSTRİYEL ÜRETİM VE YATIRIM A.Ş. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com TOPÇULAR ENDÜSTRİYEL ÜRETİM VE YATIRIM A.Ş.",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/inokun/n/n7efa91c9eeb2",
+    "https://note.com/geoscience16",
+    "https://note.com/shin_yoshimura/n/n2e2873a61087",
+    "https://note.com/taida_reizi/n/ncf7255a9db72",
+    "https://note.com/closedalpha/n/n88be599390ae",
+    "https://note.com/haru_yuki_i/n/n4ec981874187"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com TOPÇULAR ENDÜSTRİYEL ÜRETİM VE YATIRIM A.Ş.",
+   "results": [
+    "https://x.com/i/status/2096905358933467418",
+    "https://about.x.com/en",
+    "https://x.com/MatriksBilanco/status/2029996270882836809",
+    "https://x.com/BerkentIn/status/2123115859568992344",
+    "https://x.com/BullsYatirim",
+    "https://x.com/Topculario",
+    "https://x.com/otoyolas"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com TOPÇULAR ENDÜSTRİYEL ÜRETİM VE YATIRIM A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com TOPÇULAR ENDÜSTRİYEL ÜRETİM VE YATIRIM A.Ş.",
+   "results": [
+    "https://www.facebook.com/profile.php/?id=61574205698353",
+    "https://www.facebook.com/netglobaley/",
+    "https://www.facebook.com/fullgenerator/videos/reis-makina-ve-topçular-endüstriyel-üretim-ve-yatırım-aş-genel-müdürü-başar-demi/1096057701557087/",
+    "https://www.facebook.com/topcularmutfakcihazlari/",
+    "https://www.facebook.com/topcular.mimmuh/",
+    "https://www.facebook.com/100083513074662/",
+    "https://www.facebook.com/people/Topçular-Tohum-ve-Zirai-İlaç-san-tic-ltd-sti/100057497746440/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TOPÇULAR ENDÜSTRİYEL ÜRETİM VE YATIRIM A.Ş. note 社長",
+   "results": [
+    "https://topcular.com/",
+    "https://topcular.com/tr-TR/hakkimizda",
+    "https://www.emis.com/php/company-profile/TR/Topcular_Endustriyel_Uretim_Ve_Yatirim_AS_en_3324973.html",
+    "https://tr.linkedin.com/company/topcular-endustriyel",
+    "https://www.maktekfuari.com/en/exhibitor-list/topcular-endustriyel-uretim-ve-yatirim-as-145484-3162",
+    "https://www.topcuholding.com/en-US",
+    "https://www.ozcomakina.com/tr-TR/iletisim"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TOPÇULAR ENDÜSTRİYEL ÜRETİM VE YATIRIM A.Ş. X 投稿",
+   "results": [
+    "https://topcular.com/",
+    "https://topcular.com/tr-TR/hakkimizda",
+    "https://www.emis.com/php/company-profile/TR/Topcular_Endustriyel_Uretim_Ve_Yatirim_AS_en_3324973.html",
+    "https://tr.linkedin.com/company/topcular-endustriyel",
+    "https://www.topcuholding.com/en-US",
+    "https://topcuholding.com/",
+    "https://www.ozcomakina.com/tr-TR/iletisim"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）"
+ }
+}

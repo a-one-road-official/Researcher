@@ -3042,6 +3042,9 @@
 - 「區域涵蓋美國，歐洲，日本跟其他區域」（https://www.518.com.tw/company-aZ72bj.html）
 - 「我們的集團銷售網路涵蓋台灣，中國，日本，泰國，印度，印尼，越南」（https://www.518.com.tw/company-aZ72bj.html）
 
+## Continuous Composites（https://ccs.llproducts.com/）
+- 「アルケマ、Continuous Compositesに投資し、両社の戦略的パートナーシップを強化 | アルケマ 日本」（https://www.arkema.com/japan/ja/media/newslist/news/non-global/countries/japan/2020/20200727-arkema-strengthen/）
+
 ## Additive Flow（）
 - 「Additive Flow社が3Dプリントワークフロー最適化ソフトウェアプラットフォーム「FormFlow」を発表 | CAD Japan.com（大塚商会）」（https://www.cadjapan.com/news/2020/d20200228_02.html）
 
@@ -3793,8 +3796,18 @@
 - 「RIKEN bottom dead center detector from Japan」（https://www.howfit-press.com/howfit/）
 - 「HOWFIT’s technological strength has earned high recognition from both capital markets and the industry. The company was listed on the New Third Board (NEEQ) in 2017 (Stock Code: 870520) and has since been awarded titles such as “National High-Tech Enterprise” and “Guangdong Contract-Honoring & Credi」（https://www.howfit-press.com/news/howfit-driving-global-smart-manufacturing-with-precision-press-tech/）
 
+## HPMT INDUSTRIES SDN. BHD.（）
+- 「High-Precision Cutting Tool Manufacturer in Japan | HPMT Industries」（https://www.hpmt-industries.com/japan）
+- 「578-0957 Yamanishi No. 2 Build No. 202, 1-1-3 Honnjyounaka, Higashiosaka Osaka, Japan.」（https://www.hpmt-industries.com/japan）
+- 「高精度な技術と蓄積された現場改善情報を御社で活用しませんか？ HPMTは、部品製造や金型製作の現場でお困りのお客様に、当社の蓄積されたソリューションをご提案するため、日本オフィスを開設する事に致しました」（https://www.hpmt-industries.com/）
+- 「Malaysia証券市場上場企業として、透明性・責任と安定した品質をお約束します」（https://www.hpmt-industries.com/）
+
 ## IMAO CLAMP（）
 - 「(Japan). IMAO’s Quarter Turn Fasteners are used on assembly fixtures for motor actuators.」（https://romheld.com.au/imao-quick-release-fastener-case-studies/）
+
+## IWATA SAW MFG CO., LTD.（）
+- 「From port: All Other Japan Ports, Japan」（https://panjiva.com/Iwata-Saw-Mfg-Co-Ltd/33763348）
+- 「All Other Japan Ports, Japan」（https://panjiva.com/Iwata-Saw-Mfg-Co-Ltd/33763348）
 
 ## KIRA（https://www.kira-learning.com/）
 - 「長島・大野・常松法律事務所（「NO&T」）は、本年1月より、Kira Systemsが提供するAI文書解析プラットフォームであるKiraを日本の大手法律事務所として初めて導入し、英文関連業務における利用を開始しましたので、以下のとおりお知らせいたします」（https://www.nagashima.com/topics/topic21760/）
@@ -3848,6 +3861,15 @@
 ## SILMAX（https://www.silmax.it/）
 - 「【LIVE】浅間山ライブカメラ 24時間｜群馬県嬬恋村 標高1,444m｜Mt. Asama Live Cam, Japan」（https://www.youtube.com/watch?v=WYB7gcEnLUU）
 - 「【世界が驚愕】もう浄化槽はいらない!? 日本の革命的な新技術！」（https://www.youtube.com/watch?v=WYB7gcEnLUU）
+
+## SUNMASTER（https://www.sunmasterinc.com/）
+- 「Toffy Sunmaster Instant UV Protector Parasol and Umbrella | Japan Trend Shop」（https://www.japantrendshop.com/toffy-sunmaster-instant-uv-protector-parasol-and-umbrella-p-11288.html）
+- 「The latest gadgets, toys and games from Japan」（https://www.japantrendshop.com/toffy-sunmaster-instant-uv-protector-parasol-and-umbrella-p-11288.html）
+- 「Buy the latest gadgets from Japan」（https://www.japantrendshop.com/toffy-sunmaster-instant-uv-protector-parasol-and-umbrella-p-11288.html）
+
+## Uniz（https://www.uniz.com/eu_en）
+- 「UnizlabJapan - Spicule化粧品の発祥国韓国を代表するK-BEAUTYのグローバル先端研究所」（https://unizlab.com/）
+- 「Uniz Lab Japanへのアクセス方法をご案内いたします」（https://unizlab.com/）
 
 ## Aura3D Technology Inc（https://aura3dofficial.com）
 - 「Company certification profile across FCC, KR KC, CMIIT, NCC, ANATEL, and Japan Giteki records.」（https://fccid.io/company/Aura3D-Technology-Inc）

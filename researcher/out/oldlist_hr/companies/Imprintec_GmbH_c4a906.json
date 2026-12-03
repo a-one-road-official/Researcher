@@ -1,0 +1,511 @@
+{
+ "name": "Imprintec GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜FORMNEXT案件",
+ "researched_at": "2026-12-03T15:55:28.175462+00:00",
+ "official_url": "https://www.imprintec.de",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Imprintec i3D® | Lokale Materialentscheidungen direkt aus dem Prüfeindruck",
+    "url": "https://www.imprintec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Imprintec i3D®",
+    "url": "https://www.imprintec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Einfache, lokale Werkstoffprüfung in Sekunden.",
+    "url": "https://www.imprintec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Lokale Dehngrenze, Zugfestigkeit und Spannungs-Dehnungs-Daten direkt an kritischen Zonen, realen Bauteilen und kleinen Proben.",
+    "url": "https://www.imprintec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Imprintec macht Dehngrenze, Zugfestigkeit und Spannungs-Dehnungskurven dort sichtbar, wo klassische Prüfwege und der Zugversuch oft zu langsam, zu global oder zu aufwendig sind: direkt an kritischen Zonen, realen Bauteilen und kleinen Proben.",
+    "url": "https://www.imprintec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Aus dem i3D® Datensatz werden lokale Spannungs-Dehnungs-Beziehungen und die dazugehörige wahre Spannungs-Dehnungskurve bestimmt. Darauf aufbauend lassen sich insbesondere die lokale Dehngrenze Rᶦₚ₀,₂, die lokale Zugfestigkeit Rᶦₘ sowie der Verlauf der plastischen Verfestigung für die jeweils geprüfte Zone ableiten.",
+    "url": "https://www.imprintec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Die Spannungs-Dehnungskurve steht damit nicht nur für Visualisierung, sondern für eine lokale Werkstoffaussage mit direkten Ergebnissen für die geprüfte Zone: Spannungs-Dehnungskurve, Rᶦₚ₀,₂ und Rᶦₘ.",
+    "url": "https://www.imprintec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Gerade bei kleinen, kritischen oder zonenspezifischen Bereichen wird sichtbar, dass i3D® aus einer lokal begrenzten Prüfung direkt mechanische Kennwerte für die relevante Zone ableitet.",
+    "url": "https://www.imprintec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Die Abbildung zeigt technische und daraus abgeleitete wahre Spannungs-Dehnungsdaten eines lokalen i3D® Prüfpunkts. Aus dieser Auswertung werden insbesondere lokale Spannungs-Dehnungskurve, Dehngrenze Rᶦₚ₀,₂, Zugfestigkeit Rᶦₘ und das Verfestigungsverhalten der geprüften Zone abgeleitet.",
+    "url": "https://www.imprintec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "i3D® ist dort stark, wo lokale Materialunterschiede entscheidend werden, Entscheidungen unter Zeitdruck getroffen werden müssen und klassische Prüfpfade oder der Zugversuch unnötig viel Aufwand erzeugen.",
+    "url": "https://www.imprintec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Messkampagnen, Screening und Machbarkeitsbewertungen führen früher zu einer belastbaren technischen Einordnung als lange, global ausgerichtete Prüfketten rund um den klassischen Zugversuch.",
+    "url": "https://www.imprintec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Der Aufwand für Probenlogistik, Zerspanung und idealisierte Prüfkörper sinkt deutlich, wenn die relevante Zone direkt untersucht werden soll.",
+    "url": "https://www.imprintec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Automatisierung, Mapping, Weißlichtinterferometrie und inverse Auswertung überführen den Prüfeindruck in einen dokumentierbaren Prüf- und Entscheidungsprozess.",
+    "url": "https://www.imprintec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Der Zugversuch bleibt stark, wenn globale, normnahe Kennwerte an standardisierten Proben benötigt werden. Reine Härteprüfung bleibt stark, wenn schnell eine etablierte Härtezahl für Vergleich oder Routine-QS gebraucht wird. i3D® positioniert sich dort, wo kleine oder komplexe Geometrien, minimale Präparation und eine lokale mechanische Aussage aus derselben relevanten Zone entscheidend sind.",
+    "url": "https://www.imprintec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Minimale Probenpräparation",
+    "url": "https://www.imprintec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Lokale Prüfung direkt an kritischen Zonen",
+    "url": "https://www.imprintec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Inline-Prüfung und Serienfreigabe",
+    "url": "https://www.imprintec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Wo Reaktionszeit zählt, hilft i3D® bei Wareneingang, Drift-Erkennung und produktionsnaher Freigabe dort, wo lokale Unterschiede schneller sichtbar werden müssen.",
+    "url": "https://www.imprintec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "stark, wenn die technische Entscheidung direkt an der realen Zone hängt und nicht an der Standardprobe",
+    "url": "https://www.imprintec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Geeignet für kleine Bauteile, Verbindungselemente und Geometrien, die nicht erst in eine klassische Zugprobe überführt werden sollen. Schrauben sind ein typisches Beispiel.",
+    "url": "https://www.imprintec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "weniger Umwege über vollständige klassische Prüfketten schon im frühen Ranking",
+    "url": "https://www.imprintec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Hier steht die produktionsnahe Entscheidung im Vordergrund: Wareneingang, Lieferantenvergleich, Serienfreigabe oder schnelle Reaktion im laufenden Prozess.",
+    "url": "https://www.imprintec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "macht lokale Abweichungen früher im Prozess sichtbar als ein rein globaler Prüfpfad",
+    "url": "https://www.imprintec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "verknüpft lokale Werkstoffdaten mit produktionsnahen Entscheidungen und Reaktionszeiten",
+    "url": "https://www.imprintec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Dieser Pfad ist richtig, wenn Materialbewertung vor Probenherstellung und klassischer Zugprüfung verfügbar sein muss, etwa für Wareneingang, Lieferantenvergleich oder Serienfreigabe.",
+    "url": "https://www.imprintec.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Imprintec GmbH Revenue, Funding, Alternatives & Headcount | Dealigence",
+    "url": "https://dealigence.vc/company/imprintec-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced material testing solutions measure local mechanical properties of real components, welds, and materials directly at the point of use, without relying only on standard tensile specimens.",
+    "url": "https://dealigence.vc/company/imprintec-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Indentation-based testing helps engineering, R&D, and quality teams determine yield strength, tensile strength, stress-strain curves, hardness, and hardening behavior while reducing destructive testing and sample preparation.",
+    "url": "https://dealigence.vc/company/imprintec-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Loading Insight content to display...",
+    "url": "https://dealigence.vc/company/imprintec-gmbh",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.imprintec.de/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Imprintec GmbH - LinkedIn 日本 — Imprintec develops advanced material testing solutions that reveal the local mechanical properties of real components, welds, and materials—without relying solely on conventional tensile...",
+    "url": "https://jp.linkedin.com/company/imprintec/",
+    "pass": 3
+   },
+   {
+    "quote": "Imprintec GmbH - LinkedIn — Imprintec GmbH | 1,185 followers on LinkedIn. Material Testing Solutions | Mechanical Properties from Real Components. Imprintec develops advanced material testing solutions that reveal the local ...",
+    "url": "https://www.linkedin.com/company/imprintec",
+    "pass": 3
+   },
+   {
+    "quote": "Imprintec GmbH | LinkedIn — Imprintec develops advanced material testing solutions that reveal the local mechanical properties of real components, welds, and materials—without relying solely on conventional tensile...",
+    "url": "https://jp.linkedin.com/company/imprintec/",
+    "pass": 3
+   },
+   {
+    "quote": "Imprintec 2026 Company Profile: Valuation, Funding ...Imprintec - Products, Competitors, Financials, Employees ...Imprintec GmbH Information - RocketReachOrganisations in lightweight construction: Imprintec GmbH ... — Information on valuation, funding, cap tables, investors, and executives for Imprintec. Use the PitchBook Platform to explore the full profile. Imprintec – Material Testing Solutions",
+    "url": "https://pitchbook.com/profiles/company/327286-72",
+    "pass": 3
+   },
+   {
+    "quote": "Imprintec GmbH Information - RocketReach — At the heart of our work is the Imprintec Indentation Method, a pioneering approach that opens new possibilities in strength and hardness testing. Whether for failure analysis, component evaluation, or weld seam examination, we enable insights that drive innovation, safety, and long-term performance.",
+    "url": "https://rocketreach.co/imprintec-gmbh-profile_b7ce220fc159405e",
+    "pass": 3
+   },
+   {
+    "quote": "Imprintec 2026 Company Profile: Valuation, Funding ...Imprintec ’s Competitors, Revenue, Number of Employees ...Imprint - 2026 Company Profile, Team, Funding & Competitors ...Imprintec GmbH Revenue, Funding, Alternatives & Headcount ...Imprintec - Financial Details - CrunchbaseImprintec - Crunchbase Company Profile & FundingImprintec - Overview, News & Similar companies | ZoomInfo.com — Informatio",
+    "url": "https://pitchbook.com/profiles/company/327286-72",
+    "pass": 3
+   },
+   {
+    "quote": "Imprint - 2026 Company Profile, Team, Funding & Competitors ...Imprintec GmbH Revenue, Funding, Alternatives & Headcount ...Imprintec - Financial Details - CrunchbaseImprintec - Crunchbase Company Profile & FundingImprintec - Overview, News & Similar companies | ZoomInfo.com — Nov 18, 2026 · Imprint is a series D company based in New York City (United States), founded in 2020 by Daragh Murphy, Gau",
+    "url": "https://tracxn.com/d/companies/imprint/__xmo5JYB2N2r3t6004WUc8Lw9jjvdFG_pa9ygUu0xhR0",
+    "pass": 3
+   },
+   {
+    "quote": "Imprintec GmbH Revenue, Funding, Alternatives & Headcount ... — Imprintec GmbH - Free Access to Funding, Revenue, Investors, Headcount Trends, Alternatives, Similar Companies, Competitors & Sr. Management data.",
+    "url": "https://dealigence.vc/company/imprintec-gmbh",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Imprintec GmbH Revenue, Funding, Alternatives & Headcount | Dealigence",
+    "url": "https://dealigence.vc/company/imprintec-gmbh",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.imprintec.de/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://imprintec.de/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imprintec.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/imprintec/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://24timezones.com/usa_time/wa_grant/moses_lake.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%BB%E3%83%90%E3%83%BC%E3%83%9E%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%BC%E3%82%B5%E3%82%A4%E3%83%88%E3%83%BB%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imprintec.de/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imprintec.de/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/imprintec/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/327286-72",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/imprintec",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imprintec.de/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://imprintec.de/en/i3D-testimonials.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/imprintec/tech_details",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/imprintec/financial_details",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/327286-72",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.owler.com/company/imprintec",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/imprint/__xmo5JYB2N2r3t6004WUc8Lw9jjvdFG_pa9ygUu0xhR0",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://dealigence.vc/company/imprintec-gmbh",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Imprintec GmbH 日本 導入",
+   "results": [
+    "https://imprintec.de/en/",
+    "https://imprintec.de/",
+    "https://jp.linkedin.com/company/imprintec/",
+    "https://24timezones.com/usa_time/wa_grant/moses_lake.php",
+    "https://www.weather-atlas.com/en/washington-usa/moses-lake-weather-september",
+    "https://www.wunderground.com/calendar/us/wa/moses-lake",
+    "https://www.gasbuddy.com/gasprices/washington/grant/3022"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Imprintec GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ニューバーガー・バーマン",
+    "https://ja.wikipedia.org/wiki/キーサイト・テクノロジー",
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://imprintec.de/en/",
+    "https://www.linkedin.com/company/imprintec",
+    "https://imprintec.de/en/contact-form.php",
+    "https://jobs.netflix.com/locations/tokyo"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Imprintec GmbH Japan",
+   "results": [
+    "https://imprintec.de/en/",
+    "https://jp.linkedin.com/company/imprintec/",
+    "https://pitchbook.com/profiles/company/327286-72",
+    "https://www.cbinsights.com/company/imprintec",
+    "https://rocketreach.co/imprintec-gmbh-profile_b7ce220fc159405e",
+    "https://lightweightingatlas.com/en/map/view/1095/imprintec-gmbh",
+    "https://imprintec.de/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Imprintec GmbH manufacturing customer case study",
+   "results": [
+    "https://imprintec.de/en/",
+    "http://imprintec.de/en/i3D-testimonials.php",
+    "https://www.crunchbase.com/organization/imprintec/tech_details",
+    "https://www.crunchbase.com/organization/imprintec/financial_details",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.linkedin.com/company/imprintec",
+    "https://manuals.plus/m/f3d07adca56df60a538cff30c6da3ba725694e8fd90a5ff7787cc019d2e6c413"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Imprintec GmbH white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Imprintec GmbH founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/327286-72",
+    "https://www.owler.com/company/imprintec",
+    "https://tracxn.com/d/companies/imprint/__xmo5JYB2N2r3t6004WUc8Lw9jjvdFG_pa9ygUu0xhR0",
+    "https://dealigence.vc/company/imprintec-gmbh",
+    "https://www.crunchbase.com/organization/imprintec/financial_details",
+    "https://www.crunchbase.com/organization/imprintec",
+    "https://www.zoominfo.com/c/imprintec-gmbh/483494014"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Imprintec GmbH",
+   "results": [
+    "https://note.com/kang",
+    "https://note.com/topic/language_learning",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/draft_candidate/m/mc6ed818cf2b4",
+    "https://note.com/fond_clam2634/n/nc5d92c344f1d",
+    "https://note.com/taida_reizi/n/nce434b91bd49",
+    "https://note.com/jinkan/n/n229428af255a"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Imprintec GmbH",
+   "results": [
+    "https://x.com/",
+    "https://x.com/Barmakf/status/2127478904483123562",
+    "https://x.com/NateAtkins_/status/2121320362768298030",
+    "https://x.com/Emzyl_/status/2119735910480613715",
+    "https://x.com/factsaccountt/status/2120143699623436349",
+    "https://x.com/ryanmcfadden_/status/2127519712590626897",
+    "https://x.com/Eddieug10Ug/status/2114380123864469742"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Imprintec GmbH",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Imprintec GmbH",
+   "results": [
+    "https://www.facebook.com/imprintec.piquete/",
+    "https://www.facebook.com/p/Imprintec-Piquete-100066350659525/",
+    "https://lite.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/Imprintec-Piquete-109767459693221/",
+    "https://www.facebook.com/Companisto/videos/-heute-startet-die-angel-runde-von-imprintecund-damit-die-chance-in-einen-echten/903271728830666/",
+    "https://www.facebook.com/windowscracker/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Imprintec GmbH note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://imprintec.de/",
+    "https://www.eubusinessnews.com/winners/imprintec-gmbh/",
+    "https://pitchbook.com/profiles/company/327286-72",
+    "https://jp.linkedin.com/company/imprintec/",
+    "https://de.linkedin.com/in/dr-ing-benjamin-schmaling-80a47676",
+    "https://weather.com/es-US/tiempo/10dias/l/Moses+Lake+Washington+98837?canonicalCityId=1a3a297d87948f090f080e08ffca4d73"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Imprintec GmbH X 投稿",
+   "results": [
+    "https://imprintec.de/en/",
+    "https://imprintec.de/",
+    "https://weather.com/es-US/tiempo/10dias/l/Moses+Lake+Washington+98837?canonicalCityId=1a3a297d87948f090f080e08ffca4d73",
+    "https://www.hotspring.com/hot-tub-dealers/hot-springs-spa-and-leisure",
+    "https://www.hilton.com/en/locations/usa/washington/moses-lake/",
+    "https://www.facebook.com/marketplace/113449922003415/e-z-go-golf-carts/",
+    "https://www.weather-atlas.com/en/washington-usa/moses-lake-weather-september"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）"
+ }
+}

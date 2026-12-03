@@ -1,0 +1,583 @@
+{
+ "name": "GDS MAKİNA TUTUCU SİSTEMLERİ SAN. VE TİC. LTD. ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T15:48:11.697554+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "This product is provided by the company GDS MAKİNA TUTUCU SİSTEMLERİ SAN. VE TİC. LTD. ŞTİ.",
+    "url": "https://www.maktekfuari.com/en/product-detail/gds-balans-teknolojisi-equiz",
+    "pass": 3
+   },
+   {
+    "quote": "Protect your grinding spindles and increase wheel life economically with precision balancing. You will also grind more tools per wheel and improve surface finish, which means happier customers and possibly higher margins.",
+    "url": "https://www.maktekfuari.com/en/product-detail/gds-balans-teknolojisi-equiz",
+    "pass": 3
+   },
+   {
+    "quote": "Other Products of the Company",
+    "url": "https://www.maktekfuari.com/en/product-detail/gds-balans-teknolojisi-equiz",
+    "pass": 3
+   },
+   {
+    "quote": "Press Feeding Systems",
+    "url": "https://www.maktekfuari.com/en/product-detail/gds-balans-teknolojisi-equiz",
+    "pass": 3
+   },
+   {
+    "quote": "High-Precision Sharpening Wheels for HSS and Tool Steels",
+    "url": "https://www.maktekfuari.com/en/product-detail/gds-balans-teknolojisi-equiz",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/product-detail/gds-balans-teknolojisi-equiz",
+    "pass": 3
+   },
+   {
+    "quote": "Kesici Takım taşlama tezgahları için hassas takım tutucu, taş tutucu ve penslerin uzun yıllardır Almanya'da imalatını ve satışını yürüten Alman GDS Präzisionszerspanungs GmbH firmasının Türkiye'deki temsilcisidir.",
+    "url": "https://www.maktekfuari.com/product-detail/brand/gds-makina-tutucu-sistemleri-san-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "GDS Präzisionszerspanungs GmbH",
+    "url": "https://www.maktekfuari.com/product-detail/brand/gds-makina-tutucu-sistemleri-san-ve-tic-ltd-sti",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.maktekfuari.com/en/product-detail/gds-balans-teknolojisi-equiz",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gds-turkiye.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.gds.com/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://gdsindustrial.com/about-us/?lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/product-detail/brand/gds-makina-tutucu-sistemleri-san-ve-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gds-turkiye.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.gds.com/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://gdsgroup.net/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gdscorp.com/representatives/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gds.com/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gds-turkiye.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://gdsindustrial.com/about-us/?lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.getgds.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guidewheel.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.globalshopsolutions.com/manufacturing-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.com/en/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gds-turkiye.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://gdsgroup.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reconline.com/partner.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/gds-group/employees",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://investors.gds-services.com/financial-information/quarterly-results/",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.macrotrends.net/stocks/charts/GDS/gds-holdings/revenue",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://koalagains.com/stocks/NASDAQ/GDS/competition",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "GDS MAKİNA TUTUCU SİSTEMLERİ SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.gds-turkiye.com/",
+    "https://www.exportgenius.in/company/gds-makina-tutucu-sistemleri-sanayi-ve-ticaret-limited-sirketi/9af18a3328e53f2dc699ec91bc86894f",
+    "https://gdsindustrial.com/",
+    "https://www.gds.com.tr/",
+    "https://www.mikronotomasyon.com/gds-praezision",
+    "https://gdsarge.com/kurumsal/",
+    "https://www.gdsteknoloji.com/iletisim/",
+    "https://www.ligentec.com/about-us-2/gds-factory/?srsltid=AY6E963IsYDfxRBz9rY6YmU1rTxrYMcrqEy-kRUTru8ZGTwGACfmF9US",
+    "https://www.gdsdisplays.com/contacts/",
+    "https://www.maktekfuari.com/en/brand/gds-makina-tutucu-sistemleri-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "株式会社GDS MAKİNA TUTUCU SİSTEMLERİ SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.maktekfuari.com/product-detail/brand/gds-makina-tutucu-sistemleri-san-ve-tic-ltd-sti",
+    "https://www.gds.com/",
+    "https://gds-germany.com/en/philosophie/",
+    "https://deltalegen.co.il/brands/gds/",
+    "https://www.gdscorp.com/",
+    "https://www.piovan.com/product/gds/",
+    "https://gdsindustrial.com/about-us/?lang=en",
+    "https://gdsgroup.net/contact/",
+    "https://diamond-technology-cnc.com/gds/",
+    "https://www.endustri.io/firma/gds-makina-tutucu-sistemleri/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "GDS MAKİNA TUTUCU SİSTEMLERİ SAN. VE TİC. LTD. ŞTİ. 株式会社",
+   "results": [
+    "https://www.gds-turkiye.com/",
+    "https://www.gds.com/",
+    "https://gdsindustrial.com/about-us/?lang=en",
+    "https://www.mikronotomasyon.com/gds-praezision",
+    "https://www.gdsystem.com/en",
+    "https://gdsarge.com/kurumsal/",
+    "https://www.gdsdisplays.com/contacts/",
+    "https://www.gdsteknoloji.com/iletisim/",
+    "https://www.duba.com.tr/en-US/gds-pack/426/434/472/0",
+    "https://www.maktekfuari.com/en/brand/gds-makina-tutucu-sistemleri-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ＧＤＳ　ＭＡＫİＮＡ　ＴＵＴＵＣＵ　ＳİＳＴＥＭＬＥＲİ　ＳＡＮ．　ＶＥ　ＴİＣ．　ＬＴＤ．　ŞＴİ．",
+   "results": [
+    "https://www.gds-turkiye.com/",
+    "https://www.exportgenius.in/company/gds-makina-tutucu-sistemleri-sanayi-ve-ticaret-limited-sirketi/9af18a3328e53f2dc699ec91bc86894f",
+    "https://gdsindustrial.com/",
+    "https://www.gds.com.tr/",
+    "https://www.mikronotomasyon.com/gds-praezision",
+    "https://gdsarge.com/kurumsal/",
+    "https://www.gdsteknoloji.com/iletisim/",
+    "https://www.ligentec.com/about-us-2/gds-factory/?srsltid=AY6E960es3kX_XT1U3hfuB_RfoBLqGSZrX1XNBIS8rR-IFvBV5qTRff4",
+    "https://www.gdsdisplays.com/contacts/",
+    "https://www.maktekfuari.com/en/brand/gds-makina-tutucu-sistemleri-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "GDSMAKİNATUTUCUSİSTEMLERİSAN.VETİC.LTD.ŞTİ.",
+   "results": [
+    "https://play.google.com/store/apps/details?id=com.vetic.vetic&hl=en",
+    "https://in.linkedin.com/company/veticin",
+    "https://www.jswvc.com/vetic",
+    "https://www.trustpilot.com/review/vetic.in?page=3",
+    "https://www.instagram.com/vetic.in/",
+    "https://www.youtube.com/watch?v=51B87-2zflM",
+    "https://www.instagram.com/reel/DO8ZZFhkq0Z/",
+    "https://www.facebook.com/vetic.in/mentions/",
+    "https://vetic.en.aptoide.com/app",
+    "https://www.emis.com/php/company-profile/TR/San_San_Ve_Tic_Ltd_Sti_en_3914028.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "GDS MAKİNA TUTUCU SİSTEMLERİ SAN. VE TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "https://gdsindustrial.com/",
+    "https://pomsad.org.tr/wp-content/uploads/2025/11/pomsad-katalog-2025.pdf",
+    "https://www.researchgate.net/profile/Kenan-Yalcin/publication/372442339_Ratlarda_Bobrek_Iskemi-Reperfuzyon_Hasarinda_Diosmin-Hesperidin'in_Etkinligi_Deneysel_Calisma283/links/64b6ee0fc41fb852dd83a83a/Ratlarda-Boebrek-Iskemi-Reperfuezyon-Hasarinda-Diosmin-Hesperidinin-Etkinligi-Deneysel-Calisma283.pdf",
+    "https://www.maktekfuari.com/en/brand/gds-makina-tutucu-sistemleri-san-ve-tic-ltd-sti",
+    "https://www.tendata.com/en/supplier/gds-makina-tutucu-sistemleri-sanayi-ve-ticaret-limited-sirketi-TURIba183d4ea929f9f477861f2ec2404421.html",
+    "https://www.marketinsidedata.com/en/company/gds-makina-tutucu/9af18a3328e53f2dc699ec91bc86894f",
+    "https://www.maktekfuari.com/brand/gds-makina-tutucu-sistemleri-san-ve-tic-ltd-sti",
+    "https://kimuretir.com/en/company/gds-makina-tutucu-sistemleri-san-ve-tic-ltd-sti",
+    "https://kimuretir.com/tr/company/gds-makina-tutucu-sistemleri-san-ve-tic-ltd-sti",
+    "https://www.endustri.io/firma/gds-makina-tutucu-sistemleri/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "GDS MAKİNA TUTUCU SİSTEMLERİ SAN. VE TİC. LTD. ŞTİ. 日本",
+   "results": [
+    "https://www.gds.com/",
+    "https://gds-germany.com/en/kataloge/",
+    "https://www.gds-turkiye.com/",
+    "https://www.gdsinstruments.com/",
+    "https://www.gdscorp.com/",
+    "https://deltalegen.co.il/brands/gds/",
+    "https://gdsindustrial.com/about-us/?lang=en",
+    "https://gdsgroup.net/contact/",
+    "https://diamond-technology-cnc.com/gds/",
+    "https://www.maktekfuari.com/en/brand/gds-makina-tutucu-sistemleri-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "GDS MAKİNA TUTUCU SİSTEMLERİ SAN. VE TİC. LTD. ŞTİ. K.K.",
+   "results": [
+    "https://www.gds-turkiye.com/",
+    "https://www.maktekfuari.com/product-detail/brand/gds-makina-tutucu-sistemleri-san-ve-tic-ltd-sti",
+    "https://gdsindustrial.com/",
+    "https://investors.gds-services.com/",
+    "https://www.gds.com/",
+    "https://gdsarge.com/kurumsal/",
+    "https://www.mikronotomasyon.com/gds-praezision",
+    "https://gdsgroup.com/search/",
+    "https://www.gdsteknoloji.com/iletisim/",
+    "https://www.maktekfuari.com/en/brand/gds-makina-tutucu-sistemleri-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "GDS MAKİNA TUTUCU SİSTEMLERİ SAN. VE TİC. LTD. ŞTİ. 日本 導入",
+   "results": [
+    "https://www.maktekfuari.com/en/product-detail/gds-balans-teknolojisi-equiz",
+    "https://www.gds-turkiye.com/",
+    "https://www.gds.com/",
+    "https://gdsindustrial.com/about-us/?lang=en",
+    "https://www.maktekfuari.com/product-detail/brand/gds-makina-tutucu-sistemleri-san-ve-tic-ltd-sti",
+    "https://www.gdsystem.com/en",
+    "https://www.gdsteknoloji.com/iletisim/",
+    "https://gdsarge.com/kurumsal/",
+    "https://www.d-edge.com/ja/product/gds%E3%82%BD%E3%83%AA%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "GDS MAKİNA TUTUCU SİSTEMLERİ SAN. VE TİC. LTD. ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.maktekfuari.com/product-detail/brand/gds-makina-tutucu-sistemleri-san-ve-tic-ltd-sti",
+    "https://www.gds-turkiye.com/",
+    "https://www.gds.com/",
+    "https://gdsgroup.net/contact/",
+    "https://gds-germany.com/en/kataloge/",
+    "https://gdsarge.com/",
+    "http://gsfcagrotech.com/index.php",
+    "https://gdsindustrial.com/about-us/?lang=en",
+    "https://www.gdsystem.com/",
+    "https://ja.wikipedia.org/wiki/カーライル・グループ"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "GDS MAKİNA TUTUCU SİSTEMLERİ SAN. VE TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "https://www.gdscorp.com/representatives/",
+    "https://www.gds.com/",
+    "https://www.gds-turkiye.com/",
+    "https://gdsindustrial.com/about-us/?lang=en",
+    "https://gds-germany.com/en/kontakt/handelspartner/",
+    "https://www.hoskin.ca/manufacturers/gds.html",
+    "https://www.gdsdisplays.com/contacts/",
+    "https://www.gdsystem.com/en",
+    "https://www.gds-instruments.com/industries",
+    "https://www.maktekfuari.com/en/brand/gds-makina-tutucu-sistemleri-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "GDS MAKİNA TUTUCU SİSTEMLERİ SAN. VE TİC. LTD. ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://www.getgds.com/resources/case-studies",
+    "https://www.guidewheel.com/case-studies",
+    "https://www.globalshopsolutions.com/manufacturing-case-studies",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://www.3ds.com/insights/customer-stories",
+    "https://caddi.com/en-us/case-studies/amerequip/",
+    "https://appliedmfg.com/case-studies/",
+    "https://toolingtechgroup.com/case-study-global-vehicle-systems/",
+    "https://www.ds-mfgengineering.com/case-studies",
+    "https://www.maktekfuari.com/en/brand/gds-makina-tutucu-sistemleri-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "GDS MAKİNA TUTUCU SİSTEMLERİ SAN. VE TİC. LTD. ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://www.gds-turkiye.com/",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://gdsgroup.com/",
+    "https://www.reconline.com/partner.html",
+    "https://www.travelmartsolution.com/services/white-label-solution.php",
+    "https://www.gds.eu/en/about-us/partners-and-memberships",
+    "https://www.gds.com/",
+    "https://www.globalvatcompliance.com/partner-with-gvc/partnership-reseller-program/",
+    "https://gfi.ai/gfi-partner-programs/",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "GDS MAKİNA TUTUCU SİSTEMLERİ SAN. VE TİC. LTD. ŞTİ. founded funding employees revenue",
+   "results": [
+    "https://www.reveliolabs.com/companies/gds-group/employees",
+    "https://investors.gds-services.com/financial-information/quarterly-results/",
+    "https://www.macrotrends.net/stocks/charts/GDS/gds-holdings/revenue",
+    "https://koalagains.com/stocks/NASDAQ/GDS/competition",
+    "https://www.zoominfo.com/c/gds-group/15712390",
+    "https://stockanalysis.com/stocks/gds/statistics/",
+    "https://www.gdsinstruments.com/information/about-us",
+    "https://tracxn.com/d/companies/gds/__9y1VxBgHYYaCjdpytyvdc7KiECpQRhmCgbfyvx87myo",
+    "https://www.nasdaq.com/market-activity/stocks/gds"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com GDS MAKİNA TUTUCU SİSTEMLERİ SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://note.com/planetary_gear/n/n741e545c3d76",
+    "https://note.com/kinakomeda/n/n4bfdaf97b369",
+    "https://note.com/shi3zblog/n/n1abc371fac21",
+    "https://note.com/fladdict/n/n8988752e2713",
+    "https://note.com/ge6niki/n/na372c2552db1",
+    "https://note.com/world_brekky_lab/n/nd8e7a9a86ea8",
+    "https://note.com/hitorikaisha/n/nbf1523fdeea3"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com GDS MAKİNA TUTUCU SİSTEMLERİ SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://x.com/eray_gonenli/status/2127800551026917564",
+    "https://x.com/baharfeyzan/all",
+    "https://x.com/haluklevent",
+    "https://x.com/ErkcanOzcan",
+    "https://x.com/uyducusirin",
+    "https://x.com/yasarkatipoglu",
+    "https://x.com/eray_gonenli",
+    "https://x.com/anasponsortr",
+    "https://x.com/murat_kurum/status/2072230151111180780",
+    "https://x.com/mustafarmagan/status/2124508678170509491"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:linkedin.com GDS MAKİNA TUTUCU SİSTEMLERİ SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://tr.linkedin.com/company/gds-industrial",
+    "https://tr.linkedin.com/company/gds-proje-m%C3%BChendislik-ve-teknik-dan%C4%B1%C5%9Fmanl%C4%B1k-a-%C5%9F",
+    "https://tr.linkedin.com/in/genco-kabadayi-032471252",
+    "https://tr.linkedin.com/company/gds-engr",
+    "https://www.linkedin.com/posts/drcicek_i%CC%87t%C3%BC-denizcilik-fak%C3%BCltesi-gemi-makine-dairesi-activity-7107050949969424384-O9tA",
+    "https://tr.linkedin.com/company/oymak-makina",
+    "https://tr.linkedin.com/in/%C3%B6mer-karatoprak-6067018a",
+    "https://www.linkedin.com/company/seppump",
+    "https://tr.linkedin.com/in/mert-hasan-kuzucu-54240a1b6",
+    "https://tr.linkedin.com/company/gdsteknoloji"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com GDS MAKİNA TUTUCU SİSTEMLERİ SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.facebook.com/gdsmeta/?locale=tr_TR",
+    "https://www.facebook.com/gdsdijitalsistem/",
+    "https://www.facebook.com/tikirmakina/",
+    "https://www.facebook.com/BalyaMakinasiYedekParca/posts/3-ipli-b%C4%B1%C3%A7ak-kolu-kampanyal%C4%B1-satis-fiyat%C4%B1-600-tl-tr-nin-her-yerine-kap%C4%B1da-nakit/1043510331117100/",
+    "https://www.facebook.com/misanmakine/posts/vin%C3%A7-halat-sarma-tamburu-imalat%C4%B1/1855896378021551/",
+    "https://www.facebook.com/HibrahimASGIN/posts/%C5%9Fehrimizin-%C3%B6nemli-sanayi-firmalar%C4%B1ndan-altan-makina-d%C3%B6k%C3%BCm-san-tic-a%C5%9F-sahibi-alta/1186196582961879/",
+    "https://www.facebook.com/groups/841932049200013/posts/29451583141141522/",
+    "https://www.facebook.com/agrotvturkiyee/videos/caselli-fabrika-m%C3%BCd%C3%BCr%C3%BC-ali-riza-avan-konya-tarim-fuari-2026/1486634473099899/",
+    "https://www.facebook.com/KemaMakinaSanVeTicLtdSti/videos/kesser-ksr6033/1452920651396201/",
+    "https://www.facebook.com/gds-döküm-makinasanticltdsti-114340595284436/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "GDS MAKİNA TUTUCU SİSTEMLERİ SAN. VE TİC. LTD. ŞTİ. note 社長",
+   "results": [
+    "https://www.gds-turkiye.com/",
+    "https://www.mikronotomasyon.com/gds-praezision",
+    "https://www.yazaki-na.com/Company/leadership-team/1865/yutaka-inagaki",
+    "https://www.gdsteknoloji.com/",
+    "https://www.makita.biz/company/about/director/",
+    "https://www.g-tekt.jp/english/company/management/",
+    "https://www.kidou.systems/jp/team",
+    "https://www.g-eng.co.jp/share/notice/1/44/files/press171129.pdf",
+    "https://www.makuake.com/project/dynac-japan/communication/detail/1221813/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "GDS MAKİNA TUTUCU SİSTEMLERİ SAN. VE TİC. LTD. ŞTİ. X 投稿",
+   "results": [
+    "https://www.maktekfuari.com/en/product-detail/gds-balans-teknolojisi-equiz",
+    "https://www.gds-turkiye.com/",
+    "https://www.gds.com/",
+    "https://www.mikronotomasyon.com/gds-praezision",
+    "https://www.gdsystem.com/en",
+    "https://www.maktekfuari.com/product-detail/brand/gds-makina-tutucu-sistemleri-san-ve-tic-ltd-sti",
+    "https://gdsindustrial.com/about-us/?lang=en",
+    "https://www.gdsdisplays.com/contacts/",
+    "https://gdsarge.com/kurumsal/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

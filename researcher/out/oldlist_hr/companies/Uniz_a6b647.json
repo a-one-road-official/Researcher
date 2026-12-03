@@ -1,0 +1,538 @@
+{
+ "name": "Uniz",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-03T16:51:07.571314+00:00",
+ "official_url": "https://www.uniz.com/eu_en",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Deye SE-G5.1 Pro-B リチウム バッテリー ラック搭載 2.55kWh 51.2V、100AH、IP20",
+    "url": "https://jp.unizsolar.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Uniz Solar Certified Installer Program トレーニングに合格しました",
+    "url": "https://jp.unizsolar.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Uniz Solar Certified Installer Program トレーニングに合格しました",
+    "url": "https://jp.unizsolar.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Dragon Slayer Hood Armor (pre-order 4 weeks)",
+    "url": "https://unizworldwide.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Dragon Slayer Pants (Pre order 4 weeks)",
+    "url": "https://unizworldwide.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Dragon Slayer Pants - Dirty Washed (pre order 4 weeks)",
+    "url": "https://unizworldwide.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Dracula Coat (Pre-order 6 weeks)",
+    "url": "https://unizworldwide.com/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "エネルギー貯蔵ソリューション、太陽エネルギーシステム - Uniz Solar — プロフェッショナル認定 Uniz Solar をお選びください。 専門的な認定と安心をお選びください。 Uniz Solar Certified Installer Program トレーニングに合格しました。",
+    "url": "https://jp.unizsolar.com/",
+    "pass": 3
+   },
+   {
+    "quote": "スピキュール使用ガイド | サイズ・刺激度選択 | UNIZ LAB — スピキュールのサイズ別（100/200/270/320µm）粒子数・適した肌質・剤型別刺激度を一目で比較。 純度99%の浸透促進ミネラル、サイズ×配合量の刺激度シミュレーターで最適な原料を選べるUNIZ LABのB2Bガイド。",
+    "url": "https://uniz.co.kr/ja/products",
+    "pass": 3
+   },
+   {
+    "quote": "UNIZのすべてのカタログと技術パンフレット — UNIZのカタログと技術パンフレット内を検索する",
+    "url": "https://pdf.medicalexpo.com/ja/pdf/uniz-124659.html",
+    "pass": 3
+   },
+   {
+    "quote": "私たちについて- Uni Z International B.V. — 私たちは、太陽エネルギーの将来の課題と機会に対応するために、皆様と協力できることを楽しみにしています。 太陽エネルギーの旅を始めて、Uniz Solar を選択し、よりクリーンで持続可能な未来に向かって進んでください。",
+    "url": "https://jp.unizsolar.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "UNIZ — Sigil T-shirt Regular price 680.000 VND Regular price 850.000 VND Sale price 680.000 VND UNIZ Sigil Pants UNIZ Sigil Pants Regular price 1.440.000 VND Regular price 1.800.000 VND Sale price 1.440.000 VND",
+    "url": "https://unizworldwide.com/",
+    "pass": 3
+   },
+   {
+    "quote": "UnizlabJapan - Spicule化粧品の発祥国韓国を代表するK-BEAUTYのグロ... — Uniz Lab Japanへのアクセス方法をご案内いたします。 © UnizlabJapan. 現在韓国の化粧品製造企業の70%以上がUNIZ LAB（ユニズラボ）のSpicule製品を使用しています。 UNIZ LABでは、一般消費者向け製品には低刺激性を、専門サロン向け製品には迅速な効果を提供するなど、各市場の特性を考慮して製品を設計しています。 また、美白、ニキビ改善、シワ改善、頭皮ケアなど、特定の効能に特化したSpicule製品に対する多様な顧客ニーズにも対応しています。",
+    "url": "https://unizlab.com/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printers | Desktop, Professional and Industrial | Uniz — Uniz is known as the makers of the world's fastest 3D printers. We design and manufacture the SLASH series stereolithography (SLA) 3D printers for desktop professionals and zSLTV series SLA 3D printers for industial applications.",
+    "url": "https://s.uniz.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study-Industry - uniz.com — Uniz is known as the makers of the world's fastest 3D printers. We design and manufacture the SLASH series stereolithography (SLA) 3D printers for desktop professionals and zSLTV series SLA 3D printers for industial applications",
+    "url": "https://www.uniz.com/us_en/blog/category/case-study-industry/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study-Hobby - uniz.com — Uniz is known as the makers of the world's fastest 3D printers. We design and manufacture the SLASH series stereolithography (SLA) 3D printers for desktop professionals and zSLTV series SLA 3D printers for industial applications",
+    "url": "https://www.uniz.com/us_en/blog/category/case-study-hobby/",
+    "pass": 3
+   },
+   {
+    "quote": "UniZ 2026 Company Profile: Valuation, Funding & Investors ...UNIZ Technology Information - RocketReachUniZ Technology — Company Profile, Funding & InvestorsUniz - Overview, News & Similar companies | ZoomInfo.comUniZ Technology Company Profile: Financials, Valuation, and ...UNIZ - Products, Competitors, Financials, Employees ...UNIZ Stock Price, Funding, Valuation, Revenue & Financial ... — Inform",
+    "url": "https://pitchbook.com/profiles/company/265360-24",
+    "pass": 3
+   },
+   {
+    "quote": "UNIZ Technology Information - RocketReachUniZ Technology — Company Profile, Funding & InvestorsUniz - Overview, News & Similar companies | ZoomInfo.comUniZ Technology Company Profile: Financials, Valuation, and ...UNIZ - Products, Competitors, Financials, Employees ...UNIZ Stock Price, Funding, Valuation, Revenue & Financial ... — UNIZ Technology is a Manufacturing, Computers and Electronics Manuf",
+    "url": "https://rocketreach.co/uniz-technology-profile_b47fadfcfc4b9824",
+    "pass": 3
+   },
+   {
+    "quote": "UniZ Technology — Company Profile, Funding & Investors — UniZ creates enabling additive manufacturing technology for every creative individual around the world. UniZ Technology on Acquirezy — acquisitions, funding rounds, investments, investors, key people & contacts.",
+    "url": "https://acquirezy.com/organization/uniz-technology",
+    "pass": 3
+   },
+   {
+    "quote": "Uniz - Overview, News & Similar companies | ZoomInfo.com — Compare insights from companies similar to Uniz, focusing on performance, financial data, growth rates, and unique benchmarks to identify key industry trends and opportunities.",
+    "url": "https://www.zoominfo.com/c/uniz/371862912",
+    "pass": 3
+   },
+   {
+    "quote": "UniZ Technology Company Profile: Financials, Valuation, and ... — UniZ Technology is a privately-held company that operates in the consumer products industry. UniZ Technology was founded in 2014. UniZ Technology headquarters are located in San Diego, California.",
+    "url": "https://www.privco.com/company/uniz-technology",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "UnizlabJapan - Spicule化粧品の発祥国韓国を代表するK-BEAUTYのグローバル先端研究所",
+    "url": "https://unizlab.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Uniz Lab Japanへのアクセス方法をご案内いたします",
+    "url": "https://unizlab.com/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "UNIZ Technology - LinkedIn UNIZ Technology | 919 followers on LinkedIn. PRINT FOR FUTURE DENTISTRY | Located in San Diego, CA, UniZ Technology LLC is a technology start-up co-founded by a group of engineers in Feb 2014. We ...",
+    "url": "https://www.linkedin.com/company/uniztechnology",
+    "pass": 3
+   },
+   {
+    "quote": "Unizportal - LinkedIn Unizportal is a global EdTech platform and mobile application designed to simplify the study-abroad journey for students by connecting them with top international universities and streamlining the ...",
+    "url": "https://www.linkedin.com/company/unizportal",
+    "pass": 3
+   },
+   {
+    "quote": "Uniz Solar - LinkedIn Uniz Solar | 186 followers on LinkedIn. One-stop Supplier of Solar Energy Storage Products. | Uni Z International B.V. is committed to providing you with a full range of solar energy storage products and solutions. We guide the industry and provide you with products at more favorable prices, more timely logistics and delivery, and more secure after-sales and technical support",
+    "url": "https://hk.linkedin.com/company/uniz-solar",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "UniZ3D - FacebookUniz - FacebookUNIZ WORLD | Ho Chi Minh City - FacebookUniZ3D - Transform your dental workflow with UNIZ... | FacebookHot Tamale Catering | Des Moines IA - FacebookUniZ3D - From chairside to lab-scale production, UNIZ ...UniZ3D - Say hello to UBEE – the powerhouse of dental 3D ... Apr 14, 2026 · UniZ3D. 13,126 followers. Print for Future Dentistry. Santa dropped off the new UniZ3D",
+    "url": "https://www.facebook.com/UNIZTechnology/",
+    "pass": 3
+   },
+   {
+    "quote": "Uniz - FacebookUNIZ WORLD | Ho Chi Minh City - FacebookUniZ3D - Transform your dental workflow with UNIZ... | FacebookHot Tamale Catering | Des Moines IA - FacebookUniZ3D - From chairside to lab-scale production, UNIZ ...UniZ3D - Say hello to UBEE – the powerhouse of dental 3D ... Aug 19, 2020 · Uniz. 114 likes. Uniz is a custom software development and systems integration company headquartered in",
+    "url": "https://www.facebook.com/unizgroup/",
+    "pass": 3
+   },
+   {
+    "quote": "UNIZ WORLD | Ho Chi Minh City - FacebookUniZ3D - Transform your dental workflow with UNIZ... | FacebookHot Tamale Catering | Des Moines IA - FacebookUniZ3D - From chairside to lab-scale production, UNIZ ...UniZ3D - Say hello to UBEE – the powerhouse of dental 3D ... Nov 17, 2026 · UNIZ WORLD, Ho Chi Minh City. 3,025 followers · 509 talking about this · 16 were here. We don’t design clothes – we cr",
+    "url": "https://www.facebook.com/unizcustom/",
+    "pass": 3
+   },
+   {
+    "quote": "UniZ3D - Transform your dental workflow with UNIZ... | Facebook Oct 14, 2025 · Transform your dental workflow with UNIZ full-series 3D printing solutions. From chairside models to large-scale lab production, UBEE and NBEE MAX deliver unmatched speed, precision, and reliability....",
+    "url": "https://www.facebook.com/UNIZTechnology/posts/transform-your-dental-workflow-with-uniz-full-series-3d-printing-solutions-from-/1388186529761810/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "UNIZ on X: \" [ 아이돌 AU 하기 딱 좋다! ] 1인 팬미팅 이메레스 무료... Nov 21, 2025 · 🎤 [ 아이돌 AU 하기 딱 좋다! ] 1인 팬미팅 이메레스 무료 배포! 상업적 이용 / 재배포 외 자유롭게 사용 가능하며, 사용 시 UNIZ 출처 표기 부탁드립니다 💫 #UNIZ #웹툰소재 #아이돌AU #트레틀 #이메레스 #トレス素材 #drawingbase #posereference",
+    "url": "https://x.com/uniz_ent/status/1985988933923311772",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.uniz.com/eu_en",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jp.unizsolar.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://uniz.co.kr/ja/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pdf.medicalexpo.com/ja/pdf/uniz-124659.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.unizsolar.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/UNIJAPAN",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japanunix.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://unizworldwide.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://unizlab.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifize.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.wiz.io/Japanese/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/265360-24",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/uniz-technology-profile_b47fadfcfc4b9824",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://acquirezy.com/organization/uniz-technology",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/uniz/371862912",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/uniztechnology",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/unizportal",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://hk.linkedin.com/company/uniz-solar",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/UNIZTechnology/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/unizgroup/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/unizcustom/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/UNIZTechnology/posts/transform-your-dental-workflow-with-uniz-full-series-3d-printing-solutions-from-/1388186529761810/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/uniz_ent/status/1985988933923311772",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Uniz 日本 導入",
+   "results": [
+    "https://jp.unizsolar.com/",
+    "https://uniz.co.kr/ja/products",
+    "https://pdf.medicalexpo.com/ja/pdf/uniz-124659.html",
+    "https://jp.unizsolar.com/about/",
+    "https://www.japanunix.com/",
+    "https://www.japanunix.com/products/automation/",
+    "https://www.unixon.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Uniz 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://www.jetro.go.jp/invest/setting_up/section1/page1.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Uniz Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/UNIJAPAN",
+    "https://www.japanunix.com/en/",
+    "https://unizworldwide.com/",
+    "https://unizlab.com/",
+    "https://s.uniz.com/",
+    "https://unizlab.com/about/",
+    "https://www.instagram.com/uniz.co.kr/",
+    "https://www.japanunix.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Uniz manufacturing customer case study",
+   "results": [
+    "https://www.uniz.com/us_en/blog/category/case-study-industry/",
+    "https://www.uniz.com/us_en/blog/category/case-study-hobby/",
+    "https://www.unifize.com/resources/case-studies",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.unic.com/en/resources/customer-experience-engine-in-manufacturing",
+    "https://www.jiveus.com/bbs/board.php?bo_table=B21&wr_id=40"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Uniz white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.wiz.io/",
+    "https://upcloud.com/partner-program/",
+    "https://partners.spectrum.com/",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Uniz founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/265360-24",
+    "https://rocketreach.co/uniz-technology-profile_b47fadfcfc4b9824",
+    "https://acquirezy.com/organization/uniz-technology",
+    "https://www.zoominfo.com/c/uniz/371862912",
+    "https://www.privco.com/company/uniz-technology",
+    "https://www.cbinsights.com/company/uniz",
+    "https://www.cbinsights.com/company/uniz/financials"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Uniz",
+   "results": [
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/ai_momo_x7/n/n4d8782991c11?hl=en",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/yuta_aka/n/n7937aed07fa7",
+    "https://note.com/com6/n/ne56238ff3810",
+    "https://note.com/ushicow/n/na9d2257f86f5"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Uniz",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Uniz",
+   "results": [
+    "https://www.linkedin.com/company/uniztechnology",
+    "https://www.linkedin.com/company/unizportal",
+    "https://br.linkedin.com/company/uni-z",
+    "https://hk.linkedin.com/company/uniz-solar",
+    "https://in.linkedin.com/in/rahulsachdeva1988",
+    "https://in.linkedin.com/in/himanshu-muduli-862220447",
+    "https://ca.linkedin.com/jobs/view/python-unix-automation-backend-testing-engineer-at-j-m-group-4490774629"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Uniz",
+   "results": [
+    "https://www.facebook.com/UNIZTechnology/",
+    "https://www.facebook.com/unizgroup/",
+    "https://www.facebook.com/unizcustom/",
+    "https://www.facebook.com/UNIZTechnology/posts/transform-your-dental-workflow-with-uniz-full-series-3d-printing-solutions-from-/1388186529761810/",
+    "https://www.facebook.com/mexican.cater/",
+    "https://www.facebook.com/UNIZTechnology/posts/from-chairside-to-lab-scale-production-uniz-offers-a-complete-dental-3d-printing/1486919743221821/",
+    "https://www.facebook.com/UNIZTechnology/posts/say-hello-to-ubee-the-powerhouse-of-dental-3d-printing-more-speed-more-accuracy-/1193359495911182/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Uniz note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://note.jp/n/n51b6ea4b0bd6"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Uniz X 投稿",
+   "results": [
+    "https://x.com/uniz_ent/status/1985988933923311772",
+    "https://unizworldwide.com/",
+    "https://s.uniz.com/",
+    "https://www.tiktok.com/@unixa_uniz",
+    "https://support.uniz.com/portal/en/kb",
+    "https://prompton.io/aff9bcf8-ecc7-45c8-b1ec-e955c107105c",
+    "https://x.com/takuya_spring/status/2128039599121617276"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）"
+ }
+}

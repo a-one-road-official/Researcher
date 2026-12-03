@@ -8,100 +8,8 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-12-01T20:32:30.216499+00:00",
+ "researched_at": "2026-12-03T15:45:32.045807+00:00",
  "evidence": {
-  "一次情報の探し方": [
-   {
-    "quote": "（統計・情報システム管理、労使関係担当）",
-    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "毎月勤労統計調査の調査手法の検討等に関するワーキンググ",
-    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "○ 毎月勤労統計調査は、労働者の賃金 ・労働時間 等の変動 を毎月把握することを目的とし た調査であり 、政",
-    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "毎月勤労統計調査の調査手法の検討等を効率的に行う ため、「厚生労働統計の整備に関する検討会」（整備",
-    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "検）の下に「毎月勤労統計調査の調査手法の検討等に関するワーキンググループ」を設置し、ご議論いただ",
-    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "１．調査員の負担軽減に資する調査手法の見直し（事業所母集団ＤＢ以外の名簿の利用可能性等） 統計委・自治体",
-    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "３．事業所調査から企業調査への見直し 統計委",
-    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "１．層化基準、調査対象事業所数の見直し 統計委・WG",
-    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "２．全国調査、地方調査を合わせた設計への見直し 統計委",
-    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "３．ローテーションサンプリングの在り方の見直し 統計委",
-    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "➢ 毎月勤労統計調査では、毎年１月分結果において、サンプル入れ替えやベンチマーク（ウェイト）更新 （※１）を行",
-    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "これは、統計委員会の指摘や答申に沿ったもの（参考１参照）",
-    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "（※１）毎月勤労統計調査の母集団労働者数は 、全数調査である 「経済センサス基礎調査 」等を用い設定するが 、年月が経つにつれ 、実態との間に乖離",
-    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "（※２）「公的統計の整備に関する基本的な計画」（第Ⅳ期・令和５年３月閣議決定）においても、「毎月勤労統計調査について、母集団労働者数の推",
-    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "• これらの課題は、令和７年度調査研究事業において検討しており（課題２ 調査票回収率の向上／課題３ 統計精度",
-    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
   "失敗・落とし穴": [
    {
     "quote": "4.4 This section concludes with a discussion of issues that arise in price index construction, including changes in observation numbers, quality adjustments, the inclusion of new products and index number bias.",
@@ -372,6 +280,98 @@
    {
     "quote": "Whatever method is adopted, t here must be an explicit assu mption that two or more",
     "url": "https://unstats.un.org/unsd/distributive_trade/SeriesF_1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "（統計・情報システム管理、労使関係担当）",
+    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "毎月勤労統計調査の調査手法の検討等に関するワーキンググ",
+    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "○ 毎月勤労統計調査は、労働者の賃金 ・労働時間 等の変動 を毎月把握することを目的とし た調査であり 、政",
+    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "毎月勤労統計調査の調査手法の検討等を効率的に行う ため、「厚生労働統計の整備に関する検討会」（整備",
+    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "検）の下に「毎月勤労統計調査の調査手法の検討等に関するワーキンググループ」を設置し、ご議論いただ",
+    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "１．調査員の負担軽減に資する調査手法の見直し（事業所母集団ＤＢ以外の名簿の利用可能性等） 統計委・自治体",
+    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "３．事業所調査から企業調査への見直し 統計委",
+    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "１．層化基準、調査対象事業所数の見直し 統計委・WG",
+    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "２．全国調査、地方調査を合わせた設計への見直し 統計委",
+    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "３．ローテーションサンプリングの在り方の見直し 統計委",
+    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "➢ 毎月勤労統計調査では、毎年１月分結果において、サンプル入れ替えやベンチマーク（ウェイト）更新 （※１）を行",
+    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "これは、統計委員会の指摘や答申に沿ったもの（参考１参照）",
+    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "（※１）毎月勤労統計調査の母集団労働者数は 、全数調査である 「経済センサス基礎調査 」等を用い設定するが 、年月が経つにつれ 、実態との間に乖離",
+    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "（※２）「公的統計の整備に関する基本的な計画」（第Ⅳ期・令和５年３月閣議決定）においても、「毎月勤労統計調査について、母集団労働者数の推",
+    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "• これらの課題は、令和７年度調査研究事業において検討しており（課題２ 調査票回収率の向上／課題３ 統計精度",
+    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
     "pass": 3,
     "first_seen": "2026-11-08"
    }
@@ -793,79 +793,34 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://www.esri.cao.go.jp/jp/sna/seibi/kouhou/pdf/2020kijun/20251119announce.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.soumu.go.jp/main_content/000516334.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.stat.go.jp/training/2kenkyu/2-2-old.html",
+    "url": "https://note.com/shijochosa_labo/n/ne78033b3e7e3",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2018pdf/20180801003.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/052/gijiroku/mext_00002.html",
+    "url": "https://note.com/hiroshi_gomi/n/n244c6a44f6b4",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.gsid.nagoya-u.ac.jp/bpub/research/public/forum/34/02.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.soumu.go.jp/main_content/001021457.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.nli-research.co.jp/report/detail/id=36515?site=nli",
+    "url": "https://note.com/macromill/n/nbf9e14608d06",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.pref.toyama.jp/1117/keizaigeppo/20230119.html",
+    "url": "https://note.com/dmaruyama/n/n772058a8a05a",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.boj.or.jp/research/research_data/cai/rel170510a.htm",
+    "url": "https://note.com/shijochosa_labo/n/n668acbaf00dc",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.stat.go.jp/info/today/033.html",
+    "url": "https://note.com/nanto_econ/n/n480d956bf5a9",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://www.dlri.co.jp/report/macro/442079.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.sgbsy.com/news_release_cfp/2020/10/news_release_cfp_20201002_2009240401_jpn.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://catalog.lib.kyushu-u.ac.jp/opac_detail_md/?lang=0&amode=MD100000&bibid=7183617",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.pari.go.jp/bsh/jbn-kzo/jbn-bsi/taisin/paper/jpn_pdf/172_j.pdf",
-    "status": "ok",
-    "method": "pdf"
    },
    {
     "url": "https://www.stat.go.jp/data/roudou/kaisetsu/pdf/hndbk3_04.pdf",
@@ -883,11 +838,6 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.esri.cao.go.jp/jp/sna/otoiawase/faq/pdf/faq_20170106.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
     "url": "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/kijyun/051031/shiryou4.pdf",
     "status": "ok",
     "method": "pdf"
@@ -898,24 +848,29 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.mhlw.go.jp/toukei/list/dl/maikin-kaisetsu-20240408.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
     "url": "https://www.soumu.go.jp/main_content/000483366.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.abs.gov.au/statistics/detailed-methodology-information/concepts-sources-methods/consumer-price-index-concepts-sources-and-methods/2025/price-index-theory",
+    "url": "https://www.mhlw.go.jp/content/10700000/001729987.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.pref.tottori.lg.jp/secure/1353747/R6.1dansousetsumei.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.alexis-roux.com/controler-rupture-serie.php?lang=en",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.ons.gov.uk/methodology/methodologicalpublications/generalmethodology/onsworkingpaperseries/onsmethodologyworkingpaperseriesnumber12acomparisonofindexnumbermethodologyusedonukwebscrapedpricedata",
+    "url": "https://www.elibrary.imf.org/display/book/9781484354841/ch09.xml",
     "status": "ok",
-    "method": "http"
+    "method": "browser"
    },
    {
     "url": "https://w3.unece.org/Stories/2025/04/cpi_class_n/webpage6.html",
@@ -923,14 +878,14 @@
     "method": "http"
    },
    {
-    "url": "https://www.imf.org/-/media/files/data/cpi/companion-publication/chapter-6-chain-drift-problem-and-multilateral-indices.pdf",
+    "url": "https://www.bls.gov/osmr/research-papers/2025/pdf/ec250020.pdf",
     "status": "http_403",
     "method": "pdf"
    },
    {
-    "url": "https://huwdixon.org/onewebmedia/Index_Numbers_in_Theory_and_Practice.pdf",
-    "status": "ok",
-    "method": "pdf"
+    "url": "https://www.imf.org/-/media/Files/Data/CPI/chapter-9-updating-the-weights-and-linking-series.ashx",
+    "status": "http_403",
+    "method": "http"
    },
    {
     "url": "https://www.ecb.europa.eu/pub/pdf/scpsps/ecb.sps40~fb2e530fe6.en.pdf",
@@ -943,114 +898,98 @@
   {
    "query": "統計の系列の断層（調査の切り替え・対象範囲の変更・新規事業所の繰り入れ）を見つけて接続する実務と、固定基準の指数が基準から遠いほど偏る点の扱い（鉱工業指数の作り方の解説・統計の利用者の書き手） site:note.com",
    "results": [
-    "https://www.esri.cao.go.jp/jp/sna/seibi/kouhou/pdf/2020kijun/20251119announce.pdf",
-    "https://www.soumu.go.jp/main_content/000516334.pdf",
-    "https://www.stat.go.jp/training/2kenkyu/2-2-old.html",
-    "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2018pdf/20180801003.pdf",
-    "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/052/gijiroku/mext_00002.html",
-    "https://www.gsid.nagoya-u.ac.jp/bpub/research/public/forum/34/02.pdf",
-    "https://www.sgbsy.com/news_release_cfp/2020/10/news_release_cfp_20201002_2009240401_jpn.pdf",
-    "https://doi.org/10.15017/7183617",
-    "https://www.esri.cao.go.jp/jp/sna/otoiawase/faq/pdf/faq_20170106.pdf",
-    "https://note.com/hiroshi_gomi/n/n244c6a44f6b4"
+    "https://note.com/shijochosa_labo/n/ne78033b3e7e3",
+    "https://note.com/hiroshi_gomi/n/n244c6a44f6b4",
+    "https://note.com/macromill/n/nbf9e14608d06",
+    "https://note.com/dmaruyama/n/n772058a8a05a",
+    "https://note.com/shijochosa_labo/n/n668acbaf00dc",
+    "https://note.com/nanto_econ/n/n480d956bf5a9",
+    "https://note.com/takusuke_note/n/ne960c035fbff"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "統計の系列の断層（調査の切り替え・対象範囲の変更・新規事業所の繰り入れ）を見つけて接続する実務と、固定基準の指数が基準から遠いほど偏る点の扱い（鉱工業指数の作り方の解説・統計の利用者の書き手） note",
    "results": [
-    "https://www.esri.cao.go.jp/jp/sna/seibi/kouhou/pdf/2020kijun/20251119announce.pdf",
-    "https://www.soumu.go.jp/main_content/001021457.pdf",
-    "https://www.nli-research.co.jp/report/detail/id=36515?site=nli",
-    "https://www.pref.toyama.jp/1117/keizaigeppo/20230119.html",
-    "https://www.boj.or.jp/research/research_data/cai/rel170510a.htm",
-    "https://www.stat.go.jp/info/today/033.html",
-    "https://www.dlri.co.jp/report/macro/442079.html",
-    "https://www.esri.cao.go.jp/jp/sna/data/data_list/sokuhou/files/old_keisu/contents/gizisokuho_041118.html",
-    "https://www.wipo.int/pct/ja/newslett/practical_advice/pa_122019.html",
-    "https://www.stat.go.jp/data/roudou/kaisetsu/pdf/hndbk3_04.pdf"
+    "https://www.stat.go.jp/data/roudou/kaisetsu/pdf/hndbk3_04.pdf",
+    "https://www.stat.go.jp/data/roudou/pdf/hndbk03.pdf",
+    "https://www.soumu.go.jp/main_content/000438604.pdf",
+    "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/kijyun/051031/shiryou4.pdf",
+    "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/taikei/041129/shiryou6.pdf",
+    "https://www.soumu.go.jp/main_content/000483366.pdf",
+    "https://www.pref.tottori.lg.jp/secure/1353747/R6.1dansousetsumei.pdf"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "統計の系列の断層（調査の切り替え・対象範囲の変更・新規事業所の繰り入れ）を見つけて接続する実務と、固定基準の指数が基準から遠いほど偏る点の扱い（鉱工業指数の作り方の解説・統計の利用者の書き手） やり方",
    "results": [
-    "https://www.esri.cao.go.jp/jp/sna/seibi/kouhou/pdf/2020kijun/20251119announce.pdf",
-    "https://www.soumu.go.jp/main_content/000516334.pdf",
-    "https://www.stat.go.jp/training/2kenkyu/2-2-old.html",
-    "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2018pdf/20180801003.pdf",
-    "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/052/gijiroku/mext_00002.html",
-    "https://www.gsid.nagoya-u.ac.jp/bpub/research/public/forum/34/02.pdf",
-    "https://www.sgbsy.com/news_release_cfp/2020/10/news_release_cfp_20201002_2009240401_jpn.pdf",
-    "https://doi.org/10.15017/7183617",
-    "https://www.pari.go.jp/bsh/jbn-kzo/jbn-bsi/taisin/paper/jpn_pdf/172_j.pdf",
-    "https://www.stat.go.jp/data/roudou/kaisetsu/pdf/hndbk3_04.pdf"
+    "https://www.stat.go.jp/data/roudou/kaisetsu/pdf/hndbk3_04.pdf",
+    "https://www.stat.go.jp/data/roudou/pdf/hndbk03.pdf",
+    "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/kijyun/051031/shiryou4.pdf",
+    "https://www.soumu.go.jp/main_content/000438604.pdf",
+    "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/taikei/041129/shiryou6.pdf",
+    "https://www.soumu.go.jp/main_content/000483366.pdf",
+    "https://www.mhlw.go.jp/content/10700000/001729987.pdf"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "統計の系列の断層（調査の切り替え・対象範囲の変更・新規事業所の繰り入れ）を見つけて接続する実務と、固定基準の指数が基準から遠いほど偏る点の扱い（鉱工業指数の作り方の解説・統計の利用者の書き手） 事例",
    "results": [
-    "https://www.esri.cao.go.jp/jp/sna/seibi/kouhou/pdf/2020kijun/20251119announce.pdf",
-    "https://www.soumu.go.jp/main_content/000516334.pdf",
-    "https://www.stat.go.jp/training/2kenkyu/2-2-old.html",
-    "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2018pdf/20180801003.pdf",
-    "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/052/gijiroku/mext_00002.html",
-    "https://www.gsid.nagoya-u.ac.jp/bpub/research/public/forum/34/02.pdf",
-    "https://www.sgbsy.com/news_release_cfp/2020/10/news_release_cfp_20201002_2009240401_jpn.pdf",
-    "https://doi.org/10.15017/7183617",
-    "https://www.esri.cao.go.jp/jp/sna/otoiawase/faq/pdf/faq_20170106.pdf",
-    "https://www.stat.go.jp/data/roudou/kaisetsu/pdf/hndbk3_04.pdf"
+    "https://www.stat.go.jp/data/roudou/kaisetsu/pdf/hndbk3_04.pdf",
+    "https://www.stat.go.jp/data/roudou/pdf/hndbk03.pdf",
+    "https://www.soumu.go.jp/main_content/000438604.pdf",
+    "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/kijyun/051031/shiryou4.pdf",
+    "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/taikei/041129/shiryou6.pdf",
+    "https://www.pref.tottori.lg.jp/secure/1353747/R6.1dansousetsumei.pdf",
+    "https://www.soumu.go.jp/main_content/000483366.pdf"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "statistical series break linking coverage change fixed base index bias practice",
    "results": [
-    "https://www.abs.gov.au/statistics/detailed-methodology-information/concepts-sources-methods/consumer-price-index-concepts-sources-and-methods/2025/price-index-theory",
-    "https://www.ons.gov.uk/methodology/methodologicalpublications/generalmethodology/onsworkingpaperseries/onsmethodologyworkingpaperseriesnumber12acomparisonofindexnumbermethodologyusedonukwebscrapedpricedata",
+    "https://www.alexis-roux.com/controler-rupture-serie.php?lang=en",
+    "https://www.elibrary.imf.org/display/book/9781484354841/ch09.xml",
     "https://w3.unece.org/Stories/2025/04/cpi_class_n/webpage6.html",
-    "https://www.imf.org/-/media/files/data/cpi/companion-publication/chapter-6-chain-drift-problem-and-multilateral-indices.pdf",
-    "https://huwdixon.org/onewebmedia/Index_Numbers_in_Theory_and_Practice.pdf",
+    "https://www.bls.gov/osmr/research-papers/2025/pdf/ec250020.pdf",
+    "https://www.imf.org/-/media/Files/Data/CPI/chapter-9-updating-the-weights-and-linking-series.ashx",
     "https://www.ecb.europa.eu/pub/pdf/scpsps/ecb.sps40~fb2e530fe6.en.pdf",
-    "https://www.sciencedirect.com/science/article/pii/S0828282X24013199",
-    "https://link.springer.com/article/10.1007/s00362-021-01233-4",
-    "https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@dgreports/@stat/documents/publication/wcms_761444.pdf"
+    "https://www.bls.gov/osmr/research-papers/2017/pdf/st170100.pdf",
+    "https://www.elibrary.imf.org/downloadpdf/display/book/9781484354841/ch09.pdf"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:bing",
+    "ddgs:google"
    ],
-   "n_hits": 9
+   "n_hits": 8
   },
   {
    "query": "site:note.com 統計の系列の断層（調査の切り替え・対象範囲の変更・新規事業所の繰り入れ）を見つけて接続する実務と、固定基準の指数が基準から遠いほど偏る点の扱い（鉱工業指数の作り方の解説・統計の利用者の書き手）",
    "results": [
+    "https://note.com/regal_robin4536/n/n2147d1df9dae",
+    "https://note.com/shijochosa_labo/n/ne78033b3e7e3",
     "https://note.com/macromill/n/nbf9e14608d06",
     "https://note.com/hiroshi_gomi/n/n244c6a44f6b4",
-    "https://note.com/dmaruyama/n/n772058a8a05a",
     "https://note.com/shijochosa_labo/n/n668acbaf00dc",
-    "https://note.com/shijochosa_labo/n/ne78033b3e7e3",
-    "https://note.com/regal_robin4536/n/n2147d1df9dae",
-    "https://note.com/nanto_econ/n/n480d956bf5a9"
+    "https://note.com/nanto_econ/n/n480d956bf5a9",
+    "https://note.com/delta_craft/n/n05aeb870be3b"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
@@ -1070,12 +1009,34 @@
    "query": "site:facebook.com 統計の系列の断層（調査の切り替え・対象範囲の変更・新規事業所の繰り入れ）を見つけて接続する実務と、固定基準の指数が基準から遠いほど偏る点の扱い（鉱工業指数の作り方の解説・統計の利用者の書き手）",
    "results": [
     "https://www.facebook.com/nliresearch/posts/求められる毎月勤労統計の再見直し-賃金に対する注目度はこれまでにないほど高まっているが厚生労働省の毎月勤労統計は様々な問題を抱えており賃金動向-を正確に把握する/1056325512955525/",
-    "https://www.facebook.com/kanagawa.tokei.ch/",
     "https://www.facebook.com/SankeiShimbun/posts/28日に政府の地震調査委員会が公表した近畿地域における活断層の長期評価は20の主要活断層帯での見直しに加え24の活断層も新たに対象とした近畿地域は国内でも特に活/1539282641570408/",
-    "https://www.facebook.com/seikatsusoken/posts/サイト更新長期時系列調査生活定点の最新2024年データを公開中膨大なデータをグラフィカルに分かりやすく表示するとともに意外な発見やヒントを得たい方のために様々な/988155229783035/",
     "https://www.facebook.com/seikatsusoken/posts/ニュースリリース生活者への長期時系列調査-生活定点19922024の最新結果を発表本リリースではコロナ禍前後の意識や行動の変化に注目しましたhttpsseika/988707399727818/",
-    "https://www.facebook.com/nliresearch/photos/ｉｍｆ-世界経済見通しワクチン普及などで回復格差が拡大ｉｍｆは今回の見通しを世界経済回復の断層線-亀裂の広がりfault-lines-widen-in-the-/3681231441978994/",
-    "https://www.facebook.com/seikatsusoken/posts/ニュースリリース生活者への長期時系列調査生活定点の最新2022年結果を発表2022年に過去最高を更新した主な項目は自分へのごほうびとして自分にプレゼントを買った/5504860272923283/"
+    "https://www.facebook.com/seikatsusoken/posts/サイト更新長期時系列調査生活定点の最新2024年データを公開中膨大なデータをグラフィカルに分かりやすく表示するとともに意外な発見やヒントを得たい方のために様々な/988155229783035/",
+    "https://www.facebook.com/yozemi.eri/posts/開催レポート高校教員対象第１回-統計データサイエンス指導法研究セミナーセミナー開催の背景-中学校では2021年度より高等学校では2022年度から新学習指導要領が/910628765947199/",
+    "https://www.facebook.com/ABeamConsultingJapan/posts/アビームコンサルティングは直近５年間で企業において新規事業開発に関与した経験者620名を対象に新規事業の取り組みに関する実態調査を実施しましたことをお知らせしま/1182836766434129/",
+    "https://www.facebook.com/nliresearch/photos/ｉｍｆ-世界経済見通しワクチン普及などで回復格差が拡大ｉｍｆは今回の見通しを世界経済回復の断層線-亀裂の広がりfault-lines-widen-in-the-/3681231441978994/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "統計の系列の断層（調査の切り替え・対象範囲の変更・新規事業所の繰り入れ）を見つけて接続する実務と、固定基準の指数が基準から遠いほど偏る点の扱い（鉱工業指数の作り方の解説・統計の利用者の書き手） note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "統計の系列の断層（調査の切り替え・対象範囲の変更・新規事業所の繰り入れ）を見つけて接続する実務と、固定基準の指数が基準から遠いほど偏る点の扱い（鉱工業指数の作り方の解説・統計の利用者の書き手） X 投稿",
+   "results": [
+    "https://www.stat.go.jp/data/roudou/kaisetsu/pdf/hndbk3_04.pdf",
+    "https://www.stat.go.jp/data/roudou/pdf/hndbk03.pdf",
+    "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/kijyun/051031/shiryou4.pdf",
+    "https://www.soumu.go.jp/main_content/000438604.pdf",
+    "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/taikei/041129/shiryou6.pdf",
+    "https://www.soumu.go.jp/main_content/000483366.pdf",
+    "https://www.mhlw.go.jp/content/10700000/001729987.pdf"
    ],
    "engines": [
     "ddgs:google"
@@ -1083,69 +1044,24 @@
    "n_hits": 7
   },
   {
-   "query": "統計の系列の断層（調査の切り替え・対象範囲の変更・新規事業所の繰り入れ）を見つけて接続する実務と、固定基準の指数が基準から遠いほど偏る点の扱い（鉱工業指数の作り方の解説・統計の利用者の書き手） note 社長",
-   "results": [
-    "https://www.esri.cao.go.jp/jp/sna/seibi/kouhou/pdf/2020kijun/20251119announce.pdf",
-    "https://www.soumu.go.jp/main_content/001021457.pdf",
-    "https://www.nli-research.co.jp/report/detail/id=36515?site=nli",
-    "https://www.pref.toyama.jp/1117/keizaigeppo/20230119.html",
-    "https://www.boj.or.jp/research/research_data/cai/rel170510a.htm",
-    "https://www.dlri.co.jp/report/macro/442079.html",
-    "https://www.stat.go.jp/info/kenkyu/si/pdf/si29-1.pdf",
-    "https://www.esri.cao.go.jp/jp/sna/data/data_list/sokuhou/files/old_keisu/contents/gizisokuho_041118.html",
-    "https://www.wipo.int/pct/ja/newslett/practical_advice/pa_122019.html",
-    "https://www.stat.go.jp/data/roudou/kaisetsu/pdf/hndbk3_04.pdf"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "統計の系列の断層（調査の切り替え・対象範囲の変更・新規事業所の繰り入れ）を見つけて接続する実務と、固定基準の指数が基準から遠いほど偏る点の扱い（鉱工業指数の作り方の解説・統計の利用者の書き手） X 投稿",
-   "results": [
-    "https://www.esri.cao.go.jp/jp/sna/seibi/kouhou/pdf/2020kijun/20251119announce.pdf",
-    "https://www.soumu.go.jp/main_content/000516334.pdf",
-    "https://www.stat.go.jp/training/2kenkyu/2-2-old.html",
-    "https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2018pdf/20180801003.pdf",
-    "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/052/gijiroku/mext_00002.html",
-    "https://www.gsid.nagoya-u.ac.jp/bpub/research/public/forum/34/02.pdf",
-    "https://www.sgbsy.com/news_release_cfp/2020/10/news_release_cfp_20201002_2009240401_jpn.pdf",
-    "https://doi.org/10.15017/7183617",
-    "https://www.esri.cao.go.jp/jp/sna/otoiawase/faq/pdf/faq_20170106.pdf",
-    "https://www.stat.go.jp/data/roudou/kaisetsu/pdf/hndbk3_04.pdf"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
    "query": "statistical series break linking coverage change fixed base index bias practice site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/in/statmike",
-    "https://www.linkedin.com/posts/ggospodinov_the-internal-information-loss-metric-printed-activity-7506268627084525568-dj7x",
-    "https://www.linkedin.com/in/bilal-yurdakul-phd",
-    "https://uk.linkedin.com/in/dr-shixuan-wang",
-    "https://www.linkedin.com/in/abhishekudanshiv",
-    "https://www.linkedin.com/in/jenny-yiyuanli",
-    "https://www.linkedin.com/pulse/why-probability-weighted-revenue-forecasting-critical-pfeffer-cma-eetdf",
-    "https://www.linkedin.com/in/devinincerti",
-    "https://www.linkedin.com/in/ru-sheng-396a53a4",
-    "https://www.linkedin.com/in/fengyuz"
+    "https://www.linkedin.com/pulse/survivorship-bias-look-ahead-corporate-action-index-one-sri-rangan-jjgde",
+    "https://www.linkedin.com/pulse/survivorship-bias-why-your-average-per-user-keeps-going-bhavy-khatri-jctfc/",
+    "https://ca.linkedin.com/in/dalrin-ampritta",
+    "https://www.linkedin.com/advice/3/how-can-you-avoid-survivorship-bias-when-backtesting-f7hxc",
+    "https://www.linkedin.com/advice/1/how-can-you-test-structural-breaks-time-series-data-econometric-rtg6e",
+    "https://www.linkedin.com/pulse/exploring-time-series-bias-data-analysis-simplyput-consulting-v7eee",
+    "https://www.linkedin.com/pulse/biostatistics-series-9-bias-variance-tradeoff-why-models-stella-koo-18ykc"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 17
+   "n_hits": 7
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 6,
+ "runs": 7,
  "first_researched_at": "2026-11-08T06:58:03.882303+00:00"
 }

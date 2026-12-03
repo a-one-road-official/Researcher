@@ -8,8 +8,186 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-12-01T20:27:19.635670+00:00",
+ "researched_at": "2026-12-03T15:48:24.747287+00:00",
  "evidence": {
+  "実例": [
+   {
+    "quote": "Inven finds companies that are similar to your example company and provides their funding data, growth rate, headcount, ownership and geographical data. It has financial data with over 43M+ legal entities, with information on revenue, EBIT and balance sheet data. These data points will help you in defining the revenues of private companies both in the US and globally.",
+    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "process (Dechow, Ge and Schrand, 2009). Examples of such questions include: What opportunities and",
+    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "8b), and in two cases we decided against scrambling because the listed alternatives are organized in",
+    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "firm’s own management, which we initially thought would not be the case given existing arguments that",
+    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "An interviewed CFO in the oil and gas business cites an example of how long term estimates can",
+    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "lead to low earnings quality. In particular, he cites the case of long-term energy contracts for they “are",
+    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "example: “I would've said you are reporting earnings in a way that is consistent with the long-run view of",
+    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "disclosure to clarify the nature of these one time or non-recurring items. One CFO cited the example of a",
+    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "thought was the ultimate case study for managing earnings via artificial smoothing. One CFO mentioned",
+    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "rules, especially with fair value accounting, these ideas are no longer relevant. In many cases “one can",
+    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "companies to be able to communicate the difference between those two. Our company, for example, is",
+    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "noise in financial reports. On the empirical side, there are examples in the literature showing earnings",
+    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "distortions, which can grow to outright manipulation. An often cited example here is Enron’s use of",
+    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "little that business and society can do except understand and acknowledge them. For example, the rise in",
+    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "echoed by one CFO who thought that FASB regulation “in some cases it’s tightened up a few slack areas.",
+    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "However, there are many other cases where there are pronouncements that just don’t match the business",
+    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "手軽な単発検索でも一括の売上エンリッチメントでも、すぐに結果が返ります",
+    "url": "https://cufinder.io/ja/enrichment-engine/find-company-annual-revenue",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "「Not Found」（該当なし）の結果には料金がかからないため、見つからなくてもコストは一切かかりません",
+    "url": "https://cufinder.io/ja/enrichment-engine/find-company-annual-revenue",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "この圧倒的なデータ量があるからこそ、大量処理でも結果が信頼され、G2では1,000件以上のレビューをもとにLeaderとTop Performerのバッジを獲得しています",
+    "url": "https://cufinder.io/ja/enrichment-engine/find-company-annual-revenue",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "What Is Firmographic Data? Definition, Examples, and Sources",
+    "url": "https://cufinder.io/ja/enrichment-engine/find-company-annual-revenue",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Learn what firmographic data is, with clear examples, the core data points, how it differs from demographic and technographic data, and where to get it.",
+    "url": "https://cufinder.io/ja/enrichment-engine/find-company-annual-revenue",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "結果はExcelにエクスポートすることも、HubSpot、Salesforce、Zohoに直接送信して、すぐにリードスコアリングやセグメント化に活用することもできます",
+    "url": "https://cufinder.io/ja/enrichment-engine/find-company-annual-revenue",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Accounting and operations teams must align for an accurate forecast. For example, companies using the accrual method with long order-to-cash timelines will not have a sales team’s forecast that aligns with the financials unless it takes into account things like contract terms, billing efficiency, etc.",
+    "url": "https://www.cbh.com/insights/articles/revenue-forecasting-methods-tips-strategies/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Since private company data is inherently uncertain, presenting a range (for example, $8–10 million) is more honest and useful than a single false-precision figure.",
+    "url": "https://targetcompanyresearch.com/how-to-estimate-a-private-company's-revenue-(2026)/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Practical Example: Putting It All Together",
+    "url": "https://targetcompanyresearch.com/how-to-estimate-a-private-company's-revenue-(2026)/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "SEC EDGAR (sec.gov/edgar) for public company filings",
+    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "A long-standing controversy is whether accounting should follow an “income-statement” or a",
+    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Every CFO we spoke to laments the FASB’s de-emphasis of the income-statement perspective in",
+    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "How to find a company's revenue: free filings for public companies, honest estimate methods for private ones, and a bulk workflow for whole lists.",
+    "url": "https://cufinder.io/ja/enrichment-engine/find-company-annual-revenue",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "突き合わせ・推定": [
    {
     "quote": "After identifying potential companies, gain insights into businesses likely gearing up for their next move, including financial data and revenue estimates.",
@@ -921,216 +1099,38 @@
     "pass": 3,
     "first_seen": "2026-11-05"
    }
-  ],
-  "実例": [
-   {
-    "quote": "Inven finds companies that are similar to your example company and provides their funding data, growth rate, headcount, ownership and geographical data. It has financial data with over 43M+ legal entities, with information on revenue, EBIT and balance sheet data. These data points will help you in defining the revenues of private companies both in the US and globally.",
-    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "process (Dechow, Ge and Schrand, 2009). Examples of such questions include: What opportunities and",
-    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "8b), and in two cases we decided against scrambling because the listed alternatives are organized in",
-    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "firm’s own management, which we initially thought would not be the case given existing arguments that",
-    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "An interviewed CFO in the oil and gas business cites an example of how long term estimates can",
-    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "lead to low earnings quality. In particular, he cites the case of long-term energy contracts for they “are",
-    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "example: “I would've said you are reporting earnings in a way that is consistent with the long-run view of",
-    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "disclosure to clarify the nature of these one time or non-recurring items. One CFO cited the example of a",
-    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "thought was the ultimate case study for managing earnings via artificial smoothing. One CFO mentioned",
-    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "rules, especially with fair value accounting, these ideas are no longer relevant. In many cases “one can",
-    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "companies to be able to communicate the difference between those two. Our company, for example, is",
-    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "noise in financial reports. On the empirical side, there are examples in the literature showing earnings",
-    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "distortions, which can grow to outright manipulation. An often cited example here is Enron’s use of",
-    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "little that business and society can do except understand and acknowledge them. For example, the rise in",
-    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "echoed by one CFO who thought that FASB regulation “in some cases it’s tightened up a few slack areas.",
-    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "However, there are many other cases where there are pronouncements that just don’t match the business",
-    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "手軽な単発検索でも一括の売上エンリッチメントでも、すぐに結果が返ります",
-    "url": "https://cufinder.io/ja/enrichment-engine/find-company-annual-revenue",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "「Not Found」（該当なし）の結果には料金がかからないため、見つからなくてもコストは一切かかりません",
-    "url": "https://cufinder.io/ja/enrichment-engine/find-company-annual-revenue",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "この圧倒的なデータ量があるからこそ、大量処理でも結果が信頼され、G2では1,000件以上のレビューをもとにLeaderとTop Performerのバッジを獲得しています",
-    "url": "https://cufinder.io/ja/enrichment-engine/find-company-annual-revenue",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "What Is Firmographic Data? Definition, Examples, and Sources",
-    "url": "https://cufinder.io/ja/enrichment-engine/find-company-annual-revenue",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Learn what firmographic data is, with clear examples, the core data points, how it differs from demographic and technographic data, and where to get it.",
-    "url": "https://cufinder.io/ja/enrichment-engine/find-company-annual-revenue",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "結果はExcelにエクスポートすることも、HubSpot、Salesforce、Zohoに直接送信して、すぐにリードスコアリングやセグメント化に活用することもできます",
-    "url": "https://cufinder.io/ja/enrichment-engine/find-company-annual-revenue",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Accounting and operations teams must align for an accurate forecast. For example, companies using the accrual method with long order-to-cash timelines will not have a sales team’s forecast that aligns with the financials unless it takes into account things like contract terms, billing efficiency, etc.",
-    "url": "https://www.cbh.com/insights/articles/revenue-forecasting-methods-tips-strategies/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Since private company data is inherently uncertain, presenting a range (for example, $8–10 million) is more honest and useful than a single false-precision figure.",
-    "url": "https://targetcompanyresearch.com/how-to-estimate-a-private-company's-revenue-(2026)/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Practical Example: Putting It All Together",
-    "url": "https://targetcompanyresearch.com/how-to-estimate-a-private-company's-revenue-(2026)/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "SEC EDGAR (sec.gov/edgar) for public company filings",
-    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "A long-standing controversy is whether accounting should follow an “income-statement” or a",
-    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Every CFO we spoke to laments the FASB’s de-emphasis of the income-statement perspective in",
-    "url": "https://www.hbs.edu/faculty/Shared%20Documents/events/11/Earnings%20Quality.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "How to find a company's revenue: free filings for public companies, honest estimate methods for private ones, and a bulk workflow for whole lists.",
-    "url": "https://cufinder.io/ja/enrichment-engine/find-company-annual-revenue",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/fas_cpa/n/n43d79bd96d63",
+    "url": "https://note.com/isa99999/n/n7aadf977f2e7",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/smartround/n/n4e10b4de878b",
+    "url": "https://note.com/casting_galante/n/n0caf0dee5629",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://biz.moneyforward.com/ipo/basic/1686/",
-    "status": "http_403",
+    "url": "https://note.com/rips_gh/n/nde5ed3b9459d",
+    "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.andrew.ac.jp/soken/pdf_3-1/sokenk228-1.pdf",
+    "url": "https://note.com/zaimani_com/n/n55c23417fd36",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    },
    {
-    "url": "https://www.nicmr.com/nicmr/report/repo/2020/2020win09.pdf",
+    "url": "https://note.com/tender_clam9623/n/n58f8bc1ee9b5",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    },
    {
-    "url": "https://www.gip.co.jp/2026/05/25/insights-14/",
+    "url": "https://note.com/irshukatsu/n/n9fd752118742",
     "status": "ok",
     "method": "http"
    },
@@ -1140,57 +1140,57 @@
     "method": "browser"
    },
    {
-    "url": "http://www.co-deck.com/interactive/video/init5.html",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://code41.com/ja/projects/unify/steps/chap72",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://yellowfinjp.atlassian.net/wiki/spaces/yfcurrent/pages/1900634",
+    "url": "https://note.com/signal_news",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://help.inven.ai/using-the-intent-to-sell",
+    "url": "https://nstock.com/secondary",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://nan.ac/solutions/23743",
+    "url": "https://note.com/dnx_vc/n/n566bcb1316f4",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ja.infiniti.com/stories/_jcr_content.textDisclaimers.html",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.jsda.or.jp/about/kaigi/chousa/startup/file/startup_siryo4_0130.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.jpx.co.jp/corporate/research-study/working-paper/tvdivq0000008q5y-att/JPXWP_Vol39.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.fsa.go.jp/sesc/kouen/kouenkai/24/20130208-1.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://3forge.com/jp/use-cases/private-equity/fee-carry-capital-event-engine",
+    "url": "https://business.nikkei.com/atcl/gen/19/00798/111300027/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://expact.jp/%E3%80%90%E5%85%AC%E9%96%8B%E5%BE%8C%E3%81%AE%E8%B3%87%E6%9C%AC%E5%8A%9B%E3%80%91%E3%83%A9%E3%82%A4%E3%83%84%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%90%E3%82%A6%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0/",
+    "url": "https://note.com/fugenlaw/n/nc935d944593a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifyr.com/ja/atlas/channel-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.g-search.or.jp/column/trend/unlisted-company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cpa-ishiwari.jp/column/valuation-multiple-backsolve/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/fas_cpa/n/n43d79bd96d63",
     "status": "ok",
     "method": "http"
    },
@@ -1205,7 +1205,12 @@
     "method": "http"
    },
    {
-    "url": "https://www.wallstreetprep.com/knowledge/bottom-up-forecasting/",
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4695279",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.raisemoney.ventures/resources/blog/bottom-up-market-sizing-analysis",
     "status": "ok",
     "method": "http"
    },
@@ -1215,12 +1220,7 @@
     "method": "pdf"
    },
    {
-    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4695279",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://upwisecapital.com/top-line-revenue/",
+    "url": "https://www.m3ter.com/guides/a-guide-to-revenue-leakage",
     "status": "ok",
     "method": "http"
    }
@@ -1229,76 +1229,78 @@
  "search_log": [
   {
    "query": "非上場の売上を複数の信号で挟む（Inven・CUFinder） site:note.com",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://note.com/isa99999/n/n7aadf977f2e7",
+    "https://note.com/casting_galante/n/n0caf0dee5629",
+    "https://note.com/rips_gh/n/nde5ed3b9459d",
+    "https://note.com/zaimani_com/n/n55c23417fd36",
+    "https://note.com/tender_clam9623/n/n58f8bc1ee9b5",
+    "https://note.com/irshukatsu/n/n9fd752118742",
+    "https://note.com/markeducation/n/n90132f936d08"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "非上場の売上を複数の信号で挟む（Inven・CUFinder） note",
    "results": [
-    "https://note.com/fas_cpa/n/n43d79bd96d63",
-    "https://note.com/smartround/n/n4e10b4de878b",
-    "https://biz.moneyforward.com/ipo/basic/1686/",
-    "https://www.andrew.ac.jp/soken/pdf_3-1/sokenk228-1.pdf",
-    "https://www.nicmr.com/nicmr/report/repo/2020/2020win09.pdf",
-    "https://www.gip.co.jp/2026/05/25/insights-14/",
-    "https://note.com/fundnote_inc/n/ndf434e402bc5",
-    "https://www.jsri.or.jp/publish/research/pdf/114/114_02.pdf",
-    "https://www.fsa.go.jp/singi/singi_kinyu/market-system/siryou/20210525/05.pdf"
+    "https://bond.hexun.com/2013/shiborreversal/",
+    "https://note.com/signal_news",
+    "https://nstock.com/secondary",
+    "https://www.youtube.com/watch?v=RXm-Qqrblps",
+    "https://note.com/dnx_vc/n/n566bcb1316f4",
+    "https://business.nikkei.com/atcl/gen/19/00798/111300027/",
+    "https://note.com/fugenlaw/n/nc935d944593a",
+    "https://www.youtube.com/watch?v=nGsGBnjFNOY",
+    "https://www.jpx.co.jp/derivatives/market-report/futures-options-report/archives/nlsgeu000000s9f6-att/rerk1504.pdf",
+    "https://skywork.ai/skypage/ja/ai-deal-sourcing-inven/1984183337062682624"
    ],
    "engines": [
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 16
   },
   {
    "query": "非上場の売上を複数の信号で挟む（Inven・CUFinder） やり方",
    "results": [
-    "https://bond.hexun.com/2013/shiborreversal/",
-    "http://www.co-deck.com/interactive/video/init5.html",
-    "https://code41.com/ja/projects/unify/steps/chap72",
-    "https://yellowfinjp.atlassian.net/wiki/spaces/yfcurrent/pages/1900634",
-    "https://help.inven.ai/using-the-intent-to-sell",
-    "https://nan.ac/solutions/23743",
-    "https://ha.athuman.com/akihabara/blog/assets_c/2018/05/%E3%82%A4%E3%83%B3%E3%83%99%E3%83%BC%E3%83%80%E3%83%BC4-84582.php",
-    "https://www.jp.square-enix.com/waiwai/manual/spr_07.html",
-    "https://3forge.com/jp/use-cases/private-equity/fee-carry-capital-event-engine"
+    "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
+    "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "https://www.unifyr.com/ja/atlas/channel-revenue",
+    "https://www.g-search.or.jp/column/trend/unlisted-company/",
+    "https://www.cpa-ishiwari.jp/column/valuation-multiple-backsolve/",
+    "https://note.com/fas_cpa/n/n43d79bd96d63",
+    "https://www.reddit.com/r/personalfinance/comments/slhb6y/how_do_you_liquidate_stock_in_a_private_company/?tl=ja",
+    "https://help.tableau.com/current/guides/get-started-tutorial/ja-jp/get-started-tutorial-build.htm",
+    "https://www.youtube.com/watch?v=vsuROR8Ypto",
+    "https://cufinder.io/ja/enrichment-engine/find-company-annual-revenue"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 14
   },
   {
    "query": "非上場の売上を複数の信号で挟む（Inven・CUFinder） 事例",
-   "results": [
-    "https://ja.infiniti.com/stories/_jcr_content.textDisclaimers.html",
-    "https://www.jsda.or.jp/about/kaigi/chousa/startup/file/startup_siryo4_0130.pdf",
-    "https://www.nicmr.com/nicmr/report/repo/2020/2020win09.pdf",
-    "https://bond.hexun.com/2013/shiborreversal/",
-    "https://www.jpx.co.jp/corporate/research-study/working-paper/tvdivq0000008q5y-att/JPXWP_Vol39.pdf",
-    "https://www.fsa.go.jp/sesc/kouen/kouenkai/24/20130208-1.pdf",
-    "https://3forge.com/jp/use-cases/private-equity/fee-carry-capital-event-engine",
-    "https://expact.jp/%E3%80%90%E5%85%AC%E9%96%8B%E5%BE%8C%E3%81%AE%E8%B3%87%E6%9C%AC%E5%8A%9B%E3%80%91%E3%83%A9%E3%82%A4%E3%83%84%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%90%E3%82%A6%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0/",
-    "https://www.nttdata-strategy.com/knowledge/reports/archives/2018/0817/fig13_large.html"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "private company revenue estimate multiple signals top-down bottom-up conservative",
    "results": [
     "https://board.fastcompany.com/fast-company-executive-board/stop-flying-blind-build-a-data-driven-revenue-model-with-bottom-up-forecasting/91338941/",
     "https://www.cuttles.io/articles/bottom-up-market-sizing",
-    "https://www.wallstreetprep.com/knowledge/bottom-up-forecasting/",
-    "https://learn.marsdd.com/wp-content/uploads/2011/05/Bottom-up-sales-forecasting-for-pre-revenue-startups-WorkbookGuide.pdf",
     "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4695279",
-    "https://upwisecapital.com/top-line-revenue/",
     "https://www.raisemoney.ventures/resources/blog/bottom-up-market-sizing-analysis",
-    "https://eqvista.com/company-valuation/top-down-bottom-up-approaches/",
-    "https://www.efinancialmodels.com/top-down-vs-bottom-up-financial-planning-whats-the-difference/"
+    "https://learn.marsdd.com/wp-content/uploads/2011/05/Bottom-up-sales-forecasting-for-pre-revenue-startups-WorkbookGuide.pdf",
+    "https://www.m3ter.com/guides/a-guide-to-revenue-leakage",
+    "https://upwisecapital.com/top-line-revenue/",
+    "https://www.wallstreetprep.com/knowledge/bottom-up-forecasting/",
+    "https://www.netsuite.com/portal/resource/articles/financial-management/financial-projections-forecast-for-startups.shtml"
    ],
    "engines": [
     "yahoo_jp"
@@ -1307,44 +1309,87 @@
   },
   {
    "query": "site:note.com 非上場の売上を複数の信号で挟む（Inven・CUFinder）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://note.com/isa99999/n/n7aadf977f2e7",
+    "https://note.com/rips_gh/n/nde5ed3b9459d",
+    "https://note.com/casting_galante/n/n0caf0dee5629",
+    "https://note.com/zaimani_com/n/n55c23417fd36",
+    "https://note.com/bloomo_economics/n/ncd864eb73506",
+    "https://note.com/tender_clam9623/n/n58f8bc1ee9b5",
+    "https://note.com/hirokimiyano/n/nf56f7e6de1a5"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
   },
   {
    "query": "site:x.com 非上場の売上を複数の信号で挟む（Inven・CUFinder）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://x.com/labo_rabo/status/2079570844796473353",
+    "https://x.com/tenma417/status/2087123885007442319",
+    "https://x.com/IA_okada/status/2100364647786479788",
+    "https://x.com/nikkepedia_jp/status/2087109901323837507",
+    "https://x.com/taku_cx_jp/status/2122830668074008863",
+    "https://x.com/StockSun_ceo/status/2089055769820024942",
+    "https://x.com/Sheep_Fly_/status/2070733689651392815"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "site:linkedin.com 非上場の売上を複数の信号で挟む（Inven・CUFinder）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.linkedin.com/company/cufinder",
+    "https://jp.linkedin.com/company/inven-ai",
+    "https://www.linkedin.com/products/inven-ai-inven/",
+    "https://de.linkedin.com/in/mary-jalilibaleh",
+    "https://tr.linkedin.com/in/mujtaba-hashemi-725077282",
+    "https://ae.linkedin.com/in/seyyed-mohammad-razavi",
+    "https://jp.linkedin.com/pulse/非上場企業の中期経営計画-100億宣言という制度が思った以上に面白い-貴文-村上-y1szc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "site:facebook.com 非上場の売上を複数の信号で挟む（Inven・CUFinder）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.facebook.com/groups/cufinder/",
+    "https://www.facebook.com/cufinder/",
+    "https://www.facebook.com/celf.scsk/videos/日本語の指示だけで誰でも簡単データ集計/1392461412377327/",
+    "https://www.facebook.com/watch/?v=1023178446489253",
+    "https://www.facebook.com/boehringerJP/posts/-入山章栄-氏が迫る-非上場企業の強み世界の経営理論に精通する入山章栄氏早稲田大学ビジネススクール教授と荻村正孝-日本ベーリンガーインゲルハイム-株式会社-代表/1080703100734951/",
+    "https://www.facebook.com/reel/4038660449792662/",
+    "https://www.facebook.com/desinare.design/videos/スピードリソース確保複数施策を同時に前進/2174159776794394/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "非上場の売上を複数の信号で挟む（Inven・CUFinder） note 社長",
    "results": [
+    "https://note.com/smartround/n/n4e10b4de878b",
     "https://note.com/fas_cpa/n/n43d79bd96d63",
-    "https://note.com/fundnote_inc/n/ndf434e402bc5",
-    "https://www.gckk.co.jp/event/gcc003-02/",
-    "https://www.youtube.com/watch?v=vsuROR8Ypto",
-    "https://note.com/leal_serval6022",
-    "https://ipo-method.com/ipo-support/11221/",
-    "https://moneyworld.jp/news/detail?id=168938",
-    "https://biz.moneyforward.com/ipo/basic/13133/"
+    "https://biz.moneyforward.com/ipo/basic/1686/",
+    "https://note.com/watanabeyuya/n/n620713fd3362",
+    "https://www.andrew.ac.jp/soken/pdf_3-1/sokenk228-1.pdf",
+    "https://persona-corporate.co.jp/blog/ceo/essence-of-corporate-value-for-unlisted-ceo/",
+    "https://www.nicmr.com/nicmr/report/repo/2020/2020win09.pdf",
+    "https://www.jsri.or.jp/publish/research/pdf/114/114_02.pdf",
+    "https://www.nikkei.com/article/DGXZQOUC19ALP0Z10C26A8000000/",
+    "https://diamond.jp/articles/-/388571"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 8
+   "n_hits": 16
   },
   {
    "query": "非上場の売上を複数の信号で挟む（Inven・CUFinder） X 投稿",
@@ -1352,11 +1397,11 @@
     "https://fukuoka-ecsite.co.jp/blog/sns/twitter-engagement-to-sales-conversion/",
     "https://www.jsri.or.jp/publish/research/pdf/114/114_02.pdf",
     "https://www.nicmr.com/nicmr/report/repo/2020/2020win09.pdf",
+    "https://x.com/Nstock_jp",
+    "https://www.jsda.or.jp/about/kaigi/jisyukisei/gijigaiyou/files/201130_gaiyo.pdf",
     "https://www.gckk.co.jp/event/gcc003-02/",
-    "https://x.com/BestFightPicks/status/1908659154094272766",
-    "https://open.spotify.com/episode/1aXuxVo4AUJlk0CpYLykA7",
-    "https://jp.wsj.com/article/SB10001424052702303941704579120380919319014.html",
-    "https://www.fsa.go.jp/singi/singi_kinyu/insider/siryou/20111104/01.pdf"
+    "https://www.youtube.com/watch?v=1ud6zYtb88o",
+    "https://www.nikkei.com/article/DGXZQOUC19ALP0Z10C26A8000000/"
    ],
    "engines": [
     "yahoo_jp"
@@ -1367,77 +1412,25 @@
    "query": "private company revenue estimate multiple signals top-down bottom-up conservative site:linkedin.com",
    "results": [
     "https://www.linkedin.com/pulse/complete-guide-revenue-forecasting-best-practices-pfeffer-cma-3smkf",
+    "https://www.linkedin.com/posts/stableton_when-dario-amodei-put-ai-revenue-at-roughly-activity-7506610485317005312-X3wZ",
     "https://www.linkedin.com/top-content/finance/private-equity-basics/financial-performance-metrics-for-portfolio-companies/",
-    "https://www.linkedin.com/pulse/rule-40-saas-how-calculate-what-investors-expect-2026-shawn-elliott-djqxc",
-    "https://www.linkedin.com/pulse/warren-buffett-analysis-any-public-company-claude-jeff-epstein-zbldc",
-    "https://mx.linkedin.com/in/lb68",
-    "https://www.linkedin.com/in/rocky-piverger-b895a364",
-    "https://www.linkedin.com/posts/harrystebbings_founder-funding-business-activity-7428427243359674368-wtvR",
-    "https://www.linkedin.com/in/seanellis",
-    "https://www.linkedin.com/posts/preston-alexander_i-mentioned-ascension-yesterday-profit-vs-activity-7394692352411598848-XI_i",
-    "https://www.linkedin.com/top-content/workplace-trends/trends-in-financial-markets/trends-impacting-continuation-vehicle-valuations/"
+    "https://www.linkedin.com/posts/saanyaojha_anthropic-is-preparing-to-go-public-this-activity-7513298365158367233-s2Ah",
+    "https://www.linkedin.com/company/jpmorgan",
+    "https://www.linkedin.com/posts/zuhayeer_openai-just-raised-122b-at-an-852b-valuation-activity-7445602295364579329-uPNk",
+    "https://www.linkedin.com/in/rodrigo-ferreira-838902193",
+    "https://www.linkedin.com/in/thefpandaguy",
+    "https://www.linkedin.com/in/katie-burke-965767a",
+    "https://www.linkedin.com/in/nicolas-frendo"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 17
   }
  ],
  "missing": {},
- "new_this_run": {
-  "突き合わせ・推定": [
-   {
-    "quote": "After identifying potential companies, gain insights into businesses likely gearing up for their next move, including financial data and revenue estimates.",
-    "url": "https://help.inven.ai/using-the-intent-to-sell",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "If you’re not using them, you’re missing out! Here's how to use them and how they work:",
-    "url": "https://help.inven.ai/using-the-intent-to-sell",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "1. How to Find Businesses for Sale by Retiring Owners",
-    "url": "https://help.inven.ai/using-the-intent-to-sell",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Step 1: Choose Your Signal",
-    "url": "https://help.inven.ai/using-the-intent-to-sell",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Step 2:",
-    "url": "https://help.inven.ai/using-the-intent-to-sell",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Step 3:",
-    "url": "https://help.inven.ai/using-the-intent-to-sell",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "Here's a short video on how to find businesses ready to sell:",
-    "url": "https://help.inven.ai/using-the-intent-to-sell",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "This Intent Signal makes it effortless to identify high-potential companies ready to take the next step. Here's how it works:",
-    "url": "https://help.inven.ai/using-the-intent-to-sell",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ]
- },
- "runs": 26,
+ "new_this_run": {},
+ "runs": 27,
  "first_researched_at": "2026-11-05T05:08:45.202393+00:00"
 }
