@@ -3604,6 +3604,11 @@
 - 「WINNIPEG, MB, June 17, 2021 /PRNewswire/ -- Librestream, the #1-rated provider of augmented reality (AR) and remote collaboration solutions, expands its investment in Japan with an in region office and staff, supporting its growing customer base in the APAC region.」（https://growjo.com/company/Librestream_Technologies）
 - 「In October 2025, Librestream was acquired by N. Harris Computer Corporation. Harris provides mission-critical software to more than 100,000 clients in utilities, the public sector, government and healthcare, with more than 15,000 employees in over 200 business units worldwide.」（https://librestream.com/about/）
 
+## Imubit（https://www.imubit.com/）
+- 「4. 日本のセメント産業の特徴」（https://rebomix.com/blog/industrial-ai-control-cement/）
+- 「日本のセメント産業は、国内需要の成熟とともに大きな構造変化を経験してきました」（https://rebomix.com/blog/industrial-ai-control-cement/）
+- 「さらに、日本の製造業全体と同様に、熟練技術者の高齢化と人材不足も無視できないテーマとなっています」（https://rebomix.com/blog/industrial-ai-control-cement/）
+
 ## Blaxtair (Arcure)（https://blaxtair.com/）
 - 「BLAXTAIR is taking Japan by storm and setting news standards」（https://www.groupealltech.com/EN/about-us/news/452-blaxtair-japan）
 - 「"Blaxtair has just installed its 100th smart camera in Japan in just a single year of marketing. And even better than that, there is now a safety label created to distinguish the sites using it, and it will soon be rolled out on milling machines produced by a national manufacturer."」（https://www.groupealltech.com/EN/about-us/news/452-blaxtair-japan）
@@ -3640,6 +3645,11 @@
 - 「: 主に欧米企業のデータが中心で、日本市場向けのリード発掘には限界がある」（https://ai-biz-tools.com/blog/amplemarket-guide/）
 - 「A. UIは英語のみですが、メール本文や企業名の検索では日本語入力に対応しています」（https://ai-biz-tools.com/blog/amplemarket-guide/）
 - 「501–1000 employees」（https://www.amplemarket.com/customers/ideals）
+
+## Ambi Robotics（https://www.ambirobotics.com/）
+- 「今回確認した資料だけでは、日本での契約、保守体制、個別の設備条件は判断できません」（https://news-gennai.com/ai-blog/ambi-robotics-company-products/）
+- 「新しいロボットを買わなくても、日本の工場の増産期の保全にそのまま足せる中身です」（https://note.com/rita_robotics/n/ne49a685c1da2）
+- 「Even without buying new robots, these measures can be added directly to the maintenance protocols for production increases at Japanese factories.」（https://note.com/rita_robotics/n/ne49a685c1da2?hl=en）
 
 ## Ally Robotics（https://allyrobotics.com/）
 - 「日本流、フィジカルAIのつくり方」（https://xtech.nikkei.com/atcl/nxt/mag/rob/18/00006/00109/）
@@ -3809,6 +3819,9 @@
 - 「From port: All Other Japan Ports, Japan」（https://panjiva.com/Iwata-Saw-Mfg-Co-Ltd/33763348）
 - 「All Other Japan Ports, Japan」（https://panjiva.com/Iwata-Saw-Mfg-Co-Ltd/33763348）
 
+## JIANGSU SHAOFENG TOOLS CO.,LTD（）
+- 「We specialize in thread cutting tools, end mills, and non-standard cutters, manufactured to ISO, JIS, UN, DIN, and BS standards. Our products are exported to Germany, Japan, the U.S., Russia, and the Middle East.」（https://www.maktekfuari.com/en/brand/jiangsu-shaofeng-tools-coltd）
+
 ## KIRA（https://www.kira-learning.com/）
 - 「長島・大野・常松法律事務所（「NO&T」）は、本年1月より、Kira Systemsが提供するAI文書解析プラットフォームであるKiraを日本の大手法律事務所として初めて導入し、英文関連業務における利用を開始しましたので、以下のとおりお知らせいたします」（https://www.nagashima.com/topics/topic21760/）
 - 「日本アンチ・ドーピング規律パネルにおける規律パネル決定が公開されました（山内貴博弁護士）」（https://www.nagashima.com/topics/topic21760/）
@@ -3866,6 +3879,14 @@
 - 「Toffy Sunmaster Instant UV Protector Parasol and Umbrella | Japan Trend Shop」（https://www.japantrendshop.com/toffy-sunmaster-instant-uv-protector-parasol-and-umbrella-p-11288.html）
 - 「The latest gadgets, toys and games from Japan」（https://www.japantrendshop.com/toffy-sunmaster-instant-uv-protector-parasol-and-umbrella-p-11288.html）
 - 「Buy the latest gadgets from Japan」（https://www.japantrendshop.com/toffy-sunmaster-instant-uv-protector-parasol-and-umbrella-p-11288.html）
+
+## TUNGALOY-NTK（https://tsr.tungaloy.com/）
+- 「2808 Iwazaki Komaki-City, Aichi 485-8510, Japan [」（https://ntkcuttingtools.com/about/network/）
+- 「Iwaki, Japan – November 2026 – Tungaloy Corporation (President: Satoshi Kinoshi…」（https://tungaloy.com/us/）
+- 「Iwaki, Japan – November, 2026 – Tungaloy Corporation (President: Satoshi Kinosh…」（https://tungaloy.com/us/）
+
+## ULTRA PRÄZISION MESSZEUGE GMBH（https://ultra-germany.de/）
+- 「lem aus Japan, punktet Ultra mit」（https://ultra-germany.de/img/Messprodukte/Mainecho.jpg）
 
 ## Uniz（https://www.uniz.com/eu_en）
 - 「UnizlabJapan - Spicule化粧品の発祥国韓国を代表するK-BEAUTYのグローバル先端研究所」（https://unizlab.com/）

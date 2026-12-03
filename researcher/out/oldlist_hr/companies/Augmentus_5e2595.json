@@ -1,0 +1,1303 @@
+{
+ "name": "Augmentus",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-03T18:09:55.998957+00:00",
+ "official_url": "https://www.augmentus.tech/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$406,000",
+    "url": "https://prospeo.io/c/augmentus-robotics-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$16,700,000",
+    "url": "https://prospeo.io/c/augmentus-robotics-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "1501 Panther Loop, Building 6-D, Austin, Texas 78660, US",
+    "url": "https://prospeo.io/c/augmentus-robotics-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2019",
+    "url": "https://prospeo.io/c/augmentus-robotics-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Augmentus — Agentic Robot Programming for High-Mix Manufacturing",
+    "url": "https://www.augmentus.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Program ready to review",
+    "url": "https://www.augmentus.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "AI programs the robot.",
+    "url": "https://www.augmentus.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Automate new parts for any process in minutes. AutoPath plans collision-free motion for you.",
+    "url": "https://www.augmentus.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "No robot programmer required.",
+    "url": "https://www.augmentus.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Your own team runs the cell. No hiring or retaining scarce robot programmers.",
+    "url": "https://www.augmentus.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Process expertise, built in.",
+    "url": "https://www.augmentus.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven spraying, finishing and welding skills ship with the software. Your team adds its own once, not for every new hire.",
+    "url": "https://www.augmentus.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Parts that never justified hours of robot programming now run on the robot.",
+    "url": "https://www.augmentus.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "than conventional robot programming",
+    "url": "https://www.augmentus.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Manual robot programming",
+    "url": "https://www.augmentus.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Get process-specific motion automatically.",
+    "url": "https://www.augmentus.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Welding, spraying, sanding, grinding, dispensing and more.",
+    "url": "https://www.augmentus.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "No robot programmer needed.",
+    "url": "https://www.augmentus.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Pro scans every part as it is, warpage included, and no one on your team has to plan a scan path. Or open a CAD model or scan you already have.",
+    "url": "https://www.augmentus.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "AutoPath automatically plans the scan and builds a new program from the measured geometry, covering position and size deviations.",
+    "url": "https://www.augmentus.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Open a CAD model or scan, then type what the process needs or mark the areas on the part.",
+    "url": "https://www.augmentus.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Plain-language prompts",
+    "url": "https://www.augmentus.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Describe the job in your own words, for example \"spray the airfoil at 100 mm stand-off\".",
+    "url": "https://www.augmentus.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "AutoPath reads the part and applies the judgement of a proven process skill. It lays paths on the faces and edges you marked and moves the robot and axes as one.",
+    "url": "https://www.augmentus.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Plans each path with a proven built-in skill, or your shop's own, learned from approved jobs.",
+    "url": "https://www.augmentus.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "AutoPath checks every program against your robot, cell and process before anything moves.",
+    "url": "https://www.augmentus.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Feedback and optimizations go back to AutoPath as a prompt, and the path updates.",
+    "url": "https://www.augmentus.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "AutoPath ships with proven process skills for high-mix work, and your team adds its own: approach, stand-off, overlap and sequence. Every relevant job follows them, so quality doesn't depend on who is on shift.",
+    "url": "https://www.augmentus.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Ready-to-use process skills",
+    "url": "https://www.augmentus.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Partners — Augmentus Authorized System Integrator Program",
+    "url": "https://www.augmentus.tech/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Authorized System Integrator Program",
+    "url": "https://www.augmentus.tech/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "System integrators carry the weight of growing client complexity against the limits of traditional robot programming. High-mix, low-volume work, intricate geometries, and tight schedules turn programming into a resource-heavy bottleneck. The Authorized System Integrator (ASI) Program gives you a faster way to deliver.",
+    "url": "https://www.augmentus.tech/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Process applications, from spraying to welding",
+    "url": "https://www.augmentus.tech/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "01 / RAPID PROGRAMMING",
+    "url": "https://www.augmentus.tech/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Program Complex Parts and Processes Directly",
+    "url": "https://www.augmentus.tech/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Intricate geometries and high-variability parts are slow and error-prone to teach by hand. Generate motion by point-and-click instead of manual teaching — fewer errors, less rework, and engineers freed to take on more projects.",
+    "url": "https://www.augmentus.tech/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Unique specs and constant part variability create bottlenecks. Program each new part directly, without manual teaching, so you take on more jobs without compromising quality. Closed-loop adaptation adjusts toolpaths from inspection results to hold precision on high-variation parts.",
+    "url": "https://www.augmentus.tech/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "On-site adjustments disrupt schedules and stretch budgets. Offline programming and simulation let you validate and correct work before deployment, reducing downtime and sharpening your client service.",
+    "url": "https://www.augmentus.tech/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Work Around the Programmer Shortage",
+    "url": "https://www.augmentus.tech/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Skilled robot programmers are hard to hire. A no-code interface that supports every major robot brand lowers the expertise each job demands, so your team can scale across more client demands without specialist headcount.",
+    "url": "https://www.augmentus.tech/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "A program built to help you win, deploy, and grow — not another vendor competing for your customer.",
+    "url": "https://www.augmentus.tech/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Cost-effective demo kits for your experience centers, so you can stand up customer proof-of-concepts and pilots without heavy upfront spend.",
+    "url": "https://www.augmentus.tech/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Lead Generation & Referrals",
+    "url": "https://www.augmentus.tech/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive Support",
+    "url": "https://www.augmentus.tech/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Exclusive technical training, sales enablement tools, and dedicated support for smooth integration and deployment on every project.",
+    "url": "https://www.augmentus.tech/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Collaborative Marketing",
+    "url": "https://www.augmentus.tech/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Co-branded campaigns, shared leads, and joint promotion that build your market presence alongside the Augmentus name.",
+    "url": "https://www.augmentus.tech/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Apply to the Authorized System Integrator Program and start building turnkey systems with Augmentus.",
+    "url": "https://www.augmentus.tech/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "How the ASI Program Works",
+    "url": "https://www.augmentus.tech/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Technical training, sales enablement, and discounted demo kits get your team ready to run customer proof-of-concepts with confidence.",
+    "url": "https://www.augmentus.tech/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Receive referrals, run co-branded campaigns, and deploy turnkey systems — with dedicated support behind every project.",
+    "url": "https://www.augmentus.tech/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "A growing network of integrators delivering Augmentus on the floor — across surface finishing, welding, thermal spray, and more.",
+    "url": "https://www.augmentus.tech/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Apply to the ASI Program",
+    "url": "https://www.augmentus.tech/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us about your integration business and the applications you deliver. A member of the Augmentus partnerships team will follow up to walk you through the program and next steps.",
+    "url": "https://www.augmentus.tech/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing — Choose the Right AutoPath Plan",
+    "url": "https://www.augmentus.tech/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "No new cell and no robot programmers needed. AutoPath runs on a PC beside the robots you already have, and Pro adds 3D perception when your parts vary.",
+    "url": "https://www.augmentus.tech/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Describe the job, and AutoPath builds the full robot program from your CAD",
+    "url": "https://www.augmentus.tech/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Process skills for welding, spraying, blasting, cladding and finishing, plus your own",
+    "url": "https://www.augmentus.tech/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Remembers your stations, parts and preferences between jobs",
+    "url": "https://www.augmentus.tech/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Agentic robot programming",
+    "url": "https://www.augmentus.tech/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Describe the job in your own words, in any language, and AutoPath builds the full robot program.",
+    "url": "https://www.augmentus.tech/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Process-aware motion generation",
+    "url": "https://www.augmentus.tech/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "AutoPath references process skills built with process experts, so every path follows the process and fits the exact part geometry.",
+    "url": "https://www.augmentus.tech/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "AutoPath understands your robot's reach and joint limits, safety areas, fixtures, part geometry and process requirements, so every move fits the real cell.",
+    "url": "https://www.augmentus.tech/pricing/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Augmentus — Agentic Robot Programming for High-Mix Manufacturing",
+    "url": "https://www.augmentus.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "High-Mix Manufacturing.",
+    "url": "https://www.augmentus.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by manufacturers",
+    "url": "https://www.augmentus.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Robots used to need specialists to teach every point, and reteach it when parts changed. Now your operators say what to do, and the AI plans and adapts every path.",
+    "url": "https://www.augmentus.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Non-technical operators",
+    "url": "https://www.augmentus.tech/",
+    "pass": 1
+   },
+   {
+    "quote": "Deliver Adaptive Robots to Manufacturers Worldwide",
+    "url": "https://www.augmentus.tech/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Job shops and contract manufacturers",
+    "url": "https://www.augmentus.tech/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive and transport",
+    "url": "https://www.augmentus.tech/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "How does AutoPath Pro handle dust and high heat on the shop floor?",
+    "url": "https://www.augmentus.tech/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "AutoPath Pro is built for real production environments. Its industrial-grade 3D scanners use sealed, IP67-rated casings that are dust-tight and resistant to water spray, housed in an air-tight protective enclosure built to withstand high-heat conditions.",
+    "url": "https://www.augmentus.tech/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "At Augmentus, we're revolutionizing industrial automation by simplifying robotic programming for businesses worldwide. If you're passionate about innovation, solving complex challenges, and working in a dynamic environment, we'd love for you to join our team.",
+    "url": "https://www.augmentus.tech/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced Remanufacturing and Technology Centre (ARTC) Tier 3 Company",
+    "url": "https://www.augmentus.tech/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Forbes 30 Under 30 Award for Industry, Manufacturing and Energy",
+    "url": "https://www.augmentus.tech/about/",
+    "pass": 1
+   },
+   {
+    "quote": "A*STAR Advanced Manufacturing Solutions Challenge Winner",
+    "url": "https://www.augmentus.tech/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Augmentus Secures Strategic Investment from Applied Ventures to Accelerate AI-Robotics for High-Mix Manufacturing",
+    "url": "https://www.augmentus.tech/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Case studies and technical deep dives on how manufacturers program parts on the production floor.",
+    "url": "https://www.augmentus.tech/product/standard/",
+    "pass": 1
+   },
+   {
+    "quote": "A relief-valve manufacturer compressed programming time from days to minutes by switching from teach-pendant to scan-driven path generation, reclaiming 93% of robot downtime per SKU changeover.",
+    "url": "https://www.augmentus.tech/product/standard/",
+    "pass": 1
+   },
+   {
+    "quote": "How manufacturers use Pro's scanning and Vision-Guided Path Correction to program high-mix parts without CAD, and the vision technology underneath it.",
+    "url": "https://www.augmentus.tech/product/pro/",
+    "pass": 1
+   },
+   {
+    "quote": "A joint case study with sentenso GmbH on building turnkey shot-peening cells where Augmentus' 3D scanning and AI-powered path planning slot into sentenso's process expertise to compress deployment time.",
+    "url": "https://www.augmentus.tech/product/pro/",
+    "pass": 1
+   },
+   {
+    "quote": "Autonomous Sandblasting for Aerospace MRO — How Augmentus Unlocks High-Mix, Rapid-Turnaround Operations",
+    "url": "https://www.augmentus.tech/product/pro/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace MRO sandblasting is the textbook high-mix challenge: every part is different, every turnaround is urgent. Augmentus enables scan-driven toolpath generation in under 30 minutes per SKU.",
+    "url": "https://www.augmentus.tech/product/pro/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Scanning with Industrial Robots: Strategies to Maximize Part Reconstruction Accuracy",
+    "url": "https://www.augmentus.tech/product/pro/",
+    "pass": 1
+   },
+   {
+    "quote": "Picking the wrong scanning strategy quietly costs you reconstruction accuracy. This paper compares linear-rail, rotary, and multi-angle scanning on industrial robots and shows when to combine them.",
+    "url": "https://www.augmentus.tech/product/pro/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial-grade 3D scanning hardware.",
+    "url": "https://www.augmentus.tech/product/pro/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial circular connectors thread down and hold through vibration.",
+    "url": "https://www.augmentus.tech/product/pro/",
+    "pass": 1
+   },
+   {
+    "quote": "High-Performance Industrial Controller",
+    "url": "https://www.augmentus.tech/product/pro/",
+    "pass": 1
+   },
+   {
+    "quote": "At Augmentus, our mission has always been to eliminate the complexity of robot programming. However, we know that software is only one piece of the puzzle. To truly transform a factory floor, manufacturers need hardware integration, systems expertise, and localized support.",
+    "url": "https://www.augmentus.tech/discover/blogs/augmentus-irobotics-manufacturing-india/",
+    "pass": 1
+   },
+   {
+    "quote": ", a leader in industrial automation in India. By combining our AI-powered AutoGen software with iRobotics’ extensive experience in welding and surface finishing, we are offering our customers a more robust, “hands-off” path to automation through:",
+    "url": "https://www.augmentus.tech/discover/blogs/augmentus-irobotics-manufacturing-india/",
+    "pass": 1
+   },
+   {
+    "quote": "By pairing our 3D vision systems with iRobotics’ expertise in surface finishing and welding, manufacturers will be able to harness Physical AI to tackle complex surfaces and positional variability.",
+    "url": "https://www.augmentus.tech/discover/blogs/augmentus-irobotics-manufacturing-india/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.thefabricator.com/directory/showroom/augmentus",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Software",
+    "url": "https://www.thefabricator.com/directory/showroom/augmentus",
+    "pass": 3
+   },
+   {
+    "quote": "Fabricators and Manufacturers Association",
+    "url": "https://www.thefabricator.com/directory/showroom/augmentus",
+    "pass": 3
+   },
+   {
+    "quote": "Augmentus Case Study | +300% Search Impressions | Mamba",
+    "url": "https://www.mamba.agency/case-studies/augmentus",
+    "pass": 3
+   },
+   {
+    "quote": "Augmentus had a differentiated robotics product and almost no organic footprint. We mapped how manufacturers actually search and impressions grew 300%.",
+    "url": "https://www.mamba.agency/case-studies/augmentus",
+    "pass": 3
+   },
+   {
+    "quote": "Augmentus builds no-code computer vision and robot motion planning software for industrial manufacturers.",
+    "url": "https://www.mamba.agency/case-studies/augmentus",
+    "pass": 3
+   },
+   {
+    "quote": "Founded in 2019 and based in Singapore, Augmentus lets manufacturers programme industrial robots in minutes rather than days. Its platform works across more than ten robot manufacturers including ABB, Kawasaki, Universal Robots, KUKA and Nachi, and targets high mix, high precision applications that traditional robot programming cannot handle economically.",
+    "url": "https://www.mamba.agency/case-studies/augmentus",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial robotics and computer vision software",
+    "url": "https://www.mamba.agency/case-studies/augmentus",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and automation engineers",
+    "url": "https://www.mamba.agency/case-studies/augmentus",
+    "pass": 3
+   },
+   {
+    "quote": "Augmentus had a genuinely differentiated product and almost no organic footprint to carry it. The site drew under 500 organic sessions a month, which for a category this specialised is not a volume problem so much as a discovery one. The manufacturers who needed the product were searching, and finding competitors.",
+    "url": "https://www.mamba.agency/case-studies/augmentus",
+    "pass": 3
+   },
+   {
+    "quote": "Keyword research was built around problem led, brand led and process led queries separately, rather than assuming manufacturers describe automation the way vendors do.",
+    "url": "https://www.mamba.agency/case-studies/augmentus",
+    "pass": 3
+   },
+   {
+    "quote": "Automation Machinery Manufacturing",
+    "url": "https://prospeo.io/c/augmentus-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing, Automation, Robotics, Welding, Sandblasting, Polishing, Industrial Robotics, Spraying, Sanding",
+    "url": "https://prospeo.io/c/augmentus-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "We are on a mission to accelerate the transition to full automation, enabling local manufacturers everywhere to thrive.",
+    "url": "https://prospeo.io/c/augmentus-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Movel AI develops automation solutions for various industries. The company provides services such as robotic hardware, fleet management systems for monitoring, and navigation systems for robot operation. Movel AI serves sectors like logistics, manufacturing, construction, and healthcare with its automation solutions. It was founded in 2016 and is based in Singapore, Singapore.",
+    "url": "https://www.cbinsights.com/company/augmentus/financials",
+    "pass": 3
+   },
+   {
+    "quote": "AICA operates within the robotics and industrial automation sector. It develops robotic systems integrating control and sensor technologies for assembly, polishing, screwing, and other manufacturing tasks. It primarily serves manufacturers and industrial businesses implementing automated production processes. It was founded in 2019 and is based in Prilly, Switzerland.",
+    "url": "https://www.cbinsights.com/company/augmentus/financials",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "System integrators carry the weight of growing client complexity against the limits of traditional robot programming. High-mix, low-volume work, intricate geometries, and tight schedules turn programming into a resource-heavy bottleneck. The Authorized System Integrator (ASI) Program gives you a faster way to deliver.",
+    "url": "https://www.augmentus.tech/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Scanning hardware and all 3D Perception features are part of the Pro package.",
+    "url": "https://www.augmentus.tech/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Once the demo confirms the fit, select the tier that matches your needs, Standard or Pro, and complete commercial onboarding and activation with the Augmentus team. We can also arrange a technical discussion to confirm your cell is ready for production deployment.",
+    "url": "https://www.augmentus.tech/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Become part of a talented team dedicated to advancing robotics technology and redefining industry standards.",
+    "url": "https://www.augmentus.tech/about/",
+    "pass": 1
+   },
+   {
+    "quote": "AutoPath runs on the cell you have today, including rails, turntables and positioners, or ships as part of a new one.",
+    "url": "https://www.augmentus.tech/applications/finishing/",
+    "pass": 1
+   },
+   {
+    "quote": "Pro adds vision to the cell you run today, or ships as part of a new one.",
+    "url": "https://www.augmentus.tech/product/pro/",
+    "pass": 1
+   },
+   {
+    "quote": "Our customers in India can now access Augmentus’ no-code platform as part of a complete turnkey system, designed and serviced locally by iRobotics’ expert engineers.",
+    "url": "https://www.augmentus.tech/discover/blogs/augmentus-irobotics-manufacturing-india/",
+    "pass": 1
+   },
+   {
+    "quote": "Celebrating 10 Years Of Student Visionaries And The 2027 Class That Will Carry The Campaign Forward",
+    "url": "https://www.forbes.com/profile/augmentus/",
+    "pass": 3
+   },
+   {
+    "quote": "Home Warranty Companies",
+    "url": "https://www.forbes.com/profile/augmentus/",
+    "pass": 3
+   },
+   {
+    "quote": "Augmentus had a genuinely differentiated product and almost no organic footprint to carry it. The site drew under 500 organic sessions a month, which for a category this specialised is not a volume problem so much as a discovery one. The manufacturers who needed the product were searching, and finding competitors.",
+    "url": "https://www.mamba.agency/case-studies/augmentus",
+    "pass": 3
+   },
+   {
+    "quote": "Augmentus Robotics Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/augmentus-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Augmentus Robotics Revenue",
+    "url": "https://prospeo.io/c/augmentus-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Augmentus Robotics",
+    "url": "https://prospeo.io/c/augmentus-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/augmentus-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/augmentus-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/augmentus-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Augmentus Robotics?",
+    "url": "https://prospeo.io/c/augmentus-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Augmentus Robotics generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/augmentus-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/augmentus-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/augmentus-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Augmentus Robotics have?",
+    "url": "https://prospeo.io/c/augmentus-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/augmentus-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Augmentus Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/augmentus/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/augmentus/financials",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "contact@augmentus.tech",
+    "url": "https://www.augmentus.tech/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/augmentus-robotics-revenue",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Compatible with major OEMs",
+    "url": "https://www.augmentus.tech/product/standard/",
+    "pass": 1
+   },
+   {
+    "quote": "We’ve always struggled with the lack of transparency from SEO and PPC agencies, but Mamba Agency has completely turned that around for us.",
+    "url": "https://www.mamba.agency/case-studies/augmentus",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Augmentus — Agentic Robot Programming for High-Mix Manufacturing — Agentic robotics by Augmentus: describe the job in plain language and AutoPath plans, proves and prepares the robot program from CAD or 3D scans. Welding, surface finishing, blasting and coating across ABB, FANUC, KUKA and more.",
+    "url": "https://www.augmentus.tech/",
+    "pass": 3
+   },
+   {
+    "quote": "iREX 2025 / 3 to 6 Dec 2025 — Augmentus — Nov 20, 2025 · Augmentus joins partner Nanyo on the floor at iREX 2025 — Tokyo Big Sight, 3 to 6 December — showcasing vision-guided robotic systems with no-code programming for Japanese factory automation.",
+    "url": "https://www.augmentus.tech/discover/blogs/irex-2025/",
+    "pass": 3
+   },
+   {
+    "quote": "Augmentus筹集超额认购的A轮融资，将无代码机器人推向世界 — Nov 30, 2023 · Augmentus 开创了智能、无代码计算机视觉和机器人 运动规划 的先河，使 工业机器人编程 只需几分钟而不是几天 新加坡，2023年11 月 14日 – Augmentus是一家总部位于新加坡的无代码机器人软件初创公司。 该公司日前表示，已经获得了一笔500万美元的A轮融资。",
+    "url": "https://zhuanlan.zhihu.com/p/669685900",
+    "pass": 3
+   },
+   {
+    "quote": "Augmentusの資金調達・投資家情報 | 海外スタートアップ | FIRST CVC — Woori Venture Partnersのポートフォリオに掲載される海外スタートアップAugmentusの企業プロフィール。Augmentusは、多品種少量の製造現場向けにフィジカルAIを提供する企業。主力製品「AutoPath」は、作業内容を平易な言葉で指示するだけでAIがロボットの干渉のない動作を計画し、...",
+    "url": "https://www.firstcvc.jp/global/augmentus.tech",
+    "pass": 3
+   },
+   {
+    "quote": "Augmentus - Augmentus is back in Japan again—this time, we’re ... — Nov 26, 2025 · Augmentus is back in Japan again—this time, we’re headed to iREX with Nanyo Corporation! Drop by Booth E16-32 to see the Augmentus system in action, and learn why we’re the easiest no-code robot programming solution that works for manufacturers across the world. We look forward to seeing you there! Augmentusが再び日本へ！ ",
+    "url": "https://www.facebook.com/augmentustech/photos/augmentus-is-back-in-japan-againthis-time-were-headed-to-irex-with-nanyo-corpora/1442803811181296/",
+    "pass": 3
+   },
+   {
+    "quote": "Augmentus - The Fabricator — Augmentus Complex Robot Programming, Simplified Augmentus is a robotics platform that pioneers intelligent 3D scanning and AI robot motion planning systems to enable no-code robot programming in minutes. Our proprietary technologies enable easy-to-use and rapid digitization of the work environment, automated robot path generation, and an intuitive graphical interface t",
+    "url": "https://www.thefabricator.com/directory/showroom/augmentus",
+    "pass": 3
+   },
+   {
+    "quote": "Augmentus - Forbes — Augmentus is on Forbes' 2022 30 Under 30 - Asia - Industry, Manufacturing & Energy list. Read more about Augmentus, their experience, their asset summary, and more here.",
+    "url": "https://www.forbes.com/profile/augmentus/",
+    "pass": 3
+   },
+   {
+    "quote": "Augmentus Robotics - LinkedIn — Augmentus is a robotics technology company that is a leader in robot vision and automated robot toolpath generation solutions. Our proprietary technologies enable easy-to-use and rapid digitization of the work environment, automated robot motion generation, and an intuitive graphical interface that eliminates the need for robot expertise and downtime in robot progra",
+    "url": "https://sg.linkedin.com/company/augmentus-tech",
+    "pass": 3
+   },
+   {
+    "quote": "Augmentus Case Study | +300% Search Impressions | Mamba — How Augmentus grew search impressions 300% and organic sessions 91% in eight months by mapping the three different ways manufacturers search for robotics software.",
+    "url": "https://www.mamba.agency/case-studies/augmentus",
+    "pass": 3
+   },
+   {
+    "quote": "Blogs — Augmentus — Blogs, white papers, case studies, news, and events from the Augmentus team. Manufacturing perspectives on adaptive robotics, scan-based programming, and closed-loop automation.",
+    "url": "https://www.augmentus.tech/discover/blogs/",
+    "pass": 3
+   },
+   {
+    "quote": "Automating High-Mix Valve Powder Coating: How Augmentus Scan ... — May 10, 2024 · In this case study, we explore how Augmentus leverages 3D vision and advanced robot motion planning technologies to revolutionize the powder coating process for relief valves. What traditionally takes days can now be accomplished in minutes, significantly enhancing productivity and reducing operational costs.",
+    "url": "https://www.augmentus.tech/discover/blogs/automating-high-mix-valve-powder-coating/",
+    "pass": 3
+   },
+   {
+    "quote": "Augmentus's case study on autonomous manufacturing ... - LinkedIn — Our latest case study highlights the benefits of fully autonomous manufacturing in the aerospace industry. Learn how Augmentus is transforming the MRO process for complex turbine blades, reducing ...",
+    "url": "https://www.linkedin.com/posts/augmentus-tech_our-latest-case-study-highlights-the-benefits-activity-7224721564552806401-xLQW",
+    "pass": 3
+   },
+   {
+    "quote": "Augmentus Customers - CB Insights — Explore Augmentus's customers. ABB specializes in electrification and automation across various industries. The company provides solutions that integrate engineering expertise and software to help manufacturing, movement, power, and operations. It serves sectors that require industrial transformation and optimization of their processes. It was founded in 1988 an",
+    "url": "https://www.cbinsights.com/company/augmentus/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Augmentus 2026 Company Profile: Valuation, Funding ...Augmentus Robotics Revenue, Funding & ValuationAugmentus - Crunchbase Company Profile & FundingAugmentus Stock Price, Funding, Valuation, Revenue ...Augmentus: Funding, Investors & Team (Nov 2026) | FundedIQAugmentus Information - RocketReachAugmentus - Overview, News & Similar companies | ZoomInfo.com — Augmentus FAQs When was Augmentus founde",
+    "url": "https://pitchbook.com/profiles/company/459979-48",
+    "pass": 3
+   },
+   {
+    "quote": "Augmentus Robotics Revenue, Funding & ValuationAugmentus - Crunchbase Company Profile & FundingAugmentus Stock Price, Funding, Valuation, Revenue ...Augmentus: Funding, Investors & Team (Nov 2026) | FundedIQAugmentus Information - RocketReachAugmentus - Overview, News & Similar companies | ZoomInfo.com — Augmentus Robotics has revenue of $15,000,000, estimated valuation of $48,000,000, $16,700,000",
+    "url": "https://prospeo.io/c/augmentus-robotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Augmentus - Crunchbase Company Profile & FundingAugmentus Stock Price, Funding, Valuation, Revenue ...Augmentus: Funding, Investors & Team (Nov 2026) | FundedIQAugmentus Information - RocketReachAugmentus - Overview, News & Similar companies | ZoomInfo.com — Augmentus is a robotics technology company that is a leader in robot vision and robot motion planning solutions. Our proprietary technologies",
+    "url": "https://www.crunchbase.com/organization/augmentus",
+    "pass": 3
+   },
+   {
+    "quote": "Augmentus Stock Price, Funding, Valuation, Revenue ... — Oct 26, 2025 · See Augmentus funding rounds, investors, investments, exits and more. Evaluate their financials based on Augmentus's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/augmentus/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Augmentus: Funding, Investors & Team (Nov 2026) | FundedIQ — Augmentus is an Artificial Intelligence company in Singapore, Singapore. Raised $16.7M across 4 rounds; latest round Oct 2025. Investors and funding history.",
+    "url": "https://fundediq.co/augmentus-augmentus-tech-funding/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "AIインフラ最新動向とは？ストレージ・ロボット・データセンターを徹... Oct 27, 2025 · AIインフラの最新動向を、ストレージ（SK hynixのAI向けNAND）、ロボット（Augmentusへの投資）、データセンター（NVIDIA×OpenAIの10GW計画）の3視点で解説。何が起きたのか、なぜ重要か、実務への影響と打ち手まで整理しました。 はじめに AIは「計算の塊」だと思われがちですが、実際はそう単純では ...",
+    "url": "https://note.com/ai_soudanlab/n/n781dd88442c5",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "AIインフラ最新動向とは？ストレージ・ロボット・データセンターを徹底解説【AITuberの世界クリップ】｜アイノミライ｜お悩み相談＆AI世界情報をクリップ",
+    "url": "https://note.com/ai_soudanlab/n/n781dd88442c5",
+    "pass": 3
+   },
+   {
+    "quote": "AIインフラ最新動向とは？ストレージ・ロボット・データセンターを徹底解説【AITuberの世界クリップ】",
+    "url": "https://note.com/ai_soudanlab/n/n781dd88442c5",
+    "pass": 3
+   },
+   {
+    "quote": "アイノミライ｜お悩み相談＆AI世界情報をクリップ",
+    "url": "https://note.com/ai_soudanlab/n/n781dd88442c5",
+    "pass": 3
+   },
+   {
+    "quote": "AIインフラの最新動向を、ストレージ（SK hynixのAI向けNAND）、ロボット（Augmentusへの投資）、データセンター（NVIDIA×OpenAIの10GW計画）の3視点で解説。何が起きたのか、なぜ重要か、実務への影響と打ち手まで整理しました。",
+    "url": "https://note.com/ai_soudanlab/n/n781dd88442c5",
+    "pass": 3
+   },
+   {
+    "quote": "AIは「計算の塊」だと思われがちですが、実際はそう単純ではありません。",
+    "url": "https://note.com/ai_soudanlab/n/n781dd88442c5",
+    "pass": 3
+   },
+   {
+    "quote": "高速なGPUにデータを運ぶストレージやネットワーク",
+    "url": "https://note.com/ai_soudanlab/n/n781dd88442c5",
+    "pass": 3
+   },
+   {
+    "quote": "この三つがそろって初めて、AIは現実の成果を生みます。いま、ちょうどその三つが同時に更新されようとしています。では何が起き、私たちの実務にどう響くのでしょうか。",
+    "url": "https://note.com/ai_soudanlab/n/n781dd88442c5",
+    "pass": 3
+   },
+   {
+    "quote": "簡潔に言うと、ボトルネックの主役が入れ替わりつつあるのです。",
+    "url": "https://note.com/ai_soudanlab/n/n781dd88442c5",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "I've been trying to figure out the full picture of why Donald ... It's my suspicion this is a large reason why the combined Trump administration and Ai corporate power structure is pushing for data centers at an accelerated pace, so they can use this new infrastructure to facilitate creation of a full digitally-twinned world, with 6G, bringing about what Nokia Bell terms 'homo augmentus'.",
+    "url": "https://x.com/OakieJs/status/2074493542601515322",
+    "pass": 3
+   },
+   {
+    "quote": "@augmentustech | X The latest posts from @augmentustech",
+    "url": "https://x.com/augmentustech",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Augmentus Robotics - LinkedIn Augmentus is a robotics technology company that is a leader in robot vision and automated robot toolpath generation solutions. Our proprietary technologies enable easy-to-use and rapid digitization of the work environment, automated robot motion generation, and an intuitive graphical interface that eliminates the need for robot expertise and downtime in robot programm",
+    "url": "https://sg.linkedin.com/company/augmentus-tech",
+    "pass": 3
+   },
+   {
+    "quote": "augmentus inc. - LinkedIn augmentus inc. | 6 followers on LinkedIn. Grow your business. Amplify your mission. We make AI practical for small businesses & non-profit organizations. | We enable organizations to confidently adopt AI solutions that enhance — not replace — human creativity and decision-making. We make AI accessible to everyone, from business owners who are curious but cautious to non p",
+    "url": "https://ca.linkedin.com/company/augmentus-inc",
+    "pass": 3
+   },
+   {
+    "quote": "Augmentus | LinkedIn Augmentus Advertising Services Navi mumbai, Maharashtra 590 followers About us We bring movies to life by providing distribution & marketing services to producers and independent film-makers across India & beyond.",
+    "url": "https://in.linkedin.com/company/augmentustechnologies",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Augmentus - FacebookAugmentus Inc - FacebookWhat if your robot could scan the part, plan the job and weld ...Programming a robot for a complex part means teaching every ...Sanding a curved, contoured aircraft wingtip means working ...Vignesh Shanmugam, our Solution Manager, walks through the ...Augmentus Path Optimizer - Facebook Sep 29, 2026 · Augmentus. 539 followers · 2 talking about this. Pion",
+    "url": "https://www.facebook.com/augmentustech/",
+    "pass": 3
+   },
+   {
+    "quote": "Augmentus Inc - FacebookWhat if your robot could scan the part, plan the job and weld ...Programming a robot for a complex part means teaching every ...Sanding a curved, contoured aircraft wingtip means working ...Vignesh Shanmugam, our Solution Manager, walks through the ...Augmentus Path Optimizer - Facebook Augmentus Inc. 193 followers · 25 talking about this. Augmentus Business Solutions speci",
+    "url": "https://www.facebook.com/augmentusinc/",
+    "pass": 3
+   },
+   {
+    "quote": "Augmentus Path Optimizer - Facebook Mar 26, 2025 · Augmentus simplifies this process. Our solution automatically plans and synchronizes motion across all axes, while resolving singularity, reachability, and collision issues for precise path execution - without the need for manual intervention.",
+    "url": "https://www.facebook.com/augmentustech/videos/augmentus-path-optimizer/1663493574262891/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.augmentus.tech/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.augmentus.tech/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.augmentus.tech/pricing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.augmentus.tech/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.augmentus.tech/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.augmentus.tech/applications/finishing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.augmentus.tech/product/standard/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.augmentus.tech/product/pro/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.augmentus.tech/discover/blogs/augmentus-irobotics-manufacturing-india/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.augmentus.tech/media/uploads/2026/04/Frame-1-2-1024x576.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.augmentus.tech/media/uploads/2025/10/Scan-to-Path-1024x576.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://zhuanlan.zhihu.com/p/669685900",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.firstcvc.jp/global/augmentus.tech",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rocelec.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renesas.com/ja/about/profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thefabricator.com/directory/showroom/augmentus",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.forbes.com/profile/augmentus/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mamba.agency/case-studies/augmentus",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/augmentus-tech_our-latest-case-study-highlights-the-benefits-activity-7224721564552806401-xLQW",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.t-mobile.com/business/partner-recruitment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/459979-48",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/augmentus-robotics-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/augmentus",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/augmentus/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ai_soudanlab/n/n781dd88442c5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/OakieJs/status/2074493542601515322",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://sg.linkedin.com/company/augmentus-tech",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/augmentus-inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/augmentustechnologies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/augmentustech/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/augmentusinc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/augmentustech/videos/augmentus-path-optimizer/1663493574262891/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/augmentustech",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Augmentus 日本 導入",
+   "results": [
+    "https://www.augmentus.tech/",
+    "https://www.augmentus.tech/discover/blogs/irex-2025/",
+    "https://zhuanlan.zhihu.com/p/669685900",
+    "https://www.firstcvc.jp/global/augmentus.tech",
+    "https://www.facebook.com/augmentustech/photos/augmentus-is-back-in-japan-againthis-time-were-headed-to-irex-with-nanyo-corpora/1442803811181296/",
+    "https://www.prnewswire.com/news/augmentus/",
+    "https://asia.morningpitch.com/startups-1/augumentus-dkb8j-d6pxw-dwzzm-6nnll-ppgrz-nry3k-bw7gj-ntw8m-j6eya-9kgmx-jl59f-hk6p7-w9nj4-aa9km-rfxrn-864jf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Augmentus 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.rocelec.jp/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.renesas.com/ja/about/profile",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.jll.com/ja-jp/about-jll/japan-information",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.aon.com/japan/company-overview"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Augmentus Japan",
+   "results": [
+    "https://www.augmentus.tech/",
+    "https://www.augmentus.tech/discover/blogs/irex-2025/",
+    "https://www.thefabricator.com/directory/showroom/augmentus",
+    "https://www.forbes.com/profile/augmentus/",
+    "https://sg.linkedin.com/company/augmentus-tech",
+    "https://www.facebook.com/augmentustech/photos/augmentus-is-back-in-japan-againthis-time-were-headed-to-irex-with-nanyo-corpora/1442803811181296/",
+    "https://www.rapidus.inc/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Augmentus manufacturing customer case study",
+   "results": [
+    "https://www.mamba.agency/case-studies/augmentus",
+    "https://www.augmentus.tech/discover/blogs/",
+    "https://www.augmentus.tech/discover/blogs/automating-high-mix-valve-powder-coating/",
+    "https://www.linkedin.com/posts/augmentus-tech_our-latest-case-study-highlights-the-benefits-activity-7224721564552806401-xLQW",
+    "https://www.cbinsights.com/company/augmentus/customers",
+    "https://www.facebook.com/augmentustech/posts/973955618066120/",
+    "https://www.facebook.com/augmentustech/posts/our-latest-case-study-highlights-the-benefits-of-fully-autonomous-manufacturing-/1024179833043698/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Augmentus white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.spectrum.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Augmentus founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/459979-48",
+    "https://prospeo.io/c/augmentus-robotics-revenue",
+    "https://www.crunchbase.com/organization/augmentus",
+    "https://www.cbinsights.com/company/augmentus/financials",
+    "https://fundediq.co/augmentus-augmentus-tech-funding/",
+    "https://rocketreach.co/augmentus-profile_b43053aec1f51dbc",
+    "https://www.zoominfo.com/c/augmentus-inc/546841941"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Augmentus",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/ai_soudanlab/n/n781dd88442c5",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/ai_nanyakanya/n/n0db26f87d9fc",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/tiyu/n/nf9fff74208ab"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Augmentus",
+   "results": [
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://about.x.com/en",
+    "https://jf.x.com/images/media-preview/2124506547124638127",
+    "https://x.com/OakieJs/status/2074493542601515322",
+    "https://x.com/KingFalconFury/status/2121696226924237242",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Augmentus",
+   "results": [
+    "https://sg.linkedin.com/company/augmentus-tech",
+    "https://ca.linkedin.com/company/augmentus-inc",
+    "https://in.linkedin.com/company/augmentustechnologies",
+    "https://www.linkedin.com/company/augment-us",
+    "https://sg.linkedin.com/in/yongshin-leong",
+    "https://ca.linkedin.com/in/jeffuhlich",
+    "https://www.linkedin.com/in/daryllimyq"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Augmentus",
+   "results": [
+    "https://www.facebook.com/augmentustech/",
+    "https://www.facebook.com/augmentusinc/",
+    "https://www.facebook.com/augmentustech/videos/programming-a-robot-for-a-complex-part-means-teaching-every-bore-edge-and-contou/29114201284876593/",
+    "https://www.facebook.com/augmentustech/videos/augmentus-path-optimizer/1663493574262891/",
+    "https://www.facebook.com/augmentustech/videos/what-if-your-robot-could-scan-the-part-plan-the-job-and-weld-sand-or-spray-on-it/1089121434167546/",
+    "https://www.facebook.com/augmentustech/videos/vignesh-shanmugam-our-solution-manager-walks-through-the-full-autopath-workflow/1429464182682483/",
+    "https://www.facebook.com/augmentustech/videos/sanding-a-curved-contoured-aircraft-wingtip-means-working-around-a-clamp-and-thr/1844733700067762/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Augmentus note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.augmentus.tech/",
+    "https://www.augmentus.tech/support/release-notes/",
+    "https://pulse2.com/augmentus-profile-daryl-lim-interview/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://sg.linkedin.com/in/yongshin-leong",
+    "https://prtimes.jp/main/html/rd/p/000000075.000080389.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Augmentus X 投稿",
+   "results": [
+    "https://www.augmentus.tech/",
+    "https://x.com/augmentustech",
+    "https://account.augmentus.tech/login",
+    "https://augmentus.roboind.com/",
+    "https://www.instagram.com/augmentustech/",
+    "https://www.augmentus.tech/support/release-notes/",
+    "https://x.com/AION2_JP/status/2125515241861922839"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像2件／外部27頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式9頁／PDF・画像2件／外部27頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式9頁／PDF・画像2件／外部27頁・検索12回）"
+ }
+}

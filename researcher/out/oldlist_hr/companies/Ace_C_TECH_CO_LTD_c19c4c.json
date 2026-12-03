@@ -1,0 +1,535 @@
+{
+ "name": "Ace C&TECH.CO,.LTD",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-03T18:11:23.937443+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://aceca.co.kr/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aceca.co.kr/en/prcenter/notice/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.acecorpkorea.co.kr/main.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=net.hanulsoft.acecavoice&hl=en_NZ",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aceca.co.kr/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.acecorpkorea.co.kr/main.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://aceca.co.kr/en/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.acejpn.com/about/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aceca.co.kr/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aceca.co.kr/en/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.acecorpkorea.co.kr/main.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://aceca.co.kr/en/company/ceomessage/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://etechgroup.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ptc.com/en/case-studies?srsltid=AY6E962QozfFZglcX6DDAYnKDPFr2tObYvMlswjXYN52e60c9Fx98Wtw",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.epectec.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://c3.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aceca.co.kr/en/prcenter/notice/?gbn=viewok&ix=414",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://program-ace.com/partner-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "http://cntechcorp.co.kr/eng/company/our_companies.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://aceca.co.kr/en/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bullfincher.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.acetech.co.kr/eng/about/ceo.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aceengineering.com/en/company/history.php",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Ace C&TECH.CO,.LTD",
+   "results": [
+    "https://aceca.co.kr/en/",
+    "http://www.acecorpkorea.co.kr/main.html",
+    "http://aceca.co.kr/",
+    "https://www.tradekorea.com/product/detail/P692623/Chopped-carbon-Fiber.html",
+    "https://play.google.com/store/apps/details?id=net.hanulsoft.acecavoice",
+    "https://acetec-korea.co.kr/",
+    "https://chemknock.com/view.do?no=194&pgMode=view&dvsn=cp&idx=SITE000416",
+    "https://www.aceca.co.kr/en/company/ceomessage/",
+    "https://www.ace-tec.com/",
+    "https://www.dnb.com/business-directory/company-profiles.ace_ct_company_limited.df93455a692258f7633dcc046c06517c.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "株式会社Ace C&TECH.CO,.LTD",
+   "results": [
+    "https://aceca.co.kr/en/",
+    "https://play.google.com/store/apps/details?id=net.hanulsoft.acecavoice",
+    "http://www.acecorpkorea.co.kr/main.html",
+    "https://aceca.co.kr/en/prcenter/notice/?gbn=view&ix=414",
+    "https://www.ace.jp/en/servicelink/index.html",
+    "https://acegroup.co.jp/",
+    "https://acetec-korea.co.kr/",
+    "https://www.acetech.co.kr/",
+    "http://cntechcorp.co.kr/eng/company/locations.html",
+    "https://www.aceca.co.kr/en/company/ceomessage/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Ace C&TECH.CO,.LTD 株式会社",
+   "results": [
+    "https://aceca.co.kr/en/",
+    "https://aceca.co.kr/en/company/history/",
+    "http://www.acecorpkorea.co.kr/main.html",
+    "https://aceca.co.kr/en/company/ceomessage/",
+    "https://acetec-korea.co.kr/",
+    "https://www.ace-tec.com/faq/",
+    "https://aceca.co.kr/en/contact/",
+    "http://cntechcorp.co.kr/eng/company/locations.html",
+    "https://ac-tech.net/",
+    "https://a-cetec.com/company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "Ａｃｅ　Ｃ＆ＴＥＣＨ．ＣＯ，．ＬＴＤ",
+   "results": [
+    "https://aceca.co.kr/en/",
+    "https://chemknock.com/view.do?no=194&pgMode=view&dvsn=cp&idx=SITE000416",
+    "https://www.emis.com/php/company-profile/KR/Ace_C_Tech_Co_Ltd_en_23327482.html",
+    "https://www.scrapmonster.com/company/ace-c-tech-co-ltd/77880",
+    "http://www.acecorpkorea.co.kr/main.html",
+    "https://play.google.com/store/apps/details?id=net.hanulsoft.acecavoice"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "AceC&TECH.CO,.LTD",
+   "results": [
+    "https://aceca.co.kr/en/",
+    "https://aceca.co.kr/en/company/history/",
+    "https://aceca.co.kr/en/contact/",
+    "https://aceca.co.kr/en/company/ceomessage/",
+    "https://play.google.com/store/apps/details?id=net.hanulsoft.acecavoice",
+    "https://aceca.co.kr/en/company/location/",
+    "http://aceca.co.kr/",
+    "https://www.aceca.co.kr/en/prcenter/certification/",
+    "https://aceca.co.kr/en/prcenter/notice/?gbn=view&ix=206",
+    "https://www.acetk.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Ace C&TECH.CO,.LTD Japan",
+   "results": [
+    "https://acejapanexport.co.jp/en/company-2/",
+    "http://acetech.co.kr/eng/about/location_2.asp",
+    "https://ace-international.co.jp/en/",
+    "https://acejapan.co.jp/en/",
+    "https://www.acejpn.com/about/index.html",
+    "https://aceint.co.jp/en/links/index.html",
+    "https://www.ace-tec.com/",
+    "https://www.accretech.com/en/",
+    "http://www.acetechkorea.com/e_index.html",
+    "https://acejapan-ltd.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Ace C&TECH.CO,.LTD 日本",
+   "results": [
+    "https://beautyworld-japan-nagoya.jp.messefrankfurt.com/nagoya/en/exhibitor-search.detail.html/ace-co-ltd.html",
+    "https://www.ace-t.jp/english/company/",
+    "https://www.ace.jp/en/servicelink/index.html",
+    "https://acejapan.co.jp/en/",
+    "https://aceint.co.jp/",
+    "https://acegroup.co.jp/",
+    "http://www.ace-ec.co.jp/",
+    "https://www.ace-inc.tokyo/contact",
+    "https://www.ace-group.co.jp/policy/",
+    "https://www.dnb.com/business-directory/company-profiles.acetech_coltd.7a699e9bfdc965cd6d2543b9f5341b55.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Ace C&TECH.CO,.LTD K.K.",
+   "results": [
+    "https://aceca.co.kr/en/",
+    "http://www.acecorpkorea.co.kr/main.html",
+    "https://aceca.co.kr/en/prcenter/notice/",
+    "https://www.acetech.co.kr/",
+    "https://play.google.com/store/apps/details?id=net.hanulsoft.acecavoice",
+    "https://acetec-korea.co.kr/",
+    "https://koreaace90.tradekorea.com/",
+    "http://www.acetechkorea.com/e_index.html",
+    "http://www.cntechcorp.co.kr/eng/main/main.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Ace C&TECH.CO,.LTD 日本 導入",
+   "results": [
+    "https://aceca.co.kr/en/",
+    "https://aceca.co.kr/en/prcenter/notice/",
+    "http://www.acecorpkorea.co.kr/main.html",
+    "https://play.google.com/store/apps/details?id=net.hanulsoft.acecavoice&hl=en_NZ",
+    "https://www.tradekorea.com/product/detail/P692623/Chopped-carbon-Fiber.html",
+    "https://www.ace-group.co.jp/policy/",
+    "https://aceca.co.kr/en/prcenter/notice/?gbn=view&ix=414",
+    "https://kr.linkedin.com/in/minho-steve-lee-1057761a5",
+    "https://project.nikkeibp.co.jp/NDIdigital/atcl/112700091/",
+    "https://www.qlc-sys.jp/wp_case/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "Ace C&TECH.CO,.LTD 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://aceca.co.kr/en/",
+    "http://www.acecorpkorea.co.kr/main.html",
+    "https://aceca.co.kr/en/company/history/",
+    "https://www.acejpn.com/about/index.html",
+    "https://www.ace.jp/en/servicelink/index.html",
+    "https://beautyworld-japan-nagoya.jp.messefrankfurt.com/nagoya/en/exhibitor-search.detail.html/ace-co-ltd.html",
+    "https://acegroup.co.jp/",
+    "https://ace-co-jp.com/privacy/",
+    "https://www.te.com/ja/customer-support/authorized-distributors.html",
+    "https://mono.ipros.com/en/company/detail/2089941/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Ace C&TECH.CO,.LTD Japan",
+   "results": [
+    "https://aceca.co.kr/en/",
+    "https://aceca.co.kr/en/company/history/",
+    "http://www.acecorpkorea.co.kr/main.html",
+    "https://aceca.co.kr/en/company/ceomessage/",
+    "https://finance.yahoo.com/news/leading-carbon-fiber-companies-shaping-082300929.html",
+    "http://cntechcorp.co.kr/eng/company/locations.html",
+    "https://www.sciencedirect.com/science/article/pii/S2238785424004265",
+    "https://cntechcorp.tradekorea.com/",
+    "https://aceca.co.kr/en/company/location/",
+    "https://acejapan-ltd.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Ace C&TECH.CO,.LTD manufacturing customer case study",
+   "results": [
+    "https://etechgroup.com/case-studies/",
+    "https://www.ptc.com/en/case-studies?srsltid=AY6E962QozfFZglcX6DDAYnKDPFr2tObYvMlswjXYN52e60c9Fx98Wtw",
+    "https://www.epectec.com/case-studies/",
+    "https://c3.ai/customers",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://appliedmfg.com/case-studies/",
+    "https://otcindustrial.com/case-studies",
+    "https://thed2mco.com/case-study",
+    "https://www.techinsights.com/ja/node/58397",
+    "https://ace-ml.com/case-study"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Ace C&TECH.CO,.LTD white label OR reseller OR partner program",
+   "results": [
+    "https://aceca.co.kr/en/prcenter/notice/?gbn=view&ix=414",
+    "https://program-ace.com/partner-programs/",
+    "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "http://cntechcorp.co.kr/eng/company/our_companies.html",
+    "https://webinone.com/reseller-program",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://easysignage.com/digital-signage-software-partner-white-label/",
+    "https://bidscube.com/blog/how-to-choose-white-label-reseller-program/",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Ace C&TECH.CO,.LTD founded funding employees revenue",
+   "results": [
+    "https://aceca.co.kr/en/company/history/",
+    "https://bullfincher.io/",
+    "http://www.acetech.co.kr/eng/about/ceo.asp",
+    "https://www.aceengineering.com/en/company/history.php",
+    "https://www.acesconn.com/upload/investor/%E5%AE%8F%E8%87%B420231213%E6%B3%95%E8%AA%AA%E6%9C%83_%E7%B0%A1%E5%A0%B1(%E8%8B%B1%E6%96%87).pdf",
+    "https://aceca.co.kr/en/",
+    "https://www.scribd.com/document/405476752/Startup-Directory-pdf",
+    "https://finance.naver.com/research/company_read.naver?nid=94997",
+    "https://projects.propublica.org/nonprofits/organizations/430813170",
+    "https://prospeo.io/c/ace-tech-revenue"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:note.com Ace C&TECH.CO,.LTD",
+   "results": [
+    "https://tales.note.com/menmennovel2/works",
+    "https://note.com/ctrl_career/n/n1b2c1345d2ef?hl=en",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/suzukan01/n/n03dd42e7794c",
+    "https://note.com/daikidomon/n/n238268ba8967"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Ace C&TECH.CO,.LTD",
+   "results": [
+    "https://x.com/acetechshop",
+    "https://x.com/AceExtraLimited",
+    "https://jf.x.com/images/media-preview/2124746637675528652",
+    "https://x.com/AceLuceroTech",
+    "https://x.com/CTech_Corp",
+    "https://x.com/acectx/status/2029970032260759582",
+    "https://help.x.com/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Ace C&TECH.CO,.LTD",
+   "results": [
+    "https://kr.linkedin.com/in/minho-steve-lee-1057761a5",
+    "https://www.linkedin.com/pub/dir/Steven+Min/+",
+    "https://www.linkedin.com/company/acetechlimited",
+    "https://in.linkedin.com/company/ace-cathtech-pvt-ltd",
+    "https://kr.linkedin.com/in/dukheum-chang-76796b102",
+    "https://uk.linkedin.com/company/ace-tech-ltd",
+    "https://www.linkedin.com/pub/dir/ace/tech",
+    "https://in.linkedin.com/company/ace-tech-tools-pvt-ltd"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:facebook.com Ace C&TECH.CO,.LTD",
+   "results": [
+    "https://www.facebook.com/acetechlao/",
+    "https://www.facebook.com/AcecCable/",
+    "https://www.facebook.com/acetechsolution/",
+    "https://www.facebook.com/Acecontroltechsystems/",
+    "https://www.facebook.com/acetechph/",
+    "https://www.facebook.com/aceserviceuk/",
+    "https://www.facebook.com/acetechkarachi/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ace C&TECH.CO,.LTD note 社長",
+   "results": [
+    "https://aceca.co.kr/en/prcenter/notice/?gbn=view&ix=414",
+    "https://aceca.co.kr/en/company/ceomessage/",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://note.com/tag/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%A8%E3%83%BC%E3%82%B9",
+    "https://jp.linkedin.com/in/yuichiro-noguchi-a8188988",
+    "https://play.google.com/store/apps/details?id=net.hanulsoft.acecavoice",
+    "https://note.com/cyberace_pr/n/ned3acfcfc396",
+    "https://note.acesinc.co.jp/all",
+    "https://x.com/sadaaki",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "Ace C&TECH.CO,.LTD X 投稿",
+   "results": [
+    "https://www.ace.jp/servicelink/",
+    "https://x.com/csa_asc/photo",
+    "https://www.ace.jp/en/servicelink/index.html",
+    "https://japan.cnet.com/article/35247987/",
+    "https://x.com/PROJECT_ACES/status/2125899868296352123",
+    "https://www.cnn.co.jp/tech/35222496.html",
+    "https://xace333.tumblr.com/",
+    "https://newsdig.tbs.co.jp/articles/withbloomberg/1344029",
+    "https://www.aceca.co.kr/en/",
+    "https://x.com/tech758_esports/status/2077593345938112766"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

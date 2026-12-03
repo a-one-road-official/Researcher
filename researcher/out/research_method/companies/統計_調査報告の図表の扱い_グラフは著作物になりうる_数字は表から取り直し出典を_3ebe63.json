@@ -8,33 +8,13 @@
  ],
  "context": "失敗・落とし穴",
  "kind": "market",
- "researched_at": "2026-12-01T22:18:13.067763+00:00",
+ "researched_at": "2026-12-03T18:06:21.754528+00:00",
  "evidence": {},
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/shoji_anysoul/n/n0ea44d690ebf",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/hanape2424/n/n4e580d1f893a",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/nagimemo/n/nf3b2692c8f91",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/doctor_nopopon24/n/ne4f4ba006636",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/azasaz_a/n/nde0cb7be462c",
+    "url": "https://note.com/kangokenkyu/n/n660b2e66cd1a",
     "status": "ok",
     "method": "http"
    },
@@ -44,7 +24,22 @@
     "method": "http"
    },
    {
-    "url": "https://www.stat.go.jp/data/kouri/kouzou/note.html",
+    "url": "https://note.com/lithe_crocus8929/n/n9daea29ac63c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/eiko_dokusho/n/nbf6b0a690607",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/exerciseandbrain/n/n755df620d42a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/fuji_kururi/n/nd697cff256a5",
     "status": "ok",
     "method": "http"
    },
@@ -54,62 +49,57 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/yukionoguchi/n/n75e3a796a3c4",
+    "url": "https://www.stat.go.jp/data/kouri/kouzou/note.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/keisemi/n/naf14ab3c9062",
+    "url": "https://note.com/limber_skink4659/n/n2dcf2d02b8bc",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://himeji-city.note.jp/n/n4ab002099b81?gs=6eea613e4162801f5934eec51c463e94",
+    "url": "https://note.com/chokuzen_note/n/n08ddb1d6b67a",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://pref.shimane-toukei.jp/upload/user/00002294-rW5pVJ.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.stat.go.jp/data/kokusei/2020/kekka/sankou.html",
+    "url": "https://himeji-city.note.jp/n/n4ab002099b81?gs=5731910e0f7c3c34232614fd7ffc77db",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.e-stat.go.jp/help/dbview-3-3",
+    "url": "https://note.com/chokuzen_note/n/n099a948daa7f",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.lib.u-tokyo.ac.jp/sites/default/files/database/manual/text/estatnyumon.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.soumu.go.jp/main_content/000793637.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.nier.go.jp/jissen/chosa/h23_handbook03_06.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.library.pref.osaka.jp/site/business/guide-tokei.html",
+    "url": "https://www.stat.go.jp/data/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.mhlw.go.jp/toukei/list/36-19.html",
+    "url": "https://www.nstac.go.jp/use/archives/order/faq-a/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://azest.co.jp/case/bi/case-716/",
+    "url": "https://www.e-stat.go.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mext.go.jp/b_menu/toukei/mext_00005.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mhlw.go.jp/toukei_hakusho/toukei/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boj.or.jp/statistics/outline/exp/exmoney.htm",
     "status": "ok",
     "method": "http"
    },
@@ -119,32 +109,32 @@
     "method": "http"
    },
    {
-    "url": "https://www.soumu.go.jp/toukei_toukatsu/index/seido/2jiriyou.htm",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.jstage.jst.go.jp/article/johokanri/54/4/54_4_192/_pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
     "url": "https://www.city.adachi.tokyo.jp/somu/ku/aramashi/toke-katsuyojire.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://readwonders.com/guides/citations/how-to-cite-a-graph",
+    "url": "https://www.soumu.go.jp/main_content/000399468.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.mhlw.go.jp/toukei/list/36-19.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pref.shimane-toukei.jp/upload/user/00002294-rW5pVJ.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.pref.yamanashi.jp/toukei_2/kids/HP/midikanitoukei.htm",
     "status": "ok",
     "method": "http"
    },
    {
     "url": "https://www.copyright.com/blog/adapting-and-repurposing-copyrighted-content-what-data-scientists-need-to-know/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10394528/",
     "status": "ok",
     "method": "http"
    },
@@ -162,6 +152,16 @@
     "url": "https://camstl.org/visualizing-data/",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://onlinejournalismblog.com/2010/04/28/data-journalism-pt3-visualising-data-comments-wanted/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://guides.library.illinois.edu/copyrightundergradjournals/usingotherswork",
+    "status": "ok",
+    "method": "http"
    }
   ]
  },
@@ -169,39 +169,37 @@
   {
    "query": "統計・調査報告の図表の扱い（グラフは著作物になりうる・数字は表から取り直し出典を書く・調査会社のリサーチャーのブログ） site:note.com",
    "results": [
-    "https://note.com/shoji_anysoul/n/n0ea44d690ebf",
-    "https://note.com/hanape2424/n/n4e580d1f893a",
-    "https://note.com/nagimemo/n/nf3b2692c8f91",
-    "https://note.com/doctor_nopopon24/n/ne4f4ba006636",
-    "https://note.com/azasaz_a/n/nde0cb7be462c",
+    "https://note.com/kangokenkyu/n/n660b2e66cd1a",
     "https://note.com/saitangoukakulab/n/ncf2737c3e60f",
-    "https://note.com/sane_iris5316/n/n3245aba08753",
-    "https://note.com/diisuket/n/n694838626b89",
-    "https://note.com/momoen_de/n/n3d1c2734f032",
-    "https://note.com/gion_shobo/n/n73f6d7c67e30"
+    "https://note.com/lithe_crocus8929/n/n9daea29ac63c",
+    "https://note.com/eiko_dokusho/n/nbf6b0a690607",
+    "https://note.com/exerciseandbrain/n/n755df620d42a",
+    "https://note.com/fuji_kururi/n/nd697cff256a5",
+    "https://note.com/logicalskill/n/ndaf7c860f007",
+    "https://note.com/ogawa_tech/n/n793f35e25587",
+    "https://note.com/chokuzen_note/n/n099a948daa7f"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
   },
   {
    "query": "統計・調査報告の図表の扱い（グラフは著作物になりうる・数字は表から取り直し出典を書く・調査会社のリサーチャーのブログ） note",
    "results": [
-    "https://www.stat.go.jp/data/kouri/kouzou/note.html",
     "https://note.com/yukionoguchi/n/n162fbe36bbe2",
-    "https://note.com/yukionoguchi/n/n75e3a796a3c4",
-    "https://note.com/keisemi/n/naf14ab3c9062",
-    "https://himeji-city.note.jp/n/n4ab002099b81",
+    "https://www.stat.go.jp/data/kouri/kouzou/note.html",
     "https://note.com/saitangoukakulab/n/ncf2737c3e60f",
-    "https://pref.shimane-toukei.jp/upload/user/00002294-rW5pVJ.pdf",
-    "https://note.com/yukionoguchi/n/n1eede671748f",
+    "https://note.com/limber_skink4659/n/n2dcf2d02b8bc",
+    "https://note.com/chokuzen_note/n/n08ddb1d6b67a",
+    "https://himeji-city.note.jp/n/n4ab002099b81",
+    "https://note.com/chokuzen_note/n/n099a948daa7f",
+    "https://www.soumu.go.jp/toukei_toukatsu/index/seido/02toukatsu01_03000113.html",
     "https://note.com/kangokenkyu/n/n660b2e66cd1a",
-    "https://note.com/reportai_jp/n/n4ca0f3343893"
+    "https://scholarcompass.net/columns/11"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -209,19 +207,19 @@
   {
    "query": "統計・調査報告の図表の扱い（グラフは著作物になりうる・数字は表から取り直し出典を書く・調査会社のリサーチャーのブログ） やり方",
    "results": [
-    "https://www.stat.go.jp/data/kokusei/2020/kekka/sankou.html",
-    "https://www.e-stat.go.jp/help/dbview-3-3",
+    "https://www.stat.go.jp/data/",
+    "https://www.nstac.go.jp/use/archives/order/faq-a/",
+    "https://www.e-stat.go.jp/",
+    "https://www.mext.go.jp/b_menu/toukei/mext_00005.html",
+    "https://www.mhlw.go.jp/toukei_hakusho/toukei/index.html",
+    "https://www.boj.or.jp/statistics/outline/exp/exmoney.htm",
     "https://pref.shimane-toukei.jp/upload/user/00002294-rW5pVJ.pdf",
-    "https://www.lib.u-tokyo.ac.jp/sites/default/files/database/manual/text/estatnyumon.pdf",
-    "https://www.soumu.go.jp/main_content/000793637.pdf",
-    "https://www.nier.go.jp/jissen/chosa/h23_handbook03_06.pdf",
-    "https://www.library.pref.osaka.jp/site/business/guide-tokei.html",
-    "https://ndlsearch.ndl.go.jp/rnavi/business/post_102849",
-    "https://shiraberu.net/ronbun/report-zu-hyou/",
+    "https://www.soumu.go.jp/toukei_toukatsu/index/seido/8.htm",
+    "https://scholarcompass.net/columns/11",
     "https://japan.editverse.com/【図解】論文の図表作成ガイド｜figure・table-の作り方/"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -229,19 +227,19 @@
   {
    "query": "統計・調査報告の図表の扱い（グラフは著作物になりうる・数字は表から取り直し出典を書く・調査会社のリサーチャーのブログ） 事例",
    "results": [
-    "https://pref.shimane-toukei.jp/upload/user/00002294-rW5pVJ.pdf",
-    "https://www.mhlw.go.jp/toukei/list/36-19.html",
-    "https://azest.co.jp/case/bi/case-716/",
     "https://www.stat.go.jp/info/guide/kty2015/index.html",
-    "https://www.soumu.go.jp/toukei_toukatsu/index/seido/2jiriyou.htm",
-    "https://www.jstage.jst.go.jp/article/johokanri/54/4/54_4_192/_pdf",
     "https://www.city.adachi.tokyo.jp/somu/ku/aramashi/toke-katsuyojire.html",
-    "http://www.nier.go.jp/edsc/edp/survey_catalog.html",
-    "https://www.jstage.jst.go.jp/article/ningendock/38/5/38_659/_pdf",
-    "https://www.enago.jp/knowledge-base/figures-and-tables-in-research-papers/"
+    "https://www.soumu.go.jp/main_content/000399468.pdf",
+    "https://www.mhlw.go.jp/toukei/list/36-19.html",
+    "https://pref.shimane-toukei.jp/upload/user/00002294-rW5pVJ.pdf",
+    "http://www.pref.yamanashi.jp/toukei_2/kids/HP/midikanitoukei.htm",
+    "https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001840596.pdf",
+    "https://www.nstac.go.jp/use/literacy/ssdse/utility/",
+    "https://ebbinghaus.pro/guide/figures-and-tables",
+    "https://japan.editverse.com/【図解】論文の図表作成ガイド｜figure・table-の作り方/"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -249,16 +247,16 @@
   {
    "query": "charts copyright citing statistics redraw figure data journalism",
    "results": [
-    "https://readwonders.com/guides/citations/how-to-cite-a-graph",
     "https://www.copyright.com/blog/adapting-and-repurposing-copyrighted-content-what-data-scientists-need-to-know/",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10394528/",
     "https://ourworldindata.org/faqs",
     "https://adfontesmedia.com/",
     "https://camstl.org/visualizing-data/",
-    "https://transportation.libguides.com/c.php?g=825006&p=5889529",
+    "https://onlinejournalismblog.com/2010/04/28/data-journalism-pt3-visualising-data-comments-wanted/",
+    "https://www.youtube.com/watch?v=IRJ2Ac9vI5o",
     "https://guides.library.illinois.edu/copyrightundergradjournals/usingotherswork",
-    "https://copyright.universityofcalifornia.edu/faqs/",
-    "https://www.citationeasy.com/en/guides/cite-reproduced-figure-table"
+    "https://transportation.libguides.com/c.php?g=825006&p=5889529",
+    "https://gijn.org/stories/data-visualization-storytelling-tips-john-burn-murdoch/",
+    "https://libguides.utk.edu/c.php?g=1401059&p=10366540"
    ],
    "engines": [
     "ddgs:google",
@@ -269,40 +267,42 @@
   {
    "query": "site:note.com 統計・調査報告の図表の扱い（グラフは著作物になりうる・数字は表から取り直し出典を書く・調査会社のリサーチャーのブログ）",
    "results": [
-    "https://note.com/saitangoukakulab/n/ncf2737c3e60f",
     "https://note.com/kangokenkyu/n/n660b2e66cd1a",
-    "https://note.com/jimucost_room/n/n86ab458287a8",
-    "https://note.com/fuji_kururi/n/nd697cff256a5",
+    "https://note.com/saitangoukakulab/n/ncf2737c3e60f",
     "https://note.com/eiko_dokusho/n/nbf6b0a690607",
-    "https://note.com/logicalskill/n/ndaf7c860f007",
-    "https://note.com/seikahaibun/n/nee507f483ed8",
     "https://note.com/exerciseandbrain/n/n755df620d42a",
-    "https://note.com/sasaki_nobukazu/n/n2d11f513a67e"
+    "https://note.com/fuji_kururi/n/nd697cff256a5",
+    "https://note.com/logicalskill/n/ndaf7c860f007",
+    "https://note.com/ogawa_tech/n/n793f35e25587",
+    "https://note.com/ogawa_tech/n/ndc40f3e6ca98",
+    "https://note.com/jimucost_room/n/n86ab458287a8",
+    "https://note.com/gion_shobo/n/n73f6d7c67e30"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 15
   },
   {
    "query": "site:x.com 統計・調査報告の図表の扱い（グラフは著作物になりうる・数字は表から取り直し出典を書く・調査会社のリサーチャーのブログ）",
    "results": [
-    "https://x.com/TMiyajima1115/status/1826028087756345847",
-    "https://x.com/cao_keizai/status/2110531363334238707",
-    "https://x.com/cao_keizai/status/2123230522554073554",
-    "https://x.com/indbgraphreport/status/2127610944738169256",
-    "https://x.com/cao_keizai",
-    "https://x.com/newsuper_jp/status/2112717239543800317",
-    "https://x.com/jilpt_PR2023",
-    "https://x.com/mlit_tohokuunyu/status/2117859391475159149",
-    "https://x.com/mizuho_mhri/status/2097485550320288085",
-    "https://x.com/tokei389950/status/2081667104978469360"
+    "https://x.com/tokei389950",
+    "https://x.com/prc_thinktank/status/2117082416280133884",
+    "https://x.com/genkuroki/status/1798552906347733049",
+    "https://x.com/tokei389950/status/2081667104978469360",
+    "https://x.com/tokei389950/status/2081667112037433521",
+    "https://help.x.com/ja/safety-and-security/report-abusive-behavior",
+    "https://x.com/tokei389950/status/2075144048697037285",
+    "https://x.com/tokei389950/status/2082943059604717737",
+    "https://x.com/tokei389950/status/2093614075280539969",
+    "https://x.com/tokei389950/status/2098909410739499379"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 10
   },
   {
    "query": "site:linkedin.com 統計・調査報告の図表の扱い（グラフは著作物になりうる・数字は表から取り直し出典を書く・調査会社のリサーチャーのブログ）",
@@ -311,35 +311,34 @@
     "https://jp.linkedin.com/pulse/statistical-significance-tests-way-compare-data-populations?tl=ja",
     "https://jp.linkedin.com/in/naoakinakanishi/ja",
     "https://jp.linkedin.com/pulse/ai-learning-paradox-results-from-survey-923-learners-dr-justin-sung-mb0oc?tl=ja",
-    "https://jp.linkedin.com/pulse/century-excellence-100th-anniversary-shewhart-control-chandramouli-r-piznc?tl=ja",
     "https://jp.linkedin.com/pulse/59-marketing-diagrams-charts-explain-digital-andy-crestodina?tl=ja",
+    "https://jp.linkedin.com/pulse/century-excellence-100th-anniversary-shewhart-control-chandramouli-r-piznc?tl=ja",
     "https://jp.linkedin.com/pulse/python-statistics-unlocking-data-insights-versatility-prasad-phd?tl=ja",
     "https://jp.linkedin.com/pulse/our-life-ai-report-european-findings-karen-massin-o1o0e?tl=ja",
     "https://jp.linkedin.com/pulse/understanding-descriptive-inferential-statistics-concepts-sahoo-es0ic?tl=ja",
     "https://jp.linkedin.com/pulse/from-data-insights-understanding-obesity-through-analysis-stanize-xwzue?tl=ja"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 10
   },
   {
    "query": "site:facebook.com 統計・調査報告の図表の扱い（グラフは著作物になりうる・数字は表から取り直し出典を書く・調査会社のリサーチャーのブログ）",
    "results": [
     "https://www.facebook.com/stat.japan/",
+    "https://www.facebook.com/jinsha2024/posts/%E5%A5%B3%E5%AD%90%E7%9B%AE%E7%B7%9A%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E8%AA%BF%E6%9F%BB%E3%81%AE%E7%B4%B9%E4%BB%8B-%E8%A1%8C%E5%8B%95%E8%A8%88%E9%87%8F%E5%AD%A6%E3%82%BC%E3%83%9F%E3%81%A7%E3%81%AF%E5%A5%B3%E5%AD%90%E7%9B%AE%E7%B7%9A%E3%81%A7%E6%B0%97%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB%E7%B5%B1%E8%A8%88%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A%E7%8F%BE%E4%BB%A3%E7%A4%BE%E4%BC%9A%E3%81%AE%E5%8B%95%E5%90%91%E5%82%BE%E5%90%91%E3%82%92%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%A6%E3%81%84%E3%81%8D%E3%81%BE%E3%81%99-%E7%AC%AC/1627916109137656/",
     "https://www.facebook.com/jinsha2024/posts/%E5%A5%B3%E5%AD%90%E7%9B%AE%E7%B7%9A%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%82%B9%E6%97%85%E8%A1%8C%E5%85%88%E3%81%A7%E3%81%AE%E9%A3%9F%E4%BA%8B%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E8%AA%BF%E6%9F%BB2023%E5%B9%B4%E3%81%AE%E7%B4%B9%E4%BB%8B-%E8%A1%8C%E5%8B%95%E8%A8%88%E9%87%8F%E5%AD%A6%E3%82%BC%E3%83%9F%E7%AB%B9%E5%86%85%E3%82%BC%E3%83%9F%E3%81%A7%E3%81%AF%E5%A5%B3%E5%AD%90%E7%9B%AE%E7%B7%9A%E3%81%A7%E6%B0%97%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E7%B5%B1%E8%A8%88%E8%AA%BF%E6%9F%BB%E7%B5%B1%E8%A8%88%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A%E7%8F%BE%E4%BB%A3%E7%A4%BE%E4%BC%9A%E3%81%AE%E5%8B%95%E5%90%91%E5%82%BE/722293496366593/",
-    "https://www.facebook.com/hidehiko.nishikawa/posts/%E6%96%B0%E5%88%8A%E6%96%87%E7%B3%BB%E3%83%9E%E3%83%BC%E3%82%B1%E3%82%BF%E3%83%BC%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%82%BC%E3%83%AD%E3%81%8B%E3%82%89%E3%82%8F%E3%81%8B%E3%82%8B%E7%B5%B1%E8%A8%88%E5%88%86%E6%9E%90%E3%81%AE%E4%B8%80%E9%83%A8%E3%81%8C%E6%97%A5%E7%B5%8C%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%88%E3%83%AC%E3%83%B3%E3%83%89%E3%81%A7%E5%85%AC%E9%96%8B%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E4%BB%8A%E5%9B%9E%E3%81%AE%E3%83%86%E3%83%BC%E3%83%9E%E3%81%AFai%E6%99%82%E4%BB%A3%E3%81%AB%E5%95%8F%E3%82%8F%E3%82%8C%E3%82%8B%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E8%AA%AD%E3%81%BF%E8%A7%A3%E3%81%8F%E5%8A%9B-%E7%B5%B1%E8%A8%88%E5%88%86%E6%9E%90%E3%81%AE%E7%AC%AC%E4%B8%80%E6%AD%A9%E8%AA%B0/28096033886717332/",
     "https://www.facebook.com/kanagawa.tokei.ch/photos/%E4%BB%A4%E5%92%8C%EF%BC%97%E5%B9%B4%E5%BA%A6%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E5%AD%A6%E6%A0%A1%E5%9F%BA%E6%9C%AC%E7%B5%B1%E8%A8%88%E5%AD%A6%E6%A0%A1%E5%9F%BA%E6%9C%AC%E8%AA%BF%E6%9F%BB%E5%A0%B1%E5%91%8A%E6%9B%B8%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E5%AD%A6%E6%A0%A1%E5%9F%BA%E6%9C%AC%E8%AA%BF%E6%9F%BB%E3%81%AF%E5%AD%A6%E6%A0%A1%E6%95%B0%E5%9C%A8%E5%AD%A6%E8%80%85%E6%95%B0%E5%8F%8A%E3%81%B3%E6%95%99%E5%93%A1%E6%95%B0%E7%AD%89%E3%81%AE%E5%AD%A6%E6%A0%A1%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E5%9F%BA%E6%9C%AC%E7%9A%84%E3%81%AA%E4%BA%8B%E9%A0%85%E3%82%92%E6%98%8E%E3%82%89%E3%81%8B%E3%81%AB%E3%81%99%E3%82%8B%E3%81%9F%E3%82%81%E6%AF%8E%E5%B9%B4%EF%BC%95%E6%9C%88%EF%BC%91%E6%97%A5%E7%8F%BE%E5%9C%A8%E3%81%A7%E5%AE%9F/1281627103999546/",
+    "https://www.facebook.com/hidehiko.nishikawa/posts/%E6%96%B0%E5%88%8A%E6%96%87%E7%B3%BB%E3%83%9E%E3%83%BC%E3%82%B1%E3%82%BF%E3%83%BC%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%82%BC%E3%83%AD%E3%81%8B%E3%82%89%E3%82%8F%E3%81%8B%E3%82%8B%E7%B5%B1%E8%A8%88%E5%88%86%E6%9E%90%E3%81%AE%E4%B8%80%E9%83%A8%E3%81%8C%E6%97%A5%E7%B5%8C%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%88%E3%83%AC%E3%83%B3%E3%83%89%E3%81%A7%E5%85%AC%E9%96%8B%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E4%BB%8A%E5%9B%9E%E3%81%AE%E3%83%86%E3%83%BC%E3%83%9E%E3%81%AFai%E6%99%82%E4%BB%A3%E3%81%AB%E5%95%8F%E3%82%8F%E3%82%8C%E3%82%8B%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E8%AA%AD%E3%81%BF%E8%A7%A3%E3%81%8F%E5%8A%9B-%E7%B5%B1%E8%A8%88%E5%88%86%E6%9E%90%E3%81%AE%E7%AC%AC%E4%B8%80%E6%AD%A9%E8%AA%B0/28096033886717332/",
     "https://www.facebook.com/japansportsagency/posts/%E5%B9%B3%E6%88%9030%E5%B9%B4%E5%BA%A6%E4%BD%93%E5%8A%9B%E9%81%8B%E5%8B%95%E8%83%BD%E5%8A%9B%E8%AA%BF%E6%9F%BB%E7%99%BA%E8%A1%A8%E5%B9%B3%E6%88%9030%E5%B9%B4%E9%96%93%E3%81%AE%E7%B5%90%E6%9E%9C%E3%82%92%E5%88%86%E6%9E%90%E3%81%97%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E5%BA%81%E3%81%A7%E3%81%AF%E5%9B%BD%E6%B0%91%E3%81%AE%E4%BD%93%E5%8A%9B%E9%81%8B%E5%8B%95%E8%83%BD%E5%8A%9B%E3%81%AE%E7%8F%BE%E7%8A%B6%E3%82%92%E6%98%8E%E3%82%89%E3%81%8B%E3%81%AB%E3%81%99%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AB%E4%BD%93%E5%8A%9B%E9%81%8B%E5%8B%95%E8%83%BD%E5%8A%9B%E8%AA%BF%E6%9F%BB%E3%82%92%E5%AE%9F%E6%96%BD%E3%81%97%E3%81%A6%E3%81%8A%E3%82%8A/2271343556490129/",
     "https://www.facebook.com/kanagawa.tokei.ch/",
     "https://www.facebook.com/kanagawa.tokei.ch/photos/%E4%BB%A4%E5%92%8C%EF%BC%94%E5%B9%B4%E5%BA%A6%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E5%AD%A6%E6%A0%A1%E5%9F%BA%E6%9C%AC%E7%B5%B1%E8%A8%88%E5%AD%A6%E6%A0%A1%E5%9F%BA%E6%9C%AC%E8%AA%BF%E6%9F%BB%E5%A0%B1%E5%91%8A%E8%80%85%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%93%E3%81%AE%E3%81%9F%E3%81%B3%E4%BB%A4%E5%92%8C%EF%BC%94%E5%B9%B4%EF%BC%95%E6%9C%88%EF%BC%91%E6%97%A5%E7%8F%BE%E5%9C%A8%E3%81%A7%E5%AE%9F%E6%96%BD%E3%81%97%E3%81%9F%E5%AD%A6%E6%A0%A1%E5%9F%BA%E6%9C%AC%E8%AA%BF%E6%9F%BB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E5%88%86%E3%81%AE%E7%A2%BA%E5%AE%9A%E5%80%A4%E3%82%92%E5%85%AC%E8%A1%A8%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E7%B5%90%E6%9E%9C%E3%81%AE%E6%A6%82%E8%A6%81%E5%B9%BC%E7%A8%9A/546234210872176/",
     "https://www.facebook.com/jinsha2024/posts/%E7%AB%B9%E5%86%85%E3%82%BC%E3%83%9F%EF%BC%93%E5%B9%B4%E7%94%9F%E3%81%AE%EF%BC%92%E4%BD%9C%E5%93%81%E3%81%8C%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%B5%B1%E8%A8%88%E3%82%B0%E3%83%A9%E3%83%95%E3%82%B3%E3%83%B3%E3%82%AF%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A6%E9%83%A8%E9%96%80%E4%B8%80%E4%BD%8D%E3%81%AE%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%9F%A5%E4%BA%8B%E8%B3%9E%E3%81%A8%E5%85%A5%E9%81%B8%E3%81%AE%E5%8F%97%E8%B3%9E%E3%81%A8%E3%81%AA%E3%82%8A%E4%BB%8A%E5%9B%9E%E8%A1%A8%E5%BD%B0%E5%BC%8F%E3%81%AB%E5%8F%82%E5%8A%A0%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%81%B2%E3%81%A8%E3%81%A4%E3%81%AF%E5%85%A8%E5%9B%BD%E5%A4%A7%E4%BC%9A%E3%81%A7%E3%82%82%E5%85%A5%E9%81%B8%E3%81%A7%E3%81%99%E4%BB%8A%E5%B9%B4%E3%81%8B%E3%82%89%E9%83%A8%E9%96%80%E3%81%AE/1036108898318383/",
-    "https://www.facebook.com/oita.toukei/",
-    "https://graph.facebook.com/v2.8/10213116666886143/picture/"
+    "https://www.facebook.com/JRSPAssociation/posts/建築着工統計調査報告令和8年1月分httpswwwmlitgojpreportpressjoho04_hh_001355html1月の新設住宅着工は持家が増加し/919347533786415/"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -350,58 +349,56 @@
     "https://note.com/yukionoguchi/n/n162fbe36bbe2",
     "https://note.com/yukionoguchi/n/n1eede671748f",
     "https://note.com/yukionoguchi/n/n3b2282577945",
-    "https://note.com/yukionoguchi/n/ne8ada4999263",
     "https://www.stat.go.jp/naruhodo/12_ppdac/data.html",
     "https://note.com/ripe_auklet7915/n/nc4bfd43565b9",
-    "https://www.esri.cao.go.jp/jp/esri/archive/e_rnote/e_rnote040/e_rnote035.pdf",
+    "https://note.com/yukionoguchi/n/ne8ada4999263",
     "https://www.soumu.go.jp/main_content/000339425.pdf",
-    "https://note.com/limber_puma4882/n/nf0d2244828ab",
-    "https://note.com/saborikeiri/n/n6cb5a245a3a5"
+    "https://www.esri.cao.go.jp/jp/esri/archive/e_rnote/e_rnote040/e_rnote035.pdf"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 8
   },
   {
    "query": "統計・調査報告の図表の扱い（グラフは著作物になりうる・数字は表から取り直し出典を書く・調査会社のリサーチャーのブログ） X 投稿",
    "results": [
     "https://www.stat.go.jp/data/kakei/notes.html",
-    "https://www.pref.mie.lg.jp/DATABOX/25660002652.htm",
+    "https://japan.editverse.com/%E3%80%90%E5%9B%B3%E8%A7%A3%E3%80%91%E8%AB%96%E6%96%87%E3%81%AE%E5%9B%B3%E8%A1%A8%E4%BD%9C%E6%88%90%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9Cfigure%E3%83%BBtable-%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9/",
     "https://www.e-stat.go.jp/help/surveyitems/search-3-5",
-    "https://www.soumu.go.jp/main_content/000339425.pdf",
-    "https://www.maff.go.jp/tohoku/stinfo/index.html",
-    "https://www.yomiuri.co.jp/national/20230926-OYT1T50288/",
-    "https://www.issj.net/conf/issj2022-papers/pfiles/P004.pdf",
+    "https://www.soumu.go.jp/toukei_toukatsu/index/seido/2jiriyou.htm",
     "https://www.jstage.jst.go.jp/article/ningendock/33/4/33_557/_pdf",
-    "https://x.com/tokei389950/status/2062819757263667707",
-    "https://www.jstage.jst.go.jp/article/ningendock/38/5/38_659/_pdf"
+    "https://www.yomiuri.co.jp/national/20230926-OYT1T50288/",
+    "https://web.tuat.ac.jp/~tokuyama/img/adsorption-manner.pdf",
+    "https://www.maff.go.jp/tohoku/stinfo/index.html",
+    "https://x.com/MIC_JAPAN",
+    "https://x.com/tokei389950/status/2062819757263667707"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 16
   },
   {
    "query": "charts copyright citing statistics redraw figure data journalism site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/dr-gunjan-chauhan-818839100_figure-it-out-when-reusing-diagrams-in-research-activity-7401146057956483074-eWmU",
-    "https://www.linkedin.com/pulse/most-comprehensive-news-user-needs-model-charts-graphs-shishkin",
-    "https://www.linkedin.com/in/katrventura",
-    "https://uk.linkedin.com/in/jburnmurdoch",
+    "https://www.linkedin.com/posts/donnellychris_how-long-until-chatgpt-starts-citing-my-activity-7519728189292814337-B2xz",
     "https://www.linkedin.com/in/dhrumilmehta",
-    "https://www.linkedin.com/in/alexklavens",
+    "https://www.linkedin.com/in/katrventura",
+    "https://www.linkedin.com/top-content/science/scientific-publishing-dos-and-don-ts/creating-effective-figures-and-tables/",
+    "https://www.linkedin.com/in/lmelgar",
+    "https://uk.linkedin.com/in/benjamin-butcher-29822479",
     "https://www.linkedin.com/in/j-b-wogan-27696366",
-    "https://www.linkedin.com/in/brandon-roberts-3b35196b",
-    "https://www.linkedin.com/in/jaredbeilby",
-    "https://www.linkedin.com/posts/brentdykes_not-every-visualization-challenge-requires-activity-7368679793204105216-BfKP"
+    "https://www.linkedin.com/in/christineyzhang",
+    "https://www.linkedin.com/posts/cameronrcraig_microsoft-is-moving-corporate-communications-activity-7509959669319364608-7p8O",
+    "https://www.linkedin.com/in/jeremy-b-merrill-644b1412"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 17
   }
  ],
  "missing": {
@@ -412,6 +409,6 @@
   "実例": "記載なし（読んだ30頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 7,
+ "runs": 8,
  "first_researched_at": "2026-11-07T23:55:53.037406+00:00"
 }

@@ -8,36 +8,8 @@
  ],
  "context": "手順",
  "kind": "market",
- "researched_at": "2026-12-01T22:15:14.795098+00:00",
+ "researched_at": "2026-12-03T18:18:29.578960+00:00",
  "evidence": {
-  "突き合わせ・推定": [
-   {
-    "quote": "または FI 同士の掛け算を選択すると良い",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "効率的・効果的な特許検索・特許情報調査を行う上でその動向には注意",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "用することは出来ないことに注意する必要がある",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "索・特許情報調査を行う上でその動向には注意を払っ",
-    "url": "https://www.jpaa.or.jp/old/activity/publication/patent/patent-library/patent-lib/201401/jpaapatent201401_031-042.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
   "手順・やり方": [
    {
     "quote": "4. 特許調査のステップ .................................................................................................. 21",
@@ -588,6 +560,14 @@
     "first_seen": "2026-11-06"
    }
   ],
+  "突き合わせ・推定": [
+   {
+    "quote": "または FI 同士の掛け算を選択すると良い",
+    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
   "一次情報の探し方": [
    {
     "quote": "2. 特許情報の基礎知識 .................................................................................................... 4",
@@ -931,6 +911,26 @@
     "pass": 3,
     "first_seen": "2026-11-06"
    }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "効率的・効果的な特許検索・特許情報調査を行う上でその動向には注意",
+    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "用することは出来ないことに注意する必要がある",
+    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "索・特許情報調査を行う上でその動向には注意を払っ",
+    "url": "https://www.jpaa.or.jp/old/activity/publication/patent/patent-library/patent-lib/201401/jpaapatent201401_031-042.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
   ]
  },
  "figures": {},
@@ -962,11 +962,6 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/anozaki/n/nc2575f2b88c3",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/tsunobuchi/n/ne332b05845bb",
     "status": "ok",
     "method": "http"
@@ -975,11 +970,6 @@
     "url": "https://note.com/tsunobuchi/n/nb76578012bda",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://www.jpo.go.jp/news/shinchaku/event/seminer/document/chizai_setumeikai_jitsumu/03_text.pdf",
-    "status": "ok",
-    "method": "pdf"
    },
    {
     "url": "https://www.inpit.go.jp/content/100881807.pdf",
@@ -992,7 +982,7 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.jpaa.or.jp/old/activity/publication/patent/patent-library/patent-lib/201401/jpaapatent201401_031-042.pdf",
+    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -1002,13 +992,18 @@
     "method": "pdf"
    },
    {
+    "url": "https://help.jamas.or.jp/houjin/ascCreate.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://www.jpds.co.jp/ip_information/search/004_3.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://debono.co.jp/media/ai-usecase/job-title-variant-search/",
-    "status": "http_403",
+    "url": "https://nakajimaip.jp/tokkyochosa/",
+    "status": "ok",
     "method": "http"
    },
    {
@@ -1017,27 +1012,7 @@
     "method": "browser"
    },
    {
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
     "url": "https://ja.tesify.pro/bunken-kensaku-yarikata-2026/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://patent-i.com/summaria/manual/recognition_thesaurus",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://nakajimaip.jp/tokkyochosa/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://help.jamas.or.jp/houjin/ascCreate.html",
     "status": "ok",
     "method": "http"
    },
@@ -1052,37 +1027,62 @@
     "method": "http"
    },
    {
+    "url": "https://www.jpo.go.jp/news/shinchaku/event/seminer/document/chizai_setumeikai_jitsumu/03_text.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://patent-i.com/summaria/manual/recognition_thesaurus",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.jpaa.or.jp/old/activity/publication/patent/patent-library/patent-lib/201401/jpaapatent201401_031-042.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://patentfield.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://www.jstage.jst.go.jp/article/jtje/16/0/16_29/_pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://libguides.library.universityofgalway.ie/Systematic_Reviews/Searchstrategy",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://guides.library.illinois.edu/Grainger_GA_ES-Training/2/Search1",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "http://semanticstudios.com/pdfs/14_buildingasynonymoussearchindex.pdf",
+    "url": "https://shigapatent.com/wp-content/uploads/2023/06/0524searchwebinar.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.cas.org/resources/guides/patent-landscape-analysis",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6148622/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://library.leeds.ac.uk/info/1404/literature_searching/14/literature_searching_explained/4",
+    "url": "https://guides.lib.uconn.edu/systematic_searching/developing",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://library.glion.edu/learning-support/keywords_and_synonyms/",
+    "url": "https://manuelgarcia.info/guides/research/guide/use-multiple-keywords-literature-search",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cas.org/resources/article/enhancing-patent-search-strategies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://libguides.library.drexel.edu/c.php?g=1484012&p=11067383",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://libguides.library.cpp.edu/evidence-synthesis/search-strategies",
     "status": "ok",
     "method": "http"
    }
@@ -1097,11 +1097,11 @@
     "https://note.com/ykfk/n/n98bb936ca3e4",
     "https://note.com/chokuzen_note/n/n19c06bc6faba",
     "https://note.com/tsunobuchi/n/n912e60211fb8",
-    "https://note.com/anozaki/n/nc2575f2b88c3",
     "https://note.com/tsunobuchi/n/ne332b05845bb",
-    "https://note.com/kensho_note/n/n80379e531cfb",
+    "https://note.com/anozaki/n/nc2575f2b88c3",
     "https://note.com/darksaido/n/n2e195fbb4a38",
-    "https://note.com/quirky_puma7706/n/na50076c642e8"
+    "https://note.com/kensho_note/n/n80379e531cfb",
+    "https://note.com/katakoto_dr/n/n90f665e9372d"
    ],
    "engines": [
     "ddgs:google",
@@ -1114,20 +1114,20 @@
    "results": [
     "https://note.com/tsunobuchi/n/ne332b05845bb",
     "https://note.com/tsunobuchi/n/nb76578012bda",
-    "https://www.jpo.go.jp/news/shinchaku/event/seminer/document/chizai_setumeikai_jitsumu/03_text.pdf",
     "https://www.inpit.go.jp/content/100881807.pdf",
-    "https://www.youtube.com/watch?v=J_4bMY6PaGw",
-    "https://note.com/tsunobuchi/n/n912e60211fb8",
     "https://japio.or.jp/00yearbook/files/2010book/10_3_08.pdf",
-    "https://www.jpaa.or.jp/old/activity/publication/patent/patent-library/patent-lib/201401/jpaapatent201401_031-042.pdf",
-    "https://support.patentfield.com/portal/ja/kb/articles/ai%E3%82%BB%E3%83%9E%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E6%A4%9C%E7%B4%A2",
-    "https://help.jamas.or.jp/houjin/ascCreate.html"
+    "https://note.com/tsunobuchi/n/n912e60211fb8",
+    "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
+    "https://www.srpv2.com/SR-C/Help/guidetour/guidetour_Chap6.pdf",
+    "https://help.jamas.or.jp/houjin/ascCreate.html",
+    "https://nihon-ir.jp/patent-search-formula/",
+    "https://ja.tesify.pro/bunken-kensaku-yarikata-2026/"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 14
+   "n_hits": 13
   },
   {
    "query": "分野ごとに言葉が違う対象の検索語の作り方（論文と特許・統計と業界紙・官公庁と求人の言い換え辞書） やり方",
@@ -1135,12 +1135,12 @@
     "https://www.youtube.com/watch?v=ZfK6rEFgkY4",
     "https://www.inpit.go.jp/content/100881807.pdf",
     "https://note.com/tsunobuchi/n/ne332b05845bb",
-    "https://japio.or.jp/00yearbook/files/2010book/10_3_08.pdf",
     "https://www.srpv2.com/SR-C/Help/guidetour/guidetour_Chap6.pdf",
+    "https://japio.or.jp/00yearbook/files/2010book/10_3_08.pdf",
     "https://www.jpds.co.jp/ip_information/search/004_3.html",
-    "https://debono.co.jp/media/ai-usecase/job-title-variant-search/",
-    "https://support.patentfield.com/portal/ja/kb/articles/ai%E3%82%BB%E3%83%9E%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E6%A4%9C%E7%B4%A2",
     "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
+    "https://nakajimaip.jp/tokkyochosa/",
+    "https://support.patentfield.com/portal/ja/kb/articles/ai%E3%82%BB%E3%83%9E%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E6%A4%9C%E7%B4%A2",
     "https://ja.tesify.pro/bunken-kensaku-yarikata-2026/"
    ],
    "engines": [
@@ -1158,9 +1158,9 @@
     "https://japio.or.jp/00yearbook/files/2010book/10_3_08.pdf",
     "https://patent-i.com/summaria/manual/recognition_thesaurus",
     "https://www.jpaa.or.jp/old/activity/publication/patent/patent-library/patent-lib/201401/jpaapatent201401_031-042.pdf",
-    "https://nakajimaip.jp/tokkyochosa/",
-    "https://support.patentfield.com/portal/ja/kb/articles/ai%E3%82%BB%E3%83%9E%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E6%A4%9C%E7%B4%A2",
+    "https://patentfield.com/",
     "https://note.com/tsunobuchi/n/n912e60211fb8",
+    "https://nakajimaip.jp/tokkyochosa/",
     "https://help.jamas.or.jp/houjin/ascCreate.html"
    ],
    "engines": [
@@ -1172,29 +1172,29 @@
   {
    "query": "building synonym lists across domains patent vs paper terminology search strategy",
    "results": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6148622/",
+    "https://guides.lib.uconn.edu/systematic_searching/developing",
+    "https://manuelgarcia.info/guides/research/guide/use-multiple-keywords-literature-search",
+    "https://www.cas.org/resources/article/enhancing-patent-search-strategies",
+    "https://libguides.library.drexel.edu/c.php?g=1484012&p=11067383",
+    "https://libguides.library.cpp.edu/evidence-synthesis/search-strategies",
+    "https://www.questel.com/resourcehub/patent-search-techniques-five-high-level-steps-in-search-strategy-building/",
     "https://libguides.library.universityofgalway.ie/Systematic_Reviews/Searchstrategy",
-    "https://guides.library.illinois.edu/Grainger_GA_ES-Training/2/Search1",
-    "http://semanticstudios.com/pdfs/14_buildingasynonymoussearchindex.pdf",
-    "https://www.cas.org/resources/guides/patent-landscape-analysis",
-    "https://library.leeds.ac.uk/info/1404/literature_searching/14/literature_searching_explained/4",
-    "https://library.glion.edu/learning-support/keywords_and_synonyms/",
-    "https://libraryguides.binghamton.edu/scopingreview/search",
-    "https://libguides.asu.edu/evidence_synthesis/search-strategy",
-    "https://www.ideationip.com/why_keyboard_based",
-    "https://www.cas.org/resources/article/enhancing-patent-search-strategies"
+    "https://patents.google.com/patent/US6516312B1/en",
+    "https://patentlawyermagazine.com/enhancing-patent-search-strategies-methods-and-best-practices-for-ip-professionals/"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 15
   },
   {
    "query": "site:note.com 分野ごとに言葉が違う対象の検索語の作り方（論文と特許・統計と業界紙・官公庁と求人の言い換え辞書）",
    "results": [
     "https://note.com/tsunobuchi/n/n912e60211fb8",
-    "https://note.com/anozaki/n/nc2575f2b88c3",
     "https://note.com/chokuzen_note/n/n19c06bc6faba",
+    "https://note.com/anozaki/n/nc2575f2b88c3",
     "https://note.com/anozaki/n/ncd0f5885c3af",
     "https://note.com/tsunobuchi/n/ne332b05845bb",
     "https://note.com/darksaido/n/n2e195fbb4a38",
@@ -1208,29 +1208,29 @@
   {
    "query": "site:x.com 分野ごとに言葉が違う対象の検索語の作り方（論文と特許・統計と業界紙・官公庁と求人の言い換え辞書）",
    "results": [
-    "https://help.x.com/ja/using-x/x-advanced-search",
-    "https://x.com/genkAIjokyo/status/2102189637091594691",
-    "https://x.com/mimilydesign/status/2080265420192333868",
-    "https://x.com/ishigurokei/status/2068147853084758097",
     "https://x.com/xshibuxshibux/status/2118734796163830146",
-    "https://x.com/Ryo_Harigai/status/2047263989961462025",
-    "https://x.com/kaizen_taro_jp/status/2071412519269474680"
+    "https://x.com/ishigurokei/status/2068147853084758097",
+    "https://help.x.com/ja/using-x/x-advanced-search",
+    "https://help.x.com/ja/using-x/top-search-results-faqs",
+    "https://x.com/genkAIjokyo/status/2102189637091594691",
+    "https://x.com/_stakaya/status/2083016744021672066",
+    "https://x.com/Ryo_Harigai/status/2047263989961462025"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
   {
    "query": "site:linkedin.com 分野ごとに言葉が違う対象の検索語の作り方（論文と特許・統計と業界紙・官公庁と求人の言い換え辞書）",
    "results": [
+    "https://jp.linkedin.com/pulse/linkedin検索を攻略人企業投稿の効率的な探し方とコツを整理-嘉一-中島-h75hc",
     "https://www.linkedin.com/help/linkedin/answer/a524335?lang=ja",
-    "https://jp.linkedin.com/pulse/共起語を意識するだけで上位表示検索エンジンが求める文章の作り方-剛-柏崎-haprc",
-    "https://jp.linkedin.com/pulse/google-search-operators-master-your-searching-sree-datta-1f?tl=ja",
-    "https://www.linkedin.com/posts/yoshiyuki-ose-0251ba20a_サマリア機能アップデートのご案内-分類作成機能の分類観点を新たに追加しました-activity-7187972703243440130-DR0c",
-    "https://vn.linkedin.com/in/h-j-l-2a280a223/ja",
+    "https://www.linkedin.com/help/linkedin/answer/a525054?lang=ja",
     "https://jp.linkedin.com/posts/hiroyuki-miura-7868aa207_ragの挙動を見ているとモデルよりも検索対象をどう設計しているかで結果が揺れる-activity-7426414541548306432-8LtG",
-    "https://jp.linkedin.com/pulse/医学論文検索におけるai活用新時代の研究効率化への道筋-誠一郎-毎熊-jvigc"
+    "https://vn.linkedin.com/in/h-j-l-2a280a223/ja",
+    "https://jp.linkedin.com/pulse/共起語を意識するだけで上位表示検索エンジンが求める文章の作り方-剛-柏崎-haprc",
+    "https://jp.linkedin.com/posts/keisuke-tanaka-71833b8_会話が噛み合わない相手と見ている対象の定義や粒度が違うからかもしれない-activity-7491312093049061376-i5cV"
    ],
    "engines": [
     "ddgs:google"
@@ -1242,53 +1242,53 @@
    "results": [
     "https://www.facebook.com/cao.fscj/posts/用語集から生物系分野食品の安全性に関する用語集-は食品健康影響評価書を読む理解する際に助けとなる用語を整理したものです生物系分野の分野では微生物やウイルスに関連/2705039499711931/",
     "https://www.facebook.com/bookprinting.iword/videos/自分の専門分野は特殊だがこちらの意図通りに組版してもらえるだろうか-特殊文字や多言語を正確に組版編集してくれる出版社はあるのだろうか-このようなお困りごとから研/1618364542972529/",
-    "https://www.facebook.com/onkansotsuten/posts/作品論文紹介プロジェクト音響-亀川研究室開催に向け音楽環境創造科-卒展2021の作品紹介をしていきます本日はプロジェクト音響-亀川研究室の皆さんです発表番号13/2217036751762505/",
-    "https://www.facebook.com/GeroNurs.TMDU/posts/論文掲載のお知らせ当分野の緒方教授と佐々木美准教授大学院生-藤芳絢乃さんらの論文がcureusに掲載されました論文developing-a-revised-sh/1360086399069811/",
+    "https://www.facebook.com/thaigo.sapporo/photos/中級タイ語分野別語彙集を覚える会のお知らせ３月は中級タイ語分野別語彙集東京外国語大学の言語研修テキストwebで検索してダウンロードできる56頁を全５回１か月でぜ/1219883146926544/",
     "https://www.facebook.com/CSISut/posts/関本教授の研究グループの3本の論文がwileyのtop-viewed-article-2025に選ばれましたtop-viewed-article-2025は各ジ/1511693180754077/",
-    "https://www.facebook.com/3anet.jp/posts/it分野などの語彙を新たに収録翻訳にベトナム語を追加新刊改訂版-分野別カタカナ語彙トレーニングhttpswww3anetcojpnpbooks3591掲載語彙数/2243879019040617/",
+    "https://www.facebook.com/GeroNurs.TMDU/posts/論文掲載のお知らせ当分野の緒方教授と佐々木美准教授大学院生-藤芳絢乃さんらの論文がcureusに掲載されました論文developing-a-revised-sh/1360086399069811/",
+    "https://www.facebook.com/onkansotsuten/posts/作品論文紹介プロジェクト音響-亀川研究室開催に向け音楽環境創造科-卒展2021の作品紹介をしていきます本日はプロジェクト音響-亀川研究室の皆さんです発表番号13/2217036751762505/",
     "https://www.facebook.com/hiroshishimizuschedule/videos/清水宏のスタンダップコメディ大学日本書紀vs名探偵コナン日本とはなにかご来場ありがとうございましたワールドカップ杉並区長選挙日本書紀古事記名探偵コナンをスタンダ/1468326864977901/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
    "query": "分野ごとに言葉が違う対象の検索語の作り方（論文と特許・統計と業界紙・官公庁と求人の言い換え辞書） note 社長",
    "results": [
-    "https://cir.nii.ac.jp/crid/1390019435380118656",
-    "https://sgteprdstaplog01.blob.core.windows.net/web-app-contents/archive/IPD_DL_description_3_00.csv",
-    "https://x.com/Naga_Kyoto/status/1332607462160048130",
-    "https://flag.jissui.jp/magazines",
-    "https://core.ac.uk/download/234727868.pdf",
-    "https://www.lib.pref.saitama.jp/reference/reference-index.html",
-    "https://quantumfilms.co.uk/sora-the-new-ai-from-openai-that-will-revolutionize-the-video-industry/",
-    "https://www.ktc.or.jp/wp-content/uploads/2025/03/13d83a69e48b72d458b50b092afd85e5.pdf",
-    "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/h30/pdf/30honpen.pdf",
-    "https://note.com/tsunobuchi/n/n912e60211fb8"
+    "https://note.com/tsunobuchi/n/ne332b05845bb",
+    "https://note.com/tsunobuchi/n/n912e60211fb8",
+    "https://www.inpit.go.jp/content/100881807.pdf",
+    "https://japio.or.jp/00yearbook/files/2010book/10_3_08.pdf",
+    "https://www.srpv2.com/SR-C/Help/guidetour/guidetour_Chap6.pdf",
+    "https://note.com/tsunobuchi/n/n5412e3850270",
+    "https://nakajimaip.jp/tokkyochosa/",
+    "https://patent-i.com/summaria/manual/recognition_thesaurus",
+    "http://imaokapat.biz/__HPB_Recycled/yougo901-999/yougo_detail960.html",
+    "https://help.jamas.or.jp/houjin/ascCreate.html"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 14
   },
   {
    "query": "分野ごとに言葉が違う対象の検索語の作り方（論文と特許・統計と業界紙・官公庁と求人の言い換え辞書） X 投稿",
    "results": [
-    "https://www.inpit.go.jp/content/100881807.pdf",
-    "https://japio.or.jp/00yearbook/files/2010book/10_3_08.pdf",
-    "https://www.youtube.com/watch?v=J_4bMY6PaGw",
-    "https://help.jamas.or.jp/houjin/ascFieldTag.html",
-    "https://note.com/tsunobuchi/n/ne332b05845bb",
-    "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "https://nihon-ir.jp/patent-search-formula/",
-    "https://www.jpds.co.jp/ip_information/search/004_3.html",
-    "https://nakajimaip.jp/tokkyochosa/",
+    "https://sgteprdstaplog01.blob.core.windows.net/web-app-contents/archive/IPD_DL_description_3_00.csv",
+    "https://core.ac.uk/download/234727868.pdf",
+    "https://www.u-tokyo.ac.jp/content/400295922.pdf",
+    "https://flag.jissui.jp/magazines",
+    "https://github.com/pfnet-research/pfgen-bench/blob/main/result/line-corporation/japanese-large-lm-3.6b-instruction-sft/809c403/README.md",
+    "https://www.soumu.go.jp/main_content/000170381.pdf",
+    "https://www.suac.ac.jp/archives/data/00240/file/20661/daigakuannai2021.pdf",
+    "https://www.nedo.go.jp/content/100935449.pdf",
+    "https://www.jtccm.or.jp/sites/default/files/books_pdf/2022/Vol58,No7-8,2022.pdf",
     "https://help.jamas.or.jp/houjin/ascCreate.html"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -1296,324 +1296,26 @@
   {
    "query": "building synonym lists across domains patent vs paper terminology search strategy site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/johnhfbittner_good-breakdown-one-thing-i-would-add-from-activity-7437933134081544194-3pES",
-    "https://uk.linkedin.com/in/alvarobolivar",
     "https://www.linkedin.com/posts/ramdas-borhade-3967a522_using-ai-in-patent-drafting-tips-techniques-activity-7396051101227098112-yO8y",
     "https://ca.linkedin.com/in/jashandeep-kaur-379427132",
+    "https://uk.linkedin.com/in/alvarobolivar",
     "https://www.linkedin.com/in/kun-lu-b94b8520",
-    "https://www.linkedin.com/in/nacsen",
-    "https://in.linkedin.com/in/diyaaggarwal04",
-    "https://ch.linkedin.com/in/searchguy",
     "https://www.linkedin.com/in/nishparikh",
-    "https://www.linkedin.com/in/mossaab"
+    "https://www.linkedin.com/in/mossaab",
+    "https://www.linkedin.com/in/nacsen",
+    "https://www.linkedin.com/in/mingyang-zhang",
+    "https://www.linkedin.com/in/bajajra",
+    "https://ch.linkedin.com/in/searchguy"
    ],
    "engines": [
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 17
   }
  ],
  "missing": {},
- "new_this_run": {
-  "突き合わせ・推定": [
-   {
-    "quote": "または FI 同士の掛け算を選択すると良い",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "効率的・効果的な特許検索・特許情報調査を行う上でその動向には注意",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "用することは出来ないことに注意する必要がある",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "4. 特許調査のステップ .................................................................................................. 21",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "i. ステップ 1：調査対象技術の明確化...................................................................... 22",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ii. ステップ 2：調査方法（国・期間・データベース）の検討 ................................. 22",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "iii. ステップ 3：キーワード・特許分類の選定 ........................................................... 22",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "iv. ステップ 4：検索式の組み立て ............................................................................. 24",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "v. ステップ 5：データベース検索および公報の読み込み ........................................ 25",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "vi. ステップ 6：調査結果の整理・保存...................................................................... 25",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "自社・自組織の研究開発活動へ役立てる活用方法がある",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "うな方法で解決を図ってきたのか、が分かる",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "（43） 未審査の特許文献が、 印刷または同様の方法により公衆の利用に",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "グループ 3 特殊な類型の特許文献 M : 薬剤特許文献(フランスなど)",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "B25 メインクラス 手工具;可搬型動力工具;手工具用の柄;作業場設備;マニプレ－タ",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "4. 特許調査のステップ",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "調査を実施するにあたっては図 10 に示すステップを踏む",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "図 10 特許調査のステップ",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "vi. ステップ 6：調査結果の整理・保存...................................................................... 25",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "5. 特許検索マトリックスを利用した特許検索事例 ...................................................... 26",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "に既に公開されているという驚くべき結果が示されている",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "しかし、審査の結果、特許が付与されたのは約 10 万",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "例えば米国や中国で特許権利化を図りたい場合は各国特許庁へ",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "キーワードのみで検索する場合は、所望の結果が得られ",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "仮に調査の結果、自社の事",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "例えばプリンタの調査を行いたい場合、必ずしも出",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ら CPC の対応関係を参照するツールやテーマ別に設けた検索実例や検",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "例えば下記のキーワード群を AND と OR を用いて、検",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "vi. ステップ 6：調査結果の整理・保存",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "調査結果は文書作成ソフトや表計算ソフト等にてレポートとして取り",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "・調査結果（結論、抽出特許番号）",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "5. 特許検索マトリックスを利用した特許検索事例",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "PlatPat 特許・実用新案テキスト検索での検索結果を示す",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "2. 特許情報の基礎知識 .................................................................................................... 4",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "i. 特許情報の定義 ........................................................................................................ 4",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ii. 特許情報の特徴 ........................................................................................................ 5",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "iii. 特許公報の構成と種類 ............................................................................................. 7",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "iv. 特許分類（IPC、FI、F ターム、CPC、USPC） ................................................ 10",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "3. 特許調査の種類 ......................................................................................................... 18",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "4. 特許調査のステップ .................................................................................................. 21",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "iii. ステップ 3：キーワード・特許分類の選定 ........................................................... 22",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "5. 特許検索マトリックスを利用した特許検索事例 ...................................................... 26",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "i. 特許検索マトリックスの利用 ................................................................................ 26",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "6. 各国特許情報データベース ....................................................................................... 35",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "i. 特許情報プラットフォーム J-PlatPat .................................................................. 35",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "ii. 欧州特許庁 EPO Espacenet ............................................................................... 52",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "iii. 米国特許商標庁 USPTO PatFT / AppFT ........................................................... 59",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "世界知的所有権機構の統計1によれば、 全世界特許出願件数は年々増加の一途",
-    "url": "https://www.jpo.go.jp/news/kokusai/developing/training/textbook/document/index/use_of_patent_information_including_j-platpat_jp_2016.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ]
- },
- "runs": 14,
+ "new_this_run": {},
+ "runs": 15,
  "first_researched_at": "2026-11-06T13:56:48.446699+00:00"
 }

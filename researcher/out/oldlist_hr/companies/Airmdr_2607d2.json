@@ -1,0 +1,863 @@
+{
+ "name": "Airmdr",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜状態なし",
+ "researched_at": "2026-12-03T18:26:09.305438+00:00",
+ "official_url": "https://airmdr.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "AirMDR: A New Approach to Managed Detection and Response | AI-Powered, 24/7 SOC Monitoring | 100% Coverage | High Quality Triage & Investigations, 95% in Under 5 Minutes",
+    "url": "https://airmdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "→ Watch the 2-minute video demo",
+    "url": "https://airmdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Splashtop, SVP Product Management",
+    "url": "https://airmdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Plain English input produces better outcomes with less effort.",
+    "url": "https://airmdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "For other security projects",
+    "url": "https://airmdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Advancements in AI technology provide a key opportunity to overcome talent shortages and budget limitations, and AirMDR was formed to provide an efficient, effective, and affordable managed detection and response.",
+    "url": "https://airmdr.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "The AirMDR leadership team comes with extensive first-hand cybersecurity experience specializing in SIEM, incident detection, response, and security automation. They have proven track records bringing technology innovation to market, delivering customer value, and driving successful company growth.",
+    "url": "https://airmdr.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "20+ years and CEO - founder experience in the enterprise security and log management. Previous roles include leadership at ArcSight, Sumo Logic (Cloud SIEM) and LogicHub (SOAR/MDR).",
+    "url": "https://airmdr.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Marketing Officer",
+    "url": "https://airmdr.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "With 20+ years in cybersecurity marketing, Raphael has led go-to-market efforts for category leaders like Check Point and Cisco, as well as startups including Seemplicity and CyCognito.",
+    "url": "https://airmdr.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Always put customers first. In an area where negative NPS scores are the norm, we strive to provide an offering that delights the customers and makes them secure. That takes deeply caring about our customers - almost to a fault.",
+    "url": "https://airmdr.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Solving problems means being willing to try new things. That may be hard for some, but we embrace the challenge and believe in taking calculated risks to bring about new innovations.",
+    "url": "https://airmdr.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "AirMDR Pricing | AI-Powered, 24/7 SOC Monitoring | 100% Coverage | High Quality Triage & Investigations, 95% in Under 5 Minutes",
+    "url": "https://airmdr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Get Answers to Your Pricing Questions",
+    "url": "https://airmdr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Production-grade results with no setup or scripting",
+    "url": "https://airmdr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "For MSSP and Enterprise SOC Teams that Need AI Analysts",
+    "url": "https://airmdr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-Grade Detection",
+    "url": "https://airmdr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Deep threat coverage, smart prioritization, and 200+ plug-and-play integrations.",
+    "url": "https://airmdr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise-class security at SMB-friendly prices.",
+    "url": "https://airmdr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "I was skeptical about whether a virtual analyst could beat my security analyst in case investigation and documentation. AirMDR conducted a blind test comparison. I was pleasantly surprised to see that they beat my analyst in both speed and quality during the test. Good stuff!",
+    "url": "https://airmdr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Professional Services Organization",
+    "url": "https://airmdr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "AirMDR provides cybersecurity as a service by offering a comprehensive cloud-based MDR solution for a wide range of alerts, including EDR, XDR, NDR, CDR, SIEM, SaaS products, phishing, and more. We focus on investigating and triaging the alerts that matter most to you.",
+    "url": "https://airmdr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "AirMDR provides full-service coverage for your security stack. Over 200 out-of-the-box integrations are supported with the average time to add a tool under two weeks.",
+    "url": "https://airmdr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Visibility: From day one of integration, you'll enjoy immediate visibility and comprehensive protection.",
+    "url": "https://airmdr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Continuous Improvement: We will share threat insights and incorporate your feedback, ensuring alignment with your needs.",
+    "url": "https://airmdr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Manages the platform that fetches alerts and uses pre-written playbooks to respond to alerts, customizing them to fit your company's unique needs.",
+    "url": "https://airmdr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Provide input and feedback to case write ups and decisions.",
+    "url": "https://airmdr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Can I see the entire investigation process?",
+    "url": "https://airmdr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Absolutely! You will have access to our portal, which consolidates every alert in one place. Each alert comes with a detailed write-up, including the investigation process, enriched context, conclusions drawn, and recommended next steps for response and remediation.",
+    "url": "https://airmdr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Are there any professional service onboarding fees?",
+    "url": "https://airmdr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "There are no onboarding fees.",
+    "url": "https://airmdr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Book a time now and see how AirMDR can dramatically improve your SOC efficiency",
+    "url": "https://airmdr.com/schedule-a-demo",
+    "pass": 1
+   },
+   {
+    "quote": "AirMDR AI-SOC / MDR 2-Min Demo Video - Watch Now | 200+ Integrations, 24/7 Monitoring, High Quality Triage & Investigations, Automation 95% in Under 5 Minutes",
+    "url": "https://airmdr.com/2-min-solutions-video",
+    "pass": 1
+   },
+   {
+    "quote": "Pre-built Library of Best Practice Skills and Automated Playbooks",
+    "url": "https://airmdr.com/2-min-solutions-video",
+    "pass": 1
+   },
+   {
+    "quote": "AirMDR Product Overview",
+    "url": "https://docs.airmdr.com/essentials/welcome",
+    "pass": 3
+   },
+   {
+    "quote": "AirMDR is a Managed Detection and Response (MDR) platform that provides advanced threat detection, incident response, and continuous monitoring for cybersecurity threats. It is tailored for organizations looking to enhance their security posture without building in-house Security Operations Centers (SOCs).",
+    "url": "https://docs.airmdr.com/essentials/welcome",
+    "pass": 3
+   },
+   {
+    "quote": "AirMDR Product Overview - AirMDR",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "AirMDR Product Overview",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": ", and produces a",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "with notifications and a feedback loop that continuously improves future outcomes.",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "linear analyst hiring.",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "(In Progress · Analyst Pending · Customer Pending · Closed).",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "with least-privilege scopes; normalized and de-duplicated.",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "source/provider, rule/signature, severity, entities (user/device/IP/app), artifacts (hash/domain/url), timestamps, correlation keys.",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "Use existing playbook for the alert/provider, or",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "Run enrichments (IDP/EDR/SIEM/cloud/email), correlate signals, request approvals (Pause-and-Wait), and execute scoped actions (e.g., revoke sessions, block IP).",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "evidence, rationale, proposed decision (",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "Darryl turns plain-English instructions and incoming alerts into step-by-step investigations, selecting the right skills, explaining each action, and producing a clear, auditable decision.",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "Pushes updates/approvals to Slack/Email; links back to the exact case step.",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "Ingest alert or analyst prompt.",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "Propose decision + next steps.",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "Notify, request approval if needed.",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "Analysts can approve, modify, or stop actions at checkpoints.",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "run skills (extra queries, containment), request approvals",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "(Reusable layouts that standardize how case reports and sections are written and presented)",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "(provider-specific deep dives)",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "Synthesize findings → propose",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "notifications/approvals",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "executive summary, timeline (all steps & approvals), findings/rationale, actions taken, attachments, audit trail.",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "In Progress · Analyst Pending · Customer Pending · Closed.",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by Leading Organizations",
+    "url": "https://airmdr.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See why customers chose AirMDR's products and services. AirMDR's customers include",
+    "url": "https://www.cbinsights.com/company/airmdr/customers",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Darryl: Your AI Virtual Analyst",
+    "url": "https://airmdr.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": ", automates threat detection, analysis, and response. Darryl investigates alerts, constructs cases, confirms threats, and escalates critical incidents, blending automated AI capabilities with human expertise for transparent and efficient security operations.",
+    "url": "https://docs.airmdr.com/essentials/welcome",
+    "pass": 3
+   },
+   {
+    "quote": "set disposition shortcuts. Both feed Guidelines and Darryl’s learning loop to deliver faster, consistent, auditable decisions.",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "On alert arrival (event/schedule) or on analyst command.",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "🤖 Darryl: AI Virtual Analyst (Agentic Investigation-Capable)",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "Darryl turns plain-English instructions and incoming alerts into step-by-step investigations, selecting the right skills, explaining each action, and producing a clear, auditable decision.",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "to generate a clean, exec-ready narrative",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "AirMDR Playbooks enable powerful and flexible automation for security operations. They streamline alert triage, threat detection, and case automation. By combining user-friendly English inputs with AI-assisted automation (via Darryl), security teams can manage workflows confidently and securely.",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "Digital Turbine operates within the mobile advertising and app ecosystem, providing solutions for user acquisition, in-app advertising, and brand awar…",
+    "url": "https://www.cbinsights.com/company/airmdr/customers",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Have Questions? Contact Us >>",
+    "url": "https://airmdr.com/2-min-solutions-video",
+    "pass": 1
+   },
+   {
+    "quote": "AirMDR has a best-in-class AI-Native Platform that revolutionizes security operations by swiftly identifying risks across your entire technology stack, including endpoints, cloud, SaaS, networks, email, identities, and applications.",
+    "url": "https://docs.airmdr.com/essentials/welcome",
+    "pass": 3
+   },
+   {
+    "quote": "AI-powered MDR that triages alerts, runs investigations, and automates response across endpoint, cloud, SaaS, identity, email, and network tools.",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "Works alongside your existing SIEM/EDR/IDP/CASB/email security—",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "🔔 Stakeholder notifications (Slack/Email)",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "Incoming detections from your tools (IDP, EDR, SIEM, Email, Cloud, SaaS).",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "SIEM/EDR/IDP/email/security",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "Canonical lists labeling indicators (IPs, domains, URLs, hashes, emails, device IDs) as",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "Run enrichments (IDP/EDR/SIEM/cloud/email), correlate signals, request approvals (Pause-and-Wait), and execute scoped actions (e.g., revoke sessions, block IP).",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "Picks queries/actions (IDP, EDR, SIEM, cloud, email) based on alert context.",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "Pushes updates/approvals to Slack/Email; links back to the exact case step.",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "(Slack/Email) as configured",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "Slack/Email updates and approvals; deep links back to the exact timeline step.",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "in Slack/Email → execute actions as scoped",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "so analysts can complete time-bound checks without sharing secrets over email/Slack.",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "with your existing security stack (IDP, EDR, SIEM, email, cloud, SaaS) to enable enrichment and actions.",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "to Slack/Email and ticketing as needed.",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AirMDR: A New Approach to Managed Detection and Response | AI ... — AirMDR provides a new approach to managed detection & response with an AI powered virtual security analyst. AI-powered 24/7 SOC Monitoring. 100% Coverage, high quality triage, 95% case investigation under 5 minutes.",
+    "url": "https://airmdr.com/",
+    "pass": 3
+   },
+   {
+    "quote": "AirMDR Company Overview — Discover AirMDR's company overview and download essential resources. Learn more about their services and offerings in this comprehensive PDF.",
+    "url": "https://airmdr.com/resource-center/company-overview",
+    "pass": 3
+   },
+   {
+    "quote": "About AirMDR - AirMDR — AirMDR is a Managed Detection and Response (MDR) platform that provides advanced threat detection, incident response, and continuous monitoring for cybersecurity threats. It is tailored for organizations looking to enhance their security posture without building in-house Security Operations Centers (SOCs).",
+    "url": "https://docs.airmdr.com/essentials/welcome",
+    "pass": 3
+   },
+   {
+    "quote": "AirMDR Product Overview — AirMDR is an AI-native Managed Detection & Response platform. It ingests alerts from your stack, generates or selects the right Investigation Playbook, enriches evidence across tools, applies your Guidelines & Templates, and produces a documented decision with notifications and a feedback loop that continuously improves future outcomes.",
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "pass": 3
+   },
+   {
+    "quote": "AirMDR | MDR across your whole stack — Every alert, investigated. Darryl works every alert across your whole stack and hands you a finished case with evidence, reasoning and a verdict, in minutes.",
+    "url": "https://fast.airmdr.com/welcome",
+    "pass": 3
+   },
+   {
+    "quote": "Sample investigations | AirMDR — Sample investigations See how AirMDR closes a case. Seven real investigations from real customers, anonymized. Pick one to read the full write-up.",
+    "url": "https://fast.airmdr.com/welcome/samples",
+    "pass": 3
+   },
+   {
+    "quote": "AirMDR Customers - CB Insights — Explore AirMDR's customers. Scrut operates as a provider of artificial intelligence (AI)- powered Governance, Risk, and Compliance (GRC) solutions within the cybersecurity domain. The company offers a platform for compliance processes, audits, cyber risk monitoring, and asset inventory management, with control monitoring and visibility into security posture. Scrut ",
+    "url": "https://www.cbinsights.com/company/airmdr/customers",
+    "pass": 3
+   },
+   {
+    "quote": "See AirMDR's Feature in Action! — AirMDR uses smart variables to show personalized data and current information in every demo, creating custom experiences for each prospect without extra work.",
+    "url": "https://www.storylane.io/customer-showcase/airmdr",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "AirMDR Launches Free Agentic AI SOC Platform For MSSPs ... Latest News from Business Wire NewsFromBW Aug 4 AirMDR Launches Free Agentic AI SOC Platform For MSSPs & Enterprise SOCs dlvr.it/TMHYkm 💬 0 🔄 0 🤍 0",
+    "url": "https://x.com/NewsFromBW/status/1952313869340459398",
+    "pass": 3
+   },
+   {
+    "quote": "How can fine-tuning GPT-4 transform cybersecurity? - Deep ... Beyond GPT4: Why Fine-Tuning LLMs is the Future of Cyber Defense LLMs like GPT-4 excel at generating human-like text and diverse tasks. Their true cybersecurity potential shines when fine-tuned for specific applications. airmdr.com 💬0 🔄0 🤍0 📊306 📎",
+    "url": "https://x.com/AirMDR_Company/status/1803789899369189822",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "AirMDR, Inc. - LinkedIn AirMDR, Inc. | 2,742 followers on LinkedIn. AI Agents provide a new approach to MDR and SOC. The result is high quality, faster, and more transparent security ops | AirMDR delivers the first ...",
+    "url": "https://www.linkedin.com/company/airmdr",
+    "pass": 3
+   },
+   {
+    "quote": "Airmdr Jobs in United States (4,000+ Open Roles) | LinkedIn Today’s top 4,000+ Airmdr jobs in United States. Leverage your professional network, and get hired. New Airmdr jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/airmdr-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Pavan Kashetty - AirMDR, Inc. | LinkedInSiddhardha S - Staff Engineer at AirMDR, Inc. | LinkedInAirmar Technology Corporation - LinkedInAirmar Technology Corporation | LinkedInMike Stephens - AirMDR, Inc. | LinkedIn Strong understanding of the modern cybersecurity landscape, including Cyber Kill Chain… · Experience: AirMDR, Inc. · Education: National Forensic Sciences University (NFSU) · Location:",
+    "url": "https://in.linkedin.com/in/pavan-kashetty-691233117",
+    "pass": 3
+   },
+   {
+    "quote": "Siddhardha S - Staff Engineer at AirMDR, Inc. | LinkedIn Staff Engineer at AirMDR, Inc. · Software Engineer with a demonstrated history of working in building SaaS products. Strong engineering professional with B.Tech focused in Computer Science from IIT PALAKKAD. · Experience: AirMDR, Inc. · Education: IIT PALAKKAD · Location: Amaravati · 499 connections on LinkedIn. View Siddhardha S’ profile on",
+    "url": "https://in.linkedin.com/in/siddhardha-s",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Airmar Technology Corporation - FacebookAirMDR is bringing their AI-powered MDR service to - FacebookFacebook - log in or sign upLog Into FacebookPulse 2.0 - AirMDR: $15.5 Million Seed Round Secured For ...We're excited to welcome AirMDR as a sponsor of # ... - FacebookAirmar Transportes Internacionales - Facebook Nov 18, 2026 · Airmar Technology Corporation. 5,952 followers · 5 talking about this",
+    "url": "https://www.facebook.com/Airmartechnology/",
+    "pass": 3
+   },
+   {
+    "quote": "AirMDR is bringing their AI-powered MDR service to - Facebook Aug 11, 2025 · AirMDR is bringing their AI-powered MDR service to #InfoSecWorld! Experience faster investigations ⏱️, smarter threat detection , and 24/7 incident response ️ — with humans on standby when you...",
+    "url": "https://www.facebook.com/InfoSecWorld/videos/airmdr-is-bringing-their-ai-powered-mdr-service-to-infosecworld-experience-faste/1431381101501079/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://airmdr.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airmdr.com/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airmdr.com/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airmdr.com/schedule-a-demo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://airmdr.com/2-min-solutions-video",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Fuji_Dream_Airlines",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://airtech-corp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://news.airbnb.com/ja/countrymanager",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://docs.airmdr.com/essentials/welcome",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fast.airmdr.com/welcome/samples",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/airmdr/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/global/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/NewsFromBW/status/1952313869340459398",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AirMDR_Company/status/1803789899369189822",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/airmdr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/airmdr-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/in/pavan-kashetty-691233117",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/in/siddhardha-s",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Airmartechnology/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/InfoSecWorld/videos/airmdr-is-bringing-their-ai-powered-mdr-service-to-infosecworld-experience-faste/1431381101501079/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Airmdr 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Airmdr 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Fuji_Dream_Airlines",
+    "https://airtech-corp.com/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://news.airbnb.com/ja/countrymanager",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "https://jpmktg.winbond.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Airmdr Japan",
+   "results": [
+    "https://airmdr.com/",
+    "https://airmdr.com/resource-center/company-overview",
+    "https://docs.airmdr.com/essentials/welcome",
+    "https://docs.airmdr.com/essentials/AirMDR-Product-Overview",
+    "https://fast.airmdr.com/welcome",
+    "https://fast.airmdr.com/",
+    "https://app.airmdr.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Airmdr manufacturing customer case study",
+   "results": [
+    "https://airmdr.com/",
+    "https://airmdr.com/blog/case-studies-real-world-success-with-virtual-analysts-in-small-and-medium-businesses",
+    "https://fast.airmdr.com/welcome/samples",
+    "https://www.cbinsights.com/company/airmdr/customers",
+    "https://www.storylane.io/customer-showcase/airmdr",
+    "https://www.productionhub.com/video/95238/airmdr-customer-testimonial",
+    "https://www.cybermaxx.com/resources/case-study-delivering-modern-mdr-excellence-to-a-global-aerospace-manufacturer/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Airmdr white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.spectrum.com/",
+    "https://partners.wiz.io/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Airmdr founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Airmdr",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/kentabright",
+    "https://note.com/winracingclub",
+    "https://note.com/diparururun",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/quirky_hosta1908/n/nd6d649b7840e"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Airmdr",
+   "results": [
+    "https://about.x.com/en",
+    "https://x.com/NewsFromBW/status/1952313869340459398",
+    "https://x.com/AirMDR_Company/status/1803789899369189822",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x",
+    "https://x.com/airmarsss/status/2128139810930139510",
+    "https://business.x.com/en/advertising"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Airmdr",
+   "results": [
+    "https://www.linkedin.com/company/airmdr",
+    "https://www.linkedin.com/jobs/airmdr-jobs",
+    "https://in.linkedin.com/in/pavan-kashetty-691233117",
+    "https://in.linkedin.com/in/siddhardha-s",
+    "https://de.linkedin.com/company/airmar-technology-corporation",
+    "https://www.linkedin.com/in/m1stephens",
+    "https://fr.linkedin.com/company/airmar-technology-corporation"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Airmdr",
+   "results": [
+    "https://www.facebook.com/Airmartechnology/",
+    "https://www.facebook.com/InfoSecWorld/videos/airmdr-is-bringing-their-ai-powered-mdr-service-to-infosecworld-experience-faste/1431381101501079/",
+    "https://lite.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/pulse2news/posts/airmdr-155-million-seed-round-secured-for-managed-detection-and-response-platfor/1377312911062401/",
+    "https://www.facebook.com/MSSPAlert/videos/-were-excited-to-welcome-airmdr-as-a-sponsor-of-msspalertlive-airmdr-delivers-th/4202261166676292/",
+    "https://www.facebook.com/100093343781320/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Airmdr note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://airmdr.com/",
+    "https://airmdr.com/about-us",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://rocketreach.co/airmdr-inc-management_b773b69fc533509c",
+    "https://pulse2.com/airmdr-profile-kumar-saurabh-interview/",
+    "https://note.com/jtekt_kondou"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Airmdr X 投稿",
+   "results": [
+    "https://airmdr.com/",
+    "https://airmdr.com/blog",
+    "https://www.youtube.com/channel/UC_qHwQAACG8K20-X3JaB-yA",
+    "https://app.airmdr.com/auth/login",
+    "https://fast.airmdr.com/",
+    "https://socgrader.airmdr.com/",
+    "https://fast.airmdr.com/welcome"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索12回）"
+ }
+}

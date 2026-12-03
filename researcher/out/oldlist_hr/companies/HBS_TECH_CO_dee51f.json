@@ -1,0 +1,554 @@
+{
+ "name": "HBS TECH.,CO.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T18:16:21.149632+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://hbs-markingmachine.en.made-in-china.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hbs.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hbslaser.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techclubhbs.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hbs-markingmachine.en.made-in-china.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hbslaser.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hbs.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://uk.linkedin.com/company/hbs-technologies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://hbs-markingmachine.en.made-in-china.com/company-HBS-Tech-Co-Ltd-.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hbs.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://uk.linkedin.com/company/hbs-technologies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.hbslaser.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hbs.edu/faculty/Pages/item.aspx?num=31349",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hbsp.harvard.edu/inspiring-minds/favorite-business-case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hbs.net/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://store.hbr.org/case-studies/?srsltid=AY6E960e3DvVqrFYE21SclyCSQvGDCmnPOYVqo_cGTJ_oXh4mmrmc7LJ",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/us/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hbs.net/news/cisco-names-hbs-preferred-partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hbstech.co.uk/partners/reseller/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hbs.edu/about/annualreport/2025/financials/supplemental-financial-information",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/hbs-group-southern-ltd/369360597",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.harbus.org/post/hbs-alumni-startup-corner-fall-funding-update-1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=MWkFDeR05oo",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HBS TECH.,CO.",
+   "results": [
+    "https://hbs-markingmachine.en.made-in-china.com/",
+    "https://www.hbslaser.com/",
+    "https://www.tradesparq.com/sitemap/company/supplier/h-b-s-tech-co-ltd/",
+    "https://hbslasermarkingmachine.sell.everychina.com/",
+    "https://www.hbs.net/",
+    "https://www.hbs-lasers.com/",
+    "https://www.techclubhbs.com/",
+    "https://www.markingmachine2001s.com/newslist-80312-1",
+    "https://www.hbslasermarkingmachine.com/aboutus.html",
+    "https://www.machineu.com/hbslasermarkingmachine/profile.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "株式会社HBS TECH.,CO.",
+   "results": [
+    "https://hbs-markingmachine.en.made-in-china.com/company-HBS-Tech-Co-Ltd-.html",
+    "https://www.hbslaser.com/",
+    "https://uk.linkedin.com/company/hbs-technologies",
+    "https://www.hbs.net/",
+    "https://hbsupport.co.jp/contact/",
+    "https://www.instagram.com/hbstechclub/",
+    "https://www.facebook.com/hbstechsa/",
+    "https://www.techclubhbs.com/",
+    "https://www.hbs.co.jp/",
+    "https://www.hbslasermarkingmachine.com/aboutus.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "HBS TECH.,CO. 株式会社",
+   "results": [
+    "https://hbs-markingmachine.en.made-in-china.com/company-HBS-Tech-Co-Ltd-.html",
+    "https://www.hbslaser.com/",
+    "https://uk.linkedin.com/company/hbs-technologies",
+    "https://www.hbs.net/",
+    "https://www.hbstech.co.uk/",
+    "https://hbsupport.co.jp/contact/",
+    "https://www.hbsinc.com/services/digitaltechnologyconsulting",
+    "https://hbslaser.com/?c=contact",
+    "https://hbs-markingmachine.en.made-in-china.com/Product-Catalogs/",
+    "https://www.hbslasermarkingmachine.com/japanese/aboutus.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ＨＢＳ　ＴＥＣＨ．，ＣＯ．",
+   "results": [
+    "https://hbs-markingmachine.en.made-in-china.com/",
+    "https://www.hbslaser.com/",
+    "https://hbslasermarkingmachine.sell.everychina.com/",
+    "https://www.hbs-lasers.com/",
+    "https://www.facebook.com/hbstechsa/",
+    "https://www.hbs.edu/information-technology/tools-services",
+    "https://hbslasermarkingmachine.sell.everychina.com/products.html",
+    "https://www.instagram.com/hbstechclub/",
+    "https://www.hbs.net/",
+    "https://www.hbstech.co.uk/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "HBSTECH.,CO.",
+   "results": [
+    "https://www.hbstech.co.uk/",
+    "https://uk.linkedin.com/company/hbs-technologies",
+    "https://hbs-markingmachine.en.made-in-china.com/company-HBS-Tech-Co-Ltd-.html",
+    "https://www.hbstech.co.uk/contact/contactus/",
+    "https://www.hbs.net/",
+    "https://www.zoominfo.com/c/hbs-technologies-ltd/348745119",
+    "https://www.instagram.com/hbstechclub/",
+    "https://www.techclubhbs.com/",
+    "https://www.tradesparq.com/sitemap/company/supplier/h-b-s-tech-co-ltd/",
+    "https://www.hbslaser.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "HBS TECH.,CO. Japan",
+   "results": [
+    "https://www.hbslaser.com/",
+    "https://hbs-markingmachine.en.made-in-china.com/company-HBS-Tech-Co-Ltd-.html",
+    "https://www.hbs.co.jp/",
+    "https://ja.markingmachine2001s.com/",
+    "https://uk.linkedin.com/company/hbs-technologies",
+    "https://www.tksl.co.jp/en/products-info/airport-sys/hbs.html",
+    "https://www.hbs-lasers.com/",
+    "https://www.hansme.net/detail/HBS_Series",
+    "https://www.hbs.net/",
+    "https://www.hbslasermarkingmachine.com/japanese/aboutus.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "HBS TECH.,CO. 日本",
+   "results": [
+    "https://hbs-markingmachine.en.made-in-china.com/company-HBS-Tech-Co-Ltd-.html",
+    "https://www.hbs.net/",
+    "https://www.hbslaser.com/",
+    "https://uk.linkedin.com/company/hbs-technologies",
+    "https://www.hbstech.co.uk/",
+    "https://www.tksl.co.jp/en/products-info/airport-sys/hbs.html",
+    "https://www.hbs.co.jp/",
+    "https://www.fft-foxconn.com/",
+    "https://hbs-markingmachine.en.made-in-china.com/Product-Catalogs/",
+    "https://www.hbslasermarkingmachine.com/japanese/aboutus.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "HBS TECH.,CO. K.K.",
+   "results": [
+    "https://hbs-markingmachine.en.made-in-china.com/",
+    "https://www.hbslaser.com/",
+    "https://hbs-markingmachine.en.made-in-china.com/company-HBS-Tech-Co-Ltd-.html",
+    "https://www.hbs-lasers.com/",
+    "https://www.hbslaser.com/?c=about",
+    "https://www.hbs.edu/information-technology/tools-services",
+    "https://www.techclubhbs.com/",
+    "https://www.markingmachine2001s.com/",
+    "https://www.tksl.co.jp/en/products-info/airport-sys/hbs.html",
+    "https://www.machineu.com/hbslasermarkingmachine/profile.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "HBS TECH.,CO. 日本 導入",
+   "results": [
+    "https://hbs-markingmachine.en.made-in-china.com/",
+    "https://www.hbs.net/",
+    "https://www.hbslaser.com/",
+    "https://techclubhbs.com/",
+    "https://www.instagram.com/hbstechclub/",
+    "https://hbs-markingmachine.en.made-in-china.com/company-HBS-Tech-Co-Ltd-.html",
+    "https://www.jctrans.com/en/company/kmyin51",
+    "https://www.hbs.edu/mba/blog/tech-scene-with-shira-amit",
+    "https://www.hbstech.co.uk/",
+    "https://www.hbslasermarkingmachine.com/japanese/factory.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "HBS TECH.,CO. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://hbs-markingmachine.en.made-in-china.com/",
+    "https://www.hbslaser.com/",
+    "https://www.hbs.net/",
+    "https://uk.linkedin.com/company/hbs-technologies",
+    "https://www.hbstech.co.uk/",
+    "https://hbs-markingmachine.en.made-in-china.com/company-HBS-Tech-Co-Ltd-.html",
+    "https://www.hbs.group/en/company",
+    "https://www.hbs.tn/",
+    "https://www.cec-online.com/hbs/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "HBS TECH.,CO. Japan",
+   "results": [
+    "https://hbs-markingmachine.en.made-in-china.com/company-HBS-Tech-Co-Ltd-.html",
+    "https://www.hbs.net/",
+    "https://uk.linkedin.com/company/hbs-technologies",
+    "https://www.hbslaser.com/",
+    "https://www.hbstech.co.uk/",
+    "https://www.tksl.co.jp/en/products-info/airport-sys/hbs.html",
+    "https://www.hbs.co.jp/",
+    "https://www.hitachi.co.jp/recruit/en/newgraduate/jm-navi/hbs/index.html",
+    "https://hbsupport.co.jp/contact/",
+    "https://www.hbslasermarkingmachine.com/japanese/aboutus.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "HBS TECH.,CO. manufacturing customer case study",
+   "results": [
+    "https://www.hbs.edu/faculty/Pages/item.aspx?num=31349",
+    "https://hbsp.harvard.edu/inspiring-minds/favorite-business-case-studies",
+    "https://www.hbs.net/case-studies",
+    "https://store.hbr.org/case-studies/?srsltid=AY6E960e3DvVqrFYE21SclyCSQvGDCmnPOYVqo_cGTJ_oXh4mmrmc7LJ",
+    "https://www.hpe.com/us/en/customer-case-studies.html",
+    "https://www.quora.com/What-are-some-good-Harvard-Business-case-studies-of-technology-companies",
+    "https://www.linkedin.com/pulse/hcl-technologies-hbs-case-my-takeaways-long-term-vs-toronata",
+    "https://www.scribd.com/doc/113661087/HBS-Classic-Case-Study",
+    "https://www.youtube.com/watch?v=_8UIQ3KXHoE",
+    "https://www.hbs.net/Case-Studies"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "HBS TECH.,CO. white label OR reseller OR partner program",
+   "results": [
+    "https://www.mastercard.com/us/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.hbs.net/news/cisco-names-hbs-preferred-partner",
+    "https://www.hbstech.co.uk/partners/reseller/",
+    "https://www.wirediq.com/partners/white-label-program/",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://getquantic.com/become-white-label-software-reseller/",
+    "https://bidscube.com/blog/how-to-choose-white-label-reseller-program/",
+    "https://webinone.com/reseller-program",
+    "https://www.hubspot.com/partners"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "HBS TECH.,CO. founded funding employees revenue",
+   "results": [
+    "https://www.hbs.edu/about/annualreport/2025/financials/supplemental-financial-information",
+    "https://www.zoominfo.com/c/hbs-group-southern-ltd/369360597",
+    "https://www.harbus.org/post/hbs-alumni-startup-corner-fall-funding-update-1",
+    "https://www.youtube.com/watch?v=MWkFDeR05oo",
+    "https://seas.harvard.edu/news/automating-software-and-success-msmba-alums-start-achieves-billion-dollar-valuation",
+    "https://www.linkedin.com/in/bussgang",
+    "https://news.crunchbase.com/startups/harvard-alumni-founder-ceo-ai-hr-enterprise/",
+    "https://rocketreach.co/harvard-business-school-profile_b5c60ad1f42e0c52",
+    "https://www.facebook.com/HBSWK/videos/professor-lauren-cohen-follow-fintech/557967685139644/",
+    "https://www.thecompanycheck.com/company/b/hbs/h4dcl3qugbhdzlc1e"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com HBS TECH.,CO.",
+   "results": [
+    "https://note.com/deinko/n/nbb4dde0c842e?hl=en",
+    "https://note.com/sonycorporation/n/n92850a66e54f?hl=en",
+    "https://note.com/k_fukunaka/n/n3f4359261004",
+    "https://note.com/thracia776/n/n4a88679b2d0d?hl=en",
+    "https://note.com/masakazu_urabe/n/nb04ee41f8990",
+    "https://note.com/naruhiko_007/n/n4b28f32cd27b",
+    "https://note.com/nobuyosicom/n/n880b77cfc379?hl=en",
+    "https://note.com/touya_fujitani/n/n2b894bc8786c",
+    "https://note.com/sangmin/n/nb79c7280672c?hl=en",
+    "https://note.com/ultimatepotato/n/nf934193bbdb8?hl=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com HBS TECH.,CO.",
+   "results": [
+    "https://x.com/PoetsAndQuants/status/2125682246493319521",
+    "https://x.com/RonnieChatterji/status/2128227204458832171",
+    "https://x.com/HBSDealer",
+    "https://x.com/william_r_kerr",
+    "https://x.com/HarvardHBS",
+    "https://x.com/JosephBFuller",
+    "https://x.com/HBSRock",
+    "https://x.com/marcoiansiti",
+    "https://x.com/BosBizJournal/status/2095546159393628569",
+    "https://x.com/HarvardSaudi/status/1193953244038549505"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com HBS TECH.,CO.",
+   "results": [
+    "https://uk.linkedin.com/company/hbs-technologies",
+    "https://www.linkedin.com/company/heartland-business-systems",
+    "https://www.linkedin.com/posts/jessica-myles_super-excited-to-have-placed-3rd-at-the-hbs-activity-7526052272414523392-Xzy8",
+    "https://www.linkedin.com/in/christinawallace",
+    "https://www.linkedin.com/pulse/managing-tech-ventures-my-hbs-class-spencer-rascoff",
+    "https://www.linkedin.com/in/meghanajayam",
+    "https://www.linkedin.com/company/htsllc",
+    "https://www.linkedin.com/company/honeywell",
+    "https://ca.linkedin.com/company/hbs-systems",
+    "https://www.linkedin.com/company/hbstech"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com HBS TECH.,CO.",
+   "results": [
+    "https://www.facebook.com/hbstechsa/",
+    "https://www.facebook.com/EquipmentLtd/videos/ayyy-laser-marking-on-the-go-the-hbs-gq-20c-portable-laser-marking-machine-deliv/1342564037839830/",
+    "https://www.facebook.com/onlineHBS/videos/how-does-ai-change-a-companys-business-model-hbs-professor-karim-r-lakhani-expla/2133575040850296/",
+    "https://www.facebook.com/onlineHBS/videos/is-disruptive-innovation-still-relevant-in-todays-digital-landscape-in-this-facu/1970977220938965/",
+    "https://www.facebook.com/AppliedTech/",
+    "https://www.facebook.com/onlineHBS/videos/in-this-episode-of-the-parlor-room-hbs-professor-willy-shih-explains-why-ai-isnt/1027002026369003/",
+    "https://www.facebook.com/HarvardBusinessSchool/videos/mosaic-is-grand-prize-winner-in-2020-new-venture-competition-student-social-ente/758003904730930/",
+    "https://www.facebook.com/onlineHBS/videos/agentic-ai-isnt-just-another-toolits-a-shift-in-how-organizations-operate-hbs-pr/1911823696134450/",
+    "https://www.facebook.com/HBSTALLY/videos/hbs-solutions-offers-a-comprehensive-range-of-services-to-simplify-your-financia/1252495642634791/",
+    "https://www.facebook.com/HarvardBusinessSchool/posts/during-the-20202021-academic-year-caleb-bradford-mbampp-2021-served-as-hbs-stude/1658136528999567/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "HBS TECH.,CO. note 社長",
+   "results": [
+    "https://note.com/aisakidori/n/n022209b3c09b",
+    "https://www.hbs.edu/faculty/Pages/profile.aspx?facId=5529",
+    "https://eventregist.com/e/academyhills180621?lang=ja_JP",
+    "https://fortec-arch.co.jp/journal/blog-9/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.zoominfo.com/pic/hbs-tech-co-ltd/452507929",
+    "https://www.hbslaser.com/",
+    "https://www.hbs.net/",
+    "https://www.linkedin.com/company/hbstech",
+    "https://www.hbs-net.ne.jp/company.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "HBS TECH.,CO. X 投稿",
+   "results": [
+    "https://www.hbs.net/",
+    "https://hbs-markingmachine.en.made-in-china.com/company-HBS-Tech-Co-Ltd-.html",
+    "https://www.hbs.edu/information-technology",
+    "https://www.techclubhbs.com/",
+    "https://www.instagram.com/hbstechclub/",
+    "https://x.com/HarvardHBS",
+    "https://www.facebook.com/hbstechsa/",
+    "https://www.hbstech.co.uk/",
+    "https://fluentresearch.com/harvard-business-school-tech-conference-review/",
+    "https://www.hbslaser.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

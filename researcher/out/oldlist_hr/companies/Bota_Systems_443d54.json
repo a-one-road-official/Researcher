@@ -1,0 +1,1151 @@
+{
+ "name": "Bota Systems",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-03T18:04:33.727764+00:00",
+ "official_url": "https://www.botasys.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Meca500 MiniONE Pro",
+    "url": "https://botasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "High-precision, compact 6-axis force torque sensors, torque sensors, tactile sensors and software that enable robots to feel, learn, and interact with the physical world.",
+    "url": "https://botasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bota Systems offers a complete portfolio of high-precision force torque sensors, all-in-ONE with integrated electronics, IMU, temperature sensing, and compensation for simplified integration.",
+    "url": "https://botasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Heavy-duty force torque sensor for large robots and high loads.",
+    "url": "https://botasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From manufacturing to research, our force torque sensors enable precise, adaptive robot behavior across industrial automation and Physical AI applications. Our",
+    "url": "https://botasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Physical AI Training Platform",
+    "url": "https://botasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "High-fidelity force and torque data provides a critical modality for Physical AI, supporting kinesthetic teaching, teleoperation, and the collection of high-quality datasets for learning-based robotic systems.",
+    "url": "https://botasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Haptic teleoperation enables operators to remotely control robots with real-time force feedback, making manipulation more precise and intuitive.",
+    "url": "https://botasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "By combining high-resolution sensing with low-latency response, it enhances safety, reduces programming effort, and generates synchronized data for Physical AI model learning.",
+    "url": "https://botasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "This approach eliminates the need for coding while accelerating deployment and generating structured datasets for learning-from-demonstration and Physical AI systems",
+    "url": "https://botasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Tactile sensing enables robots to detect contact forces in real time, allowing precise alignment and damage-free handling of delicate components.",
+    "url": "https://botasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "By providing high-sensitivity feedback, it improves assembly accuracy while reducing scrap, rework, and reliance on manual intervention.",
+    "url": "https://botasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bota provides industrial-grade tactile sensing that doesn’t need re-calibration, and it doesnt wear off",
+    "url": "https://botasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Engineering Trust. Delivering Precision",
+    "url": "https://botasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock teleoperation, kinesthetic teaching, surface finishing, precision assembly, and Physical AI research for your favorite brand.",
+    "url": "https://botasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Meca500 (MiniONE Pro, Rokubi)",
+    "url": "https://botasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Built for humanoid, medical, and collaborative robots requiring fast, precise, and reliable joint control.",
+    "url": "https://botasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From feasibility to prototypes in weeks.",
+    "url": "https://botasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bota Systems designs and manufactures force torque sensors in Switzerland, delivering reliable, high-precision force data for real robotic applications.",
+    "url": "https://botasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ready to elevate your robotics with precision force sensing?",
+    "url": "https://botasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Subscribe to our newsletter for product updates, case studies, and white papers.",
+    "url": "https://botasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Meca500 MiniONE Pro",
+    "url": "https://botasys.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Improve the quality, flexibility, and safety of robotic processes with precise force torque sensing.",
+    "url": "https://botasys.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Bota Systems enables robots to interact reliably with the physical world through high-precision sensors, robot integration kits, and software tools designed for fast deployment across major robot platforms.",
+    "url": "https://botasys.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "At Bota Systems, robotic solutions combine precision force torque sensing, robot integration tools, and robotics expertise to enable robots to interact safely and intelligently with the physical world.",
+    "url": "https://botasys.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Traditional robot automation relies primarily on position control. By adding high-fidelity force sensing, robots gain the ability to detect contact, regulate force, and adapt to variations in real environments.",
+    "url": "https://botasys.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "This allows robots to perform tasks that require precision, compliance, or human-level interaction with objects and surfaces.",
+    "url": "https://botasys.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision assembly and insertion",
+    "url": "https://botasys.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "more flexible, more reliable, and easier to deploy in real production environments.",
+    "url": "https://botasys.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Bota Systems provides a complete ecosystem that simplifies the deployment of force-controlled robotics — from sensing hardware to software integration and engineering support.",
+    "url": "https://botasys.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Digital high-precision",
+    "url": "https://botasys.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Robotics AI training platform combining force, tactile, vision, and robot state data to generate high-quality multimodal datasets for contact-rich manipulation.",
+    "url": "https://botasys.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time remote robot control with force feedback, enabling precise manipulation, safer operation, and high-fidelity data collection for AI training.",
+    "url": "https://botasys.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Program robots by physical demonstration while capturing synchronized motion, force, and sensory data for fast, scalable AI training.",
+    "url": "https://botasys.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven Robotic Applications",
+    "url": "https://botasys.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Improve seam tracking and process stability.",
+    "url": "https://botasys.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Control spray distance for consistent coating quality.",
+    "url": "https://botasys.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Enable precise force-guided insertion and fitting.",
+    "url": "https://botasys.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Subscribe to our newsletter for product updates, case studies, and white papers.",
+    "url": "https://botasys.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Meca500 MiniONE Pro",
+    "url": "https://botasys.com/partner-network/",
+    "pass": 1
+   },
+   {
+    "quote": "Automated Micron Assembly or AMA for short was incorporated on 5th of February 1997. Its main objective is to be a value-added systems provider in the role of a supplier or system integrator. It provides products and solutions in the field of motion controls, robotics, semiconductor, military, precision measurements and instrumentation in the dynamic markets of South East Asia.",
+    "url": "https://botasys.com/partner-network/",
+    "pass": 1
+   },
+   {
+    "quote": "CNBEST is a Beijing distributor that provides cutting-edge technology and integration.",
+    "url": "https://botasys.com/partner-network/",
+    "pass": 1
+   },
+   {
+    "quote": "FORCECHINA has become the backbone of the domestic testing industry in Shanghai with a high degree of awareness. The technical support and sales service team provides high-quality test sensors, testing equipment, test platforms, and technical solutions.",
+    "url": "https://botasys.com/partner-network/",
+    "pass": 1
+   },
+   {
+    "quote": "Since 1994, JungWoo Corporation has been offering the world’s best products for Factory Automation to the Korean market.",
+    "url": "https://botasys.com/partner-network/",
+    "pass": 1
+   },
+   {
+    "quote": "JinYu Tech is a Taipei distributor that provides cutting-edge technology and integration.",
+    "url": "https://botasys.com/partner-network/",
+    "pass": 1
+   },
+   {
+    "quote": "Nihon Binary is Tokyo-based system solution and component provider specialized in robotics and haptics technologies. With its extensive knowledge and rich experience, Nihon Binary offers a variety of challenging solutions including haptics tele-robot and autonomous inspection systems.",
+    "url": "https://botasys.com/partner-network/",
+    "pass": 1
+   },
+   {
+    "quote": "Qviro is a platform for comparing industrial robotics and brands based on user ratings, product prices and use-cases. Compare the best cobots (collaborative robots) from all top manufacturers in the world.",
+    "url": "https://botasys.com/partner-network/",
+    "pass": 1
+   },
+   {
+    "quote": "Subscribe to our newsletter for product updates, case studies, and white papers.",
+    "url": "https://botasys.com/partner-network/",
+    "pass": 1
+   },
+   {
+    "quote": "Meca500 MiniONE Pro",
+    "url": "https://botasys.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Rooted in leading robotics research, we combine scientific rigor with practical engineering to support industry, research, and Physical AI applications worldwide.",
+    "url": "https://botasys.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": ". Bota Systems provides the high-performance “sense of touch” required for the next generation of Physical AI.",
+    "url": "https://botasys.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "deep research expertise and practical engineering focus",
+    "url": "https://botasys.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Prototype multi-axis force torque sensor developed for",
+    "url": "https://botasys.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": ", the predecessor of Rokubi.",
+    "url": "https://botasys.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "First commercial products released:",
+    "url": "https://botasys.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Product Portfolio Expansion",
+    "url": "https://botasys.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Expansion of production and engineering facilities. Capacity increase and scaling of operations.",
+    "url": "https://botasys.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Introduction of additional products:",
+    "url": "https://botasys.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "MiniONE, MiniONE Pro.",
+    "url": "https://botasys.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "arXiv preprint arXiv:2306.13155 (2023)",
+    "url": "https://botasys.com/about/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrial lightweight force torque sensor for finishing and assembly.",
+    "url": "https://botasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From manufacturing to research, our force torque sensors enable precise, adaptive robot behavior across industrial automation and Physical AI applications. Our",
+    "url": "https://botasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Haptic teleoperation enables operators to remotely control robots with real-time force feedback, making manipulation more precise and intuitive.",
+    "url": "https://botasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bota provides industrial-grade tactile sensing that doesn’t need re-calibration, and it doesnt wear off",
+    "url": "https://botasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "& Industrial Partners",
+    "url": "https://botasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Innovation Hub, Fremont, CA, USA",
+    "url": "https://botasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Innovation Hub, Fremont, CA, USA",
+    "url": "https://botasys.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Since 1994, JungWoo Corporation has been offering the world’s best products for Factory Automation to the Korean market.",
+    "url": "https://botasys.com/partner-network/",
+    "pass": 1
+   },
+   {
+    "quote": "Unchained Robotics is the one-stop-platform for SME factories in Germany and across Europe. Over 100 factories trust our standardized solutions in industries like metal, furniture and electronics.",
+    "url": "https://botasys.com/partner-network/",
+    "pass": 1
+   },
+   {
+    "quote": "Qviro is a platform for comparing industrial robotics and brands based on user ratings, product prices and use-cases. Compare the best cobots (collaborative robots) from all top manufacturers in the world.",
+    "url": "https://botasys.com/partner-network/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Innovation Hub, Fremont, CA, USA",
+    "url": "https://botasys.com/partner-network/",
+    "pass": 1
+   },
+   {
+    "quote": "Humanoid robots, Industrial robots, Physical AI platforms",
+    "url": "https://botasys.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Innovation Hub, Fremont, CA, USA",
+    "url": "https://botasys.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Innovation Hub, Fremont, CA, USA",
+    "url": "https://botasys.com/applications/logistics-robots/",
+    "pass": 1
+   },
+   {
+    "quote": "Step into the future of manufacturing, where sanding and polishing processes are no longer dirty, exhausting, or challenging. Bota Systems offers force torque sensors designed for sanding and polishing robots, upgrading finishing applications with precision, adaptability, and consistent quality.",
+    "url": "https://botasys.com/applications/sanding-polishing-robots/",
+    "pass": 1
+   },
+   {
+    "quote": "Sanding and polishing are known to be some of the dirtiest and most demanding tasks in manufacturing. Bota Systems transforms these challenges into automated, streamlined processes by employing force torque sensors and direct force control.",
+    "url": "https://botasys.com/applications/sanding-polishing-robots/",
+    "pass": 1
+   },
+   {
+    "quote": "This addresses the shortage of highly skilled workers and enables faster and more efficient finishing in medical manufacturing.",
+    "url": "https://botasys.com/applications/sanding-polishing-robots/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Innovation Hub, Fremont, CA, USA",
+    "url": "https://botasys.com/applications/sanding-polishing-robots/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Innovation Hub, Fremont, CA, USA",
+    "url": "https://botasys.com/applications/palletizing-packing-robots/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Innovation Hub, Fremont, CA, USA",
+    "url": "https://botasys.com/applications/welding-robots/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Innovation Hub, Fremont, CA, USA",
+    "url": "https://botasys.com/applications/paint-robots/",
+    "pass": 1
+   },
+   {
+    "quote": "Welcome to the future of assembly processes, where precision meets flexibility, and reliability is paramount. At Bota Systems, we specialize in providing cutting-edge force torque sensor solutions tailored for assembly robots, transforming your production line into a seamless and efficient operation.",
+    "url": "https://botasys.com/applications/assembly-robots/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Innovation Hub, Fremont, CA, USA",
+    "url": "https://botasys.com/applications/assembly-robots/",
+    "pass": 1
+   },
+   {
+    "quote": "Automated Warehouse Research Reports",
+    "url": "https://www.therobotreport.com/bota-systems-launches-upgraded-force-torque-sensor-for-small-cobots/",
+    "pass": 3
+   },
+   {
+    "quote": "Marathon Venture Capital led the round, along with participation from angel investors. Bota Systems said it plans to use the funding to grow its team to address increasing demand by leading research labs and manufacturing companies. It also plans to accelerate its product roadmap.",
+    "url": "https://www.therobotreport.com/bota-systems-launches-upgraded-force-torque-sensor-for-small-cobots/",
+    "pass": 3
+   },
+   {
+    "quote": "Why predictive maintenance matters more as factories add robots",
+    "url": "https://www.therobotreport.com/bota-systems-launches-upgraded-force-torque-sensor-for-small-cobots/",
+    "pass": 3
+   },
+   {
+    "quote": "Used by Facebook to deliver a series of advertisement products such as real time bidding from third party advertisers.",
+    "url": "https://www.kinovarobotics.com/resource/kinova-robotics-partners-with-bota-systems",
+    "pass": 3
+   },
+   {
+    "quote": ", along with the participation of angel investors. As part of the round, Bota Systems will grow the team to address increasing demand by leading research labs and manufacturing companies globally, along with accelerating its ambitious product roadmap towards delivering a superior robotic platform with outstanding sensitivity.",
+    "url": "https://botasys.com/news/bota-systems-announces-242-5-million-in-seed-round/",
+    "pass": 3
+   },
+   {
+    "quote": "The capital injection will help strengthen Bota Systems’ global footprint and introduce robotic solutions to address labor shortages in manufacturing, particularly in areas like polishing, assembly, and handling. In that spirit, Bystems Systems is partnering with",
+    "url": "https://botasys.com/news/bota-systems-announces-242-5-million-in-seed-round/",
+    "pass": 3
+   },
+   {
+    "quote": "Bota Systems and Kassow Robots Partner to Advance Touch-Sensitive Automation in Industrial Applications",
+    "url": "https://botasys.com/news/bota-systems-announces-242-5-million-in-seed-round/",
+    "pass": 3
+   },
+   {
+    "quote": "Bota Systems, a pioneer in multi-axis force-torque sensors, has opened its own Customer Experience Center (CXC) at HEIDENHAIN’s CONNECT Manufacturing Innovation Hub in Fremont, California.",
+    "url": "https://botasys.com/news/bota-systems-announces-242-5-million-in-seed-round/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Innovation Hub, Fremont, CA, USA",
+    "url": "https://botasys.com/news/bota-systems-announces-242-5-million-in-seed-round/",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Research Labs, OEMs",
+    "url": "https://botasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“We are excited to demonstrate our most advanced force sensing stack for robots and the significance of force information for developing cost effective AI models for robotics OEMs, developers, integrators and end-users,” said Klajd Lika, CEO of Bota Systems.",
+    "url": "https://www.roboticssummit.com/bota-systems-debuting-multimodal-force-torque-sensing-stack/",
+    "pass": 3
+   },
+   {
+    "quote": "Bota Systems and Kassow Robots partner to enhance touch-sensitive automation. Bota Systems joins the KR Pulse ecosystem, enabling seamless integration, while Kassow Robots joins Bota Systems' OEM network",
+    "url": "https://botasys.com/news/bota-systems-announces-242-5-million-in-seed-round/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Nihon Binary is Tokyo-based system solution and component provider specialized in robotics and haptics technologies. With its extensive knowledge and rich experience, Nihon Binary offers a variety of challenging solutions including haptics tele-robot and autonomous inspection systems.",
+    "url": "https://botasys.com/partner-network/",
+    "pass": 1
+   },
+   {
+    "quote": "高信頼性データ出力 Bota Systems社 6軸力覚センサ｜日本バイナリー株式会社",
+    "url": "http://www.nihonbinary.co.jp/Products/Robot/Bota.html",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Orekhov, Andrew L., Garrison LH Johnston, and Nabil Simaan.",
+    "url": "https://botasys.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Mergers & Acquisitions",
+    "url": "https://www.therobotreport.com/bota-systems-launches-upgraded-force-torque-sensor-for-small-cobots/",
+    "pass": 3
+   },
+   {
+    "quote": ", along with the participation of angel investors. As part of the round, Bota Systems will grow the team to address increasing demand by leading research labs and manufacturing companies globally, along with accelerating its ambitious product roadmap towards delivering a superior robotic platform with outstanding sensitivity.",
+    "url": "https://botasys.com/news/bota-systems-announces-242-5-million-in-seed-round/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "emails and agree to the",
+    "url": "https://botasys.com/applications/logistics-robots/",
+    "pass": 1
+   },
+   {
+    "quote": "emails and agree to the",
+    "url": "https://botasys.com/applications/sanding-polishing-robots/",
+    "pass": 1
+   },
+   {
+    "quote": "emails and agree to the",
+    "url": "https://botasys.com/applications/palletizing-packing-robots/",
+    "pass": 1
+   },
+   {
+    "quote": "emails and agree to the",
+    "url": "https://botasys.com/applications/welding-robots/",
+    "pass": 1
+   },
+   {
+    "quote": "emails and agree to the",
+    "url": "https://botasys.com/applications/paint-robots/",
+    "pass": 1
+   },
+   {
+    "quote": "emails and agree to the",
+    "url": "https://botasys.com/applications/assembly-robots/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn more about who we are, how you can contact us and how we process personal data in our Privacy Policy.",
+    "url": "https://www.kinovarobotics.com/resource/kinova-robotics-partners-with-bota-systems",
+    "pass": 3
+   },
+   {
+    "quote": "Please state your consent ID and date when you contact us regarding your consent.",
+    "url": "https://www.kinovarobotics.com/resource/kinova-robotics-partners-with-bota-systems",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Bota Systems | Force-Torque Sensing for Robotics — Bota Systems | Force-Torque Sensing for Robotics Bota Systems https://botasys.com",
+    "url": "https://botasys.com/",
+    "pass": 3
+   },
+   {
+    "quote": "高信頼性データ出力 Bota Systems 社 6軸力覚センサ — 高信頼性データ出力 Bota Systems 社 6軸力覚センサ 日本バイナリー http://www.nihonbinary.co.jp > ロボット > 触覚センサー",
+    "url": "http://www.nihonbinary.co.jp/Products/Robot/Bota.html",
+    "pass": 3
+   },
+   {
+    "quote": "Bota Systems | Zürich - Facebook — Bota Systems | Zürich - Facebook Facebook https://www.facebook.com > ... > Robotics Company",
+    "url": "https://www.facebook.com/BOTAsystems/",
+    "pass": 3
+   },
+   {
+    "quote": "Bota Systems launches upgraded force-torque sensor for ... — Bota Systems launches upgraded force-torque sensor for ... The Robot Report https://www.therobotreport.com > bot...",
+    "url": "https://www.therobotreport.com/bota-systems-launches-upgraded-force-torque-sensor-for-small-cobots/",
+    "pass": 3
+   },
+   {
+    "quote": "Latest News and Innovations from Bota Systems — Latest News and Innovations from Bota Systems Bota Systems https://botasys.com > news",
+    "url": "https://botasys.com/news/",
+    "pass": 3
+   },
+   {
+    "quote": "Kinova Robotics Partners with Bota Systems | Robot Resources — Kinova Robotics Partners with Bota Systems | Robot Resources Kinova Robotics https://www.kinovarobotics.com > ki...",
+    "url": "https://www.kinovarobotics.com/resource/kinova-robotics-partners-with-bota-systems",
+    "pass": 3
+   },
+   {
+    "quote": "Bota Systems - GitHub — Bota Systems - GitHub GitHub https://github.com > BOTAsys",
+    "url": "https://github.com/BOTAsys",
+    "pass": 3
+   },
+   {
+    "quote": "Martin Wermelinger – Head of Robotics at Bota Systems AG — Martin Wermelinger – Head of Robotics at Bota Systems AG LinkedIn Schweiz https://ch.linkedin.com > martin-wer...",
+    "url": "https://ch.linkedin.com/in/martin-wermelinger",
+    "pass": 3
+   },
+   {
+    "quote": "Bota Systems AG | LinkedIn — Bota Systems AG | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/bota-systems",
+    "pass": 3
+   },
+   {
+    "quote": "Bota Systems debuting multimodal force-torque sensing stack — Bota Systems debuting multimodal force-torque sensing stack Robotics Summit & Expo https://www.roboticssummit.com > bo...",
+    "url": "https://www.roboticssummit.com/bota-systems-debuting-multimodal-force-torque-sensing-stack/",
+    "pass": 3
+   },
+   {
+    "quote": "Bota Systems – Robotic Systems Lab | ETH Zurich — Bota Systems – Robotic Systems Lab | ETH Zurich Robotic Systems Lab | ETH Zurich https://rsl.ethz.ch > botasystems",
+    "url": "https://rsl.ethz.ch/partnership/spinoff/botasystems.html",
+    "pass": 3
+   },
+   {
+    "quote": "Bota Systems announces $2.5 million in Seed Round — Bota Systems announces $2.5 million in Seed Round Bota Systems https://botasys.com > news > bota-syst...",
+    "url": "https://botasys.com/news/bota-systems-announces-242-5-million-in-seed-round/",
+    "pass": 3
+   },
+   {
+    "quote": "Bota Systems - Crunchbase Company Profile & Funding — Bota Systems - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > bota-s...",
+    "url": "https://www.crunchbase.com/organization/bota-systems",
+    "pass": 3
+   },
+   {
+    "quote": "Bota Systems - 2026 Company Profile & Team - Tracxn — Bota Systems - 2026 Company Profile & Team - Tracxn Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/bota-systems/__W-2VeeHEM5tsJ3g3ekEbV7tzlPp4M5yyLNvAYBzdg-c",
+    "pass": 3
+   },
+   {
+    "quote": "Bota Systems 2026 Company Profile - PitchBook — Bota Systems 2026 Company Profile - PitchBook PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/435880-45",
+    "pass": 3
+   },
+   {
+    "quote": "Bota Systems raises $2.5 million in seed round - Startupticker.ch — Bota Systems raises $2.5 million in seed round - Startupticker.ch Startupticker.ch https://www.startupticker.ch > news",
+    "url": "https://www.startupticker.ch/en/news/bota-systems-raises-2-5-million-in-seed-round",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Bota Systems AG | LinkedIn Bota Systems AG | LinkedIn LinkedIn Schweiz https://ch.linkedin.com > bota-systems",
+    "url": "https://ch.linkedin.com/company/bota-systems",
+    "pass": 3
+   },
+   {
+    "quote": "Force-Torque Sensor Integration for Unitree G1 Humanoid ... Force-Torque Sensor Integration for Unitree G1 Humanoid ... LinkedIn https://www.linkedin.com > posts > bota-systems_robotics...",
+    "url": "https://www.linkedin.com/posts/bota-systems_robotics-humanoidrobots-unitree-activity-7503019972957208576-w0v_",
+    "pass": 3
+   },
+   {
+    "quote": "Martin Wermelinger – Head of Robotics at Bota Systems AG Martin Wermelinger – Head of Robotics at Bota Systems AG LinkedIn Schweiz https://ch.linkedin.com > martin-wer...",
+    "url": "https://ch.linkedin.com/in/martin-wermelinger",
+    "pass": 3
+   },
+   {
+    "quote": "Bota Systems AG | LinkedIn Bota Systems AG | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/bota-systems",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Bota Systems | Zürich - Facebook Bota Systems | Zürich - Facebook Facebook https://www.facebook.com > ... > Robotics Company",
+    "url": "https://www.facebook.com/BOTAsystems/",
+    "pass": 3
+   },
+   {
+    "quote": "Bota Systems - Facebook Bota Systems - Facebook Facebook https://www.facebook.com > BOTAsystems > photos > me...",
+    "url": "https://www.facebook.com/BOTAsystems/photos/meet-our-chief-technology-officer-and-co-founder-ilias-patsiaourasat-bota-system/2988277304733555/?locale=zh_CN",
+    "pass": 3
+   },
+   {
+    "quote": "#ANYmal showing the new # BOTA feet to its friends at ... #ANYmal showing the new # BOTA feet to its friends at ... Facebook https://www.facebook.com > BOTAsystems > posts > any...",
+    "url": "https://www.facebook.com/BOTAsystems/posts/anymal-showing-the-new-bota-feet-to-its-friends-at-icra2019/2436300293264595/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://botasys.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botasys.com/solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botasys.com/partner-network/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botasys.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botasys.com/physical-ai/",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://botasys.com/applications/logistics-robots/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://botasys.com/applications/sanding-polishing-robots/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://botasys.com/applications/palletizing-packing-robots/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botasys.com/applications/welding-robots/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botasys.com/applications/paint-robots/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botasys.com/applications/assembly-robots/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://botasys.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nihonbinary.co.jp/Products/Robot/Bota.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/BOTAsystems/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.therobotreport.com/bota-systems-launches-upgraded-force-torque-sensor-for-small-cobots/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nihonbinary.co.jp/Products/Robot/Bota.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botasys.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinovarobotics.com/resource/kinova-robotics-partners-with-bota-systems",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://github.com/BOTAsys",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botasys.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nihonbinary.co.jp/Products/Robot/Bota.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/bota-systems",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.roboticssummit.com/bota-systems-debuting-multimodal-force-torque-sensing-stack/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://motioncontrolsrobotics.com/about/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botasys.com/news/bota-systems-announces-242-5-million-in-seed-round/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://appliedmfg.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kawasakirobotics.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botasys.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getquantic.com/become-white-label-software-reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/bota-systems",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/bota-systems/__W-2VeeHEM5tsJ3g3ekEbV7tzlPp4M5yyLNvAYBzdg-c",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://botasys.com/news/bota-systems-announces-242-5-million-in-seed-round/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/435880-45",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ch.linkedin.com/company/bota-systems",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/bota-systems_robotics-humanoidrobots-unitree-activity-7503019972957208576-w0v_",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ch.linkedin.com/in/martin-wermelinger",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BOTAsystems/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BOTAsystems/photos/meet-our-chief-technology-officer-and-co-founder-ilias-patsiaourasat-bota-system/2988277304733555/?locale=zh_CN",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BOTAsystems/posts/anymal-showing-the-new-bota-feet-to-its-friends-at-icra2019/2436300293264595/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/bota-systems",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Bota Systems 日本 導入",
+   "results": [
+    "https://botasys.com/",
+    "http://www.nihonbinary.co.jp/Products/Robot/Bota.html",
+    "https://www.facebook.com/BOTAsystems/",
+    "https://www.therobotreport.com/bota-systems-launches-upgraded-force-torque-sensor-for-small-cobots/",
+    "https://botasys.com/news/",
+    "https://www.eie-ic.com/bota.html",
+    "http://www.nihonbinary.co.jp/Products/Robot/Bota_SensONE.html",
+    "https://www.reddit.com/r/NoStupidQuestions/comments/18bsoby/why_dont_restaurants_in_the_us_implement_a_call/?tl=ja",
+    "https://botasys.com/robot-accessories/",
+    "https://botasys.com/zh/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Bota Systems 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "http://www.nihonbinary.co.jp/Products/Robot/Bota.html",
+    "https://botasys.com/",
+    "https://www.kinovarobotics.com/resource/kinova-robotics-partners-with-bota-systems",
+    "https://github.com/BOTAsys",
+    "https://ch.linkedin.com/in/martin-wermelinger",
+    "https://botasys.com/partner-network/",
+    "https://ch.jooble.org/jdp/3591978076752590871",
+    "https://boafit.com/",
+    "https://xelarobotics.jp/distributors/",
+    "https://botasys.com/news/bota-systems-unveils-ultra-lightweight-through-hole-force-torque-sensor-for-robotics-applications/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Bota Systems Japan",
+   "results": [
+    "https://botasys.com/",
+    "http://www.nihonbinary.co.jp/Products/Robot/Bota.html",
+    "https://www.linkedin.com/company/bota-systems",
+    "https://www.roboticssummit.com/bota-systems-debuting-multimodal-force-torque-sensing-stack/",
+    "https://rsl.ethz.ch/partnership/spinoff/botasystems.html",
+    "https://www.kassowrobots.com/ecosystem/kr-pulse/manufacturers/bota-systems",
+    "https://botasys.com/partner-network/",
+    "https://robotics.growbotics.ai/suppliers/bota-systems-ag",
+    "https://www.instagram.com/bota_systems/",
+    "https://botasys.com/about/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Bota Systems manufacturing customer case study",
+   "results": [
+    "https://motioncontrolsrobotics.com/about/case-studies/",
+    "https://botasys.com/news/bota-systems-announces-242-5-million-in-seed-round/",
+    "https://appliedmfg.com/case-studies/",
+    "https://kawasakirobotics.com/case-studies/",
+    "https://www.roboticsfactory.org/case-studies",
+    "https://www.roboticstomorrow.com/article/2024/06/mecademic-robots-achieve-sense-of-touch-with-bota-sensors/22672",
+    "https://botasys.com/news/bota-systems-opens-customer-experience-center-at-heidenhain-connect-innovation-hub/",
+    "https://bostondynamics.com/case-studies/",
+    "https://industrialrobotics.com/case-studies/",
+    "https://sinkusstudio.com/case-studies/bota-systems-google-ads-case-study/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Bota Systems white label OR reseller OR partner program",
+   "results": [
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://botasys.com/",
+    "https://getquantic.com/become-white-label-software-reseller/",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.intermedia.com/resellers",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://open-systems.com/partners/",
+    "https://en.wikipedia.org/wiki/Value-added_reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Bota Systems founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/bota-systems",
+    "https://tracxn.com/d/companies/bota-systems/__W-2VeeHEM5tsJ3g3ekEbV7tzlPp4M5yyLNvAYBzdg-c",
+    "https://botasys.com/news/bota-systems-announces-242-5-million-in-seed-round/",
+    "https://pitchbook.com/profiles/company/435880-45",
+    "https://www.startupticker.ch/en/news/bota-systems-raises-2-5-million-in-seed-round",
+    "https://www.venturekick.ch/Bota-Systems-secures-USD-25-Million-in-seed-funding-to-enhance-robotic-sensory-capabilities",
+    "https://multiples.vc/private-comps/bota-biosciences",
+    "https://marathon.vc/portfolio/bota-systems",
+    "https://www.linkedin.com/posts/venture-kick_bota-systems-secures-usd-25-million-in-seed-activity-7114919544841728002-pr0F",
+    "https://pitchbook.com/profiles/company/1153833-13"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com Bota Systems",
+   "results": [
+    "https://note.com/kagawatomo/n/n3023cdadb9a6",
+    "https://note.com/omsystem_plaza/n/nf83e88787bd5",
+    "https://note.com/omsystem_plaza/n/n29d32d5b00fc",
+    "https://note.com/omsystem_plaza/n/n58236355b5ea",
+    "https://note.com/omsystem_plaza/n/nf2fba682a11d",
+    "https://note.com/omsystem_plaza/n/n06626d561459",
+    "https://note.com/genda_jp/n/n4bf35e4690f9",
+    "https://note.com/omsystem_plaza/n/n5fdf804406e5",
+    "https://note.com/miki_teacher/n/ne88d8945684e",
+    "https://note.com/jazzy_wren6324/n/na0a586853c8c?hl=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com Bota Systems",
+   "results": [
+    "https://x.com/tobilasystems/status/2062096959033479209",
+    "https://x.com/LeslieBota/status/1460834057068195840",
+    "https://x.com/jimmyjtran/with_replies",
+    "https://x.com/FireEmblemJP",
+    "https://x.com/digital_jpn/status/2125791268097917216",
+    "https://x.com/AGF_info/status/2119266317987639370",
+    "https://x.com/TOUKEN_STAFF/status/1815645325950108105",
+    "https://x.com/dorisbota",
+    "https://x.com/MB_LUMINA",
+    "https://x.com/BotaSystems"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com Bota Systems",
+   "results": [
+    "https://ch.linkedin.com/company/bota-systems",
+    "https://www.linkedin.com/posts/bota-systems_robotics-humanoidrobots-unitree-activity-7503019972957208576-w0v_",
+    "https://ch.linkedin.com/in/martin-wermelinger",
+    "https://ch.linkedin.com/in/klajd-lika",
+    "https://ch.linkedin.com/in/ilias-patsiaouras",
+    "https://ch.linkedin.com/in/lefteris-kotsonis-7814ab14a",
+    "https://ch.linkedin.com/in/raul-cruz-oliver",
+    "https://www.linkedin.com/posts/bota-systems_sensone-kit-for-franka-research-3-for-haptic-activity-7393610413541838848-W2Te",
+    "https://www.linkedin.com/posts/venture-kick_bota-systems-secures-usd-25-million-in-seed-activity-7114919544841728002-pr0F",
+    "https://www.linkedin.com/company/bota-systems"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Bota Systems",
+   "results": [
+    "https://www.facebook.com/BOTAsystems/",
+    "https://www.facebook.com/BOTAsystems/photos/meet-our-chief-technology-officer-and-co-founder-ilias-patsiaourasat-bota-system/2988277304733555/?locale=zh_CN",
+    "https://www.facebook.com/BOTAsystems/posts/anymal-showing-the-new-bota-feet-to-its-friends-at-icra2019/2436300293264595/",
+    "https://www.facebook.com/WRBL3/posts/expanding-the-bridge-of-the-americas-bota-could-shorten-wait-times-for-travelers/1683354270468872/",
+    "https://www.facebook.com/university.waterloo/posts/when-ryan-gariepy-basc-09-masc-12-arrived-at-the-university-of-waterloo-canadas-/1453768446784117/",
+    "https://www.facebook.com/bota.radu/",
+    "https://www.facebook.com/100064214280369/posts/bota-expands-taxpayer-awareness-wraps-up-one-day-workshop-in-greenvillegreenvill/1402686268548503/",
+    "https://www.facebook.com/Labradorequtac1/posts/bota-511-at-boa-lite-511tactical-botast%C3%A1cticas-alwaysready/976443211597160/",
+    "https://www.facebook.com/STLLIB/posts/bota-validates-draft-five-year-strategic-plan-to-strengthen-tax-dispute-resoluti/1408880358020309/",
+    "https://www.facebook.com/BOTAsystems/posts/-the-bota_driver-makes-live-easy-just-plug-playthe-bota_driver-package-provides-/801355558133545/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Bota Systems note 社長",
+   "results": [
+    "https://botasys.com/",
+    "https://rsl.ethz.ch/partnership/spinoff/botasystems.html",
+    "https://www.roboticssummit.com/bota-systems-debuting-multimodal-force-torque-sensing-stack/",
+    "https://www.youtube.com/watch?v=p4AqaXLuvs8",
+    "https://www.therobotreport.com/learn-about-bota-systems-force-torque-sensors-at-robobusiness-2024/",
+    "https://www.facebook.com/BOTAsystems/",
+    "http://www.nihonbinary.co.jp/Products/Robot/Bota.html",
+    "https://www.crunchbase.com/organization/bota-systems",
+    "https://botasys.com/about/",
+    "https://shop.botasys.com/about-us"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Bota Systems X 投稿",
+   "results": [
+    "https://botasys.com/",
+    "https://rsl.ethz.ch/partnership/spinoff/botasystems.html",
+    "https://www.roboticssummit.com/bota-systems-debuting-multimodal-force-torque-sensing-stack/",
+    "https://www.linkedin.com/company/bota-systems",
+    "https://www.facebook.com/BOTAsystems/",
+    "https://www.therobotreport.com/bota-systems-launches-pixone-force-torque-sensors-for-robotics/",
+    "https://www.youtube.com/watch?v=kJ48cTg_vIE",
+    "https://discourse.openrobotics.org/t/new-release-of-bota-driver-for-bota-systems-force-torque-sensors/22726",
+    "https://x.com/BotaSystems",
+    "https://botasys.com/zh/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部31頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部31頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部31頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部31頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部31頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部31頁・検索12回）"
+ }
+}

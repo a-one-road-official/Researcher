@@ -1,0 +1,341 @@
+{
+ "name": "AltForm - Prima Additive S.r.l.",
+ "aliases": [],
+ "context": "旧営業リスト｜Metal AM｜未接触",
+ "researched_at": "2026-12-03T18:27:45.852525+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.msh-systems.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.galderma.com/jp-jp/japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.altform.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.altform.com/en/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sodick.com/videos/prima-additive-by-sodick-becomes-altform/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dprintingindustry.com/news/altform-launches-as-prima-additive-rebrands-under-sodick-ownership-246315/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.altform.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.altform.com/en/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.metal-am.com/prima-additive-rebrands-as-altform-following-sodick-acquisition/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.metal-am.com/category/company/altform/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.livechat.com/blog/best-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://buildfire.com/white-label-app-reseller-platform-comparison/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://buildfire.com/white-label-software-services-resell-make-money/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/prima-additive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/altform-formerly-prima-additive-by-sodick-profile_b69dc4e6c8dc7f3c",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.altform.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/altform-formerly-prima-additive-by-sodick-management_b69dc4e6c8dc7f3c",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "AltForm - Prima Additive S.r.l. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "AltForm - Prima Additive S.r.l. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://www.msh-systems.com/partners/",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.galderma.com/jp-jp/japan",
+    "https://www.bms.com/jp/about-us/key-facts.html",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.analog.com/jp/who-we-are/corporate-information.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AltForm - Prima Additive S.r.l. Japan",
+   "results": [
+    "https://www.altform.com/en/",
+    "https://www.altform.com/en/about-us/",
+    "https://sodick.com/videos/prima-additive-by-sodick-becomes-altform/",
+    "https://3dprintingindustry.com/news/altform-launches-as-prima-additive-rebrands-under-sodick-ownership-246315/",
+    "https://www.metal-am.com/prima-additive-rebrands-as-altform-following-sodick-acquisition/",
+    "https://sodick.com/videos/the-story-behind-the-evolution-of-altform/",
+    "https://www.sodick.co.jp/en/ir/pdf/tmp/20251209184107.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AltForm - Prima Additive S.r.l. manufacturing customer case study",
+   "results": [
+    "https://altform.com/",
+    "https://www.altform.com/en/about-us/",
+    "https://www.metal-am.com/prima-additive-rebrands-as-altform-following-sodick-acquisition/",
+    "https://www.metal-am.com/category/company/altform/",
+    "https://sodick.com/videos/the-story-behind-the-evolution-of-altform/",
+    "https://3dprintingindustry.com/news/altform-launches-as-prima-additive-rebrands-under-sodick-ownership-246315/",
+    "https://www.advancedmanufacturing.org/news-desk/press-releases/prima-additive-becomes-altform/article_93fd2693-c25d-489c-b92d-977ecda8a4a9.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AltForm - Prima Additive S.r.l. white label OR reseller OR partner program",
+   "results": [
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://buildfire.com/white-label-app-reseller-platform-comparison/",
+    "https://buildfire.com/white-label-software-services-resell-make-money/",
+    "https://www.psprint.com/resources/reseller-program/",
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://www.google.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AltForm - Prima Additive S.r.l. founded funding employees revenue",
+   "results": [
+    "https://www.cbinsights.com/company/prima-additive",
+    "https://rocketreach.co/altform-formerly-prima-additive-by-sodick-profile_b69dc4e6c8dc7f3c",
+    "https://altform.com/",
+    "https://rocketreach.co/altform-formerly-prima-additive-by-sodick-management_b69dc4e6c8dc7f3c",
+    "https://www.aziende.it/prima-additive-s-r-l",
+    "https://www.altform.com/en/about-us/",
+    "https://www.linkedin.com/company/altform-tech/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com AltForm - Prima Additive S.r.l.",
+   "results": [
+    "https://note.com/fond_ferret685/n/n0002bb2120d0?hl=en",
+    "https://note.com/y_hirano/n/nc986ab18b90e",
+    "https://note.com/sankituushin/n/n7778424193ff?hl=en",
+    "https://note.com/sankituushin/n/n7778424193ff",
+    "https://note.com/kagawatomo/n/nf65a446ed216?hl=en",
+    "https://note.com/yuugure0_0/n/n4206f473e528",
+    "https://note.com/303geos/n/ncad510342a9a"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com AltForm - Prima Additive S.r.l.",
+   "results": [
+    "https://x.com/Primasrl",
+    "https://x.com/hashtag/altform",
+    "https://jf.x.com/images/media-preview/2125529941378826666",
+    "https://x.com/cotypefoundry/status/1718888264768066028",
+    "https://x.com/Questel_Group/status/2098049486933098630",
+    "https://x.com/ChrisCotillo/status/2127121830422913206",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/Feinsand/status/2127095096726470747"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com AltForm - Prima Additive S.r.l.",
+   "results": [
+    "https://it.linkedin.com/company/altform-tech",
+    "https://it.linkedin.com/in/paolo-calefati-594741a",
+    "https://www.linkedin.com/posts/altform-tech_altform-lasermanufacturing-additivemanufacturing-activity-7394008525095481345-YFKK",
+    "https://la.linkedin.com/company/prima-additive",
+    "https://pe.linkedin.com/posts/prima-additive_ianus-cell-activity-7207003813482774530-hw_o",
+    "https://uk.linkedin.com/posts/prima-additive_newyear-activity-7011997639588114432-S5FS",
+    "https://www.linkedin.com/posts/altform-tech_our-mission-is-to-create-scalable-and-reliable-activity-7406322566195417088-zoCv"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com AltForm - Prima Additive S.r.l.",
+   "results": [
+    "https://www.facebook.com/Prima-Additive-271416790379039/",
+    "https://www.facebook.com/altformtech/posts/we-have-a-new-name-prima-additive-by-sodick-becomes-altform-today-marks-an-impor/1503234964676403/",
+    "https://www.facebook.com/altformtech/videos/we-have-a-new-name-prima-additive-by-sodick-becomes-altform-today-marks-an-impor/691574677348912/",
+    "https://www.facebook.com/altformtech/posts/1216947405825968/",
+    "https://www.facebook.com/altformtech/posts/with-our-extensive-experience-in-laser-systems-prima-additive-has-created-a-comp/1058313452501892/",
+    "https://www.facebook.com/primaadditive/photos/wherever-you-are-additive-manufacturing-is-with-youour-international-team-of-qua/866662051667034/",
+    "https://www.facebook.com/altformtech/videos/over-the-past-decade-we-have-grown-from-a-pioneering-idea-in-metal-additive-manu/1930101047850486/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AltForm - Prima Additive S.r.l. note 社長",
+   "results": [
+    "https://www.altform.com/en/",
+    "https://sodick.com/es/videos/the-story-behind-the-evolution-of-altform/",
+    "https://www.altform.com/en/about-us/",
+    "https://it.linkedin.com/in/paolo-calefati-594741a",
+    "https://www.industriaitaliana.it/altform-prima-additive-by-sodick-additive-manufacturing/",
+    "https://www.sodick.co.jp/ir/pdf/tmp/20251208130618.pdf",
+    "https://www.sodick.co.jp/en/ir/pdf/tmp/20251209184107.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AltForm - Prima Additive S.r.l. X 投稿",
+   "results": [
+    "https://www.altform.com/en/",
+    "https://www.altform.com/en/news/prima-additive-becomes-altform-where-advanced-laser-technologies-meet-industrial-scale/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/altform-srl.html",
+    "https://www.instagram.com/altform.tech/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/prima-additive-srl/FORMNEXT/mf_6_0052055518_3870068_10000133202401.html",
+    "https://www.advancedmanufacturing.org/news-desk/press-releases/prima-additive-becomes-altform/article_93fd2693-c25d-489c-b92d-977ecda8a4a9.html",
+    "https://www.sodick.co.jp/ir/pdf/tmp/20251208130618.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）"
+ }
+}

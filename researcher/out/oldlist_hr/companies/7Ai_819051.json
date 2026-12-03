@@ -1,0 +1,1030 @@
+{
+ "name": "7Ai",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜状態なし",
+ "researched_at": "2026-12-03T18:30:13.493261+00:00",
+ "official_url": "https://7ai.com",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/7ai-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$108,000,000",
+    "url": "https://prospeo.io/c/7ai-revenue",
+    "pass": 3
+   },
+   {
+    "label": "1. Seed Round",
+    "value": "19-Oct-2023    Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/600908-05",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "10 Saint James St, 9th Floor, Boston, Massachusetts 02119, US",
+    "url": "https://prospeo.io/c/7ai-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2024",
+    "url": "https://prospeo.io/c/7ai-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "7AI's practitioners, running every service with you on the platform.",
+    "url": "https://7ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "7AI announcements and press coverage.",
+    "url": "https://7ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "31M+ ALERTS PROCESSED & COUNTING",
+    "url": "https://7ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SOC Productivity Reclaimed",
+    "url": "https://7ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Right off the bat we've seen an 80% reduction in tier 1 analyst time. As those tickets progressed through the funnel, we've seen easily a 95-99% reduction in the tickets that human beings have to look at. Incredible outcome. We believe this is the world’s largest, most successful AI SOC deployment.",
+    "url": "https://7ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We believe the future of cybersecurity lies in leveraging AI to not only augment human capabilities but also to fundamentally reshape how security operations are conducted. This is not just incremental improvement; it’s a reinvention of how we protect our organization in an increasingly complex threat landscape.",
+    "url": "https://7ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We started looking at 7AI a few months ago and in my mind...this totally makes sense, this is the future. The proof is in the pudding – it doesn't take very long. Within the first few weeks, you're going to know. This is not an ERP implementation.",
+    "url": "https://7ai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Partner Program | 7AI",
+    "url": "https://7ai.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "7AI's practitioners, running every service with you on the platform.",
+    "url": "https://7ai.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "7AI announcements and press coverage.",
+    "url": "https://7ai.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "7AI Partner Program",
+    "url": "https://7ai.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "profitable 7AI practice",
+    "url": "https://7ai.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "7AI is the AI-native platform at the center of that shift. Our agentic AI investigates and responds to threats at machine speed. Turning that into customer outcomes takes an ecosystem: solution providers, service providers, cloud service providers, integrators, and technology partners who build, sell, and deliver together.",
+    "url": "https://7ai.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Built to make you profitable",
+    "url": "https://7ai.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Profitability protection",
+    "url": "https://7ai.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Programs designed to keep the margin on your deals safe.",
+    "url": "https://7ai.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Hands-on training for your teams, not just slide decks.",
+    "url": "https://7ai.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "We provide the AI-native platform while you lead with deep customer relationships and commercial expertise. Solution providers and value-added distributors source and resell 7AI, driving net-new pipeline, co-selling with our team, and owning the commercial relationship. Distributors extend that reach across markets and partners, accelerating your time-to-revenue.",
+    "url": "https://7ai.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Cloud Service Providers",
+    "url": "https://7ai.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Transform the enterprise SOC.",
+    "url": "https://7ai.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Build 7AI into large-scale modernization programs for Global 2000 customers, pairing our platform with your advisory, integration, and managed capabilities.",
+    "url": "https://7ai.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "The program has two tiers, Select and Premier. As you grow your business and certify your team, you move up and unlock richer economics and greater support.",
+    "url": "https://7ai.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Aggregated resale and MSSP ARR. Approved Deal Registration required.",
+    "url": "https://7ai.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Pre-sales certification",
+    "url": "https://7ai.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Referral rewards are separate from tier and are available to any partner, Select, Premier, or otherwise, as well as to non-partners who refer qualified business. A referral fee is paid on referred booked ARR with no registration or certification required.",
+    "url": "https://7ai.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Resources to build a winning practice",
+    "url": "https://7ai.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Dedicated sales, technical, and marketing resources, direct access to 7AI sales and SE leadership, and a single point of contact for your business.",
+    "url": "https://7ai.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Market Development Funds for events and demand gen, joint marketing planning and content support, turnkey campaigns, and SDR support.",
+    "url": "https://7ai.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Hands-on onboarding, live demo certification, and labs, not just slide decks, plus fast POV support and pre-built demo environments. Earn sales accreditation in AI-native value selling, pre-sales certification, and the 7AI Certified Solutions Consultant credential.",
+    "url": "https://7ai.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "At least one marketing activity per quarter.",
+    "url": "https://7ai.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "7AI's practitioners, running every service with you on the platform.",
+    "url": "https://7ai.com/become-a-partner",
+    "pass": 1
+   },
+   {
+    "quote": "7AI announcements and press coverage.",
+    "url": "https://7ai.com/become-a-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Apply to Join the Partner Program",
+    "url": "https://7ai.com/become-a-partner",
+    "pass": 1
+   },
+   {
+    "quote": "7AI's practitioners, running every service with you on the platform.",
+    "url": "https://7ai.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "7AI announcements and press coverage.",
+    "url": "https://7ai.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "We stay hyper-focused on what matters to customers. Understanding their needs and delivering value is essential to growth and product development.",
+    "url": "https://7ai.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Focus on a Few Key Priorities",
+    "url": "https://7ai.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "We feel that execution is crucial, and stress the importance of being disciplined about operational processes to ensure consistent growth.",
+    "url": "https://7ai.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "We understand that while process is important, hiring exceptional people is critical. High-performing teams are what will drive our success.",
+    "url": "https://7ai.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Nathan Burke is Chief Marketing Officer at 7AI. Passionate about bringing new technologies to market to solve real problems, Burke has held marketing leadership roles at Axonius, Hexadite (acquired by Microsoft), CloudLock (acquired by Cisco), and is a frequent contributing author and speaker on topics related to the intersection of collaboration and security.",
+    "url": "https://7ai.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "7AI's practitioners, running every service with you on the platform.",
+    "url": "https://7ai.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "7AI announcements and press coverage.",
+    "url": "https://7ai.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Alerts processed since February 2025",
+    "url": "https://knoxsystems.com/case-studies/7ai",
+    "pass": 3
+   },
+   {
+    "quote": "SOC productivity reclaimed",
+    "url": "https://knoxsystems.com/case-studies/7ai",
+    "pass": 3
+   },
+   {
+    "quote": "Federated SIEM’s detection engine runs wherever the agency stores its data—whether in an existing SIEM, a data lake, 7AI’s own store, or a combination of these—and also processes alerts from the security tools already in place.",
+    "url": "https://knoxsystems.com/case-studies/7ai",
+    "pass": 3
+   },
+   {
+    "quote": "Autonomous agents investigate every in-scope alert and present the evidence supporting each conclusion. Response actions are carried out through existing tools and require approval by default.",
+    "url": "https://knoxsystems.com/case-studies/7ai",
+    "pass": 3
+   },
+   {
+    "quote": "Threat hunts uncover activity that existing detection rules have missed. Findings from each investigation and hunt help refine detection rules and inform Enterprise Insights and Skills.",
+    "url": "https://knoxsystems.com/case-studies/7ai",
+    "pass": 3
+   },
+   {
+    "quote": "Federal teams can now put SI to work across their entire security operation, inside a FedRAMP Class D environment certified with Knox Systems. Every in-scope alert gets worked, every decision is ready for oversight, and protection grows stronger with every run.",
+    "url": "https://knoxsystems.com/case-studies/7ai",
+    "pass": 3
+   },
+   {
+    "quote": "Collaboration, Productivity & Learning",
+    "url": "https://knoxsystems.com/case-studies/7ai",
+    "pass": 3
+   },
+   {
+    "quote": "MBC builds AGORA, a neuro-symbolic multi-agent framework for high-consequence defense work. AGORA pairs neural language reasoning with a deterministic Prolog validation layer, so every output is source-grounded, auditable, and bounded by the controlling rules. A human holds the commit boundary on every consequential decision.",
+    "url": "https://knoxsystems.com/case-studies/7ai",
+    "pass": 3
+   },
+   {
+    "quote": "In just 62 days, Presage's FDA-cleared vital signs infrastructure became FedRAMP certified.",
+    "url": "https://knoxsystems.com/case-studies/7ai",
+    "pass": 3
+   },
+   {
+    "quote": "How Sweetspot partnered with Knox to pursue FedRAMP Moderate Authorization and bring its AI platform to federal customers, without slowing product delivery.",
+    "url": "https://knoxsystems.com/case-studies/7ai",
+    "pass": 3
+   },
+   {
+    "quote": "Outcomes matter. We protect trillions and recover billions in profits, annually.",
+    "url": "https://knoxsystems.com/case-studies/7ai",
+    "pass": 3
+   },
+   {
+    "quote": "Sequoia-backed Sierra builds AI-powered customer operations platforms that help organizations automate service interactions, improve responsiveness, and deliver better user experiences.",
+    "url": "https://knoxsystems.com/case-studies/7ai",
+    "pass": 3
+   },
+   {
+    "quote": "How a fortune 15 health insurer transformed customer identity recovery from a weeks-long process into a business recovery objectives measured in minutes.",
+    "url": "https://knoxsystems.com/case-studies/7ai",
+    "pass": 3
+   },
+   {
+    "quote": "How Procurement Sciences brought AI-powered acquisition intelligence to the federal ecosystem.",
+    "url": "https://knoxsystems.com/case-studies/7ai",
+    "pass": 3
+   },
+   {
+    "quote": "Celonis helps organizations transform and continuously improve operations with Process Intelligence",
+    "url": "https://knoxsystems.com/case-studies/7ai",
+    "pass": 3
+   },
+   {
+    "quote": "Tovuti is an AI-powered learning management system (LMS) for building, delivering, and managing online training at scale.",
+    "url": "https://knoxsystems.com/case-studies/7ai",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/7ai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Adjunct & Guest Professor",
+    "url": "https://prospeo.io/c/7ai-revenue",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Partner Program | 7AI",
+    "url": "https://7ai.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "7AI Partner Program",
+    "url": "https://7ai.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Become a Partner | 7AI",
+    "url": "https://7ai.com/become-a-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Apply to Join the Partner Program",
+    "url": "https://7ai.com/become-a-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Attackers evolve every time the models do, and the window to get ahead of that is closing. Federal teams need AI that defends, one loop that detects, investigates, responds, hunts, and gets sharper the longer it runs. Partnering with Knox streamlined the path to Class D, so that window stays open for federal agencies.",
+    "url": "https://knoxsystems.com/case-studies/7ai",
+    "pass": 3
+   },
+   {
+    "quote": "BigID helps agencies discover, classify, and govern sensitive data with accuracy at scale.",
+    "url": "https://knoxsystems.com/case-studies/7ai",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "We provide the AI-native platform while you lead with deep customer relationships and commercial expertise. Solution providers and value-added distributors source and resell 7AI, driving net-new pipeline, co-selling with our team, and owning the commercial relationship. Distributors extend that reach across markets and partners, accelerating your time-to-revenue.",
+    "url": "https://7ai.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Embed our agentic security platform into your MDR / MSSP offering to grow recurring revenue, and deliver the implementation and success services that make customers sticky.",
+    "url": "https://7ai.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Aggregated resale and MSSP ARR. Approved Deal Registration required.",
+    "url": "https://7ai.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Referral rewards are separate from tier and are available to any partner, Select, Premier, or otherwise, as well as to non-partners who refer qualified business. A referral fee is paid on referred booked ARR with no registration or certification required.",
+    "url": "https://7ai.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Nathan Burke is Chief Marketing Officer at 7AI. Passionate about bringing new technologies to market to solve real problems, Burke has held marketing leadership roles at Axonius, Hexadite (acquired by Microsoft), CloudLock (acquired by Cisco), and is a frequent contributing author and speaker on topics related to the intersection of collaboration and security.",
+    "url": "https://7ai.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Autonomous agents investigate every in-scope alert and present the evidence supporting each conclusion. Response actions are carried out through existing tools and require approval by default.",
+    "url": "https://knoxsystems.com/case-studies/7ai",
+    "pass": 3
+   },
+   {
+    "quote": "How LeapXpert delivers governed, compliant communications across the modern messaging channels federal employees actually use.",
+    "url": "https://knoxsystems.com/case-studies/7ai",
+    "pass": 3
+   },
+   {
+    "quote": "How Procurement Sciences brought AI-powered acquisition intelligence to the federal ecosystem.",
+    "url": "https://knoxsystems.com/case-studies/7ai",
+    "pass": 3
+   },
+   {
+    "quote": "7AI Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/7ai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "7AI Revenue",
+    "url": "https://prospeo.io/c/7ai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At 7AI",
+    "url": "https://prospeo.io/c/7ai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/7ai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/7ai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/7ai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of 7AI?",
+    "url": "https://prospeo.io/c/7ai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "7AI generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/7ai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/7ai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/7ai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does 7AI have?",
+    "url": "https://prospeo.io/c/7ai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/7ai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/600908-05",
+    "pass": 3
+   },
+   {
+    "quote": "7AI has 60 total employees.",
+    "url": "https://pitchbook.com/profiles/company/600908-05",
+    "pass": 3
+   },
+   {
+    "quote": "What is 7AI’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/600908-05",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for 7AI is",
+    "url": "https://pitchbook.com/profiles/company/600908-05",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AI SOC Agents & Agentic Security Platform | 7AI — 7AI is the agentic security platform for the whole SOC. AI agents detect, investigate, respond, and hunt across your stack, with humans on the loop.",
+    "url": "https://7ai.com/",
+    "pass": 3
+   },
+   {
+    "quote": "About 7AI — Who we are & why we're here 7AI is the foundational AI security company. Founded in 2024 by Cybereason co-founders Lior Div and Yonatan Striem-Amit, 7AI came out of stealth in February 2025 to take on the non-human work of the SOC — with AI agents that detect, investigate, respond, and hunt, and humans on the loop.",
+    "url": "https://7ai.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "Login - 7AI — 7AI empowers security teams to do human work. Swarming agents do the rest.",
+    "url": "https://app.sevenai.com/",
+    "pass": 3
+   },
+   {
+    "quote": "7AI（セブンAI）とは？評判・料金・機能 | AI PICKS — 7AI（セブンAI）の評判・料金・代替ツールを比較。7AIは、セキュリティ製品から届くアラートをAIエージェントが分類・調査・判定し、人の判断が必要なものだけを担当者に上げるエージェント型のSOCプラットフォームです。調査の根拠と手順を残し、脅威ハンティングや対応まで同じ基盤で ...",
+    "url": "https://aipicks.jp/tool/7ai",
+    "pass": 3
+   },
+   {
+    "quote": "7AI | Customer Stories | Knox Systems — 7AI is an agentic security operations company empowering security teams with AI that defends. Autonomous agents work across AI SOC, Threat Hunting and Federated SIEM as one connected loop, with each organization deciding how far the agents can act and every decision traced back to its evidence.",
+    "url": "https://knoxsystems.com/case-studies/7ai",
+    "pass": 3
+   },
+   {
+    "quote": "7AI Review – Cases Studies, Pricing & Alternatives [2026] — Sep 29, 2026 · Case Studies & Examples Case Study 1: Customer Support Automation Challenge: A leading e-commerce company needed to automate customer support operations and improve satisfaction. Solution: Adopted 7AI’s AI-powered chatbots and NLP technology. Result: Reduced customer support response time by 40% and improved overall custome",
+    "url": "https://aichief.com/ai-agent/7ai/",
+    "pass": 3
+   },
+   {
+    "quote": "7AI | Abacus Insights Case Study — The case for not retiring Bill Brown could have retired by now. A lot of his peers have. “I’m so glad I didn’t,” he says, “because I would have hated to miss this.” As both CISO and CIO of Abacus Insights, a healthcare data company whose business depends on keeping sensitive information clean, governed, and secure, Brown has spent the past year rebuilding how his",
+    "url": "https://7ai.com/case-study/abacus-insights",
+    "pass": 3
+   },
+   {
+    "quote": "CASE STUDY - DXC Technology - 7ai.com — Benjamin Dulieu joined 7AI's Nate Burke and Lior Div to talk through moving away from a centralized SOC, freeing analysts from around-the-clock toil, and the leadership mindset shift behind rethinking security operations.",
+    "url": "https://7ai.com/case-study/duck-creek",
+    "pass": 3
+   },
+   {
+    "quote": "7AI Revenue, Funding & Valuation - prospeo.io — 7AI has revenue of $4,791,080, estimated valuation of $15,400,000, $108,000,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/7ai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "7AI – Growth Analysis & Alternative Companies – 2026 — The company competes with 5 similar businesses in its market segment. The 87% team expansion follows 7AI's recent capital raise. Headquartered in Boston, 7AI operates in the Computer and Network Security sector. Funding history shows 3 rounds totaling $202M. Each of 7AI's 112 employees contributes approximately $67K to total revenue. Founded j",
+    "url": "https://compworth.com/company/7ai",
+    "pass": 3
+   },
+   {
+    "quote": "7AI - 2026 Company Profile, Team, Funding & Competitors - Tracxn7AI 2026 Company Profile: Valuation, Funding & Investors ...7AI - 2026 Funding Rounds & List of Investors - Tracxn7AI: Revenue, Competitors, Alternatives - growjo.com[24]7.ai – Revenue, Valuation & Top Competitors – 2026 — Jun 5, 2026 · 7AI is a series A company based in Boston (United States), founded in 2024 by Lior Div and Yonatan ",
+    "url": "https://tracxn.com/d/companies/7ai/__4RRSZCHOEtBO41GenAIO3DEaEbOVYbheaDLQtjLCO0g",
+    "pass": 3
+   },
+   {
+    "quote": "7AI 2026 Company Profile: Valuation, Funding & Investors ...7AI - 2026 Funding Rounds & List of Investors - Tracxn7AI: Revenue, Competitors, Alternatives - growjo.com[24]7.ai – Revenue, Valuation & Top Competitors – 2026 — 7AI FAQs When was 7AI founded? 7AI was founded in 2023. Where is 7AI headquartered? 7AI is headquartered in Boston, MA. What is the size of 7AI? 7AI has 60 total employees. What",
+    "url": "https://pitchbook.com/profiles/company/600908-05",
+    "pass": 3
+   },
+   {
+    "quote": "7AI - 2026 Funding Rounds & List of Investors - Tracxn — Nov 26, 2026 · 7AI has raised a total funding of $166M over 2 rounds from 5 investors. Investors include Spark Capital, Greylock Partners and 3 others. Their latest funding round was of $130M on Dec 04, 2025 .",
+    "url": "https://tracxn.com/d/companies/7ai/__4RRSZCHOEtBO41GenAIO3DEaEbOVYbheaDLQtjLCO0g/funding-and-investors",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Supply Chain & Manufacturing",
+    "url": "https://knoxsystems.com/case-studies/7ai",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/7ai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/600908-05",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "7AI (@7AIBSC) / X 7AI @7AIBSC 7AI Agents for the Modern Web on BSC 7ai.com Joined June 2022 0 Following 106 Followers",
+    "url": "https://x.com/7AIBSC",
+    "pass": 3
+   },
+   {
+    "quote": "7AI app (@7AIapp) / X Hey everyone! You can now earn likes and gift credits by sharing your effective and practical skill-based content on the 7Ai app. I hope you enjoy using it! 🥳👀 #skill 20 7AI app @7AIapp Mar 19",
+    "url": "https://x.com/7AIapp",
+    "pass": 3
+   },
+   {
+    "quote": "7AI (@7ai_agentic) / Posts / X 7AI (@7ai_agentic) - Posts - 7AI enables enterprises to shift security tasks to AI agents. | X (formerly Twitter)",
+    "url": "https://x.com/7ai_agentic",
+    "pass": 3
+   },
+   {
+    "quote": "七乂 (@7ai_Life) / X 271 七乂 @7ai_Life Nov 10 今天 GitHub 热榜，挑了 4 个和 AI 工具相关、普通人也用得上的： 1. meta/astryx：Meta 开源的设计系统，主打「Agent 也能直接用」，今天涨了 3000+ 星 2. anthropics/skills：Claude 官方的技能仓库，今天又涨 1000+ 星 3. anthropics/claude-quickstarts：Claude API Show ...",
+    "url": "https://x.com/7ai_Life",
+    "pass": 3
+   },
+   {
+    "quote": "#7Ai - Search / X People matching #7Ai on X. Find accounts and join the conversation.",
+    "url": "https://x.com/hashtag/7Ai?f=user",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "7AI - LinkedIn 7AI is the foundational AI security company, giving enterprises the data, context, and action layer to build AI-native security operations, from federated SIEM and agentic investigation to threat ...",
+    "url": "https://www.linkedin.com/company/seven-ai",
+    "pass": 3
+   },
+   {
+    "quote": "7Ai - LinkedIn 7Ai | 61 followers on LinkedIn. 🌍 1st AI Visual & Audio FX Studio in MENA 🎬 Next-Gen AI Post-Production for Film, Ads & Music | 🌍 1st Ai Visual & Audio FX studio in MENA 🎬 Next-Gen Ai ...",
+    "url": "https://www.linkedin.com/company/7aistudios",
+    "pass": 3
+   },
+   {
+    "quote": "Sense7ai | LinkedIn Sense7ai | 8,588 followers on LinkedIn. Intelligence. Deployed. | Sense7ai is an agentic AI and software engineering company. We design and build production-grade intelligent systems for organisations that operate under real regulatory weight — banks and FHLBs, regulated pharma and life sciences, healthcare, real estate, logistics, and agritech. The systems we ship observe, rea",
+    "url": "https://in.linkedin.com/company/sense7ai",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "7AI - Facebook Oct 10, 2024 · Merci. #7AI #SD_Sensor_Design #Vidriche_Exil #Nicole_MAT #Dusney_MALANDA #COLLECTE_ALIMENTAIRE Bonjour la famille ! L'AMID c'est aussi chaque année depuis 9 ans maintenant, un Noël solidaire à Mpaka et une distribution de vivres aux personnes âgées et vulnérables afin de permettre aux autres aussi de passer une fin d'année solaire.",
+    "url": "https://www.facebook.com/p/7AI-100092997734808/",
+    "pass": 3
+   },
+   {
+    "quote": "7ai | Giza - Facebook Dec 3, 2025 · 7ai, Giza. 51 likes. 1st AI Visual & Audio FX Studio in MENA Next-Gen AI Post-Production for Film, Ads & Music Creating Magic Using Art, Data & Technology",
+    "url": "https://www.facebook.com/61572761293493/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://7ai.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://7ai.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://7ai.com/become-a-partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://7ai.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://7ai.com/careers",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://47518862.fs1.hubspotusercontent-na1.net/hubfs/47518862/Customer%20Logos/Logo_BigID%20Gray-Pink%20Horizontal.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.ai-souken.com/article/ai-adoption-japan-status",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aikurabe.com/stats/ai-adoption-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://literas-ai.jp/column-ai-adoption-rate-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ai-tools-navi.jp/guide/ai-for-japanese-business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkhashi.com/blogs/detail/145/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://app.sevenai.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://japan-ai.co.jp/security/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://f7i.ai/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://knoxsystems.com/case-studies/7ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aichief.com/ai-agent/7ai/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://lety.ai/ai-reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/7ai-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/7ai",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/7ai/__4RRSZCHOEtBO41GenAIO3DEaEbOVYbheaDLQtjLCO0g",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/600908-05",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/7AIBSC",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/7AIapp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/7ai_agentic",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/7ai_Life",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/seven-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/7aistudios",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/sense7ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/7AI-100092997734808/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61572761293493/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/7Ai?f=user",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "7Ai 日本 導入",
+   "results": [
+    "https://www.ai-souken.com/article/ai-adoption-japan-status",
+    "https://aikurabe.com/stats/ai-adoption-japan/",
+    "https://literas-ai.jp/column-ai-adoption-rate-japan",
+    "https://ai-tools-navi.jp/guide/ai-for-japanese-business",
+    "https://note.com/ai_labo26/n/nb6bdbf2c36a2",
+    "https://diamond.jp/articles/-/403126",
+    "https://vermilion.consulting/insights/ai/2026年最新日本のai利用率は世界との比較から見える/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "7Ai 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.7andi.com/group/group_list.html",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.indexpro.co.jp/distributor/search-maker"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "7Ai Japan",
+   "results": [
+    "https://7ai.com/",
+    "https://7ai.com/company",
+    "https://app.sevenai.com/",
+    "https://japan-ai.co.jp/security/",
+    "https://aipicks.jp/tool/7ai",
+    "https://japan-ai.co.jp/",
+    "https://dxc.com/ja/newsroom/08042025-dxc-and-7ai-partner-to-deliver-revolutionary-ai-powered-security-operations-service"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "7Ai manufacturing customer case study",
+   "results": [
+    "https://f7i.ai/case-studies",
+    "https://knoxsystems.com/case-studies/7ai",
+    "https://aichief.com/ai-agent/7ai/",
+    "https://7ai.com/case-study/abacus-insights",
+    "https://7ai.com/case-study/duck-creek",
+    "https://www.hbs.edu/faculty/Pages/item.aspx?num=69582",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "7Ai white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "https://partner.vw.com/",
+    "https://lety.ai/ai-reseller/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "7Ai founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/7ai-revenue",
+    "https://compworth.com/company/7ai",
+    "https://tracxn.com/d/companies/7ai/__4RRSZCHOEtBO41GenAIO3DEaEbOVYbheaDLQtjLCO0g",
+    "https://pitchbook.com/profiles/company/600908-05",
+    "https://tracxn.com/d/companies/7ai/__4RRSZCHOEtBO41GenAIO3DEaEbOVYbheaDLQtjLCO0g/funding-and-investors",
+    "https://growjo.com/company/7AI",
+    "https://compworth.com/company/247-ai"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 7Ai",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com 7Ai",
+   "results": [
+    "https://x.com/7AIBSC",
+    "https://x.com/7AIapp",
+    "https://x.com/7ai_agentic",
+    "https://x.com/7ai_Life",
+    "https://x.com/7AIapp/with_replies",
+    "https://x.com/7ai_miii_",
+    "https://x.com/7ai_7"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 7Ai",
+   "results": [
+    "https://www.linkedin.com/company/seven-ai",
+    "https://www.linkedin.com/company/7aistudios",
+    "https://in.linkedin.com/company/24-7-ai",
+    "https://in.linkedin.com/company/sense7ai",
+    "https://ca.linkedin.com/company/24-7-ai",
+    "https://nz.linkedin.com/jobs/view/security-analyst-tier-3-west-coast-at-7ai-4444191349",
+    "https://pe.linkedin.com/feed/update/urn:li:activity:7328430613454090241/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 7Ai",
+   "results": [
+    "https://www.facebook.com/p/7AI-100092997734808/",
+    "https://www.facebook.com/61572761293493/",
+    "https://lite.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/jayjazminesofficial/",
+    "https://www.facebook.com/NYSE/videos/floor-talk-with-lior-div-co-founder-and-ceo-of-7ai/998701788822029/",
+    "https://www.facebook.com/STAR7spa/videos/discover-7ai-the-artificial-intelligence-ecosystem-that-empowers-you-to-harness-/596086553298278/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "7Ai note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://x.com/ai_ceo_note",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://x.com/shachono_ainote",
+    "https://note.com/claudeceo",
+    "https://note.com/shachou_ai",
+    "https://note.sevenbank.co.jp/n/nd34ddf52af05"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "7Ai X 投稿",
+   "results": [
+    "https://x.com/hashtag/7Ai?f=user",
+    "https://7ai.com/",
+    "https://app.sevenai.com/",
+    "https://x.com/ai_Sina7/status/2127627038555333006",
+    "https://digirise.ai/chaen-ai-lab/x/",
+    "https://ne2ss.org/ai-x-post-automation/",
+    "https://note.com/munou_ac/n/n3489f9572885"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部31頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部31頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部31頁・検索12回）"
+ }
+}

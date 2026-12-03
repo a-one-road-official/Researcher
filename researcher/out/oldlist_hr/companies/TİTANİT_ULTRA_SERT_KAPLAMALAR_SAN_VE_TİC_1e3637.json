@@ -1,0 +1,232 @@
+{
+ "name": "TİTANİT ULTRA SERT KAPLAMALAR SAN. VE TİC. LTD. ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-03T18:26:41.715844+00:00",
+ "official_url": "https://www.titanit.com.tr/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Preventa | TiSiN Kaplama",
+    "url": "https://www.titanit.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "PVD kaplama alanında yaptığı ArGe projeleri ve ürün geliştirme faaliyetleriyle sektörünün lokomotifi haline gelen TİTANİT,",
+    "url": "https://www.titanit.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Ayrıca Google Web Yazı Tipleri, Google Haritalar ve harici Video sağlayıcıları gibi farklı harici hizmetler de kullanıyoruz. Bu sağlayıcılar IP adresiniz gibi kişisel veriler toplayabileceğinden, onları burada engellemenize izin veriyoruz. Lütfen bunun sitemizin işlevselliğini ve görünümünü büyük ölçüde azaltabileceğini unutmayın. Sayfayı yeniden yüklediğinizde değişiklikler geçerli olacaktır.",
+    "url": "https://www.titanit.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Vimeo ve Youtube video yerleştirmeleri:",
+    "url": "https://www.titanit.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Gömülü videoları etkinleştirmek/etkisizleştirmek için tıklayın.",
+    "url": "https://www.titanit.com.tr/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.titanit.com.tr/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Titanit_Ultra_Sert_Kaplamalar_San_Ve_Tic_Ltd_Sti_en_3701355.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.titanitpvd.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Titanit_Ultra_Sert_Kaplamalar_San_Ve_Tic_Ltd_Sti_en_3701355.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "TİTANİT ULTRA SERT KAPLAMALAR SAN. VE TİC. LTD. ŞTİ. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "TİTANİT ULTRA SERT KAPLAMALAR SAN. VE TİC. LTD. ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://www.emis.com/php/company-profile/TR/Titanit_Ultra_Sert_Kaplamalar_San_Ve_Tic_Ltd_Sti_en_3701355.html",
+    "https://www.titanitpvd.com/contact/",
+    "https://www.titanit.com.tr/iletisim/",
+    "https://www.titanit.com.tr/",
+    "https://www.maktekfuari.com/en/brand/titanit-ultra-sert-kaplamalar-san-ve-tic-ltd-sti",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TİTANİT ULTRA SERT KAPLAMALAR SAN. VE TİC. LTD. ŞTİ. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "TİTANİT ULTRA SERT KAPLAMALAR SAN. VE TİC. LTD. ŞTİ. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "TİTANİT ULTRA SERT KAPLAMALAR SAN. VE TİC. LTD. ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.emis.com/php/company-profile/TR/Titanit_Ultra_Sert_Kaplamalar_San_Ve_Tic_Ltd_Sti_en_3701355.html",
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TİTANİT ULTRA SERT KAPLAMALAR SAN. VE TİC. LTD. ŞTİ. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com TİTANİT ULTRA SERT KAPLAMALAR SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/shi3zblog/n/n1abc371fac21",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/chidaism/n/n53a827cfbaeb",
+    "https://note.com/shin_yoshimura/n/n2e2873a61087",
+    "https://note.com/uki_profit/n/n02299eeb0900",
+    "https://note.com/social_explorer/n/n7abe50fb1883"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com TİTANİT ULTRA SERT KAPLAMALAR SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://x.com/sert_sikici5",
+    "https://x.com/cengoens1/status/2126408175658455163",
+    "https://jf.x.com/images/media-preview/2124276642512302087",
+    "https://x.com/TorwaK/status/2125006008279802277",
+    "https://x.com/Sexsico20551957",
+    "https://x.com/mehmetsertmia",
+    "https://help.x.com/en/using-x"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com TİTANİT ULTRA SERT KAPLAMALAR SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://tr.linkedin.com/company/titanit",
+    "https://tr.linkedin.com/in/yüksel-yenigün-43b00a36",
+    "https://www.linkedin.com/pub/dir/kamıl+can/can",
+    "https://tr.linkedin.com/company/titaniti̇nşaattarımturizmvetic.ltd.şti",
+    "https://tr.linkedin.com/in/cihan-erdem-5a4335204/en",
+    "https://tr.linkedin.com/in/metin-hiçyilmaz-133386106",
+    "https://tr.linkedin.com/in/onur-göz-656b7843"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com TİTANİT ULTRA SERT KAPLAMALAR SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.facebook.com/teknozemin/posts/titanit-ultra-sert-kaplamalar-üretim-tesisi-epoksi-zemin-kaplama-uygulaması-güng/732583156832471/",
+    "https://www.facebook.com/teknozemin/posts/titanit-ultra-sert-kaplamalar-üretim-tesisi-epoksi-zemin-kaplama-uygulaması-son-/734152966675490/",
+    "https://lite.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/Titanit-İnşaat-Tarım-Turizm-ve-Ticaret-LtdŞti-426605604018690/",
+    "https://www.facebook.com/Ultra-Çorap-Tekstil-San-ve-Tic-Ltd-Şti-1423436907915160/",
+    "https://www.facebook.com/ictsertdanismanlik/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TİTANİT ULTRA SERT KAPLAMALAR SAN. VE TİC. LTD. ŞTİ. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "TİTANİT ULTRA SERT KAPLAMALAR SAN. VE TİC. LTD. ŞTİ. X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索12回）"
+ }
+}

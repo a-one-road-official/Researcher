@@ -1,0 +1,1463 @@
+{
+ "name": "Imubit",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-03T18:01:02.021114+00:00",
+ "official_url": "https://www.imubit.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Imubit is Closed-Loop Physical AI for the process industries. It maps the gaps between plan and plant, models the cause and effect, and controls the key decisions in closed loop, inside the envelope your engineers set.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Imubit is the only commercial solution applying closed-loop reinforcement learning at scale in a production environment.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "of closed-loop engagement in production",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "approved U.S. patents",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Named a Leader in the ARC MarketMap 2026: Autonomous Execution Agents, Continuous Process Edition",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The operating envelope, and procedures for the abnormal.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Balance degradation with production and asset utilization.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Formalize complex operation into repeatable procedures.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cyclical generational gaps, tribal knowledge, and personal preferences and opinions.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Three problems every plant works around, and what changes when Imubit takes them on.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Nonlinear, dynamic AI process models, built on your own history and guided by first principles, with every learned relationship visible. Deterministic causality, not correlation, links decisions, disturbances and outcomes, and your own engineers train the models.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "First principles matter, but on their own they fall short too. A first-principles or kinetic model is tuned on cleaned, averaged data, so it starts from an average plant, not the plant you run. And the averaging smooths away the dynamics, how the unit really responds minute by minute. Imubit's learning process models use both.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "First principles are built in, and nothing sits in a black box. Every relationship is visible, causal rather than correlated, and deterministic. A Deep Learning Predictor learns each unit's real dynamics from years of its own data, selected by your engineers. And with DLPC® Builder, your process engineers build models of their own units, without Python or a machine-learning background.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AI controllers learn to steer the key decisions toward your objectives, within your constraints. Reinforcement learning across every process regime is captured in a deterministic controller your engineers certify, running inside the limits they set, and the models are retrained as the plant changes.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Build on a model you can control, audit and reproduce.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Your process engineers build a model of each unit from the plant's own history, and the model is deterministic: the same inputs give the same answer, every time. That makes it a base anyone on the team can build on, from a lab value predicted every minute to a closed-loop controller.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Runs above your APC where you have one, or directly on your DCS, on-premise. Nothing gets ripped out.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Across the process industries.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Refining and gas processing",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "All process industries",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Proof from production",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "average yield improvement",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Working with Imubit allows us to leverage cutting-edge AI to optimize our renewable processes while minimizing our carbon footprint.”",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": ", SVP of Technology, Preem. Closed-loop optimization on the FCC unit at the Lysekil refinery.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AI that learns how a physical process responds to each move, then runs the key recurring decisions as closed-loop autonomous control, always inside the envelope your engineers set. Your operators can take over at any time.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cement is sold on its 28-day strength, and the test that proves it takes 28 days. Plants aim well above the specification to cover the wait, and they pay for that margin in extra clinker, finer grinding and less of the materials that replace clinker. Clinker is the costliest and most CO2-intensive part of every tonne.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Plants aim above it by a margin sized to the spread they cannot see: quarry chemistry, clinker from the kiln and fineness from the mill.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Prediction narrows the spread.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "With strength predicted at 1, 3, 7 and 28 days while the cement is still being made, the spread the quality team manages shrinks to the model's error.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "When a product drifts off spec or a unit stops holding its target, dozens of tags move at once, and the cause often sits in another unit. Most root cause tools stop at a recommendation. Imubit builds root cause applications for a site's own recurring problems on the models of each unit, and when the cause is a decision the unit faces again and again, the same model can make it in closed loop.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "The unit's process model holds each candidate at its normal value and runs the last hours again. Chained models follow a disturbance from one unit into the next, where many symptoms start.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "The models learn from the unit's own historian as it is, gaps and quirks included, and our engineers screen and clean the data before any cause is called. Built for process deviations; investigations of equipment failures stay with your reliability program and its tools.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "On one refinery's crude furnace after the 2020 IMO spec change, neither first-principles models nor traditional troubleshooting could explain the fouling rate. A model trained on the unit's own operating history isolated the root causes, and together with its fouling prediction and a crude diet study, the result was a 33% reduction in furnace downtime.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Hold a candidate cause at its normal value to see whether the deviation still happens.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Practice on a model of your own unit.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Rare events and new limits are hard to practice on the live board. The learned model that predicts a unit can stand in for it, so an operator can try a move, see what the hours ahead would bring and learn from it, with nothing reaching the plant.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "The model predicts every controlled variable over the hours ahead, with and without the move, and raises the alarms the plant's own limits would raise.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Each session is scored against the scenario objective: the result, the alarms it caused, how quickly they were acknowledged and whether the procedure was followed.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Catalyst performance, proven on the unit.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "With sparse lab data, which way activity is heading can be predicted more reliably than by how much. Every model is checked against catalyst chemistry first: more vanadium cannot raise activity.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Run beside your first-principles model, agreement builds confidence and disagreement is a reason to look before advising. Because it learns from the refiner's own data, it recommends less catalyst as readily as more.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "The engineer who sets addition wants the recommended rate early each day, with a short report behind it: the last lab result against the prediction, and why they differ when they do.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "How a catalyst program starts",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Equilibrium catalyst tests and feed metals, with their timestamps, joined to the process data.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "License the Imubit Platform and build models into your own products and services. Your engineers build them in DLPC® Builder, with no Python needed.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Training and retraining on plant data",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "A closed loop proven in production",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Open access to the models through the Model Context Protocol (MCP) and an open API",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Your teams, and your customers' teams, reach the same models through the Model Context Protocol (MCP) and an open API, from the AI tools they already use. The language model asks; the deterministic model answers.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "of closed-loop engagement in production",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Gas processing and LNG",
+    "url": "https://imubit.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "for your team to prepare and upload the data package",
+    "url": "https://imubit.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "And a different person makes that call every shift, with different information. Imubit is Closed-Loop Physical AI for the process industries. In refineries, chemical and polymer plants, cement kilns and mineral processing. Physical, because every move lands on a running unit.",
+    "url": "https://imubit.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Then there is how the plant really runs. Map looks across the whole facility and finds the gaps between the two. It breaks each gap down to its causes, and to the recurring decisions behind it that can be improved systematically. Next comes the model, the cause and effect behind the map.",
+    "url": "https://imubit.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "That is what lets your operators trust it. And every gap you close is measured, continuously, against the plan. Imubit is the only commercial solution applying closed-loop reinforcement learning at scale in a production environment. It has over 100 closed-loop controllers deployed worldwide, seven-plus years of closed-loop engagement in production, and thirteen approved U.S. patents.",
+    "url": "https://imubit.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Closed-Loop Physical AI for the process industries | Imubit",
+    "url": "https://imubit.com/process-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Closed-Loop Physical AI for the process industries",
+    "url": "https://imubit.com/process-industries",
+    "pass": 1
+   },
+   {
+    "quote": "of closed-loop engagement in production",
+    "url": "https://imubit.com/process-industries",
+    "pass": 1
+   },
+   {
+    "quote": "average yield improvement across deployments",
+    "url": "https://imubit.com/process-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Margin depends on how each unit is run as crude diets, product prices and equipment condition change between planning cycles: the FCC against its regenerator and compressor limits, the crude unit against fouling, the blend against its specifications.",
+    "url": "https://imubit.com/process-industries",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "closes the loop on your plant.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Imubit is Closed-Loop Physical AI for the process industries. It maps the gaps between plan and plant, models the cause and effect, and controls the key decisions in closed loop, inside the envelope your engineers set.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every shift, day and week, people with different information and experience make the same decisions differently. Results change with who is on shift and what they know, and that is where the gaps between the plan and the plant come from.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Decisions that keep up with the plant.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Imubit learns the plant from its own data and moves the key decisions every minute, across every unit, inside the envelope your engineers set.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Three problems every plant works around, and what changes when Imubit takes them on.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Plan-to-plant gaps, traced to recurring decisions.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Map is where Imubit starts. Every plant runs to a plan, built on economic and operational assumptions. If the plan lives in multiple places, Map pieces them together. Then Map looks at how the plant really runs, across the whole facility, and finds the gaps between the two.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "It traces each gap to its causes, and to the recurring decisions behind it. It ties every objective, concern and constraint to those decisions, to the disturbances and the measured outcomes in the plant, and to the people who own each one. What looked like a monolith becomes a map you can act on: which gaps matter most, and which decisions to take on first.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The gaps between plan and plant, across the whole facility",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Model is the cause and effect behind the map. It shows how each decision moves each outcome, against its objective and its constraints. These relationships are nonlinear and dynamic. They change over time, and plant data is never complete, so data alone is not enough.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "First principles matter, but on their own they fall short too. A first-principles or kinetic model is tuned on cleaned, averaged data, so it starts from an average plant, not the plant you run. And the averaging smooths away the dynamics, how the unit really responds minute by minute. Imubit's learning process models use both.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AI controllers learn to steer the key decisions toward your objectives, within your constraints. Reinforcement learning across every process regime is captured in a deterministic controller your engineers certify, running inside the limits they set, and the models are retrained as the plant changes.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Your process engineers build a model of each unit from the plant's own history, and the model is deterministic: the same inputs give the same answer, every time. That makes it a base anyone on the team can build on, from a lab value predicted every minute to a closed-loop controller.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Keeps up with the plant.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Imubit works on top of your APC where you have one, or directly on your DCS, never around them, and your operators can take over at any time. If anyone offers you closed loop, ask one question: does it move the setpoint every minute, within the limits your engineers set?",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Operators and engineers make decisions about the unit on every shift, and after decades much of that judgment sits with a few people. Each team also built its own tools, so numbers still move between teams by hand.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Share of US manufacturing workers over 55, 1995 to 2025",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Years of their decisions live in the unit's own data. The model learns from that history, so what they knew stays in the model that runs the plant.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": ", VP, Manufacturing Systems & Data Analytics, Oxbow",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Crude, FCC and hydrotreating units, and gas plant fractionation.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Close the gap between the plan and the plant, and keep it closed.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every operations leader inherits the same gap. The plan says one thing, the plant does another, and the difference is decided shift by shift by whoever is on.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Imubit closes it one step at a time. Map shows where your plant departs from its plan and which recurring decisions cause it, Model shows what each decision does to each outcome, and Control executes the key decisions in closed loop, inside the envelope your engineers set.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Each step builds on the one before and hands your team something it can use and you can show. Day one brings a measurable gain, and the gain grows as the models learn your plant.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Planning sets the intent. Control executes it. The layer between decides where the plant should run.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Cement is sold on its 28-day strength, and the test that proves it takes 28 days. Plants aim well above the specification to cover the wait, and they pay for that margin in extra clinker, finer grinding and less of the materials that replace clinker. Clinker is the costliest and most CO2-intensive part of every tonne.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Plants aim above it by a margin sized to the spread they cannot see: quarry chemistry, clinker from the kiln and fineness from the mill.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Rare events and new limits are hard to practice on the live board. The learned model that predicts a unit can stand in for it, so an operator can try a move, see what the hours ahead would bring and learn from it, with nothing reaching the plant.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "The model predicts every controlled variable over the hours ahead, with and without the move, and raises the alarms the plant's own limits would raise.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Companies that already serve the plant.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Your customers' plants",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Your customer's plant",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Training and retraining on plant data",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Your plan is a best intention. Your plant runs on the decisions people make every shift, every hour, every minute in between. Every move is a trade-off. And every aspect of it is handled by a different team, on its own model, with its own version of the truth.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "And a different person makes that call every shift, with different information. Imubit is Closed-Loop Physical AI for the process industries. In refineries, chemical and polymer plants, cement kilns and mineral processing. Physical, because every move lands on a running unit.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Then there is how the plant really runs. Map looks across the whole facility and finds the gaps between the two. It breaks each gap down to its causes, and to the recurring decisions behind it that can be improved systematically. Next comes the model, the cause and effect behind the map.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "That is what lets your operators trust it. And every gap you close is measured, continuously, against the plan. Imubit is the only commercial solution applying closed-loop reinforcement learning at scale in a production environment. It has over 100 closed-loop controllers deployed worldwide, seven-plus years of closed-loop engagement in production, and thirteen approved U.S. patents.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Pick an industry. Each point on the plant is a decision it makes every minute.",
+    "url": "https://imubit.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Your plan is a best intention. Your plant runs on the decisions people make every shift, every hour, every minute in between. Every move is a trade-off. And every aspect of it is handled by a different team, on its own model, with its own version of the truth.",
+    "url": "https://imubit.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "And a different person makes that call every shift, with different information. Imubit is Closed-Loop Physical AI for the process industries. In refineries, chemical and polymer plants, cement kilns and mineral processing. Physical, because every move lands on a running unit.",
+    "url": "https://imubit.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Then there is how the plant really runs. Map looks across the whole facility and finds the gaps between the two. It breaks each gap down to its causes, and to the recurring decisions behind it that can be improved systematically. Next comes the model, the cause and effect behind the map.",
+    "url": "https://imubit.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "That is what lets your operators trust it. And every gap you close is measured, continuously, against the plan. Imubit is the only commercial solution applying closed-loop reinforcement learning at scale in a production environment. It has over 100 closed-loop controllers deployed worldwide, seven-plus years of closed-loop engagement in production, and thirteen approved U.S. patents.",
+    "url": "https://imubit.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "How Imubit closes the gap between plan and plant in refining, chemicals and polymers, cement, and mining and minerals, with closed-loop control.",
+    "url": "https://imubit.com/process-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Every industry has the same gap between plan and plant.",
+    "url": "https://imubit.com/process-industries",
+    "pass": 1
+   },
+   {
+    "quote": "A refinery, a cracker, a cement kiln and a concentrator all run on recurring decisions made by different people every shift. The plan assumes one operating point; the plant drifts from it as feed, equipment and weather change. Closed loop makes those decisions the same way, at the best point, every minute.",
+    "url": "https://imubit.com/process-industries",
+    "pass": 1
+   },
+   {
+    "quote": "increase in yield across multiple sites, at the Model step, for a multi-site chemical manufacturer",
+    "url": "https://imubit.com/process-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Kiln operators burn hotter against late free lime results, alternative fuels destabilize the flame, and finish mills grind finer than target to cover the lab delay.",
+    "url": "https://imubit.com/process-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Newer engineers and operators can learn how the unit responds to a move before they make it on the board.",
+    "url": "https://imubit.com/process-industries",
+    "pass": 1
+   },
+   {
+    "quote": "What the model learns about how each unit actually behaves can inform the planning tools, so the plan starts closer to the plant.",
+    "url": "https://imubit.com/process-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Kris Kissel-Weir, VP, Manufacturing Systems & Data Analytics, Oxbow",
+    "url": "https://imubit.com/process-industries",
+    "pass": 1
+   },
+   {
+    "quote": "The gap between the plan and the plant",
+    "url": "https://imubit.com/process-industries",
+    "pass": 1
+   },
+   {
+    "quote": "So even when everyone does their job well, the plant behaves inconsistently and reactively. Leaders feel it as a gap between what the plan assumed and how the plant ran. That gap shows up across safety, reliability, margin, compliance and competency.",
+    "url": "https://imubit.com/process-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Your plan depends on recurring decisions, made every shift by different people with different information. The gaps between the plan and the plant come from there.",
+    "url": "https://imubit.com/process-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Prices and constraints move faster than the plan is updated, so the plant keeps running to targets set for conditions that have passed.",
+    "url": "https://imubit.com/process-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Process modeling and the gap between planning targets and the plant",
+    "url": "https://imubit.com/process-industries",
+    "pass": 1
+   },
+   {
+    "quote": "cement manufacturing: process, constraints and where AI helps",
+    "url": "https://imubit.com/process-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Model the causality with learning process models. Deep Learning Process Control® (DLPC®) learns a nonlinear dynamic model of each unit from the plant's own history, guided by first principles. It captures relationships between variables that first-principles and linear models struggle to represent.",
+    "url": "https://imubit.com/process-industries",
+    "pass": 1
+   },
+   {
+    "quote": "What each plant automation layer does and where value leaks",
+    "url": "https://imubit.com/process-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Imubit has over 100 closed-loop controllers deployed worldwide, the largest install base in the industry. Imubit also has 7+ years of closed-loop engagement in production, holds 13 approved U.S. patents, and is trusted by 7 of the top 10 U.S. refiners.",
+    "url": "https://imubit.com/process-industries",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Map in 0:57, narrated",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Model in 1:08, narrated",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Control in 1:03, narrated",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "As new data arrives, your engineers retrain the models and certify them again before they run.",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“We have these younger, newer engineers that are coming in place of 30 year employees, who no longer have to wait 30 years to acquire that experience. With Imubit, they have an opportunity to come in and make their mark on the organization.”",
+    "url": "https://imubit.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cement is sold on its 28-day strength, and the test that proves it takes 28 days. Plants aim well above the specification to cover the wait, and they pay for that margin in extra clinker, finer grinding and less of the materials that replace clinker. Clinker is the costliest and most CO2-intensive part of every tonne.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Plants aim above it by a margin sized to the spread they cannot see: quarry chemistry, clinker from the kiln and fineness from the mill.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Prediction narrows the spread.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Refiners set fresh catalyst addition every day against lab results that are days old when they arrive. On the Imubit Platform, a catalyst supplier puts a live model of each customer's unit behind its own technical service, under its own brand, starting as advice.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "A new catalyst or a reformulation resets what the model learned. Data from the old catalyst trains it, samples from the new one validate it, and accuracy is tracked as results arrive.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Accuracy tracked as lab results arrive, and the model retrained when the catalyst changes.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "We have these younger, newer engineers that are coming in place of 30 year employees, who no longer have to wait 30 years to acquire that experience. With Imubit, they have an opportunity to come in and make their mark on the organization.",
+    "url": "https://imubit.com/process-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Fuel and power are spent running a unit away from its optimum, which raises the energy used per barrel or tonne of product.",
+    "url": "https://imubit.com/process-industries",
+    "pass": 1
+   },
+   {
+    "quote": "The units differ by industry. In each one, a small number of recurring decisions, made against constraints that keep moving, carry much of the margin.",
+    "url": "https://imubit.com/process-industries",
+    "pass": 1
+   },
+   {
+    "quote": "the time and off-spec material produced while a polymer line moves between grades, and holding properties such as melt flow index on target once it arrives.",
+    "url": "https://imubit.com/process-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Each result below carries the scope it applies to.",
+    "url": "https://imubit.com/process-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Plants in refining, chemicals and polymers, cement, and mining and minerals use Imubit to take critical operating decisions to closed-loop control, inside the envelope their engineers set. Each result here carries the unit and scope it applies to.",
+    "url": "https://imubit.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "We have these younger, newer engineers that are coming in place of 30 year employees, who no longer have to wait 30 years to acquire that experience. With Imubit, they have an opportunity to come in and make their mark on the organization.",
+    "url": "https://imubit.com/customers",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Officer",
+    "url": "https://imubit.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "A go-to-market executive with more than 20 years in sales and revenue leadership, specializing in enterprise AI, computer vision and climate technology.",
+    "url": "https://imubit.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "We have been named a finalist for Digital Technology of the Year at the ERTC Industry Awards. ERTC is where the people who actually run Europe's refineries come to see what is working. Being shortlisted there, by that audience, for Closed-Loop Physical AI is not recognition we take lightly.",
+    "url": "https://imubit.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Trust becomes the product. That's how our SVP of Product, Hieu Bui, frames where Physical AI is heading. The barrier to talking to your plant keeps falling. Modeling a unit is no longer the hard part. Getting the people who run it to trust the system enough to let it act? That's the real work.",
+    "url": "https://imubit.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Limestone, which supplies the calcium, is quarried from surface deposits and transported to the plant. It is blended with clay or shale for silica and alumina, iron ore for iron oxide, and sometimes fly ash or bauxite. Primary and secondary crushers reduce these materials to a size the mills can handle.",
+    "url": "https://imubit.com/articles/optimize-cement-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "The crushed materials are proportioned, blended and ground into a fine powder called raw meal. Its chemistry sets clinker quality, so analyzers and blending silos work together to hold the target composition as the quarry face varies.",
+    "url": "https://imubit.com/articles/optimize-cement-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "(APC) was designed for processes where measurements are reliable and inputs are stable. Kilns rarely offer either. Raw material chemistry shifts between quarry faces, alternative fuel composition moves continuously, and APC models drift away from the conditions they were tuned for.",
+    "url": "https://imubit.com/articles/optimize-cement-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "The advisory stage also shortens ramp time for new operators. Instead of depending entirely on years beside a veteran at the board, new hires can watch the model's recommendations develop in real time and compare them with their own reasoning. The model that supports optimization doubles as a training tool, which narrows the knowledge-transfer gap as the workforce changes.",
+    "url": "https://imubit.com/articles/optimize-cement-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Why LP, APC and simulator models drift from the plant, how modeling approaches differ in upkeep, and how continuously learning models narrow the gap.",
+    "url": "https://imubit.com/resources",
+    "pass": 3
+   },
+   {
+    "quote": "You decide how hard to run from inputs that arrived hours ago.",
+    "url": "https://imubit.com/resources",
+    "pass": 3
+   },
+   {
+    "quote": "Imubit: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/Imubit",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/Imubit",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/Imubit",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/Imubit",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/Imubit",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Your equipment and your expertise, with our models. Sell optimization under your own brand or co-branded, without building an AI team.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "The activity estimate and the addition advice inside your technical service, under your brand: a daily number, and a report each time a lab result lands.",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Equipment and service OEMs",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Combustion and equipment OEMs",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Under your brand or co-branded",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Your interface and your brand",
+    "url": "https://imubit.com/partners",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "If none of them fits, email your resume to",
+    "url": "https://imubit.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Please contact us for a demo.",
+    "url": "https://growjo.com/company/Imubit",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/Imubit",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/Imubit",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "4. 日本のセメント産業の特徴",
+    "url": "https://rebomix.com/blog/industrial-ai-control-cement/",
+    "pass": 3
+   },
+   {
+    "quote": "日本のセメント産業は、国内需要の成熟とともに大きな構造変化を経験してきました",
+    "url": "https://rebomix.com/blog/industrial-ai-control-cement/",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、日本の製造業全体と同様に、熟練技術者の高齢化と人材不足も無視できないテーマとなっています",
+    "url": "https://rebomix.com/blog/industrial-ai-control-cement/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年3月2日付の日本経済新聞では、太平洋セメントがAIを活用したキルンの自律運転技術の導入を進めていると報じられました",
+    "url": "https://rebomix.com/blog/industrial-ai-control-cement/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の製造業では、熟練技術者の高齢化と人材不足が進んでおり、暗黙知をデジタル技術で補完する取り組みが重要なテーマとなっています",
+    "url": "https://rebomix.com/blog/industrial-ai-control-cement/",
+    "pass": 3
+   },
+   {
+    "quote": "MCA無線サービスの終了が現実味を帯びるなか、日本の業務用通信は静かに大きな転換点を迎えています",
+    "url": "https://rebomix.com/blog/industrial-ai-control-cement/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年MCX動向と日本市場 ― PSMS移行期における3GPP国際標準と実装構造の分岐点",
+    "url": "https://rebomix.com/blog/industrial-ai-control-cement/",
+    "pass": 3
+   },
+   {
+    "quote": "本記事は、PSMS移行期におけるMCXの国際標準動向と、日本市場における実装構造の課題を整理するものです",
+    "url": "https://rebomix.com/blog/industrial-ai-control-cement/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Imubit : Closed-Loop Physical AI — Imubit : Closed-Loop Physical AI Imubit https://imubit.com",
+    "url": "https://imubit.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Imubit | LinkedIn — Imubit | LinkedIn LinkedIn https://il.linkedin.com > imubit",
+    "url": "https://il.linkedin.com/company/imubit",
+    "pass": 3
+   },
+   {
+    "quote": "産業AIは制御領域へ広がるのか ― Imubit × Fuller ... - REBOMIX — 産業AIは制御領域へ広がるのか ― Imubit × Fuller ... - REBOMIX rebomix.com https://rebomix.com > ブログ",
+    "url": "https://rebomix.com/blog/industrial-ai-control-cement/",
+    "pass": 3
+   },
+   {
+    "quote": "Imubit Inc. Asset Profile | Preqin | BlackRock — Imubit Inc. Asset Profile | Preqin | BlackRock Preqin https://www.preqin.com > imubit-inc-",
+    "url": "https://www.preqin.com/data/profile/asset/imubit-inc-/291226",
+    "pass": 3
+   },
+   {
+    "quote": "Imubit Announces $50 million in Total Funding to Expand its ... — Imubit Announces $50 million in Total Funding to Expand its ... PR Newswire https://www.prnewswire.com > imubit...",
+    "url": "https://www.prnewswire.com/news-releases/imubit-announces-50-million-in-total-funding-to-expand-its-ai-process-optimization-platform-301356267.html",
+    "pass": 3
+   },
+   {
+    "quote": "Customers and results | Imubit — Customers and results | Imubit Imubit https://imubit.com > customers",
+    "url": "https://imubit.com/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Resources - Imubit — Resources - Imubit Imubit https://imubit.com > resources",
+    "url": "https://imubit.com/resources",
+    "pass": 3
+   },
+   {
+    "quote": "14 Imubit Customer Reviews & References | FeaturedCustomers — 14 Imubit Customer Reviews & References | FeaturedCustomers Featured Customers https://www.featuredcustomers.com > ...",
+    "url": "https://www.featuredcustomers.com/vendor/imubit",
+    "pass": 3
+   },
+   {
+    "quote": "Careers at Imubit — Careers at Imubit Imubit https://imubit.com > careers",
+    "url": "https://imubit.com/careers",
+    "pass": 3
+   },
+   {
+    "quote": "Imubit : Revenue , Competitors, Alternatives - Growjo — Imubit : Revenue , Competitors, Alternatives - Growjo Growjo https://growjo.com > company > Imubit",
+    "url": "https://growjo.com/company/Imubit",
+    "pass": 3
+   },
+   {
+    "quote": "Imubit's Competitors, Revenue , Number of Employees ... - Owler — Imubit's Competitors, Revenue , Number of Employees ... - Owler Owler https://www.owler.com > imubit",
+    "url": "https://www.owler.com/company/imubit",
+    "pass": 3
+   },
+   {
+    "quote": "Imubit 2026 Company Profile: Valuation, Funding & Investors — Imubit 2026 Company Profile: Valuation, Funding & Investors PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/117332-92",
+    "pass": 3
+   },
+   {
+    "quote": "Imubit - 2026 Company Profile, Team, Funding & Competitors — Imubit - 2026 Company Profile, Team, Funding & Competitors Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/imubit/__-ub2qbZzgZjmvg8HWn9Ng9Lw_w4I1iu_b93T5ztcW9M",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "\"#Imubit\" - Results on X | Live Posts & Updates Results for \"#Imubit\" on X (Twitter). Find the latest posts, discussions, and updates about #Imubit. 6 results found.",
+    "url": "https://x.com/hashtag/Imubit",
+    "pass": 3
+   },
+   {
+    "quote": "Evonik/Imubit collaborate on AI-pilot project at Singapore ... Evonik/Imubit collaborate on AI-pilot project at Singapore facility www.eog-asia.com 💬0 🔄0 🤍0 📊44 📎",
+    "url": "https://x.com/eog_asia/status/2051216258453110796",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Imubit - LinkedIn Imubit - LinkedIn LinkedIn https://www.linkedin.com > imubit",
+    "url": "https://www.linkedin.com/company/imubit",
+    "pass": 3
+   },
+   {
+    "quote": "Gilad (Gil) Cohen - CEO Imubit - LinkedIn Gilad (Gil) Cohen - CEO Imubit - LinkedIn LinkedIn https://www.linkedin.com > giladcoh",
+    "url": "https://www.linkedin.com/in/giladcoh",
+    "pass": 3
+   },
+   {
+    "quote": "Imubit's 10-Year Journey in Industrial AI - LinkedIn Imubit's 10-Year Journey in Industrial AI - LinkedIn LinkedIn https://www.linkedin.com > posts > imubit_imubit-industr...",
+    "url": "https://www.linkedin.com/posts/imubit_imubit-industrialai-worldoil-activity-7424498959823421440-RsQb",
+    "pass": 3
+   },
+   {
+    "quote": "Imubit | LinkedIn Imubit | LinkedIn LinkedIn https://jp.linkedin.com > company > imubit",
+    "url": "https://jp.linkedin.com/company/imubit?trk=company_logo",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Imubit | Houston TX - Facebook Imubit | Houston TX - Facebook Facebook https://www.facebook.com > ... > Software Company",
+    "url": "https://www.facebook.com/Imubit/",
+    "pass": 3
+   },
+   {
+    "quote": "Thank you to the Imubit team for volunteering with us last ... Thank you to the Imubit team for volunteering with us last ... Facebook https://www.facebook.com > HoustonReStore > posts > th...",
+    "url": "https://www.facebook.com/HoustonReStore/posts/thank-you-to-the-imubit-team-for-volunteering-with-us-last-week-their-hard-work/589025696598489/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://imubit.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imubit.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imubit.com/industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imubit.com/process-industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imubit.com/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imubit.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imubit.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imubit.com/articles/optimize-cement-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imubit.com/blog/preem-partners-with-imubit-to-drive-sustainability-and-lower-emissions-through-advanced-closed-loop-ai-optimization",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://imubit.com/assets/logos/oxbow-navy.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://imubit.com/assets/logos/preem.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://imubit.com/assets/img/customers-hero-e41527-1841615b.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://imubit.com/assets/logos/oxbow-white.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://rebomix.com/offerings/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=qk_aXlO2Pws",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://industry-co-creation.com/industry-trend/108893",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://s.japan.zdnet.com/membership/login/?next=2f61727469636c652f33353235303836362f702f322f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rebomix.com/offerings/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.47news.jp/14750129.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.incubit.co.jp/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000171.000121022.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imubit.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://il.linkedin.com/company/imubit",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://rebomix.com/blog/industrial-ai-control-cement/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.preqin.com/data/profile/asset/imubit-inc-/291226",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://imubit.com/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://c3.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.automate.org/ai/industry-insights/case-studies-ai-advanced-manufacturing",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://imubit.com/resources",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentz.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stammer.ai/post/best-white-label-ai-software",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Imubit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.owler.com/company/imubit",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/117332-92",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/imubit/__-ub2qbZzgZjmvg8HWn9Ng9Lw_w4I1iu_b93T5ztcW9M",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/Imubit",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/eog_asia/status/2051216258453110796",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/imubit",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/giladcoh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/imubit_imubit-industrialai-worldoil-activity-7424498959823421440-RsQb",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Imubit/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HoustonReStore/posts/thank-you-to-the-imubit-team-for-volunteering-with-us-last-week-their-hard-work/589025696598489/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/giladcoh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/imubit?trk=company_logo",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Imubit 日本 導入",
+   "results": [
+    "https://rebomix.com/offerings/",
+    "https://www.youtube.com/watch?v=qk_aXlO2Pws",
+    "https://industry-co-creation.com/industry-trend/108893",
+    "https://japan.zdnet.com/article/35250866/p/2/",
+    "https://forbesjapan.com/articles/detail/101683",
+    "https://jbpress.ismedia.jp/articles/-/95905?page=2",
+    "https://smartinsight.jp/",
+    "https://www.sbbit.jp/article/cont1/60222",
+    "https://monoist.itmedia.co.jp/mn/articles/1905/22/news041.html",
+    "https://imubit.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Imubit 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://rebomix.com/offerings/",
+    "https://www.47news.jp/14750129.html",
+    "https://www.incubit.co.jp/en",
+    "https://prtimes.jp/main/html/rd/p/000000171.000121022.html",
+    "https://www.immedio.io/",
+    "https://impute.co.jp/",
+    "https://japan-dev.com/companies/incubit?lang=jp",
+    "https://www.intumit.jp/",
+    "https://www.bizloop.jp/c00001132/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Imubit Japan",
+   "results": [
+    "https://imubit.com/",
+    "https://il.linkedin.com/company/imubit",
+    "https://rebomix.com/blog/industrial-ai-control-cement/",
+    "https://www.preqin.com/data/profile/asset/imubit-inc-/291226",
+    "https://www.prnewswire.com/news-releases/imubit-announces-50-million-in-total-funding-to-expand-its-ai-process-optimization-platform-301356267.html",
+    "https://imubit.com/careers",
+    "https://settervc.com/company/imubit",
+    "https://www.youtube.com/watch?v=TLbriXUWem8",
+    "https://finder.startupnationcentral.org/company_page/imubit",
+    "https://imubit.com/company"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Imubit manufacturing customer case study",
+   "results": [
+    "https://imubit.com/customers",
+    "https://c3.ai/customers",
+    "https://www.automate.org/ai/industry-insights/case-studies-ai-advanced-manufacturing",
+    "https://imubit.com/resources",
+    "https://www.featuredcustomers.com/vendor/imubit",
+    "https://manufacturingleadershipcouncil.com/case-study-transforming-through-manufacturing-4-0/",
+    "https://www.factbird.com/resources/case-studies",
+    "https://www.ibm.com/case-studies",
+    "https://www.infosys.com/industries/industrial-manufacturing/case-studies.html",
+    "https://insight.imubit.com/fccucasestudy-0"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Imubit white label OR reseller OR partner program",
+   "results": [
+    "https://www.agentz.ai/partners",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://stammer.ai/post/best-white-label-ai-software",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://imubit.com/careers",
+    "https://intandem.vcita.com/partner-program",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://www.totalum.app/blog/white-label-ai-app-builder-2026",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Imubit founded funding employees revenue",
+   "results": [
+    "https://growjo.com/company/Imubit",
+    "https://www.owler.com/company/imubit",
+    "https://pitchbook.com/profiles/company/117332-92",
+    "https://tracxn.com/d/companies/imubit/__-ub2qbZzgZjmvg8HWn9Ng9Lw_w4I1iu_b93T5ztcW9M",
+    "https://www.prnewswire.com/news-releases/imubit-announces-50-million-in-total-funding-to-expand-its-ai-process-optimization-platform-301356267.html",
+    "https://www.caplight.com/company/imubit",
+    "https://www.cbinsights.com/company/imubit/financials",
+    "https://www.crunchbase.com/organization/imubit",
+    "https://getleadwave.io/dossier/imubit",
+    "https://compworth.com/company/imubit"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:note.com Imubit",
+   "results": [
+    "https://note.com/hiroki_morishima/n/n852272e713ab"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 1
+  },
+  {
+   "query": "site:x.com Imubit",
+   "results": [
+    "https://x.com/nadavcohen",
+    "https://x.com/ehbilduirurtzun/status/1128922735047008261",
+    "https://x.com/hashtag/Imubit",
+    "https://x.com/eog_asia/status/2051216258453110796",
+    "https://x.com/",
+    "https://help.x.com/en",
+    "https://x.com/themediumstudio",
+    "https://x.com/MilArchive1978/status/2127157803907248284",
+    "https://help.x.com/zh-cn/using-x"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com Imubit",
+   "results": [
+    "https://www.linkedin.com/company/imubit",
+    "https://www.linkedin.com/in/giladcoh",
+    "https://www.linkedin.com/posts/imubit_imubit-industrialai-worldoil-activity-7424498959823421440-RsQb",
+    "https://il.linkedin.com/in/cohennadav",
+    "https://www.linkedin.com/posts/imubit_imubit-ai-processengineering-activity-7430342060961964032-Zfa6",
+    "https://www.linkedin.com/in/tyandel",
+    "https://sg.linkedin.com/in/david-tan-532ba59",
+    "https://www.linkedin.com/in/hobhairston",
+    "https://www.linkedin.com/jobs/view/us-refining-and-petrochemical-process-optimization-engineer-at-imubit-4474524077",
+    "https://il.linkedin.com/company/imubit"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:facebook.com Imubit",
+   "results": [
+    "https://www.facebook.com/Imubit/",
+    "https://www.facebook.com/HoustonReStore/posts/thank-you-to-the-imubit-team-for-volunteering-with-us-last-week-their-hard-work/589025696598489/",
+    "https://www.facebook.com/i24NEWSEN/videos/israels-challenges-as-a-start-up-nation/1670017517564729/",
+    "https://www.facebook.com/DelekUSofficial/posts/historic-remote-flight-at-el-dorado-refinery-while-our-delek-us-holdings-inc-ope/672699834879214/",
+    "https://www.facebook.com/AIWeekTLV/posts/ai-week-starts-tomorrowsee-you-at-tel-aviv-university-%D7%90%D7%95%D7%A0%D7%99%D7%91%D7%A8%D7%A1%D7%99%D7%98%D7%AA-%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91-on-mond/1600720112093322/",
+    "https://www.facebook.com/startupnationcentral/videos/israeli-founded-tomorrow_io-tomorrowio-which-develops-advanced-weather-forecasti/1557414345487095/",
+    "https://www.facebook.com/TAU.International/posts/heres-a-little-throwback-to-what-previous-years-looked-like-at-ai-week-at-tel-av/1586107976888954/",
+    "https://www.facebook.com/groups/OurModin/posts/2410545712419799/",
+    "https://www.facebook.com/i24NEWSEN/videos/the-ai-talent-race/2272613623570940/",
+    "https://www.facebook.com/Imubit-102439024889658/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Imubit note 社長",
+   "results": [
+    "https://www.linkedin.com/in/giladcoh",
+    "https://imubit.com/company",
+    "https://imubit.com/",
+    "https://www.theofficialboard.com/org-chart/imubit",
+    "https://worldrefiningassociation.com/event-speakers/gil-cohen/",
+    "https://www.theofficialboard.com/biography/gil-cohen-eg37g",
+    "https://www.controlglobal.com/home/contact/55293489/gil-cohen"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Imubit X 投稿",
+   "results": [
+    "https://jp.linkedin.com/company/imubit?trk=company_logo",
+    "https://x.com/imjustnewatai",
+    "https://k-tai.watch.impress.co.jp/docs/news/2078522.html",
+    "https://qiita.com/tomoro999/items/d8ea8476ff93a5197588",
+    "https://www.ins-japan.com/xpost-generator/",
+    "https://www.facebook.com/techcrunch/videos/watch-x-cant-keep-up-with-its-bot-problem/776378474627281/",
+    "https://ascii.jp/elem/000/004/375/4375939/",
+    "https://www.mediapost.com/publications/article/409953/x-to-fight-bots-with-more-user-info-in-profiles.html",
+    "https://mashable.com/article/elon-musk-x-bans-infofi-post-to-earn-crypto-apps-from-platform",
+    "https://x.com/hashtag/Imubit"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部33頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部33頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部33頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部33頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部33頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式9頁／PDF・画像4件／外部33頁・検索12回）"
+ }
+}

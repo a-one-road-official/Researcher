@@ -8,161 +8,377 @@
  ],
  "context": "突き合わせ・推定",
  "kind": "market",
- "researched_at": "2026-12-01T22:18:54.619815+00:00",
+ "researched_at": "2026-12-03T18:11:07.256552+00:00",
  "evidence": {
-  "失敗・落とし穴": [
+  "突き合わせ・推定": [
    {
-    "quote": "ここで注意したいのが、",
-    "url": "https://note.com/kensetsu_keiri/n/n4bea94151dbf",
+    "quote": "製造業については、90 年代の生産性上昇の減速は、ゾンビ企業仮説が主張するよ",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "労働装備率と設備投資効率は、分母の作りに注意が必要です",
-    "url": "https://note.com/kensetsu_keiri/n/n4bea94151dbf",
+    "quote": "追い貸しや金利減免を行い延命させている可能性（ゾンビ企業仮説と呼ばれる）、2 等が指",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "of their model are biased by construction. Therefore, Griliches and Regev (1995) and Foster et al. (2001,",
+    "quote": "業所が存続するというゾンビ仮説と異なる結果を得ている",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "2 Caballero, Hoshi and Kashyap (2006) の推計によれば、1998年-2002年において、全上場企業",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ためには、ゾンビ企業仮説のように新陳代謝機能の低下を強調するのではなく、内部効果",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ながら規制緩和の効果に関して統計的に仮説検定をするのは難しい",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "性上昇の減速が、内部効果の低下に起因するものであり、ゾンビ企業仮説が主張するよう",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "各事業所の簿価表示の年初有形固定資産額16 17に『工業統計調査(産業編)』を用いて推計し",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "the Great Recession (see supra), we take the estimates based on hours worked as a proxy for the behavior",
     "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "from the measurement bias which is present in decomposition models that rely on the firm level evolution",
+    "quote": "TFP as rising output with constant capital and labor inputs. 3 The TFP estimates in this paper follow from",
     "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "could cause a composition bias. Tables A-7 - A-14 in appendix A-4 show that productivity enhancing job",
+    "quote": "investments to proxy for unobserved productivity. All production functions are estimated at the NACE two-",
     "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "is Composition Bias? The Quarterly Journal of Economics, 109(1): 1-25. https://doi.org/10.2307/2118426",
+    "quote": "number of hours worked, 𝑘𝑖𝑗𝑡 is deflated capital. 𝛽̂𝑙𝑗 and 𝛽̂𝑘𝑗 are the estimated production function",
     "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Our simulations show that the selection bias exists, but reinforces their results. With",
-    "url": "https://www.gc.cuny.edu/sites/default/files/2021-07/dinogl_12_9_24.pdf",
+    "quote": "of the estimated production function coefficients per i ndustry. In appendix A.5 we present robustness checks to the results based",
+    "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "into these same four components introduce some biases in the measurement of the contributions of",
+    "quote": "worked thus overestimate cleansing effects from job reallocation, since changes in hours worked do not",
+    "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Venn (2011) estimate that the facilitation of labor hoar ding save d between 14,000 and 55,000 jobs in",
+    "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "change in productivity in non-hoarding firms. This model allows to estimate whether firms that did labor",
+    "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "19 In order to interpret the estimates from the model as a causal identification of the effect of labor hoarding on productivity, one",
+    "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "productivity decompositions. Productivity can only be estimated for firms with positive value added, while",
+    "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "日本経済においてこの 2 点を検証すべく、先行研究の知見を確認した",
+    "url": "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "(shock仮説)、も しくは②企業が部門固有の生産性ショックに直面しているにもかかわらず、",
+    "url": "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "(responsiveness仮説)、という 2つの可能性を検証している",
+    "url": "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "れが2000年代にかけて緩やかながら上昇している事実を確認 し、shock仮説は説得的ではな",
+    "url": "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "する反応が弱いとするresponsiveness仮説による説明が有効であると主張した",
+    "url": "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "彼らの検証によれば、米国企業の事業所レベルの雇用成長率を生産性 (1期前) に回帰す",
+    "url": "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "を参考として、 日本の生産性のばらつきの状況を確認し、 次にresponsiveness仮説を参考に、",
+    "url": "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "GE) 以下の論文にて推計された、上場企業の実質労働生産性の分布",
+    "url": "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "れたのかを確認したいが、 別途マイクロデータを用いた検証が必要となるため、ここでは中",
+    "url": "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "and services, nominal physical capital and employment. From these we can calculate (or estimate)",
     "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "We find that, over a 5 year period, the measurement bias associated with entry and exit is substantial,",
+    "quote": "per worker. We estimate TFP for our second measure as the residual of the ﬁrm-level production",
     "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "introduce some biases in the measurement of the contributions of entry and exit.",
+    "quote": "former yields productivity estimates that have a much more direct welfare interpretation. However,",
     "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "other decompositions. We ﬁnd that, over a 5 year period, the measurement bias associated with",
+    "quote": "substantially greater than Φ S1. Thus, the GR decomposition will substantially over-estimate the",
     "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "exit. We argue that this extension eliminates biases in the measurement of those entry/exit con-",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "over time. Empirically, we show that these biases are substantial for the case of Slovenia’s transi-",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ity growth is much more substantial, once the biases regarding entry and exit measurement are",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "suﬀer from some biases that stem from their construction method. In general, the theoretical",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "direction of those biases (as well as their magnitudes) is ambiguous. For the case of a fast growing",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "economy (such as Slovenia from 1995-2000), we show theoretically that this bias involves an over-",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "of this bias is substantial and is then also reﬂected in a substantial under-measurement of the",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "still introduces some bias into the measurement of the contributions of entry and exit (and hence",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "riod 1. This also attenuates the bias previously mentioned with respect to the BHC decomposition,",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "but we again will argue that some bias still remains.",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "choice of reference productivity level will necessarily lead to a bias in measuring the contribution",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ただし、残された誤りは筆者らに帰する",
+    "quote": "年の生産性低迷要因が、感染症拡大下でどのような動きとなっているか も検証",
     "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "認識や起業能力に対する認識が低いほか、 失敗に対する恐れが高い （図 24）",
+    "quote": "具体的には、 次式についてパネル推計を",
     "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "新興国等、産業構造の大きく異なる国や地域の比較を行う際には注意が必要で",
+    "quote": "推計にあたっては、 各国固有の要因をコントロールするために、 国別の固",
     "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "2 Melitz and Polanec (2015) argue that BHC-FHK decomposition has a potential bias such that entry/",
+    "quote": "推計期間は 1995～2017 年であ",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "推計結果をみると、いずれの定式化においても、無形資産の弾性値の合計 （∑ 𝛼）",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "また、 推計結果をみると、 わが国では国ダミーの推計値が大きめのマイナスと",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "本推計は、 無形",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "以上の推計結果や Brynjolfsson et al. (2017) の議論を踏まえると、グローバ",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "技術進歩に関連しては、 計測上の問題により、見かけの生産性が過小推計にな",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "小西葉子 (2003)、 「生産関数の推定における人的資本の代理変数」 、 『経済科",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "表 1 推計結果：無形資産投資が労働生産性に与える影響",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "（注 2）TFPは、日本銀行スタッフによる推計値",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "（注 2）TFP（マクロベース）は、日本銀行スタッフによる推計値",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "（注 2）カーネル密度推定値",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "（注）折れ線は、カーネル密度推定値",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "つかの指標を検証しつつ、それにまつわる課題について検討してみたい",
+    "url": "https://www.sangiin.go.jp/jpn/shiryo/chousa/keizai_prism/backnumber/r02pdf/202018901.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "are estimated. Despite these difficulties, we uncover some consistent facts about productivity",
+    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Second, we find that small differences in the way productivity is estimated at the firm",
+    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "focus on two methods to estimate Cobb-Douglas production function parameters. Under",
+    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "adopt the proxy variable estimator from De Loecker and Warzynski (2012) to estimate the",
+    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "this covariance is always positive when these parameters are estimated instead; (iii) the",
+    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "between t and t − 1. In the second MFP measure, we estimate the Cobb-Douglas weights",
+    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "The α weights in equation (3) are estimated using the GMM-IV estimator of De Loecker",
+    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "We view these estimates as driven by outliers; labor productivity, being a simpler concept",
+    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "exit effects are over-estimated. To cope with this problem, they propose an alternative method called",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "estimate these three effects from Danish microdata.",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Mortensen (2015) and estimate structural parameters using firm panel data of Japan. Then,",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "term in the LM decomposition formula. Moreover, Murao and Nirei (2015) estimate in",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Denmark by using estimates from Lentz and Mortensen (2008), and then conduct",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "barrier is reduced from the estimated value.",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "9 The strength of the entry barrier in Denmark is estimated from Lentz and Mortensen’s original",
     "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
@@ -174,97 +390,795 @@
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "into these same four components introduce some biases in the measurement of the contributions of",
+    "quote": "aggregate labor supply which is not used for the LM decomposition) which is estimated under the",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "panel shows the estimated value of the strength of the entry barrier.",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Estimates of Murao and Nirei (2015) show that the least innovation-efficient firms do not",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "and services, nominal physical capital and employment. From these we can calculate (or estimate)",
     "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "We find that, over a 5-year period, the measurement bias associated with entry and exit is substantial,",
+    "quote": "value-added per worker. We estimate TFP for our second measure as the residual of the ﬁrm-level",
     "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "introduce some biases in the measurement of the contributions of entry and exit.",
+    "quote": "former yields productivity estimates that have a much more direct welfare interpretation. However,",
     "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "other decompositions. We ﬁnd that, over a 5-year period, the measurement bias associated with",
+    "quote": "7The results are also robust to estimates of production function using the control-function approach proposed by",
     "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "exit. We argue that this extension eliminates biases in the measurement of those entry/exit contri-",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "time. Empirically, we show that these biases are substantial for the case of Slovenia’s transition",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ity growth is much more substantial, once the biases regarding entry and exit measurement are",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "suﬀer from some biases that stem from their construction method. In general, the theoretical",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "direction of those biases (as well as their magnitudes) is ambiguous. For the case of a fast growing",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "economy (such as Slovenia from 1995 to 2000), we show theoretically that this bias involves an over-",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "of this bias is substantial and is then also reﬂected in a substantial under-measurement of the",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "still introduces some bias into the measurement of the contributions of entry and exit (and hence",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "benchmark (the aggregate productivity in period 1 Φ 1). This also attenuates the bias previously",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "mentioned with respect to the BHC decomposition, but we again will argue that some bias still",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "exiters. Any choice of reference productivity level will necessarily lead to a bias in measuring the",
+    "quote": "substantially greater than Φ S1. Thus, the GR decomposition will substantially over-estimate the",
     "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
     "pass": 3,
     "first_seen": "2026-11-05"
    }
   ],
+  "手順・やり方": [
+   {
+    "quote": "2.2 分析方法",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "生産性計測に利用した各変数の作成方法とデータの出所",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "本研究では、産業レベルの生産性を集計する方法として Baily, Hulten and Campbell (1992)",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "と Foster, Haltiwanger and Krizan (2001)の方法を用いる",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "他国の先行研究と我々の結果を比較するにあたっては、分析方法、期間、等の違いに留意",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "表 2.2では、我々と同一の分解方法を採用している先行研究に限って、ま",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "利用した各変数の作成方法とデータの出所については補論 B で詳述する",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "性分解の方法として、景気変動の影響を受けやすい Forster, Haltiwanger and Krizan(2001)の方",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "法でなく、景気循環に影響され難いといわれる Griliches and Regev(1995)の方法を採用した",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Griliches and Regev(1995)の方法では、恒等関係を使って、(2.5)式で定義される生産性の時",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Forster, Haltiwanger and Krizan(1998)の方法と異なる点は、内部効果におけるウ",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "補論 A：製造業に関する分析で使ったデータの作成方法",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "に、恒久棚卸法(perpetual inventory method) により 1977 年以降の各年の純資本ストックを推",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "補論 B：非製造業に関する分析で使ったデータの作成方法",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "各国における生産性上昇の要因分解の方法は、Haliwanger and Krizan(20 01)に基づいている",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "完成工事高から、外部から買ってきた分を差し引く方法です",
+    "url": "https://note.com/kensetsu_keiri/n/n4bea94151dbf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "利益や人件費など、社内に残った価値を積み上げる方法です",
+    "url": "https://note.com/kensetsu_keiri/n/n4bea94151dbf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "建設業は労働集約型と言われますが、実は",
+    "url": "https://note.com/kensetsu_keiri/n/n4bea94151dbf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "literature. Section 3 presents the empirical framework that will be used to compose aggregate productivity",
+    "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "3. Empirical Framework",
+    "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "digit industry level with the Wooldridge (2009) one-step estimator.4 Firm level TFP measures are indicated",
+    "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "3 The emphasis of our paper is on aggregate Total Factor Productivity (TFP). However, the methodology also applies to other",
+    "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "by this methodological choice?",
+    "url": "https://www.gc.cuny.edu/sites/default/files/2021-07/dinogl_12_9_24.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "and exit, our framework replicates well-documented stylized facts about firm dynamics.",
+    "url": "https://www.gc.cuny.edu/sites/default/files/2021-07/dinogl_12_9_24.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Given the complexity of the model, most of our analysis is numerical. Our methodol-",
+    "url": "https://www.gc.cuny.edu/sites/default/files/2021-07/dinogl_12_9_24.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "We have already pointed out that our framework builds on the seminal work of Hopen-",
+    "url": "https://www.gc.cuny.edu/sites/default/files/2021-07/dinogl_12_9_24.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Lee and Mukoyama (2009)’s framework, in which selection also leads to counter",
+    "url": "https://www.gc.cuny.edu/sites/default/files/2021-07/dinogl_12_9_24.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "(1) 計測のフレームワーク",
+    "url": "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "(効果) へ分解するための標準的なフレームワーク (Foster et al. 2001) を示す?",
+    "url": "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "なお、上記のフレームワークでは明示的に表現されていない構成要素が存在する点にも",
+    "url": "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_07.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "This article was produced in the framework of MICRO-DYN (www.micro-dyn.eu ), an international",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "based economy. The project is funded by the EU Sixth Framework Programme (www.cordis.lu). This",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "In this paper, we propose an extension of the productivity decomposition method developed by Olley",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "share reallocations among those firms – following the same methodology as the one proposed by Olley",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "In this paper, we propose an extension of the productivity decomposition method devel-",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "same methodology as the one proposed by Olley & Pakes (1996). We argue that the other de-",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "∗This article was produced in the framework of MICRO-DYN (www.micro-dyn.eu ), an international economic",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "The project is funded by the EU Sixth Framework Programme (www.cordis.lu). This publication reﬂects only the",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Scarpetta, 2009). This ﬁnding has spurred the development of productivity decomposition methods",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "exit). Several of these decomposition methods are based on following individual producers from",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "shares and productivity developed by Olley and Pakes (1996) – hereafter OP. That method does",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "tributions that are a feature of the other decomposition methods that follow individual producers",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "step.) Historically, the analysis of aggregate productivity changes across countries and over time",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Since our goal is to highlight diﬀerences in decomposition methods, we have picked an empirical",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "We contrast the results from our decomposition method with the two main methods that are",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "これまで、集計生産性を個別企業の生産性の向上効果(内部効果)と資源配分の効率性の向上効果(再配分効果)に分解するいくつかの方法が提案され、日本経済にも適用されてきた",
+    "url": "https://www.rieti.go.jp/jp/publications/nts/19e069.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "そこで、本研究は、生産可能性フロンティアを基準とした、新しい集計生産性の分解方法を提案する",
+    "url": "https://www.rieti.go.jp/jp/publications/nts/19e069.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "型コロナウイルス感染症拡大下における労働生産性の動向を 分析し、ウィズコ",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "キーワード：生産性、無形資産、利用効率、再配分、 新型コロナウイルス感染症",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "新型コロナウイルス感染症の世界的な感染拡大を受けて、経済成長のさらなる",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "について、いくつかの方法で計測し、 事実確認を行う",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "年 10 月、 「谷」 が2020 年 5 月とされているが、 新型コロナウイルス感染症の拡大による影響が",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "次に、こうした感染症拡大前の議論を前提としたうえで、新型コロナウイルス",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "そして、 第4 節では、新型コロナウイルス感染症拡大下に",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "率を確認しても低成長が続いており、2012 年 10-12 月期から新型コロナウイル",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "の成長率は 1％台前半、2012 年 10-12 月期から新型コロナウイルス感染症拡大",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "生産要素として資本と労働を考慮したコブ・ダグラス型の生産関数を想定する",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "次に、企業間の資源再配分について、 Melitz and Polanec (2015) の方法",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "４．新型コロナウイルス感染症拡大下における経済成長・労働生産性",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "わが国の経済成長と労働生産性は、新型コロナウイルス感染症拡大下におい",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "力は、 飲食や宿泊といった対面型サービス業に集中する傾向を強めており、この",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "他方で、 上述の対面型サービス業の落ち",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "availability of micro-level data, but also due to different choices in measurement methodolo-",
+    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "focus on two methods to estimate Cobb-Douglas production function parameters. Under",
+    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "the first method, which is adopted by the U.S. Census Bureau, parameters for each input",
+    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "are determined by their respective industry-level cost shares. In the second method, we",
+    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "methods: (i) as in Foster, Haltiwanger and Krizan (2001), for any given period, the different",
+    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "boundaries of the firm. Most frameworks define firms simply as production technologies",
+    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "to discipline the role of misallocation for aggregate productivity in quantitative frameworks",
+    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "3 Methodology",
+    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "percentage points). Thus, one possibility is that methodological differences across the three",
+    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "that results are sensitive to methodological details of how productivity is measured, holding",
+    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "MFP measures—whose main but not only methodological difference is the time-varying vs.",
+    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "- Mathematical and Quantitative Methods - - Econometric and Statistical Methods and Methodology: General - - - General",
+    "url": "https://ideas.repec.org/a/bla/randje/v46y2015i2p362-375.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "about how to correct material in RePEc.",
+    "url": "https://ideas.repec.org/a/bla/randje/v46y2015i2p362-375.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "In this article, we review some recent developments of decomposition methods of the",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "aggregate productivity growth by using firm/plant level datasets. These methods have been",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "We categorize these methods into (i) reduced form decomposition methods (BHC-FHK",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "decomposition method that is based on the structural estimation of an endogenous growth",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "cons of existing reduced form decomposition methods, we highlight features of the structural",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "decomposition method. As an example of the use of the structural decomposition method, we",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "decomposition methods that served as a trigger to recognize the importance of such resource",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "reallocation on the aggregate economy. Below, we categorize these methods into (i) reduced",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "existing reduced form APG decomposition methods to highlight features of the structural",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "decomposition method. As far as the author notices, these points are not raised or discussed",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "possibility of using the structural decomposition method to counterfactual policy simulations.1",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "While the reduced form APG decomposition methods have been widely used as ex-post",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "policy evaluation, the most significant advantage of the structural decomposition method is",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "form APG decomposition methods: BHC-FHK decomposition, OP decomposition, and PL",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "decomposition methods. In Section IV , we argue the pros and cons of reduced form",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "How to File a Complaint",
+    "url": "https://www.clevelandfed.org/publications/working-paper/2019/wp-1903-firm-entry-and-exit-and-aggregate-growth",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "This article was produced in the framework of MICRO-DYN (www.micro-dyn.eu), an international",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "based economy. The project is funded by the EU Sixth Framework Programme (www.cordis.lu). This",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "In this paper, we propose an extension of the productivity decomposition method developed by Olley",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "share reallocations among those firms – following the same methodology as the one proposed by Olley",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "In this paper, we propose an extension of the productivity decomposition method devel-",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "same methodology as the one proposed by Olley & Pakes (1996). We argue that the other de-",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "∗This article was produced in the framework of MICRO-DYN (www.micro-dyn.eu ), an international economic",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "The project is funded by the EU Sixth Framework Programme (www.cordis.lu). This publication reﬂects only the",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Scarpetta, 2013). This ﬁnding has spurred the development of productivity decomposition methods",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "exit). Several of these decomposition methods are based on following individual producers from one",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "(1996) – hereafter OP. That method does not accommodate entry and exit, in the sense that it",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "butions that are a feature of the other decomposition methods that follow individual producers over",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "step.) Historically, the analysis of aggregate productivity changes across countries and over time",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Since our goal is to highlight diﬀerences in decomposition methods, we have picked an empirical",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "We contrast the results from our decomposition method with the two main methods that are",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "- Mathematical and Quantitative Methods - - Econometric and Statistical Methods and Methodology: General - - - General",
+    "url": "https://ideas.repec.org/p/nbr/nberwo/18182.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "about how to correct material in RePEc.",
+    "url": "https://ideas.repec.org/p/nbr/nberwo/18182.html",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "実例": [
+   {
+    "quote": "こと、に起因する可能性が高いとの結果を得た",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "業所が存続するというゾンビ仮説と異なる結果を得ている",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "業の生産シェア拡大を通じた産業全体の生産性上昇が鈍化したとの結果を得ている",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "の結果を出発点として、2000－2003 年のデータを新たに追加し、1981 年から 2003 年まで",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "2.3 分析結果",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "図 2.2には労働生産性上昇の分解結果がまとめてある",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "働生産性上昇と TFP 上昇の分解結果を報告している",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "によれば景気循環によって分解結果が大きく異なる",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "8 産業別の結果は紙幅の制約のため報告していないが、多くの産業におい",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "別の結果を見ても、ほとんどの産業において参入効果は正であった",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "紙幅の制約のため、48 産業別の分解結果を全て報告することは出来ないが、 (2.5)式で定",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "て生産性上昇が鈍化するという時系列方向の動きについても、我々の集計結果は JIP 2006",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "国際的な視点から日本の生産性動学の特徴を知 るために、我々の結果をアメリカ、イギ",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "リス、カナダ、韓国の製造業に関する事業所レベルの生産性上昇分解の結果と比較しよう",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "他国の先行研究と我々の結果を比較するにあたっては、分析方法、期間、等の違いに留意",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "結果が出るのは11月13日なので、それまではこうしてノートを整理し直しています",
     "url": "https://note.com/kensetsu_keiri/n/n4bea94151dbf",
@@ -830,947 +1744,97 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "手順・やり方": [
-   {
-    "quote": "完成工事高から、外部から買ってきた分を差し引く方法です",
-    "url": "https://note.com/kensetsu_keiri/n/n4bea94151dbf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "利益や人件費など、社内に残った価値を積み上げる方法です",
-    "url": "https://note.com/kensetsu_keiri/n/n4bea94151dbf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "建設業は労働集約型と言われますが、実は",
-    "url": "https://note.com/kensetsu_keiri/n/n4bea94151dbf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "literature. Section 3 presents the empirical framework that will be used to compose aggregate productivity",
-    "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "3. Empirical Framework",
-    "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "digit industry level with the Wooldridge (2009) one-step estimator.4 Firm level TFP measures are indicated",
-    "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "3 The emphasis of our paper is on aggregate Total Factor Productivity (TFP). However, the methodology also applies to other",
-    "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "by this methodological choice?",
-    "url": "https://www.gc.cuny.edu/sites/default/files/2021-07/dinogl_12_9_24.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "and exit, our framework replicates well-documented stylized facts about firm dynamics.",
-    "url": "https://www.gc.cuny.edu/sites/default/files/2021-07/dinogl_12_9_24.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Given the complexity of the model, most of our analysis is numerical. Our methodol-",
-    "url": "https://www.gc.cuny.edu/sites/default/files/2021-07/dinogl_12_9_24.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "We have already pointed out that our framework builds on the seminal work of Hopen-",
-    "url": "https://www.gc.cuny.edu/sites/default/files/2021-07/dinogl_12_9_24.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Lee and Mukoyama (2009)’s framework, in which selection also leads to counter",
-    "url": "https://www.gc.cuny.edu/sites/default/files/2021-07/dinogl_12_9_24.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "(1) 計測のフレームワーク",
-    "url": "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "(効果) へ分解するための標準的なフレームワーク (Foster et al. 2001) を示す?",
-    "url": "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "なお、上記のフレームワークでは明示的に表現されていない構成要素が存在する点にも",
-    "url": "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_07.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "This article was produced in the framework of MICRO-DYN (www.micro-dyn.eu ), an international",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "based economy. The project is funded by the EU Sixth Framework Programme (www.cordis.lu). This",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "In this paper, we propose an extension of the productivity decomposition method developed by Olley",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "share reallocations among those firms – following the same methodology as the one proposed by Olley",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "In this paper, we propose an extension of the productivity decomposition method devel-",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "same methodology as the one proposed by Olley & Pakes (1996). We argue that the other de-",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "∗This article was produced in the framework of MICRO-DYN (www.micro-dyn.eu ), an international economic",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "The project is funded by the EU Sixth Framework Programme (www.cordis.lu). This publication reﬂects only the",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Scarpetta, 2009). This ﬁnding has spurred the development of productivity decomposition methods",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "exit). Several of these decomposition methods are based on following individual producers from",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "shares and productivity developed by Olley and Pakes (1996) – hereafter OP. That method does",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "tributions that are a feature of the other decomposition methods that follow individual producers",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "step.) Historically, the analysis of aggregate productivity changes across countries and over time",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Since our goal is to highlight diﬀerences in decomposition methods, we have picked an empirical",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "We contrast the results from our decomposition method with the two main methods that are",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "これまで、集計生産性を個別企業の生産性の向上効果(内部効果)と資源配分の効率性の向上効果(再配分効果)に分解するいくつかの方法が提案され、日本経済にも適用されてきた",
-    "url": "https://www.rieti.go.jp/jp/publications/nts/19e069.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "そこで、本研究は、生産可能性フロンティアを基準とした、新しい集計生産性の分解方法を提案する",
-    "url": "https://www.rieti.go.jp/jp/publications/nts/19e069.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "型コロナウイルス感染症拡大下における労働生産性の動向を 分析し、ウィズコ",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "キーワード：生産性、無形資産、利用効率、再配分、 新型コロナウイルス感染症",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "新型コロナウイルス感染症の世界的な感染拡大を受けて、経済成長のさらなる",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "について、いくつかの方法で計測し、 事実確認を行う",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "年 10 月、 「谷」 が2020 年 5 月とされているが、 新型コロナウイルス感染症の拡大による影響が",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "次に、こうした感染症拡大前の議論を前提としたうえで、新型コロナウイルス",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "そして、 第4 節では、新型コロナウイルス感染症拡大下に",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "率を確認しても低成長が続いており、2012 年 10-12 月期から新型コロナウイル",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "の成長率は 1％台前半、2012 年 10-12 月期から新型コロナウイルス感染症拡大",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "生産要素として資本と労働を考慮したコブ・ダグラス型の生産関数を想定する",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "次に、企業間の資源再配分について、 Melitz and Polanec (2015) の方法",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "４．新型コロナウイルス感染症拡大下における経済成長・労働生産性",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "わが国の経済成長と労働生産性は、新型コロナウイルス感染症拡大下におい",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "力は、 飲食や宿泊といった対面型サービス業に集中する傾向を強めており、この",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "他方で、 上述の対面型サービス業の落ち",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "availability of micro-level data, but also due to different choices in measurement methodolo-",
-    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "focus on two methods to estimate Cobb-Douglas production function parameters. Under",
-    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "the first method, which is adopted by the U.S. Census Bureau, parameters for each input",
-    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "are determined by their respective industry-level cost shares. In the second method, we",
-    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "methods: (i) as in Foster, Haltiwanger and Krizan (2001), for any given period, the different",
-    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "boundaries of the firm. Most frameworks define firms simply as production technologies",
-    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "to discipline the role of misallocation for aggregate productivity in quantitative frameworks",
-    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "3 Methodology",
-    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "percentage points). Thus, one possibility is that methodological differences across the three",
-    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "that results are sensitive to methodological details of how productivity is measured, holding",
-    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "MFP measures—whose main but not only methodological difference is the time-varying vs.",
-    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "- Mathematical and Quantitative Methods - - Econometric and Statistical Methods and Methodology: General - - - General",
-    "url": "https://ideas.repec.org/a/bla/randje/v46y2015i2p362-375.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "about how to correct material in RePEc.",
-    "url": "https://ideas.repec.org/a/bla/randje/v46y2015i2p362-375.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "In this article, we review some recent developments of decomposition methods of the",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "aggregate productivity growth by using firm/plant level datasets. These methods have been",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "We categorize these methods into (i) reduced form decomposition methods (BHC-FHK",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "decomposition method that is based on the structural estimation of an endogenous growth",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "cons of existing reduced form decomposition methods, we highlight features of the structural",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "decomposition method. As an example of the use of the structural decomposition method, we",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "decomposition methods that served as a trigger to recognize the importance of such resource",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "reallocation on the aggregate economy. Below, we categorize these methods into (i) reduced",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "existing reduced form APG decomposition methods to highlight features of the structural",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "decomposition method. As far as the author notices, these points are not raised or discussed",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "possibility of using the structural decomposition method to counterfactual policy simulations.1",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "While the reduced form APG decomposition methods have been widely used as ex-post",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "policy evaluation, the most significant advantage of the structural decomposition method is",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "form APG decomposition methods: BHC-FHK decomposition, OP decomposition, and PL",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "decomposition methods. In Section IV , we argue the pros and cons of reduced form",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "How to File a Complaint",
-    "url": "https://www.clevelandfed.org/publications/working-paper/2019/wp-1903-firm-entry-and-exit-and-aggregate-growth",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "This article was produced in the framework of MICRO-DYN (www.micro-dyn.eu), an international",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "based economy. The project is funded by the EU Sixth Framework Programme (www.cordis.lu). This",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "In this paper, we propose an extension of the productivity decomposition method developed by Olley",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "share reallocations among those firms – following the same methodology as the one proposed by Olley",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "In this paper, we propose an extension of the productivity decomposition method devel-",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "same methodology as the one proposed by Olley & Pakes (1996). We argue that the other de-",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "∗This article was produced in the framework of MICRO-DYN (www.micro-dyn.eu ), an international economic",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "The project is funded by the EU Sixth Framework Programme (www.cordis.lu). This publication reﬂects only the",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Scarpetta, 2013). This ﬁnding has spurred the development of productivity decomposition methods",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "exit). Several of these decomposition methods are based on following individual producers from one",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "(1996) – hereafter OP. That method does not accommodate entry and exit, in the sense that it",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "butions that are a feature of the other decomposition methods that follow individual producers over",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "step.) Historically, the analysis of aggregate productivity changes across countries and over time",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Since our goal is to highlight diﬀerences in decomposition methods, we have picked an empirical",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "We contrast the results from our decomposition method with the two main methods that are",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "- Mathematical and Quantitative Methods - - Econometric and Statistical Methods and Methodology: General - - - General",
-    "url": "https://ideas.repec.org/p/nbr/nberwo/18182.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "about how to correct material in RePEc.",
-    "url": "https://ideas.repec.org/p/nbr/nberwo/18182.html",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "the Great Recession (see supra), we take the estimates based on hours worked as a proxy for the behavior",
-    "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "TFP as rising output with constant capital and labor inputs. 3 The TFP estimates in this paper follow from",
-    "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "investments to proxy for unobserved productivity. All production functions are estimated at the NACE two-",
-    "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "number of hours worked, 𝑘𝑖𝑗𝑡 is deflated capital. 𝛽̂𝑙𝑗 and 𝛽̂𝑘𝑗 are the estimated production function",
-    "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "of the estimated production function coefficients per i ndustry. In appendix A.5 we present robustness checks to the results based",
-    "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "worked thus overestimate cleansing effects from job reallocation, since changes in hours worked do not",
-    "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Venn (2011) estimate that the facilitation of labor hoar ding save d between 14,000 and 55,000 jobs in",
-    "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "change in productivity in non-hoarding firms. This model allows to estimate whether firms that did labor",
-    "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "19 In order to interpret the estimates from the model as a causal identification of the effect of labor hoarding on productivity, one",
-    "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "productivity decompositions. Productivity can only be estimated for firms with positive value added, while",
-    "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "日本経済においてこの 2 点を検証すべく、先行研究の知見を確認した",
-    "url": "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "(shock仮説)、も しくは②企業が部門固有の生産性ショックに直面しているにもかかわらず、",
-    "url": "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "(responsiveness仮説)、という 2つの可能性を検証している",
-    "url": "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "れが2000年代にかけて緩やかながら上昇している事実を確認 し、shock仮説は説得的ではな",
-    "url": "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "する反応が弱いとするresponsiveness仮説による説明が有効であると主張した",
-    "url": "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "彼らの検証によれば、米国企業の事業所レベルの雇用成長率を生産性 (1期前) に回帰す",
-    "url": "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "を参考として、 日本の生産性のばらつきの状況を確認し、 次にresponsiveness仮説を参考に、",
-    "url": "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "GE) 以下の論文にて推計された、上場企業の実質労働生産性の分布",
-    "url": "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "れたのかを確認したいが、 別途マイクロデータを用いた検証が必要となるため、ここでは中",
-    "url": "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "and services, nominal physical capital and employment. From these we can calculate (or estimate)",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "per worker. We estimate TFP for our second measure as the residual of the ﬁrm-level production",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "former yields productivity estimates that have a much more direct welfare interpretation. However,",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "substantially greater than Φ S1. Thus, the GR decomposition will substantially over-estimate the",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "年の生産性低迷要因が、感染症拡大下でどのような動きとなっているか も検証",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "具体的には、 次式についてパネル推計を",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "推計にあたっては、 各国固有の要因をコントロールするために、 国別の固",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "推計期間は 1995～2017 年であ",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "推計結果をみると、いずれの定式化においても、無形資産の弾性値の合計 （∑ 𝛼）",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "また、 推計結果をみると、 わが国では国ダミーの推計値が大きめのマイナスと",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "本推計は、 無形",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "以上の推計結果や Brynjolfsson et al. (2017) の議論を踏まえると、グローバ",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "技術進歩に関連しては、 計測上の問題により、見かけの生産性が過小推計にな",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "小西葉子 (2003)、 「生産関数の推定における人的資本の代理変数」 、 『経済科",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "表 1 推計結果：無形資産投資が労働生産性に与える影響",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "（注 2）TFPは、日本銀行スタッフによる推計値",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "（注 2）TFP（マクロベース）は、日本銀行スタッフによる推計値",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "（注 2）カーネル密度推定値",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "（注）折れ線は、カーネル密度推定値",
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "つかの指標を検証しつつ、それにまつわる課題について検討してみたい",
-    "url": "https://www.sangiin.go.jp/jpn/shiryo/chousa/keizai_prism/backnumber/r02pdf/202018901.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "are estimated. Despite these difficulties, we uncover some consistent facts about productivity",
-    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Second, we find that small differences in the way productivity is estimated at the firm",
-    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "focus on two methods to estimate Cobb-Douglas production function parameters. Under",
-    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "adopt the proxy variable estimator from De Loecker and Warzynski (2012) to estimate the",
-    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "this covariance is always positive when these parameters are estimated instead; (iii) the",
-    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "between t and t − 1. In the second MFP measure, we estimate the Cobb-Douglas weights",
-    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "The α weights in equation (3) are estimated using the GMM-IV estimator of De Loecker",
-    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "We view these estimates as driven by outliers; labor productivity, being a simpler concept",
-    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "exit effects are over-estimated. To cope with this problem, they propose an alternative method called",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "estimate these three effects from Danish microdata.",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Mortensen (2015) and estimate structural parameters using firm panel data of Japan. Then,",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "term in the LM decomposition formula. Moreover, Murao and Nirei (2015) estimate in",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Denmark by using estimates from Lentz and Mortensen (2008), and then conduct",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "barrier is reduced from the estimated value.",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "9 The strength of the entry barrier in Denmark is estimated from Lentz and Mortensen’s original",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "estimates, because it is shown that there is no bias in original LM estimates (except for the level of",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "aggregate labor supply which is not used for the LM decomposition) which is estimated under the",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "panel shows the estimated value of the strength of the entry barrier.",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Estimates of Murao and Nirei (2015) show that the least innovation-efficient firms do not",
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "and services, nominal physical capital and employment. From these we can calculate (or estimate)",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "value-added per worker. We estimate TFP for our second measure as the residual of the ﬁrm-level",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "former yields productivity estimates that have a much more direct welfare interpretation. However,",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "7The results are also robust to estimates of production function using the control-function approach proposed by",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "substantially greater than Φ S1. Thus, the GR decomposition will substantially over-estimate the",
-    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "一次情報の探し方": [
+   {
+    "quote": "期間をカバーする工業統計調査個票（事業所レベル）のパネルデータを利用し、日本の製",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "『商業統計調査』の個票データを利用し、小売業",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "1 ただし、清水・宮川（2003）は 1985－95 年に関する工業統計調査個票のパネルデータを",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "分析には、経済産業省『工業統計調査』の事業所レベルの個票データを利用した",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "経済産業研究所の「マイクロデータ計量分析室」による『工業統計調査』のパネル化作業",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "3 『工業統計調査』の個票データを用いた研究は、経済産業研究所におけるプロジェクト『日",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "4 1981年から 1999年までの『工業統計調査』個票データのパネル化作業については、新",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "間指数は企業レベルのデータが存在しないため各産業の平均値の統計で代用している",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "6 『工業統計調査』では、2001 年以降 4人以上 29人以下の事業所に対しては有形固定資産",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "表 2.2では、我々と同一の分解方法を採用している先行研究に限って、ま",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "我々は、本社の所在する都道府県、決算年月、従業員数、資産合計、売上高、産業分類の6",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "2001 年の非製造業に限定し、事業所企業統計調査がカバーする企業を母集",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "法でなく、景気循環に影響され難いといわれる Griliches and Regev(1995)の方法を採用した",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ながら規制緩和の効果に関して統計的に仮説検定をするのは難しい",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "『工業統計調査』の調査項目のうち、「製造品出荷額」、「加工賃収入額」、「修理料収入額」",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "① 分析の前提コロナ・ショック前後の区分と企業の決算期",
     "url": "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_07.pdf",
@@ -1933,391 +1997,26 @@
     "pass": 3,
     "first_seen": "2026-11-05"
    }
-  ]
- },
- "figures": {},
- "checked": {
-  "pass3": [
-   {
-    "url": "https://note.com/socialquestlab/n/n8613f056d4e3",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/reading_monkey/n/n6ea2542812c6",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/limber_spirea435/n/n10605fbcc0d9",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/reading_monkey/n/nad4589381f56",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/reading_monkey/n/n2be9a0d3d681",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/reading_monkey/n/n4ceeb562d9dd",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://toyokeizai.net/articles/-/764883?display=b",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/kensetsu_keiri/n/n4bea94151dbf",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.rieti.go.jp/jp/publications/dp/07j048.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://note.com/0_motoki/n/ndb091749f7df",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/finally_note123/n/n3fc2f99cd33a",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/kens_reading1/n/n17626df2cb9d",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.chusho.meti.go.jp/pamflet/hakusyo/H29/h29/shoukibodeta/html/b5_1_2_1.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www5.cao.go.jp/j-j/wp/wp-je23/h03-01.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.rieti.go.jp/jp/publications/nts/26e007.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.jeri.or.jp/survey/%E7%94%9F%E7%94%A3%E6%80%A7%E5%88%86%E6%9E%90%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E7%8F%BE%E4%BB%A3%E7%9A%84%E8%A6%96%E7%82%B9/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://econ-review.ier.hit-u.ac.jp/wp-content/uploads/files/2004-55/keizaikenkyu5503261.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.chusho.meti.go.jp/pamflet/hakusyo/H29/h29/shoukibodeta/html/b1_2_2_2.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.rieti.go.jp/jp/publications/pdp/08p007.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www5.cao.go.jp/keizai-shimon/kaigi/special/future/wg1/0320/shiryou_02.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://melitz.scholars.harvard.edu/publications/dynamic-olley-pakes-productivity-decomposition-entry-and-exit",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.sciencedirect.com/science/article/pii/S0954349X21001041",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.gc.cuny.edu/sites/default/files/2021-07/dinogl_12_9_24.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
-    "status": "ok",
-    "method": "pdf"
-   }
-  ]
- },
- "search_log": [
-  {
-   "query": "生産性の分解（内部効果・構成効果・参入退出効果） site:note.com",
-   "results": [
-    "https://note.com/socialquestlab/n/n8613f056d4e3",
-    "https://note.com/reading_monkey/n/n6ea2542812c6",
-    "https://note.com/limber_spirea435/n/n10605fbcc0d9",
-    "https://note.com/reading_monkey/n/nad4589381f56",
-    "https://note.com/reading_monkey/n/n2be9a0d3d681",
-    "https://note.com/reading_monkey/n/n4ceeb562d9dd",
-    "https://note.com/merry_hawk8363/n/nd79e9b60c880",
-    "https://note.com/savensatow/n/n65d26b7aea0c",
-    "https://note.com/gtminami/n/nf6175b96d288",
-    "https://note.com/the_day_dripper/n/n9fa0a6093662"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "生産性の分解（内部効果・構成効果・参入退出効果） note",
-   "results": [
-    "https://note.com/socialquestlab/n/n8613f056d4e3",
-    "https://toyokeizai.net/articles/-/764883?display=b",
-    "https://note.com/kensetsu_keiri/n/n4bea94151dbf",
-    "https://www.rieti.go.jp/jp/publications/dp/07j048.pdf",
-    "https://note.com/0_motoki/n/ndb091749f7df",
-    "https://note.com/finally_note123/n/n3fc2f99cd33a",
-    "https://note.com/kens_reading1/n/n17626df2cb9d",
-    "https://hit-u.repo.nii.ac.jp/record/2056369/files/DP20-010.pdf",
-    "https://rmc-oden.com/blog/archives/93188",
-    "https://www.rieti.go.jp/jp/publications/summary/26010009.html"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "生産性の分解（内部効果・構成効果・参入退出効果） やり方",
-   "results": [
-    "https://www.chusho.meti.go.jp/pamflet/hakusyo/H29/h29/shoukibodeta/html/b5_1_2_1.html",
-    "https://www5.cao.go.jp/j-j/wp/wp-je23/h03-01.html",
-    "https://www.rieti.go.jp/jp/publications/nts/26e007.html",
-    "https://www.jeri.or.jp/survey/%E7%94%9F%E7%94%A3%E6%80%A7%E5%88%86%E6%9E%90%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E7%8F%BE%E4%BB%A3%E7%9A%84%E8%A6%96%E7%82%B9/",
-    "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
-    "https://toyokeizai.net/articles/-/764883?display=b",
-    "https://econ-review.ier.hit-u.ac.jp/wp-content/uploads/files/2004-55/keizaikenkyu5503261.pdf",
-    "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "https://www.rieti.go.jp/jp/events/bbl/25112801_miyakawa.pdf",
-    "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_07.pdf"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 13
-  },
-  {
-   "query": "生産性の分解（内部効果・構成効果・参入退出効果） 事例",
-   "results": [
-    "https://www.chusho.meti.go.jp/pamflet/hakusyo/H29/h29/shoukibodeta/html/b1_2_2_2.html",
-    "https://www.rieti.go.jp/jp/publications/pdp/08p007.pdf",
-    "https://www.jeri.or.jp/survey/%E7%94%9F%E7%94%A3%E6%80%A7%E5%88%86%E6%9E%90%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E7%8F%BE%E4%BB%A3%E7%9A%84%E8%A6%96%E7%82%B9/",
-    "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
-    "https://econ-review.ier.hit-u.ac.jp/wp-content/uploads/files/2004-55/keizaikenkyu5503261.pdf",
-    "https://toyokeizai.net/articles/-/764883?display=b",
-    "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "https://www5.cao.go.jp/keizai-shimon/kaigi/special/future/wg1/0320/shiryou_02.pdf"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 8
-  },
-  {
-   "query": "productivity decomposition within between entry exit effect",
-   "results": [
-    "https://www2.census.gov/ces/wp/2022/CES-WP-22-25.pdf",
-    "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
-    "https://melitz.scholars.harvard.edu/publications/dynamic-olley-pakes-productivity-decomposition-entry-and-exit",
-    "https://www.sciencedirect.com/science/article/pii/S0954349X21001041",
-    "https://www.gc.cuny.edu/sites/default/files/2021-07/dinogl_12_9_24.pdf",
-    "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
-    "https://www.federalreserve.gov/econres/ifdp/files/ifdp1314.pdf",
-    "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
-    "https://www.db-thueringen.de/servlets/MCRFileNodeServlet/dbt_derivate_00060524/Diskussionspapier_Nr_180.pdf",
-    "https://www.jstor.org/stable/43895595"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "site:note.com 生産性の分解（内部効果・構成効果・参入退出効果）",
-   "results": [
-    "https://note.com/socialquestlab/n/n8613f056d4e3",
-    "https://note.com/reading_monkey/n/n6ea2542812c6",
-    "https://note.com/limber_spirea435/n/n10605fbcc0d9",
-    "https://note.com/reading_monkey/n/n2be9a0d3d681",
-    "https://note.com/reading_monkey/n/nad4589381f56",
-    "https://note.com/reading_monkey/n/n4ceeb562d9dd",
-    "https://note.com/merry_hawk8363/n/nd79e9b60c880",
-    "https://note.com/savensatow/n/n65d26b7aea0c",
-    "https://note.com/gtminami/n/nf6175b96d288",
-    "https://note.com/the_day_dripper/n/n9fa0a6093662"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "site:x.com 生産性の分解（内部効果・構成効果・参入退出効果）",
-   "results": [
-    "https://x.com/MakeAI_CEO/article/2087343694538264720",
-    "https://x.com/fujikawa/status/2124633830934065233",
-    "https://jf.x.com/images/media-preview/2106005528241422751",
-    "https://jf.x.com/images/media-preview/2111789335905550799",
-    "https://x.com/kishida_cpa/status/2118631704630120638",
-    "https://x.com/taku_ppt/status/2115363400700334274",
-    "https://x.com/shinshu_makers/status/2112692717960732700",
-    "https://x.com/hirox246/status/1614778061693808640",
-    "https://x.com/kazemachisan/status/2106745627128520785"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "site:linkedin.com 生産性の分解（内部効果・構成効果・参入退出効果）",
-   "results": [
-    "https://jp.linkedin.com/pulse/breaking-down-markets-using-first-principles-parts-game-youshen-lim-kx43c?tl=ja",
-    "https://jp.linkedin.com/in/shiori-matsumi",
-    "https://business.linkedin.com/es-es/sales-solutions/compare-plans",
-    "https://www.linkedin.com/news/story/中高年社員の活用-生産性upに効果-4485843/",
-    "https://www.linkedin.com/pulse/学びの窓-48-分解と統合-誠一郎-眞部-osfcc",
-    "https://jp.linkedin.com/pulse/hawthorne-effect-impact-surveillance-consciousness-productivity?tl=ja",
-    "https://jp.linkedin.com/pulse/ten-productivity-tips-actually-work-vix-anderton-frsa?tl=ja",
-    "https://za.linkedin.com/jobs/customer-service-representative-jobs-johannesburg-metropolitan-area",
-    "https://jp.linkedin.com/pulse/5-key-components-organizational-effectiveness-long-term-suresh-n?tl=ja"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "site:facebook.com 生産性の分解（内部効果・構成効果・参入退出効果）",
-   "results": [
-    "https://www.facebook.com/VUC2021/",
-    "https://www.facebook.com/jpc0301/",
-    "https://www.facebook.com/fiveoneinc.jp/posts/749227251597124/",
-    "https://www.facebook.com/Japan.RIETI/posts/ノンテクニカルサマリー日本企業のai導入と生産性スピルオーバー効果とイノベーション効果池内-健太-上席研究員政策エコノミスト乾-友彦ファカルティフェロー金-榮愨/691698266322753/",
-    "https://www.facebook.com/Japan.RIETI/posts/ノンテクニカルサマリー経済学分野-での科研費-の獲得による研究生産性上昇効果の分析ポジション所属組織-による効果の違い大西-宏一郎-早稲田大学大湾-秀雄ファカル/3030352790389892/",
-    "https://www.facebook.com/ecforce1/videos/法人向けecプラットフォーム-ecforceイーシーフォース/1013945208172504/",
-    "https://www.facebook.com/Japan.RIETI/posts/865192006905992/",
-    "https://www.facebook.com/themanutech/posts/製造業向けメディアmanutechでニュースを更新しました今日ご紹介する記事は②生産性の低い企業は退出へ中小企業の新陳代謝と見えてきた多様性です前回は2020年/3507409576023876/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 8
-  },
-  {
-   "query": "生産性の分解（内部効果・構成効果・参入退出効果） note 社長",
-   "results": [
-    "https://www.rieti.go.jp/jp/publications/dp/07j048.pdf",
-    "https://toyokeizai.net/articles/-/764883?display=b",
-    "https://note.com/socialquestlab/n/n8613f056d4e3",
-    "https://hit-u.repo.nii.ac.jp/record/2056369/files/DP20-010.pdf",
-    "https://note.com/kens_reading1/n/n17626df2cb9d",
-    "https://note.com/dev_onecareer/n/na793d60159c5",
-    "https://www.jpc-net.jp/column/detail/70th_nextstage6.html",
-    "https://www.salesforce.com/jp/blog/what-is-productivity/",
-    "https://www.takipro.com/1jishikenknow-how/finance-accounting/118190/",
-    "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_07.pdf"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
-   "query": "生産性の分解（内部効果・構成効果・参入退出効果） X 投稿",
-   "results": [
-    "https://www.chusho.meti.go.jp/pamflet/hakusyo/H29/h29/shoukibodeta/html/b1_2_2_2.html",
-    "https://toyokeizai.net/articles/-/764883?display=b",
-    "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
-    "https://www.rieti.go.jp/jp/publications/nts/23j026.html",
-    "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
-    "https://www.jpc-net.jp/research/rd/report/pdf/sd1.pdf",
-    "https://www.chusho.meti.go.jp/pamflet/hakusyo/H29/h29/html/b1_2_2_3.html",
-    "https://www.nikkei.com/article/DGXZQOFL271FA0X21C24A0000000/",
-    "https://jp.weforum.org/stories/business/what-could-45-more-minutes-a-day-do-for-productivity",
-    "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_07.pdf"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "productivity decomposition within between entry exit effect site:linkedin.com",
-   "results": [
-    "https://www.linkedin.com/top-content/productivity/ai-in-knowledge-work-productivity/the-impact-of-ai-on-industry-productivity/",
-    "https://ie.linkedin.com/in/iulia-siedschlag-722227231",
-    "https://ca.linkedin.com/in/michael-willox",
-    "https://www.linkedin.com/posts/jack-malde_scenarios-for-our-economic-future-activity-7503496611294011393-WxI-",
-    "https://www.linkedin.com/posts/francesco-amodeo-1107658b_econjobmarket-jmp-activity-7401355302903947264--j2B",
-    "https://www.linkedin.com/posts/joosthaddinga_are-american-firms-expanding-yes-when-activity-7474047237740933120-p-Sv",
-    "https://www.linkedin.com/posts/andrewyng_ai-powered-phones-get-proactive-robot-antelope-activity-7366883733846548480-p0mp",
-    "https://it.linkedin.com/in/carlo-menon-424a232",
-    "https://www.linkedin.com/in/filipjolevski",
-    "https://uk.linkedin.com/in/ruoxi-xie-a1a72418b"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  }
- ],
- "missing": {},
- "new_this_run": {
+  ],
   "失敗・落とし穴": [
+   {
+    "quote": "造業以外の産業に主業を変更した事業所も含まれる点に注意する必要がある",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "所がサンプルに含まれないことによりバイアスが生じる可能性がある",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "トとした加重平均値でなく、単純平均値であることに注意する必要がある",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "ここで注意したいのが、",
     "url": "https://note.com/kensetsu_keiri/n/n4bea94151dbf",
@@ -2329,37 +2028,912 @@
     "url": "https://note.com/kensetsu_keiri/n/n4bea94151dbf",
     "pass": 3,
     "first_seen": "2026-12-01"
-   }
-  ],
-  "実例": [
+   },
    {
-    "quote": "結果が出るのは11月13日なので、それまではこうしてノートを整理し直しています",
-    "url": "https://note.com/kensetsu_keiri/n/n4bea94151dbf",
+    "quote": "of their model are biased by construction. Therefore, Griliches and Regev (1995) and Foster et al. (2001,",
+    "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "from the measurement bias which is present in decomposition models that rely on the firm level evolution",
+    "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "could cause a composition bias. Tables A-7 - A-14 in appendix A-4 show that productivity enhancing job",
+    "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "is Composition Bias? The Quarterly Journal of Economics, 109(1): 1-25. https://doi.org/10.2307/2118426",
+    "url": "https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Our simulations show that the selection bias exists, but reinforces their results. With",
+    "url": "https://www.gc.cuny.edu/sites/default/files/2021-07/dinogl_12_9_24.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "into these same four components introduce some biases in the measurement of the contributions of",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "We find that, over a 5 year period, the measurement bias associated with entry and exit is substantial,",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "introduce some biases in the measurement of the contributions of entry and exit.",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "other decompositions. We ﬁnd that, over a 5 year period, the measurement bias associated with",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "exit. We argue that this extension eliminates biases in the measurement of those entry/exit con-",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "over time. Empirically, we show that these biases are substantial for the case of Slovenia’s transi-",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ity growth is much more substantial, once the biases regarding entry and exit measurement are",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "suﬀer from some biases that stem from their construction method. In general, the theoretical",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "direction of those biases (as well as their magnitudes) is ambiguous. For the case of a fast growing",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "economy (such as Slovenia from 1995-2000), we show theoretically that this bias involves an over-",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "of this bias is substantial and is then also reﬂected in a substantial under-measurement of the",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "still introduces some bias into the measurement of the contributions of entry and exit (and hence",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "riod 1. This also attenuates the bias previously mentioned with respect to the BHC decomposition,",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "but we again will argue that some bias still remains.",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "choice of reference productivity level will necessarily lead to a bias in measuring the contribution",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ただし、残された誤りは筆者らに帰する",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "認識や起業能力に対する認識が低いほか、 失敗に対する恐れが高い （図 24）",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "新興国等、産業構造の大きく異なる国や地域の比較を行う際には注意が必要で",
+    "url": "https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2 Melitz and Polanec (2015) argue that BHC-FHK decomposition has a potential bias such that entry/",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "estimates, because it is shown that there is no bias in original LM estimates (except for the level of",
+    "url": "https://www.mof.go.jp/english/pri/publication/pp_review/fy2017/ppr13_03_03.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "into these same four components introduce some biases in the measurement of the contributions of",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "We find that, over a 5-year period, the measurement bias associated with entry and exit is substantial,",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "introduce some biases in the measurement of the contributions of entry and exit.",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "other decompositions. We ﬁnd that, over a 5-year period, the measurement bias associated with",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "exit. We argue that this extension eliminates biases in the measurement of those entry/exit contri-",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "time. Empirically, we show that these biases are substantial for the case of Slovenia’s transition",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ity growth is much more substantial, once the biases regarding entry and exit measurement are",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "suﬀer from some biases that stem from their construction method. In general, the theoretical",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "direction of those biases (as well as their magnitudes) is ambiguous. For the case of a fast growing",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "economy (such as Slovenia from 1995 to 2000), we show theoretically that this bias involves an over-",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "of this bias is substantial and is then also reﬂected in a substantial under-measurement of the",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "still introduces some bias into the measurement of the contributions of entry and exit (and hence",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "benchmark (the aggregate productivity in period 1 Φ 1). This also attenuates the bias previously",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "mentioned with respect to the BHC decomposition, but we again will argue that some bias still",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "exiters. Any choice of reference productivity level will necessarily lead to a bias in measuring the",
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ]
+ },
+ "figures": {},
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://note.com/tsubasatada/n/n4cf79311f6fb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/takatoshi_tokuo/n/n4a5f8c85a799",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/socialquestlab/n/n8613f056d4e3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/lmooi/n/n760fde0c8110",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/dev_onecareer/n/na793d60159c5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ogawa_tech/n/nedadba8ebf97",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toyokeizai.net/articles/-/764883?display=b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_07.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://econ-review.ier.hit-u.ac.jp/wp-content/uploads/files/2007-58/keizaikenkyu5803231.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.rieti.go.jp/jp/publications/summary/26010009.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rieti.go.jp/jp/publications/dp/07j022.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7172195/murao_2016_financial_review.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.rieti.go.jp/jp/events/bbl/25112801_miyakawa.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.chusho.meti.go.jp/koukai/shingikai/kihonmondai/003/003.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.rieti.go.jp/jp/publications/nts/11e064.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.rieti.go.jp/jp/publications/dp/11e081.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jstor.org/stable/24752004",
+    "status": "http_406",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sciencedirect.com/science/article/pii/S0954349X11000026",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sciencedirect.com/science/article/pii/S0954349X21001041",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/1756-2171.12088",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "生産性の分解（内部効果・構成効果・参入退出効果） site:note.com",
+   "results": [
+    "https://note.com/tsubasatada/n/n4cf79311f6fb",
+    "https://note.com/takatoshi_tokuo/n/n4a5f8c85a799",
+    "https://note.com/socialquestlab/n/n8613f056d4e3",
+    "https://note.com/lmooi/n/n760fde0c8110",
+    "https://note.com/dev_onecareer/n/na793d60159c5",
+    "https://note.com/ogawa_tech/n/nedadba8ebf97",
+    "https://note.com/aikihitonisioka/n/n069cfa5996cf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "生産性の分解（内部効果・構成効果・参入退出効果） note",
+   "results": [
+    "https://toyokeizai.net/articles/-/764883?display=b",
+    "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_07.pdf",
+    "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
+    "https://econ-review.ier.hit-u.ac.jp/wp-content/uploads/files/2007-58/keizaikenkyu5803231.pdf",
+    "https://www.rieti.go.jp/jp/publications/summary/26010009.html",
+    "https://www.rieti.go.jp/jp/publications/dp/07j022.pdf",
+    "https://www.cao.go.jp/invest-japan/documents/archive/files/h15-2_6.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "生産性の分解（内部効果・構成効果・参入退出効果） やり方",
+   "results": [
+    "https://toyokeizai.net/articles/-/764883?display=b",
+    "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_07.pdf",
+    "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
+    "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7172195/murao_2016_financial_review.pdf",
+    "https://www.rieti.go.jp/jp/events/bbl/25112801_miyakawa.pdf",
+    "https://www.rieti.go.jp/jp/publications/dp/07j022.pdf",
+    "https://www.chusho.meti.go.jp/koukai/shingikai/kihonmondai/003/003.pdf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "生産性の分解（内部効果・構成効果・参入退出効果） 事例",
+   "results": [
+    "https://toyokeizai.net/articles/-/764883?display=b",
+    "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_07.pdf",
+    "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
+    "https://www.rieti.go.jp/jp/publications/nts/11e064.html",
+    "https://econ-review.ier.hit-u.ac.jp/wp-content/uploads/files/2007-58/keizaikenkyu5803231.pdf",
+    "https://www.rieti.go.jp/jp/publications/dp/07j022.pdf",
+    "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "productivity decomposition within between entry exit effect",
+   "results": [
+    "https://www.nber.org/system/files/working_papers/w18182/w18182.pdf",
+    "https://www.rieti.go.jp/jp/publications/dp/11e081.pdf",
+    "https://www.jstor.org/stable/24752004",
+    "https://www.sciencedirect.com/science/article/pii/S0954349X11000026",
+    "https://www.sciencedirect.com/science/article/pii/S0954349X21001041",
+    "https://onlinelibrary.wiley.com/doi/10.1111/1756-2171.12088",
+    "https://www.jstor.org/stable/43895595"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 生産性の分解（内部効果・構成効果・参入退出効果）",
+   "results": [
+    "https://note.com/tsubasatada/n/n4cf79311f6fb",
+    "https://note.com/takatoshi_tokuo/n/n4a5f8c85a799",
+    "https://note.com/socialquestlab/n/n8613f056d4e3",
+    "https://note.com/lmooi/n/n760fde0c8110",
+    "https://note.com/management_men/n/nb2b14ebcea79",
+    "https://note.com/ogawa_tech/n/nedadba8ebf97",
+    "https://note.com/kartman/n/nca0db210e96d"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 生産性の分解（内部効果・構成効果・参入退出効果）",
+   "results": [
+    "https://jf.x.com/images/media-preview/2105814110051213572",
+    "https://jf.x.com/images/media-preview/2106005528241422751",
+    "https://x.com/keizaireport/status/2104777532168110480",
+    "https://x.com/kishida_cpa/status/2118631704630120638",
+    "https://x.com/taku_ppt/status/2115363400700334274",
+    "https://x.com/hirox246/status/1614778061693808640",
+    "https://x.com/VisitorfromA/status/2117414822140911710"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 生産性の分解（内部効果・構成効果・参入退出効果）",
+   "results": [
+    "https://www.linkedin.com/news/story/中高年社員の活用-生産性upに効果-4485843/",
+    "https://www.linkedin.com/pulse/学びの窓-48-分解と統合-誠一郎-眞部-osfcc",
+    "https://jp.linkedin.com/pulse/solving-agiles-productivity-puzzle-moving-towards-impact-sharma-zyalc?tl=ja",
+    "https://jp.linkedin.com/pulse/hawthorne-effect-impact-surveillance-consciousness-productivity?tl=ja",
+    "https://za.linkedin.com/jobs/customer-service-representative-jobs-johannesburg-metropolitan-area",
+    "https://jp.linkedin.com/pulse/10-effective-strategies-boost-team-efficiency-productivity-2025-m1muc?tl=ja",
+    "https://jp.linkedin.com/pulse/internal-service-effectiveness-how-our-interactions-enable-mishra-zhonf?tl=ja"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 生産性の分解（内部効果・構成効果・参入退出効果）",
+   "results": [
+    "https://www.facebook.com/jpc0301/",
+    "https://www.facebook.com/BankofJapan/photos/2915738498726157/",
+    "https://www.facebook.com/Japan.RIETI/posts/ノンテクニカルサマリー経済学分野-での科研費-の獲得による研究生産性上昇効果の分析ポジション所属組織-による効果の違い大西-宏一郎-早稲田大学大湾-秀雄ファカル/3030352790389892/",
+    "https://www.facebook.com/FPhime/posts/Ⅴ企業の参入退出の円滑化とスタートアップ育成五ヶ年計画の推進httpswwwfphimecomposte4bc81e6a5ade381aee58f82e585a/645055384327113/",
+    "https://www.facebook.com/Japan.RIETI/posts/ノンテクニカルサマリー日本企業のai導入と生産性スピルオーバー効果とイノベーション効果池内-健太-上席研究員政策エコノミスト乾-友彦ファカルティフェロー金-榮愨/691698266322753/",
+    "https://www.facebook.com/fiveoneinc.jp/posts/静かな退職と静かな退出の違いとは生産性とエンゲージメントの関係/749227251597124/",
+    "https://www.facebook.com/Japan.RIETI/posts/865192006905992/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "生産性の分解（内部効果・構成効果・参入退出効果） note 社長",
+   "results": [
+    "https://toyokeizai.net/articles/-/764883?display=b",
+    "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
+    "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_07.pdf",
+    "https://www.rieti.go.jp/jp/publications/dp/07j022.pdf",
+    "https://www.rieti.go.jp/jp/publications/nts/26e007.html",
+    "https://www.chusho.meti.go.jp/koukai/shingikai/kihonmondai/003/003.pdf",
+    "https://www.icr.co.jp/service/infocom-ict/download/discussion-paper/pdf/2026/DP_29_202603.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "生産性の分解（内部効果・構成効果・参入退出効果） X 投稿",
+   "results": [
+    "https://toyokeizai.net/articles/-/764883?display=b",
+    "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf",
+    "https://econ-review.ier.hit-u.ac.jp/wp-content/uploads/files/2007-58/keizaikenkyu5803231.pdf",
+    "https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_07.pdf",
+    "https://www.rieti.go.jp/jp/publications/dp/07j022.pdf",
+    "https://www.chusho.meti.go.jp/koukai/shingikai/kihonmondai/003/003.pdf",
+    "https://www.rieti.go.jp/jp/publications/summary/07050011.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "productivity decomposition within between entry exit effect site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/pulse/unlocking-business-dynamism-removing-barriers-entry-growth-murray-1rmac/",
+    "https://www.linkedin.com/pulse/forgotten-employee-life-cycle-why-engagement-between-entry-naveed-sgvfc",
+    "https://pe.linkedin.com/pulse/enhancing-productivity-ai-practical-guide-entry-level-jeffrey-butcher-q0ibe",
+    "https://ph.linkedin.com/in/adrian-r-mendoza",
+    "https://ie.linkedin.com/in/iulia-siedschlag-722227231",
+    "https://es.linkedin.com/in/peterclaeyss",
+    "https://pl.linkedin.com/in/m-slota/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {},
+ "new_this_run": {
+  "突き合わせ・推定": [
+   {
+    "quote": "製造業については、90 年代の生産性上昇の減速は、ゾンビ企業仮説が主張するよ",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "追い貸しや金利減免を行い延命させている可能性（ゾンビ企業仮説と呼ばれる）、2 等が指",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "業所が存続するというゾンビ仮説と異なる結果を得ている",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "2 Caballero, Hoshi and Kashyap (2006) の推計によれば、1998年-2002年において、全上場企業",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ためには、ゾンビ企業仮説のように新陳代謝機能の低下を強調するのではなく、内部効果",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ながら規制緩和の効果に関して統計的に仮説検定をするのは難しい",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "性上昇の減速が、内部効果の低下に起因するものであり、ゾンビ企業仮説が主張するよう",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "各事業所の簿価表示の年初有形固定資産額16 17に『工業統計調査(産業編)』を用いて推計し",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
    }
   ],
   "手順・やり方": [
    {
-    "quote": "完成工事高から、外部から買ってきた分を差し引く方法です",
-    "url": "https://note.com/kensetsu_keiri/n/n4bea94151dbf",
+    "quote": "2.2 分析方法",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "利益や人件費など、社内に残った価値を積み上げる方法です",
-    "url": "https://note.com/kensetsu_keiri/n/n4bea94151dbf",
+    "quote": "生産性計測に利用した各変数の作成方法とデータの出所",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "建設業は労働集約型と言われますが、実は",
-    "url": "https://note.com/kensetsu_keiri/n/n4bea94151dbf",
+    "quote": "本研究では、産業レベルの生産性を集計する方法として Baily, Hulten and Campbell (1992)",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "と Foster, Haltiwanger and Krizan (2001)の方法を用いる",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "他国の先行研究と我々の結果を比較するにあたっては、分析方法、期間、等の違いに留意",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "表 2.2では、我々と同一の分解方法を採用している先行研究に限って、ま",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "利用した各変数の作成方法とデータの出所については補論 B で詳述する",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "性分解の方法として、景気変動の影響を受けやすい Forster, Haltiwanger and Krizan(2001)の方",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "法でなく、景気循環に影響され難いといわれる Griliches and Regev(1995)の方法を採用した",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Griliches and Regev(1995)の方法では、恒等関係を使って、(2.5)式で定義される生産性の時",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Forster, Haltiwanger and Krizan(1998)の方法と異なる点は、内部効果におけるウ",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "補論 A：製造業に関する分析で使ったデータの作成方法",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "に、恒久棚卸法(perpetual inventory method) により 1977 年以降の各年の純資本ストックを推",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "補論 B：非製造業に関する分析で使ったデータの作成方法",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "各国における生産性上昇の要因分解の方法は、Haliwanger and Krizan(20 01)に基づいている",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "こと、に起因する可能性が高いとの結果を得た",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "業所が存続するというゾンビ仮説と異なる結果を得ている",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "業の生産シェア拡大を通じた産業全体の生産性上昇が鈍化したとの結果を得ている",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "の結果を出発点として、2000－2003 年のデータを新たに追加し、1981 年から 2003 年まで",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "2.3 分析結果",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "図 2.2には労働生産性上昇の分解結果がまとめてある",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "働生産性上昇と TFP 上昇の分解結果を報告している",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "によれば景気循環によって分解結果が大きく異なる",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "8 産業別の結果は紙幅の制約のため報告していないが、多くの産業におい",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "別の結果を見ても、ほとんどの産業において参入効果は正であった",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "紙幅の制約のため、48 産業別の分解結果を全て報告することは出来ないが、 (2.5)式で定",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "て生産性上昇が鈍化するという時系列方向の動きについても、我々の集計結果は JIP 2006",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "国際的な視点から日本の生産性動学の特徴を知 るために、我々の結果をアメリカ、イギ",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "リス、カナダ、韓国の製造業に関する事業所レベルの生産性上昇分解の結果と比較しよう",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "他国の先行研究と我々の結果を比較するにあたっては、分析方法、期間、等の違いに留意",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "期間をカバーする工業統計調査個票（事業所レベル）のパネルデータを利用し、日本の製",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "『商業統計調査』の個票データを利用し、小売業",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "1 ただし、清水・宮川（2003）は 1985－95 年に関する工業統計調査個票のパネルデータを",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "分析には、経済産業省『工業統計調査』の事業所レベルの個票データを利用した",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "経済産業研究所の「マイクロデータ計量分析室」による『工業統計調査』のパネル化作業",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "3 『工業統計調査』の個票データを用いた研究は、経済産業研究所におけるプロジェクト『日",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "4 1981年から 1999年までの『工業統計調査』個票データのパネル化作業については、新",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "間指数は企業レベルのデータが存在しないため各産業の平均値の統計で代用している",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "6 『工業統計調査』では、2001 年以降 4人以上 29人以下の事業所に対しては有形固定資産",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "表 2.2では、我々と同一の分解方法を採用している先行研究に限って、ま",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "我々は、本社の所在する都道府県、決算年月、従業員数、資産合計、売上高、産業分類の6",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "2001 年の非製造業に限定し、事業所企業統計調査がカバーする企業を母集",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "法でなく、景気循環に影響され難いといわれる Griliches and Regev(1995)の方法を採用した",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ながら規制緩和の効果に関して統計的に仮説検定をするのは難しい",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "『工業統計調査』の調査項目のうち、「製造品出荷額」、「加工賃収入額」、「修理料収入額」",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "造業以外の産業に主業を変更した事業所も含まれる点に注意する必要がある",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "所がサンプルに含まれないことによりバイアスが生じる可能性がある",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "トとした加重平均値でなく、単純平均値であることに注意する必要がある",
+    "url": "https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
    }
   ]
  },
- "runs": 25,
+ "runs": 26,
  "first_researched_at": "2026-11-05T06:54:55.143982+00:00"
 }

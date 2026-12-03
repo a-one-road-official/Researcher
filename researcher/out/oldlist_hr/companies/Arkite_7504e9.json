@@ -1,0 +1,1508 @@
+{
+ "name": "Arkite",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-03T18:15:24.059700+00:00",
+ "official_url": "https://arkite.com/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$2,000,000",
+    "url": "https://prospeo.io/c/arkite-revenue",
+    "pass": 3
+   },
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/arkite-operator-guidance-platform-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/arkite-revenue",
+    "pass": 3
+   },
+   {
+    "label": "Total funding",
+    "value": "$1,700,000",
+    "url": "https://prospeo.io/c/arkite-operator-guidance-platform-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "14 Frans Blocklaan, Hemiksem, 2620, BE",
+    "url": "https://prospeo.io/c/arkite-revenue",
+    "pass": 3
+   },
+   {
+    "label": "Headquarters",
+    "value": "C-Mine 12, Genk, 3600, BE",
+    "url": "https://prospeo.io/c/arkite-operator-guidance-platform-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2015",
+    "url": "https://prospeo.io/c/arkite-operator-guidance-platform-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Steps, projections, detections and variants in one no-code editor.",
+    "url": "https://arkite.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Roll out the improved job to every workstation.",
+    "url": "https://arkite.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Arkite does not replace your MES or ERP. It connects them to the operator at the workstation, through industrial protocols, an open API and direct device connectivity.",
+    "url": "https://arkite.com/",
+    "pass": 1
+   },
+   {
+    "quote": "All texts translated automatically for a multilingual workforce.",
+    "url": "https://arkite.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven on the shop floor.",
+    "url": "https://arkite.com/",
+    "pass": 1
+   },
+   {
+    "quote": "After training, METTLER TOLEDO's own teams rolled out Arkite with minimal support: real-time operator validation for fewer errors, and new operators productive sooner.",
+    "url": "https://arkite.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Shorter training time",
+    "url": "https://arkite.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fewer errors, less rework and faster training, measured on the line.",
+    "url": "https://arkite.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See Arkite on your own product.",
+    "url": "https://arkite.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bring a product. We show you how Arkite guides and checks its assembly.",
+    "url": "https://arkite.com/",
+    "pass": 1
+   },
+   {
+    "quote": "When products are built in high mix and some variants only a few times a year, the method cannot depend on memory. Arkite captures it once, guides every operator through it and validates each step.",
+    "url": "https://arkite.com/industries/other-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Under time pressure, torque sequences get shortened, and nobody sees it afterwards.",
+    "url": "https://arkite.com/industries/other-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Process knowledge sits with experienced operators who are retiring or moving on.",
+    "url": "https://arkite.com/industries/other-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Engineers capture the method in the no-code editor with text, images, video and projections, in any language. New operators are guided step by step.",
+    "url": "https://arkite.com/industries/other-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "A scan, the MES or the ERP sets the variant, so a rare configuration follows the same approved method as an everyday one.",
+    "url": "https://arkite.com/industries/other-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Sequences with several torque stages get skipped under time pressure.",
+    "url": "https://arkite.com/industries/other-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Cycle times, time per step and errors per job and variant show where to improve. Data exports to Power BI or other BI tools.",
+    "url": "https://arkite.com/industries/other-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "One workstation for many products, with the job and variant loaded by scan or from the MES or ERP.",
+    "url": "https://arkite.com/industries/other-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "One released, validated procedure for every operator and shift, the foundation for lean improvement.",
+    "url": "https://arkite.com/industries/other-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Projected routing per variant, step by step, with validation of each action by the 3D sensor.",
+    "url": "https://arkite.com/industries/other-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven in machinery and equipment",
+    "url": "https://arkite.com/industries/other-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Customer story · Consumer products",
+    "url": "https://arkite.com/industries/other-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Is Arkite worth it for low-volume production?",
+    "url": "https://arkite.com/industries/other-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Do we need programmers to maintain the instructions?",
+    "url": "https://arkite.com/industries/other-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "No. Arkite is built on a no-code workflow engine. Process engineers can create and maintain projects independently after approximately two days of training.",
+    "url": "https://arkite.com/industries/other-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Start with a pilot workstation. Because projects, users and data are managed on the central Arkite server, new workstations connect to the same server and proven jobs can be deployed to them directly.",
+    "url": "https://arkite.com/industries/other-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Discuss your assembly process",
+    "url": "https://arkite.com/industries/other-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "We look at your process, products and systems",
+    "url": "https://arkite.com/industries/other-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Prefer to pick a time? Book a demo",
+    "url": "https://arkite.com/industries/other-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "72 screws, a critical sequence and four torque programs in combine rotor assembly.",
+    "url": "https://arkite.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "PLC-driven product identification and priming guidance in roof assembly.",
+    "url": "https://arkite.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Pole positions projected from X/Y coordinates for every variant.",
+    "url": "https://arkite.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Projected loading patterns for temperature-critical pharma air freight.",
+    "url": "https://arkite.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Barco reduced training time by more than 50% and Groupe Brandt halved it. Volvo Cars, Webasto and MADE Italy report reduced training effort.",
+    "url": "https://arkite.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "CNH Industrial eliminated faulty products from screw sequence and torque errors. WCA-Alro eliminated drilling, picking and assembly errors.",
+    "url": "https://arkite.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Barco integrates temporary staff in production. H.Essers deploys operators across variable shifts and activities.",
+    "url": "https://arkite.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "CNH Industrial received the Global Gold WCM Award for Best Practice in 2017 for its guided rotor assembly.",
+    "url": "https://arkite.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Deployments range from a single pilot workstation to factory-wide rollouts. Projects are delivered directly by Arkite or through certified partners who provide local engineering and support.",
+    "url": "https://arkite.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "One platform for guidance, validation, inspection and production data.",
+    "url": "https://arkite.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us about your process and we will show how comparable manufacturers set up Arkite.",
+    "url": "https://arkite.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturers work with Arkite directly or with a certified partner who knows their plant. Arkite provides the platform, the training and the product support behind every project.",
+    "url": "https://arkite.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Arkite is a software platform deployed on physical workstations, connected to MES, ERP, PLCs and smart tools. A successful project combines three things: the platform, a well-designed workstation and local engineering that understands the customer's process. Our partner model is built around that combination.",
+    "url": "https://arkite.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Arkite sells and delivers worldwide in two ways: directly, with the Arkite team, and through certified partners who add local presence, workstation design and on-site service. Manufacturers choose what fits their plant and region.",
+    "url": "https://arkite.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Certified partners handle sales, workstation integration, deployment and first-line service in their region. Arkite develops and maintains the platform, trains and certifies partner engineers, and supports partners on product, integration and complex applications.",
+    "url": "https://arkite.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Certified partners deliver Arkite projects across Europe, the Americas, Asia and Africa. Each partner handles local sales, workstation integration, commissioning and first-line service, backed by the Arkite platform team.",
+    "url": "https://arkite.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Clé de 13 Productique",
+    "url": "https://arkite.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision Tooling Services Co",
+    "url": "https://arkite.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Local sales and customer relationship. Workstation design and integration. Configuration and commissioning of Arkite projects. On-site service and support.",
+    "url": "https://arkite.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "The operator guidance platform and its roadmap. Partner training and certification, including Arkite Academy. Product and integration support. Lead generation and qualified referrals to partners.",
+    "url": "https://arkite.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "How a partner project runs",
+    "url": "https://arkite.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "The partner designs or adapts the workstation. Arkite advises on sensor, projector and tool integration.",
+    "url": "https://arkite.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Partner engineers configure the workflows and commission the station. Arkite provides training and product support.",
+    "url": "https://arkite.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Configure jobs, train teams and provide first-line support close to the customer.",
+    "url": "https://arkite.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "In practice: Groupe Brandt",
+    "url": "https://arkite.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Groupe Brandt assembles its Dietrich controller on an ergonomic workstation designed and integrated by partner Clé de 13 Productique, and equipped with the Arkite platform. The partner built and commissioned the workstation; Arkite delivered the guidance and validation.",
+    "url": "https://arkite.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Engineering teams able to configure and support projects locally",
+    "url": "https://arkite.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Commitment to training and certification through Arkite Academy",
+    "url": "https://arkite.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "We see a need in the manufacturing industry to digitize manual processes. Our clients want to be able to monitor, control and trace manual processes in real time so that they can switch faster and optimize production costs. Through the collaboration with Arkite, Rimas is even better able to meet this need.",
+    "url": "https://arkite.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Over the years of dedicated effort, this partnership has enabled us to discover new approaches for integrating technology into assembly processes. Above all, we highly appreciate the Arkite team, who have demonstrated not only their technical expertise but also their commitment to teamwork and collective learning.",
+    "url": "https://arkite.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "MES, ERP, PLC, smart tools and industrial protocols.",
+    "url": "https://arkite.com/partners/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Operator Guidance Platform for Manual Manufacturing | Arkite",
+    "url": "https://arkite.com/",
+    "pass": 1
+   },
+   {
+    "quote": "for manual manufacturing.",
+    "url": "https://arkite.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by industry leaders",
+    "url": "https://arkite.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Not a tool per workstation, but one software layer to create, run, connect, measure and manage manual operations across the plant.",
+    "url": "https://arkite.com/",
+    "pass": 1
+   },
+   {
+    "quote": "All on one software core and one central server, for every workstation, line and plant.",
+    "url": "https://arkite.com/",
+    "pass": 1
+   },
+   {
+    "quote": "tells operators how to build",
+    "url": "https://arkite.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Arkite does not replace your MES or ERP. It connects them to the operator at the workstation, through industrial protocols, an open API and direct device connectivity.",
+    "url": "https://arkite.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven on the shop floor.",
+    "url": "https://arkite.com/",
+    "pass": 1
+   },
+   {
+    "quote": "After training, METTLER TOLEDO's own teams rolled out Arkite with minimal support: real-time operator validation for fewer errors, and new operators productive sooner.",
+    "url": "https://arkite.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Process knowledge sits with experienced operators who are retiring or moving on.",
+    "url": "https://arkite.com/industries/other-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Engineers capture the method in the no-code editor with text, images, video and projections, in any language. New operators are guided step by step.",
+    "url": "https://arkite.com/industries/other-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "It is unclear where operators lose time and which steps cause errors.",
+    "url": "https://arkite.com/industries/other-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The method of experienced operators is captured in a digital, maintained standard instead of in people.",
+    "url": "https://arkite.com/industries/other-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "CNH Industrial: 72 screws, the right sequence, the right torque.",
+    "url": "https://arkite.com/industries/other-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Customer story · Industrial",
+    "url": "https://arkite.com/industries/other-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "METTLER TOLEDO: deployed across the factory, run by its own teams.",
+    "url": "https://arkite.com/industries/other-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "How do we scale from one station to the plant?",
+    "url": "https://arkite.com/industries/other-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "These stories show how manufacturers use Arkite at the workstation: what they needed to control, how the platform was set up and connected, and what changed on the shop floor.",
+    "url": "https://arkite.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Factory-wide deployment with real-time operator validation.",
+    "url": "https://arkite.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "What changed on the shop floor",
+    "url": "https://arkite.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "CNH Industrial eliminated faulty products from screw sequence and torque errors. WCA-Alro eliminated drilling, picking and assembly errors.",
+    "url": "https://arkite.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Barco integrates temporary staff in production. H.Essers deploys operators across variable shifts and activities.",
+    "url": "https://arkite.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "CNH Industrial received the Global Gold WCM Award for Best Practice in 2017 for its guided rotor assembly.",
+    "url": "https://arkite.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Arkite is used in manual operations across automotive and automotive suppliers, high-tech and electronics, aerospace, aviation and military, and general industry.",
+    "url": "https://arkite.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Deployments range from a single pilot workstation to factory-wide rollouts. Projects are delivered directly by Arkite or through certified partners who provide local engineering and support.",
+    "url": "https://arkite.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace, aviation and military",
+    "url": "https://arkite.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us about your process and we will show how comparable manufacturers set up Arkite.",
+    "url": "https://arkite.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturers work with Arkite directly or with a certified partner who knows their plant. Arkite provides the platform, the training and the product support behind every project.",
+    "url": "https://arkite.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Arkite sells and delivers worldwide in two ways: directly, with the Arkite team, and through certified partners who add local presence, workstation design and on-site service. Manufacturers choose what fits their plant and region.",
+    "url": "https://arkite.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Lean Experience Factory Scarl",
+    "url": "https://arkite.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Virtual Manufacturing SE",
+    "url": "https://arkite.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "The partner supports the customer locally as the deployment grows from a pilot workstation to lines and plants.",
+    "url": "https://arkite.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "A customer base in automotive, electronics, aerospace or general industry",
+    "url": "https://arkite.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "We see a need in the manufacturing industry to digitize manual processes. Our clients want to be able to monitor, control and trace manual processes in real time so that they can switch faster and optimize production costs. Through the collaboration with Arkite, Rimas is even better able to meet this need.",
+    "url": "https://arkite.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "MES, ERP, PLC, smart tools and industrial protocols.",
+    "url": "https://arkite.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "PCB assembly guidance in manufacturing | Arkite",
+    "url": "https://arkite.com/case-study-pcb-assembly-guidance-in-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Our customer is an international design and manufacturing company with over 50 years of experience in designing, building and delivering technology innovation, supply chain and manufacturing solutions. They are active in many industries such as automotive, healthcare and communications. With a presence across 30 countries, they employ over 150 000 people.",
+    "url": "https://arkite.com/case-study-pcb-assembly-guidance-in-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Therefore, our client was looking for a way to standardize the assembly process, imposing a fixed order to the operators for picking the components and assembling the circuit boards. They decided to evaluate by means of a pilot project on workstation whether the Arkite Operator Guidance Platform was able to give an answer to their needs.",
+    "url": "https://arkite.com/case-study-pcb-assembly-guidance-in-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "of the operator into account. New operators get additional",
+    "url": "https://arkite.com/case-study-pcb-assembly-guidance-in-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "instructions and guidance, while for more experienced operators the guidance is limited to the essentials. This way, experienced operators are not slowed down by our platform, while novice operators get sufficient guidance to work independently without the need for constant supervision.",
+    "url": "https://arkite.com/case-study-pcb-assembly-guidance-in-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "To know more about the technology used by the HIM, navigate to",
+    "url": "https://arkite.com/case-study-pcb-assembly-guidance-in-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "PCB assembly guidance in manufacturing →",
+    "url": "https://arkite.com/case-study-pcb-assembly-guidance-in-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Complex PCB assembly for usage in Aerospace",
+    "url": "https://arkite.com/case-study-pcb-assembly-guidance-in-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "ERP decides what to build. MES decides when to build. Arkite tells operators how to build, in every area where work is still done by hand.",
+    "url": "https://arkite.com/applications/",
+    "pass": 1
+   },
+   {
+    "quote": "Number of new operators trained per year and time to full competency",
+    "url": "https://arkite.com/applications/",
+    "pass": 1
+   },
+   {
+    "quote": "Every manufacturing sector still depends on manual work: picking, assembly, tightening, wiring, packaging and inspection. What differs is the pressure on that work. Automotive lines contend with variants and takt time, electronics with small parts and frequent changeovers, aerospace and medical devices with configuration control and evidence.",
+    "url": "https://arkite.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "ERP decides what to build. MES decides when. Arkite tells operators how, in every sector.",
+    "url": "https://arkite.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Number of new operators trained per year and time to full competency",
+    "url": "https://arkite.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "How manufacturers use Arkite in production.",
+    "url": "https://arkite.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Operator Guidance for Automotive Assembly | Arkite",
+    "url": "https://arkite.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "What we hear from automotive plants.",
+    "url": "https://arkite.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Four challenges on automotive lines, and what changes with Arkite.",
+    "url": "https://arkite.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "New operators keep up with takt, faster.",
+    "url": "https://arkite.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "New and rotating operators must work at takt without a supervisor next to them.",
+    "url": "https://arkite.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Instructions are projected on the workstation: the right bin and the exact position. New operators get more guidance, experienced ones only what they need.",
+    "url": "https://arkite.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive manufacturers running Arkite.",
+    "url": "https://arkite.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Customer story · Automotive",
+    "url": "https://arkite.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Where automotive plants use Arkite",
+    "url": "https://arkite.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Questions from automotive teams",
+    "url": "https://arkite.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Most projects start with a pilot workstation. Projects are stored centrally on the Arkite server, so a proven job can then be deployed to identical stations, lines and plants.",
+    "url": "https://arkite.com/industries/automotive/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "When the Arkite Operator Guidance Platform detects the arrival of the pallet with the PCB’s on the conveyor belt, it",
+    "url": "https://arkite.com/case-study-pcb-assembly-guidance-in-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "When the Arkite Operator Guidance Platform detects the arrival of the next pallet, it",
+    "url": "https://arkite.com/case-study-pcb-assembly-guidance-in-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "During the assembly process, the Arkite Operator Guidance Platform registers and logs a wide array of data regarding cycle times, step duration times, errors, anomalies and system status.",
+    "url": "https://arkite.com/case-study-pcb-assembly-guidance-in-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "New products and revisions arrive faster than we can update the instructions.",
+    "url": "https://arkite.com/industries/high-tech-electronics/",
+    "pass": 1
+   },
+   {
+    "quote": "On your own Arkite server, on premises or in your private cloud. The data remains fully owned by you. Optional AI features only send text to an external provider when you enable them with your own key.",
+    "url": "https://arkite.com/industries/medical-devices/",
+    "pass": 1
+   },
+   {
+    "quote": "The 3D sensor confirms that the component was placed in the projected zone. A component that is not part of the configuration gives a warning, and the next step only starts after the correct action.",
+    "url": "https://arkite.com/industries/electrical-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "Three issues made the task hard to control. The number of parts carried an inherent risk of missing or wrongly positioned components. The introduction of a new production line area required extensive operator training on the placement procedure. And placement errors were often only found at the end of the line, where correction means costly rework and a potential impact on vehicle quality.",
+    "url": "https://arkite.com/customers/volvo-cars/",
+    "pass": 1
+   },
+   {
+    "quote": "Bosch Marignier assembles different products on a range of modular workstations. Introducing new employees to these processes was difficult: the variety of stations and the need for precise assembly methods made the learning curve steep.",
+    "url": "https://arkite.com/customers/atlas-copco/",
+    "pass": 1
+   },
+   {
+    "quote": "Those errors were often only detected once the product was operational, when correction is expensive. Rotation of employees between workstations added a further layer of complexity: execution had to stay consistent regardless of who was at the station.",
+    "url": "https://arkite.com/customers/cnh-industrial/",
+    "pass": 1
+   },
+   {
+    "quote": "ARKITE Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/arkite-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At ARKITE",
+    "url": "https://prospeo.io/c/arkite-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/arkite-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/arkite-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of ARKITE?",
+    "url": "https://prospeo.io/c/arkite-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ARKITE generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/arkite-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/arkite-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/arkite-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does ARKITE have?",
+    "url": "https://prospeo.io/c/arkite-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/arkite-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Arkite - Operator Guidance Platform Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/arkite-operator-guidance-platform-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Arkite - Operator Guidance Platform Revenue",
+    "url": "https://prospeo.io/c/arkite-operator-guidance-platform-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Arkite - Operator Guidance Platform",
+    "url": "https://prospeo.io/c/arkite-operator-guidance-platform-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/arkite-operator-guidance-platform-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/arkite-operator-guidance-platform-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/arkite-operator-guidance-platform-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "College Park Marriott Hotel & Conference Center",
+    "url": "https://prospeo.io/c/arkite-operator-guidance-platform-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Arkite - Operator Guidance Platform?",
+    "url": "https://prospeo.io/c/arkite-operator-guidance-platform-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Arkite - Operator Guidance Platform generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/arkite-operator-guidance-platform-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/arkite-operator-guidance-platform-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/arkite-operator-guidance-platform-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Arkite - Operator Guidance Platform have?",
+    "url": "https://prospeo.io/c/arkite-operator-guidance-platform-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/arkite-operator-guidance-platform-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Each role has its own page with the details. Apply by email with your CV and a short motivation.",
+    "url": "https://arkite.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "— Email Preview on Arkite Portal. A secure portal for Arkite customers and partners to access software.",
+    "url": "https://portal.arkite.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/arkite-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/arkite-operator-guidance-platform-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Arkite Platform: Execution Layer for Manual Work | Arkite — Arkite is a manufacturing execution platform for manual operations: central server, workstation clients, no-code workflows, 3D validation and open integrations.",
+    "url": "https://arkite.com/platform/",
+    "pass": 3
+   },
+   {
+    "quote": "Operator Guidance Platform for Manual Manufacturing | Arkite — Operator guidance for manual assembly: AR work instructions, real-time 3D validation, in-process inspection and production data, connected to MES and ERP.",
+    "url": "https://arkite.com/",
+    "pass": 3
+   },
+   {
+    "quote": "References - Arkite — Nov 25, 2024 · The Challenge Brandt faced significant challenges due to the complexity of assembling the Dietrich controller, which involves numerous components and precise assembly steps. Traditional methods led to prolonged training times, frequent errors, and inconsistent quality...",
+    "url": "https://arkite.com/references/",
+    "pass": 3
+   },
+   {
+    "quote": "About: the company behind the platform | Arkite — Arkite sells and delivers directly and through certified partners, worldwide. Partners bring local presence, workstation and integration expertise, and established relationships with manufacturers. Arkite provides the platform, partner training and product support.",
+    "url": "https://arkite.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Black Arkite Bracelet from Tokushima, 6mm 8mm 10mm ... - Etsy — Oct 20, 2026 · Black Arkite bracelet, made in Japan with natural stone beads from Tokushima. Each bracelet ships with a Japan Stones Association certificate card. DETAILS • Stone: Black Arkite • Origin: Tokushima, Japan • Bead sizes: 6mm, 8mm, 10mm, 12mm • Inner circumference: about 17–18cm (6.7–7.1 in), elastic cord • Made in Japan •",
+    "url": "https://www.etsy.com/listing/4599251843/black-arkite-bracelet-from-tokushima-6mm",
+    "pass": 3
+   },
+   {
+    "quote": "Arkite Portal — A secure portal for Arkite customers and partners to access software documentation, pricing, training, and manage licenses, with integrated AI-powered support and notifications.",
+    "url": "https://portal.arkite.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Arkite - Operator Guidance Platform | LinkedIn — Arkite - Operator Guidance Platform | LinkedInのフォロワー数9,044人。Guiding your work with Augmented Reality. | Arkite platform - The most user friendly operator guidance system in the world. One platform for all your manufacturing operations. Arkite transforms workstations into a digital and interactive environment: Guiding your operator with Augmented Rea",
+    "url": "https://jp.linkedin.com/company/arkite-nv/",
+    "pass": 3
+   },
+   {
+    "quote": "Case studies - Arkite — Aug 18, 2023 · The project Our customer is an international design and manufacturing company with over 50 years of experience in designing, building and delivering technology innovation, supply chain and manufacturing solutions.",
+    "url": "https://arkite.com/resources/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Use Cases: Applied Production Scenarios | Arkite — Anonymized Arkite use cases by application: assembly, sub-assembly, tightening, cabling, picking and kitting, packaging and in-process quality control.",
+    "url": "https://arkite.com/resources/use-cases/",
+    "pass": 3
+   },
+   {
+    "quote": "Arkite - Operator Guidance Platform Customer Case Study: Arlo ... — Arkite - Operator Guidance Platform Customer Case Study: Arlo (watch video📺) 🚨The Problem: •Drilling location depends on market (US, EU, JPN) •Multiple product variants due to ...",
+    "url": "https://www.linkedin.com/posts/chloereynolds01_arkite-operator-guidance-platform-customer-activity-6987806367394709504-h8ut",
+    "pass": 3
+   },
+   {
+    "quote": "Arkite — Company Profile | The Company Check — Oct 15, 2026 · Arkite is a company based in Genk (Belgium) founded in 2015. Arkite has raised $3.6 million across 2 funding rounds from investors including Capricorn Partners, LRM and Johan Smeyers.",
+    "url": "https://www.thecompanycheck.com/company/b/arkite/qn8bru1ozlzckq8xq",
+    "pass": 3
+   },
+   {
+    "quote": "ARKITE Revenue, Funding & Valuation - prospeo.io — ARKITE has revenue of $10,000,000, estimated valuation of $32,000,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/arkite-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Arkite - Operator Guidance Platform Revenue, Funding & Valuation — Arkite - Operator Guidance Platform has revenue of $1,625,545, estimated valuation of $5,300,000, $1,700,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/arkite-operator-guidance-platform-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Arkite NV – Revenue, Valuation & Top Competitors – 2026 — Discover Arkite NV's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/arkite-nv",
+    "pass": 3
+   },
+   {
+    "quote": "Arkite 2026 Company Profile: Valuation, Funding & Investors ...Arkite Stock Price, Funding, Valuation, Revenue & Financial ...Arkite - 2025 Company Profile, Team, Funding, Competitors ... — The current revenue for Arkite is . How much funding has Arkite raised over time? Arkite has raised $9.7M. Who are Arkite’s investors? LRM, SAP, Startup Autobahn, Capricorn Partners, and have invested in Arkite",
+    "url": "https://pitchbook.com/profiles/company/221436-28",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Bosch Rexroth and ARKITE Advance Assembly Sites with AR Work ... Apr 20, 2026 · Bosch Rexroth and the Belgian software company ARKITE (ARKITE) are strengthening the deployment of their augmented reality (AR)-based worker assistance solution, the \"Operator Guidance Platform.\" By eliminating the need for paper-based work instructions and guiding work processes in real time, the ...",
+    "url": "https://note.com/sankituushin/n/n0bb67c21e58f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ボッシュ・レックスロスとARKITE、AR作業支援プラットフォームで組立... Apr 20, 2026 · ボッシュ・レックスロス（Bosch Rexroth）：2026年4月20日 ボッシュ・レックスロスとベルギーのソフトウェア企業アーキテ（ARKITE）は、拡張現実（AR）を活用した作業者支援ソリューション「オペレーター・ガイダンス・プラットフォーム（Operator Guidance Platform）」の展開を強化する。紙ベースの ...",
+    "url": "https://note.com/sankituushin/n/n0bb67c21e58f",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Bosch Rexroth and ARKITE Advance Assembly Sites with AR Work Assistance Platform, Reducing Work Errors by Up to 90%｜kikai-news.net 産機通信",
+    "url": "https://note.com/sankituushin/n/n0bb67c21e58f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth and ARKITE Advance Assembly Sites with AR Work Assistance Platform, Reducing Work Errors by Up to 90%",
+    "url": "https://note.com/sankituushin/n/n0bb67c21e58f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Bosch Rexroth and the Belgian software company ARKITE (",
+    "url": "https://note.com/sankituushin/n/n0bb67c21e58f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ") are strengthening the deployment of their augmented reality (AR)-based worker assistance solution, the \"Operator Guidance Platform.\" By eliminating the need for paper-based work instructions and guiding work processes in real time, the platform achieves significant improvements in productivity and quality.",
+    "url": "https://note.com/sankituushin/n/n0bb67c21e58f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The platform combines AR, sensors, software, and production systems based on Rexroth's standardized components. In addition to projecting work instructions directly onto the work surface, it features real-time quality control functions to navigate complex assembly processes step-by-step.",
+    "url": "https://note.com/sankituushin/n/n0bb67c21e58f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "With over 1,000 installations worldwide, it reduces manual errors by up to 90%, cuts rework and waste by up to 80%, and helps improve First Pass Yield while achieving \"near-zero defect\" quality. Furthermore, it can reduce worker training time by up to 50%.",
+    "url": "https://note.com/sankituushin/n/n0bb67c21e58f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Moving forward, in addition to direct provision by ARKITE, the platform will be expanded globally through Bosch Rexroth's certified partner network, \"Certified Excellence Partners.\"",
+    "url": "https://note.com/sankituushin/n/n0bb67c21e58f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Johan Smeyers, CEO of ARKITE, stated, \"Integration into Rexroth's global partner network is a significant step. It allows manufacturers in each region to access proven solutions through partners who are well-versed in their local operations.\"",
+    "url": "https://note.com/sankituushin/n/n0bb67c21e58f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ボッシュ・レックスロスとARKITE、AR作業支援プラットフォームで組立現場の高度化、作業ミス最大90％削減｜kikai-news.net 産機通信",
+    "url": "https://note.com/sankituushin/n/n0bb67c21e58f",
+    "pass": 3
+   },
+   {
+    "quote": "ボッシュ・レックスロスとARKITE、AR作業支援プラットフォームで組立現場の高度化、作業ミス最大90％削減",
+    "url": "https://note.com/sankituushin/n/n0bb67c21e58f",
+    "pass": 3
+   },
+   {
+    "quote": "ボッシュ・レックスロスとベルギーのソフトウェア企業アーキテ（",
+    "url": "https://note.com/sankituushin/n/n0bb67c21e58f",
+    "pass": 3
+   },
+   {
+    "quote": "）は、拡張現実（AR）を活用した作業者支援ソリューション「オペレーター・ガイダンス・プラットフォーム（Operator Guidance Platform）」の展開を強化する。紙ベースの作業指示を不要とし、リアルタイムで作業工程をガイドすることで、生産性と品質の大幅な向上を実現する。",
+    "url": "https://note.com/sankituushin/n/n0bb67c21e58f",
+    "pass": 3
+   },
+   {
+    "quote": "同プラットフォームは、AR、センサー、ソフトウェア、およびレックスロスの標準化コンポーネントに基づく生産システムを組み合わせたもの。作業指示を作業面に直接投影するほか、リアルタイムの品質管理機能を備え、複雑な組立工程をステップごとにナビゲートする。",
+    "url": "https://note.com/sankituushin/n/n0bb67c21e58f",
+    "pass": 3
+   },
+   {
+    "quote": "世界で1,000件以上の導入実績があり、手作業におけるミスを最大90％削減、手直しや廃棄を最大80％削減するほか、初回合格率（First Pass Yield）の向上と“ほぼ不良ゼロ”の品質実現を支援する。さらに作業者の教育時間も最大50％短縮できるという。",
+    "url": "https://note.com/sankituushin/n/n0bb67c21e58f",
+    "pass": 3
+   },
+   {
+    "quote": "今後は、従来のアーキテによる直接提供に加え、ボッシュ・レックスロスの認定パートナーネットワーク「サーティファイド・エクセレンス・パートナー（Certified Excellence Partners）」を通じて、世界各地で提供を拡大する。",
+    "url": "https://note.com/sankituushin/n/n0bb67c21e58f",
+    "pass": 3
+   },
+   {
+    "quote": "アーキテのCEOであるヨハン・スメイヤーズ（Johan Smeyers）氏は、「レックスロスのグローバルパートナーネットワークへの統合は重要な一歩。各地域の製造業が、現場に精通したパートナー経由で実績あるソリューションにアクセスできるようになる」と述べている。",
+    "url": "https://note.com/sankituushin/n/n0bb67c21e58f",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "あるかいと (@arkite_1229) / Posts / X あるかいと (@arkite_1229) - Posts - 上田麗奈さん推しのヲタクです ヘッダー画像作成者/ @hinamasi_1043 ペア画/ @udonn_178 リア友 @Forpes04_Z31 @okosama_10 @... | X (formerly Twitter)",
+    "url": "https://x.com/arkite_1229",
+    "pass": 3
+   },
+   {
+    "quote": "@toyorin_44 @Ootman23 Why not straight up arkite rideline? Fated one of potential, wolfren (@WolfrenVG). 123 views. @toyorin_44 @Ootman23 Why not straight up arkite rideline?",
+    "url": "https://x.com/WolfrenVG/status/2064422035795677549",
+    "pass": 3
+   },
+   {
+    "quote": "arkitehti on X: \"Old but gold.\" / X Old but gold. 28 Nov 2026 17:40:10",
+    "url": "https://x.com/arkitehti/status/2126732899202269419",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Arkite NV | Genk - FacebookEliminate the 𝐬𝐭𝐫𝐞𝐬𝐬 of manual operations and embrace a ...Arkite NV - Website update from Arkite! We're... | FacebookArkite NV - Website update from Arkite! We're delighted to ...Arkite Studio - FacebookArkite NV - ️ 𝗪𝗘𝗕𝗜𝗡𝗔𝗥 | 𝗔𝗿𝗸𝗶𝘁𝗲 𝘅 𝗠𝗘𝗧𝗧𝗟𝗘𝗥 𝗧...Transforming Volvo Cars with Arkite Platform ... - Facebook Oct 29, 2026 · Arkite NV, Genk. 502 followers · 3 were here. Ark",
+    "url": "https://www.facebook.com/arkite/",
+    "pass": 3
+   },
+   {
+    "quote": "Arkite NV - Website update from Arkite! We're... | Facebook Oct 5, 2023 · Website update from Arkite! We're delighted to unveil our freshly redesigned website! At Arkite, we've taken a step forward and created a whole new online presence. Why, you may ask? To enhance...",
+    "url": "https://www.facebook.com/arkite/posts/-website-update-from-arkite-were-delighted-to-unveil-our-freshly-redesigned-webs/813845207416055/",
+    "pass": 3
+   },
+   {
+    "quote": "Arkite NV - Website update from Arkite! We're delighted to ... Oct 5, 2023 · Arkite NV - 🚀 Website update from Arkite! 🚀 We're delighted to unveil our freshly redesigned website! At Arkite, we've taken a step forward and created a whole new online presence.",
+    "url": "https://www.facebook.com/arkite/photos/-website-update-from-arkite-were-delighted-to-unveil-our-freshly-redesigned-webs/813845190749390/",
+    "pass": 3
+   },
+   {
+    "quote": "Arkite Studio - FacebookArkite NV - ️ 𝗪𝗘𝗕𝗜𝗡𝗔𝗥 | 𝗔𝗿𝗸𝗶𝘁𝗲 𝘅 𝗠𝗘𝗧𝗧𝗟𝗘𝗥 𝗧...Transforming Volvo Cars with Arkite Platform ... - Facebook Jul 10, 2023 · Arkite Studio. 2,694 likes. Architectural Designer Diseño casa Habitacion NM Degollado, Jalisco. Un diseño arquitectonico con un estilo Residencial que se adecua a la Arquitectura implementada en Degollado, Jalisco en los ultimos años, cubriendo las necesi",
+    "url": "https://www.facebook.com/arkitestudio/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://arkite.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arkite.com/industries/other-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arkite.com/customers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arkite.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arkite.com/case-study-pcb-assembly-guidance-in-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arkite.com/applications/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arkite.com/industries/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arkite.com/industries/automotive/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arkite.com/industries/high-tech-electronics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arkite.com/industries/aerospace-defence/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arkite.com/industries/medical-devices/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arkite.com/industries/electrical-equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arkite.com/industries/logistics-kitting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arkite.com/customers/volvo-cars/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arkite.com/customers/barco/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arkite.com/customers/atlas-copco/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arkite.com/customers/cnh-industrial/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arkite.com/customers/webasto/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arkite.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arkite.com/careers/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://arkite.com/images/pages/industry-other-manufacturing.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://arkite.com/images/logos/liebherr.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://arkite.com/images/logos/schindler.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://arkite.com/images/logos/john-deere.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.hitachi.com/ja-jp/press/articles/2026/11/1111/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arkit.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.redhat.com/ja/explore/information/corporate-profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Akita_(city)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.etsy.com/listing/4599251843/black-arkite-bracelet-from-tokushima-6mm",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://portal.arkite.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thesempregroup.com/wp-content/uploads/2025/02/PCB-Assembly-Case-study-1.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/chloereynolds01_arkite-operator-guidance-platform-customer-activity-6987806367394709504-h8ut",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.canva.com/partners/reseller/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/arkite/qn8bru1ozlzckq8xq",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/arkite-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/arkite-operator-guidance-platform-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/arkite-nv",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sankituushin/n/n0bb67c21e58f?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sankituushin/n/n0bb67c21e58f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/arkite_1229",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/WolfrenVG/status/2064422035795677549",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/arkitehti/status/2126732899202269419",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/arkite/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/arkite/posts/-website-update-from-arkite-were-delighted-to-unveil-our-freshly-redesigned-webs/813845207416055/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/arkite/photos/-website-update-from-arkite-were-delighted-to-unveil-our-freshly-redesigned-webs/813845190749390/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/arkitestudio/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Arkite 日本 導入",
+   "results": [
+    "https://arkite.com/platform/",
+    "https://arkite.com/",
+    "https://www.hitachi.com/ja-jp/press/articles/2026/11/1111/",
+    "https://arkit.jp/",
+    "https://kenchiku-guide.com/architrend-kai/",
+    "https://built.itmedia.co.jp/bt/articles/2612/18/news001.html",
+    "https://jbpress.ismedia.jp/articles/-/94896"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arkite 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://arkite.com/",
+    "https://arkite.com/references/",
+    "https://www.redhat.com/ja/explore/information/corporate-profile",
+    "https://arqis.jp/",
+    "https://www.jll.com/ja-jp/about-jll/japan-information",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arkite Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Akita_(city)",
+    "https://arkite.com/about/",
+    "https://www.etsy.com/listing/4599251843/black-arkite-bracelet-from-tokushima-6mm",
+    "https://portal.arkite.com/",
+    "https://jp.linkedin.com/company/arkite-nv/",
+    "https://arkite.com/",
+    "https://arkite.co/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arkite manufacturing customer case study",
+   "results": [
+    "https://arkite.com/resources/case-studies/",
+    "https://arkite.com/resources/use-cases/",
+    "https://www.thesempregroup.com/wp-content/uploads/2025/02/PCB-Assembly-Case-study-1.pdf",
+    "https://www.linkedin.com/posts/chloereynolds01_arkite-operator-guidance-platform-customer-activity-6987806367394709504-h8ut",
+    "https://portal.arkite.com/",
+    "https://www.gartner.com/reviews/product/arkite-operator-guidance-platform",
+    "https://www.artech.com/case-studies"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arkite white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.canva.com/partners/reseller/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://www.servicenow.com/partners.html",
+    "https://arkite.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arkite founded funding employees revenue",
+   "results": [
+    "https://www.thecompanycheck.com/company/b/arkite/qn8bru1ozlzckq8xq",
+    "https://prospeo.io/c/arkite-revenue",
+    "https://prospeo.io/c/arkite-operator-guidance-platform-revenue",
+    "https://compworth.com/company/arkite-nv",
+    "https://pitchbook.com/profiles/company/221436-28",
+    "https://www.cbinsights.com/company/arkite/financials",
+    "https://tracxn.com/d/companies/arkite/__jvNm6nvhuZD5pi3p1_184X3PKf5uwmUdOnKOgv_ANrM"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Arkite",
+   "results": [
+    "https://note.com/sankituushin/n/n0bb67c21e58f?hl=en",
+    "https://note.com/sankituushin/n/n0bb67c21e58f",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/dashboard",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/suzukan01/n/n03dd42e7794c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Arkite",
+   "results": [
+    "https://x.com/arkite_1229",
+    "https://about.x.com/en",
+    "https://x.com/WolfrenVG/status/2064422035795677549",
+    "https://x.com/arkitehti/status/2126732899202269419",
+    "https://x.com/arkitehti/status/2128239500862341245",
+    "https://help.x.com/en",
+    "https://help.x.com/zh-cn/using-x"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Arkite",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Arkite",
+   "results": [
+    "https://www.facebook.com/arkite/",
+    "https://www.facebook.com/arkite/posts/-website-update-from-arkite-were-delighted-to-unveil-our-freshly-redesigned-webs/813845207416055/",
+    "https://www.facebook.com/arkite/photos/-website-update-from-arkite-were-delighted-to-unveil-our-freshly-redesigned-webs/813845190749390/",
+    "https://www.facebook.com/arkitestudio/",
+    "https://www.facebook.com/arkite/videos/-transforming-volvo-cars-with-arkite-platform-a-digital-success-story-challenge-/1547724442740862/",
+    "https://www.facebook.com/arkite/posts/️-𝗪𝗘𝗕𝗜𝗡𝗔𝗥-𝗔𝗿𝗸𝗶𝘁𝗲-𝘅-𝗠𝗘𝗧𝗧𝗟𝗘𝗥-𝗧𝗢𝗟𝗘𝗗𝗢paper-binders-unstructured-pdfs-work-instructio/1747917997342100/",
+    "https://www.facebook.com/arkite/videos/the-smarter-way-to-guide-operators-arkite/910699601863812/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arkite note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://shachojp.com/p/note/",
+    "https://x.com/aa_official/status/2110552018591023609",
+    "https://note.com/adi_hirokikimoto"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Arkite X 投稿",
+   "results": [
+    "https://arkite.com/drone-assembly-at-hannover-messe-2026/",
+    "https://portal.arkite.com/",
+    "https://vimeo.com/1217612667",
+    "https://arkite.com/",
+    "https://www.facebook.com/arkite/posts/️-𝗪𝗘𝗕𝗜𝗡𝗔𝗥-𝗔𝗿𝗸𝗶𝘁𝗲-𝘅-𝗠𝗘𝗧𝗧𝗟𝗘𝗥-𝗧𝗢𝗟𝗘𝗗𝗢paper-binders-unstructured-pdfs-work-instructio/1747917997342100/",
+    "https://x.com/inaba_shin_/article/2071883073160147029",
+    "https://x.com/twitcasting_jp/status/2100831269575868441"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部26頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部26頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部26頁・検索12回）"
+ }
+}

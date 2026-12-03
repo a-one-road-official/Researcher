@@ -1,0 +1,455 @@
+{
+ "name": "MAKEL DIŞ TİCARET A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T18:55:20.786631+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Makel Dış Ticaret A.Ş has been serving as a solution partner of its customers in the CNC machine tools sector since 2002 to the present day.",
+    "url": "https://www.maktekfuari.com/en/brand/makel-dis-ticaret-as",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/makel-dis-ticaret-as",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "MAKEL DIŞ TİCARET A.Ş. - maktekfuari.com — With the expertise given by the total experience of more than 30 years of its founding partners, Makel Dış Ticaret A.Ş has started its activities with CNC technical service and CNC spare parts sales and service.",
+    "url": "https://www.maktekfuari.com/en/brand/makel-dis-ticaret-as",
+    "pass": 3
+   },
+   {
+    "quote": "MAKEL DIŞ TİCARET A.Ş. — 企业档案 · Kim Üretir — Oct 2, 2026 · 这是您的企业吗？ 该档案由我们根据公开来源整理。 如果您代表该企业，请接管、更新资料并完成验证。 来源： https://www.maktekfuari.com/brand/makel-dis-ticaret-as 认领此档案",
+    "url": "https://kimuretir.com/zh-CN/company/makel-dis-ticaret-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "MAKEL DIŞ TİCARET A.Ş. - maktekfuari.com — Makel Dış Ticaret A.Ş has been serving as a solution partner of its customers in the CNC machine tools sector since 2002 to the present day.",
+    "url": "https://www.maktekfuari.com/en/brand/makel-dis-ticaret-as",
+    "pass": 3
+   },
+   {
+    "quote": "MAKEL DIŞ TİCARET A.Ş. - maktekfuari.com — Kurucu ortaklarının toplam 30 yıldan fazla tecrübesinin verdiği uzmanlık ile Makel Dış Ticaret A.Ş, faaliyetine CNC teknik servis ve CNC yedek parça satışı ile hizmet ile başlamıştır.",
+    "url": "https://www.maktekfuari.com/brand/makel-dis-ticaret-as",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Makel Elektrik | Istanbul - FacebookMakel Yalıtım A.Ş - FacebookCMS İÇ VE DIŞ TİCARET A.Ş. | Tuzla - Facebookmakel elek.malz.sanayi tic. a.ş - FacebookMakel Makina | Istanbul - FacebookPetes Makina Sanayi ve Ticaret A.Ş. | Kemerburgaz - FacebookMak-El Mühendislik | Bodrum - Facebook Aug 29, 2026 · Evinizin Kontrolü Tek Dokunuşta. 🏠 Makel Dokunmatik Panel ile akıllı yaşamın konforunu keşfedin. Aydı",
+    "url": "https://www.facebook.com/MakelElektrik/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.makel.com.tr/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/makel-dis-ticaret-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makel.com.tr/en/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimuretir.com/zh-CN/company/makel-dis-ticaret-a-s",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makel.com.tr/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makel.com.tr/en/corporate/about-makel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/makel-dis-ticaret-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mdhmakel.com/tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.deel.com/blog/introducing-deel-white-label/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.godaddy.com/become-a-partner",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.godaddy.com/reseller-program",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/makel-teknoloji-as-profile_b45d04aafc6357e6",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://craft.co/makel-engineering",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Makel_Elektrik_Malzemeleri_AS_en_2432689.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/make/__goblLB6Svzom9RNvXuqdn_VrOTsml5MUXUV7RVMuzRE",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MakelElektrik/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "MAKEL DIŞ TİCARET A.Ş.",
+   "results": [
+    "https://www.makel.com.tr/en",
+    "https://www.makel.com.tr/tr",
+    "https://www.mdhmakel.com/tr/",
+    "https://www.maktekfuari.com/brand/makel-dis-ticaret-as",
+    "https://www.maktekfuari.com/en/brand/makel-dis-ticaret-as",
+    "https://makelgroup.com/",
+    "https://makelgroup.com/contact/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社MAKEL DIŞ TİCARET A.Ş.",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/makel-dis-ticaret-as",
+    "https://www.maktekfuari.com/brand/makel-dis-ticaret-as",
+    "https://www.akmticaret.com/",
+    "https://www.mdhmakel.com/tr/",
+    "https://www.makel.com.tr/en",
+    "https://www.makel.com.tr/en/contact",
+    "https://makelgroup.com/contact/",
+    "https://www.maktekfuari.com/katilimci-listesi/makel-dis-ticaret-as-146353-3162",
+    "https://www.makel.com.tr/en/corporate/about-makel"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "MAKEL DIŞ TİCARET A.Ş. 株式会社",
+   "results": [
+    "https://www.makel.com.tr/en",
+    "https://www.makel.com.tr/en/corporate/about-makel",
+    "https://www.maktekfuari.com/en/brand/makel-dis-ticaret-as",
+    "https://www.mdhmakel.com/tr/",
+    "https://www.akmticaret.com/",
+    "https://makelgroup.com/homepage/",
+    "https://www.maktekfuari.com/brand/makel-dis-ticaret-as"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＭＡＫＥＬ　ＤＩŞ　ＴİＣＡＲＥＴ　Ａ．Ş．",
+   "results": [
+    "https://www.makel.com.tr/en",
+    "https://www.makel.com.tr/tr",
+    "https://www.maktekfuari.com/en/brand/makel-dis-ticaret-as",
+    "https://www.maktekfuari.com/brand/makel-dis-ticaret-as",
+    "https://makelgroup.com/",
+    "https://tr.linkedin.com/company/makel-teknoloji",
+    "https://makelgroup.com/contact/",
+    "https://www.maktekfuari.com/katilimci-listesi/makel-dis-ticaret-as-146353-3162"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "MAKELDIŞTİCARETA.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MAKEL DIŞ TİCARET A.Ş. Japan",
+   "results": [
+    "https://www.makel.com.tr/en",
+    "https://www.makel.com.tr/en/corporate/about-makel",
+    "https://www.maktekfuari.com/en/brand/makel-dis-ticaret-as",
+    "https://www.mdhmakel.com/tr/",
+    "https://www.maktekfuari.com/brand/makel-dis-ticaret-as",
+    "https://makelgroup.com/",
+    "https://makelgroup.com/about-us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MAKEL DIŞ TİCARET A.Ş. 日本",
+   "results": [
+    "https://www.makel.com.tr/en",
+    "https://www.maktekfuari.com/en/brand/makel-dis-ticaret-as",
+    "https://www.makel.com.tr/tr/kurumsal/ihracatimiz-hakkinda",
+    "https://www.mdhmakel.com/tr/",
+    "https://www.maktekfuari.com/brand/makel-dis-ticaret-as",
+    "https://makel.jp/",
+    "https://makel.jp/product-category",
+    "https://maak-co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "MAKEL DIŞ TİCARET A.Ş. K.K.",
+   "results": [
+    "https://www.makel.com.tr/en",
+    "https://www.makel.com.tr/tr",
+    "https://www.mdhmakel.com/tr/",
+    "https://www.maktekfuari.com/en/brand/makel-dis-ticaret-as",
+    "https://www.maktekfuari.com/brand/makel-dis-ticaret-as",
+    "https://makelgroup.com/",
+    "https://www.akmticaret.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MAKEL DIŞ TİCARET A.Ş. 日本 導入",
+   "results": [
+    "https://www.makel.com.tr/en",
+    "https://www.maktekfuari.com/en/brand/makel-dis-ticaret-as",
+    "https://www.makel.com.tr/en/contact",
+    "https://kimuretir.com/zh-CN/company/makel-dis-ticaret-a-s",
+    "https://makel.jp/",
+    "https://www.makitech.co.jp/",
+    "https://maak-co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MAKEL DIŞ TİCARET A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MAKEL DIŞ TİCARET A.Ş. Japan",
+   "results": [
+    "https://www.makel.com.tr/en",
+    "https://www.makel.com.tr/en/corporate/about-makel",
+    "https://www.maktekfuari.com/en/brand/makel-dis-ticaret-as",
+    "https://www.mdhmakel.com/tr/",
+    "https://www.maktekfuari.com/brand/makel-dis-ticaret-as",
+    "https://makelgroup.com/",
+    "https://makelgroup.com/about-us/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MAKEL DIŞ TİCARET A.Ş. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MAKEL DIŞ TİCARET A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://www.deel.com/blog/introducing-deel-white-label/",
+    "https://www.godaddy.com/become-a-partner",
+    "https://www.godaddy.com/reseller-program",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://business.udemy.com/partner-with-udemy/reseller/",
+    "https://www.google.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MAKEL DIŞ TİCARET A.Ş. founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/makel-teknoloji-as-profile_b45d04aafc6357e6",
+    "https://craft.co/makel-engineering",
+    "https://www.emis.com/php/company-profile/TR/Makel_Elektrik_Malzemeleri_AS_en_2432689.html",
+    "https://tracxn.com/d/companies/make/__goblLB6Svzom9RNvXuqdn_VrOTsml5MUXUV7RVMuzRE",
+    "https://craft.co/makel",
+    "https://www.crunchbase.com/organization/makel-teknoloji",
+    "https://stockanalysis.com/quote/ist/MAKTK/financials/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com MAKEL DIŞ TİCARET A.Ş.",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/watarutida/n/n75017e960add",
+    "https://note.com/hardp",
+    "https://note.com/draft_candidate/m/mc6ed818cf2b4",
+    "https://note.com/maru444/n/ndf43994599e2",
+    "https://note.com/yoneyan_ss/n/n745f1f64a5d7",
+    "https://note.com/quirky_hosta1908/n/nd6d649b7840e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com MAKEL DIŞ TİCARET A.Ş.",
+   "results": [
+    "https://x.com/tgsdisticaret",
+    "https://x.com/makel_elektrik",
+    "https://x.com/yerlimilli_tr/status/1869804995874619461",
+    "https://x.com/MakelOfficial_",
+    "https://x.com/ileridisticaret",
+    "https://x.com/Odak_Disticaret",
+    "https://help.x.com/tr/using-x/articles"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com MAKEL DIŞ TİCARET A.Ş.",
+   "results": [
+    "https://tr.linkedin.com/company/makel-teknoloji",
+    "https://www.linkedin.com/company/makel",
+    "https://tr.linkedin.com/company/makel-yalitim",
+    "https://www.linkedin.com/company/makel-elektrik-malzemeleri-sanayi-ve-ticaret-a-s",
+    "https://www.linkedin.com/company/aksel-diş-ti̇caret-a-ş",
+    "https://www.linkedin.com/company/leodt",
+    "https://tr.linkedin.com/company/makelelektrik"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com MAKEL DIŞ TİCARET A.Ş.",
+   "results": [
+    "https://www.facebook.com/MakelElektrik/",
+    "https://www.facebook.com/pages/Makel+Yalıtım+A.Ş/2298336803728675/",
+    "https://www.facebook.com/p/CMS-İÇ-VE-DIŞ-TİCARET-AŞ-100068256446173/",
+    "https://www.facebook.com/makel-elekmalzsanayi-tic-aş-509719432445883/",
+    "https://www.facebook.com/makelmakina/",
+    "https://www.facebook.com/petesmakina/",
+    "https://www.facebook.com/p/Mak-El-Mühendislik-100067916140875/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MAKEL DIŞ TİCARET A.Ş. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.maktekfuari.com/en/brand/makel-dis-ticaret-as",
+    "https://www.makel.com.tr/en/corporate/about-makel",
+    "https://www.mdhmakel.com/tr/",
+    "https://www.makel.com.tr/en",
+    "https://www.cbinsights.com/company/makel-teknoloji-as/people",
+    "https://www.maktekfuari.com/brand/makel-dis-ticaret-as"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MAKEL DIŞ TİCARET A.Ş. X 投稿",
+   "results": [
+    "https://www.makel.com.tr/en/contact",
+    "https://www.makel.com.tr/en",
+    "https://www.mdhmakel.com/tr/",
+    "https://www.instagram.com/makelelektrik/",
+    "https://www.maktekfuari.com/en/brand/makel-dis-ticaret-as",
+    "https://www.maktekfuari.com/brand/makel-dis-ticaret-as",
+    "https://x.com/yerlimilli_tr/status/1869804995874619461"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）"
+ }
+}

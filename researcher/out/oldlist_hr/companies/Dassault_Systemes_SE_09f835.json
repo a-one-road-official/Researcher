@@ -1,0 +1,378 @@
+{
+ "name": "Dassault Systemes SE",
+ "aliases": [],
+ "context": "旧営業リスト｜CAD/CAE/DfAM｜未接触",
+ "researched_at": "2026-12-03T18:53:14.094705+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Our Offices - Japan | About - Dassault Systèmes私たちは3DEXPERIENCEカンパニーです | ダッソー・システムズダッソー・システムズ - WikipediaDassault Systèmes - WikipediaDASSAULT SYSTEMS K.K.｜Exhibitor List｜JA2024 - JAPAN ...Dassault Systemes drives broad business innovationsDAST | Dassault Systemes SE 株価 今日 - Investing.com — Dassault Systèmes office locations can be found on most continents, symbolizing our global presence. We have",
+    "url": "https://www.3ds.com/about/company/office-locations/japan",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.3ds.com/ja/insights/customer-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mfg.dentsusoken.com/product/cae/software/vendor/3ds/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://events.3ds.com/ja/mes-introduction-manufacturing-site-dx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2203/25/news062.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dassaultfalcon.com/ownership/service-network/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%83%E3%82%BD%E3%83%BC%E3%83%BB%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%82%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Dassault_Syst%C3%A8mes",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ds.com/about/company/office-locations/japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japanaerospace.jp/en/exhibitor/114",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ds.com/insights/customer-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.scribd.com/document/413926166/Dassault-Systemes-Case-Study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/dassault-systemes-iqms/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/dassault-systemes-iqms/case-study/spirit-aerosystems-leverages-augmented-reality",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dassault.fr/en/subsidiary/dassault-systemes",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://investor.3ds.com/earnings-reports/annual-report/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/epa/DSY/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corpdigest.com/company/dassault-systemes",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/dassault-systems/1ag35y0rlc9vfzi42",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Dassault Systemes SE 日本 導入",
+   "results": [
+    "https://www.3ds.com/ja/insights/customer-stories/",
+    "https://mfg.dentsusoken.com/product/cae/software/vendor/3ds/",
+    "https://events.3ds.com/ja/mes-introduction-manufacturing-site-dx",
+    "https://monoist.itmedia.co.jp/mn/articles/2203/25/news062.html",
+    "https://monoist.itmedia.co.jp/mn/articles/2501/15/news106.html",
+    "https://www.3ds.com/ja/",
+    "https://www.businessinsider.jp/article/dassault-systemes-virtual-twin/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dassault Systemes SE 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.dassaultfalcon.com/ownership/service-network/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki",
+    "https://www.solidworks.com/ja/lp/SW_Management_integration",
+    "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dassault Systemes SE Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ダッソー・システムズ",
+    "https://en.wikipedia.org/wiki/Dassault_Systèmes",
+    "https://www.3ds.com/about/company/office-locations/japan",
+    "https://www.japanaerospace.jp/en/exhibitor/114",
+    "https://sustainable.japantimes.com/lr/134",
+    "https://jp.investing.com/equities/dassault-system",
+    "https://www.3ds.com/ja/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dassault Systemes SE manufacturing customer case study",
+   "results": [
+    "https://www.3ds.com/insights/customer-stories/",
+    "https://www.scribd.com/document/413926166/Dassault-Systemes-Case-Study",
+    "https://www.featuredcustomers.com/vendor/dassault-systemes-iqms/case-studies",
+    "https://www.casestudies.com/company/dassault-systemes-iqms/case-study/spirit-aerosystems-leverages-augmented-reality",
+    "https://www.casestudies.com/company/dassault-systemes-iqms/case-study/airbus-customer-case-study",
+    "https://dassault-systemes.cioreview.com/casestudy/",
+    "https://www.3ds.com/cloud/customer-success-stories"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dassault Systemes SE white label OR reseller OR partner program",
+   "results": [
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://dassault.fr/en/subsidiary/dassault-systemes",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partnerstack.com/",
+    "https://www.componentsource.com/resellers"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dassault Systemes SE founded funding employees revenue",
+   "results": [
+    "https://investor.3ds.com/earnings-reports/annual-report/",
+    "https://stockanalysis.com/quote/epa/DSY/revenue/",
+    "https://corpdigest.com/company/dassault-systemes",
+    "https://www.thecompanycheck.com/company/b/dassault-systems/1ag35y0rlc9vfzi42",
+    "https://compworth.com/company/dassault-systemes",
+    "https://getlatka.com/companies/dassault-systemes",
+    "https://pitchbook.com/profiles/company/41167-54"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Dassault Systemes SE",
+   "results": [
+    "https://note.com/urui_gimbo/n/n2f7ae89d7236?hl=en",
+    "https://note.com/urui_gimbo/n/n2f7ae89d7236",
+    "https://note.com/urui_gimbo/n/n2f7ae89d7236?hl=ko",
+    "https://note.com/ronjii/n/n89dbe04f70ba",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/equity2050/n/n6c034c15479a",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Dassault Systemes SE",
+   "results": [
+    "https://x.com/3DSfrance",
+    "https://x.com/3DSAPSouth",
+    "https://x.com/3DSCareers",
+    "https://x.com:2096/3DSNorthAmerica",
+    "https://x.com/3DS_VSpartners",
+    "https://x.com/Dassault3DS",
+    "https://x.com/TSESystems"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Dassault Systemes SE",
+   "results": [
+    "https://www.linkedin.com/company/dassaultsystemes",
+    "https://se.linkedin.com/company/dassaultsystemes",
+    "https://br.linkedin.com/company/dassaultsystemes",
+    "https://www.linkedin.com/company/cse-dassault-systemes",
+    "https://fr.linkedin.com/in/dassaultsystemesceo",
+    "https://sg.linkedin.com/company/dassaultsystemes/jobs",
+    "https://fr.linkedin.com/in/gilles-lancien-183b081"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Dassault Systemes SE",
+   "results": [
+    "https://www.facebook.com/DassaultSystemes/",
+    "https://www.facebook.com/dassaultsystemesfrance/",
+    "https://www.facebook.com/3DSCareers/",
+    "https://www.facebook.com/DassaultSystemes/posts/the-name-is-dassault-dassault-systèmes-and-for-those-who-are-new-here-this-is-wh/1173541671473313/",
+    "https://www.facebook.com/DassaultSystemes/videos/how-do-you-pronounce-dassault-systèmes/3051991078426277/",
+    "https://www.facebook.com/fb-answers/what-does-dassault-systems-do/",
+    "https://www.facebook.com/DassaultSystemesKorea/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dassault Systemes SE note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/Bernard_Charlès",
+    "https://fr.wikipedia.org/wiki/Bernard_Charlès",
+    "https://www.3ds.com/ja/about/company/leadership",
+    "https://www.3ds.com/ja/about/company/leadership/pascal-daloz",
+    "https://monoist.itmedia.co.jp/mn/articles/2311/15/news052.html",
+    "https://www.forbes.com/profile/bernard-charles/",
+    "https://news.mynavi.jp/techplus/article/20260227-4171174/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dassault Systemes SE X 投稿",
+   "results": [
+    "https://zh.wikipedia.org/zh-tw/达索系统",
+    "https://en.wikipedia.org/wiki/Dassault_Systèmes",
+    "https://www.3ds.com/",
+    "https://x.com/3DSfrance",
+    "https://www.3ds.com/newsroom",
+    "https://investor.3ds.com/governance/board-of-directors/home",
+    "https://x.com/Dassault3DS",
+    "https://dassault.fr/en/press-media"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）"
+ }
+}

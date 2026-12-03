@@ -1,0 +1,418 @@
+{
+ "name": "KES-TECH MAKİNA İNOVASYON SAN VE TİC.LTD.ŞTİ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T19:18:33.128864+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Kes Tech Makina Inovasyon San. Ve Tic. Ltd. Sti. Company ...Kestech Makine İnovasyon San ve Tic Ltd Şti AboutKES-TECH MAKİNA İNOVASYON SAN VE TİC.LTD.ŞTİ | MachineerTransfer Makinesi - Kestech Makina İnovasyon San ve Tic Ltd ŞtiKesTECH Makine İnovasyon San. ve Tic. Ltd. Şti. | LinkedIn — Oct 2, 2026 · Kes Tech Makina Inovasyon San. Ve Tic. Ltd. Sti. is an enterprise located in Turkiye, with the ma",
+    "url": "https://www.emis.com/php/company-profile/TR/Kes_Tech_Makina_Inovasyon_San_Ve_Tic_Ltd_Sti_en_14343846.html",
+    "pass": 3
+   },
+   {
+    "quote": "KES-TECH MAKİNA İNOVASYON SAN VE TİC.LTD.ŞTİ | Machineer — KES-TECH MAKİNA İNOVASYON SAN VE TİC.LTD.ŞTİ - Takım Tezgahları - Gebze, Kocaeli. Metal işleme ve yan sanayi firmalarını, ürünlerini ve satın alma taleplerin...",
+    "url": "https://machineer.com.tr/tr/firmalar/kes-tech-makina-inovasyon",
+    "pass": 3
+   },
+   {
+    "quote": "KES-TECH MAKİNA İNOVASYON SAN VE TİC.LTD.ŞTİ — Manufacturing high-precision Rotary Transfer Machines with its proprietary engineering, advanced technology, and precise craftsmanship since 1986, Kestech Machinery offers high-speed and cost-effective mass production solutions for locomotive sectors such as automotive, home appliances, electrics-electronics, defense, hydraulics, and locks.",
+    "url": "https://www.maktekfuari.com/en/brand/kes-tech-makina-inovasyon-san-ve-ticltdsti",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/kes-tech-makina-inovasyon-san-ve-ticltdsti",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Transfer Makinesi - Kestech Makina İnovasyon San ve Tic Ltd ŞtiKestech Makine İnovasyon San ve Tic Ltd Şti AboutKesTECH Makine İnovasyon San. ve Tic. Ltd. Şti. | LinkedInKES-TECH MAKİNA İNOVASYON SAN VE TİC.LTD.ŞTİ | Machineer Transfer Makinesi - Kestech Makina İnovasyon San ve Tic Ltd Şti, Gebze. 229 followers · 3 talking about this · 30 were here. CNC Transfer Makinesi Üreticisi. Kestech Makina ",
+    "url": "https://www.facebook.com/Kestechmakine/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.kes-tech.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kes-tech.com/hakkimizda/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Kes_Tech_Makina_Inovasyon_San_Ve_Tic_Ltd_Sti_en_14343846.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makinaturkiye.com/en/kestech-makine-inovasyon-san-ve-tic-ltd-sti/hakkimizda",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kes-tech.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/kes-tech-makina-inovasyon-san-ve-ticltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/kestech",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Kes_Tech_Makina_Inovasyon_San_Ve_Tic_Ltd_Sti_en_14343846.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ekahau.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=VIg7Uox7nKg",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partnerships.oregonstate.edu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carahsoft.com/vendors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Kes_Tech_Makina_Inovasyon_San_Ve_Tic_Ltd_Sti_en_14343846.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/kestech",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.cn/php/company-profile/TR/Kes_Tech_Makina_Inovasyon_San_Ve_Tic_Ltd_Sti_en_14343846.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makinaturkiye.com/en/kestech-makine-inovasyon-san-ve-tic-ltd-sti",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/Kestechmakine/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "KES-TECH MAKİNA İNOVASYON SAN VE TİC.LTD.ŞTİ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "株式会社KES-TECH MAKİNA İNOVASYON SAN VE TİC.LTD.ŞTİ",
+   "results": [
+    "https://www.kes-tech.com/",
+    "https://www.kes-tech.com/hakkimizda/",
+    "https://www.emis.com/php/company-profile/TR/Kes_Tech_Makina_Inovasyon_San_Ve_Tic_Ltd_Sti_en_14343846.html",
+    "https://www.makinaturkiye.com/en/kestech-makine-inovasyon-san-ve-tic-ltd-sti/hakkimizda",
+    "https://machineer.com.tr/tr/firmalar/kes-tech-makina-inovasyon",
+    "https://www.facebook.com/Kestechmakine/",
+    "https://tr.linkedin.com/company/kestech"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KES-TECH MAKİNA İNOVASYON SAN VE TİC.LTD.ŞTİ 株式会社",
+   "results": [
+    "https://www.kes-tech.com/",
+    "https://www.kes-tech.com/hakkimizda/",
+    "https://www.makinaturkiye.com/en/kestech-makine-inovasyon-san-ve-tic-ltd-sti/hakkimizda",
+    "https://www.emis.com/php/company-profile/TR/Kes_Tech_Makina_Inovasyon_San_Ve_Tic_Ltd_Sti_en_14343846.html",
+    "https://tr.linkedin.com/company/kestech",
+    "https://machineer.com.tr/tr/firmalar/kes-tech-makina-inovasyon",
+    "https://www.facebook.com/Kestechmakine/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＫＥＳ－ＴＥＣＨ　ＭＡＫİＮＡ　İＮＯＶＡＳＹＯＮ　ＳＡＮ　ＶＥ　ＴİＣ．ＬＴＤ．ŞＴİ",
+   "results": [
+    "https://www.kes-tech.com/",
+    "https://www.kes-tech.com/hakkimizda/",
+    "https://www.maktekfuari.com/en/brand/kes-tech-makina-inovasyon-san-ve-ticltdsti",
+    "https://machineer.com.tr/tr/firmalar/kes-tech-makina-inovasyon",
+    "https://www.maktekfuari.com/brand/kes-tech-makina-inovasyon-san-ve-ticltdsti",
+    "https://www.facebook.com/Kestechmakine/",
+    "https://www.makinaturkiye.com/en/kestech-makine-inovasyon-san-ve-tic-ltd-sti/hakkimizda"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KES-TECHMAKİNAİNOVASYONSANVETİC.LTD.ŞTİ",
+   "results": [
+    "https://www.kes-tech.com/",
+    "https://www.emis.com/php/company-profile/TR/Kes_Tech_Makina_Inovasyon_San_Ve_Tic_Ltd_Sti_en_14343846.html",
+    "https://www.kes-tech.com/hakkimizda/",
+    "https://machineer.com.tr/tr/firmalar/kes-tech-makina-inovasyon",
+    "https://tr.linkedin.com/company/kestech",
+    "https://www.makinaturkiye.com/en/kestech-makine-inovasyon-san-ve-tic-ltd-sti/hakkimizda",
+    "https://www.facebook.com/Kestechmakine/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KES-TECH MAKİNA İNOVASYON SAN VE TİC.LTD.ŞTİ Japan",
+   "results": [
+    "https://www.kes-tech.com/",
+    "https://www.kes-tech.com/hakkimizda/",
+    "https://www.emis.com/php/company-profile/TR/Kes_Tech_Makina_Inovasyon_San_Ve_Tic_Ltd_Sti_en_14343846.html",
+    "https://www.makinaturkiye.com/en/kestech-makine-inovasyon-san-ve-tic-ltd-sti/hakkimizda",
+    "https://machineer.com.tr/tr/firmalar/kes-tech-makina-inovasyon",
+    "https://www.facebook.com/Kestechmakine/",
+    "https://tr.linkedin.com/company/kestech"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KES-TECH MAKİNA İNOVASYON SAN VE TİC.LTD.ŞTİ 日本",
+   "results": [
+    "https://www.kes-tech.com/",
+    "https://www.kes-tech.com/hakkimizda/",
+    "https://www.emis.com/php/company-profile/TR/Kes_Tech_Makina_Inovasyon_San_Ve_Tic_Ltd_Sti_en_14343846.html",
+    "https://www.makinaturkiye.com/en/kestech-makine-inovasyon-san-ve-tic-ltd-sti/hakkimizda",
+    "https://tr.linkedin.com/company/kestech",
+    "https://machineer.com.tr/tr/firmalar/kes-tech-makina-inovasyon",
+    "https://www.facebook.com/Kestechmakine/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KES-TECH MAKİNA İNOVASYON SAN VE TİC.LTD.ŞTİ K.K.",
+   "results": [
+    "https://www.kes-tech.com/",
+    "https://www.kes-tech.com/hakkimizda/",
+    "https://www.emis.com/php/company-profile/TR/Kes_Tech_Makina_Inovasyon_San_Ve_Tic_Ltd_Sti_en_14343846.html",
+    "https://www.makinaturkiye.com/en/kestech-makine-inovasyon-san-ve-tic-ltd-sti/hakkimizda",
+    "https://tr.linkedin.com/company/kestech",
+    "https://machineer.com.tr/tr/firmalar/kes-tech-makina-inovasyon",
+    "https://www.makinaturkiye.com/en/kestech-makine-inovasyon-san-ve-tic-ltd-sti/iletisim"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KES-TECH MAKİNA İNOVASYON SAN VE TİC.LTD.ŞTİ 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "KES-TECH MAKİNA İNOVASYON SAN VE TİC.LTD.ŞTİ 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "KES-TECH MAKİNA İNOVASYON SAN VE TİC.LTD.ŞTİ Japan",
+   "results": [
+    "https://www.kes-tech.com/",
+    "https://www.kes-tech.com/hakkimizda/",
+    "https://www.emis.com/php/company-profile/TR/Kes_Tech_Makina_Inovasyon_San_Ve_Tic_Ltd_Sti_en_14343846.html",
+    "https://www.makinaturkiye.com/en/kestech-makine-inovasyon-san-ve-tic-ltd-sti/hakkimizda",
+    "https://machineer.com.tr/tr/firmalar/kes-tech-makina-inovasyon",
+    "https://www.facebook.com/Kestechmakine/",
+    "https://tr.linkedin.com/company/kestech"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KES-TECH MAKİNA İNOVASYON SAN VE TİC.LTD.ŞTİ manufacturing customer case study",
+   "results": [
+    "https://www.kes-tech.com/",
+    "https://www.maktekfuari.com/en/brand/kes-tech-makina-inovasyon-san-ve-ticltdsti",
+    "https://tr.linkedin.com/company/kestech",
+    "https://www.emis.com/php/company-profile/TR/Kes_Tech_Makina_Inovasyon_San_Ve_Tic_Ltd_Sti_en_14343846.html",
+    "https://www.kes-tech.com/uygulama-alanlari/",
+    "https://tr.kompass.com/tr/c/kes-tech-makine-inovasyon-sanayi-ve-ticaret-ltd-sti/trnkc00030876/",
+    "https://www.tradeatlas.com/en/company-hs-codes/kes-tech-makina-inovasyon-san-ve-tic-ltd-sti/turkey?company-code=U3hiu2n7"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KES-TECH MAKİNA İNOVASYON SAN VE TİC.LTD.ŞTİ white label OR reseller OR partner program",
+   "results": [
+    "https://www.ekahau.com/partners/",
+    "https://www.youtube.com/watch?v=VIg7Uox7nKg",
+    "https://partnerships.oregonstate.edu/",
+    "https://www.carahsoft.com/vendors",
+    "https://translate.google.com/",
+    "https://maps.google.com/",
+    "https://wa.me/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KES-TECH MAKİNA İNOVASYON SAN VE TİC.LTD.ŞTİ founded funding employees revenue",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Kes_Tech_Makina_Inovasyon_San_Ve_Tic_Ltd_Sti_en_14343846.html",
+    "https://www.crunchbase.com/organization/kestech",
+    "https://www.emis.cn/php/company-profile/TR/Kes_Tech_Makina_Inovasyon_San_Ve_Tic_Ltd_Sti_en_14343846.html",
+    "https://www.makinaturkiye.com/en/kestech-makine-inovasyon-san-ve-tic-ltd-sti",
+    "https://www.signalhire.com/companies/kestech-makina-inovasyon-san-ve-tic-ltd-sti",
+    "https://xk.kompass.com/en/c/kes-tech-makine-inovasyon-sanayi-ve-ticaret-ltd-sti/trnkc00030876/",
+    "https://www.tradeatlas.com/en/company-hs-codes/kes-tech-makina-inovasyon-san-ve-tic-ltd-sti/turkey?company-code=U3hiu2n7"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com KES-TECH MAKİNA İNOVASYON SAN VE TİC.LTD.ŞTİ",
+   "results": [
+    "https://note.com/tag/Meta+Muse",
+    "https://note.com/tag/ファーザー+マザー+シスター+ブラザー",
+    "https://note.com/drp_japan2026/n/n4b5501e6069d",
+    "https://note.com/lofty_hound975/n/ncff4050df221",
+    "https://note.com/infosta/n/nb717c9c3c3d0",
+    "https://note.com/fasmcckd/n/n9c9a7a974bdc",
+    "https://note.com/kawaidesign/n/n9f6890665e5b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com KES-TECH MAKİNA İNOVASYON SAN VE TİC.LTD.ŞTİ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com KES-TECH MAKİNA İNOVASYON SAN VE TİC.LTD.ŞTİ",
+   "results": [
+    "https://tr.linkedin.com/company/kestech",
+    "https://tr.linkedin.com/in/kestech-makine-23b561190",
+    "https://www.linkedin.com/posts/ibrahim-tiraş-2228822b3_the-power-of-innovation-a-new-era-of-production-activity-7478465888531316738-MTGk",
+    "https://www.linkedin.com/company/smgmakina/",
+    "https://tr.linkedin.com/in/fatih-kestek-7730801b3",
+    "https://tr.linkedin.com/in/ibrahim-tiraş-2228822b3",
+    "https://tr.linkedin.com/company/kesmak-makina-san-ve-tic-ltd-şti"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com KES-TECH MAKİNA İNOVASYON SAN VE TİC.LTD.ŞTİ",
+   "results": [
+    "https://www.facebook.com/Kestechmakine/",
+    "https://www.facebook.com/Kestechmakine/reels/",
+    "https://www.facebook.com/Kestechmakine/posts/her-parça-bir-yıldız-seri-üretimle-mükemmeliyetin-işığını-yansıtıyoruz-yılda-500/1266180888256798/",
+    "https://www.facebook.com/Kestechmakine/videos/kestech-makine-inovasyon-tanıtım-videomuz/2431545533568064/",
+    "https://www.facebook.com/Kestechmakine/posts/1154014526140102/",
+    "https://www.facebook.com/Kestechmakine/photos/1048602349019980/",
+    "https://www.facebook.com/fatih.kestek.2025/videos/technologys-show-goes-on-manufacturing-rotarytransfer-kes-tech-machining/28690952267264635/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KES-TECH MAKİNA İNOVASYON SAN VE TİC.LTD.ŞTİ note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "KES-TECH MAKİNA İNOVASYON SAN VE TİC.LTD.ŞTİ X 投稿",
+   "results": [
+    "https://www.kes-tech.com/",
+    "https://www.kes-tech.com/hakkimizda/",
+    "https://www.emis.com/php/company-profile/TR/Kes_Tech_Makina_Inovasyon_San_Ve_Tic_Ltd_Sti_en_14343846.html",
+    "https://www.facebook.com/Kestechmakine/",
+    "https://www.makinaturkiye.com/en/kestech-makine-inovasyon-san-ve-tic-ltd-sti/hakkimizda",
+    "https://tr.linkedin.com/company/kestech",
+    "https://machineer.com.tr/tr/firmalar/kes-tech-makina-inovasyon"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）"
+ }
+}

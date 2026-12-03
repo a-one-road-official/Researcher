@@ -8,217 +8,33 @@
  ],
  "context": "記録",
  "kind": "market",
- "researched_at": "2026-12-01T20:37:03.040956+00:00",
+ "researched_at": "2026-12-03T18:15:22.032275+00:00",
  "evidence": {
-  "突き合わせ・推定": [
-   {
-    "quote": "探偵・調査会社向けOSINT証拠保全2026｜報告書に添える検証可能な記録と社名入りPDF｜ProofSnap",
-    "url": "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "検証ツール（Trust Verifier）",
-    "url": "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "依頼者も、その先の弁護士も、無料の検証ツールで独立に検証できます",
-    "url": "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "リンクまたはファイルをお送りいただければ、裁判所が検証できる署名付き・タイムスタンプ付きのパッケージを48時間以内にお返しします",
-    "url": "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "：自社ロゴ入りPDFと証拠ZIPを添付し、依頼者と弁護士が独立に検証できる形で引き渡します",
-    "url": "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "NTPで検証した時刻、DNSの解決結果、TLS情報、HTTPレスポンスヘッダ、WHOIS情報も併せて記録され、ISO/IEC 27037の考え方に沿った構成になっています",
-    "url": "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "弁護士側は無料の検証ツールで独立に検証できるため、調査会社の信用に依存しない形で受け渡せます",
-    "url": "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "探偵の調査報告書とネット調査の証拠保全【2026年版】｜OSINTの記録を検証可能に｜ProofSnap",
-    "url": "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "依頼者や弁護士は無料の検証ツールで確認できます",
-    "url": "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "オープンソースで検証可能（MITライセンス）",
-    "url": "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "：社名入りPDF（EnterpriseとCompany）または証拠PDFに証拠ZIPを添えて、依頼者と弁護士が検証できる形で引き渡します",
-    "url": "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ZIPにはハッシュ値、署名付きマニフェスト、チェーン・オブ・カストディが含まれ、弁護士は無料の検証ツールやZIP内の検証スクリプトで確認できます",
-    "url": "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ZIPにはハッシュ値、署名付きマニフェスト、証拠管理の連鎖が含まれ、弁護士は無料の検証ツールやZIP内の検証スクリプトで確認できます",
-    "url": "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "報道機関・記者のファクトチェック記録【2026年版】｜取材で参照したページを検証できる形で保全｜ProofSnap",
-    "url": "https://getproofsnap.com/hodo-kikan-kisha-shoko-hozen.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "オープンソースで検証可能（MITライセンス）",
-    "url": "https://getproofsnap.com/hodo-kikan-kisha-shoko-hozen.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ProofSnapなら参照したページごとに証拠ZIPを作成でき、デスクや編集部の担当者は無料の検証ツールでファイルを確認できます",
-    "url": "https://getproofsnap.com/hodo-kikan-kisha-shoko-hozen.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "OSINT Chain of Custody: 8 Evidence Collection Mistakes and How to Prevent Them | Authentic8",
-    "url": "https://authentic8.com/blog/osint-chain-of-custody-digital-evidence/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "OSINT Chain of Custody: 8 Evidence Collection Mistakes and How to Prevent Them",
-    "url": "https://authentic8.com/blog/osint-chain-of-custody-digital-evidence/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "What Are the 8 Most Common OSINT Chain-of-Custody Mistakes?",
-    "url": "https://authentic8.com/blog/osint-chain-of-custody-digital-evidence/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "This can create concerns about selective reporting or confirmation bias, particularly when the investigation is challenged.",
-    "url": "https://authentic8.com/blog/osint-chain-of-custody-digital-evidence/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "このほか、ドメイン名のDNS照会（GoogleとCloudflare）とWHOIS照会（当社のサーバー経由）、時刻の確認（当社のサーバー、失敗時はGoogleとCloudflare）、PCのIPアドレスを確認する公開サービスへのリクエスト、C2PA署名のためのスクリーンショット（JPEG）の当社サーバーへの送信が発生します",
-    "url": "https://getproofsnap.com/hodo-kikan-kisha-shoko-hozen.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "A guide to preparing credible, safe research accounts for OSINT: why you need them, how to build them and what mistakes burn them.",
-    "url": "https://osint-ui.com/en/blog/document-osint-evidence-court",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Mistake 1 — Screenshot without URL",
-    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Mistake 2 — URL without timestamp",
-    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Mistake 3 — Hash without capture context",
-    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Mistake 4 — Archive URL without understanding archive limits",
-    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Mistake 5 — Preserving only derived artifacts",
-    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Mistake 6 — Capturing everything",
-    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Mistake 7 — No research question",
-    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Mistake 8 — No limitation note",
-    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Mistake 9 — Publicly archiving sensitive material",
-    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Mistake 10 — Assuming one file format solves evidence",
-    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Mistake 11 — Relying on proprietary storage only",
-    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Mistake 12 — No backup",
-    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
   "手順・やり方": [
+   {
+    "quote": "How to Capture OSINT Evidence Before It Disappears",
+    "url": "https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "When a post draws the wrong kind of attention, the poster's first move is usually to delete or edit it. Brand accounts do the same after a marketing misstep.",
+    "url": "https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "How to Capture OSINT Evidence Before It Is Deleted",
+    "url": "https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Match the method to the format.",
+    "url": "https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "探偵業者や調査会社がネット調査の結果を報告書で裏づける方法がProofSnapです",
     "url": "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
@@ -587,6 +403,42 @@
    }
   ],
   "実例": [
+   {
+    "quote": "Before the case: prepare your setup",
+    "url": "https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "If you think it could be relevant, capture it. An unneeded capture costs a few minutes. A missed one can cost the case.",
+    "url": "https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Add each capture to your case file with the date, time zone, tool and version, device and browser, viewing state, output files, hash values, and storage location.",
+    "url": "https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "In cases where the actual content of a post or message on social media is in question and the courts apply",
+    "url": "https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ", the plaintiff's case rested on screenshots of Facebook messages.",
+    "url": "https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "The best time to decide how you'll capture evidence is before you need to. Pick your tool, test it on the platforms you work on most, and write down your routine before the next case starts. When the content that matters shows up, the only decision left should be to capture it.",
+    "url": "https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "探偵業者や調査会社がネット調査の結果を報告書で裏づける方法がProofSnapです",
     "url": "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
@@ -1098,10 +950,100 @@
     "first_seen": "2026-11-06"
    }
   ],
-  "検索結果の抜粋": [
+  "突き合わせ・推定": [
    {
-    "quote": "How to document OSINT evidence for court — Oct 4, 2026 · A practical guide to digital chain of custody for OSINT evidence: what to capture, how, with what metadata and how to make it reconstructible and admissible.",
-    "url": "https://osint-ui.com/en/blog/document-osint-evidence-court",
+    "quote": "探偵・調査会社向けOSINT証拠保全2026｜報告書に添える検証可能な記録と社名入りPDF｜ProofSnap",
+    "url": "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "検証ツール（Trust Verifier）",
+    "url": "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "依頼者も、その先の弁護士も、無料の検証ツールで独立に検証できます",
+    "url": "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "リンクまたはファイルをお送りいただければ、裁判所が検証できる署名付き・タイムスタンプ付きのパッケージを48時間以内にお返しします",
+    "url": "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "：自社ロゴ入りPDFと証拠ZIPを添付し、依頼者と弁護士が独立に検証できる形で引き渡します",
+    "url": "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "NTPで検証した時刻、DNSの解決結果、TLS情報、HTTPレスポンスヘッダ、WHOIS情報も併せて記録され、ISO/IEC 27037の考え方に沿った構成になっています",
+    "url": "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "弁護士側は無料の検証ツールで独立に検証できるため、調査会社の信用に依存しない形で受け渡せます",
+    "url": "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "探偵の調査報告書とネット調査の証拠保全【2026年版】｜OSINTの記録を検証可能に｜ProofSnap",
+    "url": "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "依頼者や弁護士は無料の検証ツールで確認できます",
+    "url": "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "オープンソースで検証可能（MITライセンス）",
+    "url": "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "：社名入りPDF（EnterpriseとCompany）または証拠PDFに証拠ZIPを添えて、依頼者と弁護士が検証できる形で引き渡します",
+    "url": "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ZIPにはハッシュ値、署名付きマニフェスト、チェーン・オブ・カストディが含まれ、弁護士は無料の検証ツールやZIP内の検証スクリプトで確認できます",
+    "url": "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ZIPにはハッシュ値、署名付きマニフェスト、証拠管理の連鎖が含まれ、弁護士は無料の検証ツールやZIP内の検証スクリプトで確認できます",
+    "url": "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "報道機関・記者のファクトチェック記録【2026年版】｜取材で参照したページを検証できる形で保全｜ProofSnap",
+    "url": "https://getproofsnap.com/hodo-kikan-kisha-shoko-hozen.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "オープンソースで検証可能（MITライセンス）",
+    "url": "https://getproofsnap.com/hodo-kikan-kisha-shoko-hozen.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ProofSnapなら参照したページごとに証拠ZIPを作成でき、デスクや編集部の担当者は無料の検証ツールでファイルを確認できます",
+    "url": "https://getproofsnap.com/hodo-kikan-kisha-shoko-hozen.html",
     "pass": 3,
     "first_seen": "2026-11-06"
    }
@@ -1323,88 +1265,587 @@
     "pass": 3,
     "first_seen": "2026-11-06"
    }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "OSINT Chain of Custody: 8 Evidence Collection Mistakes and How to Prevent Them | Authentic8",
+    "url": "https://authentic8.com/blog/osint-chain-of-custody-digital-evidence/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "OSINT Chain of Custody: 8 Evidence Collection Mistakes and How to Prevent Them",
+    "url": "https://authentic8.com/blog/osint-chain-of-custody-digital-evidence/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "What Are the 8 Most Common OSINT Chain-of-Custody Mistakes?",
+    "url": "https://authentic8.com/blog/osint-chain-of-custody-digital-evidence/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "This can create concerns about selective reporting or confirmation bias, particularly when the investigation is challenged.",
+    "url": "https://authentic8.com/blog/osint-chain-of-custody-digital-evidence/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "このほか、ドメイン名のDNS照会（GoogleとCloudflare）とWHOIS照会（当社のサーバー経由）、時刻の確認（当社のサーバー、失敗時はGoogleとCloudflare）、PCのIPアドレスを確認する公開サービスへのリクエスト、C2PA署名のためのスクリーンショット（JPEG）の当社サーバーへの送信が発生します",
+    "url": "https://getproofsnap.com/hodo-kikan-kisha-shoko-hozen.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "A guide to preparing credible, safe research accounts for OSINT: why you need them, how to build them and what mistakes burn them.",
+    "url": "https://osint-ui.com/en/blog/document-osint-evidence-court",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Mistake 1 — Screenshot without URL",
+    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Mistake 2 — URL without timestamp",
+    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Mistake 3 — Hash without capture context",
+    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Mistake 4 — Archive URL without understanding archive limits",
+    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Mistake 5 — Preserving only derived artifacts",
+    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Mistake 6 — Capturing everything",
+    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Mistake 7 — No research question",
+    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Mistake 8 — No limitation note",
+    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Mistake 9 — Publicly archiving sensitive material",
+    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Mistake 10 — Assuming one file format solves evidence",
+    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Mistake 11 — Relying on proprietary storage only",
+    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Mistake 12 — No backup",
+    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "How to document OSINT evidence for court — Oct 4, 2026 · A practical guide to digital chain of custody for OSINT evidence: what to capture, how, with what metadata and how to make it reconstructible and admissible.",
+    "url": "https://osint-ui.com/en/blog/document-osint-evidence-court",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
   ]
  },
  "figures": {},
  "checked": {
-  "pass3": []
+  "pass3": [
+   {
+    "url": "https://note.com/kenji_tocho/n/n2c60480396d6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/bodybeat/n/nd781d748d5aa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hiro_shi_note/n/n47fe9a6527bb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/oracle_kaisetsu/n/n032a813b48e1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kagawatomo/n/nb6c0632d2e41",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hirokimiyano/n/nac0b207aaf5f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitalforensic.jp/wp-content/uploads/2023/02/shokohoznGL9.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://digitalforensic.jp/wp-content/uploads/2021/05/gl8-20210520.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www8.cao.go.jp/cstp/stmain/pdf/20230314thinktank/seikabutsu/shiryou3-1-01.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sans-japan.jp/courses/sans_cyber_defence_japan_2025/sec504",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.itcross.jp/media/3514/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.soumu.go.jp/main_content/001027436.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://digitalforensic.jp/wp-content/uploads/2025/04/shokohozenGL10.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://codebook.machinarecord.com/cyber-intelligence/osint/15117/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nii-auth.atlassian.net/wiki/spaces/GakuNinShibInstall/pages/44401184",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/pulse/how-hackers-exploit-osint-find-vulnerabilities-sonny-sehgal-tu4te?tl=ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://softwaresupportsp.aveva.com/en-US/knowledge?q=000031641",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://github.com/pnwcomputers/ultimate-cybersecurity-master-guide/blob/main/OSINT/OSINT_CHEATSHEET.md",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://act1.co.jp/2026-03-29-4/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unite.ai/ja/best-open-source-intelligence-osint-tools/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rd.ntt/sil/overview/NTTannual2022_j_web.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://media-security.printemps.tokyo/tags/jitsumu",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kiroku.today/guides/save-website-legal-evidence",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bksuccess.net/digital-forensics-evidence-preservation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.forensicosint.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/pulse/how-choose-forensic-web-evidence-capture-tools-u9zbc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.forensicnotes.com/blog/osint-tools-capturing-evidence/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://authentic8.com/blog/osint-chain-of-custody-digital-evidence/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.next-sight.com/resources/chain-of-custody-osint",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
  },
  "search_log": [
   {
    "query": "OSINT の証拠保全（取得日時・ハッシュ・取り方・ページの変更の記録）の実務 site:note.com",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://note.com/kenji_tocho/n/n2c60480396d6",
+    "https://note.com/bodybeat/n/nd781d748d5aa",
+    "https://note.com/hiro_shi_note/n/n47fe9a6527bb",
+    "https://note.com/oracle_kaisetsu/n/n032a813b48e1",
+    "https://note.com/kagawatomo/n/nb6c0632d2e41",
+    "https://note.com/hirokimiyano/n/nac0b207aaf5f",
+    "https://note.com/kagawatomo/n/n03752de5ecff",
+    "https://note.com/oracle_kaisetsu/n/n18aff27af8a8",
+    "https://note.com/nama_chou_cream/n/n4fa7418a7d7e",
+    "https://note.com/clever_chives813/n/n4c8d7a4e8ade"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
   },
   {
    "query": "OSINT の証拠保全（取得日時・ハッシュ・取り方・ページの変更の記録）の実務 note",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://digitalforensic.jp/wp-content/uploads/2023/02/shokohoznGL9.pdf",
+    "https://note.com/kagawatomo/n/nb6c0632d2e41",
+    "https://digitalforensic.jp/wp-content/uploads/2021/05/gl8-20210520.pdf",
+    "https://www8.cao.go.jp/cstp/stmain/pdf/20230314thinktank/seikabutsu/shiryou3-1-01.pdf",
+    "https://www.sans-japan.jp/courses/sans_cyber_defence_japan_2025/sec504",
+    "https://www.itcross.jp/media/3514/",
+    "https://www.soumu.go.jp/main_content/001027436.pdf",
+    "https://www.rd.ntt/sil/overview/NTTannual2022_j_web.pdf",
+    "https://kiroku.today/guides/save-website-legal-evidence",
+    "https://bksuccess.net/digital-forensics-evidence-preservation/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
   },
   {
    "query": "OSINT の証拠保全（取得日時・ハッシュ・取り方・ページの変更の記録）の実務 やり方",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://digitalforensic.jp/wp-content/uploads/2025/04/shokohozenGL10.pdf",
+    "https://www.youtube.com/watch?v=lr-4eNnBKNA",
+    "https://codebook.machinarecord.com/cyber-intelligence/osint/15117/",
+    "https://nii-auth.atlassian.net/wiki/spaces/GakuNinShibInstall/pages/44401184",
+    "https://jp.linkedin.com/pulse/how-hackers-exploit-osint-find-vulnerabilities-sonny-sehgal-tu4te?tl=ja",
+    "https://customers.osisoft.com/s/knowledgearticle?knowledgeArticleUrl=000031641",
+    "https://github.com/pnwcomputers/ultimate-cybersecurity-master-guide/blob/main/OSINT/OSINT_CHEATSHEET.md",
+    "https://qiita.com/osada/items/c75c34ce716ee4ffba8f",
+    "https://scientia-security.github.io/translation/2019-OSINT-Guide.html",
+    "https://kiroku.today/guides/save-website-legal-evidence"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
   },
   {
    "query": "OSINT の証拠保全（取得日時・ハッシュ・取り方・ページの変更の記録）の実務 事例",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://act1.co.jp/2026-03-29-4/",
+    "https://digitalforensic.jp/wp-content/uploads/2023/02/shokohoznGL9.pdf",
+    "https://digitalforensic.jp/wp-content/uploads/2021/05/gl8-20210520.pdf",
+    "https://www.unite.ai/ja/best-open-source-intelligence-osint-tools/",
+    "https://www.rd.ntt/sil/overview/NTTannual2022_j_web.pdf",
+    "https://media-security.printemps.tokyo/tags/jitsumu",
+    "https://kiroku.today/guides/save-website-legal-evidence",
+    "https://bksuccess.net/digital-forensics-evidence-preservation/",
+    "https://getproofsnap.com/tantei-osint-shoko-hozen.html",
+    "https://kiroku.today/guides/digital-evidence-authentication"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
   },
   {
    "query": "OSINT evidence preservation chain of custody hashing web capture",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears",
+    "https://www.forensicosint.com/",
+    "https://www.linkedin.com/pulse/how-choose-forensic-web-evidence-capture-tools-u9zbc",
+    "https://www.forensicnotes.com/blog/osint-tools-capturing-evidence/",
+    "https://authentic8.com/blog/osint-chain-of-custody-digital-evidence/",
+    "https://www.next-sight.com/resources/chain-of-custody-osint",
+    "https://www.mdpi.com/2073-8994/14/2/334",
+    "https://os-intelligent.com/blog/11-preserving-digital-evidence/",
+    "https://blog.pagefreezer.com/effectively-establishing-a-digital-chain-of-custody-reducing-your-risks-and-reaping-the-rewards",
+    "https://www.osintblog.com/blog/preserving-web-evidence"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
   },
   {
    "query": "site:note.com OSINT の証拠保全（取得日時・ハッシュ・取り方・ページの変更の記録）の実務",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://note.com/kenji_tocho/n/n2c60480396d6",
+    "https://note.com/hirokimiyano/n/nac0b207aaf5f",
+    "https://note.com/kagawatomo/n/nb6c0632d2e41",
+    "https://note.com/kagawatomo/n/n03752de5ecff",
+    "https://note.com/ichi_twnovel/n/nde0434863b96",
+    "https://note.com/platypus2000jp/n/n3d41ecf784cb",
+    "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "https://note.com/ichi_twnovel/n/n53b5aa039a0c",
+    "https://note.com/dotai/n/n0a79157bb26b",
+    "https://note.com/kunugiyama123/n/n99fe88f0a212"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
   },
   {
    "query": "site:x.com OSINT の証拠保全（取得日時・ハッシュ・取り方・ページの変更の記録）の実務",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://x.com/KagawaTomo/status/2126800832318640254",
+    "https://x.com/heuristicsjp",
+    "https://x.com/ota324/status/2038238805191516163",
+    "https://x.com/kokuminGORIMAMA/status/2030325646065582493",
+    "https://x.com/tbr_works_JP/status/2076594665546289639",
+    "https://x.com/naggai0709/status/2109796257309061233",
+    "https://x.com/tbr_works_JP/status/2073634709310251230",
+    "https://help.x.com/ja/using-x/x-advanced-search",
+    "https://x.com/t_nihonmatsu/status/2064365977807302930"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "site:linkedin.com OSINT の証拠保全（取得日時・ハッシュ・取り方・ページの変更の記録）の実務",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://jp.linkedin.com/pulse/comprehensive-osint-resources-guide-james-henning-zjn1e?tl=ja",
+    "https://jp.linkedin.com/pulse/difference-between-socmint-osint-humint-where-intersect-dont-wvtec?tl=ja",
+    "https://jp.linkedin.com/pulse/who-pushed-keys-fact-attribution-framework-digital-james-henning-kshme?tl=ja",
+    "https://jp.linkedin.com/pulse/decoding-threat-intelligence-how-turn-raw-data-security-harris--wclee?tl=ja",
+    "https://jp.linkedin.com/pulse/ai-reached-conclusion-you-answer-john-irvine-aigp-lpd0e?tl=ja",
+    "https://jp.linkedin.com/pulse/know-hunt-your-enemy-before-attack-david-sehyeon-baek-irwuc?tl=ja",
+    "https://jp.linkedin.com/in/%E6%99%83-%E8%A5%BF%E4%BA%95-751410162",
+    "https://jp.linkedin.com/pulse/ais-dual-role-cybersecurity-force-multiplier-attackers-vinod-shah-mihyf?tl=ja",
+    "https://jp.linkedin.com/pulse/complete-guide-video-theft-prevention-protection-usama-bin-qasim-hzvpf?tl=ja"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "site:facebook.com OSINT の証拠保全（取得日時・ハッシュ・取り方・ページの変更の記録）の実務",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.facebook.com/yukusu42/posts/3802635329888580/",
+    "https://www.facebook.com/yukusu42/posts/%E6%97%A5%E5%88%8Aai-yusukekusuyama-daily-ai-yusukekusuyama-%E7%89%B9%E8%A8%B1%E8%AB%96%E6%96%87%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E7%B5%B1%E5%90%88%E7%89%88-patent-intelligence/3802810529871060/",
+    "https://www.facebook.com/yukusu42/posts/meta-ai-%E5%A6%B9%E5%B0%BE%E7%BE%A9%E4%B9%9F-vs-smap-%E7%B5%B1%E5%90%88%E7%B5%B1%E4%B8%80%E7%90%86%E8%AB%96-intelligence-phd-unified-theory-%E7%B5%8C%E6%B8%88%E5%8A%B9%E6%9E%9C-economic-impact/3783845031767610/",
+    "https://www.facebook.com/EYJapanOfficial/posts/セミナー情報6月24日水開催-経済安全保障osint活用セミナー第4回研究における産業スパイ対策事例研究セキュリティ確保のため必要な取り組みとは詳細お申し込み-/1539739791497336/",
+    "https://www.facebook.com/qiita/posts/100lgtm-普段の調査で利用するosintまとめ-by-_roku_/2926902907345529/",
+    "https://www.facebook.com/qiita/posts/200lgtm-普段の調査で利用するosintまとめ-by-_roku_/4571376436231493/",
+    "https://www.facebook.com/OneBeInc/photos/新コラム現代社会で重要性がましているosintopen-source-intelligenceosintとはインターネットなどの公開情報を収集分析して有用な情報/1452940110171432/",
+    "https://www.facebook.com/yukusu42/posts/情報sigintosintの記事-yusukekusuyama︎/3770120366473410/",
+    "https://www.facebook.com/ISFNETservices/posts/自社や従業員の情報インターネット上でどこまで公開されているか把握していますか近年サイバーセキュリティの観点からも注目されているのがosintオシントopen-s/1589186616346635/",
+    "https://www.facebook.com/Securitydays13/photos/-注目講演security-days-東京日本ハッカー協会-杉浦代表理事がosint-でランサムグループの実態を可視化リークサイト交渉痕跡暗号資産の動きから-組/122176936220783877/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
   },
   {
    "query": "OSINT の証拠保全（取得日時・ハッシュ・取り方・ページの変更の記録）の実務 note 社長",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://note.com/kenji_tocho/n/n642a1d4ccfe1",
+    "https://note.com/nikinusu318/n/nf6a8daf345d3",
+    "https://digitalforensic.jp/wp-content/uploads/2023/02/shokohoznGL9.pdf",
+    "https://nii-auth.atlassian.net/wiki/spaces/NIISOCSDataForResearchers/blog/2021/01/12/43417667",
+    "https://note.com/kenji_tocho/n/n2c60480396d6",
+    "https://ja.exploratory.io/note/kanaugust/2825695731264545/note_content/note.html",
+    "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9",
+    "https://note.com/athhanote_free/n/nc54873efde7a",
+    "https://info-globalsign.com/news/1520820226",
+    "https://kiroku.today/guides/save-website-legal-evidence"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
   },
   {
    "query": "OSINT の証拠保全（取得日時・ハッシュ・取り方・ページの変更の記録）の実務 X 投稿",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://digitalforensic.jp/wp-content/uploads/2023/02/shokohoznGL9.pdf",
+    "https://codebook.machinarecord.com/cyber-intelligence/osint/15117/",
+    "https://note.com/nikinusu318/n/nf6a8daf345d3",
+    "https://nii-auth.atlassian.net/wiki/spaces/NIISOCSDataForResearchers/blog/2021/01/12/43417667",
+    "https://www.secure-iv.co.jp/blog/20079",
+    "https://thrive.trellix.com/s/article/KB85438?language=ja",
+    "https://jp.linkedin.com/pulse/how-hackers-exploit-osint-find-vulnerabilities-sonny-sehgal-tu4te?tl=ja",
+    "https://www.youtube.com/watch?v=k-gICgZ_RgM",
+    "https://qiita.com/osada/items/c75c34ce716ee4ffba8f",
+    "https://kiroku.today/guides/save-website-legal-evidence"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
   },
   {
    "query": "OSINT evidence preservation chain of custody hashing web capture site:linkedin.com",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.linkedin.com/pulse/legal-scrutiny-osint-evidence-access-3gbjf",
+    "https://www.linkedin.com/top-content/science/forensic-science-in-criminal-investigations/digital-forensics-investigation-phases/",
+    "https://www.linkedin.com/posts/ratforensics_digitalforensics-chainofcustody-forensicintelligence-activity-7405089601209430017-MyV4",
+    "https://www.linkedin.com/pulse/essential-digital-forensics-tools-modern-james-henning-ydv3c",
+    "https://www.linkedin.com/posts/bowlerderek_osint-digitalforensics-archiving-activity-7498303347028910080-ZCiz",
+    "https://www.linkedin.com/company/forensicosint",
+    "https://www.linkedin.com/top-content/science/forensic-science-in-criminal-investigations/skills-for-evidence-gathering-in-investigations/",
+    "https://www.linkedin.com/posts/marcelvelica_top-digital-forensic-tools-every-cybersecurity-activity-7374469675444854784-1S_M",
+    "https://www.linkedin.com/pulse/just-released-csi-linux-certified-computer-forensic-v2-jeremy-martin-kjx5c",
+    "https://www.linkedin.com/posts/iamsangramsahoo_cdac-cdacstdc-windowsforensics-activity-7462053551599431680-qiMY"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 16,
+ "new_this_run": {
+  "手順・やり方": [
+   {
+    "quote": "How to Capture OSINT Evidence Before It Disappears",
+    "url": "https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "When a post draws the wrong kind of attention, the poster's first move is usually to delete or edit it. Brand accounts do the same after a marketing misstep.",
+    "url": "https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "How to Capture OSINT Evidence Before It Is Deleted",
+    "url": "https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Match the method to the format.",
+    "url": "https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "Before the case: prepare your setup",
+    "url": "https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "If you think it could be relevant, capture it. An unneeded capture costs a few minutes. A missed one can cost the case.",
+    "url": "https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Add each capture to your case file with the date, time zone, tool and version, device and browser, viewing state, output files, hash values, and storage location.",
+    "url": "https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "In cases where the actual content of a post or message on social media is in question and the courts apply",
+    "url": "https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ", the plaintiff's case rested on screenshots of Facebook messages.",
+    "url": "https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "The best time to decide how you'll capture evidence is before you need to. Pick your tool, test it on the platforms you work on most, and write down your routine before the next case starts. When the content that matters shows up, the only decision left should be to capture it.",
+    "url": "https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ]
+ },
+ "runs": 17,
  "first_researched_at": "2026-11-06T05:53:25.729862+00:00"
 }

@@ -1,0 +1,379 @@
+{
+ "name": "AGMACHINE TECHNO CO.LTD",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-03T17:59:52.598856+00:00",
+ "official_url": "https://www.agma.com.tw",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.agma.com.tw",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.tysia.org/en/product/member/agmachine-techno-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tysia.org/en/machining-center/vertical-machining-center-a-12",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agmachine.com/japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cens.com/cens/html/en/supplier/supplier_home_5528.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "http://www.shenpao.com/edm/index.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ezb2b.com/eng/c2006-agmachine-techno-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinetools.com/en/brands/agma",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agmc.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ezb2b.com/eng/c2006-agmachine-techno-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/p/Agmachine-Techno-CO-LTD-100063841580462/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.machinetools.com/en/brands/agma",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.shenpao.com/edm/index.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.renishaw.com/en/machine-builder-case-studies--47747?srsltid=AY6E963DJg3dgxP7FCxX_16rhsuFPlMlc21WBLpyeHACCsK_0EF-4kCP",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wolframmfg.com/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://appliedmfg.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://us.mitsubishielectric.com/fa/en/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agmachine.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ptxag.com/us/en/partners/dealers.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hoefliger.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agleader.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Capital_Machine_Technologies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agcocorp.com/us/en/home/annual_report.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://revenuebase.ai/companies/browse/autonomous-agricultural-equipment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/advanced-machine--engineering-co/507404609",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "AGMACHINE TECHNO CO.LTD 日本 導入",
+   "results": [
+    "https://www.tysia.org/en/product/member/agmachine-techno-co-ltd",
+    "https://www.tysia.org/en/machining-center/vertical-machining-center-a-12",
+    "https://www.agmachine.com/japan",
+    "https://www.cens.com/cens/html/en/supplier/supplier_home_5528.html",
+    "https://www.machinetools.com/ja/brands/agma",
+    "https://agritechno.co.jp/english/",
+    "https://agritechno.co.jp/",
+    "https://agfm.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "AGMACHINE TECHNO CO.LTD 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "http://www.shenpao.com/edm/index.html",
+    "https://www.ezb2b.com/eng/c2006-agmachine-techno-co-ltd",
+    "https://www.machinetools.com/en/brands/agma",
+    "https://www.agmc.co.jp/en/",
+    "https://smd.co.jp/dealers/",
+    "https://www.jmtia.gr.jp/directory/member/member_english_index.php",
+    "https://www.agtech.co.jp/eng/",
+    "https://www.ak-t.co.jp/en/",
+    "https://www.arigatocorp.jp/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "AGMACHINE TECHNO CO.LTD Japan",
+   "results": [
+    "https://www.ezb2b.com/eng/c2006-agmachine-techno-co-ltd",
+    "https://www.facebook.com/p/Agmachine-Techno-CO-LTD-100063841580462/",
+    "https://www.machinetools.com/en/brands/agma",
+    "http://www.shenpao.com/edm/index.html",
+    "https://www.okuma.co.jp/english/",
+    "https://n-mtec.com/en/",
+    "https://www.jmtba.or.jp/english/members-directory/directory-of-products/",
+    "https://www.makino.com/",
+    "https://f.machineryhost.com/5ad60500c218a7bde377ef371a043b44/PDF.pdf",
+    "https://www.tysia.org/en/product/member/agmachine-techno-co-ltd"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "AGMACHINE TECHNO CO.LTD manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/machine-builder-case-studies--47747?srsltid=AY6E963DJg3dgxP7FCxX_16rhsuFPlMlc21WBLpyeHACCsK_0EF-4kCP",
+    "https://wolframmfg.com/resources/case-studies/",
+    "https://appliedmfg.com/case-studies/",
+    "https://us.mitsubishielectric.com/fa/en/resources/case-studies/",
+    "https://www.focusedonmachining.com/customer-case-studies",
+    "https://www.guidewheel.com/case-studies",
+    "https://www.industrial-tool.com/case-studies",
+    "https://www.makino.com/resources/content-library/case-study/archive/prince-industries-uses-flexible-manufacturing-system-to-quickly-bring-products-to-market-/624",
+    "https://www.advantech.com/en-us/resources/case-study/explore-success-stories-for-smart-manufacturing",
+    "https://www.tysia.org/en/product/member/agmachine-techno-co-ltd"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "AGMACHINE TECHNO CO.LTD white label OR reseller OR partner program",
+   "results": [
+    "https://www.agmachine.com/",
+    "https://www.ptxag.com/us/en/partners/dealers.html",
+    "https://hoefliger.com/en",
+    "https://www.agleader.com/",
+    "https://www.agweb.com/news/machinery",
+    "https://www.ravenind.com/resources/news/raven-to-acquire-full-ownership-of-dot",
+    "https://growleady.io/industry/agtech/",
+    "https://www.zoominfo.com/c/ag-machine-inc/1104181355",
+    "https://www.zoominfo.com/pic/ag-machine-inc/1104181355",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "AGMACHINE TECHNO CO.LTD founded funding employees revenue",
+   "results": [
+    "https://growjo.com/company/Capital_Machine_Technologies",
+    "https://www.agcocorp.com/us/en/home/annual_report.html",
+    "https://revenuebase.ai/companies/browse/autonomous-agricultural-equipment",
+    "https://www.zoominfo.com/c/advanced-machine--engineering-co/507404609",
+    "https://www.agmachine.com/about",
+    "https://newmarketpitch.com/blogs/news/agritech-top-revenue",
+    "https://rocketreach.co/agco-corporation-profile_b5c63aeff42e0c59",
+    "https://www.owler.com/company/agcocorp",
+    "https://www.verityrank.com/machinery-equipment-companies",
+    "https://www.emis.com/php/company-profile/TW/Agmachine_Techno_Co_Ltd__Agmachine_Techno_Co_Ltd__en_7227408.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com AGMACHINE TECHNO CO.LTD",
+   "results": [
+    "https://note.com/bunseki2531/n/n4cb993a99d5a",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/tag/デュエマ",
+    "https://note.com/techno_company/n/n5045ba46cfa2",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/sankituushin/n/n6382dcde24cc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com AGMACHINE TECHNO CO.LTD",
+   "results": [
+    "https://x.com/AGmachine",
+    "https://jf.x.com/images/media-preview/2124819597530652969",
+    "https://x.com/techno_limited",
+    "https://x.com/technogroupi",
+    "https://x.com/technomaldives",
+    "https://x.com/hashtag/agmachinery?f=user",
+    "https://x.com/RobDemovsky/status/2127512572555358464",
+    "https://x.com/TechnoBrainLtd"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com AGMACHINE TECHNO CO.LTD",
+   "results": [
+    "https://tw.linkedin.com/pub/dir/Lesley/Lee/tw-0-%E5%8F%B0%E7%81%A3",
+    "https://tw.linkedin.com/pub/dir/Roger/Hsieh/tw-0-%E5%8F%B0%E7%81%A3",
+    "https://ch.linkedin.com/company/buhler"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 3
+  },
+  {
+   "query": "site:facebook.com AGMACHINE TECHNO CO.LTD",
+   "results": [
+    "https://www.facebook.com/p/Agmachine-Techno-CO-LTD-100063841580462/",
+    "https://www.facebook.com/p/%E8%89%BE%E6%A0%BC%E7%91%AA%E7%A7%91%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-100064007739665/",
+    "https://www.facebook.com/StanWinstonSchool/posts/its-time-to-wish-a-very-happy-birthday-to-character-creator-master-artist-and-st/874480301388180/",
+    "https://www.facebook.com/may.cnc.dai.loan.cad.cam.cae.cnc.services.BKMech/",
+    "https://www.facebook.com/may.cnc.dai.loan.cad.cam.cae.cnc.services.BKMech/videos/%EF%B8%8Fti%E1%BB%87n-cnc-ho%E1%BA%A1t-%C4%91%E1%BB%99ng-nh%C6%B0-th%E1%BA%BF-n%C3%A0o/175771757174319/",
+    "https://www.facebook.com/RHEINZINK.Polska/videos/nowoczesna-i-ponadczasowa-blacha-rheinzink-prismo-brushed-white/951553590108546/",
+    "https://www.facebook.com/may.cnc.dai.loan.cad.cam.cae.cnc.services.BKMech/videos/m%C3%A1y-c%E1%BA%AFt-d%C3%A2y-edm-cnc-h%C3%A3ng-aristech-hotline-0968340716/182340119691529/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AGMACHINE TECHNO CO.LTD note 社長",
+   "results": [
+    "https://note.com/kondokenji/n/n50394ad15aab",
+    "https://www.ga-tech.co.jp/news/t5sp95e9nmw0wj9/",
+    "https://note.com/siamteknia",
+    "https://note.com/jgc_parallel/n/n1cfaef6858bd",
+    "https://monoque.jp/columns/-fa/",
+    "https://www.facebook.com/JDSC.PR/posts/note%E7%B4%B9%E4%BB%8B-%E3%81%AA%E3%81%9C%E7%A7%81%E3%81%9F%E3%81%A1%E3%81%AF%E3%82%BB%E3%83%9E%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC%E3%81%AB%E6%B3%A8%E5%8A%9B%E3%81%99%E3%82%8B%E3%81%AE%E3%81%8B-ai%E3%81%8C%E6%80%A5%E9%80%9F%E3%81%AB%E6%99%AE%E5%8F%8A%E3%81%99%E3%82%8B%E4%BB%8A%E4%BC%81%E6%A5%AD%E3%81%AE%E7%AB%B6%E4%BA%89%E5%8A%9B%E3%82%92%E5%B7%A6%E5%8F%B3%E3%81%99%E3%82%8B%E3%81%AE%E3%81%AF%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E6%80%A7%E8%83%BD%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8Fai-ready%E3%81%AA%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E3%81%A9/1508002754455534/",
+    "https://note.com/alpacatech/m/m9cd601db9a26/hashtag/snowflake",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HWHhlQzhhbTZaTDNMSDVmWUNrSzhMMFJod09QZTdQUGwyRGRRcHpsVDU4RUZUNldad3J5S2h2VTI1QjNXWnU0RE5kNHAxOHRVdDJIV1BJcUkweGJ3VkRVdWgwQUlDcE10VFNCV1lkcUV0WG1fbFpLT0dIc0lGOXc?oc=5",
+    "https://patents.google.com/patent/JP6910144B2/zh",
+    "https://www.twincn.com/item.aspx?no=70740197"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "AGMACHINE TECHNO CO.LTD X 投稿",
+   "results": [
+    "https://www.facebook.com/p/Agmachine-Techno-CO-LTD-100063841580462/",
+    "http://www.twitter.com/agtech360",
+    "https://x.com/themachinemaker",
+    "https://www.youtube.com/watch?v=xPNNvKZcNu8",
+    "https://e-imt.co.jp/products/AgoraX/",
+    "https://www.youtube.com/watch?v=fEl2EaKfHTU&vl=ja",
+    "https://additive-manufacturing.or.jp/agora/",
+    "https://www.prnewswire.com/jp/news-releases/heavy-industry-manufacturing-latest-news/machinery-list/?page=5",
+    "https://www.tysia.org/en/product/member/agmachine-techno-co-ltd",
+    "https://www.findcompany.com.tw/艾格瑪科技股份有限公司"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

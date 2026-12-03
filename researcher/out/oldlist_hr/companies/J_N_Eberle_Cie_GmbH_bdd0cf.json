@@ -1,0 +1,512 @@
+{
+ "name": "J.N. Eberle Cie. GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T18:36:08.867523+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "J.N. Eberle & Cie. GmbH | LinkedIn J.N. Eberle & Cie. GmbH | 1,391 followers on LinkedIn. Eberle - Made for more | Seit Jahrzehnten gehört Eberle zu den Premium-Herstellern von industriellen Bandsägen und anderen hochwertigen ...",
+    "url": "https://www.linkedin.com/company/j-n-eberle-cie-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Thomas Böck – Leiter bei J.N. Eberle & Cie. GmbH | LinkedInJ.N. Eberle & Cie. GmbH on LinkedIn: +++ Eberle wishes all ...J.N. Eberle & Cie. GmbH on LinkedIn: +++ Eberle on tour ...A. Eberle GmbH & Co. KG | LinkedIn Leiter bei J.N. Eberle & Cie. GmbH · Berufserfahrung: J.N. Eberle & Cie. GmbH · Standort: Augsburg · Sehen Sie sich das Profil von Thomas Böck auf LinkedIn, einer professionellen Commun",
+    "url": "https://de.linkedin.com/in/thomas-böck-a0190a284",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "J.N. Eberle & Cie. GmbH, Eberle Str., Augsburg Pfersee Oct 27, 2011 · J.N. Eberle & Cie. GmbH, Eberle Str., Augsburg Pfersee Local business · Unofficial Page Home About",
+    "url": "https://www.facebook.com/JN-Eberle-Cie-GmbH-Eberle-Str-Augsburg-Pfersee-295468557148730/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.correns.co.jp/supplier/eberle/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.correns.co.jp/ja/news/2023/detail_1024_02.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/j-n-eberle-cie-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://eberle-augsburg.de/en/pages/eberle-weltweit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E5%A4%96%E8%B3%87%E7%B3%BB%E4%BC%81%E6%A5%AD%E3%81%AE%E4%B8%80%E8%A6%A7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/ja-JP/contact-us/CompanyInfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eberle-augsburg.de/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.correns.co.jp/supplier/eberle/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/6477463Z:GR",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/eberle",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eberle-augsburg.de/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://uebernahmeradar.de/unternehmen/j-n-eberle-cie-gmbh-hrb-8643-augsburg?lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.appsruntheworld.com/customers-database/customers/view/j-n-eberle-cie-germany",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/j-n-eberle-cie-gmbh_eberle190-operationalexcellence-itsallaboutourcustomer-activity-7488872774405505025-ZYLc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.livechat.com/blog/best-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://devicepartner.microsoft.com/en-us/assets",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/jn-eberle-cie",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/6477463Z:GR",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/604993-15",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/jn-eberle-cie-gmbh-profile_b40e6442ffe6a985",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/j-n-eberle-cie-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/thomas-böck-a0190a284",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/JN-Eberle-Cie-GmbH-Eberle-Str-Augsburg-Pfersee-295468557148730/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/j-n-eberle-cie-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "J.N. Eberle Cie. GmbH",
+   "results": [
+    "https://eberle-augsburg.de/",
+    "https://www.bloomberg.com/profile/company/6477463Z:GR",
+    "https://www.linkedin.com/company/j-n-eberle-cie-gmbh",
+    "https://www.companyhouse.de/JN-Eberle-Cie-GmbH-Augsburg",
+    "https://app.implisense.com/en/companies/j-n-eberle-cie-gmbh-augsburg--DE9HDXGO3Z53",
+    "https://www.eberle.de/en/company/about-us",
+    "https://eberle-augsburg.de/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社J.N. Eberle Cie. GmbH",
+   "results": [
+    "https://www.bloomberg.com/profile/company/6477463Z:GR",
+    "https://www.paper-world.com/en/company/j-n-eberle-and-cie-gmbh-augsburg-2547074",
+    "https://www.eberle.de/en/",
+    "https://insolvenz-radar.de/firmeninsolvenz/HRB+8643/Augsburg/D2102/",
+    "https://www.linkedin.com/company/j-n-eberle-cie-gmbh",
+    "https://eberle-augsburg.de/en",
+    "https://eberle-augsburg.de/en/pages/eberle-weltweit"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "J.N. Eberle Cie. GmbH 株式会社",
+   "results": [
+    "https://www.bloomberg.com/profile/company/6477463Z:GR",
+    "https://www.paper-world.com/en/company/j-n-eberle-and-cie-gmbh-augsburg-2547074",
+    "https://www.linkedin.com/company/j-n-eberle-cie-gmbh",
+    "https://insolvenz-radar.de/firmeninsolvenz/HRB+8643/Augsburg/D2102/",
+    "https://www.northdata.com/J·N·+Eberle+&+Cie·+GmbH,+Augsburg/HRB+8643",
+    "https://eberle-augsburg.de/en",
+    "https://eberle-augsburg.de/en/pages/eberle-weltweit"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｊ．Ｎ．　Ｅｂｅｒｌｅ　Ｃｉｅ．　ＧｍｂＨ",
+   "results": [
+    "https://eberle-augsburg.de/",
+    "https://eberle-augsburg.de/en",
+    "https://en.industryarena.com/eberle",
+    "https://app.implisense.com/en/companies/j-n-eberle-cie-gmbh-augsburg--DE9HDXGO3Z53",
+    "https://www.companyhouse.de/JN-Eberle-Cie-GmbH-Augsburg",
+    "https://www.linkedin.com/company/j-n-eberle-cie-gmbh",
+    "https://www.bloomberg.com/profile/company/6477463Z:GR"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "J.N.EberleCie.GmbH",
+   "results": [
+    "https://app.implisense.com/en/companies/j-n-eberle-cie-gmbh-augsburg--DE9HDXGO3Z53",
+    "https://www.paper-world.com/en/company/j-n-eberle-and-cie-gmbh-augsburg-2547074",
+    "https://www.linkedin.com/company/j-n-eberle-cie-gmbh",
+    "https://www.bloomberg.com/profile/company/6477463Z:GR",
+    "https://www.companyhouse.de/JN-Eberle-Cie-GmbH-Augsburg",
+    "https://eberle-augsburg.de/en",
+    "https://eberle-augsburg.de/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "J.N. Eberle Cie. GmbH Japan",
+   "results": [
+    "https://eberle-augsburg.de/",
+    "https://www.correns.co.jp/supplier/eberle/index.html",
+    "https://www.bloomberg.com/profile/company/6477463Z:GR",
+    "https://en.industryarena.com/eberle",
+    "https://eberle-augsburg.de/en",
+    "https://www.correns.co.jp/supplier/eberle/catalog.html",
+    "https://www.group-eberle.com/?lang=ja"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "J.N. Eberle Cie. GmbH 日本",
+   "results": [
+    "https://www.correns.co.jp/supplier/eberle/index.html",
+    "https://eberle-augsburg.de/",
+    "https://www.bloomberg.com/profile/company/6477463Z:GR",
+    "https://jp.linkedin.com/company/j-n-eberle-cie-gmbh",
+    "https://www.correns.co.jp/supplier/eberle/catalog.html",
+    "https://eberle-augsburg.de/en/pages/eberle-weltweit",
+    "https://www.group-eberle.com/?lang=ja"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "J.N. Eberle Cie. GmbH K.K.",
+   "results": [
+    "https://eberle-augsburg.de/",
+    "https://www.bloomberg.com/profile/company/6477463Z:GR",
+    "https://insolvenz-radar.de/firmeninsolvenz/HRB+8643/Augsburg/D2102/",
+    "https://app.implisense.com/en/companies/j-n-eberle-cie-gmbh-augsburg--DE9HDXGO3Z53",
+    "https://www.linkedin.com/company/j-n-eberle-cie-gmbh",
+    "https://eberle-augsburg.de/en",
+    "https://www.wikus.de/en/company/news-and-dates/news/wikus-acquires-the-bimetal-strip-production-and-band-saw-blade-distribution-business-of-jn-eberle-cie-gmbh"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "J.N. Eberle Cie. GmbH 日本 導入",
+   "results": [
+    "https://www.correns.co.jp/supplier/eberle/index.html",
+    "https://www.correns.co.jp/ja/news/2023/detail_1024_02.html",
+    "https://jp.linkedin.com/company/j-n-eberle-cie-gmbh",
+    "https://eberle-augsburg.de/en/pages/eberle-weltweit",
+    "https://www.group-eberle.com/services/?lang=ja",
+    "https://baike.baidu.com/ja/item/Kern-Liebers/1732569",
+    "https://www.group-eberle.com/?lang=ja"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "J.N. Eberle Cie. GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本の外資系企業の一覧",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "https://www.smith-nephew.com/ja-JP/contact-us/CompanyInfo",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.mckinsey.com/jp/our-people",
+    "https://www.aon.com/japan/company-overview"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "J.N. Eberle Cie. GmbH Japan",
+   "results": [
+    "https://eberle-augsburg.de/",
+    "https://www.correns.co.jp/supplier/eberle/index.html",
+    "https://www.bloomberg.com/profile/company/6477463Z:GR",
+    "https://en.industryarena.com/eberle",
+    "https://eberle-augsburg.de/en",
+    "https://www.correns.co.jp/supplier/eberle/catalog.html",
+    "https://www.group-eberle.com/?lang=ja"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "J.N. Eberle Cie. GmbH manufacturing customer case study",
+   "results": [
+    "https://eberle-augsburg.de/",
+    "https://uebernahmeradar.de/unternehmen/j-n-eberle-cie-gmbh-hrb-8643-augsburg?lang=en",
+    "https://www.appsruntheworld.com/customers-database/customers/view/j-n-eberle-cie-germany",
+    "https://www.linkedin.com/posts/j-n-eberle-cie-gmbh_eberle190-operationalexcellence-itsallaboutourcustomer-activity-7488872774405505025-ZYLc",
+    "https://eberle-augsburg.de/en",
+    "https://www.wikus.de/en/company/news-and-dates/news/wikus-acquires-the-bimetal-strip-production-and-band-saw-blade-distribution-business-of-jn-eberle-cie-gmbh",
+    "https://www.pluta.net/en/press/press-release/pluta-restructuring-expert-georg-jakob-stemshorn-conducts-m-a-process-investor-interest-in-j-n-eberl.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "J.N. Eberle Cie. GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://devicepartner.microsoft.com/en-us/assets",
+    "https://buildfire.com/white-label-software-services-resell-make-money/",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://www.google.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "J.N. Eberle Cie. GmbH founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/jn-eberle-cie",
+    "https://www.bloomberg.com/profile/company/6477463Z:GR",
+    "https://pitchbook.com/profiles/company/604993-15",
+    "https://rocketreach.co/jn-eberle-cie-gmbh-profile_b40e6442ffe6a985",
+    "https://www.northdata.com/J·N·+Eberle+&+Cie·+GmbH,+Augsburg/HRB+8643",
+    "https://www.crunchbase.com/organization/j-n-eberle-federnfabrik",
+    "https://eberle-augsburg.de/en"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com J.N. Eberle Cie. GmbH",
+   "results": [
+    "https://note.com/kentabright",
+    "https://note.com/taida_reizi/n/nce434b91bd49",
+    "https://note.com/quruli/n/n35d2b6cdc37a",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/rioru_note/n/ncd0ae4dff5c2",
+    "https://note.com/asaimitsunori/n/n3ce27a5955bd",
+    "https://note.com/moneyhack2026/n/n27db03ee761d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com J.N. Eberle Cie. GmbH",
+   "results": [
+    "https://x.com/n_eberle",
+    "https://jf.x.com/images/media-preview/2123363015378542789",
+    "https://x.com/kjeberle",
+    "https://x.com/",
+    "https://x.com/AbakpaJob/status/2118638338211262552",
+    "https://x.com/GEgretzberger",
+    "https://help.x.com/en/using-x/create-x-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com J.N. Eberle Cie. GmbH",
+   "results": [
+    "https://www.linkedin.com/company/j-n-eberle-cie-gmbh",
+    "https://de.linkedin.com/company/j-n-eberle-gmbh",
+    "https://www.linkedin.com/company/eberle-j-n-federnfabrik-gmbh",
+    "https://de.linkedin.com/in/thomas-böck-a0190a284",
+    "https://in.linkedin.com/posts/j-n-eberle-cie-gmbh_eberle-wishes-all-its-employees-a-wonderful-activity-7006226327649271809-5JRP",
+    "https://in.linkedin.com/posts/j-n-eberle-cie-gmbh_eberle-on-tour-manufacturing-indonesia-activity-7003725763451453440-Xas0",
+    "https://za.linkedin.com/company/a-eberle"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com J.N. Eberle Cie. GmbH",
+   "results": [
+    "https://www.facebook.com/100063981432189/",
+    "https://www.facebook.com/JN-Eberle-Cie-GmbH-Augsburg-105561144460751/",
+    "https://www.facebook.com/J-N-Eberle-Cie-GmbH-1337373009633654/",
+    "https://www.facebook.com/JN-Eberle-Cie-GmbH-Eberle-Str-Augsburg-Pfersee-295468557148730/",
+    "https://www.facebook.com/100063981432189/posts/happy-birthday-eberle-190-jahre-tradition-innovation-im-jahr-2026-feiern-wir-ein/1347877127354989/",
+    "https://www.facebook.com/JN-Eberle-Cie-GmbH-579234635473563/",
+    "https://www.facebook.com/JN-Eberle-Cie-GmbH-1282596451841591/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "J.N. Eberle Cie. GmbH note 社長",
+   "results": [
+    "https://www.bloomberg.com/profile/company/6477463Z:GR",
+    "https://eberle-augsburg.de/",
+    "https://www.augsburger-allgemeine.de/augsburg/augsburg-gernot-egretzberger-steht-vor-vielen-herausforderungen-id64276221.html",
+    "https://www.linkedin.com/company/j-n-eberle-cie-gmbh",
+    "https://de.linkedin.com/in/thomas-böck-a0190a284",
+    "https://eberle-augsburg.de/en",
+    "https://www.wikus.de/de/unternehmen/aktuelles-und-termine/neuigkeiten/wikus-uebernimmt-bimetall-fertigung-und-den-saegenvertrieb-der-jn-eberle-cie-gmbh"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "J.N. Eberle Cie. GmbH X 投稿",
+   "results": [
+    "https://eberle-augsburg.de/",
+    "https://www.bloomberg.com/profile/company/6477463Z:GR",
+    "https://www.correns.co.jp/supplier/eberle/index.html",
+    "https://insolvenz-radar.de/firmeninsolvenz/HRB+8643/Augsburg/D2102/",
+    "https://eberle-augsburg.de/en",
+    "https://www.wikus.de/de/unternehmen/aktuelles-und-termine/neuigkeiten/wikus-uebernimmt-bimetall-fertigung-und-den-saegenvertrieb-der-jn-eberle-cie-gmbh",
+    "https://www.wikus.de/en/company/news-and-dates/news/wikus-acquires-the-bimetal-strip-production-and-band-saw-blade-distribution-business-of-jn-eberle-cie-gmbh"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）"
+ }
+}

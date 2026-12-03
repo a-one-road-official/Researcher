@@ -8,65 +8,53 @@
  ],
  "context": "検証",
  "kind": "market",
- "researched_at": "2026-12-01T22:15:14.206519+00:00",
+ "researched_at": "2026-12-03T18:06:07.612853+00:00",
  "evidence": {
-  "失敗・落とし穴": [
+  "突き合わせ・推定": [
    {
-    "quote": "Objectivity: Researchers must be aware of their inherent bias, and take steps to mitigate this.",
-    "url": "https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/",
+    "quote": "真正性：本物であり、検証および信頼できる特性",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "これらのドキュメントは、このドキュメントに関するあなたの権利と制限について説明しているため、注意深く確認してください",
+    "quote": "DNSSECによる認証では、レコードの検証パスが作成されます",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ただし、プロトコルの影響は、その設計からのみ推定できるわけではないことに注意してください",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "これらの文書によると、ICTシステムに関連する人権のいくつかの例は、人間の尊厳（第1条UDHR）、非差別（第2条）、生命、自由および安全に対する権利（第3条）、意見の自由および表現（第19条）、集会および結社の自由（第20条）、平等保護の権利、法的救済、公正な裁判、デュープロセス、無罪と推定（第7-11条）、適切な社会的および国際的秩序（第19条） 28）、広報への参加（第21条）、文化生活への参加、知的財産の保護（第27条）、およびプライバシー（第12条）",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "あなたのプロトコルはペイロードデータの正確性を維持、保証、検証しますか？",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "例：データの整合性検証は、脆弱性や中間者攻撃などの攻撃を防ぐために重要です",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "真正性：本物であり、検証および信頼できる特性",
     "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "彼らは、明確な主張をするのは時期尚早であるが、プロトコル設計の選択が人権に与える影響をより注意深く分析する必要があると主張しています",
-    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "さらに、（1）特定のプロトコルが人権に与える影響の注意深い検討、および（2）人権に関連するプロトコル設計の決定を文書化する慣行の普及に貢献します",
-    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ここでの評価は、これらのプロトコルに関する一般的な判断ではなく、これらのプロトコルが持つ可能性のある人権に対するすべての潜在的なマイナスまたはプラスの影響の完全なリストではないことに注意することが重要です",
-    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ただし、DNSSECは現在ドメイン名レジストラで広くサポートまたは展開されていないため、認証して正しく使用することが難しいことに注意することが重要です",
-    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "攻撃者は、Sybil攻撃を使用して、P2Pネットワークが攻撃者の利点に集合的に行う選択にバイアスをかけることができます",
-    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "このコンテキストでのSybil攻撃（たとえば、宇宙飛行）は、P2Pプロトコル以外にも関連があることに注意することが重要です",
-    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "「すべてのインターネットユーザーは、特定のWebサイトにアクセスしようとして失敗したときに、「404 Not Found」ハイパーテキスト転送プロトコル（HTTP）ステータスコードに遭遇しました」[Cath]",
-    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "それにもかかわらず、HTTPステータスコード451は検閲のすべての状況を検出するソリューションではないことに注意することが重要です",
+    "quote": "DNSSECによる認証では、レコードの検証パスが作成されます",
     "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
     "pass": 3,
     "first_seen": "2026-11-07"
@@ -78,121 +66,759 @@
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "このセクションで提供されるガイダンスは、特定のプラクティスを推奨するものではないことに注意してください",
+    "quote": "これらの文書によると、ICTシステムに関連する人権のいくつかの例は、人間の尊厳（第1条UDHR）、非差別（第2条）、生命、自由および安全に対する権利（第3条）、意見の自由および表現（第19条）、集会および結社の自由（第20条）、平等保護の権利、法的救済、公正な裁判、デュープロセス、無罪と推定（第7-11条）、適切な社会的および国際的秩序（第19条） 28）、広報への参加（第21条）、文化生活への参加、知的財産の保護（第27条）、およびプライバシー（第12条）",
     "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "（識別子など、一部の文字列はコンテンツ要素とプロトコル要素の両方であることに注意してください",
+    "quote": "あなたのプロトコルはペイロードデータの正確性を維持、保証、検証しますか？",
     "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "信頼性のために、パケット配信が失敗した場合、サービスがユーザーに通知する必要があります",
+    "quote": "例：データの整合性検証は、脆弱性や中間者攻撃などの攻撃を防ぐために重要です",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "このドキュメントの他の部分では、ガイドラインの背景とガイドラインの作成方法について説明します",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Information about the current status of this document, any errata, and how to provide feedback on it may be obtained at https://www.rfc-editor.org/info/rfc8280.",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "このドキュメントの現在のステータス、正誤表、およびフィードバックの提供方法に関する情報は、https://www.rfc-editor.org/info/rfc8280で入手できます",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "5. Methodology ....................................................15",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "5. 方法論 .........................................................15",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "このドキュメントは、（1）プロトコルと人権の関係を明らかにすること、（2）プライバシーを考慮して行われた作業と同様の方法で、将来のプロトコル開発における人権を可能にする環境としてインターネットを保護するための可能なガイドラインを提案することを目的としています[ RFC6973]、および（3）人権コミュニティと技術コミュニティの両方で、インターネットの技術的な仕組みの重要性とその人権への影響についての認識を高めます",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "したがって、インターネットの中核、つまりそのアーキテクチャ設計は、人権のフレームワーク[CathFloridi]と密接に絡み合っています",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "インターネットのインフラストラクチャと人権の間の典型的なリンクは、多くの人によって議論されてきました",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "IETFは、プロトコル開発における個人のプライバシーとネットワークのセキュリティを確保および活性化するためのガイドラインと手順を作成しました",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "この文書は、IETFで開発されたプロトコルがインターネットでの人権の実現に悪影響を及ぼさないことを保証するために、人権に関するガイドラインの同様の手順を開発する可能性を探ることを目的としています",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "This document was developed within the framework of the Human Rights Protocol Considerations (HRPC) Research Group, based on discussions on the HRPC mailing list (Section 9); this document was also extensively discussed during HRPC sessions. This document has received eleven in-depth reviews on the mailing list, and it received many comments from inside and outside the IRTF and IETF communities.",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Censorship resistance: Methods and measures to mitigate Internet censorship.",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "検閲抵抗：インターネット検閲を緩和する方法と対策",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "分散型：単一の制御点を持たない標準、プロトコル、またはシステムの実装または展開",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "整合性：データが無許可または偶発的な方法で変更、破壊、または失われていないという特性",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "B. Methodological principles ....................13",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "III. LEGAL FRAMEWORK ................... 17",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "methods of fact-finding and analysis. One of the",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "prosecutors and counsel. If, however, unsound methods",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "or crime-based evidence. Common methodological",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "methodological principles and approaches to support",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "digital technologies and methodologies to expose",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "range of technical, legal and methodological experts,",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "and methods for uncovering, assessing, verifying",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Methodology, Education and Training Section of",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "methodology, OHCHR and the Human Rights",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "also provides guidance on methodologies and",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "The Berkeley Protocol follows in the footsteps of",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "lawyers on how to recognize and document the",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "consistent methods, which both strengthen the",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "C. Due diligence assessment in four steps ................................ ................................ ............... 9",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "3 Christoph Koettl, ‘Citizen Media Research and Verification: An Analytical Framework for Human Rights",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "However, analysed alongside interviews, expert testimonials, or other methods that",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "enough to prevent open source investigation methodologies still interfering with the",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "adversely impact human rights through their research methodologies - including",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "open source investigation methodologies. For example, they might risk the rights of",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "perspective, this framework is based on international human rights standards.14",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "human rights organisations. Consequently, by integrating a HRBA framework into all",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "C. Due diligence assessment in four steps",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "human rights impacts of their work. One way to do this is by adopting the framework",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Guiding Principles on Business and Human Rights suggest four steps for a due",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "diligence framework.16 While these are not directly applicable to human rights",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "organisations, the framework provided by these steps is useful conceptually. These",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ii.Prevention: once rights and groups at risk are identified, steps should be taken to",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "articulating the steps to mitigate these risks. These actions both stop the risks from",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Objectivity: Researchers must be aware of their inherent bias, and take steps to mitigate this.",
+    "url": "https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The Protocol is the third framework of its kind, having been preceded by the Minnesota (1991; updated in 2016) and Istanbul (1999; updated in 2004) Protocols, which respectively addressed standards for investigating suspicious deaths, and for recognising and documenting torture.",
+    "url": "https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "このドキュメントの他の部分では、ガイドラインの背景とガイドラインの作成方法について説明します",
     "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "インターネットの根本的にオープンな性質を維持し、インターネットの開発を継続できるようにするには、無許可のイノベーションの維持または削減に対するプロトコルの影響に注意する必要があります",
+    "quote": "Information about the current status of this document, any errata, and how to provide feedback on it may be obtained at https://www.rfc-editor.org/info/rfc8280.",
     "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "and structural biases to affect their work and",
+    "quote": "このドキュメントの現在のステータス、正誤表、およびフィードバックの提供方法に関する情報は、https://www.rfc-editor.org/info/rfc8280で入手できます",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "5. Methodology ....................................................15",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "5. 方法論 .........................................................15",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "このドキュメントは、（1）プロトコルと人権の関係を明らかにすること、（2）プライバシーを考慮して行われた作業と同様の方法で、将来のプロトコル開発における人権を可能にする環境としてインターネットを保護するための可能なガイドラインを提案することを目的としています[ RFC6973]、および（3）人権コミュニティと技術コミュニティの両方で、インターネットの技術的な仕組みの重要性とその人権への影響についての認識を高めます",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "したがって、インターネットの中核、つまりそのアーキテクチャ設計は、人権のフレームワーク[CathFloridi]と密接に絡み合っています",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "インターネットのインフラストラクチャと人権の間の典型的なリンクは、多くの人によって議論されてきました",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "IETFは、プロトコル開発における個人のプライバシーとネットワークのセキュリティを確保および活性化するためのガイドラインと手順を作成しました",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "この文書は、IETFで開発されたプロトコルがインターネットでの人権の実現に悪影響を及ぼさないことを保証するために、人権に関するガイドラインの同様の手順を開発する可能性を探ることを目的としています",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "This document was developed within the framework of the Human Rights Protocol Considerations (HRPC) Research Group, based on discussions on the HRPC mailing list (Section 9); this document was also extensively discussed during HRPC sessions. This document has received eleven in-depth reviews on the mailing list, and it received many comments from inside and outside the IRTF and IETF communities.",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Censorship resistance: Methods and measures to mitigate Internet censorship.",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "検閲抵抗：インターネット検閲を緩和する方法と対策",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "分散型：単一の制御点を持たない標準、プロトコル、またはシステムの実装または展開",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "整合性：データが無許可または偶発的な方法で変更、破壊、または失われていないという特性",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "B. Methodological principles ....................13",
     "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "Inherent biases in the Internet’s architecture",
+    "quote": "III. LEGAL FRAMEWORK ................... 17",
     "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "counterbalance such biases by applying",
+    "quote": "methods of fact-finding and analysis. One of the",
     "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "correct for their own biases, which may be",
+    "quote": "prosecutors and counsel. If, however, unsound methods",
     "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "Oxford University Press, 2020) (discussing the ways in which the selection of search engines and search terms can bias the results of",
+    "quote": "or crime-based evidence. Common methodological",
     "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "of bias, see chap. II.C below on ethical principles and chap. V.B below on digital landscape assessment.",
+    "quote": "methodological principles and approaches to support",
     "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "24 See, e.g., Forensic Science Regulator, Cognitive Bias Effects Relevant to Forensic Science Investigations, FSR-G-217 (Birmingham, United",
+    "quote": "digital technologies and methodologies to expose",
     "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "Kingdom, 2015) (discussing various categories of cognitive bias that can negatively affect investigative quality, including expectation",
+    "quote": "range of technical, legal and methodological experts,",
     "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "bias, confirmation bias, anchoring, contextual bias, and role and reconstruction effects); Wayne A. Wallace, The Effect of Confirmation",
+    "quote": "and methods for uncovering, assessing, verifying",
     "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "Bias on Criminal Investigative Decision Making (Minneapolis, Walden University ScholarWorks, 2015) (explaining confirmation bias",
+    "quote": "Methodology, Education and Training Section of",
     "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "excusing disconfirmatory evidence”); Michael Pittaro, “Implicit bias within the criminal justice system”, Psychology Today, 21 November",
+    "quote": "methodology, OHCHR and the Human Rights",
     "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "2018 (discussing biases that can influence criminal investigations generally and suggesting known debiasing techniques); Jon S. Byrd,",
+    "quote": "also provides guidance on methodologies and",
     "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "“Confirmation bias, ethics, and mistakes in forensics”, Forensic Pathways, 21 March 2020 (discussing various cognitive and ethical",
+    "quote": "The Berkeley Protocol follows in the footsteps of",
     "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "chances of biased selection, interpretation and",
+    "quote": "lawyers on how to recognize and document the",
     "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "biases in the data available online. All of",
+    "quote": "consistent methods, which both strengthen the",
     "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    }
   ],
   "実例": [
+   {
+    "quote": "IRTFは、インターネット関連の研究開発活動の結果を公開しています",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "これらの結果は、展開に適さない可能性があります",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "5.2.3. Mapping Cases of Protocols, Implementations, and",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "5.2.3. 人権に悪影響を与える、または人の権利を可能にするプロトコル、実装、およびネットワークパラダイムの事例のマッピング ..21",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "6.2.19. 結果の透明性 ......................................61",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ". Both blocking and filtering can be implemented at the level of \"services\" (web hosting or video streaming, for example) or at the level of particular \"content\"",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "End-to-end principle: The principle that application-specific functions should not be embedded into the network and thus stay at the endpoints. In many cases, especially when dealing with failures, the right decisions can only be made with the corresponding application-specific knowledge, which is available at endpoints not in the network.",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "結果として、[FIArch]によれば、",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "信頼性：プロトコルがその機能を一貫して実行し、予期しない結果なしに機能することを保証します",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "透明性：このコンテキストでは、ユーザー、プロトコル開発者、および実装者が行う選択、およびその結果に関するプロトコルの包括性に関連しています",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "結果の透明性は、ユーザー、プロトコル開発者、および実装者がプロトコルの選択によって発生する可能性のある意図しない結果の理解可能性など、プロトコルの影響の理解可能性に関連しています（たとえば、信頼性の欠如は、誠実さと負の外部性）",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "[Clark-etal]は、「結果のバリエーションについて設計する必要があると主張します",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "その結果、結果は場所によって異なる可能性があり、乱闘は設計内で発生します（...）」[as]「剛体設計は破壊され、変動を許容する設計は圧力下で屈曲し、存続します",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "質的インタビューの結果は、新しい概念を定量的談話分析にフィードバックするために再び使用されました",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "データの収集と処理の民族誌的手法により、研究グループは、進行中の問題とプロトコルが人権に影響を与える事例研究を強調した「研究参加者の見解と行動の全体的な理解を提供する」ために必要なデータを取得することができました[Denzin]",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "establishing facts in a case. Courts and investigative",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "manner, which is often the case in international",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Stuart Casey-Maslen, Honorary Professor, Faculty",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Stuart Casey-Maslen, University of Pretoria",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "may include, for example: content posted on",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "reports of the fact-finding mission were also relied upon in the case filed before the International Court of Justice by the Gambia against",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "investigation took place, for example, due to",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "in cases in which there is State cooperation,",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "example is information that can only be acquired",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "12 The dark web refers to that part of the Internet that can only be accessed through specialized software. The Tor browser is one example",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "be accessed, for example, on public websites,",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "source, examples include privileged, classified",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "such cases, while the information is observable",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "human rights cases, open source intelligence is",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "making functions – for example, to inform",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "B. Examples of rights at risk in the context of open source investigations ......................... 16",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "2. The case-by-case approach .............................................................................................................. 30",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "VI. CASE STUDIES ................................ ................................ ................................ ..................... 33",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "to the fore. Open source research can, for example, uncover the identity of",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "human rights NGOs or investigators. In addition, it gives examples of these",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "effects at each stage of the investigation. The case studies presented in section VI",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "open source investigation methodologies. For example, they might risk the rights of",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "occurring and provide action plans in case of an identified risk.",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "to take the video down from being publicly visible”.19 This example also highlights the",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "experts – for example, military experts or medical experts – may participate to",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "human rights, humanitarian or criminal law. For example, investigators may need to",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "i. Subjects of data. For example, if caught on camera, they can be identified in a",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "iv. Reactors to data. Posting comments or ‘likes’ on social media, for example.",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "B. Examples of rights at risk in the context of open source",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "for abuses of other rights. For example, identifying a protester can threaten",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "However, whilst international best practice guidelines have been absent until now, various OSINT initiatives pre-date the Protocol, and will continue to evolve under its tutelage. For example, news platform",
     "url": "https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/",
@@ -398,239 +1024,175 @@
     "first_seen": "2026-11-06"
    }
   ],
-  "手順・やり方": [
-   {
-    "quote": "Objectivity: Researchers must be aware of their inherent bias, and take steps to mitigate this.",
-    "url": "https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "The Protocol is the third framework of its kind, having been preceded by the Minnesota (1991; updated in 2016) and Istanbul (1999; updated in 2004) Protocols, which respectively addressed standards for investigating suspicious deaths, and for recognising and documenting torture.",
-    "url": "https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "このドキュメントの他の部分では、ガイドラインの背景とガイドラインの作成方法について説明します",
-    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Information about the current status of this document, any errata, and how to provide feedback on it may be obtained at https://www.rfc-editor.org/info/rfc8280.",
-    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "このドキュメントの現在のステータス、正誤表、およびフィードバックの提供方法に関する情報は、https://www.rfc-editor.org/info/rfc8280で入手できます",
-    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "5. Methodology ....................................................15",
-    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "5. 方法論 .........................................................15",
-    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "このドキュメントは、（1）プロトコルと人権の関係を明らかにすること、（2）プライバシーを考慮して行われた作業と同様の方法で、将来のプロトコル開発における人権を可能にする環境としてインターネットを保護するための可能なガイドラインを提案することを目的としています[ RFC6973]、および（3）人権コミュニティと技術コミュニティの両方で、インターネットの技術的な仕組みの重要性とその人権への影響についての認識を高めます",
-    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "したがって、インターネットの中核、つまりそのアーキテクチャ設計は、人権のフレームワーク[CathFloridi]と密接に絡み合っています",
-    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "インターネットのインフラストラクチャと人権の間の典型的なリンクは、多くの人によって議論されてきました",
-    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "IETFは、プロトコル開発における個人のプライバシーとネットワークのセキュリティを確保および活性化するためのガイドラインと手順を作成しました",
-    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "この文書は、IETFで開発されたプロトコルがインターネットでの人権の実現に悪影響を及ぼさないことを保証するために、人権に関するガイドラインの同様の手順を開発する可能性を探ることを目的としています",
-    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "This document was developed within the framework of the Human Rights Protocol Considerations (HRPC) Research Group, based on discussions on the HRPC mailing list (Section 9); this document was also extensively discussed during HRPC sessions. This document has received eleven in-depth reviews on the mailing list, and it received many comments from inside and outside the IRTF and IETF communities.",
-    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Censorship resistance: Methods and measures to mitigate Internet censorship.",
-    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "検閲抵抗：インターネット検閲を緩和する方法と対策",
-    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "分散型：単一の制御点を持たない標準、プロトコル、またはシステムの実装または展開",
-    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "整合性：データが無許可または偶発的な方法で変更、破壊、または失われていないという特性",
-    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "B. Methodological principles ....................13",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "III. LEGAL FRAMEWORK ................... 17",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "methods of fact-finding and analysis. One of the",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "prosecutors and counsel. If, however, unsound methods",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "or crime-based evidence. Common methodological",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "methodological principles and approaches to support",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "digital technologies and methodologies to expose",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "range of technical, legal and methodological experts,",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "and methods for uncovering, assessing, verifying",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Methodology, Education and Training Section of",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "methodology, OHCHR and the Human Rights",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "also provides guidance on methodologies and",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "The Berkeley Protocol follows in the footsteps of",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "lawyers on how to recognize and document the",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "consistent methods, which both strengthen the",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "真正性：本物であり、検証および信頼できる特性",
-    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "DNSSECによる認証では、レコードの検証パスが作成されます",
-    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ただし、プロトコルの影響は、その設計からのみ推定できるわけではないことに注意してください",
-    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "これらの文書によると、ICTシステムに関連する人権のいくつかの例は、人間の尊厳（第1条UDHR）、非差別（第2条）、生命、自由および安全に対する権利（第3条）、意見の自由および表現（第19条）、集会および結社の自由（第20条）、平等保護の権利、法的救済、公正な裁判、デュープロセス、無罪と推定（第7-11条）、適切な社会的および国際的秩序（第19条） 28）、広報への参加（第21条）、文化生活への参加、知的財産の保護（第27条）、およびプライバシー（第12条）",
-    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "あなたのプロトコルはペイロードデータの正確性を維持、保証、検証しますか？",
-    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "例：データの整合性検証は、脆弱性や中間者攻撃などの攻撃を防ぐために重要です",
-    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
   "一次情報の探し方": [
+   {
+    "quote": "インターネット標準は、高い技術的品質、コミュニティのコンセンサスによるサポート、インターネットに対する全体的なメリットなど、一連の基準に基づいて採用されています",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "この変換プロセスは、基礎となるプロトコルの述べられたエンドツーエンドプロセス[NATusage]に反するプロセスを促進しているにもかかわらず、広く採用されています",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "の定義も1990年代に発生しましたが、HTTPが開発者によるそのような暗号化層の使用を義務付けていないという事実そして、暗号化の採用が非常に遅れた理由の1つはサービスプロバイダーでした",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ここ数年で、SSL/TLSをHTTPベースのアプリケーションの安全なトラフィックレイヤーとして採用する傾向が高まっていますが、World Wide Webでのユビキタスな暗号化の使用はまだ見られていません",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "SSL/TLSの採用も比較的最近の現象であることを考慮することが重要です",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ただし、暗号化されていないHTTP通信の同様の大量傍受は、国有のISPを制御し、市販の監視、収集、検閲装置を使用することによって、一部の民主主義国でも国レベルでよく採用されています",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "彼らの一部がHTTP通信に対してネットワークトラフィック操作攻撃を実行するために考案および作成した技術は、米国での特許出願の対象でさえある[Googlepatent]",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "広く採用されている場合、適切に設計された耐性のあるP2Pネットワークは、将来の安全で分散されたインターネットの重要なコンポーネントとなり、言論の自由と情報の自由を大規模に実現する可能性があります",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "標準が完全に実装されるのを妨げる特許を知っていますか",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "規範的に実装する必要のあるすべての標準は自由に利用でき、特許侵害の申し立てに対して合理的な保護を提供する必要があります",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "特許は、特に暗号化[Newegg]の分野で、オープンな標準化を阻んだり、オープンな標準を展開しているものに対して使用されてきました",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "オープンスタンダードまたは他のスタンダードへの規範的な参照の特許には、特許の開示[notewell]、ロイヤルティフリーライセンス[特許ポリシー]、または他の何らかの形の合理的な保護が必要です",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "合理的な特許保護には、暗号プリミティブが含まれますが、これに限定されません",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "[Aryan-etal] Aryan, S., Aryan, H., and J. Alex Halderman, \"Internet Censorship in Iran: A First Look\", 2013, <https://jhalderm.com/pub/papers/iran-foci13.pdf>.",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "[Aryan-etal] Aryan, S., Aryan, H., and J. Alex Halderman、「イランのインターネット検閲：初見」、2013、<https://jhalderm.com/pub/papers/iran-foci13.pdf>",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "PDF Portable Document Format",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "p. E-7. Available at https://aspe.hhs.gov/system/files/pdf/77196/rpt_Disclosure.pdf. See also David E. Pozen, “The mosaic theory,",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Documents/HRBodies/HRCouncil/CoIBurundi/TermsofreferenceCOIBurundiENGL.pdf.",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Doc.3_Framework%20of%20Analysis%20for%20Atrocity%20Crimes_EN.pdf.",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "pdf?x32994.",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "interior_cover2.pdf. Hearsay evidence is information outside the direct knowledge of the testifying witness. In some jurisdictions, hearsay",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "at https://ohchr.org/Documents/Publications/AttributingIndividualResponsibility.pdf.",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "uploads/2017/04/vicarioustrauma.pdf); Center for Human Rights and Global Justice, “Human rights resilience project launches new",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "at www.itu.int/en/action/gender-equality/Documents/EQUALS%20Research%20Report%202019.pdf.",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Development” (Geneva, 2018). Available at www.ohchr.org/Documents/Issues/HRIndicators/GuidanceNoteonApproachtoData.pdf.",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "(United Nations 2020) <https://www.ohchr.org/Documents/Publications/OHCHR_BerkeleyProtocol.pdf>",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "0Verification.pdf>.",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "PDF, forensic download, or other form of capture’.62 Several risks to human rights",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "インターネット標準は、高い技術的品質、コミュニティのコンセンサスによるサポート、インターネットに対する全体的なメリットなど、一連の基準に基づいて採用されています",
     "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
@@ -781,40 +1343,496 @@
     "pass": 3,
     "first_seen": "2026-11-06"
    }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "これらのドキュメントは、このドキュメントに関するあなたの権利と制限について説明しているため、注意深く確認してください",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "彼らは、明確な主張をするのは時期尚早であるが、プロトコル設計の選択が人権に与える影響をより注意深く分析する必要があると主張しています",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "さらに、（1）特定のプロトコルが人権に与える影響の注意深い検討、および（2）人権に関連するプロトコル設計の決定を文書化する慣行の普及に貢献します",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ここでの評価は、これらのプロトコルに関する一般的な判断ではなく、これらのプロトコルが持つ可能性のある人権に対するすべての潜在的なマイナスまたはプラスの影響の完全なリストではないことに注意することが重要です",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ただし、DNSSECは現在ドメイン名レジストラで広くサポートまたは展開されていないため、認証して正しく使用することが難しいことに注意することが重要です",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "攻撃者は、Sybil攻撃を使用して、P2Pネットワークが攻撃者の利点に集合的に行う選択にバイアスをかけることができます",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "このコンテキストでのSybil攻撃（たとえば、宇宙飛行）は、P2Pプロトコル以外にも関連があることに注意することが重要です",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "「すべてのインターネットユーザーは、特定のWebサイトにアクセスしようとして失敗したときに、「404 Not Found」ハイパーテキスト転送プロトコル（HTTP）ステータスコードに遭遇しました」[Cath]",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "それにもかかわらず、HTTPステータスコード451は検閲のすべての状況を検出するソリューションではないことに注意することが重要です",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ただし、プロトコルの影響は、その設計からのみ推定できるわけではないことに注意してください",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "このセクションで提供されるガイダンスは、特定のプラクティスを推奨するものではないことに注意してください",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "（識別子など、一部の文字列はコンテンツ要素とプロトコル要素の両方であることに注意してください",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "信頼性のために、パケット配信が失敗した場合、サービスがユーザーに通知する必要があります",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "インターネットの根本的にオープンな性質を維持し、インターネットの開発を継続できるようにするには、無許可のイノベーションの維持または削減に対するプロトコルの影響に注意する必要があります",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "and structural biases to affect their work and",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Inherent biases in the Internet’s architecture",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "counterbalance such biases by applying",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "correct for their own biases, which may be",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Oxford University Press, 2020) (discussing the ways in which the selection of search engines and search terms can bias the results of",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "of bias, see chap. II.C below on ethical principles and chap. V.B below on digital landscape assessment.",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "24 See, e.g., Forensic Science Regulator, Cognitive Bias Effects Relevant to Forensic Science Investigations, FSR-G-217 (Birmingham, United",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Kingdom, 2015) (discussing various categories of cognitive bias that can negatively affect investigative quality, including expectation",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "bias, confirmation bias, anchoring, contextual bias, and role and reconstruction effects); Wayne A. Wallace, The Effect of Confirmation",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Bias on Criminal Investigative Decision Making (Minneapolis, Walden University ScholarWorks, 2015) (explaining confirmation bias",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "excusing disconfirmatory evidence”); Michael Pittaro, “Implicit bias within the criminal justice system”, Psychology Today, 21 November",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "2018 (discussing biases that can influence criminal investigations generally and suggesting known debiasing techniques); Jon S. Byrd,",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "“Confirmation bias, ethics, and mistakes in forensics”, Forensic Pathways, 21 March 2020 (discussing various cognitive and ethical",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "chances of biased selection, interpretation and",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "biases in the data available online. All of",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "biased. The bias has several forms. While Scott Edwards argues that overt human",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "biases in an investigation.30 This is why investigators or researchers must",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "understand the implications of integrating bias into their investigation from the",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "beginning. We discuss challenges presented by these biases in section V.B in more",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Machine Bias in International Criminal Investigations’ [2021] Journal of International Criminal Justice.",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "misuse of open source tools. An author of this report made a mistake",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "preliminary analysis stage to ascertain the information biases in open source",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "investigation. Scott Edwards notes that the cause of such biases are “both a",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "function of the information ecosystem, as well as the cognitive biases of the",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Edwards by categorising these biases into “two overarching categories: (a)",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "technical biases, which are biases inherent to decisions made by computer",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "systems, and (b) cognitive biases, which are systematic errors in thinking or",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "technical biases, researchers must understand the ways algorithms steer",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "the news cycle and other categories. Cognitive biases affect what the",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "researcher brings individually to the investigation and includes biases formed",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Objectivity: Researchers must be aware of their inherent bias, and take steps to mitigate this.",
+    "url": "https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "これらのドキュメントは、このドキュメントに関するあなたの権利と制限について説明しているため、注意深く確認してください",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "彼らは、明確な主張をするのは時期尚早であるが、プロトコル設計の選択が人権に与える影響をより注意深く分析する必要があると主張しています",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "さらに、（1）特定のプロトコルが人権に与える影響の注意深い検討、および（2）人権に関連するプロトコル設計の決定を文書化する慣行の普及に貢献します",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ここでの評価は、これらのプロトコルに関する一般的な判断ではなく、これらのプロトコルが持つ可能性のある人権に対するすべての潜在的なマイナスまたはプラスの影響の完全なリストではないことに注意することが重要です",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ただし、DNSSECは現在ドメイン名レジストラで広くサポートまたは展開されていないため、認証して正しく使用することが難しいことに注意することが重要です",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "攻撃者は、Sybil攻撃を使用して、P2Pネットワークが攻撃者の利点に集合的に行う選択にバイアスをかけることができます",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "このコンテキストでのSybil攻撃（たとえば、宇宙飛行）は、P2Pプロトコル以外にも関連があることに注意することが重要です",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "「すべてのインターネットユーザーは、特定のWebサイトにアクセスしようとして失敗したときに、「404 Not Found」ハイパーテキスト転送プロトコル（HTTP）ステータスコードに遭遇しました」[Cath]",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "それにもかかわらず、HTTPステータスコード451は検閲のすべての状況を検出するソリューションではないことに注意することが重要です",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ただし、プロトコルの影響は、その設計からのみ推定できるわけではないことに注意してください",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "このセクションで提供されるガイダンスは、特定のプラクティスを推奨するものではないことに注意してください",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "（識別子など、一部の文字列はコンテンツ要素とプロトコル要素の両方であることに注意してください",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "信頼性のために、パケット配信が失敗した場合、サービスがユーザーに通知する必要があります",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "インターネットの根本的にオープンな性質を維持し、インターネットの開発を継続できるようにするには、無許可のイノベーションの維持または削減に対するプロトコルの影響に注意する必要があります",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "and structural biases to affect their work and",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Inherent biases in the Internet’s architecture",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "counterbalance such biases by applying",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "correct for their own biases, which may be",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Oxford University Press, 2020) (discussing the ways in which the selection of search engines and search terms can bias the results of",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "of bias, see chap. II.C below on ethical principles and chap. V.B below on digital landscape assessment.",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "24 See, e.g., Forensic Science Regulator, Cognitive Bias Effects Relevant to Forensic Science Investigations, FSR-G-217 (Birmingham, United",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Kingdom, 2015) (discussing various categories of cognitive bias that can negatively affect investigative quality, including expectation",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "bias, confirmation bias, anchoring, contextual bias, and role and reconstruction effects); Wayne A. Wallace, The Effect of Confirmation",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Bias on Criminal Investigative Decision Making (Minneapolis, Walden University ScholarWorks, 2015) (explaining confirmation bias",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "excusing disconfirmatory evidence”); Michael Pittaro, “Implicit bias within the criminal justice system”, Psychology Today, 21 November",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "2018 (discussing biases that can influence criminal investigations generally and suggesting known debiasing techniques); Jon S. Byrd,",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "“Confirmation bias, ethics, and mistakes in forensics”, Forensic Pathways, 21 March 2020 (discussing various cognitive and ethical",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "chances of biased selection, interpretation and",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "biases in the data available online. All of",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
+    "url": "https://developer.chrome.com/blog/search-speculation-rules?hl=ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mext.go.jp/b_menu/shingi/bunka/gijiroku/010/07101103/003/005.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9",
     "status": "http_429",
     "method": "http"
    },
    {
-    "url": "https://www.wipo.int/ja/web/pct-system/texts/ai/s610",
+    "url": "https://www.wipo.int/ja/web/pct-system/texts/ai/s308",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://current.ndl.go.jp/how_to_search",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.u-hyogo.ac.jp/hyogoon/18-R8syouronbun-kankyou.pdf",
-    "status": "ok",
+    "url": "https://www.jftc.go.jp/dk/soudanjirei/h23/h22nendomokuji/h22nendohajimeni_files/10120202.pdf",
+    "status": "http_403",
     "method": "pdf"
    },
    {
-    "url": "https://research.ebsco.com/c/mjkti3",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://www.principle-c.com/column/searching-for-correct-information/?srsltid=AY6E961GN0v94DXA4kCRqWXj8ha6SN_2FDw-QIyWrQ16AXVVxDz6dvKb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.principle-c.com/column/searching-for-correct-information/?srsltid=AY6E960eNbwEd4b9-0tlfvlnjk6fC54Ojh5O7JnRqyZ9RdLVWd47AE8k",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://vig.cdn.sos.ca.gov/2022/general/ja/pdf/complete-vig.pdf",
@@ -822,13 +1840,13 @@
     "method": "pdf"
    },
    {
-    "url": "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://support.google.com/websearch/answer/10622781?hl=ja",
+    "status": "ok",
+    "method": "http"
    },
    {
-    "url": "https://kiss.yg.kobe-wu.ac.jp/uprx/up/bs/bsa001/Bsa00101.xhtml",
-    "status": "network_error:ConnectTimeout",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9",
+    "status": "http_429",
     "method": "http"
    },
    {
@@ -837,42 +1855,17 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/red_structure/n/na2c79b00d217",
+    "url": "https://www.principle-c.com/column/searching-for-correct-information/?srsltid=AY6E961-gUg7vy5YJNyQN3HKwKP_AqX5Wq86Ufo134MkpU7zAcTACvu1",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://cysec148.hatenablog.com/entry/2024/04/26/234305",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.unic.or.jp/texts_audiovisual/libraries/research_guide/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://developer.chrome.com/blog/search-speculation-rules?hl=ja",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/4103695/4103695.pdf",
+    "url": "https://research.ebsco.com/c/mjkti3",
     "status": "robots_disallowed",
     "method": ""
    },
    {
-    "url": "https://www.jftc.go.jp/dk/soudanjirei/h23/h22nendomokuji/h22nendohajimeni_files/10120202.pdf",
-    "status": "http_403",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.mext.go.jp/b_menu/shingi/bunka/gijiroku/010/07101103/003/005.htm",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.principle-c.com/column/searching-for-correct-information/?srsltid=AY6E960YhyjamVutjPiUxJ3wuGwyztxp0WsWRnsPLhvL9bHnkeg6cbZi",
+    "url": "https://cysec148.hatenablog.com/entry/2024/04/26/234305",
     "status": "ok",
     "method": "http"
    },
@@ -882,7 +1875,7 @@
     "method": "http"
    },
    {
-    "url": "https://qiita.com/KazuyaTomita/items/225c4b7eb5e35e384fac",
+    "url": "https://www.octoparse.jp/blog/what-is-osint",
     "status": "ok",
     "method": "http"
    },
@@ -892,7 +1885,32 @@
     "method": "http"
    },
    {
-    "url": "https://techblog.lycorp.co.jp/ja/20241225b",
+    "url": "https://login.microsoftonline.com/b3865172-9887-4b3a-89ff-95a35b92f4c3/saml2?SAMLRequest=hVJbb5swFP4ryO9gwCEYK6TKGk2N1EtU6B72MhlzaDwZm9qm3f793Fym7qV7tc%2F5rmd19WtU0StYJ42uUZakKAItTC%2F1c42e2q8xRVfrleOjyie2mf1BP8LLDM5HYVE7dvqp0Ww1M9xJxzQfwTEvWLO5u2V5krLJGm%2BEUSjaOAfWB6pro908gm3AvkoBT4%2B3NTp4PzmGseSynxLJkzfuoOfJzwmHBxxQBqkAH0Xgd%2FAc7x%2BaFjfNA4q2QZLU3B9tXJCUeZY6GaWwxpnBG62khkSYEXeELouszOOK0jJedITHtBqGuCo4KboqHxaC4KM3FO22NfpRpV1PBF12tCCE9tCTQhR9FvSJfFECDWPOzbDTznPta5Sn%2BTLO8jglbUZZWrKUJAUpv6Nof07ji9SnlD%2BLrjsNOXbTtvv43S6Kvl3aCgPo3A07stuPpXwOzC9NoPV%2FcncH2XVGgT%2Bs8Eeuv1dxH8B3271RUvyONkqZt2sL3EONvJ0B4fV579%2F7Wf8B&RelayState=e1s1",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ura.sec.tsukuba.ac.jp/data_sharing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kiss.yg.kobe-wu.ac.jp/uprx/up/bs/bsa001/Bsa00101.xhtml",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chukeiren.or.jp/document/p24717/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shiraberu-note.com/osint-basic-tools-guide/",
     "status": "ok",
     "method": "http"
    },
@@ -907,24 +1925,24 @@
     "method": "http"
    },
    {
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
     "url": "https://lieber.westpoint.edu/strengthening-atrocity-cases-digital-open-source-investigations/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.debunk.org/explained/osint-investigation-techniques",
-    "status": "ok",
+    "url": "https://www.loc.gov/item/2024740877/",
+    "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://ethosrisk.com/blog/osint-best-practices/",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
     "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/",
-    "status": "ok",
-    "method": "http"
+    "method": "pdf"
    }
   ]
  },
@@ -932,19 +1950,19 @@
   {
    "query": "公開情報の調査で検索エンジンと検索語の選び方が結果を片寄らせるのを防ぐ手順（Berkeley Protocol・デジタル公開情報の調査の国連の手引き） site:note.com",
    "results": [
+    "https://developer.chrome.com/blog/search-speculation-rules?hl=ja",
+    "https://www.mext.go.jp/b_menu/shingi/bunka/gijiroku/010/07101103/003/005.htm",
     "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9",
-    "https://www.wipo.int/ja/web/pct-system/texts/ai/s610",
-    "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "https://current.ndl.go.jp/how_to_search",
-    "https://www.u-hyogo.ac.jp/hyogoon/18-R8syouronbun-kankyou.pdf",
+    "https://www.wipo.int/ja/web/pct-system/texts/ai/s308",
+    "https://www.jftc.go.jp/dk/soudanjirei/h23/h22nendomokuji/h22nendohajimeni_files/10120202.pdf",
+    "https://www.principle-c.com/column/searching-for-correct-information/?srsltid=AY6E961GN0v94DXA4kCRqWXj8ha6SN_2FDw-QIyWrQ16AXVVxDz6dvKb",
     "https://research.ebsco.com/c/mjkti3",
+    "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
     "https://vig.cdn.sos.ca.gov/2022/general/ja/pdf/complete-vig.pdf",
-    "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
-    "https://kiss.yg.kobe-wu.ac.jp/uprx/up/bs/bsa001/Bsa00101.xhtml",
-    "https://note.com/red_structure/n/na2c79b00d217"
+    "https://note.com/kensho_note/n/n80379e531cfb"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -952,16 +1970,16 @@
   {
    "query": "公開情報の調査で検索エンジンと検索語の選び方が結果を片寄らせるのを防ぐ手順（Berkeley Protocol・デジタル公開情報の調査の国連の手引き） note",
    "results": [
+    "https://developer.chrome.com/blog/search-speculation-rules?hl=ja",
+    "https://www.mext.go.jp/b_menu/shingi/bunka/gijiroku/010/07101103/003/005.htm",
     "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9",
-    "https://www.wipo.int/ja/web/pct-system/texts/ai/s610",
-    "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "https://current.ndl.go.jp/how_to_search",
-    "https://www.u-hyogo.ac.jp/hyogoon/18-R8syouronbun-kankyou.pdf",
-    "https://research.ebsco.com/c/mjkti3",
+    "https://www.wipo.int/ja/web/pct-system/texts/ai/s308",
+    "https://www.jftc.go.jp/dk/soudanjirei/h23/h22nendomokuji/h22nendohajimeni_files/10120202.pdf",
+    "https://www.principle-c.com/column/searching-for-correct-information/?srsltid=AY6E960eNbwEd4b9-0tlfvlnjk6fC54Ojh5O7JnRqyZ9RdLVWd47AE8k",
+    "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
     "https://vig.cdn.sos.ca.gov/2022/general/ja/pdf/complete-vig.pdf",
-    "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
-    "https://kiss.yg.kobe-wu.ac.jp/uprx/up/bs/bsa001/Bsa00101.xhtml",
-    "https://note.com/kensho_note/n/n80379e531cfb"
+    "https://support.google.com/websearch/answer/10622781?hl=ja",
+    "https://ja.wikipedia.org/wiki/オープン・ソース・インテリジェンス"
    ],
    "engines": [
     "ddgs:yahoo",
@@ -972,16 +1990,16 @@
   {
    "query": "公開情報の調査で検索エンジンと検索語の選び方が結果を片寄らせるのを防ぐ手順（Berkeley Protocol・デジタル公開情報の調査の国連の手引き） やり方",
    "results": [
-    "https://www.unic.or.jp/texts_audiovisual/libraries/research_guide/",
     "https://developer.chrome.com/blog/search-speculation-rules?hl=ja",
-    "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9",
-    "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/4103695/4103695.pdf",
-    "https://www.jftc.go.jp/dk/soudanjirei/h23/h22nendomokuji/h22nendohajimeni_files/10120202.pdf",
     "https://www.mext.go.jp/b_menu/shingi/bunka/gijiroku/010/07101103/003/005.htm",
-    "https://www.principle-c.com/column/searching-for-correct-information/?srsltid=AY6E960YhyjamVutjPiUxJ3wuGwyztxp0WsWRnsPLhvL9bHnkeg6cbZi",
+    "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9",
     "https://www.wipo.int/ja/web/pct-system/texts/ai/s308",
-    "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r01/html/nd114210.html",
-    "https://note.com/kensho_note/n/n80379e531cfb"
+    "https://www.jftc.go.jp/dk/soudanjirei/h23/h22nendomokuji/h22nendohajimeni_files/10120202.pdf",
+    "https://www.principle-c.com/column/searching-for-correct-information/?srsltid=AY6E961-gUg7vy5YJNyQN3HKwKP_AqX5Wq86Ufo134MkpU7zAcTACvu1",
+    "https://research.ebsco.com/c/mjkti3",
+    "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "https://vig.cdn.sos.ca.gov/2022/general/ja/pdf/complete-vig.pdf",
+    "https://ja.wikipedia.org/wiki/オープン・ソース・インテリジェンス"
    ],
    "engines": [
     "ddgs:google",
@@ -993,15 +2011,15 @@
    "query": "公開情報の調査で検索エンジンと検索語の選び方が結果を片寄らせるのを防ぐ手順（Berkeley Protocol・デジタル公開情報の調査の国連の手引き） 事例",
    "results": [
     "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9",
-    "https://www.wipo.int/ja/web/pct-system/texts/ai/s610",
-    "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "https://current.ndl.go.jp/how_to_search",
-    "https://www.u-hyogo.ac.jp/hyogoon/18-R8syouronbun-kankyou.pdf",
-    "https://research.ebsco.com/c/mjkti3",
+    "https://waseda-jp.libguides.com/50530941",
+    "https://www.wipo.int/ja/web/pct-system/texts/ai/s308",
+    "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
     "https://vig.cdn.sos.ca.gov/2022/general/ja/pdf/complete-vig.pdf",
     "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
+    "https://ura.sec.tsukuba.ac.jp/data_sharing",
     "https://kiss.yg.kobe-wu.ac.jp/uprx/up/bs/bsa001/Bsa00101.xhtml",
-    "https://note.com/kensho_note/n/n80379e531cfb"
+    "https://www.chukeiren.or.jp/document/p24717/",
+    "https://ja.wikipedia.org/wiki/オープン・ソース・インテリジェンス"
    ],
    "engines": [
     "ddgs:google",
@@ -1014,13 +2032,13 @@
    "results": [
     "https://www.ohchr.org/en/publications/policy-and-methodological-publications/berkeley-protocol-digital-open-source",
     "https://humanrights.berkeley.edu/projects/developing-the-berkeley-protocol-on-digital-open-source-investigations/",
+    "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
     "https://lieber.westpoint.edu/strengthening-atrocity-cases-digital-open-source-investigations/",
-    "https://www.debunk.org/osint-investigation-techniques",
-    "https://ethosrisk.com/blog/osint-best-practices/",
-    "https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/",
-    "https://mnemonic.org/en/about/methods/",
-    "https://multimedia.journalism.berkeley.edu/tutorials/osi_verification/",
-    "https://www.linkedin.com/pulse/ethical-effective-digital-human-rights-inquiries-galal-abukhashaba-hnyuc",
+    "https://www.loc.gov/item/2024740877/",
+    "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "https://unhumanrights.medium.com/advancing-human-rights-investigations-now-and-for-the-future-67ae9be1129a",
+    "https://osr4rights.org/guide-to-osr/",
+    "https://www.crimrxiv.com/pub/nvhw0l31",
     "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf"
    ],
    "engines": [
@@ -1032,37 +2050,33 @@
   {
    "query": "site:note.com 公開情報の調査で検索エンジンと検索語の選び方が結果を片寄らせるのを防ぐ手順（Berkeley Protocol・デジタル公開情報の調査の国連の手引き）",
    "results": [
-    "https://note.com/ichi_twnovel/n/nc7a804e0096d",
-    "https://note.com/ichi_twnovel/n/nb85aec486947",
-    "https://note.com/ichi_twnovel/n/nde0434863b96",
-    "https://note.com/joho_no_todai/n/n4fa7e902f636",
-    "https://note.com/ichi_twnovel/n/ncbbb3b6bdd68",
-    "https://note.com/yoshikouki/n/ne085a5301c9e",
-    "https://note.com/harryfaoki/n/n407bff1cc697",
-    "https://note.com/vast_cosmos500/n/nfc3ee4cea095",
-    "https://note.com/ichi_twnovel/n/nab936bb5caf5",
-    "https://note.com/noxomi/n/nbab8449667ac"
+    "https://note.com/dialogs_develop/n/ndae2681a918d",
+    "https://note.com/kensho_note/n/n80379e531cfb",
+    "https://note.com/red_structure/n/na2c79b00d217",
+    "https://note.com/7ironote/n/n1c61ab76e738",
+    "https://note.com/noelhatch/n/neb8753f9b1fa",
+    "https://note.com/chemical_cbs/n/n717792e7b33b",
+    "https://note.com/fukuokarand/n/n64241ca15b50"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "site:x.com 公開情報の調査で検索エンジンと検索語の選び方が結果を片寄らせるのを防ぐ手順（Berkeley Protocol・デジタル公開情報の調査の国連の手引き）",
    "results": [
     "https://x.com/ucchy",
-    "https://jf.x.com/images/media-preview/2097841293280096647",
-    "https://jf.x.com/images/media-preview/2122511096590540979",
+    "https://jf.x.com/images/media-preview/2098134901958594928",
+    "https://jf.x.com/images/media-preview/2105540916048281928",
+    "https://x.com/i/trending/2081692852749574391",
     "https://x.com/i/trending/2115189296395153712",
-    "https://help.x.com/ja/safety-and-security/remove-x-profile-from-google-search",
-    "https://x.com/polymarketjapan/status/2081967801707950334",
     "https://help.x.com/ja/safety-and-security/public-and-protected-posts",
-    "https://x.com/i/trending/2081692852749574391"
+    "https://help.x.com/ja/rules-and-policies/x-search-policies",
+    "https://x.com/polymarketjapan/status/2081967801707950334"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 8
@@ -1070,33 +2084,35 @@
   {
    "query": "site:linkedin.com 公開情報の調査で検索エンジンと検索語の選び方が結果を片寄らせるのを防ぐ手順（Berkeley Protocol・デジタル公開情報の調査の国連の手引き）",
    "results": [
+    "https://jp.linkedin.com/pulse/ai-briefing-april-18-2025-pincites-rfytc?tl=ja",
     "https://www.linkedin.com/help/linkedin/answer/a518980?lang=ja",
     "https://www.linkedin.com/help/linkedin/answer/a548106?lang=ja",
+    "https://jp.linkedin.com/pulse/linkedin検索を攻略人企業投稿の効率的な探し方とコツを整理-嘉一-中島-h75hc",
     "https://jp.linkedin.com/pulse/ググるって何が起きてるの検索エンジンの裏側を覗いてみた-剛-柏崎-qdaac",
-    "https://jp.linkedin.com/pulse/意外と知らない検索エンジンの仕組みと世界の最新事情をわかりやすく解説-剛-柏崎-fw8sc",
     "https://jp.linkedin.com/pulse/検索エンジンの基本構造googleyahoobingの違いとseoの仕組み-剛-柏崎-3nr4c",
-    "https://jp.linkedin.com/pulse/ai-vs-search-engines-coexistence-influence-future-discovery-luxman-frlpe?tl=ja",
-    "https://jp.linkedin.com/learning/generative-ai-the-evolution-of-thoughtful-online-search-22868413/4519465"
+    "https://jp.linkedin.com/pulse/意外と知らない検索エンジンの仕組みと世界の最新事情をわかりやすく解説-剛-柏崎-fw8sc",
+    "https://jp.linkedin.com/pulse/understanding-search-engines-serp-guide-boosting-your-megha-jain-uzakc?tl=ja"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "site:facebook.com 公開情報の調査で検索エンジンと検索語の選び方が結果を片寄らせるのを防ぐ手順（Berkeley Protocol・デジタル公開情報の調査の国連の手引き）",
    "results": [
     "https://www.facebook.com/groups/903670287751336/",
     "https://www.facebook.com/manamina.valuesccg/posts/検索キーワード分析検索エンジンと検索エンジン以外の媒体における検索で検索内容や求める情報は異なるのでしょうか-本稿では車検索者を題材に検索エンジンとの比較や閲覧/1163686354578267/",
+    "https://www.facebook.com/forbesjapan/posts/ai検索で勝つドメインの選び方とcomとcojpが圧倒的な理由-ai-人工知能-調査調査結果-seo-検索エンジン最適化/1583193473817720/",
     "https://www.facebook.com/cyberagent.advertising/posts/seoラボ主催セミナー開催検索エンジンと検索者が好むウェブサイトとコンテンツ詳細お申し込みはこちらhttpswwwcyberagent-adagencycome/938078633069017/",
-    "https://www.facebook.com/pecopla.net/posts/seo対策と検索するとびっくりするくらい多くの情報がヒットします-あまりに情報が多すぎて何が正解なのか見極められないという方も多いのではないでしょうか-そこで本/3852761604826956/",
     "https://www.facebook.com/mki.jp/posts/検索に戻れない未来へ究極のrag構築事例を公開三井情報mkiはdata-ai-world-tour-tokyoにてブース出展と講演を行いますこんな方におすすめデ/1138113711640624/",
+    "https://www.facebook.com/pecopla.net/posts/seo対策と検索するとびっくりするくらい多くの情報がヒットします-あまりに情報が多すぎて何が正解なのか見極められないという方も多いのではないでしょうか-そこで本/3852761604826956/",
     "https://www.facebook.com/tsuhannews/posts/909372231201690/",
-    "https://www.facebook.com/CyberPatent/posts/動画公開aiを活用した検索結果並べ替え-cyberpatent-deskでは探している内容に文献を検索結果一覧の上位へ表示させることで作業効率を大幅にアップでき/1652092031614664/",
-    "https://www.facebook.com/infostaorjp/posts/2021年度-検索技術者検定1級2級試験問題公開解答例情報の科学と技術72巻20227号277-285注掲載後6カ月間はinfosta会員のみログインにより閲覧/507301298098580/"
+    "https://www.facebook.com/nistep.japan/posts/デルファイ調査検索改訂版第12回調査結果追加の公開6242025年5月21日水に科学技術学術政策研究所nistepでは第12回科学技術予測調査-科学技術等の中長/1181689440669787/"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 8
@@ -1104,19 +2120,19 @@
   {
    "query": "公開情報の調査で検索エンジンと検索語の選び方が結果を片寄らせるのを防ぐ手順（Berkeley Protocol・デジタル公開情報の調査の国連の手引き） note 社長",
    "results": [
+    "https://developer.chrome.com/blog/search-speculation-rules?hl=ja",
+    "https://www.mext.go.jp/b_menu/shingi/bunka/gijiroku/010/07101103/003/005.htm",
     "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9",
-    "https://current.ndl.go.jp/how_to_search",
-    "https://www.wipo.int/ja/web/pct-system/texts/ai/s610",
-    "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "https://www.u-hyogo.ac.jp/hyogoon/18-R8syouronbun-kankyou.pdf",
+    "https://www.wipo.int/ja/web/pct-system/texts/ai/s308",
+    "https://www.jftc.go.jp/dk/soudanjirei/h23/h22nendomokuji/h22nendohajimeni_files/10120202.pdf",
+    "https://www.principle-c.com/column/searching-for-correct-information/?srsltid=AY6E962cShWtkzYSceMDqZS9g9_ck0jNb9eVmhHN_Q-oXBhooAbcP8Wy",
     "https://research.ebsco.com/c/mjkti3",
+    "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
     "https://vig.cdn.sos.ca.gov/2022/general/ja/pdf/complete-vig.pdf",
-    "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
-    "https://kiss.yg.kobe-wu.ac.jp/uprx/up/bs/bsa001/Bsa00101.xhtml",
-    "https://note.com/kensho_note/n/n80379e531cfb"
+    "https://ja.wikipedia.org/wiki/オープン・ソース・インテリジェンス"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -1125,18 +2141,18 @@
    "query": "公開情報の調査で検索エンジンと検索語の選び方が結果を片寄らせるのを防ぐ手順（Berkeley Protocol・デジタル公開情報の調査の国連の手引き） X 投稿",
    "results": [
     "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9",
-    "https://www.wipo.int/ja/web/pct-system/texts/ai/s610",
-    "https://tex2e.github.io/rfc-translater/html/rfc8280.html",
-    "https://current.ndl.go.jp/how_to_search",
-    "https://www.u-hyogo.ac.jp/hyogoon/18-R8syouronbun-kankyou.pdf",
-    "https://research.ebsco.com/c/mjkti3",
+    "https://waseda-jp.libguides.com/50530941",
+    "https://www.wipo.int/ja/web/pct-system/texts/ai/s308",
+    "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
     "https://vig.cdn.sos.ca.gov/2022/general/ja/pdf/complete-vig.pdf",
     "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
+    "https://opac002.libcloud.jp/lib-ikedacity/item-details",
     "https://kiss.yg.kobe-wu.ac.jp/uprx/up/bs/bsa001/Bsa00101.xhtml",
-    "https://cysec148.hatenablog.com/entry/2024/04/26/234305"
+    "https://ura.sec.tsukuba.ac.jp/data_sharing",
+    "https://ja.wikipedia.org/wiki/オープン・ソース・インテリジェンス"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -1144,19 +2160,19 @@
   {
    "query": "Berkeley Protocol digital open source investigations search bias verification steps site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/human-rights-center-uc-berkeley_an-international-analysis-of-the-human-rights-activity-7503473164375441408-ebvx",
     "https://www.linkedin.com/pulse/foundations-open-source-intelligence-osint-its-importance-jell-ukdge",
-    "https://www.linkedin.com/in/rosiefoulds",
-    "https://www.linkedin.com/in/vyoma-raman",
-    "https://www.linkedin.com/in/maneh-davityan",
-    "https://www.linkedin.com/in/dibyaghosh",
-    "https://www.linkedin.com/in/michael-elsanadi-5744a8172",
-    "https://www.linkedin.com/in/sophia-young510",
-    "https://no.linkedin.com/in/danilo-gleichmann",
-    "https://www.linkedin.com/in/jason-christopher-7a9b2510"
+    "https://www.linkedin.com/in/corbanvilla",
+    "https://uk.linkedin.com/in/fadi-benzaima",
+    "https://uk.linkedin.com/in/tonykenyon",
+    "https://www.linkedin.com/in/joel-lehman-16100156",
+    "https://www.linkedin.com/in/dpaiton",
+    "https://uk.linkedin.com/in/reworr",
+    "https://de.linkedin.com/in/can-ergen-012003262",
+    "https://th.linkedin.com/in/epicure",
+    "https://www.linkedin.com/in/ediz-ertekin-jr"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -1164,55 +2180,1025 @@
  ],
  "missing": {},
  "new_this_run": {
-  "失敗・落とし穴": [
+  "突き合わせ・推定": [
    {
-    "quote": "Objectivity: Researchers must be aware of their inherent bias, and take steps to mitigate this.",
-    "url": "https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/",
+    "quote": "真正性：本物であり、検証および信頼できる特性",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
     "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "However, whilst international best practice guidelines have been absent until now, various OSINT initiatives pre-date the Protocol, and will continue to evolve under its tutelage. For example, news platform",
-    "url": "https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "(often referred to as the ‘Rohingya genocide case’), where ‘satellite imagery’ has been used ‘",
-    "url": "https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/",
+    "quote": "DNSSECによる認証では、レコードの検証パスが作成されます",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "’. The case is currently being tried before the International Court of Justice.",
-    "url": "https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/",
+    "quote": "ただし、プロトコルの影響は、その設計からのみ推定できるわけではないことに注意してください",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "Social media footage was pivotal too in the the case of Mahmoud al-Werfalli, a Libyan warlord whose case is pending before the ICC. His arrest warrant was issued shortly after videos ‘",
-    "url": "https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/",
+    "quote": "これらの文書によると、ICTシステムに関連する人権のいくつかの例は、人間の尊厳（第1条UDHR）、非差別（第2条）、生命、自由および安全に対する権利（第3条）、意見の自由および表現（第19条）、集会および結社の自由（第20条）、平等保護の権利、法的救済、公正な裁判、デュープロセス、無罪と推定（第7-11条）、適切な社会的および国際的秩序（第19条） 28）、広報への参加（第21条）、文化生活への参加、知的財産の保護（第27条）、およびプライバシー（第12条）",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "あなたのプロトコルはペイロードデータの正確性を維持、保証、検証しますか？",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "例：データの整合性検証は、脆弱性や中間者攻撃などの攻撃を防ぐために重要です",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
    }
   ],
   "手順・やり方": [
    {
-    "quote": "Objectivity: Researchers must be aware of their inherent bias, and take steps to mitigate this.",
-    "url": "https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/",
+    "quote": "このドキュメントの他の部分では、ガイドラインの背景とガイドラインの作成方法について説明します",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "The Protocol is the third framework of its kind, having been preceded by the Minnesota (1991; updated in 2016) and Istanbul (1999; updated in 2004) Protocols, which respectively addressed standards for investigating suspicious deaths, and for recognising and documenting torture.",
-    "url": "https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/",
+    "quote": "Information about the current status of this document, any errata, and how to provide feedback on it may be obtained at https://www.rfc-editor.org/info/rfc8280.",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "このドキュメントの現在のステータス、正誤表、およびフィードバックの提供方法に関する情報は、https://www.rfc-editor.org/info/rfc8280で入手できます",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "5. Methodology ....................................................15",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "5. 方法論 .........................................................15",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "このドキュメントは、（1）プロトコルと人権の関係を明らかにすること、（2）プライバシーを考慮して行われた作業と同様の方法で、将来のプロトコル開発における人権を可能にする環境としてインターネットを保護するための可能なガイドラインを提案することを目的としています[ RFC6973]、および（3）人権コミュニティと技術コミュニティの両方で、インターネットの技術的な仕組みの重要性とその人権への影響についての認識を高めます",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "したがって、インターネットの中核、つまりそのアーキテクチャ設計は、人権のフレームワーク[CathFloridi]と密接に絡み合っています",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "インターネットのインフラストラクチャと人権の間の典型的なリンクは、多くの人によって議論されてきました",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "IETFは、プロトコル開発における個人のプライバシーとネットワークのセキュリティを確保および活性化するためのガイドラインと手順を作成しました",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "この文書は、IETFで開発されたプロトコルがインターネットでの人権の実現に悪影響を及ぼさないことを保証するために、人権に関するガイドラインの同様の手順を開発する可能性を探ることを目的としています",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "This document was developed within the framework of the Human Rights Protocol Considerations (HRPC) Research Group, based on discussions on the HRPC mailing list (Section 9); this document was also extensively discussed during HRPC sessions. This document has received eleven in-depth reviews on the mailing list, and it received many comments from inside and outside the IRTF and IETF communities.",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Censorship resistance: Methods and measures to mitigate Internet censorship.",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "検閲抵抗：インターネット検閲を緩和する方法と対策",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "分散型：単一の制御点を持たない標準、プロトコル、またはシステムの実装または展開",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "整合性：データが無許可または偶発的な方法で変更、破壊、または失われていないという特性",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "B. Methodological principles ....................13",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "III. LEGAL FRAMEWORK ................... 17",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "methods of fact-finding and analysis. One of the",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "prosecutors and counsel. If, however, unsound methods",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "or crime-based evidence. Common methodological",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "methodological principles and approaches to support",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "digital technologies and methodologies to expose",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "range of technical, legal and methodological experts,",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "and methods for uncovering, assessing, verifying",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Methodology, Education and Training Section of",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "methodology, OHCHR and the Human Rights",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "also provides guidance on methodologies and",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "The Berkeley Protocol follows in the footsteps of",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "lawyers on how to recognize and document the",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "consistent methods, which both strengthen the",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "C. Due diligence assessment in four steps ................................ ................................ ............... 9",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "3 Christoph Koettl, ‘Citizen Media Research and Verification: An Analytical Framework for Human Rights",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "However, analysed alongside interviews, expert testimonials, or other methods that",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "enough to prevent open source investigation methodologies still interfering with the",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "adversely impact human rights through their research methodologies - including",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "open source investigation methodologies. For example, they might risk the rights of",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "perspective, this framework is based on international human rights standards.14",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "human rights organisations. Consequently, by integrating a HRBA framework into all",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "C. Due diligence assessment in four steps",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "human rights impacts of their work. One way to do this is by adopting the framework",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Guiding Principles on Business and Human Rights suggest four steps for a due",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "diligence framework.16 While these are not directly applicable to human rights",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "organisations, the framework provided by these steps is useful conceptually. These",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ii.Prevention: once rights and groups at risk are identified, steps should be taken to",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "articulating the steps to mitigate these risks. These actions both stop the risks from",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "IRTFは、インターネット関連の研究開発活動の結果を公開しています",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "これらの結果は、展開に適さない可能性があります",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "5.2.3. Mapping Cases of Protocols, Implementations, and",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "5.2.3. 人権に悪影響を与える、または人の権利を可能にするプロトコル、実装、およびネットワークパラダイムの事例のマッピング ..21",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "6.2.19. 結果の透明性 ......................................61",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ". Both blocking and filtering can be implemented at the level of \"services\" (web hosting or video streaming, for example) or at the level of particular \"content\"",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "End-to-end principle: The principle that application-specific functions should not be embedded into the network and thus stay at the endpoints. In many cases, especially when dealing with failures, the right decisions can only be made with the corresponding application-specific knowledge, which is available at endpoints not in the network.",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "結果として、[FIArch]によれば、",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "信頼性：プロトコルがその機能を一貫して実行し、予期しない結果なしに機能することを保証します",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "透明性：このコンテキストでは、ユーザー、プロトコル開発者、および実装者が行う選択、およびその結果に関するプロトコルの包括性に関連しています",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "結果の透明性は、ユーザー、プロトコル開発者、および実装者がプロトコルの選択によって発生する可能性のある意図しない結果の理解可能性など、プロトコルの影響の理解可能性に関連しています（たとえば、信頼性の欠如は、誠実さと負の外部性）",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "[Clark-etal]は、「結果のバリエーションについて設計する必要があると主張します",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "その結果、結果は場所によって異なる可能性があり、乱闘は設計内で発生します（...）」[as]「剛体設計は破壊され、変動を許容する設計は圧力下で屈曲し、存続します",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "質的インタビューの結果は、新しい概念を定量的談話分析にフィードバックするために再び使用されました",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "データの収集と処理の民族誌的手法により、研究グループは、進行中の問題とプロトコルが人権に影響を与える事例研究を強調した「研究参加者の見解と行動の全体的な理解を提供する」ために必要なデータを取得することができました[Denzin]",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "establishing facts in a case. Courts and investigative",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "manner, which is often the case in international",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Stuart Casey-Maslen, Honorary Professor, Faculty",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Stuart Casey-Maslen, University of Pretoria",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "may include, for example: content posted on",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "reports of the fact-finding mission were also relied upon in the case filed before the International Court of Justice by the Gambia against",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "investigation took place, for example, due to",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "in cases in which there is State cooperation,",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "example is information that can only be acquired",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "12 The dark web refers to that part of the Internet that can only be accessed through specialized software. The Tor browser is one example",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "be accessed, for example, on public websites,",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "source, examples include privileged, classified",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "such cases, while the information is observable",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "human rights cases, open source intelligence is",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "making functions – for example, to inform",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "B. Examples of rights at risk in the context of open source investigations ......................... 16",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "2. The case-by-case approach .............................................................................................................. 30",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "VI. CASE STUDIES ................................ ................................ ................................ ..................... 33",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "to the fore. Open source research can, for example, uncover the identity of",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "human rights NGOs or investigators. In addition, it gives examples of these",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "effects at each stage of the investigation. The case studies presented in section VI",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "open source investigation methodologies. For example, they might risk the rights of",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "occurring and provide action plans in case of an identified risk.",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "to take the video down from being publicly visible”.19 This example also highlights the",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "experts – for example, military experts or medical experts – may participate to",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "human rights, humanitarian or criminal law. For example, investigators may need to",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "i. Subjects of data. For example, if caught on camera, they can be identified in a",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "iv. Reactors to data. Posting comments or ‘likes’ on social media, for example.",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "B. Examples of rights at risk in the context of open source",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "for abuses of other rights. For example, identifying a protester can threaten",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "インターネット標準は、高い技術的品質、コミュニティのコンセンサスによるサポート、インターネットに対する全体的なメリットなど、一連の基準に基づいて採用されています",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "この変換プロセスは、基礎となるプロトコルの述べられたエンドツーエンドプロセス[NATusage]に反するプロセスを促進しているにもかかわらず、広く採用されています",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "の定義も1990年代に発生しましたが、HTTPが開発者によるそのような暗号化層の使用を義務付けていないという事実そして、暗号化の採用が非常に遅れた理由の1つはサービスプロバイダーでした",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ここ数年で、SSL/TLSをHTTPベースのアプリケーションの安全なトラフィックレイヤーとして採用する傾向が高まっていますが、World Wide Webでのユビキタスな暗号化の使用はまだ見られていません",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "SSL/TLSの採用も比較的最近の現象であることを考慮することが重要です",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ただし、暗号化されていないHTTP通信の同様の大量傍受は、国有のISPを制御し、市販の監視、収集、検閲装置を使用することによって、一部の民主主義国でも国レベルでよく採用されています",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "彼らの一部がHTTP通信に対してネットワークトラフィック操作攻撃を実行するために考案および作成した技術は、米国での特許出願の対象でさえある[Googlepatent]",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "広く採用されている場合、適切に設計された耐性のあるP2Pネットワークは、将来の安全で分散されたインターネットの重要なコンポーネントとなり、言論の自由と情報の自由を大規模に実現する可能性があります",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "標準が完全に実装されるのを妨げる特許を知っていますか",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "規範的に実装する必要のあるすべての標準は自由に利用でき、特許侵害の申し立てに対して合理的な保護を提供する必要があります",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "特許は、特に暗号化[Newegg]の分野で、オープンな標準化を阻んだり、オープンな標準を展開しているものに対して使用されてきました",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "オープンスタンダードまたは他のスタンダードへの規範的な参照の特許には、特許の開示[notewell]、ロイヤルティフリーライセンス[特許ポリシー]、または他の何らかの形の合理的な保護が必要です",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "合理的な特許保護には、暗号プリミティブが含まれますが、これに限定されません",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "[Aryan-etal] Aryan, S., Aryan, H., and J. Alex Halderman, \"Internet Censorship in Iran: A First Look\", 2013, <https://jhalderm.com/pub/papers/iran-foci13.pdf>.",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "[Aryan-etal] Aryan, S., Aryan, H., and J. Alex Halderman、「イランのインターネット検閲：初見」、2013、<https://jhalderm.com/pub/papers/iran-foci13.pdf>",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "PDF Portable Document Format",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "p. E-7. Available at https://aspe.hhs.gov/system/files/pdf/77196/rpt_Disclosure.pdf. See also David E. Pozen, “The mosaic theory,",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Documents/HRBodies/HRCouncil/CoIBurundi/TermsofreferenceCOIBurundiENGL.pdf.",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Doc.3_Framework%20of%20Analysis%20for%20Atrocity%20Crimes_EN.pdf.",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "pdf?x32994.",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "interior_cover2.pdf. Hearsay evidence is information outside the direct knowledge of the testifying witness. In some jurisdictions, hearsay",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "at https://ohchr.org/Documents/Publications/AttributingIndividualResponsibility.pdf.",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "uploads/2017/04/vicarioustrauma.pdf); Center for Human Rights and Global Justice, “Human rights resilience project launches new",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "at www.itu.int/en/action/gender-equality/Documents/EQUALS%20Research%20Report%202019.pdf.",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Development” (Geneva, 2018). Available at www.ohchr.org/Documents/Issues/HRIndicators/GuidanceNoteonApproachtoData.pdf.",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "(United Nations 2020) <https://www.ohchr.org/Documents/Publications/OHCHR_BerkeleyProtocol.pdf>",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "0Verification.pdf>.",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "PDF, forensic download, or other form of capture’.62 Several risks to human rights",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "これらのドキュメントは、このドキュメントに関するあなたの権利と制限について説明しているため、注意深く確認してください",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "彼らは、明確な主張をするのは時期尚早であるが、プロトコル設計の選択が人権に与える影響をより注意深く分析する必要があると主張しています",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "さらに、（1）特定のプロトコルが人権に与える影響の注意深い検討、および（2）人権に関連するプロトコル設計の決定を文書化する慣行の普及に貢献します",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ここでの評価は、これらのプロトコルに関する一般的な判断ではなく、これらのプロトコルが持つ可能性のある人権に対するすべての潜在的なマイナスまたはプラスの影響の完全なリストではないことに注意することが重要です",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ただし、DNSSECは現在ドメイン名レジストラで広くサポートまたは展開されていないため、認証して正しく使用することが難しいことに注意することが重要です",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "攻撃者は、Sybil攻撃を使用して、P2Pネットワークが攻撃者の利点に集合的に行う選択にバイアスをかけることができます",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "このコンテキストでのSybil攻撃（たとえば、宇宙飛行）は、P2Pプロトコル以外にも関連があることに注意することが重要です",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "「すべてのインターネットユーザーは、特定のWebサイトにアクセスしようとして失敗したときに、「404 Not Found」ハイパーテキスト転送プロトコル（HTTP）ステータスコードに遭遇しました」[Cath]",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "それにもかかわらず、HTTPステータスコード451は検閲のすべての状況を検出するソリューションではないことに注意することが重要です",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ただし、プロトコルの影響は、その設計からのみ推定できるわけではないことに注意してください",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "このセクションで提供されるガイダンスは、特定のプラクティスを推奨するものではないことに注意してください",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "（識別子など、一部の文字列はコンテンツ要素とプロトコル要素の両方であることに注意してください",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "信頼性のために、パケット配信が失敗した場合、サービスがユーザーに通知する必要があります",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "インターネットの根本的にオープンな性質を維持し、インターネットの開発を継続できるようにするには、無許可のイノベーションの維持または削減に対するプロトコルの影響に注意する必要があります",
+    "url": "https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "and structural biases to affect their work and",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Inherent biases in the Internet’s architecture",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "counterbalance such biases by applying",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "correct for their own biases, which may be",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Oxford University Press, 2020) (discussing the ways in which the selection of search engines and search terms can bias the results of",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "of bias, see chap. II.C below on ethical principles and chap. V.B below on digital landscape assessment.",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "24 See, e.g., Forensic Science Regulator, Cognitive Bias Effects Relevant to Forensic Science Investigations, FSR-G-217 (Birmingham, United",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Kingdom, 2015) (discussing various categories of cognitive bias that can negatively affect investigative quality, including expectation",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "bias, confirmation bias, anchoring, contextual bias, and role and reconstruction effects); Wayne A. Wallace, The Effect of Confirmation",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Bias on Criminal Investigative Decision Making (Minneapolis, Walden University ScholarWorks, 2015) (explaining confirmation bias",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "excusing disconfirmatory evidence”); Michael Pittaro, “Implicit bias within the criminal justice system”, Psychology Today, 21 November",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "2018 (discussing biases that can influence criminal investigations generally and suggesting known debiasing techniques); Jon S. Byrd,",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "“Confirmation bias, ethics, and mistakes in forensics”, Forensic Pathways, 21 March 2020 (discussing various cognitive and ethical",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "chances of biased selection, interpretation and",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "biases in the data available online. All of",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "biased. The bias has several forms. While Scott Edwards argues that overt human",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "biases in an investigation.30 This is why investigators or researchers must",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "understand the implications of integrating bias into their investigation from the",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "beginning. We discuss challenges presented by these biases in section V.B in more",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Machine Bias in International Criminal Investigations’ [2021] Journal of International Criminal Justice.",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "misuse of open source tools. An author of this report made a mistake",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "preliminary analysis stage to ascertain the information biases in open source",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "investigation. Scott Edwards notes that the cause of such biases are “both a",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "function of the information ecosystem, as well as the cognitive biases of the",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Edwards by categorising these biases into “two overarching categories: (a)",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "technical biases, which are biases inherent to decisions made by computer",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "systems, and (b) cognitive biases, which are systematic errors in thinking or",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "technical biases, researchers must understand the ways algorithms steer",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "the news cycle and other categories. Cognitive biases affect what the",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "researcher brings individually to the investigation and includes biases formed",
+    "url": "https://repository.essex.ac.uk/32642/1/Outlining%20a%20Human-Rights%20Based%20Approach%20to%20Digital%20Open%20Source%20Investigations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
    }
   ]
  },
- "runs": 13,
+ "runs": 14,
  "first_researched_at": "2026-11-06T17:59:58.829669+00:00"
 }

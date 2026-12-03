@@ -1,0 +1,353 @@
+{
+ "name": "METALİX CADCAM YAZILIM DONANIM VE DANIŞMANLIK SAN. TİC. LTD. ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Materials / Process Technology｜未接触",
+ "researched_at": "2026-12-03T19:16:10.553279+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Maktek Konya — METALİX CADCAM YAZILIM DONANIM VE DANIŞMANLIK SAN. TİC. LTD. ŞTİ.",
+    "url": "https://maktekkonya.com/en/exhibitor-list/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti-143528-3093",
+    "pass": 3
+   },
+   {
+    "quote": "Maktek Konya — Anasayfa Katılımcı Listesi METALİX CADCAM YAZILIM DONANIM VE DANIŞMANLIK SAN. TİC. LTD. ŞTİ.",
+    "url": "https://maktekkonya.com/katilimci-listesi/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti-143528-3093",
+    "pass": 3
+   },
+   {
+    "quote": "METALİX CADCAM YAZILIM DONANIM VE DANIŞMANLIK SAN. TİC. LTD. ŞTİ. — Metalix specializes in developing advanced CAD/CAM solutions for the sheet metal industry. Since 1989, Metalix has contributed to the manufacture of high-quality products, serving over 22,000 users in more than 100 countries, a list that continues to grow.",
+    "url": "https://www.maktekfuari.com/en/brand/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "METALİX CADCAM YAZILIM DONANIM VE DANIŞMANLIK SAN. TİC. LTD. ŞTİ. — Metalix, sac metal endüstrisi için ileri CAD / CAM çözümlerinin geliştirilmesinde uzmandır.",
+    "url": "https://www.maktekfuari.com/brand/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "METALİX CADCAM YAZILIM DONANIM VE DANIŞMANLIK SAN. TİC. LTD. ŞTİ. — 4th MAKTEK Konya – Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair",
+    "url": "https://maktekkonya.com/en/exhibitor-list/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti-143528-3093",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Since 1989, Metalix has contributed to the manufacture of high-quality products, serving over 22,000 users in more than 100 countries, a list that continues to grow.",
+    "url": "https://www.maktekfuari.com/en/brand/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "cncKad, CNC punch kesim,lazer kesim makinalarını destekleyen en önemli yazılım paketimiz olup ilave özellikleri ile boru kesimi tezgahları içinde yerleştirme ve büküm makinaları içinde program yapabilmektedir.",
+    "url": "https://www.maktekfuari.com/brand/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.metalix.net/tr/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.metalix.net/tr/contact-us/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.metalix.com.tr/iletisim-bilgileri.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://maktekkonya.com/en/exhibitor-list/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti-143528-3093",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.metalix.net/tr/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://maktekkonya.com/en/exhibitor-list/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti-143528-3093",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/support/partners",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "METALİX CADCAM YAZILIM DONANIM VE DANIŞMANLIK SAN. TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.metalix.net/tr/",
+    "https://www.metalix.net/tr/about-us/",
+    "https://www.maktekfuari.com/en/brand/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti",
+    "https://www.maktekfuari.com/brand/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti",
+    "https://www.metalix.com.tr/iletisim-bilgileri.html",
+    "https://tr.linkedin.com/company/metalix-cad-cam-ltd",
+    "https://maktekkonya.com/en/exhibitor-list/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti-143528-3093"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社METALİX CADCAM YAZILIM DONANIM VE DANIŞMANLIK SAN. TİC. LTD. ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "METALİX CADCAM YAZILIM DONANIM VE DANIŞMANLIK SAN. TİC. LTD. ŞTİ. 株式会社",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ＭＥＴＡＬİＸ　ＣＡＤＣＡＭ　ＹＡＺＩＬＩＭ　ＤＯＮＡＮＩＭ　ＶＥ　ＤＡＮＩŞＭＡＮＬＩＫ　ＳＡＮ．　ＴİＣ．　ＬＴＤ．　ŞＴİ．",
+   "results": [
+    "https://www.metalix.net/tr/",
+    "https://www.metalix.net/tr/about-us/",
+    "https://www.maktekfuari.com/en/brand/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti",
+    "https://www.ermaksan.com.tr/tr-TR/Details/1421/metalix-cadcam-yazilimi",
+    "https://www.maktekfuari.com/brand/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti",
+    "https://maktekkonya.com/en/exhibitor-list/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti-143528-3093",
+    "https://maktekkonya.com/katilimci-listesi/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti-143528-3093"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "METALİXCADCAMYAZILIMDONANIMVEDANIŞMANLIKSAN.TİC.LTD.ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "METALİX CADCAM YAZILIM DONANIM VE DANIŞMANLIK SAN. TİC. LTD. ŞTİ. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "METALİX CADCAM YAZILIM DONANIM VE DANIŞMANLIK SAN. TİC. LTD. ŞTİ. 日本",
+   "results": [
+    "https://www.metalix.net/tr/",
+    "https://www.metalix.net/tr/contact-us/",
+    "https://www.maktekfuari.com/en/brand/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti",
+    "https://www.ermaksan.com.tr/tr-TR/Details/1421/metalix-cadcam-yazilimi",
+    "https://www.maktekfuari.com/en/brand/metalix-cadcam-ltd",
+    "https://maktekkonya.com/en/exhibitor-list/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti-143528-3093",
+    "https://b2bhint.com/en/company/tr/metalix-cadcam-yazilim-donanim-ve-danismanlik-sanayi-ve-ticaret-limited-sirketi--32850-5"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "METALİX CADCAM YAZILIM DONANIM VE DANIŞMANLIK SAN. TİC. LTD. ŞTİ. K.K.",
+   "results": [
+    "https://www.metalix.net/tr/",
+    "https://www.metalix.net/tr/contact-us/",
+    "https://www.maktekfuari.com/en/brand/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti",
+    "https://www.metalix.com.tr/iletisim-bilgileri.html",
+    "https://www.maktekfuari.com/brand/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti",
+    "https://tr.linkedin.com/company/metalix-cad-cam-ltd",
+    "https://maktekkonya.com/en/exhibitor-list/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti-143528-3093"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "METALİX CADCAM YAZILIM DONANIM VE DANIŞMANLIK SAN. TİC. LTD. ŞTİ. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "METALİX CADCAM YAZILIM DONANIM VE DANIŞMANLIK SAN. TİC. LTD. ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.metalix.net/tr/",
+    "https://www.metalix.net/tr/contact-us/",
+    "https://www.metalix.com.tr/iletisim-bilgileri.html",
+    "https://maktekkonya.com/en/exhibitor-list/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti-143528-3093",
+    "https://maktekkonya.com/katilimci-listesi/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti-143528-3093",
+    "https://www.maktekfuari.com/en/brand/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti",
+    "https://www.maktekfuari.com/brand/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "METALİX CADCAM YAZILIM DONANIM VE DANIŞMANLIK SAN. TİC. LTD. ŞTİ. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "METALİX CADCAM YAZILIM DONANIM VE DANIŞMANLIK SAN. TİC. LTD. ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://www.metalix.net/tr/",
+    "https://www.maktekfuari.com/en/brand/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti",
+    "https://www.maktekfuari.com/brand/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti",
+    "https://maktekkonya.com/en/exhibitor-list/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti-143528-3093",
+    "https://www.ermaksan.com.tr/tr-TR/Details/1421/metalix-cadcam-yazilimi",
+    "https://www.metalix.net/tr/contact-us/",
+    "https://maktekkonya.com/katilimci-listesi/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti-143528-3093"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "METALİX CADCAM YAZILIM DONANIM VE DANIŞMANLIK SAN. TİC. LTD. ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.autodesk.com/support/partners",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.metalix.net/tr/",
+    "https://www.maktekfuari.com/en/brand/metalix-cadcam-yazilim-donanim-ve-danismanlik-san-tic-ltd-sti",
+    "https://medium.com/membership"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "METALİX CADCAM YAZILIM DONANIM VE DANIŞMANLIK SAN. TİC. LTD. ŞTİ. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com METALİX CADCAM YAZILIM DONANIM VE DANIŞMANLIK SAN. TİC. LTD. ŞTİ.",
+   "results": [
+    "https://note.com/fufufufujitani/n/n0553abef8044",
+    "https://note.com/catap_art3d/n/nacce52421e4a",
+    "https://note.com/fancy_camel1678/n/n5565b0d35253",
+    "https://note.com/clever_orca2276/n/n0410c7bf8317",
+    "https://note.com/aomeitech/n/nd8bce30475f3",
+    "https://note.com/norito_hiraoka/n/n4c469e619c72",
+    "https://note.com/sce_dental2023/n/n760e1379debf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com METALİX CADCAM YAZILIM DONANIM VE DANIŞMANLIK SAN. TİC. LTD. ŞTİ.",
+   "results": [
+    "https://x.com/MetalixCADCAM",
+    "https://jf.x.com/images/media-preview/2118720061116698744",
+    "https://x.com/GDEMuhendislik",
+    "https://x.com/danismanllik"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 4
+  },
+  {
+   "query": "site:linkedin.com METALİX CADCAM YAZILIM DONANIM VE DANIŞMANLIK SAN. TİC. LTD. ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com METALİX CADCAM YAZILIM DONANIM VE DANIŞMANLIK SAN. TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.facebook.com/Metalix-CADCAM-Ltd-119328711453789/",
+    "https://www.facebook.com/100086502512199/",
+    "https://www.facebook.com/metalix/",
+    "https://www.facebook.com/groups/1607729209483766/posts/3944210719168925/",
+    "https://www.facebook.com/groups/946393728788844/",
+    "https://www.facebook.com/Sistem-Donanım-Yazılım-Metal-San-ve-Tic-Ltd-Şti-1737445216383244/",
+    "https://www.facebook.com/MetalixTurkiye/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "METALİX CADCAM YAZILIM DONANIM VE DANIŞMANLIK SAN. TİC. LTD. ŞTİ. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "METALİX CADCAM YAZILIM DONANIM VE DANIŞMANLIK SAN. TİC. LTD. ŞTİ. X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）"
+ }
+}

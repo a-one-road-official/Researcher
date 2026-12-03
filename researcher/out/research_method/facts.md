@@ -1222,6 +1222,7 @@
 ## 戦略コンサルのデスクリサーチと仮説検証の型（strategy consultant desk research hypothesis method）
 - 文脈：凄腕・型
 - 手順・やり方：
+  - 「AIコンサルティングの4つの型｜Self-DX First・FDEモデルを解説【2026年版】」（https://renue.co.jp/posts/consulting-strategy-department-guide）
   - 「QRコードアプリの選び方｜無料読取・履歴・作成とiPhone・Androidの手順【2026年版】」（https://renue.co.jp/posts/consulting-strategy-department-guide）
   - 「バーコードを読み取る方法｜スマホ・PC・Excelと商品情報の確認点【2026年版】」（https://renue.co.jp/posts/consulting-strategy-department-guide）
   - 「JANコードのチェックデジット計算｜12桁から末尾1桁を求める手順」（https://renue.co.jp/posts/consulting-strategy-department-guide）
@@ -1236,7 +1237,6 @@
   - 「落とし穴3：中国拠点コンサルAI×PIPL/大模型備案」（https://renue.co.jp/posts/consulting-strategy-department-guide）
   - 「：3C、SWOT、バリューチェーン、5Forces等のフレームワークを活用した構造化分析」（https://renue.co.jp/posts/consulting-strategy-department-guide）
   - 「フレームワークの使い分け判断（「この問題にはどのフレームワークが有効か」の判断力）」（https://renue.co.jp/posts/consulting-strategy-department-guide）
-  - 「：会議の結論とアクションアイテムを明確にし、次のステップを確定」（https://renue.co.jp/posts/consulting-strategy-department-guide）
 - 突き合わせ・推定：
   - 「● 2. 仮説構築の「たたき台」」（https://note.com/tom_mba/n/n0ee295df2f32）
   - 「そして最終的には、**「仮説力」「判断力」「提案力」**こそが生き残る力になる」（https://note.com/tom_mba/n/n0ee295df2f32）
@@ -3214,31 +3214,39 @@
 
 ## 統計を読むときの偏りの型（選択・確証・生存・測定）と相関・因果（statistical literacy bias types survivorship selection measurement correlation causation）
 - 文脈：失敗・落とし穴
-- 手順・やり方：記載なし（読んだ16頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ16頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ16頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ16頁・検索12回）
-- 実例：記載なし（読んだ16頁・検索12回）
+- 手順・やり方：記載なし（読んだ30頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 実例：記載なし（読んだ30頁・検索12回）
 
 ## 生産性の分解（内部効果・構成効果・参入退出効果）（productivity decomposition within between entry exit effect）
 - 文脈：突き合わせ・推定
 - 手順・やり方：
-  - 「完成工事高から、外部から買ってきた分を差し引く方法です」（https://note.com/kensetsu_keiri/n/n4bea94151dbf）
-  - 「利益や人件費など、社内に残った価値を積み上げる方法です」（https://note.com/kensetsu_keiri/n/n4bea94151dbf）
-  - 「建設業は労働集約型と言われますが、実は」（https://note.com/kensetsu_keiri/n/n4bea94151dbf）
-  - 「literature. Section 3 presents the empirical framework that will be used to compose aggregate productivity」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
-  - 「3. Empirical Framework」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
-  - 「digit industry level with the Wooldridge (2009) one-step estimator.4 Firm level TFP measures are indicated」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
-  - 「3 The emphasis of our paper is on aggregate Total Factor Productivity (TFP). However, the methodology also applies to other」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
-  - 「by this methodological choice?」（https://www.gc.cuny.edu/sites/default/files/2021-07/dinogl_12_9_24.pdf）
-  - 「and exit, our framework replicates well-documented stylized facts about firm dynamics.」（https://www.gc.cuny.edu/sites/default/files/2021-07/dinogl_12_9_24.pdf）
-  - 「Given the complexity of the model, most of our analysis is numerical. Our methodol-」（https://www.gc.cuny.edu/sites/default/files/2021-07/dinogl_12_9_24.pdf）
-  - 「We have already pointed out that our framework builds on the seminal work of Hopen-」（https://www.gc.cuny.edu/sites/default/files/2021-07/dinogl_12_9_24.pdf）
-  - 「Lee and Mukoyama (2009)’s framework, in which selection also leads to counter」（https://www.gc.cuny.edu/sites/default/files/2021-07/dinogl_12_9_24.pdf）
-  - 「(1) 計測のフレームワーク」（https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_07.pdf）
-  - 「(効果) へ分解するための標準的なフレームワーク (Foster et al. 2001) を示す?」（https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_07.pdf）
-  - 「なお、上記のフレームワークでは明示的に表現されていない構成要素が存在する点にも」（https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_07.pdf）
+  - 「2.2 分析方法」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「生産性計測に利用した各変数の作成方法とデータの出所」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「本研究では、産業レベルの生産性を集計する方法として Baily, Hulten and Campbell (1992)」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「と Foster, Haltiwanger and Krizan (2001)の方法を用いる」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「他国の先行研究と我々の結果を比較するにあたっては、分析方法、期間、等の違いに留意」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「表 2.2では、我々と同一の分解方法を採用している先行研究に限って、ま」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「利用した各変数の作成方法とデータの出所については補論 B で詳述する」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「性分解の方法として、景気変動の影響を受けやすい Forster, Haltiwanger and Krizan(2001)の方」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「法でなく、景気循環に影響され難いといわれる Griliches and Regev(1995)の方法を採用した」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「Griliches and Regev(1995)の方法では、恒等関係を使って、(2.5)式で定義される生産性の時」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「Forster, Haltiwanger and Krizan(1998)の方法と異なる点は、内部効果におけるウ」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「補論 A：製造業に関する分析で使ったデータの作成方法」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「に、恒久棚卸法(perpetual inventory method) により 1977 年以降の各年の純資本ストックを推」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「補論 B：非製造業に関する分析で使ったデータの作成方法」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「各国における生産性上昇の要因分解の方法は、Haliwanger and Krizan(20 01)に基づいている」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
 - 突き合わせ・推定：
+  - 「製造業については、90 年代の生産性上昇の減速は、ゾンビ企業仮説が主張するよ」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「追い貸しや金利減免を行い延命させている可能性（ゾンビ企業仮説と呼ばれる）、2 等が指」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「業所が存続するというゾンビ仮説と異なる結果を得ている」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「2 Caballero, Hoshi and Kashyap (2006) の推計によれば、1998年-2002年において、全上場企業」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「ためには、ゾンビ企業仮説のように新陳代謝機能の低下を強調するのではなく、内部効果」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「ながら規制緩和の効果に関して統計的に仮説検定をするのは難しい」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「性上昇の減速が、内部効果の低下に起因するものであり、ゾンビ企業仮説が主張するよう」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「各事業所の簿価表示の年初有形固定資産額16 17に『工業統計調査(産業編)』を用いて推計し」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
   - 「the Great Recession (see supra), we take the estimates based on hours worked as a proxy for the behavior」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
   - 「TFP as rising output with constant capital and labor inputs. 3 The TFP estimates in this paper follow from」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
   - 「investments to proxy for unobserved productivity. All production functions are estimated at the NACE two-」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
@@ -3246,31 +3254,26 @@
   - 「of the estimated production function coefficients per i ndustry. In appendix A.5 we present robustness checks to the results based」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
   - 「worked thus overestimate cleansing effects from job reallocation, since changes in hours worked do not」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
   - 「Venn (2011) estimate that the facilitation of labor hoar ding save d between 14,000 and 55,000 jobs in」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
-  - 「change in productivity in non-hoarding firms. This model allows to estimate whether firms that did labor」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
-  - 「19 In order to interpret the estimates from the model as a causal identification of the effect of labor hoarding on productivity, one」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
-  - 「productivity decompositions. Productivity can only be estimated for firms with positive value added, while」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
-  - 「日本経済においてこの 2 点を検証すべく、先行研究の知見を確認した」（https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf）
-  - 「(shock仮説)、も しくは②企業が部門固有の生産性ショックに直面しているにもかかわらず、」（https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf）
-  - 「(responsiveness仮説)、という 2つの可能性を検証している」（https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf）
-  - 「れが2000年代にかけて緩やかながら上昇している事実を確認 し、shock仮説は説得的ではな」（https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf）
-  - 「する反応が弱いとするresponsiveness仮説による説明が有効であると主張した」（https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf）
 - 一次情報の探し方：
-  - 「① 分析の前提コロナ・ショック前後の区分と企業の決算期」（https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_07.pdf）
-  - 「更に分析対象を3月期決算の企業へ絞ることで、 2020年3月」（https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_07.pdf）
-  - 「決算から得られるデータをコロナ・ショック前、 2021年3月決算及び2022年4月決算から得ら」（https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_07.pdf）
-  - 「ると、統計的に有意な正の関係が得られる89」（https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_08.pdf）
-  - 「ディスカッション・ペーパー:19-E-069 [PDF:2.6MB] (英語)」（https://www.rieti.go.jp/jp/publications/nts/19e069.html）
-  - 「この手法を、1986年から2014年までの工業統計の事業所レベルのデータに適用し、5年ごとの平均値を示したのが、図2である」（https://www.rieti.go.jp/jp/publications/nts/19e069.html）
-  - 「図2：工業統計データの集計生産性分解」（https://www.rieti.go.jp/jp/publications/nts/19e069.html）
-  - 「* 本稿の内容は、 東京大学金融教育研究センター・日本銀行調査統計局第9 回共催コンファレン」（https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf）
-  - 「† 日本銀行調査統計局（tomoyuki.yagi@boj.or.jp）」（https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf）
-  - 「‡ 日本銀行調査統計局（kakuho.furukawa@boj.or.jp）」（https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf）
-  - 「§ 日本銀行調査統計局（jouchi.nakajima@boj.or.jp）」（https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf）
-  - 「2 2005 年以降、東京大学金融教育研究センターと日本銀行調査統計局は、計 9 回にわたって共」（https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf）
-  - 「統計を用いて確認するべく、法人企業統計 （四半期別調査）で計算すると、2010」（https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf）
-  - 「なお、 法人企業統計ベースの労働生」（https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf）
-  - 「法人企業統計における臨時従業員数は、 臨時従業員の総労働時間」（https://www.boj.or.jp/research/wps_rev/wps_2022/data/wp22j03.pdf）
+  - 「期間をカバーする工業統計調査個票（事業所レベル）のパネルデータを利用し、日本の製」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「『商業統計調査』の個票データを利用し、小売業」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「1 ただし、清水・宮川（2003）は 1985－95 年に関する工業統計調査個票のパネルデータを」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「分析には、経済産業省『工業統計調査』の事業所レベルの個票データを利用した」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「経済産業研究所の「マイクロデータ計量分析室」による『工業統計調査』のパネル化作業」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「3 『工業統計調査』の個票データを用いた研究は、経済産業研究所におけるプロジェクト『日」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「4 1981年から 1999年までの『工業統計調査』個票データのパネル化作業については、新」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「間指数は企業レベルのデータが存在しないため各産業の平均値の統計で代用している」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「6 『工業統計調査』では、2001 年以降 4人以上 29人以下の事業所に対しては有形固定資産」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「表 2.2では、我々と同一の分解方法を採用している先行研究に限って、ま」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「我々は、本社の所在する都道府県、決算年月、従業員数、資産合計、売上高、産業分類の6」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「2001 年の非製造業に限定し、事業所企業統計調査がカバーする企業を母集」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「法でなく、景気循環に影響され難いといわれる Griliches and Regev(1995)の方法を採用した」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「ながら規制緩和の効果に関して統計的に仮説検定をするのは難しい」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「『工業統計調査』の調査項目のうち、「製造品出荷額」、「加工賃収入額」、「修理料収入額」」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
 - 失敗・落とし穴：
+  - 「造業以外の産業に主業を変更した事業所も含まれる点に注意する必要がある」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「所がサンプルに含まれないことによりバイアスが生じる可能性がある」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「トとした加重平均値でなく、単純平均値であることに注意する必要がある」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
   - 「ここで注意したいのが、」（https://note.com/kensetsu_keiri/n/n4bea94151dbf）
   - 「労働装備率と設備投資効率は、分母の作りに注意が必要です」（https://note.com/kensetsu_keiri/n/n4bea94151dbf）
   - 「of their model are biased by construction. Therefore, Griliches and Regev (1995) and Foster et al. (2001,」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
@@ -3283,25 +3286,22 @@
   - 「introduce some biases in the measurement of the contributions of entry and exit.」（https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf）
   - 「other decompositions. We ﬁnd that, over a 5 year period, the measurement bias associated with」（https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf）
   - 「exit. We argue that this extension eliminates biases in the measurement of those entry/exit con-」（https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf）
-  - 「over time. Empirically, we show that these biases are substantial for the case of Slovenia’s transi-」（https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf）
-  - 「ity growth is much more substantial, once the biases regarding entry and exit measurement are」（https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf）
-  - 「suﬀer from some biases that stem from their construction method. In general, the theoretical」（https://www.nber.org/system/files/working_papers/w18182/revisions/w18182.rev0.pdf）
 - 実例：
-  - 「結果が出るのは11月13日なので、それまではこうしてノートを整理し直しています」（https://note.com/kensetsu_keiri/n/n4bea94151dbf）
-  - 「This makes Belgium an interesting case study to investigate how labor hoarding relates to job reallocation」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
-  - 「for example, they set lower prices than incumbents to gain market share, which will result in lower」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
-  - 「these theoretical predictions, for example Foster et al. (2001) find this to be true for U.S manufacturing. In」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
-  - 「In which lowercase letters indicate logarithmic transformations. 𝑣𝑎𝑖𝑗𝑡 is deflated value added, 𝑙𝑖𝑗𝑡 is the」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
-  - 「In which variables in lowercase letters are at the firm level and variables in capital letters at the aggregate」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
-  - 「the evolution of market share (in our case, expressed in labor) from the evolution in productivity. The」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
-  - 「in services? This appears not to be the case: 52% of the labor hoarding firms are active in services industries,」（https://lirias.kuleuven.be/retrieve/a025e93b-99fd-47d4-8582-3c5c6c58a500）
-  - 「average idiosyncratic efficiency. This is the case because firms with lower prospects about」（https://www.gc.cuny.edu/sites/default/files/2021-07/dinogl_12_9_24.pdf）
-  - 「'This is the case for the possibility that the occasional synchronization in the timing of establishments’」（https://www.gc.cuny.edu/sites/default/files/2021-07/dinogl_12_9_24.pdf）
-  - 「market clears. This is crucial, as it is often the case in economics that effects of shocks」（https://www.gc.cuny.edu/sites/default/files/2021-07/dinogl_12_9_24.pdf）
-  - 「hayn (1992). This is the case for most competitive equilibrium models with aggregate」（https://www.gc.cuny.edu/sites/default/files/2021-07/dinogl_12_9_24.pdf）
-  - 「exit. See for example the business cycle theories of Veracierto (2002), Khan and Thomas」（https://www.gc.cuny.edu/sites/default/files/2021-07/dinogl_12_9_24.pdf）
-  - 「コロナ福前後の日本におけるマクロレベルの生産性変動を分解した結果、第一に、」（https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_07.pdf）
-  - 「以上の結果は、マクロレベルの生産性改善を展望するに当たり、個々の企業レベル」（https://www.mof.go.jp/pri/research/conference/fy2022/seisansei_report_07.pdf）
+  - 「こと、に起因する可能性が高いとの結果を得た」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「業所が存続するというゾンビ仮説と異なる結果を得ている」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「業の生産シェア拡大を通じた産業全体の生産性上昇が鈍化したとの結果を得ている」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「の結果を出発点として、2000－2003 年のデータを新たに追加し、1981 年から 2003 年まで」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「2.3 分析結果」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「図 2.2には労働生産性上昇の分解結果がまとめてある」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「働生産性上昇と TFP 上昇の分解結果を報告している」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「によれば景気循環によって分解結果が大きく異なる」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「8 産業別の結果は紙幅の制約のため報告していないが、多くの産業におい」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「別の結果を見ても、ほとんどの産業において参入効果は正であった」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「紙幅の制約のため、48 産業別の分解結果を全て報告することは出来ないが、 (2.5)式で定」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「て生産性上昇が鈍化するという時系列方向の動きについても、我々の集計結果は JIP 2006」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「国際的な視点から日本の生産性動学の特徴を知 るために、我々の結果をアメリカ、イギ」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「リス、カナダ、韓国の製造業に関する事業所レベルの生産性上昇分解の結果と比較しよう」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
+  - 「他国の先行研究と我々の結果を比較するにあたっては、分析方法、期間、等の違いに留意」（https://hi-stat.ier.hit-u.ac.jp/research/discussion/2007/pdf/D07-215.pdf）
 
 ## 調査の判断台帳と再調査条件（見直し期限・取り直しの基準）（research decision log revisit conditions stale data refresh criteria）
 - 文脈：手順・やり方
@@ -4670,22 +4670,24 @@
 ## 研究データの清掃の手順書（清掃計画・欄どうしの整合・誤りは工程を直して最初から・識別子の結合）（data cleaning plan checklist consistency checks Crystal Lewis data management education research）
 - 文脈：清掃
 - 手順・やり方：
-  - 「The final step of your cleaning process will be to export or save your clean data. You can save your files in one or more file types depending on your needs. It can be helpful to save your data in more than one format to meet various analysis, long-term storage, or data sharing needs (e.g., an interoperable format like CSV, and a format that contains embedded metadata such as SPSS).」（https://datamgmtinedresearch.com/clean）
-  - 「データクリーニングの具体的なやり方とは？処理別の手法・操作手順・判断基準を実践解説 - DATA VIZ LAB｜データビズラボ」（https://data-viz-lab.com/how-to-data-cleaning）
-  - 「データクリーニングの具体的なやり方とは？処理別の手法・操作手順・判断基準を実践解説」（https://data-viz-lab.com/how-to-data-cleaning）
-  - 「本記事では、処理の種類ごとに具体的なやり方と操作手順を整理し、実務でそのまま使えるレベルまで落とし込んで解説していきます」（https://data-viz-lab.com/how-to-data-cleaning）
-  - 「自社のデータと体制に合うやり方を見つける手がかりとして、ぜひ最後までお読みください」（https://data-viz-lab.com/how-to-data-cleaning）
-  - 「重複データの統合：名寄せ・キー突合のやり方」（https://data-viz-lab.com/how-to-data-cleaning）
-  - 「データ形式の変換：型・単位・日付フォーマットの統一」（https://data-viz-lab.com/how-to-data-cleaning）
-  - 「Python（pandas）を使ったやり方」（https://data-viz-lab.com/how-to-data-cleaning）
-  - 「定型ルールをスクリプト・クエリで再利用する」（https://data-viz-lab.com/how-to-data-cleaning）
-  - 「ここからは代表的な5つの処理を取り上げ、どのような場面でどの手法が適しているのかを、具体的なやり方とともに見ていきます」（https://data-viz-lab.com/how-to-data-cleaning）
-  - 「同じ顧客や商品が複数のレコードに分かれて存在する状態は、集計時に件数や金額を水増しする典型的な原因になります」（https://data-viz-lab.com/how-to-data-cleaning）
-  - 「まずは顧客IDやメールアドレスなど、一意に識別できるキーでの突合を優先し、それで拾えないものだけをあいまい一致に回すのが効率的な進め方です」（https://data-viz-lab.com/how-to-data-cleaning）
-  - 「データ統合とは？統合の目的や初心者向けの進め方を解説」（https://data-viz-lab.com/how-to-data-cleaning）
-  - 「そのため補完を行う際は、どの列をどの方法で埋めたかをログとして残し、元の欠損状態を復元できるようにしておくことを推奨します」（https://data-viz-lab.com/how-to-data-cleaning）
-  - 「検出には四分位範囲を使った箱ひげ図や、平均から標準偏差の何倍離れているかを見る方法が広く使われています」（https://data-viz-lab.com/how-to-data-cleaning）
+  - 「リサイズや再圧縮を行ったコピー、連続する動画フレームは同じ値にならないため、知覚ハッシュまたは埋め込みの類似度を使う必要があります」（https://www.ultralytics.com/ja/glossary/data-cleaning）
+  - 「すべてのラベルを手作業で確認する方法は規模を拡大できないため、クリーニングパイプラインでは学習済みモデルを使って確認対象の優先順位を付けます」（https://www.ultralytics.com/ja/glossary/data-cleaning）
+  - 「データクレンジングの進め方 ｜ 具体的な進め方や注意点を解説｜データ連携 データ活用の株式会社セゾンテクノロジー」（https://www.saison-technology.com/column/data-utilization-data-cleansing_how-to/）
+  - 「本記事では、効果的なデータクレンジングを実現するためのプロセスや具体的な方法、Excelでの整理テクニックなどを解説し、ビジネスでのデータ活用をよりスムーズに進めるヒントをご紹介します」（https://www.saison-technology.com/column/data-utilization-data-cleansing_how-to/）
+  - 「おおまかには、以下のような手順で進めていくのが、失敗を回避するコツです」（https://www.saison-technology.com/column/data-utilization-data-cleansing_how-to/）
+  - 「担当者のアサインや利用ツールの選定、作業手順の標準化などを設計し、組織として継続的に取り組める体制を整えましょう」（https://www.saison-technology.com/column/data-utilization-data-cleansing_how-to/）
+  - 「次に、具体的な作業方法を段階的に解説し、効率的にクレンジングを進めるためのヒントを示します」（https://www.saison-technology.com/column/data-utilization-data-cleansing_how-to/）
+  - 「個人名：姓名の分離方法（全角スペース、半角スペース、セルなど）」（https://www.saison-technology.com/column/data-utilization-data-cleansing_how-to/）
+  - 「電話番号：市外局番の表記方法、ハイフンの有無など」（https://www.saison-technology.com/column/data-utilization-data-cleansing_how-to/）
+  - 「例えば法人名の表記ゆれ（株式会社の有無など）や、郵便番号が重複・欠落しているケースは、人力でリストアップしながらまとめて修正する方法が有効です」（https://www.saison-technology.com/column/data-utilization-data-cleansing_how-to/）
+  - 「【=VLOOKUP(検索値, 範囲, 列番号, 検索の型)】」（https://www.saison-technology.com/column/data-utilization-data-cleansing_how-to/）
+  - 「iPaaSがなぜデータ連携に適しているのか、従来の方法とどのように異なるのか、そして実際にどのように活用されているのかを徹底解説します」（https://www.saison-technology.com/column/data-utilization-data-cleansing_how-to/）
+  - 「ビジネスにおける属人化の排除やデータサイロ解消、拡張性を確保する方法について、データ連携の観点から解説します」（https://www.saison-technology.com/column/data-utilization-data-cleansing_how-to/）
+  - 「What steps do we expect someone to take before handing off a dataset that is considered “clean”? And I will tell you right now, there is no standard answer for this question. Even within fields, within projects, or within teams, you will get different answers depending on who you talk to, their role in the research cycle, and their past experiences and/or training with data.」（https://cghlewis.com/blog/data_clean_01/）
+  - 「Based on the standards above, I think there are several steps that can be added to a checklist to guide researchers in their data cleaning process. These steps, although very general here, once elaborated on for your specific data can help you produce data that is cleaned in a consistent and standardized manner within and across projects, and even across the field.」（https://cghlewis.com/blog/data_clean_01/）
 - 突き合わせ・推定：
+  - 「検証セットでは少なくとも6%にエラーがあると推定されました」（https://www.ultralytics.com/ja/glossary/data-cleaning）
+  - 「欠損値は他のソースを参照して推定値を埋める場合や、補完が難しい場合は既定値を設定するなど、目的に合わせた対処が必要です」（https://www.saison-technology.com/column/data-utilization-data-cleansing_how-to/）
   - 「条件分岐や外部データとの照合など、ExcelやSQLでは表現しづらい込み入った処理も柔軟に書ける点が魅力です」（https://data-viz-lab.com/how-to-data-cleaning）
   - 「同一性の基準は、データを何に使うかという目的から逆算して決めるのが原則です」（https://data-viz-lab.com/how-to-data-cleaning）
   - 「担当者の感覚に依存した判定は再現性を欠き、後から検証できなくなるためです」（https://data-viz-lab.com/how-to-data-cleaning）
@@ -4699,9 +4701,8 @@
   - 「その後、ルールに沿って重複・欠損・表記ゆれを修正して結果を検証し、最後に定期的なメンテナンス体制を構築します」（https://www.atled.jp/wfl/article/73568/）
   - 「このような重複データを照合し、同一と判断して統合する処理が名寄せです」（https://www.cm-net.co.jp/blog/data-cleansing/）
   - 「検索・照合の精度を上げるための“土台作り”となる処理です」（https://www.cm-net.co.jp/blog/data-cleansing/）
-  - 「氏名・住所・電話番号などを照合し、1つのデータに統合します」（https://www.cm-net.co.jp/blog/data-cleansing/）
-  - 「データ・クリーニングによって、組み合わせたデータをシステム間で一貫性を持って使用できるようになり、データ形式や規格の矛盾から生じる問題を防ぐことができます」（https://www.ibm.com/jp-ja/think/topics/data-cleaning）
 - 一次情報の探し方：
+  - 「空欄のあるレコードは削除するか、列の統計量や最近傍データから補完します」（https://www.ultralytics.com/ja/glossary/data-cleaning）
   - 「統計表における機械判読可能なデータ作成に関する表記方法」（https://alc.chiba-u.jp/eyr/2025/09/24/data-cleaning.html）
   - 「以下の画像は、同じテキストをPDF（画像左）とプレーンテキスト（画像右）で表示した例です」（https://alc.chiba-u.jp/eyr/2025/09/24/data-cleaning.html）
   - 「たとえば、PDFファイルのテキストをそのままコピーしたり、画像ファイルにOCR（画像等に含まれる文字を認識する技術）をかけたりすると、予期しない改行やスペースが入ることがあります」（https://alc.chiba-u.jp/eyr/2025/09/24/data-cleaning.html）
@@ -4716,39 +4717,38 @@
   - 「データ探索・プロファイリング（Data Discovery & Profiling）」（https://crexgroup.com/ja/data/column/data-ops/data-cleansing-how-to-2/）
   - 「データプロファイリングでは、専用のツールやスクリプトを用いて、データの基本的な統計量や構造、パターンを調査し、品質上の問題点を網羅的に洗い出します」（https://crexgroup.com/ja/data/column/data-ops/data-cleansing-how-to-2/）
   - 「一部のデータをサンプリングして目視で確認したり、クレンジング前後のデータの統計量を比較したりすることも有効です」（https://crexgroup.com/ja/data/column/data-ops/data-cleansing-how-to-2/）
-  - 「欠損値が多いと、統計分析の結果が歪んだり、機械学習モデルが正しく学習できなかったりする原因となります」（https://crexgroup.com/ja/data/column/data-ops/data-cleansing-how-to-2/）
 - 失敗・落とし穴：
+  - 「データクリーニングでは、学習前にデータセット内の破損ファイル、重複、欠損値、ラベルの誤りを検出して修正します」（https://www.ultralytics.com/ja/glossary/data-cleaning）
+  - 「ダウンロードの切り詰め、未対応形式、想定外のカラーモード、極端に小さい画像は、デコードに失敗するか、利用可能な情報を含みません」（https://www.ultralytics.com/ja/glossary/data-cleaning）
+  - 「クラスの誤り、オブジェクトの見落とし、緩すぎるボックスや位置のずれたボックスは、教師ありビジョンデータにおける最もコストの高いエラーであり、目視で見つけるのも最も困難です」（https://www.ultralytics.com/ja/glossary/data-cleaning）
+  - 「バイアスを修正するには、クリーニングだけでは不十分で、異なるデータを収集する必要があります」（https://www.ultralytics.com/ja/glossary/data-cleaning）
+  - 「データクレンジングの進め方 ｜ 具体的な進め方や注意点を解説｜データ連携 データ活用の株式会社セゾンテクノロジー」（https://www.saison-technology.com/column/data-utilization-data-cleansing_how-to/）
+  - 「基準が曖昧だと、チーム内で表記揺れや判断のばらつきが生じ、結果的に全体品質を損ねるリスクが高まるため注意が必要です」（https://www.saison-technology.com/column/data-utilization-data-cleansing_how-to/）
+  - 「おおまかには、以下のような手順で進めていくのが、失敗を回避するコツです」（https://www.saison-technology.com/column/data-utilization-data-cleansing_how-to/）
+  - 「誤表記（入力ミス、入力内容の誤りの修正）」（https://www.saison-technology.com/column/data-utilization-data-cleansing_how-to/）
+  - 「また、条件付き書式を使って異常値や重複データをハイライト表示するなど、視覚的に誤りを見つけやすくする工夫も有効です」（https://www.saison-technology.com/column/data-utilization-data-cleansing_how-to/）
   - 「は、入力ミスのような明らかな誤りである場合と、実際に起きた重要な事象である場合の両方が考えられます」（https://data-viz-lab.com/how-to-data-cleaning）
   - 「桁を一つ多く入力したような誤りであれば修正・除外の対象になりますが、繁忙期の突出した売上のように実態を反映した値であれば、安易に除外すべきではありません」（https://data-viz-lab.com/how-to-data-cleaning）
   - 「一方で、コードを書くスキルが前提となるため、扱える人が限られるとブラックボックス化しやすい点には注意が必要です」（https://data-viz-lab.com/how-to-data-cleaning）
   - 「外れ値の扱いは、その値が「誤りなのか実態なのか」によって判断が分かれます」（https://data-viz-lab.com/how-to-data-cleaning）
   - 「ここで見つかった誤りは、個別に直すだけでなく処理ルール自体の見直しにつなげることが肝心です」（https://data-viz-lab.com/how-to-data-cleaning）
   - 「一件の誤りの裏には、同種の誤りが数十件潜んでいると考えて対処しましょう」（https://data-viz-lab.com/how-to-data-cleaning）
-  - 「ただし、自動で動く仕組みほど、異常が起きたときに気づきにくいという落とし穴があります」（https://data-viz-lab.com/how-to-data-cleaning）
-  - 「データクレンジングの基本と落とし穴｜対症療法から抜け出すデータ活用基盤の構築方法 | ワークフロー総研」（https://www.atled.jp/wfl/article/73568/）
-  - 「データクレンジングとは、データベースやファイルに蓄積されたデータの誤り・重複・欠損・表記ゆれなどを検出・修正し、データ品質を整える作業」（https://www.atled.jp/wfl/article/73568/）
-  - 「ERPに登録された顧客マスタや商品マスタに誤りがあると、受発注・請求・在庫管理など業務全体に誤りが波及します」（https://www.atled.jp/wfl/article/73568/）
-  - 「人間が手でデータを入力する限り、一定の誤りは避けられません」（https://www.atled.jp/wfl/article/73568/）
-  - 「システムごとに顧客コードの体系が異なる、文字コードの違いで文字化けが起きる、システム移行時のデータ変換ルールの誤りなどが代表的な例です」（https://www.atled.jp/wfl/article/73568/）
-  - 「「修正したつもりが、別の誤りを生んでいた」というケースも起きやすいため、第三者によるレビューを挟むことが理想的です」（https://www.atled.jp/wfl/article/73568/）
-  - 「プルダウンや入力制限で新規入力時の誤りを防ぐ」（https://www.atled.jp/wfl/article/73568/）
-  - 「正しい入力形式を入力者に伝え、誤りを予防する」（https://www.atled.jp/wfl/article/73568/）
 - 実例：
-  - 「収集したデータをそのまま分析に回すと、重複や欠損、表記の揺れが原因で結果が大きく歪んでしまいます」（https://data-viz-lab.com/how-to-data-cleaning）
-  - 「判定基準を緩めすぎると別人を同一視し、厳しくしすぎると同一人物を分離してしまうため、サンプルで結果を確認しながらしきい値を調整します」（https://data-viz-lab.com/how-to-data-cleaning）
-  - 「欠損が全体のごく一部にとどまり、かつランダムに散らばっている場合は、行を除外しても分析結果への影響は限定的です」（https://data-viz-lab.com/how-to-data-cleaning）
-  - 「判断に迷う場合は、外れ値を含めた集計と除いた集計の両方を出し、結果がどう変わるかを比較すると意思決定がしやすくなります」（https://data-viz-lab.com/how-to-data-cleaning）
-  - 「日付は内部的なシリアル値と表示形式が食い違うことがあり、単位についても「円」と「千円」が混在したまま合算すると、桁が三つずれた集計結果が生まれてしまいます」（https://data-viz-lab.com/how-to-data-cleaning）
-  - 「変換の際は、元の値を上書きするのではなく新しい列に変換結果を出力し、両者を見比べて妥当性を確認してから置き換えると安全です」（https://data-viz-lab.com/how-to-data-cleaning）
-  - 「SQLの利点は、同じクエリを実行すれば誰がやっても同じ結果が得られる再現性の高さにあります」（https://data-viz-lab.com/how-to-data-cleaning）
-  - 「ただし、元のテーブルを直接書き換える処理は取り返しがつかないため、まずはSELECT文で結果を確認し、問題がないと判断してから更新系の処理に進むのが鉄則です」（https://data-viz-lab.com/how-to-data-cleaning）
-  - 「氏名は同じでも住所が微妙に異なる場合、それを同一人物とみなすかどうかで結果が変わります」（https://data-viz-lab.com/how-to-data-cleaning）
-  - 「全体の傾向を平均的に捉えたいのであれば極端な値が結果を引っ張るため除外を検討し、異常やリスクの発見が目的であれば、その外れ値こそが分析の主役になります」（https://data-viz-lab.com/how-to-data-cleaning）
-  - 「クリーニングは元データを変える行為である以上、「何を・なぜ・どう変えたか」を残しておかないと、後から結果の妥当性を説明できなくなります」（https://data-viz-lab.com/how-to-data-cleaning）
-  - 「手作業に頼らずコード化を進めることが、結果として履歴を残す手間を減らすことにもつながるのです」（https://data-viz-lab.com/how-to-data-cleaning）
-  - 「手作業では避けられない「今日は急いでいたから確認を飛ばした」といったブレが起きず、いつ実行しても同じ結果が得られます」（https://data-viz-lab.com/how-to-data-cleaning）
-  - 「処理が想定外のデータで止まったり、おかしな結果を出したりした際に検知できるよう、件数や品質指標のチェックを流れの中に組み込んでおくことが、安定運用の鍵になります」（https://data-viz-lab.com/how-to-data-cleaning）
-  - 「DXやAI導入を進めようとしても、「データが構造化されていない・汚い」という根本的な問題が足かせになるケースは少なくありません」（https://www.atled.jp/wfl/article/73568/）
+  - 「一方、まれでも妥当なケースは残します」（https://www.ultralytics.com/ja/glossary/data-cleaning）
+  - 「こうした例外的なケースこそ、モデルが学習する必要性の高い例であることが多いためです」（https://www.ultralytics.com/ja/glossary/data-cleaning）
+  - 「A["Train on the current labels"] --> B["Predict each example out of sample"]」（https://www.ultralytics.com/ja/glossary/data-cleaning）
+  - 「F -- "No" --> H["Keep it as a hard example"]」（https://www.ultralytics.com/ja/glossary/data-cleaning）
+  - 「誤ったデータや重複データを放置していると、分析結果の信頼性を損ねるだけでなく、意思決定にも悪影響を及ぼします」（https://www.saison-technology.com/column/data-utilization-data-cleansing_how-to/）
+  - 「情報の欠落や整合性の欠如があるままでは、分析結果の誤差やビジネス上の意思決定を誤る恐れがあるからです」（https://www.saison-technology.com/column/data-utilization-data-cleansing_how-to/）
+  - 「基準が曖昧だと、チーム内で表記揺れや判断のばらつきが生じ、結果的に全体品質を損ねるリスクが高まるため注意が必要です」（https://www.saison-technology.com/column/data-utilization-data-cleansing_how-to/）
+  - 「例えば顧客情報の場合、重複したレコードがないか、表記揺れが数多く見られないかなどをチェックしてみるとよいでしょう」（https://www.saison-technology.com/column/data-utilization-data-cleansing_how-to/）
+  - 「例えば、各種項目における必須入力条件や受け付ける形式、文字数制限などを明示しておき、逸脱している場合は修正・補完する方針を決めておくとスムーズです」（https://www.saison-technology.com/column/data-utilization-data-cleansing_how-to/）
+  - 「例えば住所フィールドは都道府県・市区町村・番地などの区分を整えて入力を促す、日付のフォーマットは西暦で統一するなど、細かなルール設定が重要です」（https://www.saison-technology.com/column/data-utilization-data-cleansing_how-to/）
+  - 「例えば顧客名や住所、電話番号などはフォーマットの乱れが頻出しやすい項目です」（https://www.saison-technology.com/column/data-utilization-data-cleansing_how-to/）
+  - 「複数のシステムから集約されたデータは、入力規則が一様でないケースが多く、全角・半角やカタカナ・ひらがな表記などのズレが蓄積しがちです」（https://www.saison-technology.com/column/data-utilization-data-cleansing_how-to/）
+  - 「例えば全角を半角にそろえる処理や、Excelの関数やPythonのライブラリを利用して既定のパターンを自動的に正規化することが挙げられます」（https://www.saison-technology.com/column/data-utilization-data-cleansing_how-to/）
+  - 「ツールやスクリプトではカバーしきれない特殊ケースや、微妙な表記ゆれを見つけるには人の目と判断が欠かせません」（https://www.saison-technology.com/column/data-utilization-data-cleansing_how-to/）
+  - 「例えば法人名の表記ゆれ（株式会社の有無など）や、郵便番号が重複・欠落しているケースは、人力でリストアップしながらまとめて修正する方法が有効です」（https://www.saison-technology.com/column/data-utilization-data-cleansing_how-to/）
 
 ## 1人あたり売上の規模別ベンチマーク（中央値と四分位・規模で山になる・帯だけでは弱い信号）（revenue per employee benchmark by company size median quartile）
 - 文脈：推定
@@ -5400,53 +5400,53 @@
 ## 市場規模の資料が食い違うときの照合（商品の範囲・地域・売上か出荷額か・実績か予測か）（reconciling conflicting market size estimates scope geography revenue shipments forecast）
 - 文脈：突き合わせ
 - 手順・やり方：
-  - 「4ステップで、調査の目的から結果を使う判断までつなげる」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
-  - 「市場が伸びていても、目の前の顧客が今の方法を変えたいとは限りません」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
-  - 「記録探しに困っているのか、別の方法で十分なのか、導入後の作業が増えないかを確かめて初めて、提案する相手と内容を絞れます」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
-  - 「実在の支援事例ではなく、調査前の仮説から結果の使い方までをつなぐための記入例です」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
-  - 「ステップ1｜調査で決めることを、相手・選択肢・期限まで書く」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
-  - 「対象の条件：業種、地域、工場の規模、現在の記録方法、確認する担当者」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
-  - 「利用者へ、最近探した記録と、そのときの手順・時間を聞く」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
-  - 「今の方法で十分なら、機能追加より対象の見直しを考える」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
-  - 「ステップ2｜公開情報で対象市場と競合を絞る」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
-  - 「自社で記録を整理する、既存ソフトを使う、担当者の経験で対応する、当面は何も変えないといった方法も比較対象になります」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
-  - 「点検記録サービスなら、似たクラウドサービスの機能だけでなく、現在のExcel管理にかかる作業、紙の記録を探す手間、今の方法を続ける理由を調べます」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
-  - 「「競合より機能が多い」より、「顧客が今の方法から変える理由があるか」の方が、初期の判断に直結する場合があります」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
-  - 「AIリサーチのやり方｜5ツールの使い分けと調査手順・プロンプト ｜ドヤマーケ」（https://doyamarke.surisuta.jp/notes/ai-research-method）
-  - 「AIリサーチは、生成AIを使って情報の候補を集め、整理し、人が出典と結論を確かめる調査方法です」（https://doyamarke.surisuta.jp/notes/ai-research-method）
-  - 「市場調査や競合調査では、「問いを決める→項目をそろえる→AIで収集する→原資料を検証する→判断と次の行動にまとめる」の5ステップで進めます」（https://doyamarke.surisuta.jp/notes/ai-research-method）
+  - 「市場規模の調べ方｜業界・市場調査の手順・資料・推計例」（https://teikoku-no1.jp/industry-research）
+  - 「推計方法、資料の取得条件、引用条件」（https://teikoku-no1.jp/industry-research）
+  - 「概要だけでなく、調査方法・利用上の注意・訂正情報にも目を通します」（https://teikoku-no1.jp/industry-research）
+  - 「各年で対象範囲・単位・調査方法が同じかを見る」（https://teikoku-no1.jp/industry-research）
+  - 「対象商品、販売地域、流通段階、対象期間、推計方法などが異なることがあります」（https://teikoku-no1.jp/industry-research）
+  - 「平均を取る前に、それぞれの定義と調査方法を照合してください」（https://teikoku-no1.jp/industry-research）
+  - 「供給側の売上・数量や、利用側の対象数・導入割合・支出額などから確認方法を検討できます」（https://teikoku-no1.jp/industry-research）
+  - 「How to size a market, read a published figure and reconcile sources that disagree.」（https://www.caspr.ai/blog）
+  - 「Learning how to do market research for free starts where paid reports start: company filings, earnings calls, official statistics and publishers' free headline figures. Set the questions and an hour budget first, test each slide number against a second source type, and log gaps as findings. Ask for a paid report only where the decision depends on it.」（https://www.caspr.ai/blog）
+  - 「How to brief the CEO on a competitor's move」（https://www.caspr.ai/blog）
+  - 「How to evaluate three expansion markets for a board deck」（https://www.caspr.ai/blog）
+  - 「Learning how to size a niche market starts with the nearest measured market: a published parent figure whose definition matches yours. Narrow it with sourced ratios for geography, segment and customer, then test it against a bottom-up count of buyers or sellers. Give a range, name its biggest swing assumption, and state what no source covers.」（https://www.caspr.ai/blog）
+  - 「How to tell whether a market size number is credible」（https://www.caspr.ai/blog）
+  - 「How to give an investment committee a preliminary market view in 48 hours」（https://www.caspr.ai/blog）
+  - 「How to size a market: top-down, bottom-up and triangulated」（https://www.caspr.ai/blog）
 - 突き合わせ・推定：
-  - 「イノベーション総研の新規事業立ち上げ支援では、顧客の課題の確認から、検証の設計・実行までを支援します」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
-  - 「公開情報から置いた仮説を確かめますが、提案への賛否を集めるだけでは、困りごとの実態や購入条件は分かりません」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
-  - 「この例なら「検索を楽にする価値はあるが、記録を登録する負担が大きい」という仮説に更新できます」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
-  - 「矛盾する回答は、顧客や提供範囲を絞る手掛かりになります」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
-  - 「残った疑問は、担当者・上限・判断日を付けて次の検証へ渡す」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
-  - 「市場規模の調べ方｜公開統計とフェルミ推定の6ステップ」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
-  - 「フェルミ推定で市場規模を計算する方法｜具体例と仮定の確かめ方」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
-  - 「イノベーション総研の支援事例｜市場の反応から検証する用途を選んだ例」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
-  - 「市場調査を次の判断へつなげるには、調べた件数に加え、どの仮説を選び、次に何を試したかを残します」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
-  - 「市場調査や競合調査では、「問いを決める→項目をそろえる→AIで収集する→原資料を検証する→判断と次の行動にまとめる」の5ステップで進めます」（https://doyamarke.surisuta.jp/notes/ai-research-method）
-  - 「市場の定義、対象期間、推計方法、異なる調査同士を比較できるか」（https://doyamarke.surisuta.jp/notes/ai-research-method）
-  - 「実際のインタビュー記録や自由回答の分類、仮説の整理」（https://doyamarke.surisuta.jp/notes/ai-research-method）
-  - 「AIが作ったペルソナは仮説であり、実際の顧客の回答やインタビューの代わりにはなりません」（https://doyamarke.surisuta.jp/notes/ai-research-method）
-  - 「新しい数字・企業名・主張を追加せず、推測は「仮説」と明示してください」（https://doyamarke.surisuta.jp/notes/ai-research-method）
-  - 「裏取り：5つの」（https://doyamarke.surisuta.jp/notes/ai-research-method）
+  - 「市場規模の調べ方｜業界・市場調査の手順・資料・推計例」（https://teikoku-no1.jp/industry-research）
+  - 「業界・市場調査では、商品・用途・顧客・地域・期間・流通段階を定め、資料が集計する範囲と照合します」（https://teikoku-no1.jp/industry-research）
+  - 「統計がない細分市場を推計する場合も、実績値と仮定、重複や不足を分け、市場規模・シェア・順位を別々に確認します」（https://teikoku-no1.jp/industry-research）
+  - 「調べるときは、まず市場の範囲を一文にし、公表統計や業界資料の定義と照合します」（https://teikoku-no1.jp/industry-research）
+  - 「対象に一致する資料がない場合は、確認済みの値と仮定を分けて推計します」（https://teikoku-no1.jp/industry-research）
+  - 「推計方法、資料の取得条件、引用条件」（https://teikoku-no1.jp/industry-research）
+  - 「公表統計がない細分市場では、推計の組み立て方を残す」（https://teikoku-no1.jp/industry-research）
+  - 「これは仮定の違いを見る例であり、実際の市場規模や妥当な推計範囲を示すものではありません」（https://teikoku-no1.jp/industry-research）
+  - 「異なる推計が出たら、平均する前に差の理由を調べる」（https://teikoku-no1.jp/industry-research）
+  - 「供給側と利用側の推計が合わない場合は、対象範囲、流通段階、輸出入、期間、重複、未確認企業の扱いを照合します」（https://teikoku-no1.jp/industry-research）
+  - 「市場規模の推計から個社の順位へ進むには、別途、比較対象ごとの同条件の情報が必要です」（https://teikoku-no1.jp/industry-research）
+  - 「対象商品、販売地域、流通段階、対象期間、推計方法などが異なることがあります」（https://teikoku-no1.jp/industry-research）
+  - 「平均を取る前に、それぞれの定義と調査方法を照合してください」（https://teikoku-no1.jp/industry-research）
+  - 「推計しただけで順位や表示の根拠が確定するわけではありません」（https://teikoku-no1.jp/industry-research）
+  - 「推計の前提が未確認の場合、何から追加調査すべきですか？」（https://teikoku-no1.jp/industry-research）
 - 一次情報の探し方：
+  - 「調べるときは、まず市場の範囲を一文にし、公表統計や業界資料の定義と照合します」（https://teikoku-no1.jp/industry-research）
+  - 「統計分類を入口に、対象との対応を確かめる」（https://teikoku-no1.jp/industry-research）
+  - 「統計を探すときは、」（https://teikoku-no1.jp/industry-research）
+  - 「ただし、統計上の産業分類と、自社が調べたい商品市場は必ずしも一致しません」（https://teikoku-no1.jp/industry-research）
+  - 「では、分野や作成機関から政府統計を探せます」（https://teikoku-no1.jp/industry-research）
+  - 「業界・市場調査のまとめには、数字の一覧だけでなく、調査の定義、採用した資料、比較できる項目、未確認事項を含めます」（https://teikoku-no1.jp/industry-research）
+  - 「公表統計がない細分市場では、推計の組み立て方を残す」（https://teikoku-no1.jp/industry-research）
+  - 「新しい技術や用途に絞った市場では、対象に一致する統計が見つからない場合があります」（https://teikoku-no1.jp/industry-research）
+  - 「説明できない差は不確かさとして残し、都合のよい方だけを採用しません」（https://teikoku-no1.jp/industry-research）
+  - 「統計の業種分類をそのまま自社市場として使えますか？」（https://teikoku-no1.jp/industry-research）
+  - 「対象市場に一致する公表統計が見つからない場合は調査できませんか？」（https://teikoku-no1.jp/industry-research）
+  - 「Learning how to do market research for free starts where paid reports start: company filings, earnings calls, official statistics and publishers' free headline figures. Set the questions and an hour budget first, test each slide number against a second source type, and log gaps as findings. Ask for a paid report only where the decision depends on it.」（https://www.caspr.ai/blog）
+  - 「Your first market research data sources should be free US public records: Census Bureau for businesses, revenue and retail sales; BLS for jobs, wages and household spending; BEA for output and consumer spending; SEC EDGAR for company filings. Buy a report only for the cut public data cannot make, and cite each figure's publisher, date and what it counts.」（https://www.caspr.ai/blog）
+  - 「A competitive landscape slide takes about two working days when the frame is fixed before the research starts: define the market by the customer's need, longlist players from filings and trade press, sort them into tiers, compare them on one share metric with its denominator stated, then write a headline saying what the structure means for the client.」（https://www.caspr.ai/blog）
   - 「※現地ヒアリングの数値は企業側の説明であり、公的な確定統計とは区別して記載しています」（https://note.com/kagawatomo/n/ndf2b3052b863）
-  - 「以下、この数字が何を意味するのかを、日中双方の公開統計、産業計画、価格データと突き合わせながら読み解いていく」（https://note.com/kagawatomo/n/ndf2b3052b863）
-  - 「日本では、完成品としての「抹茶粉」だけを切り出した公的生産統計は十分に整備されていない」（https://note.com/kagawatomo/n/ndf2b3052b863）
-  - 「農林水産省の作物統計によると、2024年産の主産県における荒茶生産量は6万6,900トンだった」（https://note.com/kagawatomo/n/ndf2b3052b863）
-  - 「日本の茶統計を引用する際は、主産県ベースか全国ベースか、荒茶かてん茶か、暦年か年産かを必ず確認しなければならない」（https://note.com/kagawatomo/n/ndf2b3052b863）
-  - 「これは茶作経営全体の統計であり、抹茶専業農家だけを示すものではないが、増産の基盤となる人材構造の厳しさを示している」（https://note.com/kagawatomo/n/ndf2b3052b863）
-  - 「日本国内の抹茶市場についても、統一された公的統計は存在しない」（https://note.com/kagawatomo/n/ndf2b3052b863）
-  - 「日本茶輸出促進協議会が財務省貿易統計を整理した2025年通年資料では、緑茶輸出額は約721億円となり、2024年の364億円からほぼ倍増した」（https://note.com/kagawatomo/n/ndf2b3052b863）
-  - 「なお、2025年値は貿易統計上の緑茶全体であり、厳密な抹茶だけの数字ではない」（https://note.com/kagawatomo/n/ndf2b3052b863）
-  - 「ただし、税関統計の「粉末状の緑茶」には、厳密なてん茶由来の抹茶だけでなく、粉末緑茶などが含まれる可能性がある」（https://note.com/kagawatomo/n/ndf2b3052b863）
-  - 「中国の抹茶市場も、統計の定義に大きなばらつきがある」（https://note.com/kagawatomo/n/ndf2b3052b863）
-  - 「ただし、この数字は中国茶葉流通協会の業界報告に基づくもので、各国の税関統計や日本の「てん茶」統計と同じ定義で集計された国際公的統計ではない」（https://note.com/kagawatomo/n/ndf2b3052b863）
-  - 「これは業界団体による発表ベースの数字であり、第三者が検証した統計ではない」（https://note.com/kagawatomo/n/ndf2b3052b863）
-  - 「ただし、中国の全国業界団体が公式に「輸出で日本を抜いた」と宣言した事実そのものが、産業の段階が変わったことを示している」（https://note.com/kagawatomo/n/ndf2b3052b863）
-  - 「これらは中国政府による単一の確定統計ではなく、民間調査や業界資料に基づく推計である」（https://note.com/kagawatomo/n/ndf2b3052b863）
 - 失敗・落とし穴：
   - 「指示を書いたこと自体は、誤りがなくなる保証にはなりません」（https://doyamarke.surisuta.jp/notes/ai-research-method）
   - 「株式会社スリスタが全国の会社員400名に実施した調査では、業務でのAI利用に関する事故・ヒヤリハットの経験者51名のうち、「AIが生成した誤情報をそのまま納品・公開した(ハルシネーション事故)」が33.3%(17名)、「AIの回答を鵜呑みにして誤った意思決定をした」が17.6%(9名)でした」（https://doyamarke.surisuta.jp/notes/ai-research-method）
@@ -5464,6 +5464,9 @@
   - 「新規サービスや消費者向けビジネスで使いやすい方法ですが、前提の置き方によって数値が大きく変わるため注意が必要です」（https://www.prizma-link.com/press/blog/RI6bTgZm）
   - 「大企業と中小企業で売上差が大きい場合は平均値の設定に注意が必要です」（https://www.prizma-link.com/press/blog/RI6bTgZm）
 - 実例：
+  - 「Published estimates put the AI clinical documentation market at $1.05 billion to $1.15 billion in 2026; the lower figure counts generative tools only. A third estimate, $4.65 billion, measures clinical documentation improvement, a services-heavy adjacent market. For an investment case, use the $1 billion band, with about 21% annual growth as the base case and 33% as the upside.」（https://www.caspr.ai/blog）
+  - 「Defend the method, not the digit: that's how to validate a market size estimate. Present it as a band with a named central case. Give every figure its publisher, date and what it counts. Explain why published estimates differ, add one anchor no market report supplied, and show the investment case still holds at the bottom of the band.」（https://www.caspr.ai/blog）
+  - 「The investment memo market section should argue for the return, not describe the industry. Define the market the target actually sells into, show every credible size estimate with what it counts, carry one base case, convert it into the share the plan requires, and state the condition under which the view fails.」（https://www.caspr.ai/blog）
   - 「その結果、抹茶特有の鮮やかで深い緑色が生まれる」（https://note.com/kagawatomo/n/ndf2b3052b863）
   - 「日本茶輸出促進協議会の月次報告には、価格改定と日本産原料の不足によって他国産へ切り替える動きが出ていること、圃場視察を口実に生葉生産者へ直接買い付けを模索する事例が続いていることが記されている」（https://note.com/kagawatomo/n/ndf2b3052b863）
   - 「新規事業の市場調査は、今回決めることを明確にし、公開情報で市場の範囲をつかみ、顧客の行動を確かめ、結果を次の判断につなぐ4ステップで進めます」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
@@ -5476,9 +5479,6 @@
   - 「競合の公式ページは機能や料金の確認には役立ちますが、「業界最高」などの宣伝表現をそのまま比較結果にしないようにします」（https://doyamarke.surisuta.jp/notes/ai-research-method）
   - 「最初から調査結果を書かせず、対象範囲に不明点があれば先に確認してもらいます」（https://doyamarke.surisuta.jp/notes/ai-research-method）
   - 「対象顧客、対応業務、料金の条件、導入条件、公式事例を比較してください」（https://doyamarke.surisuta.jp/notes/ai-research-method）
-  - 「【確認状態】そのページを開いて確認した／検索結果の要約のみ／記憶に基づく」（https://doyamarke.surisuta.jp/notes/ai-research-method）
-  - 「AIリサーチの結果が社外資料や意思決定に直結する以上、出典の確認は調査の付随作業ではなく、工程の一部として時間を確保しておく必要があります（出典：株式会社スリスタ『企業の生成AI活用実態調査2026』（n=400）、」（https://doyamarke.surisuta.jp/notes/ai-research-method）
-  - 「実際の市場調査結果や導入実績ではありません」（https://doyamarke.surisuta.jp/notes/ai-research-method）
 
 ## データ報道のよくある誤り（分母・平均と総数・割合の読み違い）の日本語の解説（common data journalism mistakes averages totals denominators）
 - 文脈：失敗
@@ -7171,6 +7171,10 @@
 ## OSINT の証拠保全（取得日時・ハッシュ・取り方・ページの変更の記録）の実務（OSINT evidence preservation chain of custody hashing web capture）
 - 文脈：記録
 - 手順・やり方：
+  - 「How to Capture OSINT Evidence Before It Disappears」（https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears）
+  - 「When a post draws the wrong kind of attention, the poster's first move is usually to delete or edit it. Brand accounts do the same after a marketing misstep.」（https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears）
+  - 「How to Capture OSINT Evidence Before It Is Deleted」（https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears）
+  - 「Match the method to the format.」（https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears）
   - 「探偵業者や調査会社がネット調査の結果を報告書で裏づける方法がProofSnapです」（https://getproofsnap.com/tantei-osint-shoko-hozen.html）
   - 「調査から納品まで4ステップ」（https://getproofsnap.com/tantei-osint-shoko-hozen.html）
   - 「「この法律において「探偵業務」とは、他人の依頼を受けて、特定人の所在又は行動についての情報であって当該依頼に係るものを収集することを目的として面接による聞込み、尾行、張込みその他これらに類する方法により実地の調査を行い、その調査の結果を当該依頼者に報告する業務をいう」（https://getproofsnap.com/tantei-osint-shoko-hozen.html）
@@ -7182,10 +7186,6 @@
   - 「OSINT Chain of Custody: 8 Evidence Collection Mistakes and How to Prevent Them」（https://authentic8.com/blog/osint-chain-of-custody-digital-evidence/）
   - 「Is there a documented record of the investigative steps used to reach the conclusion?」（https://authentic8.com/blog/osint-chain-of-custody-digital-evidence/）
   - 「Document the tools, methods, and relevant technical conditions used to access and capture the evidence.」（https://authentic8.com/blog/osint-chain-of-custody-digital-evidence/）
-  - 「Source URL and access method」（https://authentic8.com/blog/osint-chain-of-custody-digital-evidence/）
-  - 「The most common OSINT chain-of-custody failures occur when investigators collect information without preserving the metadata, methodology, and contextual records needed to verify it later.」（https://authentic8.com/blog/osint-chain-of-custody-digital-evidence/）
-  - 「Capturing visual evidence without documenting its source, timestamp, or collection method.」（https://authentic8.com/blog/osint-chain-of-custody-digital-evidence/）
-  - 「Transferring evidence without the methodology and context supporting it.」（https://authentic8.com/blog/osint-chain-of-custody-digital-evidence/）
 - 突き合わせ・推定：
   - 「探偵・調査会社向けOSINT証拠保全2026｜報告書に添える検証可能な記録と社名入りPDF｜ProofSnap」（https://getproofsnap.com/tantei-osint-shoko-hozen.html）
   - 「検証ツール（Trust Verifier）」（https://getproofsnap.com/tantei-osint-shoko-hozen.html）
@@ -7235,6 +7235,12 @@
   - 「Mistake 8 — No limitation note」（https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow）
   - 「Mistake 9 — Publicly archiving sensitive material」（https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow）
 - 実例：
+  - 「Before the case: prepare your setup」（https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears）
+  - 「If you think it could be relevant, capture it. An unneeded capture costs a few minutes. A missed one can cost the case.」（https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears）
+  - 「Add each capture to your case file with the date, time zone, tool and version, device and browser, viewing state, output files, hash values, and storage location.」（https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears）
+  - 「In cases where the actual content of a post or message on social media is in question and the courts apply」（https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears）
+  - 「, the plaintiff's case rested on screenshots of Facebook messages.」（https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears）
+  - 「The best time to decide how you'll capture evidence is before you need to. Pick your tool, test it on the platforms you work on most, and write down your routine before the next case starts. When the content that matters shows up, the only decision left should be to capture it.」（https://paraben.com/blog/how-to-capture-osint-evidence-before-it-disappears）
   - 「探偵業者や調査会社がネット調査の結果を報告書で裏づける方法がProofSnapです」（https://getproofsnap.com/tantei-osint-shoko-hozen.html）
   - 「bbs.example.jp/thread/8812」（https://getproofsnap.com/tantei-osint-shoko-hozen.html）
   - 「market.example/items/33914」（https://getproofsnap.com/tantei-osint-shoko-hozen.html）
@@ -7244,12 +7250,6 @@
   - 「「この法律において「探偵業務」とは、他人の依頼を受けて、特定人の所在又は行動についての情報であって当該依頼に係るものを収集することを目的として面接による聞込み、尾行、張込みその他これらに類する方法により実地の調査を行い、その調査の結果を当該依頼者に報告する業務をいう」（https://getproofsnap.com/tantei-osint-shoko-hozen.html）
   - 「取得の各工程が操作種別、時刻、対象、結果とともに記録され、各エントリが直前のハッシュを含む連鎖構造になっています」（https://getproofsnap.com/tantei-osint-shoko-hozen.html）
   - 「DNSの解決結果、TLS情報、HTTPレスポンスヘッダ、WHOIS情報が同時に記録されます」（https://getproofsnap.com/tantei-osint-shoko-hozen.html）
-  - 「取得の各工程が、操作の種類、時刻、対象、結果とともに記録され、各エントリが直前のエントリのハッシュを含む連鎖構造になっています」（https://getproofsnap.com/tantei-osint-shoko-hozen.html）
-  - 「NTPで検証した時刻、DNSの解決結果、TLS情報、HTTPレスポンスヘッダ、WHOIS情報も併せて記録され、ISO/IEC 27037の考え方に沿った構成になっています」（https://getproofsnap.com/tantei-osint-shoko-hozen.html）
-  - 「Organize evidence into cases and disclosure-ready packages」（https://www.forensicosint.com/）
-  - 「Example of a digitally signed, court-ready capture report」（https://www.forensicosint.com/）
-  - 「Cases are built across days, weeks, or months. Evidence must stay organized, traceable, and connected as the case develops.」（https://www.forensicosint.com/）
-  - 「Notes, observations, and investigative context are captured with the evidence itself, not stored separately. This keeps meaning, intent, and relevance intact as the case develops.」（https://www.forensicosint.com/）
 - 検索結果の抜粋：
   - 「How to document OSINT evidence for court — Oct 4, 2026 · A practical guide to digital chain of custody for OSINT evidence: what to capture, how, with what metadata and how to make it reconstructible and admissible.」（https://osint-ui.com/en/blog/document-osint-evidence-court）
 
@@ -8869,22 +8869,28 @@
 ## 公開情報の調査で検索エンジンと検索語の選び方が結果を片寄らせるのを防ぐ手順（Berkeley Protocol・デジタル公開情報の調査の国連の手引き）（Berkeley Protocol digital open source investigations search bias verification steps）
 - 文脈：検証
 - 手順・やり方：
-  - 「Objectivity: Researchers must be aware of their inherent bias, and take steps to mitigate this.」（https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/）
-  - 「The Protocol is the third framework of its kind, having been preceded by the Minnesota (1991; updated in 2016) and Istanbul (1999; updated in 2004) Protocols, which respectively addressed standards for investigating suspicious deaths, and for recognising and documenting torture.」（https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/）
-  - 「このドキュメントの他の部分では、ガイドラインの背景とガイドラインの作成方法について説明します」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「Information about the current status of this document, any errata, and how to provide feedback on it may be obtained at https://www.rfc-editor.org/info/rfc8280.」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「このドキュメントの現在のステータス、正誤表、およびフィードバックの提供方法に関する情報は、https://www.rfc-editor.org/info/rfc8280で入手できます」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「5. Methodology ....................................................15」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「5. 方法論 .........................................................15」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「このドキュメントは、（1）プロトコルと人権の関係を明らかにすること、（2）プライバシーを考慮して行われた作業と同様の方法で、将来のプロトコル開発における人権を可能にする環境としてインターネットを保護するための可能なガイドラインを提案することを目的としています[ RFC6973]、および（3）人権コミュニティと技術コミュニティの両方で、インターネットの技術的な仕組みの重要性とその人権への影響についての認識を高めます」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「したがって、インターネットの中核、つまりそのアーキテクチャ設計は、人権のフレームワーク[CathFloridi]と密接に絡み合っています」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「インターネットのインフラストラクチャと人権の間の典型的なリンクは、多くの人によって議論されてきました」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「IETFは、プロトコル開発における個人のプライバシーとネットワークのセキュリティを確保および活性化するためのガイドラインと手順を作成しました」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「この文書は、IETFで開発されたプロトコルがインターネットでの人権の実現に悪影響を及ぼさないことを保証するために、人権に関するガイドラインの同様の手順を開発する可能性を探ることを目的としています」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「This document was developed within the framework of the Human Rights Protocol Considerations (HRPC) Research Group, based on discussions on the HRPC mailing list (Section 9); this document was also extensively discussed during HRPC sessions. This document has received eleven in-depth reviews on the mailing list, and it received many comments from inside and outside the IRTF and IETF communities.」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「Censorship resistance: Methods and measures to mitigate Internet censorship.」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「検閲抵抗：インターネット検閲を緩和する方法と対策」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
+  - 「このドキュメントの他の部分では、ガイドラインの背景とガイドラインの作成方法について説明します」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「Information about the current status of this document, any errata, and how to provide feedback on it may be obtained at https://www.rfc-editor.org/info/rfc8280.」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「このドキュメントの現在のステータス、正誤表、およびフィードバックの提供方法に関する情報は、https://www.rfc-editor.org/info/rfc8280で入手できます」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「5. Methodology ....................................................15」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「5. 方法論 .........................................................15」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「このドキュメントは、（1）プロトコルと人権の関係を明らかにすること、（2）プライバシーを考慮して行われた作業と同様の方法で、将来のプロトコル開発における人権を可能にする環境としてインターネットを保護するための可能なガイドラインを提案することを目的としています[ RFC6973]、および（3）人権コミュニティと技術コミュニティの両方で、インターネットの技術的な仕組みの重要性とその人権への影響についての認識を高めます」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「したがって、インターネットの中核、つまりそのアーキテクチャ設計は、人権のフレームワーク[CathFloridi]と密接に絡み合っています」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「インターネットのインフラストラクチャと人権の間の典型的なリンクは、多くの人によって議論されてきました」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「IETFは、プロトコル開発における個人のプライバシーとネットワークのセキュリティを確保および活性化するためのガイドラインと手順を作成しました」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「この文書は、IETFで開発されたプロトコルがインターネットでの人権の実現に悪影響を及ぼさないことを保証するために、人権に関するガイドラインの同様の手順を開発する可能性を探ることを目的としています」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「This document was developed within the framework of the Human Rights Protocol Considerations (HRPC) Research Group, based on discussions on the HRPC mailing list (Section 9); this document was also extensively discussed during HRPC sessions. This document has received eleven in-depth reviews on the mailing list, and it received many comments from inside and outside the IRTF and IETF communities.」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「Censorship resistance: Methods and measures to mitigate Internet censorship.」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「検閲抵抗：インターネット検閲を緩和する方法と対策」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「分散型：単一の制御点を持たない標準、プロトコル、またはシステムの実装または展開」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「整合性：データが無許可または偶発的な方法で変更、破壊、または失われていないという特性」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
 - 突き合わせ・推定：
+  - 「真正性：本物であり、検証および信頼できる特性」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「DNSSECによる認証では、レコードの検証パスが作成されます」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「ただし、プロトコルの影響は、その設計からのみ推定できるわけではないことに注意してください」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「これらの文書によると、ICTシステムに関連する人権のいくつかの例は、人間の尊厳（第1条UDHR）、非差別（第2条）、生命、自由および安全に対する権利（第3条）、意見の自由および表現（第19条）、集会および結社の自由（第20条）、平等保護の権利、法的救済、公正な裁判、デュープロセス、無罪と推定（第7-11条）、適切な社会的および国際的秩序（第19条） 28）、広報への参加（第21条）、文化生活への参加、知的財産の保護（第27条）、およびプライバシー（第12条）」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「あなたのプロトコルはペイロードデータの正確性を維持、保証、検証しますか？」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「例：データの整合性検証は、脆弱性や中間者攻撃などの攻撃を防ぐために重要です」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
   - 「真正性：本物であり、検証および信頼できる特性」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
   - 「DNSSECによる認証では、レコードの検証パスが作成されます」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
   - 「ただし、プロトコルの影響は、その設計からのみ推定できるわけではないことに注意してください」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
@@ -8892,53 +8898,53 @@
   - 「あなたのプロトコルはペイロードデータの正確性を維持、保証、検証しますか？」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
   - 「例：データの整合性検証は、脆弱性や中間者攻撃などの攻撃を防ぐために重要です」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
 - 一次情報の探し方：
-  - 「インターネット標準は、高い技術的品質、コミュニティのコンセンサスによるサポート、インターネットに対する全体的なメリットなど、一連の基準に基づいて採用されています」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「この変換プロセスは、基礎となるプロトコルの述べられたエンドツーエンドプロセス[NATusage]に反するプロセスを促進しているにもかかわらず、広く採用されています」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「の定義も1990年代に発生しましたが、HTTPが開発者によるそのような暗号化層の使用を義務付けていないという事実そして、暗号化の採用が非常に遅れた理由の1つはサービスプロバイダーでした」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「ここ数年で、SSL/TLSをHTTPベースのアプリケーションの安全なトラフィックレイヤーとして採用する傾向が高まっていますが、World Wide Webでのユビキタスな暗号化の使用はまだ見られていません」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「SSL/TLSの採用も比較的最近の現象であることを考慮することが重要です」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「ただし、暗号化されていないHTTP通信の同様の大量傍受は、国有のISPを制御し、市販の監視、収集、検閲装置を使用することによって、一部の民主主義国でも国レベルでよく採用されています」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「彼らの一部がHTTP通信に対してネットワークトラフィック操作攻撃を実行するために考案および作成した技術は、米国での特許出願の対象でさえある[Googlepatent]」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「広く採用されている場合、適切に設計された耐性のあるP2Pネットワークは、将来の安全で分散されたインターネットの重要なコンポーネントとなり、言論の自由と情報の自由を大規模に実現する可能性があります」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「標準が完全に実装されるのを妨げる特許を知っていますか」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「規範的に実装する必要のあるすべての標準は自由に利用でき、特許侵害の申し立てに対して合理的な保護を提供する必要があります」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「特許は、特に暗号化[Newegg]の分野で、オープンな標準化を阻んだり、オープンな標準を展開しているものに対して使用されてきました」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「オープンスタンダードまたは他のスタンダードへの規範的な参照の特許には、特許の開示[notewell]、ロイヤルティフリーライセンス[特許ポリシー]、または他の何らかの形の合理的な保護が必要です」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「合理的な特許保護には、暗号プリミティブが含まれますが、これに限定されません」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「[Aryan-etal] Aryan, S., Aryan, H., and J. Alex Halderman, "Internet Censorship in Iran: A First Look", 2013, <https://jhalderm.com/pub/papers/iran-foci13.pdf>.」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「[Aryan-etal] Aryan, S., Aryan, H., and J. Alex Halderman、「イランのインターネット検閲：初見」、2013、<https://jhalderm.com/pub/papers/iran-foci13.pdf>」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
+  - 「インターネット標準は、高い技術的品質、コミュニティのコンセンサスによるサポート、インターネットに対する全体的なメリットなど、一連の基準に基づいて採用されています」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「この変換プロセスは、基礎となるプロトコルの述べられたエンドツーエンドプロセス[NATusage]に反するプロセスを促進しているにもかかわらず、広く採用されています」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「の定義も1990年代に発生しましたが、HTTPが開発者によるそのような暗号化層の使用を義務付けていないという事実そして、暗号化の採用が非常に遅れた理由の1つはサービスプロバイダーでした」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「ここ数年で、SSL/TLSをHTTPベースのアプリケーションの安全なトラフィックレイヤーとして採用する傾向が高まっていますが、World Wide Webでのユビキタスな暗号化の使用はまだ見られていません」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「SSL/TLSの採用も比較的最近の現象であることを考慮することが重要です」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「ただし、暗号化されていないHTTP通信の同様の大量傍受は、国有のISPを制御し、市販の監視、収集、検閲装置を使用することによって、一部の民主主義国でも国レベルでよく採用されています」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「彼らの一部がHTTP通信に対してネットワークトラフィック操作攻撃を実行するために考案および作成した技術は、米国での特許出願の対象でさえある[Googlepatent]」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「広く採用されている場合、適切に設計された耐性のあるP2Pネットワークは、将来の安全で分散されたインターネットの重要なコンポーネントとなり、言論の自由と情報の自由を大規模に実現する可能性があります」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「標準が完全に実装されるのを妨げる特許を知っていますか」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「規範的に実装する必要のあるすべての標準は自由に利用でき、特許侵害の申し立てに対して合理的な保護を提供する必要があります」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「特許は、特に暗号化[Newegg]の分野で、オープンな標準化を阻んだり、オープンな標準を展開しているものに対して使用されてきました」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「オープンスタンダードまたは他のスタンダードへの規範的な参照の特許には、特許の開示[notewell]、ロイヤルティフリーライセンス[特許ポリシー]、または他の何らかの形の合理的な保護が必要です」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「合理的な特許保護には、暗号プリミティブが含まれますが、これに限定されません」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「[Aryan-etal] Aryan, S., Aryan, H., and J. Alex Halderman, "Internet Censorship in Iran: A First Look", 2013, <https://jhalderm.com/pub/papers/iran-foci13.pdf>.」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「[Aryan-etal] Aryan, S., Aryan, H., and J. Alex Halderman、「イランのインターネット検閲：初見」、2013、<https://jhalderm.com/pub/papers/iran-foci13.pdf>」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
 - 失敗・落とし穴：
-  - 「Objectivity: Researchers must be aware of their inherent bias, and take steps to mitigate this.」（https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/）
-  - 「これらのドキュメントは、このドキュメントに関するあなたの権利と制限について説明しているため、注意深く確認してください」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「彼らは、明確な主張をするのは時期尚早であるが、プロトコル設計の選択が人権に与える影響をより注意深く分析する必要があると主張しています」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「さらに、（1）特定のプロトコルが人権に与える影響の注意深い検討、および（2）人権に関連するプロトコル設計の決定を文書化する慣行の普及に貢献します」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「ここでの評価は、これらのプロトコルに関する一般的な判断ではなく、これらのプロトコルが持つ可能性のある人権に対するすべての潜在的なマイナスまたはプラスの影響の完全なリストではないことに注意することが重要です」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「ただし、DNSSECは現在ドメイン名レジストラで広くサポートまたは展開されていないため、認証して正しく使用することが難しいことに注意することが重要です」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「攻撃者は、Sybil攻撃を使用して、P2Pネットワークが攻撃者の利点に集合的に行う選択にバイアスをかけることができます」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「このコンテキストでのSybil攻撃（たとえば、宇宙飛行）は、P2Pプロトコル以外にも関連があることに注意することが重要です」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「「すべてのインターネットユーザーは、特定のWebサイトにアクセスしようとして失敗したときに、「404 Not Found」ハイパーテキスト転送プロトコル（HTTP）ステータスコードに遭遇しました」[Cath]」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「それにもかかわらず、HTTPステータスコード451は検閲のすべての状況を検出するソリューションではないことに注意することが重要です」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「ただし、プロトコルの影響は、その設計からのみ推定できるわけではないことに注意してください」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「このセクションで提供されるガイダンスは、特定のプラクティスを推奨するものではないことに注意してください」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「（識別子など、一部の文字列はコンテンツ要素とプロトコル要素の両方であることに注意してください」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「信頼性のために、パケット配信が失敗した場合、サービスがユーザーに通知する必要があります」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「インターネットの根本的にオープンな性質を維持し、インターネットの開発を継続できるようにするには、無許可のイノベーションの維持または削減に対するプロトコルの影響に注意する必要があります」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
+  - 「これらのドキュメントは、このドキュメントに関するあなたの権利と制限について説明しているため、注意深く確認してください」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「彼らは、明確な主張をするのは時期尚早であるが、プロトコル設計の選択が人権に与える影響をより注意深く分析する必要があると主張しています」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「さらに、（1）特定のプロトコルが人権に与える影響の注意深い検討、および（2）人権に関連するプロトコル設計の決定を文書化する慣行の普及に貢献します」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「ここでの評価は、これらのプロトコルに関する一般的な判断ではなく、これらのプロトコルが持つ可能性のある人権に対するすべての潜在的なマイナスまたはプラスの影響の完全なリストではないことに注意することが重要です」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「ただし、DNSSECは現在ドメイン名レジストラで広くサポートまたは展開されていないため、認証して正しく使用することが難しいことに注意することが重要です」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「攻撃者は、Sybil攻撃を使用して、P2Pネットワークが攻撃者の利点に集合的に行う選択にバイアスをかけることができます」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「このコンテキストでのSybil攻撃（たとえば、宇宙飛行）は、P2Pプロトコル以外にも関連があることに注意することが重要です」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「「すべてのインターネットユーザーは、特定のWebサイトにアクセスしようとして失敗したときに、「404 Not Found」ハイパーテキスト転送プロトコル（HTTP）ステータスコードに遭遇しました」[Cath]」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「それにもかかわらず、HTTPステータスコード451は検閲のすべての状況を検出するソリューションではないことに注意することが重要です」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「ただし、プロトコルの影響は、その設計からのみ推定できるわけではないことに注意してください」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「このセクションで提供されるガイダンスは、特定のプラクティスを推奨するものではないことに注意してください」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「（識別子など、一部の文字列はコンテンツ要素とプロトコル要素の両方であることに注意してください」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「信頼性のために、パケット配信が失敗した場合、サービスがユーザーに通知する必要があります」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「インターネットの根本的にオープンな性質を維持し、インターネットの開発を継続できるようにするには、無許可のイノベーションの維持または削減に対するプロトコルの影響に注意する必要があります」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「and structural biases to affect their work and」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
 - 実例：
-  - 「However, whilst international best practice guidelines have been absent until now, various OSINT initiatives pre-date the Protocol, and will continue to evolve under its tutelage. For example, news platform」（https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/）
-  - 「(often referred to as the ‘Rohingya genocide case’), where ‘satellite imagery’ has been used ‘」（https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/）
-  - 「’. The case is currently being tried before the International Court of Justice.」（https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/）
-  - 「Social media footage was pivotal too in the the case of Mahmoud al-Werfalli, a Libyan warlord whose case is pending before the ICC. His arrest warrant was issued shortly after videos ‘」（https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/）
-  - 「IRTFは、インターネット関連の研究開発活動の結果を公開しています」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「これらの結果は、展開に適さない可能性があります」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「5.2.3. Mapping Cases of Protocols, Implementations, and」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「5.2.3. 人権に悪影響を与える、または人の権利を可能にするプロトコル、実装、およびネットワークパラダイムの事例のマッピング ..21」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「6.2.19. 結果の透明性 ......................................61」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「. Both blocking and filtering can be implemented at the level of "services" (web hosting or video streaming, for example) or at the level of particular "content"」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「End-to-end principle: The principle that application-specific functions should not be embedded into the network and thus stay at the endpoints. In many cases, especially when dealing with failures, the right decisions can only be made with the corresponding application-specific knowledge, which is available at endpoints not in the network.」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「結果として、[FIArch]によれば、」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「信頼性：プロトコルがその機能を一貫して実行し、予期しない結果なしに機能することを保証します」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「透明性：このコンテキストでは、ユーザー、プロトコル開発者、および実装者が行う選択、およびその結果に関するプロトコルの包括性に関連しています」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
-  - 「結果の透明性は、ユーザー、プロトコル開発者、および実装者がプロトコルの選択によって発生する可能性のある意図しない結果の理解可能性など、プロトコルの影響の理解可能性に関連しています（たとえば、信頼性の欠如は、誠実さと負の外部性）」（https://tex2e.github.io/rfc-translater/html/rfc8280.html）
+  - 「IRTFは、インターネット関連の研究開発活動の結果を公開しています」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「これらの結果は、展開に適さない可能性があります」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「5.2.3. Mapping Cases of Protocols, Implementations, and」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「5.2.3. 人権に悪影響を与える、または人の権利を可能にするプロトコル、実装、およびネットワークパラダイムの事例のマッピング ..21」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「6.2.19. 結果の透明性 ......................................61」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「. Both blocking and filtering can be implemented at the level of "services" (web hosting or video streaming, for example) or at the level of particular "content"」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「End-to-end principle: The principle that application-specific functions should not be embedded into the network and thus stay at the endpoints. In many cases, especially when dealing with failures, the right decisions can only be made with the corresponding application-specific knowledge, which is available at endpoints not in the network.」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「結果として、[FIArch]によれば、」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「信頼性：プロトコルがその機能を一貫して実行し、予期しない結果なしに機能することを保証します」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「透明性：このコンテキストでは、ユーザー、プロトコル開発者、および実装者が行う選択、およびその結果に関するプロトコルの包括性に関連しています」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「結果の透明性は、ユーザー、プロトコル開発者、および実装者がプロトコルの選択によって発生する可能性のある意図しない結果の理解可能性など、プロトコルの影響の理解可能性に関連しています（たとえば、信頼性の欠如は、誠実さと負の外部性）」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「[Clark-etal]は、「結果のバリエーションについて設計する必要があると主張します」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「その結果、結果は場所によって異なる可能性があり、乱闘は設計内で発生します（...）」[as]「剛体設計は破壊され、変動を許容する設計は圧力下で屈曲し、存続します」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「質的インタビューの結果は、新しい概念を定量的談話分析にフィードバックするために再び使用されました」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
+  - 「データの収集と処理の民族誌的手法により、研究グループは、進行中の問題とプロトコルが人権に影響を与える事例研究を強調した「研究参加者の見解と行動の全体的な理解を提供する」ために必要なデータを取得することができました[Denzin]」（https://tex2e.github.io/rfc-translater/html/rfc8280.html?ref=coinkeninfo.com）
 
 ## リアルタイムデータ（その時点の版）で過去の数字を比べる実務（速報と確報を系列の中で混ぜない）（real-time data vintage analysis first release versus latest vintage practice）
 - 文脈：改訂

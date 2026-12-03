@@ -1,0 +1,454 @@
+{
+ "name": "3D Masterparts GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜AM production/service｜未接触",
+ "researched_at": "2026-12-03T18:14:46.339851+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "Erklärung zur Barrierefreiheit",
+    "url": "https://www.bayern-innovativ.de/profile/3d-masterparts-gmbh/",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Erstgespräch anfordern",
+    "url": "https://www.wecon-netzwerk.de/partner-netzwerk/3d-masterparts-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Wir übernehmen die Fertigung Ihrer komplexen Fräs- und 3D-Druckteile – auch dann, wenn andere längst „nein“ sagen. Inklusive Finishing, Zusammenbau und Projektunterstützung.",
+    "url": "https://www.wecon-netzwerk.de/partner-netzwerk/3d-masterparts-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Unser spezielles SLA-Material – ist extrem zäh und flexibel, dabei bestens nachbearbeitbar. Das spart Ihnen mindestens einen Schleifgang – und Sie erhalten ein präzises Teil, das passgenau sitzt und formstabil bleibt.",
+    "url": "https://www.wecon-netzwerk.de/partner-netzwerk/3d-masterparts-gmbh/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "3D Masterparts GmbH - Bayern Innovativ — 3D Masterparts GmbH - Bayern Innovativ Bayern Innovativ https://www.bayern-innovativ.de > 3d...",
+    "url": "https://www.bayern-innovativ.de/profile/3d-masterparts-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Masterparts GmbH - wecon-netzwerk.de — 3D Masterparts GmbH - wecon-netzwerk.de wecon-netzwerk.de https://www.wecon-netzwerk.de > 3d-...",
+    "url": "https://www.wecon-netzwerk.de/partner-netzwerk/3d-masterparts-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Masterparts GmbH (@3dmasterparts) · Lenting - Instagram — 3D Masterparts GmbH (@3dmasterparts) · Lenting - Instagram Instagram https://www.instagram.com > 3dmaste...",
+    "url": "https://www.instagram.com/3dmasterparts/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Fabian Menner – CTO bei 3D Masterparts GmbH | LinkedIn Fabian Menner – CTO bei 3D Masterparts GmbH | LinkedIn LinkedIn https://de.linkedin.com > ...",
+    "url": "https://de.linkedin.com/in/fabian-menner-9563641ab",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.fukuicompu.co.jp/mnl/ZERO/Ver5/helpfaq/Content/A000_ref/A180_mst/A180300_bhn.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DbvMcVXfxjlQ&q=EgQDKp1AGKTjxtgGIjCMP-Ze6Bvr0yujKnb0NV_QS2MPUe4hz6yFaippfyfR-BDRDDD5eAa-oRazCYlUEZ8yAnJSWgFDYNeXhKrVjqSElgE",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://3druck.com/ja/%E7%94%A3%E6%A5%AD/%E3%82%AD%E3%83%BC%E3%82%A8%E3%83%B3%E3%82%B9%E3%81%8Ctraceparts%E3%82%92%E8%B2%B7%E5%8F%8E%E3%80%81cad%E3%83%97%E3%83%A9%E3%83%83%E3%83%88%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E3%82%92%E6%B4%BB-2/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/guides/26429/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3d-masterparts.com/home-en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bayern-innovativ.de/profile/3d-masterparts-gmbh/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3D7b35WPH9Oyw&q=EgQDKp1AGN3jxtgGIjCkxEgLfqz1GdiyLUKTtFzZnNFPAuS27pHa3NTzv5cz18NS2OLEDZEV1Z4cxcge32syAnJSWgFDYKfInIjGscKp8wE",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wecon-netzwerk.de/partner-netzwerk/3d-masterparts-gmbh/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3d-masterparts.com/home-en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.solize.com/en/manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bayern-innovativ.de/profile/3d-masterparts-gmbh/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3d-masterparts.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.com/en/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960ypWkUt11hP_LAjD7eSGFcMQuyMaK-vRawhwg2XQaSejdTOzV3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3d-masterparts.com/home-en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://printago.io/solutions/oem",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.materialise.com/en/industrial/software/partnerships/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/3D_Systems",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dsystems.com/press-releases/3d-systems-reports-first-quarter-2025-financial-results",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dealroom.co/lists/3d-printing-startups/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/3d-spark/__mtVLCcugaOBRnEifSqEgawmVcIuPEqR6f75cdruN1o0",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/fabian-menner-9563641ab",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "3D Masterparts GmbH 日本 導入",
+   "results": [
+    "https://www.fukuicompu.co.jp/mnl/ZERO/Ver5/helpfaq/Content/A000_ref/A180_mst/A180300_bhn.htm",
+    "https://www.youtube.com/watch?v=bvMcVXfxjlQ",
+    "https://3druck.com/ja/%E7%94%A3%E6%A5%AD/%E3%82%AD%E3%83%BC%E3%82%A8%E3%83%B3%E3%82%B9%E3%81%8Ctraceparts%E3%82%92%E8%B2%B7%E5%8F%8E%E3%80%81cad%E3%83%97%E3%83%A9%E3%83%83%E3%83%88%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0%E3%82%92%E6%B4%BB-2/",
+    "https://metoree.com/guides/26429/",
+    "https://www.fukuicompu.co.jp/mnl/ZERO/Ver9/guide/manual/83_3Dmaster.html?20241016",
+    "https://www.fukuicompu.co.jp/mnl/gloobe/installfaq/gl_03s/VG0009.html",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/3d-masterparts-gmbh.html",
+    "https://3d-masterparts.com/home-en/",
+    "https://3d-masterparts.com/",
+    "https://www.3dmart.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "3D Masterparts GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://3d-masterparts.com/home-en/",
+    "https://www.bayern-innovativ.de/profile/3d-masterparts-gmbh/",
+    "https://www.youtube.com/watch?v=7b35WPH9Oyw",
+    "https://www.wecon-netzwerk.de/partner-netzwerk/3d-masterparts-gmbh/",
+    "https://www.instagram.com/3dmasterparts/",
+    "https://de.linkedin.com/company/3d-masterparts",
+    "https://3d-masterparts.com/",
+    "https://www.prusa3d.com/ja/resellers/",
+    "https://www.elysium-global.com/ja/about/resellers/",
+    "https://ja.wikipedia.org/wiki/日本サムスン"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "3D Masterparts GmbH Japan",
+   "results": [
+    "https://3d-masterparts.com/home-en/",
+    "https://partners.solize.com/en/manufacturing",
+    "https://www.bayern-innovativ.de/profile/3d-masterparts-gmbh/",
+    "https://3d-masterparts.com/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "https://www.youtube.com/watch?v=7b35WPH9Oyw",
+    "https://www.3dsystems.com/",
+    "https://de.linkedin.com/company/3d-masterparts",
+    "https://www.pcbway.jp/rapid-prototyping/3d-printing/",
+    "https://www.matilogistics.com/supplier/3d-masterparts-gmbh"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "3D Masterparts GmbH manufacturing customer case study",
+   "results": [
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960ypWkUt11hP_LAjD7eSGFcMQuyMaK-vRawhwg2XQaSejdTOzV3",
+    "https://www.loctiteam.com/wp-content/uploads/2025/10/Case-Study_IMS-Fasteners_published-10132025.pdf",
+    "https://www.youtube.com/watch?v=XCVcFi4CLgE",
+    "https://proto3000.com/resources/case_studies/",
+    "https://www.mdpi.com/2227-9717/13/5/1282",
+    "https://prototypingsolutions.com/case-studies/",
+    "https://www.casestudies.com/company/hai-robotics/case-study/masterparts-increases-storage-density-by-70-with-hai-robotics"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "3D Masterparts GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://3d-masterparts.com/home-en/",
+    "https://printago.io/solutions/oem",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "https://www.materialise.com/en/industrial/software/partnerships/reseller",
+    "https://www.trimachine.com/en/3d-service-webgl/",
+    "https://www.raise3d.com/sales-partners-voice/",
+    "https://additive-edge.com/partnerships",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://www.3dprinteros.com/oem",
+    "https://www.sap.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "3D Masterparts GmbH founded funding employees revenue",
+   "results": [
+    "https://growjo.com/company/3D_Systems",
+    "https://www.3dsystems.com/press-releases/3d-systems-reports-first-quarter-2025-financial-results",
+    "https://dealroom.co/lists/3d-printing-startups/",
+    "https://tracxn.com/d/companies/3d-spark/__mtVLCcugaOBRnEifSqEgawmVcIuPEqR6f75cdruN1o0",
+    "https://getlatka.com/companies/3daistudio.com",
+    "https://www.voxelmatters.com/these-are-the-top-10-polymer-am-companies-by-revenue-in-2024/",
+    "https://www.nanalyze.com/2023/04/3d-printing-startups-disrupt-industry/",
+    "https://mx3d.com/mx3d-secures-e7-million-to-accelerate-global-growth-in-robotic-metal-3d-printing/",
+    "https://3dprintingindustry.com/news/3d-systems-announces-strategic-refocus-and-20-staff-cut-following-q2-financial-results-174337/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com 3D Masterparts GmbH",
+   "results": [
+    "https://note.com/cocoa369/all",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/prusa_japan/n/nd9268e7d883d?hl=en",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/tiyu/n/nf9fff74208ab"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 3D Masterparts GmbH",
+   "results": [
+    "https://x.com/Formbuilder_/status/2128321309876850987",
+    "https://x.com/NthabelengDlam3/status/2059116361276662089",
+    "https://x.com/MasterSportGmbH",
+    "https://x.com/Formbuilder_/status/2128006896988946698",
+    "https://help.x.com/en/using-x",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/MasterFutanari"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 3D Masterparts GmbH",
+   "results": [
+    "https://de.linkedin.com/company/3d-masterparts",
+    "https://de.linkedin.com/in/fabian-menner-9563641ab",
+    "https://de.linkedin.com/in/andreas-gottinger-a68290274",
+    "https://de.linkedin.com/in/raschid-deschner-4a1b59134",
+    "https://www.linkedin.com/pub/dir/Andreas/G%C3%B6ttinger",
+    "https://de.linkedin.com/posts/raschid-deschner-4a1b59134_heute-m%C3%B6chten-wir-einen-besonderen-moment-activity-7397619971570425857-lhWY",
+    "https://de.linkedin.com/in/tim-neumann-75a89393",
+    "https://www.linkedin.com/pub/dir/+/Menner/de-0-Germany",
+    "https://de.linkedin.com/in/linda-mulongo-wafula-9722a2242",
+    "https://www.linkedin.com/company/masterparts-ltd"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:facebook.com 3D Masterparts GmbH",
+   "results": [
+    "https://www.facebook.com/farocreaform/posts/at-cmts-in-toronto-we-experienced-the-metrascan-3d-on-a-collaborative-robot-the/705833084921837/",
+    "https://www.facebook.com/sumitecsb/posts/fmco_day50-learn_from_home-wenzel-metrology-xorbit-cmm-we-like-to-develop-and-de/4126651614077289/",
+    "https://www.facebook.com/teamcmsracingcars/posts/sport-prototipo-ligier-js51-evo-complet-rebuild-and-upgrade-by-cms-racing-cars-r/2475942312547204/",
+    "https://www.facebook.com/hirocimacruiser/posts/wald-parts-brochure-for-the-30-series-toyota-celsior/1495651191919225/",
+    "https://www.facebook.com/groups/160790022662417/posts/1168142425260500/",
+    "https://www.facebook.com/DYNAmoreNordic/",
+    "https://www.facebook.com/groups/162939350957568/posts/1151218422129651/",
+    "https://www.facebook.com/groups/1482644022035892/posts/3705439819756290/",
+    "https://www.facebook.com/groups/1735942686798867/",
+    "https://www.facebook.com/groups/bmwarmenia/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "3D Masterparts GmbH note 社長",
+   "results": [
+    "https://3d-masterparts.com/home-en/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "https://www.northdata.com/3D%20Masterparts%20GmbH,%20Lenting/Amtsgericht%20Ingolstadt%20HRB%207955",
+    "https://www.youtube.com/watch?v=7b35WPH9Oyw",
+    "https://note.com/ja1gcqjh8dxm/m/m87948b1c0af5",
+    "https://note.com/motohasystem/n/n9a232ed84271",
+    "https://www.strategyand.pwc.com/gx/en/insights/2017/the-future-spare-parts-3d/the-future-of-spare-parts-is-3d.pdf",
+    "https://note.com/trex_ai",
+    "https://fr.linkedin.com/in/paul-guillaumot/fr",
+    "https://openregister.de/company/DE-HRB-D5701-7955"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "3D Masterparts GmbH X 投稿",
+   "results": [
+    "https://3d-masterparts.com/home-en/",
+    "https://www.youtube.com/watch?v=7b35WPH9Oyw",
+    "https://3d-masterparts.com/",
+    "https://www.instagram.com/3dmasterparts/",
+    "https://de.linkedin.com/company/3d-masterparts",
+    "https://www.reddit.com/r/3Dprinting/comments/bwuo2j/markforged_metal_x_3d_metal_print/",
+    "https://makerworld.com/en/@Mixel3105",
+    "https://www.youtube.com/watch?v=2nP1VfzBcQE",
+    "https://www.facebook.com/groups/575732029944050/posts/2308493890001180/",
+    "https://www.bayern-innovativ.de/en/profiles/3d-masterparts-gmbh/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）"
+ }
+}

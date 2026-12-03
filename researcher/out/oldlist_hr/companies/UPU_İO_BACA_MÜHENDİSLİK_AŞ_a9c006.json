@@ -1,0 +1,408 @@
+{
+ "name": "UPU.İO - BACA MÜHENDİSLİK AŞ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T18:54:38.660844+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "upu.io is a next-generation, cloud-based Manufacturing Management System (MMS) built on IIoT. It eliminates the barriers to digital transformation—like budget and talent—making it a sustainable capability without added complexity. We manage production end-to-end in a single platform, from the shop floor and supply chain to energy and workforce performance.",
+    "url": "https://www.maktekfuari.com/en/brand/upuio-baca-muhendislik-as",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/upuio-baca-muhendislik-as",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "upu.io is a next-generation, cloud-based Manufacturing Management System (MMS) built on IIoT. It eliminates the barriers to digital transformation—like budget and talent—making it a sustainable capability without added complexity. We manage production end-to-end in a single platform, from the shop floor and supply chain to energy and workforce performance.",
+    "url": "https://www.maktekfuari.com/en/brand/upuio-baca-muhendislik-as",
+    "pass": 3
+   },
+   {
+    "quote": "A closed-network AI Agent system for manufacturing, powered by our MCP architecture. It delivers local LLM inference, zero data leakage, and real-time intelligence.",
+    "url": "https://www.maktekfuari.com/en/brand/upuio-baca-muhendislik-as",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "upu.io is a next-generation, cloud-based Manufacturing Management System (MMS) built on IIoT. It eliminates the barriers to digital transformation—like budget and talent—making it a sustainable capability without added complexity. We manage production end-to-end in a single platform, from the shop floor and supply chain to energy and workforce performance.",
+    "url": "https://www.maktekfuari.com/en/brand/upuio-baca-muhendislik-as",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "UPU.İO - BACA MÜHENDİSLİK AŞ - maktekfuari.com — upu.io is a next-generation, cloud-based Manufacturing Management System (MMS) built on IIoT. It eliminates the barriers to digital transformation—like budget and talent—making it a sustainable capability without added complexity.",
+    "url": "https://www.maktekfuari.com/en/brand/upuio-baca-muhendislik-as",
+    "pass": 3
+   },
+   {
+    "quote": "UPU.İO - BACA MÜHENDİSLİK AŞ - maktekfuari.com — upu.io, IIoT altyapılı, yeni nesil, bulut tabanlı bir Üretim Yönetim Sistemi'dir (MMS). Dijital dönüşümün önündeki bütçe ve yetenek engellerini ortadan kaldırıp, süreci sürdürülebilir bir operasyona dönüştürür. Tedarik zincirinden enerjiye, kalite kontrole kadar tüm süreçleri tek platformda yönetir.",
+    "url": "https://www.maktekfuari.com/brand/upuio-baca-muhendislik-as",
+    "pass": 3
+   },
+   {
+    "quote": "UPU.İO - BACA MÜHENDİSLİK AŞ — upu.io, IIoT altyapılı, yeni nesil, bulut tabanlı bir Üretim Yönetim Sistemi'dir (MMS). Dijital dönüşümün önündeki bütçe ve yetenek engellerini ortadan kaldırıp, süreci sürdürülebilir bir operasyona dönüştürür. Tedarik zincirinden enerjiye, kalite kontrole kadar tüm süreçleri tek platformda yönetir.",
+    "url": "https://www.maktekfuari.com/brand/upuio-baca-muhendislik-as",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.upu.io/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/upuio-baca-muhendislik-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/upuio-baca-muhendislik-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bacamakine.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/upuio-baca-muhendislik-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upu.io/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.bacamakine.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/upuio-baca-muhendislik-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://whop.com/blog/reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://systeme.io/white-label",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://buildfire.com/white-label-software-services-resell-make-money/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kariyer.net/firma-profil/upuio-222182-254466",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upu.io/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/upuio-baca-muhendislik-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/upu-io",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "UPU.İO - BACA MÜHENDİSLİK AŞ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "株式会社UPU.İO - BACA MÜHENDİSLİK AŞ",
+   "results": [
+    "https://www.kariyer.net/firma-profil/upuio-222182-254466",
+    "https://www.bacamakine.com/",
+    "https://www.maktekfuari.com/en/brand/upuio-baca-muhendislik-as",
+    "https://www.maktekfuari.com/brand/upuio-baca-muhendislik-as",
+    "https://www.upu.io/",
+    "https://erp.upu.io/",
+    "https://refbinder.com/sirket/upuio"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "UPU.İO - BACA MÜHENDİSLİK AŞ 株式会社",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/upuio-baca-muhendislik-as",
+    "https://www.upu.io/",
+    "https://www.maktekfuari.com/brand/upuio-baca-muhendislik-as",
+    "https://www.bacamakine.com/",
+    "https://www.kariyer.net/firma-profil/upuio-222182-254466",
+    "https://tr.linkedin.com/company/upu-io",
+    "https://erp.upu.io/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＵＰＵ．İＯ　－　ＢＡＣＡ　ＭÜＨＥＮＤİＳＬİＫ　ＡŞ",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/upuio-baca-muhendislik-as",
+    "https://www.endustri.io/firma/upuio-baca-muhendislik/",
+    "https://www.maktekfuari.com/brand/upuio-baca-muhendislik-as",
+    "https://www.bacamakine.com/",
+    "https://www.kariyer.net/firma-profil/upuio-222182-254466",
+    "https://www.upu.io/",
+    "https://tr.linkedin.com/company/upu-io"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "UPU.İO-BACAMÜHENDİSLİKAŞ",
+   "results": [
+    "https://www.upu.io/",
+    "https://www.endustri.io/firma/upuio-baca-muhendislik/",
+    "https://www.kariyer.net/firma-profil/upuio-222182-254466",
+    "https://www.maktekfuari.com/en/brand/upuio-baca-muhendislik-as",
+    "https://www.maktekfuari.com/brand/upuio-baca-muhendislik-as",
+    "https://www.linkedin.com/company/upu-io",
+    "https://app.upu.io/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "UPU.İO - BACA MÜHENDİSLİK AŞ Japan",
+   "results": [
+    "https://www.upu.io/",
+    "https://www.maktekfuari.com/en/brand/upuio-baca-muhendislik-as",
+    "https://www.maktekfuari.com/brand/upuio-baca-muhendislik-as",
+    "https://www.bacamakine.com/",
+    "https://www.kariyer.net/firma-profil/upuio-222182-254466",
+    "https://www.upu.int/en/Universal-Postal-Union/Activities/Financial-Services/Financial-inclusion-projects-sponsored-through-the-Japan-Fund",
+    "https://tr.linkedin.com/company/upu-io"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "UPU.İO - BACA MÜHENDİSLİK AŞ 日本",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/upuio-baca-muhendislik-as",
+    "https://www.upu.io/",
+    "https://www.bacamakine.com/",
+    "https://www.maktekfuari.com/brand/upuio-baca-muhendislik-as",
+    "https://www.upu.int/en/Home?lang=ja",
+    "https://www.kariyer.net/firma-profil/upuio-222182-254466",
+    "https://play.google.com/store/apps/details?id=com.upu.machine.app&hl=ja"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "UPU.İO - BACA MÜHENDİSLİK AŞ K.K.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "UPU.İO - BACA MÜHENDİSLİK AŞ 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "UPU.İO - BACA MÜHENDİSLİK AŞ 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "UPU.İO - BACA MÜHENDİSLİK AŞ Japan",
+   "results": [
+    "https://www.upu.io/",
+    "https://www.maktekfuari.com/en/brand/upuio-baca-muhendislik-as",
+    "https://www.maktekfuari.com/brand/upuio-baca-muhendislik-as",
+    "https://www.bacamakine.com/",
+    "https://www.kariyer.net/firma-profil/upuio-222182-254466",
+    "https://www.upu.int/en/Universal-Postal-Union/Activities/Financial-Services/Financial-inclusion-projects-sponsored-through-the-Japan-Fund",
+    "https://tr.linkedin.com/company/upu-io"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "UPU.İO - BACA MÜHENDİSLİK AŞ manufacturing customer case study",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/upuio-baca-muhendislik-as",
+    "https://www.upu.io/",
+    "https://www.bacamakine.com/",
+    "https://www.maktekfuari.com/brand/upuio-baca-muhendislik-as",
+    "https://www.casestudies.com/customer/upu-industries",
+    "https://www.kariyer.net/firma-profil/upuio-222182-254466",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "UPU.İO - BACA MÜHENDİSLİK AŞ white label OR reseller OR partner program",
+   "results": [
+    "https://whop.com/blog/reseller-programs/",
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://systeme.io/white-label",
+    "https://buildfire.com/white-label-software-services-resell-make-money/",
+    "https://www.purevpn.com/vpn-reseller/top-white-label-reseller-programs-for-entrepreneurs/",
+    "https://maps.google.com/",
+    "https://translate.google.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "UPU.İO - BACA MÜHENDİSLİK AŞ founded funding employees revenue",
+   "results": [
+    "https://www.kariyer.net/firma-profil/upuio-222182-254466",
+    "https://www.upu.io/",
+    "https://www.maktekfuari.com/en/brand/upuio-baca-muhendislik-as",
+    "https://www.crunchbase.com/organization/upu-io",
+    "https://www.cbinsights.com/company/upuio",
+    "https://www.emis.com/php/company-profile/TR/Baca_Muhendislik_AS_en_14743140.html",
+    "https://www.bacamakine.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com UPU.İO - BACA MÜHENDİSLİK AŞ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com UPU.İO - BACA MÜHENDİSLİK AŞ",
+   "results": [
+    "https://x.com/upu_io",
+    "https://x.com/upu_un",
+    "https://x.com/",
+    "https://x.com/bnicholsonsmith/status/2127468963319996496",
+    "https://x.com/NateAtkins_/status/2121320362768298030",
+    "https://x.com/JonHeyman/status/2127250762116010264",
+    "https://x.com/pubity/status/2114099613015892231"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com UPU.İO - BACA MÜHENDİSLİK AŞ",
+   "results": [
+    "https://tr.linkedin.com/company/upu-io",
+    "https://www.linkedin.com/company/bacamakine",
+    "https://www.linkedin.com/pub/dir/Çağatay/CANGÜLOĞLU",
+    "https://tr.linkedin.com/in/cagatay-canguloglu",
+    "https://kw.linkedin.com/posts/çağatay-cangüloğlu_we-would-like-to-thank-mrtakuya-sakamoto-activity-7055169120631160834-PNzR",
+    "https://pe.linkedin.com/feed/update/urn:li:activity:7316042464409075712/",
+    "https://at.linkedin.com/posts/çağatay-cangüloğlu_we-would-like-to-thank-mrtakuya-sakamoto-activity-7055169120631160834-PNzR"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com UPU.İO - BACA MÜHENDİSLİK AŞ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "UPU.İO - BACA MÜHENDİSLİK AŞ note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "UPU.İO - BACA MÜHENDİSLİK AŞ X 投稿",
+   "results": [
+    "https://www.upu.io/",
+    "https://www.maktekfuari.com/en/brand/upuio-baca-muhendislik-as",
+    "https://www.kariyer.net/firma-profil/upuio-222182-254466",
+    "https://www.bacamakine.com/",
+    "https://www.maktekfuari.com/brand/upuio-baca-muhendislik-as",
+    "https://www.yasad.org.tr/firmalar/upu-io/",
+    "https://tr.linkedin.com/company/upu-io"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）"
+ }
+}

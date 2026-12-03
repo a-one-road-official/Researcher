@@ -1,0 +1,290 @@
+{
+ "name": "DEMİRAL MAKİNE İNŞ. VE PAZ. SAN. TİC. A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T18:33:20.337665+00:00",
+ "official_url": "https://www.demiralmakina.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "連絡先": [
+   {
+    "quote": "info@demiralmakina.com.tr",
+    "url": "https://www.demiralmakina.com/",
+    "pass": 1
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/demiral-makine-ins-ve-paz-san-tic-as",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "DEMİRAL MAKİNE İNŞ. VE PAZ. SAN. TİC. A.Ş. — Demiral Makina was established in 2000 as a family company. Our company, entered the metal processing sector in 2005, is working to provide permanent and high quality solutions to the sector with its fast and high quality products for different segments. Demiral Makina is the primary choice of sectors operating in the fields of machine tools, sheet meta",
+    "url": "https://www.maktekfuari.com/en/brand/demiral-makine-ins-ve-paz-san-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "DEMİRAL MAKİNE İNŞ. VE PAZ. SAN. TİC. A.Ş. — Demiral Makina 2000 yılında bir aile şirketi olarak kuruldu. 2005 yılında metal işleme sektörüne adım atan firmamız farklı segmentlere hitap eden hızlı ve kaliteli ürünleriyle sektörüne kalıcı ve kaliteli çözümler sunmak için çalışıyor. Genç ve dinamik kadrosuyla firmamız tüm cnc tezgah ve sanayi ihtiyaçlarına göre hızından ve kalitesinden ödün vermeyen",
+    "url": "https://www.maktekfuari.com/brand/demiral-makine-ins-ve-paz-san-tic-as",
+    "pass": 3
+   },
+   {
+    "quote": "DEMİRAL MAKİNE İNŞ. VE PAZ. SAN. TİC. A.Ş. — Company Profile — DEMİRAL MAKİNE İNŞ. VE PAZ. SAN. TİC. A.Ş. in İzmir: verified machines, processes, materials and certificates.",
+    "url": "https://kimuretir.com/en/company/demiral-makine-ins-ve-paz-san-tic-a-s",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.demiralmakina.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://demiralmakina.com/en/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.nbd.ltd/trader/info/NBDX1H162211036",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/demiral-makine-ins-ve-paz-san-tic-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://demiralmakina.com/en/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/demiral-makine-ins-ve-paz-san-tic-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/demiral-makine-ins-ve-paz-san-tic-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://devicepartner.microsoft.com/en-us/support",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.partnerfinder.automation.siemens.com/s/siemens-partner-finder?language=en_US",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://support.apple.com/ja-jp/guide/business/axmef1c47493/web",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://translate.google.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Demiral_Makine_Insaat_Ve_Pazarlama_Sanayi_Ticaret_AS_en_3904077.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/demiral-makina",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/demiral-makina-profile_b5fe46c4f42d35d7",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marketinsidedata.com/en/company/demiral-makine-insaat/570703db1790d5e750b5e2d762477778",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "DEMİRAL MAKİNE İNŞ. VE PAZ. SAN. TİC. A.Ş. 日本 導入",
+   "results": [
+    "https://www.demiralmakina.com/",
+    "https://demiralmakina.com/en/index.php",
+    "https://en.nbd.ltd/trader/info/NBDX1H162211036",
+    "https://www.maktekfuari.com/en/brand/demiral-makine-ins-ve-paz-san-tic-as",
+    "https://www.trademo.com/companies/demiral-makine-insaat-ve-pazarlama-sanayi-ticaret-as/47674920",
+    "https://pitgrowth.com/c/demiral-makina-ins-ve-paz-san-tic-a-s",
+    "https://eximtradedata.com/global-companies/turkey/demiral-makine-insaat-ve-pazarlama-sanayi-ticaret-anonim-sirketi?country=turkey&company_url=demiral-makine-insaat-ve-pazarlama-sanayi-ticaret-anonim-sirketi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DEMİRAL MAKİNE İNŞ. VE PAZ. SAN. TİC. A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DEMİRAL MAKİNE İNŞ. VE PAZ. SAN. TİC. A.Ş. Japan",
+   "results": [
+    "https://www.demiralmakina.com/",
+    "https://demiralmakina.com/en/index.php",
+    "https://www.maktekfuari.com/en/brand/demiral-makine-ins-ve-paz-san-tic-as",
+    "https://www.maktekfuari.com/brand/demiral-makine-ins-ve-paz-san-tic-as",
+    "https://kimuretir.com/en/company/demiral-makine-ins-ve-paz-san-tic-a-s",
+    "https://pitgrowth.com/c/demiral-makina-ins-ve-paz-san-tic-a-s",
+    "https://demirmakine.com/en/home/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DEMİRAL MAKİNE İNŞ. VE PAZ. SAN. TİC. A.Ş. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DEMİRAL MAKİNE İNŞ. VE PAZ. SAN. TİC. A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://devicepartner.microsoft.com/en-us/support",
+    "https://www.partnerfinder.automation.siemens.com/s/siemens-partner-finder?language=en_US",
+    "https://support.apple.com/guide/business/manage-device-suppliers-axmef1c47493/web",
+    "https://translate.google.com/",
+    "https://wa.me/",
+    "https://www.depop.com/",
+    "https://maps.google.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DEMİRAL MAKİNE İNŞ. VE PAZ. SAN. TİC. A.Ş. founded funding employees revenue",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Demiral_Makine_Insaat_Ve_Pazarlama_Sanayi_Ticaret_AS_en_3904077.html",
+    "https://www.crunchbase.com/organization/demiral-makina",
+    "https://rocketreach.co/demiral-makina-profile_b5fe46c4f42d35d7",
+    "https://www.marketinsidedata.com/en/company/demiral-makine-insaat/570703db1790d5e750b5e2d762477778",
+    "https://pitgrowth.com/c/demiral-makina-ins-ve-paz-san-tic-a-s",
+    "https://companydata.com/company-revenue-lookup/",
+    "https://tr.linkedin.com/company/demiral-makina"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com DEMİRAL MAKİNE İNŞ. VE PAZ. SAN. TİC. A.Ş.",
+   "results": [
+    "https://note.com/tag/無理心中",
+    "https://note.com/brave_raven4464",
+    "https://note.com/bold_python7608/n/na72dfe2e1491",
+    "https://note.com/draft_bancho/n/n3bc0227529fd",
+    "https://note.com/goku1up/n/n664f4cfd41e1",
+    "https://note.com/tazawamasami03/n/n7b056538f2da",
+    "https://note.com/chikama_teppei/n/nd5b65fb5e514"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com DEMİRAL MAKİNE İNŞ. VE PAZ. SAN. TİC. A.Ş.",
+   "results": [
+    "https://x.com/teamdemiral",
+    "https://x.com/vuralmakina2",
+    "https://about.x.com/en",
+    "https://x.com/eralmakine",
+    "https://x.com/Merihdemiral",
+    "https://x.com/busrademiral",
+    "https://x.com/Merihdemiral/with_replies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com DEMİRAL MAKİNE İNŞ. VE PAZ. SAN. TİC. A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com DEMİRAL MAKİNE İNŞ. VE PAZ. SAN. TİC. A.Ş.",
+   "results": [
+    "https://www.facebook.com/demiralmakina/",
+    "https://www.facebook.com/demiralmachines/",
+    "https://www.facebook.com/DemirMekanik/",
+    "https://www.facebook.com/demiralmachines/posts/674192267837622/",
+    "https://www.facebook.com/sndmakine/",
+    "https://www.facebook.com/otabmakine61/",
+    "https://www.facebook.com/profile.php/?id=100048974802478"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DEMİRAL MAKİNE İNŞ. VE PAZ. SAN. TİC. A.Ş. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DEMİRAL MAKİNE İNŞ. VE PAZ. SAN. TİC. A.Ş. X 投稿",
+   "results": [
+    "https://www.demiralmakina.com/",
+    "https://demiralmakina.com/en/index.php",
+    "https://tr.linkedin.com/company/demiral-makina",
+    "https://firmapanel.com/vendors/demiral-makine-ins-ve-paz-san-tic-as-JP44m4?categories[0]=1096",
+    "https://www.maktekfuari.com/en/brand/demiral-makine-ins-ve-paz-san-tic-as",
+    "https://kimuretir.com/en/company/demiral-makine-ins-ve-paz-san-tic-a-s",
+    "https://firmapanel.com/vendors/demiral-makine-ins-ve-paz-san-tic-as-JP44m4?categories[0]=329"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部14頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部14頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部14頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部14頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部14頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部14頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部14頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部14頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部14頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部14頁・検索12回）"
+ }
+}

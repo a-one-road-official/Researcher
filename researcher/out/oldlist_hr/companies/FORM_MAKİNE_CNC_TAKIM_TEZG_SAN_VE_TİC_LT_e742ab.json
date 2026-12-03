@@ -1,0 +1,398 @@
+{
+ "name": "FORM MAKİNE CNC TAKIM TEZG SAN VE TİC LTD ŞTİ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T18:11:46.337188+00:00",
+ "official_url": "https://www.formcnc.com.tr/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "This product is provided by the company FORM MAKİNE CNC TAKIM TEZG SAN VE TİC LTD ŞTİ",
+    "url": "https://www.maktekfuari.com/en/product-detail/burri",
+    "pass": 3
+   },
+   {
+    "quote": "Other Products of the Company",
+    "url": "https://www.maktekfuari.com/en/product-detail/burri",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/product-detail/burri",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.formcnc.com.tr/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.maktekfuari.com/en/product-detail/burri",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/formmakine/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://formcnc.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/Formmakinatr/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://formcnc.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/formmakine",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.iaosb.org.tr/firma/form-makine-cnc-takim-tezgahlari-san-ve-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://maktekkonya.com/brand/form-makine-cnc-takim-tezgahlari-san-ve-tic-ltd-sti",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/formmakine/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://formcnc.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/Formmakinatr/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://rocketreach.co/form-makina-cnc-takim-tezgahlari-profile_b5d9cf4ff42e5f37",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mazak.com/us-en/news-media/customer-success/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.okuma.co.jp/english/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fastems.com/cases/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shopfloorautomations.com/about-us/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/formmakine/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://formcnc.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mustekcnc.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iaosb.org.tr/firma/form-makine-cnc-takim-tezgahlari-san-ve-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/formmakine/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://rocketreach.co/form-makina-cnc-takim-tezgahlari-profile_b5d9cf4ff42e5f37",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/pic/form-makina/459373038",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://revenuebase.ai/companies/cnc-machine-manufacturers/united-states",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "FORM MAKİNE CNC TAKIM TEZG SAN VE TİC LTD ŞTİ 日本 導入",
+   "results": [
+    "https://www.maktekfuari.com/en/product-detail/burri",
+    "https://www.linkedin.com/company/formmakine/",
+    "https://formcnc.com.tr/",
+    "https://www.facebook.com/Formmakinatr/",
+    "https://maktekkonya.com/brand/form-makine-cnc-takim-tezgahlari-san-ve-tic-ltd-sti",
+    "https://www.iaosb.org.tr/firma/form-makine-cnc-takim-tezgahlari-san-ve-tic-ltd-sti",
+    "https://www.formmaksan.com/",
+    "https://yandex.com.tr/maps/org/form_makina_cnc_takim_tezgahlari_san/44275760445/",
+    "https://www.a-zform.com/en/home"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "FORM MAKİNE CNC TAKIM TEZG SAN VE TİC LTD ŞTİ 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://formcnc.com.tr/",
+    "https://tr.linkedin.com/company/formmakine",
+    "https://www.iaosb.org.tr/firma/form-makine-cnc-takim-tezgahlari-san-ve-tic-ltd-sti",
+    "https://maktekkonya.com/brand/form-makine-cnc-takim-tezgahlari-san-ve-tic-ltd-sti",
+    "https://www.ccm-comork.com/en/distributor.html",
+    "https://www.facebook.com/Formmakinatr/",
+    "https://www.autogrip-machinery.com/ja/sales-network",
+    "https://yandex.com.tr/maps/org/form_makina_cnc_takim_tezgahlari_san/44275760445/",
+    "https://formlabs.com/jp/company/partners/",
+    "https://www.emis.com/php/company-profile/TR/Form_Makine_Cnc_Takim_Tezgahlari_San_Ve_Tic_Ltd_Sti_en_3348333.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "FORM MAKİNE CNC TAKIM TEZG SAN VE TİC LTD ŞTİ Japan",
+   "results": [
+    "https://www.linkedin.com/company/formmakine/",
+    "https://formcnc.com.tr/",
+    "https://www.facebook.com/Formmakinatr/",
+    "https://rocketreach.co/form-makina-cnc-takim-tezgahlari-profile_b5d9cf4ff42e5f37",
+    "https://formcnc.net/about-us/",
+    "https://www.iaosb.org.tr/firma/form-makine-cnc-takim-tezgahlari-san-ve-tic-ltd-sti",
+    "https://maktekkonya.com/brand/form-makine-cnc-takim-tezgahlari-san-ve-tic-ltd-sti",
+    "https://yandex.com.tr/maps/org/form_makina_cnc_takim_tezgahlari_san/44275760445/",
+    "https://www.form-ltd.co.jp/en/company/index.html",
+    "https://maktekkonya.com/en/press-releases/brand/form-makine-cnc-takim-tezgahlari-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "FORM MAKİNE CNC TAKIM TEZG SAN VE TİC LTD ŞTİ manufacturing customer case study",
+   "results": [
+    "https://www.mazak.com/us-en/news-media/customer-success/",
+    "https://www.okuma.co.jp/english/case/",
+    "https://www.fastems.com/cases/",
+    "https://www.shopfloorautomations.com/about-us/case-studies/",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://www.form.com/case-studies/",
+    "https://www.goformz.com/case-studies/deshazo-machinery-case-study",
+    "https://www.athenaswc.com/case-studies/",
+    "https://netform.com/case-studies/",
+    "https://www.maktekfuari.com/en/brand/form-makine-cnc-takim-tezg-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "FORM MAKİNE CNC TAKIM TEZG SAN VE TİC LTD ŞTİ white label OR reseller OR partner program",
+   "results": [
+    "https://www.linkedin.com/company/formmakine/",
+    "https://formcnc.com.tr/",
+    "https://mustekcnc.com/en/",
+    "https://www.iaosb.org.tr/firma/form-makine-cnc-takim-tezgahlari-san-ve-tic-ltd-sti",
+    "https://rocketreach.co/form-makina-cnc-takim-tezgahlari-profile_b5d9cf4ff42e5f37",
+    "https://maktekkonya.com/brand/form-makine-cnc-takim-tezgahlari-san-ve-tic-ltd-sti",
+    "https://tandem.com.tr/en",
+    "https://www.facebook.com/Formmakinatr/",
+    "https://home.treasury.gov/news/press-releases/jy2700",
+    "https://www.emis.com/php/company-profile/TR/Form_Makine_Cnc_Takim_Tezgahlari_San_Ve_Tic_Ltd_Sti_en_3348333.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "FORM MAKİNE CNC TAKIM TEZG SAN VE TİC LTD ŞTİ founded funding employees revenue",
+   "results": [
+    "https://www.linkedin.com/company/formmakine/",
+    "https://rocketreach.co/form-makina-cnc-takim-tezgahlari-profile_b5d9cf4ff42e5f37",
+    "https://www.zoominfo.com/pic/form-makina/459373038",
+    "https://revenuebase.ai/companies/cnc-machine-manufacturers/united-states",
+    "https://tezmaksanrobotics.com/group-companies",
+    "https://tezmaksan.com/en/institutional/about-us",
+    "https://een.ec.europa.eu/partnering-opportunities/turkish-start-company-offering-integrated-cadcam-cnc-control-and",
+    "https://home.treasury.gov/news/press-releases/jy2700",
+    "https://www.cognitivemarketresearch.com/cnc-machine-market-report",
+    "https://www.emis.com/php/company-profile/TR/Form_Makine_Cnc_Takim_Tezgahlari_San_Ve_Tic_Ltd_Sti_en_3348333.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com FORM MAKİNE CNC TAKIM TEZG SAN VE TİC LTD ŞTİ",
+   "results": [
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/elastic_dale5686/n/n3d1463fcae79",
+    "https://note.com/caffelover/n/n0e6fee367342",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/quruli/n/n35d2b6cdc37a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com FORM MAKİNE CNC TAKIM TEZG SAN VE TİC LTD ŞTİ",
+   "results": [
+    "https://x.com/hashtag/formcnc",
+    "https://jf.x.com/images/media-preview/2096444693194433008",
+    "https://about.x.com/en",
+    "https://x.com/ICM_Makina_LTD",
+    "https://x.com/ozka_makina",
+    "https://x.com/emactool",
+    "https://help.x.com/zh-cn/using-x"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com FORM MAKİNE CNC TAKIM TEZG SAN VE TİC LTD ŞTİ",
+   "results": [
+    "https://tr.linkedin.com/company/formmakine",
+    "https://tr.linkedin.com/in/murat-baran-282149ab",
+    "https://tr.linkedin.com/in/form-additive",
+    "https://tr.linkedin.com/in/form-group-571748110",
+    "https://tr.linkedin.com/in/rezzan-yıldız-a27a5995",
+    "https://tr.linkedin.com/in/onur-z-2014b1223",
+    "https://tr.linkedin.com/in/mehmet-büyükaslım-b65b4b218",
+    "https://tr.linkedin.com/in/münevver-şimşek-637a9aa6"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:facebook.com FORM MAKİNE CNC TAKIM TEZG SAN VE TİC LTD ŞTİ",
+   "results": [
+    "https://www.facebook.com/Formmakinatr/",
+    "https://www.facebook.com/Form-makina-Cnc-Takim-Tezgahlari-833119807020010/",
+    "https://www.facebook.com/pages/Form-makina-Cnc-Takim-Tezgahlari/833119807020010/",
+    "https://www.facebook.com/formservis/",
+    "https://www.facebook.com/groups/158420574188044/",
+    "https://lite.facebook.com/",
+    "https://secure.facebook.com/login/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FORM MAKİNE CNC TAKIM TEZG SAN VE TİC LTD ŞTİ note 社長",
+   "results": [
+    "https://www.linkedin.com/company/formmakine/",
+    "https://formcnc.com.tr/",
+    "https://www.facebook.com/Formmakinatr/",
+    "https://rocketreach.co/form-makina-cnc-takim-tezgahlari-profile_b5d9cf4ff42e5f37",
+    "https://www.iaosb.org.tr/firma/form-makine-cnc-takim-tezgahlari-san-ve-tic-ltd-sti",
+    "https://maktekkonya.com/brand/form-makine-cnc-takim-tezgahlari-san-ve-tic-ltd-sti",
+    "https://www.formotomasyon.com.tr/EN/hakkimizda.php",
+    "https://yandex.com.tr/maps/org/form_makina_cnc_takim_tezgahlari_san/44275760445/",
+    "https://www.firmanex.com.tr/en/company/form-makine-cnc-takim-tezgahlari"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "FORM MAKİNE CNC TAKIM TEZG SAN VE TİC LTD ŞTİ X 投稿",
+   "results": [
+    "https://www.linkedin.com/company/formmakine/",
+    "https://formcnc.com.tr/",
+    "https://rocketreach.co/form-makina-cnc-takim-tezgahlari-profile_b5d9cf4ff42e5f37",
+    "https://www.facebook.com/Formmakinatr/",
+    "https://www.ledinek.com/x-form",
+    "https://maktekkonya.com/brand/form-makine-cnc-takim-tezgahlari-san-ve-tic-ltd-sti",
+    "https://www.iaosb.org.tr/firma/form-makine-cnc-takim-tezgahlari-san-ve-tic-ltd-sti",
+    "https://yandex.com.tr/maps/org/form_makina_cnc_takim_tezgahlari_san/44275760445/",
+    "https://tia-platform.com/news/tia-platform-ve-form-makine-cnc-takim-tezgahlari-is-birligi",
+    "http://formcnc.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

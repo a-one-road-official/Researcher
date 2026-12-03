@@ -8,8 +8,42 @@
  ],
  "context": "数字の点検",
  "kind": "market",
- "researched_at": "2026-12-01T22:18:32.206110+00:00",
+ "researched_at": "2026-12-03T18:21:19.904762+00:00",
  "evidence": {
+  "手順・やり方": [
+   {
+    "quote": ", who teaches data visualization and research methods at the University of California, Berkeley’s Graduate School of Journalism, and",
+    "url": "https://lab.imedd.org/en/data-donts-expert-tips-to-avoid-misleading-audiences-with-numbers/",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "Use a simple method to calculate “one out of” risk probabilities.",
+    "url": "https://lab.imedd.org/en/data-donts-expert-tips-to-avoid-misleading-audiences-with-numbers/",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "Notorious mistakes that investigative reporters make with numbers include trying to calculate percentages by adding or subtracting from other percentage values. (A drop in successful prosecutions from 12% to 7%, for example, is",
+    "url": "https://lab.imedd.org/en/data-donts-expert-tips-to-avoid-misleading-audiences-with-numbers/",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "Experts note that numbers in the billions are used so commonly in the media that both reporters and readers can lose the sense of how vast these figures are. Some perspective: one million seconds represent just 11 days, but one billion seconds equals almost 32 years. It is also surprisingly easy to confuse millions and billions in financial statements. Dowdell cited a recent case in which",
+    "url": "https://lab.imedd.org/en/data-donts-expert-tips-to-avoid-misleading-audiences-with-numbers/",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "In a fun case from 2021, National Public Radio",
+    "url": "https://lab.imedd.org/en/data-donts-expert-tips-to-avoid-misleading-audiences-with-numbers/",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   }
+  ],
   "突き合わせ・推定": [
    {
     "quote": ", plus the New Year’s Day suicide bombing incident in Las Vegas, and also underestimated the number of controversial vehicles sold.)",
@@ -97,40 +131,6 @@
     "pass": 3,
     "first_seen": "2026-11-09"
    }
-  ],
-  "手順・やり方": [
-   {
-    "quote": ", who teaches data visualization and research methods at the University of California, Berkeley’s Graduate School of Journalism, and",
-    "url": "https://lab.imedd.org/en/data-donts-expert-tips-to-avoid-misleading-audiences-with-numbers/",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "Use a simple method to calculate “one out of” risk probabilities.",
-    "url": "https://lab.imedd.org/en/data-donts-expert-tips-to-avoid-misleading-audiences-with-numbers/",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "Notorious mistakes that investigative reporters make with numbers include trying to calculate percentages by adding or subtracting from other percentage values. (A drop in successful prosecutions from 12% to 7%, for example, is",
-    "url": "https://lab.imedd.org/en/data-donts-expert-tips-to-avoid-misleading-audiences-with-numbers/",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "Experts note that numbers in the billions are used so commonly in the media that both reporters and readers can lose the sense of how vast these figures are. Some perspective: one million seconds represent just 11 days, but one billion seconds equals almost 32 years. It is also surprisingly easy to confuse millions and billions in financial statements. Dowdell cited a recent case in which",
-    "url": "https://lab.imedd.org/en/data-donts-expert-tips-to-avoid-misleading-audiences-with-numbers/",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "In a fun case from 2021, National Public Radio",
-    "url": "https://lab.imedd.org/en/data-donts-expert-tips-to-avoid-misleading-audiences-with-numbers/",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   }
   ]
  },
  "figures": {},
@@ -147,12 +147,12 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/atmark_solution/n/n46ae55891da8",
+    "url": "https://note.com/black_velocity/n/n34fff68e5e3a",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/black_velocity/n/n34fff68e5e3a",
+    "url": "https://note.com/hoboteku/n/n3bfc1ade6bf4",
     "status": "ok",
     "method": "http"
    },
@@ -162,14 +162,24 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/igaguri_megane/n/n6992066c888e",
+    "url": "https://note.com/atmark_solution/n/n46ae55891da8",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://gijn.org/stories/10-common-mistakes-data-journalism/",
+    "url": "https://gijn.org/topic/data-journalism/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://gijn.org/resource/gijns-reporting-guides-2/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kazukio/n/n6d006d6486c3",
     "status": "ok",
-    "method": "browser"
+    "method": "http"
    },
    {
     "url": "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
@@ -177,24 +187,14 @@
     "method": "pdf"
    },
    {
-    "url": "https://j-forum.org/wp-content/uploads/2022/04/Jforum2022_flier_v2-3.pdf",
+    "url": "https://researchmap.jp/blogs/blog_entries/view/88140/6e907f79687d0818b4f8d233544769c6?frame_id=754755&lang=en",
     "status": "ok",
-    "method": "pdf"
+    "method": "browser"
    },
    {
-    "url": "https://convertaudiototext.com/ja/blog/how-journalists-use-transcription",
+    "url": "https://note.com/yomi_tokyo_saiyo/n/nc665acccdcd7",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://www.m.chiba-u.jp/class/gcoe/jpn/news/Final%20Report%202008-2011.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://rcwasia.hass.tsukuba.ac.jp/city/assets/img/Annual_volume_2019.pdf",
-    "status": "ok",
-    "method": "pdf"
    },
    {
     "url": "https://gijn.org/ja/",
@@ -217,27 +217,22 @@
     "method": "http"
    },
    {
-    "url": "https://ijec.org/databook/chapter-8-data-and-tips/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.stat.go.jp/info/mdm/pdf/part3.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://gijn.org/topic/data-journalism/",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
     "url": "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://unesdoc.unesco.org/ark:/48223/pf0000391647",
+    "url": "https://ijec.org/databook/chapter-8-data-and-tips/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gijc2019.org/tipsheets/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://himawari-seda.nict.go.jp/db/fileList19016.html",
     "status": "ok",
     "method": "browser"
    },
@@ -247,13 +242,28 @@
     "method": "browser"
    },
    {
-    "url": "https://www.soumu.go.jp/use_the_internet_wisely/special/nisegojouhou/data/koushiguideline.pdf",
+    "url": "https://gijn.org/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ire.org/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.soumu.go.jp/main_content/001078162.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://gijn.org/",
+    "url": "https://gijn.org/stories/10-common-mistakes-data-journalism/",
     "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://lab.imedd.org/en/data-donts-expert-tips-to-avoid-misleading-audiences-with-numbers/",
+    "status": "ok",
     "method": "http"
    },
    {
@@ -262,29 +272,19 @@
     "method": ""
    },
    {
-    "url": "https://lab.imedd.org/en/data-donts-expert-tips-to-avoid-misleading-audiences-with-numbers/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://knightlab.northwestern.edu/2015/03/07/nicar15-10-tips-to-avoid-data-mistakes-in-the-newsroom/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://gijn.org/resource/",
+    "url": "https://gijn.org/resource/basic-data-journalism-tips-for-editors/",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://onlinejournalismblog.com/category/data-journalism/",
+    "url": "https://shorthand.com/the-craft/how-to-create-great-data-journalism/index.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.kbridge.org/wp-content/uploads/2018/04/Guide-3-Best-Practices-for-Data-Journalism-by-Kuang-Keng.pdf",
+    "url": "https://americanpressinstitute.org/challenges-data-journalism/",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    }
   ]
  },
@@ -294,36 +294,36 @@
    "results": [
     "https://note.com/koho_youchisha/n/n1744e822faed",
     "https://note.com/fiscast/n/n850f805f348c",
-    "https://note.com/atmark_solution/n/n46ae55891da8",
     "https://note.com/black_velocity/n/n34fff68e5e3a",
+    "https://note.com/hoboteku/n/n3bfc1ade6bf4",
     "https://note.com/shun_maruoka/n/ndbcadd76be3f",
-    "https://note.com/igaguri_megane/n/n6992066c888e",
-    "https://note.com/communication_de/n/n5a9b73bd60c9"
+    "https://note.com/atmark_solution/n/n46ae55891da8",
+    "https://note.com/yaoyoroztech/n/n16baa00dcd18"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
   {
    "query": "GIJN・IRE のデータ報道の誤りの手引き（10 Common Mistakes in Data Journalism・10 Simple Data Errors That Can Ruin an Investigation・Numbers in the Newsroom・4-125） note",
    "results": [
-    "https://gijn.org/stories/10-common-mistakes-data-journalism/",
+    "https://gijn.org/topic/data-journalism/",
+    "https://gijn.org/resource/gijns-reporting-guides-2/",
+    "https://note.com/kazukio/n/n6d006d6486c3",
     "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
-    "https://j-forum.org/wp-content/uploads/2022/04/Jforum2022_flier_v2-3.pdf",
-    "https://convertaudiototext.com/ja/blog/how-journalists-use-transcription",
-    "https://www.m.chiba-u.jp/class/gcoe/jpn/news/Final%20Report%202008-2011.pdf",
-    "https://rcwasia.hass.tsukuba.ac.jp/city/assets/img/Annual_volume_2019.pdf",
-    "http://nikoryuu.blog18.fc2.com/blog-entry-4546.html",
-    "http://ai.2ch.sc/test/read.cgi/kokusai/1448800276/",
-    "https://gijn.org/ja/",
-    "https://gijn.org/"
+    "https://researchmap.jp/blogs/blog_entries/view/88140/6e907f79687d0818b4f8d233544769c6?frame_id=754755&lang=en",
+    "https://note.com/yomi_tokyo_saiyo/n/nc665acccdcd7",
+    "https://gijn.org/academy/webinar-tips-uncovering-online-scams/",
+    "https://www.nhk.or.jp/bunken/d/research/domestic/BUNA0000010710090002/",
+    "http://jcej.info/lib/?doc=handbook",
+    "https://gijn.org/ja/"
    ],
    "engines": [
     "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 16
   },
   {
    "query": "GIJN・IRE のデータ報道の誤りの手引き（10 Common Mistakes in Data Journalism・10 Simple Data Errors That Can Ruin an Investigation・Numbers in the Newsroom・4-125） やり方",
@@ -333,10 +333,10 @@
     "https://gijn.org/stories/gijn-masterclass-round-up-data-journalism/",
     "https://www.youtube.com/watch?v=cRdpKW6dfWs",
     "https://lab.imedd.org/en/a-new-guide-to-investigative-journalism/",
-    "https://www.youtube.com/watch?v=Zo00y1gK_QQ",
+    "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
     "https://ijec.org/databook/chapter-8-data-and-tips/",
+    "https://www.youtube.com/watch?v=Zo00y1gK_QQ",
     "https://www.stat.go.jp/info/mdm/pdf/part3.pdf",
-    "https://gapinc.service-now.com/erc?id=kb_article&sysparm_article=KB0115775",
     "https://gijn.org/resource/data-journalism-the-gijn-collection/"
    ],
    "engines": [
@@ -353,30 +353,30 @@
     "https://www.youtube.com/watch?v=Zo00y1gK_QQ",
     "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
     "https://lab.imedd.org/en/a-new-guide-to-investigative-journalism/",
+    "https://gijc2019.org/tipsheets/",
     "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
-    "https://unesdoc.unesco.org/ark:/48223/pf0000391647",
+    "https://himawari-seda.nict.go.jp/db/fileList19016.html",
     "https://researchmap.jp/read0133965/others/29600988",
-    "https://www.soumu.go.jp/use_the_internet_wisely/special/nisegojouhou/data/koushiguideline.pdf",
     "https://gijn.org/"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 15
   },
   {
    "query": "GIJN tipsheet common mistakes data journalism simple data errors investigation IRE Numbers in the Newsroom",
    "results": [
     "https://gijn.org/stories/10-common-mistakes-data-journalism/",
     "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
+    "https://lab.imedd.org/en/data-donts-expert-tips-to-avoid-misleading-audiences-with-numbers/",
     "https://www.facebook.com/GlobalInvestigativeJournalismNetwork/posts/-journalists-often-use-standard-references-to-put-very-large-or-very-small-thing/1517388197096943/",
     "https://www.youtube.com/watch?v=Zo00y1gK_QQ",
-    "https://lab.imedd.org/en/data-donts-expert-tips-to-avoid-misleading-audiences-with-numbers/",
-    "https://knightlab.northwestern.edu/2015/03/07/nicar15-10-tips-to-avoid-data-mistakes-in-the-newsroom/",
-    "https://gijn.org/resource/",
-    "https://onlinejournalismblog.com/category/data-journalism/",
-    "https://www.kbridge.org/wp-content/uploads/2018/04/Guide-3-Best-Practices-for-Data-Journalism-by-Kuang-Keng.pdf",
+    "https://gijn.org/resource/basic-data-journalism-tips-for-editors/",
+    "https://shorthand.com/the-craft/how-to-create-great-data-journalism/index.html",
+    "https://americanpressinstitute.org/challenges-data-journalism/",
+    "https://www.asisonline.org/security-management-magazine/articles/2025/03/metrics/data-journalism/",
     "https://gijn.org/stories/10-simple-data-errors-that-can-ruin-an-investigation/"
    ],
    "engines": [
@@ -388,23 +388,22 @@
   {
    "query": "site:note.com GIJN・IRE のデータ報道の誤りの手引き（10 Common Mistakes in Data Journalism・10 Simple Data Errors That Can Ruin an Investigation・Numbers in the Newsroom・4-125）",
    "results": [
+    "https://note.com/koho_youchisha/n/n1744e822faed",
     "https://note.com/black_velocity/n/n34fff68e5e3a",
     "https://note.com/fiscast/n/n850f805f348c",
-    "https://note.com/koho_youchisha/n/n1744e822faed",
     "https://note.com/shun_maruoka/n/ndbcadd76be3f",
     "https://note.com/atmark_solution/n/n46ae55891da8",
-    "https://note.com/darkside_of_nhk/n/na547e1067ce8",
-    "https://note.com/lively_parrot165/n/n1d3fefb79b6b"
+    "https://note.com/seodoa_academy/n/n7d0eb393dbeb",
+    "https://note.com/hoboteku/n/n3bfc1ade6bf4"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
    "query": "site:x.com GIJN・IRE のデータ報道の誤りの手引き（10 Common Mistakes in Data Journalism・10 Simple Data Errors That Can Ruin an Investigation・Numbers in the Newsroom・4-125）",
    "results": [
-    "https://x.com/gijnEs",
     "https://x.com/branthouston",
     "https://x.com/gijn/status/1102539440411553792",
     "https://x.com/datajournalism",
@@ -412,27 +411,29 @@
     "https://x.com/gabriels_geiger",
     "https://x.com/MarinaWalkerG",
     "https://x.com/IDashboard",
+    "https://x.com/aimeetwoee",
     "https://x.com/SEisenhammer",
-    "https://x.com/aimeetwoee"
+    "https://x.com/zymaislam"
    ],
    "engines": [
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 17
   },
   {
    "query": "site:linkedin.com GIJN・IRE のデータ報道の誤りの手引き（10 Common Mistakes in Data Journalism・10 Simple Data Errors That Can Ruin an Investigation・Numbers in the Newsroom・4-125）",
    "results": [
     "https://www.linkedin.com/company/global-investigative-journalism-network",
-    "https://jp.linkedin.com/pulse/your-summer-recap-gijns-must-read-resources-hxqte?tl=ja",
-    "https://www.linkedin.com/pulse/your-summer-recap-gijns-must-read-resources-hxqte/",
     "https://jp.linkedin.com/pulse/gijns-substack-how-investigated-global-investigative-journalism-ne-hinae?tl=ja",
-    "https://de.linkedin.com/showcase/gijn-deutsch/",
     "https://ca.linkedin.com/showcase/gijn-en-français/",
-    "https://sg.linkedin.com/jobs/view/senior-marketing-manager-apac-at-fireblocks-4492291499"
+    "https://de.linkedin.com/showcase/gijn-deutsch/",
+    "https://ch.linkedin.com/showcase/gijn-en-français/",
+    "https://jp.linkedin.com/pulse/your-summer-recap-gijns-must-read-resources-hxqte?tl=ja",
+    "https://www.linkedin.com/posts/global-investigative-journalism-network_newresource-for-investigative-journalists-activity-7383583911903416320-Ocxl"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo"
    ],
    "n_hits": 7
   },
@@ -440,15 +441,15 @@
    "query": "site:facebook.com GIJN・IRE のデータ報道の誤りの手引き（10 Common Mistakes in Data Journalism・10 Simple Data Errors That Can Ruin an Investigation・Numbers in the Newsroom・4-125）",
    "results": [
     "https://www.facebook.com/GlobalInvestigativeJournalismNetwork/",
-    "https://www.facebook.com/GlobalInvestigativeJournalismNetwork/videos/in-this-masterclass-video-of-gijnacademy-laura-kurtzberg-training-director-at-ir/2457265901452874/",
     "https://www.facebook.com/GlobalInvestigativeJournalismNetwork/posts/here-at-gijn-we-are-mourning-the-unexpected-loss-of-ire-executive-director-diana/1326072072895224/",
-    "https://www.facebook.com/gijnAfrica/",
+    "https://www.facebook.com/GlobalInvestigativeJournalismNetwork/videos/in-this-masterclass-video-of-gijnacademy-laura-kurtzberg-training-director-at-ir/2457265901452874/",
     "https://www.facebook.com/GlobalInvestigativeJournalismNetwork/posts/-new-gijn-reporting-guide-detecting-ai-generated-contentjournalists-face-growing/1168760971959669/",
-    "https://www.facebook.com/SOGOHODO.Page/posts/10月25日に実施された令和８年度屋外広告士試験試験問題の一部に誤りがありました誤りがあったのは学科試験1カ所実技試験1カ所の計2カ所誤りのあった試験問題につい/1800382218758248/",
-    "https://www.facebook.com/ipaprjp/posts/プレスリリースデータ連携の仕組みに関するガイドラインの手引き-サプライチェーン共通編を改訂し20-版を公開しました-本書はサプライチェーンにおける企業間データ連/1788709496592590/"
+    "https://www.facebook.com/gijnAfrica/",
+    "https://www.facebook.com/marketplace/item/29487729694191322/",
+    "https://www.facebook.com/SOGOHODO.Page/posts/10月25日に実施された令和８年度屋外広告士試験試験問題の一部に誤りがありました誤りがあったのは学科試験1カ所実技試験1カ所の計2カ所誤りのあった試験問題につい/1800382218758248/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
@@ -456,18 +457,18 @@
    "query": "GIJN・IRE のデータ報道の誤りの手引き（10 Common Mistakes in Data Journalism・10 Simple Data Errors That Can Ruin an Investigation・Numbers in the Newsroom・4-125） note 社長",
    "results": [
     "https://gijn.org/resource/guide/",
-    "https://gijn.org/ja/%E5%A0%B1%E5%91%8A/",
     "https://note.com/kazukio/n/nedb9fb057839",
+    "https://gijn.org/stories/10-common-mistakes-data-journalism/",
     "https://note.com/kazukio/n/n6d006d6486c3",
     "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
     "https://note.com/tokyonewsmedia/m/m5e8976eb1515",
-    "https://slownews.com/n/ne04e905d070c",
-    "https://margin-shift.com/blog/",
     "https://researchmap.jp/read0133965/others/29600988",
-    "https://gijn.org/ja/報告/"
+    "https://www.nikkei.com/article/DGXNASFK0400F_U3A101C1000000/",
+    "https://www.pressnet.or.jp/statement/report/",
+    "https://gijn.org/"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -475,28 +476,26 @@
   {
    "query": "GIJN・IRE のデータ報道の誤りの手引き（10 Common Mistakes in Data Journalism・10 Simple Data Errors That Can Ruin an Investigation・Numbers in the Newsroom・4-125） X 投稿",
    "results": [
-    "https://x.com/gijn",
     "https://gijn.org/ja/",
+    "https://x.com/gijn",
     "https://gijn.org/stories/mapping-data-journalism-on-twitter/",
-    "https://x.com/gijn/status/2120471598746489053",
     "http://jcej.info/lib/?doc=handbook",
-    "https://gijn.org/resource/gijns-reporting-guides-2/",
-    "https://gijn.org/academy/6-tips-reporting-leaks/",
+    "https://x.com/gijn/status/2119712369609699603",
+    "https://gijn.org/academy/webinar-tips-uncovering-online-scams/",
     "https://jp.weforum.org/stories/industries-in-depth/social-media-incentive-structures-combat-misinformation",
     "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
-    "https://gijn.org/"
+    "https://caj.ca/guidelines-for-re-tweeting-or-re-posting-information-found-in-social-media/"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 9
   },
   {
    "query": "GIJN tipsheet common mistakes data journalism simple data errors investigation IRE Numbers in the Newsroom site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/gijn-africa_data-donts-expert-tips-to-avoid-misleading-activity-7322492321537708032-D748",
     "https://www.linkedin.com/posts/gijn-africa_lessons-learned-10-common-mistakes-in-data-activity-7188852696693559296-phj3",
+    "https://www.linkedin.com/posts/gijn-africa_data-donts-expert-tips-to-avoid-misleading-activity-7322492321537708032-D748",
     "https://th.linkedin.com/posts/global-investigative-journalism-network_10-simple-data-errors-that-can-ruin-an-investigation-activity-7041005334248718336-MH7n",
     "https://de.linkedin.com/posts/gijn-deutsch_common-mistakes-in-cross-border-investigations-activity-7209555656188530688-7712",
     "https://www.linkedin.com/posts/global-investigative-journalism-network_data-donts-expert-tips-to-avoid-misleading-activity-7321518374767779840-hXmm",
@@ -504,7 +503,7 @@
     "https://www.linkedin.com/advice/3/what-most-common-data-journalism-pitfalls-avoid-skills-journalism-vmswc"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google"
    ],
    "n_hits": 7
   }
@@ -512,46 +511,7 @@
  "missing": {
   "一次情報の探し方": "記載なし（読んだ30頁・検索12回）"
  },
- "new_this_run": {
-  "失敗・落とし穴": [
-   {
-    "quote": "NICAR15: 10 tips to avoid data mistakes in the newsroom | Knight Lab",
-    "url": "https://knightlab.northwestern.edu/2015/03/07/nicar15-10-tips-to-avoid-data-mistakes-in-the-newsroom/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "A big mistake when dealing with data can ruin your day. Luckily there are simple ways to avoid big mistakes and maintain credibility with your colleagues and your audience.",
-    "url": "https://knightlab.northwestern.edu/2015/03/07/nicar15-10-tips-to-avoid-data-mistakes-in-the-newsroom/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": ", a Wall Street Journal reporter, said he has a friend who randomizes the order of all the sentences in a story when he reviews them. This way, the friend doesn't fall into the trap of missing mistakes because they sound so familiar in the text. Errors are therefore more noticeable.",
-    "url": "https://knightlab.northwestern.edu/2015/03/07/nicar15-10-tips-to-avoid-data-mistakes-in-the-newsroom/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "This way they won't be biased towards the data. Before publishing, see if they can produce the same results.",
-    "url": "https://knightlab.northwestern.edu/2015/03/07/nicar15-10-tips-to-avoid-data-mistakes-in-the-newsroom/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "This could mean you'll need to share the files through Dropbox, or a similar platform. Inevitably, your colleagues will save the data to their computer. Avoid mistakes by avoiding multiple versions of the data, and make sure there's always an original file you can go back to.",
-    "url": "https://knightlab.northwestern.edu/2015/03/07/nicar15-10-tips-to-avoid-data-mistakes-in-the-newsroom/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "One of the biggest enemies to data reporting is speed. \"The biggest mistakes I’ve made in my career have always been because of a short deadline, trying to do something quickly,\" Perry said. You simply have to slow it down to get it right.",
-    "url": "https://knightlab.northwestern.edu/2015/03/07/nicar15-10-tips-to-avoid-data-mistakes-in-the-newsroom/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ]
- },
- "runs": 3,
+ "new_this_run": {},
+ "runs": 4,
  "first_researched_at": "2026-11-09T09:20:06.279838+00:00"
 }
